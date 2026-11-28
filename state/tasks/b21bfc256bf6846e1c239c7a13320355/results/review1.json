@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c5748cc2-576f-4902-a4db-97c96d51d0ce",
+    "response_id": "chatcmpl-EpD8C0L5WNtvbV4epbR8mhNeKjy6h",
+    "usage": {
+      "completion_tokens": 1016,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 796,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9903,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9900,
+        "cached_tokens": 0
+      },
+      "total_tokens": 10919
+    }
+  },
+  "received_at": "2026-11-28T18:57:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "A DIVINE LIBERTY…, paragraph beginning “Christ has come” (Romans 5:15 quotation)",
+        "severity": "major",
+        "source_quote": "“For if through the offense of one many be dead, much more the grace of God, and the gift by grace, which is by one man, Jesus Christ, hath abounded unto many”",
+        "suggested_fix": "Remove the added opening clause and begin the quotation «Porque si por la transgresión de uno murieron los muchos, mucho más abundaron para los muchos la gracia de Dios y el don por la gracia de un hombre, Jesucristo».",
+        "translation_quote": "«Pero el don no fue como la transgresión; porque si por la transgresión de aquel uno murieron los muchos, abundaron mucho más para los muchos la gracia y el don de Dios por la gracia de un hombre, Jesucristo»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

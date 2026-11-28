@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "A DIVINE LIBERTY…, paragraph beginning “Christ has come” (Romans 5:15 quotation)",
+      "severity": "major",
+      "source_quote": "“For if through the offense of one many be dead, much more the grace of God, and the gift by grace, which is by one man, Jesus Christ, hath abounded unto many”",
+      "suggested_fix": "Remove the added opening clause and begin the quotation «Porque si por la transgresión de uno murieron los muchos, mucho más abundaron para los muchos la gracia de Dios y el don por la gracia de un hombre, Jesucristo».",
+      "translation_quote": "«Pero el don no fue como la transgresión; porque si por la transgresión de aquel uno murieron los muchos, abundaron mucho más para los muchos la gracia y el don de Dios por la gracia de un hombre, Jesucristo»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}
