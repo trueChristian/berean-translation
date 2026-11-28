@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "“A Divine Liberty…” section, quotation from Romans 5:15",
+      "severity": "major",
+      "source_quote": "“much more the grace of God, and the gift by grace, which is by one man, Jesus Christ, hath abounded unto many”",
+      "suggested_fix": "将引文中的“众人”改为“许多人”，保留原文两处“many”的范围：“若因一人的过犯，许多人都死了，何况上帝的恩典与那因耶稣基督一人恩典中的赏赐，岂不更加倍地临到许多人吗？”",
+      "translation_quote": "“若因一人的过犯，众人都死了，何况上帝的恩典与那因耶稣基督一人恩典中的赏赐，岂不更加倍地临到众人吗？”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}
