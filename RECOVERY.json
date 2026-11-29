@@ -3,14 +3,14 @@
   "automatic_enabled": true,
   "automatic_policy_version": 3,
   "budget_enforcement": "none",
-  "committed_usd": 83.51127,
+  "committed_usd": 83.515067,
   "counts": {
     "active": 50,
     "already_translated": 106,
     "automatic_capacity_wait": 238,
     "continuation_progress_uncertain_requires_attention": 5,
     "continuation_repeated_findings_requires_attention": 1,
-    "eligible_automatic": 550,
+    "eligible_automatic": 551,
     "eligible_source_refresh": 168,
     "human_reviewed_or_edited_protected": 2,
     "legacy_response_outcome_unknown_requires_owner_attention": 10,
@@ -23,7 +23,7 @@
   },
   "derived": true,
   "format_version": "2",
-  "gross_allocated_usd": 852.2585,
+  "gross_allocated_usd": 852.349514,
   "historical_approved_total_usd": 30.0,
   "items": [
     {
@@ -4313,6 +4313,14 @@
     },
     {
       "accepted_cycles": 0,
+      "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
+      "language": "heb",
+      "latest_task": "50ba5b7e9a1cd36a15788e418b8d15e3",
+      "processing_status": "in_batch",
+      "reason": "active"
+    },
+    {
+      "accepted_cycles": 0,
       "article_id": "5a87c21f-cce9-4033-8a43-5458311bc7f0",
       "language": "heb",
       "latest_task": "6f0a7bdcad184c45443d322e9b3fbc23",
@@ -6527,8 +6535,8 @@
       "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
       "language": "kor",
       "latest_task": "8d12e0743fb749aa75583b4572a9a149",
-      "processing_status": "in_batch",
-      "reason": "active"
+      "processing_status": "not_ready",
+      "reason": "eligible_automatic"
     },
     {
       "accepted_cycles": 0,
@@ -11064,7 +11072,7 @@
       "reason": "eligible_automatic"
     }
   ],
-  "settled_unused_usd": 768.74723,
+  "settled_unused_usd": 768.834447,
   "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
   "spending_policy": "owner-2026-10-29-provider-managed-spending",
   "usage_description": "Provider-reported usage priced at frozen rates; not invoice reconciliation"
