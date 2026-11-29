@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-11-29T09:16:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Romans 5:15 quotation\",\"severity\":\"major\",\"source_quote\":\"“For if through the offense of one many be dead, much more the grace of God, and the gift by grace, which is by one man, Jesus Christ, hath abounded unto many”\",\"suggested_fix\":\"“Sebab, jika karena pelanggaran satu orang banyak orang telah mati, jauh lebih besar lagi kasih karunia Allah dan karunia-Nya, yang dilimpahkan-Nya kepada banyak orang karena satu orang, yaitu Yesus Kristus”\",\"translation_quote\":\"“Sebab, jika karena pelanggaran satu orang semua orang telah jatuh di dalam kuasa maut, jauh lebih besar lagi kasih karunia Allah dan karunia-Nya, yang dilimpahkan-Nya atas semua orang karena satu orang, yaitu Yesus Kristus”\"},{\"location\":\"Ezekiel 36:26 quotation\",\"severity\":\"major\",\"source_quote\":\"“I will take away the stony heart out of your flesh, and I will give you an heart of flesh.”\",\"suggested_fix\":\"Replace “hati yang keras dan Kuberikan kepadamu hati yang taat” with “hati yang keras dari tubuhmu dan memberikan kepadamu hati yang lembut.”\",\"translation_quote\":\"“Aku akan menjauhkan dari tubuhmu hati yang keras dan Kuberikan kepadamu hati yang taat.”\"},{\"location\":\"Romans 10:17 quotation\",\"severity\":\"major\",\"source_quote\":\"“So then faith cometh by hearing, and hearing by the word of God”\",\"suggested_fix\":\"Change “firman Kristus” to “firman Allah.”\",\"translation_quote\":\"“Jadi, iman timbul dari pendengaran, dan pendengaran oleh firman Kristus”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1552,
+    "content_evidence_truncated": false,
+    "content_sha256": "e727b5f32ba5a1f8e31f30ab0e1c185bc31e5d8ecb6c5a33890aa1a442f0a51c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1068,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 671,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10523,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10520,
+        "cached_tokens": 0
+      },
+      "total_tokens": 11591
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

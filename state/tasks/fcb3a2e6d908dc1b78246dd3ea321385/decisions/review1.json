@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Romans 5:15 quotation",
+      "severity": "major",
+      "source_quote": "“For if through the offense of one many be dead, much more the grace of God, and the gift by grace, which is by one man, Jesus Christ, hath abounded unto many”",
+      "suggested_fix": "“Sebab, jika karena pelanggaran satu orang banyak orang telah mati, jauh lebih besar lagi kasih karunia Allah dan karunia-Nya, yang dilimpahkan-Nya kepada banyak orang karena satu orang, yaitu Yesus Kristus”",
+      "translation_quote": "“Sebab, jika karena pelanggaran satu orang semua orang telah jatuh di dalam kuasa maut, jauh lebih besar lagi kasih karunia Allah dan karunia-Nya, yang dilimpahkan-Nya atas semua orang karena satu orang, yaitu Yesus Kristus”"
+    },
+    {
+      "location": "Ezekiel 36:26 quotation",
+      "severity": "major",
+      "source_quote": "“I will take away the stony heart out of your flesh, and I will give you an heart of flesh.”",
+      "suggested_fix": "Replace “hati yang keras dan Kuberikan kepadamu hati yang taat” with “hati yang keras dari tubuhmu dan memberikan kepadamu hati yang lembut.”",
+      "translation_quote": "“Aku akan menjauhkan dari tubuhmu hati yang keras dan Kuberikan kepadamu hati yang taat.”"
+    },
+    {
+      "location": "Romans 10:17 quotation",
+      "severity": "major",
+      "source_quote": "“So then faith cometh by hearing, and hearing by the word of God”",
+      "suggested_fix": "Change “firman Kristus” to “firman Allah.”",
+      "translation_quote": "“Jadi, iman timbul dari pendengaran, dan pendengaran oleh firman Kristus”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

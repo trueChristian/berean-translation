@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "77eccb1a40d24f65815eed57bb8b1fe3",
   "campaign": "auto-206dccb0ae9eae705ee55e3a56c9c5650edbc9c9198f21af8f111e31da9251d8",
   "created_at": "2026-11-29T00:52:55+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 10219
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1068,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 671,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10523,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10520,
+          "cached_tokens": 0
+        },
+        "total_tokens": 11591
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Romans 5:15 quotation",
+      "severity": "major",
+      "source_quote": "“For if through the offense of one many be dead, much more the grace of God, and the gift by grace, which is by one man, Jesus Christ, hath abounded unto many”",
+      "suggested_fix": "“Sebab, jika karena pelanggaran satu orang banyak orang telah mati, jauh lebih besar lagi kasih karunia Allah dan karunia-Nya, yang dilimpahkan-Nya kepada banyak orang karena satu orang, yaitu Yesus Kristus”",
+      "translation_quote": "“Sebab, jika karena pelanggaran satu orang semua orang telah jatuh di dalam kuasa maut, jauh lebih besar lagi kasih karunia Allah dan karunia-Nya, yang dilimpahkan-Nya atas semua orang karena satu orang, yaitu Yesus Kristus”"
+    },
+    {
+      "location": "Ezekiel 36:26 quotation",
+      "severity": "major",
+      "source_quote": "“I will take away the stony heart out of your flesh, and I will give you an heart of flesh.”",
+      "suggested_fix": "Replace “hati yang keras dan Kuberikan kepadamu hati yang taat” with “hati yang keras dari tubuhmu dan memberikan kepadamu hati yang lembut.”",
+      "translation_quote": "“Aku akan menjauhkan dari tubuhmu hati yang keras dan Kuberikan kepadamu hati yang taat.”"
+    },
+    {
+      "location": "Romans 10:17 quotation",
+      "severity": "major",
+      "source_quote": "“So then faith cometh by hearing, and hearing by the word of God”",
+      "suggested_fix": "Change “firman Kristus” to “firman Allah.”",
+      "translation_quote": "“Jadi, iman timbul dari pendengaran, dan pendengaran oleh firman Kristus”"
+    }
+  ],
   "id": "fcb3a2e6d908dc1b78246dd3ea321385",
   "issue_id": "14962b7b-2d94-5b43-a4c6-bbb78f074d1a",
   "language": "ind",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/9f48bb8a39d5f8de8d1814e6969bc693ec5434d0f0dda1d3bc418bd049e989dc.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.091004,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "ea51f31c39d67550bc13bf21da23d563f3907e21a14007ac0d7515daa6bf7299",
   "translation_model_actual": "gpt-6-luna"
