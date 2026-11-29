@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4f224846-4ccd-4242-bb89-7dd1cf70fe58",
+    "response_id": "chatcmpl-EpNq0ObQpLFwsjf9OxZdrS8UJrbFU",
+    "usage": {
+      "completion_tokens": 367,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9826,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9823,
+        "cached_tokens": 0
+      },
+      "total_tokens": 10193
+    }
+  },
+  "received_at": "2026-11-29T01:22:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Romanos 7:15, citação",
+        "severity": "major",
+        "source_quote": "“For that which I do I allow not: for what I would, that do I not; but what I hate, that do I.”",
+        "suggested_fix": "Substitua a citação por uma tradução fiel de toda a passagem impressa, por exemplo: “Porque o que faço não aprovo; pois o que quero, isso não faço; mas o que aborreço, isso faço.”",
+        "translation_quote": "“Porque não faço o bem que quero, mas o mal que não quero, esse faço.”"
+      },
+      {
+        "location": "Citação de Efésios 2:8, referência",
+        "severity": "major",
+        "source_quote": "“For by grace are ye saved through faith; and that not of yourselves: it is the gift of God: Not of works, lest any man should boast. For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them” (Eph. 2:8).",
+        "suggested_fix": "Corrija a referência para Efésios 2:8-10 (Ef. 2:8-10), pois a citação inclui os versículos 8, 9 e 10.",
+        "translation_quote": "“Porque pela graça sois salvos, por meio da fé; e isso não vem de vós; é dom de Deus. Não vem das obras, para que ninguém se glorie. Porque somos feitura sua, criados em Cristo Jesus para as boas obras, as quais Deus preparou para que andássemos nelas” (Ef. 2:8)."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}
