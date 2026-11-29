@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "707c8cd4-2177-4ce5-ad13-a5869a72b4b9",
+    "response_id": "chatcmpl-EpVapaQMA0sCLppfHRhd19nT3gLiN",
+    "usage": {
+      "completion_tokens": 863,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 493,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9837,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8734,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10700
+    }
+  },
+  "received_at": "2026-11-29T10:57:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, paragraph beginning “Christ overpowered…”",
+        "severity": "major",
+        "source_quote": "“For if through the offense of one many be dead, much more the grace of God, and the gift by grace, which is by one man, Jesus Christ, hath abounded unto many”",
+        "suggested_fix": "Remove the added opening clause and begin the quotation with “Porque, se pela ofensa de um morreram muitos...”, preserving the source’s quoted content.",
+        "translation_quote": "“Mas não é assim o dom gratuito como a ofensa; porque, se pela ofensa de um morreram muitos, muito mais a graça de Deus...”"
+      },
+      {
+        "location": "Article body, paragraph beginning “Quando Paulo falou da salvação aos efésios”",
+        "severity": "major",
+        "source_quote": "“For by grace are ye saved through faith; and that not of yourselves: it is the gift of God: Not of works, lest any man should boast. For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them” (Eph. 2:8).",
+        "suggested_fix": "Change the reference to “(Ef. 2:8)” to preserve the source’s printed chapter and verse number.",
+        "translation_quote": "“Porque pela graça sois salvos, por meio da fé; e isso não vem de vós; é dom de Deus. Não vem das obras, para que ninguém se glorie. Porque somos feitura sua, criados em Cristo Jesus para as boas obras, as quais Deus preparou para que andássemos nelas” (Ef. 2:8-10)."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}
