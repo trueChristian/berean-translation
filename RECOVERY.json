@@ -3,7 +3,7 @@
   "automatic_enabled": true,
   "automatic_policy_version": 3,
   "budget_enforcement": "none",
-  "committed_usd": 83.419641,
+  "committed_usd": 82.952211,
   "counts": {
     "active": 50,
     "already_translated": 106,
@@ -23,7 +23,7 @@
   },
   "derived": true,
   "format_version": "2",
-  "gross_allocated_usd": 850.512818,
+  "gross_allocated_usd": 850.603822,
   "historical_approved_total_usd": 30.0,
   "items": [
     {
@@ -1107,14 +1107,6 @@
       "latest_task": "588d3644d65c8ca9682b82fe9bde8cca",
       "processing_status": "not_ready",
       "reason": "eligible_automatic"
-    },
-    {
-      "accepted_cycles": 1,
-      "article_id": "e66a02d4-667c-4f50-b5e1-158ff98b82d5",
-      "language": "ara",
-      "latest_task": "e568d1cdc67247058008614225d025ab",
-      "processing_status": "in_batch",
-      "reason": "active"
     },
     {
       "admission_status": "pending",
@@ -2604,6 +2596,14 @@
       "latest_task": "2d95c8abe556d8242c6180371a0d4b91",
       "processing_status": "not_ready",
       "reason": "eligible_automatic"
+    },
+    {
+      "accepted_cycles": 0,
+      "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
+      "language": "deu",
+      "latest_task": "cdf371386e9e30d90f89f97a80febab3",
+      "processing_status": "queued",
+      "reason": "active"
     },
     {
       "accepted_cycles": 0,
@@ -5629,7 +5629,7 @@
       "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
       "language": "ind",
       "latest_task": "fcb3a2e6d908dc1b78246dd3ea321385",
-      "processing_status": "in_batch",
+      "processing_status": "queued",
       "reason": "active"
     },
     {
@@ -7998,7 +7998,7 @@
       "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
       "language": "por",
       "latest_task": "05c2e93cc36a4c71866c38ce7d5930ec",
-      "processing_status": "in_batch",
+      "processing_status": "queued",
       "reason": "active"
     },
     {
@@ -8391,7 +8391,7 @@
       "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
       "language": "rus",
       "latest_task": "2b9c8f4d816985bf9296385e98d0c5a1",
-      "processing_status": "in_batch",
+      "processing_status": "queued",
       "reason": "active"
     },
     {
@@ -11064,7 +11064,7 @@
       "reason": "eligible_automatic"
     }
   ],
-  "settled_unused_usd": 767.093177,
+  "settled_unused_usd": 767.651611,
   "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
   "spending_policy": "owner-2026-10-29-provider-managed-spending",
   "usage_description": "Provider-reported usage priced at frozen rates; not invoice reconciliation"
