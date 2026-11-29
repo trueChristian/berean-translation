@@ -1,0 +1,56 @@
+{
+  "findings": [
+    {
+      "location": "html, абзац о последней проповеди, цитата о восхождении на кафедру",
+      "severity": "major",
+      "source_quote": "Lyte nearly had to crawl to the pulpit",
+      "suggested_fix": "Заменить «Лайту едва ли пришлось доползти до кафедры» на «Лайту пришлось чуть ли не ползком добираться до кафедры».",
+      "translation_quote": "Лайту едва ли пришлось доползти до кафедры"
+    },
+    {
+      "location": "html, четвёртая строфа гимна, первая строка",
+      "severity": "major",
+      "source_quote": "Come not in terrors, as the King of kings;",
+      "suggested_fix": "Заменить строку на «Приди не внушая ужаса, как Царь царей;», сохранив тег <br>.",
+      "translation_quote": "Не в страхе приходи, не как Царь царей;"
+    },
+    {
+      "location": "html, первый абзац после гимна, первое предложение",
+      "severity": "major",
+      "source_quote": "This hymn he gave to one of the family members that very night.",
+      "suggested_fix": "Заменить предложение на «Той самой ночью он передал этот гимн одному из членов семьи».",
+      "translation_quote": "Этому гимну он отдал одну из семейных копий той самой ночью."
+    },
+    {
+      "location": "html, абзац о здоровье, первое предложение",
+      "severity": "minor",
+      "source_quote": "Throughout his lifetime, his health was continually threatened by asthma and tuberculosis.",
+      "suggested_fix": "Исправить управление: «Всю жизнь его здоровью постоянно угрожали астма и туберкулёз».",
+      "translation_quote": "Всю жизнь его здоровье постоянно угрожали астма и туберкулёз."
+    },
+    {
+      "location": "title; html, первая строфа гимна, первая строка",
+      "severity": "minor",
+      "source_quote": "Abide With Me, Fast Falls The Eventide; Abide with me: fast falls the eventide;",
+      "suggested_fix": "В заголовке заменить «быстро падает вечер» на «быстро наступает вечер»; такую же замену внести в первую строку гимна, сохранив пунктуацию и тег <br>.",
+      "translation_quote": "Будь со мною: быстро падает вечер"
+    },
+    {
+      "location": "html, пятая строфа гимна, первая строка",
+      "severity": "minor",
+      "source_quote": "Thou on my head in early youth didst smile;",
+      "suggested_fix": "Заменить строку на «В ранней юности Ты благосклонно улыбался мне;», сохранив тег <br>.",
+      "translation_quote": "Ты в юности моей улыбался мне на челе;"
+    },
+    {
+      "location": "html, седьмая строфа гимна, третья строка",
+      "severity": "minor",
+      "source_quote": "Where is death’s sting?",
+      "suggested_fix": "Заменить «Где ж яд смерти?» на «Где жало смерти?».",
+      "translation_quote": "Где ж яд смерти?"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

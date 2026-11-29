@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-11-29T10:57:16+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, абзац о последней проповеди, цитата о восхождении на кафедру\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Lyte nearly had to crawl to the pulpit\",\n      \"suggested_fix\": \"Заменить «Лайту едва ли пришлось доползти до кафедры» на «Лайту пришлось чуть ли не ползком добираться до кафедры».\",\n      \"translation_quote\": \"Лайту едва ли пришлось доползти до кафедры\"\n    },\n    {\n      \"location\": \"html, четвёртая строфа гимна, первая строка\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Come not in terrors, as the King of kings;\",\n      \"suggested_fix\": \"Заменить строку на «Приди не внушая ужаса, как Царь царей;», сохранив тег <br>.\",\n      \"translation_quote\": \"Не в страхе приходи, не как Царь царей;\"\n    },\n    {\n      \"location\": \"html, первый абзац после гимна, первое предложение\",\n      \"severity\": \"major\",\n      \"source_quote\": \"This hymn he gave to one of the family members that very night.\",\n      \"suggested_fix\": \"Заменить предложение на «Той самой ночью он передал этот гимн одному из членов семьи».\",\n      \"translation_quote\": \"Этому гимну он отдал одну из семейных копий той самой ночью.\"\n    },\n    {\n      \"location\": \"html, абзац о здоровье, первое предложение\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Throughout his lifetime, his health was continually threatened by asthma and tuberculosis.\",\n      \"suggested_fix\": \"Исправить управление: «Всю жизнь его здоровью постоянно угрожали астма и туберкулёз».\",\n      \"translation_quote\": \"Всю жизнь его здоровье постоянно угрожали астма и туберкулёз.\"\n    },\n    {\n      \"location\": \"title; html, первая строфа гимна, первая строка\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Abide With Me, Fast Falls The Eventide; Abide with me: fast falls the eventide;\",\n      \"suggested_fix\": \"В заголовке заменить «быстро падает вечер» на «быстро наступает вечер»; такую же замену внести в первую строку гимна, сохранив пунктуацию и тег <br>.\",\n      \"translation_quote\": \"Будь со мною: быстро падает вечер\"\n    },\n    {\n      \"location\": \"html, пятая строфа гимна, первая строка\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Thou on my head in early youth didst smile;\",\n      \"suggested_fix\": \"Заменить строку на «В ранней юности Ты благосклонно улыбался мне;», сохранив тег <br>.\",\n      \"translation_quote\": \"Ты в юности моей улыбался мне на челе;\"\n    },\n    {\n      \"location\": \"html, седьмая строфа гимна, третья строка\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Where is death’s sting?\",\n      \"suggested_fix\": \"Заменить «Где ж яд смерти?» на «Где жало смерти?».\",\n      \"translation_quote\": \"Где ж яд смерти?\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 86\n}",
+    "content_bytes": 3749,
+    "content_evidence_truncated": false,
+    "content_sha256": "2cbb7f7d7d7ba8cdc9ba383749bae995866c210075b9433081b642b7e4b133ff",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 894,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 101,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6017,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6014,
+        "cached_tokens": 0
+      },
+      "total_tokens": 6911
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

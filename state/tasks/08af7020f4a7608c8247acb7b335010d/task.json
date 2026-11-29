@@ -5,11 +5,82 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1a2608275109477092a208163eac6b48",
   "campaign": "auto-ca1c6f3f0bfbd706f673f963320a9296910de6575c0695dfa32f5ea07873229f",
   "created_at": "2026-11-27T04:58:58+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 894,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 101,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6017,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6014,
+          "cached_tokens": 0
+        },
+        "total_tokens": 6911
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, абзац о последней проповеди, цитата о восхождении на кафедру",
+      "severity": "major",
+      "source_quote": "Lyte nearly had to crawl to the pulpit",
+      "suggested_fix": "Заменить «Лайту едва ли пришлось доползти до кафедры» на «Лайту пришлось чуть ли не ползком добираться до кафедры».",
+      "translation_quote": "Лайту едва ли пришлось доползти до кафедры"
+    },
+    {
+      "location": "html, четвёртая строфа гимна, первая строка",
+      "severity": "major",
+      "source_quote": "Come not in terrors, as the King of kings;",
+      "suggested_fix": "Заменить строку на «Приди не внушая ужаса, как Царь царей;», сохранив тег <br>.",
+      "translation_quote": "Не в страхе приходи, не как Царь царей;"
+    },
+    {
+      "location": "html, первый абзац после гимна, первое предложение",
+      "severity": "major",
+      "source_quote": "This hymn he gave to one of the family members that very night.",
+      "suggested_fix": "Заменить предложение на «Той самой ночью он передал этот гимн одному из членов семьи».",
+      "translation_quote": "Этому гимну он отдал одну из семейных копий той самой ночью."
+    },
+    {
+      "location": "html, абзац о здоровье, первое предложение",
+      "severity": "minor",
+      "source_quote": "Throughout his lifetime, his health was continually threatened by asthma and tuberculosis.",
+      "suggested_fix": "Исправить управление: «Всю жизнь его здоровью постоянно угрожали астма и туберкулёз».",
+      "translation_quote": "Всю жизнь его здоровье постоянно угрожали астма и туберкулёз."
+    },
+    {
+      "location": "title; html, первая строфа гимна, первая строка",
+      "severity": "minor",
+      "source_quote": "Abide With Me, Fast Falls The Eventide; Abide with me: fast falls the eventide;",
+      "suggested_fix": "В заголовке заменить «быстро падает вечер» на «быстро наступает вечер»; такую же замену внести в первую строку гимна, сохранив пунктуацию и тег <br>.",
+      "translation_quote": "Будь со мною: быстро падает вечер"
+    },
+    {
+      "location": "html, пятая строфа гимна, первая строка",
+      "severity": "minor",
+      "source_quote": "Thou on my head in early youth didst smile;",
+      "suggested_fix": "Заменить строку на «В ранней юности Ты благосклонно улыбался мне;», сохранив тег <br>.",
+      "translation_quote": "Ты в юности моей улыбался мне на челе;"
+    },
+    {
+      "location": "html, седьмая строфа гимна, третья строка",
+      "severity": "minor",
+      "source_quote": "Where is death’s sting?",
+      "suggested_fix": "Заменить «Где ж яд смерти?» на «Где жало смерти?».",
+      "translation_quote": "Где ж яд смерти?"
+    }
+  ],
   "id": "08af7020f4a7608c8247acb7b335010d",
   "issue_id": "1a7070c9-fd4f-546b-a220-f267ddb8cf5f",
   "language": "rus",
@@ -98,11 +169,13 @@
     }
   },
   "protected": false,
+  "quality_score": 86,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/4edc62ec40603cbb629a5274f380a8df79d2ef113be92eb5013535a57f3d95a9.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +188,7 @@
     "total_reserved_usd": 0.736135,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "79b5e55e7fb97aab3761e2459a9fb23bb81c9f448b930a8dba60f876efb6606b",
   "translation_model_actual": "gpt-5-mini-2025-08-07"
