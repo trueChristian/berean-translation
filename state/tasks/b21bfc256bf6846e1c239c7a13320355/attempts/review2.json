@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-11-29T00:51:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, “UN ENTORNO SANTO…” paragraph; Ephesians 4:24 quotation\",\"severity\":\"minor\",\"source_quote\":\"“in true righteousness and holiness”\",\"suggested_fix\":\"Change «en la justicia y santidad de la verdad» to «en verdadera justicia y santidad» to preserve the printed meaning.\",\"translation_quote\":\"«en la justicia y santidad de la verdad»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 433,
+    "content_evidence_truncated": false,
+    "content_sha256": "07e1f4027c8e2728e2edb540409310ba724a67cd7f6a537e9d0dd9fbebbfdfc6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 849,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 726,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9891,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9888,
+        "cached_tokens": 0
+      },
+      "total_tokens": 10740
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}
