@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9861ab0a-251c-4c4d-a136-6527a6024e12",
+    "response_id": "chatcmpl-EpeZqGWk7JUpoi7NAYyQPG2kFO0GQ",
+    "usage": {
+      "completion_tokens": 725,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10645,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10642,
+        "cached_tokens": 0
+      },
+      "total_tokens": 11370
+    }
+  },
+  "received_at": "2026-11-29T19:25:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Romans 7:22 quotation",
+        "severity": "major",
+        "source_quote": "“But I see another law in my members, warring against the law of my mind”",
+        "suggested_fix": "Replace “sheria iliyo mbali” with “sheria nyingine” to convey “another law.”",
+        "translation_quote": "“lakini katika viungo vyangu naona sheria iliyo mbali, inapigana na sheria ya akili yangu”"
+      },
+      {
+        "location": "Romans 10:17 quotation",
+        "severity": "major",
+        "source_quote": "“So then faith cometh by hearing, and hearing by the word of God”",
+        "suggested_fix": "Replace “neno la Kristo” with “neno la Mungu” to preserve the source’s wording and meaning.",
+        "translation_quote": "“Basi imani, chanzo chake ni kusikia; na kusikia huja kwa neno la Kristo”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

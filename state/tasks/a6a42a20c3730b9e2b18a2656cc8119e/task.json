@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "d05c867a9b8445a9a692df21a6f2af01",
   "campaign": "auto-386d57488cbdd013ee8dbdb153f51ebbfb2cc8fff1eeb87808b97cdd7366816c",
   "created_at": "2026-11-29T10:59:38+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 10290
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 725,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10645,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10642,
+          "cached_tokens": 0
+        },
+        "total_tokens": 11370
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Romans 7:22 quotation",
+      "severity": "major",
+      "source_quote": "“But I see another law in my members, warring against the law of my mind”",
+      "suggested_fix": "Replace “sheria iliyo mbali” with “sheria nyingine” to convey “another law.”",
+      "translation_quote": "“lakini katika viungo vyangu naona sheria iliyo mbali, inapigana na sheria ya akili yangu”"
+    },
+    {
+      "location": "Romans 10:17 quotation",
+      "severity": "major",
+      "source_quote": "“So then faith cometh by hearing, and hearing by the word of God”",
+      "suggested_fix": "Replace “neno la Kristo” with “neno la Mungu” to preserve the source’s wording and meaning.",
+      "translation_quote": "“Basi imani, chanzo chake ni kusikia; na kusikia huja kwa neno la Kristo”"
+    }
+  ],
   "id": "a6a42a20c3730b9e2b18a2656cc8119e",
   "issue_id": "14962b7b-2d94-5b43-a4c6-bbb78f074d1a",
   "language": "swa",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/9f48bb8a39d5f8de8d1814e6969bc693ec5434d0f0dda1d3bc418bd049e989dc.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.091,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "ea51f31c39d67550bc13bf21da23d563f3907e21a14007ac0d7515daa6bf7299",
   "translation_model_actual": "gpt-6-luna"

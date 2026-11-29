@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Romans 7:22 quotation",
+      "severity": "major",
+      "source_quote": "“But I see another law in my members, warring against the law of my mind”",
+      "suggested_fix": "Replace “sheria iliyo mbali” with “sheria nyingine” to convey “another law.”",
+      "translation_quote": "“lakini katika viungo vyangu naona sheria iliyo mbali, inapigana na sheria ya akili yangu”"
+    },
+    {
+      "location": "Romans 10:17 quotation",
+      "severity": "major",
+      "source_quote": "“So then faith cometh by hearing, and hearing by the word of God”",
+      "suggested_fix": "Replace “neno la Kristo” with “neno la Mungu” to preserve the source’s wording and meaning.",
+      "translation_quote": "“Basi imani, chanzo chake ni kusikia; na kusikia huja kwa neno la Kristo”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

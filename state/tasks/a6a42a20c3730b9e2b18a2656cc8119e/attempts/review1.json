@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-11-29T19:25:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Romans 7:22 quotation\",\"severity\":\"major\",\"source_quote\":\"“But I see another law in my members, warring against the law of my mind”\",\"suggested_fix\":\"Replace “sheria iliyo mbali” with “sheria nyingine” to convey “another law.”\",\"translation_quote\":\"“lakini katika viungo vyangu naona sheria iliyo mbali, inapigana na sheria ya akili yangu”\"},{\"location\":\"Romans 10:17 quotation\",\"severity\":\"major\",\"source_quote\":\"“So then faith cometh by hearing, and hearing by the word of God”\",\"suggested_fix\":\"Replace “neno la Kristo” with “neno la Mungu” to preserve the source’s wording and meaning.\",\"translation_quote\":\"“Basi imani, chanzo chake ni kusikia; na kusikia huja kwa neno la Kristo”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 804,
+    "content_evidence_truncated": false,
+    "content_sha256": "538c213ff25867f765e446020aae249c15ce25bb6346d9f660f28f5fa9a58a79",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 725,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10645,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10642,
+        "cached_tokens": 0
+      },
+      "total_tokens": 11370
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}
