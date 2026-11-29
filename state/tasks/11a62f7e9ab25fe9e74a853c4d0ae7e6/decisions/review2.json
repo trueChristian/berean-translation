@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "رومية 8:3، الاقتباس في فقرة «إنقاذ إلهي»",
+      "severity": "major",
+      "source_quote": "“That the righteousness of the law might be fulfilled in us”",
+      "suggested_fix": "استبدل «لكي يتم حكم الناموس فينا» بـ«لكي يتم برّ الناموس فينا».",
+      "translation_quote": "«لكي يتم حكم الناموس فينا»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

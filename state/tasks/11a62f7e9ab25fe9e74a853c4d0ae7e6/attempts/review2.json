@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-11-29T00:34:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"رومية 8:3، الاقتباس في فقرة «إنقاذ إلهي»\",\"severity\":\"major\",\"source_quote\":\"“That the righteousness of the law might be fulfilled in us”\",\"suggested_fix\":\"استبدل «لكي يتم حكم الناموس فينا» بـ«لكي يتم برّ الناموس فينا».\",\"translation_quote\":\"«لكي يتم حكم الناموس فينا»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 458,
+    "content_evidence_truncated": false,
+    "content_sha256": "df9d26d466334d0f723864fec80ae086ae9736f282afa45f7bc131b3c5294706",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1006,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 876,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10099,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10096,
+        "cached_tokens": 0
+      },
+      "total_tokens": 11105
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}
