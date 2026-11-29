@@ -3,7 +3,7 @@
   "automatic_enabled": true,
   "automatic_policy_version": 3,
   "budget_enforcement": "none",
-  "committed_usd": 82.952211,
+  "committed_usd": 82.473068,
   "counts": {
     "active": 50,
     "already_translated": 106,
@@ -23,7 +23,7 @@
   },
   "derived": true,
   "format_version": "2",
-  "gross_allocated_usd": 850.603822,
+  "gross_allocated_usd": 850.694826,
   "historical_approved_total_usd": 30.0,
   "items": [
     {
@@ -1368,14 +1368,6 @@
       "latest_task": "10b73ff26e1467f5333f35f83c5cc2b8",
       "processing_status": "not_ready",
       "reason": "eligible_automatic"
-    },
-    {
-      "accepted_cycles": 1,
-      "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
-      "language": "ben",
-      "latest_task": "758a1ebd70e76ac9d072200267373702",
-      "processing_status": "in_batch",
-      "reason": "active"
     },
     {
       "accepted_cycles": 0,
@@ -5629,7 +5621,7 @@
       "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
       "language": "ind",
       "latest_task": "fcb3a2e6d908dc1b78246dd3ea321385",
-      "processing_status": "queued",
+      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -7057,6 +7049,14 @@
       "processing_status": "held_without_publication",
       "reason": "automatic_capacity_wait",
       "request_id": "auto-05c7931da2b0613869b74be35380f91220196faee2314b9f9382f6ae4daa05ec"
+    },
+    {
+      "accepted_cycles": 0,
+      "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
+      "language": "nld",
+      "latest_task": "696366f69380b5cda222e0524e644afa",
+      "processing_status": "queued",
+      "reason": "active"
     },
     {
       "accepted_cycles": 0,
@@ -11064,7 +11064,7 @@
       "reason": "eligible_automatic"
     }
   ],
-  "settled_unused_usd": 767.651611,
+  "settled_unused_usd": 768.221758,
   "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
   "spending_policy": "owner-2026-10-29-provider-managed-spending",
   "usage_description": "Provider-reported usage priced at frozen rates; not invoice reconciliation"
