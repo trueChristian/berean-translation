@@ -3,7 +3,7 @@
   "automatic_enabled": true,
   "automatic_policy_version": 3,
   "budget_enforcement": "none",
-  "committed_usd": 83.869583,
+  "committed_usd": 83.415224,
   "counts": {
     "active": 50,
     "already_translated": 106,
@@ -23,7 +23,7 @@
   },
   "derived": true,
   "format_version": "2",
-  "gross_allocated_usd": 850.330803,
+  "gross_allocated_usd": 850.421813,
   "historical_approved_total_usd": 30.0,
   "items": [
     {
@@ -1113,7 +1113,7 @@
       "article_id": "e66a02d4-667c-4f50-b5e1-158ff98b82d5",
       "language": "ara",
       "latest_task": "e568d1cdc67247058008614225d025ab",
-      "processing_status": "queued",
+      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -1382,7 +1382,7 @@
       "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
       "language": "ben",
       "latest_task": "758a1ebd70e76ac9d072200267373702",
-      "processing_status": "queued",
+      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -2020,14 +2020,6 @@
       "latest_task": "68ee514836c62a2028dc7c49c9767f13",
       "processing_status": "not_ready",
       "reason": "eligible_automatic"
-    },
-    {
-      "accepted_cycles": 1,
-      "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
-      "language": "cmn",
-      "latest_task": "a855897bb3931989e9f429672fef9654",
-      "processing_status": "in_batch",
-      "reason": "active"
     },
     {
       "accepted_cycles": 0,
@@ -8603,7 +8595,7 @@
       "article_id": "cbbe9a81-d8fd-46c2-bfcd-0d31bdd59fb1",
       "language": "rus",
       "latest_task": "e1a798ec0e5ea648347f7d5c37978e0a",
-      "processing_status": "queued",
+      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -10660,6 +10652,14 @@
     },
     {
       "accepted_cycles": 0,
+      "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
+      "language": "urd",
+      "latest_task": "4e8beb6d4d4a4c5e7fbe77e14bd175a8",
+      "processing_status": "queued",
+      "reason": "active"
+    },
+    {
+      "accepted_cycles": 0,
       "article_id": "60ca59c3-d608-43fb-aee5-f08aa84e0126",
       "language": "urd",
       "latest_task": "20bb6a42204605a5ca351547edb27789",
@@ -11064,7 +11064,7 @@
       "reason": "eligible_automatic"
     }
   ],
-  "settled_unused_usd": 766.46122,
+  "settled_unused_usd": 767.006589,
   "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
   "spending_policy": "owner-2026-10-29-provider-managed-spending",
   "usage_description": "Provider-reported usage priced at frozen rates; not invoice reconciliation"
