@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Gott gebraucht seine Wahrheit” (Romans 10:17 quotation)",
+      "severity": "major",
+      "source_quote": "“So then faith cometh by hearing, and hearing by the word of God”",
+      "suggested_fix": "Ändere „durch das Wort Christi“ zu „durch das Wort Gottes“, um den gedruckten Quelltext wiederzugeben.",
+      "translation_quote": "„So kommt der Glaube aus der Verkündigung, die Verkündigung aber durch das Wort Christi“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}
