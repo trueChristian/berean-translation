@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf 1",
+      "severity": "major",
+      "source_quote": "“This stout-hearted work was compiled by Thieleman J. van Braght of Holland”",
+      "suggested_fix": "“Karya yang penuh keteguhan ini disusun oleh Thieleman J. van Braght dari Belanda”",
+      "translation_quote": "“Karya yang disusun dengan penuh keteguhan ini ditulis oleh Thieleman J. van Braght dari Belanda”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}
