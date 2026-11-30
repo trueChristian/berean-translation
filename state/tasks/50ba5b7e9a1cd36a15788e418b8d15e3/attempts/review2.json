@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-11-30T10:31:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"פסקה 1\",\"severity\":\"major\",\"source_quote\":\"the Christian life was forever sentenced to a life of failure\",\"suggested_fix\":\"אולי היינו נותרים עם האמונה שחיי הנוצרי נידונו לנצח לחיי כישלון.\",\"translation_quote\":\"אולי היינו נותרים עם האמונה שחיי המשיח נידונו לנצח לחיי כישלון\"},{\"location\":\"פסקה תחת הכותרת ״חירות אלוהית״\",\"severity\":\"minor\",\"source_quote\":\"the law of gravity is overpowered\",\"suggested_fix\":\"חוק הכבידה מתגבר עליו\",\"translation_quote\":\"חוק הכבידה נחלש\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 713,
+    "content_evidence_truncated": false,
+    "content_sha256": "b1e05247ec40c9b9800ea444befa0bd378a9a4d2185795330732456d4cad5194",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1133,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 948,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10410,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10407,
+        "cached_tokens": 0
+      },
+      "total_tokens": 11543
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

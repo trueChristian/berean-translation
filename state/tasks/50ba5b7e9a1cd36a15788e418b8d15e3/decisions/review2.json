@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "פסקה 1",
+      "severity": "major",
+      "source_quote": "the Christian life was forever sentenced to a life of failure",
+      "suggested_fix": "אולי היינו נותרים עם האמונה שחיי הנוצרי נידונו לנצח לחיי כישלון.",
+      "translation_quote": "אולי היינו נותרים עם האמונה שחיי המשיח נידונו לנצח לחיי כישלון"
+    },
+    {
+      "location": "פסקה תחת הכותרת ״חירות אלוהית״",
+      "severity": "minor",
+      "source_quote": "the law of gravity is overpowered",
+      "suggested_fix": "חוק הכבידה מתגבר עליו",
+      "translation_quote": "חוק הכבידה נחלש"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

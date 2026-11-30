@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "2a06fbf7ee2e4c94a76789be04a53c8a",
   "campaign": "auto-72d4f548014a6700ce540ebead82ba93fd4a3ff57b039d680f4cf819da235a57",
   "created_at": "2026-11-29T19:43:04+00:00",
   "events": [
@@ -68,32 +67,47 @@
         },
         "total_tokens": 15791
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1133,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 948,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10410,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10407,
+          "cached_tokens": 0
+        },
+        "total_tokens": 11543
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Final paragraph, closing quotation",
+      "location": "פסקה 1",
       "severity": "major",
-      "source_quote": "“and I pray God your whole spirit and soul and body be preserved blameless”",
-      "suggested_fix": "Replace ״ויתפלל אלוהים שכל רוחכם ונפשכם וגופכם יישמרו ללא דופי״ with ״ואני מתפלל שאלוהים ישמור את רוחכם ונפשכם וגופכם בשלמות וללא דופי״.",
-      "translation_quote": "״ואלוהי השלום עצמו יקדש אתכם בשלמות, ויתפלל אלוהים שכל רוחכם ונפשכם וגופכם יישמרו ללא דופי בבוא אדוננו ישוע המשיח.״"
+      "source_quote": "the Christian life was forever sentenced to a life of failure",
+      "suggested_fix": "אולי היינו נותרים עם האמונה שחיי הנוצרי נידונו לנצח לחיי כישלון.",
+      "translation_quote": "אולי היינו נותרים עם האמונה שחיי המשיח נידונו לנצח לחיי כישלון"
     },
     {
-      "location": "Paragraph beginning “God uses His truth,” Scripture quotation (Rom. 10:17)",
-      "severity": "major",
-      "source_quote": "“So then faith cometh by hearing, and hearing by the word of God”",
-      "suggested_fix": "Replace ״באמצעות דבר המשיח״ with ״באמצעות דבר אלוהים״.",
-      "translation_quote": "״ובכן, האמונה באה מתוך השמיעה, והשמיעה — באמצעות דבר המשיח״"
-    },
-    {
-      "location": "Paragraph beginning “Christ has come,” Scripture quotation (Rom. 5:15)",
-      "severity": "major",
-      "source_quote": "“much more the grace of God, and the gift by grace, which is by one man, Jesus Christ, hath abounded unto many”",
-      "suggested_fix": "Replace ״גברו על רבים חסד אלוהים ומתנת החסד״ with ״רבו על רבים חסד אלוהים ומתנת החסד״.",
-      "translation_quote": "״כי אם בעוון האחד מתו רבים, על אחת כמה וכמה גברו על רבים חסד אלוהים ומתנת החסד שבאה על ידי אדם אחד, ישוע המשיח״"
+      "location": "פסקה תחת הכותרת ״חירות אלוהית״",
+      "severity": "minor",
+      "source_quote": "the law of gravity is overpowered",
+      "suggested_fix": "חוק הכבידה מתגבר עליו",
+      "translation_quote": "חוק הכבידה נחלש"
     }
   ],
+  "finished_at": "2026-11-30T10:31:53+00:00",
   "id": "50ba5b7e9a1cd36a15788e418b8d15e3",
   "issue_id": "14962b7b-2d94-5b43-a4c6-bbb78f074d1a",
   "language": "heb",
@@ -182,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +216,7 @@
     "total_reserved_usd": 0.091014,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "ea51f31c39d67550bc13bf21da23d563f3907e21a14007ac0d7515daa6bf7299",
   "translation_model_actual": "gpt-6-luna"
