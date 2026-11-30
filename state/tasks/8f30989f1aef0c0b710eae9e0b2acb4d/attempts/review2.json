@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-11-30T10:31:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html, ‘신적인 능력…’ 아래 첫 번째 문단\",\"severity\":\"major\",\"source_quote\":\"He teaches without exception that there is nothing a man can do to earn his salvation.\",\"suggested_fix\":\"해당 문장을 “그는 사람이 자신의 행위에 대한 대가로 구원을 얻을 수는 결코 없다고 가르칩니다.”로 수정하십시오.\",\"translation_quote\":\"그는 예외 없이 사람이 구원을 얻기 위해 할 수 있는 일은 아무것도 없다고 가르칩니다.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 575,
+    "content_evidence_truncated": false,
+    "content_sha256": "5b6c9429ba68b1108d2928a0f1aaa659e11eb11ab3f3f167d4bd656247a46b52",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 270,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 127,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10820,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10817,
+        "cached_tokens": 0
+      },
+      "total_tokens": 11090
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

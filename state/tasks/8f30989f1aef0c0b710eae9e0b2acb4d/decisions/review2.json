@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html, ‘신적인 능력…’ 아래 첫 번째 문단",
+      "severity": "major",
+      "source_quote": "He teaches without exception that there is nothing a man can do to earn his salvation.",
+      "suggested_fix": "해당 문장을 “그는 사람이 자신의 행위에 대한 대가로 구원을 얻을 수는 결코 없다고 가르칩니다.”로 수정하십시오.",
+      "translation_quote": "그는 예외 없이 사람이 구원을 얻기 위해 할 수 있는 일은 아무것도 없다고 가르칩니다."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}
