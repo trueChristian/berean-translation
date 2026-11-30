@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "110d36bf-4438-40f1-8b29-e82e0ee02817",
+    "response_id": "chatcmpl-Epkh07mY3X8tUV51IdrFzJIYhW6yT",
+    "usage": {
+      "completion_tokens": 1028,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 604,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10413,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9310,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11441
+    }
+  },
+  "received_at": "2026-11-30T01:56:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph, closing quotation",
+        "severity": "major",
+        "source_quote": "“and I pray God your whole spirit and soul and body be preserved blameless”",
+        "suggested_fix": "Replace ״ויתפלל אלוהים שכל רוחכם ונפשכם וגופכם יישמרו ללא דופי״ with ״ואני מתפלל שאלוהים ישמור את רוחכם ונפשכם וגופכם בשלמות וללא דופי״.",
+        "translation_quote": "״ואלוהי השלום עצמו יקדש אתכם בשלמות, ויתפלל אלוהים שכל רוחכם ונפשכם וגופכם יישמרו ללא דופי בבוא אדוננו ישוע המשיח.״"
+      },
+      {
+        "location": "Paragraph beginning “God uses His truth,” Scripture quotation (Rom. 10:17)",
+        "severity": "major",
+        "source_quote": "“So then faith cometh by hearing, and hearing by the word of God”",
+        "suggested_fix": "Replace ״באמצעות דבר המשיח״ with ״באמצעות דבר אלוהים״.",
+        "translation_quote": "״ובכן, האמונה באה מתוך השמיעה, והשמיעה — באמצעות דבר המשיח״"
+      },
+      {
+        "location": "Paragraph beginning “Christ has come,” Scripture quotation (Rom. 5:15)",
+        "severity": "major",
+        "source_quote": "“much more the grace of God, and the gift by grace, which is by one man, Jesus Christ, hath abounded unto many”",
+        "suggested_fix": "Replace ״גברו על רבים חסד אלוהים ומתנת החסד״ with ״רבו על רבים חסד אלוהים ומתנת החסד״.",
+        "translation_quote": "״כי אם בעוון האחד מתו רבים, על אחת כמה וכמה גברו על רבים חסד אלוהים ומתנת החסד שבאה על ידי אדם אחד, ישוע המשיח״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

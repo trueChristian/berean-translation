@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph, closing quotation",
+      "severity": "major",
+      "source_quote": "“and I pray God your whole spirit and soul and body be preserved blameless”",
+      "suggested_fix": "Replace ״ויתפלל אלוהים שכל רוחכם ונפשכם וגופכם יישמרו ללא דופי״ with ״ואני מתפלל שאלוהים ישמור את רוחכם ונפשכם וגופכם בשלמות וללא דופי״.",
+      "translation_quote": "״ואלוהי השלום עצמו יקדש אתכם בשלמות, ויתפלל אלוהים שכל רוחכם ונפשכם וגופכם יישמרו ללא דופי בבוא אדוננו ישוע המשיח.״"
+    },
+    {
+      "location": "Paragraph beginning “God uses His truth,” Scripture quotation (Rom. 10:17)",
+      "severity": "major",
+      "source_quote": "“So then faith cometh by hearing, and hearing by the word of God”",
+      "suggested_fix": "Replace ״באמצעות דבר המשיח״ with ״באמצעות דבר אלוהים״.",
+      "translation_quote": "״ובכן, האמונה באה מתוך השמיעה, והשמיעה — באמצעות דבר המשיח״"
+    },
+    {
+      "location": "Paragraph beginning “Christ has come,” Scripture quotation (Rom. 5:15)",
+      "severity": "major",
+      "source_quote": "“much more the grace of God, and the gift by grace, which is by one man, Jesus Christ, hath abounded unto many”",
+      "suggested_fix": "Replace ״גברו על רבים חסד אלוהים ומתנת החסד״ with ״רבו על רבים חסד אלוהים ומתנת החסד״.",
+      "translation_quote": "״כי אם בעוון האחד מתו רבים, על אחת כמה וכמה גברו על רבים חסד אלוהים ומתנת החסד שבאה על ידי אדם אחד, ישוע המשיח״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}
