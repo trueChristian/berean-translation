@@ -1,0 +1,70 @@
+{
+  "allocation_usd": 0.091013,
+  "authority_sha256": "f7a93a27a83b2a7a3e100376763e7eda0b31fd0cd4cced006b91038ff21f26cc",
+  "batches": [
+    {
+      "attempts": [
+        {
+          "evidence_sha256": "d39e431a9ead4bde472ae8e6685e467fd7693174452fcb72a51ee9a41a2c35ad",
+          "priced_usage_usd": 0.0008499625,
+          "stage": "review2",
+          "task": "5f6bc5f8ebefda4d851838e08dd80438"
+        }
+      ],
+      "batch": "58d0d81950e44558abd4b788074bf26a",
+      "payload_sha256": "384a3ce7802dc92e96b8bb10b695ed2f38dbc6a4e47ccc485f59ae3ef3bb0257",
+      "remote_id": "batch_6b0d340371f08190b9bd6b75ac4f01ea",
+      "remote_status": "completed"
+    },
+    {
+      "attempts": [
+        {
+          "evidence_sha256": "9a1b7c9f8380595af257a0db4868d4e7be0b1437033dc4d7037c54d6bceb4d54",
+          "priced_usage_usd": 0.001593375,
+          "stage": "translate",
+          "task": "5f6bc5f8ebefda4d851838e08dd80438"
+        }
+      ],
+      "batch": "66ae2d2802ba4f988bd1ce0e6f481a3d",
+      "payload_sha256": "49d527ae8acb1d509884fc7ce97b45baf24b73cd0d1aea3281b10f33955db619",
+      "remote_id": "batch_6b0cc35d9ab88190bd034a4b241faf15",
+      "remote_status": "completed"
+    },
+    {
+      "attempts": [
+        {
+          "evidence_sha256": "86668bcdf0bb43e6547bf4ac67f87f80e92771f2f63999319d7ec27174f4a2d6",
+          "priced_usage_usd": 0.000839275,
+          "stage": "review1",
+          "task": "5f6bc5f8ebefda4d851838e08dd80438"
+        }
+      ],
+      "batch": "89ac64884faa4345acc95b3ae1133550",
+      "payload_sha256": "458f2eaddb55c45e7fe743f10b69b023a78232e8b8a2e3056a8bd94ffce451df",
+      "remote_id": "batch_6b0cd2aacd948190a5da6c4ed6b3d12a",
+      "remote_status": "completed"
+    },
+    {
+      "attempts": [
+        {
+          "evidence_sha256": "4d2df78278013b24a04c2ee1faf055556d5aa96c0a92b0908c7b778f213fc442",
+          "priced_usage_usd": 0.00192215,
+          "stage": "correct",
+          "task": "5f6bc5f8ebefda4d851838e08dd80438"
+        }
+      ],
+      "batch": "c12161f8ddeb494c8e2a067b0d872525",
+      "payload_sha256": "87e7a59df8a46099f9f025fe2f17c3180c6c6ff22bb350b62555e34ee345430f",
+      "remote_id": "batch_6b0cd812ef348190b9308de8a71d3ee4",
+      "remote_status": "completed"
+    }
+  ],
+  "campaign": "auto-1ea177bbe4812ac6e9dc0aaaa739ec54122ea7c12f969467960f54e60479bec8",
+  "provider_reported_usage_priced_usd": 0.005205,
+  "released_usd": 0.085808,
+  "sha256": "c6496de78e89c862f14ddd3f2586a0de8e1ab17f1d59ed0984c05fd93678f2e5",
+  "tasks": {
+    "5f6bc5f8ebefda4d851838e08dd80438": "e439784a0e60e51fba7907c96b73f7461daba1d9a265c74ef8a6d521e6aa8477"
+  },
+  "version": 1
+}
