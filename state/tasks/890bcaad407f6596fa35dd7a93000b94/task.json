@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "17efd32a10f24a4cac8a056ca709209c",
   "campaign": "auto-0bb2bbc0edfd273daaf8e01e3f8912d23a889b52f09980955dbeb86f8134e6fb",
   "created_at": "2026-11-30T00:06:46+00:00",
   "events": [
@@ -68,18 +67,47 @@
         },
         "total_tokens": 15337
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1133,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 937,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10428,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9325,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11561
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, paragraph quoting Romans 10:17",
+      "location": "Final paragraph, quoted words to the Thessalonians",
       "severity": "major",
-      "source_quote": "“So then faith cometh by hearing, and hearing by the word of God”",
-      "suggested_fix": "Ersätt citatet med: <em>”Alltså kommer tron av hörandet, och hörandet genom Guds ord”</em> (Rom. 10:17).",
-      "translation_quote": "”Alltså kommer tron av predikan, och predikan genom Kristi ord” (Rom. 10:17)."
+      "source_quote": "“your whole spirit and soul and body be preserved blameless”",
+      "suggested_fix": "Replace «bevaras hela och oskadda» with «bevaras hela och oklanderliga» to preserve both “whole” and “blameless.”",
+      "translation_quote": "”må er ande, själ och kropp bevaras hela och oskadda vid vår Herre Jesu Kristi ankomst”"
+    },
+    {
+      "location": "John Wesley quotation",
+      "severity": "minor",
+      "source_quote": "“The sinner’s commandment”",
+      "suggested_fix": "Change «Synderens bud» to «Syndarens bud».",
+      "translation_quote": "”Synderens bud”"
     }
   ],
+  "finished_at": "2026-11-30T01:57:12+00:00",
   "id": "890bcaad407f6596fa35dd7a93000b94",
   "issue_id": "14962b7b-2d94-5b43-a4c6-bbb78f074d1a",
   "language": "swe",
@@ -168,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 96,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +216,7 @@
     "total_reserved_usd": 0.091005,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "ea51f31c39d67550bc13bf21da23d563f3907e21a14007ac0d7515daa6bf7299",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph, quoted words to the Thessalonians",
+      "severity": "major",
+      "source_quote": "“your whole spirit and soul and body be preserved blameless”",
+      "suggested_fix": "Replace «bevaras hela och oskadda» with «bevaras hela och oklanderliga» to preserve both “whole” and “blameless.”",
+      "translation_quote": "”må er ande, själ och kropp bevaras hela och oskadda vid vår Herre Jesu Kristi ankomst”"
+    },
+    {
+      "location": "John Wesley quotation",
+      "severity": "minor",
+      "source_quote": "“The sinner’s commandment”",
+      "suggested_fix": "Change «Synderens bud» to «Syndarens bud».",
+      "translation_quote": "”Synderens bud”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}
