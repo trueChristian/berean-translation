@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "89ac64884faa4345acc95b3ae1133550",
   "campaign": "auto-1ea177bbe4812ac6e9dc0aaaa739ec54122ea7c12f969467960f54e60479bec8",
   "created_at": "2026-11-30T00:21:59+00:00",
   "events": [
@@ -27,10 +26,45 @@
         },
         "total_tokens": 10113
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 748,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 498,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10437,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10434,
+          "cached_tokens": 0
+        },
+        "total_tokens": 11185
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Skriftstedet som utallige beseirede sjeler …»; Romans 7:15 quotation",
+      "severity": "major",
+      "source_quote": "“For that which I do I allow not”",
+      "suggested_fix": "Endre «For det jeg gjør, forstår jeg ikke» til «For det jeg gjør, tillater jeg ikke» for å bevare den trykte betydningen.",
+      "translation_quote": "«For det jeg gjør, forstår jeg ikke»"
+    },
+    {
+      "location": "HTML, paragraph beginning «Gud bruker sin sannhet …»; Romans 10:17 quotation",
+      "severity": "major",
+      "source_quote": "“So then faith cometh by hearing, and hearing by the word of God”",
+      "suggested_fix": "Endre «forkynnelsen ved Kristi ord» til «hørselen ved Guds ord» (eller en annen idiomatisk formulering som bevarer «Guds ord»).",
+      "translation_quote": "«Så kommer da troen av forkynnelsen, og forkynnelsen ved Kristi ord»"
+    }
+  ],
   "id": "5f6bc5f8ebefda4d851838e08dd80438",
   "issue_id": "14962b7b-2d94-5b43-a4c6-bbb78f074d1a",
   "language": "nob",
@@ -119,11 +153,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/9f48bb8a39d5f8de8d1814e6969bc693ec5434d0f0dda1d3bc418bd049e989dc.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -137,7 +173,7 @@
     "total_reserved_usd": 0.091013,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "ea51f31c39d67550bc13bf21da23d563f3907e21a14007ac0d7515daa6bf7299",
   "translation_model_actual": "gpt-6-luna"
