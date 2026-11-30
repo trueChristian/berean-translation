@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "fd9adada7acc4298b266acc528056236",
   "campaign": "auto-0bb2bbc0edfd273daaf8e01e3f8912d23a889b52f09980955dbeb86f8134e6fb",
   "created_at": "2026-11-30T00:06:46+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 10101
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 798,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 650,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10428,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10425,
+          "cached_tokens": 0
+        },
+        "total_tokens": 11226
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph quoting Romans 10:17",
+      "severity": "major",
+      "source_quote": "“So then faith cometh by hearing, and hearing by the word of God”",
+      "suggested_fix": "Ersätt citatet med: <em>”Alltså kommer tron av hörandet, och hörandet genom Guds ord”</em> (Rom. 10:17).",
+      "translation_quote": "”Alltså kommer tron av predikan, och predikan genom Kristi ord” (Rom. 10:17)."
+    }
+  ],
   "id": "890bcaad407f6596fa35dd7a93000b94",
   "issue_id": "14962b7b-2d94-5b43-a4c6-bbb78f074d1a",
   "language": "swe",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/9f48bb8a39d5f8de8d1814e6969bc693ec5434d0f0dda1d3bc418bd049e989dc.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.091005,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "ea51f31c39d67550bc13bf21da23d563f3907e21a14007ac0d7515daa6bf7299",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "82d05c07-4e83-4881-a75b-6ceaa99cbcf1",
+    "response_id": "chatcmpl-Epk5TgAhaSPKzueE9ey8pqf1tKksY",
+    "usage": {
+      "completion_tokens": 798,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 650,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10428,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10425,
+        "cached_tokens": 0
+      },
+      "total_tokens": 11226
+    }
+  },
+  "received_at": "2026-11-30T01:25:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph quoting Romans 10:17",
+        "severity": "major",
+        "source_quote": "“So then faith cometh by hearing, and hearing by the word of God”",
+        "suggested_fix": "Ersätt citatet med: <em>”Alltså kommer tron av hörandet, och hörandet genom Guds ord”</em> (Rom. 10:17).",
+        "translation_quote": "”Alltså kommer tron av predikan, och predikan genom Kristi ord” (Rom. 10:17)."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}
