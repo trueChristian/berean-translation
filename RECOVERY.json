@@ -3,11 +3,12 @@
   "automatic_enabled": true,
   "automatic_policy_version": 3,
   "budget_enforcement": "none",
-  "committed_usd": 83.713841,
+  "committed_usd": 83.775575,
   "counts": {
     "active": 50,
     "already_translated": 106,
     "automatic_capacity_wait": 238,
+    "continuation_cooldown": 1,
     "continuation_progress_uncertain_requires_attention": 5,
     "continuation_repeated_findings_requires_attention": 1,
     "eligible_automatic": 552,
@@ -23,7 +24,7 @@
   },
   "derived": true,
   "format_version": "2",
-  "gross_allocated_usd": 854.709865,
+  "gross_allocated_usd": 855.403412,
   "historical_approved_total_usd": 30.0,
   "items": [
     {
@@ -513,6 +514,14 @@
       "latest_task": "77b13db7781c0eddf0576ba3f7493bda",
       "processing_status": "not_ready",
       "reason": "eligible_automatic"
+    },
+    {
+      "accepted_cycles": 0,
+      "article_id": "037c5573-3fce-413e-9361-a6d75e878fe7",
+      "language": "ara",
+      "latest_task": "e5ff5d9b45286a043f84d24596faad63",
+      "processing_status": "queued",
+      "reason": "active"
     },
     {
       "accepted_cycles": 0,
@@ -3227,7 +3236,7 @@
       "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
       "language": "ell",
       "latest_task": "6eda02249e98eb8f98bd94f81373ef1d",
-      "processing_status": "in_batch",
+      "processing_status": "queued",
       "reason": "active"
     },
     {
@@ -4312,11 +4321,11 @@
       "reason": "eligible_automatic"
     },
     {
-      "accepted_cycles": 0,
+      "accepted_cycles": 1,
       "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
       "language": "heb",
-      "latest_task": "50ba5b7e9a1cd36a15788e418b8d15e3",
-      "processing_status": "in_batch",
+      "latest_task": "d5d43186772c597f99d0703162db9571",
+      "processing_status": "queued",
       "reason": "active"
     },
     {
@@ -4910,7 +4919,7 @@
       "article_id": "037c5573-3fce-413e-9361-a6d75e878fe7",
       "language": "hin",
       "latest_task": "5323584b691bf3713b43f1c17622a0d2",
-      "processing_status": "in_batch",
+      "processing_status": "queued",
       "reason": "active"
     },
     {
@@ -5817,7 +5826,7 @@
       "article_id": "cbbe9a81-d8fd-46c2-bfcd-0d31bdd59fb1",
       "language": "ind",
       "latest_task": "44331fef62ab366998e93971a69cdf4e",
-      "processing_status": "in_batch",
+      "processing_status": "queued",
       "reason": "active"
     },
     {
@@ -6100,7 +6109,7 @@
       "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
       "language": "ita",
       "latest_task": "6ca4ebc1a8633d5455253b6859a9d5b7",
-      "processing_status": "in_batch",
+      "processing_status": "queued",
       "reason": "active"
     },
     {
@@ -6543,8 +6552,8 @@
       "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
       "language": "kor",
       "latest_task": "8f30989f1aef0c0b710eae9e0b2acb4d",
-      "processing_status": "in_batch",
-      "reason": "active"
+      "processing_status": "not_ready",
+      "reason": "continuation_cooldown"
     },
     {
       "accepted_cycles": 0,
@@ -11080,7 +11089,7 @@
       "reason": "eligible_automatic"
     }
   ],
-  "settled_unused_usd": 770.996024,
+  "settled_unused_usd": 771.627837,
   "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
   "spending_policy": "owner-2026-10-29-provider-managed-spending",
   "usage_description": "Provider-reported usage priced at frozen rates; not invoice reconciliation"
