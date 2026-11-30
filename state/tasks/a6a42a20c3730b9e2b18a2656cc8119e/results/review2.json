@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dfb47ad4-caee-4a65-80b0-a933d88c7f5e",
+    "response_id": "chatcmpl-EpfCD5hxwtvmUkHVmcXScKtyZ6sos",
+    "usage": {
+      "completion_tokens": 1168,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1024,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10642,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10639,
+        "cached_tokens": 0
+      },
+      "total_tokens": 11810
+    }
+  },
+  "received_at": "2026-11-30T00:04:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Sehemu kubwa ya mkanganyiko kuhusu sura hii…”",
+        "severity": "major",
+        "source_quote": "“Paul teaches very clearly that our deliverance comes by a new law”",
+        "suggested_fix": "Replace “tunaokolewa kwa” with “ukombozi wetu huja kwa” so the sentence says that deliverance, rather than salvation, comes through the new law.",
+        "translation_quote": "“Paulo anafundisha wazi kabisa kwamba tunaokolewa kwa sheria mpya”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

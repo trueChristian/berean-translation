@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Sehemu kubwa ya mkanganyiko kuhusu sura hii…”",
+      "severity": "major",
+      "source_quote": "“Paul teaches very clearly that our deliverance comes by a new law”",
+      "suggested_fix": "Replace “tunaokolewa kwa” with “ukombozi wetu huja kwa” so the sentence says that deliverance, rather than salvation, comes through the new law.",
+      "translation_quote": "“Paulo anafundisha wazi kabisa kwamba tunaokolewa kwa sheria mpya”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

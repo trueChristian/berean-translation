@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9966355553ba4479901f7a3f12aa0f65",
   "campaign": "auto-386d57488cbdd013ee8dbdb153f51ebbfb2cc8fff1eeb87808b97cdd7366816c",
   "created_at": "2026-11-29T10:59:38+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 15837
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Romans 7:22 quotation",
-      "severity": "major",
-      "source_quote": "“But I see another law in my members, warring against the law of my mind”",
-      "suggested_fix": "Replace “sheria iliyo mbali” with “sheria nyingine” to convey “another law.”",
-      "translation_quote": "“lakini katika viungo vyangu naona sheria iliyo mbali, inapigana na sheria ya akili yangu”"
     },
     {
-      "location": "Romans 10:17 quotation",
-      "severity": "major",
-      "source_quote": "“So then faith cometh by hearing, and hearing by the word of God”",
-      "suggested_fix": "Replace “neno la Kristo” with “neno la Mungu” to preserve the source’s wording and meaning.",
-      "translation_quote": "“Basi imani, chanzo chake ni kusikia; na kusikia huja kwa neno la Kristo”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1168,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1024,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10642,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10639,
+          "cached_tokens": 0
+        },
+        "total_tokens": 11810
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Sehemu kubwa ya mkanganyiko kuhusu sura hii…”",
+      "severity": "major",
+      "source_quote": "“Paul teaches very clearly that our deliverance comes by a new law”",
+      "suggested_fix": "Replace “tunaokolewa kwa” with “ukombozi wetu huja kwa” so the sentence says that deliverance, rather than salvation, comes through the new law.",
+      "translation_quote": "“Paulo anafundisha wazi kabisa kwamba tunaokolewa kwa sheria mpya”"
+    }
+  ],
+  "finished_at": "2026-11-30T00:04:55+00:00",
   "id": "a6a42a20c3730b9e2b18a2656cc8119e",
   "issue_id": "14962b7b-2d94-5b43-a4c6-bbb78f074d1a",
   "language": "swa",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.091,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "ea51f31c39d67550bc13bf21da23d563f3907e21a14007ac0d7515daa6bf7299",
   "translation_model_actual": "gpt-6-luna"
