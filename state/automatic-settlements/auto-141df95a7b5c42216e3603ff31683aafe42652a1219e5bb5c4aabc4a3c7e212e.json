@@ -1,0 +1,42 @@
+{
+  "allocation_usd": 0.09101,
+  "authority_sha256": "f7a93a27a83b2a7a3e100376763e7eda0b31fd0cd4cced006b91038ff21f26cc",
+  "batches": [
+    {
+      "attempts": [
+        {
+          "evidence_sha256": "7ba641d952d61d9f778aaf5a45e1d3adc332e3c3e714095fc382933d3c850a26",
+          "priced_usage_usd": 0.002090025,
+          "stage": "translate",
+          "task": "694872b9039ad3afe9b93be4eb846733"
+        }
+      ],
+      "batch": "0719f2d848e845f3b64351d809545da9",
+      "payload_sha256": "b813046223bd2f9e81a4dc9cfbaa4b37674a014ae94e3cb1dbb33add3e8986ee",
+      "remote_id": "batch_6b0cc340724481909db53bddcbd21e9d",
+      "remote_status": "completed"
+    },
+    {
+      "attempts": [
+        {
+          "evidence_sha256": "879598faa424ff175c83a86942a47597522eec0779fcc8d92c99fccdc46da797",
+          "priced_usage_usd": 0.0026774625,
+          "stage": "correct",
+          "task": "694872b9039ad3afe9b93be4eb846733"
+        }
+      ],
+      "batch": "901cdd8f537a44e7b7aeade42be5a53d",
+      "payload_sha256": "bf238247990db157037700548bc9884b44b60efbd9b8906b136ec5581964baa4",
+      "remote_id": "batch_6b0cd0bb4fa0819093ea162aca493706",
+      "remote_status": "completed"
+    }
+  ],
+  "campaign": "auto-141df95a7b5c42216e3603ff31683aafe42652a1219e5bb5c4aabc4a3c7e212e",
+  "provider_reported_usage_priced_usd": 0.004768,
+  "released_usd": 0.086242,
+  "sha256": "21ded749834df24782f98bd9900c3f04103a6f2ded316a9472ef95c98dca9334",
+  "tasks": {
+    "694872b9039ad3afe9b93be4eb846733": "d50a2ad8c42ab24e70de8885bb3f4bc029217deaa23d32b56581091061e62d4d"
+  },
+  "version": 1
+}
