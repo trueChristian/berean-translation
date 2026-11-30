@@ -3,14 +3,14 @@
   "automatic_enabled": true,
   "automatic_policy_version": 3,
   "budget_enforcement": "none",
-  "committed_usd": 83.175455,
+  "committed_usd": 83.179854,
   "counts": {
     "active": 50,
     "already_translated": 106,
     "automatic_capacity_wait": 238,
     "continuation_progress_uncertain_requires_attention": 5,
     "continuation_repeated_findings_requires_attention": 1,
-    "eligible_automatic": 551,
+    "eligible_automatic": 552,
     "eligible_source_refresh": 168,
     "human_reviewed_or_edited_protected": 2,
     "legacy_response_outcome_unknown_requires_owner_attention": 10,
@@ -23,7 +23,7 @@
   },
   "derived": true,
   "format_version": "2",
-  "gross_allocated_usd": 853.912442,
+  "gross_allocated_usd": 854.002616,
   "historical_approved_total_usd": 30.0,
   "items": [
     {
@@ -1802,7 +1802,7 @@
       "article_id": "037c5573-3fce-413e-9361-a6d75e878fe7",
       "language": "cmn",
       "latest_task": "252105da2873327447ab166b4235627d",
-      "processing_status": "queued",
+      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -4316,7 +4316,7 @@
       "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
       "language": "heb",
       "latest_task": "50ba5b7e9a1cd36a15788e418b8d15e3",
-      "processing_status": "in_batch",
+      "processing_status": "queued",
       "reason": "active"
     },
     {
@@ -4904,6 +4904,14 @@
       "latest_task": "fa726c078472d71076317a7b0c1f7c37",
       "processing_status": "not_ready",
       "reason": "eligible_automatic"
+    },
+    {
+      "accepted_cycles": 0,
+      "article_id": "037c5573-3fce-413e-9361-a6d75e878fe7",
+      "language": "hin",
+      "latest_task": "5323584b691bf3713b43f1c17622a0d2",
+      "processing_status": "in_batch",
+      "reason": "active"
     },
     {
       "accepted_cycles": 0,
@@ -10103,8 +10111,8 @@
       "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
       "language": "swe",
       "latest_task": "890bcaad407f6596fa35dd7a93000b94",
-      "processing_status": "in_batch",
-      "reason": "active"
+      "processing_status": "not_ready",
+      "reason": "eligible_automatic"
     },
     {
       "accepted_cycles": 0,
@@ -11072,7 +11080,7 @@
       "reason": "eligible_automatic"
     }
   ],
-  "settled_unused_usd": 770.736987,
+  "settled_unused_usd": 770.822762,
   "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
   "spending_policy": "owner-2026-10-29-provider-managed-spending",
   "usage_description": "Provider-reported usage priced at frozen rates; not invoice reconciliation"
