@@ -5,10 +5,31 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c2b39a5c4dbe474ba24853c4c3d125da",
   "campaign": "auto-73fbff565ca8139f1f55c649ac624d3758112e69ff70c1766c683d5d36f11d97",
   "created_at": "2026-11-30T21:38:24+00:00",
-  "events": [],
+  "events": [
+    {
+      "model": "gpt-6-luna",
+      "stage": "translate",
+      "usage": {
+        "completion_tokens": 4023,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4133,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4130,
+          "cached_tokens": 0
+        },
+        "total_tokens": 8156
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
   "findings": [],
   "id": "b4c9ce09973f782113e2dd79f9a5bfb8",
   "issue_id": "14962b7b-2d94-5b43-a4c6-bbb78f074d1a",
@@ -102,7 +123,7 @@
   "review_attempts": 0,
   "review_model": "gpt-6-luna",
   "source_snapshot": "state/sources/472a699a4e84fccadc987ccf322e65a6edc4c6cf6fc0eb3890e2d694249f493a.json",
-  "stage": "translate",
+  "stage": "review1",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -116,8 +137,8 @@
     "total_reserved_usd": 0.090175,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "6920c856fa2a513b12f21cd4dcd109e9324f88124aabd26e3d963bd6ad2bdda8",
-  "translation_model_actual": null
+  "translation_model_actual": "gpt-6-luna"
 }
