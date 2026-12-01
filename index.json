@@ -95225,6 +95225,34 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/rus/articles/fe94355d-8741-49a7-8f66-16003daa3f89.html",
+      "html_sha256": "8c4eebbe8a8b0d7c3b3308b39850c73185ea1d13d31633a353a797fe4e5dd252",
+      "human_reviewed": false,
+      "id": "fe94355d-8741-49a7-8f66-16003daa3f89",
+      "images": [
+        {
+          "alt": "Нотная запись гимна «Будь со мною: быстро наступает вечер» с указанием авторов: Генри Ф. Лайт, 1847, и Уильям Х. Монк, 1861",
+          "public_path": "/images/articles/fe94355d-8741-49a7-8f66-16003daa3f89-1.png"
+        }
+      ],
+      "issue_id": "1a7070c9-fd4f-546b-a220-f267ddb8cf5f",
+      "language": "rus",
+      "language_tag": "ru",
+      "metadata": "content/rus/articles/fe94355d-8741-49a7-8f66-16003daa3f89.json",
+      "metadata_sha256": "1061d7dfb46b075c4e78948f8c4806e191338f7e03fa9d324e613d30d17df404",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": "История гимна",
+      "source_revision": "7b6e977d0f0e2288ef90baea2b04b83b84f0ae1b",
+      "source_translation_key": "79b5e55e7fb97aab3761e2459a9fb23bb81c9f448b930a8dba60f876efb6606b",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Будь со мною: быстро наступает вечер",
+      "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/rus/articles/ff6b7989-d4bb-46a6-bb02-52104249a07f.html",
       "html_sha256": "a06c29471ee9637267a131874d1a83bb12959e808bc6fc53ac7701cbd8cf27c6",
       "human_reviewed": false,
