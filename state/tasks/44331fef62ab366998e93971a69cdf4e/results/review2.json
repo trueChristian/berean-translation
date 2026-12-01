@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dca1e782-36c3-476b-a8a4-bcb2720308dd",
+    "response_id": "chatcmpl-EqBmB81ZBANGTJ7Nvy0QtKyrGjXWL",
+    "usage": {
+      "completion_tokens": 692,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 577,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4549,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4546,
+        "cached_tokens": 0
+      },
+      "total_tokens": 5241
+    }
+  },
+  "received_at": "2026-12-01T10:47:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 4",
+        "severity": "major",
+        "source_quote": "The king’s palace in present day Asperen was turned into a prison.",
+        "suggested_fix": "Istana raja di tempat yang kini dikenal sebagai Asperen diubah menjadi penjara.",
+        "translation_quote": "Istana raja di Asperen yang sekarang menjadi bagian dari Belanda diubah menjadi penjara."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}
