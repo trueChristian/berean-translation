@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “हालाँकि यह पुस्तक…”",
+      "severity": "major",
+      "source_quote": "“there is one crucial prerequisite that must be in place before any of his recommendations may be employed successfully, and that is a clear conversion.”",
+      "suggested_fix": "“एक स्पष्ट मन-परिवर्तन” लिखें, जैसे: “और वह है स्पष्ट मन-परिवर्तन।”",
+      "translation_quote": "“एक आवश्यक शर्त पूरी होनी चाहिए—स्पष्ट मन-फिराव।”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

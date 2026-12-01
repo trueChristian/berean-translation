@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c1eea6a8-faa4-446a-9251-bbe56d3cd1d9",
+    "response_id": "chatcmpl-Eq5TfwxCyrdh0C6UDf65CSebejvGs",
+    "usage": {
+      "completion_tokens": 723,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 584,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9111,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9108,
+        "cached_tokens": 0
+      },
+      "total_tokens": 9834
+    }
+  },
+  "received_at": "2026-12-01T10:47:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “हालाँकि यह पुस्तक…”",
+        "severity": "major",
+        "source_quote": "“there is one crucial prerequisite that must be in place before any of his recommendations may be employed successfully, and that is a clear conversion.”",
+        "suggested_fix": "“एक स्पष्ट मन-परिवर्तन” लिखें, जैसे: “और वह है स्पष्ट मन-परिवर्तन।”",
+        "translation_quote": "“एक आवश्यक शर्त पूरी होनी चाहिए—स्पष्ट मन-फिराव।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

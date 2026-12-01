@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "d60941e0543c4266afd53eef6cdc0735",
   "campaign": "auto-54b5de489ca634abe4197d2ac145456d90f8609ca56d9aa9fe66579cf303f9a9",
   "created_at": "2026-11-30T01:58:52+00:00",
   "events": [
@@ -48,18 +47,40 @@
         },
         "total_tokens": 13756
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 723,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 584,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9111,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9108,
+          "cached_tokens": 0
+        },
+        "total_tokens": 9834
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[59]: source /article[1]/p[13]/em[3] ('start', 'em', ()); translation /article[1]/p[13] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Paragraph beginning “हालाँकि यह पुस्तक…”",
+      "severity": "major",
+      "source_quote": "“there is one crucial prerequisite that must be in place before any of his recommendations may be employed successfully, and that is a clear conversion.”",
+      "suggested_fix": "“एक स्पष्ट मन-परिवर्तन” लिखें, जैसे: “और वह है स्पष्ट मन-परिवर्तन।”",
+      "translation_quote": "“एक आवश्यक शर्त पूरी होनी चाहिए—स्पष्ट मन-फिराव।”"
     }
   ],
+  "finished_at": "2026-12-01T10:47:22+00:00",
   "id": "5323584b691bf3713b43f1c17622a0d2",
   "issue_id": "14962b7b-2d94-5b43-a4c6-bbb78f074d1a",
   "language": "hin",
@@ -148,9 +169,11 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/472a699a4e84fccadc987ccf322e65a6edc4c6cf6fc0eb3890e2d694249f493a.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +189,7 @@
     "total_reserved_usd": 0.090174,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "6920c856fa2a513b12f21cd4dcd109e9324f88124aabd26e3d963bd6ad2bdda8",
   "translation_model_actual": "gpt-6-luna"

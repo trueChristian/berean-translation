@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-01T10:47:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “हालाँकि यह पुस्तक…”\",\"severity\":\"major\",\"source_quote\":\"“there is one crucial prerequisite that must be in place before any of his recommendations may be employed successfully, and that is a clear conversion.”\",\"suggested_fix\":\"“एक स्पष्ट मन-परिवर्तन” लिखें, जैसे: “और वह है स्पष्ट मन-परिवर्तन।”\",\"translation_quote\":\"“एक आवश्यक शर्त पूरी होनी चाहिए—स्पष्ट मन-फिराव।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 701,
+    "content_evidence_truncated": false,
+    "content_sha256": "91ba8b601c28e0e800a72116fd0e1b131487ebde4cf633843a0d4c721358acc4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 723,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 584,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9111,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9108,
+        "cached_tokens": 0
+      },
+      "total_tokens": 9834
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}
