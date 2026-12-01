@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "0fa60ae4-7d38-968c-b7e4-ee0a0b24563b",
+    "response_id": "chatcmpl-Eq5GFaGfI3DvDHIDSmzhY7kPkgvNM",
+    "usage": {
+      "completion_tokens": 204,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 72,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10450,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10447,
+        "cached_tokens": 0
+      },
+      "total_tokens": 10654
+    }
+  },
+  "received_at": "2026-12-01T10:47:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html — הציטוט מרומים 6:1-2 תחת הכותרת ״כוח אלוהי...״",
+        "severity": "minor",
+        "source_quote": "How shall we, that are dead to sin, live any longer therein",
+        "suggested_fix": "החליפו את ״אנחנו שמתו לחטא״ ב״אנחנו שמתנו לחטא״.",
+        "translation_quote": "אנחנו שמתו לחטא, איך נחיה עוד בו"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

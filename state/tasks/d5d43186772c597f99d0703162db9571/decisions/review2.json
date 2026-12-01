@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — הציטוט מרומים 6:1-2 תחת הכותרת ״כוח אלוהי...״",
+      "severity": "minor",
+      "source_quote": "How shall we, that are dead to sin, live any longer therein",
+      "suggested_fix": "החליפו את ״אנחנו שמתו לחטא״ ב״אנחנו שמתנו לחטא״.",
+      "translation_quote": "אנחנו שמתו לחטא, איך נחיה עוד בו"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}
