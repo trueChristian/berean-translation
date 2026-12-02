@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0e17c6f8d405499287ccb76f8dbbd528",
   "campaign": "auto-73fbff565ca8139f1f55c649ac624d3758112e69ff70c1766c683d5d36f11d97",
   "created_at": "2026-11-30T21:38:24+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 8156
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 708,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 585,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8510,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8507,
+          "cached_tokens": 0
+        },
+        "total_tokens": 9218
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning « Bien que ce livre regorge… »",
+      "severity": "minor",
+      "source_quote": "“various helpful techniques, antidotes and strategies”",
+      "suggested_fix": "Remplacer « anecdotes » par « remèdes » pour rendre le mot imprimé « antidotes » : « diverses techniques, remèdes et stratégies utiles ».",
+      "translation_quote": "« diverses techniques, anecdotes et stratégies utiles »"
+    }
+  ],
+  "finished_at": "2026-12-02T08:53:30+00:00",
   "id": "b4c9ce09973f782113e2dd79f9a5bfb8",
   "issue_id": "14962b7b-2d94-5b43-a4c6-bbb78f074d1a",
   "language": "fra",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/472a699a4e84fccadc987ccf322e65a6edc4c6cf6fc0eb3890e2d694249f493a.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.090175,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "6920c856fa2a513b12f21cd4dcd109e9324f88124aabd26e3d963bd6ad2bdda8",
   "translation_model_actual": "gpt-6-luna"

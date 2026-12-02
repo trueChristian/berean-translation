@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fe008cfd-2918-45a2-8260-c889088ec3f9",
+    "response_id": "chatcmpl-EqIwm9lbdXmOmmf3H4LYbKyjFlmlj",
+    "usage": {
+      "completion_tokens": 708,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 585,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8510,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8507,
+        "cached_tokens": 0
+      },
+      "total_tokens": 9218
+    }
+  },
+  "received_at": "2026-12-02T08:53:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning « Bien que ce livre regorge… »",
+        "severity": "minor",
+        "source_quote": "“various helpful techniques, antidotes and strategies”",
+        "suggested_fix": "Remplacer « anecdotes » par « remèdes » pour rendre le mot imprimé « antidotes » : « diverses techniques, remèdes et stratégies utiles ».",
+        "translation_quote": "« diverses techniques, anecdotes et stratégies utiles »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}
