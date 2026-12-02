@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-02T09:25:27+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html — citazione di Romani 5:15\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"hath abounded unto many\",\n      \"suggested_fix\": \"Sostituire «sono abbon dati a molti» con «sono abbondati a molti», mantenendo invariati i tag.\",\n      \"translation_quote\": \"sono abbon dati a molti\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 99\n}",
+    "content_bytes": 418,
+    "content_evidence_truncated": false,
+    "content_sha256": "f2f0da9aae15f9d9ed5fcc09368b9a8002461766d5b4413bde301ae3bb998b0b",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 175,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 41,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10426,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10423,
+        "cached_tokens": 0
+      },
+      "total_tokens": 10601
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

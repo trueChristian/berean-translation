@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — citazione di Romani 5:15",
+      "severity": "minor",
+      "source_quote": "hath abounded unto many",
+      "suggested_fix": "Sostituire «sono abbon dati a molti» con «sono abbondati a molti», mantenendo invariati i tag.",
+      "translation_quote": "sono abbon dati a molti"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

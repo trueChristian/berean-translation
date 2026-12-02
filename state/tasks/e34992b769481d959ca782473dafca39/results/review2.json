@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "d7ef77f3-dda7-43d4-885b-55178f04fd8a",
+    "response_id": "chatcmpl-EqamK3S71fwyDIW3rBsDPEx7O65zS",
+    "usage": {
+      "completion_tokens": 175,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 41,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10426,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10423,
+        "cached_tokens": 0
+      },
+      "total_tokens": 10601
+    }
+  },
+  "received_at": "2026-12-02T09:25:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html — citazione di Romani 5:15",
+        "severity": "minor",
+        "source_quote": "hath abounded unto many",
+        "suggested_fix": "Sostituire «sono abbon dati a molti» con «sono abbondati a molti», mantenendo invariati i tag.",
+        "translation_quote": "sono abbon dati a molti"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}
