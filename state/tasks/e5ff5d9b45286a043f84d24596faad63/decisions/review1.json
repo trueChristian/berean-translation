@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «مع أن هذا الكتاب حافل...»",
+      "severity": "major",
+      "source_quote": "“there is one crucial prerequisite that must be in place before any of his recommendations may be employed successfully, and that is a clear conversion.”",
+      "suggested_fix": "استبدل «وهو اختبار تجديد واضح» بـ «وهو اهتداء واضح» لتوضيح أن المقصود هو اهتداء الشخص، لا خضوعه لاختبار.",
+      "translation_quote": "«وهو اختبار تجديد واضح»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}
