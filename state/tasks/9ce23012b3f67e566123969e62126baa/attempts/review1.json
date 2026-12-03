@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-03T09:08:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph 6\",\"severity\":\"major\",\"source_quote\":\"a clear conversion\",\"suggested_fix\":\"uma conversão clara\",\"translation_quote\":\"uma conversão genuína\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 241,
+    "content_evidence_truncated": false,
+    "content_sha256": "bb5c4f614c645cf4ffb4b5e04a61189e432686e18596cd1601b16f68730668b6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 64,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8132,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8129,
+        "cached_tokens": 0
+      },
+      "total_tokens": 8196
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}
