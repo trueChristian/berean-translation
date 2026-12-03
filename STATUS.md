@@ -2,7 +2,7 @@
 
 Generated from the pinned source catalogue and durable work records. No API call is made by this report.
 
-Generated: 2026-12-02T11:16:34+00:00.
+Generated: 2026-12-03T09:18:19+00:00.
 Published means an accepted translation is exportable here; live deployment is verified separately.
 Target categories are disjoint. Accepted publications remain published during replacement work. Source-stale versions and replacement outcomes are reported separately.
 Ready means source-compatible and exportable here; live deployment is verified separately.
@@ -10,7 +10,7 @@ Finished means processing has stopped, not that every requested translation pass
 
 Observed English revision: `ccefc5a5c3d79409cc78319f94b5490718d30670`
 
-Total target: 23360 article/language pairs. published: 4112 | unstarted: 18030 | queued: 137 | active: 11 | held without publication: 1070.
+Total target: 23360 article/language pairs. published: 4115 | unstarted: 18028 | queued: 144 | active: 4 | held without publication: 1069.
 
 Last collection: 2026-12-02T11:10:29+00:00; newly published: 0; stop reason: wait_budget_exhausted; submitted batches remaining: 9.
 
@@ -20,7 +20,7 @@ Last collection: 2026-12-02T11:10:29+00:00; newly published: 0; stop reason: wai
 | `heartbeat-remnant-2024-spring` | 11 | 157 / 220 | 0 | 0 | 0 | 63 | 13 | 0 |
 | `heartbeat-remnant-2024-winter` | 11 | 136 / 220 | 0 | 0 | 0 | 84 | 9 | 0 |
 | `heartbeat-remnant-2023-summer` | 13 | 177 / 260 | 0 | 0 | 0 | 83 | 15 | 0 |
-| `heartbeat-remnant-2023-spring` | 10 | 151 / 200 | 0 | 2 | 1 | 46 | 0 | 0 |
+| `heartbeat-remnant-2023-spring` | 10 | 152 / 200 | 0 | 2 | 0 | 46 | 0 | 0 |
 | `heartbeat-remnant-2023-winter` | 12 | 138 / 240 | 0 | 0 | 0 | 102 | 8 | 0 |
 | `heartbeat-remnant-2022-winter` | 10 | 182 / 200 | 0 | 1 | 0 | 17 | 7 | 0 |
 | `heartbeat-remnant-2022-fall` | 11 | 182 / 220 | 0 | 1 | 0 | 37 | 12 | 0 |
@@ -60,7 +60,7 @@ Last collection: 2026-12-02T11:10:29+00:00; newly published: 0; stop reason: wai
 | `heartbeat-remnant-2011-03` | 17 | 0 / 340 | 340 | 0 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2011-01` | 12 | 0 / 240 | 220 | 0 | 0 | 20 | 0 | 0 |
 | `heartbeat-remnant-2010-11` | 12 | 0 / 240 | 240 | 0 | 0 | 0 | 0 | 0 |
-| `heartbeat-remnant-2007-special-edition` | 14 | 147 / 280 | 90 | 17 | 9 | 17 | 0 | 0 |
+| `heartbeat-remnant-2007-special-edition` | 14 | 149 / 280 | 88 | 24 | 3 | 16 | 0 | 0 |
 | `heartbeat-remnant-2010-09` | 13 | 0 / 260 | 260 | 0 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2010-07` | 13 | 0 / 260 | 260 | 0 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2010-05` | 9 | 0 / 180 | 180 | 0 | 0 | 0 | 0 | 0 |
@@ -121,26 +121,26 @@ Last collection: 2026-12-02T11:10:29+00:00; newly published: 0; stop reason: wai
 
 | Language | Published / source articles | Unstarted | Queued / admission | Active | Held without publication | Source stale | Failed replacements | Human reviewed | Corrected candidates |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `cmn` (zh-Hans) | 208 / 1168 | 901 | 5 | 0 | 54 | 13 | 5 | 0 | 97 |
-| `hin` (hi) | 207 / 1168 | 901 | 5 | 1 | 54 | 14 | 8 | 0 | 111 |
+| `cmn` (zh-Hans) | 208 / 1168 | 901 | 6 | 0 | 53 | 13 | 5 | 0 | 96 |
+| `hin` (hi) | 208 / 1168 | 901 | 5 | 0 | 54 | 14 | 8 | 0 | 111 |
 | `spa` (es) | 226 / 1168 | 901 | 9 | 0 | 32 | 18 | 5 | 0 | 92 |
-| `ara` (ar) | 197 / 1168 | 901 | 8 | 1 | 61 | 11 | 9 | 0 | 124 |
+| `ara` (ar) | 197 / 1168 | 901 | 9 | 0 | 61 | 11 | 9 | 0 | 124 |
 | `fra` (fr) | 224 / 1168 | 901 | 4 | 0 | 39 | 15 | 9 | 0 | 92 |
 | `ben` (bn) | 194 / 1168 | 901 | 5 | 1 | 67 | 13 | 7 | 0 | 116 |
-| `por` (pt) | 232 / 1168 | 901 | 5 | 1 | 29 | 16 | 6 | 0 | 91 |
-| `ind` (id) | 219 / 1168 | 901 | 5 | 2 | 41 | 18 | 6 | 0 | 99 |
-| `urd` (ur) | 197 / 1168 | 901 | 11 | 2 | 57 | 14 | 6 | 0 | 116 |
-| `rus` (ru) | 207 / 1168 | 901 | 5 | 1 | 54 | 14 | 7 | 0 | 125 |
-| `deu` (de) | 186 / 1168 | 902 | 9 | 0 | 71 | 6 | 5 | 0 | 104 |
-| `nld` (nl) | 217 / 1168 | 902 | 8 | 0 | 41 | 16 | 9 | 0 | 114 |
-| `afr` (af) | 215 / 1168 | 902 | 7 | 0 | 44 | 14 | 9 | 23 | 101 |
+| `por` (pt) | 232 / 1168 | 901 | 6 | 0 | 29 | 16 | 6 | 0 | 91 |
+| `ind` (id) | 221 / 1168 | 901 | 5 | 0 | 41 | 18 | 6 | 0 | 99 |
+| `urd` (ur) | 197 / 1168 | 901 | 12 | 1 | 57 | 14 | 6 | 0 | 116 |
+| `rus` (ru) | 207 / 1168 | 901 | 6 | 0 | 54 | 14 | 7 | 0 | 125 |
+| `deu` (de) | 186 / 1168 | 901 | 9 | 1 | 71 | 6 | 5 | 0 | 104 |
+| `nld` (nl) | 217 / 1168 | 901 | 9 | 0 | 41 | 16 | 9 | 0 | 114 |
+| `afr` (af) | 215 / 1168 | 902 | 7 | 0 | 44 | 14 | 9 | 24 | 101 |
 | `swa` (sw) | 173 / 1168 | 902 | 10 | 0 | 83 | 8 | 7 | 0 | 130 |
 | `kor` (ko) | 205 / 1168 | 902 | 6 | 0 | 55 | 13 | 5 | 0 | 106 |
 | `ita` (it) | 221 / 1168 | 902 | 7 | 0 | 38 | 17 | 7 | 0 | 81 |
 | `heb` (he) | 164 / 1168 | 902 | 8 | 0 | 94 | 6 | 5 | 0 | 120 |
 | `ell` (el) | 201 / 1168 | 902 | 6 | 0 | 59 | 12 | 9 | 0 | 120 |
 | `swe` (sv) | 209 / 1168 | 902 | 9 | 0 | 48 | 11 | 7 | 0 | 100 |
-| `nob` (nb) | 210 / 1168 | 902 | 5 | 2 | 49 | 7 | 8 | 0 | 119 |
+| `nob` (nb) | 210 / 1168 | 902 | 6 | 1 | 49 | 7 | 8 | 0 | 119 |
 
 ## Issue / language work
 
@@ -229,7 +229,7 @@ Every source issue and configured language appears, including unstarted work. Re
 | `heartbeat-remnant-2023-summer` | `swe` | 10 / 13 | 0 | 0 | 0 | 3 | 0 |
 | `heartbeat-remnant-2023-summer` | `nob` | 11 / 13 | 0 | 0 | 0 | 2 | 0 |
 | `heartbeat-remnant-2023-spring` | `cmn` | 9 / 10 | 0 | 0 | 0 | 1 | 0 |
-| `heartbeat-remnant-2023-spring` | `hin` | 6 / 10 | 0 | 0 | 1 | 3 | 0 |
+| `heartbeat-remnant-2023-spring` | `hin` | 7 / 10 | 0 | 0 | 0 | 3 | 0 |
 | `heartbeat-remnant-2023-spring` | `spa` | 9 / 10 | 0 | 0 | 0 | 1 | 0 |
 | `heartbeat-remnant-2023-spring` | `ara` | 7 / 10 | 0 | 0 | 0 | 3 | 0 |
 | `heartbeat-remnant-2023-spring` | `fra` | 7 / 10 | 0 | 0 | 0 | 3 | 0 |
@@ -1028,18 +1028,18 @@ Every source issue and configured language appears, including unstarted work. Re
 | `heartbeat-remnant-2010-11` | `ell` | 0 / 12 | 12 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2010-11` | `swe` | 0 / 12 | 12 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2010-11` | `nob` | 0 / 12 | 12 | 0 | 0 | 0 | 0 |
-| `heartbeat-remnant-2007-special-edition` | `cmn` | 8 / 14 | 4 | 1 | 0 | 1 | 0 |
+| `heartbeat-remnant-2007-special-edition` | `cmn` | 8 / 14 | 4 | 2 | 0 | 0 | 0 |
 | `heartbeat-remnant-2007-special-edition` | `hin` | 6 / 14 | 4 | 0 | 0 | 4 | 0 |
 | `heartbeat-remnant-2007-special-edition` | `spa` | 8 / 14 | 4 | 1 | 0 | 1 | 0 |
-| `heartbeat-remnant-2007-special-edition` | `ara` | 7 / 14 | 4 | 1 | 1 | 1 | 0 |
+| `heartbeat-remnant-2007-special-edition` | `ara` | 7 / 14 | 4 | 2 | 0 | 1 | 0 |
 | `heartbeat-remnant-2007-special-edition` | `fra` | 7 / 14 | 4 | 2 | 0 | 1 | 0 |
 | `heartbeat-remnant-2007-special-edition` | `ben` | 9 / 14 | 4 | 0 | 1 | 0 | 0 |
-| `heartbeat-remnant-2007-special-edition` | `por` | 9 / 14 | 4 | 0 | 1 | 0 | 0 |
-| `heartbeat-remnant-2007-special-edition` | `ind` | 7 / 14 | 4 | 0 | 2 | 1 | 0 |
-| `heartbeat-remnant-2007-special-edition` | `urd` | 4 / 14 | 4 | 3 | 2 | 1 | 0 |
-| `heartbeat-remnant-2007-special-edition` | `rus` | 9 / 14 | 4 | 0 | 1 | 0 | 0 |
-| `heartbeat-remnant-2007-special-edition` | `deu` | 6 / 14 | 5 | 1 | 0 | 2 | 0 |
-| `heartbeat-remnant-2007-special-edition` | `nld` | 9 / 14 | 5 | 0 | 0 | 0 | 0 |
+| `heartbeat-remnant-2007-special-edition` | `por` | 9 / 14 | 4 | 1 | 0 | 0 | 0 |
+| `heartbeat-remnant-2007-special-edition` | `ind` | 9 / 14 | 4 | 0 | 0 | 1 | 0 |
+| `heartbeat-remnant-2007-special-edition` | `urd` | 4 / 14 | 4 | 4 | 1 | 1 | 0 |
+| `heartbeat-remnant-2007-special-edition` | `rus` | 9 / 14 | 4 | 1 | 0 | 0 | 0 |
+| `heartbeat-remnant-2007-special-edition` | `deu` | 6 / 14 | 4 | 1 | 1 | 2 | 0 |
+| `heartbeat-remnant-2007-special-edition` | `nld` | 9 / 14 | 4 | 1 | 0 | 0 | 0 |
 | `heartbeat-remnant-2007-special-edition` | `afr` | 6 / 14 | 5 | 1 | 0 | 2 | 0 |
 | `heartbeat-remnant-2007-special-edition` | `swa` | 6 / 14 | 5 | 2 | 0 | 1 | 0 |
 | `heartbeat-remnant-2007-special-edition` | `kor` | 7 / 14 | 5 | 1 | 0 | 1 | 0 |
@@ -1047,7 +1047,7 @@ Every source issue and configured language appears, including unstarted work. Re
 | `heartbeat-remnant-2007-special-edition` | `heb` | 8 / 14 | 5 | 1 | 0 | 0 | 0 |
 | `heartbeat-remnant-2007-special-edition` | `ell` | 7 / 14 | 5 | 1 | 0 | 1 | 0 |
 | `heartbeat-remnant-2007-special-edition` | `swe` | 7 / 14 | 5 | 2 | 0 | 0 | 0 |
-| `heartbeat-remnant-2007-special-edition` | `nob` | 8 / 14 | 5 | 0 | 1 | 0 | 0 |
+| `heartbeat-remnant-2007-special-edition` | `nob` | 8 / 14 | 5 | 1 | 0 | 0 | 0 |
 | `heartbeat-remnant-2010-09` | `cmn` | 0 / 13 | 13 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2010-09` | `hin` | 0 / 13 | 13 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2010-09` | `spa` | 0 / 13 | 13 | 0 | 0 | 0 | 0 |
@@ -2153,7 +2153,7 @@ Every source issue and configured language appears, including unstarted work. Re
 
 Automatic policy enabled: True. Scheduled discovery and collection create missing work across the whole archive and all configured languages. Disable repository Actions to stop starting work; already submitted provider batches may finish.
 Spending is managed by the owner at the AI provider. No repository monetary limits apply to new or existing work.
-Historical commitments and outstanding cost estimates: $83.294214. These records are informational, not a spending allowance or provider balance.
+Historical commitments and outstanding cost estimates: $82.691613. These records are informational, not a spending allowance or provider balance.
 Usage is provider-reported and priced at frozen rates, not invoice reconciliation.
 Progressing repairs can continue beyond three historical cycles. Repeated or uncertain progress, refusals and unknown outcomes remain held for attention. Human-reviewed pairs never enter AI work.
 [Recovery frontier](RECOVERY.json) records current holds and cost history.
@@ -2163,7 +2163,7 @@ Progressing repairs can continue beyond three historical cycles. Repeated or unc
 Accepted shared allocations: $6.000000 across 6 runs. Allocations are not recycled after failure or cancellation.
 Separately authorized manual workflow allocations: $160.000000 across 10 accepted runs. Historical monetary limits are preserved as audit data and no longer restrict processing.
 [Recovery frontier](RECOVERY.json) lists missing work, admission holds, latest task outcomes and explicit blocking reasons. It is a derived report, not spending authority.
-active: 50 | already_translated: 106 | automatic_capacity_wait: 238 | continuation_progress_uncertain_requires_attention: 6 | continuation_repeated_findings_requires_attention: 1 | eligible_automatic: 552 | eligible_source_refresh: 168 | human_reviewed_or_edited_protected: 2 | legacy_response_outcome_unknown_requires_owner_attention: 10 | no_usable_candidate_requires_owner_attention: 1 | pending_automatic_admission: 99 | provider_refusal_requires_owner_attention: 4 | repeated_technical_failure_requires_attention: 25 | source_error_requires_attention: 40 | technical_failure_requires_attention: 29
+active: 50 | already_translated: 106 | automatic_capacity_wait: 238 | continuation_progress_uncertain_requires_attention: 6 | continuation_repeated_findings_requires_attention: 1 | eligible_automatic: 551 | eligible_source_refresh: 168 | human_reviewed_or_edited_protected: 2 | legacy_response_outcome_unknown_requires_owner_attention: 10 | no_usable_candidate_requires_owner_attention: 1 | pending_automatic_admission: 99 | provider_refusal_requires_owner_attention: 4 | repeated_technical_failure_requires_attention: 25 | source_error_requires_attention: 40 | technical_failure_requires_attention: 29
 A finished original campaign remains historical; current publication readiness is shown in the issue/language rows.
 
 ## Preserved overlong negative reviews
@@ -2442,7 +2442,7 @@ The edited working files are preserved. Their hash-verified last accepted versio
 | `auto-06404fcb4f8f9ead13173948807567c764ddde81a76419fd425f8ca321ceba95` | automatic archive | automatic | finished | 1 | 1 complete | 0.00093476 | 0.012815 | [state](state/campaigns/auto-06404fcb4f8f9ead13173948807567c764ddde81a76419fd425f8ca321ceba95.json) |
 | `auto-0652066211c5fc4f39c13f58f94b17d5a5bfb44b71b648dd968dbd68870eca3a` | automatic archive | automatic | finished | 1 | 1 complete | 0.00061618 | 0.007817 | [state](state/campaigns/auto-0652066211c5fc4f39c13f58f94b17d5a5bfb44b71b648dd968dbd68870eca3a.json) |
 | `auto-0657885590beab6f8b97935201b64df83ef4200fc6dbf85de410c250801d6293` | automatic archive | automatic | finished | 1 | 1 held | 0.00790801 | 0.022545 | [state](state/campaigns/auto-0657885590beab6f8b97935201b64df83ef4200fc6dbf85de410c250801d6293.json) |
-| `auto-06a8e6756040a478c2262d1b90535e91a0539e91eff9a180caed698ddadba2ce` | automatic archive | automatic | active | 1 | 1 active | 0.00150496 | 0.013422 | [state](state/campaigns/auto-06a8e6756040a478c2262d1b90535e91a0539e91eff9a180caed698ddadba2ce.json) |
+| `auto-06a8e6756040a478c2262d1b90535e91a0539e91eff9a180caed698ddadba2ce` | automatic archive | automatic | active | 1 | 1 active | 0.00340792 | 0.019318 | [state](state/campaigns/auto-06a8e6756040a478c2262d1b90535e91a0539e91eff9a180caed698ddadba2ce.json) |
 | `auto-06c029a731358cca8508a34d5bf240e64b76717f6c574b626eea8ded7498d432` | automatic archive | automatic | finished | 1 | 1 complete | 0.03932570 | 0.396515 | [state](state/campaigns/auto-06c029a731358cca8508a34d5bf240e64b76717f6c574b626eea8ded7498d432.json) |
 | `auto-06d5e11ccf5d36d2f0a0322200870bd35c8aec5a74dc3d238358d4c442b52ffb` | automatic archive | automatic | finished | 1 | 1 complete | 0.00188299 | 0.010500 | [state](state/campaigns/auto-06d5e11ccf5d36d2f0a0322200870bd35c8aec5a74dc3d238358d4c442b52ffb.json) |
 | `auto-06f1eb5b057c3b100dc7d45d39b2819ffcae64e43371d1b66324b29e08253c15` | automatic archive | automatic | finished | 1 | 1 complete | 0.06210650 | 0.403512 | [state](state/campaigns/auto-06f1eb5b057c3b100dc7d45d39b2819ffcae64e43371d1b66324b29e08253c15.json) |
@@ -2572,6 +2572,7 @@ The edited working files are preserved. Their hash-verified last accepted versio
 | `auto-140043f65ffe0969574b059ab702d61af67063763b6ec626193ae0758f2061b3` | automatic archive | automatic | finished | 1 | 1 complete | 0.00898175 | 0.079553 | [state](state/campaigns/auto-140043f65ffe0969574b059ab702d61af67063763b6ec626193ae0758f2061b3.json) |
 | `auto-1412099945449a73854003c0f9ff6516292507527ebe7aa433b52f0506f7ae5d` | automatic archive | automatic | finished | 1 | 1 complete | 0.00679798 | 0.020277 | [state](state/campaigns/auto-1412099945449a73854003c0f9ff6516292507527ebe7aa433b52f0506f7ae5d.json) |
 | `auto-141df95a7b5c42216e3603ff31683aafe42652a1219e5bb5c4aabc4a3c7e212e` | automatic archive | automatic | finished | 1 | 1 held | 0.00476749 | 0.013579 | [state](state/campaigns/auto-141df95a7b5c42216e3603ff31683aafe42652a1219e5bb5c4aabc4a3c7e212e.json) |
+| `auto-149e2a3dab73df84026fb98c14bd95a3b2874cb99b6806105b89e1f1f39f8135` | automatic archive | automatic | active | 1 | 1 active | 0.00000000 | 0.005565 | [state](state/campaigns/auto-149e2a3dab73df84026fb98c14bd95a3b2874cb99b6806105b89e1f1f39f8135.json) |
 | `auto-14a51f3c35a9d32f4a5d840734c1a0820b59c7ef7f1b30ab633f328f9d54d77e` | automatic archive | automatic | finished | 1 | 1 complete | 0.00213672 | 0.017881 | [state](state/campaigns/auto-14a51f3c35a9d32f4a5d840734c1a0820b59c7ef7f1b30ab633f328f9d54d77e.json) |
 | `auto-14a7b34d83f0c81d381cbbb407cfcf8a97c14e30b078d26868af5155c2f1a222` | automatic archive | automatic | finished | 1 | 1 complete | 0.00073893 | 0.008169 | [state](state/campaigns/auto-14a7b34d83f0c81d381cbbb407cfcf8a97c14e30b078d26868af5155c2f1a222.json) |
 | `auto-14b45a3dd67c0c6d2324e4cec1453aa906031f08e9f8b6cc54c6bef03d75bda4` | automatic archive | automatic | finished | 1 | 1 complete | 0.00413610 | 0.023100 | [state](state/campaigns/auto-14b45a3dd67c0c6d2324e4cec1453aa906031f08e9f8b6cc54c6bef03d75bda4.json) |
@@ -2656,7 +2657,7 @@ The edited working files are preserved. Their hash-verified last accepted versio
 | `auto-1d0b82dbffd7425c3a64953f10afef9831e7d3683306d7ca245fb98ee0297d82` | automatic archive | automatic | finished | 1 | 1 held | 0.00080957 | 0.012525 | [state](state/campaigns/auto-1d0b82dbffd7425c3a64953f10afef9831e7d3683306d7ca245fb98ee0297d82.json) |
 | `auto-1d11e042ef3226013ccb808f01bb9fe18d6ce5fa9c3c0e7474620c48b4b9a4b0` | automatic archive | automatic | finished | 1 | 1 complete | 0.00176391 | 0.016880 | [state](state/campaigns/auto-1d11e042ef3226013ccb808f01bb9fe18d6ce5fa9c3c0e7474620c48b4b9a4b0.json) |
 | `auto-1d3265e939b5f0c12a0cab67b785ff5027d46b52f24a9db4f23a0bc779eb30e2` | automatic archive | automatic | finished | 1 | 1 complete | 0.00668482 | 0.020547 | [state](state/campaigns/auto-1d3265e939b5f0c12a0cab67b785ff5027d46b52f24a9db4f23a0bc779eb30e2.json) |
-| `auto-1d3988c34895954da01f87e94b4989f8f51d5f5499048ebeba60a40331caacf3` | automatic archive | automatic | active | 1 | 1 active | 0.00118321 | 0.010194 | [state](state/campaigns/auto-1d3988c34895954da01f87e94b4989f8f51d5f5499048ebeba60a40331caacf3.json) |
+| `auto-1d3988c34895954da01f87e94b4989f8f51d5f5499048ebeba60a40331caacf3` | automatic archive | automatic | active | 1 | 1 active | 0.00170742 | 0.010194 | [state](state/campaigns/auto-1d3988c34895954da01f87e94b4989f8f51d5f5499048ebeba60a40331caacf3.json) |
 | `auto-1d3d0bd3c138caf3ff4df59f5fea205945b292b30bb78251b76876c98ec4c96a` | automatic archive | automatic | finished | 1 | 1 held | 0.00278706 | 0.012946 | [state](state/campaigns/auto-1d3d0bd3c138caf3ff4df59f5fea205945b292b30bb78251b76876c98ec4c96a.json) |
 | `auto-1d58a5c68ebf75e668244a391ce462e319b3c01ecdcf31c4c6ac47523a06adf9` | automatic archive | automatic | finished | 1 | 1 complete | 0.05137600 | 0.324823 | [state](state/campaigns/auto-1d58a5c68ebf75e668244a391ce462e319b3c01ecdcf31c4c6ac47523a06adf9.json) |
 | `auto-1d5a7d2a64fc9153593d53c7c215e66bbf2ebc7a5de951cf17277cd48e1e2337` | automatic archive | automatic | finished | 1 | 1 complete | 0.00096036 | 0.008409 | [state](state/campaigns/auto-1d5a7d2a64fc9153593d53c7c215e66bbf2ebc7a5de951cf17277cd48e1e2337.json) |
@@ -2724,6 +2725,7 @@ The edited working files are preserved. Their hash-verified last accepted versio
 | `auto-22f2eb57f4958bae4a0645d07f48a55d90647c3ff2b283a9bfb7c34a673b7b56` | automatic archive | automatic | finished | 1 | 1 held | 0.00515737 | 0.014435 | [state](state/campaigns/auto-22f2eb57f4958bae4a0645d07f48a55d90647c3ff2b283a9bfb7c34a673b7b56.json) |
 | `auto-22f6b6273ccad39feab8a0243444cdecfd10b6021e659b599539618e2d8621b6` | automatic archive | automatic | finished | 1 | 1 complete | 0.00060174 | 0.007874 | [state](state/campaigns/auto-22f6b6273ccad39feab8a0243444cdecfd10b6021e659b599539618e2d8621b6.json) |
 | `auto-23215943c7fb99029c79901380b0d20c53f1ed003e0d5adc18c3d47d6107a8a3` | automatic archive | automatic | finished | 1 | 1 held | 0.00515624 | 0.013786 | [state](state/campaigns/auto-23215943c7fb99029c79901380b0d20c53f1ed003e0d5adc18c3d47d6107a8a3.json) |
+| `auto-23458bd3a57fbf3b592113e806dc03e9714cac7c85a8900335bf14597cd22bfe` | automatic archive | automatic | active | 1 | 1 active | 0.00000000 | 0.000000 | [state](state/campaigns/auto-23458bd3a57fbf3b592113e806dc03e9714cac7c85a8900335bf14597cd22bfe.json) |
 | `auto-23564d0609ac3d6641854f0b8fc6b9a1536e0e59f4e7a6917c57721e31e02cbe` | automatic archive | automatic | finished | 1 | 1 held | 0.00878800 | 0.072152 | [state](state/campaigns/auto-23564d0609ac3d6641854f0b8fc6b9a1536e0e59f4e7a6917c57721e31e02cbe.json) |
 | `auto-23a3ec86be1625da9df5be26bcfc1cc53dd10944959dbcd9f3530eb51cc5ac7c` | automatic archive | automatic | finished | 1 | 1 complete | 0.06519400 | 0.420013 | [state](state/campaigns/auto-23a3ec86be1625da9df5be26bcfc1cc53dd10944959dbcd9f3530eb51cc5ac7c.json) |
 | `auto-23b6402c5bfd7f5888469bc7abb3be52fc6d5ea90201414d45b1f0f1e187d9b6` | automatic archive | automatic | finished | 1 | 1 complete | 0.01336800 | 0.093033 | [state](state/campaigns/auto-23b6402c5bfd7f5888469bc7abb3be52fc6d5ea90201414d45b1f0f1e187d9b6.json) |
@@ -3187,7 +3189,7 @@ The edited working files are preserved. Their hash-verified last accepted versio
 | `auto-555fb3905abf853b8780d9a64a848c7de27f411ba851e68f0ed1c9f129d42dac` | automatic archive | automatic | finished | 1 | 1 complete | 0.00029117 | 0.007539 | [state](state/campaigns/auto-555fb3905abf853b8780d9a64a848c7de27f411ba851e68f0ed1c9f129d42dac.json) |
 | `auto-55773bf18310f81d491023334d060d14ae4c96edd7b90e56cc13c313ca688e63` | automatic archive | automatic | finished | 1 | 1 complete | 0.06755775 | 0.404830 | [state](state/campaigns/auto-55773bf18310f81d491023334d060d14ae4c96edd7b90e56cc13c313ca688e63.json) |
 | `auto-55816795893b94d734376b6e0233e7a15b17b626bd5281add1db956aaf2e0fb9` | automatic archive | automatic | finished | 1 | 1 complete | 0.00091523 | 0.008321 | [state](state/campaigns/auto-55816795893b94d734376b6e0233e7a15b17b626bd5281add1db956aaf2e0fb9.json) |
-| `auto-558d2dff8b9c9ac02b164dac83847c25fed924c1dfb0dc305da7e042aea45b99` | automatic archive | automatic | active | 1 | 1 active | 0.00198586 | 0.017314 | [state](state/campaigns/auto-558d2dff8b9c9ac02b164dac83847c25fed924c1dfb0dc305da7e042aea45b99.json) |
+| `auto-558d2dff8b9c9ac02b164dac83847c25fed924c1dfb0dc305da7e042aea45b99` | automatic archive | automatic | active | 1 | 1 active | 0.00354601 | 0.017314 | [state](state/campaigns/auto-558d2dff8b9c9ac02b164dac83847c25fed924c1dfb0dc305da7e042aea45b99.json) |
 | `auto-558db86c6fe5ca7a2aba25da518c2252f20d9bf90578167a61a98db72454ad8b` | automatic archive | automatic | finished | 1 | 1 complete | 0.00147791 | 0.016469 | [state](state/campaigns/auto-558db86c6fe5ca7a2aba25da518c2252f20d9bf90578167a61a98db72454ad8b.json) |
 | `auto-5599d95885f34b5e2efa1d9fdc10602d6a86c37a0fbca774c804cdaebbff3135` | automatic archive | automatic | finished | 1 | 1 complete | 0.00080547 | 0.008642 | [state](state/campaigns/auto-5599d95885f34b5e2efa1d9fdc10602d6a86c37a0fbca774c804cdaebbff3135.json) |
 | `auto-55d5da9c7549f45b90923758111e682bb8a29a46d385710945e7115d37b63d9d` | automatic archive | automatic | finished | 1 | 1 complete | 0.05988850 | 0.340407 | [state](state/campaigns/auto-55d5da9c7549f45b90923758111e682bb8a29a46d385710945e7115d37b63d9d.json) |
@@ -3302,7 +3304,7 @@ The edited working files are preserved. Their hash-verified last accepted versio
 | `auto-632513df158707607e7ab4415c6fe35c23a446c6d6686d5ae0dfad24d652a377` | automatic archive | automatic | finished | 1 | 1 complete | 0.00338300 | 0.067614 | [state](state/campaigns/auto-632513df158707607e7ab4415c6fe35c23a446c6d6686d5ae0dfad24d652a377.json) |
 | `auto-6326bb701acf324f42bb8951cb0df645ca9cca283152cc871511692fef527f95` | automatic archive | automatic | finished | 1 | 1 complete | 0.00744530 | 0.026681 | [state](state/campaigns/auto-6326bb701acf324f42bb8951cb0df645ca9cca283152cc871511692fef527f95.json) |
 | `auto-632eb487b1f4638ef5d8c74de2ac2d5b3e97df03c9afc7b29e7ce583db099a42` | automatic archive | automatic | finished | 1 | 1 complete | 0.04250935 | 0.365986 | [state](state/campaigns/auto-632eb487b1f4638ef5d8c74de2ac2d5b3e97df03c9afc7b29e7ce583db099a42.json) |
-| `auto-6369c1c152fa671a9d0825cef893b544d3b4d52250b05e1219c48c5861cecefa` | automatic archive | automatic | active | 1 | 1 active | 0.00000000 | 0.005565 | [state](state/campaigns/auto-6369c1c152fa671a9d0825cef893b544d3b4d52250b05e1219c48c5861cecefa.json) |
+| `auto-6369c1c152fa671a9d0825cef893b544d3b4d52250b05e1219c48c5861cecefa` | automatic archive | automatic | active | 1 | 1 active | 0.00129215 | 0.005565 | [state](state/campaigns/auto-6369c1c152fa671a9d0825cef893b544d3b4d52250b05e1219c48c5861cecefa.json) |
 | `auto-6381ccd68463b469a72c0cf1fafeef4d05d1db7b01016184501d83727bb44ed5` | automatic archive | automatic | finished | 1 | 1 complete | 0.00023974 | 0.007517 | [state](state/campaigns/auto-6381ccd68463b469a72c0cf1fafeef4d05d1db7b01016184501d83727bb44ed5.json) |
 | `auto-63a022a1ff64c2c162224d54941c4bf1710be1a3cf4abb6423e4007849880c49` | automatic archive | automatic | finished | 1 | 1 complete | 0.00072992 | 0.008311 | [state](state/campaigns/auto-63a022a1ff64c2c162224d54941c4bf1710be1a3cf4abb6423e4007849880c49.json) |
 | `auto-63aa3f0941eb3248660acb1f33f27a2b5c7707d4b0b5a319fca0c91710a3465d` | automatic archive | automatic | finished | 1 | 1 complete | 0.00601823 | 0.016671 | [state](state/campaigns/auto-63aa3f0941eb3248660acb1f33f27a2b5c7707d4b0b5a319fca0c91710a3465d.json) |
@@ -3624,10 +3626,11 @@ The edited working files are preserved. Their hash-verified last accepted versio
 | `auto-84be53c16e4dcec6329e981dbea2a0c5778b83a8e1e18f994b8d6c7b1dd9cfe0` | automatic archive | automatic | finished | 1 | 1 complete | 0.00176703 | 0.016901 | [state](state/campaigns/auto-84be53c16e4dcec6329e981dbea2a0c5778b83a8e1e18f994b8d6c7b1dd9cfe0.json) |
 | `auto-84f54259861ef140d73438da1ecc8966aa240234d1c69a4ee9fd22bb3187159c` | automatic archive | automatic | finished | 1 | 1 complete | 0.02623810 | 0.340011 | [state](state/campaigns/auto-84f54259861ef140d73438da1ecc8966aa240234d1c69a4ee9fd22bb3187159c.json) |
 | `auto-84fb6c8d1d82ca947cda8240c02e5380e871d35b72f7da8198fed02235c3d34d` | automatic archive | automatic | finished | 1 | 1 complete | 0.06685900 | 0.390508 | [state](state/campaigns/auto-84fb6c8d1d82ca947cda8240c02e5380e871d35b72f7da8198fed02235c3d34d.json) |
-| `auto-84fbb5252fa0f170495a8192cc841cdb4c7a88a844be3a72f863b9f9784d356d` | automatic archive | automatic | active | 1 | 1 active | 0.00000000 | 0.005566 | [state](state/campaigns/auto-84fbb5252fa0f170495a8192cc841cdb4c7a88a844be3a72f863b9f9784d356d.json) |
+| `auto-84fbb5252fa0f170495a8192cc841cdb4c7a88a844be3a72f863b9f9784d356d` | automatic archive | automatic | active | 1 | 1 active | 0.00143690 | 0.005566 | [state](state/campaigns/auto-84fbb5252fa0f170495a8192cc841cdb4c7a88a844be3a72f863b9f9784d356d.json) |
 | `auto-8504c3ab989fdc562befa3ea57d91664de329ea3c5066be598126fa3da6f229c` | automatic archive | automatic | finished | 1 | 1 complete | 0.00424366 | 0.021095 | [state](state/campaigns/auto-8504c3ab989fdc562befa3ea57d91664de329ea3c5066be598126fa3da6f229c.json) |
 | `auto-85165c9c350be42503c9db2564dbdda24aa815cedfa225324c18b2f22d87ce1b` | automatic archive | automatic | finished | 1 | 1 complete | 0.00234855 | 0.018418 | [state](state/campaigns/auto-85165c9c350be42503c9db2564dbdda24aa815cedfa225324c18b2f22d87ce1b.json) |
 | `auto-85252458c292b50e18cd4eed4a69f99968b3563486b106fec135cb701b016ea6` | automatic archive | automatic | finished | 1 | 1 complete | 0.00130080 | 0.008964 | [state](state/campaigns/auto-85252458c292b50e18cd4eed4a69f99968b3563486b106fec135cb701b016ea6.json) |
+| `auto-8564a44c9f4474651d1cc8ae87d4e93ec36ed2f37b925943cdde2a0fde5f1b6f` | automatic archive | automatic | active | 1 | 1 active | 0.00000000 | 0.000000 | [state](state/campaigns/auto-8564a44c9f4474651d1cc8ae87d4e93ec36ed2f37b925943cdde2a0fde5f1b6f.json) |
 | `auto-8580254f3b36a9d2fcdf108d5ae3dcf41cc281886a4aabf0f14c288ea808aaad` | automatic archive | automatic | finished | 1 | 1 complete | 0.00383675 | 0.059222 | [state](state/campaigns/auto-8580254f3b36a9d2fcdf108d5ae3dcf41cc281886a4aabf0f14c288ea808aaad.json) |
 | `auto-85b87edc6b05f06e3ea29ffd8ea2f9ee5f4acebffb333344c9632afdc753604e` | automatic archive | automatic | finished | 1 | 1 held | 0.00355515 | 0.020811 | [state](state/campaigns/auto-85b87edc6b05f06e3ea29ffd8ea2f9ee5f4acebffb333344c9632afdc753604e.json) |
 | `auto-85c369066f610cf7c6322cbca294c9bad5ce34ed6f31a7b759c9093a121ecd95` | automatic archive | automatic | finished | 1 | 1 complete | 0.00071305 | 0.008263 | [state](state/campaigns/auto-85c369066f610cf7c6322cbca294c9bad5ce34ed6f31a7b759c9093a121ecd95.json) |
@@ -3975,7 +3978,7 @@ The edited working files are preserved. Their hash-verified last accepted versio
 | `auto-ad50013bf65f6cc322238ac009ed93ab6c36882e13c67068591502a5945b919c` | automatic archive | automatic | finished | 1 | 1 complete | 0.00203618 | 0.010757 | [state](state/campaigns/auto-ad50013bf65f6cc322238ac009ed93ab6c36882e13c67068591502a5945b919c.json) |
 | `auto-ad5eae69eaf0c1b4f0ad8553579b79100f4c58e38b3d4c772dad011542ba6b01` | automatic archive | automatic | finished | 1 | 1 complete | 0.05262725 | 0.322074 | [state](state/campaigns/auto-ad5eae69eaf0c1b4f0ad8553579b79100f4c58e38b3d4c772dad011542ba6b01.json) |
 | `auto-ad994802a3c93846b8571aa60b54bedfb5454547d219497aa6e54273138c3107` | automatic archive | automatic | finished | 1 | 1 held | 0.00122879 | 0.015893 | [state](state/campaigns/auto-ad994802a3c93846b8571aa60b54bedfb5454547d219497aa6e54273138c3107.json) |
-| `auto-ad9bcb9d29a2ebbfa984500e73fad007869bae0066aca789c204370ad93de43e` | automatic archive | automatic | active | 1 | 1 active | 0.00128027 | 0.010245 | [state](state/campaigns/auto-ad9bcb9d29a2ebbfa984500e73fad007869bae0066aca789c204370ad93de43e.json) |
+| `auto-ad9bcb9d29a2ebbfa984500e73fad007869bae0066aca789c204370ad93de43e` | automatic archive | automatic | finished | 1 | 1 complete | 0.00199642 | 0.010245 | [state](state/campaigns/auto-ad9bcb9d29a2ebbfa984500e73fad007869bae0066aca789c204370ad93de43e.json) |
 | `auto-ae28211d540cd1a48c48c0a9acc9b31f93e6e108227e8ff0ef17c0f8396dcf25` | automatic archive | automatic | finished | 1 | 1 complete | 0.00581498 | 0.024641 | [state](state/campaigns/auto-ae28211d540cd1a48c48c0a9acc9b31f93e6e108227e8ff0ef17c0f8396dcf25.json) |
 | `auto-ae28f7300a234e65e73cbd48d26e7e5394cd13200731b8539fe4eae1990b4c5f` | automatic archive | automatic | finished | 1 | 1 complete | 0.02896185 | 0.343893 | [state](state/campaigns/auto-ae28f7300a234e65e73cbd48d26e7e5394cd13200731b8539fe4eae1990b4c5f.json) |
 | `auto-ae34cb9dd20ae3f6b15a091ba41ff278f2e439a617805d70d66b68b06f49a504` | automatic archive | automatic | finished | 1 | 1 complete | 0.00062311 | 0.007646 | [state](state/campaigns/auto-ae34cb9dd20ae3f6b15a091ba41ff278f2e439a617805d70d66b68b06f49a504.json) |
@@ -4314,7 +4317,7 @@ The edited working files are preserved. Their hash-verified last accepted versio
 | `auto-d8706756640e207170e9dbaeb94ae920c1df6342a753a1f54ef8ef20b9d3e904` | automatic archive | automatic | finished | 1 | 1 complete | 0.00223411 | 0.018089 | [state](state/campaigns/auto-d8706756640e207170e9dbaeb94ae920c1df6342a753a1f54ef8ef20b9d3e904.json) |
 | `auto-d8eaa284543eb8cc0aba452fa7b7738bac5d5749164455c9f9af4926b00173bd` | automatic archive | automatic | finished | 1 | 1 complete | 0.04123775 | 0.367217 | [state](state/campaigns/auto-d8eaa284543eb8cc0aba452fa7b7738bac5d5749164455c9f9af4926b00173bd.json) |
 | `auto-d8ed512077fef4d5b471ba057c509254caf51e225dcbfb1b4215e10861daa42f` | automatic archive | automatic | finished | 1 | 1 complete | 0.11162400 | 0.498454 | [state](state/campaigns/auto-d8ed512077fef4d5b471ba057c509254caf51e225dcbfb1b4215e10861daa42f.json) |
-| `auto-d8f12cd0d4d5d353a237e6dd279714aeef124e2b7bd9b82ebef8644d90feb8ba` | automatic archive | automatic | active | 1 | 1 active | 0.01545675 | 0.266748 | [state](state/campaigns/auto-d8f12cd0d4d5d353a237e6dd279714aeef124e2b7bd9b82ebef8644d90feb8ba.json) |
+| `auto-d8f12cd0d4d5d353a237e6dd279714aeef124e2b7bd9b82ebef8644d90feb8ba` | automatic archive | automatic | finished | 1 | 1 complete | 0.02145350 | 0.266748 | [state](state/campaigns/auto-d8f12cd0d4d5d353a237e6dd279714aeef124e2b7bd9b82ebef8644d90feb8ba.json) |
 | `auto-d8fdc601ed5e3edc7e95cb812ffb238a70dd38d678972b8e536c3144820c3ce6` | automatic archive | automatic | finished | 1 | 1 complete | 0.00963425 | 0.092635 | [state](state/campaigns/auto-d8fdc601ed5e3edc7e95cb812ffb238a70dd38d678972b8e536c3144820c3ce6.json) |
 | `auto-d8ffb45152fb5395904ad237e08116c17affb8eb117c2554dde08db9f56f0e1f` | automatic archive | automatic | finished | 1 | 1 held | 0.00530711 | 0.014564 | [state](state/campaigns/auto-d8ffb45152fb5395904ad237e08116c17affb8eb117c2554dde08db9f56f0e1f.json) |
 | `auto-d93e5e91e5ee53c0d05668fad8c5f373495ecca16be25930155f002c89d33166` | automatic archive | automatic | finished | 1 | 1 complete | 0.00348224 | 0.012159 | [state](state/campaigns/auto-d93e5e91e5ee53c0d05668fad8c5f373495ecca16be25930155f002c89d33166.json) |
@@ -4352,7 +4355,7 @@ The edited working files are preserved. Their hash-verified last accepted versio
 | `auto-ddc5a3acc617758353fd07a6a06c24c094ea2919ec342c7660f32af178c6cc82` | automatic archive | automatic | finished | 1 | 1 complete | 0.00087949 | 0.008578 | [state](state/campaigns/auto-ddc5a3acc617758353fd07a6a06c24c094ea2919ec342c7660f32af178c6cc82.json) |
 | `auto-ddef2031913871523a0d4b0bf063556474fbdf8d4475a8a7d2f3789f12deca05` | automatic archive | automatic | finished | 1 | 1 complete | 0.05746725 | 0.332237 | [state](state/campaigns/auto-ddef2031913871523a0d4b0bf063556474fbdf8d4475a8a7d2f3789f12deca05.json) |
 | `auto-de15417da39875d381c157d7ccb0019648335826642c44f0bf79a31e9f56e38f` | automatic archive | automatic | finished | 1 | 1 complete | 0.00078542 | 0.008133 | [state](state/campaigns/auto-de15417da39875d381c157d7ccb0019648335826642c44f0bf79a31e9f56e38f.json) |
-| `auto-de177a14d02df98f372199727a0ca246d9c3d658af229f145f835eb0130762ab` | automatic archive | automatic | active | 1 | 1 active | 0.07666475 | 0.531815 | [state](state/campaigns/auto-de177a14d02df98f372199727a0ca246d9c3d658af229f145f835eb0130762ab.json) |
+| `auto-de177a14d02df98f372199727a0ca246d9c3d658af229f145f835eb0130762ab` | automatic archive | automatic | finished | 1 | 1 complete | 0.09108525 | 0.531815 | [state](state/campaigns/auto-de177a14d02df98f372199727a0ca246d9c3d658af229f145f835eb0130762ab.json) |
 | `auto-de22c43bccd4df330deddd17e9098ae8694c2e5865754a883fea723e79fe88c2` | automatic archive | automatic | finished | 1 | 1 complete | 0.07800135 | 0.370456 | [state](state/campaigns/auto-de22c43bccd4df330deddd17e9098ae8694c2e5865754a883fea723e79fe88c2.json) |
 | `auto-de3a188c07f0e8710917fdc2907ee716676933d94b88251b83f79b9c15e7a6c3` | automatic archive | automatic | finished | 1 | 1 complete | 0.00053336 | 0.007818 | [state](state/campaigns/auto-de3a188c07f0e8710917fdc2907ee716676933d94b88251b83f79b9c15e7a6c3.json) |
 | `auto-de563635db46708c1c375552a4070c6744336a2a696ca37da9267b5ebf54a72b` | automatic archive | automatic | finished | 1 | 1 complete | 0.00151317 | 0.009782 | [state](state/campaigns/auto-de563635db46708c1c375552a4070c6744336a2a696ca37da9267b5ebf54a72b.json) |
@@ -4361,7 +4364,7 @@ The edited working files are preserved. Their hash-verified last accepted versio
 | `auto-de74405d2ee93bdb6be54bb60bc467124ef1ee93e8d50ba687c82604603a89f7` | automatic archive | automatic | finished | 1 | 1 complete | 0.00119573 | 0.009033 | [state](state/campaigns/auto-de74405d2ee93bdb6be54bb60bc467124ef1ee93e8d50ba687c82604603a89f7.json) |
 | `auto-de971d2bc3ca92aad11531e74b7a45629c36ede27057c37e4f6f5e98881e44ee` | automatic archive | automatic | finished | 1 | 1 held | 0.00403667 | 0.020930 | [state](state/campaigns/auto-de971d2bc3ca92aad11531e74b7a45629c36ede27057c37e4f6f5e98881e44ee.json) |
 | `auto-de98f278d648c5d11b7777ec3d6106c4399bc87d71e5d0620388e5de0d80c1b0` | automatic archive | automatic | finished | 1 | 1 complete | 0.00105749 | 0.008693 | [state](state/campaigns/auto-de98f278d648c5d11b7777ec3d6106c4399bc87d71e5d0620388e5de0d80c1b0.json) |
-| `auto-dea2e1446276956c7abf8550cdac9724ccf1ae8b84dfa50932e29a4aeac21947` | automatic archive | automatic | active | 1 | 1 active | 0.00108427 | 0.009543 | [state](state/campaigns/auto-dea2e1446276956c7abf8550cdac9724ccf1ae8b84dfa50932e29a4aeac21947.json) |
+| `auto-dea2e1446276956c7abf8550cdac9724ccf1ae8b84dfa50932e29a4aeac21947` | automatic archive | automatic | active | 1 | 1 active | 0.00175230 | 0.009543 | [state](state/campaigns/auto-dea2e1446276956c7abf8550cdac9724ccf1ae8b84dfa50932e29a4aeac21947.json) |
 | `auto-deb5c92211a71d6ccf883722bb4e9053bedc0041f7198f2f9a6ddd0c33599af6` | automatic archive | automatic | finished | 1 | 1 complete | 0.00385484 | 0.021379 | [state](state/campaigns/auto-deb5c92211a71d6ccf883722bb4e9053bedc0041f7198f2f9a6ddd0c33599af6.json) |
 | `auto-debaca6bba60f6891fa180ee0f40d132704e49114794aef52a13e2714863e794` | automatic archive | automatic | finished | 1 | 1 complete | 0.03499850 | 0.323959 | [state](state/campaigns/auto-debaca6bba60f6891fa180ee0f40d132704e49114794aef52a13e2714863e794.json) |
 | `auto-dec31b3bfa3d78af57465f29d76bc855a24e6e72cdf868f78b7200bcb97f41ad` | automatic archive | automatic | finished | 1 | 1 complete | 0.00194379 | 0.016629 | [state](state/campaigns/auto-dec31b3bfa3d78af57465f29d76bc855a24e6e72cdf868f78b7200bcb97f41ad.json) |
@@ -4910,6 +4913,7 @@ Provider completion and local collection are separate clocks. Older records with
 | [0c838f94b826454294b3d3ed1f0cb4a1](state/batches/0c838f94b826454294b3d3ed1f0cb4a1/batch.json) / translate | collected / completed | 1 / 1 / 0 | 2026-11-15T02:04:11+00:00 | 2026-11-15T02:06:23+00:00 | 2026-11-15T02:06:23+00:00 |
 | [0c87848ddd5249ea8b525e0ba58a4566](state/batches/0c87848ddd5249ea8b525e0ba58a4566/batch.json) / translate | collected / completed | 1 / 1 / 0 | 2026-11-03T07:32:47+00:00 | 2026-11-03T08:41:53+00:00 | 2026-11-03T08:41:53+00:00 |
 | [0c8b51f598d8424cbe3b41c257682cce](state/batches/0c8b51f598d8424cbe3b41c257682cce/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-11-17T04:45:00+00:00 | 2026-11-17T10:18:52+00:00 | 2026-11-17T10:18:52+00:00 |
+| [0c918f41f03c4e25abdcc1705b24e865](state/batches/0c918f41f03c4e25abdcc1705b24e865/batch.json) / translate | prepared / not recorded | ? / ? / ? | not recorded | not collected | not recorded |
 | [0c99a08e61144699a887d01d967eba82](state/batches/0c99a08e61144699a887d01d967eba82/batch.json) / translate | collected / completed | 1 / 1 / 0 | 2026-10-15T01:31:55+00:00 | 2026-10-15T01:35:18+00:00 | 2026-10-15T01:35:18+00:00 |
 | [0ca2b381b7d0495c9af5c5e816a44f5a](state/batches/0ca2b381b7d0495c9af5c5e816a44f5a/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-10-14T07:35:46+00:00 | 2026-10-14T07:38:19+00:00 | 2026-10-14T07:38:18+00:00 |
 | [0ca40ca165c145dd8c6999ae9fff6747](state/batches/0ca40ca165c145dd8c6999ae9fff6747/batch.json) / correct | collected / completed | 1 / 1 / 0 | 2026-10-13T07:46:59+00:00 | 2026-10-13T07:48:41+00:00 | 2026-10-13T07:48:40+00:00 |
@@ -4944,7 +4948,7 @@ Provider completion and local collection are separate clocks. Older records with
 | [0dca17a80cd24284b29556da951ef65c](state/batches/0dca17a80cd24284b29556da951ef65c/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-11-19T04:04:04+00:00 | 2026-11-19T08:00:24+00:00 | 2026-11-19T08:00:24+00:00 |
 | [0dd4b1ad1ade45b285be356526f99cab](state/batches/0dd4b1ad1ade45b285be356526f99cab/batch.json) / review2 | collected / completed | 1 / 1 / 0 | 2026-11-14T04:01:59+00:00 | 2026-11-14T08:06:35+00:00 | 2026-11-14T08:06:34+00:00 |
 | [0ddc221f4667424bbb937e43622ad438](state/batches/0ddc221f4667424bbb937e43622ad438/batch.json) / translate | collected / completed | 1 / 1 / 0 | 2026-10-14T06:18:55+00:00 | 2026-10-14T07:30:31+00:00 | 2026-10-14T07:30:31+00:00 |
-| [0de98ed644534531b50ae92961ebd7cd](state/batches/0de98ed644534531b50ae92961ebd7cd/batch.json) / correct | submitted / in_progress | 1 / 0 / 0 | not recorded | not collected | 2026-12-02T11:00:13+00:00 |
+| [0de98ed644534531b50ae92961ebd7cd](state/batches/0de98ed644534531b50ae92961ebd7cd/batch.json) / correct | collected / completed | 1 / 1 / 0 | 2026-12-02T18:52:19+00:00 | 2026-12-03T09:08:27+00:00 | 2026-12-03T09:08:26+00:00 |
 | [0decc6e5c4d14092aef3c14dd631cf45](state/batches/0decc6e5c4d14092aef3c14dd631cf45/batch.json) / review2 | collected / completed | 1 / 1 / 0 | 2026-11-01T01:39:07+00:00 | 2026-11-01T01:44:42+00:00 | 2026-11-01T01:44:41+00:00 |
 | [0dee4291e8e54414906bb2004f74ed9e](state/batches/0dee4291e8e54414906bb2004f74ed9e/batch.json) / translate | collected / completed | 1 / 1 / 0 | 2026-10-14T02:08:19+00:00 | 2026-10-14T06:04:15+00:00 | 2026-10-14T06:04:15+00:00 |
 | [0dfc556d7eec4a08821774e3f285e8d7](state/batches/0dfc556d7eec4a08821774e3f285e8d7/batch.json) / review2 | collected / completed | 1 / 1 / 0 | 2026-10-15T18:25:33+00:00 | 2026-10-15T19:28:50+00:00 | 2026-10-15T19:28:49+00:00 |
@@ -5977,7 +5981,7 @@ Provider completion and local collection are separate clocks. Older records with
 | [3a2d05da998b4404b70c4596eefa7d62](state/batches/3a2d05da998b4404b70c4596eefa7d62/batch.json) / review2 | collected / completed | 1 / 1 / 0 | 2026-11-11T19:10:05+00:00 | 2026-11-11T19:18:50+00:00 | 2026-11-11T19:18:49+00:00 |
 | [3a325786acb14f629fe7b665c42e6fa2](state/batches/3a325786acb14f629fe7b665c42e6fa2/batch.json) / correct | collected / completed | 1 / 1 / 0 | 2026-10-31T05:47:26+00:00 | 2026-10-31T05:51:23+00:00 | 2026-10-31T05:51:22+00:00 |
 | [3a336297455f4b459ddd0a771c676bcd](state/batches/3a336297455f4b459ddd0a771c676bcd/batch.json) / review2 | collected / completed | 1 / 1 / 0 | 2026-10-30T19:55:49+00:00 | 2026-10-30T20:01:34+00:00 | 2026-10-30T20:01:34+00:00 |
-| [3a415082dd10456c9a963247ad4fbabf](state/batches/3a415082dd10456c9a963247ad4fbabf/batch.json) / review2 | submitted / validating | 0 / 0 / 0 | not recorded | not collected | not recorded |
+| [3a415082dd10456c9a963247ad4fbabf](state/batches/3a415082dd10456c9a963247ad4fbabf/batch.json) / review2 | collected / completed | 1 / 1 / 0 | 2026-12-02T11:01:26+00:00 | 2026-12-03T09:09:05+00:00 | 2026-12-03T09:09:04+00:00 |
 | [3a43692e920447c0b2232dc245016451](state/batches/3a43692e920447c0b2232dc245016451/batch.json) / translate | collected / completed | 1 / 1 / 0 | 2026-10-11T21:52:41+00:00 | 2026-10-11T21:53:22+00:00 | 2026-10-11T21:53:21+00:00 |
 | [3a4ac344e1dc4d12b652be03adf4845d](state/batches/3a4ac344e1dc4d12b652be03adf4845d/batch.json) / translate | collected / completed | 10 / 10 / 0 | 2026-10-01T19:13:59+00:00 | 2026-10-01T19:15:05+00:00 | 2026-10-01T19:15:04+00:00 |
 | [3a5851116dc94e8bb1f7f8ad14e800b9](state/batches/3a5851116dc94e8bb1f7f8ad14e800b9/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-11-15T21:55:55+00:00 | 2026-11-15T22:00:45+00:00 | 2026-11-15T22:00:44+00:00 |
@@ -6421,7 +6425,7 @@ Provider completion and local collection are separate clocks. Older records with
 | [4d3219b0a7bb4aab86bbfa79b3e46233](state/batches/4d3219b0a7bb4aab86bbfa79b3e46233/batch.json) / translate | collected / completed | 1 / 1 / 0 | 2026-10-30T03:44:33+00:00 | 2026-10-30T07:03:16+00:00 | 2026-10-30T07:03:15+00:00 |
 | [4d386f011ef04c759e9ca1308a88f7f1](state/batches/4d386f011ef04c759e9ca1308a88f7f1/batch.json) / translate | collected / completed | 1 / 1 / 0 | 2026-11-25T23:10:18+00:00 | 2026-11-25T23:17:06+00:00 | 2026-11-25T23:17:06+00:00 |
 | [4d4a5e39af514637b89bf12df381e52b](state/batches/4d4a5e39af514637b89bf12df381e52b/batch.json) / correct | collected / completed | 1 / 1 / 0 | 2026-10-31T12:26:35+00:00 | 2026-10-31T12:30:40+00:00 | 2026-10-31T12:30:39+00:00 |
-| [4d5155001922494baf035d127f5bf47e](state/batches/4d5155001922494baf035d127f5bf47e/batch.json) / translate | submitted / in_progress | 1 / 0 / 0 | not recorded | not collected | 2026-12-02T11:00:14+00:00 |
+| [4d5155001922494baf035d127f5bf47e](state/batches/4d5155001922494baf035d127f5bf47e/batch.json) / translate | collected / completed | 1 / 1 / 0 | 2026-12-03T04:59:20+00:00 | 2026-12-03T09:08:58+00:00 | 2026-12-03T09:08:57+00:00 |
 | [4d61343f9d5343bab1fe000c98c57502](state/batches/4d61343f9d5343bab1fe000c98c57502/batch.json) / translate | collected / completed | 1 / 1 / 0 | 2026-10-11T15:48:39+00:00 | 2026-10-11T18:01:16+00:00 | 2026-10-11T18:01:15+00:00 |
 | [4d6d5bb992f1462d9bc6608d2501b8d1](state/batches/4d6d5bb992f1462d9bc6608d2501b8d1/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-11-13T08:08:57+00:00 | 2026-11-13T08:24:21+00:00 | 2026-11-13T08:24:20+00:00 |
 | [4d76792deff14741901525d91ece3cc4](state/batches/4d76792deff14741901525d91ece3cc4/batch.json) / correct | collected / completed | 1 / 1 / 0 | 2026-11-07T21:03:38+00:00 | 2026-11-07T21:09:28+00:00 | 2026-11-07T21:09:28+00:00 |
@@ -7092,7 +7096,7 @@ Provider completion and local collection are separate clocks. Older records with
 | [6c0c18f7606d4a68b49cc737cdd71156](state/batches/6c0c18f7606d4a68b49cc737cdd71156/batch.json) / correct | collected / completed | 1 / 1 / 0 | 2026-10-24T10:00:09+00:00 | 2026-10-24T12:41:03+00:00 | 2026-10-24T12:41:03+00:00 |
 | [6c5c9d36ad904d14b70903580a6f3872](state/batches/6c5c9d36ad904d14b70903580a6f3872/batch.json) / correct | collected / completed | 1 / 1 / 0 | 2026-11-15T03:47:12+00:00 | 2026-11-15T09:18:39+00:00 | 2026-11-15T09:18:38+00:00 |
 | [6c6a9f949c014ea6a781549dfaaee4c7](state/batches/6c6a9f949c014ea6a781549dfaaee4c7/batch.json) / correct | collected / completed | 1 / 1 / 0 | 2026-11-02T16:20:42+00:00 | 2026-11-02T16:25:36+00:00 | 2026-11-02T16:25:35+00:00 |
-| [6c8b6e198d114bf9bac4fae10e19338d](state/batches/6c8b6e198d114bf9bac4fae10e19338d/batch.json) / review1 | submitted / in_progress | 1 / 0 / 0 | not recorded | not collected | 2026-12-02T11:00:13+00:00 |
+| [6c8b6e198d114bf9bac4fae10e19338d](state/batches/6c8b6e198d114bf9bac4fae10e19338d/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-12-02T19:08:22+00:00 | 2026-12-03T09:08:39+00:00 | 2026-12-03T09:08:39+00:00 |
 | [6c9478d5b6f84c0ebe06eb8d8f1b7cce](state/batches/6c9478d5b6f84c0ebe06eb8d8f1b7cce/batch.json) / translate | collected / completed | 1 / 1 / 0 | 2026-11-02T06:01:39+00:00 | 2026-11-02T06:07:29+00:00 | 2026-11-02T06:07:29+00:00 |
 | [6c98d6e318404d58beb82521356d6f0b](state/batches/6c98d6e318404d58beb82521356d6f0b/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-11-09T06:08:28+00:00 | 2026-11-09T06:18:49+00:00 | 2026-11-09T06:18:48+00:00 |
 | [6ca5fd8681334b798744eb18f75c8b11](state/batches/6ca5fd8681334b798744eb18f75c8b11/batch.json) / review2 | collected / completed | 1 / 1 / 0 | 2026-10-12T06:39:14+00:00 | 2026-10-12T06:43:06+00:00 | 2026-10-12T06:43:05+00:00 |
@@ -8392,7 +8396,7 @@ Provider completion and local collection are separate clocks. Older records with
 | [a723e3eea69948dcb8a0136e87a32e2c](state/batches/a723e3eea69948dcb8a0136e87a32e2c/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-11-26T23:17:03+00:00 | 2026-11-26T23:48:56+00:00 | 2026-11-26T23:48:55+00:00 |
 | [a72be1e4c7c8401e9842885fb0dc9aaa](state/batches/a72be1e4c7c8401e9842885fb0dc9aaa/batch.json) / review2 | collected / completed | 1 / 1 / 0 | 2026-10-29T18:49:51+00:00 | 2026-10-29T19:43:40+00:00 | 2026-10-29T19:43:40+00:00 |
 | [a73a2bc67a7f46f186f87a6fa01ec459](state/batches/a73a2bc67a7f46f186f87a6fa01ec459/batch.json) / correct | collected / completed | 1 / 1 / 0 | 2026-11-18T23:17:37+00:00 | 2026-11-19T00:48:35+00:00 | 2026-11-19T00:48:35+00:00 |
-| [a74266ca60d649f98ecf814007dd3ccf](state/batches/a74266ca60d649f98ecf814007dd3ccf/batch.json) / translate | prepared / not recorded | ? / ? / ? | not recorded | not collected | not recorded |
+| [a74266ca60d649f98ecf814007dd3ccf](state/batches/a74266ca60d649f98ecf814007dd3ccf/batch.json) / translate | submitted / validating | 0 / 0 / 0 | not recorded | not collected | not recorded |
 | [a749a3bb7df74464b9e8b7700e51eb95](state/batches/a749a3bb7df74464b9e8b7700e51eb95/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-10-17T14:08:37+00:00 | 2026-10-17T17:00:31+00:00 | 2026-10-17T17:00:31+00:00 |
 | [a77120d39a82430e9b0deb0994fede99](state/batches/a77120d39a82430e9b0deb0994fede99/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-11-08T04:28:46+00:00 | 2026-11-08T07:17:46+00:00 | 2026-11-08T07:17:46+00:00 |
 | [a7714c6744c14c94943a947bb564c51d](state/batches/a7714c6744c14c94943a947bb564c51d/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-11-01T15:39:21+00:00 | 2026-11-01T15:44:41+00:00 | 2026-11-01T15:44:40+00:00 |
@@ -9423,6 +9427,7 @@ Provider completion and local collection are separate clocks. Older records with
 | [d6032f74399e43459cc33df5f92faa5a](state/batches/d6032f74399e43459cc33df5f92faa5a/batch.json) / translate | collected / completed | 1 / 1 / 0 | 2026-10-16T18:52:50+00:00 | 2026-10-16T20:58:47+00:00 | 2026-10-16T20:58:47+00:00 |
 | [d6090dc6f3e14b058586d69eb589e89d](state/batches/d6090dc6f3e14b058586d69eb589e89d/batch.json) / correct | collected / completed | 1 / 1 / 0 | 2026-11-15T17:14:29+00:00 | 2026-11-15T17:20:34+00:00 | 2026-11-15T17:20:34+00:00 |
 | [d60941e0543c4266afd53eef6cdc0735](state/batches/d60941e0543c4266afd53eef6cdc0735/batch.json) / review2 | collected / completed | 1 / 1 / 0 | 2026-11-30T23:54:26+00:00 | 2026-12-01T10:47:22+00:00 | 2026-12-01T10:47:22+00:00 |
+| [d6106dfd315a433b9b22dbaa83eec148](state/batches/d6106dfd315a433b9b22dbaa83eec148/batch.json) / review2 | submitted / validating | 0 / 0 / 0 | not recorded | not collected | not recorded |
 | [d618ade6f75b4a9fafb670ce1d2fdde1](state/batches/d618ade6f75b4a9fafb670ce1d2fdde1/batch.json) / translate | collected / completed | 1 / 1 / 0 | 2026-11-11T02:41:14+00:00 | 2026-11-11T02:47:34+00:00 | 2026-11-11T02:47:33+00:00 |
 | [d61b1ecf66d1433eb7dbe97c1b6d8b49](state/batches/d61b1ecf66d1433eb7dbe97c1b6d8b49/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-11-16T22:18:26+00:00 | 2026-11-17T02:28:35+00:00 | 2026-11-17T02:28:35+00:00 |
 | [d623acce40a6441c817b25f95fb9a1b3](state/batches/d623acce40a6441c817b25f95fb9a1b3/batch.json) / correct | collected / completed | 1 / 1 / 0 | 2026-11-18T15:56:30+00:00 | 2026-11-18T18:48:21+00:00 | 2026-11-18T18:48:20+00:00 |
@@ -9581,7 +9586,7 @@ Provider completion and local collection are separate clocks. Older records with
 | [dc18d0f312cd4976a94cfd174ff1179e](state/batches/dc18d0f312cd4976a94cfd174ff1179e/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-10-21T05:02:41+00:00 | 2026-10-21T09:34:38+00:00 | 2026-10-21T09:34:37+00:00 |
 | [dc18e1e3b44643d6ab9aa59c10b6c4d7](state/batches/dc18e1e3b44643d6ab9aa59c10b6c4d7/batch.json) / review2 | collected / completed | 1 / 1 / 0 | 2026-10-12T18:27:16+00:00 | 2026-10-12T22:53:25+00:00 | 2026-10-12T22:53:24+00:00 |
 | [dc2d16433fa349329d77f7e78237873f](state/batches/dc2d16433fa349329d77f7e78237873f/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-10-18T14:49:53+00:00 | 2026-10-18T14:51:31+00:00 | 2026-10-18T14:51:31+00:00 |
-| [dc39720ef63243ad951cedcbedc15369](state/batches/dc39720ef63243ad951cedcbedc15369/batch.json) / review1 | submitted / in_progress | 1 / 0 / 0 | not recorded | not collected | 2026-12-02T11:00:13+00:00 |
+| [dc39720ef63243ad951cedcbedc15369](state/batches/dc39720ef63243ad951cedcbedc15369/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-12-03T04:26:00+00:00 | 2026-12-03T09:08:43+00:00 | 2026-12-03T09:08:42+00:00 |
 | [dc40deaf6c384847b41ede1d859d4927](state/batches/dc40deaf6c384847b41ede1d859d4927/batch.json) / translate | collected / completed | 1 / 1 / 0 | 2026-11-15T17:56:22+00:00 | 2026-11-15T21:45:19+00:00 | 2026-11-15T21:45:19+00:00 |
 | [dc422c4102b2413389060169e5761936](state/batches/dc422c4102b2413389060169e5761936/batch.json) / translate | collected / completed | 1 / 1 / 0 | 2026-10-30T08:06:47+00:00 | 2026-10-30T09:12:06+00:00 | 2026-10-30T09:12:05+00:00 |
 | [dc45036618c0411da1b6583b5fca29c8](state/batches/dc45036618c0411da1b6583b5fca29c8/batch.json) / correct | collected / completed | 1 / 1 / 0 | 2026-11-11T11:45:10+00:00 | 2026-11-11T12:23:18+00:00 | 2026-11-11T12:23:18+00:00 |
@@ -10006,7 +10011,7 @@ Provider completion and local collection are separate clocks. Older records with
 | [ee9c74e0d0d8489b892a00b996b28856](state/batches/ee9c74e0d0d8489b892a00b996b28856/batch.json) / translate | collected / completed | 1 / 1 / 0 | 2026-11-10T06:02:32+00:00 | 2026-11-10T07:10:11+00:00 | 2026-11-10T07:10:10+00:00 |
 | [ee9dafeb92a8429fb8081fd1e6eed586](state/batches/ee9dafeb92a8429fb8081fd1e6eed586/batch.json) / review2 | collected / completed | 1 / 1 / 0 | 2026-11-15T17:30:40+00:00 | 2026-11-15T17:34:58+00:00 | 2026-11-15T17:34:58+00:00 |
 | [eeac2f45456444bb8e3980a7bf9ef664](state/batches/eeac2f45456444bb8e3980a7bf9ef664/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-10-10T19:20:11+00:00 | 2026-10-10T21:33:06+00:00 | 2026-10-10T21:33:06+00:00 |
-| [eeacda2f9e8a4d788b8f6015c250694b](state/batches/eeacda2f9e8a4d788b8f6015c250694b/batch.json) / review1 | submitted / validating | 0 / 0 / 0 | not recorded | not collected | not recorded |
+| [eeacda2f9e8a4d788b8f6015c250694b](state/batches/eeacda2f9e8a4d788b8f6015c250694b/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-12-03T05:31:41+00:00 | 2026-12-03T09:09:28+00:00 | 2026-12-03T09:09:27+00:00 |
 | [eeaf56b61e3b4ffd98d6ca481d2c8dc9](state/batches/eeaf56b61e3b4ffd98d6ca481d2c8dc9/batch.json) / translate | collected / completed | 1 / 1 / 0 | 2026-11-21T01:41:32+00:00 | 2026-11-21T01:42:58+00:00 | 2026-11-21T01:42:58+00:00 |
 | [eeafaee574004877afb037a0af7bb4f0](state/batches/eeafaee574004877afb037a0af7bb4f0/batch.json) / correct | collected / completed | 1 / 1 / 0 | 2026-11-07T08:55:00+00:00 | 2026-11-07T09:55:45+00:00 | 2026-11-07T09:55:44+00:00 |
 | [eeb4b6a7460a4e80b6e120d96f8bfe9d](state/batches/eeb4b6a7460a4e80b6e120d96f8bfe9d/batch.json) / correct | collected / completed | 1 / 1 / 0 | 2026-11-14T18:00:32+00:00 | 2026-11-14T19:53:26+00:00 | 2026-11-14T19:53:26+00:00 |
@@ -10129,7 +10134,7 @@ Provider completion and local collection are separate clocks. Older records with
 | [f4505faf012640b1b30e814ba6e0802b](state/batches/f4505faf012640b1b30e814ba6e0802b/batch.json) / review2 | collected / completed | 1 / 1 / 0 | 2026-11-06T12:15:19+00:00 | 2026-11-06T18:00:50+00:00 | 2026-11-06T18:00:50+00:00 |
 | [f45793c8f1ca4f408fe818a3c231950d](state/batches/f45793c8f1ca4f408fe818a3c231950d/batch.json) / review2 | collected / completed | 1 / 1 / 0 | 2026-11-21T23:26:21+00:00 | 2026-11-21T23:40:09+00:00 | 2026-11-21T23:40:09+00:00 |
 | [f4589e97159e4fcf8e4f9248e802fa56](state/batches/f4589e97159e4fcf8e4f9248e802fa56/batch.json) / review2 | collected / completed | 1 / 1 / 0 | 2026-11-14T10:41:23+00:00 | 2026-11-14T10:47:49+00:00 | 2026-11-14T10:47:49+00:00 |
-| [f466ad1876e7417680b235e287943ef4](state/batches/f466ad1876e7417680b235e287943ef4/batch.json) / correct | submitted / in_progress | 1 / 0 / 0 | not recorded | not collected | 2026-12-02T11:00:13+00:00 |
+| [f466ad1876e7417680b235e287943ef4](state/batches/f466ad1876e7417680b235e287943ef4/batch.json) / correct | collected / completed | 1 / 1 / 0 | 2026-12-02T21:52:52+00:00 | 2026-12-03T09:08:54+00:00 | 2026-12-03T09:08:54+00:00 |
 | [f477fbf79ad94fcd9eb0ef838834e8d4](state/batches/f477fbf79ad94fcd9eb0ef838834e8d4/batch.json) / review2 | collected / completed | 1 / 1 / 0 | 2026-10-12T06:41:24+00:00 | 2026-10-12T06:43:20+00:00 | 2026-10-12T06:43:20+00:00 |
 | [f4874bd3b0d74533b75f4ec81521b528](state/batches/f4874bd3b0d74533b75f4ec81521b528/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-10-19T01:17:10+00:00 | 2026-10-19T01:18:12+00:00 | 2026-10-19T01:18:12+00:00 |
 | [f49134765208472090c168f81449649f](state/batches/f49134765208472090c168f81449649f/batch.json) / translate | collected / completed | 1 / 1 / 0 | 2026-10-12T06:43:08+00:00 | 2026-10-12T06:43:09+00:00 | 2026-10-12T06:43:08+00:00 |
@@ -10212,7 +10217,7 @@ Provider completion and local collection are separate clocks. Older records with
 | [f8036bdc848e4629ab1db4708a136b39](state/batches/f8036bdc848e4629ab1db4708a136b39/batch.json) / correct | collected / completed | 1 / 1 / 0 | 2026-11-02T06:29:58+00:00 | 2026-11-02T06:36:32+00:00 | 2026-11-02T06:36:32+00:00 |
 | [f80c07fd1fbe4726832487f34d41cead](state/batches/f80c07fd1fbe4726832487f34d41cead/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-10-16T05:18:49+00:00 | 2026-10-16T07:05:35+00:00 | 2026-10-16T07:05:34+00:00 |
 | [f812ad6229cb4e09aaa1ea7d6430f0f4](state/batches/f812ad6229cb4e09aaa1ea7d6430f0f4/batch.json) / review2 | collected / completed | 1 / 1 / 0 | 2026-11-14T11:12:39+00:00 | 2026-11-14T15:00:53+00:00 | 2026-11-14T15:00:52+00:00 |
-| [f81b7d83bc7f4ae2ade680260c80bd15](state/batches/f81b7d83bc7f4ae2ade680260c80bd15/batch.json) / translate | submitted / in_progress | 1 / 0 / 0 | not recorded | not collected | 2026-12-02T11:00:14+00:00 |
+| [f81b7d83bc7f4ae2ade680260c80bd15](state/batches/f81b7d83bc7f4ae2ade680260c80bd15/batch.json) / translate | collected / completed | 1 / 1 / 0 | 2026-12-03T04:25:57+00:00 | 2026-12-03T09:09:01+00:00 | 2026-12-03T09:09:01+00:00 |
 | [f81fc6efbbf14bb5825f5822364f746d](state/batches/f81fc6efbbf14bb5825f5822364f746d/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-10-18T23:48:47+00:00 | 2026-10-18T23:50:04+00:00 | 2026-10-18T23:50:04+00:00 |
 | [f83c47fe90354e82af881e217d3704d6](state/batches/f83c47fe90354e82af881e217d3704d6/batch.json) / review2 | collected / completed | 1 / 1 / 0 | 2026-11-28T02:00:10+00:00 | 2026-11-28T02:14:47+00:00 | 2026-11-28T02:14:46+00:00 |
 | [f83cbe3550b042e79b82167a31a93049](state/batches/f83cbe3550b042e79b82167a31a93049/batch.json) / correct | collected / completed | 5 / 5 / 0 | 2026-10-04T00:51:35+00:00 | 2026-10-04T06:09:28+00:00 | 2026-10-04T06:09:27+00:00 |
@@ -10316,7 +10321,7 @@ Provider completion and local collection are separate clocks. Older records with
 | [fc7fdd94d4b84bd2838b8ec76eed25c4](state/batches/fc7fdd94d4b84bd2838b8ec76eed25c4/batch.json) / correct | collected / completed | 71 / 71 / 0 | 2026-10-02T12:58:34+00:00 | 2026-10-02T13:00:12+00:00 | 2026-10-02T13:00:10+00:00 |
 | [fc9c11a5269e423db56375b43f9849d2](state/batches/fc9c11a5269e423db56375b43f9849d2/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-11-05T01:06:27+00:00 | 2026-11-05T02:54:41+00:00 | 2026-11-05T02:54:41+00:00 |
 | [fc9ec16c08924fc4bbb3386d12d53be3](state/batches/fc9ec16c08924fc4bbb3386d12d53be3/batch.json) / correct | collected / completed | 1 / 1 / 0 | 2026-10-31T11:13:41+00:00 | 2026-10-31T12:16:25+00:00 | 2026-10-31T12:16:24+00:00 |
-| [fca2cf0c846142eb9894821af2bcaaa6](state/batches/fca2cf0c846142eb9894821af2bcaaa6/batch.json) / review2 | submitted / validating | 0 / 0 / 0 | not recorded | not collected | not recorded |
+| [fca2cf0c846142eb9894821af2bcaaa6](state/batches/fca2cf0c846142eb9894821af2bcaaa6/batch.json) / review2 | collected / completed | 1 / 1 / 0 | 2026-12-02T11:08:53+00:00 | 2026-12-03T09:09:16+00:00 | 2026-12-03T09:09:16+00:00 |
 | [fca35f994a7d438a836f60519910aaf9](state/batches/fca35f994a7d438a836f60519910aaf9/batch.json) / review1 | collected / completed | 1 / 1 / 0 | 2026-10-30T07:23:03+00:00 | 2026-10-30T07:30:56+00:00 | 2026-10-30T07:30:55+00:00 |
 | [fcafb75940f7479d9fc1064424520cb5](state/batches/fcafb75940f7479d9fc1064424520cb5/batch.json) / correct | collected / completed | 1 / 1 / 0 | 2026-11-14T17:09:20+00:00 | 2026-11-14T17:17:45+00:00 | 2026-11-14T17:17:44+00:00 |
 | [fcbe6757f09849419442313a7be35be3](state/batches/fcbe6757f09849419442313a7be35be3/batch.json) / translate | collected / completed | 1 / 1 / 0 | 2026-10-15T16:41:28+00:00 | 2026-10-15T18:17:03+00:00 | 2026-10-15T18:17:02+00:00 |
