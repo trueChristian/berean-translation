@@ -12,15 +12,33 @@
       "event": "complete",
       "reason": null,
       "task": "68085653f5d5f00d9457c427bf237bd5"
+    },
+    {
+      "event": "human_review",
+      "evidence": {
+        "author": "Malachi",
+        "commit": "ac5fe40919c97409406b76c4ce9404c665302112",
+        "email": "163401881+malachivdm@users.noreply.github.com",
+        "time": "2026-12-03T11:06:42+02:00"
+      },
+      "html_sha256": "fdb723678a4e2cc166e9df1724628a927de1912bdc93065ab720df9d95473cb9",
+      "metadata_sha256": "d9abef835b0d550cd91101e9b95835afc91e989c269d5f15b7b895c96d2e8acb"
     }
   ],
   "language": "afr",
   "latest_task": "68085653f5d5f00d9457c427bf237bd5",
   "published": {
+    "accepted_snapshot": "state/publications/95b21be516349cd1ce7bf3d8ecbb7aaffed9028998de76851c3606d98987942a.json",
     "html_path": "content/afr/articles/2e021f55-6588-4d9d-bd0a-068af80732ff.html",
-    "html_sha256": "7c2ea61de9840b0738674d740ebc298948a356fa8e40e94c526eac6a276b9d98",
-    "human_review": null,
-    "human_reviewed": false,
+    "html_sha256": "fdb723678a4e2cc166e9df1724628a927de1912bdc93065ab720df9d95473cb9",
+    "human_review": {
+      "author": "Malachi",
+      "commit": "ac5fe40919c97409406b76c4ce9404c665302112",
+      "email": "163401881+malachivdm@users.noreply.github.com",
+      "time": "2026-12-03T11:06:42+02:00"
+    },
+    "human_review_notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"human-reviewed\" lang=\"af\" dir=\"ltr\" role=\"note\">\n  <p>Hierdie artikel is deur ’n mens nagegaan, hoewel dit oorspronklik met KI vertaal is. Die Engelse oorspronklike bly die gesaghebbende weergawe. <a href=\"/en/articles/2e021f55-6588-4d9d-bd0a-068af80732ff/\" data-source-article-id=\"2e021f55-6588-4d9d-bd0a-068af80732ff\" hreflang=\"en\">Engelse oorspronklike</a></p>\n</aside>",
+    "human_reviewed": true,
     "issue_id": "4e40b8a1-8100-5940-8668-c73d5e3ad0fe",
     "metadata_path": "content/afr/articles/2e021f55-6588-4d9d-bd0a-068af80732ff.json",
     "metadata_sha256": "d9abef835b0d550cd91101e9b95835afc91e989c269d5f15b7b895c96d2e8acb",

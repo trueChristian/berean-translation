@@ -1196,11 +1196,17 @@
       "translation_model": "gpt-6-luna"
     },
     {
-      "ai_notice_required": true,
+      "ai_notice_required": false,
       "direction": "ltr",
       "html": "content/afr/articles/2e021f55-6588-4d9d-bd0a-068af80732ff.html",
-      "html_sha256": "7c2ea61de9840b0738674d740ebc298948a356fa8e40e94c526eac6a276b9d98",
-      "human_reviewed": false,
+      "html_sha256": "fdb723678a4e2cc166e9df1724628a927de1912bdc93065ab720df9d95473cb9",
+      "human_edit": {
+        "author": "Malachi",
+        "commit": "ac5fe40919c97409406b76c4ce9404c665302112",
+        "email": "163401881+malachivdm@users.noreply.github.com",
+        "time": "2026-12-03T11:06:42+02:00"
+      },
+      "human_reviewed": true,
       "id": "2e021f55-6588-4d9d-bd0a-068af80732ff",
       "images": [
         {
@@ -1213,6 +1219,7 @@
       "language_tag": "af",
       "metadata": "content/afr/articles/2e021f55-6588-4d9d-bd0a-068af80732ff.json",
       "metadata_sha256": "d9abef835b0d550cd91101e9b95835afc91e989c269d5f15b7b895c96d2e8acb",
+      "notice_present": true,
       "provider": "OpenAI",
       "review_model": "gpt-5-mini-2025-08-07",
       "section": "SUSTER TOT SUSTER",
