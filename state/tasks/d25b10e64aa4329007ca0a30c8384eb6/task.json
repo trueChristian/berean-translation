@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "3a415082dd10456c9a963247ad4fbabf",
   "campaign": "auto-d8f12cd0d4d5d353a237e6dd279714aeef124e2b7bd9b82ebef8644d90feb8ba",
   "created_at": "2026-12-01T10:51:16+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 6528
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 59,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 27,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4562,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4559,
+          "cached_tokens": 0
+        },
+        "total_tokens": 4621
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraf 4",
-      "severity": "major",
-      "source_quote": "The king’s palace in present day Asperen was turned into a prison.",
-      "suggested_fix": "Istana raja di tempat yang kini dikenal sebagai Asperen diubah menjadi penjara.",
-      "translation_quote": "Istana raja di Asperen yang sekarang menjadi bagian dari Belanda diubah menjadi penjara."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-03T09:09:05+00:00",
   "id": "d25b10e64aa4329007ca0a30c8384eb6",
   "issue_id": "14962b7b-2d94-5b43-a4c6-bbb78f074d1a",
   "language": "ind",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/fbd11b6d945c01ab5ff62531019df8e2e0a8fcde3ec950ea4724e6622f5ced62.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.55762,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "d7c838f916a6e96ad10ca32b39fc67cc6fdb9b820c8957f24542fe4119ff210c",
   "translation_model_actual": "gpt-6.1-sol"
