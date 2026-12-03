@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph containing Nehemiah 8:10",
+      "severity": "major",
+      "source_quote": "“the joy of the LORD is my strength”",
+      "suggested_fix": "«gleden i Herren er min styrke»",
+      "translation_quote": "«gleden i Herren er deres styrke»"
+    },
+    {
+      "location": "Paragraph beginning «Guds Ord er fullt av det samme budskapet»; Philippians 4:11 quotation",
+      "severity": "major",
+      "source_quote": "“Not that I speak in respect of want: for I have learned, in whatsoever state I am, therewith to be content.”",
+      "suggested_fix": "«Jeg sier ikke dette fordi jeg lider nød, for jeg har lært å være tilfreds i den tilstanden jeg er i.»",
+      "translation_quote": "«Jeg sier ikke dette fordi jeg lider nød, for jeg har lært å være tilfreds med det jeg har. å være tilfreds.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

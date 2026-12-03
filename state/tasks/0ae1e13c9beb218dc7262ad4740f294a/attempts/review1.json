@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-03T09:09:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph containing Nehemiah 8:10\",\"severity\":\"major\",\"source_quote\":\"“the joy of the LORD is my strength”\",\"suggested_fix\":\"«gleden i Herren er min styrke»\",\"translation_quote\":\"«gleden i Herren er deres styrke»\"},{\"location\":\"Paragraph beginning «Guds Ord er fullt av det samme budskapet»; Philippians 4:11 quotation\",\"severity\":\"major\",\"source_quote\":\"“Not that I speak in respect of want: for I have learned, in whatsoever state I am, therewith to be content.”\",\"suggested_fix\":\"«Jeg sier ikke dette fordi jeg lider nød, for jeg har lært å være tilfreds i den tilstanden jeg er i.»\",\"translation_quote\":\"«Jeg sier ikke dette fordi jeg lider nød, for jeg har lært å være tilfreds med det jeg har. å være tilfreds.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 827,
+    "content_evidence_truncated": false,
+    "content_sha256": "9854824678bc0a8e0c048ef3cd3ec38f4b52e6d5468f7d57c91405b28de490b4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 798,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 574,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7497,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7494,
+        "cached_tokens": 0
+      },
+      "total_tokens": 8295
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}
