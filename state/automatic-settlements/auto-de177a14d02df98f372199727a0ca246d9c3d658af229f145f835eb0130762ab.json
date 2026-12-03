@@ -1,0 +1,56 @@
+{
+  "allocation_usd": 0.835129,
+  "authority_sha256": "f7a93a27a83b2a7a3e100376763e7eda0b31fd0cd4cced006b91038ff21f26cc",
+  "batches": [
+    {
+      "attempts": [
+        {
+          "evidence_sha256": "65418221a079dafb0536fb1efe3d759b680790d4d8518b4e8178a77a70d8c4bf",
+          "priced_usage_usd": 0.04581925,
+          "stage": "correct",
+          "task": "c97b90eac8329fa1d8b0167d69f82496"
+        }
+      ],
+      "batch": "1ce87d3e371a4317b475671e1cd61bc2",
+      "payload_sha256": "690b20f5e50555768dc6b586fdaf27ee2334cc8b394d63b285f78e3dd383bc7d",
+      "remote_id": "batch_6b0ea5ff4db081909443126d5a27d815",
+      "remote_status": "completed"
+    },
+    {
+      "attempts": [
+        {
+          "evidence_sha256": "4669c917410523730ef0f89e99cef224bf1792e6710fbffa8ca420f409d3afed",
+          "priced_usage_usd": 0.0308455,
+          "stage": "review1",
+          "task": "c97b90eac8329fa1d8b0167d69f82496"
+        }
+      ],
+      "batch": "cbb2441b90314f9297b8f05c666694fc",
+      "payload_sha256": "b928c3e35793384c685b49d1ae210c0cb4e122f064f2ab1029429228230362b3",
+      "remote_id": "batch_6b0c05254e1c81909991b432a24d4095",
+      "remote_status": "completed"
+    },
+    {
+      "attempts": [
+        {
+          "evidence_sha256": "3dd0050333bf1f8815db959c58d434b8f69d18c145a2fb96759a565ba29cb40d",
+          "priced_usage_usd": 0.0144205,
+          "stage": "review2",
+          "task": "c97b90eac8329fa1d8b0167d69f82496"
+        }
+      ],
+      "batch": "fca2cf0c846142eb9894821af2bcaaa6",
+      "payload_sha256": "921406ba9e3bca65d9a9e72cc86d68c8c1bb225ab986311fdfcb884540056ce1",
+      "remote_id": "batch_6b0ffc3551108190b0e356332d3a25b4",
+      "remote_status": "completed"
+    }
+  ],
+  "campaign": "auto-de177a14d02df98f372199727a0ca246d9c3d658af229f145f835eb0130762ab",
+  "provider_reported_usage_priced_usd": 0.091086,
+  "released_usd": 0.744043,
+  "sha256": "f986d98bcc7ba31f3c0de680685a661fa605d9419eff9186e88d836d533f6dca",
+  "tasks": {
+    "c97b90eac8329fa1d8b0167d69f82496": "eac0c4b768bcacb67c005b8cfa00fa729ae393713f0949dcfc924e1c726a6487"
+  },
+  "version": 1
+}
