@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dc39720ef63243ad951cedcbedc15369",
   "campaign": "auto-ad9bcb9d29a2ebbfa984500e73fad007869bae0066aca789c204370ad93de43e",
   "created_at": "2026-12-01T10:52:20+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 8221
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 721,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 424,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8575,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8572,
+          "cached_tokens": 0
+        },
+        "total_tokens": 9296
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraf 7",
+      "severity": "minor",
+      "source_quote": "“I was working with God for His desire to seek a godly seed in me!”",
+      "suggested_fix": "“saya bekerja bersama Allah untuk mewujudkan kehendak-Nya agar melalui saya lahir keturunan yang saleh!”",
+      "translation_quote": "“saya bekerja bersama Allah demi kehendak-Nya untuk menghasilkan keturunan yang saleh dalam diri saya!”"
+    },
+    {
+      "location": "Paragraf 15, kutipan tentang chastisement",
+      "severity": "minor",
+      "source_quote": "“Many parents are missing the whole concept of chastisement. Chastisement is not judgment meted out for wrongdoing. It is correction for wrongdoing with future conduct in mind.”",
+      "suggested_fix": "“Banyak orang tua sama sekali tidak memahami konsep pendisiplinan. Pendisiplinan bukanlah penghakiman yang dijatuhkan atas kesalahan. Pendisiplinan adalah koreksi atas kesalahan dengan mempertimbangkan perilaku di masa mendatang.”",
+      "translation_quote": "“Banyak orang tua sama sekali tidak memahami konsep penghukuman. Penghukuman bukanlah penghakiman yang dijatuhkan atas kesalahan. Itu adalah koreksi atas kesalahan dengan mempertimbangkan perilaku di masa mendatang.”"
+    }
+  ],
+  "finished_at": "2026-12-03T09:08:43+00:00",
   "id": "8d8eb383df48613049a47e988eaf95f0",
   "issue_id": "14962b7b-2d94-5b43-a4c6-bbb78f074d1a",
   "language": "ind",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/472a699a4e84fccadc987ccf322e65a6edc4c6cf6fc0eb3890e2d694249f493a.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.09017,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "6920c856fa2a513b12f21cd4dcd109e9324f88124aabd26e3d963bd6ad2bdda8",
   "translation_model_actual": "gpt-6-luna"
