@@ -5,11 +5,110 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "50ee04bf1e40484cbcca0d4d5da8e146",
   "campaign": "auto-195c293097da4910a03de5c28f8679a74a20d475ec5c59c580930d62dbbc63fd",
   "created_at": "2026-12-04T12:58:55+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1608,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 91,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8309,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8306,
+          "cached_tokens": 0
+        },
+        "total_tokens": 9917
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html，第4段，马太福音3:11引文",
+      "severity": "major",
+      "source_quote": "whose shoes I am not worthy to bear",
+      "suggested_fix": "将“我就是给他解鞋带也不足”改为“我就是给他提鞋也不配”。",
+      "translation_quote": "我就是给他解鞋带也不足"
+    },
+    {
+      "location": "html，路加福音8:1-3引文及其后关于马利亚得释放的段落",
+      "severity": "major",
+      "source_quote": "Mary called Magdalene, out of whom went seven devils; Mary’s love for Jesus was the result of having been delivered from seven devils.",
+      "suggested_fix": "分别改为“称为抹大拉的马利亚，曾有七个鬼从她身上被赶出去”和“马利亚对耶稣的爱，是她从七个鬼的辖制下得释放的结果”。原译把马利亚写成被鬼赶出、被鬼释放的人，颠倒了动作关系。",
+      "translation_quote": "抹大拉的马利亚，她曾被七个魔鬼赶出；马利亚对耶稣的爱，是从被七个魔鬼所释放而来的结果。"
+    },
+    {
+      "location": "html，路加福音8:1-3引文",
+      "severity": "major",
+      "source_quote": "Joanna the wife of Chuza Herod's steward",
+      "suggested_fix": "改为“希律的家宰苦撒的妻子约亚拿”。",
+      "translation_quote": "希律家宰户古撒的妻子喇合娜"
+    },
+    {
+      "location": "html，以“耶稣来世”开头的段落",
+      "severity": "major",
+      "source_quote": "Jesus’ primary mission in coming to earth",
+      "suggested_fix": "将“耶稣来世的主要任务”改为“耶稣来到世上的主要使命”，避免“来世”所指的死后世界或下一世之义。",
+      "translation_quote": "耶稣来世的主要任务"
+    },
+    {
+      "location": "html，王查看婚筵宾客的段落",
+      "severity": "major",
+      "source_quote": "a man who was not wearing a wedding garment",
+      "suggested_fix": "将“一个没有穿婚筵的人”改为“一个没有穿婚服的人”。",
+      "translation_quote": "一个没有穿婚筵的人"
+    },
+    {
+      "location": "html，亚当·克拉克引文",
+      "severity": "major",
+      "source_quote": "It was this which made the conduct of the person mentioned in the text inexcusable; he might have had a proper marriage garment, if he had applied for it",
+      "suggested_fix": "将引文末句改为“正因如此，经文中所提之人的行为才无可推诿；他若提出请求，本来就能得到合适的婚服。”",
+      "translation_quote": "作文本中所述之人的行为不可原谅；他若申请，就可能有合适的婚服。"
+    },
+    {
+      "location": "html，路加福音7:37-39引文",
+      "severity": "major",
+      "source_quote": "a woman in the city, which was a sinner ... and kissed his feet",
+      "suggested_fix": "将“有一个城里甚是有名的妇人是个罪人”改为“城里有一个妇人，是个罪人”；将“把嘴接住他的脚”改为“亲吻他的脚”。原文没有称她为“甚是有名”，且亲吻的动作须明确译出。",
+      "translation_quote": "有一个城里甚是有名的妇人是个罪人……把嘴接住他的脚"
+    },
+    {
+      "location": "html，以“我们不知道她的名字”开头的段落",
+      "severity": "major",
+      "source_quote": "But she apparently had had a previous encounter with Jesus. ... She anointed Jesus’ feet and washed them with her tears",
+      "suggested_fix": "将“但显然她曾与耶稣有过不寻常的接触”改为“但看来她先前曾与耶稣相遇”；将末句开头改为“她用膏油抹耶稣的脚，又用眼泪洗他的脚”，保留其后的眼泪描述。",
+      "translation_quote": "但显然她曾与耶稣有过不寻常的接触。……她用眼泪洗耶稣的脚"
+    },
+    {
+      "location": "html，末尾圣诗引文",
+      "severity": "major",
+      "source_quote": "save me from its guilt (through forgiveness) and power (through sanctification)",
+      "suggested_fix": "改为“救我脱离罪责（借着赦免）与罪的权势（借着成圣）”。",
+      "translation_quote": "救我脱离其有罪（藉着赦免）与其权势（藉着成圣）"
+    },
+    {
+      "location": "html，以“其中一位门徒”开头的段落",
+      "severity": "minor",
+      "source_quote": "Jesus healed her of evil spirits and infirmities",
+      "suggested_fix": "将“耶稣医治了她的邪灵和疾病”改为“耶稣使她脱离邪灵，并医治了她的疾病”，避免把邪灵本身写成医治对象。",
+      "translation_quote": "耶稣医治了她的邪灵和疾病"
+    },
+    {
+      "location": "html，以“不穿婚服”开头的段落",
+      "severity": "minor",
+      "source_quote": "No one needs to be excluded for lack of proper clothing or any other amenity.",
+      "suggested_fix": "改为“没有人需要因缺少合适的衣服或其他所需之物而被拒之门外”；下一句的“一切所需的设施”相应改为“一切所需之物”。",
+      "translation_quote": "无需因衣着或任何设施而有人被排除。王赐下邀请与一切所需的设施"
+    }
+  ],
   "id": "c65715dbce9fb3656f3284045b93c0b7",
   "issue_id": "377baa09-4d0f-5fa0-a5b2-d1e98807db01",
   "language": "cmn",
@@ -98,11 +197,13 @@
     }
   },
   "protected": false,
+  "quality_score": 81,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/21c8641ce0ae285627965ca28d18397c39ccff0fa09ba301857fc1d0049b6b9d.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +216,7 @@
     "total_reserved_usd": 0.750898,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "b3a0b32450038629cf20919c69af275c4549e0b458e25e2b5d03da547dfb97f7",
   "translation_model_actual": "gpt-5-mini-2025-08-07"
