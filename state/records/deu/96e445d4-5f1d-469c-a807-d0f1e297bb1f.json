@@ -12,9 +12,16 @@
       "event": "not_ready",
       "reason": "Batch request failed: batch_expired. The provider processing window expired; successful rows remain usable. Any retry needs an explicit new request.",
       "task": "6c72cd66c1539ae8d2114170c0a8f386"
+    },
+    {
+      "at": "2026-12-04T09:59:28+00:00",
+      "campaign": "auto-4a06a6c414bcca0be83927f6f473f75719f29699b808af90db01cb13523acf1c",
+      "event": "automatic_requested",
+      "previous_task": "6c72cd66c1539ae8d2114170c0a8f386",
+      "task": "a7559165e5fed0f4d301d274046c1596"
     }
   ],
   "language": "deu",
-  "latest_task": "6c72cd66c1539ae8d2114170c0a8f386",
+  "latest_task": "a7559165e5fed0f4d301d274046c1596",
   "published": null
 }
