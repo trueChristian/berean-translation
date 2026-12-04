@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b007d788647b4ed6aa3df1b6e4931b2c",
   "campaign": "auto-1fccf12039ebe0a8ce3c09ef9e62af80b07a6216973bafaeabbfe87e1ed6262e",
   "created_at": "2026-12-04T12:59:25+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 32846
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 91,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 59,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 21024,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 21021,
+          "cached_tokens": 0
+        },
+        "total_tokens": 21115
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Throughout: the five-item list; “Restorationism” section heading and its paragraphs; Conclusion",
-      "severity": "major",
-      "source_quote": "“Restorationism”; “Restorationism looks back at earlier times”; “restorationist movements”",
-      "suggested_fix": "Use a consistent Urdu term distinguishing restorationism from revivalism, such as “بحالی پسندی” (and “بحالی پسند” for restorationists), in the list, heading, and all related prose. For example: change “احیائے نو پسندی” to “بحالی پسندی.”",
-      "translation_quote": "“احیائے نو پسندی”; “احیائے نو پسندی ماضی کے اُن ادوار کی طرف دیکھتی ہے”; “احیائے نو پسند تحریکوں”"
-    },
-    {
-      "location": "Christocentrism section, paragraph beginning “An example of this sort of ‘Christocentrism’”",
-      "severity": "major",
-      "source_quote": "“many professed Christians today who do not want to align themselves with this or that teaching in the epistles.”",
-      "suggested_fix": "Replace “رسالوں” with “رسولی خطوط” or “خطوط” to refer to the New Testament epistles.",
-      "translation_quote": "“آج بہت سے مسیحیت کا دعویٰ کرنے والے لوگ جو رسالوں کی فلاں یا فلاں تعلیم سے خود کو وابستہ نہیں کرنا چاہتے”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T18:59:03+00:00",
   "id": "a150aa0401de20356e6e9650e5ce6933",
   "issue_id": "04a01f9c-a7aa-5c96-91a0-e3fdca6d3612",
   "language": "urd",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/aeddb1d51271942bdbe3417e46c90421b08605b5b1d872e8fb0309f7877921c7.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 1.074597,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "3726b7887efc3d021a402ce1f21ca38db53be580ea9af6db062cc7f54a419a96",
   "translation_model_actual": "gpt-6.1-sol"
