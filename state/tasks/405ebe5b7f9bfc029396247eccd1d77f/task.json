@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "df1411fd67044252856929c5bfabe3af",
   "campaign": "auto-90e857dbae3a135f084ca446e09e1a0f900cf74a4634655498ae58c35a62b73e",
   "created_at": "2026-12-04T10:40:47+00:00",
   "events": [
@@ -28,39 +27,31 @@
         },
         "total_tokens": 21158
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 78,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 46,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13193,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12090,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13271
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Opening paragraph",
-      "severity": "major",
-      "source_quote": "“It began in a gracious awareness of God sweeping through the parish of Barvas.”",
-      "suggested_fix": "«Άρχισε όταν μια βαθιά και γεμάτη χάρη επίγνωση του Θεού απλώθηκε σε όλη την ενορία του Μπάρβας.»",
-      "translation_quote": "«Άρχισε όταν μια χάρη γεμάτη επίγνωση του Θεού απλώθηκε σε όλη την ενορία του Μπάρβας.»"
-    },
-    {
-      "location": "Paragraph beginning “That continued for some weeks”",
-      "severity": "major",
-      "source_quote": "“It seems to me to be so much humbug to be praying as we are praying, to be waiting as we are waiting…”",
-      "suggested_fix": "«Μου φαίνεται πως είναι μεγάλη ανοησία να προσευχόμαστε όπως προσευχόμαστε και να περιμένουμε όπως περιμένουμε…»",
-      "translation_quote": "«Μου φαίνεται πως είναι μεγάλη υποκρισία να προσευχόμαστε όπως προσευχόμαστε και να περιμένουμε όπως περιμένουμε…»"
-    },
-    {
-      "location": "Paragraph beginning “This is Holy Ghost conviction!”",
-      "severity": "major",
-      "source_quote": "“This is Holy Ghost conviction!”",
-      "suggested_fix": "«Αυτή είναι η βαθιά συναίσθηση της αμαρτίας που δίνει το Άγιο Πνεύμα!»",
-      "translation_quote": "«Αυτή είναι η πεποίθηση που δίνει το Άγιο Πνεύμα!»"
-    },
-    {
-      "location": "Throughout article, occurrences of the term for “revival”",
-      "severity": "minor",
-      "source_quote": "“revival”",
-      "suggested_fix": "Replace the misspelled «αναζωπύπνιση» throughout with the standard Modern Greek «αναζωπύρωση».",
-      "translation_quote": "«αναζωπύπνιση»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T11:15:26+00:00",
   "id": "405ebe5b7f9bfc029396247eccd1d77f",
   "issue_id": "14962b7b-2d94-5b43-a4c6-bbb78f074d1a",
   "language": "ell",
@@ -149,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/f98b63507c65152b8a7321ac23888e0aa26f098d1600382d04165453fec71fbd.json",
   "stage": "review2",
   "stage_budget": {
@@ -165,7 +158,7 @@
     "total_reserved_usd": 0.625343,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "a51f02e689fe1b52df8c601e4466a1281a16cd42b6829edfba58bdfdf76d1ea0",
   "translation_model_actual": "gpt-6.1-sol"
