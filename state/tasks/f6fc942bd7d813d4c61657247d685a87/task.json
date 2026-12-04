@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "7f626dbc3db144d8821d2ed72181fccf",
   "campaign": "auto-58d0cf2a539e2975e904f3b71ebadca588689b5979a6727b39a23840a39a440f",
   "created_at": "2026-12-03T12:14:23+00:00",
   "events": [
@@ -48,116 +47,31 @@
         },
         "total_tokens": 16515
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 57,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 25,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9909,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9906,
+          "cached_tokens": 0
+        },
+        "total_tokens": 9966
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.html, 첫 번째 문단",
-      "severity": "minor",
-      "source_quote": "her three youth-aged children",
-      "suggested_fix": "“세 자녀에게”를 “아직 어린 세 자녀에게”로 수정하십시오.",
-      "translation_quote": "세 자녀에게"
-    },
-    {
-      "location": "translation.html, 두 번째 문단",
-      "severity": "major",
-      "source_quote": "not of silver or gold",
-      "suggested_fix": "“쇠나 금”을 “은이나 금”으로 수정하십시오.",
-      "translation_quote": "이는 쇠나 금 같은 보석이 아니니라"
-    },
-    {
-      "location": "translation.html, ‘일에 부지런하고 구제를 베풀라’ 문단",
-      "severity": "major",
-      "source_quote": "…that if any would not work, neither should he eat",
-      "suggested_fix": "인용문을 “일하려 하지 않는 자는 먹지도 말게 하라”로 수정하십시오.",
-      "translation_quote": "누가 일하기를 원치 아니하느냐 하는 자는 먹지도 말게 하라"
-    },
-    {
-      "location": "translation.html, 잠언 15:16 인용문",
-      "severity": "major",
-      "source_quote": "Better is little with the fear of the LORD than great treasure and trouble therewith",
-      "suggested_fix": "“재물이 적어도 여호와를 경외하는 것이 많은 재물을 가지고 근심하는 것보다 나으니라”로 수정하십시오.",
-      "translation_quote": "여호와를 경외함이 적음이 많은 재물보다 나음이라"
-    },
-    {
-      "location": "translation.html, 잠언 17:1 인용문과 바로 다음 문장",
-      "severity": "major",
-      "source_quote": "Better is a dry morsel, and quietness therewith, than an house full of sacrifices with strife … Seek not to be a merchant, nor be anxious for great gain.",
-      "suggested_fix": "인용문을 “마른 떡 한 조각을 먹어도 평안한 것이 희생 제물로 가득하고 다투는 집보다 나으니라”로, 마지막 문장을 “상인이 되려 하지 말고 큰 이익을 얻으려고 염려하지 말라”로 수정하십시오.",
-      "translation_quote": "다투는 집에 많은 재물보다 한 조용한 한 조각의 마른 떡이 나음이라 … 장사하여 큰 이익을 구하려 애쓰거나 염려하지 말라."
-    },
-    {
-      "location": "translation.html, ‘온유하고 자비하며 마음이 깨끗하라’ 문단",
-      "severity": "major",
-      "source_quote": "Engage yourselves with psalms, hymns, and spiritual songs",
-      "suggested_fix": "“시편과 찬송과 신령한 노래에 힘쓰라”로 수정하십시오.",
-      "translation_quote": "시편과 찬송과 신령한 노래로 너희를 삼아라."
-    },
-    {
-      "location": "translation.html, 마태복음 12:36-37 다음 문장",
-      "severity": "major",
-      "source_quote": "always be silent when others speak",
-      "suggested_fix": "“남이 말할 때 항상 잠자라”를 “남이 말할 때는 항상 잠잠히 있으라”로 수정하십시오.",
-      "translation_quote": "남이 말할 때 항상 잠자라"
-    },
-    {
-      "location": "translation.html, 요한복음 13:13-15 앞 문장",
-      "severity": "major",
-      "source_quote": "For Christ who is the greatest made Himself the least for an example unto us.",
-      "suggested_fix": "“가장 크신 분이신 그리스도께서 우리에게 본을 보이시려고 자신을 가장 낮게 하셨느니라”로 수정하십시오.",
-      "translation_quote": "가장 크신 분이신 그리스도께서 우리를 본받게 하시려고 자신을 가장 낮게 하셨느니라."
-    },
-    {
-      "location": "translation.html, 에서 문단 및 ‘세상적인 생활을 멀리하라’ 문단",
-      "severity": "major",
-      "source_quote": "Esau who gave his inheritance or birthright for a mess of pottage … you sell your birthright (or the spiritual inheritance) from your Father, for a mess of pottage",
-      "suggested_fix": "첫 구절을 “에서가 죽 한 그릇에 자기 기업 곧 장자권을 팔고”로, 두 번째 구절을 “너희는 아버지에게서 받은 장자권, 곧 영적 기업을 죽 한 그릇에”로 수정하여 음식과 장자권의 의미를 보존하십시오.",
-      "translation_quote": "에서가 얻은 대접 한 그릇 때문에 자기 기업을 팽개치고 … 너희는 아버지로부터 오는 영적 기업을 한 그릇의 대접"
-    },
-    {
-      "location": "translation.html, ‘세상적인 생활을 멀리하라’의 악행 목록",
-      "severity": "major",
-      "source_quote": "drunkenness, excess",
-      "suggested_fix": "“음주, 과음”을 “술 취함, 방종”으로 수정하여 단순한 음주를 술 취함과 동일시하지 않고 excess의 범위를 보존하십시오.",
-      "translation_quote": "음주, 과음"
-    },
-    {
-      "location": "translation.html, 아들 데이비드에게 주는 첫째 및 둘째 문단",
-      "severity": "major",
-      "source_quote": "You are the oldest … a good example to your sisters … Be kind to your sisters.",
-      "suggested_fix": "두 곳의 “누나들에게”를 모두 “여동생들에게”로 수정하십시오.",
-      "translation_quote": "네가 맏이니 … 네가 누나들에게 좋은 본이 되거라 … 누나들에게 친절히 대하라."
-    },
-    {
-      "location": "translation.html, 데이비드에게 주는 권면의 덕목 목록 및 딸들에게 주는 생활 권면",
-      "severity": "minor",
-      "source_quote": "modesty, honorableness, and quietness … Be kind, honorable, and quiet",
-      "suggested_fix": "첫 구절을 “단정함과 고결함과 차분함”으로, 두 번째 구절을 “친절하고 품위 있고 차분하라”로 수정하여 quietness와 온유를 구별하십시오.",
-      "translation_quote": "겸손, 존경과 온유 … 친절하고 공경되며 온유하라"
-    },
-    {
-      "location": "translation.html, 성령의 덕목을 나열하는 문단",
-      "severity": "minor",
-      "source_quote": "the works of the Spirit such as goodness, gentleness, meekness",
-      "suggested_fix": "“성령께서 이루시는 선함, 부드러움, 온유함 등의 덕목”으로 수정하여 works를 옮기고 두 덕목의 중복을 피하십시오.",
-      "translation_quote": "성령의 열매인 선함, 온유, 온유함"
-    },
-    {
-      "location": "translation.html, 요한계시록 19:7-8 인용문",
-      "severity": "minor",
-      "source_quote": "<strong>the marriage of the Lamb is come</strong>",
-      "suggested_fix": "“어린양의 혼인이 이르렀고”를 기존 위치에서 <strong>어린양의 혼인이 이르렀고</strong>로 감싸 원문의 강조 구조를 복원하십시오.",
-      "translation_quote": "어린양의 혼인이 이르렀고"
-    },
-    {
-      "location": "translation.html, 여러 문단의 문법 및 어휘",
-      "severity": "minor",
-      "source_quote": "be diligent to do your work … give an account … the king’s dainties … worldly dainties … the love of many shall wax cold … while trembling with cold",
-      "suggested_fix": "각각 “항상 너희 일에 부지런하라”, “모든 부정함에 대하여 반드시 해명해야 하리라”, “임금의 진미를 먹은”, “세상의 진미를”, “많은 사람의 사랑이 식으리라”, “추위에 떨며”로 수정하십시오.",
-      "translation_quote": "항상 너희 일이 부지런하라 … 반드시 회계할 줄을 알아야 하리라 … 임금의 진수로를 먹은 … 세상적 진수로를 … 많은 사람의 사랑이 식히리라 … 추위를 떨며"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T08:40:43+00:00",
   "id": "f6fc942bd7d813d4c61657247d685a87",
   "issue_id": "377baa09-4d0f-5fa0-a5b2-d1e98807db01",
   "language": "kor",
@@ -246,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 79,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -265,7 +179,7 @@
     "total_reserved_usd": 0.764411,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "9fe63733192a6c2b1a16992f2a220dd14dbfe93f8ff3f2c18b549b1da7db5b88",
   "translation_model_actual": "gpt-6.1-sol"
