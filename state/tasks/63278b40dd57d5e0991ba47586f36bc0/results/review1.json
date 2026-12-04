@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d3621afb-e405-4754-81cc-af6d3e8fc639",
+    "response_id": "chatcmpl-ErHxcHrG3zrpcsEPZUwiEnR5jDuc8",
+    "usage": {
+      "completion_tokens": 808,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 697,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8621,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8618,
+        "cached_tokens": 0
+      },
+      "total_tokens": 9429
+    }
+  },
+  "received_at": "2026-12-04T07:52:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Список обещанных результатов, пункт 1",
+        "severity": "minor",
+        "source_quote": "Learn how to restore wounded relationships with your children.",
+        "suggested_fix": "Узнать, как восстановить отношения с детьми, которым был причинён эмоциональный вред.",
+        "translation_quote": "Узнать, как восстановить отношения с детьми, которые были ранены."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}
