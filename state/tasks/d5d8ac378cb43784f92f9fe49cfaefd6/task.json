@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1faeb3665dcd4e1383c9e9baa75ca088",
   "campaign": "auto-f860e262b407435462c009733335a9e678ba5423c51795ef609cd866eca070c8",
   "created_at": "2026-11-21T01:45:50+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 16629
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 90,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 58,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10974,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9871,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11064
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph beginning “I went along to that meeting”",
-      "severity": "major",
-      "source_quote": "“there were four young men on their knees”",
-      "suggested_fix": "Replace „אבל עכשיו עמדו שם וזעקו לאלוהים לרחמים” with „אבל עכשיו היו שם על ברכיהם וזעקו לאלוהים לרחמים” to preserve that they were kneeling.",
-      "translation_quote": "„אבל עכשיו עמדו שם וזעקו לאלוהים לרחמים.”"
-    },
-    {
-      "location": "HTML, paragraph beginning “I went along to that meeting”",
-      "severity": "major",
-      "source_quote": "“eleven other men who were to serve in his presbytery”",
-      "suggested_fix": "Replace „שעתידים היו לשרת במועצת הזקנים שלו” with „שעתידים היו לשרת בפרסביטריון שלו” or „שעתידים היו לשרת במועצת הכמורה האזורית שלו” to preserve the church-governance meaning of “presbytery.”",
-      "translation_quote": "„שעתידים היו לשרת במועצת הזקנים שלו”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T09:19:15+00:00",
   "id": "d5d8ac378cb43784f92f9fe49cfaefd6",
   "issue_id": "14962b7b-2d94-5b43-a4c6-bbb78f074d1a",
   "language": "heb",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/f98b63507c65152b8a7321ac23888e0aa26f098d1600382d04165453fec71fbd.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 0.609616,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "a51f02e689fe1b52df8c601e4466a1281a16cd42b6829edfba58bdfdf76d1ea0",
   "translation_model_actual": "gpt-6.1-sol"
