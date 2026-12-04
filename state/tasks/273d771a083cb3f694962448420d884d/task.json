@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8d92c634d2d74f2fa3d2bf823a25c7c8",
   "campaign": "auto-0181fe4d72e4ce9bdf5d44d9a5bf6e60b5955c800abd1d4b659ca53544814fbc",
   "created_at": "2026-12-04T12:18:51+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 9968
       }
+    },
+    {
+      "model": "gpt-6-astra",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 84,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 52,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6737,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5634,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6821
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.html، قسم thring-lyrics، المقطع الثاني، السطر الرابع",
-      "severity": "major",
-      "source_quote": "And takes and bears them for His own, that all in Him may rest.",
-      "suggested_fix": "ويأخذ تلك الأحزان ويحملها لأجل خاصّته، لكي يستريح الجميع فيه.",
-      "translation_quote": "ويتّخذ تلك الأحزان ويحملها كأنها أحزانه، لكي يستريح الجميع فيه."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T13:11:52+00:00",
   "id": "273d771a083cb3f694962448420d884d",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "ara",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-astra",
+  "review_model_actual": "gpt-6-astra",
   "source_snapshot": "state/sources/abeb1f35c1949ea978d144c1eae3a8c74b9cda2edc2ef460b0d918ec0851fa83.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 2.866882,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "01644cf9abc17411f3b235a99895bb87e8eec445a9ac28e6394d4afb94966251",
   "translation_model_actual": "gpt-6-astra"

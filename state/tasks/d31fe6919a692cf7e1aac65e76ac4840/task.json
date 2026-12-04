@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8d92c634d2d74f2fa3d2bf823a25c7c8",
   "campaign": "auto-0181fe4d72e4ce9bdf5d44d9a5bf6e60b5955c800abd1d4b659ca53544814fbc",
   "created_at": "2026-12-04T12:18:51+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 5153
       }
+    },
+    {
+      "model": "gpt-6-astra",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 91,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 59,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3599,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2496,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3690
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.html, paragraph beginning \"כשאני כותב זאת\"",
-      "severity": "major",
-      "source_quote": "The dry earth begs for rain as livestock scrounge for anything green to fulfill their appetite.",
-      "suggested_fix": "החליפו את „ובעלי המקנה מחפשים” ב„וחיות המשק מחפשות”.",
-      "translation_quote": "האדמה היבשה מתחננת לגשם, ובעלי המקנה מחפשים כל דבר ירוק שיוכלו להשביע בו את רעבונם."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T13:11:52+00:00",
   "id": "d31fe6919a692cf7e1aac65e76ac4840",
   "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
   "language": "heb",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-astra",
+  "review_model_actual": "gpt-6-astra",
   "source_snapshot": "state/sources/5455d2cd09d57a9e870ea92c4b7c08c9a0c8a2c68c077d639797bdc8f61c6072.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 2.755245,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "4d9dfcb569c766d66f27a0b849e928a00092f623d094123ff8457715b95737af",
   "translation_model_actual": "gpt-6-astra"

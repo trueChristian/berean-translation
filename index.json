@@ -6186,6 +6186,34 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/afr/articles/deabdd90-c842-4ed6-ad15-c2fa9870b099.html",
+      "html_sha256": "9f6e6debc70fe6e11fb86b5aeeccf0d84467e43ba8c616455176dd6c23871675",
+      "human_reviewed": false,
+      "id": "deabdd90-c842-4ed6-ad15-c2fa9870b099",
+      "images": [
+        {
+          "alt": "Bladmusiek vir Kroon Hom met vele krone",
+          "public_path": "/images/articles/deabdd90-c842-4ed6-ad15-c2fa9870b099-1.png"
+        }
+      ],
+      "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
+      "language": "afr",
+      "language_tag": "af",
+      "metadata": "content/afr/articles/deabdd90-c842-4ed6-ad15-c2fa9870b099.json",
+      "metadata_sha256": "39604b36b26613dae00f3f9c2d159ecf3aff10ccbce08b5ce4a2780c5a6f5561",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-astra",
+      "section": "GESANGGESKIEDENIS",
+      "source_revision": "5c62ffa52b9fc80a270c9632a314e4be2373e292",
+      "source_translation_key": "01644cf9abc17411f3b235a99895bb87e8eec445a9ac28e6394d4afb94966251",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Kroon Hom met vele krone",
+      "translation_model": "gpt-6-astra"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/afr/articles/e08f3c82-7473-48d6-a445-1e8bf9f01d6f.html",
       "html_sha256": "8680b375f763a293b3a25a4e3f42fae60f6fa02f1badc1cbc30bd4669108f719",
       "human_reviewed": false,
@@ -12918,6 +12946,34 @@
       "subtitle": null,
       "title": "الثقة",
       "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "rtl",
+      "html": "content/ara/articles/deabdd90-c842-4ed6-ad15-c2fa9870b099.html",
+      "html_sha256": "983dd330f98760735525451d1a32feab9997906baa39fdee4fb83ad4ac73b287",
+      "human_reviewed": false,
+      "id": "deabdd90-c842-4ed6-ad15-c2fa9870b099",
+      "images": [
+        {
+          "alt": "نوطة موسيقية لترنيمة توّجوه بتيجانٍ كثيرة",
+          "public_path": "/images/articles/deabdd90-c842-4ed6-ad15-c2fa9870b099-1.png"
+        }
+      ],
+      "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
+      "language": "ara",
+      "language_tag": "ar",
+      "metadata": "content/ara/articles/deabdd90-c842-4ed6-ad15-c2fa9870b099.json",
+      "metadata_sha256": "546841a5819c882c8ced726bb1af434add08729d868c96644395c0f9e014b2fb",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-astra",
+      "section": "تاريخ الترانيم",
+      "source_revision": "5c62ffa52b9fc80a270c9632a314e4be2373e292",
+      "source_translation_key": "01644cf9abc17411f3b235a99895bb87e8eec445a9ac28e6394d4afb94966251",
+      "status": "ready",
+      "subtitle": null,
+      "title": "توّجوه بتيجانٍ كثيرة",
+      "translation_model": "gpt-6-astra"
     },
     {
       "ai_notice_required": true,
@@ -19742,6 +19798,34 @@
       "subtitle": null,
       "title": "সম্পাদকের পক্ষ থেকে",
       "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/ben/articles/deabdd90-c842-4ed6-ad15-c2fa9870b099.html",
+      "html_sha256": "6b3a9c08ccdf70cdfaf2052f4741d109e5a6a809fbb223af6f6b2bcb4dbf16db",
+      "human_reviewed": false,
+      "id": "deabdd90-c842-4ed6-ad15-c2fa9870b099",
+      "images": [
+        {
+          "alt": "‘অনেক মুকুট দিয়ে তাঁকে মুকুট পরাও’ গানের স্বরলিপি",
+          "public_path": "/images/articles/deabdd90-c842-4ed6-ad15-c2fa9870b099-1.png"
+        }
+      ],
+      "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
+      "language": "ben",
+      "language_tag": "bn",
+      "metadata": "content/ben/articles/deabdd90-c842-4ed6-ad15-c2fa9870b099.json",
+      "metadata_sha256": "a4404a850025638aa7b129131a4b80b325411e8f8da9a75ed35c31d56955dd32",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-astra",
+      "section": "স্তবগানের ইতিহাস",
+      "source_revision": "5c62ffa52b9fc80a270c9632a314e4be2373e292",
+      "source_translation_key": "01644cf9abc17411f3b235a99895bb87e8eec445a9ac28e6394d4afb94966251",
+      "status": "ready",
+      "subtitle": null,
+      "title": "অনেক মুকুট দিয়ে তাঁকে মুকুট পরাও",
+      "translation_model": "gpt-6-astra"
     },
     {
       "ai_notice_required": true,
@@ -34547,6 +34631,38 @@
       "subtitle": null,
       "title": "Από τον εκδότη",
       "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/ell/articles/20914547-a133-4159-bd5b-dff81f36453b.html",
+      "html_sha256": "fb41803b73978c50cb4ac4cbc2b93df61a9c2c6397a25a0513acdcaa76afbb49",
+      "human_reviewed": false,
+      "id": "20914547-a133-4159-bd5b-dff81f36453b",
+      "images": [
+        {
+          "alt": "Μια γυναίκα με κόκκινο φόρεμα απομακρύνεται περπατώντας σε ένα χιονισμένο δασικό μονοπάτι",
+          "public_path": "/images/articles/20914547-a133-4159-bd5b-dff81f36453b-1.jpg"
+        },
+        {
+          "alt": "Ένα δέντρο με κοκκινοκάστανα φύλλα καλυμμένα με χιόνι",
+          "public_path": "/images/articles/20914547-a133-4159-bd5b-dff81f36453b-2.jpg"
+        }
+      ],
+      "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
+      "language": "ell",
+      "language_tag": "el",
+      "metadata": "content/ell/articles/20914547-a133-4159-bd5b-dff81f36453b.json",
+      "metadata_sha256": "01355eccdd44b427cbfbe43ff6a7130bfd9c97052952e96322c0ee9684bda86f",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-astra",
+      "section": "ΕΜΠΝΕΥΣΕΙΣ ΓΙΑ ΝΕΟΥΣ",
+      "source_revision": "7b6e977d0f0e2288ef90baea2b04b83b84f0ae1b",
+      "source_translation_key": "2780d41d80f578475e27d5e54969bef54c79aef92fae3008a281d5b3d0e475c3",
+      "status": "ready",
+      "subtitle": "για τους ανύπαντρους",
+      "title": "Μονοπάτι προς μια πλήρη καρδιά",
+      "translation_model": "gpt-6-astra"
     },
     {
       "ai_notice_required": true,
@@ -49821,6 +49937,34 @@
     {
       "ai_notice_required": true,
       "direction": "rtl",
+      "html": "content/heb/articles/62646d6d-87be-47a6-880f-0ade408a3402.html",
+      "html_sha256": "ce449d58d36bf1694b1fbe1389ec5a18006640443a749459b5e0c6043d8f3350",
+      "human_reviewed": false,
+      "id": "62646d6d-87be-47a6-880f-0ade408a3402",
+      "images": [
+        {
+          "alt": "פרחים לבנים לצד ציפור קטנה המקננת בקערה",
+          "public_path": "/images/articles/62646d6d-87be-47a6-880f-0ade408a3402-1.jpg"
+        }
+      ],
+      "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
+      "language": "heb",
+      "language_tag": "he",
+      "metadata": "content/heb/articles/62646d6d-87be-47a6-880f-0ade408a3402.json",
+      "metadata_sha256": "ae859079988f81df385da2eba16a9b5615991978b7ec64dde6fdf32bbf350fcd",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-astra",
+      "section": "מאת העורך",
+      "source_revision": "515b02c3856faf0a131247f46824717e2758eadc",
+      "source_translation_key": "4d9dfcb569c766d66f27a0b849e928a00092f623d094123ff8457715b95737af",
+      "status": "ready",
+      "subtitle": null,
+      "title": "מאת העורך",
+      "translation_model": "gpt-6-astra"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "rtl",
       "html": "content/heb/articles/639a5712-42bb-4159-b0ce-723c9ee3b61b.html",
       "html_sha256": "26ed1ef6e9dd091e66e556564359b1747c6e38f6393b2b541e70bc16c193549e",
       "human_reviewed": false,
@@ -55745,6 +55889,38 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/hin/articles/45c612ff-1966-4079-9ba5-09ab022917ea.html",
+      "html_sha256": "b43f20ea8902ba97b78952227e2ac2bfe8df0df6385a230b63ad11a63dcb1954",
+      "human_reviewed": false,
+      "id": "45c612ff-1966-4079-9ba5-09ab022917ea",
+      "images": [
+        {
+          "alt": "हरी पत्तियों के सामने एक पीला फूल",
+          "public_path": "/images/articles/45c612ff-1966-4079-9ba5-09ab022917ea-1.jpg"
+        },
+        {
+          "alt": "काई से ढकी जंगल की ज़मीन पर उगता हुआ पफबॉल कवक",
+          "public_path": "/images/articles/45c612ff-1966-4079-9ba5-09ab022917ea-2.jpg"
+        }
+      ],
+      "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
+      "language": "hin",
+      "language_tag": "hi",
+      "metadata": "content/hin/articles/45c612ff-1966-4079-9ba5-09ab022917ea.json",
+      "metadata_sha256": "b8b3815814972d5be0e6b93608f30b80ef25f612afacf4fa349974e56ba9a474",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-astra",
+      "section": "परमेश्वर के गुण",
+      "source_revision": "515b02c3856faf0a131247f46824717e2758eadc",
+      "source_translation_key": "307ff3dcec107109e8c031e07835839a270150b1f8308d14b1a8b6811fd4f56d",
+      "status": "ready",
+      "subtitle": "सुंदरता की परिपूर्णता सिय्योन से परमेश्वर प्रकाशित हुआ है। भजन संहिता 50:2",
+      "title": "परमेश्वर, सुंदरता की परिपूर्णता",
+      "translation_model": "gpt-6-astra"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/hin/articles/46f89299-c0a0-407c-9898-01a0c150c453.html",
       "html_sha256": "9ce9c5d999bfee1e390857a598d58e41395cb38f202dfcc023443dcf028f3164",
       "human_reviewed": false,
@@ -56237,6 +56413,34 @@
       "subtitle": null,
       "title": "दुख सहने वाला उद्धारकर्ता",
       "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/hin/articles/58963510-f56e-43e0-88dd-0eb9941ddea9.html",
+      "html_sha256": "03a3b587580cf895b503bc3004f668fbf26e3cd05bcf54ee4e684c8999515613",
+      "human_reviewed": false,
+      "id": "58963510-f56e-43e0-88dd-0eb9941ddea9",
+      "images": [
+        {
+          "alt": "लकड़ी के चर्च के दरवाज़े, बर्फ में एक चर्च, और बर्फ से ढँकी सदाबहार शाखाओं का तीन-पैनल वाला कोलाज",
+          "public_path": "/images/articles/58963510-f56e-43e0-88dd-0eb9941ddea9-1.jpg"
+        }
+      ],
+      "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
+      "language": "hin",
+      "language_tag": "hi",
+      "metadata": "content/hin/articles/58963510-f56e-43e0-88dd-0eb9941ddea9.json",
+      "metadata_sha256": "fd87d8366ce907ea721eb89d4da1754bc2d4bd6e149d0eff6b5466e42f218fdb",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-astra",
+      "section": "एक मिशनरी के विचार",
+      "source_revision": "5c62ffa52b9fc80a270c9632a314e4be2373e292",
+      "source_translation_key": "717da8d77d6092ac85798d90532d1ee4a9c48672d09b7616b1eb527cfd86d893",
+      "status": "ready",
+      "subtitle": null,
+      "title": "एक महिमामय चर्च",
+      "translation_model": "gpt-6-astra"
     },
     {
       "ai_notice_required": true,
@@ -116464,6 +116668,29 @@
       "subtitle": null,
       "title": "Virusi vya Korona—Mungu, Ulimwengu na Kanisa",
       "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/swa/articles/2b07502a-cbf0-4b92-8bb8-7910a5557f84.html",
+      "html_sha256": "504c78675fccd284ec7dca2a113cfd424c8b8c4641772761669158b0659904df",
+      "human_reviewed": false,
+      "id": "2b07502a-cbf0-4b92-8bb8-7910a5557f84",
+      "images": [],
+      "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
+      "language": "swa",
+      "language_tag": "sw",
+      "metadata": "content/swa/articles/2b07502a-cbf0-4b92-8bb8-7910a5557f84.json",
+      "metadata_sha256": "df5bd4fa7c7ce53fc3c357b08fd26c726c2f489e1759ed7a37f04c56fd02b00f",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-astra",
+      "section": "Maisha ya Kikristo ya Ushindi",
+      "source_revision": "9e6e1db340e802f71c7018950dc820482ecc4e5e",
+      "source_translation_key": "b3e43e634638cbb2acbfd582a6dcb7a3f9f4e2dc77e578bc59a693261f0aa67b",
+      "status": "ready",
+      "subtitle": "MAISHA YA WAMENNONITE KATIKA BONDE LA CONESTOGA LA PENNSYLVANIA YA KIKOLONI",
+      "title": "Wamennonite, Kutoelewana, na Dawa za Mitishamba",
+      "translation_model": "gpt-6-astra"
     },
     {
       "ai_notice_required": true,

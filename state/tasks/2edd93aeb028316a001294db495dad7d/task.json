@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8d92c634d2d74f2fa3d2bf823a25c7c8",
   "campaign": "auto-0181fe4d72e4ce9bdf5d44d9a5bf6e60b5955c800abd1d4b659ca53544814fbc",
   "created_at": "2026-12-04T12:18:51+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 17115
       }
+    },
+    {
+      "model": "gpt-6-astra",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 62,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 30,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10926,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9823,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10988
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.html, παράγραφος με το παράθεμα Φιλιππησίους 2:4, εδάφιο 7",
-      "severity": "major",
-      "source_quote": "But made himself of no reputation, and took upon him the form of a servant",
-      "suggested_fix": "Αντικαταστήστε το «αλλά απαρνήθηκε τη δόξα του» με «αλλά δεν επιζήτησε τιμή για τον εαυτό του», διατηρώντας το υπόλοιπο παράθεμα και τη δομή HTML.",
-      "translation_quote": "αλλά απαρνήθηκε τη δόξα του, πήρε μορφή υπηρέτη"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T13:11:52+00:00",
   "id": "2edd93aeb028316a001294db495dad7d",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "ell",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-astra",
+  "review_model_actual": "gpt-6-astra",
   "source_snapshot": "state/sources/a5fa4336ac24fe4ded7bc5c6695694845b2e95ac589cd5689bedc4b3e79ef2b1.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 3.030551,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "2780d41d80f578475e27d5e54969bef54c79aef92fae3008a281d5b3d0e475c3",
   "translation_model_actual": "gpt-6-astra"

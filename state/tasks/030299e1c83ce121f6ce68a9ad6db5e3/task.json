@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8d92c634d2d74f2fa3d2bf823a25c7c8",
   "campaign": "auto-0181fe4d72e4ce9bdf5d44d9a5bf6e60b5955c800abd1d4b659ca53544814fbc",
   "created_at": "2026-12-04T12:18:51+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 13423
       }
+    },
+    {
+      "model": "gpt-6-astra",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 78,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 46,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8783,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8780,
+          "cached_tokens": 0
+        },
+        "total_tokens": 8861
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html: ‘दुःख सहने की तत्परता’ शीर्षक के अंतर्गत दूसरा अनुच्छेद",
-      "severity": "major",
-      "source_quote": "a faith that people showed by their life, and their death was something worth dying for",
-      "suggested_fix": "Replace “ऐसा विश्वास जिसे लोगों ने अपने जीवन से दिखाया, और अपनी मृत्यु से दिखाया कि वह मरने योग्य था” with “ऐसा विश्वास जिसे लोगों ने अपने जीवन से प्रकट किया और अपनी मृत्यु से दिखाया कि उसके लिए प्राण देना भी सार्थक था”।",
-      "translation_quote": "ऐसा विश्वास जिसे लोगों ने अपने जीवन से दिखाया, और अपनी मृत्यु से दिखाया कि वह मरने योग्य था"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T13:11:52+00:00",
   "id": "030299e1c83ce121f6ce68a9ad6db5e3",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "hin",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-astra",
+  "review_model_actual": "gpt-6-astra",
   "source_snapshot": "state/sources/59d4849e1c86348caee3bfc73f9939e2ea68bc740d52161ef37989eff904e79d.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 3.048494,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "717da8d77d6092ac85798d90532d1ee4a9c48672d09b7616b1eb527cfd86d893",
   "translation_model_actual": "gpt-6-astra"
