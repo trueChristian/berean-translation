@@ -5,6 +5,7 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
+  "batch": "f0a2a8cd4a0a4ff7abd409ab88d6e254",
   "campaign": "auto-2390b27afa9edcce0e6a6643551f86755de0fe098f5f3d2950d63eeb00da62a3",
   "created_at": "2026-12-04T07:55:43+00:00",
   "events": [],
@@ -115,8 +116,8 @@
     "total_reserved_usd": 0.090165,
     "version": 1
   },
-  "status": "queued",
-  "translation_attempts": 0,
+  "status": "in_batch",
+  "translation_attempts": 1,
   "translation_key": "6920c856fa2a513b12f21cd4dcd109e9324f88124aabd26e3d963bd6ad2bdda8",
   "translation_model_actual": null
 }
