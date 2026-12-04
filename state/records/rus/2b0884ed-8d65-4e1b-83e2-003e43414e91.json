@@ -12,10 +12,17 @@
       "event": "complete",
       "reason": null,
       "task": "e74f1aca5d55c2dc55db3361e0a4c92a"
+    },
+    {
+      "at": "2026-12-04T12:41:15+00:00",
+      "campaign": "auto-a27ce441bc369d32878eb55ce7f069a5b129e5294cceea32a6b89a6ddf1b9f26",
+      "event": "automatic_requested",
+      "previous_task": "e74f1aca5d55c2dc55db3361e0a4c92a",
+      "task": "3b33f69889f1ac6adb950d5d38d0855b"
     }
   ],
   "language": "rus",
-  "latest_task": "e74f1aca5d55c2dc55db3361e0a4c92a",
+  "latest_task": "3b33f69889f1ac6adb950d5d38d0855b",
   "published": {
     "html_path": "content/rus/articles/2b0884ed-8d65-4e1b-83e2-003e43414e91.html",
     "html_sha256": "f6e03584f06122965b5d3138c60cd683ccc09a22a86c11aaaafcc358f41d139c",
