@@ -164,6 +164,9 @@ def setup(root, *, review_contract_version=None):
     # in explicitly; owner-approved production settings must not add unrelated
     # simulated campaigns to focused manual fixtures.
     runtime = read_json(root/'config/runtime.json')
+    # Most lifecycle tests run stages immediately. Pacing tests opt in with a
+    # controlled clock and exercise the production submission path explicitly.
+    runtime['batch_submission_interval_seconds'] = 0
     runtime['automatic_new_translation'] = False
     runtime['autonomous_translation']['enabled'] = False
     runtime['automatic_downstream_recovery'].update(enabled=False, total_budget_usd=0)

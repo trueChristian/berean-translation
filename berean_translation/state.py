@@ -381,6 +381,14 @@ class State:
                      f'newly published: {last_collection.get("newly_published", 0)}; '
                      f'stop reason: {collection.get("stop_reason", "not recorded")}; '
                      f'submitted batches remaining: {collection.get("submitted_batches", "not recorded")}.', '']
+        from . import submission_pacing
+        spacing = submission_pacing.interval(config)
+        if spacing:
+            next_submission = submission_pacing.next_submission(config, self)
+            rows += [f'New API batch submissions are spaced by {spacing} seconds. '
+                     + (f'The next interval opens at {next_submission.isoformat()}. '
+                        if next_submission else 'No prior submission is recorded. ')
+                     + 'Collection, reconciliation and publication continue during this interval.', '']
         backoff = self.read('state/provider-backoff.json', {})
         if (backoff.get('retry_not_before') and generated_at != 'not recorded'
                 and datetime.fromisoformat(backoff['retry_not_before']) > datetime.fromisoformat(generated_at)):

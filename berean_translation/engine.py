@@ -20,7 +20,7 @@ from .state import State, TERMINAL
 from .publication_cache import PublicationIndexInputs
 from .provider import BatchCreationBlocked, BatchCreationDeferred
 from . import downstream, autonomous, stage_budget, manual_admission
-from . import plain_policy, spending
+from . import plain_policy, spending, submission_pacing
 from .attempts import archive, decision
 
 BATCH_TERMINAL = {'completed','failed','expired','cancelled'}
@@ -542,6 +542,10 @@ class Engine:
         if len(matches) == 1:
             batch.update(remote_id=matches[0]['id'],status='submitted',recovered_at=now())
             observe_batch(batch,matches[0],batch['recovered_at'])
+            # The create may have happened long after its intent checkpoint.
+            # Reconciliation establishes a conservative spacing boundary when
+            # that create's result checkpoint was lost.
+            submission_pacing.record(self, batch, at=batch['recovered_at'])
             self.state.save_batch(batch)
             self.checkpoint('runtime: reconcile an uncertain OpenAI batch submission')
             return True
@@ -604,6 +608,8 @@ class Engine:
         payload = self.state.path(f'state/batches/{batch["id"]}/input.jsonl').read_bytes()
         if digest(payload) != batch['payload_sha256']:
             raise ContractError('Persisted batch payload was changed; refusing submission')
+        if submission_pacing.defer(self, batch):
+            return
         if not may_continue(continue_work):
             return
         if not batch.get('input_file_id'):
@@ -626,9 +632,12 @@ class Engine:
             return  # A checkpoint may have incorporated a concurrent human edit.
         if not may_continue(continue_work):
             return  # Prepared + uploaded is safe to resume without another upload.
+        if submission_pacing.defer(self, batch):
+            return
         # Do not yield between intent and its result checkpoint. A durable intent
         # without a create response must take the conservative reconciliation path.
         batch['status'],batch['submission_started_at'] = 'submitting',now()
+        submission_pacing.record(self, batch, at=batch['submission_started_at'])
         self.state.save_batch(batch)
         self.checkpoint('runtime: record batch submission intent before the billable request')
         if self.exclude_protected_prepared(batch, before_create=True):
@@ -667,6 +676,7 @@ class Engine:
             # the preceding submitting intent on the conservative recovery path.
             batch.pop('submission_started_at', None)
             batch.pop('error_type', None)
+            submission_pacing.record(self, batch, at=rejected_at)
             self.state.save_batch(batch)
             self.state.write('state/provider-backoff.json', {
                 'reason': 'provider_account_limit' if blocked else 'provider_rate_limit',
@@ -678,6 +688,7 @@ class Engine:
         except Exception as exc:
             # Do not store exception bodies: upstream exceptions may contain sensitive headers.
             batch.update(status='submission_unknown',error_type=type(exc).__name__)
+        submission_pacing.record(self, batch, at=now())
         self.state.save_batch(batch)
         self.checkpoint('runtime: persist OpenAI batch identity or uncertain-submission state')
 
@@ -734,11 +745,14 @@ class Engine:
             return
         downstream.validate_history(self.config, self.state, {t['id']:t for t in self.state.tasks()})
         batches = self.state.batches()
-        if continue_work is not None:
+        paced = bool(submission_pacing.interval(self.config))
+        if continue_work is not None or paced:
             # A bounded pass must not repeatedly spend its whole window on the
             # same slow prefix. A worker visit is separate from provider polling
             # and also covers paused prepared work and upload failures.
-            batches.sort(key=lambda batch: (max(batch.get(key) or '' for key in
+            priority = {'submitted': 0, 'cancelling': 0, 'submitting': 1, 'submission_unknown': 1}
+            batches.sort(key=lambda batch: ((priority.get(batch['status'], 2) if paced else 0),
+                max(batch.get(key) or '' for key in
                 ('created_at', 'last_collector_visit_at', 'last_polled_at',
                  'last_reconciled_at', 'remote_observed_at')), batch['id']))
         for batch in batches:
@@ -843,6 +857,8 @@ class Engine:
     def prepare(self, *, continue_work=None, max_batches=None, campaign_ids=None):
         if not self.provider:
             return 0
+        if not submission_pacing.ready(self.config, self.state):
+            return 0
         limit = self.config.runtime['max_batches_per_tick'] if max_batches is None else max_batches
         downstream.validate_history(self.config, self.state, {t['id']:t for t in self.state.tasks()})
         autonomous.validate_history(self.config, self.state)
@@ -863,6 +879,8 @@ class Engine:
         for (campaign_id,stage,model), tasks in sorted(groups.items()):
             while (tasks and (limit is None or prepared_count < limit)
                    and may_continue(continue_work)):
+                if not submission_pacing.ready(self.config, self.state):
+                    return prepared_count
                 campaign = self.state.read(f'state/campaigns/{campaign_id}.json')
                 if campaign.get('autonomous'):
                     if not campaign.get('automatic_acceptance_complete'):
