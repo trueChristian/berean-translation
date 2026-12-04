@@ -19,6 +19,12 @@
       "event": "automatic_requested",
       "previous_task": "d56636457af683bf8681577118d82b62",
       "task": "44478164cda757fee3ce64d4e8ffd7a8"
+    },
+    {
+      "at": "2026-12-04T10:17:25+00:00",
+      "event": "not_ready",
+      "reason": "Missing, ambiguous, or truncated model response",
+      "task": "44478164cda757fee3ce64d4e8ffd7a8"
     }
   ],
   "language": "por",

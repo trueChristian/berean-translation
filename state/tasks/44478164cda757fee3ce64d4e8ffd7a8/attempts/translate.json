@@ -1,0 +1,31 @@
+{
+  "received_at": "2026-12-04T10:17:25+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a7f59621-7083-44ce-8074-6ece8fdfbdcf\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/a7f59621-7083-44ce-8074-6ece8fdfbdcf-1.jpg\\\" alt=\\\"Uma porta estreita de madeira entre paredes brancas\\\">\\n  </figure>\\n\\n  <p><em>Entrai pela porta estreita: porque larga é a porta, e amplo é o caminho, que leva à perdição, e muitos são os que entram por ela: porque estreita é a porta, e apertado é o caminho, que leva à",
+    "content_bytes": 452,
+    "content_evidence_truncated": false,
+    "content_sha256": "6ce908b6095bbcb4c91f5e7bd2f9727f2644823c2920bc7a28414d95939087ed",
+    "finish_reason": "content_filter",
+    "model": "gpt-6-astra",
+    "outcome": "content_filter",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 157,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4795,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 4952
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}
