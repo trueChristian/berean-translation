@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:56+00:00",
   "events": [
@@ -48,25 +47,46 @@
         },
         "total_tokens": 14203
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 356,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 117,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9391,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8288,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9747
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "translation.html: Luka 2:8-14 quotation and Luka 2:14 quotation under “…Wimbo”",
-      "severity": "major",
-      "source_quote": "and on earth peace, good will toward men",
-      "suggested_fix": "Katika nukuu zote mbili, badili “na duniani iwe amani, kwa watu aliowaridhia” kuwa “na duniani iwe amani, nia njema kwa watu”.",
-      "translation_quote": "na duniani iwe amani, kwa watu aliowaridhia"
+      "location": "translation.html, aya ya kwanza chini ya kichwa “…Mwokozi”",
+      "severity": "minor",
+      "source_quote": "It can breathe its icy breath upon the fairest of flowers and wilt them in an instant.",
+      "suggested_fix": "Badilisha “na kuyanyau Tikisa mara moja” kuwa “na kuyanyauisha mara moja”.",
+      "translation_quote": "Inaweza kuyapulizia pumzi yake ya barafu maua yaliyo mazuri zaidi na kuyanyau Tikisa mara moja."
     },
     {
-      "location": "translation.html: paragraph about Stephen, Joseph, and Moses",
-      "severity": "major",
-      "source_quote": "of Joseph being sold out of his home, vs.9",
-      "suggested_fix": "Badili “kuhusu Yusufu kuuzwa akiwa mbali na nyumbani, mst. 9” kuwa “kuhusu Yusufu kuuzwa na kuondolewa nyumbani kwake, mst. 9”. Chanzo kinaeleza kuondolewa nyumbani kwa kuuzwa, si kwamba alikuwa mbali na nyumbani alipouzwa.",
-      "translation_quote": "kuhusu Yusufu kuuzwa akiwa mbali na nyumbani, mst. 9"
+      "location": "translation.html, mwanzo wa aya ya kwanza",
+      "severity": "minor",
+      "source_quote": "Sitting squarely on the great divide of our measured timeline of years lies the incarnate birth of our Lord Jesus Christ.",
+      "suggested_fix": "Badilisha “Uzaliwa wa Bwana wetu” kuwa “Kuzaliwa kwa Bwana wetu”.",
+      "translation_quote": "Uzaliwa wa Bwana wetu Yesu Kristo katika mwili uko katikati kabisa ya mgawanyo mkuu wa mpangilio wetu wa miaka."
     }
   ],
+  "finished_at": "2026-12-04T12:16:29+00:00",
   "id": "520a783ce7666dc0cdc4ced1d9cb196c",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "swa",
@@ -155,7 +175,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -174,7 +194,7 @@
     "total_reserved_usd": 0.761229,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "dd3d93febfdf8a1c6f472dac36953108ff27886b83894e7e9e2a9e984b4511c4",
   "translation_model_actual": "gpt-6.1-sol"

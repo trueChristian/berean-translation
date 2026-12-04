@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:54+00:00",
   "events": [
@@ -48,32 +47,31 @@
         },
         "total_tokens": 17793
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 78,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 46,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11644,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10541,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11722
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, סעיף 4, הפסקה המצטטת את משלי 16:18",
-      "severity": "major",
-      "source_quote": "Pride goeth before destruction, and an haughty spirit before a fall –Proverbs 16:18.",
-      "suggested_fix": "<p>הגאווה קודמת להרס, ורוח יהירה קודמת לנפילה –משלי 16:18.</p>",
-      "translation_quote": "<p>לפני שבר גאון –משלי 16:18.</p>"
-    },
-    {
-      "location": "html, סעיף 9, הפסקה הפותחת „אהבה ואמון הולכים יד ביד”",
-      "severity": "major",
-      "source_quote": "I can safely reach out in sincerity to those who have entered into the realm of influence.",
-      "suggested_fix": "החליפו את „אני יכול לפנות בכנות אל מי שנכנסו לתחום השפעתו” ב„אני יכול לפנות בביטחון ובכנות אל מי שנכנסו לתחום השפעתי”. המקור עוסק באנשים שאליהם הדובר יכול לפנות, ולא מייחס את תחום ההשפעה לאלוהים.",
-      "translation_quote": "אני יכול לפנות בכנות אל מי שנכנסו לתחום השפעתו."
-    },
-    {
-      "location": "html, סעיף 1, לקראת סוף הפסקה",
-      "severity": "major",
-      "source_quote": "That time will be shortened in perspective when a man of faith exemplifies a life of obedience and sacrifice in patience.",
-      "suggested_fix": "החליפו במשפט: „הזמן הזה ייראה קצר יותר כאשר אדם מאמין ישמש בסבלנות דוגמה לחיים של ציות והקרבה.” כך תישמר הזיקה שבמקור בין מתן הדוגמה לבין הזמן, בלי להוסיף שנקודת המבט היא דווקא של האדם המשמש דוגמה.",
-      "translation_quote": "מנקודת מבטו של אדם מאמין המדגים בסבלנות חיים של ציות והקרבה, הזמן הזה ייראה קצר יותר."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:35+00:00",
   "id": "784f19bb9d1fc6c7fb0acef62edd58eb",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "heb",
@@ -162,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -181,7 +179,7 @@
     "total_reserved_usd": 0.804776,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "b6753c0a7c0285c286612c24163adab64a3049e5d41df3e6eb7bb6623ab4df4b",
   "translation_model_actual": "gpt-6.1-sol"

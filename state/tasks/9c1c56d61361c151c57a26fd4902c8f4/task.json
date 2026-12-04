@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
   "events": [
@@ -48,81 +47,31 @@
         },
         "total_tokens": 21025
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 55,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 23,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12725,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11622,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12780
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, first paragraph under «Ο καθένας έχει όρια»",
-      "severity": "major",
-      "source_quote": "the Amalekites had invaded Philistine territory",
-      "suggested_fix": "Αντικαταστήστε το «είχαν εισβάλει σε ξένη περιοχή» με «είχαν εισβάλει στην περιοχή των Φιλισταίων».",
-      "translation_quote": "οι Αμαληκίτες είχαν εισβάλει σε ξένη περιοχή"
-    },
-    {
-      "location": "html, first paragraph under «Να είστε σκόπιμοι σχετικά με την ανάπαυση»",
-      "severity": "major",
-      "source_quote": "Didn’t Paul say that one day was like the other?",
-      "suggested_fix": "Αντικαταστήστε την ερώτηση με «Δεν είπε ο Παύλος ότι η μια μέρα είναι σαν την άλλη;». Το «Ουδέποτε» σημαίνει «ποτέ» και αντιστρέφει τη ρητορική ερώτηση.",
-      "translation_quote": "Ουδέποτε ο Παύλος είπε ότι μια μέρα είναι σαν την άλλη;"
-    },
-    {
-      "location": "html, paragraph beginning «Τόσο συχνά το βαρύ φορτίο»",
-      "severity": "major",
-      "source_quote": "Suppose I choose to put too many patients on my schedule",
-      "suggested_fix": "Αντικαταστήστε το «να βάλω υπερβολικούς ασθενείς στο πρόγραμμα» με «να βάλω υπερβολικά πολλούς ασθενείς στο πρόγραμμα». Το κείμενο αναφέρεται στον αριθμό των ασθενών, όχι στη συμπεριφορά τους.",
-      "translation_quote": "Αν επιλέξω να βάλω υπερβολικούς ασθενείς στο πρόγραμμα"
-    },
-    {
-      "location": "html, second paragraph under «Συμπέρασμα»",
-      "severity": "major",
-      "source_quote": "some of the famous preachers of the past",
-      "suggested_fix": "Αντικαταστήστε το «μερικούς από τους διάσημους κηρυγμένους του παρελθόντος» με «μερικούς από τους διάσημους ιεροκήρυκες του παρελθόντος».",
-      "translation_quote": "μερικούς από τους διάσημους κηρυγμένους του παρελθόντος"
-    },
-    {
-      "location": "html, first figure, img alt",
-      "severity": "minor",
-      "source_quote": "An open Bible, a potted plant, and a cup of coffee on a dark table",
-      "suggested_fix": "Διορθώστε την τιμή του alt σε «Μια ανοιχτή Βίβλος, ένα φυτό σε γλάστρα και ένα φλιτζάνι καφέ πάνω σε ένα σκούρο τραπέζι», διατηρώντας τα υπόλοιπα γνωρίσματα της εικόνας.",
-      "translation_quote": "Ένα ανοιχτό Βιβλίο, ένα φυτεμένο φυτό σε γλάστρα και ένα φλιτζάνι καφέ πάνω σε ένα σκοτεινό τραπέζι"
-    },
-    {
-      "location": "html, vehicle analogy under «Τι είναι η εξουθένωση;»",
-      "severity": "minor",
-      "source_quote": "the car starts to slow down",
-      "suggested_fix": "Αντικαταστήστε το «το αυτοκίνητο αρχίζει να σβήνει» με «το αυτοκίνητο αρχίζει να επιβραδύνει».",
-      "translation_quote": "το αυτοκίνητο αρχίζει να σβήνει"
-    },
-    {
-      "location": "html, paragraph beginning «Μπορεί να σας λείπει το κίνητρο»",
-      "severity": "minor",
-      "source_quote": "you are going through the motions",
-      "suggested_fix": "Αντικαταστήστε το «απλώς περνάτε από τις κινήσεις» με «απλώς λειτουργείτε μηχανικά».",
-      "translation_quote": "απλώς περνάτε από τις κινήσεις"
-    },
-    {
-      "location": "html, physician paragraph under «Εντοπίστε πρώιμα σημάδια»",
-      "severity": "minor",
-      "source_quote": "it will take a major procedure to set things right",
-      "suggested_fix": "Αντικαταστήστε το «θα χρειαστεί μια μεγάλη διαδικασία για να επαναφέρουμε τα πράγματα» με «θα χρειαστεί μια σοβαρή ιατρική επέμβαση για να αντιμετωπιστεί το πρόβλημα».",
-      "translation_quote": "θα χρειαστεί μια μεγάλη διαδικασία για να επαναφέρουμε τα πράγματα"
-    },
-    {
-      "location": "html, fourth paragraph; Dead Sea paragraph; paragraph about dividing the spoil; first paragraph under «Ενσωματώστε διαλείμματα στην ημέρα σας»; third paragraph under «Συμπέρασμα»",
-      "severity": "minor",
-      "source_quote": "losing a lot of fluid; other than a few microorganisms; all the spoil; a certain amount of work; His yoke is easy … whether we have Jesus’ yoke",
-      "suggested_fix": "Διορθώστε αντίστοιχα σε «έχανε πολλά υγρά», «πέρα από κάποιους μικροοργανισμούς», «όλα τα λάφυρα θα κρατηθούν», «Υπάρχει ένας ορισμένος φόρτος εργασίας», «ο ζυγός Του είναι εύκολος» και «αν έχουμε τον ζυγό του Ιησού».",
-      "translation_quote": "έχανε πολλούς υγρούς; πέρα από κάποια μικροοργανισμούς; όλη η λάφυρο θα κρατηθεί; Υπάρχει ένα ορισμένο φόρτο εργασίας; το ζυγός Του είναι εύκολο … αν έχουμε το ζυγός του Ιησού"
-    },
-    {
-      "location": "section",
-      "severity": "minor",
-      "source_quote": "A WORD FROM A DOCTOR",
-      "suggested_fix": "Αντικαταστήστε το με «Δυο λόγια από έναν γιατρό», ώστε να αποδοθεί ιδιωματικά ο τίτλος της στήλης.",
-      "translation_quote": "Λέξη από έναν γιατρό"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:39+00:00",
   "id": "9c1c56d61361c151c57a26fd4902c8f4",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "ell",
@@ -211,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 87,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -230,7 +179,7 @@
     "total_reserved_usd": 0.820818,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "28073e361d20840e4b86554b9fb0dc665e6272c0d3acf705cd41f2c5576aaa35",
   "translation_model_actual": "gpt-6.1-sol"

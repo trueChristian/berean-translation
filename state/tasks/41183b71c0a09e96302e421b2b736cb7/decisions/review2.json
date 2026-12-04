@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html، قسم thring-lyrics، المقطع الثاني، السطر الرابع",
+      "severity": "major",
+      "source_quote": "And takes and bears them for His own, that all in Him may rest.",
+      "suggested_fix": "ويأخذ تلك الأحزان ويحملها لأجل خاصّته، لكي يستريح الجميع فيه.",
+      "translation_quote": "ويتّخذ تلك الأحزان ويحملها كأنها أحزانه، لكي يستريح الجميع فيه."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

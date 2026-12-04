@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
   "events": [
@@ -48,25 +47,31 @@
         },
         "total_tokens": 14868
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 79,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 47,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9841,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8738,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9920
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, avsnittet som begynner «Lukas er den eneste evangelisten»",
-      "severity": "major",
-      "source_quote": "notice is made of the fulfillment of prophecy by the female gender",
-      "suggested_fix": "Endre til: «Det er derfor ikke overraskende at det blir lagt merke til hvordan profetien oppfylles gjennom kvinnene». Behold den påfølgende sitatteksten og HTML-strukturen.",
-      "translation_quote": "oppfyllelsen av profetien blir lagt merke til av kvinnene"
-    },
-    {
-      "location": "html, avsnittet som begynner «Selv om tårene deres»",
-      "severity": "major",
-      "source_quote": "not directed to His followers (they were instructed to flee) but to the resistant Jews",
-      "suggested_fix": "Erstatt «de motstandsdyktige jødene» med «jødene som satte seg imot ham». «Motstandsdyktige» betyr robuste eller resistente og formidler ikke motstanden mot Kristus som omtales her.",
-      "translation_quote": "ikke rettet mot hans etterfølgere (de fikk beskjed om å flykte), men mot de motstandsdyktige jødene"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:26+00:00",
   "id": "361d5ddbdab14dfec2695f9b1133764e",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "nob",
@@ -155,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -174,7 +179,7 @@
     "total_reserved_usd": 0.767524,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "7fa09a16a8af66ad09eb74b6c474f6619dc6b91cded4fa3d09504dc621de72bb",
   "translation_model_actual": "gpt-6.1-sol"

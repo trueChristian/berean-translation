@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "c07ccd33-3b01-4b29-a961-748ed657c6e7",
+    "response_id": "chatcmpl-ErMEuV3Rcrz7qxVN1LMPEstr4OTXN",
+    "usage": {
+      "completion_tokens": 299,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 66,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7377,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6274,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7676
+    }
+  },
+  "received_at": "2026-12-04T12:16:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, paragraph beginning “Dawa ya kunyunyizia mwilini hugeuka…”",
+        "severity": "minor",
+        "source_quote": "a plain dress under the layers of pullover knits",
+        "suggested_fix": "Badili “gauni la kisahili” kuwa “gauni sahili”; hifadhi maandishi mengine na muundo wa HTML.",
+        "translation_quote": "gauni la kisahili chini ya tabaka za sweta zinazovaliwa kwa kupitisha kichwani"
+      },
+      {
+        "location": "translation.html, paragraph beginning “Mapambo ya mwanamke wa kidunia…”",
+        "severity": "minor",
+        "source_quote": "The worldly woman’s trappings are tools of the enemy and they are not for the children of God.",
+        "suggested_fix": "Mapambo ya mwanamke wa kidunia ni zana za adui, na si za watoto wa Mungu.",
+        "translation_quote": "Mapambo ya mwanamke wa kidunia ni zana za adui, na si vya watoto wa Mungu."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

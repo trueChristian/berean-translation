@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "b5c49e9e-cac8-4a10-a3e1-7c3b788acd10",
+    "response_id": "chatcmpl-ErMF4boKVm0419zB2bOmRHoRPGRkm",
+    "usage": {
+      "completion_tokens": 162,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 63,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3426,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2323,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3588
+    }
+  },
+  "received_at": "2026-12-04T12:16:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html، الفقرة 11",
+        "severity": "minor",
+        "source_quote": "Those shining bicycles were no longer gleaming.",
+        "suggested_fix": "لم تعد هاتان الدراجتان اللامعتان تتلألآن.",
+        "translation_quote": "لم تعد تلك الدراجتان اللامعتان تتلألآن."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

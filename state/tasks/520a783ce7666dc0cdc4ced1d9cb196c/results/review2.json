@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "8d99e3d4-1ace-4232-9970-957acc277b71",
+    "response_id": "chatcmpl-ErMEsFV3ZKTzxK1mSBhpSTGFWFzW2",
+    "usage": {
+      "completion_tokens": 356,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 117,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9391,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8288,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9747
+    }
+  },
+  "received_at": "2026-12-04T12:16:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, aya ya kwanza chini ya kichwa “…Mwokozi”",
+        "severity": "minor",
+        "source_quote": "It can breathe its icy breath upon the fairest of flowers and wilt them in an instant.",
+        "suggested_fix": "Badilisha “na kuyanyau Tikisa mara moja” kuwa “na kuyanyauisha mara moja”.",
+        "translation_quote": "Inaweza kuyapulizia pumzi yake ya barafu maua yaliyo mazuri zaidi na kuyanyau Tikisa mara moja."
+      },
+      {
+        "location": "translation.html, mwanzo wa aya ya kwanza",
+        "severity": "minor",
+        "source_quote": "Sitting squarely on the great divide of our measured timeline of years lies the incarnate birth of our Lord Jesus Christ.",
+        "suggested_fix": "Badilisha “Uzaliwa wa Bwana wetu” kuwa “Kuzaliwa kwa Bwana wetu”.",
+        "translation_quote": "Uzaliwa wa Bwana wetu Yesu Kristo katika mwili uko katikati kabisa ya mgawanyo mkuu wa mpangilio wetu wa miaka."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
   "events": [
@@ -48,53 +47,31 @@
         },
         "total_tokens": 8179
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 67,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 35,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5305,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4202,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5372
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, alinea's 5, 7, 8 en 9",
-      "severity": "major",
-      "source_quote": "“their Russian peasant neighbors”; “Russian peasants and farmers ... the lower class of peasants”; “the still impoverished peasants of Russia”; “most peasants’ dreams”; “the kulaks, the wealthy class of peasants”",
-      "suggested_fix": "Vervang respectievelijk door “hun Russische boerenburen”; “Russische plattelandsbewoners en boeren ... de lagere klasse van boeren”; “de nog steeds verarmde boeren van Rusland”; “de meeste boeren zich konden voorstellen”; en “de koelakken, de rijke boerenklasse”. Gebruik niet ‘pachters’: de bron specificeert geen pachtverhouding.",
-      "translation_quote": "“hun Russische pachters”; “Russische pachters en boeren ... de lagere klasse pachters”; “de nog steeds verarmde pachters van Rusland”; “de meeste pachters zich konden voorstellen”; “de kulakken, de rijke klasse van pachters”"
-    },
-    {
-      "location": "html, alinea 8",
-      "severity": "major",
-      "source_quote": "“that taught, spoke, and did their dealings in a language not of the Motherland”",
-      "suggested_fix": "Vervang “die in een taal leefde, sprak en handelde” door “die onderwees, sprak en handelde in een taal”.",
-      "translation_quote": "“die in een taal leefde, sprak en handelde die niet van het moederland was”"
-    },
-    {
-      "location": "html, alinea 15, laatste zin",
-      "severity": "major",
-      "source_quote": "“Before this retreating army ran those that had looked to it for their deliverance.”",
-      "suggested_fix": "Vervang de zin door: “Voor dit terugtrekkende leger uit vluchtten degenen die hun hoop op bevrijding op dat leger hadden gevestigd.”",
-      "translation_quote": "“Voor dit terugtrekkende leger vluchtten degenen die in het hunnen voor hun bevrijding hadden gekeken.”"
-    },
-    {
-      "location": "html, laatste alinea, Schriftcitaat",
-      "severity": "major",
-      "source_quote": "“Ponder the path of thy feet, and let all thy ways be established” (Proverbs 4:26).",
-      "suggested_fix": "Vervang het citaat door: “Overdenk het pad van uw voeten, en laten al uw wegen vast gegrond zijn”. Behoud de verwijzing (Spreuken 4:26).",
-      "translation_quote": "“Overweeg het pad van uw voeten, en laat al uw wegen wel behouwd zijn” (Spreuken 4:26)."
-    },
-    {
-      "location": "html, alinea 2",
-      "severity": "minor",
-      "source_quote": "“the Viceroy Potemkin”",
-      "suggested_fix": "Vervang “de viceroy Potemkin” door “onderkoning Potemkin”.",
-      "translation_quote": "“de viceroy Potemkin”"
-    },
-    {
-      "location": "html, laatste alinea",
-      "severity": "minor",
-      "source_quote": "“the treatment and exile of those who had opposed the USSR”",
-      "suggested_fix": "Vervang “de behandeling en uitzetting” door “de behandeling en verbanning”.",
-      "translation_quote": "“de behandeling en uitzetting van degenen die zich tegen de USSR verzetten”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:49+00:00",
   "id": "f1e5331aad695a32b841aff83e525978",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "nld",
@@ -183,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -202,7 +179,7 @@
     "total_reserved_usd": 0.723535,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "eb6b57cc0ff9251672705de37bad2d751542487f4ae521b68aaf1b67b286861e",
   "translation_model_actual": "gpt-6.1-sol"

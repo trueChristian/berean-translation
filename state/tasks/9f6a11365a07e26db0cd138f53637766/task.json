@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
   "events": [
@@ -48,25 +47,31 @@
         },
         "total_tokens": 10222
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 61,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 29,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6877,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5774,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6938
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html: openingsalinea en alinea beginnend met ‘Als de moeders en vrouwen’",
-      "severity": "major",
-      "source_quote": "“What are plain mothers of today telling their daughters ...?”; “The plain churches as a whole are on a terrible slide of immodesty”",
-      "suggested_fix": "Vertaal ‘plain mothers’ als ‘moeders uit geloofsgemeenschappen die een sobere levensstijl voorstaan’ en ‘The plain churches’ als ‘De kerken die een sobere levensstijl voorstaan’. Zo blijft duidelijk dat het om een specifieke godsdienstige traditie gaat, niet om gewone moeders of eenvoudige kerken.",
-      "translation_quote": "‘Wat vertellen gewone moeders van vandaag hun dochters ...?’; ‘De eenvoudige kerken als geheel glijden op verschrikkelijke wijze af naar onbescheidenheid’"
-    },
-    {
-      "location": "html: voorlaatste alinea",
-      "severity": "minor",
-      "source_quote": "“the clear difference that God says should exist”",
-      "suggested_fix": "Vervang ‘welk duidelijke verschil’ door ‘welk duidelijk verschil’.",
-      "translation_quote": "‘welk duidelijke verschil God zegt dat er moet bestaan’"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:40+00:00",
   "id": "9f6a11365a07e26db0cd138f53637766",
   "issue_id": "749fd67f-e1cb-556f-b9a4-ab27a8dd2b36",
   "language": "nld",
@@ -155,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -174,7 +179,7 @@
     "total_reserved_usd": 0.738447,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "a26fc0f22b6357e9064d79cc3f4f47df37d40a388abff843b46c8799820b601c",
   "translation_model_actual": "gpt-6.1-sol"

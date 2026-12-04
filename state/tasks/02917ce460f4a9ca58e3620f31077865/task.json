@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:51+00:00",
   "events": [
@@ -48,60 +47,31 @@
         },
         "total_tokens": 14073
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 69,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 37,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9067,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7964,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9136
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, citation de 1 Pierre 3:6",
-      "severity": "major",
-      "source_quote": "whose daughters ye are, as long as ye do well, and are not afraid with any amazement",
-      "suggested_fix": "Remplacer ce segment par : « vous êtes ses filles, si vous faites le bien sans vous laisser troubler par aucune crainte ».",
-      "translation_quote": "soyez, comme elles, des filles qui font le bien et ne laissez aucune crainte vous troubler"
-    },
-    {
-      "location": "html, paragraphe présentant Rahab",
-      "severity": "minor",
-      "source_quote": "Bible scholars cannot agree that she was worthy of that title",
-      "suggested_fix": "Remplacer par : « Les spécialistes de la Bible ne s’accordent pas sur le fait que cette appellation lui convenait ».",
-      "translation_quote": "Les érudits bibliques ne s’accordent pas toujours sur la dignité de ce titre"
-    },
-    {
-      "location": "html, paragraphe commençant par « L’appel à être une femme de foi »",
-      "severity": "minor",
-      "source_quote": "to embrace what in the eyes of the world is a futile remedy",
-      "suggested_fix": "Remplacer par : « à embrasser ce qui, aux yeux du monde, est un remède futile ».",
-      "translation_quote": "à embrasser ce que, aux yeux du monde, est un remède futile"
-    },
-    {
-      "location": "html, paragraphe sur la sensibilité émotionnelle",
-      "severity": "minor",
-      "source_quote": "Their emotional sensitivity makes them more attune to the many realities of relational problems than many men are.",
-      "suggested_fix": "Remplacer par : « Leur sensibilité émotionnelle les rend plus attentives que beaucoup d’hommes aux nombreuses réalités des problèmes relationnels. »",
-      "translation_quote": "Leur sensibilité émotionnelle les rend plus attentives à nombreuses réalités des problèmes relationnels que beaucoup d’hommes."
-    },
-    {
-      "location": "html, récit de l’onction dans la maison de Simon",
-      "severity": "minor",
-      "source_quote": "entered, and knelt and anointed Jesus’ feet",
-      "suggested_fix": "Remplacer « oint » par « oignit » pour conserver le passé simple du récit.",
-      "translation_quote": "entra, se mit à genoux et oint les pieds de Jésus"
-    },
-    {
-      "location": "html, paragraphe commençant par « La vie d’une épouse »",
-      "severity": "minor",
-      "source_quote": "Defuse your life of stress and anxiety by spending time listening for the voice of Jesus—that “still small voice” that Elijah finally heard.",
-      "suggested_fix": "Remplacer la phrase par : « Désamorcez le stress et l’anxiété dans votre vie en prenant le temps d’écouter la voix de Jésus — cette “petite voix tranquille” qu’Élie entendit finalement. »",
-      "translation_quote": "Désamorcez votre vie de stress et d’anxiété en passant du temps à écouter la voix de Jésus — cette « petite voix tranquille » que Élie entendit finalement."
-    },
-    {
-      "location": "html, paragraphe sous « Pour le bien-être de tes enfants »",
-      "severity": "minor",
-      "source_quote": "who can project onto their children that walking with God is real and satisfying",
-      "suggested_fix": "Remplacer par : « qui puissent faire comprendre à leurs enfants que marcher avec Dieu est une réalité qui comble le cœur ».",
-      "translation_quote": "qui puissent projeter sur leurs enfants que marcher avec Dieu est réel et satisfaisant"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:20+00:00",
   "id": "02917ce460f4a9ca58e3620f31077865",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "fra",
@@ -190,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -209,7 +179,7 @@
     "total_reserved_usd": 0.767972,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "84afe7c1fae039864478445557b2cd71f3647f31db181086b533ee7c5b51637a",
   "translation_model_actual": "gpt-6.1-sol"

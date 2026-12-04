@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:16:28+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html، قسم thring-lyrics، المقطع الثاني، السطر الرابع\",\n      \"severity\": \"major\",\n      \"source_quote\": \"And takes and bears them for His own, that all in Him may rest.\",\n      \"suggested_fix\": \"ويأخذ تلك الأحزان ويحملها لأجل خاصّته، لكي يستريح الجميع فيه.\",\n      \"translation_quote\": \"ويتّخذ تلك الأحزان ويحملها كأنها أحزانه، لكي يستريح الجميع فيه.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 96\n}",
+    "content_bytes": 614,
+    "content_evidence_truncated": false,
+    "content_sha256": "e6790b7d91451cb8728a5fc65b51cb735032200e1770702dbe5964b19c06ddcb",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 235,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 80,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6739,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5636,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6974
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html: তৃতীয় ও চতুর্থ অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "the sinless Christ; No one is as sinless in their offending as Christ",
+      "suggested_fix": "উভয় স্থানে “নির্পাপ” বদলে “নিষ্পাপ” লিখুন।",
+      "translation_quote": "নির্পাপ খ্রিস্টও; অন্যকে আঘাত দেওয়ার ক্ষেত্রে কেউই খ্রিস্টের মতো নির্পাপ নয়"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

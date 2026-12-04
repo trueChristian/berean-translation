@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
   "events": [
@@ -48,186 +47,31 @@
         },
         "total_tokens": 18373
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 78,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 46,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10690,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9587,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10768
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, paragraph beginning ״רצוני לבזבז״",
-      "severity": "major",
-      "source_quote": "I want to spend a little time thinking about burnout.",
-      "suggested_fix": "Replace ״לבזבז מעט זמן״ with ״להקדיש מעט זמן״.",
-      "translation_quote": "רצוני לבזבז מעט זמן במחשבה על שחיקה."
-    },
-    {
-      "location": "html, paragraph beginning ״דוד ואנשי צבאיו״",
-      "severity": "major",
-      "source_quote": "Despite this and their anguish at the loss of their family members and material possessions, David consulted God",
-      "suggested_fix": "Replace the affected clause with ״למרות זאת ולמרות יגונם על אובדן בני משפחתם ורכושם, דוד שאל את אלוהים״.",
-      "translation_quote": "למרות כל זאת ועמעם על אובדן בני משפחתם והרכוש, דוד שאלה את ה׳"
-    },
-    {
-      "location": "html, paragraphs beginning ״הם הגיעו״ and ״אלוהים לעולם״",
-      "severity": "major",
-      "source_quote": "Scripture tells us they were “too faint” / I do not read anywhere in Scripture",
-      "suggested_fix": "Replace ״התורה אומרת״ with ״כתבי הקודש אומרים״ and ״בשום מקום בתורה״ with ״בשום מקום בכתבי הקודש״. These statements concern Scripture broadly, not specifically the Torah.",
-      "translation_quote": "התורה אומרת שהם היו \"חלשים מדי\" / איני קורא בשום מקום בתורה"
-    },
-    {
-      "location": "html, paragraph beginning ״כך השאיר דוד״",
-      "severity": "major",
-      "source_quote": "all the spoil would be reserved for those who had won the victory",
-      "suggested_fix": "Replace ״כל השלל יישאר ליהודים שניצחו״ with ״כל השלל יישמר לאלה שניצחו בקרב״.",
-      "translation_quote": "כל השלל יישאר ליהודים שניצחו"
-    },
-    {
-      "location": "html, quotation of I Samuel 30:23,24",
-      "severity": "major",
-      "source_quote": "who hath preserved us ... as his part is that goeth down to the battle, so shall his part be that tarrieth by the stuff: they shall part alike",
-      "suggested_fix": "Replace the quoted text, retaining its paragraph and reference, with contemporary Hebrew: ״אל תעשו כך, אחיי, במה שה׳ נתן לנו. הוא שמר עלינו ומסר בידינו את הגדוד שבא נגדנו. מי יקשיב לכם בעניין הזה? חלקו של היוצא לקרב יהיה כחלקו של הנשאר לשמור על הציוד; הם יתחלקו שווה בשווה.״",
-      "translation_quote": "הַמִּשְׁמִיר לָנוּ ... כֵּן־חֵלֶק הַנּוֹתֵן בַּדָּבָר; יִהְיוּ שְׁתֵּיהֶם שָׁוְא"
-    },
-    {
-      "location": "html, paragraph beginning ״אנשים המתמודדים עם שחיקה מציגים״",
-      "severity": "major",
-      "source_quote": "lack motivation to be involved with church and family activities",
-      "suggested_fix": "Replace ״לא לאבד מוטיבציה להיות מעורבים בפעילויות כנסייתיות וביתיות״ with ״לאבד מוטיבציה להשתתף בפעילויות הכנסייה והמשפחה״.",
-      "translation_quote": "לא לאבד מוטיבציה להיות מעורבים בפעילויות כנסייתיות וביתיות"
-    },
-    {
-      "location": "html, paragraph beginning ״חשוב להבין״",
-      "severity": "major",
-      "source_quote": "Your family must deal with you and your “grumpiness.”",
-      "suggested_fix": "Replace ״משפחתך צריכה להתמודד עם מצב רוחך ה'קפדן'״ with ״משפחתך צריכה להתמודד איתך ועם מצב הרוח הרגזני שלך״.",
-      "translation_quote": "משפחתך צריכה להתמודד עם מצב רוחך ה\"קפדן\""
-    },
-    {
-      "location": "html, paragraph beginning ״לעשות את הדברים האלה״",
-      "severity": "major",
-      "source_quote": "when we are living on the margins of our energy",
-      "suggested_fix": "Replace ״כשהאנרגיה שלנו במציאות שולי״ with ״כשאנו מתפקדים על סף מיצוי כוחותינו״.",
-      "translation_quote": "כשהאנרגיה שלנו במציאות שולי"
-    },
-    {
-      "location": "html, paragraph beginning ״קל להתמקד״",
-      "severity": "major",
-      "source_quote": "Jesus even left His closest followers behind",
-      "suggested_fix": "Replace ״את מקירי ניסיו״ with ״את תלמידיו הקרובים ביותר״.",
-      "translation_quote": "ישו אפילו השאיר מאחוריו את מקירי ניסיו"
-    },
-    {
-      "location": "html, paragraph beginning ״באמת, אם תעצר״",
-      "severity": "major",
-      "source_quote": "you will come back refreshed",
-      "suggested_fix": "Replace ״תחזור מרופש״ with ״תחזור רענן״.",
-      "translation_quote": "תחזור מרופש"
-    },
-    {
-      "location": "html, paragraph beginning ״אחת המסרים״",
-      "severity": "major",
-      "source_quote": "in the New Testament period",
-      "suggested_fix": "Replace ״בעת החדשה״ with ״בתקופת הברית החדשה״.",
-      "translation_quote": "שבעת החדשה איננו צריכים עוד לשמור שבת"
-    },
-    {
-      "location": "html, quotation of Mark 6:31",
-      "severity": "major",
-      "source_quote": "Come ye yourselves apart into a desert place, and rest a while",
-      "suggested_fix": "Replace the quotation with ״בואו אתם לבדכם למקום שומם ונוחו מעט״, retaining the reference.",
-      "translation_quote": "לכו אתם לבדו אל מקום שומם ונתעורר מעט"
-    },
-    {
-      "location": "html, paragraph beginning ״אלוהים לעולם״",
-      "severity": "major",
-      "source_quote": "when there is a temptation, He will give us an opportunity to escape it",
-      "suggested_fix": "Replace ״כאשר תבוא פגיעה, הוא יתן לנו דרכי מילוט״ with ״כאשר יבוא פיתוי, הוא ייתן לנו אפשרות להיחלץ ממנו״.",
-      "translation_quote": "כאשר תבוא פגיעה, הוא יתן לנו דרכי מילוט"
-    },
-    {
-      "location": "html, paragraph beginning ״לעתים קרובות הנטל״",
-      "severity": "major",
-      "source_quote": "rather than claiming a mythical promise that God will keep me from overwhelming myself",
-      "suggested_fix": "Replace ״ולא לטעון הבטחה מיתית שאלוהים ישמור עליי מאי־העמסה״ with ״במקום להסתמך על הבטחה מדומה שאלוהים ימנע ממני להעמיס על עצמי יותר מדי״.",
-      "translation_quote": "ולא לטעון הבטחה מיתית שאלוהים ישמור עליי מאי־העמסה"
-    },
-    {
-      "location": "html, paragraph beginning ״כשאני קורא״",
-      "severity": "major",
-      "source_quote": "some of the famous preachers of the past",
-      "suggested_fix": "Replace ״חלק מהכריזמטים המפורסמים מהעבר״ with ״כמה מהמטיפים המפורסמים מן העבר״.",
-      "translation_quote": "חלק מהכריזמטים המפורסמים מהעבר"
-    },
-    {
-      "location": "html, concluding paragraph beginning ״ישו אומר״",
-      "severity": "major",
-      "source_quote": "His yoke is easy, and His burden is light (Matt, 11:28-30) ... the burden of our own creation",
-      "suggested_fix": "Replace this paragraph's text with ״ישו אומר שעולו נוח ומשאו קל (מתי י״א:כ״ח–ל׳). אם הגענו לתשישות, עלינו לשקול אם אנו נושאים את עולו של ישו או עמלים תחת נטל שיצרנו בעצמנו.״",
-      "translation_quote": "ישו אומר שמעילו קל ומשא כוחו קל (מתי י׳:כח-ל) ... נטל בראייתנו העצמית"
-    },
-    {
-      "location": "html, lead paragraph",
-      "severity": "minor",
-      "source_quote": "The message was brief. ... would you call Mrs. Jones back",
-      "suggested_fix": "After the drop-cap span, use ״ודעה״ rather than ״הודעה״ to avoid duplicating the initial letter. Replace ״תתקשר בבקשה לאישה גברת ג׳ונס״ with ״תחזור בבקשה לגברת ג׳ונס״.",
-      "translation_quote": "<span class=\"drop-cap\">ה</span>הודעה ... תתקשר בבקשה לאישה גברת ג׳ונס"
-    },
-    {
-      "location": "html, paragraphs about calling the specialist and kidney shutdown",
-      "severity": "minor",
-      "source_quote": "her kidney specialist / her kidneys would shut down completely",
-      "suggested_fix": "Replace ״אל נפרולוגיה שלה״ with ״אל הנפרולוג שלה״ and ״כליותיה ייכבו לחלוטין״ with ״כליותיה יפסיקו לתפקד לחלוטין״.",
-      "translation_quote": "אל נפרולוגיה שלה / כליותיה ייכבו לחלוטין"
-    },
-    {
-      "location": "html, paragraph beginning ״שתי המצבים״",
-      "severity": "minor",
-      "source_quote": "Neither situation is healthy ... avoid these sorts of activities",
-      "suggested_fix": "Replace ״שתי המצבים״ with ״שני המצבים״ and ״ומנמנעים״ with ״ונמנעים״.",
-      "translation_quote": "שתי המצבים הללו אינם בריאים ... ומנמנעים מפעילויות כאלה"
-    },
-    {
-      "location": "html, vehicle analogy",
-      "severity": "minor",
-      "source_quote": "you push the accelerator a little harder ... a screeching noise comes from the engine",
-      "suggested_fix": "Replace ״ודוחפים בעוז גלגל הגז קצת יותר״ with ״ואתה לוחץ קצת יותר על דוושת הגז״ and ״ושמעת רעש חרוק מהמנוע״ with ״ונשמע רעש חריקה מהמנוע״.",
-      "translation_quote": "ודוחפים בעוז גלגל הגז קצת יותר ... ושמעת רעש חרוק מהמנוע"
-    },
-    {
-      "location": "html, first figure img alt",
-      "severity": "minor",
-      "source_quote": "alt=\"An open Bible, a potted plant, and a cup of coffee on a dark table\"",
-      "suggested_fix": "Use alt=\"ספר כתבי קודש פתוח, עציץ וכוס קפה על שולחן כהה\". This also avoids the unescaped double quote that prematurely closes the current attribute.",
-      "translation_quote": "alt=\"ספר תנ\"ך פתוח, עציץ וקפה על שולחן כהה\""
-    },
-    {
-      "location": "html, priority-list introduction",
-      "severity": "minor",
-      "source_quote": "divide our tasks into four buckets",
-      "suggested_fix": "Replace ״לארבע דליים״ with ״לארבע קטגוריות״.",
-      "translation_quote": "בחלוקה של המשימות שלנו לארבע דליים"
-    },
-    {
-      "location": "html, paragraph beginning ״אחת התופעות״",
-      "severity": "minor",
-      "source_quote": "prayer and devotions",
-      "suggested_fix": "Replace ״בתפילה ובהתבודדות״ with ״בתפילה ובעיון רוחני״ to retain devotional practice rather than substituting solitude.",
-      "translation_quote": "בתפילה ובהתבודדות"
-    },
-    {
-      "location": "html, paragraph beginning ״אחת המסרים״",
-      "severity": "minor",
-      "source_quote": "One of the messages of the Old Testament was the importance of the Sabbath.",
-      "suggested_fix": "Replace ״אחת המסרים של הברית הישנה הייתה״ with ״אחד המסרים של הברית הישנה היה״.",
-      "translation_quote": "אחת המסרים של הברית הישנה הייתה חשיבות השבת"
-    },
-    {
-      "location": "html, paragraph beginning ״כל אלה דברים טובים״",
-      "severity": "minor",
-      "source_quote": "These are all good things that I am doing.",
-      "suggested_fix": "Replace ״כל אלה דברים טובים שעושה״ with ״כל הדברים שאני עושה הם דברים טובים״.",
-      "translation_quote": "כל אלה דברים טובים שעושה"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:49+00:00",
   "id": "ec4a56e872b1942241c69ea1c8ae3e94",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "heb",
@@ -316,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 64,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -335,7 +179,7 @@
     "total_reserved_usd": 0.791165,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "28073e361d20840e4b86554b9fb0dc665e6272c0d3acf705cd41f2c5576aaa35",
   "translation_model_actual": "gpt-6.1-sol"

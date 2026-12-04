@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "9123d700-8252-4dcf-8afc-62bbe03522cd",
+    "response_id": "chatcmpl-ErMF4zkjPMTpbypIkA4wGOCXB2kaB",
+    "usage": {
+      "completion_tokens": 193,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 59,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9645,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8542,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9838
+    }
+  },
+  "received_at": "2026-12-04T12:16:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html: তৃতীয় ও চতুর্থ অনুচ্ছেদ",
+        "severity": "minor",
+        "source_quote": "the sinless Christ; No one is as sinless in their offending as Christ",
+        "suggested_fix": "উভয় স্থানে “নির্পাপ” বদলে “নিষ্পাপ” লিখুন।",
+        "translation_quote": "নির্পাপ খ্রিস্টও; অন্যকে আঘাত দেওয়ার ক্ষেত্রে কেউই খ্রিস্টের মতো নির্পাপ নয়"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

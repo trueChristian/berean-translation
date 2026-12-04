@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:16:25+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, paragrafen onder ‘Tevredenheid’ en ‘Gemeenschap’\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"You can never be fulfilled if you aren’t content ... Don’t isolate yourself ... Remember that everyone is unique\",\n      \"suggested_fix\": \"Trek de aanspreekvorm ‘u/uw’ uit de rest van het artikel door: vervang in deze paragrafen de aanspreekvormen ‘je/jij/jou’ door de overeenkomstige vormen ‘u/uw’ en pas de werkwoordsvormen waar nodig aan.\",\n      \"translation_quote\": \"Je kunt nooit vervuld zijn als je niet tevreden bent ... Isoleer uzelf niet ... Onthoud dat iedereen uniek is\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 98\n}",
+    "content_bytes": 742,
+    "content_evidence_truncated": false,
+    "content_sha256": "d76f1f35c3fc76c0e26cee4d1b0c293c99d9b316a66929d02dd6002237628530",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 245,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 39,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9069,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7966,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9314
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}

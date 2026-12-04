@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, aya ya kwanza chini ya kichwa “…Mwokozi”",
+      "severity": "minor",
+      "source_quote": "It can breathe its icy breath upon the fairest of flowers and wilt them in an instant.",
+      "suggested_fix": "Badilisha “na kuyanyau Tikisa mara moja” kuwa “na kuyanyauisha mara moja”.",
+      "translation_quote": "Inaweza kuyapulizia pumzi yake ya barafu maua yaliyo mazuri zaidi na kuyanyau Tikisa mara moja."
+    },
+    {
+      "location": "translation.html, mwanzo wa aya ya kwanza",
+      "severity": "minor",
+      "source_quote": "Sitting squarely on the great divide of our measured timeline of years lies the incarnate birth of our Lord Jesus Christ.",
+      "suggested_fix": "Badilisha “Uzaliwa wa Bwana wetu” kuwa “Kuzaliwa kwa Bwana wetu”.",
+      "translation_quote": "Uzaliwa wa Bwana wetu Yesu Kristo katika mwili uko katikati kabisa ya mgawanyo mkuu wa mpangilio wetu wa miaka."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

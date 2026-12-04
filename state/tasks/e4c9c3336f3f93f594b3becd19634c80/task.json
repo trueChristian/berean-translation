@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:52+00:00",
   "events": [
@@ -48,81 +47,31 @@
         },
         "total_tokens": 11500
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 69,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 37,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7181,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6078,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7250
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html: абзац о Евнике и Тимофее",
-      "severity": "major",
-      "source_quote": "circumcised not her son but rather committed him to prayer",
-      "suggested_fix": "Заменить «не оскопила сына, но доверила его молитве» на «не обрезала сына, но вверила его Богу в молитве».",
-      "translation_quote": "не оскопила сына, но доверила его молитве"
-    },
-    {
-      "location": "html: начальная цитата, 1 Коринфянам 7:14–16",
-      "severity": "major",
-      "source_quote": "For what knowest thou, O wife, whether thou shalt save thy husband? or how knowest thou, O man, whether thou shalt save thy wife?",
-      "suggested_fix": "Заменить эти вопросы на «Ибо откуда ты знаешь, жена, спасёшь ли мужа? Или откуда ты знаешь, муж, спасёшь ли жену?»",
-      "translation_quote": "И кто ты, жена, чтобы знать, спасешь ли мужа? Или кто ты, муж, чтобы знать, спасешь ли жену?"
-    },
-    {
-      "location": "html: цитата Иоанна 17:6–17",
-      "severity": "major",
-      "source_quote": "For I have given unto them the words which thou gavest me; and they have received them, and have known surely that I came out from thee, and they have believed that thou didst send me.",
-      "suggested_fix": "Заменить соответствующее предложение на «Ибо Я передал им слова, которые Ты дал Мне; и они приняли их и достоверно познали, что Я вышел от Тебя, и уверовали, что Ты послал Меня».",
-      "translation_quote": "Ибо Я дал им слова Твои, и они приняли их, и уверовали, что Я вышел от Тебя, и узнали, что Ты послал Меня."
-    },
-    {
-      "location": "html: цитата 1 Петра 3:1–7",
-      "severity": "minor",
-      "source_quote": "in that which is not corruptible, even the ornament of a meek and quiet spirit",
-      "suggested_fix": "Заменить «невременный, украшение кроткого и смиренного духа» на «в нетленном украшении кроткого и тихого духа».",
-      "translation_quote": "невременный, украшение кроткого и смиренного духа"
-    },
-    {
-      "location": "html: первый абзац с class=\"lead\"",
-      "severity": "minor",
-      "source_quote": "As we gaze across the thoroughfare of homes surrounding us",
-      "suggested_fix": "Заменить «Когда мы всматриваемся через проспект домов вокруг нас» на «Когда мы смотрим на дома вокруг нас».",
-      "translation_quote": "Когда мы всматриваемся через проспект домов вокруг нас"
-    },
-    {
-      "location": "html: абзац о фарисеях перед цитатой Матфея 23:25–26",
-      "severity": "minor",
-      "source_quote": "They spent many a rigorous hour ... Still, they were critically unsuccessful.",
-      "suggested_fix": "Заменить «Они тратили множество строгих часов» на «Они проводили многие часы в кропотливых трудах», а «Тем не менее они критически потерпели неудачу» на «И всё же они потерпели серьёзную неудачу».",
-      "translation_quote": "Они тратили множество строгих часов ... Тем не менее они критически потерпели неудачу."
-    },
-    {
-      "location": "html: цитата Матфея 23:25–26",
-      "severity": "minor",
-      "source_quote": "Thou blind Pharisee, cleanse first that which is within the cup and platter",
-      "suggested_fix": "Заменить «О слепые фарисеи! сначала очистите внутрь чаши и блюдо» на «Слепой фарисей! Сначала очисти внутренность чаши и блюда».",
-      "translation_quote": "О слепые фарисеи! сначала очистите внутрь чаши и блюдо"
-    },
-    {
-      "location": "html: абзац о ежедневном семейном благочестии",
-      "severity": "minor",
-      "source_quote": "It is an erroneous Gospel to believe that souls are stifled who are held to the mandates within it.",
-      "suggested_fix": "Заменить предложение на «Верить, что требование соблюдать повеления Слова подавляет души, — значит придерживаться ошибочного понимания Евангелия».",
-      "translation_quote": "Ошибочно верить, что души душат, когда их держат под повелениями Слова."
-    },
-    {
-      "location": "html: предпоследний абзац",
-      "severity": "minor",
-      "source_quote": "the administration of God’s Word to those about Him ... the keeping force rested not on the laurels of convincing words",
-      "suggested_fix": "Заменить «через вершение Слова Божьего тем, кто был рядом» на «через наставление окружающих Словом Божьим», а «удерживающая сила не лежала на лаврах убедительных слов» на «сохраняющая их сила основывалась не на успехе убедительных слов».",
-      "translation_quote": "через вершение Слова Божьего тем, кто был рядом ... удерживающая сила не лежала на лаврах убедительных слов"
-    },
-    {
-      "location": "html: окончание абзаца о Евнике и заключительный абзац",
-      "severity": "minor",
-      "source_quote": "<em>For it is sanctified by the word of God and prayer –1 Timothy 4:5.</em>",
-      "suggested_fix": "В обоих местах заключить цитату «Ибо это освящается словом Божьим и молитвой — 1 Тимофею 4:5.» в теги <em>...</em>, как в оригинале.",
-      "translation_quote": "Ибо это освящается словом Божьим и молитвой — 1 Тимофею 4:5."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:48+00:00",
   "id": "e4c9c3336f3f93f594b3becd19634c80",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "rus",
@@ -211,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 86,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -230,7 +179,7 @@
     "total_reserved_usd": 0.758478,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "70ee1b1d710de512ea89ec934930eb1c2b6800a8dcbc40df2712b76ac2d1b4e0",
   "translation_model_actual": "gpt-6.1-sol"

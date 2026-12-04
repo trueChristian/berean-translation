@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
   "events": [
@@ -48,158 +47,31 @@
         },
         "total_tokens": 13782
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 62,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 30,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7761,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6658,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7823
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, paragraph beginning “মে ২০০১ সালে”",
-      "severity": "major",
-      "source_quote": "We named her Judith Irene after her grandmother",
-      "suggested_fix": "“আমরা তার দাদি বা নানির নামানুসারে তার নাম রাখলাম জুডিথ আইরিন” লিখুন; মূল লেখায় দাদি না নানি তা নির্দিষ্ট করা নেই।",
-      "translation_quote": "আমরা তাকে বংশগত আম্মার নামানুসারে জুডিথ আইরিন বললাম"
-    },
-    {
-      "location": "html, first seizure paragraph and truck journey paragraph",
-      "severity": "major",
-      "source_quote": "Judy lay on the floor, jerking rhythmically. / Judy was still jerking. / Judy was still jerking and, worse yet, was no longer breathing properly.",
-      "suggested_fix": "প্রথম স্থানে লিখুন “জুডি মেঝেতে শুয়ে ছিল, তার শরীর ছন্দময়ভাবে ঝাঁকুনি দিচ্ছিল।” পরের দুই স্থানে “জুডির শরীর তখনও ঝাঁকুনি দিচ্ছিল” ব্যবহার করুন; শেষ স্থানে শ্বাসকষ্টের কথাও অক্ষুণ্ণ রাখুন।",
-      "translation_quote": "জুডি মেঝেতে শুয়ে ছন্দময়ভাবে পলকাচ্ছিল। / জুডি এখনও পলকাচ্ছিল। / জুডি এখনও পলকাচ্ছিল এবং আরও খারাপ ব্যাপার ছিল, সে ঠিকভাবে শ্বাস নিচ্ছিল না।"
-    },
-    {
-      "location": "html, first seizure paragraph",
-      "severity": "major",
-      "source_quote": "but somehow, I just knew.",
-      "suggested_fix": "“কিন্তু কীভাবে যেন আমি বুঝে গেলাম।” লিখুন।",
-      "translation_quote": "কিন্তু কৌতূহাস্যবশত, আমি জানতামই।"
-    },
-    {
-      "location": "html, truck journey paragraph",
-      "severity": "major",
-      "source_quote": "as I hurried stocking-footed down the porch steps",
-      "suggested_fix": "“যখন আমি শুধু মোজা-পরা পায়ে তাড়াতাড়ি বারান্দার সিঁড়ি বেয়ে নামছিলাম” লিখুন।",
-      "translation_quote": "যখন আমি বারান্দার সিঁড়ি নামতে নামতে নাবালিকা পায়ে দৌড়ে"
-    },
-    {
-      "location": "html, truck journey paragraph",
-      "severity": "major",
-      "source_quote": "Saliva pooled in the corners of her mouth, turning into foam.",
-      "suggested_fix": "“তার মুখের কোণে লালা জমে ফেনায় পরিণত হচ্ছিল।” লিখুন; লালাভ রঙের অনুল্লিখিত বিবরণ বাদ দিন।",
-      "translation_quote": "লালাভ মিশে লালা তার মুখের কোণে জমে ফেনায় পরিণত হচ্ছিল।"
-    },
-    {
-      "location": "html, emergency-room paragraph",
-      "severity": "major",
-      "source_quote": "By the time we got into a room, Judy had finally stopped seizing. As she lay on the stretcher, semi-comatose, she went into a second, milder seizure.",
-      "suggested_fix": "“আমরা একটি ঘরে পৌঁছানোর সময় জুডির খিঁচুনি অবশেষে থেমেছিল। স্ট্রেচারে অর্ধচেতন অবস্থায় শুয়ে থাকতেই তার দ্বিতীয়বার, অপেক্ষাকৃত মৃদু খিঁচুনি হলো।” লিখুন।",
-      "translation_quote": "আমরা একটি কসমরায় পৌঁছালে জুডিফলান্তি শেষ পর্যন্ত সিজার থামিয়ে দিয়েছিল। স্ট্রেচারে শুইয়ে আংশিক কমাতে ডুবে থাকা অবস্থায় ও আরও একটি হালকা সিজার করল।"
-    },
-    {
-      "location": "html, febrile-seizure diagnosis paragraph",
-      "severity": "major",
-      "source_quote": "He said they were common in babies and young children",
-      "suggested_fix": "“তিনি বললেন, এগুলো শিশু ও অল্পবয়সী বাচ্চাদের মধ্যে সাধারণ” লিখুন।",
-      "translation_quote": "তিনি বললেন এগুলো শিশু ও কিশোরদের মধ্যে সাধারণ"
-    },
-    {
-      "location": "html, paragraph beginning “যখন আমরা ইইজেড”",
-      "severity": "major",
-      "source_quote": "an EEG (brain scan looking for seizure activity)",
-      "suggested_fix": "পরীক্ষার নাম “ইইজি (খিঁচুনির কার্যকলাপ খোঁজার জন্য মস্তিষ্কের স্ক্যান)” করুন।",
-      "translation_quote": "ইইজেড (মস্তিষ্ক স্ক্যান—সিজার সক্রিয়তা খোঁজার জন্য)"
-    },
-    {
-      "location": "html, six-month follow-up paragraph",
-      "severity": "major",
-      "source_quote": "I wasn’t planning to need that MRI or appointment since I believed God had healed her.",
-      "suggested_fix": "“আমি ভেবেছিলাম ওই এমআরআই বা অ্যাপয়েন্টমেন্টের আর প্রয়োজন হবে না, কারণ আমি বিশ্বাস করেছিলাম ঈশ্বর ওকে সুস্থ করে দিয়েছেন।” লিখুন।",
-      "translation_quote": "আমি সেই এমআরআই বা অ্যাপয়েন্টমেন্ট প্রয়োজন হবে না বলে পরিকল্পনা করিনি কারণ আমি বিশ্বাস করেছিলাম ঈশ্বর ওকে সুস্থ করে দিয়েছেন।"
-    },
-    {
-      "location": "html, paragraph beginning “যদি তাঁর পরিকল্পনা”",
-      "severity": "major",
-      "source_quote": "What if there was someone we would encounter through our medical journey who needed to see Christ in us?",
-      "suggested_fix": "“যদি এই চিকিৎসার যাত্রায় আমাদের এমন কারও সঙ্গে দেখা হওয়ার কথা থাকে, যার আমাদের মধ্যে খ্রিষ্টকে দেখা প্রয়োজন?” লিখুন।",
-      "translation_quote": "যদি আমাদের চিকিত্সা যাত্রায় এমন কেউ থাকে যে আমাদের দ্বারা খ্রীষ্টকে দেখতে চায়?"
-    },
-    {
-      "location": "html, brain-surgery paragraph",
-      "severity": "major",
-      "source_quote": "at only three and a half years old",
-      "suggested_fix": "বয়সটি “মাত্র সাড়ে তিন বছর বয়সে” করুন।",
-      "translation_quote": "মাত্র তিন বছরে কিছু মাস বয়সে"
-    },
-    {
-      "location": "html, final paragraph",
-      "severity": "major",
-      "source_quote": "in His own time and way, He allows us our heart’s desire.",
-      "suggested_fix": "“তাঁর নিজস্ব সময়ে ও উপায়ে তিনি আমাদের হৃদয়ের আকাঙ্ক্ষা পূরণ করেন।” লিখুন।",
-      "translation_quote": "তাঁর নিজ সময় ও পথে তিনি আমাদের হৃদয়ের আকাঙ্ক্ষা পূরণ করতে সময় দেন।"
-    },
-    {
-      "location": "html, opening blockquote",
-      "severity": "minor",
-      "source_quote": "the link between His will and its accomplishment on earth",
-      "suggested_fix": "“তাঁর ইচ্ছা ও পৃথিবীতে সেই ইচ্ছার পূরণের মধ্যকার যোগসূত্র” লিখে পৃথিবীতে পূর্ণ হওয়ার কথাটি ফিরিয়ে আনুন।",
-      "translation_quote": "তাঁর ইচ্ছা ও তার পূরণের মধ্যকার সংযোগস্থল"
-    },
-    {
-      "location": "html, newborn paragraph",
-      "severity": "minor",
-      "source_quote": "Such a special baby deserved a special name.",
-      "suggested_fix": "“এমন বিশেষ একটি শিশুর জন্য বিশেষ একটি নামই মানানসই ছিল।” লিখুন।",
-      "translation_quote": "এমন এক বিশেষ শিশুর জন্য একটি বিশেষ নাম অধিকারপ্রাপ্ত ছিল।"
-    },
-    {
-      "location": "html, first-24-hours paragraph",
-      "severity": "minor",
-      "source_quote": "Judy grunted and squawked almost continuously. “She is disgruntled about being born,” I joked.",
-      "suggested_fix": "“জুডি প্রায় একটানা গোঁ গোঁ করত আর কর্কশ স্বরে চেঁচাত। ‘জন্ম নেওয়ার ব্যাপারটা নিয়ে ও অসন্তুষ্ট,’ আমি মজা করে বললাম।” লিখুন।",
-      "translation_quote": "জুডি প্রায় অবিরাম অচেনা শাব্দ করতে ও কাঁকড়া কাঁকড়া ধরনের শব্দ করত। “সে জন্ম নেওয়ার ব্যাপারটা নিয়ে ক্ষুব্ধ,” আমি উক্তি করে বললাম।"
-    },
-    {
-      "location": "html, first seizure paragraph",
-      "severity": "minor",
-      "source_quote": "a rhythmical scratch-thunk. I looked quizzically at Ivan.",
-      "suggested_fix": "“ছন্দময় ঘষটানোর আর ধপধপ শব্দ। আমি প্রশ্নভরা দৃষ্টিতে ইভানের দিকে তাকালাম।” লিখুন।",
-      "translation_quote": "এক ধরনের ছায়মান খড়খড়-থাঁপড়। আমি ইভানের দিকে কৌতুকপূর্ণভাবে তাকালাম।"
-    },
-    {
-      "location": "html, short paragraph after the 911 discussion",
-      "severity": "minor",
-      "source_quote": "“Let’s take her in.”",
-      "suggested_fix": "“চলো, ওকে হাসপাতালে নিয়ে যাই।” লিখুন।",
-      "translation_quote": "“চলো তাকে নেবে।”"
-    },
-    {
-      "location": "html, truck journey paragraph",
-      "severity": "minor",
-      "source_quote": "I called over my shoulder / With my whole body and mind, I willed us to be at the hospital.",
-      "suggested_fix": "প্রথম অংশে “আমি পেছন ফিরে ডাকলাম” এবং শেষ বাক্যে “আমার সমস্ত শরীর-মন দিয়ে চাইছিলাম, আমরা যেন হাসপাতালে পৌঁছে যাই।” লিখুন।",
-      "translation_quote": "আমি কণ্ঠস্থ করে বললাম / আমি সমগ্র শরীর ও মনের সাথে হাসপাতাল পৌঁছানোর ইচ্ছা বললাম।"
-    },
-    {
-      "location": "html, emergency-room paragraph",
-      "severity": "minor",
-      "source_quote": "“She’s having a seizure!” I squeaked out.",
-      "suggested_fix": "“‘ওর খিঁচুনি হচ্ছে!’ আমি চাপা তীক্ষ্ণ স্বরে কোনোমতে বললাম।” লিখুন।",
-      "translation_quote": "“ওর সিজার হচ্ছে!” আমি ফিসফিস করে বললাম।"
-    },
-    {
-      "location": "html, neurosurgeon follow-up paragraph",
-      "severity": "minor",
-      "source_quote": "His response was noncommittal",
-      "suggested_fix": "“তাঁর উত্তরে স্পষ্ট সমর্থন বা অস্বীকৃতি ছিল না” লিখুন।",
-      "translation_quote": "তাঁর প্রতিক্রিয়া নীরস ছিল"
-    },
-    {
-      "location": "html, recurrence and spiritual-struggle paragraphs",
-      "severity": "minor",
-      "source_quote": "I felt betrayed. / Solid as a rock under all the turmoil was the truth that God is",
-      "suggested_fix": "যথাক্রমে “আমার মনে হচ্ছিল, আমার সঙ্গে বিশ্বাসঘাতকতা করা হয়েছে।” এবং “সমস্ত অস্থিরতার গভীরে পাথরের মতো অটল ছিল এই সত্য যে ঈশ্বর আছেন” লিখুন।",
-      "translation_quote": "আমি প্রতারণা বোধ করছিলাম। / সমস্ত অস্থিরতার আগেও রক-সদৃশ স্থাপন ছিল সেই সত্য যে ঈশ্বর আছে"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:34+00:00",
   "id": "73a51d83a646d29a875de522f0133768",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "ben",
@@ -288,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 65,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -307,7 +179,7 @@
     "total_reserved_usd": 0.777983,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "f2478f0ee567de50716f2f909dafecb28388c4d5ba9651d1eee51ca0878db9fa",
   "translation_model_actual": "gpt-6.1-sol"

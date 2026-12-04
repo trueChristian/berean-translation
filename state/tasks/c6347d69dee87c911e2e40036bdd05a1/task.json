@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
   "events": [
@@ -48,39 +47,31 @@
         },
         "total_tokens": 19238
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 97,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 65,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12425,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11322,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12522
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, paragraph under “Mahali Palipotayarishwa”, first sentence",
-      "severity": "major",
-      "source_quote": "this perfect eternal place of peace and rest that Jesus is preparing",
-      "suggested_fix": "Badilisha “ambapo Yesu anapajitayarisha” kuwa “ambapo Yesu anapatayarisha”.",
-      "translation_quote": "mahali hapa kamilifu, pa milele, pa amani na pumziko ambapo Yesu anapajitayarisha"
-    },
-    {
-      "location": "html, paragraph about Sir Julian Huxley",
-      "severity": "major",
-      "source_quote": "an English evolutionist, biologist, and staunch atheist",
-      "suggested_fix": "Badilisha “mwanamageuzi wa Kiingereza” kuwa “Mwingereza aliyeunga mkono nadharia ya mageuzi”.",
-      "translation_quote": "mwanamageuzi wa Kiingereza, mwanabiolojia na asiyeamini Mungu kwa dhati"
-    },
-    {
-      "location": "html, paragraph immediately before “Hakuna Mtu Anayejua Wakati”",
-      "severity": "major",
-      "source_quote": "Maybe you need to get desperate with God.",
-      "suggested_fix": "Badilisha sentensi kuwa “Huenda unahitaji kumtafuta Mungu kwa bidii kubwa ukitambua uhitaji wako mkubwa kwake.”",
-      "translation_quote": "Huenda unahitaji kumtafuta Mungu kwa bidii na kwa hali ya kukata tamaa."
-    },
-    {
-      "location": "html, second and third paragraphs",
-      "severity": "minor",
-      "source_quote": "my ever-present pager; Some nights my pager never sounded. Other nights, the pager would beep loudly",
-      "suggested_fix": "Katika maeneo haya yote, tumia “kifaa changu cha kupokea miito ya dharura” badala ya “paja langu la mwito wa dharura” au “paja langu la mwito”, na “kifaa hicho” badala ya “paja hilo”; rekebisha upatanisho wa kisarufi ipasavyo.",
-      "translation_quote": "paja langu la mwito wa dharura; Usiku mwingine paja langu la mwito halikutoa mlio wowote. Usiku mwingine, paja hilo lililia kwa sauti kubwa"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:44+00:00",
   "id": "c6347d69dee87c911e2e40036bdd05a1",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "swa",
@@ -169,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -188,7 +179,7 @@
     "total_reserved_usd": 0.792144,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "f9a03af7f8bdd10cb2787f84e1719152da6649fcbd7e8f5cf7ba8e8ce50c94f2",
   "translation_model_actual": "gpt-6.1-sol"

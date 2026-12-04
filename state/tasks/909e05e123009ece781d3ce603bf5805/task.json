@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
   "events": [
@@ -48,67 +47,31 @@
         },
         "total_tokens": 12305
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 86,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 54,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8021,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6918,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8107
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, erster Absatz",
-      "severity": "major",
-      "source_quote": "to live for God and others instead of themselves",
-      "suggested_fix": "für Gott und andere zu leben und nicht für sich selbst",
-      "translation_quote": "für Gott zu leben und nicht für sich selbst"
-    },
-    {
-      "location": "html, Absatz „Ich konnte kaum glauben …“",
-      "severity": "major",
-      "source_quote": "The power of God was real. I could not overcome it by myself, as none of us can",
-      "suggested_fix": "Die Kraft Gottes war real. Ich konnte meine Sucht nicht aus eigener Kraft überwinden, so wie keiner von uns es kann",
-      "translation_quote": "Die Kraft Gottes war real. Ich konnte sie nicht allein überwinden, so wie keiner von uns es kann"
-    },
-    {
-      "location": "html, Absatz „Bevor ich bekehrt wurde …“",
-      "severity": "minor",
-      "source_quote": "The hand of the almighty God got ahold of me ... was given a clean slate and a clean heart",
-      "suggested_fix": "Die Hand des allmächtigen Gottes ergriff mich und öffnete mir die Augen. Ich bereute meine Sünden und durfte mit einem reinen Herzen ganz neu anfangen.",
-      "translation_quote": "Die Hand des allmächtigen Gottes faßte mich ... bekam eine saubere Tafel und ein reines Herz"
-    },
-    {
-      "location": "html, Absatz „Ich bezeugte einem Mann …“",
-      "severity": "minor",
-      "source_quote": "I was witnessing to a man ... and he gasped",
-      "suggested_fix": "Ich erzählte einem Mann von meinem Glauben, als er ziemlich laut sagte: „Gott ist nicht real!“ Der Mund meines sechsjährigen Sohnes stand offen, und er stieß entsetzt hervor: „Papa, er hat gerade gelogen!“",
-      "translation_quote": "Ich bezeugte einem Mann ... und er schnappte"
-    },
-    {
-      "location": "html, Absatz „Dieses Etwas …“",
-      "severity": "minor",
-      "source_quote": "Wretched sinners are forgiven",
-      "suggested_fix": "Elenden Sündern wird vergeben",
-      "translation_quote": "Armselige Sünder werden vergeben"
-    },
-    {
-      "location": "html, Absatz über den ersten Tag der militärischen Ausbildung",
-      "severity": "minor",
-      "source_quote": "if the United States of America had sent us off to battle that first day",
-      "suggested_fix": "wenn die Vereinigten Staaten von Amerika uns an diesem ersten Tag in den Kampf geschickt hätten",
-      "translation_quote": "wenn die Vereinigten Staaten von Amerika uns an diesem ersten Tag in den Kampf hätten schicken können"
-    },
-    {
-      "location": "html, Absatz „Der König lachte …“",
-      "severity": "minor",
-      "source_quote": "He marched them straight toward a sheer cliff.",
-      "suggested_fix": "Er ließ sie geradewegs auf eine steil abfallende Klippe zumarschieren.",
-      "translation_quote": "Er marschierte sie geradewegs auf eine steile Klippe zu."
-    },
-    {
-      "location": "html, Absatz „Wenn wir uns entschieden haben …“",
-      "severity": "minor",
-      "source_quote": "We will not allow ourselves to become offended.",
-      "suggested_fix": "Wir werden nicht zulassen, dass wir daran Anstoß nehmen.",
-      "translation_quote": "Wir werden uns nicht leicht verletzen lassen."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:38+00:00",
   "id": "909e05e123009ece781d3ce603bf5805",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "deu",
@@ -197,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 90,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -216,7 +179,7 @@
     "total_reserved_usd": 0.756645,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "717da8d77d6092ac85798d90532d1ee4a9c48672d09b7616b1eb527cfd86d893",
   "translation_model_actual": "gpt-6.1-sol"

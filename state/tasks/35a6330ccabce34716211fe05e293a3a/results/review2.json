@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "b7782c01-e64a-4b16-997b-9c344db8e3d1",
+    "response_id": "chatcmpl-ErMEqr6HZRL7ip2RlqlqufzPyKOuB",
+    "usage": {
+      "completion_tokens": 214,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 82,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5288,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4185,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5502
+    }
+  },
+  "received_at": "2026-12-04T12:16:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, paragraph 9, final sentence",
+        "severity": "minor",
+        "source_quote": "It entrenches complacent legalism into the core of the heart of man.",
+        "suggested_fix": "यह आत्मसन्तुष्ट विधिवाद की जड़ें मनुष्य के हृदय की गहराई में जमा देता है।",
+        "translation_quote": "यह आत्मसन्तुष्ट विधिवाद को मनुष्य के हृदय की गहराई में जड़ जमा देता है।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

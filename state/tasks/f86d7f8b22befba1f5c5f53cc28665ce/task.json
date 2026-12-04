@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
   "events": [
@@ -48,25 +47,31 @@
         },
         "total_tokens": 13139
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 57,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 25,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8707,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7604,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8764
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraphe 7, citation d’Éphésiens 5:11-13",
-      "severity": "major",
-      "source_quote": "for whatsoever doth make manifest is light",
-      "suggested_fix": "Remplacer « car tout ce qui est manifesté est lumière » par « car tout ce qui rend manifeste est lumière ».",
-      "translation_quote": "car tout ce qui est manifesté est lumière"
-    },
-    {
-      "location": "HTML, paragraphes 8, 15, 17 et 22",
-      "severity": "major",
-      "source_quote": "it’s judging to speak into someone else’s life; we fear speaking into each other’s lives; our fellow laborers do not have the liberty to speak into our lives; they will speak into each other’s lives",
-      "suggested_fix": "Rendre l’idée d’une intervention adressée directement à la personne pour la conseiller ou la reprendre, plutôt que celle de parler de sa vie : au paragraphe 8, « pensent-ils que conseiller ou reprendre quelqu’un au sujet de sa conduite, c’est le juger » ; au paragraphe 15, « nous craignons de nous conseiller ou de nous reprendre mutuellement » ; au paragraphe 17, « nos compagnons d’œuvre n’ont plus la liberté de nous conseiller ou de nous reprendre » ; au paragraphe 22, « ils se conseilleront et se reprendront mutuellement ».",
-      "translation_quote": "parler de la vie de quelqu’un d’autre, c’est le juger; nous craignons de parler de la vie les uns des autres; nos compagnons d’œuvre n’ont plus la liberté de parler de notre vie; ils parleront de la vie les uns des autres"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:50+00:00",
   "id": "f86d7f8b22befba1f5c5f53cc28665ce",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "fra",
@@ -155,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -174,7 +179,7 @@
     "total_reserved_usd": 0.763522,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "80c0df8f0bcb897cdee2f41c8b2317fe9a0b44a1ee3c6dde5c65ccd2b2bac2e7",
   "translation_model_actual": "gpt-6.1-sol"

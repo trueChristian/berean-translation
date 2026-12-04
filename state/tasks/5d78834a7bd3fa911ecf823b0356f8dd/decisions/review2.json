@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — থ্রিংয়ের চতুর্থ স্তবক, দ্বিতীয় পঙ্‌ক্তি",
+      "severity": "major",
+      "source_quote": "And rose victorious in the strife for those He came to save;",
+      "suggested_fix": "দ্বিতীয় পঙ্‌ক্তিটি করুন: “আর যাদের উদ্ধার করতে এসেছিলেন, তাদের জন্য সংগ্রামে বিজয়ী হয়ে পুনরুত্থিত হয়েছেন;”",
+      "translation_quote": "আর যাদের উদ্ধার করতে এসেছিলেন, তাদের জন্য সংগ্রামে বিজয়ী হয়ে উঠেছেন;"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

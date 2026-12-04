@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — Thring se tweede strofe, vierde reël",
+      "severity": "major",
+      "source_quote": "And takes and bears them for His own, that all in Him may rest.",
+      "suggested_fix": "En dit as Sy eie smart op Hom neem en dra, sodat almal in Hom mag rus.",
+      "translation_quote": "En dit vir Sy eie mense op Hom neem en dra, sodat almal in Hom mag rus."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "f4421356-3f89-4c05-8098-f4d7ddc2ca06",
+    "response_id": "chatcmpl-ErMF2CPcLDlxBxkxMyp1dBg4duICe",
+    "usage": {
+      "completion_tokens": 244,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 95,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6712,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5609,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6956
+    }
+  },
+  "received_at": "2026-12-04T12:16:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html — Thring se tweede strofe, vierde reël",
+        "severity": "major",
+        "source_quote": "And takes and bears them for His own, that all in Him may rest.",
+        "suggested_fix": "En dit as Sy eie smart op Hom neem en dra, sodat almal in Hom mag rus.",
+        "translation_quote": "En dit vir Sy eie mense op Hom neem en dra, sodat almal in Hom mag rus."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, bagian 6, kalimat tentang perceraian",
+      "severity": "minor",
+      "source_quote": "There would be few divorces if a husband worked as hard to keep his wife as he did to get her in the first place.",
+      "suggested_fix": "Ganti kalimat tersebut menjadi: “Perceraian akan lebih jarang terjadi jika seorang suami berusaha sama kerasnya <em><strong>untuk mempertahankan istrinya</strong></em> seperti ketika dahulu ia berusaha <em><strong>untuk mendapatkannya</strong></em>.”",
+      "translation_quote": "Perceraian akan lebih jarang terjadi jika seorang suami berusaha sekeras <em><strong>mempertahankan istrinya</strong></em> seperti ketika ia berusaha <em><strong>mendapatkannya</strong></em> pada mulanya."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

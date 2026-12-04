@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
   "events": [
@@ -48,67 +47,31 @@
         },
         "total_tokens": 5560
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 62,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 30,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3540,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2437,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3602
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.html, aya ya 1",
-      "severity": "major",
-      "source_quote": "or face being banished from their homes",
-      "suggested_fix": "Badilisha “au kukumbwa na adhabu ya kuachwa nyumbani” kuwa “au kukabiliwa na adhabu ya kufukuzwa kutoka katika nyumba zao”.",
-      "translation_quote": "au kukumbwa na adhabu ya kuachwa nyumbani"
-    },
-    {
-      "location": "translation.html, aya ya 6, ushuhuda ulionukuliwa",
-      "severity": "major",
-      "source_quote": "we all take turns reading the magazine in church. A very edifying magazine.",
-      "suggested_fix": "Badilisha sentensi hizo kuwa “sote tunasoma jarida kwa zamu kanisani. Ni jarida linalojenga sana kiroho.”",
-      "translation_quote": "sote tunageuza kusoma jarida kanisani. Jarida lenye kunyoosha moyo."
-    },
-    {
-      "location": "translation.html, aya ya 7",
-      "severity": "major",
-      "source_quote": "were both first printed in 2019",
-      "suggested_fix": "Badilisha “zote zilibadilishwa kwanza mwaka 2019” kuwa “zote zilichapishwa kwa mara ya kwanza mwaka 2019”.",
-      "translation_quote": "zote zilibadilishwa kwanza mwaka 2019"
-    },
-    {
-      "location": "translation.html, aya ya 3",
-      "severity": "minor",
-      "source_quote": "in a little over 12 hours",
-      "suggested_fix": "Badilisha “ndani ya takriban saa 12” kuwa “kwa muda unaozidi kidogo saa 12”.",
-      "translation_quote": "ndani ya takriban saa 12"
-    },
-    {
-      "location": "translation.html, aya ya 3",
-      "severity": "minor",
-      "source_quote": "many states in the U.S.",
-      "suggested_fix": "Badilisha “mikoa mingi nchini Marekani” kuwa “majimbo mengi nchini Marekani”.",
-      "translation_quote": "mikoa mingi nchini Marekani"
-    },
-    {
-      "location": "translation.html, aya ya 5, nukuu ya Mhubiri 12:12",
-      "severity": "minor",
-      "source_quote": "And further, by these, my son, be admonished",
-      "suggested_fix": "Badilisha “Zaidi ya hayo, mwanangu, kaeni ukumbushwe” kuwa “Zaidi ya hayo, mwanangu, onywa na mambo haya”.",
-      "translation_quote": "Zaidi ya hayo, mwanangu, kaeni ukumbushwe"
-    },
-    {
-      "location": "translation.html, aya ya 1",
-      "severity": "minor",
-      "source_quote": "asked Conrad Grebel to baptize him",
-      "suggested_fix": "Sahihisha “amkubatishe” kuwa “ambatize”.",
-      "translation_quote": "aliomba Conrad Grebel amkubatishe"
-    },
-    {
-      "location": "translation.html, aya ya 3, 5, na 7",
-      "severity": "minor",
-      "source_quote": "each page had to be set up; when he wrote; May our churches demonstrate",
-      "suggested_fix": "Badilisha “kila ukurasa ilikuwa inatakiwa” kuwa “kila ukurasa ulipaswa”; “alipyoandika” kuwa “alipoandika”; na “Na kanisa zetu ziakisi” kuwa “Na makanisa yetu yaakisi”.",
-      "translation_quote": "kila ukurasa ilikuwa inatakiwa; alipyoandika; Na kanisa zetu ziakisi"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:42+00:00",
   "id": "b415d758fd8a951684c31475a7b2292e",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "swa",
@@ -197,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 85,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -216,7 +179,7 @@
     "total_reserved_usd": 0.696268,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "a8b13667ad0bdee6e94fb75c94d958fc5f824dbcd185202cd5cc7be6e9274a4c",
   "translation_model_actual": "gpt-6.1-sol"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:16:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html: h2 heading “Make First Things First”\",\"severity\":\"minor\",\"source_quote\":\"Make First Things First\",\"suggested_fix\":\"<h2>সবচেয়ে গুরুত্বপূর্ণ কাজগুলোকে আগে রাখুন</h2>\",\"translation_quote\":\"<h2>আগের কাজ আগে করুন</h2>\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 403,
+    "content_evidence_truncated": false,
+    "content_sha256": "21b785db83126cc58d772e38f91067bc7b3e4008a5efe2ab641a17972da7f474",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 177,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 78,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11492,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10389,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11669
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}

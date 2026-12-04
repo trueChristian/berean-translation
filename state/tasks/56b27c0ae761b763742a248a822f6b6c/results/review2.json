@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "55078d4f-9bc2-477f-a645-d823c021030c",
+    "response_id": "chatcmpl-ErMFCpzzWJvtAptRvd8p4BaUEBGVE",
+    "usage": {
+      "completion_tokens": 50,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 18,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5571,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4468,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5621
+    }
+  },
+  "received_at": "2026-12-04T12:16:30+00:00",
+  "result": {
+    "findings": [],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

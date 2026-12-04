@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
   "events": [
@@ -48,88 +47,31 @@
         },
         "total_tokens": 15207
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 62,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 30,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9431,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8328,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9493
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.html, абзац о препятствиях в отношениях с Богом",
-      "severity": "major",
-      "source_quote": "Unbelief, sin, disobedience, and unforgiveness to others",
-      "suggested_fix": "Заменить «непростительность по отношению к другим» на «нежелание прощать других».",
-      "translation_quote": "Неверие, грех, непослушание и непростительность по отношению к другим"
-    },
-    {
-      "location": "translation.html, цитата Евреям 13:5",
-      "severity": "major",
-      "source_quote": "I will never leave thee, nor forsake thee",
-      "suggested_fix": "Заменить на «Я никогда не покину тебя и не оставлю тебя».",
-      "translation_quote": "не отниму от тебя и не оставлю тебя"
-    },
-    {
-      "location": "translation.html, цитата Евреям 12:1-3, стих 1",
-      "severity": "major",
-      "source_quote": "seeing we also are compassed about with so great a cloud of witnesses, let us lay aside every weight",
-      "suggested_fix": "Заменить начало цитаты на «Итак, поскольку нас окружает столь великое облако свидетелей, сбросим с себя всякое бремя и грех, который так легко опутывает нас».",
-      "translation_quote": "имея такой обильный облако свидетелей, пополнимо от себя всякий брем и грех, который так легко опутывает нас"
-    },
-    {
-      "location": "translation.html, цитата Евреям 12:1-3, стих 2",
-      "severity": "major",
-      "source_quote": "who for the joy that was set before him endured the cross",
-      "suggested_fix": "Заменить «Который, вместо радости предстоящей, претерпел крест» на «Который ради предстоявшей Ему радости претерпел крест».",
-      "translation_quote": "Который, вместо радости предстоящей, претерпел крест"
-    },
-    {
-      "location": "translation.html, цитата Евреям 12:12-15, стих 13",
-      "severity": "major",
-      "source_quote": "And make straight paths for your feet",
-      "suggested_fix": "Заменить на «и прокладывайте прямые пути для ваших ног».",
-      "translation_quote": "и сделайте прямые стопы ваши"
-    },
-    {
-      "location": "translation.html, цитата Евреям 12:12-15, стих 15",
-      "severity": "major",
-      "source_quote": "lest any root of bitterness springing up trouble you",
-      "suggested_fix": "Заменить «чтобы никакой корень горечи, распростёртый, не омрачал вас» на «чтобы никакой корень горечи, разрастаясь, не причинял вам бед».",
-      "translation_quote": "чтобы никакой корень горечи, распростёртый, не омрачал вас"
-    },
-    {
-      "location": "translation.html, автобиографический абзац после цитаты Филиппийцам 2:4",
-      "severity": "major",
-      "source_quote": "trips to the Middle East to study the Bible in a different measure",
-      "suggested_fix": "Заменить «чтобы изучать Писание в другом измерении» на «чтобы изучать Библию с иной стороны».",
-      "translation_quote": "ездил на Ближний Восток, чтобы изучать Писание в другом измерении"
-    },
-    {
-      "location": "translation.html, первый абзац",
-      "severity": "minor",
-      "source_quote": "Have I not prayed enough, surrendered enough, been obedient enough?",
-      "suggested_fix": "Передать вопрос естественно и однозначно: «Разве я недостаточно молился, недостаточно предавал себя Богу, недостаточно был послушен?»",
-      "translation_quote": "Не молился ли я достаточно, не сдался ли я достаточно, не был ли я достаточно послушным?"
-    },
-    {
-      "location": "translation.title; translation.html, первый абзац, абзац после Псалтирь 1:3, первый раздел, раздел «Удовлетворённость», начало раздела «Товарищество», автобиографический абзац",
-      "severity": "minor",
-      "source_quote": "Pathway to a Fulfilled Heart; a fulfilled heart; Where does Fulfillment Begin?; Fulfillment starts; You can never be fulfilled; pathway to fulfillment; joy and fulfillment",
-      "suggested_fix": "Последовательно передать fulfillment как внутреннюю полноту жизни: в заглавии — «Путь к полноте жизни в сердце»; в повторяющихся сочетаниях — «сердце, ощущающее полноту жизни»; заголовок — «С чего начинается полнота жизни?»; далее — «Полнота жизни начинается», «Вы никогда не ощутите полноты жизни», «на пути к полноте жизни», «к радости и полноте жизни». Сохранить окружающие HTML-теги.",
-      "translation_quote": "Путь к исполненному сердцу; исполненное сердце; к исполненному сердцу; С чего начинается исполнение?; Исполнение начинается; быть исполнены; на пути к исполнению; к радости и исполненности"
-    },
-    {
-      "location": "translation.html, первый абзац раздела о взаимоотношениях с Богом; абзац перед молитвенными наставлениями; раздел «Цель»",
-      "severity": "minor",
-      "source_quote": "praying and walking with him; There is no area in which we choose to neglect or disobey; Have the heart of a servant",
-      "suggested_fix": "Исправить соответственно на «в молитве и жизни с Ним»; «Нет такой области жизни, в которой мы сознательно пренебрегаем Божьей волей или не повинуемся Ему»; «Имейте сердце слуги».",
-      "translation_quote": "в молитве и ходьбе с Ним; Нет области, которую мы бы намеренно пренебрегали или ослушивались; Иметь сердце слуги"
-    },
-    {
-      "location": "translation.html, наставление об изучении Слова",
-      "severity": "minor",
-      "source_quote": "Memorize it",
-      "suggested_fix": "Заменить «Зазубривайте его» на «Учите его наизусть», устранив отсутствующий в оригинале оттенок механического заучивания.",
-      "translation_quote": "Зазубривайте его"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:39+00:00",
   "id": "9a91c76d3301b79d73dff73ce6937800",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "rus",
@@ -218,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 80,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -237,7 +179,7 @@
     "total_reserved_usd": 0.786058,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "2780d41d80f578475e27d5e54969bef54c79aef92fae3008a281d5b3d0e475c3",
   "translation_model_actual": "gpt-6.1-sol"

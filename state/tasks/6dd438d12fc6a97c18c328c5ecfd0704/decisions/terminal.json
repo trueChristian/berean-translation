@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — הפסקה השנייה תחת הכותרת ״…תקשורת ברמת הלב״",
+      "severity": "minor",
+      "source_quote": "Both of these extremes create an unhealthy and unnatural parent/child relationship.",
+      "suggested_fix": "להחליף את ״שתי הקיצוניויות הללו״ ב״שתי הקיצוניות הללו״.",
+      "translation_quote": "שתי הקיצוניויות הללו יוצרות קשר לא בריא ולא טבעי בין הורה לילד."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

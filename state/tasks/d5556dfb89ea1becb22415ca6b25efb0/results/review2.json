@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "49d5b505-a835-45cc-9e6d-3676b49e9623",
+    "response_id": "chatcmpl-ErMFFWWgE8Qu0WnhL2ZIRFWTrIw3s",
+    "usage": {
+      "completion_tokens": 206,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 90,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7273,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6170,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7479
+    }
+  },
+  "received_at": "2026-12-04T12:16:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: Absatz unmittelbar nach der nummerierten Liste",
+        "severity": "minor",
+        "source_quote": "We’ll refer to them today as the six “D’s” of the curse.",
+        "suggested_fix": "Wir werden sie heute die sechs „D“ des Fluchs nennen, da ihre englischen Bezeichnungen alle mit D beginnen.",
+        "translation_quote": "Wir werden sie heute die sechs „D“ des Fluchs nennen."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

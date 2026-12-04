@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
   "events": [
@@ -48,137 +47,31 @@
         },
         "total_tokens": 12952
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 76,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 44,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7009,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5906,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7085
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, paragraph beginning כאשר רוחות",
-      "severity": "major",
-      "source_quote": "Winter settles in as a formidable authority ... As we cross the equinox ... it remains incisively correct.",
-      "suggested_fix": "Replace the affected phrases with \"החורף מתבסס כסמכות מטילת אימה\", \"כשאנו חוצים את נקודת השוויון\" and \"והוא נותר מדויק להפליא\".",
-      "translation_quote": "החורף שורר כסמכות מרשעה ... כשאנו חוצים את השוויון ... והוא נשאר חד כתער."
-    },
-    {
-      "location": "html, paragraph beginning החורף הוא עונת",
-      "severity": "major",
-      "source_quote": "drives the frost deeper ... ice on the ponds ... Chilly drafts penetrate every crack and crevice ... the menacing icy grip ... its eventual release",
-      "suggested_fix": "Use \"מחדיר את הכפור עמוק יותר\", \"הקרח שעל הבריכות\", \"משבי אוויר קרים חודרים לכל סדק וחריץ, וכופים את נוכחותם חסרת הרחמים גם על החדרים הפרטיים ביותר\" and \"אנו מעווים את פנינו תחת אחיזת הקרח המאיימת הכולאת אותנו, ומייחלים לרגע שבו תרפה מאיתנו\".",
-      "translation_quote": "מותירה את הכפור עמוק ... הקרח על שלוליות המים ... טלטולי רוח מחדרים כל סדק ומסתור ... אחיזתו הקרח המחמירה ... לשחרורו המתקרב"
-    },
-    {
-      "location": "html, paragraph beginning לאביב",
-      "severity": "major",
-      "source_quote": "soggy and uncomfortable appointments and ragged days ... burning heat and humidity ... blessed fruitfulness ... rejoicing in their sheaves",
-      "suggested_fix": "Replace the affected passages with \"גם לאביב יש לא מעט ימים רטובים, לא נעימים וסוערים\", \"בחומו הלוהט ובלחותו\", \"פוריות מבורכת\" and \"שפע הקציר משרה שמחה באלומותיו\".",
-      "translation_quote": "מפגשים רטובים ומטרידים וימים קרועים ... בחום ובחומרה ... צל של פירות ברכה ... שמחה בקשיו"
-    },
-    {
-      "location": "html, paragraph beginning אדוננו",
-      "severity": "major",
-      "source_quote": "Such fruitless and cold stony hearts ... “white unto harvest.” The icy grips of sin had hardened the hearts of humanity ... barren stalks ... empty husks. The beloved disciple",
-      "suggested_fix": "Render these sentences as \"לבבות עקרים, קרים וקשים כאבן שכאלה שכנו בשדות שתוארו כ׳לבנים לקציר׳. אחיזת הקרח של החטא הקשתה את לבבות בני האדם, ואחו הדת היה זרוע גבעולים עקרים שעליהם שאריות של קליפות ריקות. התלמיד האהוב\"; retain the surrounding paragraph and quotation structure.",
-      "translation_quote": "לבות קרים ואבניים ... כ\"לָבָן לְהַקְצִיר\". אחיזות החטא קיררו את לבות האנושות ... עמודים חרשים ... קש ריק. האח האהוב"
-    },
-    {
-      "location": "html, paragraph beginning ימי החורף שונים",
-      "severity": "major",
-      "source_quote": "we ought not to doubt His divine purposes in it ... a season of chilling despair and discomfort",
-      "suggested_fix": "Use \"ואל לנו לפקפק בתכליותיו האלוהיות בו\" and \"עונה של ייאוש מצמית ואי־נוחות\".",
-      "translation_quote": "שלא עלינו להסס לגבי מטרותיו האלוהיות בתוכו ... עונת ייאוש וקור"
-    },
-    {
-      "location": "html, paragraph beginning היעדר",
-      "severity": "minor",
-      "source_quote": "When the winter season finally claims their last breath ... the day his health is shattered ... a permanent mark in their character",
-      "suggested_fix": "Correct to \"כשעונת החורף נוטלת לבסוף את נשימתם האחרונה\", \"ביום שבריאותו מתערערת\" and \"חותם קבוע באופיים\".",
-      "translation_quote": "כשעונת החורף לבסוף לקחת את נשימתם האחרונה ... ביום שסדר הבריאות שלו נשבר ... חותם בלתי נמחק בדמותם"
-    },
-    {
-      "location": "html, paragraph beginning כך הנוצרי",
-      "severity": "major",
-      "source_quote": "beneath the mounds of sterile hopeless drifts ... the dark and cold prison cell ... paramount to our spiritual well-being",
-      "suggested_fix": "Use \"תחת תלוליות של שלג עקר וחסר תקווה\", \"תא הכלא החשוך והקר\" and \"חיוניות ביותר לשלומנו הרוחני\".",
-      "translation_quote": "מתחת לערימות של גלי ייאוש מנוקבים ... תא האכזרי והקר במאסר ... חשובות לרווחתנו הרוחנית"
-    },
-    {
-      "location": "html, paragraph beginning במאה",
-      "severity": "major",
-      "source_quote": "In the 1700s ... violins unequaled in their excellence for beautiful sound ... wood ... had been seasoned by difficult winters ... All nature strains",
-      "suggested_fix": "Replace with \"במאה ה־18\", \"כינורות שאין שני להם באיכות צלילם היפה\", \"העץ באותה תקופה התחשל בחורפים קשים\" and \"הטבע כולו נאבק תחת לחצם של חודשי החורף\".",
-      "translation_quote": "במאה ה־1700 ... כינורות שאין להם עדים ביופיים ובצלילם ... עץ התקופה הותסס ... כל הטבע נכווה"
-    },
-    {
-      "location": "html, paragraph beginning כשהרחבנו",
-      "severity": "major",
-      "source_quote": "his father had not displeased him at any time in saying, Why hast thou done so? ... This is the bane of easy living ... a blatantly cold society",
-      "suggested_fix": "Use \"אביו מעולם לא גער בו ושאל: למה עשית כך?\", \"זו הרעה שבחיים קלים\" and \"בחברה קרה במופגן, נמצאים בדרך להצלחה\". Preserve the reference to 1 Kings 1:6.",
-      "translation_quote": "ולא כעס עליו אביו בכל הימים באמרו למה עשית כך? ... זו תיגר החיים הקלים ... חברה קרה וברוטלית בדרך הם על דרך ההצלחה"
-    },
-    {
-      "location": "html, heading חברות and following paragraph",
-      "severity": "major",
-      "source_quote": "Togetherness ... The crackling stove has a mesmerizing effect upon the household members ... hearth and home ... the hearth glows and love grows.",
-      "suggested_fix": "Use the heading \"יחד\" and refer to \"קרבה כזאת\" in the following paragraph. Replace the damaged prose with \"התנור המפצפץ מהלך קסם על בני הבית, ורוב פעילויותינו בערבי החורף מתרכזות סביבו. אנו מזכירים בנשימה אחת את האח ואת הבית, ובחורף האח זוהר והאהבה צומחת\".",
-      "translation_quote": "חברות ... התנור הטרוט שלווה מחבר את בני הבית ... אח ומטבח ... ובחורף הוא זה שנוצץ ואהבה צומחת"
-    },
-    {
-      "location": "html, paragraph beginning ישנם קשרים",
-      "severity": "major",
-      "source_quote": "It takes the heavy austerity of winter to perform the genius of love in our hearts. Adversity levels the playing field, while sage and simpleton pull together in the same yoke.",
-      "suggested_fix": "Replace these sentences with \"נדרשת קשיחותו הכבדה של החורף כדי לחולל בליבנו את פלא האהבה. המצוקה משווה בין כולם, והחכם והפתי נושאים יחד באותו עול\".",
-      "translation_quote": "נזקק האופי של החורף הקשה כדי לבצע את גאונות האהבה בליבנו. הצרות מאמצות את המגרש, בעוד חכם וטיפש מוצאים ענין באותו יוּק."
-    },
-    {
-      "location": "html, same paragraph, Abraham quotation and reconciliation",
-      "severity": "major",
-      "source_quote": "“Abraham gave up the ghost, and died in a good old age” (Genesis 25:8) ... the separating curtains ... abated ... “buried him in the cave of Machpelah”.",
-      "suggested_fix": "Use \"׳אברהם נשם את נשימתו האחרונה ומת בשיבה טובה׳ (בראשית 25:8). כאן הוסרו המחיצות של הסכסוך הממושך בין יצחק לישמעאל, ושני האחים פעלו יחד ו׳קברו אותו במערת המכפלה׳\".",
-      "translation_quote": "ב\"אברהם נשם ומת במעשה זקנה טובה\" (בראשית 25:8) ... נאטמו הווילונות המפרידים ... \"לקבור אותו במערת המכפלה\""
-    },
-    {
-      "location": "html, paragraph beginning אף על פי",
-      "severity": "major",
-      "source_quote": "none of us shall ever hope for the political unrest ... before the inauguration of His death ... striving to be the greatest ... Such is the ministry of winter",
-      "suggested_fix": "Use \"אף שאיש מאיתנו לעולם לא ייחל לאי־שקט פוליטי שיביא לרדיפה ולשלילת חופש הדת מארצנו\", \"לפני תחילת אירועי מותו\", \"ושאפו להיות הגדולים ביותר\" and \"כך פועל החורף שאלוהינו העניק לנו\".",
-      "translation_quote": "אין לנו תקווה לעודד את מהומה הפוליטית ... לפני טקס מותו המקרב ... והשאיפו להיות הגדולים ... זו היא השירות של החורף"
-    },
-    {
-      "location": "html, John 10:23 and Acts 5:12 quotations",
-      "severity": "major",
-      "source_quote": "“in Solomon’s porch” (John 10:23) ... “in Solomon’s porch” (Acts 5:12)",
-      "suggested_fix": "Use \"באכסדרת שלמה\" in both quotations, preserving both references.",
-      "translation_quote": "בפתח שלמה\" (יוחנן 10:23) ... במרפסת שלמה\" (מעשי השליחים 5:12)"
-    },
-    {
-      "location": "html, paragraph beginning מסיבה כלשהי",
-      "severity": "major",
-      "source_quote": "the Good Samaritan ... so thoroughly moved ... in reclusive fashion, with bitterness and spite at the helm of their ship ... categorized as suspect, and avoided",
-      "suggested_fix": "Replace the affected clauses with \"השומרוני הטוב\", \"להתרגש עמוקות כל כך למראה האיש שבתעלה\", \"חיים בבידוד, כשהמרירות והזדון אוחזים בהגה ספינתם\" and \"כל מכר שאינו עומד אפילו במעט באמות המידה שלהם נחשב חשוד, והם נמנעים ממנו\".",
-      "translation_quote": "השומר הטוב ... כדי להילטף כל כך ... בסגפנות, עם מרירות ושנאה שמעבירים את הסיפון ... כל מכר שמפסיד מעט בבדיקתם מסווג כספקני ומנוגד"
-    },
-    {
-      "location": "html, paragraph beginning יש אחרים, opening sentences",
-      "severity": "major",
-      "source_quote": "sympathy toward those of similar plight ... the rich man who met his wintry death ... his five brethren",
-      "suggested_fix": "Use \"אהדה מיוחדת כלפי מי שנתונים במצוקה דומה\" and \"אפילו האיש העשיר, שפגש את מותו החורפי וכעת היה בגיהינום הנצחי, התעורר לרחמים על חמשת אחיו, שהיו בדרכם לאותו יעד נורא\".",
-      "translation_quote": "סימפטיה מוטה כלפי לוים במצב דומה ... האיש העשיר שגמל במותו בחורפו ונמצא עתה בגיהנום ... לחמיו החמישה"
-    },
-    {
-      "location": "html, same paragraph, closing questions",
-      "severity": "major",
-      "source_quote": "stir to charity ... such discomforts as spiritual winter ... the same stern, icy glare that has smitten us in the face ... the wayward soul ... his folly-filled life",
-      "suggested_fix": "Render the questions as \"על אחת כמה וכמה, האם לא ראוי שליבנו האדיש יתעורר לאהבה ולחסד כשאנו חווים קשיים כגון חורף רוחני? האם נוכל לקבל את פני הזולת באותו מבט נוקשה וקפוא שהוטח בפנינו בעבר? האם אין בנו אוצר של רחמים להעניק לנפש התועה, הקוצרת את המציאות הקרה של חייה מלאי האיוולת, שאותה זרעה בצעירותה?\"",
-      "translation_quote": "לזוז לצדקה ... אי־נוחות רוחנית כחרף החורף ... לברך את עמיתנו באדם במבט קר וקפאון של הימים שעברו ... לנפש המסטלטת ... חייה התמימים"
-    },
-    {
-      "location": "html, final paragraph",
-      "severity": "major",
-      "source_quote": "the spiritual environment ... allow it to have its perfecting work in our hearts",
-      "suggested_fix": "Use \"הסביבה הרוחנית\" and \"ונאפשר לו לפעול בליבנו ולהביא אותנו לידי שלמות\".",
-      "translation_quote": "מצב הרוח הרוחני ... ונאפשר לו לעשות את מלאכת ההשכלה בליבנו"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:35+00:00",
   "id": "748fc65c75e39f738e0342562183269d",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "heb",
@@ -267,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 48,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -286,7 +179,7 @@
     "total_reserved_usd": 0.744996,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "43083ba7fbaa256f5105f34da9e51d125c38a107a8d91b3864609877708b8ea8",
   "translation_model_actual": "gpt-6.1-sol"

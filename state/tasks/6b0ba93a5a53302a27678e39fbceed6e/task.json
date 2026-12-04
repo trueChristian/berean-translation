@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:48+00:00",
   "events": [
@@ -48,25 +47,39 @@
         },
         "total_tokens": 8306
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 223,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 79,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5613,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4510,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5836
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "translation.html, avsnittet som begynner «Her må vi få fram et balanserende perspektiv»",
-      "severity": "major",
-      "source_quote": "appeal to God or our authorities to consider changing our current painful situation",
-      "suggested_fix": "Erstatt «ber Gud eller myndighetene våre om» med «ber Gud eller dem som har myndighet over oss, om».",
-      "translation_quote": "ber Gud eller myndighetene våre om å vurdere å endre den smertefulle situasjonen vi står i"
-    },
-    {
-      "location": "translation.html, avsnittet som begynner «På det første punktet»",
+      "location": "translation.html, avsnittet som begynner «Gud gir oss aldri nåde»",
       "severity": "minor",
-      "source_quote": "Many of us claim (give lip service) to trust and believe God in all things",
-      "suggested_fix": "Erstatt «hevder (betaler leppeservice)» med «hevder (med tomme ord)». «Betaler leppeservice» er en unaturlig direkteoversettelse av det engelske uttrykket.",
-      "translation_quote": "Mange av oss hevder (betaler leppeservice) at vi stoler på og tror på Gud i alle ting"
+      "source_quote": "each circumstance that God decides is our lot in life",
+      "suggested_fix": "Endre «vår lodd i livet» til «vårt lodd i livet».",
+      "translation_quote": "hver situasjon som Gud bestemmer skal bli vår lodd i livet"
     }
   ],
+  "finished_at": "2026-12-04T12:16:33+00:00",
   "id": "6b0ba93a5a53302a27678e39fbceed6e",
   "issue_id": "749fd67f-e1cb-556f-b9a4-ab27a8dd2b36",
   "language": "nob",
@@ -155,7 +168,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -174,7 +187,7 @@
     "total_reserved_usd": 0.719651,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "00226b6ad0dbffb95f49d8e5a79252bf97df9b92ec335b9934f6f045a6712540",
   "translation_model_actual": "gpt-6.1-sol"

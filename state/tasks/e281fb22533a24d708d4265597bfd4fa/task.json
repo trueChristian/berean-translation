@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:54+00:00",
   "events": [
@@ -48,60 +47,31 @@
         },
         "total_tokens": 3616
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 62,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 30,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2097,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 994,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2159
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, div.poem, stroferna 2 och 5, rad 1 respektive 3",
-      "severity": "major",
-      "source_quote": "Divine Redeemer, Thee I bless; / Divine Redeemer, graciously",
-      "suggested_fix": "Byt ”Gode Frälsare” mot ”Gudomlige Frälsare” på båda ställena för att bevara det uttryckliga påståendet om Frälsarens gudomlighet.",
-      "translation_quote": "Gode Frälsare, Dig jag prisar; / Gode Frälsare, nådigt gör"
-    },
-    {
-      "location": "html, div.poem, strof 1, rad 3–4",
-      "severity": "major",
-      "source_quote": "What joy the happy earth to greet / In new, bright raiment clad!",
-      "suggested_fix": "Ändra raderna till ”Vilken glädje att hälsa den glada jorden / Klädd i ny och ljus dräkt!” så att glädjen gäller att hälsa jorden, inte något jorden själv känner.",
-      "translation_quote": "Vad glädje jorden känner nu / I sin nya, ljusa dräkt!"
-    },
-    {
-      "location": "html, div.poem, strof 3, rad 4",
-      "severity": "major",
-      "source_quote": "These new births more divine:",
-      "suggested_fix": "Ändra till ”Dessa nya födelser, mer gudomliga:” för att bevara hänvisningen till födelser eller andlig pånyttfödelse, inte till nyfödda varelser.",
-      "translation_quote": "De nyfödda mer gudomliga:"
-    },
-    {
-      "location": "html, div.poem, strof 4, rad 2",
-      "severity": "minor",
-      "source_quote": "This bloom of love so fair,",
-      "suggested_fix": "Ändra till ”Denna kärlekens blomning, så skön,”.",
-      "translation_quote": "Den bloom av kärlek, så skön,"
-    },
-    {
-      "location": "html, div.poem, strof 1 rad 2; strof 3 rad 1–2; strof 4 rad 1; strof 6 rad 3–4",
-      "severity": "minor",
-      "source_quote": "The newborn life, how glad! / But O these wonders of Thy grace, / These nobler works of Thine, / This new-born glow of faith so strong, / And grant the glad new song to ring / Through the new earth and Heaven.",
-      "suggested_fix": "Rätta böjning och syntax: ”Det nyfödda livet, så glatt!”, ”Men ack, dessa under av Din nåd, / Dessa Dina ädlare verk,”, ”Den nyfödda glöden av tro, så stark,” och ”Och låt den glada nya sången klinga / Genom den nya jorden och himlen.” Bevara befintliga radbrytningstaggar.",
-      "translation_quote": "Nyfödd liv, så glad! / Men ack, de under av Din nåd, / De högre verk av Dig, / Det nyfödda glödet av tro, så starkt, / Och giv att glada nya sången klinga / Genom den nya jord och Himlen."
-    },
-    {
-      "location": "html, div.poem, strof 5, rad 4",
-      "severity": "minor",
-      "source_quote": "Renew this heart of mine.",
-      "suggested_fix": "Ändra ”Detta hjärta nytt och rent.” till ”Mitt hjärta nytt.” så att ägandeförhållandet bevaras och tillägget om renhet tas bort.",
-      "translation_quote": "Detta hjärta nytt och rent."
-    },
-    {
-      "location": "html, div.poem, strof 6, rad 1",
-      "severity": "minor",
-      "source_quote": "Still, let new life and strength upspring,",
-      "suggested_fix": "Ändra till ”Låt ännu nytt liv och ny styrka spira,” för att återge fortsatt förnyelse snarare än ”allt” nytt liv.",
-      "translation_quote": "Låt allt nytt liv och styrka spira,"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:47+00:00",
   "id": "e281fb22533a24d708d4265597bfd4fa",
   "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
   "language": "swe",
@@ -190,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 83,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -209,7 +179,7 @@
     "total_reserved_usd": 0.676679,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "15ac9c1b97edbe073ae811f5fd305d02a68542aeb9f44f03ca5e9732f904625a",
   "translation_model_actual": "gpt-6.1-sol"

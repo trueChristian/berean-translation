@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
   "events": [
@@ -48,123 +47,31 @@
         },
         "total_tokens": 16539
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 73,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 41,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9983,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8880,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10056
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html: opening paragraph",
-      "severity": "major",
-      "source_quote": "Have I not prayed enough, surrendered enough, been obedient enough?",
-      "suggested_fix": "Replace the question with: «کیا میں نے کافی دعا نہیں کی، خود کو کافی حد تک خدا کے سپرد نہیں کیا، یا کافی فرمانبرداری نہیں کی؟»",
-      "translation_quote": "کیا میں نے کافی دعائیں نہیں کیں، یا کافی سرنڈر نہیں کیا، یا کافی نافرمانی نہیں کی؟"
-    },
-    {
-      "location": "html: paragraph beginning خدا نے ہم میں",
-      "severity": "major",
-      "source_quote": "He longs for you to seek after his will and plan.",
-      "suggested_fix": "Replace this sentence with: «وہ چاہتا ہے کہ تم اُس کی مرضی اور منصوبے کے طالب رہو۔»",
-      "translation_quote": "وہ تمہارے دل میں اپنی مرضی اور منصوبہ تلاش کرنے کی خواہش رکھتا ہے۔"
-    },
-    {
-      "location": "html: paragraph beginning تمہیں کبھی",
-      "severity": "major",
-      "source_quote": "confessing with your mouth the Lord Jesus",
-      "suggested_fix": "Replace «منہ سے یسوع کو اقرار کرنا» with «اپنے منہ سے یسوع کے خداوند ہونے کا اقرار کرنا».",
-      "translation_quote": "منہ سے یسوع کو اقرار کرنا"
-    },
-    {
-      "location": "html: repentance paragraph",
-      "severity": "major",
-      "source_quote": "Repentance is turning away from our own selfish will and our sinful ways",
-      "suggested_fix": "Replace the clause with: «توبہ اپنی خود غرضانہ مرضی اور اپنے گناہ آلود طریقوں سے منہ موڑنا ہے» and connect it to the following obedience clause.",
-      "translation_quote": "توبہ اپنی خود غرضانہ مرضی اور اپنے گناہ آلود طریقوں سے رجوع کرنا"
-    },
-    {
-      "location": "html: Romans 8:1 quotation",
-      "severity": "major",
-      "source_quote": "who walk not after the flesh, but after the Spirit",
-      "suggested_fix": "Replace the clause with: «جو جسمانی خواہشات کے مطابق نہیں بلکہ روح کے مطابق چلتے ہیں».",
-      "translation_quote": "جو گوشت کے بعد نہ چلتے بلکہ روح کے بعد چلتے ہیں"
-    },
-    {
-      "location": "html: prayer paragraph",
-      "severity": "major",
-      "source_quote": "Pray for people who have lost loved ones",
-      "suggested_fix": "Replace «اُن لوگوں کے لیے دعا کرو جنہوں نے اپنی جانیں کھو دی ہیں» with «اُن لوگوں کے لیے دعا کرو جنہوں نے اپنے پیاروں کو کھو دیا ہے».",
-      "translation_quote": "اُن لوگوں کے لیے دعا کرو جنہوں نے اپنی جانیں کھو دی ہیں"
-    },
-    {
-      "location": "html: Romans 15:9 quotation",
-      "severity": "major",
-      "source_quote": "And that the Gentiles might glorify God for his mercy ... Rejoice, ye Gentiles, with his people ... Praise the Lord, all ye Gentiles",
-      "suggested_fix": "Replace the affected clauses with «اور تاکہ غیر قومیں اُس کے رحم کے سبب خدا کی تمجید کریں»، «اے غیر قومو، اُس کی اُمت کے ساتھ خوشی مناؤ»، and «اے سب غیر قومو، خداوند کی حمد کرو» respectively, preserving the existing verse numbers and reference.",
-      "translation_quote": "اور کہہ کہ جنتیوں نے خدا کا شکر اس کی رحمت کے سبب کیا ہو ... قومیں اپنے لوگوں کے ساتھ خوش ہوں ... اے ساری قومو! خداوند کی دعا کرو"
-    },
-    {
-      "location": "html: first paragraph under اطمینانِ قلب",
-      "severity": "major",
-      "source_quote": "You can never be fulfilled if you aren’t content in knowing that you are in the will of God.",
-      "suggested_fix": "Replace the sentence with: «اگر تم اس بات پر قناعت نہیں کرتے کہ تم خدا کی مرضی کے مطابق چل رہے ہو، تو تم کبھی قلبی تکمیل نہیں پا سکتے۔»",
-      "translation_quote": "اگر تم یہ نہیں جانتے کہ تم خدا کی مرضی میں ہو تو تم کبھی مطمئن نہیں ہو سکتے۔"
-    },
-    {
-      "location": "html: Hebrews 13:5 quotation",
-      "severity": "major",
-      "source_quote": "Let your conversation be without covetousness",
-      "suggested_fix": "Replace «تمہاری گفتگو لالچ سے پاک ہو» with «تمہارا طرزِ زندگی لالچ سے پاک ہو». Here “conversation” means conduct, not speech.",
-      "translation_quote": "تمہاری گفتگو لالچ سے پاک ہو"
-    },
-    {
-      "location": "html: paragraph beginning خدا نے ہمیں خواہشات",
-      "severity": "major",
-      "source_quote": "Seek to move forward, but never force your own will.",
-      "suggested_fix": "Replace «مگر کبھی اپنی مرضی زبردستی تھوپو» with «مگر کبھی اپنی مرضی زبردستی نہ تھوپو».",
-      "translation_quote": "آگے بڑھنے کی کوشش کرو، مگر کبھی اپنی مرضی زبردستی تھوپو۔"
-    },
-    {
-      "location": "html: first paragraph under شناخت",
-      "severity": "major",
-      "source_quote": "You might see others as becoming something that you desire to be but are not.",
-      "suggested_fix": "Replace «مگر ہو نہیں سکتے» with «مگر ابھی نہیں ہو».",
-      "translation_quote": "جو تم بننا چاہتے ہو مگر ہو نہیں سکتے۔"
-    },
-    {
-      "location": "html: paragraphs beginning ہمیں ایک تسلیم and خدا نے ہمیں خواہشات",
-      "severity": "minor",
-      "source_quote": "a surrendered heart; if our heart is surrendered",
-      "suggested_fix": "Replace «ایک تسلیم شدہ دل» with «خدا کے سپرد کیا ہوا دل» and «اگر ہمارا دل تسلیم شدہ ہے» with «اگر ہمارا دل خدا کے سپرد ہے». “تسلیم شدہ” means acknowledged or accepted rather than surrendered.",
-      "translation_quote": "ایک تسلیم شدہ دل؛ اگر ہمارا دل تسلیم شدہ ہے"
-    },
-    {
-      "location": "html: first image alt",
-      "severity": "minor",
-      "source_quote": "A woman in a red dress walking away along a snowy wooded path",
-      "suggested_fix": "Set the alt text to «سرخ لباس میں ایک عورت برف پوش درختوں والے راستے پر دور جاتی ہوئی».",
-      "translation_quote": "سرخ لباس میں ایک عورت برف سے ڈھکے جنگلی راستے پر پیچھے کی طرف چلتی ہوئی"
-    },
-    {
-      "location": "html: paragraph beginning تمہیں کبھی",
-      "severity": "minor",
-      "source_quote": "Unbelief ... and unforgiveness to others",
-      "suggested_fix": "Replace «بےایمانی» with «ایمان نہ رکھنا» and «دوسروں کے لیے بےبخشی (unforgiveness)» with «دوسروں کو معاف نہ کرنا».",
-      "translation_quote": "بےایمانی ... اور دوسروں کے لیے بےبخشی (unforgiveness)"
-    },
-    {
-      "location": "html: Philippians quotation",
-      "severity": "minor",
-      "source_quote": "Let this mind be in you, which was also in Christ Jesus",
-      "suggested_fix": "Replace «یہ نفس تمہارے اندر ہو جو بھی مسیح یسوع میں بھی تھا» with «تمہارا وہی مزاج ہو جو مسیح یسوع کا بھی تھا».",
-      "translation_quote": "یہ نفس تمہارے اندر ہو جو بھی مسیح یسوع میں بھی تھا"
-    },
-    {
-      "location": "html: final Hebrews 12:28 quotation",
-      "severity": "minor",
-      "source_quote": "let us have grace, whereby we may serve God acceptably with reverence and godly fear",
-      "suggested_fix": "Replace the clause with «آؤ ہم فضل حاصل کریں تاکہ اُس کے وسیلے سے احترام اور خدا کے خوف کے ساتھ ایسی خدمت کریں جو خدا کو قبول ہو».",
-      "translation_quote": "تو ہمیں وہ فضل ہو جس کے توسط سے ہم خدائے قابلِ قبول طریقے سے خوف اور احترام کے ساتھ خدمت کریں"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:27+00:00",
   "id": "3f4d4e057e8af521618aa40bb2f5a842",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "urd",
@@ -253,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 70,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -272,7 +179,7 @@
     "total_reserved_usd": 0.787171,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "2780d41d80f578475e27d5e54969bef54c79aef92fae3008a281d5b3d0e475c3",
   "translation_model_actual": "gpt-6.1-sol"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html: Absatz unmittelbar nach der nummerierten Liste",
+      "severity": "minor",
+      "source_quote": "We’ll refer to them today as the six “D’s” of the curse.",
+      "suggested_fix": "Wir werden sie heute die sechs „D“ des Fluchs nennen, da ihre englischen Bezeichnungen alle mit D beginnen.",
+      "translation_quote": "Wir werden sie heute die sechs „D“ des Fluchs nennen."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

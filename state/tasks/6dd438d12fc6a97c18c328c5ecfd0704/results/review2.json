@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "6e42db24-f579-4a9b-acdc-d35b51696033",
+    "response_id": "chatcmpl-ErMF49hgRnqOpxU7jB6gkP0VtXHVQ",
+    "usage": {
+      "completion_tokens": 225,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 88,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9518,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8415,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9743
+    }
+  },
+  "received_at": "2026-12-04T12:16:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html — הפסקה השנייה תחת הכותרת ״…תקשורת ברמת הלב״",
+        "severity": "minor",
+        "source_quote": "Both of these extremes create an unhealthy and unnatural parent/child relationship.",
+        "suggested_fix": "להחליף את ״שתי הקיצוניויות הללו״ ב״שתי הקיצוניות הללו״.",
+        "translation_quote": "שתי הקיצוניויות הללו יוצרות קשר לא בריא ולא טבעי בין הורה לילד."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

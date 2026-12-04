@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
   "events": [
@@ -48,32 +47,31 @@
         },
         "total_tokens": 11913
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 63,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 31,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7847,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6744,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7910
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.html, הפסקה הפותחת „ג׳ון ס׳ ומריה”",
-      "severity": "major",
-      "source_quote": "John S. and Maria (Horning) Kurtz were my great, great grandparents.",
-      "suggested_fix": "החליפו את „היו סבי־רבי” ב„היו סבא וסבתא של סבי או סבתי”.",
-      "translation_quote": "ג׳ון ס׳ ומריה (הורנינג) קורץ היו סבי־רבי."
-    },
-    {
-      "location": "translation.html, הפסקה הפותחת „כפי שאמרתי קודם”",
-      "severity": "minor",
-      "source_quote": "Let’s not lose sight of our future home in heaven",
-      "suggested_fix": "החליפו ב„הבה לא נאבד מעינינו את ביתנו העתידי שבשמים”.",
-      "translation_quote": "הבה לא נאבד את עינינו מביתנו העתידי שבשמים"
-    },
-    {
-      "location": "translation.html, הפסקה הפותחת „עבור רבים”",
-      "severity": "minor",
-      "source_quote": "‘Six feet’ has become a well-recognized unit of measurement.",
-      "suggested_fix": "תקנו ל„״שש רגל״ הפכה ליחידת מידה מוכרת היטב.”",
-      "translation_quote": "״שישה רגל״ הפכה ליחידת מידה מוכרת היטב."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:34+00:00",
   "id": "734d24365f1a8fc1ae9e562119477e54",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "heb",
@@ -162,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -181,7 +179,7 @@
     "total_reserved_usd": 0.759992,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "494851d24964865b032530a53a090c443379996d0d46c6ed8f6592714ea3a923",
   "translation_model_actual": "gpt-6.1-sol"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "047e6c79-9c75-48cd-a117-4d97d554c9da",
+    "response_id": "chatcmpl-ErMFCWVOo21hNDZZCwjSHgkSjsK8a",
+    "usage": {
+      "completion_tokens": 255,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 117,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11985,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10882,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12240
+    }
+  },
+  "received_at": "2026-12-04T12:16:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html — 사랑의 위대함, 사랑의 근원을 설명하는 강조 문장",
+        "severity": "minor",
+        "source_quote": "Love can only be received from the Great Eternal Giver",
+        "suggested_fix": "“위대하고 영원하신 주시는 분에게서만”을 “위대하고 영원하신 베풂의 주체에게서만”으로 수정하십시오.",
+        "translation_quote": "사랑은 위대하고 영원하신 주시는 분에게서만 받을 수 있으며"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

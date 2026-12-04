@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:16:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html — section.references, aria-label\",\"severity\":\"minor\",\"source_quote\":\"aria-label=\\\"Reference\\\"\",\"suggested_fix\":\"Αλλάξτε μόνο την τιμή του γνωρίσματος σε aria-label=\\\"Παραπομπή\\\".\",\"translation_quote\":\"aria-label=\\\"Reference\\\"\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 367,
+    "content_evidence_truncated": false,
+    "content_sha256": "91a1b7b3e0a59cd6d572bf063f343e057bb93969fe9a7d28f857a412edf296c7",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 181,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 87,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10644,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9541,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10825
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}

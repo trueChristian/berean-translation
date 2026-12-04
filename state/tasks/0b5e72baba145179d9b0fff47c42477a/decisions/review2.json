@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, তৃতীয় অনুচ্ছেদ, চাষাবাদের আয়ের নিশ্চয়তা-সংক্রান্ত বন্ধনীর বাক্য",
+      "severity": "minor",
+      "source_quote": "which didn’t guarantee any income each week, let alone each year",
+      "suggested_fix": "“যেখানে প্রতি বছর তো দূরের কথা, প্রতি সপ্তাহেও কোনো আয়ের নিশ্চয়তা ছিল না” বদলে লিখুন “যেখানে প্রতি সপ্তাহে কোনো আয়ের নিশ্চয়তা ছিল না, প্রতি বছরের নিশ্চয়তা তো দূরের কথা”।",
+      "translation_quote": "যেখানে প্রতি বছর তো দূরের কথা, প্রতি সপ্তাহেও কোনো আয়ের নিশ্চয়তা ছিল না"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

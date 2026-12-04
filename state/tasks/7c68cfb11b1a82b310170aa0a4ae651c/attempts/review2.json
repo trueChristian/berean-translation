@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:16:36+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html، پیراگراف 8، آخری جملہ\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"The sorrow and suffering some endure has indeed made them strong in the Lord and in the power of His might.\",\n      \"suggested_fix\": \"Replace the sentence with: بعض لوگ جو رنج و الم اور مصائب برداشت کرتے ہیں، اُنہی رنج و الم اور مصائب نے واقعی اُنہیں خداوند میں اور اُس کی قوت کے زور میں مضبوط بنایا ہے۔\",\n      \"translation_quote\": \"بعض لوگ جو رنج و الم اور مصائب برداشت کرتے ہیں، اُنہوں نے واقعی اُنہیں خداوند میں اور اُس کی قوت کے زور میں مضبوط بنایا ہے۔\"\n    },\n    {\n      \"location\": \"translation.html، آخری پیراگراف، تیسرا جملہ\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"It came through Him that is able to deliver us who, through fear of death, were subject to bondage.\",\n      \"suggested_fix\": \"Replace the sentence with: یہ اُس کے وسیلے سے آئی جو ہمیں رہائی دینے پر قادر ہے، جو موت کے خوف سے غلامی میں جکڑے ہوئے تھے۔\",\n      \"translation_quote\": \"یہ اُس کے وسیلے سے آئی جو ہم اُن لوگوں کو رہائی دینے پر قادر ہے جو موت کے خوف سے غلامی میں جکڑے ہوئے تھے۔\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 97\n}",
+    "content_bytes": 1583,
+    "content_evidence_truncated": false,
+    "content_sha256": "b6f84d1d95b22e2da4025c504c325e9890e732e82c68811e9b9600d56b23983c",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 381,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 38,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6052,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4949,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6433
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}

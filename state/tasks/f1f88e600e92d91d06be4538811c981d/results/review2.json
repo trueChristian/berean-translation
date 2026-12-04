@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "4aa650b8-d1eb-4e1c-b308-44b277843faa",
+    "response_id": "chatcmpl-ErMFBEILc4ycckeXsHVZDlBaS6R8T",
+    "usage": {
+      "completion_tokens": 203,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 43,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8463,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7360,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8666
+    }
+  },
+  "received_at": "2026-12-04T12:16:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: Aya ya kwanza chini ya “Kujikana nafsi” na aya inayotangulia kichwa “Kujiweka chini”",
+        "severity": "minor",
+        "source_quote": "“Jesus instructs us to deny ourselves”; “We must deny ourselves”",
+        "suggested_fix": "Unganisha neno lililotenganishwa kimakosa katika sehemu zote mbili: “Yesu anatuagiza tujikane nafsi” na “Lazima tujikane nafsi”.",
+        "translation_quote": "“Yesu anatuagiza tuj ikane nafsi”; “Lazima tuj ikane nafsi”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:56+00:00",
   "events": [
@@ -48,32 +47,31 @@
         },
         "total_tokens": 11251
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 98,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 66,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7529,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6426,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7627
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.html, Schriftzitat unter „Das Zeichen des Tieres“ (Offenbarung 13,16-18)",
-      "severity": "major",
-      "source_quote": "save he that had the mark, or the name of the beast, or the number of his name",
-      "suggested_fix": "Ersetze „wenn er nicht das Zeichen hat, nämlich den Namen des Tieres oder die Zahl seines Namens“ durch „wenn er nicht das Zeichen oder den Namen des Tieres oder die Zahl seines Namens hat“.",
-      "translation_quote": "wenn er nicht das Zeichen hat, nämlich den Namen des Tieres oder die Zahl seines Namens"
-    },
-    {
-      "location": "translation.html, letzter Absatz unter „Die unmittelbar drohenden Gefahren der Täuschung“",
-      "severity": "minor",
-      "source_quote": "and this one needs some thorough exposure to deliver us from its snares",
-      "suggested_fix": "Ersetze „und dieser müssen wir uns gründlich widmen“ durch „und diese List muss gründlich aufgedeckt werden“.",
-      "translation_quote": "und dieser müssen wir uns gründlich widmen, damit wir von ihren Fallstricken befreit werden"
-    },
-    {
-      "location": "translation.html, Absatz über Alternativmedizin und Hausmittel",
-      "severity": "minor",
-      "source_quote": "even among the plain people",
-      "suggested_fix": "Ersetze „selbst unter den schlichten Leuten“ durch „selbst unter Angehörigen der schlicht lebenden täuferischen Gemeinschaften“.",
-      "translation_quote": "selbst unter den schlichten Leuten"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:23+00:00",
   "id": "1949546ccf6c7dc9c85a8fa70f4bcc0c",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "deu",
@@ -162,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -181,7 +179,7 @@
     "total_reserved_usd": 0.749041,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "c7425675b0884240983d8d4f36cc9eaf5860a12e57f59db43d0dacdcaebe92cb",
   "translation_model_actual": "gpt-6.1-sol"

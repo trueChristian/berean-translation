@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:16:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, paragraph beginning ״כאשר בחרנו לסבול״\",\"severity\":\"minor\",\"source_quote\":\"we appreciate when a brother or sister speaks into our lives\",\"suggested_fix\":\"החליפו את ״מדברים אל תוך חיינו״ ב״משמיעים לנו עצה או תוכחה בנוגע לחיינו״.\",\"translation_quote\":\"אנו מעריכים זאת כשאח או אחות מדברים אל תוך חיינו\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 511,
+    "content_evidence_truncated": false,
+    "content_sha256": "92e9509ecf8f37b10b8a5d42a05b88770a78d6002fff7d9250692d72f66905c9",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 168,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 41,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8265,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7162,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8433
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}

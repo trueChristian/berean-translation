@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html, Abschnitt „Glauben Sie nicht an Mythen“, Absatz beginnend mit „Wenn ich diese Aufgabe“",
+      "severity": "minor",
+      "source_quote": "“If I just get this job done today, tomorrow will be easier.”",
+      "suggested_fix": "„Wenn ich diese Aufgabe heute erledige, wird es morgen einfacher.“",
+      "translation_quote": "„Wenn ich diese Aufgabe heute erledige, wird morgen einfacher.“"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

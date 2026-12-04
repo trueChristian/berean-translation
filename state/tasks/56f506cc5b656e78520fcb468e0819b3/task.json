@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
   "events": [
@@ -48,18 +47,31 @@
         },
         "total_tokens": 4245
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 83,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 51,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3067,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1964,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3150
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.html, 열 번째 p.poem",
-      "severity": "major",
-      "source_quote": "While we thank God for freedom here,\nThey praise their Lord on high.",
-      "suggested_fix": "첫 두 행을 “우리가 이곳의 자유를 하나님께 감사하는 동안,<br>\n    그들은 하늘에 계신 주님을 찬양하네.”로 수정하여 감사와 찬양의 주체를 구별하십시오.",
-      "translation_quote": "이곳에서 누리는 자유를 하나님께 감사하면서,<br>\n    그들은 높으신 주님을 찬양하네."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:30+00:00",
   "id": "56f506cc5b656e78520fcb468e0819b3",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "kor",
@@ -148,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -167,7 +179,7 @@
     "total_reserved_usd": 0.68784,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "a0224141a83bd1fc3541d51be937f42cc2ca1dba143c0bf06d13684203c9148e",
   "translation_model_actual": "gpt-6.1-sol"

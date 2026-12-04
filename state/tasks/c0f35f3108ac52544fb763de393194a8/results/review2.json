@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "9e50ad6d-9363-401d-ae8f-43a607ba326d",
+    "response_id": "chatcmpl-ErMFNdnAoKa7nB5GVePjb0n1NG0Sw",
+    "usage": {
+      "completion_tokens": 459,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 74,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5147,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4044,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5606
+    }
+  },
+  "received_at": "2026-12-04T12:16:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html 마지막 본문 단락, 히브리서 4:12 인용을 포함한 문장",
+        "severity": "minor",
+        "source_quote": "He cannot wield the Sword (Word) of the Lord effectively …to the dividing asunder of soul and spirit… –Hebrews 4:12, unless it happens within his own heart first.",
+        "suggested_fix": "해당 문장을 다음과 같이 수정하십시오: 먼저 자기 마음 안에서 그런 일이 일어나지 않는 한, 그는 <em>…혼과 영을 갈라내기까지… –히브리서 4:12,</em> 주님의 검(말씀)을 효과적으로 휘두를 수 없습니다.",
+        "translation_quote": "먼저 자기 마음 안에서 그런 일이 일어나지 않는 한, 그는 주님의 검(말씀)을 효과적으로 휘둘러 <em>…혼과 영을 갈라내기까지… –히브리서 4:12,</em> 할 수 없습니다."
+      },
+      {
+        "location": "translation.html 고린도전서 14:24-25 인용",
+        "severity": "minor",
+        "source_quote": "he is convinced of all, he is judged of all",
+        "suggested_fix": "“그는 모든 사람에게 죄를 깨닫고”를 “그는 모든 사람을 통해 자신의 죄를 깨닫고”로 수정하십시오.",
+        "translation_quote": "그는 모든 사람에게 죄를 깨닫고 모든 사람에게 판단을 받습니다."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:54+00:00",
   "events": [
@@ -48,39 +47,31 @@
         },
         "total_tokens": 14906
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 109,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 77,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9631,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8528,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9740
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html: 1 तीमुथियुस 4:1-2 का उद्धरण",
-      "severity": "major",
-      "source_quote": "Speaking lies in hypocrisy; having their conscience seared with a hot iron;",
-      "suggested_fix": "“और कपट में झूठ बोलेंगे;” लिखें और इसके बाद का <strong> अंश तथा संदर्भ यथावत रखें।",
-      "translation_quote": "और कपट में झूठ बोलनेवालों के समान होंगे;"
-    },
-    {
-      "location": "html: 2 शमूएल 12:4-7 में दाऊद का कथन",
-      "severity": "major",
-      "source_quote": "the man that hath done this thing shall surely die",
-      "suggested_fix": "“जिस मनुष्य ने यह काम किया है वह निश्चय ही मरेगा” लिखें।",
-      "translation_quote": "जिस मनुष्य ने यह काम किया है वह मरने के योग्य है"
-    },
-    {
-      "location": "html: पिल्ले के मिलने वाला अनुच्छेद",
-      "severity": "minor",
-      "source_quote": "a puppy came running from a small house",
-      "suggested_fix": "“एक छोटे-से घर से एक पिल्ला दौड़ता हुआ आया” लिखें; स्रोत घर को झोंपड़ी नहीं बताता।",
-      "translation_quote": "एक छोटी-सी झोंपड़ी से एक पिल्ला दौड़ता हुआ आया"
-    },
-    {
-      "location": "html: नातान की कहानी में निर्धन की मेमनी का वर्णन और अगला उद्धरण",
-      "severity": "minor",
-      "source_quote": "one little ewe lamb ... took the poor man’s lamb",
-      "suggested_fix": "“एक छोटी-सी मादा मेमना थी” को “एक छोटी-सी मेमनी थी” और “उस निर्धन की मेमना लेकर” को “उस निर्धन की मेमनी लेकर” करें।",
-      "translation_quote": "एक छोटी-सी मादा मेमना थी ... उस निर्धन की मेमना लेकर"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:27+00:00",
   "id": "3bb7b52729ce99c0beadb3e1758f603b",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "hin",
@@ -169,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -188,7 +179,7 @@
     "total_reserved_usd": 0.814563,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1f3959d5b4e13c2f2c935c9f23f49c284096ffb39a87c8d734a8f8b95145438c",
   "translation_model_actual": "gpt-6.1-sol"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:16:40+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, nukuu ya Waebrania 12:12-15\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"lest any root of bitterness springing up trouble you, and thereby many be defiled\",\n      \"suggested_fix\": \"Badilisha “na kwa huo wengi wakatiwa unajisi” kuwa “na kwa huo wengi watiwe unajisi”.\",\n      \"translation_quote\": \"mzizi wowote wa uchungu usije ukachipuka na kuwasumbua, na kwa huo wengi wakatiwa unajisi\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 98\n}",
+    "content_bytes": 537,
+    "content_evidence_truncated": false,
+    "content_sha256": "8f5004f6fe88b05474672410da75caa5586c5139bdd7f7259f08ed393a9940df",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 281,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 110,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9514,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8411,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9795
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}

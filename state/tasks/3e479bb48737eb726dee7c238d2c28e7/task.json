@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:51+00:00",
   "events": [
@@ -48,60 +47,31 @@
         },
         "total_tokens": 8808
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 63,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 31,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5706,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4603,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5769
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html: blockquote.lyrics，第2节",
-      "severity": "major",
-      "source_quote": "My rest a stone;",
-      "suggested_fix": "将“我的安息如石；”改为“我以石头为枕；”，保留原有换行标签。",
-      "translation_quote": "我的安息如石；"
-    },
-    {
-      "location": "html: blockquote.lyrics，第4节前两行",
-      "severity": "major",
-      "source_quote": "Then, with my waking thoughts / Bright with Thy praise,",
-      "suggested_fix": "将这两行改为“那时，我醒来的思绪<br>\n    因赞美你而明亮，”，保留两行结构。",
-      "translation_quote": "然后，借着我醒来的思念<br>\n    以你颂赞光明，"
-    },
-    {
-      "location": "html: 约翰斯敦洪水段",
-      "severity": "major",
-      "source_quote": "an unfortunate railroad train rushed into the swirling flood waters. A young woman, prepared to be a missionary, and on her way to the far east, became one of those trapped in a railroad car which was turned up on end.",
-      "suggested_fix": "将相应部分改为“一列不幸的火车冲入了汹涌打旋的洪水中。一位已预备好作传教士、正在前往远东途中的年轻女子，成了困在一节一端翘起、竖立着的车厢中的人之一。”，其后保留“无望获救”等原有内容。",
-      "translation_quote": "一列不幸的火车被洪流冲入旋涡之中。一位准备赴远东当传教士的年轻女子，被困于被掀翻的车厢内"
-    },
-    {
-      "location": "html: Titanic沉没段",
-      "severity": "major",
-      "source_quote": "was the final song played before the cold waves of the Atlantic Ocean silenced her forever",
-      "suggested_fix": "将“是沉没前乐队演奏的最后一首曲子”改为“是大西洋冰冷的海浪使这艘船永远沉寂之前，乐队演奏的最后一首曲子”。",
-      "translation_quote": "是沉没前乐队演奏的最后一首曲子"
-    },
-    {
-      "location": "html: 莎拉研读创世记的段落",
-      "severity": "minor",
-      "source_quote": "studying the Genesis account",
-      "suggested_fix": "将“研读创世纪的记载”改为“研读《创世记》的记载”。",
-      "translation_quote": "研读创世纪的记载"
-    },
-    {
-      "location": "html: figure/figcaption，经文出处",
-      "severity": "minor",
-      "source_quote": "-Jas. 4:8",
-      "suggested_fix": "将“-Jas. 4:8”改为“-雅各书 4:8”，保留原有标签及节号。",
-      "translation_quote": "-Jas. 4:8"
-    },
-    {
-      "location": "html: 首段第二句",
-      "severity": "minor",
-      "source_quote": "nearly every hymnal or book of hymns published today",
-      "suggested_fix": "将“每一本圣诗集或圣歌”改为“每一本圣诗集或圣歌集”。",
-      "translation_quote": "每一本圣诗集或圣歌"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:27+00:00",
   "id": "3e479bb48737eb726dee7c238d2c28e7",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "cmn",
@@ -190,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 90,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -209,7 +179,7 @@
     "total_reserved_usd": 0.716765,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "529627b867a50e286116891ac48830f9194ac5c383794aa0c674aa93ff18825d",
   "translation_model_actual": "gpt-6.1-sol"

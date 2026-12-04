@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:16:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html: paragraph beginning “Miaka baadaye, mwanamke mmoja…”\",\"severity\":\"major\",\"source_quote\":\"She had become an Anabaptist in Europe\",\"suggested_fix\":\"Replace “Alikuwa amekuwa Mwanabaptisti wa imani ya Anabaptisti huko Ulaya” with “Alikuwa amekuwa Mwaanabaptisti huko Ulaya”.\",\"translation_quote\":\"Alikuwa amekuwa Mwanabaptisti wa imani ya Anabaptisti huko Ulaya\"},{\"location\":\"html: paragraph beginning “Mwaka 1710, kundi hilo…”\",\"severity\":\"minor\",\"source_quote\":\"whitetail deer\",\"suggested_fix\":\"Replace “kulungu wenye mikia mye白upe” with “kulungu wenye mikia myeupe”.\",\"translation_quote\":\"kulungu wenye mikia mye白upe\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 735,
+    "content_evidence_truncated": false,
+    "content_sha256": "7849fa0a909d11ee328ea8e8f8de63bfd381858d4d2d7cc9c5752bdffd54e9a8",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 256,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 53,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7083,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5980,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7339
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}

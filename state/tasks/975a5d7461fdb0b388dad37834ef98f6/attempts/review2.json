@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:16:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, aya inayoanza “Kuna uzushi hatari unaoenea leo”\",\"severity\":\"minor\",\"source_quote\":\"and sooner or later, contradicts what the Word of God actually says.\",\"suggested_fix\":\"Badilisha “na hatimaye huyapingana” kuwa “na hatimaye huyapinga”.\",\"translation_quote\":\"na hatimaye huyapingana.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 393,
+    "content_evidence_truncated": false,
+    "content_sha256": "0df0871fa41ec809cddabb4165ffdd11b309d2b40c088e01c409677d06c1d162",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 188,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 72,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7923,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6820,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8111
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}

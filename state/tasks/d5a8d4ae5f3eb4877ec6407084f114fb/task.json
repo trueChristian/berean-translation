@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
   "events": [
@@ -48,32 +47,31 @@
         },
         "total_tokens": 14596
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 120,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 88,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9685,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8582,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9805
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html، الفقرة التي تبدأ «هذه الكلمات القديمة القصيرة النظر»",
-      "severity": "major",
-      "source_quote": "While these shortsighted ancient words call us to weep over our Lord, He himself does not.",
-      "suggested_fix": "استبدال «أما هو نفسه فلا يفعل» بـ«أما هو نفسه فلا يدعونا إلى ذلك».",
-      "translation_quote": "هذه الكلمات القديمة القصيرة النظر تدعونا إلى البكاء على ربنا، أما هو نفسه فلا يفعل."
-    },
-    {
-      "location": "html، الفقرة الأولى تحت «…أنفسكن»",
-      "severity": "major",
-      "source_quote": "Our pride-stained relationships, presumption, and rebellion drove Him to such a plight.",
-      "suggested_fix": "استبدال «وافتراضنا» بـ«وتجاسرنا»؛ فكلمة presumption هنا تصف التجاسر المذموم، لا مجرد الافتراض.",
-      "translation_quote": "فعلاقاتنا الموسومة بالكبرياء، وافتراضنا، وتمردنا، هي التي ساقته إلى تلك المحنة."
-    },
-    {
-      "location": "html، المقطع الشعري المنسوب إلى واتس تحت «…أنفسكن»",
-      "severity": "minor",
-      "source_quote": "And deep repentance drowns / My eyes in sorrow and in woe.",
-      "suggested_fix": "استبدال «ويغمر التوبة العميقة» بـ«وتغمر التوبة العميقة»، مع إبقاء فاصل السطر كما هو.",
-      "translation_quote": "ويغمر التوبة العميقة<br>\n    عينيّ بالحزن والأسى"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:46+00:00",
   "id": "d5a8d4ae5f3eb4877ec6407084f114fb",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "ara",
@@ -162,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -181,7 +179,7 @@
     "total_reserved_usd": 0.77847,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "7fa09a16a8af66ad09eb74b6c474f6619dc6b91cded4fa3d09504dc621de72bb",
   "translation_model_actual": "gpt-6.1-sol"

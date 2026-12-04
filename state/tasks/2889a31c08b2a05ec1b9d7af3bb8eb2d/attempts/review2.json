@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:16:25+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, sehemu ya “Huruma”, aya inayoanza “Kuna wengine”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Even the rich man who met his wintry death\",\n      \"suggested_fix\": \"Hata tajiri aliyekutana na kifo chake chenye baridi kama msimu wa baridi\",\n      \"translation_quote\": \"Hata tajiri aliyekutana na kifo chake cha kibari kama msimu wa baridi\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 98\n}",
+    "content_bytes": 486,
+    "content_evidence_truncated": false,
+    "content_sha256": "d8602559fc4b4c3b5234b2f59439c620fe5f76e14f67436f9275f853c6abaa4c",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 212,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 60,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7404,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6301,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7616
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "205910d5-efea-4bd0-ba70-8ea6f4ccb070",
+    "response_id": "chatcmpl-ErMFCAGLgtvAxRkT9oQYbcDLNEPmn",
+    "usage": {
+      "completion_tokens": 235,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 80,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6739,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5636,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6974
+    }
+  },
+  "received_at": "2026-12-04T12:16:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html، قسم thring-lyrics، المقطع الثاني، السطر الرابع",
+        "severity": "major",
+        "source_quote": "And takes and bears them for His own, that all in Him may rest.",
+        "suggested_fix": "ويأخذ تلك الأحزان ويحملها لأجل خاصّته، لكي يستريح الجميع فيه.",
+        "translation_quote": "ويتّخذ تلك الأحزان ويحملها كأنها أحزانه، لكي يستريح الجميع فيه."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

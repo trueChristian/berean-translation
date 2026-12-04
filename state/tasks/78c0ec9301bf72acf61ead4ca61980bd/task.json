@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
   "events": [
@@ -48,25 +47,31 @@
         },
         "total_tokens": 12428
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 67,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 35,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8118,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7015,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8185
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html: अनाबैपटिस्ट पूर्वजों के प्रवास वाला अनुच्छेद",
-      "severity": "major",
-      "source_quote": "During the 1600s and the 1700s, our Anabaptist forefathers emigrated from Europe",
-      "suggested_fix": "“1600 और 1700 के दशकों में” को “सत्रहवीं और अठारहवीं शताब्दियों में” से बदलें।",
-      "translation_quote": "1600 और 1700 के दशकों में, हमारे अनाबैपटिस्ट पूर्वज यूरोप से"
-    },
-    {
-      "location": "html: अंतिम से तीसरा अनुच्छेद, जॉन एस. और मारिया कुर्ट्ज़ का वंश-संबंध",
-      "severity": "major",
-      "source_quote": "John S. and Maria (Horning) Kurtz were my great, great grandparents.",
-      "suggested_fix": "वाक्य को “जॉन एस. और मारिया (हॉर्निंग) कुर्ट्ज़ मेरे परदादा-परदादी के माता-पिता की पीढ़ी के पूर्वज थे।” करें, ताकि मूल में बताए गए चार पीढ़ी पुराने संबंध को बनाए रखा जाए।",
-      "translation_quote": "जॉन एस. और मारिया (हॉर्निंग) कुर्ट्ज़ मेरे परदादा-परदादी थे।"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:35+00:00",
   "id": "78c0ec9301bf72acf61ead4ca61980bd",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "hin",
@@ -155,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -174,7 +179,7 @@
     "total_reserved_usd": 0.795734,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "494851d24964865b032530a53a090c443379996d0d46c6ed8f6592714ea3a923",
   "translation_model_actual": "gpt-6.1-sol"

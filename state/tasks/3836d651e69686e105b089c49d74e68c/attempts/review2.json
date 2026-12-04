@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:16:27+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, paragraf terakhir sebelum kutipan Ibrani 12:1-3\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"My wife and I recently celebrated our third anniversary. ... I wish I could say ... God has graciously given me the privilege\",\n      \"suggested_fix\": \"Konsistenkan kata ganti orang pertama dalam paragraf ini dengan ragam yang dominan dalam artikel: ubah “Istri saya dan saya” menjadi “Aku dan istriku”, “Saya berusia 38” menjadi “Aku berusia 38”, dan “memberi saya hak istimewa” menjadi “memberiku hak istimewa”.\",\n      \"translation_quote\": \"Istri saya dan saya baru-baru ini merayakan ulang tahun pernikahan kami yang ketiga. Saya berusia 38 ... Aku berharap aku bisa mengatakan ... Allah dengan murah hati memberi saya hak istimewa\"\n    },\n    {\n      \"location\": \"translation.html, paragraf pertama di bawah judul “Berpuas hati”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"You can never be fulfilled if you aren’t content in knowing that you are in the will of God.\",\n      \"suggested_fix\": \"Ganti kalimat tersebut dengan “Hatimu tidak akan pernah merasa penuh dan puas jika mengetahui bahwa engkau berada dalam kehendak Allah belum membuatmu merasa cukup.”\",\n      \"translation_quote\": \"Engkau tidak akan pernah dipenuhi jika engkau tidak puas dalam mengetahui bahwa engkau berada dalam kehendak Allah.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 97\n}",
+    "content_bytes": 1486,
+    "content_evidence_truncated": false,
+    "content_sha256": "ec3ebc902fa46b20606ce03e8f8c11d6556e82f492f5503c2b73009f24de0931",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 471,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 98,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9343,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8240,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9814
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}

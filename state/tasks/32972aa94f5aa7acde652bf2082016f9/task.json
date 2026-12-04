@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
   "events": [
@@ -48,25 +47,31 @@
         },
         "total_tokens": 16540
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 90,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 58,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10668,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9565,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10758
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, 마지막 본문 단락의 시편 56:8 인용 도입부",
-      "severity": "major",
-      "source_quote": "If God were to …put thou my tears into thy bottle… –Psa 56:8, what would He label it?",
-      "suggested_fix": "해당 문장을 “하나님께서 <em>…내 눈물을 주의 병에 담으소서… –시 56:8</em>라는 간구대로 내 눈물을 병에 담으신다면, 그 병에는 무엇이라고 이름 붙이시겠습니까?”로 수정하십시오.",
-      "translation_quote": "하나님께서 <em>…내 눈물을 주의 병에 담으소서… –시 56:8</em>라고 하신다면, 그 병에는 무엇이라고 이름 붙이시겠습니까?"
-    },
-    {
-      "location": "html, ‘…회개하지 않는 죄인들을 위하여’ 아래 단락 첫 문장",
-      "severity": "major",
-      "source_quote": "the souls to whom death …is but the beginning of evils",
-      "suggested_fix": "“다만 악의 시작일 뿐인 영혼들”을 “다만 고통의 시작일 뿐인 영혼들”로 수정하여, 죽음 이후에 시작되는 고통을 뜻한다는 점을 보존하십시오.",
-      "translation_quote": "죽음이 <em>다만 악의 시작일 뿐인 영혼들"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:26+00:00",
   "id": "32972aa94f5aa7acde652bf2082016f9",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "kor",
@@ -155,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -174,7 +179,7 @@
     "total_reserved_usd": 0.779272,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "7fa09a16a8af66ad09eb74b6c474f6619dc6b91cded4fa3d09504dc621de72bb",
   "translation_model_actual": "gpt-6.1-sol"

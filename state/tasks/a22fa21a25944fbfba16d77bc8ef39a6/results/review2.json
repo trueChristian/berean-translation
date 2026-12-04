@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "32360ca8-3f38-4517-8559-6720b0be52ca",
+    "response_id": "chatcmpl-ErMFJOFIXzb9897xg1ghLaEr2Vqep",
+    "usage": {
+      "completion_tokens": 281,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 110,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9514,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8411,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9795
+    }
+  },
+  "received_at": "2026-12-04T12:16:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, nukuu ya Waebrania 12:12-15",
+        "severity": "minor",
+        "source_quote": "lest any root of bitterness springing up trouble you, and thereby many be defiled",
+        "suggested_fix": "Badilisha “na kwa huo wengi wakatiwa unajisi” kuwa “na kwa huo wengi watiwe unajisi”.",
+        "translation_quote": "mzizi wowote wa uchungu usije ukachipuka na kuwasumbua, na kwa huo wengi wakatiwa unajisi"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

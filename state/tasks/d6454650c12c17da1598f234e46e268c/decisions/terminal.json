@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — parágrafo sobre as expectativas e Mateus 20",
+      "severity": "minor",
+      "source_quote": "promised his workers a penny ... gave them each a penny ... more than a penny",
+      "suggested_fix": "Traduzir as três ocorrências de “penny” por “centavo”: “um centavo por um dia de trabalho”, “deu a cada um um centavo” e “mais que um centavo”.",
+      "translation_quote": "prometeu aos seus trabalhadores um penny ... deu a cada um um penny ... mais que um penny"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

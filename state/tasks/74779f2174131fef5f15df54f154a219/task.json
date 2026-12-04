@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:48+00:00",
   "events": [
@@ -48,25 +47,31 @@
         },
         "total_tokens": 6929
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 68,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 36,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4661,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3558,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4729
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html، چوتھا پیراگراف، بیوی کے عہد کا اقتباس",
-      "severity": "major",
-      "source_quote": "her commitment to “whither thou goest, I will go” began a miracle.",
-      "suggested_fix": "اقتباس کو بیوی کی اپنے شوہر سے وابستگی کے مطابق کریں: ”تو جہاں جائے گا، میں بھی وہاں جاؤں گی“۔",
-      "translation_quote": "اس کے عہد ”تو جہاں جائے گی، میں بھی وہاں جاؤں گا“ نے ایک معجزے کا آغاز کیا۔"
-    },
-    {
-      "location": "html، پہلا پیراگراف",
-      "severity": "minor",
-      "source_quote": "Flushed with excitement",
-      "suggested_fix": "”جوش سے تمتماے ہوئے“ کی املا درست کرکے ”جوش سے تمتمائے ہوئے“ کریں۔",
-      "translation_quote": "جوش سے تمتماے ہوئے"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:35+00:00",
   "id": "74779f2174131fef5f15df54f154a219",
   "issue_id": "749fd67f-e1cb-556f-b9a4-ab27a8dd2b36",
   "language": "urd",
@@ -155,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -174,7 +179,7 @@
     "total_reserved_usd": 0.717412,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1bf5c8554764ed4471c47995f49aa02fe7d6bf91d9d43e527de9f8a46981246f",
   "translation_model_actual": "gpt-6.1-sol"

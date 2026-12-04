@@ -19,9 +19,32 @@
       "event": "automatic_requested",
       "previous_task": "594e8d77c87150fb407a524b78216765",
       "task": "f1e5331aad695a32b841aff83e525978"
+    },
+    {
+      "at": "2026-12-04T12:16:49+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "f1e5331aad695a32b841aff83e525978"
     }
   ],
   "language": "nld",
   "latest_task": "f1e5331aad695a32b841aff83e525978",
-  "published": null
+  "published": {
+    "html_path": "content/nld/articles/21180900-6bdd-4c06-a4ed-fd0f6b8a3571.html",
+    "html_sha256": "0878ccd6caade1207f82a1a255b9ef16f4b6dce925f6021862ef761e6258b5b7",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
+    "metadata_path": "content/nld/articles/21180900-6bdd-4c06-a4ed-fd0f6b8a3571.json",
+    "metadata_sha256": "332a3d3dc4cce265e16cdca7164771a51d195432407ae84259259a4fe2549265",
+    "model": "gpt-6.1-sol",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"nl\" dir=\"ltr\" role=\"note\">\n  <p>Dit artikel is vertaald met kunstmatige intelligentie van OpenAI (model: gpt-6.1-sol) en is nog niet door een mens gecontroleerd. Het Engelse origineel is de gezaghebbende versie. Raadpleeg bij twijfel over de betekenis het Engelse origineel. <a href=\"/en/articles/21180900-6bdd-4c06-a4ed-fd0f6b8a3571/\" data-source-article-id=\"21180900-6bdd-4c06-a4ed-fd0f6b8a3571\" hreflang=\"en\">Engels origineel</a></p>\n</aside>",
+    "published_at": "2026-12-04T12:16:49+00:00",
+    "quality_score": 98,
+    "review_model": "gpt-6.1-sol",
+    "source_revision": "5c62ffa52b9fc80a270c9632a314e4be2373e292",
+    "source_snapshot": "state/sources/e6d5dd4085cebb3593cea88c0c7b399e589533f4996bbdc3712184dc25845fc4.json",
+    "task": "f1e5331aad695a32b841aff83e525978",
+    "translation_key": "eb6b57cc0ff9251672705de37bad2d751542487f4ae521b68aaf1b67b286861e"
+  }
 }

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
   "events": [
@@ -48,67 +47,31 @@
         },
         "total_tokens": 9493
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 76,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 44,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5987,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4884,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6063
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, Absatz mit Deuteronomium 6,5-7",
-      "severity": "major",
-      "source_quote": "and shalt talk of them when thou sittest in thine house",
-      "suggested_fix": "Ersetze „und darfst davon reden, wenn du sittst in deinem Hause“ durch „und sollst davon reden, wenn du in deinem Haus sitzt“.",
-      "translation_quote": "und darfst davon reden, wenn du sittst in deinem Hause"
-    },
-    {
-      "location": "html, Absatz „Eines Tages las ich einen Artikel“",
-      "severity": "major",
-      "source_quote": "it is important to get the memory work out of the short-term memory and into the long-term memory",
-      "suggested_fix": "Ersetze „das Gedächtnis aus dem Kurzzeitgedächtnis ins Langzeitgedächtnis zu bringen“ durch „das Gelernte aus dem Kurzzeitgedächtnis ins Langzeitgedächtnis zu übertragen“.",
-      "translation_quote": "es sei wichtig, das Gedächtnis aus dem Kurzzeitgedächtnis ins Langzeitgedächtnis zu bringen"
-    },
-    {
-      "location": "title",
-      "severity": "minor",
-      "source_quote": "I Will Hide God’s Word in My (Child’s) Heart",
-      "suggested_fix": "Formuliere den Titel grammatisch korrekt und bewahre beide Bezugsmöglichkeiten: „Ich will Gottes Wort in meinem Herzen (und im Herzen meines Kindes) bewahren“.",
-      "translation_quote": "Ich will Gottes Wort in mein (Kindes) Herz verbergen"
-    },
-    {
-      "location": "html, zweiter und dritter Absatz",
-      "severity": "minor",
-      "source_quote": "the first evening of Bible School; these teachers and this Bible School; The Bible School from my childhood",
-      "suggested_fix": "Ersetze alle drei Vorkommen von „BIBelwoche“ durch „Bibelwoche“.",
-      "translation_quote": "Am ersten Abend der BIBelwoche; diesen Lehrern und der BIBelwoche; Die BIBelwoche aus meiner Kindheit"
-    },
-    {
-      "location": "html, Absatz „Jeden Tag sprechen wir“",
-      "severity": "minor",
-      "source_quote": "results in the family having the passage memorized in about three to four weeks",
-      "suggested_fix": "Ersetze den Schlusssatz durch: „Ich habe festgestellt, dass die Familie den Abschnitt auf diese Weise nach etwa drei bis vier Wochen auswendig kann.“",
-      "translation_quote": "dass wir auf diese Weise den Abschnitt in etwa drei bis vier Wochen im Gedächtnis behalten"
-    },
-    {
-      "location": "html, Absatz „Als es Zeit wurde“",
-      "severity": "minor",
-      "source_quote": "as well as the passages I wanted them to memorize. This started a routine that we still do today.",
-      "suggested_fix": "Ersetze diese Stelle durch „sowie die Abschnitte, die sie nach meinem Wunsch noch auswendig lernen sollten. Daraus entstand eine Routine, die wir bis heute beibehalten.“",
-      "translation_quote": "sowie die Abschnitte, die ich wollte, dass sie lernen. Das begann eine Routine, die wir bis heute beibehalten."
-    },
-    {
-      "location": "html, Absatz „Wir lernen als Familie“",
-      "severity": "minor",
-      "source_quote": "or at least memorized to their ability; so verbal Bible memory was hardly possible",
-      "suggested_fix": "Ersetze „oder zumindest bis zu seiner Fähigkeit“ durch „oder ihn zumindest so gut kann, wie es seinen Fähigkeiten entspricht“ und „sodass verbales Bibelgedächtnis kaum möglich war“ durch „sodass das mündliche Aufsagen von Bibelversen kaum möglich war“.",
-      "translation_quote": "oder zumindest bis zu seiner Fähigkeit; sodass verbales Bibelgedächtnis kaum möglich war"
-    },
-    {
-      "location": "html, Belohnungsabsatz; Absatz „Das sind die Methoden“; Deuteronomium-Zitat; vorletzter Absatz",
-      "severity": "minor",
-      "source_quote": "a new pack of crayons; Children often do only as well as we expect them to; thou shalt teach them diligently unto thy children; we will be glad to take time",
-      "suggested_fix": "Korrigiere die Stellen zu „eine neue Packung Buntstifte“, „Kinder leisten oft nur so viel, wie wir ihnen zutrauen“, „du sollst sie deine Kinder gewissenhaft lehren“ und „werden wir uns gern Zeit nehmen“.",
-      "translation_quote": "ein neues Packung Buntstifte; Kinder tun oft nur so gut, wie wir es von ihnen erwarten; du sollst sie deinen Kindern fleißig lehren; werden wir gern Zeit nehmen"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:22+00:00",
   "id": "0d5e2de111de15ef7801d5dda7db9fe8",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "deu",
@@ -197,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -216,7 +179,7 @@
     "total_reserved_usd": 0.730709,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "acee92c005287a538cca2ea8301c5c01a8922523349a8b855f3e2b33bcddbab6",
   "translation_model_actual": "gpt-6.1-sol"

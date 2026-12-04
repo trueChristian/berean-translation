@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "0c434c09-615e-4725-9b4f-94d86ef417f3",
+    "response_id": "chatcmpl-ErMEu3GvKuRKk3rg0FktAHEgcgmZk",
+    "usage": {
+      "completion_tokens": 196,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 83,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6743,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5640,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6939
+    }
+  },
+  "received_at": "2026-12-04T12:16:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, parágrafo iniciado por “Na manhã seguinte”",
+        "severity": "minor",
+        "source_quote": "the morning after I heard about it",
+        "suggested_fix": "Substituir “Na manhã seguinte àquela em que ouvi falar desse incidente” por “Na manhã seguinte ao dia em que ouvi falar desse incidente”.",
+        "translation_quote": "Na manhã seguinte àquela em que ouvi falar desse incidente"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

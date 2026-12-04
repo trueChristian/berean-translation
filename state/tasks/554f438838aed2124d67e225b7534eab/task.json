@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
   "events": [
@@ -48,53 +47,31 @@
         },
         "total_tokens": 9818
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 160,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 128,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6432,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5329,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6592
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html: الفقرة التي تبدأ «زوجي مُنهك»؛ اقتباس الجمر",
-      "severity": "major",
-      "source_quote": "to “heap on coals of fire” by giving the angry army officer a solar panel and a transformer",
-      "suggested_fix": "استبدال «ليُقدّم حسب التعبير الإنجليزي 'heap on coals of fire'» بـ«ليَجمع «جمر نار» على رأس الضابط الغاضب»، مع إبقاء بقية الجملة التي تصف إعطاءه اللوح الشمسي والمحوّل.",
-      "translation_quote": "ليُقدّم حسب التعبير الإنجليزي 'heap on coals of fire' بإعطاء الضابط الغاضب لوحًا شمسيًا ومحولًا"
-    },
-    {
-      "location": "html: الفقرة التي تبدأ «زوجي مُنهك»؛ جملة التسليم",
-      "severity": "major",
-      "source_quote": "As I surrender things dear to my heart, I’m emptied of my own desires.",
-      "suggested_fix": "حين أسلّم ما هو عزيز على قلبي، أُفرَغ من رغباتي الخاصة.",
-      "translation_quote": "بينما أستسلم للأشياء العزيزة على قلبي، أفرغ من رغباتي الخاصة."
-    },
-    {
-      "location": "html: فقرة الحفاظ على البيت",
-      "severity": "minor",
-      "source_quote": "replace the dirty, the dingy, and the ugly",
-      "suggested_fix": "استبدال «المتقشِّع» بـ«الباهت»؛ فالكلمة الحالية لا تصف الأشياء التي فقدت نضارتها.",
-      "translation_quote": "استبدال القذر، والمتقشِّع، والقبيح"
-    },
-    {
-      "location": "html: نهاية فقرة «التحدث بمرح»",
-      "severity": "minor",
-      "source_quote": "if I give in to peevish attitudes",
-      "suggested_fix": "إذا استسلمتُ للتذمر والامتعاض",
-      "translation_quote": "إذا رضخت لمواقف الناقِمة"
-    },
-    {
-      "location": "html: figure/img/@alt",
-      "severity": "minor",
-      "source_quote": "Winter greenery and a pinecone arranged by a window",
-      "suggested_fix": "أغصان خضراء شتوية وكوز صنوبر منسّقان بجانب نافذة",
-      "translation_quote": "تنسيق أخضر شتوي وصنوبر موضوعان بجانب النافذة"
-    },
-    {
-      "location": "html: نهاية فقرة تقدير جمال الطبيعة",
-      "severity": "minor",
-      "source_quote": "that little spot in my backyard during this dry season refreshes my heart",
-      "suggested_fix": "فتلك البقعة الصغيرة في حديقتي الخلفية خلال موسم الجفاف تنعش قلبي",
-      "translation_quote": "فذاك البقعة الصغيرة في حديقتي الخلفية خلال موسم الجفاف تنعش قلبي"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:30+00:00",
   "id": "554f438838aed2124d67e225b7534eab",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "ara",
@@ -183,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -202,7 +179,7 @@
     "total_reserved_usd": 0.742285,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "810e77f1e38c86de9278d0fba622dcb0789774ee530b139604475db68ad15426",
   "translation_model_actual": "gpt-6.1-sol"

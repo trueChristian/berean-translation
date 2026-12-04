@@ -19,9 +19,32 @@
       "event": "automatic_requested",
       "previous_task": "de332441572ca9d5dc09712df3a2cc9c",
       "task": "b415d758fd8a951684c31475a7b2292e"
+    },
+    {
+      "at": "2026-12-04T12:16:42+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "b415d758fd8a951684c31475a7b2292e"
     }
   ],
   "language": "swa",
   "latest_task": "b415d758fd8a951684c31475a7b2292e",
-  "published": null
+  "published": {
+    "html_path": "content/swa/articles/042fce50-3724-4100-b397-093c6d081e89.html",
+    "html_sha256": "cd39bcb7f6e8ada742027b1ad04d77767b16ce7b8e36434e02d90968b559f37f",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
+    "metadata_path": "content/swa/articles/042fce50-3724-4100-b397-093c6d081e89.json",
+    "metadata_sha256": "458dddcfcc8bd4919dd008e84d4d82a964c7d9b79123ac4fb9a545ef2d5c2cd1",
+    "model": "gpt-6.1-sol",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"sw\" dir=\"ltr\" role=\"note\">\n  <p>Makala hii imetafsiriwa kwa akili bandia ya OpenAI (modeli: gpt-6.1-sol) na bado haijahakikiwa na binadamu. Maandishi asilia ya Kiingereza ndiyo toleo lenye mamlaka. Ikiwa kuna shaka kuhusu maana, tafadhali rejelea maandishi asilia ya Kiingereza. <a href=\"/en/articles/042fce50-3724-4100-b397-093c6d081e89/\" data-source-article-id=\"042fce50-3724-4100-b397-093c6d081e89\" hreflang=\"en\">Maandishi asilia ya Kiingereza</a></p>\n</aside>",
+    "published_at": "2026-12-04T12:16:42+00:00",
+    "quality_score": 99,
+    "review_model": "gpt-6.1-sol",
+    "source_revision": "5c62ffa52b9fc80a270c9632a314e4be2373e292",
+    "source_snapshot": "state/sources/901933390bbab68b30ba65d224e53d69f0af822b49f3cdb694876c259f4bd250.json",
+    "task": "b415d758fd8a951684c31475a7b2292e",
+    "translation_key": "a8b13667ad0bdee6e94fb75c94d958fc5f824dbcd185202cd5cc7be6e9274a4c"
+  }
 }

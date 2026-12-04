@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
   "events": [
@@ -48,32 +47,31 @@
         },
         "total_tokens": 5122
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 83,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 51,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3410,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2307,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3493
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, alinea over het tractorongeval, citaat van Spreuken 3:26",
-      "severity": "major",
-      "source_quote": "“For the LORD shall be thy confidence, and shall keep thy foot from being taken” (Proverbs 3:26).",
-      "suggested_fix": "Vervang het citaat door: “Want de HEERE zal uw vertrouwen zijn en uw voet ervoor bewaren verstrikt te raken” (Spreuken 3:26).",
-      "translation_quote": "“Want de HEERE zal uw vertrouwen zijn, en Hij zal uw voet bewaren, dat gij niet zult struikelen” (Spreuken 3:26)."
-    },
-    {
-      "location": "html, eerste alinea; alinea over het tractorongeval; laatste inhoudelijke alinea",
-      "severity": "minor",
-      "source_quote": "Will the losing party resort to protests and rioting? / in preparation for a new flock / across the tractor fender / May we give our all to Him",
-      "suggested_fix": "Corrigeer respectievelijk naar “Zal het verliezende kamp”, “ter voorbereiding op een nieuw koppel”, “over het spatbord van de trekker” en “Mogen wij ons geheel aan Hem”.",
-      "translation_quote": "Zult het verliezende kamp / ter voorbereiding op een nieuwe koppel / over de spatbord van de trekker / Moge wij ons geheel aan Hem"
-    },
-    {
-      "location": "html, alinea over het tractorongeval, zin over de wegrijdende trekker",
-      "severity": "minor",
-      "source_quote": "The tractor slowly headed off with my shoe still wedged under the pedal.",
-      "suggested_fix": "Vervang “met mijn schoen nog tussen het pedaal geklemd” door “met mijn schoen nog onder het pedaal geklemd”.",
-      "translation_quote": "De trekker reed langzaam weg met mijn schoen nog tussen het pedaal geklemd."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:36+00:00",
   "id": "82bda5b1b25d7a0b4278b29353f16ffa",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "nld",
@@ -162,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -181,7 +179,7 @@
     "total_reserved_usd": 0.696166,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "7328fe7985535229790c376868603624111ed137e1665aff6a36b03d5b4d90fa",
   "translation_model_actual": "gpt-6.1-sol"

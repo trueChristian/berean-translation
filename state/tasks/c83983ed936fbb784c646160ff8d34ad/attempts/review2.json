@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:16:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, ubeti wa pili, mstari wa pili\",\"severity\":\"minor\",\"source_quote\":\"I greet Thy going forth;\",\"suggested_fix\":\"Badilisha mstari huu kuwa “Nakusalimu unapotoka;” ili tendo la Mkombozi kutoka lieleweke wazi.\",\"translation_quote\":\"Naisalimu kutoka Kwako;\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 351,
+    "content_evidence_truncated": false,
+    "content_sha256": "37f0999c090dbf7cd45bf3b1dfe6369497c435fe52dcff90c492441abf8f0a9e",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 327,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 219,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2140,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1037,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2467
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}

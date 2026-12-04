@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
   "events": [
@@ -48,25 +47,31 @@
         },
         "total_tokens": 2591
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 55,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 23,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1944,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 841,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 1999
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, primera estrofa, versos 3–4",
-      "severity": "major",
-      "source_quote": "The true thy chartered freemen are<br>\n  of every age and clime:",
-      "suggested_fix": "Los fieles son tus ciudadanos libres por derecho,<br>\n  de toda época y región:",
-      "translation_quote": "Tus verdaderos liberados son<br>\n  de toda edad y clima:"
-    },
-    {
-      "location": "html, primera estrofa, versos 1–2",
-      "severity": "minor",
-      "source_quote": "City of God, how broad and far<br>\n  outspread thy walls sublime!",
-      "suggested_fix": "Ciudad de Dios, ¡cuán ampliamente<br>\n  se extienden tus muros sublimes!",
-      "translation_quote": "Ciudad de Dios, ¡qué vasta y ancha<br>\n  se alzan tus muros sublimes!"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:36+00:00",
   "id": "806122734b796cc4495fc4a072294b31",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "spa",
@@ -155,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -174,7 +179,7 @@
     "total_reserved_usd": 0.675927,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "63f32eb5571bce4d8b82e7103273aaf0a3a4bf91449228454d16a781256867bd",
   "translation_model_actual": "gpt-6.1-sol"

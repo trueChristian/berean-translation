@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "a85ed066-8b0d-4399-b876-ece79d9d9c6d",
+    "response_id": "chatcmpl-ErMEhlYs8madw4v8djdz4epQrAs4q",
+    "usage": {
+      "completion_tokens": 168,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 39,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6393,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5290,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6561
+    }
+  },
+  "received_at": "2026-12-04T12:16:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html، ہیٹی کے اسکول سے متعلق پیراگراف",
+        "severity": "minor",
+        "source_quote": "When she sent her daughter to school in a modest dress",
+        "suggested_fix": "«ایک باحیا لباس» کی جگہ «ایک باحیا فراک» لکھیں تاکہ پتلون اور فراک کا تقابل واضح رہے۔",
+        "translation_quote": "جب اُس نے اپنی بیٹی کو ایک باحیا لباس پہنا کر اسکول بھیجا"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

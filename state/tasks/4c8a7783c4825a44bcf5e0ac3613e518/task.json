@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
   "events": [
@@ -48,60 +47,31 @@
         },
         "total_tokens": 8262
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 91,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 59,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5396,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4293,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5487
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, абзац 9",
-      "severity": "major",
-      "source_quote": "people executed or driven off",
-      "suggested_fix": "Заменить «людей казнили или выжигали» на «людей казнили или изгоняли».",
-      "translation_quote": "людей казнили или выжигали"
-    },
-    {
-      "location": "html, абзац 15",
-      "severity": "major",
-      "source_quote": "Before this retreating army ran those that had looked to it for their deliverance.",
-      "suggested_fix": "Заменить предложение на: «Впереди этого отступающего войска бежали те, кто надеялся найти в нём избавление».",
-      "translation_quote": "За этим отступающим войском бежали те, кто надеялся на его избавление."
-    },
-    {
-      "location": "html, абзац 2",
-      "severity": "minor",
-      "source_quote": "New Russia, as it was then called",
-      "suggested_fix": "Использовать общепринятое русское историческое название: «Новороссии, как тогда называли эти земли».",
-      "translation_quote": "Новой России, как тогда называли эти земли"
-    },
-    {
-      "location": "html, абзац 3",
-      "severity": "minor",
-      "source_quote": "the “Old Colony” was established at Chortitza",
-      "suggested_fix": "Заменить «Старшая колония» на «Старая колония».",
-      "translation_quote": "«Старшая колония» была основана в Хортице"
-    },
-    {
-      "location": "html, абзац 8",
-      "severity": "minor",
-      "source_quote": "This must have been a two-fold insult",
-      "suggested_fix": "Заменить «двойственным оскорблением» на «двойным оскорблением»: речь о двух причинах обиды, а не о неоднозначности.",
-      "translation_quote": "это, должно быть, было двойственным оскорблением"
-    },
-    {
-      "location": "html, абзацы 1, 4, 5 и 12",
-      "severity": "minor",
-      "source_quote": "have both experienced; in their new homeland; chose to stay; With the memory of their easy lives still fresh ... that valued those groups",
-      "suggested_fix": "Исправить соответствующие фрагменты на «обе группы пережили», «на своей новой родине», «решили остаться» и «Пока воспоминания об их прежней лёгкой жизни были ещё свежи, наступление Второй мировой войны принесло…»; согласовать сказуемое с «правительство»: «которое ценило те группы».",
-      "translation_quote": "и оба пережили; в своей новой родине; выбрали остаться; С памятью об их лёгких жизнях ещё свежей ... которое ценила те группы"
-    },
-    {
-      "location": "html, img/@alt",
-      "severity": "minor",
-      "source_quote": "A historical photograph of windmills, people, and livestock",
-      "suggested_fix": "Уточнить тип мельниц: «Историческая фотография ветряных мельниц, людей и скота».",
-      "translation_quote": "Историческая фотография мельниц, людей и скота"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:29+00:00",
   "id": "4c8a7783c4825a44bcf5e0ac3613e518",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "rus",
@@ -190,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -209,7 +179,7 @@
     "total_reserved_usd": 0.737382,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "eb6b57cc0ff9251672705de37bad2d751542487f4ae521b68aaf1b67b286861e",
   "translation_model_actual": "gpt-6.1-sol"

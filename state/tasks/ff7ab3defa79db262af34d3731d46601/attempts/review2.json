@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:16:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html, paragrafo sull’estratto di asclepiade\",\"severity\":\"minor\",\"source_quote\":\"felt much better from similar symptoms to yours\",\"suggested_fix\":\"Sostituire «si sia sentito molto meglio da sintomi simili ai vostri» con «abbia avvertito un notevole sollievo da sintomi simili ai vostri».\",\"translation_quote\":\"si sia sentito molto meglio da sintomi simili ai vostri\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 450,
+    "content_evidence_truncated": false,
+    "content_sha256": "3a25adde67497e167ea1bdd61225cbaf560f96691b8948e90e92f23e9a60099a",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 170,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 42,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10504,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9401,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10674
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}

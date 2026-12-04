@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:16:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html — “सुसमाचार के द्वारा” के अंतर्गत पहला अनुच्छेद, 2 कुरिन्थियों 4:4\",\"severity\":\"major\",\"source_quote\":\"the glorious gospel of Christ, who is the image of God\",\"suggested_fix\":\"संबंधवाचक उपवाक्य को मसीह के साथ स्पष्ट रूप से जोड़ें: “इस संसार के देवता ने उन अविश्वासियों के मनों को अंधा कर दिया है, ताकि परमेश्वर की प्रतिमा मसीह के महिमामय सुसमाचार का प्रकाश उन पर न चमके।” शेष उद्धरण और HTML यथावत रखें।\",\"translation_quote\":\"ताकि मसीह के महिमामय सुसमाचार का प्रकाश उन पर न चमके, जो परमेश्वर की प्रतिमा हैं।\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 1190,
+    "content_evidence_truncated": false,
+    "content_sha256": "cdd3b9ab53ae173b2740db4f4e92dd1bc48aa57735d1549a13dabf6d4923279b",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 277,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 67,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7717,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6614,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7994
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}

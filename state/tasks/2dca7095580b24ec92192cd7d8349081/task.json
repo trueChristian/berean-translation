@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:56+00:00",
   "events": [
@@ -48,32 +47,31 @@
         },
         "total_tokens": 10672
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 94,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 62,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7223,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6120,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7317
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.html：开头第一段及结尾经文第26节",
-      "severity": "major",
-      "source_quote": "for fear, and for looking after those things which are coming on the earth",
-      "suggested_fix": "两处均将“并因盼望那将要临到世界的事”改为“并因忧虑那将要临到世界的事”。",
-      "translation_quote": "因惧怕，并因盼望那将要临到世界的事"
-    },
-    {
-      "location": "translation.html：结尾经文第36节",
-      "severity": "major",
-      "source_quote": "that ye may be accounted worthy to escape all these things that shall come to pass",
-      "suggested_fix": "将“使你们能逃避这一切要来的事”改为“使你们被算为配得逃避这一切要来的事”，保留原文“被算为配得”的含义。",
-      "translation_quote": "使你们能逃避这一切要来的事"
-    },
-    {
-      "location": "translation.html：讨论另类医学的段落",
-      "severity": "minor",
-      "source_quote": "even among the plain people",
-      "suggested_fix": "将“甚至在朴素人群中”改为“甚至在生活简朴的传统再洗礼派群体中”，明确这里指特定宗教群体，而非泛指朴素的人。",
-      "translation_quote": "甚至在朴素人群中"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:25+00:00",
   "id": "2dca7095580b24ec92192cd7d8349081",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "cmn",
@@ -162,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -181,7 +179,7 @@
     "total_reserved_usd": 0.740828,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "c7425675b0884240983d8d4f36cc9eaf5860a12e57f59db43d0dacdcaebe92cb",
   "translation_model_actual": "gpt-6.1-sol"

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
   "events": [
@@ -48,158 +47,31 @@
         },
         "total_tokens": 7039
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 72,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 40,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3627,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2524,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3699
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, paragraph 2, cited article title",
-      "severity": "major",
-      "source_quote": "“God’s Faithfulness Manifest Even in the Curse”",
-      "suggested_fix": "Badili kichwa kuwa “Uaminifu wa Mungu Unadhihirika Hata Katika Laana”.",
-      "translation_quote": "“Imani ya Mungu Inaonekana Hata Katika Laana”"
-    },
-    {
-      "location": "html, paragraph 2, God's provision",
-      "severity": "major",
-      "source_quote": "God has kindly provided for humanity since the beginning of time.",
-      "suggested_fix": "Tumia “Mungu amewakimu wanadamu kwa wema tangu mwanzo wa wakati.”",
-      "translation_quote": "Mungu ametupangia kwa wema tangu mwanzo wa wakati."
-    },
-    {
-      "location": "html, paragraph 2, final sentence",
-      "severity": "major",
-      "source_quote": "we have no reason to doubt God will do the same for us in 2024.",
-      "suggested_fix": "Tumia “hatuna sababu ya kuwa na shaka kwamba Mungu atatufanyia vivyo hivyo mwaka wa 2024.”",
-      "translation_quote": "hatuna sababu ya kusita ya kwamba Mungu hatafanya vivyo hivyo kwetu mwaka wa 2024."
-    },
-    {
-      "location": "html, paragraph 3, family illness and finances",
-      "severity": "major",
-      "source_quote": "Family members get sick ... the checkbook runs dry",
-      "suggested_fix": "Badili “Wajukuu wanaugua” kuwa “Wanafamilia wanaugua”, na “hesabu za pesa hupungua” kuwa “pesa zinaisha”.",
-      "translation_quote": "Wajukuu wanaugua ... hesabu za pesa hupungua"
-    },
-    {
-      "location": "html, paragraph 3, exhaustion",
-      "severity": "major",
-      "source_quote": "Exhausted to the point when even thinking hurts.",
-      "suggested_fix": "Tumia “Tumechoka kupita kiasi, kiasi kwamba hata kufikiri kunatuumiza.”",
-      "translation_quote": "Tunanusiwa hadi kiwango ambacho hata kufikiri kunadhuru."
-    },
-    {
-      "location": "html, paragraph 3, introduction to the doctor's article",
-      "severity": "major",
-      "source_quote": "In this issue, “A Word From the Doctor” guides us as we face the maze of life, giving us practical and Biblical solutions",
-      "suggested_fix": "Tumia “Katika toleo hili, ‘Neno kutoka kwa Daktari’ hutuongoza tunapopitia njia tata za maisha, likitupa suluhisho za vitendo na za kibiblia”.",
-      "translation_quote": "Katika suala hili, “Neno kutoka kwa Daktari” hutuelekeza tunapokabiliana na giza la maisha, kututoa mwongozo wa vitendo na wa kibiblia"
-    },
-    {
-      "location": "html, tractor-incident paragraph, poultry houses",
-      "severity": "major",
-      "source_quote": "cleaning out our broiler houses in preparation for a new flock",
-      "suggested_fix": "Tumia “nikisafisha mabanda yetu ya kuku wa nyama kwa ajili ya kundi jipya”.",
-      "translation_quote": "nikisafisha nyumba zetu za kuoteshea kuku kabla ya kufika kundi jipya"
-    },
-    {
-      "location": "html, tractor-incident paragraph, door and tractor movement",
-      "severity": "major",
-      "source_quote": "I leaned across the tractor fender to push a partly opened door out of the way. As I stood up, my foot accidentally hit the hydrostatic pedal, lurching the tractor forward and throwing me off-balance.",
-      "suggested_fix": "Tumia “Nilijiinamisha juu ya kinga ya gurudumu la trekta ili kuusukuma pembeni mlango uliokuwa umefunguliwa nusu. Nilipoinuka, mguu wangu uligonga kanyagio la mfumo wa hidrostatiki bila kukusudia, na kulifanya trekta liruke mbele ghafla na kunipotezea usawa.”",
-      "translation_quote": "Nilipokunyonga juu ya fenderi ya trekta kuifungulia mlango uliokuwa funguo nusu, niliposimama, mguu wangu kwa bahati alipiga pedi ya hidrostatiki, akasukuma trekta kusogea mbele na kunifanya kupoteza usawa."
-    },
-    {
-      "location": "html, tractor-incident paragraph, shoe under pedal",
-      "severity": "major",
-      "source_quote": "with my shoe still wedged under the pedal",
-      "suggested_fix": "Tumia “huku kiatu changu kikiwa bado kimekwama chini ya kanyagio”.",
-      "translation_quote": "huku kiatu changu kimegonga pedi"
-    },
-    {
-      "location": "html, tractor-incident paragraph, providence",
-      "severity": "major",
-      "source_quote": "It was nothing other than the providence of God that prevented a freak incident from becoming a bad accident.",
-      "suggested_fix": "Tumia “Ni uangalizi wa Mungu pekee uliozuia tukio hilo lisilo la kawaida lisigeuke kuwa ajali mbaya.”",
-      "translation_quote": "Hakukuwa na kitu isipokuwa kuupangilia kwa Mungu kulikuzuia tukio la kufurahisha lisije likawa ajali mbaya."
-    },
-    {
-      "location": "html, tractor-incident paragraph, Scripture quotation",
-      "severity": "major",
-      "source_quote": "“For the LORD shall be thy confidence, and shall keep thy foot from being taken” (Proverbs 3:26).",
-      "suggested_fix": "Tumia “Kwa kuwa BWANA atakuwa tumaini lako, naye ataulinda mguu wako usinaswe” (Mithali 3:26).",
-      "translation_quote": "“Kwa kuwa BWANA atakuwa tumaini lako, naye atakuweka mguu wako usituswe” (Mithali 3:26)."
-    },
-    {
-      "location": "html, div.poem, lines 2–3",
-      "severity": "major",
-      "source_quote": "My rising soul surveys,\nTransported with the view, I’m lost",
-      "suggested_fix": "Badili mistari hiyo miwili kuwa “Nafsi yangu inayoinuka inapozitazama,<br>\n    Nikishikwa na furaha kwa kuziona, nazama”. Hifadhi mistari mingine na muundo wa shairi.",
-      "translation_quote": "Nafsi yangu inapoangalia inayonuka,\n    Nikivutiwa na mnepo, nipo mezani"
-    },
-    {
-      "location": "html, final substantive paragraph, life and breath",
-      "severity": "major",
-      "source_quote": "It is only by the mercies of an all-loving God that we have life and breath.",
-      "suggested_fix": "Tumia “Ni kwa rehema za Mungu mwenye upendo usio na kikomo tu kwamba tuna uhai na pumzi.”",
-      "translation_quote": "Ni kwa rehema tu za Mungu mwenye upendo wote tunapoishi na kuupa pumzi."
-    },
-    {
-      "location": "html, paragraph 1, God's power and excellence",
-      "severity": "major",
-      "source_quote": "will magnify His worthy power and excellence",
-      "suggested_fix": "Tumia “itakayodhihirisha ukuu wa nguvu zake zinazostahili sifa na ubora wake”.",
-      "translation_quote": "itakayomng’ara Uwezo wake na Ustahili wake"
-    },
-    {
-      "location": "html, paragraph 1, mood and human limitations",
-      "severity": "minor",
-      "source_quote": "excitement and drear ... our finite, negative minds",
-      "suggested_fix": "Badili “msisimko na upweke” kuwa “msisimko na unyonge”, na “akili zetu finiti na hasi” kuwa “akili zetu zenye mipaka na zinazotazamia mabaya”.",
-      "translation_quote": "msisimko na upweke ... akili zetu finiti na hasi"
-    },
-    {
-      "location": "html, paragraph 1, losing party",
-      "severity": "minor",
-      "source_quote": "Will the losing party resort to protests and rioting?",
-      "suggested_fix": "Tumia “Je, chama kitakachoshindwa kitaamua kufanya maandamano na vurugu?”",
-      "translation_quote": "Je, chama kilichopoteza kitabadilisha mikakati kwa maandamano na vurugu?"
-    },
-    {
-      "location": "html, paragraph 3, quoted doctor's advice",
-      "severity": "minor",
-      "source_quote": "He wants us to have balance, living in such a way that we not only have strength for today",
-      "suggested_fix": "Tumia “Anataka tuwe na uwiano, tukiishi kwa namna ambayo tutakuwa na nguvu si kwa ajili ya leo tu”.",
-      "translation_quote": "Anatupenda tuwe na uwiano, tuishi kwa njia ambayo si tu kuwa na nguvu kwa ajili ya leo"
-    },
-    {
-      "location": "html, image alt",
-      "severity": "minor",
-      "source_quote": "A misty evergreen forest in a mountainous landscape",
-      "suggested_fix": "Tumia alt=\"Msitu wa miti inayobaki na majani mwaka mzima, wenye ukungu katika mandhari ya milima\".",
-      "translation_quote": "Msuwo wa miti ya kijani ukiwa umefunikwa kwa ukungu katika mandhari ya milima"
-    },
-    {
-      "location": "html, bicycle paragraph",
-      "severity": "minor",
-      "source_quote": "But we need to be careful",
-      "suggested_fix": "Badili “Lakini tunaweza tuwe waangalifu” kuwa “Lakini tunahitaji kuwa waangalifu”.",
-      "translation_quote": "Lakini tunaweza tuwe waangalifu"
-    },
-    {
-      "location": "html, tractor-incident paragraph, grammatical forms",
-      "severity": "minor",
-      "source_quote": "My foot somehow got caught ... a few lessons were learned.",
-      "suggested_fix": "Badili “ulakamatwa” kuwa “ulinaswa”, na “masomo machache yalijifunza” kuwa “tulijifunza mambo machache”.",
-      "translation_quote": "Mguu wangu kwa namna fulani ulakamatwa ... masomo machache yalijifunza."
-    },
-    {
-      "location": "html, final substantive paragraph, dedication",
-      "severity": "minor",
-      "source_quote": "May we give our all to Him and to the work of His kingdom",
-      "suggested_fix": "Tumia “Na tutoe yote tuliyo nayo kwake na kwa kazi ya ufalme wake”.",
-      "translation_quote": "Tumpatie Yeye yote yetu na kazi ya ufalme wake"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:43+00:00",
   "id": "bfa2a8b96b6a101fb1dbad1245e08565",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "swa",
@@ -288,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 59,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -307,7 +179,7 @@
     "total_reserved_usd": 0.695353,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "7328fe7985535229790c376868603624111ed137e1665aff6a36b03d5b4d90fa",
   "translation_model_actual": "gpt-6.1-sol"

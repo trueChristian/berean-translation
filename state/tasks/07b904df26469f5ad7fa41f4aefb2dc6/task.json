@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
   "events": [
@@ -48,60 +47,31 @@
         },
         "total_tokens": 12013
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 73,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 41,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7811,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6708,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7884
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html，第1段",
-      "severity": "major",
-      "source_quote": "live for God and others instead of themselves",
-      "suggested_fix": "将“为神而活，而不是为自己”改为“为神和他人而活，而不是为自己”。",
-      "translation_quote": "为神而活，而不是为自己"
-    },
-    {
-      "location": "html，引用以弗所书5:27的段落",
-      "severity": "major",
-      "source_quote": "Jesus is coming back for “. . .a glorious church, not having spot, or wrinkle, or any such thing; but that it should be holy and without blemish”",
-      "suggested_fix": "将该句改为：使徒保罗说，耶稣将要再来，迎接“……一个荣耀的教会，没有玷污、皱纹或任何这类缺陷，而是圣洁、没有瑕疵的”（弗5:27）。",
-      "translation_quote": "使徒保罗说耶稣是为“……要用圣洁洁净的教会，毫无玷污、皱纹等类的病，乃要使她成为圣洁没有瑕疵”（弗5:27）。"
-    },
-    {
-      "location": "html，“爱”标题下第2段",
-      "severity": "major",
-      "source_quote": "“charity (love) beareth all things, believeth all things, hopeth all things, endureth all things” (1 Cor. 13:7)",
-      "suggested_fix": "将引文及出处改为“爱凡事包容，凡事相信，凡事盼望，凡事忍耐”（林前13:7），删除原文没有引用的第4节内容。",
-      "translation_quote": "“爱是恒久忍耐，又有恩慈；爱是不嫉妒，不自夸，不张狂……凡事包容，凡事相信，凡事盼望，凡事忍耐”（林前13:4,7）"
-    },
-    {
-      "location": "html，亚历山大来到城外的段落",
-      "severity": "major",
-      "source_quote": "Alexander raised his voice and demanded to see the king.",
-      "suggested_fix": "将“高声命令人见国王”改为“高声要求见国王”。",
-      "translation_quote": "他站在城墙外，高声命令人见国王。"
-    },
-    {
-      "location": "html，倒数第2段",
-      "severity": "major",
-      "source_quote": "Suffering for and with each other, plus denying ourselves for each other",
-      "suggested_fix": "将“为彼此受苦，并为彼此舍己”改为“为彼此受苦、与彼此一同受苦，并为彼此舍己”。",
-      "translation_quote": "为彼此受苦，并为彼此舍己"
-    },
-    {
-      "location": "html，“愿意受苦”标题下第2段",
-      "severity": "minor",
-      "source_quote": "a faith that people showed by their life, and their death was something worth dying for",
-      "suggested_fix": "将破折号后的文字改为“人们以生与死彰显一种值得为之舍命的信仰”。",
-      "translation_quote": "人们用生命来显明信心，他们的死是值得为之而死的事"
-    },
-    {
-      "location": "html，“顺服”标题下列表第3项",
-      "severity": "minor",
-      "source_quote": "to every ordinance of man for the Lord’s sake",
-      "suggested_fix": "将“顺服各人的制度”改为“顺服人所设立的一切制度”，保留现有经文出处。",
-      "translation_quote": "为主的缘故，顺服各人的制度（彼前2:13）。"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:21+00:00",
   "id": "07b904df26469f5ad7fa41f4aefb2dc6",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "cmn",
@@ -190,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 87,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -209,7 +179,7 @@
     "total_reserved_usd": 0.748502,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "717da8d77d6092ac85798d90532d1ee4a9c48672d09b7616b1eb527cfd86d893",
   "translation_model_actual": "gpt-6.1-sol"

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
   "events": [
@@ -48,60 +47,31 @@
         },
         "total_tokens": 2779
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 54,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 22,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1940,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 837,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 1994
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html: div.poem, בית שני, שורה 1",
-      "severity": "major",
-      "source_quote": "And yet God's love is not withdrawn;",
-      "suggested_fix": "ובכל זאת אהבת האל לא הסתלקה;",
-      "translation_quote": "ועדיין אהבת האל לא נמשכה;"
-    },
-    {
-      "location": "html: div.poem, בית ראשון, שורה 1",
-      "severity": "minor",
-      "source_quote": "'Tis winter now; the fallen snow",
-      "suggested_fix": "עכשיו חורף; השלג שירד",
-      "translation_quote": "'עכשיו חורף; השלג הנופל"
-    },
-    {
-      "location": "html: div.poem, בית שני, שורה 2",
-      "severity": "minor",
-      "source_quote": "his life within the keen air breathes;",
-      "suggested_fix": "חייו נושמים באוויר הקר והצורב;",
-      "translation_quote": "חייו בתווך הקר נושמים;"
-    },
-    {
-      "location": "html: div.poem, בית שני, שורה 4",
-      "severity": "minor",
-      "source_quote": "and clothes each branch with glittering wreaths.",
-      "suggested_fix": "ומלביש כל ענף בזרים נוצצים.",
-      "translation_quote": "ומכסה כל ענף בזרי נוצצים."
-    },
-    {
-      "location": "html: div.poem, בית שלישי, שורה 1",
-      "severity": "minor",
-      "source_quote": "And though abroad the sharp winds blow,",
-      "suggested_fix": "ואף שבחוץ הרוחות החדות נושבות,",
-      "translation_quote": "ואף שעל חוץ הרוחות החדות נושבות,"
-    },
-    {
-      "location": "html: div.poem, בית רביעי, שורה 1",
-      "severity": "minor",
-      "source_quote": "O God, you give the winter's cold,",
-      "suggested_fix": "אלוהים, אתה מעניק את קור החורף,",
-      "translation_quote": "אוי אלוהים, אתה נותן את קירור החורף,"
-    },
-    {
-      "location": "html: div.poem, בית רביעי, שורה 3",
-      "severity": "minor",
-      "source_quote": "you warmly in your love enfold,",
-      "suggested_fix": "אתה עוטף אותנו בחום באהבתך,",
-      "translation_quote": "אתה בחום בחסדך עוטף אותנו,"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:50+00:00",
   "id": "f8c872648006a59fa1f5a0fc4ff6b0c4",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "heb",
@@ -190,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -209,7 +179,7 @@
     "total_reserved_usd": 0.6758,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "64cdf7082ea467a42d74808a22c2a82024cfedd4ef10b43183ee247b9c9bb712",
   "translation_model_actual": "gpt-6.1-sol"

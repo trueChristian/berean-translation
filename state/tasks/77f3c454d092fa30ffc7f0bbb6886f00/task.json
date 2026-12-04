@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
   "events": [
@@ -48,67 +47,31 @@
         },
         "total_tokens": 6176
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 68,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 36,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3575,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2472,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3643
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.html, figure/figcaption",
-      "severity": "major",
-      "source_quote": "\"PRIDE GOETH BEFORE DESTRUCTION, AND AN HAUGHTY SPIRIT BEFORE A FALL\" -PROVERBS 16:18",
-      "suggested_fix": "<figcaption>“বিনাশের আগে আসে অহংকার,<br>\n    আর পতনের আগে আসে<br>\n    উদ্ধত মনোভাব”<br>\n    - নীতিবচন 16:18</figcaption>",
-      "translation_quote": "“অহংকার বিল্পবের আগে যায়,<br>\n    এবং উচ্চকিত মনপবনপূর্বে<br>\n    পতন আসে”"
-    },
-    {
-      "location": "translation.html, paragraph 9, bicycle positions and overtaking",
-      "severity": "major",
-      "source_quote": "She headed straight for Big David’s bicycle in the front ... Poor Nellie did not realize another bicycle was trying to pass up the first one.",
-      "suggested_fix": "সামনে এগিয়ে থাকা বিগ ডেভিডের সাইকেলটির দিকে সে সোজা ছুটে গেল, জোরে জোরে ঘেউ ঘেউ করে সেটিকে থামানোর চেষ্টা করতে লাগল। বেচারি নেলি বুঝতে পারেনি যে আরেকটি সাইকেল প্রথমটিকে পাশ কাটিয়ে এগিয়ে যাওয়ার চেষ্টা করছিল।",
-      "translation_quote": "সে সরাসরি বিগ ডেভিডের সামনে থাকা সাইকেলের দিকে এগোলো ... আরেকটি সাইকেল প্রথমটাকে পেছনে থেকে ঠেলে পার হতে চাচ্ছে।"
-    },
-    {
-      "location": "translation.html, paragraph 10",
-      "severity": "major",
-      "source_quote": "Crash, bang, the two bicycles ran into each other!",
-      "suggested_fix": "ধড়াম! দুটো সাইকেল একে অপরকে ধাক্কা মারল!",
-      "translation_quote": "ধাক্কা, ধোঁ– দুই সাইকেল মুখোমুখি সংঘর্ষে লিপ্ত হল!"
-    },
-    {
-      "location": "translation.html, paragraph 11, damaged bicycles and injured dog",
-      "severity": "major",
-      "source_quote": "They were lying on a heap, scratched and streaked with tar. Nellie limped back beside the silo and stayed lying there for several hours.",
-      "suggested_fix": "সাইকেলগুলো একটির ওপর আরেকটি পড়ে ছিল—গায়ে আঁচড় আর আলকাতরার দাগ। নেলি খুঁড়িয়ে খুঁড়িয়ে সিলোর পাশে ফিরে গেল এবং কয়েক ঘণ্টা সেখানে শুয়ে রইল।",
-      "translation_quote": "সেগুলো একখানে গড়াগড়ি করে পরে আছে—খোঁজাখুঁজি করে লেগে থাকা তাড় কুঁচকে এবং কালো ফোঁটা-মাঝে দাগ পড়ে গেছে। নেলি লাম্পটিয়ে সিলোর ধারে ফিরে এল এবং কয়েক ঘণ্টা সেখানে গড়িয়ে পড়ে রইল।"
-    },
-    {
-      "location": "translation.html, paragraph 4",
-      "severity": "major",
-      "source_quote": "my shorter legs can pump faster, and Schwinn’s high-test bicycle oil by far outperforms WD40, which really is only for squeaks.",
-      "suggested_fix": "আমার ছোট পা দিয়ে আমি আরও দ্রুত প্যাডাল চালাতে পারি, আর শুইন-এর হাই-টেস্ট সাইকেলের তেল WD40-এর চেয়ে অনেক ভালো কাজ করে; WD40 আসলে শুধু ক্যাঁচক্যাঁচ শব্দ দূর করার জন্য।",
-      "translation_quote": "আমার ছোট পা দ্রুতই প্যাম্প করতে পারে, এবং শ্রুইন-এর হাই-টেস্ট সাইকেল তেল WD40-কে অনেক পিছনে ফেলে দেয়, যা আসলে কেবল কুঁকড়ে থাকা শব্দের জন্যই উপযুক্ত।"
-    },
-    {
-      "location": "translation.html, paragraph 1",
-      "severity": "minor",
-      "source_quote": "It was the time of year when little boys seem to have plenty of extra energy. ... He felt like jumping up and down in anticipation of the upcoming race.",
-      "suggested_fix": "প্রথম বাক্যটি করুন: “বছরের এই সময় ছোট ছেলেদের যেন বাড়তি প্রাণশক্তিতে ভরপুর মনে হয়।” শেষ বাক্যটি করুন: “আসন্ন দৌড়ের উত্তেজনায় তার লাফালাফি করতে ইচ্ছে হচ্ছিল।”",
-      "translation_quote": "সেই সময়টা ছিল যখন ছোট ছেলেরা যেন অতিরিক্ত জ্বালায় ভরে থাকে। ... আসন্ন দৌড়ের উত্তেজনায় সে কিরিকির করে লাফ দিতে মন চাইছিল।"
-    },
-    {
-      "location": "translation.html, paragraph 2",
-      "severity": "minor",
-      "source_quote": "These bicycles glided smoothly on the chip-and seal road without a rattle.",
-      "suggested_fix": "পাথরকুচি ও বিটুমিন দিয়ে বাঁধানো রাস্তায় সাইকেলগুলো কোনো খটখট শব্দ ছাড়াই মসৃণভাবে চলছিল।",
-      "translation_quote": "চিপ-এন্ড-সীল রাস্তার উপর এগুলো নাড়াচাড়া না করে মসৃণভাবে চলছিল।"
-    },
-    {
-      "location": "translation.html, paragraph 9, Nellie's barking",
-      "severity": "minor",
-      "source_quote": "Yapping loudly, Nellie zoomed around the silo as fast as her four little legs could carry her.",
-      "suggested_fix": "জোরে ঘেউ ঘেউ করতে করতে নেলি তার ছোট চার পায়ে যত দ্রুত সম্ভব সিলোর চারপাশ দিয়ে ছুটল।",
-      "translation_quote": "জোরে বজ্রবাদ্য করে ভোঁ-ভোঁ করে নেলি সিলোর চারপাশ দিয়ে তার ছোট চার পা যতটা দ্রুত চলতে পারে ততটাই ছুটল।"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:35+00:00",
   "id": "77f3c454d092fa30ffc7f0bbb6886f00",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "ben",
@@ -197,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 74,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -216,7 +179,7 @@
     "total_reserved_usd": 0.70348,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "b2d358ce80d345919a9aeec61b0c0a38e5f8adb553e707efe8d7b1d08ee3bf17",
   "translation_model_actual": "gpt-6.1-sol"

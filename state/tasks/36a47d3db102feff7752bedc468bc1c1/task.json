@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:50+00:00",
   "events": [
@@ -48,81 +47,31 @@
         },
         "total_tokens": 13697
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 71,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 39,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8690,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7587,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8761
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, Absatz 4",
-      "severity": "major",
-      "source_quote": "Roughly four hundred years of relative silence from God precluded His entry into the world",
-      "suggested_fix": "Die hinzugefügte Verneinung entfernen und das gedruckte „precluded“ wiedergeben: „Ungefähr vierhundert Jahre relativen Schweigens Gottes verhinderten seinen Eintritt in die Welt in einem leiblichen, menschlichen Körper.“",
-      "translation_quote": "Ungefähr vierhundert Jahre relativer Stille von Gott hinderten sein Eintreten in die Welt in einem leiblichen, menschlichen Körper nicht."
-    },
-    {
-      "location": "html, Absatz 10",
-      "severity": "major",
-      "source_quote": "This misconstrued expectation ... was pandered to the common Jew as well.",
-      "suggested_fix": "Den Satzschluss ersetzen durch: „Diese irrige Erwartung eines siegreichen Feldherrn, der auf einem Kriegspferd über die politischen Feinde dieser Eliten hinwegziehen würde, wurde auch unter den einfachen Juden gezielt genährt.“",
-      "translation_quote": "Diese fehlgelehnte Erwartung ... wurde auch dem einfachen Juden geschmeichelt."
-    },
-    {
-      "location": "html, Absatz 10",
-      "severity": "major",
-      "source_quote": "this system of exclusive access to God and His promises",
-      "suggested_fix": "„dieses Systems des ausgeschlossenen Zugangs zu Gott und seinen Verheißungen“ durch „dieses Systems eines exklusiven Zugangs zu Gott und seinen Verheißungen“ ersetzen.",
-      "translation_quote": "dieses Systems des ausgeschlossenen Zugangs zu Gott und seinen Verheißungen"
-    },
-    {
-      "location": "html, Absatz 19",
-      "severity": "major",
-      "source_quote": "In a matter more recently related to us as Anabaptists",
-      "suggested_fix": "Den Satzanfang ersetzen durch: „In einem zeitlich näher bei uns Täufern liegenden Fall liefert die Geschichte der berüchtigten Münsteriter …“",
-      "translation_quote": "In einem Fall, der uns in jüngerer Zeit als Täufer (Anabaptisten) berichtet wird"
-    },
-    {
-      "location": "html, Absatz 30",
-      "severity": "major",
-      "source_quote": "with a heavy slaughter being carried out against its inhabitants",
-      "suggested_fix": "„und eine schwere Blutung an den Einwohnern verübt wurde“ durch „und unter ihren Einwohnern ein großes Blutbad angerichtet wurde“ ersetzen.",
-      "translation_quote": "und eine schwere Blutung an den Einwohnern verübt wurde"
-    },
-    {
-      "location": "html, Absatz 4",
-      "severity": "minor",
-      "source_quote": "Now, the Jews seethed under Roman rule",
-      "suggested_fix": "„Die Juden aber gären unter römischer Herrschaft“ durch „Unter den Juden aber gärte es angesichts der römischen Herrschaft“ ersetzen.",
-      "translation_quote": "Die Juden aber gären unter römischer Herrschaft"
-    },
-    {
-      "location": "html, Absatz 7",
-      "severity": "minor",
-      "source_quote": "large, influential, and wealthy families",
-      "suggested_fix": "„einflussiven“ durch „einflussreichen“ ersetzen.",
-      "translation_quote": "großen, einflussiven und wohlhabenden Familien"
-    },
-    {
-      "location": "html, Absatz 18",
-      "severity": "minor",
-      "source_quote": "Now separated from its original identity as sheep in this world ... destroying, killing, and corrupting.",
-      "suggested_fix": "Den zweiten Satz ersetzen durch: „Nachdem die Kirche ihre ursprüngliche Identität als Schafe in dieser Welt aufgegeben hatte, sollten die kommenden Jahrhunderte erleben, wie ‚Christen‘ zu reißenden Wölfen wurden, die zerstörten, töteten und Verderben verbreiteten.“",
-      "translation_quote": "Getrennt von seiner ursprünglichen Identität als Schafe in dieser Welt, würden die folgenden Jahrhunderte sehen, wie „Christen“ zu reißenden Wölfen wurden, die zerstörten, töteten und korrupten."
-    },
-    {
-      "location": "html, Absatz 22",
-      "severity": "minor",
-      "source_quote": "One of the groups ... was the fledging Dutch Anabaptist church.",
-      "suggested_fix": "„Einer der Gruppen ... war“ zu „Eine der Gruppen ... war“ korrigieren.",
-      "translation_quote": "Einer der Gruppen, die von dieser kleinen Diaspora betroffen waren, war"
-    },
-    {
-      "location": "html, Absatz 26",
-      "severity": "minor",
-      "source_quote": "at this “New Jerusalem”",
-      "suggested_fix": "„in dieser ‚Neuen Jerusalem‘“ durch „in diesem ‚Neuen Jerusalem‘“ ersetzen.",
-      "translation_quote": "in dieser „Neuen Jerusalem“"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:27+00:00",
   "id": "36a47d3db102feff7752bedc468bc1c1",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "deu",
@@ -211,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 84,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -230,7 +179,7 @@
     "total_reserved_usd": 0.768831,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "d586dd43ac554896b8fef04467efcb67fca005c8dae5313bc95967b13d0bd0fc",
   "translation_model_actual": "gpt-6.1-sol"

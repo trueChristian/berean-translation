@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "a97f6f22-c7b0-4b64-a1df-0a884ed2c5c4",
+    "response_id": "chatcmpl-ErMFHky05K1Jf5zM6imrHYEr1pUsp",
+    "usage": {
+      "completion_tokens": 177,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 78,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11492,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10389,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11669
+    }
+  },
+  "received_at": "2026-12-04T12:16:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: h2 heading “Make First Things First”",
+        "severity": "minor",
+        "source_quote": "Make First Things First",
+        "suggested_fix": "<h2>সবচেয়ে গুরুত্বপূর্ণ কাজগুলোকে আগে রাখুন</h2>",
+        "translation_quote": "<h2>আগের কাজ আগে করুন</h2>"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

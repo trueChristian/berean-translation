@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "488044bc-c2d3-4825-a022-724d53dda188",
+    "response_id": "chatcmpl-ErMEh4M92vKQXZJ3O5wmMDxFSI6wc",
+    "usage": {
+      "completion_tokens": 208,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 87,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4284,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3181,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4492
+    }
+  },
+  "received_at": "2026-12-04T12:16:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, quarto parágrafo, última frase",
+        "severity": "minor",
+        "source_quote": "will take them for granted because they are a part of the group to which he or she belongs",
+        "suggested_fix": "Substituir “porque elas fazem parte do grupo ao qual ele pertence” por “porque ele próprio faz parte desse grupo”.",
+        "translation_quote": "as aceitará como certas porque elas fazem parte do grupo ao qual ele pertence"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

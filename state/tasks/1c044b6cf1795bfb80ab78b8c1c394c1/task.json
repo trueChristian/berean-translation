@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:54+00:00",
   "events": [
@@ -48,18 +47,31 @@
         },
         "total_tokens": 12108
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 93,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 61,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8253,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7150,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8346
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.html, avsnittet som begynner «Mens vi fortsatt snakket»",
-      "severity": "major",
-      "source_quote": "two men from a neighboring gang approached on motorbikes",
-      "suggested_fix": "Erstatt «to menn fra en rivaliserende gjeng» med «to menn fra en gjeng i nærheten».",
-      "translation_quote": "kom to menn fra en rivaliserende gjeng på motorsykler"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:24+00:00",
   "id": "1c044b6cf1795bfb80ab78b8c1c394c1",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "nob",
@@ -148,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 96,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -167,7 +179,7 @@
     "total_reserved_usd": 0.752867,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "bd2df2f3a37de68d5795630fbe8c600769061463d40b2ba21d34cee729e3dbe8",
   "translation_model_actual": "gpt-6.1-sol"

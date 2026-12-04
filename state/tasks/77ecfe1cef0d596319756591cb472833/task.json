@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
   "events": [
@@ -48,39 +47,31 @@
         },
         "total_tokens": 7916
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 62,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 30,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5329,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4226,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5391
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.html, paragraf 12",
-      "severity": "major",
-      "source_quote": "could turn an empty prairie into a sprawling farm",
-      "suggested_fix": "Ganti “mengubah padang kosong menjadi peternakan luas” dengan “mengubah padang rumput kosong menjadi lahan pertanian yang luas”.",
-      "translation_quote": "dapat mengubah padang kosong menjadi peternakan luas"
-    },
-    {
-      "location": "translation.html, paragraf 16",
-      "severity": "major",
-      "source_quote": "The atrocities of the Soviet government against its citizens",
-      "suggested_fix": "Ganti “Atrocity-atrocity pemerintahan Soviet terhadap warganya” dengan “Kekejaman-kekejaman pemerintah Soviet terhadap warganya”.",
-      "translation_quote": "Atrocity-atrocity pemerintahan Soviet terhadap warganya"
-    },
-    {
-      "location": "translation.html, paragraf 14",
-      "severity": "minor",
-      "source_quote": "those helpless believers who gave their bodies at the stake and sword",
-      "suggested_fix": "Ganti “mereka yang tak berdaya, para percaya yang memberi tubuh mereka di tiang dan pedang” dengan “orang-orang percaya yang tak berdaya itu, yang menyerahkan tubuh mereka untuk dibakar di tiang atau dibunuh dengan pedang”.",
-      "translation_quote": "mereka yang tak berdaya, para percaya yang memberi tubuh mereka di tiang dan pedang"
-    },
-    {
-      "location": "translation.html, paragraf 5",
-      "severity": "minor",
-      "source_quote": "pressure to drop the German language that the communities had been using in favor of the Russian language",
-      "suggested_fix": "Ganti “tekanan agar menjatuhkan penggunaan bahasa Jerman yang dipakai komunitas itu demi bahasa Rusia” dengan “tekanan agar meninggalkan penggunaan bahasa Jerman yang selama ini dipakai komunitas itu dan beralih ke bahasa Rusia”.",
-      "translation_quote": "tekanan agar menjatuhkan penggunaan bahasa Jerman yang dipakai komunitas itu demi bahasa Rusia"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:35+00:00",
   "id": "77ecfe1cef0d596319756591cb472833",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "ind",
@@ -169,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -188,7 +179,7 @@
     "total_reserved_usd": 0.723136,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "eb6b57cc0ff9251672705de37bad2d751542487f4ae521b68aaf1b67b286861e",
   "translation_model_actual": "gpt-6.1-sol"

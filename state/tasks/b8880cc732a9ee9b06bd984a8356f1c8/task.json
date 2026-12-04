@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
   "events": [
@@ -48,39 +47,31 @@
         },
         "total_tokens": 11672
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 68,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 36,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7832,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6729,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7900
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, párrafo bajo «Disposición a sufrir»",
-      "severity": "major",
-      "source_quote": "a faith that people showed by their life, and their death was something worth dying for",
-      "suggested_fix": "Sustituir «una fe que la gente mostraba por su vida, y su muerte era algo por lo que valía la pena morir» por «una fe que la gente demostraba con su vida y con su muerte, una fe por la que valía la pena morir».",
-      "translation_quote": "una fe que la gente mostraba por su vida, y su muerte era algo por lo que valía la pena morir"
-    },
-    {
-      "location": "html, lista bajo «Sumisión»",
-      "severity": "minor",
-      "source_quote": "<ul>\n  <li>to God (Jas. 4:7).</li>",
-      "suggested_fix": "Restaurar las etiquetas <li> y </li> en lugar de <p> y </p> en los cuatro elementos de esta lista, conservando su texto y el contenedor <ul>.",
-      "translation_quote": "<ul>\n  <p>a Dios (Sant. 4:7).</p>"
-    },
-    {
-      "location": "html, primer párrafo bajo «Obediencia»",
-      "severity": "minor",
-      "source_quote": "we will want to obey it",
-      "suggested_fix": "Sustituir «querrremos obedecerlo» por «querremos obedecerlo».",
-      "translation_quote": "querrremos obedecerlo"
-    },
-    {
-      "location": "html, párrafo bajo «Disposición a sufrir»",
-      "severity": "minor",
-      "source_quote": "make a good living",
-      "suggested_fix": "Sustituir «ganan bien la vida» por «se ganan bien la vida».",
-      "translation_quote": "ganan bien la vida"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:42+00:00",
   "id": "b8880cc732a9ee9b06bd984a8356f1c8",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "spa",
@@ -169,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -188,7 +179,7 @@
     "total_reserved_usd": 0.754854,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "717da8d77d6092ac85798d90532d1ee4a9c48672d09b7616b1eb527cfd86d893",
   "translation_model_actual": "gpt-6.1-sol"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "917ca617-584f-48f1-bc4e-58022577ff0e",
+    "response_id": "chatcmpl-ErMFEWCWtjPOap5wkktfqK3vwufm3",
+    "usage": {
+      "completion_tokens": 193,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 60,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5568,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4465,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5761
+    }
+  },
+  "received_at": "2026-12-04T12:16:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: Sehemu ya 1, paragraph under “Tathmini mambo yanayosababisha kufadhaika”",
+        "severity": "minor",
+        "source_quote": "All my family members know that we eat dinner at 5:30.",
+        "suggested_fix": "Badilisha “Wanafamilia yangu wote” kuwa “Wanafamilia wangu wote”.",
+        "translation_quote": "Wanafamilia yangu wote wanajua kwamba tunakula chakula cha jioni saa 5:30."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

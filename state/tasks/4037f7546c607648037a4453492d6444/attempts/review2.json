@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:16:28+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html — section.references, aria-label\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"aria-label=\\\"Reference\\\"\",\n      \"suggested_fix\": \"ترجمة قيمة السمة فقط إلى aria-label=\\\"المرجع\\\" مع الإبقاء على العنصر وبقية سماته كما هي.\",\n      \"translation_quote\": \"aria-label=\\\"Reference\\\"\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 99\n}",
+    "content_bytes": 475,
+    "content_evidence_truncated": false,
+    "content_sha256": "f8bab88c259731af222f87949c292d6037b6ae3dd448b7d8f535e1d662f9ef75",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 177,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 49,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8738,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7635,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8915
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}

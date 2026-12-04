@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:51+00:00",
   "events": [
@@ -48,60 +47,31 @@
         },
         "total_tokens": 8792
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 70,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 38,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5689,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4586,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5759
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.html, blockquote.lyrics, quarta strofa",
-      "severity": "major",
-      "source_quote": "Out of my stony griefs / Bethel I’ll raise",
-      "suggested_fix": "Sostituire «Dalle mie ferree afflizioni» con «Dalle pietre delle mie afflizioni», mantenendo il tag <br>.",
-      "translation_quote": "Dalle mie ferree afflizioni<br>\n    Betel innalzerò"
-    },
-    {
-      "location": "translation.html, paragrafo sull'alluvione di Johnstown",
-      "severity": "major",
-      "source_quote": "an unfortunate railroad train rushed into the swirling flood waters ... a railroad car which was turned up on end",
-      "suggested_fix": "Rendere i due passaggi con «uno sfortunato treno si precipitò nelle acque vorticose dell'alluvione» e «un vagone ferroviario che si era impennato in posizione verticale», preservando il resto del paragrafo.",
-      "translation_quote": "un sfortunato treno ferroviario fu travolto dalle acque vorticosamente in movimento ... un carro ferroviario che si capovolse"
-    },
-    {
-      "location": "translation.html, primo paragrafo",
-      "severity": "minor",
-      "source_quote": "Although she had a full and productive life, it was short, hastened on by her delicate and frail constitution.",
-      "suggested_fix": "Sostituire la frase con «Sebbene la sua vita fosse piena e produttiva, fu breve, abbreviata dalla sua costituzione delicata e fragile.»",
-      "translation_quote": "Sebbene avesse una vita piena e produttiva, fu breve, accelerata dalla sua costituzione delicata e fragile."
-    },
-    {
-      "location": "translation.html, primo paragrafo; paragrafo sulla compilazione della raccolta; dialogo di Eliza; paragrafo sulla pubblicazione del 1841",
-      "severity": "minor",
-      "source_quote": "hymnal; a new hymnal; our hymnal; the hymn book",
-      "suggested_fix": "Correggere tutte e quattro le occorrenze di «innoario» in «innario».",
-      "translation_quote": "ogni innoario; un nuovo innoario; nostro innoario; nell'innoario"
-    },
-    {
-      "location": "translation.html, blockquote.lyrics, terza strofa",
-      "severity": "minor",
-      "source_quote": "There let the way appear",
-      "suggested_fix": "Sostituire «Là lasci che appaia la via» con «Là fa' che appaia la via».",
-      "translation_quote": "Là lasci che appaia la via"
-    },
-    {
-      "location": "translation.html, paragrafo conclusivo",
-      "severity": "minor",
-      "source_quote": "from praise to peril",
-      "suggested_fix": "Sostituire «dal lode al pericolo» con «dalla lode al pericolo».",
-      "translation_quote": "dal lode al pericolo"
-    },
-    {
-      "location": "translation.html, figure/figcaption",
-      "severity": "minor",
-      "source_quote": "-Jas. 4:8",
-      "suggested_fix": "Sostituire «-Jas. 4:8» con «-Gc 4:8», usando l'abbreviazione italiana di Giacomo e mantenendo invariati capitolo e versetto.",
-      "translation_quote": "-Jas. 4:8"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:43+00:00",
   "id": "c0d00e15f8f908dd4479cc6c7abc8b33",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "ita",
@@ -190,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -209,7 +179,7 @@
     "total_reserved_usd": 0.719369,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "529627b867a50e286116891ac48830f9194ac5c383794aa0c674aa93ff18825d",
   "translation_model_actual": "gpt-6.1-sol"

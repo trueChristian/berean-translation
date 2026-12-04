@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
   "events": [
@@ -48,32 +47,31 @@
         },
         "total_tokens": 13035
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 63,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 31,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8651,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7548,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8714
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.html, avsnitt 3, sitatet fra 1 Pet 3:15",
-      "severity": "major",
-      "source_quote": "But sanctify the Lord God in your hearts",
-      "suggested_fix": "Erstatt «Men hell Herren Gud i hjertene deres» med «Men hold Herren Gud hellig i hjertene deres».",
-      "translation_quote": "Men hell Herren Gud i hjertene deres"
-    },
-    {
-      "location": "translation.html, avsnitt 6, første setning",
-      "severity": "major",
-      "source_quote": "There are principles given in God’s Word that, if we have not embraced them, we will also ‘reel in a tizzy’ when faced with things like the pandemic that is completely out of our control.",
-      "suggested_fix": "Endre setningen til: «Guds ord gir oss prinsipper. Hvis vi ikke har tatt dem til oss, vil også vi bli «rystet og satt ut» når vi møter ting som pandemien, som er helt utenfor vår kontroll.»",
-      "translation_quote": "Guds ord gir prinsipper som vi også vil bli «rystet og satt ut» av når vi møter ting som pandemien, som er helt utenfor vår kontroll, dersom vi ikke har tatt dem til oss."
-    },
-    {
-      "location": "translation.html, avsnitt 15, siste setning",
-      "severity": "minor",
-      "source_quote": "then we will need to stand and “obey God rather than men.”",
-      "suggested_fix": "Erstatt «lydigere Gud enn mennesker» med «lyde Gud mer enn mennesker».",
-      "translation_quote": "Da må vi stå fast og «lydigere Gud enn mennesker»."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:43+00:00",
   "id": "b8e023161f9a4402d1c68eec565c9763",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "nob",
@@ -162,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -181,7 +179,7 @@
     "total_reserved_usd": 0.761205,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "70e9ca7234600ef7ccf8e8e8fe9937db2aa9ef42a90f47c7e9d5a9c54c069516",
   "translation_model_actual": "gpt-6.1-sol"

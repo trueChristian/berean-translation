@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:51+00:00",
   "events": [
@@ -48,81 +47,31 @@
         },
         "total_tokens": 14947
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 60,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 28,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9283,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8180,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9343
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html: абзац с цитатой Матфея 26:12",
-      "severity": "major",
-      "source_quote": "For in that she hath poured this ointment on my body, she did it for my burial –Matthew 26:12.",
-      "suggested_fix": "Заменить текст внутри соответствующего <em> на: «Излив это благовоние на Моё тело, она сделала это для Моего погребения – Матфея 26:12.» Не добавлять отсутствующие в оригинале слова следующего стиха.",
-      "translation_quote": "Ибо, так как она помазала тело Моё к погребению, то говорю вам, где бы ни проповедано было сие по всему миру, и о том, что она сделала, будет воспоминаться в её память – Матфея 26:12."
-    },
-    {
-      "location": "html: абзац с цитатой 1 Петра 3:6",
-      "severity": "major",
-      "source_quote": "Sara obeyed Abraham, calling him lord: whose daughters ye are, as long as ye do well, and are not afraid with any amazement",
-      "suggested_fix": "Заменить соответствующий фрагмент цитаты на: «Сара повиновалась Аврааму, называя его господином; вы — её дочери, если делаете добро и не поддаётесь никакому страху». Сохранить тег <em> и ссылку.",
-      "translation_quote": "Сара повиновалась Аврааму, называя его господином: которых вы дочь, так долго как добро творите и не боитесь никакого стыда"
-    },
-    {
-      "location": "html: первый абзац, цитата 2 Тимофею 1:4-7",
-      "severity": "major",
-      "source_quote": "thou stir up the gift of God",
-      "suggested_fix": "Заменить «чтобы ты привела в действие дар Божий» на «чтобы ты разжигал дар Божий»: обращение адресовано Тимофею, а не женщине.",
-      "translation_quote": "чтобы ты привела в действие дар Божий"
-    },
-    {
-      "location": "html: абзац о багряной нити и крови Иисуса",
-      "severity": "major",
-      "source_quote": "it is a beautiful type of the blood of Jesus",
-      "suggested_fix": "Заменить «является прекрасным образцом крови Иисуса» на «является прекрасным прообразом крови Иисуса». Здесь речь о библейском прообразе, а не об образце.",
-      "translation_quote": "является прекрасным образцом крови Иисуса"
-    },
-    {
-      "location": "html: абзац «Современные женщины завалены голосами…»",
-      "severity": "minor",
-      "source_quote": "As with their mother Eve, many of these voices appeal to her feminine spirit",
-      "suggested_fix": "Заменить предложение до «но» на: «Как и в случае с их праматерью Евой, многие из этих голосов взывают к женской природе». Нынешний оборот грамматически уподобляет Еве сами голоса.",
-      "translation_quote": "Подобно их матери Еве, многие из этих голосов обращаются к её женственному духу"
-    },
-    {
-      "location": "html: абзац об ожиданиях женщины от мужа",
-      "severity": "minor",
-      "source_quote": "Most women marry thinking that they have at last found their “savior” and rightly so.",
-      "suggested_fix": "Заменить «и таково их право» на «и для этого есть основания», сохранив одобрение обоснованности ожидания, а не формулировку права.",
-      "translation_quote": "Большинство женщин выходят замуж, думая, что наконец нашли своего «спасителя», и таково их право."
-    },
-    {
-      "location": "html: абзац об отце и абзац об ожиданиях от мужа",
-      "severity": "minor",
-      "source_quote": "A father who affirms his daughter’s godly femininity; love, affirmation, protection, and provision",
-      "suggested_fix": "Заменить «утвердительно относится к богобоязненной женственности своей дочери» на «поддерживает благочестивую женственность своей дочери», а «любви, подтверждения, защиты и обеспечения» — на «любви, признания её ценности, защиты и обеспечения».",
-      "translation_quote": "Отец, который утвердительно относится к богобоязненной женственности своей дочери; любви, подтверждения, защиты и обеспечения"
-    },
-    {
-      "location": "html: абзац, начинающийся «Матфей сообщает…»",
-      "severity": "minor",
-      "source_quote": "a woman, thought to be Mary of Bethany",
-      "suggested_fix": "Заменить «женщина, по мысли — Мария Вифанская» на «женщина, предположительно Мария из Вифании».",
-      "translation_quote": "женщина, по мысли — Мария Вифанская"
-    },
-    {
-      "location": "html: абзац о смысле и цели жизни",
-      "severity": "minor",
-      "source_quote": "Living purposefully blesses us and others",
-      "suggested_fix": "Заменить «Жить целеустремлённо — благословляет нас и других» на «Осмысленная жизнь приносит благословение нам и другим».",
-      "translation_quote": "Жить целеустремлённо — благословляет нас и других"
-    },
-    {
-      "location": "html: заключительное предложение",
-      "severity": "minor",
-      "source_quote": "Your peaceful, joyful countenance of a soul that’s at rest in Jesus is an influence that is rivaled by little else in this world.",
-      "suggested_fix": "Заменить предложение на: «Ваш спокойный, радостный облик, отражающий покой души в Иисусе, оказывает влияние, с которым мало что может сравниться в этом мире».",
-      "translation_quote": "Ваш спокойный, радостный облик души, пребывающей в покое у Иисуса, оказывает влияние, которому мало что может сравниться в этом мире."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:20+00:00",
   "id": "017260b8ba9a2cf8e0bc6b7eb253f2ab",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "rus",
@@ -211,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 85,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -230,7 +179,7 @@
     "total_reserved_usd": 0.789595,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "84afe7c1fae039864478445557b2cd71f3647f31db181086b533ee7c5b51637a",
   "translation_model_actual": "gpt-6.1-sol"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:16:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, παράγραφος 3\",\"severity\":\"minor\",\"source_quote\":\"His soon return seems just as imminent\",\"suggested_fix\":\"Αντικαταστήστε το «η σύντομη επιστροφή Του» με «η προσεχής επιστροφή Του».\",\"translation_quote\":\"η σύντομη επιστροφή Του φαίνεται εξίσου επικείμενη\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 468,
+    "content_evidence_truncated": false,
+    "content_sha256": "1e01813e1ad803c6f2a965a8c5a2a7934e21b9f5e733e42d956c09f0a5c24d53",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 154,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 41,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10829,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9726,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10983
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}

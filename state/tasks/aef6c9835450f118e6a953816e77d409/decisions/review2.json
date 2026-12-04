@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "html: paragraph beginning “Miaka baadaye, mwanamke mmoja…”",
+      "severity": "major",
+      "source_quote": "She had become an Anabaptist in Europe",
+      "suggested_fix": "Replace “Alikuwa amekuwa Mwanabaptisti wa imani ya Anabaptisti huko Ulaya” with “Alikuwa amekuwa Mwaanabaptisti huko Ulaya”.",
+      "translation_quote": "Alikuwa amekuwa Mwanabaptisti wa imani ya Anabaptisti huko Ulaya"
+    },
+    {
+      "location": "html: paragraph beginning “Mwaka 1710, kundi hilo…”",
+      "severity": "minor",
+      "source_quote": "whitetail deer",
+      "suggested_fix": "Replace “kulungu wenye mikia mye白upe” with “kulungu wenye mikia myeupe”.",
+      "translation_quote": "kulungu wenye mikia mye白upe"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

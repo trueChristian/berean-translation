@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
   "events": [
@@ -48,151 +47,31 @@
         },
         "total_tokens": 9990
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 100,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 68,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5580,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4477,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5680
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.title",
-      "severity": "major",
-      "source_quote": "A Chronicle Like to Ours",
-      "suggested_fix": "להחליף ל־\"כרוניקה דומה לשלנו\".",
-      "translation_quote": "כרוניקה דומה לשלוָתנו"
-    },
-    {
-      "location": "html, paragraph 2",
-      "severity": "major",
-      "source_quote": "the beginnings of the Russian Mennonites",
-      "suggested_fix": "להחליף את \"בהתבוללות ראשית של\" ב־\"בראשית דרכם של\".",
-      "translation_quote": "בהתבוללות ראשית של המנוניטים הרוסים"
-    },
-    {
-      "location": "html, paragraph 2",
-      "severity": "major",
-      "source_quote": "The Mennonites in Danzig, Poland, were first approached with the offer of land",
-      "suggested_fix": "לתקן ל־\"תחילה פנו אל המנוניטים בדנציג שבפולין בהצעה לקבל קרקעות\".",
-      "translation_quote": "המנוניטים בדנציג שבפולין פנו אליהם תחילה בהצעת קרקעות"
-    },
-    {
-      "location": "html, paragraph 4",
-      "severity": "major",
-      "source_quote": "mostly poorer families and those not in church leadership chose to resettle in Russia",
-      "suggested_fix": "לתקן ל־\"בעיקר משפחות עניות יותר ואנשים שלא נמנו עם הנהגת הכנסייה בחרו להתיישב מחדש ברוסיה\".",
-      "translation_quote": "רוב המשפחות שהיגרו היו עניות ולרבים מהם לא היו מנהיגויות בכנסייה"
-    },
-    {
-      "location": "html, paragraph 5",
-      "severity": "minor",
-      "source_quote": "drop the German language ... in favor of the Russian language",
-      "suggested_fix": "להחליף את \"ולחזור לשפה הרוסית\" ב־\"ולעבור לשפה הרוסית\"; המקור אינו אומר שהשתמשו ברוסית קודם לכן.",
-      "translation_quote": "להפסיק להשתמש בגרמנית שהקהילות דיברו ולחזור לשפה הרוסית"
-    },
-    {
-      "location": "html, paragraph 6",
-      "severity": "major",
-      "source_quote": "much of the fighting raged over the lands occupied by the Mennonites",
-      "suggested_fix": "לתקן ל־\"וחלק ניכר מן הלחימה התחולל באדמות שבהן ישבו המנוניטים\".",
-      "translation_quote": "ורבה מן הלחימה הרעיפה על האדמות שהמנוניטים כיבדו"
-    },
-    {
-      "location": "html, paragraph 7",
-      "severity": "major",
-      "source_quote": "a person could and would be arrested for their class",
-      "suggested_fix": "לתקן ל־\"אדם יכול היה להיעצר בשל מעמדו, ואכן נעצר בשל כך\".",
-      "translation_quote": "אדם יכול היה ולעיתים הועמד לדין על־פי מעמדו"
-    },
-    {
-      "location": "html, paragraph 8",
-      "severity": "major",
-      "source_quote": "their colonies had grown and flourished into villages of comfort and, at times, extravagance",
-      "suggested_fix": "לתקן ל־\"מושבותיהם גדלו ושגשגו והפכו לכפרים שהתאפיינו בחיי נוחות ולעיתים אף בראוותנות\".",
-      "translation_quote": "וקולוניותיהם צמחו לפרוורים של נוחות, ולפעמים של פאר"
-    },
-    {
-      "location": "html, paragraph 8",
-      "severity": "major",
-      "source_quote": "a language not of the Motherland",
-      "suggested_fix": "להחליף את \"בשפה שאיננה שפת האם\" ב־\"בשפה שאינה שפת המולדת\".",
-      "translation_quote": "בשפה שאיננה שפת האם"
-    },
-    {
-      "location": "html, paragraph 9",
-      "severity": "major",
-      "source_quote": "when the kulaks ... came under persecution from the new government, the Mennonites were seen as the enemy of the people",
-      "suggested_fix": "לתקן ל־\"אין זה פלא שכאשר הממשל החדש החל לרדוף את הקולאקים, מעמד האיכרים העשיר, נתפסו המנוניטים כאויבי העם\". אין לייחס לקולאקים את ראיית המנוניטים כאויב.",
-      "translation_quote": "אין זה פלא שהקולאקים, מעמד האיכרים העשיר, כאשר באו תחת רדיפה מהממשל החדש, ראו במנוניטים אויבי העם"
-    },
-    {
-      "location": "html, paragraph 9",
-      "severity": "major",
-      "source_quote": "Eventually, this period of fighting did come to an end",
-      "suggested_fix": "לתקן ל־\"לבסוף אכן הסתיימה תקופת הלחימה הזו\".",
-      "translation_quote": "לבסוף יכלה להיגמר תקופת הלחימה הזו"
-    },
-    {
-      "location": "html, paragraph 10",
-      "severity": "major",
-      "source_quote": "the agricultural communities that had fed Russia and many others besides",
-      "suggested_fix": "לתקן ל־\"הקהילות החקלאיות שסיפקו מזון לרוסיה ולרבים אחרים מלבדה\".",
-      "translation_quote": "הקהילות החקלאיות שאכלסו את רוסיה ועזרו לפרנס רבים"
-    },
-    {
-      "location": "html, paragraph 11",
-      "severity": "major",
-      "source_quote": "the favored become the hated",
-      "suggested_fix": "לתקן ל־\"ומי שזכו לאהדה נעשים שנואים\".",
-      "translation_quote": "והאוהבים מתקבלות לשנאה"
-    },
-    {
-      "location": "html, paragraph 14",
-      "severity": "major",
-      "source_quote": "aligned themselves with a worldly kingdom",
-      "suggested_fix": "להחליף את \"alignment עצמם עם ממלכה ארצית\" ב־\"חברו לממלכה ארצית\".",
-      "translation_quote": "alignment עצמם עם ממלכה ארצית"
-    },
-    {
-      "location": "html, paragraph 15",
-      "severity": "major",
-      "source_quote": "Before this retreating army ran those that had looked to it for their deliverance.",
-      "suggested_fix": "לתקן ל־\"לפני הצבא הנסוג הזה נמלטו אלה שתלו בו את תקוותם לישועה\".",
-      "translation_quote": "לפני תחושת נסיגה זו נמלטו אלה שתקוותם היתה בו."
-    },
-    {
-      "location": "html, final paragraph",
-      "severity": "major",
-      "source_quote": "a book written by a Russian officer who was accused of treason",
-      "suggested_fix": "לתקן ל־\"ספר שכתב קצין רוסי שהואשם בבגידה\".",
-      "translation_quote": "ספר שכתב סופר רוסי שהואשם בבגידה"
-    },
-    {
-      "location": "html, final paragraph",
-      "severity": "major",
-      "source_quote": "as the wise king of the Scriptures instructs us",
-      "suggested_fix": "לתקן ל־\"כפי שמורה לנו המלך החכם שבכתבי הקודש\".",
-      "translation_quote": "כממליך החכם בכתבים מצווה עלינו"
-    },
-    {
-      "location": "html, paragraphs 1–3",
-      "severity": "minor",
-      "source_quote": "teachings of early Anabaptism; under his partial administration; a seminomadic group present in the steppes of Russia; arrangements for possible immigration; maintain their own schools and governances",
-      "suggested_fix": "לתקן בהתאמה ל־\"מתורות האנבפטיזם המוקדם\", \"תחת ניהולו החלקי\", \"קבוצה נוודית למחצה שחיה בערבות רוסיה\", \"להיערך להגירה אפשרית\", \"לקיים בתי ספר ומוסדות שלטון משלהם\".",
-      "translation_quote": "מהלימודים של האנבפטיזם המוקדם; תחת מנהלתו החלקית; קבוצה חצי־נוודית שנוכחה במישורי רוסיה; להכין סידורים להגירת אפשרית; לשמור על בתי־ספר ושלטונות משלהם"
-    },
-    {
-      "location": "html, paragraphs 5, 9, 11–14",
-      "severity": "minor",
-      "source_quote": "wealthy and affluent; livestock and grain plundered; Imagine then, to a people; In a historical eye blink; those who endured; an empty prairie; blessed with the ability; forming bands of men",
-      "suggested_fix": "לתקן בהתאמה ל־\"עשירים ואמידים\", \"ובעלי חיים ודגן נבזזו\", \"דמיינו אפוא עם\", \"כהרף עין במונחים היסטוריים\", \"אלה ששרדו את\", \"ערבה ריקה\", \"שזכינו ליכולת\", \"והקימו קבוצות של גברים\".",
-      "translation_quote": "עשירים ונוחים; ובעלי־חי ודגן נפגעה ונבזזו; תארו לכן עם אנשים; במבט היסטורי ורגעי; לעמידים ב־; מישורת ריקה; המבושמים ביכולת; ותיאספו קבוצות של גברים"
-    },
-    {
-      "location": "html, final paragraph",
-      "severity": "minor",
-      "source_quote": "against its citizens ... most famously in ... Amongst the imprisoned or executed millions ... lest we, too, fall in the pursuit of prosperity",
-      "suggested_fix": "לתקן את הצירופים ל־\"נגד אזרחיה\", \"והתיאור המפורסם ביותר שלהן מופיע ב־\", \"בקרב מיליוני הכלואים או המוצאים להורג המתוארים בספריו\", ו־\"פן גם אנחנו ניפול ברדיפה אחר שגשוג\".",
-      "translation_quote": "נגד אזרחיהן; והידועות במפורש ב־; בין המאסר וההוצאה להורג של המיליונים המתוארים בספריו; פן גם אנחנו ניפול בשוא־הֶחֵל של הרדיפה אחר שגשוג"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:45+00:00",
   "id": "d0375555f03d2d00ec2c69712e2afccf",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "heb",
@@ -281,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 61,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -300,7 +179,7 @@
     "total_reserved_usd": 0.727064,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "eb6b57cc0ff9251672705de37bad2d751542487f4ae521b68aaf1b67b286861e",
   "translation_model_actual": "gpt-6.1-sol"

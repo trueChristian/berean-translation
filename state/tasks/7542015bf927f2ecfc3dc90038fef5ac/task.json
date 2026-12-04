@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
   "events": [
@@ -48,32 +47,31 @@
         },
         "total_tokens": 12784
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 57,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 25,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8426,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7323,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8483
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.html，第3段，彼得前书引文",
-      "severity": "major",
-      "source_quote": "But sanctify the Lord God in your hearts",
-      "suggested_fix": "将“只要心里尊主基督为圣”改为“只要心里尊主上帝为圣”，其余引文及 HTML 结构保持不变。",
-      "translation_quote": "只要心里尊主基督为圣"
-    },
-    {
-      "location": "translation.html，第9段，路加福音14:26引文",
-      "severity": "major",
-      "source_quote": "If any man come to me, and hate not his father, and mother, and wife, and children, and brethren, and sisters, yea, and his own life also, he cannot be my disciple",
-      "suggested_fix": "将该引文改为：“人到我这里来，若不恨自己的父亲、母亲、妻子、儿女、弟兄、姊妹，甚至自己的性命，就不能作我的门徒。”保留现有 em 标签，并将经文出处按中文书名标注。原文此处使用“恨”，且上文正以此措辞展开论述，不宜在引文内换成解释性的比较表达。",
-      "translation_quote": "人到我这里来，若不爱我胜过爱自己的父亲、母亲、妻子、儿女、弟兄、姊妹，甚至自己的性命，就不能作我的门徒"
-    },
-    {
-      "location": "translation.html，第3、4、6、8、9、10、17段的全部经文出处",
-      "severity": "minor",
-      "source_quote": "1Pe 3:15; Luk 21:26; Mat 6:34; Rom 8:17; Heb 11:13-16; Heb 11:10; Luk 14:26; Luk 21:26; Php 1:23-24; 1Ti 2:1-3; Rom 8:28",
-      "suggested_fix": "按原有位置依次将书卷缩写替换为：彼得前书、路加福音、马太福音、罗马书、希伯来书、希伯来书、路加福音、路加福音、腓立比书、提摩太前书、罗马书。所有章、节、范围及引用次数保持不变。",
-      "translation_quote": "1Pe 3:15; Luk 21:26; Mat 6:34; Rom 8:17; Heb 11:13-16; Heb 11:10; Luk 14:26; Luk 21:26; Php 1:23-24; 1Ti 2:1-3; Rom 8:28"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:35+00:00",
   "id": "7542015bf927f2ecfc3dc90038fef5ac",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "cmn",
@@ -162,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -181,7 +179,7 @@
     "total_reserved_usd": 0.757879,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "70e9ca7234600ef7ccf8e8e8fe9937db2aa9ef42a90f47c7e9d5a9c54c069516",
   "translation_model_actual": "gpt-6.1-sol"

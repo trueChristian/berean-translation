@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:16:46+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html — parágrafo sobre as expectativas e Mateus 20\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"promised his workers a penny ... gave them each a penny ... more than a penny\",\n      \"suggested_fix\": \"Traduzir as três ocorrências de “penny” por “centavo”: “um centavo por um dia de trabalho”, “deu a cada um um centavo” e “mais que um centavo”.\",\n      \"translation_quote\": \"prometeu aos seus trabalhadores um penny ... deu a cada um um penny ... mais que um penny\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 98\n}",
+    "content_bytes": 625,
+    "content_evidence_truncated": false,
+    "content_sha256": "9ac697284606aa0080098127deb3b46efaee1d63a3f3868da4660462bbda7546",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 255,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 77,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8864,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7761,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9119
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}

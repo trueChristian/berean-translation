@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "b68fefdd-e2dc-4bdc-aae1-52f9533012bb",
+    "response_id": "chatcmpl-ErMFPZyCPKrTsgVryKNqo0iDrovqA",
+    "usage": {
+      "completion_tokens": 255,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 77,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8864,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7761,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9119
+    }
+  },
+  "received_at": "2026-12-04T12:16:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html — parágrafo sobre as expectativas e Mateus 20",
+        "severity": "minor",
+        "source_quote": "promised his workers a penny ... gave them each a penny ... more than a penny",
+        "suggested_fix": "Traduzir as três ocorrências de “penny” por “centavo”: “um centavo por um dia de trabalho”, “deu a cada um um centavo” e “mais que um centavo”.",
+        "translation_quote": "prometeu aos seus trabalhadores um penny ... deu a cada um um penny ... mais que um penny"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

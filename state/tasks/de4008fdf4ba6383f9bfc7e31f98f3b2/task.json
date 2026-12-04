@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
   "events": [
@@ -48,25 +47,31 @@
         },
         "total_tokens": 8344
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 72,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 40,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5628,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4525,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5700
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.html，第7段及第10段",
-      "severity": "major",
-      "source_quote": "The Lodgepole Pine Tree seeds require a forest fire ... We don’t try to convince the Lodgepole Pine that the fire is doing a good thing.",
-      "suggested_fix": "将这两处“高山松”均改为“扭叶松”，保留其余文字和HTML结构。",
-      "translation_quote": "高山松的种子需要森林火灾……我们不会试图说服高山松，告诉它火灾其实是好事。"
-    },
-    {
-      "location": "translation.html，第12段",
-      "severity": "major",
-      "source_quote": "We can face the shattering of dreams, a world-wide pandemic, or death by persecutors.",
-      "suggested_fix": "将“或被迫害者杀害”改为“或遭迫害者杀害”。现译的“被迫害者”指受迫害的人，颠倒了施害者的身份。",
-      "translation_quote": "我们可以面对梦想破灭、全球性疫情，或被迫害者杀害。"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:47+00:00",
   "id": "de4008fdf4ba6383f9bfc7e31f98f3b2",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "cmn",
@@ -155,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -174,7 +179,7 @@
     "total_reserved_usd": 0.721217,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "a593f92f896d3fb94fb2b71d6bb389c91feed59aa90c7c3abb18ea827f0f0d09",
   "translation_model_actual": "gpt-6.1-sol"

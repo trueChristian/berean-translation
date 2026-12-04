@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:54+00:00",
   "events": [
@@ -48,116 +47,31 @@
         },
         "total_tokens": 12495
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 58,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 26,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6779,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5676,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6837
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, primeiro parágrafo",
-      "severity": "major",
-      "source_quote": "“Thine eyes shall see the king in his beauty: they shall behold the land that is very far off” (Isaiah 33:17).",
-      "suggested_fix": "Substituir a citação e a referência não traduzidas por: “Teus olhos verão o rei em sua beleza; contemplarão a terra que está muito distante” (Isaías 33:17).",
-      "translation_quote": "“Thine eyes shall see the king in his beauty: they shall behold the land that is very far off” (Isaiah 33:17)."
-    },
-    {
-      "location": "html, segundo parágrafo",
-      "severity": "major",
-      "source_quote": "“One thing have I desired of the LORD, that will I seek after; that I may dwell in the house of the LORD all the days of my life, to behold the beauty of the LORD, and to inquire in his temple” (Psalm 27:4).",
-      "suggested_fix": "Substituir por: “Uma coisa desejei do SENHOR, e a buscarei: que eu possa habitar na casa do SENHOR todos os dias da minha vida, para contemplar a beleza do SENHOR e buscar orientação em seu templo” (Salmos 27:4).",
-      "translation_quote": "“One thing have I desired of the LORD, that will I seek after; that I may dwell in the house of the LORD all the days of my life, to behold the beauty of the LORD, and to inquire in his temple” (Psalm 27:4)."
-    },
-    {
-      "location": "html, primeiro parágrafo de «Por meio do Evangelho»",
-      "severity": "major",
-      "source_quote": "“In whom the god of this world hath blinded the minds of them which believe not, lest the light of the glorious gospel of Christ, who is the image of God, should shine unto them. For we preach not ourselves, but Christ Jesus the Lord; and ourselves your servants for Jesus' sake. For God, who commanded the light to shine out of darkness, hath shined in our hearts, to give the light of the knowledge of the glory of God in the face of Jesus Christ” (2 Corinthians 4:4-6). In the awfulness of the Passion of Christ, we find a profound and sober beauty— the beauty of a sacrifice made by a sinless Savior for undeserving humanity. Sometimes the most stirring kind of beauty is found in things we cannot fully comprehend.",
-      "suggested_fix": "Traduzir todo o conteúdo do parágrafo, mantendo <p>: “Neles, o deus deste mundo cegou a mente dos que não creem, para que não lhes brilhe a luz do glorioso evangelho de Cristo, que é a imagem de Deus. Pois não pregamos a nós mesmos, mas a Cristo Jesus, o Senhor, e a nós mesmos como vossos servos por causa de Jesus. Porque Deus, que ordenou que a luz brilhasse das trevas, brilhou em nossos corações, para dar a luz do conhecimento da glória de Deus na face de Jesus Cristo” (2 Coríntios 4:4-6). No horror da Paixão de Cristo, encontramos uma beleza profunda e sóbria — a beleza de um sacrifício feito por um Salvador sem pecado em favor de uma humanidade que não o merecia. Às vezes, o tipo de beleza mais comovente se encontra em coisas que não podemos compreender plenamente.",
-      "translation_quote": "“In whom the god of this world hath blinded the minds of them which believe not, lest the light of the glorious gospel of Christ, who is the image of God, should shine unto them. For we preach not ourselves, but Christ Jesus the Lord; and ourselves your servants for Jesus' sake. For God, who commanded the light to shine out of darkness, hath shined in our hearts, to give the light of the knowledge of the glory of God in the face of Jesus Christ” (2 Corinthians 4:4-6). In the awfulness of the Passion of Christ, we find a profound and sober beauty— the beauty of a sacrifice made by a sinless Savior for undeserving humanity. Sometimes the most stirring kind of beauty is found in things we cannot fully comprehend."
-    },
-    {
-      "location": "html, parágrafo iniciado por «Hoje esperamos»",
-      "severity": "major",
-      "source_quote": "“For now we see through a glass, darkly; but then face to face: now I know in part; but then shall I know even as also I am known” (1 Corinthians 13:12).",
-      "suggested_fix": "Substituir por: “Pois agora vemos por um espelho, de modo obscuro; mas então veremos face a face. Agora conheço em parte; mas então conhecerei assim como também sou conhecido” (1 Coríntios 13:12).",
-      "translation_quote": "“For now we see through a glass, darkly; but then face to face: now I know in part; but then shall I know even as also I am known” (1 Corinthians 13:12)."
-    },
-    {
-      "location": "html, último parágrafo de «Por meio do Evangelho»",
-      "severity": "major",
-      "source_quote": "“To appoint unto them that mourn in Zion, to give unto them beauty for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness; that they might be called trees of righteousness, the planting of the LORD, that He might be glorified” (Isaiah 61:3).",
-      "suggested_fix": "Substituir por: “Para conceder aos que choram em Sião beleza em vez de cinzas, óleo de alegria em vez de luto, vestes de louvor em vez de espírito abatido; para que sejam chamados árvores de justiça, plantação do SENHOR, para que Ele seja glorificado” (Isaías 61:3).",
-      "translation_quote": "“To appoint unto them that mourn in Zion, to give unto them beauty for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness; that they might be called trees of righteousness, the planting of the LORD, that He might be glorified” (Isaiah 61:3)."
-    },
-    {
-      "location": "html, primeiro parágrafo de «Por meio da Criação», duas citações",
-      "severity": "major",
-      "source_quote": "“The heavens declare the glory of God; and the firmament showeth His handy work” (Psalm 19:1). / “For the invisible things of Him from the creation of the world are clearly seen . . .” (Romans 1:20).",
-      "suggested_fix": "Substituir as duas citações, nas respectivas posições, por: “Os céus declaram a glória de Deus, e o firmamento mostra a obra de Suas mãos” (Salmos 19:1). / “Pois as coisas invisíveis de Deus, desde a criação do mundo, são claramente vistas . . .” (Romanos 1:20).",
-      "translation_quote": "“The heavens declare the glory of God; and the firmament showeth His handy work” (Psalm 19:1). / “For the invisible things of Him from the creation of the world are clearly seen . . .” (Romans 1:20)."
-    },
-    {
-      "location": "html, primeiro parágrafo de «Por meio da Música e do Som», citação",
-      "severity": "major",
-      "source_quote": "“And I heard a voice from heaven, as the voice of many waters, and as the voice of a great thunder: and I heard the voice of harpers harping with their harps” (Revelation 14:2)",
-      "suggested_fix": "Substituir por: “E ouvi uma voz do céu, como a voz de muitas águas e como a voz de um grande trovão; e ouvi o som de harpistas tocando suas harpas” (Apocalipse 14:2).",
-      "translation_quote": "“And I heard a voice from heaven, as the voice of many waters, and as the voice of a great thunder: and I heard the voice of harpers harping with their harps” (Revelation 14:2)"
-    },
-    {
-      "location": "html, primeiro parágrafo de «Por meio da Música e do Som», número de anciãos",
-      "severity": "major",
-      "source_quote": "the four beasts and twenty elders",
-      "suggested_fix": "Substituir «dos vinte e quatro anciãos» por «dos vinte anciãos», preservando o número impresso no original.",
-      "translation_quote": "das quatro criaturas e dos vinte e quatro anciãos"
-    },
-    {
-      "location": "html, último parágrafo de «Por meio da Música e do Som», duas perguntas",
-      "severity": "major",
-      "source_quote": "“Are we giving God the best we have?” / “Are we giving our best or are we satisfied with an inferior sacrifice?”",
-      "suggested_fix": "Traduzir as perguntas, nas respectivas posições: “Estamos dando a Deus o melhor que temos?” / “Estamos dando o nosso melhor ou estamos satisfeitos com um sacrifício inferior?”",
-      "translation_quote": "“Are we giving God the best we have?” / “Are we giving our best or are we satisfied with an inferior sacrifice?”"
-    },
-    {
-      "location": "html, primeiro parágrafo de «Por meio da Igreja»",
-      "severity": "major",
-      "source_quote": "“Great is the LORD, and greatly to be praised in the city of our God, in the mountain of His holiness. Beautiful for situation, the joy of the whole earth, is Mount Zion, on the sides of the north, the city of the great King” (Psalm 48:1-2).",
-      "suggested_fix": "Substituir por: “Grande é o SENHOR e muito digno de louvor na cidade do nosso Deus, no monte da Sua santidade. Belo em sua localização, alegria de toda a terra, é o monte Sião, nos lados do norte, a cidade do grande Rei” (Salmos 48:1-2).",
-      "translation_quote": "“Great is the LORD, and greatly to be praised in the city of our God, in the mountain of His holiness. Beautiful for situation, the joy of the whole earth, is Mount Zion, on the sides of the north, the city of the great King” (Psalm 48:1-2)."
-    },
-    {
-      "location": "html, segundo parágrafo de «Por meio da Igreja»",
-      "severity": "minor",
-      "source_quote": "2 Chronicles 7:1",
-      "suggested_fix": "Traduzir o nome do livro: «2 Crônicas 7:1».",
-      "translation_quote": "2 Chronicles 7:1"
-    },
-    {
-      "location": "html, parágrafo iniciado por «Hoje, nem o tabernáculo»",
-      "severity": "major",
-      "source_quote": "“And I John saw the holy city, New Jerusalem, coming down from God out of heaven, prepared as a bride adorned for her husband. And I heard a great voice out of heaven saying, Behold, the tabernacle of God is with men, and he will dwell with them, and they shall be His people, and God Himself shall be with them, and be their God” (Revelation 21:2-3).",
-      "suggested_fix": "Substituir por: “E eu, João, vi a cidade santa, a Nova Jerusalém, que descia do céu, da parte de Deus, preparada como uma noiva adornada para seu marido. E ouvi uma forte voz do céu, que dizia: Eis que o tabernáculo de Deus está com os homens, e Ele habitará com eles; eles serão o Seu povo, e o próprio Deus estará com eles e será o seu Deus” (Apocalipse 21:2-3).",
-      "translation_quote": "“And I John saw the holy city, New Jerusalem, coming down from God out of heaven, prepared as a bride adorned for her husband. And I heard a great voice out of heaven saying, Behold, the tabernacle of God is with men, and he will dwell with them, and they shall be His people, and God Himself shall be with them, and be their God” (Revelation 21:2-3)."
-    },
-    {
-      "location": "html, parágrafo iniciado por «Tristemente»",
-      "severity": "major",
-      "source_quote": "“lift up the hands which hang down and the feeble knees” (Hebrews 12:12)",
-      "suggested_fix": "Após «levantemos», substituir o trecho em inglês e a referência por: “as mãos caídas e os joelhos enfraquecidos” (Hebreus 12:12).",
-      "translation_quote": "levantemos “the hands which hang down and the feeble knees” (Hebrews 12:12)"
-    },
-    {
-      "location": "html, último parágrafo",
-      "severity": "major",
-      "source_quote": "“Delight thyself also in the LORD; and He shall give thee the desires of thine heart” (Psalm 37:4).",
-      "suggested_fix": "Substituir por: “Deleita-te também no SENHOR, e Ele te concederá os desejos do teu coração” (Salmos 37:4).",
-      "translation_quote": "“Delight thyself also in the LORD; and He shall give thee the desires of thine heart” (Psalm 37:4)."
-    },
-    {
-      "location": "html, segunda imagem, atributo alt",
-      "severity": "minor",
-      "source_quote": "A puffball fungus growing on a mossy forest floor",
-      "suggested_fix": "Substituir apenas o valor de alt por «Um cogumelo do tipo bufa-de-lobo crescendo no solo de uma floresta coberto de musgo». «Esponjoso» descreve uma textura em vez do tipo de fungo indicado.",
-      "translation_quote": "Um fungo esponjoso crescendo sobre um chão de floresta coberto de musgo"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:35+00:00",
   "id": "792a3fb9d57796daba83218376abc7b7",
   "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
   "language": "por",
@@ -246,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 57,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -265,7 +179,7 @@
     "total_reserved_usd": 0.740564,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "307ff3dcec107109e8c031e07835839a270150b1f8308d14b1a8b6811fd4f56d",
   "translation_model_actual": "gpt-6.1-sol"

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
   "events": [
@@ -48,46 +47,31 @@
         },
         "total_tokens": 2905
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 64,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 32,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1978,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 875,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2042
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.html, div.poem, ubeti wa 2, mstari wa 2",
-      "severity": "major",
-      "source_quote": "his life within the keen air breathes;",
-      "suggested_fix": "uhai wake unapumua katika hewa yenye baridi kali;",
-      "translation_quote": "uhai wake unakopevuka katika hewa yenye ukali;"
-    },
-    {
-      "location": "translation.html, div.poem, ubeti wa 3, mstari wa 3",
-      "severity": "major",
-      "source_quote": "home closer draws her circle now,",
-      "suggested_fix": "nyumba sasa huwaleta watu wake karibu zaidi,",
-      "translation_quote": "nyumbani sasa unazidisha ukanda wake wa karibu,"
-    },
-    {
-      "location": "translation.html, div.poem, ubeti wa 2, mstari wa 3",
-      "severity": "minor",
-      "source_quote": "his beauty paints the crimson dawn,",
-      "suggested_fix": "uzuri wake unaipaka alfajiri rangi nyekundu iliyokolea,",
-      "translation_quote": "uzuri wake unapaka alfajiri ya rangi ya waridi,"
-    },
-    {
-      "location": "translation.html, div.poem, ubeti wa 2, mstari wa 4",
-      "severity": "minor",
-      "source_quote": "and clothes each branch with glittering wreaths.",
-      "suggested_fix": "na kulivika kila tawi mashada yanayometameta.",
-      "translation_quote": "na kuifunika kila tawi kwa pete zenye kung'aa."
-    },
-    {
-      "location": "translation.html, figure/img/@alt",
-      "severity": "minor",
-      "source_quote": "A lone bare tree in a snowy field",
-      "suggested_fix": "Mti mmoja usio na majani katika uwanja uliofunikwa na theluji",
-      "translation_quote": "Mti mwekavu mpweke kwenye uwanja uliofunikwa na theluji"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:36+00:00",
   "id": "7b33f505e2456c443db02b7835971bd6",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "swa",
@@ -176,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 90,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -195,7 +179,7 @@
     "total_reserved_usd": 0.675358,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "64cdf7082ea467a42d74808a22c2a82024cfedd4ef10b43183ee247b9c9bb712",
   "translation_model_actual": "gpt-6.1-sol"

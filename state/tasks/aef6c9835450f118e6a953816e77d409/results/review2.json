@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "853aef49-da47-4580-9775-fff02f7b1382",
+    "response_id": "chatcmpl-ErMF6rLa5zEAnxmGLm5XW14no88I7",
+    "usage": {
+      "completion_tokens": 256,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 53,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7083,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5980,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7339
+    }
+  },
+  "received_at": "2026-12-04T12:16:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: paragraph beginning “Miaka baadaye, mwanamke mmoja…”",
+        "severity": "major",
+        "source_quote": "She had become an Anabaptist in Europe",
+        "suggested_fix": "Replace “Alikuwa amekuwa Mwanabaptisti wa imani ya Anabaptisti huko Ulaya” with “Alikuwa amekuwa Mwaanabaptisti huko Ulaya”.",
+        "translation_quote": "Alikuwa amekuwa Mwanabaptisti wa imani ya Anabaptisti huko Ulaya"
+      },
+      {
+        "location": "html: paragraph beginning “Mwaka 1710, kundi hilo…”",
+        "severity": "minor",
+        "source_quote": "whitetail deer",
+        "suggested_fix": "Replace “kulungu wenye mikia mye白upe” with “kulungu wenye mikia myeupe”.",
+        "translation_quote": "kulungu wenye mikia mye白upe"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

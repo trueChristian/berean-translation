@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "dc592e49-df5c-40c6-985b-4bac79de211e",
+    "response_id": "chatcmpl-ErMEs2amTseHHk9XgZticQfZb6SjT",
+    "usage": {
+      "completion_tokens": 245,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 39,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9069,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7966,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9314
+    }
+  },
+  "received_at": "2026-12-04T12:16:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, paragrafen onder ‘Tevredenheid’ en ‘Gemeenschap’",
+        "severity": "minor",
+        "source_quote": "You can never be fulfilled if you aren’t content ... Don’t isolate yourself ... Remember that everyone is unique",
+        "suggested_fix": "Trek de aanspreekvorm ‘u/uw’ uit de rest van het artikel door: vervang in deze paragrafen de aanspreekvormen ‘je/jij/jou’ door de overeenkomstige vormen ‘u/uw’ en pas de werkwoordsvormen waar nodig aan.",
+        "translation_quote": "Je kunt nooit vervuld zijn als je niet tevreden bent ... Isoleer uzelf niet ... Onthoud dat iedereen uniek is"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

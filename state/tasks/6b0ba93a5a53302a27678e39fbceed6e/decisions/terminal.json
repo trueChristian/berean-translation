@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, avsnittet som begynner «Gud gir oss aldri nåde»",
+      "severity": "minor",
+      "source_quote": "each circumstance that God decides is our lot in life",
+      "suggested_fix": "Endre «vår lodd i livet» til «vårt lodd i livet».",
+      "translation_quote": "hver situasjon som Gud bestemmer skal bli vår lodd i livet"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

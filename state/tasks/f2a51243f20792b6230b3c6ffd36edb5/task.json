@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:56+00:00",
   "events": [
@@ -48,32 +47,31 @@
         },
         "total_tokens": 12060
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 93,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 61,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7892,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6789,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7985
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.html, 마지막 문단, 누가복음 21:36",
-      "severity": "major",
-      "source_quote": "that ye may be accounted worthy to escape all these things that shall come to pass, and to stand before the Son of man",
-      "suggested_fix": "36 그러므로 너희는 장차 일어날 이 모든 일을 피하고 인자 앞에 서기에 합당한 자로 여겨지도록 항상 깨어 기도하라.",
-      "translation_quote": "36 그러므로 너희는 장차 일어날 이 모든 일을 능히 피하고 인자 앞에 설 수 있도록 항상 깨어 기도하라."
-    },
-    {
-      "location": "translation.html, ‘짐승의 표’ 아래 요한계시록 13:16-18 인용",
-      "severity": "major",
-      "source_quote": "save he that had the mark, or the name of the beast, or the number of his name",
-      "suggested_fix": "‘그 표 곧 짐승의 이름이나 그 이름의 수를 가진 자 외에는’을 ‘그 표나 짐승의 이름이나 그 이름의 수를 가진 자 외에는’으로 수정하십시오.",
-      "translation_quote": "그 표 곧 짐승의 이름이나 그 이름의 수를 가진 자 외에는"
-    },
-    {
-      "location": "translation.html, 대체의학과 민간요법에 관한 문단",
-      "severity": "minor",
-      "source_quote": "Many home remedies have ‘gone viral’ even among the plain people",
-      "suggested_fix": "‘평범한 사람들 사이에서도’를 ‘소박한 생활양식을 지키는 아나뱁티스트 공동체 안에서도’로 수정하십시오. 여기서 ‘plain people’은 일반인이 아니라 해당 종교 공동체를 가리킵니다.",
-      "translation_quote": "많은 민간요법이 평범한 사람들 사이에서도 ‘바이럴’처럼 퍼졌는데"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:49+00:00",
   "id": "f2a51243f20792b6230b3c6ffd36edb5",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "kor",
@@ -162,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -181,7 +179,7 @@
     "total_reserved_usd": 0.750778,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "c7425675b0884240983d8d4f36cc9eaf5860a12e57f59db43d0dacdcaebe92cb",
   "translation_model_actual": "gpt-6.1-sol"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:16:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html — blockquote.lyrics، تیسرا بند\",\"severity\":\"minor\",\"source_quote\":\"All that Thou send’st to me / In mercy given;\",\"suggested_fix\":\"”وہ رحمت سے عطا ہو؛“ کو ”وہ سب تیری رحمت سے عطا ہوتا ہے؛“ سے بدلیں۔\",\"translation_quote\":\"جو کچھ تو مجھے بھیجتا ہے<br>\\n    وہ رحمت سے عطا ہو؛\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 472,
+    "content_evidence_truncated": false,
+    "content_sha256": "d1d99a0dee5f8a1a9abb7dab1776bffb82a9c100f1c58204c2b7a8579374cb3f",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 230,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 103,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6070,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4967,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6300
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}

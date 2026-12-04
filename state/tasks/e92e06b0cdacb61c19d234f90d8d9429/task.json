@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
   "events": [
@@ -48,25 +47,31 @@
         },
         "total_tokens": 10901
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 64,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 32,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7225,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6122,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7289
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html: openingsparagraaf en paragraaf wat begin “As die moeders en vroue…”",
-      "severity": "major",
-      "source_quote": "“What are plain mothers of today telling their daughters…”; “The plain churches as a whole are on a terrible slide of immodesty”",
-      "suggested_fix": "Gebruik ’n omskrywing wat die geloofsgemeenskappe se kenmerkende eenvoudige kleredrag en leefwyse aandui: vervang “gewone moeders” met “moeders uit geloofsgemeenskappe wat eenvoudige kleredrag en leefwyses voorstaan” en “Die eenvoudige kerke” met “Die kerke wat eenvoudige kleredrag en leefwyses voorstaan”.",
-      "translation_quote": "“Wat vertel gewone moeders van vandag vir hulle dogters…”; “Die eenvoudige kerke as geheel gly verskriklik af na onbeskeidenheid”"
-    },
-    {
-      "location": "html: paragraaf wat begin “En jy reageer…”",
-      "severity": "minor",
-      "source_quote": "“Is it the surrendering sigh of a mother…”",
-      "suggested_fix": "Vervang “die moedeloos sug” met “die moedelose sug”.",
-      "translation_quote": "“Is dit die moedeloos sug van ’n ma…”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:48+00:00",
   "id": "e92e06b0cdacb61c19d234f90d8d9429",
   "issue_id": "749fd67f-e1cb-556f-b9a4-ab27a8dd2b36",
   "language": "afr",
@@ -155,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -174,7 +179,7 @@
     "total_reserved_usd": 0.737733,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "a26fc0f22b6357e9064d79cc3f4f47df37d40a388abff843b46c8799820b601c",
   "translation_model_actual": "gpt-6.1-sol"

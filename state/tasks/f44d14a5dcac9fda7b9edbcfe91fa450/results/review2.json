@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "4288113a-5152-4b37-8ead-2d13be666bbe",
+    "response_id": "chatcmpl-ErMFKNkS7d9SzxLpU8pBnSCo6ixTK",
+    "usage": {
+      "completion_tokens": 190,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 79,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12111,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11008,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12301
+    }
+  },
+  "received_at": "2026-12-04T12:16:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, paragraph beginning “כמשיחי ממלכת אלוהים”",
+        "severity": "minor",
+        "source_quote": "As a Kingdom Christian",
+        "suggested_fix": "החליפו את „כמשיחי ממלכת אלוהים” ב„כמשיחי השייך למלכות אלוהים”.",
+        "translation_quote": "כמשיחי ממלכת אלוהים"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

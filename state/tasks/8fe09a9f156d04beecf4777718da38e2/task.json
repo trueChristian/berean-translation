@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
   "events": [
@@ -48,39 +47,31 @@
         },
         "total_tokens": 6573
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 148,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 116,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4053,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2950,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4201
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.html, παράγραφοι 5 και 6",
-      "severity": "major",
-      "source_quote": "another is cross-bearing ... whether believing, repenting, or cross-bearing",
-      "suggested_fix": "Αντικαταστήστε το «το ανέβασμα του σταυρού» με «το να σηκώνουμε τον σταυρό μας» και το «είτε είναι πίστη, μετάνοια ή ανέβασμα του σταυρού» με «είτε πρόκειται για πίστη, μετάνοια ή για το να σηκώνουμε τον σταυρό μας».",
-      "translation_quote": "άλλος είναι το ανέβασμα του σταυρού ... είτε είναι πίστη, μετάνοια ή ανέβασμα του σταυρού"
-    },
-    {
-      "location": "translation.html, παράγραφος 5, παράθεμα Ιωάννης 6:28-29",
-      "severity": "major",
-      "source_quote": "this is the work of God, that ye believe on him whom he hath sent",
-      "suggested_fix": "Αποδώστε το παράθεμα ως «Αυτό είναι το έργο του Θεού: να πιστεύετε σε εκείνον που Αυτός έστειλε», διατηρώντας την υπάρχουσα παραπομπή.",
-      "translation_quote": "Τούτο εστί το έργον του Θεού, ίνα πιστεύητε εις τον ον απέστειλεν αυτόν"
-    },
-    {
-      "location": "translation.title και translation.html, παράγραφοι 4–7 και 9",
-      "severity": "minor",
-      "source_quote": "Saved by Hope; Are we not saved by grace?; through faith; the meat which endureth unto everlasting life; what shall we do, that we might work the works of God?; hope maketh not ashamed; into him in all things, which is the head, even Christ",
-      "suggested_fix": "Χρησιμοποιήστε σύγχρονη δημοτική αντί για τις αρχαΐζουσες διατυπώσεις: «Σωζόμαστε με την ελπίδα» στον τίτλο και στα αντίστοιχα παραθέματα· «Δεν σωζόμαστε άραγε με τη χάρη;», «μέσω της πίστης», «την τροφή που διαρκεί για την αιώνια ζωή», «Τι να κάνουμε για να εκτελούμε τα έργα του Θεού;», «Μόνο με τη χάρη σωζόμαστε», «η χάρη», «της χάρης», «η ελπίδα δεν ντροπιάζει» και «...σε όλα προς αυτόν που είναι η κεφαλή, τον Χριστό».",
-      "translation_quote": "Σωζόμαστε διά της ελπίδος; Δεν σώζομεθα άραγε από τη χάρη; δια της πίστεως; το ψωμί το μένον εις ζωὴν αιώνιον; τι λοιπόν δει να ποιήσωμεν, ίνα τα έργα του Θεού ποιώμεν; Μόνον διά της χάριτος σώζομεθα; η χάρις; της χάριτος; η ελπίς δεν καταισχύνει; εις αυτόν εν παντί, ος είναι η κεφαλή, ο Χριστός"
-    },
-    {
-      "location": "translation.html, παράγραφος 1",
-      "severity": "minor",
-      "source_quote": "as an assistant chaplain",
-      "suggested_fix": "Αντικαταστήστε το «ως βοηθός ιεροκήρυκα» με «ως βοηθός του πνευματικού λειτουργού της φυλακής», ώστε να αποδοθεί ο συγκεκριμένος ποιμαντικός ρόλος.",
-      "translation_quote": "ως βοηθός ιεροκήρυκα"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:37+00:00",
   "id": "8fe09a9f156d04beecf4777718da38e2",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "ell",
@@ -169,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 90,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -188,7 +179,7 @@
     "total_reserved_usd": 0.703738,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "d21eb9a2e384c54d8451d42bc7b07528a6bfe6b701385ff6d901ec268b981022",
   "translation_model_actual": "gpt-6.1-sol"

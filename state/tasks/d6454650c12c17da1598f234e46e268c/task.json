@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
   "events": [
@@ -48,67 +47,39 @@
         },
         "total_tokens": 13587
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 255,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 77,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8864,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7761,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9119
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "translation.html — citação de Hebreus 13:5",
-      "severity": "major",
-      "source_quote": "Let your conversation be without covetousness",
-      "suggested_fix": "Substituir “Seja a vossa conversa sem avareza” por “Seja a vossa conduta sem avareza”.",
-      "translation_quote": "Seja a vossa conversa sem avareza"
-    },
-    {
-      "location": "translation.html — citação de Hebreus 12:12-15",
-      "severity": "major",
-      "source_quote": "the feeble knees",
-      "suggested_fix": "Substituir “as coxas que tremem” por “os joelhos enfraquecidos”.",
-      "translation_quote": "as coxas que tremem"
-    },
-    {
-      "location": "translation.section",
-      "severity": "major",
-      "source_quote": "INSPIRATIONS FOR YOUTH",
-      "suggested_fix": "Traduzir para “INSPIRAÇÕES PARA JOVENS”.",
-      "translation_quote": "INSPIRATIONS FOR YOUTH"
-    },
-    {
-      "location": "translation.html — Contentamento, parágrafo sobre as bênçãos prometidas",
-      "severity": "major",
-      "source_quote": "God promises us spiritual blessings but not physical or earthly ones.",
-      "suggested_fix": "Substituir a frase por “Deus nos promete bênçãos espirituais, mas não bênçãos físicas ou terrenas.”",
-      "translation_quote": "Deus nos promete bênçãos espirituais, mas não promessas físicas ou terrenas."
-    },
-    {
-      "location": "translation.html — primeiro parágrafo",
+      "location": "translation.html — parágrafo sobre as expectativas e Mateus 20",
       "severity": "minor",
-      "source_quote": "Have I not prayed enough",
-      "suggested_fix": "Substituir “Nãorei o suficiente” por “Não orei o suficiente”.",
-      "translation_quote": "Nãorei o suficiente"
-    },
-    {
-      "location": "translation.html — perguntas e exortações dirigidas ao leitor",
-      "severity": "minor",
-      "source_quote": "Do you obey God with a willing heart; Pray.; Study the Word. Memorize it and read it to others. Discuss it.; Sing praises to God!; Know that; Embrace your identity.; Be available. Have the heart of a servant.",
-      "suggested_fix": "Harmonizar estas formas com o tratamento por “tu” predominante: “Obedeces a Deus”; “Ora” nas três ocorrências; “Estuda a Palavra. Memoriza-a e lê-a a outros. Conversa sobre ela.”; “Canta louvores a Deus!”; “Sabe que”; “Abraça a tua identidade”; “Está disponível. Tem o coração de um servo.”",
-      "translation_quote": "Obedece a Deus com um coração disposto; Ore. / Ore por pessoas / Ore para que; Estude a Palavra. Memorize-a e leia-a a outros. Discutam-na.; Cante louvores a Deus!; Saiba que; Abrace a tua identidade.; Esteja disponível. Tenha o coração de um servo."
-    },
-    {
-      "location": "translation.html — Identidade, primeiro parágrafo",
-      "severity": "minor",
-      "source_quote": "if you have a strong desire to be married but are not",
-      "suggested_fix": "Substituir por “se tens um forte desejo de estar casado, mas não estás”.",
-      "translation_quote": "se tens um forte desejo de casar e não o és"
-    },
-    {
-      "location": "translation.html — parágrafo autobiográfico após Filipenses 2:4",
-      "severity": "minor",
-      "source_quote": "God has graciously given me the privilege",
-      "suggested_fix": "Substituir “Deus graciosa­mente-me deu o privilégio” por “Deus bondosamente me deu o privilégio”.",
-      "translation_quote": "Deus graciosa­mente-me deu o privilégio"
+      "source_quote": "promised his workers a penny ... gave them each a penny ... more than a penny",
+      "suggested_fix": "Traduzir as três ocorrências de “penny” por “centavo”: “um centavo por um dia de trabalho”, “deu a cada um um centavo” e “mais que um centavo”.",
+      "translation_quote": "prometeu aos seus trabalhadores um penny ... deu a cada um um penny ... mais que um penny"
     }
   ],
+  "finished_at": "2026-12-04T12:16:46+00:00",
   "id": "d6454650c12c17da1598f234e46e268c",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "por",
@@ -197,7 +168,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -216,7 +187,7 @@
     "total_reserved_usd": 0.763651,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "2780d41d80f578475e27d5e54969bef54c79aef92fae3008a281d5b3d0e475c3",
   "translation_model_actual": "gpt-6.1-sol"

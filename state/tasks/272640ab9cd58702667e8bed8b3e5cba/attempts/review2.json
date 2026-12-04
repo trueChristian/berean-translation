@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:16:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html: aya yenye maneno mazito kabla ya kichwa “…Ninyi wenyewe”\",\"severity\":\"minor\",\"source_quote\":\"Our dying Lord exhorts us, Weep not for me, but weep for... …Yourselves\",\"suggested_fix\":\"Badili “bali walilieni...” kuwa “bali jililieni...” ili ipatane na “…Ninyi wenyewe” inayofuata.\",\"translation_quote\":\"Bwana wetu anayekufa anatusihi, Msinilie mimi, bali walilieni... …Ninyi wenyewe\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 490,
+    "content_evidence_truncated": false,
+    "content_sha256": "1e8c2cba6c375b7c303d70e2f4af5ca0a29c4268ad45ef3f6ffcc10462df9a34",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 250,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 101,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10173,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9070,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10423
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}

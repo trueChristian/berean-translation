@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:51+00:00",
   "events": [
@@ -48,53 +47,31 @@
         },
         "total_tokens": 8890
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 64,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 32,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5816,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4713,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5880
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.html, абзац о наводнении в Джонстауне",
-      "severity": "major",
-      "source_quote": "a railroad car which was turned up on end",
-      "suggested_fix": "Заменить «в железнодорожном вагоне, перевёрнутом на бок» на «в железнодорожном вагоне, вставшем дыбом».",
-      "translation_quote": "в железнодорожном вагоне, перевёрнутом на бок"
-    },
-    {
-      "location": "translation.html, blockquote.lyrics, вторая строфа",
-      "severity": "major",
-      "source_quote": "Yet in my dreams I’d be",
-      "suggested_fix": "Заменить строку на «И всё же во сне я был бы», сохранив последующий <br>. Здесь речь о сне Иакова, а не о мечтах.",
-      "translation_quote": "Тем не менее в мечтах я был бы"
-    },
-    {
-      "location": "translation.html, первый абзац",
-      "severity": "minor",
-      "source_quote": "a person full of life, vivacious, beautiful, talented",
-      "suggested_fix": "Заменить «человеком, полной жизни, живой, красивой, талантливой» на «полной жизни, живой, красивой и талантливой женщиной».",
-      "translation_quote": "человеком, полной жизни, живой, красивой, талантливой"
-    },
-    {
-      "location": "translation.html, первый абзац",
-      "severity": "minor",
-      "source_quote": "Although she had a full and productive life, it was short, hastened on by her delicate and frail constitution.",
-      "suggested_fix": "Заменить предложение на «Хотя её жизнь была насыщенной и плодотворной, она оказалась короткой: её конец приблизило хрупкое и слабое здоровье».",
-      "translation_quote": "Хотя у неё была насыщенная и плодотворная жизнь, она была недолгой, ускоренной её хрупким и слабым здоровьем."
-    },
-    {
-      "location": "translation.html, второй абзац, цитата из 101 Hymn Stories",
-      "severity": "minor",
-      "source_quote": "her delicate health",
-      "suggested_fix": "Заменить «её деликатное здоровье» на «её слабое здоровье».",
-      "translation_quote": "её деликатное здоровье"
-    },
-    {
-      "location": "translation.html, абзац о наводнении в Джонстауне",
-      "severity": "minor",
-      "source_quote": "gazed helplessly",
-      "suggested_fix": "Удалить посторонний символ внутри слова: «беспомощно наблюдавшей».",
-      "translation_quote": "бес¬помощно наблюдавшей"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:48+00:00",
   "id": "ea7a604807d0fa1d24a80205fc9da869",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "rus",
@@ -183,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -202,7 +179,7 @@
     "total_reserved_usd": 0.731927,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "529627b867a50e286116891ac48830f9194ac5c383794aa0c674aa93ff18825d",
   "translation_model_actual": "gpt-6.1-sol"

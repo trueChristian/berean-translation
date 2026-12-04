@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:54+00:00",
   "events": [
@@ -48,88 +47,31 @@
         },
         "total_tokens": 14765
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 80,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 48,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8019,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6916,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8099
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "source.html: styckena före första bilden, bibelcitaten",
-      "severity": "major",
-      "source_quote": "“For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind.” (2 Timothy 1:7); “A dreadful sound is in his ears: in prosperity the destroyer shall come upon him. He believeth not that he shall return out of darkness, and he is waited for of the sword.” (Job 15:21, 22); “troubled on every side; without were fightings, within were fears.” (2 Corinthians 7:5); “Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God. And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus.” (Philippians 4:6 7)",
-      "suggested_fix": "Översätt citaten och boknamnen: ”Gud har inte gett oss fruktans ande, utan kraftens, kärlekens och ett sunt sinnes ande.” (2 Timotheosbrevet 1:7); ”Ett skrämmande ljud når hans öron; mitt i välgången ska fördärvaren komma över honom. Han tror inte att han ska återvända ur mörkret, och svärdet ligger på lur efter honom.” (Job 15:21, 22); ”trängd från alla håll; utåt fanns strider, inåt rädslor.” (2 Korinthierbrevet 7:5); ”Oroa er inte för något, utan låt i allt era önskningar bli kända inför Gud genom bön och åkallan med tacksägelse. Och Guds frid, som övergår allt förstånd, ska bevara era hjärtan och sinnen genom Kristus Jesus.” (Filipperbrevet 4:6, 7).",
-      "translation_quote": "Citaten står kvar på engelska: “For God hath not given us…” (2 Timothy 1:7); “A dreadful sound is in his ears…” (Job 15:21, 22); “troubled on every side; without were fightings, within were fears.” (2 Corinthians 7:5); “Be careful for nothing…” (Philippians 4:6 7)."
-    },
-    {
-      "location": "source.html: avsnittet ”Bön föder kraft”, de två första styckena",
-      "severity": "major",
-      "source_quote": "the Spirit, which maketh intercession for us with groanings which cannot be uttered; “Then Job answered and said, Even to day is my complaint bitter: my stroke is heavier than my groaning. Oh that I knew where I might find him! That I might come even to his seat! I would order my cause before him, and fill my mouth with arguments. I would know the words which he would answer me, and understand what he would say unto me. Will he plead against me with his great power? No; but he would put strength in me.” (Job 23:1-6)",
-      "suggested_fix": "Ersätt den engelska texten med <em>vädjar för oss med suckar som inte kan uttryckas i ord.</em> respektive ”Då svarade Job och sade: Än i dag är min klagan bitter; mitt lidande är tyngre än mina suckar. Om jag bara visste var jag kunde finna honom, så att jag kunde komma ända fram till hans tron! Jag skulle lägga fram min sak inför honom och fylla min mun med argument. Jag skulle få veta vad han skulle svara mig och förstå vad han skulle säga till mig. Skulle han föra sin talan mot mig med sin stora makt? Nej, han skulle ge mig styrka.” (Job 23:1-6). Behåll befintliga HTML-taggar.",
-      "translation_quote": "<em>maketh intercession for us with groanings which cannot be uttered.</em>; “Then Job answered and said, Even to day is my complaint bitter: ... No; but he would put strength in me.” (Job 23:1-6)"
-    },
-    {
-      "location": "source.html: samtliga sex listpunkter",
-      "severity": "major",
-      "source_quote": "David —“I poured out my complaint before him; I shewed before him my trouble.” (Psalm 142:2); Hannah —“For out of the abundance of my complaint and grief have I spoken hitherto.” (1 Samuel 1:16); Jeremiah —“He hath filled me with bitterness, he hath made me drunken with wormwood.” (Lamentations 3:15); Naomi —“Call me Mara: for the Almighty hath dealt very bitterly with me.” (Ruth 1:20); Hezekiah —“He will cut me off with pining sickness: from day even to night wilt thou make an end of me.” (Isaiah 38:12); Jesus — “My God, my God, why hast thou forsaken me?” (Matthew 27:46)",
-      "suggested_fix": "Översätt listpunkterna, med bibehållna li- och br-taggar: David — ”Jag utgöt min klagan inför honom; jag lade fram min nöd inför honom.” (Psaltaren 142:2); Hanna — ”Det är ur min stora klagan och sorg som jag har talat så länge.” (1 Samuelsboken 1:16); Jeremia — ”Han har fyllt mig med bitterhet, han har gjort mig drucken av malört.” (Klagovisorna 3:15); Noomi — ”Kalla mig Mara, för den Allsmäktige har behandlat mig mycket bittert.” (Rut 1:20); Hiskia — ”Han ska rycka bort mig genom tärande sjukdom; från dag till natt gör du slut på mig.” (Jesaja 38:12); Jesus — ”Min Gud, min Gud, varför har du övergett mig?” (Matteusevangeliet 27:46).",
-      "translation_quote": "David —“I poured out my complaint before him…” (Psalm 142:2); Hannah —“For out of the abundance…” (1 Samuel 1:16); Jeremiah —“He hath filled me with bitterness…” (Lamentations 3:15); Naomi —“Call me Mara…” (Ruth 1:20); Hezekiah —“He will cut me off…” (Isaiah 38:12); Jesus — “My God, my God, why hast thou forsaken me?” (Matthew 27:46)"
-    },
-    {
-      "location": "source.html: stycket efter listan och de två första styckena under ”Frid föder kärlek”",
-      "severity": "major",
-      "source_quote": "refused to \"tempt\" God; “there is no fear in love; but perfect love casteth out fear: because fear hath torment. He that feareth is not made perfect in love.” (1 John 4:18); \"Great peace have they which love thy law: and nothing shall offend them.” (Psalm 119:165); “We love him, because he first loved us. If a man say, I love God, and hateth his brother, he is a liar: for he that loveth not his brother whom he hath seen, how can he love God whom he hath not seen?” (1 John 4:19, 20)",
-      "suggested_fix": "Översätt till ”vägrade han att ’fresta’ Gud”; ”Det finns ingen rädsla i kärleken, utan den fullkomliga kärleken driver ut rädslan, eftersom rädslan medför plåga. Den som är rädd har inte blivit fullkomlig i kärleken.” (1 Johannesbrevet 4:18); ”Stor frid har de som älskar din lag, och ingenting får dem att snava.” (Psaltaren 119:165); ”Vi älskar honom, eftersom han först älskade oss. Om någon säger: Jag älskar Gud, men hatar sin broder, är han en lögnare. För den som inte älskar sin broder, som han har sett, hur kan han älska Gud, som han inte har sett?” (1 Johannesbrevet 4:19, 20).",
-      "translation_quote": "vägrade han att \"tempt\" God; “there is no fear in love; but perfect love casteth out fear…” (1 John 4:18); \"Great peace have they which love thy law…” (Psalm 119:165); “We love him, because he first loved us. If a man say…” (1 John 4:19, 20)"
-    },
-    {
-      "location": "source.html: de två sista brödtextstyckena",
-      "severity": "major",
-      "source_quote": "\"Are we having fun yet?\" The answer is, \"No\"; “... neither fear ye their fear, nor be afraid. Sanctify the LORD of hosts himself; and let him be your fear, and let him be your dread.” (Isaiah 8:12, 13); “the grace that is to be brought unto you at the revelation of Jesus Christ;” (1 Peter 1:13)",
-      "suggested_fix": "Översätt till ”Har vi roligt än?” och ”Nej”; ”… frukta inte det de fruktar och var inte rädda. Håll härskarornas HERRE själv helig; låt honom vara den ni fruktar och bävar inför.” (Jesaja 8:12, 13); ”den nåd som ska ges er när Jesus Kristus uppenbaras;” (1 Petrusbrevet 1:13).",
-      "translation_quote": "\"Are we having fun yet?\" Svaret är, \"No\"; “... neither fear ye their fear, nor be afraid. Sanctify the LORD of hosts himself…” (Isaiah 8:12, 13); “the grace that is to be brought unto you at the revelation of Jesus Christ;” (1 Peter 1:13)"
-    },
-    {
-      "location": "source.html: avslutande blockquote",
-      "severity": "major",
-      "source_quote": "“And the peace of God, / which passeth all understanding, / shall keep your hearts and minds through Christ Jesus. / Finally, brethren, whatsoever things are true, / whatsoever things are honest, whatsoever things are just, / whatsoever things are pure, whatsoever things are lovely, / whatsoever things are of good report; / if there be any virtue, and if there be any praise, / think on these things. / — Philippians 4:7, 8",
-      "suggested_fix": "Översätt hela citatet med bibehållna p-, em- och br-taggar: ”Och Guds frid,<br>som övergår allt förstånd,<br>ska bevara era hjärtan och sinnen genom Kristus Jesus.<br>Slutligen, bröder, allt som är sant,<br>allt som är hedervärt, allt som är rätt,<br>allt som är rent, allt som är älskvärt,<br>allt som har gott anseende,<br>om det finns någon dygd och något berömvärt,<br>tänk på detta.” Hänvisningen ska vara ”— Filipperbrevet 4:7, 8”.",
-      "translation_quote": "“And the peace of God,<br> which passeth all understanding, ... think on these things.</em></p> <p><em>— Philippians 4:7, 8"
-    },
-    {
-      "location": "translation.section",
-      "severity": "major",
-      "source_quote": "VICTORIOUS CHRISTIAN LIVING",
-      "suggested_fix": "ETT SEGRANDE KRISTET LIV",
-      "translation_quote": "VICTORIOUS CHRISTIAN LIVING"
-    },
-    {
-      "location": "source.html: stycket under ”Frid föder kärlek”",
-      "severity": "major",
-      "source_quote": "the evil servant buried his talent and did not trade with it",
-      "suggested_fix": "den onde tjänaren grävde ner sin talent och inte handlade med den",
-      "translation_quote": "den onde tjänaren begravde sin talang och inte handlade med den"
-    },
-    {
-      "location": "source.html: andra stycket under ”Frid föder kärlek”, sista meningen",
-      "severity": "major",
-      "source_quote": "the spirit of love to God will set us above the fear of man",
-      "suggested_fix": "kärleken till Gud kommer att lyfta oss över fruktan för människor",
-      "translation_quote": "Guds kärleksanda kommer att sätta oss över människors fruktan"
-    },
-    {
-      "location": "source.html: stycket som börjar ”Vad fruktar vi?”",
-      "severity": "major",
-      "source_quote": "we can in no wise increase our stature",
-      "suggested_fix": "kan vi inte på något vis öka vår kroppslängd",
-      "translation_quote": "kan vi inte på något vis öka vår ställning"
-    },
-    {
-      "location": "source.html: löptextens språk och grammatik",
-      "severity": "minor",
-      "source_quote": "A happy, normal two-year-old girl fell desperately ill; the great dinner bell released its peal to all around; It is no small wonder; While some may totally master their diet, few can claim; remaining perfectly calm; a sound mind; handicapped; The remedial therapy; he emulates his every action; The soul who is affected; will forever be wronged in some fashion; gird up the loins of our minds",
-      "suggested_fix": "Rätta respektive uttryck till ”En lycklig, normal tvåårig flicka blev svårt sjuk”; ”den stora middagsklockan ljöd över omgivningen”; ”Det är verkligen förunderligt”; ”Även om några kanske helt bemästrar sin kost, kan få påstå”; ”förbli fullständigt lugn”; ”ett sunt sinne”; ”hämmat”; ”Behandlingen”; ”han efterliknar varenda handling hos honom”; ”Den själ som påverkas”; ”kommer alltid att känna sig orättvist behandlad på något sätt”; ”nyktert rusta våra sinnen”.",
-      "translation_quote": "En lycklig, normal tvåårig flicka blev förtvivlat sjuk; släppte den stora middagsklockan sin klang åt alla omkring; Det är ingen liten undran; Medan några kanske helt bemästrar sin kost, få kan påstå; bibehålla fullständig lugn; ett sundt sinne; handicappat; Den remediella terapin; han efterliknar varje hans handling; Själ som påverkas; kommer för alltid att vara orättad på något sätt; nyktert spänna sinnets länder"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:31+00:00",
   "id": "58c205048fbb6fa6ffff53a4f60ec0b7",
   "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
   "language": "swe",
@@ -218,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 54,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -237,7 +179,7 @@
     "total_reserved_usd": 0.748226,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "b862596e1902f47704d5b4543248cd118dbbf01a8d05be354c99504278ee33ab",
   "translation_model_actual": "gpt-6.1-sol"

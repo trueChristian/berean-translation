@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
   "events": [
@@ -48,102 +47,31 @@
         },
         "total_tokens": 5750
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 91,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 59,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3368,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2265,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3459
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, paragraph 2, bicycle description",
-      "severity": "major",
-      "source_quote": "shiny chrome fenders ... Big David’s was a gleaming chestnut brown",
-      "suggested_fix": "החליפו את „דפי כרום מבריקים” ב„מגני בוץ מצופי כרום מבריק”, ואת „חומניים בוהקים בצבע שזיף” ב„בצבע חום־ערמון בוהק”.",
-      "translation_quote": "דפי כרום מבריקים ... אלה של דוד הגדול היו חומניים בוהקים בצבע שזיף"
-    },
-    {
-      "location": "html, paragraph 4",
-      "severity": "major",
-      "source_quote": "WD40, which really is only for squeaks",
-      "suggested_fix": "החליפו את „שזה באמת בשביל צלצולים” ב„שבעצם מיועד רק לטיפול בחריקות”.",
-      "translation_quote": "WD40, שזה באמת בשביל צלצולים"
-    },
-    {
-      "location": "html, paragraph 7",
-      "severity": "major",
-      "source_quote": "“You bet!” Paul agreed.",
-      "suggested_fix": "החליפו את „בין השורות!” ב„בטח!”.",
-      "translation_quote": "\"בין השורות!\" הסכים פול."
-    },
-    {
-      "location": "html, paragraphs 9 and 11",
-      "severity": "major",
-      "source_quote": "Nellie zoomed around the silo ... Nellie limped back beside the silo",
-      "suggested_fix": "בשני המקומות החליפו את „האורווה” ב„ממגורת התבואה”.",
-      "translation_quote": "נלי יללה והתרוצצה סביב האורווה ... נלי חזרה צולעת לצד האורווה"
-    },
-    {
-      "location": "html, paragraph 11",
-      "severity": "major",
-      "source_quote": "scratched and streaked with tar",
-      "suggested_fix": "החליפו את „מפוספסים וכתומים מזפת” ב„שרוטים ומוכתמים בפסי זפת”.",
-      "translation_quote": "מפוספסים וכתומים מזפת"
-    },
-    {
-      "location": "html, paragraph 13",
-      "severity": "major",
-      "source_quote": "“I’ll be okay,” Paul said slowly",
-      "suggested_fix": "החליפו את „אהיה טוב” ב„אני אהיה בסדר”.",
-      "translation_quote": "\"אהיה טוב,\" אמר פול באיטיות"
-    },
-    {
-      "location": "html, paragraph 14",
-      "severity": "major",
-      "source_quote": "bragging and showing off usually comes to a crashing end",
-      "suggested_fix": "החליפו את „שהתפארות והראות בדרך כלל מגיעות לסיום מתרסק” ב„שהתפארות והתרברבות בדרך כלל מסתיימות בהתרסקות”.",
-      "translation_quote": "שהתפארות והראות בדרך כלל מגיעות לסיום מתרסק"
-    },
-    {
-      "location": "html, figure img alt",
-      "severity": "major",
-      "source_quote": "Two boys racing bicycles downhill",
-      "suggested_fix": "החליפו בתוך מאפיין alt את „שני בנים מרוצים על אופניים בירידה” ב„שני בנים מתחרים במרוץ אופניים במורד הגבעה”, תוך שימור יתר המאפיין והתג.",
-      "translation_quote": "שני בנים מרוצים על אופניים בירידה"
-    },
-    {
-      "location": "html, paragraph 1",
-      "severity": "minor",
-      "source_quote": "It was the time of year ... He felt like jumping up and down",
-      "suggested_fix": "החליפו את „היה זה עונת השנה” ב„זו הייתה עונת השנה”, ואת „הוא חש כאילו רוצה לקפוץ למעלה ולמטה” ב„התחשק לו לקפוץ מעלה ומטה”.",
-      "translation_quote": "היה זה עונת השנה ... הוא חש כאילו רוצה לקפוץ למעלה ולמטה"
-    },
-    {
-      "location": "html, paragraphs 2–3",
-      "severity": "minor",
-      "source_quote": "three speeds ... With my longer legs, and freshly sprayed WD40",
-      "suggested_fix": "החליפו את „שלוש הילוכים” ב„שלושה הילוכים”, ואת „עם הרגליים הארוכות שלי, וב‑WD40 שנרוסס עכשיו כראוי” ב„עם הרגליים הארוכות יותר שלי ועם ה‑WD40 שריססתי זה עתה”.",
-      "translation_quote": "שלוש הילוכים ... עם הרגליים הארוכות שלי, וב‑WD40 שנרוסס עכשיו כראוי"
-    },
-    {
-      "location": "html, paragraphs 6 and 13",
-      "severity": "minor",
-      "source_quote": "whose bike is really the fastest ... whose bike is the fastest",
-      "suggested_fix": "בפסקה 6 כתבו „ונראה של מי האופניים שבאמת הכי מהירים”; בפסקה 13 כתבו „למי בכלל אכפת של מי האופניים הכי מהירים”.",
-      "translation_quote": "ונראה מי האופניים האמיתיים המהירים ... למי בכלל אכפת מי האופניים המהירים ביותר"
-    },
-    {
-      "location": "html, paragraph 9",
-      "severity": "minor",
-      "source_quote": "Little Davy’s rat terrier dog ... barking loudly",
-      "suggested_fix": "החליפו את „כלבת ראט־טרייר של דייבי הקטן” ב„כלבת הראט־טרייר של דייבי הקטן”, ואת „נבחנה חזק” ב„ונבחה בקול”.",
-      "translation_quote": "כלבת ראט־טרייר של דייבי הקטן ... נבחנה חזק"
-    },
-    {
-      "location": "html, figcaption",
-      "severity": "minor",
-      "source_quote": "AND AN HAUGHTY SPIRIT BEFORE A FALL",
-      "suggested_fix": "החליפו את „ורוח יהיר לפני נפילה” ב„ורוח יהירה קודמת לנפילה”, תוך שימור תגי הכיתוב ומעבר השורה.",
-      "translation_quote": "ורוח יהיר לפני נפילה"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:22+00:00",
   "id": "0dfdbf4ba62401fa8d66753fb7c4494f",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "heb",
@@ -232,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 75,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -251,7 +179,7 @@
     "total_reserved_usd": 0.694076,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "b2d358ce80d345919a9aeec61b0c0a38e5f8adb553e707efe8d7b1d08ee3bf17",
   "translation_model_actual": "gpt-6.1-sol"

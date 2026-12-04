@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:54+00:00",
   "events": [
@@ -48,39 +47,31 @@
         },
         "total_tokens": 19499
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 97,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 65,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12341,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11238,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12438
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html، حصہ 5 «خوش اخلاقی»، پہلا پیراگراف",
-      "severity": "major",
-      "source_quote": "A man who does not possess this quality can do nothing less than to be ungentle, unsympathetic, and rude. He cannot help it.",
-      "suggested_fix": "Replace the two concluding sentences with: «جس آدمی میں یہ خوبی نہیں ہوتی وہ لازماً سخت مزاج، بے ہمدرد اور بدتمیز ہوتا ہے۔ وہ اس سے بچ نہیں سکتا۔»",
-      "translation_quote": "جس آدمی میں یہ خوبی نہیں ہوتی وہ نرم خو، بے ہمدرد اور بدتمیز نہیں ہو سکتا۔ وہ اس سے بچ نہیں سکتا۔"
-    },
-    {
-      "location": "html، حصہ 6 «بے غرضی»، طلاقوں سے متعلق جملہ",
-      "severity": "major",
-      "source_quote": "There would be few divorces if a husband worked as hard <em><strong>to keep his wife</strong></em> as he did <em><strong>to get her</strong></em> in the first place.",
-      "suggested_fix": "Replace this sentence with: «اگر شوہر اپنی بیوی کے ساتھ <em><strong>رشتہ برقرار رکھنے</strong></em> کے لیے اتنی ہی محنت کرتا جتنی اس نے ابتدا میں اسے <em><strong>حاصل کرنے</strong></em> کے لیے کی تھی، تو طلاقیں بہت کم ہوتیں۔»",
-      "translation_quote": "اگر شوہر اپنی بیوی کو <em><strong>حاصل کرنے</strong></em> کے لیے اتنی ہی محنت کرتا جتنی وہ ابتدا میں اسے <em><strong>جیتنے</strong></em> کے لیے کرتا تھا، تو طلاقیں بہت کم ہوتیں۔"
-    },
-    {
-      "location": "html، حصہ 3 «فیاضی»، دوسرا پیراگراف، کابینے بنانے اور اٹھانے کی مثال",
-      "severity": "minor",
-      "source_quote": "Our family owns a cabinet shop. Carrying cabinets puts people in a vulnerable position. If envy rules, subtle things like carrying a cabinet awkwardly can hinder the work.",
-      "suggested_fix": "Replace these three sentences with: «ہمارے خاندان کی الماریاں بنانے کی ایک دکان ہے۔ الماریاں اٹھاتے وقت لوگوں کو چوٹ لگنے کا خطرہ ہوتا ہے۔ اگر حسد غالب ہو تو الماری کو بے ڈھنگے طریقے سے اٹھانے جیسی باریک باتیں کام میں رکاوٹ بن سکتی ہیں۔»",
-      "translation_quote": "ہمارے خاندان کی ایک کابینہ کی دکان ہے۔ کابینے اٹھانے سے لوگ کمزور پوزیشن میں آ جاتے ہیں۔ اگر حسد غالب ہو تو کابینہ کو بے ڈھنگے طریقے سے اٹھانے جیسی باریک باتیں کام میں رکاوٹ بن سکتی ہیں۔"
-    },
-    {
-      "location": "html، حصہ 5 «خوش اخلاقی»، پہلے پیراگراف میں gentleman کی وضاحت",
-      "severity": "minor",
-      "source_quote": "It is the word “gentleman.” The word ‘gentleman’ is a compound word, and it literally means “gentle man”.",
-      "suggested_fix": "Replace the corresponding two sentences with: «وہ انگریزی لفظ “جینٹل مین” ہے، یعنی شریف آدمی۔ یہ لفظ “جینٹل” یعنی نرم مزاج اور “مین” یعنی آدمی سے مل کر بنا ہے، اس لیے اس کے لفظی معنی “نرم مزاج آدمی” ہیں۔»",
-      "translation_quote": "وہ لفظ ہے «شریف آدمی»۔ لفظ ’شریف آدمی‘ دو لفظوں سے مل کر بنا ہے اور اس کے لغوی معنی ہیں «نرم مزاج آدمی»۔"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:44+00:00",
   "id": "c14d869186d5b8a24a815eafcd94ed32",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "urd",
@@ -169,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -188,7 +179,7 @@
     "total_reserved_usd": 0.824029,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "b6753c0a7c0285c286612c24163adab64a3049e5d41df3e6eb7bb6623ab4df4b",
   "translation_model_actual": "gpt-6.1-sol"

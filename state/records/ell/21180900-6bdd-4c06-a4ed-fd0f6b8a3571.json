@@ -19,9 +19,32 @@
       "event": "automatic_requested",
       "previous_task": "0a0ba3919db445045964f70d7a172c57",
       "task": "282f8a8b1b4a1d3782e04907c7e316ca"
+    },
+    {
+      "at": "2026-12-04T12:16:25+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "282f8a8b1b4a1d3782e04907c7e316ca"
     }
   ],
   "language": "ell",
   "latest_task": "282f8a8b1b4a1d3782e04907c7e316ca",
-  "published": null
+  "published": {
+    "html_path": "content/ell/articles/21180900-6bdd-4c06-a4ed-fd0f6b8a3571.html",
+    "html_sha256": "5fcddca782e4cd436fcb04d4a16c6d79a193dc4f2adab2fe95ee37cd0d19bf75",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
+    "metadata_path": "content/ell/articles/21180900-6bdd-4c06-a4ed-fd0f6b8a3571.json",
+    "metadata_sha256": "dc11218a28ff42665ac7fa236cbff77f24b3f74f64fe433a2f3eb678dd871928",
+    "model": "gpt-6.1-sol",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"el\" dir=\"ltr\" role=\"note\">\n  <p>Το άρθρο αυτό μεταφράστηκε με τεχνητή νοημοσύνη της OpenAI (μοντέλο: gpt-6.1-sol) και δεν έχει ακόμη ελεγχθεί από άνθρωπο. Το αγγλικό πρωτότυπο αποτελεί την αυθεντική έκδοση αναφοράς. Σε περίπτωση αμφιβολίας για το νόημα, συμβουλευτείτε το αγγλικό πρωτότυπο. <a href=\"/en/articles/21180900-6bdd-4c06-a4ed-fd0f6b8a3571/\" data-source-article-id=\"21180900-6bdd-4c06-a4ed-fd0f6b8a3571\" hreflang=\"en\">Αγγλικό πρωτότυπο</a></p>\n</aside>",
+    "published_at": "2026-12-04T12:16:25+00:00",
+    "quality_score": 98,
+    "review_model": "gpt-6.1-sol",
+    "source_revision": "5c62ffa52b9fc80a270c9632a314e4be2373e292",
+    "source_snapshot": "state/sources/e6d5dd4085cebb3593cea88c0c7b399e589533f4996bbdc3712184dc25845fc4.json",
+    "task": "282f8a8b1b4a1d3782e04907c7e316ca",
+    "translation_key": "eb6b57cc0ff9251672705de37bad2d751542487f4ae521b68aaf1b67b286861e"
+  }
 }

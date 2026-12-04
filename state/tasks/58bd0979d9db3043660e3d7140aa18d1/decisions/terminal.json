@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html: Sehemu ya 1, paragraph under “Tathmini mambo yanayosababisha kufadhaika”",
+      "severity": "minor",
+      "source_quote": "All my family members know that we eat dinner at 5:30.",
+      "suggested_fix": "Badilisha “Wanafamilia yangu wote” kuwa “Wanafamilia wangu wote”.",
+      "translation_quote": "Wanafamilia yangu wote wanajua kwamba tunakula chakula cha jioni saa 5:30."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

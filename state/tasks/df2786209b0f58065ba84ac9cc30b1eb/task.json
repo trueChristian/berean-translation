@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
   "events": [
@@ -48,172 +47,31 @@
         },
         "total_tokens": 13320
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 66,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 34,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7413,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6310,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7479
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, blockquote, Romans 8:19–23",
-      "severity": "major",
-      "source_quote": "the creature itself also shall be delivered ... the whole creation groaneth and travaileth in pain ... waiting for the adoption",
-      "suggested_fix": "החליפו את הציטוט בתוך תגית <p> הקיימת: \"כי הבריאה מצפה בכיליון עיניים להתגלות בני האלוהים. הרי הבריאה הוכפפה להבל, לא מרצונה אלא בגלל מי שהכפיף אותה, מתוך תקווה שגם הבריאה עצמה תשוחרר משעבוד הכיליון אל החירות המפוארת של ילדי האלוהים. אנו יודעים שהבריאה כולה נאנחת יחד וסובלת כאבי לידה עד עתה. ולא רק היא, אלא גם אנחנו, שיש לנו ביכורי הרוח, נאנחים בקרבנו ומצפים לאימוץ כבנים, כלומר לפדות גופנו\" (רומים ח:19-23).",
-      "translation_quote": "הבריאה תתחלל משעבוד ההשחתה ... הבריאה כולה משתפלת ומתאנקת ... מחכים לאומנות"
-    },
-    {
-      "location": "html, Disease, first paragraph",
-      "severity": "major",
-      "source_quote": "a guilty conscience can make you sick!",
-      "suggested_fix": "החליפו ב־\"מצפון אשם עלול לגרום לכם לחלות!\"",
-      "translation_quote": "מצפון אשם יכול להחלים אותך!"
-    },
-    {
-      "location": "html, opening paragraph",
-      "severity": "major",
-      "source_quote": "they both soon made the wrong choice. Eve, although deceived by Satan",
-      "suggested_fix": "החליפו ב־\"עד מהרה שניהם בחרו בחירה שגויה. חוה, אף שהוטעתה על ידי השטן\".",
-      "translation_quote": "שניהם מוקדם הופנו לבחירה רעה. חוה, אף שהולמה על ידי השטן"
-    },
-    {
-      "location": "html, Disease, first paragraph",
-      "severity": "major",
-      "source_quote": "The children of men, the birds, beasts, and the plants would all begin to experience",
-      "suggested_fix": "החליפו ב־\"בני האדם, הציפורים, החיות והצמחים — כולם יתחילו לחוות\".",
-      "translation_quote": "בני האדם, הציפורים, החיות והצמחים 모두 התחילו לחוות"
-    },
-    {
-      "location": "html, Distress and Pain, first paragraph",
-      "severity": "major",
-      "source_quote": "worn joints, and broken bones",
-      "suggested_fix": "החליפו ב־\"מפרקים שחוקים ועצמות שבורות\".",
-      "translation_quote": "מפרקים שחוקים ודם נשבר"
-    },
-    {
-      "location": "html, Distress and Pain, second paragraph",
-      "severity": "major",
-      "source_quote": "Although we can’t eliminate this promised pain",
-      "suggested_fix": "החליפו ב־\"אף שאיננו יכולים לבטל את הכאב הזה שעליו הובטח מראש\".",
-      "translation_quote": "אף שאיננו יכולים לבטל כאב מבטיח זה"
-    },
-    {
-      "location": "html, Deterioration and destruction, paragraph",
-      "severity": "major",
-      "source_quote": "an eroded stream bank, the rocks worn smooth in the riverbed, or the tree blown over by the wind",
-      "suggested_fix": "החליפו ב־\"גדת נחל שנסחפה, סלעים שנשחקו ונעשו חלקים בקרקעית הנהר, או עץ שהרוח הפילה\".",
-      "translation_quote": "גדות נחלים מאובקות, סלעים שחוקו ונסלחו בנהר, או על עץ שהואשף על ידי הרוח"
-    },
-    {
-      "location": "html, Deterioration and destruction, paragraph",
-      "severity": "major",
-      "source_quote": "It is indeed wicked to worship the created world or anything in it. But it is equally wicked to be unthankful and careless with our Creator’s creation!",
-      "suggested_fix": "החליפו ב־\"אכן, עבודת העולם הנברא או דבר כלשהו בו היא מעשה רשע. אך כפיות טובה וזלזול בבריאתו של בוראנו הם מעשי רשע באותה מידה!\"",
-      "translation_quote": "אכן רע לעשות בעבודה בהם של כיבוד הנברא או כל דבר בה. אך כשם זה רע להיות לא תודתי ואדיש לבריאת בוראנו!"
-    },
-    {
-      "location": "html, Deterioration and destruction, final sentences",
-      "severity": "major",
-      "source_quote": "God has faithfully designed His earth ... Bless our gracious Maker!",
-      "suggested_fix": "החליפו ב־\"עם זאת, בנאמנותו תכנן האל את עולמו עם יכולות התחדשות בתוך הקללה הזו. ברכו את בוראנו רב החסד!\"",
-      "translation_quote": "האל תכנן באמונה את עולמו ... יברך בוראנו החנון!"
-    },
-    {
-      "location": "html, Dominance of Thorns and Thistles, first paragraph",
-      "severity": "major",
-      "source_quote": "they were created on the first six days",
-      "suggested_fix": "החליפו ב־\"הם נבראו בששת הימים הראשונים\".",
-      "translation_quote": "שנוצרו בימי היצירה הראשונים"
-    },
-    {
-      "location": "html, Death, second paragraph",
-      "severity": "major",
-      "source_quote": "seen by the Apostle John in Revelation",
-      "suggested_fix": "החליפו ב־\"שראה השליח יוחנן בספר ההתגלות\".",
-      "translation_quote": "שראה השליח יוחנן בתגלית"
-    },
-    {
-      "location": "html, Death, second paragraph",
-      "severity": "major",
-      "source_quote": "in his current sinful, dying state",
-      "suggested_fix": "החליפו ב־\"במצבו הנוכחי, כחוטא הנתון בתהליך של מיתה\".",
-      "translation_quote": "במצבו החוטא והמת"
-    },
-    {
-      "location": "html, Decomposition and Decay, first paragraph",
-      "severity": "major",
-      "source_quote": "about 8 billion soil microbes in a single tablespoon",
-      "suggested_fix": "החליפו ב־\"כ־8 מיליארד מיקרואורגניזמים של הקרקע בכף אחת\".",
-      "translation_quote": "כ־8 מיליארד מיקרובים בכפית אחת"
-    },
-    {
-      "location": "html, Decomposition and Decay, first paragraph",
-      "severity": "major",
-      "source_quote": "In a few years, it will be a small sapling ... in a few years is brought to the ground by a windstorm",
-      "suggested_fix": "החליפו את \"בעוד כמה שנים יהיה שיח קטן\" ב־\"בתוך כמה שנים הוא יהיה עץ צעיר קטן\", ואת \"ובמשך כמה שנים נפל על ידי סופת רוח\" ב־\"וכעבור כמה שנים סופת רוח מפילה אותו ארצה\".",
-      "translation_quote": "בעוד כמה שנים יהיה שיח קטן ... ובמשך כמה שנים נפל על ידי סופת רוח"
-    },
-    {
-      "location": "html, Hiroshima figcaption",
-      "severity": "major",
-      "source_quote": "The destructiveness of man, through the atomic bomb in Hiroshima, Japan",
-      "suggested_fix": "בתוך תגית <em> החליפו ב־\"ההרסנות של האדם, כפי שהתבטאה בפצצת האטום בהירושימה שביפן\".",
-      "translation_quote": "ההרס שבין־אדם, באמצעות פיצוץ האטום בהירושימה, יפן"
-    },
-    {
-      "location": "html, opening paragraph",
-      "severity": "minor",
-      "source_quote": "God had lovingly asked her not to do ... mankind being expelled from the garden, barred from the tree of eternal life, and the curse being pronounced",
-      "suggested_fix": "החליפו את \"שאלוהים בקשה\" ב־\"שאלוהים ביקש\"; נסחו את ההמשך: \"בבראשית ג' אנו קוראים את הסיפור העצוב על גירוש האנושות מהגן, על חסימת הגישה לעץ חיי הנצח ועל הקללה שהוכרזה בשל חטאם של אדם וחוה\".",
-      "translation_quote": "שאלוהים בקשה ... בראשית ג', אנו קוראים את הסיפור העצוב של גירוש האנושות מהגן, נחסמה מפני עץ החיים, ונקראה הקללה"
-    },
-    {
-      "location": "html, paragraph after list; Death opening; Decomposition and Decay opening",
-      "severity": "minor",
-      "source_quote": "the six “D’s” ... the one “D” ... another “D”",
-      "suggested_fix": "הבהירו את משחק המילים: \"נתייחס אליהם היום כששת מרכיבי הקללה ששמותיהם באנגלית מתחילים באות D\"; בהמשך השתמשו ב־\"זה המרכיב שרובנו מעדיפים לא לדבר עליו\" וב־\"התפרקות וריקבון הם מרכיב נוסף של הקללה\".",
-      "translation_quote": "ששת ה\"ד\" ... זו ה\"ד\" שאותנו רובנו ... עוד \"ד\""
-    },
-    {
-      "location": "html, Disease, both paragraphs",
-      "severity": "minor",
-      "source_quote": "He wants us to have and keep our conscience clear ... by building immunity ... each plant seems to have",
-      "suggested_fix": "החליפו ב־\"הוא רוצה שיהיה לנו מצפון נקי ושנשמור עליו כך\"; \"באמצעות חיזוק החסינות\"; \"מדהים כיצד נראה שלכל צמח יש תכונות תזונתיות או מרפאות מועילות\".",
-      "translation_quote": "הוא רוצה שנהיה ונשמור על מצפון נקי ... על ידי בניית חיסון ... מדהים כיצד כל צמח נראה שיש לו"
-    },
-    {
-      "location": "html, Distress and Pain, first paragraph",
-      "severity": "minor",
-      "source_quote": "I suspect there was no real reason ... Grief, sorrow, and rejection",
-      "suggested_fix": "החליפו את \"שלא היה סיבה\" ב־\"שלא הייתה סיבה\", ואת \"אבל, צער, אבל ודחייה\" ב־\"אבל, צער ודחייה\".",
-      "translation_quote": "שלא היה סיבה ... אבל, צער, אבל ודחייה"
-    },
-    {
-      "location": "html, Deterioration and destruction, paragraph",
-      "severity": "minor",
-      "source_quote": "We don’t need to study history much to see this principle ... what man has done to the plants, animals, the soil, and each other",
-      "suggested_fix": "החליפו ב־\"אין צורך ללמוד היסטוריה לעומק כדי לראות את העיקרון הזה בפעולה\" וב־\"אך הוסיפו לכך את מה שבני האדם עשו לצמחים, לחיות, לאדמה וזה לזה\".",
-      "translation_quote": "אין צורך לחקור היסטוריה רבות כדי לראות את עקרון זה ... אך הוסף לזה מה שהאדם עשה לצמחים, לחיות, לאדמה ולזה את זה את"
-    },
-    {
-      "location": "html, Dominance of Thorns and Thistles, both paragraphs",
-      "severity": "minor",
-      "source_quote": "if we only know what to use them for ... for its bitter leaves ... Blessed Thistle, Milk Thistle, Teasel",
-      "suggested_fix": "החליפו ב־\"אם רק נדע לאילו מטרות להשתמש בהם\" וב־\"בשל עליו המרים\"; תרגמו את שמות הצמחים ל־\"קניקוס מבורך, גדילן מצוי וקרדנית\", ואפשר להשאיר את השמות באנגלית בסוגריים לצורך זיהוי.",
-      "translation_quote": "אם רק נדע מה להשתמש בהם ... על־מנת עלי המרירות שלו ... Blessed Thistle, Milk Thistle, Teasel"
-    },
-    {
-      "location": "html, Death, second paragraph",
-      "severity": "minor",
-      "source_quote": "In my lifetime ... With all our sorrows and temptations ... Wasn’t it gracious of our faithful God",
-      "suggested_fix": "תקנו ל־\"במהלך חיי\", \"עם כל צערנו והפיתויים שלנו\" ו־\"האם לא היה זה מעשה חסד מצד אלוהינו הנאמן\".",
-      "translation_quote": "במהלך חייי ... עם כל צערנו ופיתויים ... האם לא היה זה חנון מאלוהינו הנאמן"
-    },
-    {
-      "location": "html, Genesis 3:15 quotation",
-      "severity": "minor",
-      "source_quote": "it shall bruise thy head, and thou shalt bruise his heel",
-      "suggested_fix": "החליפו ב־\"הוא יפגע בראשך, ואתה תפגע בעקבו\" כדי לשמור על המשמעות בעברית עכשווית.",
-      "translation_quote": "הוא ישופך בראש ואתה תשופנו בעקב"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:47+00:00",
   "id": "df2786209b0f58065ba84ac9cc30b1eb",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "heb",
@@ -302,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 60,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -321,7 +179,7 @@
     "total_reserved_usd": 0.748063,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "3526d7232367f018301aa220868e7605f6dcc0608e6b2e5d5a6771923f6938fe",
   "translation_model_actual": "gpt-6.1-sol"

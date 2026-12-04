@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:54+00:00",
   "events": [
@@ -48,102 +47,31 @@
         },
         "total_tokens": 13210
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 55,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 23,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7947,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6844,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8002
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, paragrafo «La paura di perdere salute…», citazione di Isaia",
-      "severity": "major",
-      "source_quote": "“... neither fear ye their fear, nor be afraid. Sanctify the LORD of hosts himself; and let him be your fear, and let him be your dread.”",
-      "suggested_fix": "Tradurre la citazione: “... non temete ciò che essi temono e non abbiate paura. Santificate il SIGNORE degli eserciti stesso; sia lui colui che temete, sia lui il vostro terrore.”",
-      "translation_quote": "“... neither fear ye their fear, nor be afraid. Sanctify the LORD of hosts himself; and let him be your fear, and let him be your dread.”"
-    },
-    {
-      "location": "html, paragrafi «Non dobbiamo guardare molto lontano…» e «La paura di perdere salute…»",
-      "severity": "major",
-      "source_quote": "“No fear!”; “Are we having fun yet?”",
-      "suggested_fix": "Tradurre le due espressioni rispettivamente con “Nessuna paura!” e “Ci stiamo divertendo?” mantenendo la struttura HTML esistente.",
-      "translation_quote": "\"No fear!\"; \"Are we having fun yet?\""
-    },
-    {
-      "location": "html, paragrafo «Non dobbiamo studiare a lungo…», ultima frase",
-      "severity": "major",
-      "source_quote": "We each may think ourselves into a deep cave, but we must thank ourselves out.",
-      "suggested_fix": "Sostituire con: «Ciascuno di noi può rinchiudersi con i propri pensieri in una profonda caverna, ma deve uscirne praticando la gratitudine.»",
-      "translation_quote": "Ognuno di noi può pensarsi in una profonda caverna, ma dobbiamo ringraziarci fuori."
-    },
-    {
-      "location": "html, paragrafo «Non dobbiamo studiare a lungo…»",
-      "severity": "major",
-      "source_quote": "yet we are all tempted to entertain formidable ingratitude",
-      "suggested_fix": "Sostituire «coltivare ingrata abbondanza» con «nutrire una profonda ingratitudine».",
-      "translation_quote": "eppure siamo tutti tentati di coltivare ingrata abbondanza"
-    },
-    {
-      "location": "html, elenco, voce di Davide",
-      "severity": "major",
-      "source_quote": "I shewed before him my trouble.",
-      "suggested_fix": "Sostituire «ho manifestato davanti a lui il mio afflitto» con «ho esposto davanti a lui la mia afflizione».",
-      "translation_quote": "ho manifestato davanti a lui il mio afflitto."
-    },
-    {
-      "location": "html, paragrafo «Tutti questi riversarono…»",
-      "severity": "major",
-      "source_quote": "This lack of boldness and abundance of fear is more tempting to God than the abundance of bitterness in our complaint",
-      "suggested_fix": "Sostituire con: «Questa mancanza di audacia e questa abbondanza di paura mettono Dio alla prova più dell'abbondanza di amarezza nel nostro lamento».",
-      "translation_quote": "Questa mancanza di audacia e abbondanza di paura è più tentante per Dio dell'abbondanza di amarezza nella nostra lamentela"
-    },
-    {
-      "location": "html, paragrafo «Di cosa abbiamo paura?»",
-      "severity": "major",
-      "source_quote": "we can in no wise increase our stature",
-      "suggested_fix": "Sostituire «aumentare il nostro status» con «aumentare la nostra statura».",
-      "translation_quote": "non possiamo in alcun modo aumentare il nostro status"
-    },
-    {
-      "location": "html, tutti i riferimenti biblici",
-      "severity": "minor",
-      "source_quote": "2 Timothy 1:7; Job 15:21, 22; 2 Corinthians 7:5; Philippians 4:6 7; Job 23:1-6; Psalm 142:2; 1 Samuel 1:16; Lamentations 3:15; Ruth 1:20; Isaiah 38:12; Matthew 27:46; 1 John 4:18; Psalm 119:165; 1 John 4:19, 20; Isaiah 8:12, 13; 1 Peter 1:13; Philippians 4:7, 8",
-      "suggested_fix": "Usare, nelle rispettive posizioni, i nomi italiani convenzionali: 2 Timoteo; Giobbe; 2 Corinzi; Filippesi; Giobbe; Salmi; 1 Samuele; Lamentazioni; Rut; Isaia; Matteo; 1 Giovanni; Salmi; 1 Giovanni; Isaia; 1 Pietro; Filippesi. Conservare tutti i numeri, gli intervalli e la collocazione dei riferimenti.",
-      "translation_quote": "2 Timothy 1:7; Job 15:21, 22; 2 Corinthians 7:5; Philippians 4:6 7; Job 23:1-6; Psalm 142:2; 1 Samuel 1:16; Lamentations 3:15; Ruth 1:20; Isaiah 38:12; Matthew 27:46; 1 John 4:18; Psalm 119:165; 1 John 4:19, 20; Isaiah 8:12, 13; 1 Peter 1:13; Philippians 4:7, 8"
-    },
-    {
-      "location": "html, paragrafo «Non dobbiamo guardare molto lontano…», prima frase",
-      "severity": "minor",
-      "source_quote": "to behold the disarmament and weakening of man's mind",
-      "suggested_fix": "Sostituire «ammirare» con «constatare», evitando una connotazione di apprezzamento estranea al testo.",
-      "translation_quote": "per ammirare lo smantellamento e l'indebolimento della mente dell'uomo"
-    },
-    {
-      "location": "html, paragrafo «Di cosa abbiamo paura?»",
-      "severity": "minor",
-      "source_quote": "The things that supply us with earth's greatest vanguard",
-      "suggested_fix": "Sostituire «Le cose che ci danno le più grandi avanguardie terrene» con «Le cose che ci offrono la maggiore protezione terrena».",
-      "translation_quote": "Le cose che ci danno le più grandi avanguardie terrene"
-    },
-    {
-      "location": "html, sezione sulla preghiera, primo paragrafo",
-      "severity": "minor",
-      "source_quote": "The remedial therapy for fear is in pouring out",
-      "suggested_fix": "Sostituire «La terapia rimediale per la paura è nello riversare» con «Il rimedio alla paura consiste nel riversare».",
-      "translation_quote": "La terapia rimediale per la paura è nello riversare"
-    },
-    {
-      "location": "html, sezione sulla pace, primo paragrafo",
-      "severity": "minor",
-      "source_quote": "did not trade with it",
-      "suggested_fix": "Sostituire «non commercio con esso» con «non lo fece fruttare».",
-      "translation_quote": "non commercio con esso"
-    },
-    {
-      "location": "html, sezione sulla pace, secondo paragrafo",
-      "severity": "minor",
-      "source_quote": "the eyes through which he views his Father's character can only enlist replication",
-      "suggested_fix": "Sostituire con «il modo in cui vede il carattere del Padre non può che spingerlo a imitarlo».",
-      "translation_quote": "gli occhi attraverso i quali egli vede il carattere del Padre possono soltanto richiedere replicazione"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:25+00:00",
   "id": "2add519bdc33c8d2a6e64a50adbce2c4",
   "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
   "language": "ita",
@@ -232,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 78,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -251,7 +179,7 @@
     "total_reserved_usd": 0.749326,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "b862596e1902f47704d5b4543248cd118dbbf01a8d05be354c99504278ee33ab",
   "translation_model_actual": "gpt-6.1-sol"

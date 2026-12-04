@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:51+00:00",
   "events": [
@@ -48,95 +47,31 @@
         },
         "total_tokens": 10881
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 78,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 46,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6174,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5071,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6252
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.html, introductory and narrative paragraphs; translation.section",
-      "severity": "major",
-      "source_quote": "This hymn ... nearly every hymnal or book of hymns ... This hymn writer ...; Hymn History",
-      "suggested_fix": "সমগ্র নিবন্ধের গদ্যে hymn অর্থে ব্যবহৃত “স্তবক” বদলে “স্তোত্র”, hymn writer অর্থে “স্তবকরচয়িত্রী” বদলে “স্তোত্ররচয়িত্রী”, এবং hymnal অর্থে “স্তবকসংগ্রহ/স্তবকগ্রন্থ” বদলে “স্তোত্রসংগ্রহ/স্তোত্রগ্রন্থ” করুন। section করুন “স্তোত্রের ইতিহাস”। পাঁচটি stanza বোঝাতে ব্যবহৃত “পাঁচটি স্তবকে” অপরিবর্তিত রাখুন।",
-      "translation_quote": "এই স্তবকটিকে ... প্রতিটি স্তবকসংগ্রহ বা স্তবকগ্রন্থেই ... এই স্তবকরচয়িত্রী ...; স্তবক ইতিহাস"
-    },
-    {
-      "location": "translation.html, paragraph beginning “সারা ও তাঁর বড় বোন”",
-      "severity": "major",
-      "source_quote": "Sarah and her older sister Eliza made an outstanding team in the realm of music",
-      "suggested_fix": "লিখুন: “সারা ও তাঁর বড় বোন এলিজা নতুন গান রচনা ও সুর সৃষ্টির ক্ষেত্রে এক অসাধারণ জুটি ছিলেন।”",
-      "translation_quote": "সারা ও তাঁর বড় বোন এলিজা সঙ্গীত ক্ষেত্রের এক চমৎকার দম্পতি গঠন করতেন"
-    },
-    {
-      "location": "translation.html, paragraph beginning “সারা ও তাঁর বড় বোন”",
-      "severity": "major",
-      "source_quote": "the Rev. William Johnson Fox ... a new hymnal for his congregation",
-      "suggested_fix": "সংশ্লিষ্ট বাক্যাংশ করুন: “তাঁদের পাদরি, রেভারেন্ড উইলিয়াম জনসন ফক্স ... তাঁর মণ্ডলীর জন্য একটি নতুন স্তোত্রসংগ্রহ সংকলনে”।",
-      "translation_quote": "তাদের পাদ্রি, ম Rev. উইলিয়াম জনসন ফক্স ... তাঁর সন্তোষভাগের জন্য একটি নতুন স্তবকসংগ্রহ প্রস্তুতিতে"
-    },
-    {
-      "location": "translation.html, paragraph beginning “সারা ও তাঁর বড় বোন”, closing quotation",
-      "severity": "major",
-      "source_quote": "thirteen texts and sixty-two new tunes",
-      "suggested_fix": "“তেরোটি গানের বাণী ও বাষট্টিটি নতুন সুর” লিখুন।",
-      "translation_quote": "তেরোটি পাঠ্য ও বাহাত্তরটি নতুন সুর"
-    },
-    {
-      "location": "translation.html, paragraph beginning “একদিন যখন দুই বোন”",
-      "severity": "major",
-      "source_quote": "the account of Jacob and Esau",
-      "suggested_fix": "“যাকোব ও এষৌর কাহিনীর ওপর” লিখুন।",
-      "translation_quote": "যাকব ও ইশবলের কাহিনীর ওপর"
-    },
-    {
-      "location": "translation.html, paragraph beginning “অসাধারণ!”",
-      "severity": "major",
-      "source_quote": "after spending much time studying the Genesis account, absorbing the atmosphere, and feeling the dramatic movement of this Old Testament narrative",
-      "suggested_fix": "সংশ্লিষ্ট অংশ করুন: “আদিপুস্তকের বিবরণটি দীর্ঘ সময় ধরে অধ্যয়ন করে, তার আবহে ডুবে গিয়ে এবং পুরাতন নিয়মের এই আখ্যানের নাটকীয় গতি অনুভব করে”।",
-      "translation_quote": "সিন্ধান্তের সঙ্গে বহু সময় বিবৃতিকে অধ্যয়ন করে, ঐ বীথানি বর্ণনার আবহ গ্রাস করে, ও এই পুরোনো বিধিবচনীর নাটকীয় প্রবাহ অনুভব করে"
-    },
-    {
-      "location": "translation.title; translation.html, all five lyric stanzas and subsequent Bengali quotations of the hymn title",
-      "severity": "major",
-      "source_quote": "Nearer, my God, to Thee, / Nearer to Thee!",
-      "suggested_fix": "শিরোনাম ও উদ্ধৃত শিরোনাম করুন “হে আমার ঈশ্বর, তোমার আরও কাছে”। গানের প্রতিটি স্তবকে সংশ্লিষ্ট পঙ্‌ক্তিগুলোতে সরাসরি ঈশ্বরকে সম্বোধন বজায় রেখে লিখুন “হে আমার ঈশ্বর, তোমার আরও কাছে,<br> তোমার আরও কাছে!”; প্রথম স্তবকের প্রথম দুই পঙ্‌ক্তিতেও একই সংশোধন প্রয়োগ করুন।",
-      "translation_quote": "আমার ঈশ্বরের কাছে আরও নিকটে,<br>\n    আমার ঈশ্বরের কাছে আরও নিকটে!"
-    },
-    {
-      "location": "translation.html, Johnstown flood paragraph",
-      "severity": "major",
-      "source_quote": "a railroad car which was turned up on end",
-      "suggested_fix": "“এক প্রান্তে ভর দিয়ে খাড়া হয়ে থাকা একটি রেলকামরায়” লিখুন।",
-      "translation_quote": "একটি উল্টো হয়ে পড়া রেলকারে"
-    },
-    {
-      "location": "translation.html, Titanic paragraph",
-      "severity": "major",
-      "source_quote": "the final song played before the cold waves of the Atlantic Ocean silenced her forever",
-      "suggested_fix": "সংশ্লিষ্ট অংশ করুন: “আটলান্টিক মহাসাগরের হিমশীতল ঢেউ জাহাজটিকে চিরতরে স্তব্ধ করে দেওয়ার আগে বাজানো শেষ গান”।",
-      "translation_quote": "সেই চূড়ান্ত গান যা আটলান্টিক মহাসাগরের ঠান্ডা তরঙ্গের সামনে বাজানো হয়েছিল"
-    },
-    {
-      "location": "translation.html, figure alt and figcaption",
-      "severity": "minor",
-      "source_quote": "Sheet music for Nearer, My God, to Thee; Draw nigh to God, and he will draw nigh to you. -Jas. 4:8",
-      "suggested_fix": "img-এর অন্য attributes অক্ষুণ্ণ রেখে alt করুন “হে আমার ঈশ্বর, তোমার আরও কাছে গানের স্বরলিপি”। উদ্ধৃতিটি করুন “ঈশ্বরের কাছে এসো, তিনিও তোমাদের কাছে আসবেন।” এবং reference করুন “-যাকোব 4:8”।",
-      "translation_quote": "Nearer, My God, to Thee-র পঙক্তি সঙ্গীতের কাগজ; প্রভুর কাছে নিবিড় হও, তিনি তোমার কাছে নিবিড় হবেন। -Jas. 4:8"
-    },
-    {
-      "location": "translation.html, marriage paragraph, hymn-origin dialogue, third lyric stanza, and Palestine quotation",
-      "severity": "minor",
-      "source_quote": "death ... at the early age of 43; Eliza interrupted enthusiastically; All that Thou send’st to me; Drawing near ... fifty Syrian students",
-      "suggested_fix": "যথাক্রমে লিখুন “মাত্র ৪৩ বছর বয়সে মৃত্যুবরণ করেন”, “এলিজা উৎসাহভরে কথার মাঝেই বলে উঠলেন”, “তুমি আমাকে যা কিছু পাঠাও”, এবং “কাছে গিয়ে, তাঁরা বিস্ময়ের সঙ্গে দেখলেন পঞ্চাশজন সিরীয় ছাত্র”। একই উদ্ধৃতিতে পরের “সিউরিয়ান যুবকদের” বদলে “সিরীয় যুবকদের” করুন।",
-      "translation_quote": "মাত্র ৪৩ বছর বয়সে প্রানান্তে পরেন; উত্সাহভরে এলিজা বিন্দুমাত্র টেনে বললেন; তোমা যা কিছু আমাকে দাও; নীরিক নজদিক গিয়ে ... পঞ্চাশ সিউরিয়ান ছাত্র; ঐ সিউরিয়ান যুবকদের"
-    },
-    {
-      "location": "translation.html, Johnstown flood paragraph",
-      "severity": "minor",
-      "source_quote": "a tragic disaster that killed over 2,000 people ... swirling flood waters ... they gazed helplessly",
-      "suggested_fix": "বাক্যাংশগুলো যথাক্রমে করুন “এক মর্মান্তিক বিপর্যয়, যাতে ২,০০০-এরও বেশি মানুষ মারা যান”, “ঘূর্ণায়মান বন্যার জলে”, এবং “তারা অসহায়ভাবে তাকিয়ে ছিল”। উভয় স্থানে “ভির” বানান সংশোধন করে “ভিড়” করুন।",
-      "translation_quote": "একটি দুঃখজনক বিপর্যয় যা ২,০০০-এরও বেশি লোককে প্রাণন্ত করে ... ভাসমান বন্য জলে ... তারা নির্বক্ত হয়ে দেখতে লাগলো ... ভির"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:28+00:00",
   "id": "4291d48ef8d48563d888822a8625380e",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "ben",
@@ -225,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 71,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -244,7 +179,7 @@
     "total_reserved_usd": 0.745739,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "529627b867a50e286116891ac48830f9194ac5c383794aa0c674aa93ff18825d",
   "translation_model_actual": "gpt-6.1-sol"

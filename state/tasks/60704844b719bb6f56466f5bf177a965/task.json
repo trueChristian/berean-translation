@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
   "events": [
@@ -48,74 +47,31 @@
         },
         "total_tokens": 14443
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 101,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 69,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9233,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8130,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9334
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, heading «Innhold» and following paragraph",
-      "severity": "major",
-      "source_quote": "Contentment / Another big step in the pathway to a fulfilled heart is contentment.",
-      "suggested_fix": "Endre overskriften til «Tilfredshet» og første setning til «Et annet stort skritt på veien til et oppfylt hjerte er tilfredshet.»",
-      "translation_quote": "Innhold / Et annet stort skritt på veien til et oppfylt hjerte er innhold."
-    },
-    {
-      "location": "html, paragraph under «Hvor begynner oppfyllelse?»",
-      "severity": "major",
-      "source_quote": "Do you know that your sins are forgiven",
-      "suggested_fix": "Endre til «Vet du at dine synder er tilgitt».",
-      "translation_quote": "Vet du at dine synder er forsonet"
-    },
-    {
-      "location": "html, paragraph following Romans 10:6-10",
-      "severity": "major",
-      "source_quote": "Unbelief, sin, disobedience, and unforgiveness to others",
-      "suggested_fix": "Endre «Tvil» til «Vantro», slik at manglende tro ikke blir gjort om til det å ha tvil.",
-      "translation_quote": "Tvil, synd, ulydighet og manglende tilgivelse overfor andre"
-    },
-    {
-      "location": "html, Philippians quotation in final autobiographical paragraph",
-      "severity": "major",
-      "source_quote": "But made himself of no reputation, and took upon him the form of a servant",
-      "suggested_fix": "Erstatt «men han gav avkall på det» med «men han ga avkall på sin anseelse». Behold fortsettelsen om tjenerskikkelsen.",
-      "translation_quote": "men han gav avkall på det og tok en tjeners skikkelse på seg"
-    },
-    {
-      "location": "html, final blockquote, Hebrews 12;28",
-      "severity": "major",
-      "source_quote": "let us have grace, whereby we may serve God acceptably",
-      "suggested_fix": "Endre til «la oss ha nåde, så vi kan tjene Gud på en måte som behager ham».",
-      "translation_quote": "la oss ha takk, ved hvilken vi tjener Gud behagelig"
-    },
-    {
-      "location": "html, autobiographical paragraph about Jena",
-      "severity": "major",
-      "source_quote": "Jena pursued midwifery",
-      "suggested_fix": "Endre til «Jena satset på jordmorfaget», uten å fastslå at hun fullførte en bestemt utdanning.",
-      "translation_quote": "Jena utdannet seg til jordmor"
-    },
-    {
-      "location": "html, paragraph about unanswered prayer",
-      "severity": "minor",
-      "source_quote": "Know that an unanswered prayer is an answer for you right here, right now.",
-      "suggested_fix": "Endre til «Vit at en ubesvart bønn er et svar for deg akkurat her, akkurat nå.»",
-      "translation_quote": "Vit at et ubesvart svar på bønn er et svar for deg akkurat her, akkurat nå."
-    },
-    {
-      "location": "html, Psalm 16:11 quotation; practical instructions; Matthew 20 paragraph; identity paragraph; purpose paragraph; Philippians quotation",
-      "severity": "minor",
-      "source_quote": "Thou wilt shew me the path of life / We also need a surrendered heart and choose / Sing praises to God! / starting with the ones hired last / you are to be “to the praise of his glory!” / No task is too small or mundane / Let this mind be in you",
-      "suggested_fix": "Rett de lokale grammatikkfeilene til henholdsvis «Du vil vise meg livets vei»; «Vi trenger også et overgitt hjerte og må velge»; «Syng lovsang til Gud!»; «med dem som var ansatt sist først»; «du skal være ‘til pris for hans herlighet!’»; «Ingen oppgave er for liten eller triviell»; «La dette sinnet være i dere».",
-      "translation_quote": "Du vil gjøre meg kjent livet vei / Vi trenger også et overgitt hjerte og velge / Sang lovsang til Gud! / begynne med de som var ansatte sist / du er til “til pris for hans herlighet!” / Ingen oppgave er for liten eller trivielt / La denne sinn være i dere"
-    },
-    {
-      "location": "html, definition of covetousness",
-      "severity": "minor",
-      "source_quote": "My definition of covetousness",
-      "suggested_fix": "Fjern den tilføyde engelske parentesen «(covetousness)».",
-      "translation_quote": "Min definisjon av begjær (covetousness)"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:32+00:00",
   "id": "60704844b719bb6f56466f5bf177a965",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "nob",
@@ -204,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 85,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -223,7 +179,7 @@
     "total_reserved_usd": 0.761112,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "2780d41d80f578475e27d5e54969bef54c79aef92fae3008a281d5b3d0e475c3",
   "translation_model_actual": "gpt-6.1-sol"

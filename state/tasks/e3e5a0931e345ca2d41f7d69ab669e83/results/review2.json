@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "faca7094-8b62-4284-8969-371d4ab4d47e",
+    "response_id": "chatcmpl-ErMFL9XmZkOeKvaRB8x6iHigEJe5y",
+    "usage": {
+      "completion_tokens": 199,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 68,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4098,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2995,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4297
+    }
+  },
+  "received_at": "2026-12-04T12:16:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, andra stycket",
+        "severity": "minor",
+        "source_quote": "“Probably about 50.” ... “Hey, it’s 65 degrees!”",
+        "suggested_fix": "Förtydliga temperaturskalan utan att ändra talen: \"Antagligen omkring 50 grader Fahrenheit.\" ... \"Oj, det är 65 grader Fahrenheit!\"",
+        "translation_quote": "\"Antagligen omkring 50 grader.\" ... \"Oj, det är 65 grader!\""
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

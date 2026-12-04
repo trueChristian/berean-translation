@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
   "events": [
@@ -48,25 +47,31 @@
         },
         "total_tokens": 15196
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 166,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 134,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9999,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8896,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10165
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html: цитата Зах 12:10-14 в абзаце о повествовании Луки",
-      "severity": "major",
-      "source_quote": "they shall look upon me whom they have pierced, and they shall mourn for him",
-      "suggested_fix": "Заменить начало цитаты на: «…и они воззрят на Меня, Которого пронзили, и будут рыдать о Нём».",
-      "translation_quote": "и они воззрят на Того, Которого пронзили, и будут рыдать о Нём"
-    },
-    {
-      "location": "html: цитата Ис 53:10-11 в абзаце «В Его страданиях за нас…»",
-      "severity": "major",
-      "source_quote": "when thou shalt make his soul an offering for sin, he shall see his seed, he shall prolong his days",
-      "suggested_fix": "Заменить соответствующий фрагмент, сохранив остальную цитату и разметку: «когда Ты сделаешь душу Его жертвой за грех, Он увидит Своё потомство и продлит Свои дни».",
-      "translation_quote": "когда же душа Его принесёт жертву умилостивления, Он узрит потомство долговечное"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:48+00:00",
   "id": "e50595b53945ee634cfe773cbd2f88aa",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "rus",
@@ -155,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -174,7 +179,7 @@
     "total_reserved_usd": 0.79269,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "7fa09a16a8af66ad09eb74b6c474f6619dc6b91cded4fa3d09504dc621de72bb",
   "translation_model_actual": "gpt-6.1-sol"

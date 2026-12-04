@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:52+00:00",
   "events": [
@@ -48,88 +47,31 @@
         },
         "total_tokens": 11721
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 72,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 40,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7059,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5956,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7131
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html: جميع الاقتباسات الكتابية داخل blockquote، والاقتباسات المضمنة من أمثال 4:23 وتيموثاوس الأولى 4:5",
-      "severity": "major",
-      "source_quote": "1 Corinthians 7:14-16; Matthew 23:25-26; Proverbs 4:23; 1 Peter 3:1-7; For it is sanctified by the word of God and prayer –1 Timothy 4:5 (twice); 2 Timothy 3:15-16; Ephesians 5:25-27; Psalm 1:1; John 17:6-17.",
-      "suggested_fix": "ترجم نصوص الاقتباسات نفسها إلى العربية، مع إبقاء وسومها ومواضعها والمراجع كما هي. استخدم أسماء الأسفار العربية: كورنثوس الأولى 7:14-16، متى 23:25-26، أمثال 4:23، بطرس الأولى 3:1-7، تيموثاوس الأولى 4:5 في الموضعين، تيموثاوس الثانية 3:15-16، أفسس 5:25-27، مزمور 1:1، يوحنا 17:6-17. مثلًا، استبدل اقتباس أمثال بالنص «…لأن منه ينابيع الحياة –أمثال 4:23.»، واقتباس تيموثاوس الأولى في الموضعين بالنص «لأنه يُقدَّس بكلمة الله والصلاة –تيموثاوس الأولى 4:5.»، وترجم بقية المقاطع كاملةً وفق معناها الإنجليزي المطبوع، لا بمجرد تعريب المراجع.",
-      "translation_quote": "For the unbelieving husband is sanctified by the wife…; Woe unto you, scribes and Pharisees…; …for out of it are the issues of life –Proverbs 4:23.; Likewise, ye wives…; For it is sanctified by the word of God and prayer –1 Timothy 4:5. (مرتان)؛ And that from a child thou hast known…; Husbands, love your wives…; Blessed is the man…; I have manifested thy name unto the men…"
-    },
-    {
-      "location": "html: عنوانا h2 والفقرة المؤكدة قبل يوحنا 17",
-      "severity": "major",
-      "source_quote": "The Inside Sanctified by Faith and Prayer; The Outside Sanctified by the Word; Here is Christ’s summation of His home.",
-      "suggested_fix": "استبدل النصوص داخل الوسوم الحالية، على الترتيب، بـ«تقديس الداخل بالإيمان والصلاة»، و«تقديس الخارج بالكلمة»، و«إليكم خلاصة المسيح عن بيته.»",
-      "translation_quote": "The Inside Sanctified by Faith and Prayer; The Outside Sanctified by the Word; Here is Christ’s summation of His home."
-    },
-    {
-      "location": "html: p.lead، الجملة التي تبدأ «ومع ذلك»",
-      "severity": "major",
-      "source_quote": "Still the scripture must be true",
-      "suggested_fix": "استبدل «ومع ذلك يجب أن تكون الكتابة حقًا» بـ«ومع ذلك، لا بد أن يكون الكتاب المقدس صادقًا».",
-      "translation_quote": "ومع ذلك يجب أن تكون الكتابة حقًا"
-    },
-    {
-      "location": "html: الفقرة الثانية بعد عنوان الداخل، الجملة الأولى",
-      "severity": "major",
-      "source_quote": "However quick-sighted they are in other things; Christ calls them blind.",
-      "suggested_fix": "استبدل الجملة بـ«مهما كانوا نافذي البصيرة في أمور أخرى، فإن المسيح يسميهم عميانًا.»",
-      "translation_quote": "سريعُ البصرين فيما هم فيه؛ يسميهم المسيح عميانًا."
-    },
-    {
-      "location": "html: فقرة يونيق، وصف صلاتها لأجل ابنها",
-      "severity": "major",
-      "source_quote": "circumcised not her son but rather committed him to prayer",
-      "suggested_fix": "استبدل «ولا تختن ابنها بل تُكرِّمه بالصلاة» بـ«ولم تختن ابنها، بل عهدت به إلى الله بالصلاة».",
-      "translation_quote": "ولا تختن ابنها بل تُكرِّمه بالصلاة"
-    },
-    {
-      "location": "html: الفقرة الأولى بعد عنوان الخارج",
-      "severity": "major",
-      "source_quote": "Worldly influences have little appeal for the budding child of God.",
-      "suggested_fix": "استبدل الجملة بـ«لا تجذب تأثيرات هذا العالم ابنَ الله الناشئ إلا قليلًا.»",
-      "translation_quote": "التأثيرات العالمية لها جاذبية ضئيلة للطفل الناشئ لله."
-    },
-    {
-      "location": "html: نهاية الفقرة السابقة لعبارة خلاصة المسيح",
-      "severity": "major",
-      "source_quote": "It is an erroneous Gospel to believe that souls are stifled who are held to the mandates within it.",
-      "suggested_fix": "استبدل الجملة بـ«إن الاعتقاد بأن النفوس تُخنق حين تُلزَم بوصايا الكلمة هو إنجيل خاطئ.»",
-      "translation_quote": "من الخطأ الغَلَطِي أن نعتقد أن النفوس تُخنق حين تُقَيَّد بمقتضياتها."
-    },
-    {
-      "location": "html: الفقرة التي تلي اقتباس يوحنا 17",
-      "severity": "major",
-      "source_quote": "to the sanctification of His children. His life manifested a constant keeping Himself in the love of God through faith and prayer",
-      "suggested_fix": "استبدل «لتقديس تلاميذه» بـ«لتقديس أبنائه»، و«بالرجاء والصلاة» بـ«بالإيمان والصلاة».",
-      "translation_quote": "لتقديس تلاميذه. أظهرت حياته حفظه المستمر لنفسه في محبة الله بالرجاء والصلاة"
-    },
-    {
-      "location": "html: فقرة تعريف التقديس",
-      "severity": "minor",
-      "source_quote": "to bring greater purity to the object being sanctified. ... They spent many a rigorous hour paying heed to countless miniscule details to make their vessels holy.",
-      "suggested_fix": "استبدل «إلى الموضوع المقدَّس» بـ«إلى الشيء الجاري تقديسه»، والجملة التالية المعنية بـ«قضوا ساعات طويلة من التدقيق في تفاصيل دقيقة لا تُحصى لجعل أوانيهم مقدسة.»",
-      "translation_quote": "إلى الموضوع المقدَّس. ... قضوا ساعات طويلة صارمة مراعية عددًا لا يُحصى من التفاصيل الدقيقة لجعل أوانٍهم مقدسة."
-    },
-    {
-      "location": "html: الفقرة الثانية بعد عنوان الداخل",
-      "severity": "minor",
-      "source_quote": "these must first be recognized, mortified, and subdued. ... the outside will, by extension, become clean also.",
-      "suggested_fix": "استبدل «يجب أن تُعترف أولًا، وتُموت، وتُقهر» بـ«يجب أولًا إدراكها وإماتتها وإخضاعها»، و«بالتّمديد» الواردة بصيغة «بالتمديد» بـ«تبعًا لذلك».",
-      "translation_quote": "يجب أن تُعترف أولًا، وتُموت، وتُقهر. ... فإن الخارج سيصبح، بالتمديد، طاهرًا أيضًا."
-    },
-    {
-      "location": "html: الفقرة الأولى بعد عنوان الخارج، وفقرة القيادة",
-      "severity": "minor",
-      "source_quote": "for they are profitable for sanctification; Though it is rather uncomfortable and inconvenient",
-      "suggested_fix": "استبدل «فلأنه مفيد للتقديس» بـ«لأنه مفيد للتقديس»، و«رغم أنه من المزعج والمُزعج أحيانًا» بـ«مع أن من غير المريح ومن العسير أحيانًا».",
-      "translation_quote": "فلأنه مفيد للتقديس؛ رغم أنه من المزعج والمُزعج أحيانًا"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:42+00:00",
   "id": "b7ccda8a08a53bc92c60276966f1ff4b",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "ara",
@@ -218,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 48,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -237,7 +179,7 @@
     "total_reserved_usd": 0.748286,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "70ee1b1d710de512ea89ec934930eb1c2b6800a8dcbc40df2712b76ac2d1b4e0",
   "translation_model_actual": "gpt-6.1-sol"

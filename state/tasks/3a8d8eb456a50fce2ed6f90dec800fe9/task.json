@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:51+00:00",
   "events": [
@@ -48,46 +47,31 @@
         },
         "total_tokens": 6553
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 69,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 37,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4396,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3293,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4465
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html، الفقرة الأولى، اقتباس فرويد",
-      "severity": "major",
-      "source_quote": "only through the solidarity of all the participants (of a group) could the sense of guilt be assuaged.",
-      "suggested_fix": "استبدل نص الاقتباس بـ«لا يمكن تخفيف الشعور بالذنب إلا من خلال تضامن جميع المشاركين (في المجموعة)».",
-      "translation_quote": "الفداء من شعور الذنب لا يتحقق إلا من خلال تضامن جميع المشاركين (في المجموعة)"
-    },
-    {
-      "location": "html، الفقرة السابعة، هتاف الجماعة في أعمال الرسل 19",
-      "severity": "major",
-      "source_quote": "Great is Diana of the Ephesians",
-      "suggested_fix": "استبدل الهتاف بـ«عظيمة هي ديانا، إلهة الأفسسيين».",
-      "translation_quote": "عظيمة آلهة أفسس"
-    },
-    {
-      "location": "html، الفقرة التاسعة، أسماء الأسفار",
-      "severity": "major",
-      "source_quote": "in the biblical books of the Kings and the Chronicles",
-      "suggested_fix": "استبدل «في أسفار الملوك والتواريخ الكتابية» بـ«في أسفار الملوك وأخبار الأيام».",
-      "translation_quote": "في أسفار الملوك والتواريخ الكتابية"
-    },
-    {
-      "location": "html، الفقرة العاشرة، الجملة الأخيرة",
-      "severity": "major",
-      "source_quote": "or it can explain away the Bible’s concepts of good and evil.",
-      "suggested_fix": "استبدل العبارة بـ«أو أن تسوّغ تجاهل مفاهيم الكتاب المقدس عن الخير والشر».",
-      "translation_quote": "أو أن تبرر مفاهيم الكتاب المقدس عن الخير والشر"
-    },
-    {
-      "location": "html، الفقرات الرابعة والسابعة والتاسعة",
-      "severity": "minor",
-      "source_quote": "will automatically have that resistance broken down; The Bible also records; Israel, as a nation, functioned; There were a few exceptions",
-      "suggested_fix": "صحّح العبارات على الترتيب إلى «ستنكسر مقاومته تلقائيًا»، و«يسجل الكتاب المقدس أيضًا»، و«كانت إسرائيل، كأمة، تعمل»، و«كانت هناك استثناءات قليلة».",
-      "translation_quote": "سينكسر مقاومته تلقائيًا؛ تسجل الكتاب المقدس أيضًا؛ كان إسرائيل، كأمة، تعمل؛ كان هناك استثناءات قليلة"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:27+00:00",
   "id": "3a8d8eb456a50fce2ed6f90dec800fe9",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "ara",
@@ -176,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 87,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -195,7 +179,7 @@
     "total_reserved_usd": 0.714683,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1f7c34bc947a663a71aab745b050e25b087d38fd1ef4f605c7cdf8255d9c68b7",
   "translation_model_actual": "gpt-6.1-sol"

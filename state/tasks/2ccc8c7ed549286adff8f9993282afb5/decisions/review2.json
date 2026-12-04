@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, paragrafen onder ‘Tevredenheid’ en ‘Gemeenschap’",
+      "severity": "minor",
+      "source_quote": "You can never be fulfilled if you aren’t content ... Don’t isolate yourself ... Remember that everyone is unique",
+      "suggested_fix": "Trek de aanspreekvorm ‘u/uw’ uit de rest van het artikel door: vervang in deze paragrafen de aanspreekvormen ‘je/jij/jou’ door de overeenkomstige vormen ‘u/uw’ en pas de werkwoordsvormen waar nodig aan.",
+      "translation_quote": "Je kunt nooit vervuld zijn als je niet tevreden bent ... Isoleer uzelf niet ... Onthoud dat iedereen uniek is"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

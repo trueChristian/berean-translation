@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, parágrafo iniciado por “Na manhã seguinte”",
+      "severity": "minor",
+      "source_quote": "the morning after I heard about it",
+      "suggested_fix": "Substituir “Na manhã seguinte àquela em que ouvi falar desse incidente” por “Na manhã seguinte ao dia em que ouvi falar desse incidente”.",
+      "translation_quote": "Na manhã seguinte àquela em que ouvi falar desse incidente"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

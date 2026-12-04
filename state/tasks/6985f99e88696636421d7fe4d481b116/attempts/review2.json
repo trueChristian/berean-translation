@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:16:33+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html: aya inayoanza kwa nukuu ya Zaburi 119:165\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Great peace have they which love thy law\",\n      \"suggested_fix\": \"Badilisha “Wanaipenda sheria yako wana amani kuu” kuwa “Wanaoipenda sheria yako wana amani kuu”.\",\n      \"translation_quote\": \"Wanaipenda sheria yako wana amani kuu\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 98\n}",
+    "content_bytes": 469,
+    "content_evidence_truncated": false,
+    "content_sha256": "08d767a9224724bd1e23855c17173d8ecf0ec6d661833946765efb28f6f70797",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 231,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 85,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9148,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8045,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9379
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "44b9d0ff-b2ea-4483-a150-b06df89445e7",
+    "response_id": "chatcmpl-ErMEvCEVlEEGAFubkfbulvG3004jc",
+    "usage": {
+      "completion_tokens": 186,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 63,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11588,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10485,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11774
+    }
+  },
+  "received_at": "2026-12-04T12:16:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, avsnittet under «5. Høflighet», første avsnitt",
+        "severity": "minor",
+        "source_quote": "ungentle, unsympathetic, and rude",
+        "suggested_fix": "Bytt «hard, usympatisk og uhøflig» til «hard, uten medfølelse og uhøflig».",
+        "translation_quote": "hard, usympatisk og uhøflig"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

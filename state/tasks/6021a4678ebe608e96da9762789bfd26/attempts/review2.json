@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:16:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html, Abschnitt „Glauben Sie nicht an Mythen“, Absatz beginnend mit „Wenn ich diese Aufgabe“\",\"severity\":\"minor\",\"source_quote\":\"“If I just get this job done today, tomorrow will be easier.”\",\"suggested_fix\":\"„Wenn ich diese Aufgabe heute erledige, wird es morgen einfacher.“\",\"translation_quote\":\"„Wenn ich diese Aufgabe heute erledige, wird morgen einfacher.“\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 461,
+    "content_evidence_truncated": false,
+    "content_sha256": "986dfa166ad57d223fe5607800f413f50415805ac9eb143945f9b9a5a9f5367d",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 196,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 77,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10378,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9275,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10574
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}

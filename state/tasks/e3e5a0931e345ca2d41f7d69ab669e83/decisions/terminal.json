@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, andra stycket",
+      "severity": "minor",
+      "source_quote": "“Probably about 50.” ... “Hey, it’s 65 degrees!”",
+      "suggested_fix": "Förtydliga temperaturskalan utan att ändra talen: \"Antagligen omkring 50 grader Fahrenheit.\" ... \"Oj, det är 65 grader Fahrenheit!\"",
+      "translation_quote": "\"Antagligen omkring 50 grader.\" ... \"Oj, det är 65 grader!\""
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

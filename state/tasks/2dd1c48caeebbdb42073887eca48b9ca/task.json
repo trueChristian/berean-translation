@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
   "events": [
@@ -48,151 +47,31 @@
         },
         "total_tokens": 14148
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 71,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 39,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7642,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6539,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7713
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html: opening Scripture quotation",
-      "severity": "major",
-      "source_quote": "the feast of the dedication",
-      "suggested_fix": "“উৎসব,—নীয়ত-প্রতিষ্ঠার উৎসব,—” বদলে “মন্দির উৎসর্গের উৎসব” লিখুন।",
-      "translation_quote": "উৎসব,—নীয়ত-প্রতিষ্ঠার উৎসব,—"
-    },
-    {
-      "location": "html: paragraph beginning “As the maddening winds”",
-      "severity": "major",
-      "source_quote": "As we cross the equinox",
-      "suggested_fix": "“আমরা যখন সূর্যকে সমতলে পার করি” বদলে “আমরা যখন বিষুব অতিক্রম করি” লিখুন।",
-      "translation_quote": "আমরা যখন সূর্যকে সমতলে পার করি"
-    },
-    {
-      "location": "html: paragraph beginning “Winter is the season”",
-      "severity": "major",
-      "source_quote": "drives the frost deeper ... Chilly drafts ... We grimace under the menacing icy grip that holds us captive",
-      "suggested_fix": "সংশ্লিষ্ট অংশগুলো লিখুন: “যা মাটির আরও গভীর পর্যন্ত জমাট বাঁধায়”; “ঠান্ডা বাতাসের ঝাপটা”; এবং “যে ভয়ংকর বরফশীতল মুঠি আমাদের বন্দি করে রাখে, তার চাপে আমরা মুখ বিকৃত করি”।",
-      "translation_quote": "ওলশাকে আরও গভীরে ঠেলে দেয় ... শীতল গ্রীষ্মী বাতাস ... আমরা বধিরের মতো সেই ভয়ঙ্কর বরফের করলেই টানাপড়েন করি"
-    },
-    {
-      "location": "html: paragraph beginning “Spring may have”",
-      "severity": "major",
-      "source_quote": "the robins must get snowed on three times ... burning heat",
-      "suggested_fix": "“রবি তিনবার তুষারপাত দেখতে হবে” বদলে “রবিন পাখিদের গায়ে তিনবার তুষার পড়তে হবে” এবং “অতিবেগুনি গরম” বদলে “দহনকারী তাপ” লিখুন।",
-      "translation_quote": "রবি তিনবার তুষারপাত দেখতে হবে ... অতিবেগুনি গরম"
-    },
-    {
-      "location": "html: paragraph beginning “Our Lord experienced”",
-      "severity": "major",
-      "source_quote": "the season of apparent fruitlessness ... He hath a devil ... Jesus had just healed a blind man, and the Jews cast him out of the temple",
-      "suggested_fix": "প্রথম অংশটি “বরং আপাত ফলহীনতার ঋতু” করুন; উদ্ধৃতিতে “তাকে ভূতে পেয়েছে, সে পাগল; তোমরা কেন তার কথা শোনো?” লিখুন; পরের বাক্যে “ইহুদিরা সেই সুস্থ হওয়া লোকটিকে মন্দির থেকে বের করে দিল” লিখে সর্বনামের নির্দেশ স্পষ্ট করুন।",
-      "translation_quote": "প্রদর্শিত অপ্রসঙ্গত ফল-হীনতার ... তাঁর মধ্যে দীন-শক্তি আছে ... যীশু সদ্য এক অন্ধ লোককে সুস্থ করেছিলেন, এবং ইহুদিরা তাঁকে মন্দির থেকে বের করে দিল"
-    },
-    {
-      "location": "html: Psalm 74:17 reference",
-      "severity": "major",
-      "source_quote": "(Psalm 74:17)",
-      "suggested_fix": "বইয়ের প্রচলিত বাংলা নাম ব্যবহার করে “(গীতসংহিতা 74:17)” লিখুন।",
-      "translation_quote": "(ভজনসংহিতা 74:17)"
-    },
-    {
-      "location": "html: paragraph beginning “The days of winter”",
-      "severity": "major",
-      "source_quote": "Can there any good thing come out of Nazareth? ... What, but a season of chilling despair and discomfort",
-      "suggested_fix": "উদ্ধৃতিটি “নাসরৎ থেকে কি ভালো কিছু আসতে পারে?” করুন। শেষ প্রশ্নের শুরু লিখুন: “শীতল হতাশা ও অস্বস্তির এক ঋতু ছাড়া আর কী আমাদের উদাসীন আত্মাকে ...”।",
-      "translation_quote": "নাযরেতের থেকে কি কোনো সদগুণ আসতে পারে? ... ক্ষুব্ধ হতাশা ও অস্বস্তি ছাড়া কি আর কী"
-    },
-    {
-      "location": "html: Appreciation heading and following paragraph",
-      "severity": "major",
-      "source_quote": "Appreciation ... Absence makes the heart grow fonder ... appreciate them for who they really were ... known the stark bareness of bankruptcy",
-      "suggested_fix": "শিরোনাম “মূল্য উপলব্ধি” করুন। প্রথম বাক্য “অনুপস্থিতি হৃদয়ের ভালোবাসা বাড়িয়ে দেয়” করুন। প্রিয়জনদের প্রসঙ্গে “তাঁরা সত্যিই কেমন মানুষ ছিলেন, তার মূল্য বুঝতে শুরু করি” লিখুন। দেউলিয়াত্বের বাক্যটি “অনেক ধনী মানুষ আগে দেউলিয়াত্বের চরম নিঃস্বতা ভোগ করেছেন” করুন।",
-      "translation_quote": "কৃতজ্ঞতা ... অনুপস্থিতি হৃদয়কে আরও প্রিয় করে তোলে ... তাদের আসল পরিচয়ে কৃতজ্ঞ হতে ... দেউলিয়ার সুড়ঙ্গে হারিয়ে যাওয়ার কাটিয়ে উঠেছেন"
-    },
-    {
-      "location": "html: paragraph beginning “So the Christian”",
-      "severity": "major",
-      "source_quote": "John the Baptist prophesied boldly ... the dark and cold prison cell was difficult for him to appreciate",
-      "suggested_fix": "“জন” বদলে “বাপ্তিস্মদাতা যোহন” লিখুন। কারাগারের বাক্যটি “কিন্তু অন্ধকার ও শীতল কারাকক্ষের উপকারিতা উপলব্ধি করা তাঁর পক্ষে কঠিন ছিল” করুন।",
-      "translation_quote": "জন সাহসীভাবে ভবিষ্যদ্বাণী করেছিলেন ... কারাগারের কোষটি তাকে উপলব্ধি করা কঠিন ছিল"
-    },
-    {
-      "location": "html: Strengthening, first paragraph",
-      "severity": "major",
-      "source_quote": "In the 1700s, a luthier ... create a similar instrument ... the wood of the day had been seasoned by difficult winters",
-      "suggested_fix": "সংশ্লিষ্ট অংশগুলো করুন: “অষ্টাদশ শতকে, স্ট্রাডিভারি নামের একজন তারবাদ্য নির্মাতা”; “একই ধরনের বাদ্যযন্ত্র তৈরি করতে”; এবং “তখনকার কাঠ কঠোর শীতের মধ্য দিয়ে পরিপক্ব ও মজবুত হয়েছিল”।",
-      "translation_quote": "1700-এ ... একজন বেগুনি-শিল্পী ... একই ধরনের বেহতর বাদকশক্তি তৈরি করতে ... কাঠ কঠোর শীত দ্বারা মরিচে পরিণত হয়েছিল"
-    },
-    {
-      "location": "html: Strengthening, second paragraph",
-      "severity": "major",
-      "source_quote": "those of a mild environment ... his father had not displeased him at any time in saying, Why hast thou done so?",
-      "suggested_fix": "“নম্র পরিবেশের লোকেরা” বদলে “আরামদায়ক পরিবেশে বেড়ে ওঠা লোকেরা” লিখুন। উদ্ধৃতিটি করুন: “তার পিতা কখনো ‘তুমি এমন করেছ কেন?’ বলে তাকে অসন্তুষ্ট করেননি”।",
-      "translation_quote": "নম্র পরিবেশের লোকেরা ... তার পিতা তাকে কখনো অভিশপ্ত করেনি বলে, ‘তুমি কেন এমন করেছ?’"
-    },
-    {
-      "location": "html: Togetherness heading and first paragraph",
-      "severity": "major",
-      "source_quote": "Togetherness ... (Ecc. 4:11) ... The crackling stove ... hearth and home",
-      "suggested_fix": "শিরোনাম ও অনুচ্ছেদের “একসত্ত্বা” বদলে “একত্র থাকা” ব্যবহার করুন। তথ্যসূত্র “(উপদেশক 4:11)” করুন। “পুড়ন্ত চুল্লির চকমকি” বদলে “চুলার আগুনের চড়চড় শব্দ” এবং “আঁচ ও গৃহ” বদলে “উনুন ও ঘর” লিখুন; পরবর্তী “আঁচ জ্বলতে থাকে” অংশে “উনুন জ্বলে” ব্যবহার করুন।",
-      "translation_quote": "একসত্ত্বা ... (অধিবচন 4:11) ... পুড়ন্ত চুল্লির চকমকি ... আঁচ ও গৃহ"
-    },
-    {
-      "location": "html: paragraph beginning “There are but shallow relationships”",
-      "severity": "major",
-      "source_quote": "sage and simpleton pull together in the same yoke ... a frail body ... rush to the bedside",
-      "suggested_fix": "লিখুন: “জ্ঞানী ও নির্বোধ একই জোয়ালে একসঙ্গে টানে”; “একটি দুর্বল দেহ”; এবং “শয্যার পাশে ছুটে যায়”।",
-      "translation_quote": "জ্ঞানী ও সহজ মানুষ একই ওজনে টান দেয় ... খাড়া দেহ ... শয্যা-কন্যায় ছুটে যায়"
-    },
-    {
-      "location": "html: paragraph beginning “While none of us”",
-      "severity": "major",
-      "source_quote": "our carnal church divisions ... in Solomon’s porch ... with one accord in Solomon’s porch",
-      "suggested_fix": "“আমাদের ক্যার্নাল চার্চ বিভাজন” বদলে “আমাদের মণ্ডলীগুলোর মাংসিকতাজনিত বিভেদ” লিখুন। দুই উদ্ধৃতিতেই “শিলোমনের কার্নিশে” বদলে “শলোমনের বারান্দায়” লিখুন।",
-      "translation_quote": "আমাদের ক্যার্নাল চার্চ বিভাজন ... শিলোমনের কার্নিশে ... একমত শিলোমনের কার্নিশে"
-    },
-    {
-      "location": "html: Sympathy, first paragraph",
-      "severity": "major",
-      "source_quote": "a full dosage of maltreatment ... One can only wonder ... bitterness and spite at the helm of their ship",
-      "suggested_fix": "প্রথম অংশটি “যথেষ্ট দুর্ব্যবহার সহ্য করতে হয়” করুন, অনুল্লিখিত দারিদ্র্যের ধারণা বাদ দিন। পরের অংশ লিখুন: “সেই সদয় শমরীয় কী অভিজ্ঞতার মধ্য দিয়ে গিয়েছিলেন যে ... এত গভীরভাবে বিচলিত হলেন, তা ভেবে বিস্মিত হতে হয়”। শেষ অংশে “তিক্ততা ও বিদ্বেষ তাদের জীবনতরির হাল ধরে থাকে” লিখুন।",
-      "translation_quote": "পূর্ণ ডোজ অবমাননা বা হতদরিদ্রতা ... কেউই কল্পনা করতে পারে না ... বিষ ও দক্ষতায় পরিচালিত"
-    },
-    {
-      "location": "html: Sympathy, second paragraph",
-      "severity": "major",
-      "source_quote": "the rich man who met his wintry death and was now in eternal hell",
-      "suggested_fix": "লিখুন: “সেই ধনী ব্যক্তি, যে শীতল মৃত্যুর মুখোমুখি হয়ে এখন অনন্ত নরকে ছিল”। এতে মৃত্যুকে উপভোগ করার অনুল্লিখিত ধারণা বাদ যাবে এবং নরকের উল্লেখ ফিরে আসবে।",
-      "translation_quote": "সেই ধনী ব্যক্তি যে তার শীতল মৃত্যু উপভোগ করে চিরহানির আগুনে পড়েছিল"
-    },
-    {
-      "location": "html: Sympathy, second paragraph, final questions",
-      "severity": "major",
-      "source_quote": "Can we greet our fellow man with the same stern, icy glare ... the wayward soul who is reaping the cold reality of his folly-filled life that he has sown in his youth?",
-      "suggested_fix": "প্রশ্নগুলো করুন: “অতীতে যে কঠোর, বরফশীতল দৃষ্টি আমাদের মুখে আঘাত করেছে, সেই একই দৃষ্টিতে কি আমরা আমাদের সহমানুষকে অভ্যর্থনা জানাতে পারি? যৌবনে বোনা মূর্খতাপূর্ণ জীবনের শীতল বাস্তবতার ফল যে পথভ্রষ্ট আত্মা এখন ভোগ করছে, তার প্রতি দেখানোর মতো করুণার কোনো ভাণ্ডার কি নেই?”",
-      "translation_quote": "আমরা কি একই কড়া, বরফাক্ত তাকেই স্বাগত জানাতে পারি ... তরুণ বেলায় যে ভুলের ফল সে শীতল বাস্তবতা কাটাচ্ছে"
-    },
-    {
-      "location": "html: final paragraph",
-      "severity": "minor",
-      "source_quote": "Those of us who choose to despise this barren wilderness can live reclusive at our will. The rest of us shall ... allow it to have its perfecting work in our hearts.",
-      "suggested_fix": "ব্যাকরণ সংশোধন করে লিখুন: “আমাদের মধ্যে যারা এই অনুর্বর প্রান্তরকে অবজ্ঞা করতে চায়, তারা ইচ্ছামতো নিভৃতে থাকতে পারে। আমাদের বাকিরা সহজেই স্বীকার করব যে আমাদের ঈশ্বর ... শীত সৃষ্টি করেছেন এবং তাকে আমাদের হৃদয়ে পরিপূর্ণতা আনার কাজ করতে দেব।”",
-      "translation_quote": "যারা আমরা এই নিষ্ফল বন্যজঙ্গলকে ঘৃণা করবো তাদের আমরা ইচ্ছেমত নিভৃত থাকতে পারি। বাকি লোকেরা ... এটিকে আমাদের হৃদয়ে পরিপক্ক করার কাজ করতে দিন।"
-    },
-    {
-      "location": "section",
-      "severity": "minor",
-      "source_quote": "FEATURED ARTICLE",
-      "suggested_fix": "“বিশেষ নিবন্ধ” লিখুন।",
-      "translation_quote": "বৈশিষ্ট্যপূর্ণ নিবন্ধ"
-    },
-    {
-      "location": "html: paragraph beginning “It is easy to believe”",
-      "severity": "minor",
-      "source_quote": "sing to us of the Divine ... draw our hearts to the Giver",
-      "suggested_fix": "“ঐশ্বরিকতার কথা গাইয় বলে” বদলে “ঈশ্বরের কথা গেয়ে শোনায়” এবং “দাতা দিকে” বদলে “দাতার দিকে” লিখুন।",
-      "translation_quote": "ঐশ্বরিকতার কথা গাইয় বলে ... দাতা দিকে"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:26+00:00",
   "id": "2dd1c48caeebbdb42073887eca48b9ca",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "ben",
@@ -281,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 54,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -300,7 +179,7 @@
     "total_reserved_usd": 0.775109,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "43083ba7fbaa256f5105f34da9e51d125c38a107a8d91b3864609877708b8ea8",
   "translation_model_actual": "gpt-6.1-sol"

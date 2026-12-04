@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "e7ecc32c-436c-4bdf-8d0c-c3cf17f70cbc",
+    "response_id": "chatcmpl-ErMF2jo5tfYDGyMFLkAZWGNw27CSV",
+    "usage": {
+      "completion_tokens": 212,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 60,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7404,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6301,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7616
+    }
+  },
+  "received_at": "2026-12-04T12:16:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, sehemu ya “Huruma”, aya inayoanza “Kuna wengine”",
+        "severity": "minor",
+        "source_quote": "Even the rich man who met his wintry death",
+        "suggested_fix": "Hata tajiri aliyekutana na kifo chake chenye baridi kama msimu wa baridi",
+        "translation_quote": "Hata tajiri aliyekutana na kifo chake cha kibari kama msimu wa baridi"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

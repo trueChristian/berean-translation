@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html، الفقرة 11",
+      "severity": "minor",
+      "source_quote": "Those shining bicycles were no longer gleaming.",
+      "suggested_fix": "لم تعد هاتان الدراجتان اللامعتان تتلألآن.",
+      "translation_quote": "لم تعد تلك الدراجتان اللامعتان تتلألآن."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

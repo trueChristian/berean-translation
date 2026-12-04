@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:16:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html — הפסקה המתחילה „כאשר אנו מקבלים את דבר אלוהים ללבנו”\",\"severity\":\"minor\",\"source_quote\":\"Repentance is turning away from our own selfish will and our sinful ways\",\"suggested_fix\":\"החליפו את „תשובה היא פנייה עורף לרצוננו האנוכי ולדרכינו החוטאות” ב„תשובה היא הפניית עורף לרצוננו האנוכי ולדרכינו החוטאות”.\",\"translation_quote\":\"תשובה היא פנייה עורף לרצוננו האנוכי ולדרכינו החוטאות\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 663,
+    "content_evidence_truncated": false,
+    "content_sha256": "039ad88587092f957c7224a9eeb3399c3b7a323cbcca0795ba72705222766294",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 253,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 86,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9340,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8237,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9593
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}

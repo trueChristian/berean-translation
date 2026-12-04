@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
   "events": [
@@ -48,25 +47,31 @@
         },
         "total_tokens": 14131
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 98,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 66,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9213,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8110,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9311
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.html, ১৭তম অনুচ্ছেদ, ২ তীমথিয় ৪:৩-এর উদ্ধৃতি",
-      "severity": "major",
-      "source_quote": "but after their own lusts shall they heap to themselves teachers, having itching ears",
-      "suggested_fix": "“বরং নিজেদের কামনা অনুসারে, নিজেদের কান চুলকায় বলে তারা নিজেদের জন্য শিক্ষক জড়ো করবে” লিখুন, যাতে বোঝা যায় শ্রোতারাই নিজেদের পছন্দের কথা শুনতে চাইছে। বিদ্যমান <em> ট্যাগ ও শাস্ত্র-উল্লেখ অপরিবর্তিত রাখুন।",
-      "translation_quote": "বরং নিজেদের কামনা অনুসারে, কান চুলকায় এমন শিক্ষক নিজেদের জন্য জমা করবে"
-    },
-    {
-      "location": "translation.html, ২৪তম অনুচ্ছেদ, শিষ্যদের কষ্টভোগের বাক্য",
-      "severity": "minor",
-      "source_quote": "Consider the disciples, each one of them suffered for their Ultimately, they couldn’t but speak of the things they had seen and heard.",
-      "suggested_fix": "“শিষ্যদের কথা ভাবুন—তাঁদের প্রত্যেকেই কষ্টভোগ করেছিলেন।” লিখুন। মূলের অসম্পূর্ণ “for their” অংশ থেকে কষ্টভোগের কোনো নির্দিষ্ট উপকারভোগী অনুমান করবেন না; পরের বাক্য অপরিবর্তিত রাখুন।",
-      "translation_quote": "শিষ্যদের কথা ভাবুন—তাঁদের প্রত্যেকেই তাঁদের জন্য কষ্টভোগ করেছিলেন।"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:31+00:00",
   "id": "5e7650db407f8356f6cf5c239eddf802",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "ben",
@@ -155,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -174,7 +179,7 @@
     "total_reserved_usd": 0.803891,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "80c0df8f0bcb897cdee2f41c8b2317fe9a0b44a1ee3c6dde5c65ccd2b2bac2e7",
   "translation_model_actual": "gpt-6.1-sol"

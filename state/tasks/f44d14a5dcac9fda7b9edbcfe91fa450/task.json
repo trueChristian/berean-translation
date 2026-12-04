@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
   "events": [
@@ -48,39 +47,39 @@
         },
         "total_tokens": 18635
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 190,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 79,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12111,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11008,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12301
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "html, quotation of 1 Corinthians 9:25",
-      "severity": "major",
-      "source_quote": "And every man that striveth for the mastery is temperate in all things.",
-      "suggested_fix": "Replace the opening sentence within the existing <em> tag with: וכל המתחרה במשחקים נוהג בריסון עצמי בכל דבר.",
-      "translation_quote": "וכל המתחרה במשחקים מתנזר מכל דבר."
-    },
-    {
-      "location": "html, paragraph beginning “Maybe your weight or distraction”",
-      "severity": "major",
-      "source_quote": "The Bible says that where there is no vision, the people perish.",
-      "suggested_fix": "Replace this sentence with: כתבי הקודש אומרים שבאין חזון העם אובד.",
-      "translation_quote": "כתבי הקודש אומרים שבאין חזון ייפרע עם."
-    },
-    {
-      "location": "html, paragraph beginning “Maybe you need to get desperate with God”",
-      "severity": "major",
-      "source_quote": "Maybe you need to get desperate with God.",
-      "suggested_fix": "Replace the sentence with: אולי עליך לפנות לאלוהים בתחינה נואשת.",
-      "translation_quote": "אולי עליך להגיע לייאוש לפני אלוהים."
-    },
-    {
-      "location": "html, paragraph beginning “Just as the physical sun sustains life on earth”",
-      "severity": "major",
-      "source_quote": "He will be the source and sustainer of life and hope for all eternity.",
-      "suggested_fix": "Replace the clause after the dash with: הוא יהיה המקור והמקיים של החיים והתקווה לנצח נצחים.",
-      "translation_quote": "הוא יהיה מקור החיים ותקוותם של כל בני האדם ומקיימם לנצח."
+      "location": "html, paragraph beginning “כמשיחי ממלכת אלוהים”",
+      "severity": "minor",
+      "source_quote": "As a Kingdom Christian",
+      "suggested_fix": "החליפו את „כמשיחי ממלכת אלוהים” ב„כמשיחי השייך למלכות אלוהים”.",
+      "translation_quote": "כמשיחי ממלכת אלוהים"
     }
   ],
+  "finished_at": "2026-12-04T12:16:50+00:00",
   "id": "f44d14a5dcac9fda7b9edbcfe91fa450",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "heb",
@@ -169,7 +168,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -188,7 +187,7 @@
     "total_reserved_usd": 0.806913,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "f9a03af7f8bdd10cb2787f84e1719152da6649fcbd7e8f5cf7ba8e8ce50c94f2",
   "translation_model_actual": "gpt-6.1-sol"

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, paragraph beginning “Dawa ya kunyunyizia mwilini hugeuka…”",
+      "severity": "minor",
+      "source_quote": "a plain dress under the layers of pullover knits",
+      "suggested_fix": "Badili “gauni la kisahili” kuwa “gauni sahili”; hifadhi maandishi mengine na muundo wa HTML.",
+      "translation_quote": "gauni la kisahili chini ya tabaka za sweta zinazovaliwa kwa kupitisha kichwani"
+    },
+    {
+      "location": "translation.html, paragraph beginning “Mapambo ya mwanamke wa kidunia…”",
+      "severity": "minor",
+      "source_quote": "The worldly woman’s trappings are tools of the enemy and they are not for the children of God.",
+      "suggested_fix": "Mapambo ya mwanamke wa kidunia ni zana za adui, na si za watoto wa Mungu.",
+      "translation_quote": "Mapambo ya mwanamke wa kidunia ni zana za adui, na si vya watoto wa Mungu."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

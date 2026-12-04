@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:16:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, parágrafo iniciado por “Na manhã seguinte”\",\"severity\":\"minor\",\"source_quote\":\"the morning after I heard about it\",\"suggested_fix\":\"Substituir “Na manhã seguinte àquela em que ouvi falar desse incidente” por “Na manhã seguinte ao dia em que ouvi falar desse incidente”.\",\"translation_quote\":\"Na manhã seguinte àquela em que ouvi falar desse incidente\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 467,
+    "content_evidence_truncated": false,
+    "content_sha256": "ad1ddecf9c8634de5f90cb04f76b918c5d071bfa8a01eab9bdf21ab672d06592",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 196,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 83,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6743,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5640,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6939
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}

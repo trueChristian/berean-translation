@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
   "events": [
@@ -48,53 +47,31 @@
         },
         "total_tokens": 12501
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 86,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 54,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6988,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5885,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7074
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, παράγραφος 14, παράθεμα 1 Πέτρου 4:14",
-      "severity": "major",
-      "source_quote": "If ye be reproached for the name of Christ, happy are ye; for the spirit of glory and of God resteth upon you",
-      "suggested_fix": "Αντικαταστήστε ολόκληρο το παράθεμα με: «Αν σας προσβάλλουν για το όνομα του Χριστού, είστε μακάριοι, γιατί το Πνεύμα της δόξας και του Θεού αναπαύεται πάνω σας· από τη δική τους πλευρά βλασφημείται, αλλά από τη δική σας δοξάζεται.» Διατηρήστε την παραπομπή.",
-      "translation_quote": "Εάν δε υμείς καυχώσθαι επί το όνομα του Χριστού, μακάριοι είστε· δι’ ου γαρ η δόξα και το πνεύμα του Θεού αναπαύεται επ’ υμίν"
-    },
-    {
-      "location": "html, παράγραφος 6, παράθεμα Ματθ. 13:22",
-      "severity": "major",
-      "source_quote": "He also that received seed among the thorns is he that heareth the word; and the care of this world, and the deceitfulness of riches, choke the word, and he becometh unfruitful",
-      "suggested_fix": "Αποδώστε το παράθεμα σε σύγχρονα ελληνικά: «Εκείνος που δέχτηκε τον σπόρο ανάμεσα στα αγκάθια είναι αυτός που ακούει τον λόγο, αλλά οι μέριμνες αυτού του κόσμου και η απάτη του πλούτου πνίγουν τον λόγο και αυτός μένει άκαρπος». Διατηρήστε την παραπομπή.",
-      "translation_quote": "Ο δε ελθόν εις τας ακανθάς, εκείνος εστίν ο τω λόγω ακουών· και η μέριμνα του αιώνος τούτου και η απατηλότης των πλουσίων πνίγουσι τον λόγον, και άκαρπος γίγνεται"
-    },
-    {
-      "location": "html, παράγραφος 9, παράθεμα 1 Τιμόθεο 2:1-2",
-      "severity": "major",
-      "source_quote": "I exhort therefore, that, first of all, supplications, prayers, intercessions, and giving of thanks, be made for all men; For kings, and for all that are in authority; that we may lead a quiet and peaceable life in all godliness and honesty.",
-      "suggested_fix": "Αντικαταστήστε το παράθεμα με: «Προτρέπω λοιπόν, πρώτα απ’ όλα, να γίνονται δεήσεις, προσευχές, μεσιτείες και ευχαριστίες για όλους τους ανθρώπους· για τους βασιλιάδες και για όλους όσοι ασκούν εξουσία, ώστε να ζούμε μια ήσυχη και ειρηνική ζωή με κάθε ευσέβεια και σεμνότητα.» Διατηρήστε την παραπομπή.",
-      "translation_quote": "Παρακαλώ ουν πρώτον απαραιτήτως, ποιούντων ικεσίας, προσευχάς, αιτήσεις, ευχαριστίας υπέρ πάντων ανθρώπων· υπέρ των βασιλέων και πάντων των εν υψηλοίς, ίνα αγάθως ησυχάσωμεν και ευσχημονώμεν εν πάση ευσεβείαι και σεμνότητι."
-    },
-    {
-      "location": "html, παράγραφοι 3, 4, 5 και 8, υπόλοιπα βιβλικά παραθέματα",
-      "severity": "minor",
-      "source_quote": "Matthew 4:23: “teaching in their synagogues ... all manner of sickness and all manner of disease”; Matthew 9:36-38: “The harvest truly is plenteous, but the labourers are few”; Acts 4:20: “For we cannot but speak the things which we have seen and heard”; Matt. 10:22: “he that endureth to the end shall be saved”; Romans 8:36: “For thy sake we are killed all the day long; we are accounted as sheep for the slaughter”; paragraph 8: “killed all the day long”",
-      "suggested_fix": "Αποδώστε και αυτά τα παραθέματα σε σύγχρονα ελληνικά, διατηρώντας τις υπάρχουσες παραπομπές: Ματθαίος 4:23: «Και ο Ιησούς περιόδευε σε όλη τη Γαλιλαία, διδάσκοντας στις συναγωγές τους, κηρύττοντας το ευαγγέλιο της βασιλείας και θεραπεύοντας κάθε είδους αρρώστια και πάθηση ανάμεσα στον λαό.» Ματθαίος 9: «είδε τα πλήθη, τα σπλαχνίστηκε, επειδή ήταν εξαντλημένα και σκορπισμένα σαν πρόβατα χωρίς βοσκό. Τότε είπε στους μαθητές του: Ο θερισμός είναι πράγματι πολύς, αλλά οι εργάτες λίγοι· παρακαλέστε λοιπόν τον Κύριο του θερισμού να στείλει εργάτες στον θερισμό του». Πράξεις 4:20: «Γιατί δεν μπορούμε να μη μιλάμε για όσα είδαμε και ακούσαμε». Ματθ. 10:22: «Και όλοι θα σας μισούν εξαιτίας του ονόματός μου· όποιος όμως αντέξει ως το τέλος θα σωθεί». Ρωμαίους 8:36: «Όπως είναι γραμμένο: Για χάρη σου μας θανατώνουν όλη την ημέρα· μας θεωρούν πρόβατα για σφαγή.» Στην παράγραφο 8: «θανατώνονταν όλη την ημέρα».",
-      "translation_quote": "«Και περιήρχετο ο Ἰησοῦς ... θεραπεύων πάσαν νόσον και πάσαν νόσον»· «Η θερισμός ωστόσο πολύς, οι δε εργαζόμενοι ολίγοι»· «Ου δύναται δε ημείς μη λαλήσαι τα όσα εωράκαμεν και ηκούσαμεν»· «όστις δ’ αν αντήξει έως τέλους, ούτος σωθήσεται»· «Δι’ εσέ κατακτείνεσμέν τε καθ’ ημέραν· ελογίσθημεν ως πρόβατα σφαγιας»· «κατακτέννυνται καθ’ ημέραν»"
-    },
-    {
-      "location": "html, παράγραφοι 1, 4, 11, 12 και 13",
-      "severity": "minor",
-      "source_quote": "my brother and I were thinking of a place; that’s nearly all you see; what does 1 Timothy 2:1-2 mean?; never challenging a sinner or correcting a brother; To hear them make a stand for following truth made me happy",
-      "suggested_fix": "Διορθώστε αντίστοιχα σε «ο αδελφός μου κι εγώ σκεφτόμασταν ένα μέρος», «αυτό είναι σχεδόν το μόνο που βλέπεις», «τι σημαίνει το χωρίο 1 Τιμόθεο 2:1-2;», «χωρίς ποτέ να ελέγχεις έναν αμαρτωλό ή να διορθώνεις έναν αδελφό» και «Χάρηκα που τους άκουσα να παίρνουν θέση υπέρ της αλήθειας».",
-      "translation_quote": "εγώ και ο αδελφός μου ήμασταν σκεφτόμενοι ένα μέρος· αυτό σχεδόν όλα όσα βλέπεις· τι σημαίνουν οι 1 Τιμόθεο 2:1-2;· ποτέ μην αμφισβητώντας έναν αμαρτωλό ή διορθώνοντας έναν αδελφό· Το να τους ακούς να πάρουν θέση για την αλήθεια με έκανε χαρούμενο"
-    },
-    {
-      "location": "html, παράγραφος 1",
-      "severity": "minor",
-      "source_quote": "My girlfriend of seven years didn’t understand.",
-      "suggested_fix": "Αλλάξτε σε «Η κοπέλα με την οποία είχα σχέση εδώ και επτά χρόνια δεν καταλάβαινε.»",
-      "translation_quote": "Η κοπέλα μου των επτά χρόνων δεν καταλάβαινε."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:29+00:00",
   "id": "49af7dd0f496ec03fb93c25cb0361d83",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "ell",
@@ -183,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 78,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -202,7 +179,7 @@
     "total_reserved_usd": 0.745213,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "22f19fd4059c839acdb0760ae4c1ea7697fd7ad4642cdb6da3779c88fc7b55d4",
   "translation_model_actual": "gpt-6.1-sol"

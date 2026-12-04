@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "bcff056d-4e70-4811-8c85-2daf3ed399e4",
+    "response_id": "chatcmpl-ErMFNXdjV67rO5V0NZWUsYb8s6oXl",
+    "usage": {
+      "completion_tokens": 327,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 219,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2140,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1037,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2467
+    }
+  },
+  "received_at": "2026-12-04T12:16:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, ubeti wa pili, mstari wa pili",
+        "severity": "minor",
+        "source_quote": "I greet Thy going forth;",
+        "suggested_fix": "Badilisha mstari huu kuwa “Nakusalimu unapotoka;” ili tendo la Mkombozi kutoka lieleweke wazi.",
+        "translation_quote": "Naisalimu kutoka Kwako;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -19,9 +19,32 @@
       "event": "automatic_requested",
       "previous_task": "8d671ab05a5e76d534e72eb1d0ea46f3",
       "task": "b21bb52ac2504a681cdd139a0b41ca14"
+    },
+    {
+      "at": "2026-12-04T12:16:42+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "b21bb52ac2504a681cdd139a0b41ca14"
     }
   ],
   "language": "ind",
   "latest_task": "b21bb52ac2504a681cdd139a0b41ca14",
-  "published": null
+  "published": {
+    "html_path": "content/ind/articles/39530116-8c39-4abd-beb6-89f05771a4f8.html",
+    "html_sha256": "0c77cf99fcaba78aca9e51edc4f10533a31ca488295bbcaaef5999c9042b1f76",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
+    "metadata_path": "content/ind/articles/39530116-8c39-4abd-beb6-89f05771a4f8.json",
+    "metadata_sha256": "bad847bbe973bd889e7ee6981c10eefd963a23346b170ffc8ce083aecd4e5677",
+    "model": "gpt-6.1-sol",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"id\" dir=\"ltr\" role=\"note\">\n  <p>Artikel ini diterjemahkan menggunakan kecerdasan buatan OpenAI (model: gpt-6.1-sol) dan belum ditinjau oleh manusia. Naskah asli berbahasa Inggris merupakan versi yang berwenang. Jika terdapat keraguan mengenai maknanya, silakan merujuk pada naskah asli berbahasa Inggris. <a href=\"/en/articles/39530116-8c39-4abd-beb6-89f05771a4f8/\" data-source-article-id=\"39530116-8c39-4abd-beb6-89f05771a4f8\" hreflang=\"en\">Naskah asli bahasa Inggris</a></p>\n</aside>",
+    "published_at": "2026-12-04T12:16:42+00:00",
+    "quality_score": 99,
+    "review_model": "gpt-6.1-sol",
+    "source_revision": "4abee09be2b86df87635a1cdad1cab0a9693df12",
+    "source_snapshot": "state/sources/5711dbbc388f0ac6446891cf92db6beb061e753a286cd63ac62fe35114fea684.json",
+    "task": "b21bb52ac2504a681cdd139a0b41ca14",
+    "translation_key": "c7425675b0884240983d8d4f36cc9eaf5860a12e57f59db43d0dacdcaebe92cb"
+  }
 }

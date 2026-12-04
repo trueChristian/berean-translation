@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "d00aad69-bf29-4524-8324-945a58518313",
+    "response_id": "chatcmpl-ErMFIhVwwWuxeuLFLNg63RQtBnsV7",
+    "usage": {
+      "completion_tokens": 159,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 36,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7593,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6490,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7752
+    }
+  },
+  "received_at": "2026-12-04T12:16:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html: h2 «Å være oppmerksomme, forberedt og våkne»",
+        "severity": "minor",
+        "source_quote": "Being Aware, Prepared, and Watching",
+        "suggested_fix": "<h2>Å være oppmerksomme, forberedte og våkne</h2>",
+        "translation_quote": "<h2>Å være oppmerksomme, forberedt og våkne</h2>"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

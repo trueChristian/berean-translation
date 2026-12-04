@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
   "events": [
@@ -48,18 +47,46 @@
         },
         "total_tokens": 7799
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 459,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 74,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5147,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4044,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5606
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "translation.html, 오늘날의 설교 방식을 다루는 문단 마지막 문장",
-      "severity": "major",
-      "source_quote": "passionate urgency must fill the preacher’s heart to convince, to convict, and to pierce the darkness of today.",
-      "suggested_fix": "해당 문장을 “그 말 자체가 반드시 잘못된 것은 아니지만, 사람들을 설득하고 죄를 깨닫게 하며 오늘날의 어둠을 꿰뚫기 위해 설교자의 마음은 긴박한 열정으로 가득 차 있어야 합니다.”로 수정하십시오.",
-      "translation_quote": "오늘날의 어둠을 설득하고 죄를 깨닫게 하며 꿰뚫기 위해 설교자의 마음은 긴박한 열정으로 가득 차 있어야 합니다."
+      "location": "translation.html 마지막 본문 단락, 히브리서 4:12 인용을 포함한 문장",
+      "severity": "minor",
+      "source_quote": "He cannot wield the Sword (Word) of the Lord effectively …to the dividing asunder of soul and spirit… –Hebrews 4:12, unless it happens within his own heart first.",
+      "suggested_fix": "해당 문장을 다음과 같이 수정하십시오: 먼저 자기 마음 안에서 그런 일이 일어나지 않는 한, 그는 <em>…혼과 영을 갈라내기까지… –히브리서 4:12,</em> 주님의 검(말씀)을 효과적으로 휘두를 수 없습니다.",
+      "translation_quote": "먼저 자기 마음 안에서 그런 일이 일어나지 않는 한, 그는 주님의 검(말씀)을 효과적으로 휘둘러 <em>…혼과 영을 갈라내기까지… –히브리서 4:12,</em> 할 수 없습니다."
+    },
+    {
+      "location": "translation.html 고린도전서 14:24-25 인용",
+      "severity": "minor",
+      "source_quote": "he is convinced of all, he is judged of all",
+      "suggested_fix": "“그는 모든 사람에게 죄를 깨닫고”를 “그는 모든 사람을 통해 자신의 죄를 깨닫고”로 수정하십시오.",
+      "translation_quote": "그는 모든 사람에게 죄를 깨닫고 모든 사람에게 판단을 받습니다."
     }
   ],
+  "finished_at": "2026-12-04T12:16:43+00:00",
   "id": "c0f35f3108ac52544fb763de393194a8",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "kor",
@@ -148,7 +175,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -167,7 +194,7 @@
     "total_reserved_usd": 0.716323,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "37891a503d515e8f9e6fe8e156ec96931b94e5563cb567ed68cf31a5066708d7",
   "translation_model_actual": "gpt-6.1-sol"

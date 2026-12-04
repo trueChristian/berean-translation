@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:56+00:00",
   "events": [
@@ -48,46 +47,39 @@
         },
         "total_tokens": 11512
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 159,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 36,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7593,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6490,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7752
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "html, avsnittet med Romerne 10:17",
-      "severity": "major",
-      "source_quote": "faith cometh by hearing, and hearing by the word of God",
-      "suggested_fix": "Erstatt «ved Kristi ord» med «ved Guds ord».",
-      "translation_quote": "troen av det en hører, og det en hører, kommer ved Kristi ord"
-    },
-    {
-      "location": "html, sitatet fra Johannes' åpenbaring 13:16-18",
-      "severity": "major",
-      "source_quote": "save he that had the mark, or the name of the beast, or the number of his name",
-      "suggested_fix": "Erstatt «uten å ha merket: dyrets navn eller tallet for navnet» med «uten å ha merket eller dyrets navn eller tallet for navnet».",
-      "translation_quote": "uten å ha merket: dyrets navn eller tallet for navnet"
-    },
-    {
-      "location": "html, siste avsnitt, Lukas 21:34",
-      "severity": "major",
-      "source_quote": "lest at any time your hearts be overcharged with surfeiting, and drunkenness, and cares of this life",
-      "suggested_fix": "Erstatt «sløvet av rus og fyll og bekymringer for livet» med «sløvet av fråtsing og fyll og bekymringer for livet».",
-      "translation_quote": "så ikke hjertet deres blir sløvet av rus og fyll og bekymringer for livet"
-    },
-    {
-      "location": "html, sitatet fra Johannes' åpenbaring 22:20-21",
+      "location": "translation.html: h2 «Å være oppmerksomme, forberedt og våkne»",
       "severity": "minor",
-      "source_quote": "The grace of our Lord Jesus Christ be with you all.",
-      "suggested_fix": "Erstatt «Herren Jesu nåde være med alle!» med «Vår Herre Jesu Kristi nåde være med dere alle!»",
-      "translation_quote": "Herren Jesu nåde være med alle!"
-    },
-    {
-      "location": "html, avsnittet om alternativ medisin",
-      "severity": "minor",
-      "source_quote": "even among the plain people",
-      "suggested_fix": "Erstatt «selv blant de enkle folkene» med «selv blant de tradisjonelle anabaptistiske gruppene». Uttrykket betegner her religiøse grupper med enkel livsførsel og klesdrakt, ikke enkle mennesker generelt.",
-      "translation_quote": "selv blant de enkle folkene"
+      "source_quote": "Being Aware, Prepared, and Watching",
+      "suggested_fix": "<h2>Å være oppmerksomme, forberedte og våkne</h2>",
+      "translation_quote": "<h2>Å være oppmerksomme, forberedt og våkne</h2>"
     }
   ],
+  "finished_at": "2026-12-04T12:16:49+00:00",
   "id": "f43c813db6c77ec2863e920e6df8991a",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "nob",
@@ -176,7 +168,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -195,7 +187,7 @@
     "total_reserved_usd": 0.744068,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "c7425675b0884240983d8d4f36cc9eaf5860a12e57f59db43d0dacdcaebe92cb",
   "translation_model_actual": "gpt-6.1-sol"

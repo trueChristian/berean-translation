@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:54+00:00",
   "events": [
@@ -48,130 +47,31 @@
         },
         "total_tokens": 12745
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 90,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 58,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6918,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5815,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7008
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.html، اقتباس مزمور 19:1",
-      "severity": "major",
-      "source_quote": "and the firmament showeth His handy work",
-      "suggested_fix": "استبدل «وَالْقُبَّعَةُ تُخْبِرُ بِعَمَلِ يَدَيْهِ» بـ«وَالْجَلَدُ يُخْبِرُ بِعَمَلِ يَدَيْهِ».",
-      "translation_quote": "وَالْقُبَّعَةُ تُخْبِرُ بِعَمَلِ يَدَيْهِ"
-    },
-    {
-      "location": "translation.html، اقتباس مزمور 48:1-2",
-      "severity": "major",
-      "source_quote": "Beautiful for situation, the joy of the whole earth, is Mount Zion",
-      "suggested_fix": "استبدل «سَوْقٌ جَمِيلٌ لِلسَّكَنِ، فَرَحُ كُلِّ الأَرْضِ، جَبَلُ صِهْيَوْنِ» بـ«جَمِيلٌ فِي مَوْقِعِهِ، فَرَحُ كُلِّ الأَرْضِ، جَبَلُ صِهْيَوْنَ».",
-      "translation_quote": "سَوْقٌ جَمِيلٌ لِلسَّكَنِ، فَرَحُ كُلِّ الأَرْضِ، جَبَلُ صِهْيَوْنِ"
-    },
-    {
-      "location": "translation.html، اقتباس عبرانيين 12:12",
-      "severity": "major",
-      "source_quote": "let us “lift up the hands which hang down and the feeble knees”",
-      "suggested_fix": "استبدل «فلنُ «ارْفَعُوا الأَيْدِيَةَ الْمُنْسَدِلَةَ وَالرُّكَبَ الْمَرِقَةَ»» بـ«فلنرفع «الأَيْدِيَ الْمُتَرَاخِيَةَ وَالرُّكَبَ الضَّعِيفَةَ»».",
-      "translation_quote": "فلنُ «ارْفَعُوا الأَيْدِيَةَ الْمُنْسَدِلَةَ وَالرُّكَبَ الْمَرِقَةَ»"
-    },
-    {
-      "location": "translation.html، فقرتا الخليقة",
-      "severity": "major",
-      "source_quote": "a towering redwood; redwoods tumble",
-      "suggested_fix": "استبدل «شجرة سيدار شاهقة» بـ«شجرة سيكويا شاهقة»، و«تقع أشجار السنديان» بـ«تسقط أشجار السيكويا».",
-      "translation_quote": "شجرة سيدار شاهقة؛ وتقع أشجار السنديان"
-    },
-    {
-      "location": "translation.html، نهاية فقرة الفداء تحت «من خلال الإنجيل»",
-      "severity": "major",
-      "source_quote": "scientists argue against Biblical creation",
-      "suggested_fix": "استبدل «والعلماء يناقشون الخلق التوراتي» بـ«والعلماء يحاجّون ضد رواية الخلق في الكتاب المقدس».",
-      "translation_quote": "والعلماء يناقشون الخلق التوراتي"
-    },
-    {
-      "location": "translation.html، الفقرة الأخيرة من قسم الموسيقى",
-      "severity": "major",
-      "source_quote": "listen to and resemble the sounds and harmonies of heaven",
-      "suggested_fix": "استبدل «للاستماع إلى أصوات وامتثالات سماوية وأن نشبهها» بـ«للاستماع إلى أصوات السماء وتناغماتها ومحاكاتها».",
-      "translation_quote": "للاستماع إلى أصوات وامتثالات سماوية وأن نشبهها"
-    },
-    {
-      "location": "translation.html، الفقرة الثانية من قسم الموسيقى",
-      "severity": "major",
-      "source_quote": "whenever He is serenaded by pleasing sounds",
-      "suggested_fix": "استبدل «كلما سُرحِن بصوت طيب» بـ«كلما أحاطت به أصوات عذبة».",
-      "translation_quote": "كلما سُرحِن بصوت طيب"
-    },
-    {
-      "location": "translation.html، فقرة «اليوم» في قسم الكنيسة",
-      "severity": "major",
-      "source_quote": "Today, neither the tabernacle nor the temple hosts the presence of God but rather His divine passion is concentrated on the church of Jesus Christ.",
-      "suggested_fix": "استبدل الجملة بـ«اليوم، لا يحلّ حضور الله في خيمة الاجتماع ولا في الهيكل، بل يتركّز شغفه الإلهي على كنيسة يسوع المسيح».",
-      "translation_quote": "اليوم، لا يستضيف المسكن ولا الهيكل حضور الله بقدر ما تتركّز شغفُه الإلهي على كنيسة يسوع المسيح."
-    },
-    {
-      "location": "translation.html، جميع مراجع الكتاب المقدس",
-      "severity": "minor",
-      "source_quote": "Isaiah 33:17; Psalm 27:4; 2 Corinthians 4:4-6; 1 Corinthians 13:12; Isaiah 61:3; Psalm 19:1; Romans 1:20; Revelation 14:2; Psalm 48:1-2; 2 Chronicles 7:1; Revelation 21:2-3; Hebrews 12:12; Psalm 37:4",
-      "suggested_fix": "عرّب أسماء الأسفار في مواضعها، مع إبقاء الأرقام والنطاقات: إشعياء 33:17؛ مزمور 27:4؛ كورنثوس الثانية 4:4-6؛ كورنثوس الأولى 13:12؛ إشعياء 61:3؛ مزمور 19:1؛ رومية 1:20؛ الرؤيا 14:2؛ مزمور 48:1-2؛ أخبار الأيام الثاني 7:1؛ الرؤيا 21:2-3؛ عبرانيين 12:12؛ مزمور 37:4.",
-      "translation_quote": "Isaiah 33:17; Psalm 27:4; 2 Corinthians 4:4-6; 1 Corinthians 13:12; Isaiah 61:3; Psalm 19:1; Romans 1:20; Revelation 14:2; Psalm 48:1-2; 2 Chronicles 7:1; Revelation 21:2-3; Hebrews 12:12; Psalm 37:4"
-    },
-    {
-      "location": "translation.html، الفقرة الثانية",
-      "severity": "minor",
-      "source_quote": "His character is flawless",
-      "suggested_fix": "صحّح «طوبعه» إلى «طبعه».",
-      "translation_quote": "طوبعه بلا عيب"
-    },
-    {
-      "location": "translation.html، فقرة الفداء",
-      "severity": "minor",
-      "source_quote": "this beauty has been marred by sin",
-      "suggested_fix": "استبدل «هذا الجمال شوشه الخطيئة» بـ«هذا الجمال شوّهته الخطيئة».",
-      "translation_quote": "هذا الجمال شوشه الخطيئة"
-    },
-    {
-      "location": "translation.html، الفقرة الثانية من قسم الخليقة",
-      "severity": "minor",
-      "source_quote": "So much the more, let us glorify God",
-      "suggested_fix": "استبدل «فليكن أكثر من ذلك، لنعظّم الله» بـ«فبالأولى أن نمجّد الله».",
-      "translation_quote": "فليكن أكثر من ذلك، لنعظّم الله"
-    },
-    {
-      "location": "translation.html، الفقرة الثانية من قسم الموسيقى",
-      "severity": "minor",
-      "source_quote": "in ways that mere words cannot. The intricacy of His creativity is powerfully displayed",
-      "suggested_fix": "استبدل «بطرق لا تستطيح الكلمات وحدها. يُظهر تعقيد إبداعه بقوة» بـ«بطرق لا تستطيع الكلمات وحدها أن تحقّقها. ويتجلّى تعقيد إبداعه بقوة».",
-      "translation_quote": "بطرق لا تستطيح الكلمات وحدها. يُظهر تعقيد إبداعه بقوة"
-    },
-    {
-      "location": "translation.html، الفقرة الثانية من قسم الموسيقى",
-      "severity": "minor",
-      "source_quote": "the songbird praising its Maker",
-      "suggested_fix": "استبدل «طائر المغرد» بـ«الطائر المغرّد».",
-      "translation_quote": "طائر المغرد يسبّح خالقه"
-    },
-    {
-      "location": "translation.html، الفقرة الثانية من قسم الكنيسة",
-      "severity": "minor",
-      "source_quote": "Nothing is dearer to the heart of God than His church.",
-      "suggested_fix": "صحّح «كنسته» إلى «كنيسته».",
-      "translation_quote": "لا شيء أعز إلى قلب الله من كنسته."
-    },
-    {
-      "location": "translation.html، اقتباس رؤيا 21:2-3",
-      "severity": "minor",
-      "source_quote": "the holy city, New Jerusalem",
-      "suggested_fix": "استبدل «الْمَدِينَةَ الْقُدْسَ الْمُقَدَّسَةَ» بـ«الْمَدِينَةَ الْمُقَدَّسَةَ».",
-      "translation_quote": "الْمَدِينَةَ الْقُدْسَ الْمُقَدَّسَةَ، أُورُشَلِيمَ الْجَدِيدَةَ"
-    },
-    {
-      "location": "translation.html، وصف الصورة الأخيرة",
-      "severity": "minor",
-      "source_quote": "A puffball fungus growing on a mossy forest floor",
-      "suggested_fix": "استبدل «فطر كرة قطنية» بـ«فطر نفّاث» مع إبقاء بقية وصف الصورة.",
-      "translation_quote": "فطر كرة قطنية ينمو على أرضية غابة مُغطاة بالطحالب"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:50+00:00",
   "id": "f8221abf46f6833fad2f34db29e9ba01",
   "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
   "language": "ara",
@@ -260,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 78,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -279,7 +179,7 @@
     "total_reserved_usd": 0.750157,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "307ff3dcec107109e8c031e07835839a270150b1f8308d14b1a8b6811fd4f56d",
   "translation_model_actual": "gpt-6.1-sol"

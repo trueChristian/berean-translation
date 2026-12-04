@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
   "events": [
@@ -48,39 +47,31 @@
         },
         "total_tokens": 19164
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 109,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 77,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11815,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10712,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11924
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html: παράγραφος που αρχίζει «Δεν θα κατακρίνουμε τη φυσική τους συμπόνια»",
-      "severity": "major",
-      "source_quote": "our passionate tears are flowing from a heart of flesh",
-      "suggested_fix": "Αντικαταστήστε το «πηγάζουν από καρδιά σαρκική» με «πηγάζουν από μια ζωντανή, ευαίσθητη καρδιά».",
-      "translation_quote": "τα θερμά μας δάκρυα πηγάζουν από καρδιά σαρκική"
-    },
-    {
-      "location": "html: παράγραφος κάτω από τον τίτλο «…Την αμαρτία του έθνους»",
-      "severity": "major",
-      "source_quote": "anti-abortion/anti-gay agendas",
-      "suggested_fix": "Αντικαταστήστε το «πολιτικές ατζέντες κατά των αμβλώσεων και κατά των δικαιωμάτων των ομοφυλοφίλων» με «πολιτικές ατζέντες κατά των αμβλώσεων και της ομοφυλοφιλίας», χωρίς την προσθήκη αναφοράς σε δικαιώματα.",
-      "translation_quote": "πολιτικές ατζέντες κατά των αμβλώσεων και κατά των δικαιωμάτων των ομοφυλοφίλων"
-    },
-    {
-      "location": "html: πρώτη παράγραφος κάτω από τον τίτλο «…Τον εαυτό σας»",
-      "severity": "minor",
-      "source_quote": "Eloi, Eloi, lama sabachthani (Mar 15:34)",
-      "suggested_fix": "Αποδώστε την παρατιθέμενη φράση ως «<em>Ελωΐ, Ελωΐ, λαμά σαβαχθανί</em> (Μάρκ. 15:34)», διατηρώντας τη μορφή του ονόματος που παραθέτει το πρωτότυπο.",
-      "translation_quote": "<em>Ηλί, Ηλί, λαμά σαβαχθανί</em> (Μάρκ. 15:34)"
-    },
-    {
-      "location": "html: επικεφαλίδα «…Τους συνανθρώπους πιστούς»",
-      "severity": "minor",
-      "source_quote": "…Fellow Believers",
-      "suggested_fix": "Αντικαταστήστε την επικεφαλίδα με «<h3>…Τους αδελφούς μας στην πίστη</h3>».",
-      "translation_quote": "…Τους συνανθρώπους πιστούς"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:33+00:00",
   "id": "6bbc744d435adf3e34106279009b5080",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "ell",
@@ -169,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -188,7 +179,7 @@
     "total_reserved_usd": 0.802509,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "7fa09a16a8af66ad09eb74b6c474f6619dc6b91cded4fa3d09504dc621de72bb",
   "translation_model_actual": "gpt-6.1-sol"

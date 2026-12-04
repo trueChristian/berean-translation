@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
   "events": [
@@ -48,137 +47,39 @@
         },
         "total_tokens": 20762
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 181,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 87,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10644,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9541,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10825
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "html, paragraph 3, Matthew 18:7 quotation",
-      "severity": "major",
-      "source_quote": "“Woe unto the world because of offences!”",
-      "suggested_fix": "Αντικαταστήστε το παράθεμα με: «Αλίμονο στον κόσμο εξαιτίας των σκανδάλων!» Διατηρήστε την παραπομπή.",
-      "translation_quote": "«Ουαί δε τω κόσμω δι’ έξιν· επειδή σκάνδαλα έρχονται»"
-    },
-    {
-      "location": "html, paragraph 3, Mark 14:27 quotation",
-      "severity": "major",
-      "source_quote": "“All ye shall be offended because of me this night”",
-      "suggested_fix": "Αντικαταστήστε το παράθεμα με: «Όλοι σας θα σκανδαλιστείτε εξαιτίας μου απόψε».",
-      "translation_quote": "«ὑμεῖς δὲ πάντα ἐκλυθήσεσθε ἐξ ἐμοῦ τῆς νυκτός ταύτης»"
-    },
-    {
-      "location": "html, paragraph 4, Matthew 13:20-21 quotation",
-      "severity": "major",
-      "source_quote": "“not root in himself, but dureth for a while: for when tribulation or persecution ariseth because of the word, by and by he is offended”",
-      "suggested_fix": "Αποδώστε ολόκληρο το σχετικό τμήμα ως: Ο Χριστός περιέγραψε αυτά τα φυτά ως ανθρώπους που «δεν έχουν ρίζα μέσα τους, αλλά αντέχουν για λίγο· όταν όμως έρθει θλίψη ή διωγμός εξαιτίας του λόγου, αμέσως σκανδαλίζονται» (Ματθαίος 13:20-21).",
-      "translation_quote": "ως μη έχοντα ρίζα μέσα τους, «ἀλλ’ ἐστὶν ἄχρι and for a while: because when tribulation or persecution ariseth because of the word, by and by he is offended»"
-    },
-    {
-      "location": "html, paragraph 4, James 3:2 quotation",
-      "severity": "major",
-      "source_quote": "“In many things, we offend all”",
-      "suggested_fix": "Αντικαταστήστε το παράθεμα με: «Όλοι μας σφάλλουμε σε πολλά».",
-      "translation_quote": "«ἐν πολλοῖς παραπτωματι πάσχοντες πάντες»"
-    },
-    {
-      "location": "html, first paragraph under «Περπάτα Αξίως», Ephesians 4:1-2 quotation",
-      "severity": "major",
-      "source_quote": "“I therefore, the prisoner of the Lord, beseech you that ye walk worthy of the vocation wherewith ye are called, with all lowliness and meekness, with longsuffering, forbearing one another in love”",
-      "suggested_fix": "Αντικαταστήστε το παράθεμα με: «Σας παρακαλώ λοιπόν εγώ, ο φυλακισμένος του Κυρίου, να ζείτε αντάξια της κλήσης με την οποία κληθήκατε, με κάθε ταπεινοφροσύνη και πραότητα, με μακροθυμία, δείχνοντας ανοχή ο ένας στον άλλο με αγάπη».",
-      "translation_quote": "«Οὐχ οὖν ἐγώ ὁ δεσμώτης τοῦ Κυρίου παρακαλῶ ὑμᾶς ἵνα ἀξίως περιπατῆτε τῆς κλήσεως, ἐν ὑπόταξει καὶ πραΐτητα, ἐν μακροθυμίᾳ, τὰ ἑτέρων ὑπομένοντες ἐν ἀγάπῃ»"
-    },
-    {
-      "location": "html, final sentence of first paragraph under «Περπάτα Αξίως»",
-      "severity": "major",
-      "source_quote": "Offense arises when the opinion of another doesn't measure up to the extent we tout ourselves.",
-      "suggested_fix": "Αντικαταστήστε την πρόταση με: «Προσβαλλόμαστε όταν η γνώμη του άλλου για εμάς δεν φτάνει στο ύψος της ιδέας που προβάλλουμε για τον εαυτό μας».",
-      "translation_quote": "Η προσβολή ανακύπτει όταν η γνώμη του άλλου δεν ανταποκρίνεται στο μέτρο που επαίρονται οι ίδιοι."
-    },
-    {
-      "location": "html, second paragraph under «Περπάτα Αξίως», Isaiah 40:31 quotation",
-      "severity": "major",
-      "source_quote": "“they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint”",
-      "suggested_fix": "Αντικαταστήστε το παράθεμα με: «θα υψώνονται με φτερά σαν αετοί· θα τρέχουν και δεν θα κουράζονται· θα περπατούν και δεν θα εξαντλούνται». Το «ἐκνήψουσιν» δεν αποδίδει το «faint».",
-      "translation_quote": "«ἀναστήσονται ἐπὶ πτερύγων ὡς ἀετοί· τρέξουσιν καὶ οὐκ ἐκλυθήσονται· περιπατήσουσιν καὶ οὐκ ἐκνήψουσιν»"
-    },
-    {
-      "location": "html, paragraph under «Περπάτα Εν Αγάπη», Ephesians 5:2-4 quotation",
-      "severity": "major",
-      "source_quote": "“for a sweet smelling savour. But fornication, and all uncleanness, or covetousness, let it not be once named among you, as becometh saints; neither filthiness, nor foolish talking, nor jesting”",
-      "suggested_fix": "Αντικαταστήστε το αντίστοιχο τμήμα με: «ως ευωδιαστή προσφορά. Όμως η πορνεία και κάθε ακαθαρσία ή πλεονεξία ούτε καν να αναφέρονται ανάμεσά σας, όπως αρμόζει σε αγίους· ούτε αισχρότητα, ούτε ανόητα λόγια, ούτε αστειολογίες».",
-      "translation_quote": "«εἰς σπουδαῖον ὀσμήν· πλὴν πορνείαν, καὶ πᾶσαν ἀκαθαρσίαν ἢ πλεονεξίαν, μηδὲ λέγεται ἐν ὑμῖν, καθὼς ἔστιν ἁγίοις· μηδὲ ἀσχήμια, μηδὲ ματαιότης, μηδὲ εἰρωνεία»"
-    },
-    {
-      "location": "html, paragraph under «Περπάτα Εν Αγάπη», Ahasuerus and Haman",
-      "severity": "major",
-      "source_quote": "King Ahasuerus counseled of Haman on how to honor a worthy man.",
-      "suggested_fix": "Αντικαταστήστε την πρόταση με: «Ο βασιλιάς Ασσουήρης ζήτησε τη συμβουλή του Αμάν για το πώς να τιμήσει έναν άξιο άνθρωπο». Χρησιμοποιήστε τα ίδια καθιερωμένα ονόματα και στις επόμενες εμφανίσεις τους.",
-      "translation_quote": "Ο βασιλιάς Αχασφέρους συμβούλεψε τον Αμανα σχετικά με το πώς να τιμήσει έναν άξιο άνθρωπο."
-    },
-    {
-      "location": "html, first paragraph under «Περπάτα ως Τέκνα του Φωτός», 2 Timothy 4:3-4 quotation",
-      "severity": "major",
-      "source_quote": "“itching ears; and they shall turn away their ears from the truth, and shall be turned unto fables”",
-      "suggested_fix": "Αντικαταστήστε το παράθεμα με: «αυτιά που λαχταρούν να ακούν όσα τους ευχαριστούν· θα αποστρέψουν τα αυτιά τους από την αλήθεια και θα στραφούν στους μύθους».",
-      "translation_quote": "«ἐπιθυμητικαὶ ἔχουσιν τὰ ὑποκοίμια τὰς ἀκοάς· καὶ ἀποστρατηγήσονται ἀπὸ τῆς ἀληθείας, καὶ στραφήσονται πρὸς μύθους»"
-    },
-    {
-      "location": "html, John the Baptist paragraph, Luke 7:20-23 quotation",
-      "severity": "major",
-      "source_quote": "“tell John what things ye have seen and heard”",
-      "suggested_fix": "Αντικαταστήστε το αντίστοιχο τμήμα με: «πείτε στον Ιωάννη όσα είδατε και ακούσατε». Το υποκείμενο είναι οι απεσταλμένοι, όχι ο Ιησούς μαζί με άλλους.",
-      "translation_quote": "«εἴπατε Ἰωάννῃ ἃ ἐθεασάμεθα καὶ ἠκούσαμεν»"
-    },
-    {
-      "location": "html, Phaltiel paragraph",
-      "severity": "major",
-      "source_quote": "two hundred Philistine foreskins",
-      "suggested_fix": "Αντικαταστήστε το «διακόσιες περιτομές Φιλισταίων» με «διακόσιες ακροβυστίες Φιλισταίων». Πρόκειται για το προσφερόμενο ανατομικό μέρος, όχι για διακόσιες επεμβάσεις.",
-      "translation_quote": "διακόσιες περιτομές Φιλισταίων"
-    },
-    {
-      "location": "html, heading «Περπάτα Επισκοπικῶς», following etymology, and Michal paragraph",
-      "severity": "major",
-      "source_quote": "Walk Circumspectly; Circumspect is a compound word formed from the Latin words circum (around) and spectare (to behold).; This would require great circumspection",
-      "suggested_fix": "Χρησιμοποιήστε «Περπάτα με σύνεση» στον τίτλο και «μεγάλη σύνεση» στην παράγραφο για τη Μιχάλ. Αποδώστε την ετυμολογική πρόταση ως: «Η αγγλική λέξη circumspect είναι σύνθετη και σχηματίζεται από τις λατινικές λέξεις circum (γύρω) και spectare (βλέπω)».",
-      "translation_quote": "Περπάτα Επισκοπικῶς; Το επισκοπικό είναι μια σύνθετη λέξη σχηματισμένη από τα λατινικά circum (γύρω) και spectare (να βλέπει).; Αυτό απαιτούσε μεγάλη επισκοπία"
-    },
-    {
-      "location": "html, Michal paragraph, 2 Corinthians 5:13 quotation",
-      "severity": "major",
-      "source_quote": "“for whether we be beside ourselves, it is to God”",
-      "suggested_fix": "Αντικαταστήστε το παράθεμα με: «γιατί, αν είμαστε εκτός εαυτού, είναι για τον Θεό». Το πρωτότυπο δεν αναφέρεται σε ασθένεια.",
-      "translation_quote": "«εἴτε ἄρρωστοί εἴμεθα, τῷ Θεῷ ἐσμεν»"
-    },
-    {
-      "location": "html, Michal paragraph, David's clothing",
-      "severity": "major",
-      "source_quote": "during David's ecstatic dancing in his loin cloth",
-      "suggested_fix": "Αντικαταστήστε το «με τον επενδύτη του» με «φορώντας το περίζωμά του».",
-      "translation_quote": "κατά τον εκστατικό χορό του Δαβίδ με τον επενδύτη του"
-    },
-    {
-      "location": "html, final paragraph, Proverbs 18:19 quotation",
-      "severity": "major",
-      "source_quote": "“A brother offended is harder to be won than a strong city: and their contentions are like the bars of a castle”",
-      "suggested_fix": "Αντικαταστήστε το παράθεμα με: «Ένας προσβεβλημένος αδελφός κερδίζεται δυσκολότερα από μια οχυρή πόλη· και οι διαμάχες τους είναι σαν τις αμπάρες ενός κάστρου».",
-      "translation_quote": "«Ἀδελφὸς καταπτοημένος δύσκολα νικᾶται ἢ πόλις ἰσχυρά· καὶ αἱ διαμάχαι αὐτῶν ὡς ἔμπλεοι ἄρθραι κάστρου»"
-    },
-    {
-      "location": "html, remaining archaizing quotations and headings throughout",
+      "location": "translation.html — section.references, aria-label",
       "severity": "minor",
-      "source_quote": "“Great peace have they which love thy law”; “Pride goeth before destruction”; “Cast ye up”; “Walk as children of light”; “To whom would the king delight”; “should not be offended”; “were willing for a season”; “Art thou he that should come?”; “they sent, and took her”; “For what glory is it”; “See then that ye walk circumspectly”; “Be not children in understanding”; “As the ark of the LORD came”; “therefore Michal”; “that no man should be moved”",
-      "suggested_fix": "Αποδώστε και τα υπόλοιπα αρχαΐζοντα παραθέματα σε σύγχρονα νέα ελληνικά, διατηρώντας το τυπωμένο νόημα και όλες τις παραπομπές: Ψαλμός 119:165, Παροιμίες 16:18, Ησαΐας 57:14-15, Εφεσίους 5:8-11, Εσθήρ 6:6, Ιωάννης 16:1-4 και 5:35, την ερώτηση του Ιωάννη και το υπόλοιπο Λουκᾶς 7:20-23, 2 Σαμουήλ 3:15-16, 1 Πέτρου 2:20, Εφεσίους 5:15, 1 Κορινθίους 14:20, 2 Σαμουήλ 6:16 και 6:23, 1 Θεσσαλονικείς 3:3. Εκσυγχρονίστε επίσης τα «Αξίως», «Εν Αγάπη» και «ως Τέκνα» στους τίτλους σε «άξια», «με αγάπη» και «ως παιδιά», με γραμματική συμφωνία στον τελευταίο τίτλο.",
-      "translation_quote": "«Μέγας εἰρήνη τοῖς ἀγαπῶσιν»; «Ὑπερηφανία προπορεύεται»; «Ἀνάγειτε, ἀνάγειτε»; «Περιπατεῖτε ὡς τέκνα φωτός»; «Τινί θέλει ο βασιλεύς»; «μὴ σκανδαλισθῶσιν»; «ἦσαν πρόθυμοι καιρῷ μιᾷ»; «Εἶ σύ ὁ μέλλων ἐρχόμενος;»; «από Φαλτιήλ υἱὸν Λαΐς»; «Τί γάρ δόξα»; «Βλέπετε οὖν ἀκριβῶς»; «μηδὲ ὡς νήπια»; «Καὶ ἐγένετο ὡς ἦλθεν»; «διὰ τοῦτο ἡ Μιχάλ»; «ὅπως μη τις κινηθῇ»"
-    },
-    {
-      "location": "html, lead paragraph, «Περπάτα Αξίως» paragraph, Phaltiel paragraph, Michal paragraph",
-      "severity": "minor",
-      "source_quote": "the bane of the modern church; rather than decrying the overstatement; fell into such deceit; a blast of pent-up bigotry; with the same arid judgment",
-      "suggested_fix": "Διορθώστε αντίστοιχα σε «η μάστιγα της σύγχρονης εκκλησίας», «αντί να καταφερόμαστε ενάντια στην υπερβολή», «έπεσε σε τέτοια πλάνη», «μια μπόρα συσσωρευμένης μισαλλοδοξίας» και «με την ίδια άγονη κρίση».",
-      "translation_quote": "ο μάστιγας της σύγχρονης εκκλησίας; αντί να καταφέρνουμε ενάντια στην υπερβολή; έπεσε σε τέτοιο πλάνη; μια μπόρα εγκλωβισμένου μισαλλοδοξίας; με την ίδια άγονο κρίση"
+      "source_quote": "aria-label=\"Reference\"",
+      "suggested_fix": "Αλλάξτε μόνο την τιμή του γνωρίσματος σε aria-label=\"Παραπομπή\".",
+      "translation_quote": "aria-label=\"Reference\""
     }
   ],
+  "finished_at": "2026-12-04T12:16:27+00:00",
   "id": "3d5f95f9daffc67544738a6bddf8cc93",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "ell",
@@ -267,7 +168,7 @@
     }
   },
   "protected": false,
-  "quality_score": 58,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -286,7 +187,7 @@
     "total_reserved_usd": 0.790997,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "b25c7ba97f60cd8b593ddd3f02e4c8b5da68408268cf7ae4a26bd9922702c945",
   "translation_model_actual": "gpt-6.1-sol"

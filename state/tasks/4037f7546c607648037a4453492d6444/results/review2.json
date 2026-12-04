@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "e7bb9c73-dec3-45ab-862d-202e686d5868",
+    "response_id": "chatcmpl-ErMF76DMC4j96BYgzQslg0HYXj4Kw",
+    "usage": {
+      "completion_tokens": 177,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 49,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8738,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7635,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8915
+    }
+  },
+  "received_at": "2026-12-04T12:16:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html — section.references, aria-label",
+        "severity": "minor",
+        "source_quote": "aria-label=\"Reference\"",
+        "suggested_fix": "ترجمة قيمة السمة فقط إلى aria-label=\"المرجع\" مع الإبقاء على العنصر وبقية سماته كما هي.",
+        "translation_quote": "aria-label=\"Reference\""
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

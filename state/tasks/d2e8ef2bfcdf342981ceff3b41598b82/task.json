@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:54+00:00",
   "events": [
@@ -48,18 +47,31 @@
         },
         "total_tokens": 16401
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 90,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 58,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11056,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9953,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11146
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, sección 5. Cortesía, primer párrafo",
-      "severity": "major",
-      "source_quote": "The word ‘gentleman’ is a compound word, and it literally means “gentle man”.",
-      "suggested_fix": "Sustituir las dos oraciones sobre «caballero» por: «Quiero que todos pensemos en una palabra en particular: “caballero”, que en inglés se dice gentleman. La palabra inglesa gentleman se compone de gentle y man, y literalmente significa “hombre gentil”». Mantener el resto del párrafo y sus etiquetas.",
-      "translation_quote": "Quiero que todos pensemos en una palabra en particular: «caballero». La palabra «caballero» se compone de dos partes y, literalmente, significa «hombre gentil»."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:45+00:00",
   "id": "d2e8ef2bfcdf342981ceff3b41598b82",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "spa",
@@ -148,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -167,7 +179,7 @@
     "total_reserved_usd": 0.793562,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "b6753c0a7c0285c286612c24163adab64a3049e5d41df3e6eb7bb6623ab4df4b",
   "translation_model_actual": "gpt-6.1-sol"

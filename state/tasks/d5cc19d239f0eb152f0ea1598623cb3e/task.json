@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
   "events": [
@@ -48,39 +47,31 @@
         },
         "total_tokens": 16899
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 87,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 55,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10864,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9761,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10951
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "사무엘상 30:23,24 인용문",
-      "severity": "major",
-      "source_quote": "“Ye shall not do so, my brethren, with that which the Lord hath given us ... but as his part is that goeth down to the battle, so shall his part be that tarrieth by the stuff: they shall part alike.”",
-      "suggested_fix": "인용문을 다음과 같이 수정하십시오: “내 형제들아, 여호와께서 우리에게 주신 것을 가지고 그렇게 해서는 안 된다. 그분은 우리를 지켜 주셨고 우리를 치러 온 무리를 우리 손에 넘겨주셨다. 이 일에 누가 너희 말을 듣겠느냐? 전장에 내려간 사람의 몫이나 짐 곁에 머문 사람의 몫이나 같아야 한다. 그들은 똑같이 나누어 가져야 한다.” 기존 <p> 태그와 성경 참조는 유지하십시오.",
-      "translation_quote": "“너희는 여호와께서 우리에게 주셨고 우리를 보존하시며 우리에게 대항한 무리를 우리 손에 넘기신 것 곧 여호와께서 우리에게 주신 것을 형제들로서 이같이 하지 못하리라 누가 너희 말을 들으리요 여호와께서 전장으로 내려가는 자와 물건 곁에 머무는 자의 부분을 같게 하셨느니라”"
-    },
-    {
-      "location": "사무엘상 인용문 직후 문단",
-      "severity": "minor",
-      "source_quote": "David did not wish to penalize those who had tried but did not have the strength to make it through to the final battle.",
-      "suggested_fix": "다윗은 노력했지만 마지막 전투까지 나아갈 힘이 없었던 사람들에게 불이익을 주고 싶어 하지 않았다.",
-      "translation_quote": "다윗은 끝까지 버텨내지 못한 사람들을 벌주고자 하지 않았다."
-    },
-    {
-      "location": "‘혼자만의 시간을 가져라’ 두 번째 문단",
-      "severity": "minor",
-      "source_quote": "It is easy to focus on the prayer aspect of this passage, and that is important, but let's focus on the solitary aspect of this experience.",
-      "suggested_fix": "이 본문에서 기도의 측면에 초점을 맞추기 쉽고 그것도 중요하지만, 여기서는 이 경험에서 혼자 있는 측면에 주목하고자 한다.",
-      "translation_quote": "이 본문에서 기도의 측면에 초점을 맞추기 쉽지만, 여기서는 이 경험의 고독한 측면에 주목하고자 한다."
-    },
-    {
-      "location": "‘우선순위 목록을 만들어라’ 첫 문단 및 ‘휴식에 대해 의도적으로 하라’ 제목",
-      "severity": "minor",
-      "source_quote": "This is a recipe for disaster. ... divide our tasks into four buckets: / Be Intentional about Rest",
-      "suggested_fix": "첫 문단의 해당 부분을 ‘이렇게 하면 일을 그르치기 쉽다. 내 생각에는 할 일을 네 가지 범주로 나누는 것이 합리적이다.’로 수정하고, 제목은 ‘의식적으로 휴식을 취하라’로 수정하십시오. 기존 태그는 유지하십시오.",
-      "translation_quote": "이는 재앙의 조리법이다. 내게는 할 일을 네 개의 통으로 나누는 것이 합리적으로 보인다. / 휴식에 대해 의도적으로 하라"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:46+00:00",
   "id": "d5cc19d239f0eb152f0ea1598623cb3e",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "kor",
@@ -169,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -188,7 +179,7 @@
     "total_reserved_usd": 0.786263,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "28073e361d20840e4b86554b9fb0dc665e6272c0d3acf705cd41f2c5576aaa35",
   "translation_model_actual": "gpt-6.1-sol"

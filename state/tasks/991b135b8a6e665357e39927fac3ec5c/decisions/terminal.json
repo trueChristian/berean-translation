@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html: ‘दुःख सहने की तत्परता’ शीर्षक के अंतर्गत दूसरा अनुच्छेद",
+      "severity": "major",
+      "source_quote": "a faith that people showed by their life, and their death was something worth dying for",
+      "suggested_fix": "Replace “ऐसा विश्वास जिसे लोगों ने अपने जीवन से दिखाया, और अपनी मृत्यु से दिखाया कि वह मरने योग्य था” with “ऐसा विश्वास जिसे लोगों ने अपने जीवन से प्रकट किया और अपनी मृत्यु से दिखाया कि उसके लिए प्राण देना भी सार्थक था”।",
+      "translation_quote": "ऐसा विश्वास जिसे लोगों ने अपने जीवन से दिखाया, और अपनी मृत्यु से दिखाया कि वह मरने योग्य था"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

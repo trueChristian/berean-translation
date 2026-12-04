@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:16:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, paragraph beginning “Kuna vita vinavyoendelea kwa ukali”\",\"severity\":\"minor\",\"source_quote\":\"pick up our swords\",\"suggested_fix\":\"Replace “tuichukue panga zetu” with “tuzichukue panga zetu”.\",\"translation_quote\":\"tuichukue panga zetu\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 343,
+    "content_evidence_truncated": false,
+    "content_sha256": "0fc2b9bb7ee5dfd28e5b3ba0509300a2166a377766992ef8bce2902b0da4ba90",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 184,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 80,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8333,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7230,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8517
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}

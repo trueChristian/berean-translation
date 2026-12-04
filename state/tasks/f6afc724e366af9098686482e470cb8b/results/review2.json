@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "611bcf96-14d2-4c6a-b735-5901680323d5",
+    "response_id": "chatcmpl-ErMFP8OFOJynv3jyRNiSCPRfJrkOV",
+    "usage": {
+      "completion_tokens": 180,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 70,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9534,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8431,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9714
+    }
+  },
+  "received_at": "2026-12-04T12:16:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, ενότητα «Ένδυση», πρώτη παράγραφος, τελευταία πρόταση",
+        "severity": "minor",
+        "source_quote": "Dear ones, the world is laughing at us.",
+        "suggested_fix": "Αγαπητοί, ο κόσμος μάς περιγελά.",
+        "translation_quote": "Αγαπητοί, ο κόσμος γελάει μαζί μας."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
   "events": [
@@ -48,25 +47,31 @@
         },
         "total_tokens": 11322
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 77,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 45,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7606,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6503,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7683
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html، الفقرة الثانية تحت عنوان «جدير بالاهتمام»",
-      "severity": "major",
-      "source_quote": "John S. and Maria (Horning) Kurtz were my great, great grandparents.",
-      "suggested_fix": "كان جون س. وماريا (هورنينغ) كيرتز جدَّ جدّي وجدّةَ جدّي.",
-      "translation_quote": "كان جون س. وماريا (هورنينغ) كيرتز من أسلافي، أي من أجداد جدّيّ الأكبرين."
-    },
-    {
-      "location": "html، الفقرة الثالثة",
-      "severity": "minor",
-      "source_quote": "Through it all, many have suffered in various ways.",
-      "suggested_fix": "وخلال كل ذلك، عانى كثيرون بطرق مختلفة.",
-      "translation_quote": "وعلى الرغم من كل ذلك، عانى كثيرون بطرق مختلفة."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:40+00:00",
   "id": "a319431fb4867d3921525df38ca8b206",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "ara",
@@ -155,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 96,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -174,7 +179,7 @@
     "total_reserved_usd": 0.762469,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "494851d24964865b032530a53a090c443379996d0d46c6ed8f6592714ea3a923",
   "translation_model_actual": "gpt-6.1-sol"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — section.references, aria-label",
+      "severity": "minor",
+      "source_quote": "aria-label=\"Reference\"",
+      "suggested_fix": "Αλλάξτε μόνο την τιμή του γνωρίσματος σε aria-label=\"Παραπομπή\".",
+      "translation_quote": "aria-label=\"Reference\""
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

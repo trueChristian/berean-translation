@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:16:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, paragraph beginning \\\"כשאני כותב זאת\\\"\",\"severity\":\"major\",\"source_quote\":\"The dry earth begs for rain as livestock scrounge for anything green to fulfill their appetite.\",\"suggested_fix\":\"החליפו את „ובעלי המקנה מחפשים” ב„וחיות המשק מחפשות”.\",\"translation_quote\":\"האדמה היבשה מתחננת לגשם, ובעלי המקנה מחפשים כל דבר ירוק שיוכלו להשביע בו את רעבונם.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 573,
+    "content_evidence_truncated": false,
+    "content_sha256": "cbbf275967f1b0e05a184b8fdba5931528928e648a81a667666c7bddd93adcf0",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 290,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 147,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3600,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2497,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3890
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}

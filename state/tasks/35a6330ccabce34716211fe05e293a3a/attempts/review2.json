@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:16:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, paragraph 9, final sentence\",\"severity\":\"minor\",\"source_quote\":\"It entrenches complacent legalism into the core of the heart of man.\",\"suggested_fix\":\"यह आत्मसन्तुष्ट विधिवाद की जड़ें मनुष्य के हृदय की गहराई में जमा देता है।\",\"translation_quote\":\"यह आत्मसन्तुष्ट विधिवाद को मनुष्य के हृदय की गहराई में जड़ जमा देता है।\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 652,
+    "content_evidence_truncated": false,
+    "content_sha256": "943649b264d3b1771601f7e399e6c249da64c9b937366d3689058a7644387b3d",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 214,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 82,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5288,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4185,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5502
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
   "events": [
@@ -48,81 +47,31 @@
         },
         "total_tokens": 9072
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 79,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 47,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5789,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4686,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5868
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, eerste alinea",
-      "severity": "major",
-      "source_quote": "I had never heard much about witnessing to others.",
-      "suggested_fix": "Vervang door: “Ik had nog niet veel gehoord over het getuigen tegenover anderen.”",
-      "translation_quote": "Ik had nog niet veel gehoord over getuigen van anderen."
-    },
-    {
-      "location": "html, eerste alinea",
-      "severity": "major",
-      "source_quote": "My girlfriend of seven years didn’t understand.",
-      "suggested_fix": "Vervang door: “Mijn vriendin, met wie ik al zeven jaar een relatie had, begreep het niet.”",
-      "translation_quote": "Mijn vriendin van zeven jaar begreep het niet."
-    },
-    {
-      "location": "html, zesde alinea, citaat Mattheüs 13:22",
-      "severity": "major",
-      "source_quote": "He also that received seed among the thorns ... choke the word, and he becometh unfruitful",
-      "suggested_fix": "Vervang het citaat door: “Hij die het zaad tussen de dorens ontvangt, is degene die het Woord hoort; maar de zorgen van deze wereld en de verleiding van rijkdom verstikken het Woord, en hij wordt onvruchtbaar”.",
-      "translation_quote": "En ook hij die onder de dorens ontvangen heeft ... verstikken het Woord, zodat het geen vrucht brengt"
-    },
-    {
-      "location": "html, negende alinea",
-      "severity": "major",
-      "source_quote": "the authorities would plead with them to just be quiet!",
-      "suggested_fix": "Vervang “smeekten de autoriteiten hen vaak slechts even stil te zijn!” door “smeekten de autoriteiten hen om eenvoudigweg te zwijgen!” De bron stelt geen tijdelijke stilte voor.",
-      "translation_quote": "smeekten de autoriteiten hen vaak slechts even stil te zijn!"
-    },
-    {
-      "location": "html, elfde alinea",
-      "severity": "major",
-      "source_quote": "Christians should be out spreading the word and pressing into the kingdom.",
-      "suggested_fix": "Vervang door: “Christenen zouden eropuit moeten gaan om het woord te verspreiden en zich met kracht moeten inspannen om het Koninkrijk binnen te gaan.”",
-      "translation_quote": "Christenen zouden het woord moeten uitdragen en zich in het Koninkrijk moeten verdiepen."
-    },
-    {
-      "location": "html, derde alinea, citaat Mattheüs 4:23",
-      "severity": "minor",
-      "source_quote": "And Jesus went about all Galilee, teaching in their synagogues",
-      "suggested_fix": "Vervang “En Jezus rondtrok in heel Galilea, lerende in hun synagogogen” door “En Jezus trok door heel Galilea en onderwees in hun synagogen”.",
-      "translation_quote": "En Jezus rondtrok in heel Galilea, lerende in hun synagogogen"
-    },
-    {
-      "location": "html, vijfde alinea, citaat Romeinen 8:36",
-      "severity": "minor",
-      "source_quote": "For thy sake we are killed all the day long",
-      "suggested_fix": "Vervang “Om u wordt ons de ganse dag gedood” door “Om U worden wij de hele dag gedood”.",
-      "translation_quote": "Om u wordt ons de ganse dag gedood"
-    },
-    {
-      "location": "html, tiende alinea",
-      "severity": "minor",
-      "source_quote": "They burned him at the stake.",
-      "suggested_fix": "Vervang door: “Ze verbrandden hem op de brandstapel.”",
-      "translation_quote": "Ze staken hem op de brandstapel."
-    },
-    {
-      "location": "html, dertiende alinea",
-      "severity": "minor",
-      "source_quote": "To hear them make a stand for following truth made me happy.",
-      "suggested_fix": "Vervang door: “Het maakte mij blij hen te horen opkomen voor het volgen van de waarheid.”",
-      "translation_quote": "Het hoorde hen opkomen voor de waarheid deed mij blij zijn."
-    },
-    {
-      "location": "html, veertiende alinea, citaat 1 Petrus 4:14",
-      "severity": "minor",
-      "source_quote": "on their part he is evil spoken of, but on your part he is glorified",
-      "suggested_fix": "Vervang door: “door hen wordt Hij gelasterd, maar door u wordt Hij verheerlijkt”.",
-      "translation_quote": "op hun deel wordt Hij gelasterd, maar op uw deel wordt Hij verheerlijkt"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:49+00:00",
   "id": "f0ffaff65e105cd47941445cfd4f0f9a",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "nld",
@@ -211,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 87,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -230,7 +179,7 @@
     "total_reserved_usd": 0.726729,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "22f19fd4059c839acdb0760ae4c1ea7697fd7ad4642cdb6da3779c88fc7b55d4",
   "translation_model_actual": "gpt-6.1-sol"

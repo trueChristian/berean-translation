@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
   "events": [
@@ -48,137 +47,40 @@
         },
         "total_tokens": 20007
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 308,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 133,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10926,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9823,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11234
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "blockquote: Ψαλμοί 16:11",
+      "location": "translation.html, παράγραφος με το παράθεμα Φιλιππησίους 2:4, εδάφιο 7",
       "severity": "major",
-      "source_quote": "at thy right hand there are pleasures for evermore",
-      "suggested_fix": "Αντικαταστήστε το παράθεμα με: «Θα μου δείξεις το μονοπάτι της ζωής· στην παρουσία σου υπάρχει πληρότητα χαράς· στα δεξιά σου υπάρχουν απολαύσεις για πάντα». Διατηρήστε την παραπομπή.",
-      "translation_quote": "στο δε δεξιόν σου ηδοναί εις το πλείστον"
-    },
-    {
-      "location": "blockquote: Ψαλμοί 1:3",
-      "severity": "major",
-      "source_quote": "that bringeth forth his fruit in his season",
-      "suggested_fix": "Αποδώστε ολόκληρο το παράθεμα σε σύγχρονα ελληνικά: «Και θα είναι σαν δέντρο φυτεμένο δίπλα σε ποτάμια νερού, που δίνει τον καρπό του στην εποχή του· τα φύλλα του δεν θα μαραίνονται, και ό,τι κάνει θα ευοδώνεται». Διατηρήστε την παραπομπή.",
-      "translation_quote": "όπερ διδάσκη τους καρπούς αυτού εν τω καιρώ αυτού"
-    },
-    {
-      "location": "Παράγραφος μετά το Ρωμαίους 10:6-10",
-      "severity": "major",
-      "source_quote": "Unbelief, sin, disobedience, and unforgiveness to others",
-      "suggested_fix": "Αντικαταστήστε το «η απροσχώρητη συγχώρηση προς άλλους» με «η άρνηση να συγχωρήσεις τους άλλους».",
-      "translation_quote": "Η απιστία, η αμαρτία, η ανυπακοή και η απροσχώρητη συγχώρηση προς άλλους"
-    },
-    {
-      "location": "Ίδια παράγραφος: σκοπός της έλευσης του Χριστού",
-      "severity": "major",
-      "source_quote": "Christ came to this earth to reconcile us to God.",
-      "suggested_fix": "Ο Χριστός ήρθε στη γη για να μας συμφιλιώσει με τον Θεό.",
-      "translation_quote": "Ο Χριστός ήλθε σ’ αυτόν τον κόσμο για να μας συμμαζέψει με τον Θεό."
-    },
-    {
-      "location": "Παράγραφος πριν από την προτροπή «Προσεύχου»",
-      "severity": "major",
-      "source_quote": "be born again by the Spirit of God",
-      "suggested_fix": "Αντικαταστήστε το «να έχουμε γεννηθεί από το Πνεύμα του Θεού» με «να έχουμε αναγεννηθεί από το Πνεύμα του Θεού».",
-      "translation_quote": "να έχουμε γεννηθεί από το Πνεύμα του Θεού"
-    },
-    {
-      "location": "blockquote: Ρωμαίους 15:9",
-      "severity": "major",
-      "source_quote": "glorify God for his mercy ... I will confess to thee among the Gentiles",
-      "suggested_fix": "Αποδώστε το παράθεμα ως: «Και για να δοξάσουν τα έθνη τον Θεό για το έλεός του, όπως είναι γραμμένο: Γι’ αυτό θα σε ομολογήσω ανάμεσα στα έθνη και θα ψάλω στο όνομά σου. 10 Και πάλι λέει: Χαρείτε, έθνη, μαζί με τον λαό του. 11 Και πάλι: Δοξάστε τον Κύριο, όλα τα έθνη, και υμνήστε τον, όλοι οι λαοί». Διατηρήστε την παραπομπή.",
-      "translation_quote": "δοξάσωσι τον Θεόν δια της ελεημοσύνης ... θέλω ομολογήσει τω μεσί τοις εθνέσι"
-    },
-    {
-      "location": "Επικεφαλίδα Contentment και πρώτη παράγραφός της",
-      "severity": "major",
-      "source_quote": "Contentment ... Another big step in the pathway to a fulfilled heart is contentment.",
-      "suggested_fix": "Χρησιμοποιήστε την επικεφαλίδα «Αυτάρκεια» και στην πρώτη πρόταση αντικαταστήστε το «η contentment — η ικανοποίηση/ευχαρίστηση» με «το να αρκείσαι σε όσα έχεις». Διατηρήστε τις υπάρχουσες ετικέτες HTML.",
-      "translation_quote": "Αρρητότητα (Contentment) ... η contentment — η ικανοποίηση/ευχαρίστηση"
-    },
-    {
-      "location": "blockquote: Εβραίους 13:5",
-      "severity": "major",
-      "source_quote": "Let your conversation be without covetousness ... So that we may boldly say",
-      "suggested_fix": "Αποδώστε το παράθεμα ως: «Ο τρόπος ζωής σας ας είναι απαλλαγμένος από την πλεονεξία, και να αρκείστε σε όσα έχετε, γιατί εκείνος έχει πει: Ποτέ δεν θα σε αφήσω ούτε θα σε εγκαταλείψω. 6 Έτσι μπορούμε να λέμε με θάρρος: Ο Κύριος είναι βοηθός μου, και δεν θα φοβηθώ τι θα μου κάνει άνθρωπος». Διατηρήστε την παραπομπή.",
-      "translation_quote": "Η συνομιλία υμών ας είναι άνευ φιλαργυρίας ... Ιστε άρα τολμηρώς είπειν"
-    },
-    {
-      "location": "Παράγραφος που ορίζει την covetousness",
-      "severity": "major",
-      "source_quote": "What is covetousness? My definition of covetousness ... Normally, covetousness ... if you are covetous of money",
-      "suggested_fix": "Χρησιμοποιήστε «πλεονεξία» αντί «φιλαργυρία» στις τρεις γενικές αναφορές: «Τι είναι πλεονεξία;», «Ο δικός μου ορισμός της πλεονεξίας» και «Συνήθως, η πλεονεξία». Η ειδική αναφορά στη φιλαργυρία για χρήματα μπορεί να παραμείνει.",
-      "translation_quote": "Τι είναι φιλαργυρία; Ο δικός μου ορισμός της φιλαργυρίας ... Κανονικά, η φιλαργυρία ... αν είσαι φιλάργυος για χρήματα"
-    },
-    {
-      "location": "Τέλος της ίδιας παραγράφου",
-      "severity": "minor",
-      "source_quote": "become a workaholic and neglect God, family, church, or the needy",
-      "suggested_fix": "Αντικαταστήστε με «να γίνεις εργασιομανής και να παραμελήσεις τον Θεό, την οικογένεια, την εκκλησία ή όσους έχουν ανάγκη».",
-      "translation_quote": "να γίνεις εργαλιομανής και να παραμελήσεις τον Θεό, την οικογένεια, την εκκλησία ή τους ανάγκην"
-    },
-    {
-      "location": "blockquote: Πράξεις 2:41",
-      "severity": "major",
-      "source_quote": "And they continued steadfastly in the apostles’ doctrine and fellowship, and in breaking of bread, and in prayers",
-      "suggested_fix": "Αποδώστε το παράθεμα ως: «Όσοι δέχτηκαν με χαρά τον λόγο του βαφτίστηκαν, και εκείνη την ημέρα προστέθηκαν σ’ αυτούς περίπου τρεις χιλιάδες ψυχές. 42 Και παρέμεναν σταθερά αφοσιωμένοι στη διδασκαλία των αποστόλων, στην κοινωνία μεταξύ τους, στο μοίρασμα του άρτου και στις προσευχές». Διατηρήστε την παραπομπή.",
-      "translation_quote": "Και συνεκράτουν επί μοίρα του αποστόλου τη διδασκαλία και τη κοινωνία και κλάσει του άρτου και ταις προσευχαίς"
-    },
-    {
-      "location": "blockquote: Εβραίους 12:1-3",
-      "severity": "major",
-      "source_quote": "the sin which doth so easily beset us ... let us run with patience ... consider him ... lest ye be wearied and faint in your minds",
-      "suggested_fix": "Αντικαταστήστε το παράθεμα με: «Αφού λοιπόν κι εμείς περιβαλλόμαστε από τόσο μεγάλο νέφος μαρτύρων, ας αφήσουμε κάθε βάρος και την αμαρτία που τόσο εύκολα μας παγιδεύει, και ας τρέχουμε με υπομονή τον αγώνα που βρίσκεται μπροστά μας, 2 στρέφοντας το βλέμμα στον Ιησού, τον αρχηγό και τελειωτή της πίστης μας. Εκείνος, για τη χαρά που βρισκόταν μπροστά του, υπέμεινε τον σταυρό, περιφρονώντας την ντροπή, και έχει καθίσει στα δεξιά του θρόνου του Θεού. 3 Συλλογιστείτε αυτόν που υπέμεινε τέτοια εναντίωση από αμαρτωλούς, για να μην κουραστείτε και χάσετε το θάρρος σας…». Διατηρήστε την παραπομπή.",
-      "translation_quote": "την εύκολον εις την αμαρτίαν ... υπομένομεν με καρτερίαν τον τρέχοντα προς ημών αγώνα ... Επίτρεψον ίδε αυτόν ... μήπως εκλείψητε και ρέπητε τας διανοίας υμών"
-    },
-    {
-      "location": "blockquote: Εβραίους 12:12-15",
-      "severity": "major",
-      "source_quote": "the feeble knees ... Looking diligently lest any man fail of the grace of God",
-      "suggested_fix": "Αποδώστε το παράθεμα ως: «Γι’ αυτό σηκώστε τα πεσμένα χέρια και δυναμώστε τα αδύναμα γόνατα· 13 και κάντε ίσια μονοπάτια για τα πόδια σας, ώστε το κουτσό μέλος να μην εκτραπεί από τον δρόμο, αλλά να θεραπευτεί. 14 Επιδιώκετε την ειρήνη με όλους και την αγιότητα, χωρίς την οποία κανείς δεν θα δει τον Κύριο. 15 Προσέχετε μήπως κάποιος στερηθεί τη χάρη του Θεού, μήπως φυτρώσει κάποια ρίζα πικρίας και σας αναστατώσει, και μολυνθούν πολλοί εξαιτίας της…». Διατηρήστε την παραπομπή.",
-      "translation_quote": "τα βάναυσά γόνατα ... Ενόψει προσεκτικώς μή τις εκλείπη της χάριτος του Θεού"
-    },
-    {
-      "location": "blockquote: Εβραίους 12;28",
-      "severity": "major",
-      "source_quote": "receiving a kingdom which cannot be moved",
-      "suggested_fix": "Αποδώστε το παράθεμα ως: «Γι’ αυτό, αφού παραλαμβάνουμε μια βασιλεία που δεν μπορεί να κλονιστεί, ας έχουμε χάρη, ώστε μέσω αυτής να υπηρετούμε τον Θεό με τρόπο ευάρεστο, με σεβασμό και ευλαβικό φόβο». Διατηρήστε την παραπομπή.",
-      "translation_quote": "λαμβάνοντες βασιλείαν ου κείται κλονισθήσονται"
-    },
-    {
-      "location": "Υπόλοιπα βιβλικά παραθέματα: Ιωάννης 4:14, Ρωμαίους 10:6-10, Ρωμαίους 8:1, Φιλιππησίους 2:4",
-      "severity": "minor",
-      "source_quote": "whosoever drinketh ... with the heart man believeth unto righteousness ... no condemnation ... Let this mind be in you",
-      "suggested_fix": "Μεταφέρετε τα παραθέματα σε σύγχρονα ελληνικά, διατηρώντας τους αριθμούς και τις παραπομπές. Ειδικά στο Ρωμαίους 10:10 γράψτε «Γιατί με την καρδιά πιστεύει κανείς και δικαιώνεται, και με το στόμα ομολογεί και σώζεται», αντί της ασύντακτης διατύπωσης.",
-      "translation_quote": "Ο δε ός αν πιή ... Γαρ τω δε καρδίω γαρ πιστεύεται εις δικαιοσύνην ... ουκ έστι κατάκριμα τοις ... Τουτο το φρόνημα έστω εν υμίν"
-    },
-    {
-      "location": "Αρχική παράγραφος και παράγραφος πριν από τους πρακτικούς τρόπους",
-      "severity": "minor",
-      "source_quote": "a fulfilled heart ... surrendered enough ... his Word and promises can always be trusted",
-      "suggested_fix": "Διορθώστε σε «μια πλήρη καρδιά», «δεν παραδόθηκα αρκετά στον Θεό» και «μπορούμε πάντα να εμπιστευόμαστε τον Λόγο Του και τις υποσχέσεις Του», αντίστοιχα.",
-      "translation_quote": "μια πλήρης καρδιά ... δεν παρέδωσα αρκετά ... ο Λόγος Του και οι υποσχέσεις Του μπορούν πάντα να εμπιστευθούν"
-    },
-    {
-      "location": "Πρακτικές προτροπές και επικεφαλίδα Κοινωνία",
-      "severity": "minor",
-      "source_quote": "Memorize it ... Fellowship",
-      "suggested_fix": "Αντικαταστήστε το «Μνημόνευσε τον» με «Αποστήθισέ τον» και αφαιρέστε το αγγλικό «(Fellowship)» από την επικεφαλίδα.",
-      "translation_quote": "Μνημόνευσε τον ... Κοινωνία (Fellowship)"
-    },
-    {
-      "location": "Αυτοβιογραφική παράγραφος",
-      "severity": "minor",
-      "source_quote": "Jena pursued midwifery ... to study the Bible in a different measure",
-      "suggested_fix": "Διορθώστε σε «Η Jena ασχολήθηκε με τη μαιευτική» και «για να μελετήσω τη Γραφή με διαφορετικό τρόπο», αντίστοιχα.",
-      "translation_quote": "Η Jena ασχολήθηκε με τη μαίας ... για να μελετήσω τη Γραφή με διαφορετική μέτρο"
+      "source_quote": "But made himself of no reputation, and took upon him the form of a servant",
+      "suggested_fix": "Αντικαταστήστε το «αλλά απαρνήθηκε τη δόξα του» με «αλλά δεν επιζήτησε τιμή για τον εαυτό του», διατηρώντας το υπόλοιπο παράθεμα και τη δομή HTML.",
+      "translation_quote": "αλλά απαρνήθηκε τη δόξα του, πήρε μορφή υπηρέτη"
     }
   ],
+  "finished_at": "2026-12-04T12:16:26+00:00",
   "id": "2de762397088ddeeb1f0d6526715c83d",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "ell",
@@ -267,7 +169,7 @@
     }
   },
   "protected": false,
-  "quality_score": 64,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -286,7 +188,7 @@
     "total_reserved_usd": 0.795093,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 1,
   "translation_key": "2780d41d80f578475e27d5e54969bef54c79aef92fae3008a281d5b3d0e475c3",
   "translation_model_actual": "gpt-6.1-sol"

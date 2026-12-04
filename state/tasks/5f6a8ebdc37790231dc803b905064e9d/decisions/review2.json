@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — 사랑의 위대함, 사랑의 근원을 설명하는 강조 문장",
+      "severity": "minor",
+      "source_quote": "Love can only be received from the Great Eternal Giver",
+      "suggested_fix": "“위대하고 영원하신 주시는 분에게서만”을 “위대하고 영원하신 베풂의 주체에게서만”으로 수정하십시오.",
+      "translation_quote": "사랑은 위대하고 영원하신 주시는 분에게서만 받을 수 있으며"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

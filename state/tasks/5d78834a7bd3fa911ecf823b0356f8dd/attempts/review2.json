@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:16:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html — থ্রিংয়ের চতুর্থ স্তবক, দ্বিতীয় পঙ্‌ক্তি\",\"severity\":\"major\",\"source_quote\":\"And rose victorious in the strife for those He came to save;\",\"suggested_fix\":\"দ্বিতীয় পঙ্‌ক্তিটি করুন: “আর যাদের উদ্ধার করতে এসেছিলেন, তাদের জন্য সংগ্রামে বিজয়ী হয়ে পুনরুত্থিত হয়েছেন;”\",\"translation_quote\":\"আর যাদের উদ্ধার করতে এসেছিলেন, তাদের জন্য সংগ্রামে বিজয়ী হয়ে উঠেছেন;\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 836,
+    "content_evidence_truncated": false,
+    "content_sha256": "d388c349015b877ab664725216cc8efbc514e6101be334a7a27149f1f782cf8c",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 243,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 96,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7297,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6194,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7540
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}

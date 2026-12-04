@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:54+00:00",
   "events": [
@@ -48,81 +47,31 @@
         },
         "total_tokens": 6932
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 82,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 50,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3679,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2576,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3761
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.html, opening paragraph",
-      "severity": "major",
-      "source_quote": "Spring is my favorite time of the year. Everything is new. Hyacinths are trying their noble best to poke their buds through the cold constraint of the winter-bound earth. Migrating waterfowl bring new sounds as they honk and quack their way to their final nesting places. This year the spring peepers in our area were “winter peepers” as they feebly squeaked their greetings to the arriving spring in mid-February. Tree buds are swelling, waiting to burst forth in full glory.",
-      "suggested_fix": "Replace the paragraph text, retaining its tags and class, with: “Majira ya kuchipua ndiyo kipindi ninachokipenda zaidi mwaka mzima. Kila kitu ni kipya. Maua ya hayasinti yanajitahidi kadiri ya uwezo wake kutoa machipukizi yao kupitia udongo uliokazwa na baridi ya majira ya baridi. Ndege wa majini wanaohama huleta sauti mpya wanapolia na kukwaka wakielekea kwenye maeneo yao ya mwisho ya kutagia. Mwaka huu vyura wadogo wanaolia wakati wa majira ya kuchipua katika eneo letu walikuwa ‘vyura wa majira ya baridi’, wakitoa milio dhaifu ya kuyasalimu majira ya kuchipua yaliyokuwa yakiwasili katikati ya Februari. Machipukizi ya miti yanavimba, yakisubiri kuchanua kwa utukufu kamili.”",
-      "translation_quote": "Majira ya vuli ... Kila kitu kipya. Hyacinths ... vichanja vyao ... Ndege wa maji wanaoelea ... wanapopiga honi na kuangua kwaya ... sehemu zao za mwisho za kuota ... vipeperu wa chemchemi ... vikinisubiri kuvunjika"
-    },
-    {
-      "location": "translation.html, Scripture quotations and references in paragraphs 2, 3, and 7",
-      "severity": "major",
-      "source_quote": "“Let the floods clap their hands: let the hills be joyful together before the LORD; for he cometh to judge the earth: with righteousness shall he judge the world, and the people with equity” (Psalms 98:8-9); “well of water springing up into everlasting life” (John 4:14); “For as the earth bringeth forth her bud, and as the garden causeth the things that are sown in it to spring forth; so the Lord GOD will cause righteousness and praise to spring forth before all the nations” (Isaiah 61:11)",
-      "suggested_fix": "Translate the three quotations and book names respectively as: “Mito na ipige makofi; vilima na vishangilie pamoja mbele za BWANA; kwa maana anakuja kuihukumu dunia: atauhukumu ulimwengu kwa haki, na watu kwa usawa” (Zaburi 98:8-9); “chemchemi ya maji yanayobubujika hata uzima wa milele” (Yohana 4:14); and “Kwa maana kama vile ardhi itoavyo machipukizi yake, na kama bustani ioteshavyo vilivyopandwa ndani yake, ndivyo Bwana MUNGU atakavyootesha haki na sifa mbele ya mataifa yote” (Isaya 61:11).",
-      "translation_quote": "“Let the floods clap their hands: let the hills be joyful together before the LORD; for he cometh to judge the earth: with righteousness shall he judge the world, and the people with equity” (Psalms 98:8-9); “well of water springing up into everlasting life” (John 4:14); “For as the earth bringeth forth her bud, and as the garden causeth the things that are sown in it to spring forth; so the Lord GOD will cause righteousness and praise to spring forth before all the nations” (Isaiah 61:11)"
-    },
-    {
-      "location": "translation.html, blockquote.poem",
-      "severity": "major",
-      "source_quote": "Oh! Christ He is the foutain, / The deep sweet well of Love! / The streams on earth I’ve tasted, / More deep I’ll drink above: / There, to an ocean fullness, / His mercy doth expand, / And glory—glory dwelleth / In Immanuel’s land.",
-      "suggested_fix": "Translate the poem while preserving the blockquote, p, em, and br structure: “Ee! Kristo ndiye chemchemi,<br>\nKisima kirefu kitamu cha upendo!<br>\nNimeonja vijito hapa duniani,<br>\nNitakunywa kwa kina zaidi huko juu:<br>\nHuko, kwa wingi ulio kama bahari,<br>\nHuruma yake inaenea,<br>\nNa utukufu—utukufu hukaa<br>\nKatika nchi ya Imanueli.”",
-      "translation_quote": "Oh! Christ He is the foutain,<br>\n    The deep sweet well of Love!<br>\n    The streams on earth I’ve tasted,<br>\n    More deep I’ll drink above:<br>\n    There, to an ocean fullness,<br>\n    His mercy doth expand,<br>\n    And glory—glory dwelleth<br>\n    In Immanuel’s land."
-    },
-    {
-      "location": "translation.html, paragraph 6, quotation from the article on faith",
-      "severity": "major",
-      "source_quote": "“Faith is one of the basic ingredients in getting right with God. We come into the Christian life (and receive the forgiveness of sins) through faith. . . We abandon all hope for saving ourselves by our own abilities, and instead, we put complete trust in Jesus Christ for our eternal safety.”",
-      "suggested_fix": "Translate the quotation as: “Imani ni mojawapo ya mambo ya msingi katika kuwa na uhusiano ulio sawa na Mungu. Tunaingia katika maisha ya Kikristo (na kupokea msamaha wa dhambi) kwa njia ya imani. . . Tunaacha tumaini lote la kujiokoa kwa uwezo wetu wenyewe, na badala yake, tunamtumaini Yesu Kristo kikamilifu kwa usalama wetu wa milele.”",
-      "translation_quote": "“Faith is one of the basic ingredients in getting right with God. We come into the Christian life (and receive the forgiveness of sins) through faith. . . We abandon all hope for saving ourselves by our own abilities, and instead, we put complete trust in Jesus Christ for our eternal safety.”"
-    },
-    {
-      "location": "translation.html, paragraph 2, final two sentences",
-      "severity": "major",
-      "source_quote": "The wonders of the newness of life springing from the deadness of sin cannot be fully displayed by even the best show of God’s creation. It can only be experienced within the soul.",
-      "suggested_fix": "Replace these sentences with: “Maajabu ya upya wa uzima unaochipuka kutoka katika hali ya kuwa mfu katika dhambi hayawezi kuonyeshwa kikamilifu hata na mandhari nzuri zaidi ya uumbaji wa Mungu. Upya huo wa uzima unaweza kuonjekana tu ndani ya nafsi.”",
-      "translation_quote": "Maajabu ya uenezaji wa uzima mpya unaotokana na kifo cha dhambi hayawezi kuonyeshwa kikamilifu hata kwa shule nzuri zaidi ya uumbaji wa Mungu. Inaweza kuhisiwa tu ndani ya nafsi."
-    },
-    {
-      "location": "translation.html, paragraph 3, final sentence",
-      "severity": "major",
-      "source_quote": "Millions who never experienced Christ the fountain",
-      "suggested_fix": "Replace “Mamilioni ambao hawjawahi kumwona Kristo kama chemchemi” with “Mamilioni ambao hawajawahi kumwonja Kristo aliye chemchemi”.",
-      "translation_quote": "Mamilioni ambao hawjawahi kumwona Kristo kama chemchemi"
-    },
-    {
-      "location": "translation.title and translation.section",
-      "severity": "minor",
-      "source_quote": "title: From the Editor; section: From the EDITOR",
-      "suggested_fix": "Translate the title as “Kutoka kwa Mhariri” and the section as “Kutoka kwa MHARIRI”.",
-      "translation_quote": "title: From the Editor; section: From the EDITOR"
-    },
-    {
-      "location": "translation.html, paragraph 2, attribution introducing Psalm 98",
-      "severity": "minor",
-      "source_quote": "when the Psalmist wrote",
-      "suggested_fix": "Replace “pale Msifu aliandika” with “mtunga-zaburi alipoandika”.",
-      "translation_quote": "pale Msifu aliandika"
-    },
-    {
-      "location": "translation.html, image alt attribute",
-      "severity": "minor",
-      "source_quote": "White blossoms beside a small bird nesting in a bowl",
-      "suggested_fix": "Use alt=\"Maua meupe kando ya ndege mdogo aliye kwenye kiota ndani ya bakuli\".",
-      "translation_quote": "Umeupe wa maua kando ya ndege mdogo anayejenga kiota ndani ya bakuli"
-    },
-    {
-      "location": "translation.html, paragraph 3, description of drought",
-      "severity": "minor",
-      "source_quote": "The dry earth begs for rain ... The vast dryness loudly proclaims a reminder",
-      "suggested_fix": "Replace “Ardhi kavu inaalika mvua” with “Ardhi kavu inaomba mvua kwa uhitaji mkubwa” and “Ukame mkubwa unaangaza kwa sauti ukikumbusha” with “Ukame ulioenea unatangaza kwa sauti kubwa ukitukumbusha”.",
-      "translation_quote": "Ardhi kavu inaalika mvua ... Ukame mkubwa unaangaza kwa sauti ukikumbusha"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:20+00:00",
   "id": "02b1003f39eb031603ffac9713b7b7d0",
   "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
   "language": "swa",
@@ -211,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 48,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -230,7 +179,7 @@
     "total_reserved_usd": 0.696178,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "4d9dfcb569c766d66f27a0b849e928a00092f623d094123ff8457715b95737af",
   "translation_model_actual": "gpt-6.1-sol"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, παράγραφος με το παράθεμα Φιλιππησίους 2:4, εδάφιο 7",
+      "severity": "major",
+      "source_quote": "But made himself of no reputation, and took upon him the form of a servant",
+      "suggested_fix": "Αντικαταστήστε το «αλλά απαρνήθηκε τη δόξα του» με «αλλά δεν επιζήτησε τιμή για τον εαυτό του», διατηρώντας το υπόλοιπο παράθεμα και τη δομή HTML.",
+      "translation_quote": "αλλά απαρνήθηκε τη δόξα του, πήρε μορφή υπηρέτη"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

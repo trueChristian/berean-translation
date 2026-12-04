@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, paragraph beginning \"כשאני כותב זאת\"",
+      "severity": "major",
+      "source_quote": "The dry earth begs for rain as livestock scrounge for anything green to fulfill their appetite.",
+      "suggested_fix": "החליפו את „ובעלי המקנה מחפשים” ב„וחיות המשק מחפשות”.",
+      "translation_quote": "האדמה היבשה מתחננת לגשם, ובעלי המקנה מחפשים כל דבר ירוק שיוכלו להשביע בו את רעבונם."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

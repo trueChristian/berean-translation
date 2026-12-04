@@ -19,9 +19,32 @@
       "event": "automatic_requested",
       "previous_task": "3f2a226b402e44bd6777959fc09b0600",
       "task": "2dd1c48caeebbdb42073887eca48b9ca"
+    },
+    {
+      "at": "2026-12-04T12:16:26+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "2dd1c48caeebbdb42073887eca48b9ca"
     }
   ],
   "language": "ben",
   "latest_task": "2dd1c48caeebbdb42073887eca48b9ca",
-  "published": null
+  "published": {
+    "html_path": "content/ben/articles/b5ea052a-167f-45c4-bf40-cd463c4546b6.html",
+    "html_sha256": "c0dc98334552b339826a6eb3ea533cb39027924deb389a7c6f3219b4341912d5",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
+    "metadata_path": "content/ben/articles/b5ea052a-167f-45c4-bf40-cd463c4546b6.json",
+    "metadata_sha256": "0d000ac33fdcd4d6c60ab462a5412e3cddcf25b57ccbbf9d83fb6d1db2df7a99",
+    "model": "gpt-6.1-sol",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"bn\" dir=\"ltr\" role=\"note\">\n  <p>এই নিবন্ধটি OpenAI (মডেল: gpt-6.1-sol) ব্যবহার করে কৃত্রিম বুদ্ধিমত্তার মাধ্যমে অনূদিত হয়েছে এবং এখনও কোনো মানুষের দ্বারা পর্যালোচিত হয়নি। মূল ইংরেজি পাঠই প্রামাণ্য সংস্করণ। অর্থ নিয়ে কোনো সংশয় থাকলে অনুগ্রহ করে মূল ইংরেজি পাঠ দেখুন। <a href=\"/en/articles/b5ea052a-167f-45c4-bf40-cd463c4546b6/\" data-source-article-id=\"b5ea052a-167f-45c4-bf40-cd463c4546b6\" hreflang=\"en\">মূল ইংরেজি পাঠ</a></p>\n</aside>",
+    "published_at": "2026-12-04T12:16:26+00:00",
+    "quality_score": 98,
+    "review_model": "gpt-6.1-sol",
+    "source_revision": "5c62ffa52b9fc80a270c9632a314e4be2373e292",
+    "source_snapshot": "state/sources/cb70a64f61d5d6ea793a28714a8210160bd2f71712162f15c2619f188dcf0e3f.json",
+    "task": "2dd1c48caeebbdb42073887eca48b9ca",
+    "translation_key": "43083ba7fbaa256f5105f34da9e51d125c38a107a8d91b3864609877708b8ea8"
+  }
 }

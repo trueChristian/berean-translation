@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
   "events": [
@@ -48,25 +47,31 @@
         },
         "total_tokens": 14014
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 56,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 24,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9275,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8172,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9331
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.html, paragraph beginning “Dhamiri yetu inapochomwa”",
-      "severity": "major",
-      "source_quote": "What do we find ourselves doing when God speaks to us through our conscience? Are we broken?",
-      "suggested_fix": "Replace “Je, tunavunjika moyo?” with “Je, tunanyenyekea kwa moyo wa toba?”",
-      "translation_quote": "Tunajikuta tukifanya nini Mungu anapozungumza nasi kupitia dhamiri yetu? Je, tunavunjika moyo?"
-    },
-    {
-      "location": "translation.html, paragraphs beginning “Miaka mia moja iliyopita” and “Leo kuna wahalifu wengi”",
-      "severity": "minor",
-      "source_quote": "back then, men’s consciences still worked / men everywhere comfortably living in sin",
-      "suggested_fix": "Replace “dhamiri za wanaume” with “dhamiri za watu” and “wanaume kila mahali” with “watu kila mahali”; these statements concern people generally, not specifically males.",
-      "translation_quote": "zamani dhamiri za wanaume zilikuwa bado zikifanya kazi / wanaume kila mahali wanaishi katika dhambi kwa raha"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:23+00:00",
   "id": "17ae6b7c251e8d6cf55715e95e45ff40",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "swa",
@@ -155,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -174,7 +179,7 @@
     "total_reserved_usd": 0.760939,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1f3959d5b4e13c2f2c935c9f23f49c284096ffb39a87c8d734a8f8b95145438c",
   "translation_model_actual": "gpt-6.1-sol"

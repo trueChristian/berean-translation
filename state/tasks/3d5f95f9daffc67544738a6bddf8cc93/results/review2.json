@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "94e99120-1b2b-4670-b88c-28bffbe2e3dc",
+    "response_id": "chatcmpl-ErMF8GG6km5p6a9ZrHUC4sppVXYFO",
+    "usage": {
+      "completion_tokens": 181,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 87,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10644,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9541,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10825
+    }
+  },
+  "received_at": "2026-12-04T12:16:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html — section.references, aria-label",
+        "severity": "minor",
+        "source_quote": "aria-label=\"Reference\"",
+        "suggested_fix": "Αλλάξτε μόνο την τιμή του γνωρίσματος σε aria-label=\"Παραπομπή\".",
+        "translation_quote": "aria-label=\"Reference\""
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

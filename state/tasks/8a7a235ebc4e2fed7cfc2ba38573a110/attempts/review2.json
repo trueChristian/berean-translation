@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:16:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html — paragraph under “…ילדיכן”\",\"severity\":\"minor\",\"source_quote\":\"difficulty we have created for their conversion\",\"suggested_fix\":\"הקשיים שיצרנו לקבלתם את האמונה\",\"translation_quote\":\"הקשיים שיצרנו לשיבתם אל האמונה\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 376,
+    "content_evidence_truncated": false,
+    "content_sha256": "4733b1a558df233d7b5aee853df78a222eb33a2f3a211822580840a44225e09b",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 186,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 90,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9857,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8754,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10043
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}

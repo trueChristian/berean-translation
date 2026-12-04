@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
   "events": [
@@ -48,18 +47,39 @@
         },
         "total_tokens": 15107
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 170,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 42,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10504,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9401,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10674
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "translation.html: tutti gli elementi p e h2 dell’articolo; section.references[aria-label]",
-      "severity": "critical",
-      "source_quote": "“So, what brings you in today?” I asked Ben, a 40-year-old man who was sitting across from me. […] Get Wisdom! […] Proverbs 4:5-9 says, “Get wisdom, get understanding […]” […] True Wisdom […] Only then, can we humbly listen and learn and receive healing. […] aria-label=\"References\"",
-      "suggested_fix": "Tradurre integralmente in italiano tutti i paragrafi e i sette titoli h2, comprese le battute di dialogo e le citazioni bibliche, mantenendo invariati struttura HTML, attributi tecnici, immagini e richiami numerici alle note. Per esempio, rendere l’apertura come <p class=\"lead\"><span class=\"drop-cap\">«A</span>llora, che cosa la porta qui oggi?» chiesi a Ben, un uomo di quarant’anni seduto di fronte a me.</p>, «Get Wisdom!» come «Acquista sapienza!» e «True Wisdom» come «La vera sapienza». Usare i nomi biblici italiani Proverbi, 1 Re, Salmi e Giacomo, conservando esattamente capitoli e versetti. Tradurre anche aria-label=\"References\" in aria-label=\"Riferimenti\". Conservare i titoli bibliografici delle opere citate e le descrizioni italiane delle immagini già presenti.",
-      "translation_quote": "“So, what brings you in today?” I asked Ben, a 40-year-old man who was sitting across from me. […] Get Wisdom! […] Proverbs 4:5-9 says, “Get wisdom, get understanding […]” […] True Wisdom […] Only then, can we humbly listen and learn and receive healing. […] aria-label=\"References\""
+      "location": "html, paragrafo sull’estratto di asclepiade",
+      "severity": "minor",
+      "source_quote": "felt much better from similar symptoms to yours",
+      "suggested_fix": "Sostituire «si sia sentito molto meglio da sintomi simili ai vostri» con «abbia avvertito un notevole sollievo da sintomi simili ai vostri».",
+      "translation_quote": "si sia sentito molto meglio da sintomi simili ai vostri"
     }
   ],
+  "finished_at": "2026-12-04T12:16:51+00:00",
   "id": "ff7ab3defa79db262af34d3731d46601",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "ita",
@@ -148,7 +168,7 @@
     }
   },
   "protected": false,
-  "quality_score": 5,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -167,7 +187,7 @@
     "total_reserved_usd": 0.78509,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "e438e2a5dbbb36ddf11340e0d96ac331f86b42c4c964f5787972c99d3487ba67",
   "translation_model_actual": "gpt-6.1-sol"

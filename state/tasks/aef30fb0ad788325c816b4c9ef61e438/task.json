@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
   "events": [
@@ -48,39 +47,31 @@
         },
         "total_tokens": 16611
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 150,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 118,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10568,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9465,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10718
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html: لوقا 8:3 کے اقتباس والا پیراگراف",
-      "severity": "major",
-      "source_quote": "Joanna the wife of Chuza Herod’s steward",
-      "suggested_fix": "متعلقہ عبارت کو یوں درست کریں: «ہیرودیس کے مختار خوزہ کی بیوی یوآنا»۔ اقتباس کے باقی متن اور <em> ٹیگ کو برقرار رکھیں۔",
-      "translation_quote": "خوزہ کی بیوی یوآنا، جو ہیرودیس کی مختار تھی"
-    },
-    {
-      "location": "html: «…قوم کے گناہ کے لیے» کے تحت آخری پیراگراف",
-      "severity": "major",
-      "source_quote": "confessing our sin and the sin of our people Israel",
-      "suggested_fix": "«اپنے اور اپنی قوم کے گناہ کا اقرار کرنے» کو «اپنے گناہ اور اپنی قوم اسرائیل کے گناہ کا اقرار کرنے» سے بدلیں۔",
-      "translation_quote": "اپنے اور اپنی قوم کے گناہ کا اقرار کرنے"
-    },
-    {
-      "location": "html: لوقا کی بیان کردہ عورتوں کی فہرست",
-      "severity": "minor",
-      "source_quote": "the Lord’s anointing by the woman who was a sinner",
-      "suggested_fix": "«اُس عورت کے ہاتھوں خداوند کی مسحیّت جو گنہگار تھی» کو «اُس گنہگار عورت کے ہاتھوں خداوند کو مسح کیے جانے» سے بدلیں؛ یہاں مراد مسح کرنے کا واقعہ ہے، مسیح ہونے کی حیثیت نہیں۔",
-      "translation_quote": "اُس عورت کے ہاتھوں خداوند کی مسحیّت جو گنہگار تھی"
-    },
-    {
-      "location": "html: «…اپنے لیے» کی سرخی سے پہلے موٹے حروف والا پیراگراف",
-      "severity": "minor",
-      "source_quote": "Weep not for me, but weep for...",
-      "suggested_fix": "«بلکہ اُن کے لیے روؤ...» کو «بلکہ روؤ...» سے بدلیں تاکہ آگے آنے والی «اپنے لیے» سمیت تمام سرخیوں سے جملہ درست طور پر جڑ سکے۔ <strong> ٹیگ برقرار رکھیں۔",
-      "translation_quote": "میرے لیے مت روؤ، بلکہ اُن کے لیے روؤ..."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:42+00:00",
   "id": "aef30fb0ad788325c816b4c9ef61e438",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "urd",
@@ -169,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -188,7 +179,7 @@
     "total_reserved_usd": 0.792813,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "7fa09a16a8af66ad09eb74b6c474f6619dc6b91cded4fa3d09504dc621de72bb",
   "translation_model_actual": "gpt-6.1-sol"

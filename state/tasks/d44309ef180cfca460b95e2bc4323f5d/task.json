@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:48+00:00",
   "events": [
@@ -48,25 +47,31 @@
         },
         "total_tokens": 8316
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 62,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 30,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5610,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4507,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5672
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.html, bibelcitatet i stycket före rubriken ”Det ständiga hotet från tvivel och rädsla”",
-      "severity": "major",
-      "source_quote": "And as a vesture shalt thou fold them up, and they shall be changed: but thou art the same, and thy years shall not fail",
-      "suggested_fix": "Återge citatet på nutida svenska och bevara bilden av att vika ihop: <em>Och du, Herre, lade i begynnelsen jordens grund, och himlarna är dina händers verk. De ska förgås, men du består, och de ska alla åldras som ett plagg. Som en klädnad ska du vika ihop dem, och de ska förändras. Men du är densamme, och dina år ska aldrig ta slut. – Hebreerbrevet 1:10–12.</em>",
-      "translation_quote": "Och såsom en klädnad skall du förvandla dem, och de varda förvandlade; men du blifver densamme, och din år hafva ingen ända."
-    },
-    {
-      "location": "translation.html, stycket som börjar ”Gud ger oss aldrig nåd”",
-      "severity": "minor",
-      "source_quote": "God never gives us grace for any of our worries",
-      "suggested_fix": "Ändra ”någon av våra bekymmer” till ”något av våra bekymmer”.",
-      "translation_quote": "Gud ger oss aldrig nåd för någon av våra bekymmer"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:46+00:00",
   "id": "d44309ef180cfca460b95e2bc4323f5d",
   "issue_id": "749fd67f-e1cb-556f-b9a4-ab27a8dd2b36",
   "language": "swe",
@@ -155,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -174,7 +179,7 @@
     "total_reserved_usd": 0.720328,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "00226b6ad0dbffb95f49d8e5a79252bf97df9b92ec335b9934f6f045a6712540",
   "translation_model_actual": "gpt-6.1-sol"

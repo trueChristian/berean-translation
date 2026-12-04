@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
   "events": [
@@ -48,32 +47,31 @@
         },
         "total_tokens": 2576
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 66,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 34,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1809,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 706,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 1875
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.html, ubeti wa pili, mstari wa pili",
-      "severity": "major",
-      "source_quote": "Straight or crooked, one of twain;",
-      "suggested_fix": "Badilisha mstari kuwa: “Iwe nyoofu au iliyopotoka, moja kati ya mbili;” huku ukihifadhi <br>.",
-      "translation_quote": "Iwe nyororo au yenye kupinda, moja kati ya mbili;"
-    },
-    {
-      "location": "translation.html, ubeti wa tatu, mstari wa pili",
-      "severity": "major",
-      "source_quote": "Lean upon your Savior’s breast;",
-      "suggested_fix": "Badilisha “Egeukeni juu ya kifua cha Mwokozi wenu;” kuwa “Egemeeni kifua cha Mwokozi wenu;”. Hii inahifadhi maana ya kumtegemea Mwokozi badala ya kugeuka.",
-      "translation_quote": "Egeukeni juu ya kifua cha Mwokozi wenu;"
-    },
-    {
-      "location": "translation.html, ubeti wa tatu, mistari ya kwanza, tatu na nne",
-      "severity": "minor",
-      "source_quote": "O dear souls! upon life’s pathway, / There no foe can e’er molest you, / ‘Til you reach eternal rest.",
-      "suggested_fix": "Sawazisha wingi na “Mwokozi wenu”: badilisha “Ewe roho mpenzi!” kuwa “Enyi roho wapendwa!”, “atakayekuudhi” kuwa “atakayewaudhi”, na “ufikie” kuwa “mfikie”. Hifadhi muundo na vitenganishi vya mistari.",
-      "translation_quote": "Ewe roho mpenzi! kwenye njia ya maisha, / Hakuna adui atakayekuudhi huko, / Hadi ufikie mapumziko ya milele."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:36+00:00",
   "id": "7dae8e67ca03f0cf6a7000b0f97b6731",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "swa",
@@ -162,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 90,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -181,7 +179,7 @@
     "total_reserved_usd": 0.673959,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "a0e94b1f79a0eed4b2b4fa527a207a63d01981d07be68e5cda06b45933da47fd",
   "translation_model_actual": "gpt-6.1-sol"

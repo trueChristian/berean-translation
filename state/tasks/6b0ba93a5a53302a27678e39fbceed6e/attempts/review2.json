@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:16:33+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, avsnittet som begynner «Gud gir oss aldri nåde»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"each circumstance that God decides is our lot in life\",\n      \"suggested_fix\": \"Endre «vår lodd i livet» til «vårt lodd i livet».\",\n      \"translation_quote\": \"hver situasjon som Gud bestemmer skal bli vår lodd i livet\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 99\n}",
+    "content_bytes": 464,
+    "content_evidence_truncated": false,
+    "content_sha256": "679ecceb5a49920b9c03092c03b0d28523cebcb9615e344786c4777d99fef0b4",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 223,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 79,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5613,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4510,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5836
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}

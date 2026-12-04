@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:51+00:00",
   "events": [
@@ -48,158 +47,31 @@
         },
         "total_tokens": 9867
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 50,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 18,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5571,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4468,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5621
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.html, paragraph 2",
-      "severity": "major",
-      "source_quote": "as a volunteer or as a missionary",
-      "suggested_fix": "Badilisha “kama mchungaji” kuwa “kama mmisionari”.",
-      "translation_quote": "kama mtoaji wa huduma bila malipo au kama mchungaji"
-    },
-    {
-      "location": "translation.html, paragraph beginning “Katika Luka 19”",
-      "severity": "major",
-      "source_quote": "the nobleman giving his servants talents ... A certain nobleman ... delivered them ten pounds",
-      "suggested_fix": "Tumia “mtu fulani wa ukoo wa kifalme” badala ya “mfalme fulani” katika utangulizi na nukuu; badilisha “akawapa kila mmoja mkate wa fedha kumi” kuwa “akawakabidhi pauni kumi”.",
-      "translation_quote": "mfano wa mfalme fulani ... Mfalme fulani ... akawapa kila mmoja mkate wa fedha kumi"
-    },
-    {
-      "location": "translation.html, paragraph beginning “Rudini kwenye swali langu”",
-      "severity": "major",
-      "source_quote": "materialistic things such as hunting, sports, vehicles",
-      "suggested_fix": "Badilisha “mambo ya kimaadili” kuwa “mambo ya kimwili na mali”.",
-      "translation_quote": "mambo ya kimaadili kama uwindaji, michezo, magari"
-    },
-    {
-      "location": "translation.html, paragraph beginning “Ni rahisi kuwa na mtazamo”",
-      "severity": "major",
-      "source_quote": "resources that we need to “occupy till the Lord returns”",
-      "suggested_fix": "Badilisha kuwa “rasilimali ambazo tunahitaji kuzitumia kufanya kazi ‘mpaka Bwana arudi’”.",
-      "translation_quote": "rasilimali ambazo tunahitaji “kuzihudumia mpaka Bwana arudi”"
-    },
-    {
-      "location": "translation.html, coworker account",
-      "severity": "major",
-      "source_quote": "could have listened and shared with him",
-      "suggested_fix": "Badilisha “kumkumbatia na kushiriki naye” kuwa “kumsikiliza na kuzungumza naye”.",
-      "translation_quote": "aliyeweza kumkumbatia na kushiriki naye"
-    },
-    {
-      "location": "translation.html, Matthew 5:13 quotation",
-      "severity": "major",
-      "source_quote": "if the salt have lost his savour, wherewith shall it be salted? ... to be trodden under foot of men",
-      "suggested_fix": "Badilisha sehemu hizo kuwa “ikiwa chumvi imepoteza ladha yake, itatiwa chumvi kwa kitu gani? ... kukanyagwa na watu”. Hifadhi sehemu iliyobaki ya nukuu na rejeo lake.",
-      "translation_quote": "ikiwa chumvi imepoteza utenu, ivitakavyopendwa kutumika tena? ... kutikaliwa na watu"
-    },
-    {
-      "location": "translation.html, paragraph beginning “Jambo lingine”",
-      "severity": "major",
-      "source_quote": "Confess it. Repent of it.",
-      "suggested_fix": "Badilisha “Iikiri. Rudi kwenye njia yake.” kuwa “Ikiri. Itubie.”",
-      "translation_quote": "Iikiri. Rudi kwenye njia yake."
-    },
-    {
-      "location": "translation.html, Hebrews 12:1-2 quotation",
-      "severity": "major",
-      "source_quote": "we also are compassed about with so great a cloud of witnesses, let us lay aside every weight, and the sin which doth so easily beset us, and let us run with patience",
-      "suggested_fix": "Badilisha sehemu hii kuwa “sisi pia tumezungukwa na wingu kubwa namna hii la mashahidi, na tuweke kando kila mzigo na dhambi inayotuzinga kwa urahisi, na tukimbie kwa uvumilivu”.",
-      "translation_quote": "tukiwa kuhusu na wafuasi wengi wanaotuukunga kwa ushahidi, tufute uzito wote, na dhambi inayotukazia kwa urahisi, tukae kukimbia kwa uvumilivu"
-    },
-    {
-      "location": "translation.html, Hebrews 12:1-2 quotation",
-      "severity": "major",
-      "source_quote": "despising the shame",
-      "suggested_fix": "Badilisha “akatukanwa kwa aibu” kuwa “akiidharau aibu”.",
-      "translation_quote": "akatukanwa kwa aibu"
-    },
-    {
-      "location": "translation.html, Romans 15:13 quotation",
-      "severity": "major",
-      "source_quote": "that ye may abound in hope",
-      "suggested_fix": "Badilisha “mpasame katika tumaini” kuwa “mpate kuwa na tumaini tele”.",
-      "translation_quote": "mpasame katika tumaini"
-    },
-    {
-      "location": "translation.section",
-      "severity": "major",
-      "source_quote": "INSPIRATIONS FOR YOUTH",
-      "suggested_fix": "Badilisha kuwa “HAMASA KWA VIJANA”.",
-      "translation_quote": "VICHANGIAJI KWA WATU WENYE UMRI MDOGO"
-    },
-    {
-      "location": "translation.title; translation.subtitle",
-      "severity": "minor",
-      "source_quote": "The Hope of Your Calling; LIVING AS YOUTH WITH AN ETERNAL PERSPECTIVE",
-      "suggested_fix": "Sahihisha kichwa kuwa “Tumaini la Wito Wako” na kichwa kidogo kuwa “KUISHI KAMA VIJANA WENYE MTAZAMO WA MILELE”.",
-      "translation_quote": "Tumaini la Uitwa Wako; KUWAA KAMA VIJANA WENYE MTAZAMO WA MILELE"
-    },
-    {
-      "location": "translation.html, opening Scripture quotation",
-      "severity": "minor",
-      "source_quote": "may give unto you the spirit of wisdom and revelation ... The eyes of your understanding being enlightened",
-      "suggested_fix": "Tumia “awape roho ya hekima na ufunuo ... macho ya ufahamu wenu yakiangaziwa” badala ya “akawajaze ninyi roho ya hekima na ufunuo ... macho ya kuelewa kwenu yawe yaliwashwa”.",
-      "translation_quote": "akawajaze ninyi roho ya hekima na ufunuo ... macho ya kuelewa kwenu yawe yaliwashwa"
-    },
-    {
-      "location": "translation.html, paragraph 2",
-      "severity": "minor",
-      "source_quote": "fellowship with likeminded believers ... spend most of our day",
-      "suggested_fix": "Tumia “kushirikiana na waamini wenye mtazamo kama wetu” na “kutumia sehemu kubwa ya siku yetu”.",
-      "translation_quote": "kupatana na waamini wapenzi wa imani ... kutumia siku zetu nyingi"
-    },
-    {
-      "location": "translation.html, paragraph beginning “Nia ni nini?”",
-      "severity": "minor",
-      "source_quote": "What is purpose? Do you have purpose? ... sacrifices many hours of his time ... the things you are pursuing",
-      "suggested_fix": "Tumia “Kusudi ni nini? Je, una kusudi?”, “hujitolea saa nyingi za wakati wake”, na “mambo gani unayoyafuata”.",
-      "translation_quote": "Nia ni nini? Je, una nia? ... hunyima masaa mengi ya wakati wake ... mambo gani unazoyafuata"
-    },
-    {
-      "location": "translation.html, paragraphs beginning “Mfano huu” and “Ni rahisi”",
-      "severity": "minor",
-      "source_quote": "we have all been given “talents” ... each been given resources",
-      "suggested_fix": "Tumia “sote tumepewa ‘talanta’” na “kila mmoja wetu amepewa rasilimali”.",
-      "translation_quote": "wote tumetengwa \"talanta\" ... kila mmoja wetu ametengwa rasilimali"
-    },
-    {
-      "location": "translation.html, personal-responsibility paragraph",
-      "severity": "minor",
-      "source_quote": "because I am not looking for them",
-      "suggested_fix": "Badilisha “kwa sababu sitawatafuta” kuwa “kwa sababu sizitafuti”.",
-      "translation_quote": "kwa sababu sitawatafuta"
-    },
-    {
-      "location": "translation.html, coworker account",
-      "severity": "minor",
-      "source_quote": "Looking back, I realized ... serious personal and relational challenges",
-      "suggested_fix": "Tumia “Nilipotafakari yaliyotokea, nilitambua” na “changamoto kubwa za kibinafsi na za mahusiano”.",
-      "translation_quote": "Akikumbuka nyuma, nilitambua ... changamoto za kibinafsi na za mahusiano"
-    },
-    {
-      "location": "translation.html, paragraph beginning “Anza”",
-      "severity": "minor",
-      "source_quote": "serve others ... people you meet",
-      "suggested_fix": "Sahihisha kuwa “kuwatumikia wengine” na “watu unaokutana nao”.",
-      "translation_quote": "kumtumikia wengine ... watu unayokutana nao"
-    },
-    {
-      "location": "translation.html, paragraph beginning “Jambo lingine”",
-      "severity": "minor",
-      "source_quote": "God has given you a gift",
-      "suggested_fix": "Badilisha “Mungu ametupa kipaji unachokificha” kuwa “Mungu amekupa kipaji unachokificha”.",
-      "translation_quote": "Mungu ametupa kipaji unachokificha"
-    },
-    {
-      "location": "translation.html, final paragraph",
-      "severity": "minor",
-      "source_quote": "I asked what you are pursuing ... Ask God for His Spirit to guide you ... Go light your world!",
-      "suggested_fix": "Tumia “niliuliza unafuatilia nini”, “Mwombe Mungu akuongoze kwa Roho Wake”, na “Nenda ukaangazie ulimwengu wako!”.",
-      "translation_quote": "niliuliza unamfuatilia nini ... Muombe Mungu Roho Yake akuongoze ... Nenda uwaweke mwanga wako duniani!"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:30+00:00",
   "id": "56b27c0ae761b763742a248a822f6b6c",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "swa",
@@ -288,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 65,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -307,7 +179,7 @@
     "total_reserved_usd": 0.719678,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "e60beaba9e12466f123cfd1ae7a96811ce97cb1cb87bf5ed6c8de7f6afdd6660",
   "translation_model_actual": "gpt-6.1-sol"

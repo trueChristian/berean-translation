@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "c81165b8-64eb-4936-905e-6218c551683c",
+    "response_id": "chatcmpl-ErMFJtoHoXklVyDNAbtaYsRsRIij8",
+    "usage": {
+      "completion_tokens": 223,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 79,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5613,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4510,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5836
+    }
+  },
+  "received_at": "2026-12-04T12:16:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, avsnittet som begynner «Gud gir oss aldri nåde»",
+        "severity": "minor",
+        "source_quote": "each circumstance that God decides is our lot in life",
+        "suggested_fix": "Endre «vår lodd i livet» til «vårt lodd i livet».",
+        "translation_quote": "hver situasjon som Gud bestemmer skal bli vår lodd i livet"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

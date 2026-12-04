@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:16:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, ενότητα «Ένδυση», πρώτη παράγραφος, τελευταία πρόταση\",\"severity\":\"minor\",\"source_quote\":\"Dear ones, the world is laughing at us.\",\"suggested_fix\":\"Αγαπητοί, ο κόσμος μάς περιγελά.\",\"translation_quote\":\"Αγαπητοί, ο κόσμος γελάει μαζί μας.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 436,
+    "content_evidence_truncated": false,
+    "content_sha256": "9f3f5a44bdc947acea0cb2d3cc791b049195c1eefb2346383b64185023b3014b",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 180,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 70,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9534,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8431,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9714
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}

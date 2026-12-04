@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
   "events": [
@@ -48,32 +47,39 @@
         },
         "total_tokens": 8105
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 214,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 82,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5288,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4185,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5502
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "translation.html, अनुच्छेद 6, अंतिम वाक्य",
-      "severity": "major",
-      "source_quote": "Without revoke and aside from choice, upon the conscience of the hearer is laid either damnation or assurance.",
-      "suggested_fix": "अंतिम वाक्य को करें: “सुननेवाले के चुनाव से स्वतंत्र, उसके विवेक पर अपरिवर्तनीय रूप से या तो दण्ड या आश्वासन रख दिया जाता है।”",
-      "translation_quote": "न तो इसे वापस लिया जा सकता है, न ही चुनाव से बचा जा सकता है: सुननेवाले के विवेक पर या तो दण्ड की निश्चितता या आश्वासन रख दिया जाता है।"
-    },
-    {
-      "location": "translation.html, अनुच्छेद 8, अंतिम वाक्य",
-      "severity": "major",
-      "source_quote": "passionate urgency must fill the preacher’s heart to convince, to convict, and to pierce the darkness of today.",
-      "suggested_fix": "वाक्य का अंतिम भाग करें: “लेकिन लोगों को कायल करने, उन्हें पाप का बोध कराने और आज के अन्धकार को भेदने के लिए प्रचारक का हृदय जोशभरी तत्परता से भरा होना चाहिए।”",
-      "translation_quote": "लेकिन आज के अन्धकार को समझाने, दोषी ठहराने और भेदने के लिए प्रचारक के हृदय में जोशभरी तत्परता होनी चाहिए।"
-    },
-    {
-      "location": "translation.section",
+      "location": "translation.html, paragraph 9, final sentence",
       "severity": "minor",
-      "source_quote": "THE NEW TESTAMENT CHURCH",
-      "suggested_fix": "नए नियम की कलीसिया",
-      "translation_quote": "नया नियम की कलीसिया"
+      "source_quote": "It entrenches complacent legalism into the core of the heart of man.",
+      "suggested_fix": "यह आत्मसन्तुष्ट विधिवाद की जड़ें मनुष्य के हृदय की गहराई में जमा देता है।",
+      "translation_quote": "यह आत्मसन्तुष्ट विधिवाद को मनुष्य के हृदय की गहराई में जड़ जमा देता है।"
     }
   ],
+  "finished_at": "2026-12-04T12:16:26+00:00",
   "id": "35a6330ccabce34716211fe05e293a3a",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "hin",
@@ -162,7 +168,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -181,7 +187,7 @@
     "total_reserved_usd": 0.738017,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "37891a503d515e8f9e6fe8e156ec96931b94e5563cb567ed68cf31a5066708d7",
   "translation_model_actual": "gpt-6.1-sol"

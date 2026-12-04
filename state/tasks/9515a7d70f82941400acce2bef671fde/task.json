@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
   "events": [
@@ -48,67 +47,31 @@
         },
         "total_tokens": 9861
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 64,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 32,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6388,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5285,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6452
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, Absatz unter „Zeit damit verbringen, die Schönheit der Natur zu genießen“",
-      "severity": "major",
-      "source_quote": "It’s cold (45 degrees or colder in the morning).",
-      "suggested_fix": "Es ist kalt (am Morgen 45 Grad Fahrenheit, also etwa 7 Grad Celsius, oder kälter).",
-      "translation_quote": "Es ist kalt (am Morgen 45 Grad oder kälter)."
-    },
-    {
-      "location": "html, Absatz beginnend mit „Das Leben hier in der Stadt“",
-      "severity": "major",
-      "source_quote": "Even though we hadn’t lived in the village for over four years",
-      "suggested_fix": "Obwohl wir seit über vier Jahren nicht mehr im Dorf gelebt hatten",
-      "translation_quote": "Obwohl wir nicht mehr über vier Jahre im Dorf gelebt hatten"
-    },
-    {
-      "location": "html, p.source-note, beide span-Elemente",
-      "severity": "major",
-      "source_quote": "<span>The Heartbeat of the Remnant</span> ... <span>Earthen Vessels</span>",
-      "suggested_fix": "Die Publikationstitel als bibliografische Identifikatoren beibehalten: <span>The Heartbeat of the Remnant</span> und <span>Earthen Vessels</span>.",
-      "translation_quote": "<span>Der Herzschlag des Überrests</span> ... <span>Irdene Gefäße</span>"
-    },
-    {
-      "location": "html, vierter Absatz",
-      "severity": "minor",
-      "source_quote": "Being a mother and homemaker",
-      "suggested_fix": "Mutter und Hausfrau zu sein",
-      "translation_quote": "Mutter und Haushälterin zu sein"
-    },
-    {
-      "location": "html, Absatz unter „Ein halbwegs sauberes, angenehmes Haus erhalten“",
-      "severity": "minor",
-      "source_quote": "the dirty, the dingy, and the ugly",
-      "suggested_fix": "das Schmutzige, Schäbige und Hässliche",
-      "translation_quote": "das Schmutzige, Verblühte und Hässliche"
-    },
-    {
-      "location": "html, Absatz unter „Heiter sprechen“",
-      "severity": "minor",
-      "source_quote": "Speak cheerfully—to the laundry lady, the house helper, or the neighbor. ... the produce vendor ... her voice",
-      "suggested_fix": "Den Anfang zu „Sprich heiter — zur Wäscherin, zur Haushaltshilfe oder zur Nachbarin.“ ändern; später „der Gemüseverkäufer“ durch „die Gemüseverkäuferin“ ersetzen, passend zu „ihre Stimme“.",
-      "translation_quote": "Spreche heiter — zur Wäscherein, zur Haushaltshilfe oder zur Nachbarin. ... der Gemüseverkäufer ... ihre Stimme"
-    },
-    {
-      "location": "html, erster Absatz unter „Dankbarkeit üben“",
-      "severity": "minor",
-      "source_quote": "like looking out my kitchen window and seeing him sitting on a mat with the girls, just enjoying them",
-      "suggested_fix": "etwa wenn ich aus meinem Küchenfenster schaue und ihn mit den Mädchen auf einer Matte sitzen sehe, wie er einfach die Zeit mit ihnen genießt",
-      "translation_quote": "etwa ihn auf einer Matte mit den Mädchen sitzen zu sehen, wie er sie einfach genießt"
-    },
-    {
-      "location": "section",
-      "severity": "minor",
-      "source_quote": "SISTER TO SISTER",
-      "suggested_fix": "VON SCHWESTER ZU SCHWESTER",
-      "translation_quote": "SISTER TO SISTER"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:39+00:00",
   "id": "9515a7d70f82941400acce2bef671fde",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "deu",
@@ -197,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 90,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -216,7 +179,7 @@
     "total_reserved_usd": 0.735821,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "810e77f1e38c86de9278d0fba622dcb0789774ee530b139604475db68ad15426",
   "translation_model_actual": "gpt-6.1-sol"

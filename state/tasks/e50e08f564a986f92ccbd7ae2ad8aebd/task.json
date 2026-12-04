@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
   "events": [
@@ -48,60 +47,31 @@
         },
         "total_tokens": 6207
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 98,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 66,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3783,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2680,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3881
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, अनुच्छेद 1",
-      "severity": "major",
-      "source_quote": "I would sit with the condemned men",
-      "suggested_fix": "“मैं निंदा किए गए पुरुषों के साथ बैठता” को “मैं सज़ा पाए हुए कैदियों के साथ बैठता” से बदलें।",
-      "translation_quote": "मैं निंदा किए गए पुरुषों के साथ बैठता"
-    },
-    {
-      "location": "html, अनुच्छेद 2, पहला वाक्य",
-      "severity": "major",
-      "source_quote": "people who do not confess to be born again",
-      "suggested_fix": "“जो यह स्वीकार नहीं करते कि वे नवजात हुए हैं” के स्थान पर “जो अपने नया जन्म पाने का दावा नहीं करते” लिखें। यहाँ शारीरिक नवजात अवस्था नहीं, आत्मिक नए जन्म की बात है।",
-      "translation_quote": "जो यह स्वीकार नहीं करते कि वे नवजात हुए हैं"
-    },
-    {
-      "location": "html, अनुच्छेद 2, यूहन्ना 10:1-2 का परिचय",
-      "severity": "major",
-      "source_quote": "Jesus' words in John 10:1-2 about entering the sheepfold",
-      "suggested_fix": "“यीशु के शाबक-ख़ाने में प्रवेश के शब्दों” को “भेड़शाला में प्रवेश के विषय में यीशु के शब्दों” से बदलें।",
-      "translation_quote": "यीशु के शाबक-ख़ाने में प्रवेश के शब्दों"
-    },
-    {
-      "location": "html, अनुच्छेद 4, यूहन्ना 6:27 का उद्धरण",
-      "severity": "major",
-      "source_quote": "Labour not for the meat which perisheth, but for that meat which endureth unto everlasting life, which the Son of man shall give unto you: for him hath God the Father sealed",
-      "suggested_fix": "उद्धरण को इस प्रकार सुधारें: “नाश हो जाने वाले भोजन के लिए परिश्रम मत करो, बल्कि उस भोजन के लिए जो अनन्त जीवन तक बना रहता है, जिसे मनुष्य का पुत्र तुम्हें देगा; क्योंकि पिता परमेश्वर ने उसी पर अपनी मुहर लगाई है”। इससे भोजन, उसके नश्वर होने और मनुष्य के पुत्र पर मुहर लगाए जाने का अर्थ स्पष्ट रहेगा।",
-      "translation_quote": "बेकार वस्तु के लिए परिश्रम मत करो, परन्तु उस वस्तु के लिए परिश्रम करो जो अनन्त जीवन तक टिकी रहती है, जिसे मनुष्य का पुत्र तुम्हें देगा: क्योंकि जिसे पिता परमेश्वर ने चिन्हित किया है और मुहर लगा दी है"
-    },
-    {
-      "location": "html, अनुच्छेद 10, 2 कुरिन्थियों 5:2 का उद्धरण",
-      "severity": "major",
-      "source_quote": "earnestly desiring to be clothed upon with our house which is from heaven",
-      "suggested_fix": "“उत्सुकतापूर्वक आकांक्षा रखते हुए कि हम स्वर्ग से प्राप्त अपने तन के वस्त्र धारण करें” को “इस उत्कट अभिलाषा के साथ कि हम अपने स्वर्गिक निवास को वस्त्र की तरह धारण कर लें” से बदलें। मूल में स्वर्ग से मिलने वाले निवास को धारण करने का रूपक है, तन के वस्त्रों का नहीं।",
-      "translation_quote": "उत्सुकतापूर्वक आकांक्षा रखते हुए कि हम स्वर्ग से प्राप्त अपने तन के वस्त्र धारण करें"
-    },
-    {
-      "location": "html, अनुच्छेद 7",
-      "severity": "minor",
-      "source_quote": "choose to obey Him; to please Him",
-      "suggested_fix": "“उसे आज्ञा मानना चुनते हैं” को “उसकी आज्ञा मानने का चुनाव करते हैं” और “उसके प्रसन्न करने के लिए” को “उसे प्रसन्न करने के लिए” करें।",
-      "translation_quote": "उसे आज्ञा मानना चुनते हैं; उसके प्रसन्न करने के लिए"
-    },
-    {
-      "location": "html, अनुच्छेद 9",
-      "severity": "minor",
-      "source_quote": "I trust you are growing up “. . . into him in all things, which is the head, even Christ” (Ephesians 4:15).",
-      "suggested_fix": "वाक्य को व्याकरणसम्मत बनाएँ: “मुझे विश्वास है कि तुम ‘...सब बातों में उसमें, जो सिर है, अर्थात् मसीह में, बढ़ते जा रहे हो’ (इफिसियों 4:15)।”",
-      "translation_quote": "मैं आशा करता हूँ कि तुम “...उस में सब बातों में बढ़कर, जो सिर है, वही मसीह है” में बढ़ रहे हो (इफिसियों 4:15)।"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:48+00:00",
   "id": "e50e08f564a986f92ccbd7ae2ad8aebd",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "hin",
@@ -190,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 82,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -209,7 +179,7 @@
     "total_reserved_usd": 0.710933,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "d21eb9a2e384c54d8451d42bc7b07528a6bfe6b701385ff6d901ec268b981022",
   "translation_model_actual": "gpt-6.1-sol"

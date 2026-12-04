@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:16:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html: h2 «Å være oppmerksomme, forberedt og våkne»\",\"severity\":\"minor\",\"source_quote\":\"Being Aware, Prepared, and Watching\",\"suggested_fix\":\"<h2>Å være oppmerksomme, forberedte og våkne</h2>\",\"translation_quote\":\"<h2>Å være oppmerksomme, forberedt og våkne</h2>\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 364,
+    "content_evidence_truncated": false,
+    "content_sha256": "93303b0923ce964d993dce0638ce6e3eacf25b9b2d70ea202ad7efa941a66d79",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 159,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 36,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7593,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6490,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7752
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "b6112212-827f-4485-b0f3-7b0d66b20f74",
+    "response_id": "chatcmpl-ErMEnMP2KCk113ZP4p1i9vjuRDDJv",
+    "usage": {
+      "completion_tokens": 250,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 101,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10173,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9070,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10423
+    }
+  },
+  "received_at": "2026-12-04T12:16:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: aya yenye maneno mazito kabla ya kichwa “…Ninyi wenyewe”",
+        "severity": "minor",
+        "source_quote": "Our dying Lord exhorts us, Weep not for me, but weep for... …Yourselves",
+        "suggested_fix": "Badili “bali walilieni...” kuwa “bali jililieni...” ili ipatane na “…Ninyi wenyewe” inayofuata.",
+        "translation_quote": "Bwana wetu anayekufa anatusihi, Msinilie mimi, bali walilieni... …Ninyi wenyewe"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

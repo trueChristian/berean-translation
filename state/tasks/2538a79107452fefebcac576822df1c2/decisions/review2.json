@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, quarto parágrafo, última frase",
+      "severity": "minor",
+      "source_quote": "will take them for granted because they are a part of the group to which he or she belongs",
+      "suggested_fix": "Substituir “porque elas fazem parte do grupo ao qual ele pertence” por “porque ele próprio faz parte desse grupo”.",
+      "translation_quote": "as aceitará como certas porque elas fazem parte do grupo ao qual ele pertence"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

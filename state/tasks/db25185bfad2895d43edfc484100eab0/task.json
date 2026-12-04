@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
   "events": [
@@ -48,137 +47,31 @@
         },
         "total_tokens": 11213
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 73,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 41,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6464,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5361,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6537
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, paragraph 1",
-      "severity": "major",
-      "source_quote": "My girlfriend of seven years didn’t understand.",
-      "suggested_fix": "Replace with: “সাত বছর ধরে যার সঙ্গে আমার প্রেমের সম্পর্ক ছিল, সেই বান্ধবীও বুঝতে পারেনি।”",
-      "translation_quote": "আমার সাত বছরের বান্ধবীও তা বুঝতে পারেনি।"
-    },
-    {
-      "location": "html, paragraph 2",
-      "severity": "major",
-      "source_quote": "I will be the first to admit that I made some mistakes in those first few years.",
-      "suggested_fix": "Replace with: “প্রথম কয়েক বছরে আমি যে কিছু ভুল করেছিলাম, তা সবার আগে আমিই স্বীকার করব।”",
-      "translation_quote": "আমি প্রথম যে ভুলগুলো করেছিলাম সেগুলো আমি স্বীকার করব।"
-    },
-    {
-      "location": "html, paragraph 3, Matthew 9 quotation",
-      "severity": "major",
-      "source_quote": "he was moved with compassion on them, because they fainted, and were scattered abroad, as sheep having no shepherd ... The harvest truly is plenteous",
-      "suggested_fix": "Replace the affected quotation with: “লোকসমাগম দেখে তাদের প্রতি তাঁর করুণা হলো, কারণ তারা ক্লান্ত ও ছিন্নভিন্ন ছিল, যেন পালকবিহীন মেষ। তখন তিনি তাঁর শিষ্যদের বললেন, ফসল প্রচুর বটে, কিন্তু শ্রমিক অল্প; তাই ফসলের প্রভুর কাছে প্রার্থনা করো, যেন তিনি তাঁর ফসল কাটার জন্য শ্রমিক পাঠান”। Retain the existing reference.",
-      "translation_quote": "ভিড়কে দেখিলেন, তাতে তাঁর প্রতি রহমত জাগিল; কারণ তারা ক্লান্ত ছিল, ও পশুর মত ছড়িয়ে পড়িবে, কোন পালক ছিল না। ... নিশ্চয়ি ফসলের নির্যাত প্রচুর"
-    },
-    {
-      "location": "html, paragraph 5, Romans 8:36 quotation",
-      "severity": "major",
-      "source_quote": "For thy sake we are killed all the day long; we are accounted as sheep for the slaughter.",
-      "suggested_fix": "Replace with: “তোমার জন্যই আমরা সারাদিন নিহত হচ্ছি; আমাদের জবাইয়ের মেষের মতো গণ্য করা হয়।”",
-      "translation_quote": "তোমার কারণেই আমরা সারাদিন হত্যা করি; আমরা কোরবানি ভোগের জন্য পশুর মত গণ্য।"
-    },
-    {
-      "location": "title; html, paragraphs 6, 9, and 12",
-      "severity": "major",
-      "source_quote": "A Quiet and Peaceable Life? / living a quiet and peaceable life / a quiet and peaceable life / a quiet and peaceable life",
-      "suggested_fix": "Replace each occurrence of “শান্ত ও সংগতজীবন”, “শান্তি ও সংগতজীবন”, and “নীরব ও সংগতজীবন” with “শান্ত ও নিরুপদ্রব জীবন”, adjusting surrounding spacing as necessary. “সংগতজীবন” does not convey “peaceable life,” the article’s central phrase.",
-      "translation_quote": "একটি শান্ত ও সংগতজীবন? / শান্ত ও সংগতজীবন / শান্তি ও সংগতজীবন / নীরব ও সংগতজীবন"
-    },
-    {
-      "location": "html, paragraph 6, introduction to Matthew 13:22",
-      "severity": "major",
-      "source_quote": "Jesus tells us in the parable of the sower",
-      "suggested_fix": "Replace with: “বীজবপনকারীর দৃষ্টান্তে যিশু আমাদের বলেন,”",
-      "translation_quote": "বীজবপনের কাহিনীর শ্লোকটি বলছে"
-    },
-    {
-      "location": "html, paragraph 7",
-      "severity": "major",
-      "source_quote": "a country where there was less oppression",
-      "suggested_fix": "Replace “oppression” with “নিপীড়ন”, retaining the rest of the sentence.",
-      "translation_quote": "এমন একটি দেশে গিয়েছিল যেখানে oppression কম ছিল"
-    },
-    {
-      "location": "html, paragraph 9, final sentence",
-      "severity": "major",
-      "source_quote": "They also chose death, rather than a quiet and peaceable life.",
-      "suggested_fix": "Replace with: “তারাও শান্ত ও নিরুপদ্রব জীবনের পরিবর্তে মৃত্যুকেই বেছে নিয়েছিলেন।”",
-      "translation_quote": "তারা শাস্তি পছন্দ করল নীরব ও সংগতজীবনের চেয়ে।"
-    },
-    {
-      "location": "html, paragraph 10, opening sentence",
-      "severity": "major",
-      "source_quote": "One young Anabaptist who was arrested left behind his dear wife expecting their first child.",
-      "suggested_fix": "Replace with: “গ্রেফতার হওয়া এক তরুণ অনাবাপ্তিস্ট তাঁর প্রিয় স্ত্রীকে রেখে গিয়েছিলেন, যিনি তখন তাঁদের প্রথম সন্তানের জন্মের অপেক্ষায় ছিলেন।”",
-      "translation_quote": "একজন যুব অনাবাপ্তিস্ট যাকে গ্রেফতার করা হয়েছিল, তিনি তাঁর প্রিয় স্ত্রীর কাছে একটি প্রথম সন্তান প্রত্যাশা করে রেখে গেলেন।"
-    },
-    {
-      "location": "html, paragraph 10, condition of release",
-      "severity": "major",
-      "source_quote": "not speak out against sin in the state church",
-      "suggested_fix": "Replace “রাষ্ট্রীয় চার্চের বিরুদ্ধে পাপের বিরুদ্ধে কথা বলতে হতো না” with “রাষ্ট্রীয় চার্চের মধ্যে থাকা পাপের বিরুদ্ধে কথা বলা চলত না”।",
-      "translation_quote": "রাষ্ট্রীয় চার্চের বিরুদ্ধে পাপের বিরুদ্ধে কথা বলতে হতো না"
-    },
-    {
-      "location": "html, paragraph 10, final sentence",
-      "severity": "major",
-      "source_quote": "They burned him at the stake.",
-      "suggested_fix": "Replace with: “তারা তাঁকে খুঁটিতে বেঁধে পুড়িয়ে মারল।”",
-      "translation_quote": "তারা তাঁকে ধ্বজা জ্বালায় পুড়িয়ে দিল।"
-    },
-    {
-      "location": "html, paragraph 14, 1 Peter 4:14 quotation",
-      "severity": "major",
-      "source_quote": "the spirit of glory and of God resteth upon you: on their part he is evil spoken of, but on your part he is glorified.",
-      "suggested_fix": "Replace with: “গৌরবের ও ঈশ্বরের আত্মা তোমাদের উপর অধিষ্ঠিত আছেন; তাদের দ্বারা তিনি নিন্দিত হন, কিন্তু তোমাদের দ্বারা তিনি মহিমান্বিত হন।”",
-      "translation_quote": "গৌরব ও ঈশ্বরের আত্মা তোমাদের উপর বিরত আছে: অন্যদিকে তাঁরা খারাপ কথা বলবে, কিন্তু তোমাদের জন্য তিনি গৌরবিত হবেন।"
-    },
-    {
-      "location": "html, paragraph 2",
-      "severity": "minor",
-      "source_quote": "he had been a Christian most of his life",
-      "suggested_fix": "Replace “সারা জীবনে তিনি খ্রীষ্টান ছিলেন” with “জীবনের অধিকাংশ সময় তিনি খ্রীষ্টান ছিলেন”।",
-      "translation_quote": "সারা জীবনে তিনি খ্রীষ্টান ছিলেন"
-    },
-    {
-      "location": "html, paragraph 5",
-      "severity": "minor",
-      "source_quote": "Sometime later",
-      "suggested_fix": "Replace “কিছুক্ষণ পরে” with “কিছুকাল পরে” to avoid implying only a few moments elapsed.",
-      "translation_quote": "কিছুক্ষণ পরে"
-    },
-    {
-      "location": "html, paragraph 11",
-      "severity": "minor",
-      "source_quote": "In the verse in 1 Timothy 2",
-      "suggested_fix": "Replace “১ তিমথিয়াস ২-এর কবিতায়” with “১ তিমথিয়াস ২-এর পদটিতে”।",
-      "translation_quote": "১ তিমথিয়াস ২-এর কবিতায়"
-    },
-    {
-      "location": "html, paragraph 12, opening",
-      "severity": "minor",
-      "source_quote": "Today it’s easy to be a Christian when you settle down",
-      "suggested_fix": "Replace “আজকা\u001eল যদি তুমি বসে” with “আজকাল যদি তুমি থিতু হয়ে” and remove the added “ধর্মোপাসনা করো,” which is not in the source.",
-      "translation_quote": "আজকা\u001eল যদি তুমি বসে ... ধর্মোপাসনা করো"
-    },
-    {
-      "location": "html, paragraph 13",
-      "severity": "minor",
-      "source_quote": "in a modest dress",
-      "suggested_fix": "Replace “একটি শালীন পোশাকে” with “একটি শালীন ফ্রক পরে” to preserve the contrast between a dress and pants.",
-      "translation_quote": "একটি শালীন পোশাকে"
-    },
-    {
-      "location": "html, paragraphs 4 and 15",
-      "severity": "minor",
-      "source_quote": "For we cannot but speak the things which we have seen and heard / take up the cross",
-      "suggested_fix": "Replace “কারণ আমরা যা দেখেছি ও শোনেছি তা বলিয়া বাধ্য” with “কারণ আমরা যা দেখেছি ও শুনেছি, তা না বলে থাকতে পারি না”; replace “ক্রস উঠাই” with “ক্রুশ তুলে নিই”।",
-      "translation_quote": "কারণ আমরা যা দেখেছি ও শোনেছি তা বলিয়া বাধ্য / ক্রস উঠাই"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T12:16:47+00:00",
   "id": "db25185bfad2895d43edfc484100eab0",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "ben",
@@ -267,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 65,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -286,7 +179,7 @@
     "total_reserved_usd": 0.756916,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "22f19fd4059c839acdb0760ae4c1ea7697fd7ad4642cdb6da3779c88fc7b55d4",
   "translation_model_actual": "gpt-6.1-sol"

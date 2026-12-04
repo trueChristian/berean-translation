@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8edf34ac54b4418aa82ec20f6215eb5",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:51+00:00",
   "events": [
@@ -48,88 +47,39 @@
         },
         "total_tokens": 17217
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 180,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 70,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9534,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8431,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9714
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "translation.html, Scripture quotations in paragraphs 5, 9, and under «Αδελφική αγάπη»",
-      "severity": "major",
-      "source_quote": "For whosoever will save his life shall lose it: and whosoever will lose his life for my sake shall find it –Matthew 16:25. / If ye love me, keep my commandments –John 14:15. And, He that saith, I know him, and keepeth not his commandments, is a liar, and the truth is not in him –1 John 2:4. / By this shall all men know that ye are my disciples, if ye have love one to another –John 13:35.",
-      "suggested_fix": "Translate the three existing <em> elements, retaining their positions and tags: «Γιατί όποιος θέλει να σώσει τη ζωή του θα τη χάσει· και όποιος χάσει τη ζωή του για χάρη μου θα τη βρει –Ματθαίος 16:25.» / «Αν με αγαπάτε, τηρείτε τις εντολές μου –Ιωάννης 14:15. Και όποιος λέει “Τον γνωρίζω”, αλλά δεν τηρεί τις εντολές του, είναι ψεύτης και η αλήθεια δεν είναι μέσα του –Α΄ Ιωάννου 2:4.» / «Από αυτό θα γνωρίσουν όλοι ότι είστε μαθητές μου: αν έχετε αγάπη ο ένας για τον άλλον –Ιωάννης 13:35.»",
-      "translation_quote": "For whosoever will save his life shall lose it: and whosoever will lose his life for my sake shall find it –Matthew 16:25. / If ye love me, keep my commandments –John 14:15. And, He that saith, I know him, and keepeth not his commandments, is a liar, and the truth is not in him –1 John 2:4. / By this shall all men know that ye are my disciples, if ye have love one to another –John 13:35."
-    },
-    {
-      "location": "translation.html, three Scripture paragraphs immediately under «Ηδονή»",
-      "severity": "major",
-      "source_quote": "Ye have lived in pleasure on the earth, and been wanton; ye have nourished your hearts, as in a day of slaughter. Ye have condemned and killed the just; and he doth not resist you –James 5:5-6. / And that which fell among thorns are they, which, when they have heard, go forth, and are choked with cares and riches and pleasures of this life, and bring no fruit to perfection –Luke 8:14. / This know also, that in the last days perilous times shall come. For men shall be lovers of their own selves, covetous, boasters, proud, blasphemers, disobedient to parents, unthankful, unholy, Without natural affection, trucebreakers, false accusers, incontinent, fierce, despisers of those that are good, Traitors, heady, highminded, lovers of pleasures more than lovers of God; Having a form of godliness, but denying the power thereof: from such turn away –2 Timothy 3:1-5.",
-      "suggested_fix": "Translate each paragraph within its existing <em> tags: «Ζήσατε στη γη μέσα στις απολαύσεις και στην ασωτία· θρέψατε τις καρδιές σας σαν σε ημέρα σφαγής. Καταδικάσατε και σκοτώσατε τον δίκαιο· κι εκείνος δεν σας αντιστέκεται –Ιακώβου 5:5-6.» / «Και ο σπόρος που έπεσε ανάμεσα στα αγκάθια είναι εκείνοι που ακούν, αλλά καθώς προχωρούν στη ζωή πνίγονται από τις μέριμνες, τα πλούτη και τις απολαύσεις αυτής της ζωής και δεν φέρνουν καρπό σε ωριμότητα –Λουκάς 8:14.» / «Να γνωρίζεις επίσης ότι στις τελευταίες ημέρες θα έρθουν δύσκολοι καιροί. Γιατί οι άνθρωποι θα αγαπούν τον εαυτό τους, θα είναι φιλάργυροι, καυχησιάρηδες, υπερήφανοι, βλάσφημοι, ανυπάκουοι στους γονείς, αχάριστοι, ανίεροι, χωρίς φυσική στοργή, θα παραβιάζουν τις συμφωνίες τους, θα είναι συκοφάντες, ασυγκράτητοι, άγριοι, εχθροί του καλού, προδότες, απερίσκεπτοι, αλαζόνες· θα αγαπούν τις απολαύσεις περισσότερο από τον Θεό. Θα έχουν εξωτερική μορφή ευσέβειας, αλλά θα αρνούνται τη δύναμή της· από τέτοιους ανθρώπους να απομακρύνεσαι –Β΄ Τιμόθεο 3:1-5.»",
-      "translation_quote": "Ye have lived in pleasure on the earth, and been wanton; ye have nourished your hearts, as in a day of slaughter. Ye have condemned and killed the just; and he doth not resist you –James 5:5-6. / And that which fell among thorns are they, which, when they have heard, go forth, and are choked with cares and riches and pleasures of this life, and bring no fruit to perfection –Luke 8:14. / This know also, that in the last days perilous times shall come. For men shall be lovers of their own selves, covetous, boasters, proud, blasphemers, disobedient to parents, unthankful, unholy, Without natural affection, trucebreakers, false accusers, incontinent, fierce, despisers of those that are good, Traitors, heady, highminded, lovers of pleasures more than lovers of God; Having a form of godliness, but denying the power thereof: from such turn away –2 Timothy 3:1-5."
-    },
-    {
-      "location": "translation.html, quotation ending the long paragraph about children and pleasure; quotation of Ephesians near the end",
-      "severity": "major",
-      "source_quote": "I know thy works, that thou art neither cold nor hot: I would thou wert cold or hot. So then because thou art lukewarm, and neither cold nor hot, I will spue thee out of my mouth –Revelation 3:15-16. / And he gave some, apostles; and some, prophets; and some, evangelists; and some, pastors and teachers; For the perfecting of the saints, for the work of the ministry, for the edifying of the body of Christ: Till we all come in the unity of the faith, and of the knowledge of the Son of God, unto a perfect man, unto the measure of the stature of the fulness of Christ: – Ephesians 4:11-13.",
-      "suggested_fix": "Translate within the existing <em> tags: «Γνωρίζω τα έργα σου: δεν είσαι ούτε κρύος ούτε ζεστός. Μακάρι να ήσουν κρύος ή ζεστός. Επειδή όμως είσαι χλιαρός, και ούτε κρύος ούτε ζεστός, θα σε ξεράσω από το στόμα μου –Αποκάλυψη 3:15-16.» / «Και αυτός έδωσε άλλους ως αποστόλους, άλλους ως προφήτες, άλλους ως ευαγγελιστές και άλλους ως ποιμένες και δασκάλους, για την κατάρτιση των αγίων, για το έργο της διακονίας, για την οικοδομή του σώματος του Χριστού, ώσπου όλοι να φτάσουμε στην ενότητα της πίστης και της γνώσης του Υιού του Θεού, σε ώριμο άνθρωπο, στο μέτρο του αναστήματος της πληρότητας του Χριστού –Εφεσίους 4:11-13.»",
-      "translation_quote": "I know thy works, that thou art neither cold nor hot: I would thou wert cold or hot. So then because thou art lukewarm, and neither cold nor hot, I will spue thee out of my mouth –Revelation 3:15-16. / And he gave some, apostles; and some, prophets; and some, evangelists; and some, pastors and teachers; For the perfecting of the saints, for the work of the ministry, for the edifying of the body of Christ: Till we all come in the unity of the faith, and of the knowledge of the Son of God, unto a perfect man, unto the measure of the stature of the fulness of Christ: – Ephesians 4:11-13."
-    },
-    {
-      "location": "translation.html, battlefield paragraph",
-      "severity": "major",
-      "source_quote": "Men have jumped on grenades",
-      "suggested_fix": "Replace «Άνδρες έχουν πηδήξει πάνω από χειροβομβίδες» with «Άνδρες έχουν πέσει πάνω σε χειροβομβίδες». The source describes covering grenades with their bodies, not jumping over them.",
-      "translation_quote": "Άνδρες έχουν πηδήξει πάνω από χειροβομβίδες"
-    },
-    {
-      "location": "translation.html, paragraph about fathers losing a godly vision",
-      "severity": "major",
-      "source_quote": "the fathers have lost a godly vision for their homes",
-      "suggested_fix": "Replace «ένα θεοφοβικό όραμα» with «ένα όραμα σύμφωνο με το θέλημα του Θεού». «Θεοφοβικό» suggests fear or aversion toward God rather than godliness.",
-      "translation_quote": "οι πατέρες έχουν χάσει ένα θεοφοβικό όραμα για τα σπίτια τους"
-    },
-    {
-      "location": "translation.html, paragraph beginning «Αυτή δεν είναι μια πλήρης λίστα»",
+      "location": "translation.html, ενότητα «Ένδυση», πρώτη παράγραφος, τελευταία πρόταση",
       "severity": "minor",
-      "source_quote": "Remember a little leaven leavens the lump. (1 Corinthians 5)",
-      "suggested_fix": "Use «Θυμηθείτε, λίγη μαγιά ζυμώνει όλο το ζυμάρι. (Α΄ Κορινθίους 5)».",
-      "translation_quote": "Θυμηθείτε, λίγη μαγιά ζυμώνει ολόκληρο τον ζυμάρι. (1 Corinthians 5)"
-    },
-    {
-      "location": "translation.html, paragraph immediately after the three quotations under «Ηδονή»",
-      "severity": "minor",
-      "source_quote": "we separate ourselves from the sufferings we have been called to, therefore separating us from the reward received from suffering",
-      "suggested_fix": "Use «απομακρυνόμαστε από τα παθήματα που έχουμε κληθεί να υποστούμε και, κατά συνέπεια, από την ανταμοιβή που λαμβάνουμε υπομένοντάς τα».",
-      "translation_quote": "αποχωριζόμαστε από τους παθήματα που έχουμε κληθεί να υποστούμε, και κατά συνέπεια αποκόπτουμε τον εαυτό μας από την ανταμοιβή που λαμβάνεται μέσω του πάθους"
-    },
-    {
-      "location": "translation.html, first paragraph under «Ένδυση»",
-      "severity": "minor",
-      "source_quote": "It’s the heart that counts, so how we appear on the outside doesn’t matter",
-      "suggested_fix": "Use «Η καρδιά μετράει, οπότε το πώς φαινόμαστε εξωτερικά δεν έχει σημασία».",
-      "translation_quote": "Το καρδιά μετράει, οπότε το πώς φαίνεται εξωτερικά δεν έχει σημασία"
-    },
-    {
-      "location": "translation.html, second paragraph under «Ένδυση»",
-      "severity": "minor",
-      "source_quote": "Subtly. First remove a pleat here or a gather there",
-      "suggested_fix": "Replace «Λεπτά. Πρώτα αφαίρεσε μια πιέτα εδώ ή μια ρυτίδα εκεί» with «Ανεπαίσθητα. Πρώτα αφαίρεσε μια πιέτα εδώ ή μια σούρα εκεί».",
-      "translation_quote": "Λεπτά. Πρώτα αφαίρεσε μια πιέτα εδώ ή μια ρυτίδα εκεί"
-    },
-    {
-      "location": "translation.html, paragraphs beginning «Επειδή ο αγώνας», «Εδώ είναι», «Πώς σταματάμε», and «Ας το κάνουμε προσωπικό»",
-      "severity": "minor",
-      "source_quote": "fighting against drift / areas of drift / stop the drift / areas of drift in my life",
-      "suggested_fix": "Correct all four instances of «παρασυρσης» to «παράσυρσης».",
-      "translation_quote": "κατά της παρασυρσης / τομείς παρασυρσης / την παρασυρση / περιοχές παρασυρσης"
-    },
-    {
-      "location": "translation.html, paragraph beginning «Επειδή ο αγώνας»",
-      "severity": "minor",
-      "source_quote": "Some people in our churches",
-      "suggested_fix": "Replace «Κάποιοι στην εκκλησία μας» with «Κάποιοι στις εκκλησίες μας» to preserve the author's broader scope.",
-      "translation_quote": "Κάποιοι στην εκκλησία μας"
+      "source_quote": "Dear ones, the world is laughing at us.",
+      "suggested_fix": "Αγαπητοί, ο κόσμος μάς περιγελά.",
+      "translation_quote": "Αγαπητοί, ο κόσμος γελάει μαζί μας."
     }
   ],
+  "finished_at": "2026-12-04T12:16:50+00:00",
   "id": "f6afc724e366af9098686482e470cb8b",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "ell",
@@ -218,7 +168,7 @@
     }
   },
   "protected": false,
-  "quality_score": 66,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -237,7 +187,7 @@
     "total_reserved_usd": 0.774465,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "8dd5d606c1d8d9cf5603a40e68a843196a12e272a0bd52717b5de07e6983516a",
   "translation_model_actual": "gpt-6.1-sol"

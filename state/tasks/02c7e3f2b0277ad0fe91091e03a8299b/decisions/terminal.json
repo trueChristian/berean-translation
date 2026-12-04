@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — blockquote.lyrics، تیسرا بند",
+      "severity": "minor",
+      "source_quote": "All that Thou send’st to me / In mercy given;",
+      "suggested_fix": "”وہ رحمت سے عطا ہو؛“ کو ”وہ سب تیری رحمت سے عطا ہوتا ہے؛“ سے بدلیں۔",
+      "translation_quote": "جو کچھ تو مجھے بھیجتا ہے<br>\n    وہ رحمت سے عطا ہو؛"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

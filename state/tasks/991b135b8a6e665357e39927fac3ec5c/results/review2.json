@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "b1b18d4d-992e-408b-b22e-491572067988",
+    "response_id": "chatcmpl-ErMFL3jZboOs47v27q2me7so1RCJY",
+    "usage": {
+      "completion_tokens": 335,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 157,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8782,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7679,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9117
+    }
+  },
+  "received_at": "2026-12-04T12:16:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: ‘दुःख सहने की तत्परता’ शीर्षक के अंतर्गत दूसरा अनुच्छेद",
+        "severity": "major",
+        "source_quote": "a faith that people showed by their life, and their death was something worth dying for",
+        "suggested_fix": "Replace “ऐसा विश्वास जिसे लोगों ने अपने जीवन से दिखाया, और अपनी मृत्यु से दिखाया कि वह मरने योग्य था” with “ऐसा विश्वास जिसे लोगों ने अपने जीवन से प्रकट किया और अपनी मृत्यु से दिखाया कि उसके लिए प्राण देना भी सार्थक था”।",
+        "translation_quote": "ऐसा विश्वास जिसे लोगों ने अपने जीवन से दिखाया, और अपनी मृत्यु से दिखाया कि वह मरने योग्य था"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}
