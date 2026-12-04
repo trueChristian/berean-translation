@@ -5,201 +5,33 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07677241d3ab49a2944ce4f6b24af422",
   "campaign": "auto-b1ae7fbe902c32eb0854e0851edd76967d377e2df282c6c6c914a7a255eecc1f",
   "created_at": "2026-12-04T11:23:16+00:00",
-  "events": [],
-  "findings": [
+  "events": [
     {
-      "location": "html, paragraph 1",
-      "severity": "major",
-      "source_quote": "in the 1500s",
-      "suggested_fix": "החלף את „במאה ה-1500” ב„במאה ה-16”.",
-      "translation_quote": "במאה ה-1500"
-    },
-    {
-      "location": "html, paragraph 2, Luke quotation",
-      "severity": "major",
-      "source_quote": "and brethren, and sisters ... And whosoever doth not bear his cross ... intending to build a tower ... counteth the cost ... while the other is yet a great way off, he sendeth an ambassage, and desireth conditions of peace",
-      "suggested_fix": "תקן את הציטוט בתוך <em> לעברית מודרנית: „…הוא פנה ואמר להם: אם אדם בא אליי ואינו שונא את אביו ואת אמו, את אשתו ואת ילדיו, את אחיו ואת אחיותיו, ואפילו את חייו שלו, <strong>הוא אינו יכול להיות תלמידי.</strong> ומי שאינו <u>נושא את צלבו</u> והולך אחריי, <strong>אינו יכול להיות תלמידי.</strong> כי מי מכם, המבקש לבנות מגדל, אינו יושב תחילה ו<u>מחשב את העלות</u>, כדי לבדוק אם יש לו די להשלים אותו? שמא לאחר שיניח את היסוד ולא יוכל להשלים את הבנייה, יתחילו כל הרואים ללעוג לו ולומר: האיש הזה התחיל לבנות ולא הצליח להשלים. או איזה מלך, היוצא למלחמה נגד מלך אחר, אינו יושב תחילה ושוקל אם יוכל, עם עשרת אלפים איש, להתמודד עם מי שבא נגדו עם עשרים אלף? ואם לא, בעוד האחר רחוק מאוד, הוא שולח משלחת ומבקש תנאי שלום. כך גם כל אחד מכם <u>שאינו מוותר על כל</u> אשר לו, <strong>אינו יכול להיות תלמידי</strong> — לוקס 14:25-33.”",
-      "translation_quote": "וְאֶת־אֶחָיו וְאֶת־אֶחָיו שְׁאֵרִים ... וְכָל־הַמְּשָׂא אֵת־צְלָבוֹ וְהָלַךְ אַחֲרַי, לֹא־יוּכַל ... הַבָּנֶה מִבֵּית בִּנְיָן ... אוּלָם, כְּאֵלֶּה"
-    },
-    {
-      "location": "html, paragraph 3",
-      "severity": "major",
-      "source_quote": "it would cost them the good things in the next",
-      "suggested_fix": "החלף ב„אך הם גם הבינו שהדבר יעלה להם בדברים הטובים שבחיים הבאים”.",
-      "translation_quote": "זה עלול לעלות להם בדברים הטובים שבאחרית הימים"
-    },
-    {
-      "location": "html, paragraph 4, 2 Timothy quotation",
-      "severity": "major",
-      "source_quote": "Yea, and all that will live godly in Christ Jesus shall suffer persecution",
-      "suggested_fix": "החלף את תוכן <em> ב„ואכן, כל המבקשים לחיות חיי יראת אלוהים במשיח ישוע יסבלו רדיפות — טימותיוס ב׳ 3:12.”",
-      "translation_quote": "וְכָל־הַמְחַיֶּה־בְּאֹתָהּ תְּעוּנָה בְּיֵשׁוּעַ הַמָּשִׁיחַ, יִיסָּרוּ"
-    },
-    {
-      "location": "html, paragraph 5, 1 John quotation",
-      "severity": "major",
-      "source_quote": "He that saith he abideth in him ought himself also so to walk, even as he walked",
-      "suggested_fix": "החלף את תוכן <em> ב„מי שאומר שהוא שוכן בו חייב גם הוא ללכת כפי שהוא הלך — יוחנן א׳ 2:6.”",
-      "translation_quote": "וְהַמֹּאמֵר כִּי הוּא יָגוּר־בּוֹ, חָיָב הוּא לְכוֹת אֶף־הוּא כֵּן לָלֶכֶת"
-    },
-    {
-      "location": "html, paragraph 6, Mark quotation",
-      "severity": "major",
-      "source_quote": "…He was numbered with the transgressors",
-      "suggested_fix": "החלף את תוכן <em> ב„…הוא נמנה עם הפושעים — מרקוס 15:28.”",
-      "translation_quote": "וְנִסְפָּה בְּעוֹנִים"
-    },
-    {
-      "location": "html, paragraph 9, Deuteronomy quotation",
-      "severity": "major",
-      "source_quote": "the LORD our God delivered into our hands ... fenced with high walls, gates, and bars; beside unwalled towns a great many",
-      "suggested_fix": "החלף את תוכן <em> ב„ה׳ אלוהינו מסר לידינו גם את עוג מלך הבשן ואת כל עמו, והכינו אותו עד שלא נותר לו איש. באותה עת לקחנו את כל עריו; לא הייתה עיר שלא לקחנו מהם — שישים ערים, כל חבל ארגוב, ממלכת עוג בבשן. כל הערים האלה היו מבוצרות בחומות גבוהות, בשערים ובבריחים, ומלבדן היו יישובים רבים מאוד ללא חומות. השמדנו אותן כליל, כפי שעשינו לסיחון מלך חשבון, והשמדנו לחלוטין את הגברים, הנשים והילדים בכל עיר — דברים 3:3-6.”",
-      "translation_quote": "וַיָּסֵ֣ג יְהוָ֗ה ... וַנְּךׇחְמֵ֥הוּ ... מְעוּטָר֣וֹת בְּחוֹמ֑וֹת בָּעֲלִילוֹת בְּשָׁעְרִים וּבְסַרְסְרוֹת, וְעַל־כֵּן֙ רַבִּים עָרִ֣ים בְּלִי־חוֹמוֹת"
-    },
-    {
-      "location": "html, paragraph 10",
-      "severity": "major",
-      "source_quote": "it can cause us to cringe",
-      "suggested_fix": "החלף את „לעורר בנו גיחוך או צמרמורת” ב„לעורר בנו רתיעה”.",
-      "translation_quote": "לעורר בנו גיחוך או צמרמורת"
-    },
-    {
-      "location": "html, paragraph 13, John quotation",
-      "severity": "major",
-      "source_quote": "he that hateth his life in this world shall keep it unto life eternal",
-      "suggested_fix": "החלף את תוכן <em> ב„מי שאוהב את חייו יאבד אותם, ומי ששונא את חייו בעולם הזה ישמור אותם לחיי נצח — יוחנן 12:25.”",
-      "translation_quote": "וְהָשֹׂנֵא אֶת־נַפְשׁוֹ בַּעֲלֵי הָעוֹלָם הַזֶּה, יִשְׁמְרֶהָ לְחַיִּים עוֹלָמִיִּים"
-    },
-    {
-      "location": "html, paragraph 15",
-      "severity": "major",
-      "source_quote": "It is even a vapour ... The Bible also calls our lives a vapor.",
-      "suggested_fix": "החלף את תוכן <em> ב„אינכם יודעים מה יהיה מחר. הרי מה הם חייכם? הם אדים הנראים לזמן קצר ואז נעלמים — יעקב 4:14.” ואת המשפט שאחריו ב„הכתובים גם מכנים את חיינו אדים.”",
-      "translation_quote": "הֵם עָשָׁן ... הכתובים גם קוראים לחיינו אֶשׁ־עָשָׁן"
-    },
-    {
-      "location": "html, paragraph 17",
-      "severity": "major",
-      "source_quote": "One of their close friends stood by",
-      "suggested_fix": "החלף ב„אחד מחבריהם הקרובים עמד בסמוך”.",
-      "translation_quote": "חבר קרוב של אחד מהם עמד בסמוך"
-    },
-    {
-      "location": "html, paragraph 20",
-      "severity": "major",
-      "source_quote": "whosoever will lose his life for my sake shall find it ... when you fall in love with your own life",
-      "suggested_fix": "החלף את תוכן <em> ב„כי מי שרוצה להציל את חייו יאבד אותם, ומי שיאבד את חייו למעני ימצא אותם — מתי 16:25”. בהמשך החלף „אם אתה אוהב את חייך יותר מדי” ב„כשאתה מתאהב בחייך שלך”.",
-      "translation_quote": "וּכָל־הָמּוֹתֵר אֶת־נַפְשׁוֹ מִמֶּנִּי יְמָצָאֶהָ ... אם אתה אוהב את חייך יותר מדי"
-    },
-    {
-      "location": "html, paragraph 21",
-      "severity": "major",
-      "source_quote": "teach and disciple the tens of thousands who are seeking",
-      "suggested_fix": "החלף ב„ללמד ולהכשיר כתלמידים את עשרות האלפים המחפשים”.",
-      "translation_quote": "ללמד ולמטיר חסד על עשרות אלפים המבקשים"
-    },
-    {
-      "location": "html, paragraph 22",
-      "severity": "major",
-      "source_quote": "God has blessed us",
-      "suggested_fix": "החלף „אלוהים ביקר אותנו” ב„אלוהים בירך אותנו”.",
-      "translation_quote": "אלוהים ביקר אותנו"
-    },
-    {
-      "location": "html, paragraph 28",
-      "severity": "major",
-      "source_quote": "sneak up to a fox hole ... throw in a grenade ... jump on the grenade, absorbing the explosion",
-      "suggested_fix": "תקן ל„היפנים היו מנסים להתגנב אל שוחת לחימה שבה היו חיילים ולהשליך לתוכה רימון” ול„מישהו היה קופץ על הרימון וסופג בגופו את הפיצוץ”.",
-      "translation_quote": "ניסו להיכנס לשוחות ... ולהשליך שם פצצה ... קפץ על הפצצה כדי לבלוע את הפיצוץ"
-    },
-    {
-      "location": "html, paragraph 30, Acts quotation",
-      "severity": "major",
-      "source_quote": "bound his own hands and feet ... deliver him into the hands of the Gentiles ... ready not to be bound only, but also to die at Jerusalem for the name of the Lord Jesus",
-      "suggested_fix": "החלף את תוכן <em> ב„בעת ששהינו שם ימים רבים, ירד מיהודה נביא בשם אגבוס. כשבא אלינו, לקח את חגורתו של פאולוס, קשר בה את ידיו ורגליו שלו ואמר: כך אומרת רוח הקודש: כך יקשרו היהודים בירושלים את האיש שחגורה זו שייכת לו, וימסרו אותו לידי הגויים. כששמענו את הדברים האלה, גם אנחנו וגם אנשי המקום התחננו בפניו שלא יעלה לירושלים. אז ענה פאולוס: מדוע אתם בוכים ושוברים את ליבי? אני מוכן לא רק להיאסר, אלא גם למות בירושלים למען שמו של האדון ישוע — מעשי השליחים 21:10-13.”",
-      "translation_quote": "וַיָּקֶם אֶת־יָדָיו וְרַגְלָיו עָלֶיהָ ... וְיִסְגְּרוּוְיָסְרוּ ... טֶפַעַים ... לְהִתָּקַשׁר, בִּלְשׁוֹן ... בִּשְׁמֵי יְהוֹשׁוּעַ הָאֲדֹנָי"
-    },
-    {
-      "location": "html, paragraphs 31–32",
-      "severity": "major",
-      "source_quote": "taken, beaten ... our dear brother ... He was obeying God",
-      "suggested_fix": "החלף „נלכד במהירות, נרמס” ב„נתפס במהירות והוכה”; השב את „אחינו היקר” במשפט „זו הייתה תחילת הסוף עבור אחינו היקר”; החלף „הוא ציית לכתיב האלוהים” ב„הוא ציית לאלוהים”.",
-      "translation_quote": "נלכד במהירות, נרמס ... זו היתה תחילתו של סופו ... הוא ציית לכתיב האלוהים"
-    },
-    {
-      "location": "html, poem, stanza 2; final paragraph",
-      "severity": "major",
-      "source_quote": "Bring in the day of Christlike love ... the fires of revival will once again burn!",
-      "suggested_fix": "החלף את שורת השיר ב„הביאו את יום האהבה הדומה לאהבת המשיח” ואת סיום המאמר ב„ואש ההתעוררות תשוב ותבער!”.",
-      "translation_quote": "הביאו את יומו של אהבת המשיח ... אש ההתעוררות תבער בעזרת ה'!"
-    },
-    {
-      "location": "html, paragraphs 1, 3–4, 6, 8",
-      "severity": "minor",
-      "source_quote": "a similar situation ... clearly asked ... count the cost ... followers ... could have chosen ... their enemy",
-      "suggested_fix": "תקן „ייתכן שהיה דומה הדבר” ל„ייתכן שהמצב היה דומה”; „דרש מתלמידיו בשקול־לב את המחיר” ל„ביקש בבירור מתלמידיו לחשב את המחיר”; „שקללו את המחיר” ל„חישבו את המחיר”; „הולכי־ישוע” ל„ההולכים אחרי ישוע”; „עלול להיוּת בלבול” ל„אנו עלולים להתבלבל”; „יכל” ל„יכול היה”; „איביהם” ל„אויביהם”.",
-      "translation_quote": "ייתכן שהיה דומה הדבר ... דרש מתלמידיו בשקול־לב את המחיר ... שקללו ... הולכי־ישוע ... עלול להיוּת בלבול ... יכל ... איביהם"
-    },
-    {
-      "location": "html, paragraphs 11–13",
-      "severity": "minor",
-      "source_quote": "no one seemed to notice ... People by the hundreds busily walked ... many dead or dying people ... in many countries of the world",
-      "suggested_fix": "תקן ל„נראה שאיש לא שם לב”, „מאות אנשים עברו סביבו בעודם עסוקים בענייניהם”, „אנשים רבים שהיו מתים או גוססים” ו„במדינות רבות בעולם”, בהתאמה.",
-      "translation_quote": "איש לא נראה שם שם לב ... בעיסוקיהן ... רבים מהמתים או הגוססים ... בכמה מדינות כיום"
-    },
-    {
-      "location": "html, paragraph 14, Genesis quotation",
-      "severity": "minor",
-      "source_quote": "In the sweat of thy face shalt thou eat bread ... for out of it wast thou taken",
-      "suggested_fix": "כדי לתקן את „לֻקַּחְתָּהּ” ולהשתמש בעברית מודרנית, החלף את תוכן <em> ב„בזיעת פניך תאכל לחם עד שתשוב לאדמה, כי ממנה נלקחת; כי עפר אתה ואל העפר תשוב — בראשית 3:19.”",
-      "translation_quote": "בְּזֵעַת פָּנֶיךָ ... לֻקַּחְתָּהּ"
-    },
-    {
-      "location": "html, paragraphs 18–19",
-      "severity": "minor",
-      "source_quote": "we have it our way ... Go ye into all the world ... For to me to live is Christ, and to die is gain",
-      "suggested_fix": "החלף „יש לנו את זה בדרך שלנו” ב„הכול מתנהל כרצוננו”. תקן את שני הציטוטים, בתוך תגי <em> הקיימים, ל„…לכו לכל העולם ובשרו את הבשורה לכל ברייה — מרקוס 16:15.” ול„כי בשבילי החיים הם המשיח, והמוות הוא רווח — פיליפים 1:21.”",
-      "translation_quote": "יש לנו את זה בדרך שלנו ... לְכוּ הַלְּכוּ ... כִּי־עוֹד לִי לָחְיוֹת ... פיליפיים"
-    },
-    {
-      "location": "html, paragraphs 20–21",
-      "severity": "minor",
-      "source_quote": "follow Christ ... forsake the comforts ... Americanized ... mission field ... comfortable missionaries",
-      "suggested_fix": "תקן „לעקוב אחרי המשיח” ל„ללכת אחרי המשיח”; „למסור את נוחיות חייך” ל„לוותר על הנוחות שבחיים האלה”; „נושאות את אהבתך ואת חייך” ל„שאתה אוהב אותן וחי למענן”; „אמריקניזים” ל„שעברו אמריקניזציה”; „שדה המשימות” ל„שדה השליחות”; „לקחת עימם את נוחותיהם” ל„לקחת איתם את תנאי הנוחות שלהם”; „מיסיונרים עשירים ונוחים” ל„מיסיונרים עשירים החיים בנוחות”.",
-      "translation_quote": "לעקוב אחרי המשיח ... למסור את נוחיות חייך ... נושאות את אהבתך ואת חייך ... אמריקניזים ... שדה המשימות ... נוחותיהם ... עשירים ונוחים"
-    },
-    {
-      "location": "html, paragraph 24",
-      "severity": "minor",
-      "source_quote": "he was deceived ... he soberly admitted ... but that still wasn’t enough",
-      "suggested_fix": "תקן „שהוא מוטעה” ל„שהוא שרוי באשליה”; „הודה בכובד” ל„הודה ברצינות”; „אך זה עדיין לא הספיק כדי לשנותו” ל„אך זה עדיין לא הספיק”.",
-      "translation_quote": "שהוא מוטעה ... הודה בכובד ... לא הספיק כדי לשנותו"
-    },
-    {
-      "location": "html, paragraphs 26–27, 29",
-      "severity": "minor",
-      "source_quote": "we focus on it, we cherish it ... many young men ... risk their life ... immature",
-      "suggested_fix": "תקן „מתמקדים בהן ומעריצים אותן” ל„מתמקדים בהם ומוקירים אותם”; „יש רבים הצעירים” ל„יש צעירים רבים”; „היה מהמר על חייו” ל„היה מסכן את חייו”; „ייתייגו” ל„יתייגו”; „בלתי בגר” ל„לא בוגר”.",
-      "translation_quote": "מתמקדים בהן ומעריצים אותן ... יש רבים הצעירים ... היה מהמר על חייו ... ייתייגו ... בלתי בגר"
-    },
-    {
-      "location": "html, paragraphs 33–34",
-      "severity": "minor",
-      "source_quote": "the Lord Jesus ... alone ... fall way short of the mark ... It’s ironic",
-      "suggested_fix": "תקן „של ישוע” ל„של האדון ישוע”; „לבדם” ל„לבדנו”; „להחמיץ את הסימן” ל„להיות רחוקים מאוד מן היעד”; „מוזר” ל„אירוני”.",
-      "translation_quote": "של ישוע ... לבדם ... להחמיץ את הסימן ... מוזר"
-    },
-    {
-      "location": "html, poem, stanzas 1 and 3; final paragraph",
-      "severity": "minor",
-      "source_quote": "Have done with lesser things ... Tread where His feet have trod. Led onward by the Son of Man ... we will be labeled fools and many other things",
-      "suggested_fix": "תקן „גמרו עם הדברים הקטנים” ל„חדלו לעסוק בדברים פחותים”; „לכו שם שבהלכו רגליו” ל„צעדו במקום שבו צעדו רגליו”; „מובל על־ידי בן־האדם” ל„בהנהגת בן האדם, המוביל אתכם הלאה”; „יתייגו אותנו כטיפשים ועוד שמות רבים” ל„יכנו אותנו טיפשים ובשמות רבים אחרים”. שמור על תגי <br> ועל חלוקת הבתים.",
-      "translation_quote": "גמרו עם הדברים הקטנים ... לכו שם שבהלכו רגליו ... מובל על־ידי בן־האדם ... יתייגו אותנו כטיפשים ועוד שמות רבים"
+      "model": "gpt-6-astra",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 102,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 70,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8769,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7666,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8871
+      }
     }
   ],
+  "failure_kind": "structured_response",
+  "findings": [],
+  "finished_at": "2026-12-04T11:34:24+00:00",
   "id": "47bd6487f607ffe7d23c6b1ac28e74ca",
   "issue_id": "0fc3e612-5622-5b7c-987c-9dca3404fcb5",
   "language": "heb",
@@ -288,9 +120,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-astra",
+  "review_model_actual": "gpt-6-astra",
   "source_snapshot": "state/sources/2a0e8037a7779b7d65ad5a5dc37689987f7de799a9c99fb81a3fa397558d941f.json",
   "stage": "review2",
   "stage_budget": {
@@ -303,7 +137,7 @@
     "total_reserved_usd": 0.4756,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 0,
   "translation_key": "c2cade59cf352799776fd92a600c879eb44ca1d1a7d3f31107b23708781aed47",
   "translation_model_actual": "gpt-6.1-sol"
