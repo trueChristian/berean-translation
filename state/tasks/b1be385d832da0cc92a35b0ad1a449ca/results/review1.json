@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "a78fbcf1-9f0d-43dc-996d-9094e9dcc08b",
+    "response_id": "chatcmpl-ErJHNqyCNljgyNXoEFD0bNYmca5w1",
+    "usage": {
+      "completion_tokens": 492,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 222,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8450,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7347,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8942
+    }
+  },
+  "received_at": "2026-12-04T09:04:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, stycket som citerar Efesierbrevet 5:25–27",
+        "severity": "major",
+        "source_quote": "but that it should be holy and without blemish",
+        "suggested_fix": "Ersätt ”utan att den skulle vara helig och fullkomlig” med ”så att den skulle vara helig och utan fel”.",
+        "translation_quote": "utan att den skulle vara helig och fullkomlig"
+      },
+      {
+        "location": "translation.html, sista styckets inledande mening",
+        "severity": "minor",
+        "source_quote": "demonstrating genuine godly sorrow for where we have lost our way",
+        "suggested_fix": "Ersätt ”visa verklig gudomlig sorg över att vi har kommit vilse” med ”visa verklig sorg efter Guds vilja över att vi har kommit vilse”.",
+        "translation_quote": "visa verklig gudomlig sorg över att vi har kommit vilse"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

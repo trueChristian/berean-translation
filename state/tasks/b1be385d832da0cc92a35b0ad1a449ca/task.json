@@ -5,11 +5,47 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8e679880c9b0492f88a3194c60d93e46",
   "campaign": "auto-f607510899375c23a5161aec7bd0b133068d10faae8ea6ea4f5572182399850a",
   "created_at": "2026-11-21T01:47:17+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 492,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 222,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8450,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7347,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8942
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, stycket som citerar Efesierbrevet 5:25–27",
+      "severity": "major",
+      "source_quote": "but that it should be holy and without blemish",
+      "suggested_fix": "Ersätt ”utan att den skulle vara helig och fullkomlig” med ”så att den skulle vara helig och utan fel”.",
+      "translation_quote": "utan att den skulle vara helig och fullkomlig"
+    },
+    {
+      "location": "translation.html, sista styckets inledande mening",
+      "severity": "minor",
+      "source_quote": "demonstrating genuine godly sorrow for where we have lost our way",
+      "suggested_fix": "Ersätt ”visa verklig gudomlig sorg över att vi har kommit vilse” med ”visa verklig sorg efter Guds vilja över att vi har kommit vilse”.",
+      "translation_quote": "visa verklig gudomlig sorg över att vi har kommit vilse"
+    }
+  ],
   "id": "b1be385d832da0cc92a35b0ad1a449ca",
   "issue_id": "1933c1f0-be1f-561a-b470-79a5ced64c04",
   "language": "swe",
@@ -98,11 +134,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/2ead0a934ae9c40cd84fd9887a4c546d65284235daa3736138c9b7e3c35a3740.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +153,7 @@
     "total_reserved_usd": 0.757216,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "94f14fd3a9ce5a4b7f98c3ed867384ea53fbe977fb36e96d26fbd857975376fd",
   "translation_model_actual": "gpt-6-luna"

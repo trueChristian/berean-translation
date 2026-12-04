@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T09:04:58+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, stycket som citerar Efesierbrevet 5:25–27\",\n      \"severity\": \"major\",\n      \"source_quote\": \"but that it should be holy and without blemish\",\n      \"suggested_fix\": \"Ersätt ”utan att den skulle vara helig och fullkomlig” med ”så att den skulle vara helig och utan fel”.\",\n      \"translation_quote\": \"utan att den skulle vara helig och fullkomlig\"\n    },\n    {\n      \"location\": \"translation.html, sista styckets inledande mening\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"demonstrating genuine godly sorrow for where we have lost our way\",\n      \"suggested_fix\": \"Ersätt ”visa verklig gudomlig sorg över att vi har kommit vilse” med ”visa verklig sorg efter Guds vilja över att vi har kommit vilse”.\",\n      \"translation_quote\": \"visa verklig gudomlig sorg över att vi har kommit vilse\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 956,
+    "content_evidence_truncated": false,
+    "content_sha256": "72283744ba20bbf6197868221bf60671d1dced7ad9ec58feecc824d6c816e1d3",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 492,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 222,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8450,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7347,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8942
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

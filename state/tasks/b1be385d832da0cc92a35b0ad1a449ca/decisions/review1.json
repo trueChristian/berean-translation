@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, stycket som citerar Efesierbrevet 5:25–27",
+      "severity": "major",
+      "source_quote": "but that it should be holy and without blemish",
+      "suggested_fix": "Ersätt ”utan att den skulle vara helig och fullkomlig” med ”så att den skulle vara helig och utan fel”.",
+      "translation_quote": "utan att den skulle vara helig och fullkomlig"
+    },
+    {
+      "location": "translation.html, sista styckets inledande mening",
+      "severity": "minor",
+      "source_quote": "demonstrating genuine godly sorrow for where we have lost our way",
+      "suggested_fix": "Ersätt ”visa verklig gudomlig sorg över att vi har kommit vilse” med ”visa verklig sorg efter Guds vilja över att vi har kommit vilse”.",
+      "translation_quote": "visa verklig gudomlig sorg över att vi har kommit vilse"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}
