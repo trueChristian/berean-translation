@@ -1,0 +1,49 @@
+{
+  "allocation_usd": 1.871876,
+  "authority_sha256": "f7a93a27a83b2a7a3e100376763e7eda0b31fd0cd4cced006b91038ff21f26cc",
+  "batches": [
+    {
+      "attempts": [
+        {
+          "evidence_sha256": "ec3af80b4fd8fcc0e9f8220c71461fa88b9d1a0b9d0c80f733eed1f8006dd00a",
+          "priced_usage_usd": 0.04987125,
+          "stage": "review2",
+          "task": "0a5cb0f2ad3b20f30fbefbb9169156ca"
+        },
+        {
+          "evidence_sha256": "dfab1ceca833cd0ea14db1b022c395a087bf650200dd2701f7f6c5dad48026af",
+          "priced_usage_usd": 0.055365,
+          "stage": "review2",
+          "task": "10e422283d50fdd7200e68922b151389"
+        },
+        {
+          "evidence_sha256": "98220156437996f10f53c28aee8440a9c9b586f59a0c829ffb8984a6ec09f4eb",
+          "priced_usage_usd": 0.0510275,
+          "stage": "review2",
+          "task": "47bd6487f607ffe7d23c6b1ac28e74ca"
+        },
+        {
+          "evidence_sha256": "c80bcfef501a2eeea7434350d7a62576314211f63c76d2919e898ad8dd070f10",
+          "priced_usage_usd": 0.051065,
+          "stage": "review2",
+          "task": "735ca66b3f70ea83f38332b2b5c210cb"
+        }
+      ],
+      "batch": "07677241d3ab49a2944ce4f6b24af422",
+      "payload_sha256": "b1b719eeeab17522ea1e9652510d3a37eba0fd82ee29373f150cb4c4d45da15f",
+      "remote_id": "batch_6b12a2d9e9e08190bad2ea8cece20e08",
+      "remote_status": "completed"
+    }
+  ],
+  "campaign": "auto-b1ae7fbe902c32eb0854e0851edd76967d377e2df282c6c6c914a7a255eecc1f",
+  "provider_reported_usage_priced_usd": 0.207329,
+  "released_usd": 1.664547,
+  "sha256": "029b1c9caf30dcd1d85f0cdeb2ecbccc9f0cfda47b9b32aaa4f60f5561c17b0e",
+  "tasks": {
+    "0a5cb0f2ad3b20f30fbefbb9169156ca": "9aabe0248afa226690a87737394b44729b3a0546939571bce39d6029d8c31469",
+    "10e422283d50fdd7200e68922b151389": "8c7ca89db12d265f6f01ccfa41376cabea25d20b5b010cbb2a7f5cd2ba52f5c0",
+    "47bd6487f607ffe7d23c6b1ac28e74ca": "6e1685f2d3af02e5b202aa7119f3904c3d3e8662d01b67245493658d0b5f3848",
+    "735ca66b3f70ea83f38332b2b5c210cb": "eec4767f4944c685892cab8d0b92d6ebe1f0139972f4ce5ae27b267d042a331f"
+  },
+  "version": 1
+}
