@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, Schlussabsatz: „Sie gibt Macht …“",
+      "severity": "minor",
+      "source_quote": "It brings power unto people rather than power over people.",
+      "suggested_fix": "Sie verleiht <strong><u>den Menschen</u></strong> Macht statt Macht <strong><u>über</u></strong> Menschen.",
+      "translation_quote": "Sie gibt Macht <strong><u>für</u></strong> Menschen statt Macht <strong><u>über</u></strong> Menschen."
+    },
+    {
+      "location": "translation.html, Absatz „Der gerade und schmale Weg“, Einleitung des Zitats aus Matthäus 7:22",
+      "severity": "minor",
+      "source_quote": "the broad group that had prophesied in thy name? And in thy name have cast out devils? And in thy name done many wonderful works?",
+      "suggested_fix": "Den Anschluss vor dem Zitat ändern zu: „der breiten Gruppe zu unterscheiden, die <em>in deinem Namen geweissagt hatte? Und in deinem Namen Dämonen ausgetrieben? Und in deinem Namen viele Wunder getan? –Matthäus 7:22.</em>“",
+      "translation_quote": "der breiten Gruppe zu unterscheiden, die <em>in deinem Namen geweissagt? Und in deinem Namen Dämonen ausgetrieben? Und in deinem Namen viele Wunder getan? –Matthäus 7:22.</em>"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}
