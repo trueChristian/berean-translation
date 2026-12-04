@@ -1,5 +1,5 @@
 {
-  "automatic_acceptance_complete": false,
+  "automatic_acceptance_complete": true,
   "automatic_allocation_before_usd": 907.036297,
   "automatic_allocation_index": 2232,
   "automatic_allocation_usd": 53.606378,
@@ -3495,7 +3495,7 @@
   "reported_usage_usd": 0.0,
   "request_sha256": "d6b9d8c896e1ac5e756c6e1a5441398742f85636cd5bf0d05c1dde62b11a5e76",
   "requested_by": "owner-authorized-autonomous-archive",
-  "reserved_usd": 0.0,
+  "reserved_usd": 15.956974,
   "review_contract_version": 2,
   "review_model": "gpt-6-astra",
   "review_output_tokens": 8192,
@@ -3666,6 +3666,20 @@
     "total_reserved_usd": 53.606378,
     "version": 2
   },
-  "status": "acceptance_incomplete",
-  "tasks": []
+  "status": "active",
+  "tasks": [
+    "39cc6268f327b766899c01a8a0f89f7b",
+    "26e5d73e24d005d54efd170434b439ad",
+    "0a03edb8d03fda34ace4995ab99dd0ab",
+    "99352c11eb5d86cac809bcc218b6b70f",
+    "270a54924947fb9449ac27f9c3eaebd8",
+    "45f8f8c99f6a3b0d6ab7aa91ac9783d5",
+    "38c17a3a33d3a429a8a81b49b29ff183",
+    "bed34d876b5133cd459cfcc1fabd2141",
+    "9a49479a95e942040ea1aee3b887d3c9",
+    "46172c906ba06a985a9ff7dafee1124e",
+    "91732f88f6105b8e8a51dc36b9cc4517",
+    "c1d4773c88f6966af4fc714a34c133a3",
+    "4e3cc5fc3854f6e596a311edc324a7b2"
+  ]
 }

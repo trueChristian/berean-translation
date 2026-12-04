@@ -1,0 +1,178 @@
+{
+  "article_id": "964d8688-6491-4ede-9271-c923db4c4079",
+  "automatic_previous_task": "aac2b69969c886d48b8639e24b89fb3d",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "batch": "8a07aced0c28403f80b1f9a8ea382ec8",
+  "campaign": "auto-bc9bc7091ca54778fb4f19b580ea0194ec0f08980fa71e31ee29c288afb4211f",
+  "created_at": "2026-12-04T12:21:45+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "html: 빚과 어부 생활을 묘사하는 문단",
+      "severity": "major",
+      "source_quote": "you should be able to keep the creditors at bay for another week",
+      "suggested_fix": "‘당신은 심부름꾼들에게서 한 주 동안은 빚을 막을 수 있을 것입니다’를 ‘또 한 주 동안은 채권자들의 독촉을 피할 수 있을 것입니다’로 바꾸십시오.",
+      "translation_quote": "당신은 심부름꾼들에게서 한 주 동안은 빚을 막을 수 있을 것입니다"
+    },
+    {
+      "location": "html: 마태복음 4:18-22 인용",
+      "severity": "major",
+      "source_quote": "Simon called Peter",
+      "suggested_fix": "‘시몬이라 하는 베드로’를 ‘베드로라 하는 시몬’으로 바꾸십시오.",
+      "translation_quote": "시몬이라 하는 베드로"
+    },
+    {
+      "location": "html: 로마서 7:18 인용의 두 번째 em 요소",
+      "severity": "major",
+      "source_quote": "for to will is present with me; but how to perform that which is good I find not",
+      "suggested_fix": "해당 em 요소의 내용을 ‘…원함은 내게 있으나 선한 것을 어떻게 행할지는 알지 못하노라 –로마서 7:18.’로 바꾸어, 선을 원하는 의지와 실행의 어려움 사이의 대조를 복원하십시오.",
+      "translation_quote": "…내게 행할 능력이 없음을 내가 곧 아노니니라 –로마서 7:18."
+    },
+    {
+      "location": "html: 숯불에 구운 생선을 먹는 베드로에게 하신 질문",
+      "severity": "major",
+      "source_quote": "Peter, do you love Me more than these?",
+      "suggested_fix": "‘베드로여, 이 사람들보다 나를 더 사랑하느냐?’를 ‘베드로여, 이것들보다 나를 더 사랑하느냐?’로 바꾸어 원문에 없는 ‘사람들’이라는 해석을 확정하지 마십시오.",
+      "translation_quote": "베드로여, 이 사람들보다 나를 더 사랑하느냐?"
+    },
+    {
+      "location": "html: 이웃 사랑과 섬김에 관한 명령들을 나열한 문단",
+      "severity": "major",
+      "source_quote": "Defer to your brother",
+      "suggested_fix": "‘형제를 존중하라’를 ‘형제에게 양보하라’로 바꾸십시오.",
+      "translation_quote": "형제를 존중하라"
+    },
+    {
+      "location": "html: 베드로의 삼 년 반과 부르심을 설명하는 문단",
+      "severity": "major",
+      "source_quote": "Peter walked with Jesus for three and a half years before he received this call from Jesus.",
+      "suggested_fix": "해당 문장을 ‘베드로는 예수님과 삼 년 반 동안 동행한 후에야 예수님으로부터 이 부르심을 받았습니다.’로 바꾸십시오.",
+      "translation_quote": "베드로는 예수님과 함께 삼 년 반을 걸었고 그때까지 예수님으로부터 이런 부르심을 받았습니다."
+    },
+    {
+      "location": "html: 메시아에 대한 기대를 설명하는 문단의 마지막 문장",
+      "severity": "minor",
+      "source_quote": "Little did they know that if they followed this Man, they would never be the same.",
+      "suggested_fix": "‘그들을 이 사람을 따르면’을 ‘그들이 이 사람을 따르면’으로 고치십시오.",
+      "translation_quote": "그들을 이 사람을 따르면 결코 이전과 같지 않을 것이라는 사실을 그들은 알지 못했습니다."
+    },
+    {
+      "location": "html: 베드로가 괴로움 속에서 대답하는 문단",
+      "severity": "minor",
+      "source_quote": "Lord, thou knowest all things; thou knowest that I love thee",
+      "suggested_fix": "‘주께서 나의 주를 사랑하는 것을 아시나이다’를 ‘주께서는 내가 주를 사랑하는 줄을 아시나이다’로 고치십시오.",
+      "translation_quote": "주여, 주께서 만물을 아시오니 주께서 나의 주를 사랑하는 것을 아시나이다."
+    }
+  ],
+  "id": "91732f88f6105b8e8a51dc36b9cc4517",
+  "issue_id": "0fc3e612-5622-5b7c-987c-9dca3404fcb5",
+  "language": "kor",
+  "model": "gpt-6-astra",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6-astra",
+  "source_snapshot": "state/sources/72e9e95087abf4bb6b3406930b96815159af17d474fb3822bb08890105936e6b.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 1.089707,
+      "review2": 1.850025
+    },
+    "total_reserved_usd": 2.939732,
+    "version": 1
+  },
+  "status": "in_batch",
+  "translation_attempts": 1,
+  "translation_key": "1a9a048cb09f8defedfe227e6b286e8b931f833f4da6a1d1e6b5d1175b0c84c0",
+  "translation_model_actual": "gpt-5-mini-2025-08-07"
+}

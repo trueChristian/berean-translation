@@ -26,9 +26,16 @@
       "event": "not_ready",
       "reason": "Batch request failed: provider_error (HTTP 500). Inspect this batch in the provider dashboard and its persisted input; no automatic replacement will be submitted.",
       "task": "99095c6018a16d5073a91e461343ca75"
+    },
+    {
+      "at": "2026-12-04T12:21:45+00:00",
+      "campaign": "auto-bc9bc7091ca54778fb4f19b580ea0194ec0f08980fa71e31ee29c288afb4211f",
+      "event": "automatic_requested",
+      "previous_task": "99095c6018a16d5073a91e461343ca75",
+      "task": "46172c906ba06a985a9ff7dafee1124e"
     }
   ],
   "language": "hin",
-  "latest_task": "99095c6018a16d5073a91e461343ca75",
+  "latest_task": "46172c906ba06a985a9ff7dafee1124e",
   "published": null
 }
