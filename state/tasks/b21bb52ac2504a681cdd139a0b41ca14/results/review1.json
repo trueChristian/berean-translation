@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "ae057e81-e79a-40ae-8310-0e9550d30d16",
+    "response_id": "chatcmpl-ErL4OJuequicjwrpyYJEoSCMT9QEF",
+    "usage": {
+      "completion_tokens": 422,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 81,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7646,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6543,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8068
+    }
+  },
+  "received_at": "2026-12-04T10:53:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, kutipan Wahyu 13:16-18",
+        "severity": "major",
+        "source_quote": "save he that had the mark, or the name of the beast, or the number of his name",
+        "suggested_fix": "Ganti “selain mereka yang memakai tanda itu, yaitu nama binatang itu atau bilangan namanya” dengan “selain mereka yang memiliki tanda itu, atau nama binatang itu, atau bilangan namanya”.",
+        "translation_quote": "selain mereka yang memakai tanda itu, yaitu nama binatang itu atau bilangan namanya"
+      },
+      {
+        "location": "translation.html, paragraf tentang pengobatan alternatif",
+        "severity": "minor",
+        "source_quote": "even among the plain people",
+        "suggested_fix": "Ganti “bahkan di kalangan orang-orang sederhana” dengan “bahkan di kalangan komunitas Anabaptis yang menjalani pola hidup sederhana”. Dalam konteks ini, istilah tersebut menunjuk komunitas keagamaan tertentu, bukan orang sederhana pada umumnya.",
+        "translation_quote": "bahkan di kalangan orang-orang sederhana"
+      },
+      {
+        "location": "translation.html, paragraf setelah pembahasan pengalaman subjektif",
+        "severity": "minor",
+        "source_quote": "We are not ignorant of Satan’s devices",
+        "suggested_fix": "Ganti “Kita tidak mengabaikan tipu daya Iblis” dengan “Kita bukan tidak mengetahui tipu daya Iblis” untuk mempertahankan pernyataan tentang pengetahuan, bukan tindakan mengabaikan.",
+        "translation_quote": "Kita tidak mengabaikan tipu daya Iblis"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

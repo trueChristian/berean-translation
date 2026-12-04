@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, ‘…좋은 학습 습관’ 아래 두 번째 문단",
+      "severity": "minor",
+      "source_quote": "sound Christian values that align with our Kingdom perspective",
+      "suggested_fix": "‘우리 왕국의 관점과 조화를 이루는’을 ‘우리가 지닌 하나님 나라의 관점과 조화를 이루는’으로 수정하십시오.",
+      "translation_quote": "우리 왕국의 관점과 조화를 이루는 건전한 기독교적 가치"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

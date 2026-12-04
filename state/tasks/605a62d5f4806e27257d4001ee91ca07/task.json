@@ -5,11 +5,82 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:51+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1056,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 91,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8900,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7797,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9956
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html，亚伯拉罕与撒拉前往埃及的段落，创世记12:13引文",
+      "severity": "major",
+      "source_quote": "Say, I pray thee, thou art my sister: that it may be well with me for thy sake; and my soul shall live because of thee",
+      "suggested_fix": "将该处<em>内的引文改为：“请你说你是我的妹妹，使我因你的缘故得平安，我的性命也因你得以保全──创世记 12:13。”",
+      "translation_quote": "你既为我有益，我必因此得存性命──创世记 12:13。"
+    },
+    {
+      "location": "translation.html，撒拉顺服亚伯拉罕的段落，彼得前书3:6引文",
+      "severity": "major",
+      "source_quote": "Sara obeyed Abraham, calling him lord: whose daughters ye are, as long as ye do well, and are not afraid with any amazement",
+      "suggested_fix": "将该处<em>内的引文改为：“……撒拉顺服亚伯拉罕，称他为主；你们若行善，不因任何惊吓而惧怕，就是撒拉的女儿了──彼得前书 3:6。”",
+      "translation_quote": "……撒拉顺服亚伯拉罕，称他为主人：你们若行善、不叫人惧怕什么惊吓的事，就是这样你们的女儿──彼得前书 3:6。"
+    },
+    {
+      "location": "translation.html，首段提摩太后书1:4-7引文",
+      "severity": "minor",
+      "source_quote": "the gift of God, which is in thee by the putting on of my hands",
+      "suggested_fix": "将“神所赐你们的恩赐”改为“神所赐你的恩赐”，保持对提摩太个人的称呼。",
+      "translation_quote": "神所赐你们的恩赐"
+    },
+    {
+      "location": "translation.html，喇合信心根基的段落",
+      "severity": "minor",
+      "source_quote": "His plan to judge her people",
+      "suggested_fix": "将“祂审判她列民计划”改为“祂审判她同胞的计划”。",
+      "translation_quote": "祂审判她列民计划"
+    },
+    {
+      "location": "translation.html，“呼召众妇成为有信心的妇人”标题后的段落",
+      "severity": "minor",
+      "source_quote": "They have found the deepest longings of their feminine heart met in Him.",
+      "suggested_fix": "将该句改为：“她们女性心灵最深的渴望已在祂里面得到满足。”",
+      "translation_quote": "她们已在祂里面找到女性心灵最深的渴望。"
+    },
+    {
+      "location": "translation.html，马大忙于服侍的段落",
+      "severity": "minor",
+      "source_quote": "But Jesus chided her with “Martha, Martha”.",
+      "suggested_fix": "将该句改为：“但耶稣轻责她说：‘马大，马大。’”以保留原文既有责备又带亲切的语气。",
+      "translation_quote": "但耶稣称她“马大，马大”。"
+    },
+    {
+      "location": "translation.html，朱红线预表耶稣宝血的段落",
+      "severity": "minor",
+      "source_quote": "it is a beautiful type of the blood of Jesus",
+      "suggested_fix": "将“它是耶稣血的美好型象”改为“它是耶稣宝血的美好预表”。",
+      "translation_quote": "它是耶稣血的美好型象"
+    }
+  ],
   "id": "605a62d5f4806e27257d4001ee91ca07",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "cmn",
@@ -98,11 +169,13 @@
     }
   },
   "protected": false,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/8cfe76a75d2704a515e0bc44af297afb5a26a042a45e137da71cec303c344e97.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +188,7 @@
     "total_reserved_usd": 0.758347,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "84afe7c1fae039864478445557b2cd71f3647f31db181086b533ee7c5b51637a",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

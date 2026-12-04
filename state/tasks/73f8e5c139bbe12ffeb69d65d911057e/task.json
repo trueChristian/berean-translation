@@ -5,11 +5,40 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 232,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 74,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11442,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10339,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11674
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html，“排除干扰”下以“也许你的重担或干扰”开头的段落",
+      "severity": "major",
+      "source_quote": "The Bible says that where there is no vision, the people perish.",
+      "suggested_fix": "将“圣经说，没有异象，民就放肆。”改为“圣经说，没有异象，人民就灭亡。”以忠实传达本文所引英文的意思，并与随后关于灭亡的论述衔接。",
+      "translation_quote": "圣经说，没有异象，民就放肆。"
+    }
+  ],
   "id": "73f8e5c139bbe12ffeb69d65d911057e",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "cmn",
@@ -98,11 +127,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/9212878d9903b55c6f8ce131ec4ce1c097dbedd5b5e58506db3fa61a73dd59c7.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +146,7 @@
     "total_reserved_usd": 0.78628,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "f9a03af7f8bdd10cb2787f84e1719152da6649fcbd7e8f5cf7ba8e8ce50c94f2",
   "translation_model_actual": "gpt-6-luna"

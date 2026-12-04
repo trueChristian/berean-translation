@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "html: openingsparagraaf en paragraaf wat begin “As die moeders en vroue…”",
+      "severity": "major",
+      "source_quote": "“What are plain mothers of today telling their daughters…”; “The plain churches as a whole are on a terrible slide of immodesty”",
+      "suggested_fix": "Gebruik ’n omskrywing wat die geloofsgemeenskappe se kenmerkende eenvoudige kleredrag en leefwyse aandui: vervang “gewone moeders” met “moeders uit geloofsgemeenskappe wat eenvoudige kleredrag en leefwyses voorstaan” en “Die eenvoudige kerke” met “Die kerke wat eenvoudige kleredrag en leefwyses voorstaan”.",
+      "translation_quote": "“Wat vertel gewone moeders van vandag vir hulle dogters…”; “Die eenvoudige kerke as geheel gly verskriklik af na onbeskeidenheid”"
+    },
+    {
+      "location": "html: paragraaf wat begin “En jy reageer…”",
+      "severity": "minor",
+      "source_quote": "“Is it the surrendering sigh of a mother…”",
+      "suggested_fix": "Vervang “die moedeloos sug” met “die moedelose sug”.",
+      "translation_quote": "“Is dit die moedeloos sug van ’n ma…”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

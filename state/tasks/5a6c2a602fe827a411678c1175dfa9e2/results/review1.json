@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "4e863bd3-062a-4c52-8307-e939f4e7b6ee",
+    "response_id": "chatcmpl-ErL3L2AwmJD8OQF10EdoMdOYp4GRr",
+    "usage": {
+      "completion_tokens": 215,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 45,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4870,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3767,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5085
+    }
+  },
+  "received_at": "2026-12-04T10:52:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, paragraphe commençant par « Les styles de prédication actuels »",
+        "severity": "minor",
+        "source_quote": "passant structure: <strong>from</strong> ... <strong>to</strong>",
+        "suggested_fix": "Placer les mots de transition dans les balises existantes : « passant <strong>de</strong> <em>Sachant donc… » et « <strong>à</strong> « Dieu comprend… » au lieu de laisser les balises <strong> vides.",
+        "translation_quote": "passant de <strong></strong><em>Sachant donc [...] à <strong></strong>« Dieu comprend"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

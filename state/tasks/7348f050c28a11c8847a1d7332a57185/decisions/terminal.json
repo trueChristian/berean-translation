@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html، فقرة حادث الدراجة، عبارة «بطل التل»",
+      "severity": "minor",
+      "source_quote": "Our little, humbled “hero” of the hill was taken home to his mother",
+      "suggested_fix": "استبدل «أُخذ «بطل» التل الصغير المتواضع» بـ «أُخذ «بطل» التل الصغير، وقد انكسر غروره،».",
+      "translation_quote": "أُخذ «بطل» التل الصغير المتواضع إلى البيت عند أمه"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

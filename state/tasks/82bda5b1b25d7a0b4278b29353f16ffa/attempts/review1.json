@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:05+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, alinea over het tractorongeval, citaat van Spreuken 3:26\",\n      \"severity\": \"major\",\n      \"source_quote\": \"“For the LORD shall be thy confidence, and shall keep thy foot from being taken” (Proverbs 3:26).\",\n      \"suggested_fix\": \"Vervang het citaat door: “Want de HEERE zal uw vertrouwen zijn en uw voet ervoor bewaren verstrikt te raken” (Spreuken 3:26).\",\n      \"translation_quote\": \"“Want de HEERE zal uw vertrouwen zijn, en Hij zal uw voet bewaren, dat gij niet zult struikelen” (Spreuken 3:26).\"\n    },\n    {\n      \"location\": \"html, eerste alinea; alinea over het tractorongeval; laatste inhoudelijke alinea\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Will the losing party resort to protests and rioting? / in preparation for a new flock / across the tractor fender / May we give our all to Him\",\n      \"suggested_fix\": \"Corrigeer respectievelijk naar “Zal het verliezende kamp”, “ter voorbereiding op een nieuw koppel”, “over het spatbord van de trekker” en “Mogen wij ons geheel aan Hem”.\",\n      \"translation_quote\": \"Zult het verliezende kamp / ter voorbereiding op een nieuwe koppel / over de spatbord van de trekker / Moge wij ons geheel aan Hem\"\n    },\n    {\n      \"location\": \"html, alinea over het tractorongeval, zin over de wegrijdende trekker\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"The tractor slowly headed off with my shoe still wedged under the pedal.\",\n      \"suggested_fix\": \"Vervang “met mijn schoen nog tussen het pedaal geklemd” door “met mijn schoen nog onder het pedaal geklemd”.\",\n      \"translation_quote\": \"De trekker reed langzaam weg met mijn schoen nog tussen het pedaal geklemd.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1799,
+    "content_evidence_truncated": false,
+    "content_sha256": "6e09791e3e863f810a72f7adf62e03c9307cdd94debd310671ecfbd0528890f1",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 588,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 101,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3413,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2310,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4001
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

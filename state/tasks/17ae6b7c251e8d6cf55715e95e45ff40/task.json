@@ -5,11 +5,47 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 422,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 110,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9234,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8131,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9656
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, paragraph beginning “Dhamiri yetu inapochomwa”",
+      "severity": "major",
+      "source_quote": "What do we find ourselves doing when God speaks to us through our conscience? Are we broken?",
+      "suggested_fix": "Replace “Je, tunavunjika moyo?” with “Je, tunanyenyekea kwa moyo wa toba?”",
+      "translation_quote": "Tunajikuta tukifanya nini Mungu anapozungumza nasi kupitia dhamiri yetu? Je, tunavunjika moyo?"
+    },
+    {
+      "location": "translation.html, paragraphs beginning “Miaka mia moja iliyopita” and “Leo kuna wahalifu wengi”",
+      "severity": "minor",
+      "source_quote": "back then, men’s consciences still worked / men everywhere comfortably living in sin",
+      "suggested_fix": "Replace “dhamiri za wanaume” with “dhamiri za watu” and “wanaume kila mahali” with “watu kila mahali”; these statements concern people generally, not specifically males.",
+      "translation_quote": "zamani dhamiri za wanaume zilikuwa bado zikifanya kazi / wanaume kila mahali wanaishi katika dhambi kwa raha"
+    }
+  ],
   "id": "17ae6b7c251e8d6cf55715e95e45ff40",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "swa",
@@ -98,11 +134,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/97b9a16a5e2768d9861db99c7d3d179fb2b4e387341c4f53c189e0eb76725e7d.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +153,7 @@
     "total_reserved_usd": 0.760939,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "1f3959d5b4e13c2f2c935c9f23f49c284096ffb39a87c8d734a8f8b95145438c",
   "translation_model_actual": "gpt-6-luna"

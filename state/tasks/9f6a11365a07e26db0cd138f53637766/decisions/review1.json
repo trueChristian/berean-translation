@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "html: openingsalinea en alinea beginnend met ‘Als de moeders en vrouwen’",
+      "severity": "major",
+      "source_quote": "“What are plain mothers of today telling their daughters ...?”; “The plain churches as a whole are on a terrible slide of immodesty”",
+      "suggested_fix": "Vertaal ‘plain mothers’ als ‘moeders uit geloofsgemeenschappen die een sobere levensstijl voorstaan’ en ‘The plain churches’ als ‘De kerken die een sobere levensstijl voorstaan’. Zo blijft duidelijk dat het om een specifieke godsdienstige traditie gaat, niet om gewone moeders of eenvoudige kerken.",
+      "translation_quote": "‘Wat vertellen gewone moeders van vandaag hun dochters ...?’; ‘De eenvoudige kerken als geheel glijden op verschrikkelijke wijze af naar onbescheidenheid’"
+    },
+    {
+      "location": "html: voorlaatste alinea",
+      "severity": "minor",
+      "source_quote": "“the clear difference that God says should exist”",
+      "suggested_fix": "Vervang ‘welk duidelijke verschil’ door ‘welk duidelijk verschil’.",
+      "translation_quote": "‘welk duidelijke verschil God zegt dat er moet bestaan’"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

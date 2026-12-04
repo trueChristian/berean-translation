@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, अनुच्छेद 6, अंतिम वाक्य\",\"severity\":\"major\",\"source_quote\":\"Without revoke and aside from choice, upon the conscience of the hearer is laid either damnation or assurance.\",\"suggested_fix\":\"अंतिम वाक्य को करें: “सुननेवाले के चुनाव से स्वतंत्र, उसके विवेक पर अपरिवर्तनीय रूप से या तो दण्ड या आश्वासन रख दिया जाता है।”\",\"translation_quote\":\"न तो इसे वापस लिया जा सकता है, न ही चुनाव से बचा जा सकता है: सुननेवाले के विवेक पर या तो दण्ड की निश्चितता या आश्वासन रख दिया जाता है।\"},{\"location\":\"translation.html, अनुच्छेद 8, अंतिम वाक्य\",\"severity\":\"major\",\"source_quote\":\"passionate urgency must fill the preacher’s heart to convince, to convict, and to pierce the darkness of today.\",\"suggested_fix\":\"वाक्य का अंतिम भाग करें: “लेकिन लोगों को कायल करने, उन्हें पाप का बोध कराने और आज के अन्धकार को भेदने के लिए प्रचारक का हृदय जोशभरी तत्परता से भरा होना चाहिए।”\",\"translation_quote\":\"लेकिन आज के अन्धकार को समझाने, दोषी ठहराने और भेदने के लिए प्रचारक के हृदय में जोशभरी तत्परता होनी चाहिए।\"},{\"location\":\"translation.section\",\"severity\":\"minor\",\"source_quote\":\"THE NEW TESTAMENT CHURCH\",\"suggested_fix\":\"नए नियम की कलीसिया\",\"translation_quote\":\"नया नियम की कलीसिया\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 2221,
+    "content_evidence_truncated": false,
+    "content_sha256": "5891492075592a4966ccc1248d50bf508970cd0c74114c762bcbc37ca78df07f",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 430,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 61,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5264,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4161,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5694
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, siste avsnitt, sitatet fra Salmene 16:8, 9\",\"severity\":\"major\",\"source_quote\":\"my flesh also shall rest in hope\",\"suggested_fix\":\"Erstatt «også min kropp kan bo i trygghet» med «også min kropp skal hvile i håp». Behold em-taggen og skriftstedshenvisningen.\",\"translation_quote\":\"også min kropp kan bo i trygghet\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 418,
+    "content_evidence_truncated": false,
+    "content_sha256": "3157d1610cb40c2d298aa6f00a8812fef77163ef12be398bdce0abe8dca46ae5",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 221,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 93,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4908,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3805,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5129
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

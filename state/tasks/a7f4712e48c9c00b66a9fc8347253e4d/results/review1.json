@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "a1e8c98a-6dee-4505-a8f8-e0adc0565b2f",
+    "response_id": "chatcmpl-ErL3tLDWvjMqK3oyv4smUO4CqBJFB",
+    "usage": {
+      "completion_tokens": 455,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 34,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5617,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4514,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6072
+    }
+  },
+  "received_at": "2026-12-04T10:53:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, paragraph 4, Hebrews 1:10–12 quotation",
+        "severity": "major",
+        "source_quote": "And as a vesture shalt thou fold them up, and they shall be changed",
+        "suggested_fix": "החליפו את ״כלבוש תחליפם ויחלפו״ ב״וכמו בגד תקפל אותם, והם ישתנו״, תוך שמירת תגיות ההדגשה וההפניה.",
+        "translation_quote": "כלבוש תחליפם ויחלפו"
+      },
+      {
+        "location": "html, paragraph beginning ״נוסף על כך״",
+        "severity": "major",
+        "source_quote": "yet the Bible tells us to be anxious for nothing and to cast all our cares upon our Lord",
+        "suggested_fix": "החליפו את ״אך התנ״ך אומר לנו״ ב״אך כתבי הקודש אומרים לנו״. ההוראות המצוטטות כאן הן מן הברית החדשה, ולא מן התנ״ך.",
+        "translation_quote": "אך התנ״ך אומר לנו"
+      },
+      {
+        "location": "html, paragraph 4, opening sentence",
+        "severity": "minor",
+        "source_quote": "was designed, created, and expected by Him to be only a temporary reality",
+        "suggested_fix": "החליפו את ״תוכנן, נברא, וציפה שהוא יהיה מציאות זמנית בלבד״ ב״תוכנן ונברא על ידיו מתוך כוונה שיהיה מציאות זמנית בלבד״.",
+        "translation_quote": "תוכנן, נברא, וציפה שהוא יהיה מציאות זמנית בלבד"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

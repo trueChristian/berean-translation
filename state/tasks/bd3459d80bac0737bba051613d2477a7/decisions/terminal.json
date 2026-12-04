@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, innledende bibelsitat",
+      "severity": "minor",
+      "source_quote": "Children, obey your parents in all things: for this is well pleasing unto the Lord",
+      "suggested_fix": "Bruk moderne bokmål: «Barn, vær lydige mot foreldrene deres i alle ting, for dette er til glede for Herren.» Behold eksisterende HTML-elementer og skriftstedshenvisningen.",
+      "translation_quote": "I barn! vær lydige mot eders foreldre i alle ting! for dette er velbehagelig i Herren."
+    },
+    {
+      "location": "translation.html, avsnittet som begynner ««Juhuu» og siste avsnitt",
+      "severity": "minor",
+      "source_quote": "around his little block again and again; around his little block of houses",
+      "suggested_fix": "Endre henholdsvis til «rundt det lille kvartalet sitt igjen og igjen» og «rundt det lille kvartalet med hus».",
+      "translation_quote": "rundt den lille kvartalen sin igjen og igjen; rundt den lille kvartalen med hus"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

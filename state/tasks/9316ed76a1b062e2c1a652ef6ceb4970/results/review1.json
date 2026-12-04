@@ -1,0 +1,73 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "485bc748-51cf-4d47-b0e0-e543bb14d344",
+    "response_id": "chatcmpl-ErL3VRqkcTh8qZfmPbvHr5qzad3HJ",
+    "usage": {
+      "completion_tokens": 937,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 117,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4507,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3404,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5444
+    }
+  },
+  "received_at": "2026-12-04T10:53:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, paragraph 10",
+        "severity": "major",
+        "source_quote": "or it can explain away the Bible’s concepts of good and evil",
+        "suggested_fix": "החליפו את \"או שהיא יכולה להצדיק את רעיונות התנ״ך לגבי טוב ורע\" ב\"או שהיא יכולה לתרץ את ביטולן של תפיסות כתבי הקודש לגבי טוב ורע\".",
+        "translation_quote": "או שהיא יכולה להצדיק את רעיונות התנ\"ך לגבי טוב ורע"
+      },
+      {
+        "location": "translation.html, paragraph 7",
+        "severity": "major",
+        "source_quote": "“Great is Diana of the Ephesians”",
+        "suggested_fix": "תרגמו את הציטוט: \"גדולה דיאנה של האפסים\".",
+        "translation_quote": "\"Great is Diana of the Ephesians\""
+      },
+      {
+        "location": "translation.html, paragraphs 7 and 8",
+        "severity": "minor",
+        "source_quote": "The Bible also records; But the Bible tells us",
+        "suggested_fix": "החליפו בהתאמה ב\"כתבי הקודש גם מתעדים\" וב\"אבל כתבי הקודש אומרים לנו\". בשני המקומות ההקשר כולל את הברית החדשה, שאינה חלק מהתנ״ך.",
+        "translation_quote": "התנ\"ך גם מתעד; אבל התנ\"ך אומר לנו"
+      },
+      {
+        "location": "translation.html, paragraph 4",
+        "severity": "minor",
+        "source_quote": "An individual will naturally resist change to his or her personal beliefs.",
+        "suggested_fix": "החליפו ב\"אדם יחיד יתנגד באופן טבעי לשינוי באמונותיו האישיות\" כדי לבטא התנגדות, ולא רק עמידה בפני שינוי.",
+        "translation_quote": "אדם יחיד בדרך טבעית יעמוד בפני שינוי באמונותיו האישיות."
+      },
+      {
+        "location": "translation.html, paragraphs 1, 2, 4, 7 and 11",
+        "severity": "minor",
+        "source_quote": "the “father of psychology”; Being a member of a group ... has the ability; were what stood in the way; are my outlook and opinions; in the next verse they stoned him; There should be a major difference",
+        "suggested_fix": "תקנו בהתאמה ל\"׳אבי הפסיכולוגיה׳\", \"חברות בקבוצה עם מיקוד או מטרה משותפת יכולה לשנות\", \"הם שמפריעים\", \"הן השקפת עולמי ודעותיי\", \"ובפסוק הבא הם סקלו אותו\", ו\"צריך להיות הבדל מהותי\".",
+        "translation_quote": "ה\"אבי של הפסיכולוגיה\"; היותו של אדם חבר בקבוצה עם מיקוד או מטרה משותפת מסוגלת לשנות; הם שמפריעות; הן השקפה ודעותי; ובפסוק הבא הם האבן אותו; צריכה להיות הבדל מהותי"
+      },
+      {
+        "location": "translation.html, paragraph 6",
+        "severity": "minor",
+        "source_quote": "a sense of belonging and a cause to support",
+        "suggested_fix": "החליפו את \"תחושת שייכות וסיבה לתמוך בה\" ב\"תחושת שייכות ומטרה לתמוך בה\".",
+        "translation_quote": "תחושת שייכות וסיבה לתמוך בה"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 85
+  }
+}

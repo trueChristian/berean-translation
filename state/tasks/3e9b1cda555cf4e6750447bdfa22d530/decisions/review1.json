@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, नीतिवचन 27:17 वाला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "Iron sharpeneth iron; so a man sharpeneth the countenance of his friend",
+      "suggested_fix": "उद्धरण को बदलें: “जैसे लोहा लोहे को धार देता है, वैसे ही मनुष्य अपने मित्र के मुख को निखारता है”। मौजूदा <em> टैग और नीतिवचन 27:17 का संदर्भ बनाए रखें।",
+      "translation_quote": "जैसा लोहा लोहे को चमका देता है, वैसा ही मनुष्य अपने मित्र के मुख को चमका देता है"
+    },
+    {
+      "location": "translation.html, “आइए, पवित्र बाइबल के कुछ उदाहरणों पर विचार करें” से आरंभ होने वाला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "Consider the disciples, each one of them suffered for their Ultimately, they couldn’t but speak of the things they had seen and heard.",
+      "suggested_fix": "“शिष्यों के बारे में सोचिए; उनमें से हर एक ने दुख उठाया। अंततः, वे देखी और सुनी हुई बातों के बारे में बोले बिना रह ही नहीं सके।” लिखें। स्रोत में “for their” के बाद वाक्य अधूरा है; उससे “अपने लिए” दुख उठाने का दावा न जोड़ें।",
+      "translation_quote": "शिष्यों के बारे में सोचिए; उनमें से हर एक ने अपने लिए दुख उठाया। अंततः, वे देखी और सुनी हुई बातों के बारे में बोले बिना रह ही नहीं सके।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

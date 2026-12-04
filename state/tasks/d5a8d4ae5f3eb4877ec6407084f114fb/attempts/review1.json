@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:16+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html، الفقرة التي تبدأ «هذه الكلمات القديمة القصيرة النظر»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"While these shortsighted ancient words call us to weep over our Lord, He himself does not.\",\n      \"suggested_fix\": \"استبدال «أما هو نفسه فلا يفعل» بـ«أما هو نفسه فلا يدعونا إلى ذلك».\",\n      \"translation_quote\": \"هذه الكلمات القديمة القصيرة النظر تدعونا إلى البكاء على ربنا، أما هو نفسه فلا يفعل.\"\n    },\n    {\n      \"location\": \"html، الفقرة الأولى تحت «…أنفسكن»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Our pride-stained relationships, presumption, and rebellion drove Him to such a plight.\",\n      \"suggested_fix\": \"استبدال «وافتراضنا» بـ«وتجاسرنا»؛ فكلمة presumption هنا تصف التجاسر المذموم، لا مجرد الافتراض.\",\n      \"translation_quote\": \"فعلاقاتنا الموسومة بالكبرياء، وافتراضنا، وتمردنا، هي التي ساقته إلى تلك المحنة.\"\n    },\n    {\n      \"location\": \"html، المقطع الشعري المنسوب إلى واتس تحت «…أنفسكن»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"And deep repentance drowns / My eyes in sorrow and in woe.\",\n      \"suggested_fix\": \"استبدال «ويغمر التوبة العميقة» بـ«وتغمر التوبة العميقة»، مع إبقاء فاصل السطر كما هو.\",\n      \"translation_quote\": \"ويغمر التوبة العميقة<br>\\n    عينيّ بالحزن والأسى\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1829,
+    "content_evidence_truncated": false,
+    "content_sha256": "f5654ef613b272699ed0a8edf54064d76e8043819f338cb0b508d453aec94ab9",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 547,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 130,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9656,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8553,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10203
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "aa21481c-ba9f-493e-8796-79a6e485a40e",
+    "response_id": "chatcmpl-ErL3unxR2XFhisUMBI18yQg3srNav",
+    "usage": {
+      "completion_tokens": 274,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 143,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11204,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10101,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11478
+    }
+  },
+  "received_at": "2026-12-04T10:53:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, párrafo que comienza «Entonces, mientras te preparas...»",
+        "severity": "minor",
+        "source_quote": "enough for you to fight the intense spiritual battles with the enemy?",
+        "suggested_fix": "Sustituir «para luchar contra las intensas batallas espirituales con el enemigo» por «para librar las intensas batallas espirituales contra el enemigo».",
+        "translation_quote": "para luchar contra las intensas batallas espirituales con el enemigo?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

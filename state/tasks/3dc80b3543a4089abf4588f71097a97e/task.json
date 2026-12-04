@@ -5,11 +5,48 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:54+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 270,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 64,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8938,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7835,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9208
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.title",
+      "severity": "minor",
+      "source_quote": "For Conscience’ Sake",
+      "suggested_fix": "Par souci de conscience",
+      "translation_quote": "Pour l’amour de la conscience"
+    },
+    {
+      "location": "translation.html — paragraphe commençant par « Peut-être commençons-nous »",
+      "severity": "minor",
+      "source_quote": "people who love us and desire to speak into our lives",
+      "suggested_fix": "Remplacer « désirent parler dans notre vie » par « désirent nous adresser des paroles qui nous aident à vivre ».",
+      "translation_quote": "gens qui nous aiment et désirent parler dans notre vie"
+    }
+  ],
+  "finished_at": "2026-12-04T10:52:55+00:00",
   "id": "3dc80b3543a4089abf4588f71097a97e",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "fra",
@@ -98,9 +135,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/97b9a16a5e2768d9861db99c7d3d179fb2b4e387341c4f53c189e0eb76725e7d.json",
   "stage": "review1",
   "stage_budget": {
@@ -115,7 +154,7 @@
     "total_reserved_usd": 0.767092,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 0,
   "translation_key": "1f3959d5b4e13c2f2c935c9f23f49c284096ffb39a87c8d734a8f8b95145438c",
   "translation_model_actual": "gpt-6-luna"

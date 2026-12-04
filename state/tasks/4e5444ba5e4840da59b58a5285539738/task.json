@@ -5,11 +5,56 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 510,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 103,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3452,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2349,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3962
+      }
+    }
+  ],
+  "failure": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[34]: source /article[1]/figure[1]/figcaption[1]/br[3] ('start', 'br', ()); translation /article[1]/figure[1]/figcaption[1] ('end', 'figcaption')",
+  "failure_kind": "invalid_result",
+  "findings": [
+    {
+      "location": "translation.html, 넬리가 깨어나 달리는 문단",
+      "severity": "minor",
+      "source_quote": "Yapping loudly, Nellie zoomed around the silo as fast as her four little legs could carry her.",
+      "suggested_fix": "해당 문장을 “넬리는 요란스럽게 짖으며 네 개의 작은 다리로 낼 수 있는 최대한의 속도로 사일로 주위를 내달렸다.”로 수정하세요.",
+      "translation_quote": "요란스럽게 짖으며 넬리는 네 개의 작은 다리로 실로처럼 실컷 달려 사일로를 빙글빙글 돌았다."
+    },
+    {
+      "location": "translation.html, 충돌 직후 두 소년이 떨어지는 문장",
+      "severity": "minor",
+      "source_quote": "Two boys flew over the handlebars and landed hard on the road.",
+      "suggested_fix": "“두 소년이 핸들바 너머로 튕겨 나가 도로에 세게 떨어졌다.”로 수정하세요.",
+      "translation_quote": "두 소년이 핸들바를 넘겨 도로에 세게 떨어졌다."
+    },
+    {
+      "location": "translation.html, 사고 후 폴의 마지막 대사",
+      "severity": "minor",
+      "source_quote": "Who even cares whose bike is the fastest.",
+      "suggested_fix": "“누구의 자전거가 제일 빠른지 누가 신경 쓰겠어.”로 수정하세요.",
+      "translation_quote": "누가 자전거가 더 빠른지 누가 신경 쓰겠어."
+    }
+  ],
+  "finished_at": "2026-12-04T10:52:57+00:00",
   "id": "4e5444ba5e4840da59b58a5285539738",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "kor",
@@ -98,9 +143,11 @@
     }
   },
   "protected": false,
+  "quality_score": 95,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/b3f16398a20747d67e66eb67dbc050ebc81f356a674a0f664b03d16556ad5ae2.json",
   "stage": "review1",
   "stage_budget": {
@@ -115,7 +162,7 @@
     "total_reserved_usd": 0.692645,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 0,
   "translation_key": "b2d358ce80d345919a9aeec61b0c0a38e5f8adb553e707efe8d7b1d08ee3bf17",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

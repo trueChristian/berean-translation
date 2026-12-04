@@ -5,11 +5,82 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1011,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 146,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6652,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5549,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7663
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, παράγραφος 6",
+      "severity": "major",
+      "source_quote": "Paul “besought the Lord thrice, that it might depart from me.”",
+      "suggested_fix": "Ο Παύλος «παρακάλεσε τρεις φορές τον Κύριο να απομακρυνθεί από μένα αυτό το αγκάθι».",
+      "translation_quote": "Ο Παύλος «παρακάλεσε τρεις φορές τον Κύριο να φύγει από μένα»."
+    },
+    {
+      "location": "translation.html, τελευταία παράγραφος, πρόταση για τη λύτρωση",
+      "severity": "major",
+      "source_quote": "It came through Him that is able to deliver us who, through fear of death, were subject to bondage.",
+      "suggested_fix": "Ήρθε μέσω Εκείνου που έχει τη δύναμη να λυτρώσει εμάς που, εξαιτίας του φόβου του θανάτου, ήμασταν υποδουλωμένοι.",
+      "translation_quote": "Ήρθε μέσω Εκείνου που έχει τη δύναμη να μας λυτρώσει, εμείς που, από φόβο του θανάτου, ήμασταν υποκείμενοι σε δέσμευση."
+    },
+    {
+      "location": "translation.html, παράγραφος 4",
+      "severity": "minor",
+      "source_quote": "Let us focus our attention upon prayerful Paul’s acceptance of God’s “no.”",
+      "suggested_fix": "Ας εστιάσουμε την προσοχή μας στο πώς ο Παύλος, άνθρωπος της προσευχής, αποδέχτηκε το «όχι» του Θεού.",
+      "translation_quote": "Ας εστιάσουμε την προσοχή μας στην προσευχητική αποδοχή του Θεού «όχι» από τον Παύλο."
+    },
+    {
+      "location": "translation.html, παράγραφος 17, λόγια του Σωτήρα",
+      "severity": "minor",
+      "source_quote": "“Not my will, but thine, be done,”",
+      "suggested_fix": "«Όχι το δικό μου θέλημα, αλλά το δικό Σου να γίνει»",
+      "translation_quote": "«Ούτε το θέλημά μου, αλλά το θέλημά Σου να γίνει»"
+    },
+    {
+      "location": "translation.html, παράγραφος 20",
+      "severity": "minor",
+      "source_quote": "Hence, multiplied millions have been emboldened",
+      "suggested_fix": "Έτσι, πολλά εκατομμύρια άνθρωποι πήραν θάρρος",
+      "translation_quote": "Έτσι, πολλαπλάσιοι εκατομμύρια ενισχύθηκαν"
+    },
+    {
+      "location": "translation.html, τελευταία παράγραφος, περιγραφή της ελπίδας",
+      "severity": "minor",
+      "source_quote": "but it came in unquenchable hope",
+      "suggested_fix": "αλλά ήρθε μέσα από μια άσβεστη ελπίδα",
+      "translation_quote": "αλλά ήρθε σε απεριόριστη ελπίδα"
+    },
+    {
+      "location": "translation.html, τελευταία παράγραφος, τελική παράθεση",
+      "severity": "minor",
+      "source_quote": "“Thanks be unto God for his unspeakable gift.”",
+      "suggested_fix": "«Ευχαριστούμε τον Θεό για το ανείπωτο δώρο Του».",
+      "translation_quote": "«Δόξα τω Θεώ διά το ανείπωτο αυτού δώρον.»"
+    }
+  ],
   "id": "401c15f8dd791e7dfac14cfa29075965",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "ell",
@@ -98,11 +169,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/40b205584b70dea6ea3ff3f4c41c6fd1ddfe0f0185df69fefa6b9552a41d435d.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +188,7 @@
     "total_reserved_usd": 0.735951,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "bf998429e527907a20f711c821e9bb6ad50ba4d154d9f55d397877de1bb521c0",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

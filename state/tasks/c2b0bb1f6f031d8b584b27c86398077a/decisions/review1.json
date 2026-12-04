@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "translation.html，第4段，哥林多前书1:18-25引文",
+      "severity": "major",
+      "source_quote": "it pleased God by the foolishness of preaching to save them that believe",
+      "suggested_fix": "将“上帝就乐意用人所当作愚拙的道理拯救那些信的人”改为“上帝就乐意借着人所视为愚拙的传道来拯救那些信的人”。",
+      "translation_quote": "上帝就乐意用人所当作愚拙的道理拯救那些信的人"
+    },
+    {
+      "location": "translation.html，第10段，哥林多前书14:24-25引文",
+      "severity": "major",
+      "source_quote": "one that believeth not, or one unlearned",
+      "suggested_fix": "将“有不信的或是不通方言的人进来”改为“有不信的或是不明白的人进来”，不要添加原文未指明的“方言”。",
+      "translation_quote": "有不信的或是不通方言的人进来"
+    },
+    {
+      "location": "translation.html，第1段，罗马书10:14-15引文",
+      "severity": "minor",
+      "source_quote": "How beautiful are the feet of them that preach the gospel of peace, and bring glad tidings of good things!",
+      "suggested_fix": "将“报福音、传喜信的人，他们的脚踪何等佳美！”改为“传和平的福音、报美好喜信的人，他们的脚踪何等佳美！”，补足所印英文中的限定内容。",
+      "translation_quote": "报福音、传喜信的人，他们的脚踪何等佳美！"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

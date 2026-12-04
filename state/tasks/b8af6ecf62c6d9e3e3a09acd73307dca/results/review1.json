@@ -1,0 +1,108 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "22b92058-170d-4c65-86ff-1761c19fb985",
+    "response_id": "chatcmpl-ErL3Z5b4z65Tqy4cCV4V3n4LrnzLt",
+    "usage": {
+      "completion_tokens": 1425,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 96,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6025,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4922,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7450
+    }
+  },
+  "received_at": "2026-12-04T10:53:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, p.lead",
+        "severity": "major",
+        "source_quote": "As sisters in the Lord and born-again believers",
+        "suggested_fix": "Заменить начало на: «Я уверена, что, будучи сёстрами в Господе и верующими, рождёнными свыше, мы все согласимся».",
+        "translation_quote": "Как сестры во Господе и новорожденные во Христе, я уверена, мы все согласимся"
+      },
+      {
+        "location": "translation.html, p.lead",
+        "severity": "major",
+        "source_quote": "during a vacation Bible School which I attended each summer",
+        "suggested_fix": "Заменить на: «в летней библейской школе, которую я посещала каждое лето». В оригинале не указаны ни приходская принадлежность, ни воскресный формат.",
+        "translation_quote": "на приходской воскресной школе, которую я посещала каждое лето"
+      },
+      {
+        "location": "translation.html, first blockquote",
+        "severity": "major",
+        "source_quote": "Wherewithal shall a young man cleanse his way? by taking heed thereto according to thy word.",
+        "suggested_fix": "Заменить первое предложение цитаты на: «Как юноше сохранить свой путь в чистоте? Храня его согласно слову Твоему». Сохранить теги <p><em>.",
+        "translation_quote": "Как очистится юноша от пут, покуда внимателен он на них по слову Твоему?"
+      },
+      {
+        "location": "translation.html, first blockquote, Scripture reference",
+        "severity": "major",
+        "source_quote": "Psalm 119:9-11",
+        "suggested_fix": "Заменить ссылку на «Псалом 119:9-11», сохранив напечатанную в источнике нумерацию.",
+        "translation_quote": "Псалом 118:9-11"
+      },
+      {
+        "location": "translation.html, paragraph beginning «Мы с мужем»",
+        "severity": "major",
+        "source_quote": "my husband suggested that we work with them on memorizing the Christmas story found in Luke 2:1-19",
+        "suggested_fix": "Заменить соответствующий фрагмент на: «муж предложил помочь им выучить наизусть рождественскую историю из Евангелия от Луки 2:1–19».",
+        "translation_quote": "муж предложил поработать с ними над записями рождественской истории, найденной в Луки 2:1–19"
+      },
+      {
+        "location": "translation.html, paragraph beginning «В начале нового отрывка»",
+        "severity": "minor",
+        "source_quote": "I read the scripture out loud. As the days go by the children start chiming in more and more.",
+        "suggested_fix": "Заменить на: «Я читаю отрывок Писания вслух. С каждым днём дети всё больше присоединяются к чтению». Здесь речь не об одном стихе и не о пении.",
+        "translation_quote": "я вслух читаю стих. С каждым днём дети всё больше подпевают"
+      },
+      {
+        "location": "translation.html, paragraph beginning «В начале нового отрывка», final sentences",
+        "severity": "minor",
+        "source_quote": "Sometimes I will give the struggling child just a few verses to recite. However, most of them would rather recite the whole thing.",
+        "suggested_fix": "Заменить на: «Иногда я прошу ребёнка, которому трудно, рассказать наизусть только несколько стихов. Однако большинство детей предпочитает рассказать весь отрывок».",
+        "translation_quote": "Иногда я даю ребёнку, которому трудно, всего несколько стихов для заучивания. Однако большинство из них предпочитает выучить весь отрывок."
+      },
+      {
+        "location": "translation.title",
+        "severity": "minor",
+        "source_quote": "I Will Hide God’s Word in My (Child’s) Heart",
+        "suggested_fix": "Использовать заголовок «Я сохраню Слово Божье в своём сердце (в сердце моего ребёнка)», сохранив игру между собственным сердцем и сердцем ребёнка без добавленного союза «и».",
+        "translation_quote": "Я сохраню Слово Божье в сердце (моём и ребёнка)"
+      },
+      {
+        "location": "translation.html, paragraph beginning «Сначала мы любим Бога»",
+        "severity": "minor",
+        "source_quote": "sitting, walking, lying down, and rising up",
+        "suggested_fix": "Заменить перечисление на: «когда мы сидим, идём, ложимся и встаём».",
+        "translation_quote": "сидение, хождение, ложение и вставание"
+      },
+      {
+        "location": "translation.html, paragraph before final blockquote",
+        "severity": "minor",
+        "source_quote": "we will be glad to take time to memorize scripture",
+        "suggested_fix": "Заменить на: «мы будем охотно уделять время заучиванию Писания».",
+        "translation_quote": "нам охотно уделять время заучиванию Писания"
+      },
+      {
+        "location": "translation.html, final blockquote",
+        "severity": "minor",
+        "source_quote": "And let us not be weary in well doing",
+        "suggested_fix": "Заменить начало цитаты на: «И да не устанем делать добро».",
+        "translation_quote": "И не уставать в добром делании"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 84
+  }
+}

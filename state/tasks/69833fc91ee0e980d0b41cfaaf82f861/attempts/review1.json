@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:01+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: चेज़ारे बोर्जिया के अंतिम शब्दों वाला अनुच्छेद\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Now I must die, and I am totally unprepared and unprovided.\",\n      \"suggested_fix\": \"उद्धरण के अंतिम वाक्य को करें: “अब मुझे मरना है, और मैं पूरी तरह से अप्रस्तुत हूँ तथा मैंने कोई प्रबंध नहीं किया है।”\",\n      \"translation_quote\": \"अब मुझे मरना है, और मैं पूरी तरह से तैयार और बिना किसी तैयारी के हूँ।\"\n    },\n    {\n      \"location\": \"html: खिलाड़ी का उद्धरण, छठा अनुच्छेद\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"to simply compete in front of a home crowd\",\n      \"suggested_fix\": \"“घर पर मौजूद दर्शकों के सामने” के स्थान पर “अपने देश के दर्शकों के सामने” करें। यहाँ आशय घरेलू दर्शकों के समर्थन के बीच प्रतिस्पर्धा करने से है, घर बैठे दर्शकों से नहीं।\",\n      \"translation_quote\": \"घर पर मौजूद दर्शकों के सामने मुकाबला करने के लिए\"\n    },\n    {\n      \"location\": \"html: दैनिक आत्मिक अभ्यास वाला अनुच्छेद\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Read your Bible as though your life depends on it\",\n      \"suggested_fix\": \"“अपना बाइबल ऐसे पढ़ो” को “अपनी बाइबल ऐसे पढ़ो” करें।\",\n      \"translation_quote\": \"अपना बाइबल ऐसे पढ़ो मानो तुम्हारा जीवन इस पर निर्भर करता हो\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 2321,
+    "content_evidence_truncated": false,
+    "content_sha256": "2efa02deb611c6ed1ea190bd18f8d88d624e1617db2356b775571ae709e74041",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 488,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 97,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12649,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11546,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13137
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

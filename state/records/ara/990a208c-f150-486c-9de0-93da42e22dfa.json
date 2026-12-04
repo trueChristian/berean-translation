@@ -19,6 +19,12 @@
       "event": "automatic_requested",
       "previous_task": "2d14e52333ca025e8987f837432970f6",
       "task": "494a378422ec611a54f9300ba57ab7ff"
+    },
+    {
+      "at": "2026-12-04T10:52:56+00:00",
+      "event": "not_ready",
+      "reason": "Article UUID mismatch",
+      "task": "494a378422ec611a54f9300ba57ab7ff"
     }
   ],
   "language": "ara",

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, paragrafo che inizia «A un numero sempre maggiore di famiglie»\",\"severity\":\"minor\",\"source_quote\":\"Domestic Violence would rise\",\"suggested_fix\":\"Sostituire «sarebbero aumentate la» con «sarebbe aumentata la», lasciando invariati i tag HTML.\",\"translation_quote\":\"sarebbero aumentate la <strong><em>violenza domestica</em></strong>\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 435,
+    "content_evidence_truncated": false,
+    "content_sha256": "f65cc102f48ca4aa0b52180501df91d18f7dd69712339074680c727f5bafe46a",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 182,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 56,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6627,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5524,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6809
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

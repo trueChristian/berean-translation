@@ -5,11 +5,40 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:54+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 323,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 98,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11046,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9943,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11369
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, sección 5. Cortesía, primer párrafo",
+      "severity": "major",
+      "source_quote": "The word ‘gentleman’ is a compound word, and it literally means “gentle man”.",
+      "suggested_fix": "Sustituir las dos oraciones sobre «caballero» por: «Quiero que todos pensemos en una palabra en particular: “caballero”, que en inglés se dice gentleman. La palabra inglesa gentleman se compone de gentle y man, y literalmente significa “hombre gentil”». Mantener el resto del párrafo y sus etiquetas.",
+      "translation_quote": "Quiero que todos pensemos en una palabra en particular: «caballero». La palabra «caballero» se compone de dos partes y, literalmente, significa «hombre gentil»."
+    }
+  ],
   "id": "d2e8ef2bfcdf342981ceff3b41598b82",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "spa",
@@ -98,11 +127,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/af027480c7b71054d338f25d25296be09c7631d627bdbffae73d98ad31b2fd8b.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +146,7 @@
     "total_reserved_usd": 0.793562,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "b6753c0a7c0285c286612c24163adab64a3049e5d41df3e6eb7bb6623ab4df4b",
   "translation_model_actual": "gpt-6-luna"

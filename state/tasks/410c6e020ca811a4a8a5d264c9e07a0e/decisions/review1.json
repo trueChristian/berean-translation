@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, Absatz 3, erstes Schriftzitat (Mt 6,27)",
+      "severity": "major",
+      "source_quote": "Which of you by taking thought can add one cubit unto his stature",
+      "suggested_fix": "Ersetze „seiner Lebenslänge“ durch „seiner Körpergröße“: „Wer von euch kann durch Sorgen seiner Körpergröße auch nur eine Elle hinzufügen?“",
+      "translation_quote": "Wer von euch kann durch Sorgen seiner Lebenslänge auch nur eine Elle hinzufügen?"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

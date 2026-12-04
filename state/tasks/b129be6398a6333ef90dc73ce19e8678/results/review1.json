@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "7ad84215-3c0d-4900-ab17-9ba3bcb3e218",
+    "response_id": "chatcmpl-ErL4K0XWeKQcuU3gCCOqVTPYbvCHm",
+    "usage": {
+      "completion_tokens": 264,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 134,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4306,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3203,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4570
+    }
+  },
+  "received_at": "2026-12-04T10:53:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html，第3段括号内关于务农收入的说明",
+        "severity": "minor",
+        "source_quote": "which didn’t guarantee any income each week, let alone each year",
+        "suggested_fix": "将“别说每年收入没有保障，就连每周收入也无法保证”改为“每周收入都没有保障，更不用说每年的收入了”。",
+        "translation_quote": "别说每年收入没有保障，就连每周收入也无法保证"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

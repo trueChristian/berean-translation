@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "d1e1e367-c171-4f08-b678-15da6f8bf953",
+    "response_id": "chatcmpl-ErL3aSBY6O4EW1uCtc0MttTeI8By0",
+    "usage": {
+      "completion_tokens": 467,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 120,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5602,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4499,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6069
+    }
+  },
+  "received_at": "2026-12-04T10:53:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, bibelcitatet i stycket före rubriken ”Det ständiga hotet från tvivel och rädsla”",
+        "severity": "major",
+        "source_quote": "And as a vesture shalt thou fold them up, and they shall be changed: but thou art the same, and thy years shall not fail",
+        "suggested_fix": "Återge citatet på nutida svenska och bevara bilden av att vika ihop: <em>Och du, Herre, lade i begynnelsen jordens grund, och himlarna är dina händers verk. De ska förgås, men du består, och de ska alla åldras som ett plagg. Som en klädnad ska du vika ihop dem, och de ska förändras. Men du är densamme, och dina år ska aldrig ta slut. – Hebreerbrevet 1:10–12.</em>",
+        "translation_quote": "Och såsom en klädnad skall du förvandla dem, och de varda förvandlade; men du blifver densamme, och din år hafva ingen ända."
+      },
+      {
+        "location": "translation.html, stycket som börjar ”Gud ger oss aldrig nåd”",
+        "severity": "minor",
+        "source_quote": "God never gives us grace for any of our worries",
+        "suggested_fix": "Ändra ”någon av våra bekymmer” till ”något av våra bekymmer”.",
+        "translation_quote": "Gud ger oss aldrig nåd för någon av våra bekymmer"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

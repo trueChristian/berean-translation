@@ -1,0 +1,140 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة التي تبدأ «نساء اليوم»",
+      "severity": "major",
+      "source_quote": "Today’s women are inundated with voices",
+      "suggested_fix": "استبدال «مُجَزَّمَات بأصوات» بـ«تغمرهن أصوات».",
+      "translation_quote": "نساء اليوم مُجَزَّمَات بأصوات"
+    },
+    {
+      "location": "فقرة الخيط القرمزي",
+      "severity": "major",
+      "source_quote": "it is a beautiful type of the blood of Jesus",
+      "suggested_fix": "استبدال «فهو نوع جميل من دم يسوع» بـ«فهو رمز جميل لدم يسوع».",
+      "translation_quote": "فهو نوع جميل من دم يسوع"
+    },
+    {
+      "location": "فقرة دور الآباء في هوية الفتاة",
+      "severity": "major",
+      "source_quote": "blessing her for efforts to be chaste and modest",
+      "suggested_fix": "استبدال «لتكون فَتِيَّة وطاهرة ومتحشمة» بـ«لتكون عفيفة ومتحشمة».",
+      "translation_quote": "لتكون فَتِيَّة وطاهرة ومتحشمة"
+    },
+    {
+      "location": "فقرة «نساء الإيمان هنّ نساء»",
+      "severity": "major",
+      "source_quote": "Because their heart longings are satisfied",
+      "suggested_fix": "استبدال «وبما أن شوق قلوبهن رُضيَ عنه» بـ«وبما أن أشواق قلوبهن قد أُشبعت».",
+      "translation_quote": "وبما أن شوق قلوبهن رُضيَ عنه"
+    },
+    {
+      "location": "فقرة سفر إبراهيم وسارة إلى مصر",
+      "severity": "major",
+      "source_quote": "Egypt was a heathen nation with very loose morals",
+      "suggested_fix": "استبدال «وكان إبراهيم وعيًا أن مصر أمة غريبة بأخلاق فضفاضة جدًا» بـ«وكان إبراهيم واعيًا بأن مصر أمة وثنية شديدة الانحلال الأخلاقي».",
+      "translation_quote": "وكان إبراهيم وعيًا أن مصر أمة غريبة بأخلاق فضفاضة جدًا"
+    },
+    {
+      "location": "اقتباس 1 بطرس 3:6",
+      "severity": "major",
+      "source_quote": "Sara obeyed Abraham, calling him lord: whose daughters ye are, as long as ye do well, and are not afraid with any amazement",
+      "suggested_fix": "استبدال نص الاقتباس داخل وسم em بـ«...سارة أطاعت إبراهيم داعيةً إياه سيدًا، وأنتن بناتها ما دمتن تفعلن الخير ولا تخفن من أي فزع –1 بطرس 3:6.»",
+      "translation_quote": "سارة أطعمت إبراهيم مدعيةً له سيدًا: التي أنت بناتُهن ما دمتُنّ صالحاتَ ولا تخفنَ من أي فزع"
+    },
+    {
+      "location": "فقرة رواية متى عن دهن يسوع، واقتباس متى 26:12",
+      "severity": "major",
+      "source_quote": "anointed Jesus’ feet with expensive ointment ... For in that she hath poured this ointment on my body, she did it for my burial",
+      "suggested_fix": "استبدال «بمسك غالٍ الثمن» بـ«بطيب غالي الثمن»، واستبدال نص الاقتباس داخل em بـ«فإنها إذ سكبت هذا الطيب على جسدي، فعلت ذلك لأجل دفني –متى 26:12.»",
+      "translation_quote": "بمسك غالٍ الثمن ... لأَنَّهَا مَلَأَتْ جَسَدِي هَذَا بِالْمِرْحَانِ لِلدَّفْنِ"
+    },
+    {
+      "location": "فقرة «لم يكن يدينها»",
+      "severity": "major",
+      "source_quote": "He was not judging her nor condemning her",
+      "suggested_fix": "استبدال «لم يكن يدينها ولا يلعنها» بـ«لم يكن يحكم عليها أو يدينها».",
+      "translation_quote": "لم يكن يدينها ولا يلعنها"
+    },
+    {
+      "location": "نهاية فقرة الصلاة أثناء الأعمال المنزلية",
+      "severity": "major",
+      "source_quote": "as His Spirit prompts your spirit with nuggets of truth from the Scriptures that are hidden away in your heart",
+      "suggested_fix": "استبدال «بينما يوقظ روحك روحه بحُبيبات من الحق من الكتب المقدسة المخفية في قلبك» بـ«بينما يحرّك روحه روحك بنفائس الحق الكتابي المخزونة في قلبك».",
+      "translation_quote": "بينما يوقظ روحك روحه بحُبيبات من الحق من الكتب المقدسة المخفية في قلبك"
+    },
+    {
+      "location": "الفقرة الختامية",
+      "severity": "major",
+      "source_quote": "Your song moves our hearts. ... an influence that is rivaled by little else in this world.",
+      "suggested_fix": "استبدال «أغنتك» بـ«ترنيمتك»، واستبدال «تأثيرها لا يضاهيه القليل في هذا العالم» بـ«تأثيرها لا يضاهيه إلا القليل في هذا العالم».",
+      "translation_quote": "أغنتك تحرك قلوبنا. ... تأثيرها لا يضاهيه القليل في هذا العالم."
+    },
+    {
+      "location": "فقرتا موارد المساعدة الذاتية ودعم الأزواج",
+      "severity": "major",
+      "source_quote": "a daily walk with Jesus ... A man’s daily walk can be fortified or diminished",
+      "suggested_fix": "استبدال «ومشي يومي مع يسوع» بـ«وسير يومي مع يسوع»، واستبدال «يمكن للمشي اليومي للرجل أن يُقوَّى أو يُضعَف» بـ«يمكن لمسيرة الرجل الروحية اليومية أن تتقوّى أو تضعف».",
+      "translation_quote": "ومشي يومي مع يسوع ... يمكن للمشي اليومي للرجل أن يُقوَّى أو يُضعَف"
+    },
+    {
+      "location": "الاقتباس الافتتاحي؛ واقتباس لوقا 10:42",
+      "severity": "minor",
+      "source_quote": "that I may be filled with joy ... hath chosen that good part",
+      "suggested_fix": "تصحيح «لكي أملأ بالفرح» إلى «لكي أُملأ بالفرح»، و«اختارتُ الجزءَ الصالحَ» إلى «اختارتْ الجزءَ الصالحَ».",
+      "translation_quote": "لكي أملأ بالفرح ... اختارتُ الجزءَ الصالحَ"
+    },
+    {
+      "location": "فقرتا التعريف برحاب وموطنها",
+      "severity": "minor",
+      "source_quote": "Bible scholars cannot agree that she was worthy of that title ... heard their ominous prediction ... brave defenders",
+      "suggested_fix": "تصحيح العبارات إلى «لا يتفق علماء الكتاب على أنها كانت تستحق تلك التسمية»، و«سمعت تنبؤهم المشؤوم بشأن مدينتها»، و«مدافعون شجعان».",
+      "translation_quote": "لا يتفق علماء الكتاب على أن تسميةِها تستحقها حقًّا ... سمعت نبوؤهم المشؤوم لمدينتها ... ودافعون شجعان"
+    },
+    {
+      "location": "فقرة نجاة بيت رحاب",
+      "severity": "minor",
+      "source_quote": "her house and her life would be spared",
+      "suggested_fix": "استبدال «فسَيُعفَى بيتها وحياتها» بـ«فسينجو بيتها وتُحفَظ حياتها».",
+      "translation_quote": "فسَيُعفَى بيتها وحياتها"
+    },
+    {
+      "location": "فقرتا هوية الشابات وتفسير تكوين 3:16",
+      "severity": "minor",
+      "source_quote": "at the mercy of the prominent men ... she and her female descendants would look to the man",
+      "suggested_fix": "استبدال «رهينات بر الرجال البارزين» بـ«رهنًا بالرجال البارزين»، و«أنها وذرياتِها من الإناث سيُنظرن إلى الرجل» بـ«أنها وذريتها من الإناث سيتطلعن إلى الرجل».",
+      "translation_quote": "رهينات بر الرجال البارزين ... أنها وذرياتِها من الإناث سيُنظرن إلى الرجل"
+    },
+    {
+      "location": "فقرة توقع الزوجة أن يلبّي زوجها أشواقها؛ وفقرة الحساسية العاطفية",
+      "severity": "minor",
+      "source_quote": "for their wives ... Their emotional sensitivity makes them",
+      "suggested_fix": "تصحيح «لأزواجهم» إلى «لزوجاتهم»، و«حساسيتهم العاطفية تجعلهم» إلى «حساسيتهن العاطفية تجعلهن».",
+      "translation_quote": "لأزواجهم ... حساسيتهم العاطفية تجعلهم"
+    },
+    {
+      "location": "فقرتا نجاة سارة والأدوار الممنوحة من الله",
+      "severity": "minor",
+      "source_quote": "she was delivered ... even the most pious",
+      "suggested_fix": "تصحيح «تُخَلّصت» إلى «خُلِّصت»، و«أتقي الناس» إلى «أتقى الناس».",
+      "translation_quote": "تُخَلّصت ... أتقي الناس"
+    },
+    {
+      "location": "السؤال عن الإيمان بأن الله أعظم؛ وفقرة طعام مرثا",
+      "severity": "minor",
+      "source_quote": "bigger than your husband or your father ... Martha’s delicious provisions",
+      "suggested_fix": "تصحيح «من زوجك أو أباك» إلى «من زوجك أو أبيك»، و«بزادت مرثا اللذيذة» إلى «بطعام مرثا اللذيذ».",
+      "translation_quote": "من زوجك أو أباك ... بزادت مرثا اللذيذة"
+    },
+    {
+      "location": "فقرة الصلاة أثناء الأعمال المنزلية",
+      "severity": "minor",
+      "source_quote": "with your hands in the dishwater ... pray to your Father in heaven ... quiet the wrestlings of my mind",
+      "suggested_fix": "تصحيح «ويديكي» إلى «ويداكِ»، و«إلى أبوك» إلى «إلى أبيكِ»، و«أسكُن صراعات فكري» إلى «سكِّن صراعات فكري».",
+      "translation_quote": "ويديكي في ماء الصحون ... إلى أبوك ... أسكُن صراعات فكري"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

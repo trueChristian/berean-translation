@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "f20765de-25a9-44bb-8eca-00885f666c40",
+    "response_id": "chatcmpl-ErL3KWAfnL08ZCkC1y7maB6rhseDR",
+    "usage": {
+      "completion_tokens": 354,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 54,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3491,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2388,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3845
+    }
+  },
+  "received_at": "2026-12-04T10:52:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, Absatz 1",
+        "severity": "major",
+        "source_quote": "I would sit with the condemned men ... Even if they had a life sentence",
+        "suggested_fix": "Ersetze „mit den zum Tode Verurteilten“ durch „mit den verurteilten Männern“.",
+        "translation_quote": "saß ich mit den zum Tode Verurteilten"
+      },
+      {
+        "location": "translation.html, Absatz 10, Zitat aus 2. Korinther 5:2",
+        "severity": "major",
+        "source_quote": "earnestly desiring to be clothed upon with our house which is from heaven",
+        "suggested_fix": "Ersetze „mit unserem himmlischen Kleid überkleidet zu werden“ durch „mit unserer Behausung aus dem Himmel überkleidet zu werden“, um das im Ausgangstext gedruckte Bild der himmlischen Behausung zu bewahren.",
+        "translation_quote": "sehnen uns ernstlich danach, mit unserem himmlischen Kleid überkleidet zu werden"
+      },
+      {
+        "location": "translation.html, Absatz 7",
+        "severity": "minor",
+        "source_quote": "Our great eagerness keeps us from becoming weary",
+        "suggested_fix": "Ersetze „Unser großes Eifer“ durch „Unser großer Eifer“.",
+        "translation_quote": "Unser großes Eifer schützt uns davor, müde zu werden"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

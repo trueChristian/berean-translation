@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "7f9049eb-1db9-4471-8baf-5314288a917c",
+    "response_id": "chatcmpl-ErL3qacAbasAuVJUEEF4DdPeJ0kDS",
+    "usage": {
+      "completion_tokens": 180,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 65,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4213,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3110,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4393
+    }
+  },
+  "received_at": "2026-12-04T10:53:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, derde alinea",
+        "severity": "minor",
+        "source_quote": "differences ... that left them wondering which way they should think",
+        "suggested_fix": "Vervang ‘hen deden afvragen’ door ‘hen zich deden afvragen’.",
+        "translation_quote": "de meningsverschillen die van tijd tot tijd tijdens kerkelijke bijeenkomsten ontstonden en hen deden afvragen welke kant ze moesten kiezen"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

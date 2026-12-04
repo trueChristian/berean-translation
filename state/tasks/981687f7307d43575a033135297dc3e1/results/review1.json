@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "0f51b385-9715-4901-936d-b430c6a852f1",
+    "response_id": "chatcmpl-ErL45Ngv3RFJeQZHnk7qERLnR6EJ7",
+    "usage": {
+      "completion_tokens": 261,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 157,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2328,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1225,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2589
+    }
+  },
+  "received_at": "2026-12-04T10:53:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, baris terakhir puisi",
+        "severity": "minor",
+        "source_quote": "He could hardly wait, to be who God made him to be.",
+        "suggested_fix": "Ia tak sabar menjadi pribadi sesuai dengan maksud Allah saat menciptakannya.",
+        "translation_quote": "Ia tak sabar menjadi pribadi yang Allah ciptakan baginya."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

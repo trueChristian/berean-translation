@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:08+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, citaat van 1 Petrus 3:1-7\",\n      \"severity\": \"major\",\n      \"source_quote\": \"giving honour unto the wife, as unto the weaker vessel\",\n      \"suggested_fix\": \"Vervang „als bij de zwakker schepsel” door „en bewijst uw vrouw eer als het zwakkere vat”.\",\n      \"translation_quote\": \"als bij de zwakker schepsel\"\n    },\n    {\n      \"location\": \"html, alinea over Eunice\",\n      \"severity\": \"major\",\n      \"source_quote\": \"While she was not emboldened to teach her husband\",\n      \"suggested_fix\": \"Vervang door: „Hoewel zij niet de vrijmoedigheid had haar man te onderrichten”.\",\n      \"translation_quote\": \"Terwijl zij zich niet bekwaam voelde haar man te onderrichten\"\n    },\n    {\n      \"location\": \"html, tweede alinea onder ‘Het binnenste geheiligd door geloof en gebed’\",\n      \"severity\": \"major\",\n      \"source_quote\": \"these must first be recognized, mortified, and subdued\",\n      \"suggested_fix\": \"Vervang „herkend, gemortificeerd en onderdrukt” door „herkend, gedood en bedwongen”. „Gemortificeerd” brengt hier niet duidelijk het geestelijke doden van zondige verlangens over.\",\n      \"translation_quote\": \"deze moeten eerst herkend, gemortificeerd en onderdrukt worden\"\n    },\n    {\n      \"location\": \"html, alinea die begint met ‘Wat maakt dan het huis heilig?’\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Still, they were critically unsuccessful.\",\n      \"suggested_fix\": \"Vervang door: „Toch faalden zij op het wezenlijke punt.”\",\n      \"translation_quote\": \"Toch slaagden zij er kritisch niet in.\"\n    },\n    {\n      \"location\": \"html, grammatica in verschillende alinea’s en citaten\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Our impotency; pride and moral decay; the ornament of a meek and quiet spirit; unfeigned faith; a glorious church; an erroneous Gospel; that thou shouldest keep them\",\n      \"suggested_fix\": \"Corrigeer respectievelijk naar „Ons onvermogen”, „trots en moreel bederf”, „het sieraad van een zachtmoedige en stille geest”, „oprecht geloof”, „een verheerlijkte gemeente”, „een dwalend evangelie” en „dat Gij ze bewaart”.\",\n      \"translation_quote\": \"Onze onvermogen; trots en morele bederf; de sieraad van een zachtmoedige en stille geest; oprechte geloof; een verheerlijkt gemeente; een dwalende evangelie; dat Gij ze bewaard\"\n    },\n    {\n      \"location\": \"html, alinea over Gods Woord als gezaghebbend beginsel\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"the governing principle around which the home operates\",\n      \"suggested_fix\": \"Vervang „het gezaghebbende beginsel waarom het huis functioneert” door „het leidende beginsel waarnaar het gezinsleven wordt ingericht”.\",\n      \"translation_quote\": \"het gezaghebbende beginsel waarom het huis functioneert\"\n    },\n    {\n      \"location\": \"html, Spreuken 4:23 en beide citaten van 1 Timoteüs 4:5\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"<em>…for out of it are the issues of life –Proverbs 4:23.</em>; <em>For it is sanctified by the word of God and prayer –1 Timothy 4:5.</em>\",\n      \"suggested_fix\": \"Herstel de oorspronkelijke <em>-markering rond „…want uit het hart komen de levensstromen –Spreuken 4:23.” en rond beide voorkomens van „Want het wordt geheiligd door het woord van God en gebed –1 Timoteüs 4:5.”.\",\n      \"translation_quote\": \"…want uit het hart komen de levensstromen –Spreuken 4:23.; Want het wordt geheiligd door het woord van God en gebed –1 Timoteüs 4:5.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 88\n}",
+    "content_bytes": 3634,
+    "content_evidence_truncated": false,
+    "content_sha256": "77f745c1c3a1cae909996ed2f3461a00ba7dd1ffb5d9f4e731264d41a547873c",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1074,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 95,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7103,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6000,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8177
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

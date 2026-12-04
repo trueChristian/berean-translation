@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "d370a7c2-755d-451e-9733-5b88a284b42c",
+    "response_id": "chatcmpl-ErL3sDAykIDUtrWKedNNbI1vCla0F",
+    "usage": {
+      "completion_tokens": 223,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 76,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7806,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6703,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8029
+    }
+  },
+  "received_at": "2026-12-04T10:53:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, ‘바이러스가 우리 가족에게 닥치다’ 아래 두 번째 문단 첫 문장",
+        "severity": "minor",
+        "source_quote": "For myself, I was so sick from the virus that I wasn’t able to work for over two months.",
+        "suggested_fix": "첫 문장을 “저는 바이러스로 너무 심하게 앓아 두 달 넘게 일을 할 수 없었습니다.”로 수정하십시오.",
+        "translation_quote": "저는 바이러스에 너무 심하게 앓아 두 달 넘게 일을 할 수 없었습니다."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "html: 1 तीमुथियुस 4:1-2 का उद्धरण",
+      "severity": "major",
+      "source_quote": "Speaking lies in hypocrisy; having their conscience seared with a hot iron;",
+      "suggested_fix": "“और कपट में झूठ बोलेंगे;” लिखें और इसके बाद का <strong> अंश तथा संदर्भ यथावत रखें।",
+      "translation_quote": "और कपट में झूठ बोलनेवालों के समान होंगे;"
+    },
+    {
+      "location": "html: 2 शमूएल 12:4-7 में दाऊद का कथन",
+      "severity": "major",
+      "source_quote": "the man that hath done this thing shall surely die",
+      "suggested_fix": "“जिस मनुष्य ने यह काम किया है वह निश्चय ही मरेगा” लिखें।",
+      "translation_quote": "जिस मनुष्य ने यह काम किया है वह मरने के योग्य है"
+    },
+    {
+      "location": "html: पिल्ले के मिलने वाला अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "a puppy came running from a small house",
+      "suggested_fix": "“एक छोटे-से घर से एक पिल्ला दौड़ता हुआ आया” लिखें; स्रोत घर को झोंपड़ी नहीं बताता।",
+      "translation_quote": "एक छोटी-सी झोंपड़ी से एक पिल्ला दौड़ता हुआ आया"
+    },
+    {
+      "location": "html: नातान की कहानी में निर्धन की मेमनी का वर्णन और अगला उद्धरण",
+      "severity": "minor",
+      "source_quote": "one little ewe lamb ... took the poor man’s lamb",
+      "suggested_fix": "“एक छोटी-सी मादा मेमना थी” को “एक छोटी-सी मेमनी थी” और “उस निर्धन की मेमना लेकर” को “उस निर्धन की मेमनी लेकर” करें।",
+      "translation_quote": "एक छोटी-सी मादा मेमना थी ... उस निर्धन की मेमना लेकर"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

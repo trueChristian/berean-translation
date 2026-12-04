@@ -5,11 +5,131 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:52+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 3006,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 63,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7146,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6043,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10152
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html > blockquote[1] > p > em",
+      "severity": "major",
+      "source_quote": "For the unbelieving husband is sanctified by the wife ... –1 Corinthians 7:14-16.",
+      "suggested_fix": "Ganti seluruh teks di dalam <em> dengan: “Sebab suami yang tidak percaya dikuduskan oleh istrinya, dan istri yang tidak percaya dikuduskan oleh suaminya; jika tidak demikian, anak-anakmu najis, tetapi sekarang mereka kudus … Sebab bagaimana engkau tahu, hai istri, apakah engkau akan menyelamatkan suamimu? Atau bagaimana engkau tahu, hai suami, apakah engkau akan menyelamatkan istrimu? –1 Korintus 7:14-16.”",
+      "translation_quote": "For the unbelieving husband is sanctified by the wife ... –1 Corinthians 7:14-16."
+    },
+    {
+      "location": "html > blockquote[2] > p > em",
+      "severity": "major",
+      "source_quote": "Woe unto you, scribes and Pharisees, hypocrites! ... –Matthew 23:25-26.",
+      "suggested_fix": "Ganti seluruh teks di dalam <em> dengan: “Celakalah kamu, ahli-ahli Taurat dan orang-orang Farisi, hai orang-orang munafik! Sebab kamu membersihkan bagian luar cawan dan pinggan, tetapi bagian dalamnya penuh dengan pemerasan dan pemuasan diri yang berlebihan. Hai orang Farisi yang buta, bersihkanlah dahulu bagian dalam cawan dan pinggan, supaya bagian luarnya juga menjadi bersih –Matius 23:25-26.”",
+      "translation_quote": "Woe unto you, scribes and Pharisees, hypocrites! ... –Matthew 23:25-26."
+    },
+    {
+      "location": "html > h2 (kedua judul) dan p > strong sebelum kutipan Yohanes",
+      "severity": "major",
+      "source_quote": "The Inside Sanctified by Faith and Prayer; The Outside Sanctified by the Word; Here is Christ’s summation of His home.",
+      "suggested_fix": "Terjemahkan masing-masing tanpa mengubah tag: “Bagian Dalam Dikuduskan oleh Iman dan Doa”; “Bagian Luar Dikuduskan oleh Firman”; “Inilah rangkuman Kristus mengenai rumah tangga-Nya.”",
+      "translation_quote": "The Inside Sanctified by Faith and Prayer; The Outside Sanctified by the Word; Here is Christ’s summation of His home."
+    },
+    {
+      "location": "html > p yang dimulai “Betapapun tajam” > em",
+      "severity": "major",
+      "source_quote": "…for out of it are the issues of life –Proverbs 4:23.",
+      "suggested_fix": "Ganti teks di dalam <em> dengan: “…sebab dari situlah terpancar kehidupan –Amsal 4:23.”",
+      "translation_quote": "…for out of it are the issues of life –Proverbs 4:23."
+    },
+    {
+      "location": "html > blockquote[3] > p > em",
+      "severity": "major",
+      "source_quote": "Likewise, ye wives, be in subjection to your own husbands ... that your prayers be not hindered –1 Peter 3:1-7.",
+      "suggested_fix": "Ganti seluruh teks di dalam <em> dengan: “Demikian juga kamu, hai istri-istri, tunduklah kepada suamimu sendiri, supaya jika ada di antara mereka yang tidak menaati firman, mereka juga dapat dimenangkan tanpa kata-kata oleh perilaku istri mereka, ketika mereka melihat perilakumu yang suci disertai rasa hormat. Janganlah perhiasanmu berupa perhiasan lahiriah, yaitu kepangan rambut, perhiasan emas, atau pakaian, melainkan manusia batiniah yang tersembunyi dalam hati, dengan perhiasan yang tidak dapat binasa berupa roh yang lemah lembut dan tenang, yang sangat berharga di mata Allah. Sebab demikianlah dahulu perempuan-perempuan kudus yang berharap kepada Allah menghiasi diri mereka, dengan tunduk kepada suami mereka sendiri, sebagaimana Sara menaati Abraham dan menyebutnya tuan. Kamu adalah anak-anaknya jika kamu berbuat baik dan tidak gentar oleh apa pun yang menakutkan. Demikian juga kamu, hai suami-suami, hiduplah bersama istrimu dengan pengertian, hormatilah istrimu sebagai pihak yang lebih lemah dan sebagai sesama ahli waris kasih karunia kehidupan, supaya doa-doamu tidak terhalang –1 Petrus 3:1-7.”",
+      "translation_quote": "Likewise, ye wives, be in subjection to your own husbands ... that your prayers be not hindered –1 Peter 3:1-7."
+    },
+    {
+      "location": "html > p tentang Eunike > em; html > p terakhir > em",
+      "severity": "major",
+      "source_quote": "For it is sanctified by the word of God and prayer –1 Timothy 4:5. (dua kemunculan)",
+      "suggested_fix": "Pada kedua lokasi, ganti teks di dalam <em> dengan: “Sebab hal itu dikuduskan oleh firman Allah dan doa –1 Timotius 4:5.”",
+      "translation_quote": "For it is sanctified by the word of God and prayer –1 Timothy 4:5. (dua kemunculan)"
+    },
+    {
+      "location": "html > blockquote[4] > p > em",
+      "severity": "major",
+      "source_quote": "And that from a child thou hast known the holy scriptures ... –2 Timothy 3:15-16.",
+      "suggested_fix": "Ganti seluruh teks di dalam <em> dengan: “Dan sejak kecil engkau telah mengenal Kitab Suci, yang dapat memberimu hikmat untuk memperoleh keselamatan melalui iman dalam Kristus Yesus. Seluruh Kitab Suci diilhamkan oleh Allah dan bermanfaat untuk mengajar, menegur, memperbaiki kesalahan, dan mendidik dalam kebenaran –2 Timotius 3:15-16.”",
+      "translation_quote": "And that from a child thou hast known the holy scriptures ... –2 Timothy 3:15-16."
+    },
+    {
+      "location": "html > blockquote[5] > p > em",
+      "severity": "major",
+      "source_quote": "Husbands, love your wives, even as Christ also loved the church ... –Ephesians 5:25-27.",
+      "suggested_fix": "Ganti seluruh teks di dalam <em> dengan: “Hai suami-suami, kasihilah istrimu, sebagaimana Kristus juga mengasihi jemaat dan menyerahkan diri-Nya baginya, supaya Ia menguduskan dan membersihkannya dengan pembasuhan air oleh firman, agar Ia dapat menghadapkan jemaat itu kepada diri-Nya sebagai jemaat yang mulia, tanpa noda atau kerut atau apa pun yang serupa, tetapi kudus dan tidak bercela –Efesus 5:25-27.”",
+      "translation_quote": "Husbands, love your wives, even as Christ also loved the church ... –Ephesians 5:25-27."
+    },
+    {
+      "location": "html > blockquote[6] > p > em",
+      "severity": "major",
+      "source_quote": "Blessed is the man that walketh not in the counsel of the ungodly ... –Psalm 1:1.",
+      "suggested_fix": "Ganti seluruh teks di dalam <em> dengan: “Berbahagialah orang yang tidak berjalan menurut nasihat orang fasik, tidak berdiri di jalan orang berdosa, dan tidak duduk di tempat para pencemooh –Mazmur 1:1.”",
+      "translation_quote": "Blessed is the man that walketh not in the counsel of the ungodly ... –Psalm 1:1."
+    },
+    {
+      "location": "html > blockquote[7] > p > em",
+      "severity": "major",
+      "source_quote": "I have manifested thy name unto the men which thou gavest me out of the world ... Sanctify them through thy truth: thy word is truth –John 17:6-17.",
+      "suggested_fix": "Ganti seluruh teks di dalam <em> dengan: “Aku telah menyatakan nama-Mu kepada orang-orang yang Engkau berikan kepada-Ku dari dunia. Mereka adalah milik-Mu dan Engkau telah memberikan mereka kepada-Ku, dan mereka telah menaati firman-Mu. Sekarang mereka tahu bahwa segala sesuatu yang Engkau berikan kepada-Ku berasal dari-Mu. Sebab Aku telah memberikan kepada mereka perkataan yang Engkau berikan kepada-Ku; mereka telah menerimanya dan sungguh-sungguh mengetahui bahwa Aku datang dari-Mu, dan mereka telah percaya bahwa Engkaulah yang mengutus Aku. Aku berdoa bagi mereka. Aku tidak berdoa bagi dunia, melainkan bagi mereka yang telah Engkau berikan kepada-Ku, sebab mereka adalah milik-Mu. Segala milik-Ku adalah milik-Mu dan milik-Mu adalah milik-Ku, dan Aku dimuliakan di dalam mereka. Sekarang Aku tidak lagi berada di dunia, tetapi mereka masih berada di dunia, dan Aku datang kepada-Mu. Bapa yang kudus, peliharalah dalam nama-Mu sendiri mereka yang telah Engkau berikan kepada-Ku, supaya mereka menjadi satu, sama seperti Kita. Selama Aku bersama mereka di dunia, Aku memelihara mereka dalam nama-Mu. Mereka yang telah Engkau berikan kepada-Ku telah Kujaga, dan tidak seorang pun dari mereka yang binasa selain anak kebinasaan itu, supaya Kitab Suci digenapi. Sekarang Aku datang kepada-Mu, dan Aku mengatakan semuanya ini di dunia supaya sukacita-Ku menjadi penuh di dalam diri mereka. Aku telah memberikan firman-Mu kepada mereka, dan dunia membenci mereka karena mereka bukan dari dunia, sama seperti Aku bukan dari dunia. Aku tidak berdoa supaya Engkau mengambil mereka dari dunia, tetapi supaya Engkau melindungi mereka dari yang jahat. Mereka bukan dari dunia, sama seperti Aku bukan dari dunia. Kuduskanlah mereka melalui kebenaran-Mu; firman-Mu adalah kebenaran –Yohanes 17:6-17.”",
+      "translation_quote": "I have manifested thy name unto the men which thou gavest me out of the world ... Sanctify them through thy truth: thy word is truth –John 17:6-17."
+    },
+    {
+      "location": "html > p yang dimulai “Individu-individu” > kalimat terakhir",
+      "severity": "major",
+      "source_quote": "It is an erroneous Gospel to believe that souls are stifled who are held to the mandates within it.",
+      "suggested_fix": "Ganti kalimat tersebut dengan: “Adalah Injil yang keliru jika orang percaya bahwa jiwa-jiwa terkekang ketika mereka diwajibkan menaati perintah-perintah di dalam Firman.”",
+      "translation_quote": "Adalah Injil yang keliru untuk percaya bahwa jiwa-jiwa ditekankan bila mereka ditekan pada tuntutan di dalamnya."
+    },
+    {
+      "location": "html > p yang dimulai “Lalu apa”",
+      "severity": "minor",
+      "source_quote": "Casual observation ... They spent many a rigorous hour ... Still, they were critically unsuccessful.",
+      "suggested_fix": "Ganti “Pengamatan kasual” dengan “Pengamatan sepintas”; “Mereka menghabiskan banyak jam yang ketat memperhatikan” dengan “Mereka menghabiskan berjam-jam dengan tekun memperhatikan”; dan “Namun, mereka gagal secara kritis” dengan “Namun, mereka gagal dalam hal yang sangat penting.”",
+      "translation_quote": "Pengamatan kasual ... Mereka menghabiskan banyak jam yang ketat memperhatikan ... Namun, mereka gagal secara kritis."
+    },
+    {
+      "location": "html > p yang dimulai “Ketika hati”",
+      "severity": "minor",
+      "source_quote": "the visible dimensions of the home fall into place in succession",
+      "suggested_fix": "Ganti “dimensi-dimensi yang terlihat dari rumah akan jatuh pada tempatnya secara berurutan” dengan “aspek-aspek lahiriah rumah tangga akan tertata satu demi satu”.",
+      "translation_quote": "dimensi-dimensi yang terlihat dari rumah akan jatuh pada tempatnya secara berurutan"
+    },
+    {
+      "location": "html > p yang dimulai “Kristus, sebagai kepala”",
+      "severity": "minor",
+      "source_quote": "the keeping force rested not on the laurels of convincing words",
+      "suggested_fix": "Ganti “kekuatan pemeliharaan itu tidak bertumpu pada pujian kata-kata yang meyakinkan” dengan “daya yang memelihara mereka itu tidak bertumpu pada keunggulan kata-kata yang meyakinkan”.",
+      "translation_quote": "kekuatan pemeliharaan itu tidak bertumpu pada pujian kata-kata yang meyakinkan"
+    }
+  ],
   "id": "eab92f5b022a7e089468061de47fcd01",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "ind",
@@ -98,11 +218,13 @@
     }
   },
   "protected": false,
+  "quality_score": 55,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/54ee0eee893e8f116003f464d27484aec73d193d6d0149063d036fb9fd416e93.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +237,7 @@
     "total_reserved_usd": 0.745568,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "70ee1b1d710de512ea89ec934930eb1c2b6800a8dcbc40df2712b76ac2d1b4e0",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

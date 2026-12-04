@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:52+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: абзац об истории Давида и Вирсавии, предложение перед упоминанием церковного брата\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Often before God gives us over, He sends a messenger.\",\n      \"suggested_fix\": \"Заменить предложение на: «Часто, прежде чем отдать нас во власть греха, Бог посылает вестника».\",\n      \"translation_quote\": \"Часто, прежде чем предать нас, Бог посылает вестника.\"\n    },\n    {\n      \"location\": \"html: цитата Деян 5:32-33\",\n      \"severity\": \"major\",\n      \"source_quote\": \"When they heard that, they were cut to the heart\",\n      \"suggested_fix\": \"Заменить выделенный текст на: «Услышав это, они были глубоко уязвлены в сердце». Сохранить тег <strong> и ссылку.\",\n      \"translation_quote\": \"Слышав это, они разрывались от гнева\"\n    },\n    {\n      \"location\": \"html: цитата Деян 23:1-24:16\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"we …have lived in all good conscience before God until this day … to have always a conscience void of offence toward God, and toward men\",\n      \"suggested_fix\": \"Согласовать вторую часть с вводным «мы»: заменить «и всегда старался иметь» на «всегда иметь».\",\n      \"translation_quote\": \"мы …во всём жили с чистою совестью пред Богом до сего дня … и всегда старался иметь непорочную совесть пред Богом и людьми\"\n    },\n    {\n      \"location\": \"html: цитата Прит 12:15\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"The way of a fool is right in his own eyes\",\n      \"suggested_fix\": \"Заменить начало цитаты на: «Путь глупца прям в его собственных глазах».\",\n      \"translation_quote\": \"Глупый путь прямой в его глазах\"\n    },\n    {\n      \"location\": \"html: абзац о шерифе и следующий абзац\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"back then, men’s consciences still worked; men everywhere comfortably living in sin\",\n      \"suggested_fix\": \"В этих двух местах заменить «у мужчин» на «у людей», а «мужчины повсюду» на «люди повсюду»: речь о людях вообще, а не специально о мужчинах.\",\n      \"translation_quote\": \"в те времена совесть у мужчин ещё работала; а мужчины повсюду спокойно живут во грехе\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 93\n}",
+    "content_bytes": 3032,
+    "content_evidence_truncated": false,
+    "content_sha256": "cd7d7d533340662608000d32a628590939f698686406aab138fe5acc661d9930",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 734,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 81,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8941,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7838,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9675
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

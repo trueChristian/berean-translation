@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, παράθεμα Ρωμ 8:4-6",
+      "severity": "major",
+      "source_quote": "That the righteousness of the law might be fulfilled in us",
+      "suggested_fix": "Αντικαταστήστε το «η δικαίωση του νόμου» με «η δίκαιη απαίτηση του νόμου».",
+      "translation_quote": "Ώστε η δικαίωση του νόμου να εκπληρωθεί σε εμάς"
+    },
+    {
+      "location": "translation.html, παράγραφος για τη μουσική του κόσμου",
+      "severity": "minor",
+      "source_quote": "to feed and exercise the spiritual man",
+      "suggested_fix": "Αντικαταστήστε το «να τρέψει» με «να θρέψει».",
+      "translation_quote": "για να τρέψει και να εξασκήσει τον πνευματικό άνθρωπο"
+    },
+    {
+      "location": "translation.html, πρώτη παράγραφος μετά το παράθεμα Φιλ 3:13-14",
+      "severity": "minor",
+      "source_quote": "There’s a pressing and a reaching that must happen in your Christian life",
+      "suggested_fix": "Αντικαταστήστε το «<em>προσπάθεια</em> και <em>προέκταση</em>» με «<em>επίμονη προσπάθεια</em> και <em>τέντωμα προς τα εμπρός</em>», ώστε να αποδίδεται κατανοητά η εικόνα του αγωνιζόμενου δρομέα.",
+      "translation_quote": "πρέπει να υπάρχει <em>προσπάθεια</em> και <em>προέκταση</em>"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "46d690d0-1001-4b21-9968-2a6110716f4d",
+    "response_id": "chatcmpl-ErL4YKiXa4cewx3y8tokvNe2tzGQZ",
+    "usage": {
+      "completion_tokens": 379,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 159,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4448,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3345,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4827
+    }
+  },
+  "received_at": "2026-12-04T10:53:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, paragraph beginning “תגובתה של אן”",
+        "severity": "major",
+        "source_quote": "My, Ann’s response to Mark’s repentance was full and free forgiveness.",
+        "suggested_fix": "Replace the opening sentence with: “תגובתי, אני אן, לחרטתו של מארק הייתה סליחה שלמה וחופשית.” This preserves the explicit switch to Ann’s first-person testimony.",
+        "translation_quote": "תגובתה של אן לחרטתו של מארק הייתה סליחה שלמה וחופשית."
+      },
+      {
+        "location": "html, paragraph beginning “ואז זה קרה”",
+        "severity": "minor",
+        "source_quote": "her commitment to “whither thou goest, I will go”",
+        "suggested_fix": "Change the quotation to “באשר תלך אלך” so that the commitment addresses her husband rather than a woman.",
+        "translation_quote": "מחויבותה ל„באשר תלכי אלך”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

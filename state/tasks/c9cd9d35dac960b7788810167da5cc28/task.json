@@ -5,11 +5,96 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1997,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 53,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6471,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5368,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8468
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html: Deuteronomy quotation and final two blockquotes",
+      "severity": "major",
+      "source_quote": "And thou shalt love the LORD thy God ... –Deuteronomy 6:5-7. / Blessed is the man that walketh not in the counsel of the ungodly ... –Psalm 1:1-3. / And let us not be weary in well doing ... –Galatians 6:9.",
+      "suggested_fix": "ইংরেজিতে রয়ে যাওয়া তিনটি উদ্ধৃতি যথাক্রমে প্রতিস্থাপন করুন: <em>আর <strong>তুমি তোমার ঈশ্বর সদাপ্রভুকে ভালোবাসবে</strong> তোমার সমস্ত হৃদয়, সমস্ত প্রাণ ও সমস্ত শক্তি দিয়ে। আর <strong>আজ আমি তোমাকে যে কথাগুলি আদেশ করছি, সেগুলি তোমার হৃদয়ে থাকবে:</strong> আর <strong>তুমি সেগুলি যত্নসহকারে তোমার সন্তানদের শেখাবে,</strong> এবং ঘরে বসার সময়, পথে চলার সময়, শোয়ার সময় ও ওঠার সময় সেগুলি নিয়ে কথা বলবে—দ্বিতীয় বিবরণ 6:5-7।</em> / <em>ধন্য সেই ব্যক্তি, যে দুষ্টদের পরামর্শে চলে না, পাপীদের পথে দাঁড়ায় না এবং উপহাসকারীদের আসনে বসে না। বরং সদাপ্রভুর ব্যবস্থায় তার আনন্দ; আর তাঁর ব্যবস্থা সে দিনরাত ধ্যান করে। সে জলস্রোতের ধারে রোপিত গাছের মতো হবে, যা যথাসময়ে ফল দেয়; তার পাতাও শুকিয়ে যাবে না; আর সে যা কিছু করে, তাতেই সফল হবে—গীতসংহিতা 1:1-3।</em> / <em>আর সৎকাজ করতে করতে আমরা যেন ক্লান্ত না হই; কারণ হাল না ছাড়লে যথাসময়ে আমরা ফসল কাটব—গালাতীয় 6:9।</em>",
+      "translation_quote": "<em>And <strong>thou shalt love the LORD thy God</strong> with all thine heart ... –Deuteronomy 6:5-7.</em> / <em>Blessed is the man that walketh not in the counsel of the ungodly ... –Psalm 1:1-3.</em> / <em>And let us not be weary in well doing: for in due season we shall reap, if we faint not –Galatians 6:9.</em>"
+    },
+    {
+      "location": "translation.html: p.lead",
+      "severity": "major",
+      "source_quote": "As sisters in the Lord and born-again believers ... important to our spiritual health.",
+      "suggested_fix": "প্রথম বাক্যটি করুন: “প্রভুতে ভগিনী এবং নতুন জন্মপ্রাপ্ত বিশ্বাসী হিসেবে, আমি নিশ্চিত আমরা সবাই একমত হব যে শাস্ত্র মুখস্থ করা আমাদের আত্মিক সুস্থতার জন্য গুরুত্বপূর্ণ।”",
+      "translation_quote": "প্রভুর ভ্রাত্রী এবং নবজাত বিশ্বাসী হিসেবে ... আমাদের ঐশ্বরিক সুস্থতার জন্য গুরুত্বপূর্ণ।"
+    },
+    {
+      "location": "translation.html: second paragraph",
+      "severity": "major",
+      "source_quote": "the teachers handed out memory work assignments ... Most years I memorized everything that was assigned.",
+      "suggested_fix": "“শিক্ষকরা মেমরি ওয়ার্কের নিয়োগপত্র বিতরণ করতেন” বদলে লিখুন “শিক্ষকরা মুখস্থ করার জন্য নির্ধারিত পাঠ বিতরণ করতেন”; “বেশিরভাগ বছর আমি সকল নিয়োগপত্র মুখস্থ করতাম” বদলে লিখুন “বেশিরভাগ বছর আমাকে যা কিছু মুখস্থ করতে দেওয়া হতো, তার সবই আমি মুখস্থ করতাম।”",
+      "translation_quote": "শিক্ষকরা মেমরি ওয়ার্কের নিয়োগপত্র বিতরণ করতেন ... বেশিরভাগ বছর আমি সকল নিয়োগপত্র মুখস্থ করতাম।"
+    },
+    {
+      "location": "translation.html: paragraph beginning “আমি এবং আমার স্বামী”",
+      "severity": "major",
+      "source_quote": "my husband suggested that we work with them on memorizing the Christmas story found in Luke 2:1-19.",
+      "suggested_fix": "সংশ্লিষ্ট অংশটি করুন: “আমার স্বামী প্রস্তাব দিলেন যে আমরা তাদের সঙ্গে লূক 2:1-19-এ বর্ণিত খ্রিষ্টজন্মের কাহিনি মুখস্থ করার অনুশীলন করি।”",
+      "translation_quote": "আমার স্বামী প্রস্তাব দিলেন যে আমরা লুকায়িত খ্রিস্টজন্মকথা—Luke 2:1-19—মুখস্থ করি।"
+    },
+    {
+      "location": "translation.html: school-year theme paragraph, final sentence",
+      "severity": "major",
+      "source_quote": "It is better to go slow and memorize something well than to go fast and not retain what you have learned.",
+      "suggested_fix": "বাক্যটি করুন: “দ্রুত এগিয়ে গিয়ে শেখা বিষয় মনে রাখতে না পারার চেয়ে ধীরে এগিয়ে ভালোভাবে মুখস্থ করা শ্রেয়।”",
+      "translation_quote": "ধীরে গিয়ে ভালোভাবে মুখস্ত করা দ্রুত গতি করে অদক্ষভাবে মুখস্ত হওয়ার থেকে অনেক শ্রেয়।"
+    },
+    {
+      "location": "translation.html: Psalm 119 quotation and paragraph introducing Deuteronomy quotation",
+      "severity": "minor",
+      "source_quote": "–Psalm 119:9-11. / The writer of Deuteronomy",
+      "suggested_fix": "“Psalm 119:9-11” করুন “গীতসংহিতা 119:9-11”; “Deuteronomy-এর লেখক” করুন “দ্বিতীয় বিবরণের লেখক”।",
+      "translation_quote": "—Psalm 119:9-11. / Deuteronomy-এর লেখক"
+    },
+    {
+      "location": "translation.html: paragraphs describing family devotions and passage explanation",
+      "severity": "minor",
+      "source_quote": "during our family devotions / during our devotion time",
+      "suggested_fix": "পাঁচটি স্থানে “ভক্তিভক্তির সময়” বদলে “পারিবারিক উপাসনার সময়” লিখুন: খ্রিষ্টজন্মের কাহিনি শেখার অনুচ্ছেদে, প্রতিদিন আবৃত্তির অনুচ্ছেদে, বাবাকে আবৃত্তি শোনানোর অনুচ্ছেদে এবং শেষের দিকে স্বামীর ব্যাখ্যা করার অনুচ্ছেদে। বাবাকে শোনানোর অনুচ্ছেদে শব্দটি একবারই আছে; মোট সংশ্লিষ্ট ব্যবহার চারটি।",
+      "translation_quote": "পারিবারিক ভক্তিভক্তির সময় / পারিবারিক ভক্তিভক্তির সময়ও / পারিবারিক ভক্তিভক্তির সময় / ভক্তিভক্তির সময়"
+    },
+    {
+      "location": "translation.html: paragraph beginning “নতুন একটি অনুচ্ছেদ” and following paragraph",
+      "severity": "minor",
+      "source_quote": "I read the scripture out loud. / Some children will stumble through a passage and need lots of clue words",
+      "suggested_fix": "“আমি উচ্ছে করে শ্লোকটি পড়ি” করুন “আমি জোরে শাস্ত্রের অংশটি পড়ি”; “কিছু শিশু অনুচ্ছেদটি মুখস্থ করার সময় হেঁচকিটে পড়ে এবং অনেক ক্লু-শব্দের উপর নির্ভর করে” করুন “কিছু শিশু অনুচ্ছেদটি বলতে গিয়ে বারবার আটকে যায় এবং তাদের অনেক শব্দ মনে করিয়ে দিতে হয়”।",
+      "translation_quote": "আমি উচ্ছে করে শ্লোকটি পড়ি। / কিছু শিশু অনুচ্ছেদটি মুখস্থ করার সময় হেঁচকিটে পড়ে এবং অনেক ক্লু-শব্দের উপর নির্ভর করে"
+    },
+    {
+      "location": "translation.html: paragraph beginning “এটি সময়সাপেক্ষ”",
+      "severity": "minor",
+      "source_quote": "The children have been doing this since they were barely talking ... He feels a sense of accomplishment even if he struggles through the whole passage.",
+      "suggested_fix": "“সন্তানরা প্রারম্ভ থেকেই এটি করছে” করুন “সন্তানরা যখন সবে কথা বলতে শিখছিল, তখন থেকেই এটি করছে”; শেষ বাক্যটি করুন “পুরো অনুচ্ছেদটি কষ্ট করে বলতে হলেও সে কিছু অর্জন করার অনুভূতি পায়।”",
+      "translation_quote": "সন্তানরা প্রারম্ভ থেকেই এটি করছে ... সে পুরো অনুচ্ছেদ কষ্ট করেও পার করুক বা না করুক, সে অর্জনের অনুভূতি পায়।"
+    }
+  ],
   "id": "c9cd9d35dac960b7788810167da5cc28",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "ben",
@@ -98,11 +183,13 @@
     }
   },
   "protected": false,
+  "quality_score": 73,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/f34407a6165fb7e7a04ea7f397fc8013deb4a8e803dafc6f028dc9f7c426249a.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +202,7 @@
     "total_reserved_usd": 0.758724,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "acee92c005287a538cca2ea8301c5c01a8922523349a8b855f3e2b33bcddbab6",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

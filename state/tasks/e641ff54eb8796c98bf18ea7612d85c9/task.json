@@ -5,11 +5,41 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 239,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 62,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6395,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5292,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6634
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html: aside > p, ইফ্রাটা খ্রিস্টীয় ফেলোশিপের প্রকাশনার দায়িত্ব গ্রহণের বাক্য",
+      "severity": "minor",
+      "source_quote": "Ephrata Christian Fellowship with Mose as one of its leaders, took on the publishing of the magazine as their own effort.",
+      "suggested_fix": "ইফ্রাটা খ্রিস্টীয় ফেলোশিপ, যার অন্যতম নেতা ছিলেন মোজ, পত্রিকাটির প্রকাশনার দায়িত্ব নিজেদের উদ্যোগে গ্রহণ করে।",
+      "translation_quote": "মোজ তাঁদের নেতাদের একজন হিসেবে ইফ্রাটা খ্রিস্টীয় ফেলোশিপ পত্রিকাটির প্রকাশনার দায়িত্ব নিজেদের উদ্যোগে গ্রহণ করে।"
+    }
+  ],
+  "finished_at": "2026-12-04T10:53:18+00:00",
   "id": "e641ff54eb8796c98bf18ea7612d85c9",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "ben",
@@ -98,9 +128,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/e34365fc03f81dd4f99d2a7df4c603fd7dcd44a093e3ea600f8b4a8e6bb5a213.json",
   "stage": "review1",
   "stage_budget": {
@@ -115,7 +147,7 @@
     "total_reserved_usd": 0.762265,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 0,
   "translation_key": "da7d9248c2024e151f9ed71f50454f1621a1204bf57e82a53d8932899997f795",
   "translation_model_actual": "gpt-6-luna"

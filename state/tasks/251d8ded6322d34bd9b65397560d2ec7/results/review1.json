@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "f52ea945-d1f2-43da-9050-9ccdcc103926",
+    "response_id": "chatcmpl-ErL3uFoUtbfxuaF9jjA0VY83TWYz2",
+    "usage": {
+      "completion_tokens": 734,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 81,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8941,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7838,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9675
+    }
+  },
+  "received_at": "2026-12-04T10:52:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: абзац об истории Давида и Вирсавии, предложение перед упоминанием церковного брата",
+        "severity": "major",
+        "source_quote": "Often before God gives us over, He sends a messenger.",
+        "suggested_fix": "Заменить предложение на: «Часто, прежде чем отдать нас во власть греха, Бог посылает вестника».",
+        "translation_quote": "Часто, прежде чем предать нас, Бог посылает вестника."
+      },
+      {
+        "location": "html: цитата Деян 5:32-33",
+        "severity": "major",
+        "source_quote": "When they heard that, they were cut to the heart",
+        "suggested_fix": "Заменить выделенный текст на: «Услышав это, они были глубоко уязвлены в сердце». Сохранить тег <strong> и ссылку.",
+        "translation_quote": "Слышав это, они разрывались от гнева"
+      },
+      {
+        "location": "html: цитата Деян 23:1-24:16",
+        "severity": "minor",
+        "source_quote": "we …have lived in all good conscience before God until this day … to have always a conscience void of offence toward God, and toward men",
+        "suggested_fix": "Согласовать вторую часть с вводным «мы»: заменить «и всегда старался иметь» на «всегда иметь».",
+        "translation_quote": "мы …во всём жили с чистою совестью пред Богом до сего дня … и всегда старался иметь непорочную совесть пред Богом и людьми"
+      },
+      {
+        "location": "html: цитата Прит 12:15",
+        "severity": "minor",
+        "source_quote": "The way of a fool is right in his own eyes",
+        "suggested_fix": "Заменить начало цитаты на: «Путь глупца прям в его собственных глазах».",
+        "translation_quote": "Глупый путь прямой в его глазах"
+      },
+      {
+        "location": "html: абзац о шерифе и следующий абзац",
+        "severity": "minor",
+        "source_quote": "back then, men’s consciences still worked; men everywhere comfortably living in sin",
+        "suggested_fix": "В этих двух местах заменить «у мужчин» на «у людей», а «мужчины повсюду» на «люди повсюду»: речь о людях вообще, а не специально о мужчинах.",
+        "translation_quote": "в те времена совесть у мужчин ещё работала; а мужчины повсюду спокойно живут во грехе"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

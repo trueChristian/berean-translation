@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:49+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: абзац «Иисус сказал…» в разделе «Никто не знает времени»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Therefore be ye also ready: for in such an hour as ye think not the Son of man cometh –Mat 24:44.\",\n      \"suggested_fix\": \"Заменить текст внутри <em> на: «Потому и вы будьте готовы: ибо в час, когда вы не ожидаете, придет Сын Человеческий –Мф 24:44.»\",\n      \"translation_quote\": \"Итак, бодрствуйте, потому что не знаете, в который час Господь ваш придет –Мф 24:44.\"\n    },\n    {\n      \"location\": \"html: абзацы «Как христианин, ты растишь…» и «Дорогой друг, остается простой факт…»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"As a Christian, what you feed will grow. [...] So, what are you exercising and feeding—your flesh or the Spirit?\",\n      \"suggested_fix\": \"Первое предложение заменить на «В твоей христианской жизни будет расти то, что ты питаешь». Вопрос во втором указанном абзаце заменить на «Итак, что ты укрепляешь упражнениями и питаешь — свою плоть или Дух?»\",\n      \"translation_quote\": \"Как христианин, ты растишь то, чем питаешься. [...] Итак, что ты укрепляешь упражнениями и чем питаешься — плотью или Духом?\"\n    },\n    {\n      \"location\": \"html: предсмертные слова Чарльза Сперджена и Дуайта Л. Муди\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"This is my coronation day. [В обеих цитатах.]\",\n      \"suggested_fix\": \"В обеих цитатах заменить «Сегодня день моего торжества» на «Сегодня день моего увенчания». Это сохранит образ получения венца, а не только общего торжества.\",\n      \"translation_quote\": \"Сегодня день моего торжества. [В обеих цитатах.]\"\n    },\n    {\n      \"location\": \"html: первый абзац раздела «Никто не знает времени»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"It could be that you have only one more week here on this earth.\",\n      \"suggested_fix\": \"Заменить «на земле тебе осталось всего одна неделя» на «на земле тебе осталась всего одна неделя».\",\n      \"translation_quote\": \"Возможно, на земле тебе осталось всего одна неделя.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 93\n}",
+    "content_bytes": 3069,
+    "content_evidence_truncated": false,
+    "content_sha256": "48604b0f1348847831d3a7e4973a8bc68928e29d92c15184ade03155581c51ff",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 752,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 122,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11695,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10592,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12447
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

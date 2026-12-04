@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "translation.html，第3段，哥林多后书12:7引文",
+      "severity": "major",
+      "source_quote": "lest I should be exalted above measure through the abundance of the revelations",
+      "suggested_fix": "将“恐怕我因那超乎当受的启示大得高举”改为“免得我因所得的启示甚多而过于自高”。",
+      "translation_quote": "恐怕我因那超乎当受的启示大得高举"
+    },
+    {
+      "location": "translation.html，倒数第2段",
+      "severity": "major",
+      "source_quote": "By their suffering and death, the early disciples were shown the power of the new faith",
+      "suggested_fix": "改为“借着他们的苦难与死亡，早期的门徒看见了这新信仰的大能”。",
+      "translation_quote": "借着他们的苦难与死亡，早期的门徒就表现出新信仰的大能"
+    },
+    {
+      "location": "translation.html，最后一段",
+      "severity": "major",
+      "source_quote": "It came through Him that is able to deliver us who, through fear of death, were subject to bondage.",
+      "suggested_fix": "改为“这拯救借着那位能释放我们的主而来；我们原是因怕死而受奴役的人。”原文指我们因怕死而受奴役，不是主救我们脱离某一群人。",
+      "translation_quote": "它借着那位能救我们脱离因怕死而成了奴仆的人而来。"
+    },
+    {
+      "location": "translation.html，第17段及最后一段",
+      "severity": "major",
+      "source_quote": "“Not my will, but thine, be done,” the suffering Savior cried ... “Thanks be unto God for his unspeakable gift.”",
+      "suggested_fix": "删除新增的“（路加福音 22:42）”和“（哥林多后书 9:15）”，保留两处引文本身，使经文引用的数量与位置符合原文。",
+      "translation_quote": "受苦的救主曾呼求：“不要照我的意思，只要照你的意思。”（路加福音 22:42）……“感谢神，因他那无法言表的恩赐。”（哥林多后书 9:15）"
+    },
+    {
+      "location": "translation.html，第18段",
+      "severity": "minor",
+      "source_quote": "the shackles of servitude",
+      "suggested_fix": "将“服侍的枷锁”改为“奴役的枷锁”，体现被束缚、受奴役的处境。",
+      "translation_quote": "服侍的枷锁"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

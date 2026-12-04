@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:09+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html، عنوان «…ایک نشان» کے تحت دوسرا پیراگراف، ابتدائی جملہ\",\n      \"severity\": \"major\",\n      \"source_quote\": \"this child was conceived by the Holy Ghost as detailed in Matthew 1:20\",\n      \"suggested_fix\": \"«یہ بچہ روح القدس سے پیدا ہوا تھا» کی جگہ «یہ بچہ روح القدس سے حمل میں آیا تھا» لکھیں؛ متی 1:20 کا حوالہ برقرار رکھیں۔\",\n      \"translation_quote\": \"یہ بچہ روح القدس سے پیدا ہوا تھا، جیسا کہ متی 1:20 میں بیان ہے\"\n    },\n    {\n      \"location\": \"html، عنوان «…ایک نشان» کے تحت دوسرا پیراگراف، نشان کی وضاحت\",\n      \"severity\": \"major\",\n      \"source_quote\": \"The tell-tale sign of this event is marked by the cradle of the infant.\",\n      \"suggested_fix\": \"اس جملے کو یوں درست کریں: «اس واقعے کا نمایاں نشان شیرخوار بچے کا پنگھوڑا ہے۔» اس کے بعد چرنی کی وضاحت والا جملہ برقرار رکھیں۔\",\n      \"translation_quote\": \"اس واقعے کا نمایاں نشان بچے کی جائے پیدائش ہے۔\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1351,
+    "content_evidence_truncated": false,
+    "content_sha256": "71f08eb847ac1c72d325f8253d1ede2659886020df7d322862ca8604d68ee744",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 368,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 47,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9644,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8541,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10012
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

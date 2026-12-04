@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:13+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html，第4段，哥林多前书1:18-25引文\",\n      \"severity\": \"major\",\n      \"source_quote\": \"it pleased God by the foolishness of preaching to save them that believe\",\n      \"suggested_fix\": \"将“上帝就乐意用人所当作愚拙的道理拯救那些信的人”改为“上帝就乐意借着人所视为愚拙的传道来拯救那些信的人”。\",\n      \"translation_quote\": \"上帝就乐意用人所当作愚拙的道理拯救那些信的人\"\n    },\n    {\n      \"location\": \"translation.html，第10段，哥林多前书14:24-25引文\",\n      \"severity\": \"major\",\n      \"source_quote\": \"one that believeth not, or one unlearned\",\n      \"suggested_fix\": \"将“有不信的或是不通方言的人进来”改为“有不信的或是不明白的人进来”，不要添加原文未指明的“方言”。\",\n      \"translation_quote\": \"有不信的或是不通方言的人进来\"\n    },\n    {\n      \"location\": \"translation.html，第1段，罗马书10:14-15引文\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"How beautiful are the feet of them that preach the gospel of peace, and bring glad tidings of good things!\",\n      \"suggested_fix\": \"将“报福音、传喜信的人，他们的脚踪何等佳美！”改为“传和平的福音、报美好喜信的人，他们的脚踪何等佳美！”，补足所印英文中的限定内容。\",\n      \"translation_quote\": \"报福音、传喜信的人，他们的脚踪何等佳美！\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1584,
+    "content_evidence_truncated": false,
+    "content_sha256": "b3a27862bc33cffe02dbd0f1bb763411b40c4580976e0dd3d3929cdfb1b8b3d1",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 531,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 69,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4812,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3709,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5343
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

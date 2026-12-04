@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "3473d03c-422c-4eba-a506-89c2c99af0a5",
+    "response_id": "chatcmpl-ErL3RTSimRejiWy8Qnquq0UEk22Mz",
+    "usage": {
+      "completion_tokens": 434,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 89,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7757,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6654,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8191
+    }
+  },
+  "received_at": "2026-12-04T10:53:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, paragraph beginning “Daar blyk ’n hoofstroomvertelling”",
+        "severity": "minor",
+        "source_quote": "Then the accepted narrative censors the experts and the science",
+        "suggested_fix": "Replace “Dan sensor die aanvaarde vertelling” with “Dan sensureer die aanvaarde vertelling”.",
+        "translation_quote": "Dan sensor die aanvaarde vertelling die kenners en die wetenskap"
+      },
+      {
+        "location": "translation.html, paragraph beginning “Aan die teenoorgestelde kant”",
+        "severity": "minor",
+        "source_quote": "even among the plain people",
+        "suggested_fix": "Replace “selfs onder die eenvoudige mense” with “selfs onder die tradisioneel soberlewende Anabaptiste” to preserve the reference to the religious community rather than suggest ordinary or unsophisticated people.",
+        "translation_quote": "selfs onder die eenvoudige mense"
+      },
+      {
+        "location": "translation.html, quotation of Openbaring 13:16-18",
+        "severity": "minor",
+        "source_quote": "Six hundred threescore and six",
+        "suggested_fix": "Replace “ses honderd ses en sestig” with “seshonderd ses-en-sestig”.",
+        "translation_quote": "ses honderd ses en sestig"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

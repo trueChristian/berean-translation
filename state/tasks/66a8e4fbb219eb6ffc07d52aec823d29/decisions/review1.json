@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, h3 «…obekännande syndare»",
+      "severity": "major",
+      "source_quote": "…Impenitent Sinners",
+      "suggested_fix": "Ändra rubriken till «…obotfärdiga syndare».",
+      "translation_quote": "…obekännande syndare"
+    },
+    {
+      "location": "translation.html, paragraph following the first poem",
+      "severity": "minor",
+      "source_quote": "While these shortsighted ancient words call us to weep over our Lord, He himself does not.",
+      "suggested_fix": "Förtydliga slutet: «Medan dessa kortsynta, gamla ord uppmanar oss att gråta över vår Herre, uppmanar han själv oss inte till det.» Nuvarande formulering kan läsas som att Herren själv inte gråter.",
+      "translation_quote": "Medan dessa kortsynta, gamla ord uppmanar oss att gråta över vår Herre, gör han det inte själv."
+    },
+    {
+      "location": "translation.html, quotation under «…obekännande syndare»",
+      "severity": "minor",
+      "source_quote": "safely landed on the Rock of Ages",
+      "suggested_fix": "Ersätt «Åldrarnas klippa» med «den eviga klippan». «Åldrarnas» för tanken till levnadsåldrar snarare än Kristi evighet.",
+      "translation_quote": "tryggt har nått Åldrarnas klippa"
+    },
+    {
+      "location": "translation.html, article opening tag",
+      "severity": "minor",
+      "source_quote": "data-article-id=\"41c0e71a-9a5a-4c3e-a3fa-f235c4b00c3d\"",
+      "suggested_fix": "Återställ attributet till data-article-id=\"41c0e71a-9a5a-4c3e-a3fa-f235c4b00c3d\".",
+      "translation_quote": "data-article-id=\"41c0e71a-9a5c-4a3e-a3fa-f235c4b00c3d\""
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

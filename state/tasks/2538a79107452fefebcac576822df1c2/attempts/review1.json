@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, parágrafo 10\",\"severity\":\"major\",\"source_quote\":\"or it can explain away the Bible’s concepts of good and evil.\",\"suggested_fix\":\"Substituir “ou pode justificar os conceitos bíblicos de bem e mal” por “ou pode usar argumentos para invalidar os conceitos bíblicos de bem e mal”.\",\"translation_quote\":\"ou pode justificar os conceitos bíblicos de bem e mal.\"},{\"location\":\"translation.html, figure > img, atributo alt\",\"severity\":\"minor\",\"source_quote\":\"alt=\\\"\\\"\",\"suggested_fix\":\"Restaurar alt=\\\"\\\", mantendo os demais atributos da imagem.\",\"translation_quote\":\"alt=\\\"Imagem do artigo\\\"\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 696,
+    "content_evidence_truncated": false,
+    "content_sha256": "8f806b78899bce508f243898f7fc031a9f9e7b185b911ea6c26ebcd21c9ade78",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 257,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 85,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4262,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3159,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4519
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

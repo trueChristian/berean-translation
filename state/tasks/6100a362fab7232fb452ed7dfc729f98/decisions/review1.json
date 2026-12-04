@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, paragraf terakhir, kutipan Mazmur 16:8, 9",
+      "severity": "major",
+      "source_quote": "my flesh also shall rest in hope",
+      "suggested_fix": "Ganti “tubuhku pun akan beristirahat dengan tenteram” dengan “tubuhku pun akan beristirahat dalam pengharapan”.",
+      "translation_quote": "tubuhku pun akan beristirahat dengan tenteram"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

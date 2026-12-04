@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "c7202021-5666-4a2e-846b-6e3c1311aa43",
+    "response_id": "chatcmpl-ErL3Ool61yZl1cXGjqEMmzPuaP7Ra",
+    "usage": {
+      "completion_tokens": 324,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 58,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10185,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9082,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10509
+    }
+  },
+  "received_at": "2026-12-04T10:53:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: h3 “…A sense of personal worth” এবং তার অধীনে দ্বিতীয় অনুচ্ছেদ",
+        "severity": "major",
+        "source_quote": "…A sense of personal worth; A sense of personal worth results when a child discovers that “I can do things” and “I can contribute to my family and my community”.",
+        "suggested_fix": "শিরোনামটি করুন “...নিজের মূল্য সম্পর্কে বোধ”। সংশ্লিষ্ট অনুচ্ছেদে “তখন তার মধ্যে ব্যক্তিগত মূল্যবোধের অনুভূতি জন্মায়” বদলে লিখুন “তখন তার মধ্যে নিজের মূল্য সম্পর্কে বোধ জন্মায়”। বিদ্যমান HTML কাঠামো অপরিবর্তিত রাখুন।",
+        "translation_quote": "…ব্যক্তিগত মূল্যবোধ; শিশু যখন আবিষ্কার করে, “আমি কাজ করতে পারি” এবং “আমি আমার পরিবার ও সমাজে অবদান রাখতে পারি”, তখন তার মধ্যে ব্যক্তিগত মূল্যবোধের অনুভূতি জন্মায়।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

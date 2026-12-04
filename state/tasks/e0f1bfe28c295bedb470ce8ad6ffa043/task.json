@@ -5,11 +5,75 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:54+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 749,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 191,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2093,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 990,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2842
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, stanza 5, lines 1–2",
+      "severity": "major",
+      "source_quote": "Creator Spirit, work in me<br>\n    These wonders sweet of Thine;",
+      "suggested_fix": "רוח בוראת, חוללי בי<br>\n    את נפלאותייך המתוקות הללו;",
+      "translation_quote": "רוח היוצר, עבוד בי<br>\n    את הנפלאות המתוקות הללו שלך;"
+    },
+    {
+      "location": "html, stanza 5, line 3",
+      "severity": "minor",
+      "source_quote": "Divine Redeemer, graciously",
+      "suggested_fix": "גואל אלוהי, בחסדך",
+      "translation_quote": "גואל אלוהי, ברחמיך חסד"
+    },
+    {
+      "location": "html, stanza 3, line 3",
+      "severity": "minor",
+      "source_quote": "These marvels sweeter far to trace,",
+      "suggested_fix": "הפלאים הללו, שכה מתוק להתבונן בהם,",
+      "translation_quote": "פלאים שהם מתוקים יותר למעקב,"
+    },
+    {
+      "location": "html, stanza 6, line 4",
+      "severity": "minor",
+      "source_quote": "Through the new earth and Heaven.",
+      "suggested_fix": "ברחבי הארץ החדשה והשמים החדשים.",
+      "translation_quote": "ברחבי הארץ החדשה ובשמים."
+    },
+    {
+      "location": "html, stanza 2, lines 3–4",
+      "severity": "minor",
+      "source_quote": "I love Thee in the loveliness<br>\n    Of Thy renewed earth.",
+      "suggested_fix": "אני אוהב אותך ביופייה<br>\n    של אדמתך המתחדשת.",
+      "translation_quote": "אני אוהב אותך ביופיה של אדמתך המתחדשת.<br>\n    "
+    },
+    {
+      "location": "html, figure/img/@alt",
+      "severity": "minor",
+      "source_quote": "White orchids with purple centers",
+      "suggested_fix": "סחלבים לבנים עם מרכזים סגולים",
+      "translation_quote": "סחלב לבן עם מרכזים סגולים"
+    }
+  ],
   "id": "e0f1bfe28c295bedb470ce8ad6ffa043",
   "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
   "language": "heb",
@@ -98,11 +162,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/77e936fd3992ec154fecd4e753dcaf1c210f965f21cd72ac0e78032ca820afc1.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +181,7 @@
     "total_reserved_usd": 0.677642,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "15ac9c1b97edbe073ae811f5fd305d02a68542aeb9f44f03ca5e9732f904625a",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

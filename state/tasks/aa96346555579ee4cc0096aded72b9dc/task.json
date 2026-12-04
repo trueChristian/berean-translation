@@ -5,11 +5,47 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:48+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 608,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 127,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8876,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7773,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9484
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, paragraph beginning “문제는 무너진 틈에 서는 일이”",
+      "severity": "major",
+      "source_quote": "He is looking for a man clad in a robe of “purple principles” that won’t be shed when the temperatures get hot.",
+      "suggested_fix": "마지막 문장을 “하나님께서는 열기가 뜨거워져도 벗어 던지지 않을 ‘자주색 원칙’의 옷을 입은 사람을 찾고 계십니다.”로 수정하십시오.",
+      "translation_quote": "하나님께서는 기온이 오르면 벗어 던질 “자주색 원칙”의 옷을 입지 않은 사람을 찾고 계십니다."
+    },
+    {
+      "location": "html, paragraph beginning “오늘날”, first three sentences",
+      "severity": "major",
+      "source_quote": "“Get the credit you deserve.” It is no secret that the credit that many deserve is zero credit. But we have all been impacted by the subliminal message that everybody deserves credit.",
+      "suggested_fix": "첫 세 문장에서 금융상의 신용을 뜻하는 credit을 ‘인정’으로 옮긴 부분을 수정하십시오: “오늘날 ‘당신에게 마땅한 신용 혜택을 받으세요’라는 문구가 적힌 우편물을 받는 일은 흔합니다. 많은 이들에게 마땅히 허용될 신용 한도가 전혀 없다는 사실은 비밀이 아닙니다. 그러나 누구나 신용을 제공받을 자격이 있다는 은연중의 메시지는 우리 모두에게 영향을 미쳤습니다.”",
+      "translation_quote": "“당신이 마땅히 받아야 할 인정을 받으세요” ... 많은 이들이 마땅히 받아야 할 인정이 전혀 없다는 사실은 비밀이 아닙니다. 그러나 누구나 인정을 받을 만하다는 은연중의 메시지는 우리 모두에게 영향을 미쳤습니다."
+    }
+  ],
   "id": "aa96346555579ee4cc0096aded72b9dc",
   "issue_id": "7024063a-5783-5744-8055-7b12fee04019",
   "language": "kor",
@@ -98,11 +134,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/9ab9d6d6df6caaf13c8b9631c4d7cb443f5307e7edaa20779027133299e266b5.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +153,7 @@
     "total_reserved_usd": 0.764461,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "492a7136bb14c9d906d405dd4c072887c20473937cfd31abe18443347c5a2103",
   "translation_model_actual": "gpt-6-luna"

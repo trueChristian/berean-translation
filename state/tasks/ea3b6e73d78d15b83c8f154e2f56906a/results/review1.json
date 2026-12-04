@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "52e33a50-84c9-426a-bbb3-9d6921d1312a",
+    "response_id": "chatcmpl-ErL3Pty38EBqGJB54VBsKsNqSmDTR",
+    "usage": {
+      "completion_tokens": 174,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 48,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11790,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10687,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11964
+    }
+  },
+  "received_at": "2026-12-04T10:53:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html — h2 « Les exigences de ton temps »",
+        "severity": "minor",
+        "source_quote": "The Demand for Your Time",
+        "suggested_fix": "<h2>Les sollicitations qui accaparent ton temps</h2>",
+        "translation_quote": "<h2>Les exigences de ton temps</h2>"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

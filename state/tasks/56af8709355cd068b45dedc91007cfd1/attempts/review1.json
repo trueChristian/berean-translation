@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:58+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, avsnitt 2\",\n      \"severity\": \"major\",\n      \"source_quote\": \"My car was backed up to the house\",\n      \"suggested_fix\": \"Bilen sto rygget inn mot huset\",\n      \"translation_quote\": \"Bilen sto med fronten mot huset\"\n    },\n    {\n      \"location\": \"translation.html, første avsnitt etter sitatet fra Fil 3:13–14\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"There’s a pressing and a reaching that must happen in your Christian life\",\n      \"suggested_fix\": \"Du må <em>anstrenge deg</em> og <em>strekke deg fram</em> i ditt kristne liv\",\n      \"translation_quote\": \"Det må skje en <em>anstrengelse</em> og en <em>strekning</em> i ditt kristne liv\"\n    },\n    {\n      \"location\": \"translation.html, avsnittet som begynner «Kjære venn»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"if you do not persevere in disciplining your spiritual life, you will lose!\",\n      \"suggested_fix\": \"Hvis du ikke holder ut og disiplinerer ditt åndelige liv, <u>vil</u> <u>du</u> <u>tape!</u>\",\n      \"translation_quote\": \"Hvis du ikke holder ut og disiplinerer ditt åndelige liv, <u>du</u> <u>vil</u> <u>tape!</u>\"\n    },\n    {\n      \"location\": \"translation.html, andre avsnitt under «Kravene til tiden din»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"fight the intense spiritual battles with the enemy\",\n      \"suggested_fix\": \"utkjempe de intense åndelige kampene mot fienden\",\n      \"translation_quote\": \"kjempe mot fiendens intense åndelige kamper\"\n    },\n    {\n      \"location\": \"translation.html, sitatet fra Dwight L. Moody\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Can this be death? Why, it is better than living!\",\n      \"suggested_fix\": \"Kan dette være døden? Jo, dette er bedre enn å leve!\",\n      \"translation_quote\": \"Kan dette være døden? Hvorfor, det er bedre enn å leve!\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1957,
+    "content_evidence_truncated": false,
+    "content_sha256": "c1546396ee110871f2a35bc1dfdc3eb9b2181f1a821357713a2ba923d686b43d",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 680,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 112,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11795,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10692,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12475
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:18+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, paragraph 3, quotation of 1 Peter 3:15\",\n      \"severity\": \"major\",\n      \"source_quote\": \"But sanctify the Lord God in your hearts\",\n      \"suggested_fix\": \"Replace אֶת־הָאָדוֹן הַמָּשִׁיחַ קַדְּשׁוּ בִּלְבַבְכֶם with את האדון אלוהים קדשו בלבבכם, preserving the surrounding <em> tag and reference.\",\n      \"translation_quote\": \"אֶת־הָאָדוֹן הַמָּשִׁיחַ קַדְּשׁוּ בִּלְבַבְכֶם\"\n    },\n    {\n      \"location\": \"html, paragraph 4, quotation of Luke 21:26\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Men’s hearts failing them for fear\",\n      \"suggested_fix\": \"Replace וְלִבּוֹת בְּנֵי־הָאָדָם יִפָּלְגוּ מִפַּחַד with לבבות בני האדם יכשלו מרוב פחד, preserving the quotation’s remaining text and markup. יִפָּלְגוּ means being divided, not failing.\",\n      \"translation_quote\": \"וְלִבּוֹת בְּנֵי־הָאָדָם יִפָּלְגוּ מִפַּחַד\"\n    },\n    {\n      \"location\": \"html, paragraph 9, quotation of Luke 14:26\",\n      \"severity\": \"major\",\n      \"source_quote\": \"If any man come to me, and hate not his father\",\n      \"suggested_fix\": \"Replace אִישׁ מִכֶּם אִם־לֹא יִשְׂנָא אֶת־אָבִיו with אם מישהו בא אליי ואינו שונא את אביו, retaining the rest of the quotation and its markup.\",\n      \"translation_quote\": \"אִישׁ מִכֶּם אִם־לֹא יִשְׂנָא אֶת־אָבִיו\"\n    },\n    {\n      \"location\": \"html, paragraph 14, both occurrences of תנ״ך\",\n      \"severity\": \"major\",\n      \"source_quote\": \"The Bible calls us to “redeem the time” ... reading the Bible\",\n      \"suggested_fix\": \"Replace התנ״ך קורא לנו with כתבי הקודש קוראים לנו and קראו בתנ״ך with קראו בכתבי הקודש. תנ״ך excludes the New Testament, where the quoted exhortation occurs, and narrows the subsequent reading instruction.\",\n      \"translation_quote\": \"התנ״ך קורא לנו ״לנצל את הזמן״ ... קראו בתנ״ך\"\n    },\n    {\n      \"location\": \"html, paragraph 17, second sentence\",\n      \"severity\": \"major\",\n      \"source_quote\": \"those you are closest to and have been encouraged to stay home with\",\n      \"suggested_fix\": \"Replace ושאיתם עודדתם להישאר בבית with ושאיתם התבקשתם להישאר בבית, restoring the passive meaning that the readers were encouraged to remain home with these people.\",\n      \"translation_quote\": \"הקרובים לכם ביותר, ושאיתם עודדתם להישאר בבית\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 89\n}",
+    "content_bytes": 2832,
+    "content_evidence_truncated": false,
+    "content_sha256": "61f77b2d9ef88b54f9af1eee536e97e86a016dbdc5cd3a40b714c17d0695e141",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 900,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 99,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9399,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8296,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10299
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

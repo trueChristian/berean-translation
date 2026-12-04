@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html, абзац «По словам одного из родителей»\",\"severity\":\"minor\",\"source_quote\":\"the whole family now eats three unrushed and healthy meals together every day\",\"suggested_fix\":\"Заменить на: «теперь вся семья каждый день трижды собирается за столом и без спешки ест здоровую пищу».\",\"translation_quote\":\"теперь вся семья каждый день без спешки вместе ест три здоровых приёма пищи\"},{\"location\":\"html, абзац «Подчёркивая эту новостную статью»\",\"severity\":\"minor\",\"source_quote\":\"My goal in highlighting this news article is to help us see\",\"suggested_fix\":\"Заменить начало предложения на: «Обращая внимание на эту новостную статью, я хочу помочь нам увидеть».\",\"translation_quote\":\"Подчёркивая эту новостную статью, я хочу помочь нам увидеть\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1169,
+    "content_evidence_truncated": false,
+    "content_sha256": "1b5eba08d6d11d59bc9b73caa2c3658b713574b637564cac33d03c09f4b8f584",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 257,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 34,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6494,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5391,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6751
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

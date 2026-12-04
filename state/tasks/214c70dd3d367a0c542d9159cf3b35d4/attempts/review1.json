@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:52+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html > p:nth-of-type(1), living for others\",\n      \"severity\": \"major\",\n      \"source_quote\": \"live for God and others instead of themselves\",\n      \"suggested_fix\": \"متعلقہ فقرہ یوں کریں: «وہ اپنی ذات کے بجائے خدا اور دوسروں کے لیے جئیں»۔\",\n      \"translation_quote\": \"وہ خدا کے لیے اور خود کے بجائے جئیں\"\n    },\n    {\n      \"location\": \"html > p:nth-of-type(1), explanation of Sola scriptura\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Sola scriptura (scripture alone)\",\n      \"suggested_fix\": \"«(صرف لکھاوٹ)» کو «(صرف کلامِ مقدس)» سے بدلیں۔\",\n      \"translation_quote\": \"Sola scriptura</em> (صرف لکھاوٹ)\"\n    },\n    {\n      \"location\": \"html > p:nth-of-type(5), Matthew 16:18 quotation\",\n      \"severity\": \"major\",\n      \"source_quote\": \"That thou art Peter, and upon this rock I will build my church\",\n      \"suggested_fix\": \"«کہ تُو پتھر ہے» کی جگہ «کہ تُو پطرس ہے» لکھیں؛ اگلے فقرے میں چٹان کا ذکر برقرار رکھیں۔\",\n      \"translation_quote\": \"کہ تُو پتھر ہے، اور اس چٹان پر میں اپنی چرچ کو تعمیر کروں گا\"\n    },\n    {\n      \"location\": \"html > p:nth-of-type(6), opening\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Before I was converted\",\n      \"suggested_fix\": \"ابتدائی فقرہ «مسیح پر ایمان لانے سے پہلے، میں یقیناً گناہ کا غلام تھا» کریں۔\",\n      \"translation_quote\": \"اس کے بدلنے سے پہلے، میں یقیناً گناہ کا غلام تھا\"\n    },\n    {\n      \"location\": \"html > p:nth-of-type(6), treatment facilities\",\n      \"severity\": \"major\",\n      \"source_quote\": \"I went to counseling and rehab facilities all over America\",\n      \"suggested_fix\": \"جملہ یوں درست کریں: «میں امریکہ بھر میں مشاورت اور ترکِ منشیات کے مراکز گیا»۔ «نشہ خانے» علاج کے مراکز کا مفہوم نہیں دیتا۔\",\n      \"translation_quote\": \"میں امریکہ بھر میں کونسلنگ اور نشہ خانے گیا\"\n    },\n    {\n      \"location\": \"html > heading «مصیبت سہنے کی آمادگی» کے تحت دونوں پیراگراف\",\n      \"severity\": \"major\",\n      \"source_quote\": \"shall suffer persecution (2 Tim. 3:12); when the church suffered persecution; Let’s not be afraid to suffer for Christ today\",\n      \"suggested_fix\": \"اقتباس میں «وہ سب ستائش پاۓ گا» کو «وہ سب ایذا رسانی برداشت کریں گے» کریں۔ اگلے پیراگراف میں «رضاکارانہ اور خوشدلانہ انداز میں ستائش برداشت کی» کو «خوشی اور رضامندی سے ایذا رسانی برداشت کی» اور «مسیح کے لیے ستائش سہنے» کو «مسیح کے لیے مصیبت سہنے» سے بدلیں۔\",\n      \"translation_quote\": \"وہ سب ستائش پاۓ گا (2 تموتھیس 3:12)؛ چرچ نے رضاکارانہ اور خوشدلانہ انداز میں ستائش برداشت کی؛ مسیح کے لیے ستائش سہنے سے نہ گھبرائیں\"\n    },\n    {\n      \"location\": \"html > Alexander narrative, approach to the city\",\n      \"severity\": \"major\",\n      \"source_quote\": \"approached a strongly fortified, walled city\",\n      \"suggested_fix\": \"ابتدائی جملہ کریں: «کہا جاتا ہے کہ سکندر اور اُس کے چند فوجی ایک مضبوط قلعہ بند، فصیل والے شہر کے قریب پہنچے۔»\",\n      \"translation_quote\": \"ایک مضبوط محصور شہر کے قریب پہنچنا تھا\"\n    },\n    {\n      \"location\": \"section\",\n      \"severity\": \"major\",\n      \"source_quote\": \"MUSINGS OF A MISSIONARY\",\n      \"suggested_fix\": \"عنوانِ شعبہ کا ترجمہ «ایک مشنری کے تأملات» کریں، محض انگریزی کی صوتی نقل نہ رکھیں۔\",\n      \"translation_quote\": \"مِیوزنگز آف اے مشنری\"\n    },\n    {\n      \"location\": \"html > penultimate paragraph, opening\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Suffering for and with each other, plus denying ourselves for each other\",\n      \"suggested_fix\": \"ابتدائی عبارت کریں: «ایک دوسرے کے لیے اور ایک دوسرے کے ساتھ مصیبت سہنے، اور ایک دوسرے کی خاطر اپنے نفس کا انکار کرنے سے»۔\",\n      \"translation_quote\": \"ایک دوسرے کے لیے مصیبت سہنے، اور ایک دوسرے کے لیے اپنے آپ کا انکار کرنے سے\"\n    },\n    {\n      \"location\": \"html > paragraph beginning «جب ہم خدا کی بادشاہی کا حصہ بنتے ہیں»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"A body of believers can all have good intentions\",\n      \"suggested_fix\": \"متعلقہ فقرہ کریں: «ایمان داروں کی ایک جماعت کے سب افراد کی نیتیں نیک ہو سکتی ہیں»۔\",\n      \"translation_quote\": \"ایک ایمان کے جسد کے سب کے نیک مقاصد ہو سکتے ہیں\"\n    },\n    {\n      \"location\": \"html > first prose paragraph under «تابع داری», final sentence\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"It is easy for us to drift away from sound doctrine when we believe we can figure everything out on our own.\",\n      \"suggested_fix\": \"جملہ کریں: «جب ہم سمجھتے ہیں کہ ہم سب کچھ خود ہی سمجھ سکتے ہیں تو ہم آسانی سے صحیح تعلیم سے بھٹک سکتے ہیں۔»\",\n      \"translation_quote\": \"جب ہم سمجھتے ہیں کہ ہم سب کچھ خود ہی معلوم کر سکتے ہیں تو ہماری آسانی سے صحیح عقیدے سے بہاؤ ہو سکتا ہے۔\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 73\n}",
+    "content_bytes": 6088,
+    "content_evidence_truncated": false,
+    "content_sha256": "fc07f6fac32a61fee1ed8f732c78e6668931fce847a449308257089542762922",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1555,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 169,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8698,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7595,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10253
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "e089e043-5806-44eb-baa7-89e44ddffb15",
+    "response_id": "chatcmpl-ErL5GFtMQEKeTVXp7WPTutcZ7QERi",
+    "usage": {
+      "completion_tokens": 235,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 86,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9248,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8145,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9483
+    }
+  },
+  "received_at": "2026-12-04T10:52:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, secondo div.hymn, terzo verso",
+        "severity": "major",
+        "source_quote": "Good Christians, fear, for sinners here",
+        "suggested_fix": "Sostituire il verso con: «Buoni cristiani, temete: per i peccatori qui<br>», mantenendo invariato il verso successivo.",
+        "translation_quote": "Buoni cristiani, non temete: per i peccatori"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

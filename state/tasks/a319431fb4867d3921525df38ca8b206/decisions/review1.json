@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "html، الفقرة الثانية تحت عنوان «جدير بالاهتمام»",
+      "severity": "major",
+      "source_quote": "John S. and Maria (Horning) Kurtz were my great, great grandparents.",
+      "suggested_fix": "كان جون س. وماريا (هورنينغ) كيرتز جدَّ جدّي وجدّةَ جدّي.",
+      "translation_quote": "كان جون س. وماريا (هورنينغ) كيرتز من أسلافي، أي من أجداد جدّيّ الأكبرين."
+    },
+    {
+      "location": "html، الفقرة الثالثة",
+      "severity": "minor",
+      "source_quote": "Through it all, many have suffered in various ways.",
+      "suggested_fix": "وخلال كل ذلك، عانى كثيرون بطرق مختلفة.",
+      "translation_quote": "وعلى الرغم من كل ذلك، عانى كثيرون بطرق مختلفة."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

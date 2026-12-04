@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "e0042839-08db-486b-b84f-789e04a80098",
+    "response_id": "chatcmpl-ErL47y5AyQTkTqNMAmsm4eMRpAlNP",
+    "usage": {
+      "completion_tokens": 550,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 152,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5849,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4746,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6399
+    }
+  },
+  "received_at": "2026-12-04T10:53:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, Absatz 6, Zitat aus Matthäus 13,22",
+        "severity": "major",
+        "source_quote": "choke the word, and he becometh unfruitful",
+        "suggested_fix": "Ersetze „ersticken das Wort, und es wird unfruchtbar“ durch „ersticken das Wort, und er wird unfruchtbar“.",
+        "translation_quote": "ersticken das Wort, und es wird unfruchtbar"
+      },
+      {
+        "location": "translation.section",
+        "severity": "major",
+        "source_quote": "MUSINGS OF A MISSIONARY",
+        "suggested_fix": "GEDANKEN EINES MISSIONARS",
+        "translation_quote": "MUSEN EINES MISSIONARS"
+      },
+      {
+        "location": "translation.html, Absatz 5, Zitat aus Römer 8,36",
+        "severity": "minor",
+        "source_quote": "we are accounted as sheep for the slaughter",
+        "suggested_fix": "Ersetze „wir gelten als Schlachtopfer“ durch „wir werden wie Schafe betrachtet, die zum Schlachten bestimmt sind“.",
+        "translation_quote": "wir gelten als Schlachtopfer"
+      },
+      {
+        "location": "translation.html, Absatz 13 und Schlussabsatz",
+        "severity": "minor",
+        "source_quote": "we taught our church about the cost of following Jesus; deny ourselves, take up the cross, and follow Him",
+        "suggested_fix": "Ersetze „lehrten wir unserer Gemeinde den Preis, Jesus nachzufolgen“ durch „lehrten wir unsere Gemeinde, welchen Preis es hat, Jesus nachzufolgen“. Ersetze im Schlussabsatz „unser Kreuz auf sich nehmen“ durch „unser Kreuz auf uns nehmen“.",
+        "translation_quote": "lehrten wir unserer Gemeinde den Preis, Jesus nachzufolgen; uns selbst verleugnen, unser Kreuz auf sich nehmen und ihm nachfolgen"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

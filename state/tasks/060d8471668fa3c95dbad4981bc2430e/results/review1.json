@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "bbf87fe3-d29f-4fdb-86a8-f42c03751849",
+    "response_id": "chatcmpl-ErL3S8FC2ANxTiiN1FQEcZlPCl70t",
+    "usage": {
+      "completion_tokens": 457,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 123,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3184,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2081,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3641
+    }
+  },
+  "received_at": "2026-12-04T10:52:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, alinea 8",
+        "severity": "major",
+        "source_quote": "Down the hill they came, pedaling for all they were worth.",
+        "suggested_fix": "Vervang deze zin door: \"Ze kwamen de heuvel af, trappend uit alle macht.\"",
+        "translation_quote": "Heen en weer roetsjten ze de heuvel af, trampend alsof hun leven ervan afhing."
+      },
+      {
+        "location": "translation.html, alinea 12",
+        "severity": "minor",
+        "source_quote": "“Are you okay?” they asked.",
+        "suggested_fix": "Vervang \"Gaan jullie wel?\" door \"Gaat het met jullie?\"",
+        "translation_quote": "\"Gaan jullie wel?\" vroegen ze."
+      },
+      {
+        "location": "translation.html, alinea 2",
+        "severity": "minor",
+        "source_quote": "These bicycles glided smoothly on the chip-and seal road without a rattle.",
+        "suggested_fix": "Vervang \"over de chip- and seal-weg\" door \"over de met steenslag en bitumen verharde weg\".",
+        "translation_quote": "Deze fietsen gleden soepel over de chip- and seal-weg zonder te rammelen."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

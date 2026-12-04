@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "43df75a5-5b03-4b5e-bac1-1ac1075adf79",
+    "response_id": "chatcmpl-ErL4nZE9BR8593of2pzIvKPuXTZ8L",
+    "usage": {
+      "completion_tokens": 232,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 97,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5603,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4500,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5835
+    }
+  },
+  "received_at": "2026-12-04T10:52:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, Absatz 3, erstes Schriftzitat (Mt 6,27)",
+        "severity": "major",
+        "source_quote": "Which of you by taking thought can add one cubit unto his stature",
+        "suggested_fix": "Ersetze „seiner Lebenslänge“ durch „seiner Körpergröße“: „Wer von euch kann durch Sorgen seiner Körpergröße auch nur eine Elle hinzufügen?“",
+        "translation_quote": "Wer von euch kann durch Sorgen seiner Lebenslänge auch nur eine Elle hinzufügen?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

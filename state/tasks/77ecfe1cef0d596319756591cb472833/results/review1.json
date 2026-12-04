@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "45b25348-0b42-4f91-b757-baae82357d60",
+    "response_id": "chatcmpl-ErL3Lrq0wjUQ1i9L7GjW1BmzHIgkd",
+    "usage": {
+      "completion_tokens": 648,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 134,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5236,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4133,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5884
+    }
+  },
+  "received_at": "2026-12-04T10:53:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, paragraf 12",
+        "severity": "major",
+        "source_quote": "could turn an empty prairie into a sprawling farm",
+        "suggested_fix": "Ganti “mengubah padang kosong menjadi peternakan luas” dengan “mengubah padang rumput kosong menjadi lahan pertanian yang luas”.",
+        "translation_quote": "dapat mengubah padang kosong menjadi peternakan luas"
+      },
+      {
+        "location": "translation.html, paragraf 16",
+        "severity": "major",
+        "source_quote": "The atrocities of the Soviet government against its citizens",
+        "suggested_fix": "Ganti “Atrocity-atrocity pemerintahan Soviet terhadap warganya” dengan “Kekejaman-kekejaman pemerintah Soviet terhadap warganya”.",
+        "translation_quote": "Atrocity-atrocity pemerintahan Soviet terhadap warganya"
+      },
+      {
+        "location": "translation.html, paragraf 14",
+        "severity": "minor",
+        "source_quote": "those helpless believers who gave their bodies at the stake and sword",
+        "suggested_fix": "Ganti “mereka yang tak berdaya, para percaya yang memberi tubuh mereka di tiang dan pedang” dengan “orang-orang percaya yang tak berdaya itu, yang menyerahkan tubuh mereka untuk dibakar di tiang atau dibunuh dengan pedang”.",
+        "translation_quote": "mereka yang tak berdaya, para percaya yang memberi tubuh mereka di tiang dan pedang"
+      },
+      {
+        "location": "translation.html, paragraf 5",
+        "severity": "minor",
+        "source_quote": "pressure to drop the German language that the communities had been using in favor of the Russian language",
+        "suggested_fix": "Ganti “tekanan agar menjatuhkan penggunaan bahasa Jerman yang dipakai komunitas itu demi bahasa Rusia” dengan “tekanan agar meninggalkan penggunaan bahasa Jerman yang selama ini dipakai komunitas itu dan beralih ke bahasa Rusia”.",
+        "translation_quote": "tekanan agar menjatuhkan penggunaan bahasa Jerman yang dipakai komunitas itu demi bahasa Rusia"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

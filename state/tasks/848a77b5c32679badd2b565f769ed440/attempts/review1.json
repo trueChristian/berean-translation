@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:05+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html، پیراگراف جو «ایک والدین کے مطابق» سے شروع ہوتا ہے\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"According to one parent\",\n      \"suggested_fix\": \"«ایک والدین کے مطابق» کی جگہ «ایک بچے کے والد یا والدہ کے مطابق» لکھیں۔\",\n      \"translation_quote\": \"ایک والدین کے مطابق\"\n    },\n    {\n      \"location\": \"translation.html، جذباتی آسودگی کے بارے میں اقتباس\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"the sense that they [children] are in control of their own lives and can handle disruptions on their own [is] a crucial element of emotional well-being.\",\n      \"suggested_fix\": \"اردو جملے کی ترتیب درست کریں: <em>یہ احساس کہ وہ</em> [بچے] <em>اپنی زندگیوں پر اختیار رکھتے ہیں اور خود ہی خلل سے نمٹ سکتے ہیں، جذباتی آسودگی کا ایک نہایت اہم عنصر</em> [ہے]۔\",\n      \"translation_quote\": \"<em>یہ احساس کہ وہ</em> [بچے] <em>اپنی زندگیوں پر اختیار رکھتے ہیں اور خود ہی خلل سے نمٹ سکتے ہیں،</em> [ہے] <em>جذباتی آسودگی کا ایک نہایت اہم عنصر۔</em>\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 97\n}",
+    "content_bytes": 1444,
+    "content_evidence_truncated": false,
+    "content_sha256": "dd912d5dd4c9e22ec5c41e7602199ed8f20ed32dc370e870a8e7d113510dac16",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 397,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 53,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6959,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5856,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7356
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

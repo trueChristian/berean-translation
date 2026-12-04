@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:18+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html，第2段，约翰福音10:1-2的引文\",\n      \"severity\": \"major\",\n      \"source_quote\": \"“But he that entereth in by the door is the shepherd of the sheep.”\",\n      \"suggested_fix\": \"将该引文改为：“从门进去的，才是羊的牧人。”保留原有经文出处及其位置。\",\n      \"translation_quote\": \"“惟有从门进去的，才是牧人。羊听他的声音，他也按着名叫出自己的羊来。”\"\n    },\n    {\n      \"location\": \"translation.html，最后一段，哥林多后书5:2的引文\",\n      \"severity\": \"major\",\n      \"source_quote\": \"“. . . in this we groan, earnestly desiring to be clothed upon with our house which is from heaven”\",\n      \"suggested_fix\": \"将该引文改为：“……我们在这其中叹息，切望穿上那从天上来的房屋。”删除原文没有的“外邦的帐棚”，并保留房屋如衣服般被穿上的比喻。\",\n      \"translation_quote\": \"“我们在这外邦的帐棚里叹息，切望披上从天上来的家园。”\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 92\n}",
+    "content_bytes": 1149,
+    "content_evidence_truncated": false,
+    "content_sha256": "3b8bfffb5a858b499d46a4c599077fce7825b3767f8cfb0281ccafa2cb14cc51",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 415,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 75,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3486,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2383,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3901
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

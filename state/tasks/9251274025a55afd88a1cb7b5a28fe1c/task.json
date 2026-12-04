@@ -5,11 +5,61 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 660,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 88,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6370,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5267,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7030
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, paragraf yang dimulai dengan “Suami saya kelelahan”",
+      "severity": "major",
+      "source_quote": "to “heap on coals of fire” by giving the angry army officer a solar panel and a transformer",
+      "suggested_fix": "Ganti “untuk ‘membalas kebaikan’” dengan “untuk ‘menumpukkan bara api di atas kepalanya’”. Pertahankan uraian pemberian panel surya dan transformator sesudahnya.",
+      "translation_quote": "untuk “membalas kebaikan” dengan memberikan panel surya dan transformator kepada perwira tentara yang marah itu"
+    },
+    {
+      "location": "translation.html, paragraf pertama",
+      "severity": "minor",
+      "source_quote": "As I slowly crawled out of the hole I was in a hole I never realized I had fallen into until it was too late for an easy remedy",
+      "suggested_fix": "Gunakan “Saat saya perlahan merangkak keluar dari lubang itu—yang baru saya sadari telah saya masuki ketika keadaan sudah terlalu parah untuk diatasi dengan mudah—”.",
+      "translation_quote": "Saat saya perlahan merangkak keluar dari lubang yang tidak saya sadari pernah saya jatuh ke dalamnya sampai terlambat untuk obat yang mudah"
+    },
+    {
+      "location": "translation.html, paragraf di bawah “Bicara dengan ceria”",
+      "severity": "minor",
+      "source_quote": "cantankerous personalities",
+      "suggested_fix": "Ganti “pribadi yang cerewet” dengan “orang-orang yang mudah marah dan suka bertengkar” agar sifat yang dimaksud tidak sekadar terdengar banyak bicara.",
+      "translation_quote": "pribadi yang cerewet"
+    },
+    {
+      "location": "translation.html, paragraf di bawah “Menyajikan makanan dengan selera”",
+      "severity": "minor",
+      "source_quote": "what you can find in glassware and other beautiful dishes that brighten your table",
+      "suggested_fix": "Ganti “apa yang bisa Anda temukan dalam gelas dan piring cantik lainnya” dengan “berbagai peralatan makan dari kaca serta wadah cantik lainnya yang bisa Anda temukan”.",
+      "translation_quote": "apa yang bisa Anda temukan dalam gelas dan piring cantik lainnya yang mencerahkan meja Anda"
+    }
+  ],
   "id": "9251274025a55afd88a1cb7b5a28fe1c",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "ind",
@@ -98,11 +148,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/8a0658267fa9eaeafccc26ac6637cde2343d272e4862413edce341f1010a3f2c.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +167,7 @@
     "total_reserved_usd": 0.735326,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "810e77f1e38c86de9278d0fba622dcb0789774ee530b139604475db68ad15426",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

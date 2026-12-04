@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:50+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, inledningsstycket efter bibelcitatet\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Several years ago, my nephew was quite busy\",\n      \"suggested_fix\": \"Ersätt ”min systerson” med ”min brorson eller systerson” för att inte ange en släktrelation som källan inte specificerar.\",\n      \"translation_quote\": \"För flera år sedan hade min systerson fullt upp\"\n    },\n    {\n      \"location\": \"translation.html, inledande bibelcitatet samt rubrik och avslutning i avsnitt 8\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"thinketh no evil; / Quality or ability to “think no evil” / Thinking no evil is a normal attitude of love.\",\n      \"suggested_fix\": \"Använd ”tänker inte ont om andra” i bibelcitatet, ”Förmågan att ’inte tänka ont om andra’” i rubriken och ”Att inte tänka ont om andra är kärlekens normala hållning” i avslutningen. Det tydliggör avsnittets innebörd: att inte tillskriva andra onda motiv, snarare än att undvika att tänka på ondskan.\",\n      \"translation_quote\": \"tänker inte på det onda. / Förmågan att ”inte tänka på det onda” / Att inte tänka på det onda är kärlekens normala hållning.\"\n    },\n    {\n      \"location\": \"translation.html, avsnitt 5, första stycket\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"ungentle, unsympathetic, and rude\",\n      \"suggested_fix\": \"Ersätt ”hårdhänt, osympatisk och ohövlig” med ”hårdhänt, utan medkänsla och ohövlig”. Här handlar ”unsympathetic” om brist på medkänsla, inte om att vara otrevlig eller osympatisk.\",\n      \"translation_quote\": \"hårdhänt, osympatisk och ohövlig\"\n    },\n    {\n      \"location\": \"translation.html, avsnitt 7, andra stycket\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"the redemptive love of Jesus Christ\",\n      \"suggested_fix\": \"Ändra till ”Jesu Kristi återlösande kärlek”.\",\n      \"translation_quote\": \"Jesus Kristus återlösande kärlek\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 2080,
+    "content_evidence_truncated": false,
+    "content_sha256": "23fc9e45a405bf7ff642c920e8bdecad73d3efd1f140662a6fc7da5ff78819ac",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 742,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 155,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11680,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10577,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12422
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, абзац 15",
+      "severity": "major",
+      "source_quote": "“That’s got to be Melvin’s barn burning!”",
+      "suggested_fix": "Заменить реплику на: «Это, должно быть, горит сарай Мелвина!»",
+      "translation_quote": "«Наверное, это сгорел сарай Мелвина!»"
+    },
+    {
+      "location": "translation.html, абзац 20",
+      "severity": "major",
+      "source_quote": "He’s the One who made the weather, and He is in control of everything that happens.",
+      "suggested_fix": "Заменить соответствующее предложение на: «Именно Он создал погоду, и всё происходящее находится под Его контролем.»",
+      "translation_quote": "Он тот, кто управляет погодой, и всё у Него под контролем."
+    },
+    {
+      "location": "translation.html, абзац 1",
+      "severity": "minor",
+      "source_quote": "“My, it’s warm!” exclaimed Mom.",
+      "suggested_fix": "Заменить на: «Ну и жара!» — воскликнула мама.",
+      "translation_quote": "«Как теплее!» воскликнула мама."
+    },
+    {
+      "location": "translation.html, абзац 13",
+      "severity": "minor",
+      "source_quote": "Mom pointed toward their next-door neighbors. “Why, look! The entire roof is gone from their house!”",
+      "suggested_fix": "Заменить этот фрагмент на: «Мама указала в сторону соседнего дома. «Да посмотрите! У них полностью сорвана крыша!»» — сохранив внешнее оформление абзаца.",
+      "translation_quote": "мама указала в сторону соседей по дому. «Да посмотрите! У них полностью сорвано кровлю!»"
+    },
+    {
+      "location": "translation.html, абзац 21",
+      "severity": "minor",
+      "source_quote": "Learning to replace fear with trust always brings peace to the heart.",
+      "suggested_fix": "Заменить последнее предложение на: «Когда учишься заменять страх доверием, это всегда приносит сердцу покой.»",
+      "translation_quote": "Научиться заменять страх доверием всегда приносит покой в сердце."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

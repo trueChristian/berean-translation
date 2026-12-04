@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, strofe 16, regels 1–3",
+      "severity": "major",
+      "source_quote": "So now instead of praying / For things of earthly ease, / I thank the Lord for sending things",
+      "suggested_fix": "Vervang de eerste drie regels door: ‘Dus in plaats van nu te bidden<br>\n    Om aardse gemakken,<br>\n    Dank ik de Heer voor de dingen die Hij zond’.",
+      "translation_quote": "Dus bid ik nu in plaats daarvan / Om aardse gemakken, / Maar dank ik de Heer voor de dingen die Hij zond"
+    },
+    {
+      "location": "translation.html, strofe 9, regel 2",
+      "severity": "major",
+      "source_quote": "Your prayers did not fall unheard.",
+      "suggested_fix": "Vervang ‘Je gebeden zijn niet onbeantwoord gebleven.’ door ‘Je gebeden zijn niet ongehoord gebleven.’",
+      "translation_quote": "Je gebeden zijn niet onbeantwoord gebleven."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

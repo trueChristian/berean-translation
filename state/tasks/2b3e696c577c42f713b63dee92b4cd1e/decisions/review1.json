@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, sista stycket",
+      "severity": "major",
+      "source_quote": "while the world goes to hell",
+      "suggested_fix": "Ersätt ”medan världen går under” med ”medan världen går mot helvetet”.",
+      "translation_quote": "medan världen går under"
+    },
+    {
+      "location": "translation.html, tredje stycket, citatet från Matteus 9",
+      "severity": "major",
+      "source_quote": "because they fainted, and were scattered abroad, as sheep having no shepherd",
+      "suggested_fix": "Ändra till ”eftersom de var utmattade och skingrade, som får utan herde” så att även skingringen återges.",
+      "translation_quote": "eftersom de veknade och var som får utan herde"
+    },
+    {
+      "location": "translation.html, sista stycket",
+      "severity": "minor",
+      "source_quote": "Let us follow Jesus like the early Christians, where men could not deny that the power of God was working in them.",
+      "suggested_fix": "Ändra meningen till ”Låt oss följa Jesus som de tidiga kristna, hos vilka människor inte kunde förneka att Guds kraft verkade.”",
+      "translation_quote": "Låt oss följa Jesus som de tidiga kristna, så att ingen kan förneka att Guds kraft verkar i dem."
+    },
+    {
+      "location": "translation.html, fjärde och sjunde styckena",
+      "severity": "minor",
+      "source_quote": "In one account; in a fit of anger",
+      "suggested_fix": "Ändra ”I ett berättelse” till ”I en berättelse” och ”i en vredesutbrott” till ”i ett vredesutbrott”.",
+      "translation_quote": "I ett berättelse; i en vredesutbrott"
+    },
+    {
+      "location": "translation.html, femte stycket, boktiteln",
+      "severity": "minor",
+      "source_quote": "<em>The Martyr’s Mirror</em>",
+      "suggested_fix": "Återställ titelns HTML-markering: ”Jag beställde ett exemplar av <em>The Martyr’s Mirror</em>”.",
+      "translation_quote": "Jag beställde ett exemplar av The Martyr’s Mirror"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

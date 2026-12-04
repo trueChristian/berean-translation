@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — الاقتباس من عبرانيين 12:1",
+      "severity": "major",
+      "source_quote": "let us run with patience the race that is set before us",
+      "suggested_fix": "استبدل «وَلْنَحْضِرْ بِصَبْرٍ فِي الْجِهَادِ الْمَوْضُوعِ أَمَامَنَا» بـ«وَلْنَرْكُضْ بِصَبْرٍ فِي السِّبَاقِ الْمَوْضُوعِ أَمَامَنَا»، مع إبقاء الوسوم والمرجع.",
+      "translation_quote": "وَلْنَحْضِرْ بِصَبْرٍ فِي الْجِهَادِ الْمَوْضُوعِ أَمَامَنَا"
+    },
+    {
+      "location": "translation.html — الفقرة التي تبدأ «ربما تحتاج إلى أن تلحّ»",
+      "severity": "major",
+      "source_quote": "Maybe you need to get desperate with God.",
+      "suggested_fix": "استبدل الجملة بـ«ربما تحتاج إلى أن تتضرع إلى الله بإلحاح شديد». فالمقصود شدة الافتقار والإلحاح، لا اليأس.",
+      "translation_quote": "ربما تحتاج إلى أن تلحّ على الله بيأس."
+    },
+    {
+      "location": "translation.html — الفقرتان الثانية والثالثة",
+      "severity": "minor",
+      "source_quote": "My boots were parked by the door. / Every second counted.",
+      "suggested_fix": "استبدل «وكانت حذائيّ عند الباب» بـ«وكان حذاءاي عند الباب»، و«كان كل ثانية لها أهميتها» بـ«كانت لكل ثانية أهميتها».",
+      "translation_quote": "وكانت حذائيّ عند الباب / كان كل ثانية لها أهميتها"
+    },
+    {
+      "location": "translation.html — كلمات دوايت ل. مودي الأخيرة",
+      "severity": "minor",
+      "source_quote": "Why, it is better than living!",
+      "suggested_fix": "استبدل «لماذا، إنه أفضل من الحياة!» بـ«بل إنه أفضل من الحياة!»؛ فكلمة Why هنا تعجبية وليست سؤالًا عن السبب.",
+      "translation_quote": "لماذا، إنه أفضل من الحياة!"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

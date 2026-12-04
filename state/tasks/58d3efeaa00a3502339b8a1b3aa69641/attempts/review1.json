@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:58+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html، پیراگراف 4\",\n      \"severity\": \"major\",\n      \"source_quote\": \"I acquired a new job\",\n      \"suggested_fix\": \"مجھے ایک نئی ملازمت ملی\",\n      \"translation_quote\": \"مجھے نوکری بدلنی پڑی\"\n    },\n    {\n      \"location\": \"translation.html، پیراگراف 8\",\n      \"severity\": \"major\",\n      \"source_quote\": \"there are help wanted signs everywhere\",\n      \"suggested_fix\": \"ہر طرف ”کارکن درکار ہیں“ کے اعلانات نظر آتے ہیں\",\n      \"translation_quote\": \"ہر طرف \\\"ہیلپ وانٹڈ\\\" یعنی ملازمت درکار کے اعلانات نظر آتے ہیں\"\n    },\n    {\n      \"location\": \"translation.html، پیراگراف 10، عبرانیوں کا اقتباس\",\n      \"severity\": \"major\",\n      \"source_quote\": \"For the priesthood being changed, there is made of necessity a change also of the law\",\n      \"suggested_fix\": \"کہانت کے بدل جانے کے سبب لازم ہے کہ شریعت میں بھی تبدیلی ہو\",\n      \"translation_quote\": \"قربانیوں کے منصب کے بدل جانے کے سبب لازم ہے کہ شریعت میں بھی تبدیلی ہو\"\n    },\n    {\n      \"location\": \"translation.html، پیراگراف 1، لی روفینر کے مضمون کا تعارف\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"some expository teaching\",\n      \"suggested_fix\": \"کچھ تشریحی تعلیمات\",\n      \"translation_quote\": \"بعض بیانیہ تعلیمات\"\n    },\n    {\n      \"location\": \"translation.html، پیراگراف 10 اور 11، صحیفے کے تینوں حوالے\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Hebrews 7:12; Ephesians 4:14; Matthew 24:12-13\",\n      \"suggested_fix\": \"کتابوں کے نام بالترتیب ”عبرانیوں 7:12“، ”افسیوں 4:14“ اور ”متی 24:12-13“ کریں؛ حوالوں کی موجودہ جگہیں اور اعداد برقرار رکھیں۔\",\n      \"translation_quote\": \"Hebrews 7:12؛ Ephesians 4:14؛ Matthew 24:12-13\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 88\n}",
+    "content_bytes": 2191,
+    "content_evidence_truncated": false,
+    "content_sha256": "463b44b08fd910f7308a1ff7d2037b594c2a982f316cb4d5d1958754aef818c5",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 650,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 96,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3819,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2716,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4469
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

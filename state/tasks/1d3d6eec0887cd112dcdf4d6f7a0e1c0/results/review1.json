@@ -1,0 +1,122 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "16e6d3a5-713a-4833-a7ef-bba377d653a1",
+    "response_id": "chatcmpl-ErL3K6DJScEXQlSJGemSfiwlFm6X5",
+    "usage": {
+      "completion_tokens": 1925,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 116,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3713,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2610,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5638
+    }
+  },
+  "received_at": "2026-12-04T10:52:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, paragraph beginning מרבית האנשים, final quotation",
+        "severity": "major",
+        "source_quote": "“Faith is one of the basic ingredients in getting right with God. We come into the Christian life (and receive the forgiveness of sins) through faith. . . We abandon all hope for saving ourselves by our own abilities, and instead, we put complete trust in Jesus Christ for our eternal safety.”",
+        "suggested_fix": "Translate the quotation into Hebrew: \"אמונה היא אחד המרכיבים הבסיסיים בכינון יחס נכון עם אלוהים. אנו נכנסים לחיים המשיחיים (ומקבלים סליחת חטאים) באמצעות אמונה. . . אנו זונחים כל תקווה להושיע את עצמנו בכוחותינו, ובמקום זאת שמים את מלוא ביטחוננו בישוע המשיח למען ביטחוננו הנצחי.\"",
+        "translation_quote": "\"Faith is one of the basic ingredients in getting right with God. We come into the Christian life (and receive the forgiveness of sins) through faith. . . We abandon all hope for saving ourselves by our own abilities, and instead, we put complete trust in Jesus Christ for our eternal safety.\""
+      },
+      {
+        "location": "translation.html, opening paragraph",
+        "severity": "major",
+        "source_quote": "Hyacinths",
+        "suggested_fix": "Replace \"רקפות\" with \"יקינתונים\".",
+        "translation_quote": "רקפות"
+      },
+      {
+        "location": "translation.html, second paragraph, Psalm quotation",
+        "severity": "major",
+        "source_quote": "Let the floods clap their hands: let the hills be joyful together before the LORD; for he cometh to judge the earth: with righteousness shall he judge the world, and the people with equity",
+        "suggested_fix": "Replace the quotation with a faithful rendering such as: “ימחאו הנהרות כף, ישמחו ההרים יחד לפני ה׳, כי הוא בא לשפוט את הארץ; בצדק ישפוט את העולם ואת העמים במישרים”. Preserve the reference in its existing position.",
+        "translation_quote": "יְרַעֲמוּ הַמַּיִם וְהָרִים יָשִׂישׂוּ יַחְדָּו לִפְנֵי יְהוָה; כִּי־הוּא בָא לִשְׁפֹּט הָאָרֶץ: בַּצֶּדֶק יִשְׁפֹּט הָעוֹלָם, וּבְמִשְׁפָּט לְעַמִּים־לָעוֹלָם"
+      },
+      {
+        "location": "translation.html, second paragraph, sentence beginning נפלאות",
+        "severity": "major",
+        "source_quote": "the newness of life springing from the deadness of sin",
+        "suggested_fix": "Replace \"חרפת החטא\" with \"המוות שבחטא\" to preserve the contrast between death and new life.",
+        "translation_quote": "חידוש החיים המתעוררים מתוך חרפת החטא"
+      },
+      {
+        "location": "translation.html, blockquote.poem, fourth line",
+        "severity": "major",
+        "source_quote": "More deep I’ll drink above:",
+        "suggested_fix": "Replace \"עמוק יותר אשקה מעלה:\" with \"למעלה אשתה ביתר עומק:\".",
+        "translation_quote": "עמוק יותר אשקה מעלה:"
+      },
+      {
+        "location": "translation.html, paragraph beginning מרבית האנשים, sentence beginning אם רק",
+        "severity": "major",
+        "source_quote": "true grace and mercy comes from God through the salvation of his Son, Jesus Christ",
+        "suggested_fix": "Replace \"באמצעות ישוע המשיח בנו\" with \"באמצעות הישועה שבבנו, ישוע המשיח\" to restore the explicit reference to salvation.",
+        "translation_quote": "החסד והרחמים האמיתיים באים מאלוהים באמצעות ישוע המשיח בנו"
+      },
+      {
+        "location": "translation.html, Scripture references in the second, third, and final substantive paragraphs",
+        "severity": "minor",
+        "source_quote": "(Psalms 98:8-9); (John 4:14); (Isaiah 61:11)",
+        "suggested_fix": "Use conventional Hebrew book names while preserving the numbers and positions: \"(תהילים 98:8-9)\", \"(יוחנן 4:14)\", and \"(ישעיהו 61:11)\".",
+        "translation_quote": "(Psalms 98:8-9); (John 4:14); (Isaiah 61:11)"
+      },
+      {
+        "location": "translation.html, opening sentence",
+        "severity": "minor",
+        "source_quote": "Spring is my favorite time of the year.",
+        "suggested_fix": "Use \"האביב הוא העונה האהובה עליי ביותר.\" to preserve the superlative.",
+        "translation_quote": "האביב הוא עונה אהובה עלי."
+      },
+      {
+        "location": "translation.html, opening paragraph, spring-peeper sentence",
+        "severity": "minor",
+        "source_quote": "the spring peepers in our area were “winter peepers” as they feebly squeaked their greetings",
+        "suggested_fix": "Identify the animals and their calls rather than using opaque transliteration: \"צפרדעי האביב באזורנו היו השנה ‘צפרדעי חורף’, כשצייצו בחולשה את ברכותיהן\".",
+        "translation_quote": "ה\"פיפרים\" של האביב אצלנו היו \"פיפרי חורף\" כשהם זמזמו בחוסר כוח את ברכותיהם"
+      },
+      {
+        "location": "translation.html, second paragraph, opening two sentences",
+        "severity": "minor",
+        "source_quote": "Oh, the magnificence of God’s nature joining forces ... when the Psalmist wrote",
+        "suggested_fix": "Replace \"או, הגדול של טבע האלוהים המתגייס\" with \"אה, מה נהדר הטבע שברא אלוהים, המתגייס\" and \"כאשר המזמור אמר\" with \"כאשר מחבר המזמור כתב\".",
+        "translation_quote": "או, הגדול של טבע האלוהים המתגייס ... כאשר המזמור אמר"
+      },
+      {
+        "location": "translation.html, img alt attribute",
+        "severity": "minor",
+        "source_quote": "White blossoms beside a small bird nesting in a bowl",
+        "suggested_fix": "Set the alt text to \"פרחים לבנים לצד ציפור קטנה המקננת בקערה\", preserving the image tag and other attributes.",
+        "translation_quote": "פרחים לבנים לצד קן קטן של ציפור בקערה"
+      },
+      {
+        "location": "translation.html, third paragraph and paragraph beginning לפעמים",
+        "severity": "minor",
+        "source_quote": "nearly beyond my comprehension; Millions of parched souls; a yearning stirs in my heart; the relaxed, relational lifestyle",
+        "suggested_fix": "Replace the corresponding phrases with \"כמעט נשגב מבינתי\", \"מיליוני נשמות צמאות\", \"מתעוררת בליבי כמיהה\", and \"אורח החיים הנינוח המבוסס על קשרים בין־אישיים\".",
+        "translation_quote": "כמעט מעבר להכילתי; מיליוני נשמות צמאי־נפש; מתעורר בליבי כמיהה; אורח החיים המרגיע והקשרי"
+      },
+      {
+        "location": "translation.html, closing blessing",
+        "severity": "minor",
+        "source_quote": "Blessings to all,",
+        "suggested_fix": "Replace \"מברכות לכל,\" with \"ברכות לכולם,\".",
+        "translation_quote": "מברכות לכל,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 70
+  }
+}

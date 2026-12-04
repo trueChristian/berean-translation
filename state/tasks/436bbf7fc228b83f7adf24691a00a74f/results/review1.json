@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "383a829a-7c1e-400f-8aa4-bfcf72a29715",
+    "response_id": "chatcmpl-ErL3itxYDVcYdzPtFgmLQsvxSznC0",
+    "usage": {
+      "completion_tokens": 217,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 36,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5620,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4517,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5837
+    }
+  },
+  "received_at": "2026-12-04T10:52:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, παράγραφος «Η συντριβή είναι μια δύσκολη…», τελευταία πρόταση",
+        "severity": "major",
+        "source_quote": "we choose to believe good things of God even if there seems to be no good reason to",
+        "suggested_fix": "Αντικαταστήστε το «επιλέγουμε να πιστεύουμε ότι ο Θεός θα κάνει καλά πράγματα» με το «επιλέγουμε να πιστεύουμε στην αγαθότητα του Θεού».",
+        "translation_quote": "επιλέγουμε να πιστεύουμε ότι ο Θεός θα κάνει καλά πράγματα, ακόμη κι όταν δεν φαίνεται να υπάρχει κανένας καλός λόγος γι’ αυτό."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, Absatz beginnend mit „Die Reaktion meiner Frau Ann“",
+      "severity": "major",
+      "source_quote": "My, Ann’s response to Mark’s repentance was full and free forgiveness. His ongoing expression of repentance and the fact that he took all the blame was powerful in rebuilding trust.",
+      "suggested_fix": "Die ersten beiden Sätze ersetzen durch: „Meine Reaktion als Ann auf Marks Umkehr war von uneingeschränkter und bereitwillig gewährter Vergebung geprägt. Dass er fortwährend Umkehr zeigte und die ganze Schuld auf sich nahm, trug entscheidend dazu bei, das Vertrauen wieder aufzubauen.“ Die übrigen Sätze und die Absatzstruktur beibehalten.",
+      "translation_quote": "Die Reaktion meiner Frau Ann auf meine Umkehr war von uneingeschränkter und bereitwillig gewährter Vergebung geprägt. Dass ich fortwährend Umkehr zeigte und die ganze Schuld auf mich nahm, trug entscheidend dazu bei, das Vertrauen wieder aufzubauen."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

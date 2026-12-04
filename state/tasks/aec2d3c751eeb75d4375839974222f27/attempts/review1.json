@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:10+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, avsnittet som begynner «Anns og min reaksjon»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"My, Ann’s response to Mark’s repentance was full and free forgiveness.\",\n      \"suggested_fix\": \"Min reaksjon, som Ann, på Marks omvendelse var å tilgi ham fullt og helt.\",\n      \"translation_quote\": \"Anns og min reaksjon på Marks omvendelse var å tilgi ham fullt og helt.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 517,
+    "content_evidence_truncated": false,
+    "content_sha256": "79b958d3650c0b71b179b9bcba71ab497e6ffe91dc5c8f5d0250ea4e12ae4b43",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 221,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 67,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4307,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3204,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4528
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

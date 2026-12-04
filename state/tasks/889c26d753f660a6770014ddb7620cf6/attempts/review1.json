@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:06+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: div.poem, בית 7, שורה 1\",\n      \"severity\": \"major\",\n      \"source_quote\": \"We all know the Bible—no work, no eat.\",\n      \"suggested_fix\": \"כולנו מכירים את כתבי הקודש—אין עבודה, אין אכילה.\",\n      \"translation_quote\": \"כולנו מכירים את התנ\\\"ך—אין עבודה, אין אכילה.\"\n    },\n    {\n      \"location\": \"html: div.poem, בית 7, שורה 2\",\n      \"severity\": \"major\",\n      \"source_quote\": \"But money will bind us until death we meet.\",\n      \"suggested_fix\": \"אבל הכסף ישעבד אותנו עד שניפגש עם המוות.\",\n      \"translation_quote\": \"אבל הכסף יעבד אותנו עד שניפגש עם המוות.\"\n    },\n    {\n      \"location\": \"html: div.poem, בית 9, שורה 1\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Lying to yourself is a foolish thing—\",\n      \"suggested_fix\": \"לשקר לעצמך זה דבר מטופש—\",\n      \"translation_quote\": \"להשמיד את עצמך בשקר הוא מטופש—\"\n    },\n    {\n      \"location\": \"html: div.poem, בית 3, שורה 2\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"“What about our wives, or children to please?”\",\n      \"suggested_fix\": \"\\\"ומה עם נשותינו, או הילדים שצריך לשמח?\\\"\",\n      \"translation_quote\": \"\\\"ומה עם נשותינו, או ילדים לשמחה?\\\"\"\n    },\n    {\n      \"location\": \"html: div.poem, בית 4, שורה 2\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"The devil smiles as he tightens our collar.\",\n      \"suggested_fix\": \"השטן מחייך כשהוא מהדק את הקולר שלנו.\",\n      \"translation_quote\": \"השטן מחייך כשהוא מהדק את העניבה שלנו.\"\n    },\n    {\n      \"location\": \"html: div.poem, בית 2, שורה 2\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"They trade their lives, with no reason why.\",\n      \"suggested_fix\": \"הם סוחרים בחייהם, בלי שום סיבה.\",\n      \"translation_quote\": \"הם סוחרים בחייהם, בלי סיבה למה.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 89\n}",
+    "content_bytes": 2210,
+    "content_evidence_truncated": false,
+    "content_sha256": "7851acebd0b573f99464bc2d762f0abd7ee5211db8d841832125188e353bfc98",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 714,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 131,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1939,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 836,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2653
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

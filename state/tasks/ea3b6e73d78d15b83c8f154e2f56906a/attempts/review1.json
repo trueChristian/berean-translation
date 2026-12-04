@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:19+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html — h2 « Les exigences de ton temps »\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"The Demand for Your Time\",\n      \"suggested_fix\": \"<h2>Les sollicitations qui accaparent ton temps</h2>\",\n      \"translation_quote\": \"<h2>Les exigences de ton temps</h2>\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 98\n}",
+    "content_bytes": 396,
+    "content_evidence_truncated": false,
+    "content_sha256": "7e04530eb67a180336eb14a482f43c74afe184cf838f277c8f355e37e9651cfa",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 174,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 48,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11790,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10687,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11964
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

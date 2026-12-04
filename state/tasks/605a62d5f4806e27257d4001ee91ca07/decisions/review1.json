@@ -1,0 +1,56 @@
+{
+  "findings": [
+    {
+      "location": "translation.html，亚伯拉罕与撒拉前往埃及的段落，创世记12:13引文",
+      "severity": "major",
+      "source_quote": "Say, I pray thee, thou art my sister: that it may be well with me for thy sake; and my soul shall live because of thee",
+      "suggested_fix": "将该处<em>内的引文改为：“请你说你是我的妹妹，使我因你的缘故得平安，我的性命也因你得以保全──创世记 12:13。”",
+      "translation_quote": "你既为我有益，我必因此得存性命──创世记 12:13。"
+    },
+    {
+      "location": "translation.html，撒拉顺服亚伯拉罕的段落，彼得前书3:6引文",
+      "severity": "major",
+      "source_quote": "Sara obeyed Abraham, calling him lord: whose daughters ye are, as long as ye do well, and are not afraid with any amazement",
+      "suggested_fix": "将该处<em>内的引文改为：“……撒拉顺服亚伯拉罕，称他为主；你们若行善，不因任何惊吓而惧怕，就是撒拉的女儿了──彼得前书 3:6。”",
+      "translation_quote": "……撒拉顺服亚伯拉罕，称他为主人：你们若行善、不叫人惧怕什么惊吓的事，就是这样你们的女儿──彼得前书 3:6。"
+    },
+    {
+      "location": "translation.html，首段提摩太后书1:4-7引文",
+      "severity": "minor",
+      "source_quote": "the gift of God, which is in thee by the putting on of my hands",
+      "suggested_fix": "将“神所赐你们的恩赐”改为“神所赐你的恩赐”，保持对提摩太个人的称呼。",
+      "translation_quote": "神所赐你们的恩赐"
+    },
+    {
+      "location": "translation.html，喇合信心根基的段落",
+      "severity": "minor",
+      "source_quote": "His plan to judge her people",
+      "suggested_fix": "将“祂审判她列民计划”改为“祂审判她同胞的计划”。",
+      "translation_quote": "祂审判她列民计划"
+    },
+    {
+      "location": "translation.html，“呼召众妇成为有信心的妇人”标题后的段落",
+      "severity": "minor",
+      "source_quote": "They have found the deepest longings of their feminine heart met in Him.",
+      "suggested_fix": "将该句改为：“她们女性心灵最深的渴望已在祂里面得到满足。”",
+      "translation_quote": "她们已在祂里面找到女性心灵最深的渴望。"
+    },
+    {
+      "location": "translation.html，马大忙于服侍的段落",
+      "severity": "minor",
+      "source_quote": "But Jesus chided her with “Martha, Martha”.",
+      "suggested_fix": "将该句改为：“但耶稣轻责她说：‘马大，马大。’”以保留原文既有责备又带亲切的语气。",
+      "translation_quote": "但耶稣称她“马大，马大”。"
+    },
+    {
+      "location": "translation.html，朱红线预表耶稣宝血的段落",
+      "severity": "minor",
+      "source_quote": "it is a beautiful type of the blood of Jesus",
+      "suggested_fix": "将“它是耶稣血的美好型象”改为“它是耶稣宝血的美好预表”。",
+      "translation_quote": "它是耶稣血的美好型象"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

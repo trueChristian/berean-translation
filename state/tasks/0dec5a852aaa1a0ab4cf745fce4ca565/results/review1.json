@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "43cbceac-0821-4668-9507-bb78220344c1",
+    "response_id": "chatcmpl-ErL3Jv1H5NR3t4H0c3BgE5m7dVSDr",
+    "usage": {
+      "completion_tokens": 711,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 68,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7319,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6216,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8030
+    }
+  },
+  "received_at": "2026-12-04T10:52:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html: opening paragraph and paragraph beginning “Ikiwa akina mama”",
+        "severity": "major",
+        "source_quote": "“plain mothers of today”; “The plain churches as a whole”",
+        "suggested_fix": "Tafsiri “plain” kama utambulisho wa maisha na imani ya jumuiya hizi, si “kawaida”: tumia “akina mama wa siku hizi wa jumuiya zinazofuata maisha ya usahili” na “makanisa yanayofuata maisha ya usahili kwa ujumla”.",
+        "translation_quote": "“Akina mama wa kawaida wa siku hizi”; “Kwa ujumla, makanisa ya kawaida”"
+      },
+      {
+        "location": "translation.html: quotations of Mathayo 18:7 and Yakobo 3:13",
+        "severity": "major",
+        "source_quote": "“woe to that [wo]man by whom the offence cometh!”; “Who is a wise [wo]man and endued with knowledge among you?”",
+        "suggested_fix": "Ondoa ubainishaji wa wanaume unaopotosha matumizi haya yanayowahusu wanawake pia: “ole wake mtu yule ambaye kwa njia yake kosa hilo linakuja!” na “Ni nani mwenye hekima na maarifa miongoni mwenu?” Hifadhi marejeo na alama za HTML.",
+        "translation_quote": "“ole wake yule [mwa]namume ambaye kwa njia yake kosa hilo linakuja!”; “Ni nani aliye [mwa]namume mwenye hekima na maarifa miongoni mwenu?”"
+      },
+      {
+        "location": "translation.html: paragraph beginning “Biblia inasema”",
+        "severity": "major",
+        "source_quote": "“if something causes you to offend, or be offended, cast it far from you.”",
+        "suggested_fix": "Badili sehemu hiyo iwe: “ikiwa kitu fulani kinakufanya utende dhambi, au kinakukwaza, kitupilie mbali.” Hii inahifadhi tofauti kati ya kutenda dhambi na kukwazwa badala ya kuingiza mtu mwingine.",
+        "translation_quote": "“ikiwa kitu fulani kinakufanya utende dhambi, au kikamkosesha mwingine, kitupilie mbali nacho.”"
+      },
+      {
+        "location": "translation.html: Minnie's first question",
+        "severity": "minor",
+        "source_quote": "“Would you let your girls use them?”",
+        "suggested_fix": "Unganisha neno lililotenganishwa kimakosa: “Ungewaruhusu binti zako wazitumie?”",
+        "translation_quote": "“Ungew aruhusu binti zako wazitumie?”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

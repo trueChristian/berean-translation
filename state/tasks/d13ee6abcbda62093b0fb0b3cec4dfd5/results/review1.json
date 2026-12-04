@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "2b4cb6ff-4c58-4685-8b5b-eb5b844865ef",
+    "response_id": "chatcmpl-ErL3OwsW9kGyNEPtME7c3P3i7wH8f",
+    "usage": {
+      "completion_tokens": 225,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 60,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5076,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3973,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5301
+    }
+  },
+  "received_at": "2026-12-04T10:53:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, παράγραφος 4",
+        "severity": "minor",
+        "source_quote": "her commitment to “whither thou goest, I will go” began a miracle",
+        "suggested_fix": "Αντικαταστήστε το «η δέσμευσή της να «όπου πας, θα πάω κι εγώ»» με «η προσήλωσή της στην υπόσχεση «όπου πας, θα πάω κι εγώ»».",
+        "translation_quote": "η δέσμευσή της να «όπου πας, θα πάω κι εγώ» έφερε ένα θαύμα"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

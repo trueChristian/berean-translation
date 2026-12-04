@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — heading “…ללמוד סיפורים מן התנ״ך” and the second paragraph beneath it",
+      "severity": "major",
+      "source_quote": "…Learn Bible stories / the wonderful stories of the Bible. There are many Bible story books available. / Bible stories impressed upon the mind of a child will go with them for life.",
+      "suggested_fix": "בכותרת ובפסקה זו החליפו את ״סיפורים מן התנ״ך״ ב״סיפורים מכתבי הקודש״, את ״הסיפורים הנפלאים שבתנ״ך״ ב״הסיפורים הנפלאים שבכתבי הקודש״ ואת ״סיפורי התנ״ך״ ב״סיפורי כתבי הקודש״. כך תישמר ההתייחסות למכלול כתבי הקודש הנוצריים, לרבות הברית החדשה.",
+      "translation_quote": "…ללמוד סיפורים מן התנ״ך / את הסיפורים הנפלאים שבתנ״ך. ישנם ספרי סיפורים רבים מן התנ״ך. / סיפורי התנ״ך שנחרתים בתודעתו של הילד ילוו אותו כל חייו."
+    },
+    {
+      "location": "translation.html — second paragraph under “…קשר אישי עם אלוהים”",
+      "severity": "minor",
+      "source_quote": "A child who is under conviction is sometimes sullen, withdrawn, and not very cooperative.",
+      "suggested_fix": "החליפו את ״ילד שנמצא תחת הרשעה״ ב״ילד שחש הכרה בחטאו״, כדי לבטא בעברית טבעית את ההכרה הרוחנית בחטא ולא הרשעה משפטית.",
+      "translation_quote": "ילד שנמצא תחת הרשעה עשוי להיות לפעמים שתקן, מסוגר ולא משתף פעולה במיוחד."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

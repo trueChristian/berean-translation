@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "html: अनाबैपटिस्ट पूर्वजों के प्रवास वाला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "During the 1600s and the 1700s, our Anabaptist forefathers emigrated from Europe",
+      "suggested_fix": "“1600 और 1700 के दशकों में” को “सत्रहवीं और अठारहवीं शताब्दियों में” से बदलें।",
+      "translation_quote": "1600 और 1700 के दशकों में, हमारे अनाबैपटिस्ट पूर्वज यूरोप से"
+    },
+    {
+      "location": "html: अंतिम से तीसरा अनुच्छेद, जॉन एस. और मारिया कुर्ट्ज़ का वंश-संबंध",
+      "severity": "major",
+      "source_quote": "John S. and Maria (Horning) Kurtz were my great, great grandparents.",
+      "suggested_fix": "वाक्य को “जॉन एस. और मारिया (हॉर्निंग) कुर्ट्ज़ मेरे परदादा-परदादी के माता-पिता की पीढ़ी के पूर्वज थे।” करें, ताकि मूल में बताए गए चार पीढ़ी पुराने संबंध को बनाए रखा जाए।",
+      "translation_quote": "जॉन एस. और मारिया (हॉर्निंग) कुर्ट्ज़ मेरे परदादा-परदादी थे।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

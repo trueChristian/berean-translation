@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:13+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, kutipan Mikha 5:2\",\n      \"severity\": \"major\",\n      \"source_quote\": \"whose goings forth have been from of old, from everlasting\",\n      \"suggested_fix\": \"Ganti “asal-usul-Nya sudah sejak purbakala, sejak dahulu kala” dengan “asal-usul-Nya sudah sejak purbakala, sejak kekekalan”.\",\n      \"translation_quote\": \"asal-usul-Nya sudah sejak purbakala, sejak dahulu kala\"\n    },\n    {\n      \"location\": \"html, paragraf pertama di bawah “…Seorang Juruselamat”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"implies that there is something that we need to be saved from.\",\n      \"suggested_fix\": \"Perbaiki klausa tersebut menjadi “menyiratkan bahwa ada sesuatu yang darinya kita perlu <u>diselamatkan.</u>”\",\n      \"translation_quote\": \"menyiratkan bahwa ada sesuatu yang perlu <u>diselamatkan dari.</u>\"\n    },\n    {\n      \"location\": \"html, paragraf tentang Stefanus, sebelum kutipan Kisah Para Rasul 7:57-60\",\n      \"severity\": \"major\",\n      \"source_quote\": \"This was the same despised church that Stephen took up membership in and thus he received the same treatment.\",\n      \"suggested_fix\": \"Ganti kalimat itu dengan “Stefanus menjadi anggota jemaat yang sama-sama dihina itu, sehingga ia pun menerima perlakuan yang sama.”\",\n      \"translation_quote\": \"Jemaat yang sama, yang dihina, itulah yang menjadi anggota jemaatnya Stefanus, sehingga ia pun menerima perlakuan yang sama.\"\n    },\n    {\n      \"location\": \"html, paragraf yang diawali kutipan Ibrani 13:12-13\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"attending a living nativity scene\",\n      \"suggested_fix\": \"Ganti “menghadiri adegan kelahiran Yesus hidup-hidup” dengan “menghadiri peragaan kelahiran Yesus oleh pemeran langsung”.\",\n      \"translation_quote\": \"menghadiri adegan kelahiran Yesus hidup-hidup\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 92\n}",
+    "content_bytes": 1933,
+    "content_evidence_truncated": false,
+    "content_sha256": "e8a56b651046d8ca0a5abca18e0930bf2dc018755577964282ff554649c95390",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 652,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 127,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9181,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8078,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9833
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

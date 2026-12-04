@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:55+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.title\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"For Conscience’ Sake\",\n      \"suggested_fix\": \"Par souci de conscience\",\n      \"translation_quote\": \"Pour l’amour de la conscience\"\n    },\n    {\n      \"location\": \"translation.html — paragraphe commençant par « Peut-être commençons-nous »\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"people who love us and desire to speak into our lives\",\n      \"suggested_fix\": \"Remplacer « désirent parler dans notre vie » par « désirent nous adresser des paroles qui nous aident à vivre ».\",\n      \"translation_quote\": \"gens qui nous aiment et désirent parler dans notre vie\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 97\n}",
+    "content_bytes": 775,
+    "content_evidence_truncated": false,
+    "content_sha256": "11564bfbcd7460a6d05412afc06c2978b8e61952c5a5224b6c68d520133c39e4",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 270,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 64,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8938,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7835,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9208
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

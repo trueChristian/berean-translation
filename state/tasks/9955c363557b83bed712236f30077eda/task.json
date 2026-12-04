@@ -5,11 +5,110 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:52+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1798,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 94,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7093,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5990,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8891
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html: lead paragraph; paragraph beginning „Unsere Ohnmacht“; paragraph beginning „So einsichtig“; final paragraph",
+      "severity": "major",
+      "source_quote": "a sanctifying effect; a holy and sanctified child; renewed sanctifying grace; the sanctifying power",
+      "suggested_fix": "Ersetze an diesen Stellen „heilende Wirkung“ durch „heiligende Wirkung“, „geheiltes Kind“ durch „geheiligtes Kind“, „erneuernde, heilende Gnade“ durch „erneuernde, heiligende Gnade“ und „heilende Macht“ durch „heiligende Macht“.",
+      "translation_quote": "eine heilende Wirkung; ein heiliges und geheiltes Kind; erneuernde, heilende Gnade; die heilende Macht"
+    },
+    {
+      "location": "translation.html: quotation of 1 Peter 3:1–7",
+      "severity": "major",
+      "source_quote": "that, if any obey not the word, they also may without the word be won by the conversation of the wives; While they behold your chaste conversation coupled with fear. Whose adorning let it not be that outward adorning of plaiting the hair, and of wearing of gold, or of putting on of apparel",
+      "suggested_fix": "Ersetze den betroffenen Abschnitt innerhalb der bestehenden Tags durch: „damit auch die, die dem Wort nicht gehorchen, ohne Worte durch den Lebenswandel ihrer Frauen gewonnen werden, wenn sie euren reinen, mit Ehrfurcht verbundenen Lebenswandel sehen. Euer Schmuck soll nicht im äußeren Schmuck geflochtener Haare, im Tragen von Gold oder im Anlegen von Kleidern bestehen“.",
+      "translation_quote": "damit, sollen welche dem Worte nicht gehorsam sind, durch den Wandel der Frauen ohne Worte gewonnen werden mögen; indem sie euren züchtigen Wandel betrachten verbunden mit Furcht. Euer Schmuck sei nicht äußerlicher Zwirn der Haareflechtung und Goldschmuck oder Gewandanzug"
+    },
+    {
+      "location": "translation.html: quotation of John 17:6–17, sentence beginning „Nun aber“",
+      "severity": "major",
+      "source_quote": "And now I am no more in the world, but these are in the world, and I come to thee.",
+      "suggested_fix": "Ersetze diesen Satz durch: „Und nun bin ich nicht mehr in der Welt, diese aber sind in der Welt, und ich komme zu dir.“",
+      "translation_quote": "Nun aber komme ich zu dir; und diese sind in der Welt, und ich gehe zu dir."
+    },
+    {
+      "location": "translation.html: quotation of John 17:6–17, sentence concerning joy",
+      "severity": "major",
+      "source_quote": "that they might have my joy fulfilled in themselves",
+      "suggested_fix": "Ersetze durch: „damit meine Freude in ihnen vollkommen werde“.",
+      "translation_quote": "damit ihre Freude erfüllt sei in ihnen"
+    },
+    {
+      "location": "translation.html: paragraph beginning „Wenn das Wort Gottes im Haus“",
+      "severity": "major",
+      "source_quote": "It must be allowed to filter out the media of the masses",
+      "suggested_fix": "Ersetze „die Medienmassen“ durch „die Massenmedien“.",
+      "translation_quote": "Es muss zugelassen werden, die Medienmassen […] auszufiltern"
+    },
+    {
+      "location": "translation.html: lead paragraph, opening sentences",
+      "severity": "minor",
+      "source_quote": "we grieve as we behold one Christian tragedy after another. Almost every Christian has some near kin who has experienced divorce, a rebellious child, or strained marital relationships.",
+      "suggested_fix": "Ersetze „beklagen wir uns“ durch „trauern wir“ und ergänze am Ende des folgenden Satzes das fehlende Hilfsverb: „… durchgemacht haben.“",
+      "translation_quote": "beklagen wir uns, weil wir einer christlichen Tragödie nach der anderen begegnen. Fast jeder Christ hat nahe Verwandte, die Scheidung, ein rebellisches Kind oder angespannte eheliche Verhältnisse durchgemacht."
+    },
+    {
+      "location": "translation.html: lead paragraph, final sentence",
+      "severity": "minor",
+      "source_quote": "acts in accordance with the scripture and the Spirit of God […] an avenue of grace is poured into the pathway of all who dwell therein",
+      "suggested_fix": "Ersetze „gemäß der Schrift und des Geistes Gottes“ durch „im Einklang mit der Schrift und dem Geist Gottes“ und „ein Zugang der Gnade auf den Weg aller fällt“ durch „sich allen, die darin wohnen, auf ihrem Lebensweg ein Zugang zur Gnade eröffnet“; entferne dabei das nachfolgende, nun doppelte „die darin wohnen“.",
+      "translation_quote": "gemäß der Schrift und des Geistes Gottes […] ein Zugang der Gnade auf den Weg aller fällt, die darin wohnen"
+    },
+    {
+      "location": "translation.html: paragraph beginning „Unsere Ohnmacht“",
+      "severity": "minor",
+      "source_quote": "faith injected by human reasoning and impatience",
+      "suggested_fix": "Ersetze „Glaube, der durch menschliches Denken und Ungeduld eingespritzt wird“ durch „Glaube, der mit menschlichen Überlegungen und Ungeduld vermischt ist“.",
+      "translation_quote": "Glaube, der durch menschliches Denken und Ungeduld eingespritzt wird"
+    },
+    {
+      "location": "translation.html: paragraph about Eunice; paragraph about daily family devotions; bold introduction to John 17",
+      "severity": "minor",
+      "source_quote": "home sanctification; central and integral to home sanctification; Here is Christ’s summation of His home.",
+      "suggested_fix": "Ersetze beide Vorkommen von „Heimsheilgung“ durch „Heiligung des Heims“. Formuliere die zweite Stelle grammatisch passend als „die für die Heiligung des Heims zentral und unverzichtbar ist“. Ersetze „Christs“ durch „Christi“.",
+      "translation_quote": "Dimension der Heimsheilgung; die zentral und integraler Bestandteil der Heimsheilgung ist; Hier ist Christs Zusammenfassung Seines Hauses."
+    },
+    {
+      "location": "translation.html: opening of John 17 quotation",
+      "severity": "minor",
+      "source_quote": "I have manifested thy name unto the men which thou gavest me out of the world",
+      "suggested_fix": "Ersetze „Ihn habe ich deinen Namen den Menschen offenbar gemacht“ durch „Ich habe deinen Namen den Menschen offenbart“.",
+      "translation_quote": "Ihn habe ich deinen Namen den Menschen offenbar gemacht"
+    },
+    {
+      "location": "translation.html: paragraph beginning „Christus, als Haupt“",
+      "severity": "minor",
+      "source_quote": "the sanctification of His children […] a constant keeping Himself in the love of God […] the administration of God’s Word to those about Him",
+      "suggested_fix": "Ersetze „Seiner Jünger“ durch „Seiner Kinder“. Formuliere den folgenden Satz als: „Sein Leben zeigte, dass Er sich durch Glauben und Gebet beständig in der Liebe Gottes bewahrte und den Menschen um Ihn Gottes Wort vermittelte.“",
+      "translation_quote": "zur Heiligung Seiner Jünger […] ein beständiges Bewahren in der Liebe Gottes […] die Verwaltung des Wortes Gottes gegenüber denen um Ihn"
+    }
+  ],
   "id": "9955c363557b83bed712236f30077eda",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "deu",
@@ -98,11 +197,13 @@
     }
   },
   "protected": false,
+  "quality_score": 83,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/54ee0eee893e8f116003f464d27484aec73d193d6d0149063d036fb9fd416e93.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +216,7 @@
     "total_reserved_usd": 0.744547,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "70ee1b1d710de512ea89ec934930eb1c2b6800a8dcbc40df2712b76ac2d1b4e0",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

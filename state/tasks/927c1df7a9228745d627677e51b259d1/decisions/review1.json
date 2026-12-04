@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, Absatz 8, Weizensorte",
+      "severity": "major",
+      "source_quote": "wheat developed specifically by the Mennonites: Turkey Red Wheat",
+      "suggested_fix": "Ersetzen Sie „einer von den Mennoniten speziell angebauten Weizensorte“ durch „einer eigens von den Mennoniten entwickelten Weizensorte“.",
+      "translation_quote": "einer von den Mennoniten speziell angebauten Weizensorte bestellt: Turkey Red Wheat"
+    },
+    {
+      "location": "translation.html, Absatz 8, letzter Satz",
+      "severity": "minor",
+      "source_quote": "these people also were wealthy beyond most peasants’ dreams",
+      "suggested_fix": "Ersetzen Sie „wohlhabender, als es den meisten Bauern je erschaudern konnte“ durch „wohlhabender, als die meisten Bauern es sich je hätten erträumen können“.",
+      "translation_quote": "diese Menschen waren darüber hinaus wohlhabender, als es den meisten Bauern je erschaudern konnte"
+    },
+    {
+      "location": "translation.html, letzter Absatz, erster Satz",
+      "severity": "minor",
+      "source_quote": "who was accused of treason",
+      "suggested_fix": "Ersetzen Sie „der der Landesverrat angeklagt war“ durch „der des Landesverrats angeklagt war“.",
+      "translation_quote": "der der Landesverrat angeklagt war"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

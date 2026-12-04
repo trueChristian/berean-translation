@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:13+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, avsnitt 9, sitatet fra 1 Timoteus 2:1–2\",\n      \"severity\": \"major\",\n      \"source_quote\": \"supplications, prayers, intercessions, and giving of thanks\",\n      \"suggested_fix\": \"Erstatt «forbønner, bønner, ukrenkelige bønner og takksigelser» med «inderlige bønner, bønner, forbønner og takksigelser».\",\n      \"translation_quote\": \"forbønner, bønner, ukrenkelige bønner og takksigelser\"\n    },\n    {\n      \"location\": \"translation.html, avsnitt 14, sitatet fra 1 Peter 4:14\",\n      \"severity\": \"major\",\n      \"source_quote\": \"If ye be reproached for the name of Christ, happy are ye; for the spirit of glory and of God resteth upon you: on their part he is evil spoken of, but on your part he is glorified.\",\n      \"suggested_fix\": \"Rett sitatet til: «Hvis dere blir hånet for Kristi navns skyld, er dere salige; for herlighetens og Guds Ånd hviler over dere. Av dem blir han spottet, men av dere blir han herliggjort.» Dette gjenoppretter både meningen i «reproached», omtalen av Ånden og skillet mellom dem som spotter, og dem som herliggjør.\",\n      \"translation_quote\": \"Hvis dere blir smyttet for Kristi navn skyld, så er dere salige; for Guds herlighets Ånd og hans Ånd hviler over dere. På deres side blir han spottet, men på deres side blir han herliggjort.\"\n    },\n    {\n      \"location\": \"translation.html, avsnitt 3 og 4\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"they fainted, and were scattered abroad; Later they were silenced—by death.\",\n      \"suggested_fix\": \"I avsnitt 3, rett «de var trett og hjelpeløse» til «de var trette og hjelpeløse». I avsnitt 4, rett «Senere ble de taus—ved døden» til «Senere ble de brakt til taushet – ved døden».\",\n      \"translation_quote\": \"de var trett og hjelpeløse; Senere ble de taus—ved døden.\"\n    },\n    {\n      \"location\": \"translation.html, avsnitt 13\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"the Haitians’ testimonies\",\n      \"suggested_fix\": \"Erstatt «haitienes vitnesbyrd» med «haitiernes vitnesbyrd».\",\n      \"translation_quote\": \"haitienes vitnesbyrd\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 90\n}",
+    "content_bytes": 2225,
+    "content_evidence_truncated": false,
+    "content_sha256": "37a4ffe87542eb93c6f04ba2a5aa6c64c68f309e8feeac962ae3c016683254fb",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 751,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 89,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5801,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4698,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6552
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

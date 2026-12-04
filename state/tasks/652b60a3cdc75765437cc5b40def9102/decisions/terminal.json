@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "translation.html، بند 1، سطر 1",
+      "severity": "minor",
+      "source_quote": "the fallen snow",
+      "suggested_fix": "«گIRI ہوئی برف» کو «گری ہوئی برف» سے بدلیں۔",
+      "translation_quote": "گIRI ہوئی برف"
+    },
+    {
+      "location": "translation.html، بند 1، سطر 3؛ بند 2، سطر 4",
+      "severity": "minor",
+      "source_quote": "through leafless boughs, the sharp winds blow; and clothes each branch with glittering wreaths",
+      "suggested_fix": "متعلقہ سطروں میں «بے برگ شاخوں میں سے تیز ہوائیں گزرتی ہیں،» اور «اور ہر شاخ کو چمکتے ہاروں سے سجاتی ہے۔» لکھیں۔",
+      "translation_quote": "بنا پتے والے شاخوں سے تیز ہوائیں چلتی ہیں،؛ اور ہر شاخ کو چمکتی ہاروں سے سجاتی ہے۔"
+    },
+    {
+      "location": "translation.html، بند 2، سطر 3",
+      "severity": "minor",
+      "source_quote": "his beauty paints the crimson dawn",
+      "suggested_fix": "اس سطر کو «اس کا حسن صبح کو قرمزی رنگ دیتا ہے،» سے بدلیں؛ اصل میں خون کا ذکر نہیں ہے۔",
+      "translation_quote": "اس کی خوبصورتی خونِ سرخ صبح کو رنگ دیتی ہے،"
+    },
+    {
+      "location": "translation.html، بند 3، سطور 1–2",
+      "severity": "minor",
+      "source_quote": "And though abroad the sharp winds blow, / and skies are chill, and frosts are keen,",
+      "suggested_fix": "ان سطروں کو «اور اگرچہ باہر تیز ہوائیں چلتی ہیں،<br>\n  اور آسمان سرد ہے، اور پالا سخت ہے،» سے بدلیں تاکہ رعایتی مفہوم اور رواں اردو برقرار رہیں۔",
+      "translation_quote": "اور اگر باہر تیز ہوائیں چلیں،<br>\n  اور آسمان ٹھنڈے ہیں، اور سخت جمی ہوئی یخ بستگی ہے،"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

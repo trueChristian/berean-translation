@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — article[data-article-id]",
+      "severity": "minor",
+      "source_quote": "data-article-id=\"990a208c-f150-486c-9de0-93da42e22dfa\"",
+      "suggested_fix": "أعد قيمة السمة إلى data-article-id=\"990a208c-f150-486c-9de0-93da42e22dfa\" مع إبقاء بقية الوسم كما هي.",
+      "translation_quote": "data-article-id=\"990a208c-f150-486c-9de0-93da42e2dfa\""
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "16287009-b853-49d1-863b-c8aa2e2f67ab",
+    "response_id": "chatcmpl-ErL3fgyljFca6dNeIMpSRZ3Ttdlcz",
+    "usage": {
+      "completion_tokens": 813,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 106,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7120,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6017,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7933
+    }
+  },
+  "received_at": "2026-12-04T10:53:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: opening paragraph and paragraph beginning ״אם לאימהות ולנשים״",
+        "severity": "major",
+        "source_quote": "“plain mothers of today”; “The plain churches as a whole”",
+        "suggested_fix": "החליפו את ״אימהות פשוטות בימינו״ ב״אימהות בימינו מקהילות הדוגלות בפשטות הלבוש ואורח החיים״, ואת ״הכנסיות הפשוטות בכללותן״ ב״הכנסיות הדוגלות בפשטות הלבוש ואורח החיים בכללותן״.",
+        "translation_quote": "״אימהות פשוטות בימינו״; ״הכנסיות הפשוטות בכללותן״"
+      },
+      {
+        "location": "html: paragraph beginning ״תרסיס הגוף הופך לבושם״",
+        "severity": "major",
+        "source_quote": "“titles a married woman should blush to see, let alone a young girl possess”",
+        "suggested_fix": "החליפו את ״בשמות שאישה נשואה צריכה להסמיק למשמעו, קל וחומר נערה צעירה״ ב״בשמות שאישה נשואה אמורה להסמיק למראם, ועל אחת כמה וכמה שלא ראוי שנערה צעירה תחזיק בבושם הנושא אותם״.",
+        "translation_quote": "״בשמות שאישה נשואה צריכה להסמיק למשמעו, קל וחומר נערה צעירה״"
+      },
+      {
+        "location": "html: paragraph beginning ״הבנות שלנו זקוקות לתשובות״",
+        "severity": "major",
+        "source_quote": "“Newlyweds need rebuke when they start getting off track.”",
+        "suggested_fix": "בהקשר של ההדרכה לנשים ושל האחיות שנישאו המוזכרות מיד לאחר מכן, החליפו ב״נשים שזה עתה נישאו זקוקות לתוכחה כשהן מתחילות לסטות מן הדרך.״",
+        "translation_quote": "״זוגות צעירים זקוקים לתוכחה כשהם מתחילים לסטות מן הדרך.״"
+      },
+      {
+        "location": "html: quotation of James 3:13",
+        "severity": "minor",
+        "source_quote": "“let him shew out of a good conversation his works with meekness of wisdom”",
+        "suggested_fix": "החליפו את ״יראה במעשיו הטובים ובענוות החכמה את אורח חייו״ ב״יראה מתוך אורח חייו הטוב את מעשיו בענוות חכמה״, תוך שמירת תגי ההדגשה וההפניה.",
+        "translation_quote": "״יראה במעשיו הטובים ובענוות החכמה את אורח חייו״"
+      },
+      {
+        "location": "html: paragraph beginning ״מה אנחנו מלמדות אותן?״",
+        "severity": "minor",
+        "source_quote": "“when they pull a snug little shrug from the sweater rack”",
+        "suggested_fix": "החליפו את ״כשהן שולפות מתלה הסוודרים עליונית קצרה וצמודה״ ב״כשהן שולפות ממתלה הסוודרים עליונית קצרה וצמודה״.",
+        "translation_quote": "״כשהן שולפות מתלה הסוודרים עליונית קצרה וצמודה״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

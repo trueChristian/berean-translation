@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "translation.html، چوتھا پیراگراف",
+      "severity": "minor",
+      "source_quote": "Just before I bit into it",
+      "suggested_fix": "اس فقرے کو ”ابھی میں اسے دانت سے کاٹنے ہی والا تھا“ کریں۔",
+      "translation_quote": "ابھی میں نے اسے کاٹنے ہی والا تھا"
+    },
+    {
+      "location": "translation.html، figure img کا alt",
+      "severity": "minor",
+      "source_quote": "A crate of peaches on weathered wood",
+      "suggested_fix": "alt کا متن ”موسم کے اثرات سے بوسیدہ لکڑی پر آڑوؤں کی ایک پیٹی“ کریں؛ باقی ٹیگ اور صفات برقرار رکھیں۔",
+      "translation_quote": "دھندلی لکڑی پر آڑوؤں کی ایک پیٹی"
+    },
+    {
+      "location": "translation.html، دسواں پیراگراف",
+      "severity": "minor",
+      "source_quote": "There above the hole hung a yellow jacket nest.",
+      "suggested_fix": "جملہ ”سوراخ کے اوپر زرد دھاری دار بھڑوں کا چھتہ لٹک رہا تھا۔“ کریں۔ اصل میں بھڑ کی قسم بیان ہوئی ہے، چھتے کا پیلا رنگ نہیں۔",
+      "translation_quote": "سوراخ کے اوپر بھڑوں کا پیلا چھتہ لٹک رہا تھا۔"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

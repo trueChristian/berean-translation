@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "6856e2dc-9e08-4288-902c-5e7e41264d89",
+    "response_id": "chatcmpl-ErL3MersZM21dKL25Veb4NUx4jB06",
+    "usage": {
+      "completion_tokens": 389,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 94,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9106,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8003,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9495
+    }
+  },
+  "received_at": "2026-12-04T10:53:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, andre avsnitt",
+        "severity": "major",
+        "source_quote": "by the fourth century",
+        "suggested_fix": "Erstatt «på 400-tallet» med «på 300-tallet».",
+        "translation_quote": "på 400-tallet"
+      },
+      {
+        "location": "html, sitatet fra Mika 5:2",
+        "severity": "major",
+        "source_quote": "whose goings forth have been from of old, from everlasting",
+        "suggested_fix": "Endre siste setning til «Hans opphav er fra gammel tid, fra evighet.»",
+        "translation_quote": "Hans opphav er fra gammel tid, fra eldgamle dager."
+      },
+      {
+        "location": "html, første setning i sitatet fra Jesaja 53:1–3",
+        "severity": "major",
+        "source_quote": "Who hath believed our report?",
+        "suggested_fix": "Erstatt spørsmålet med «Hvem har trodd vårt budskap?»",
+        "translation_quote": "Hvem trodde det budskap vi hørte?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

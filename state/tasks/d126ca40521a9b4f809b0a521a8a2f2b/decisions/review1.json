@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "html, citation de Philippiens 2:4, verset interne 6",
+      "severity": "major",
+      "source_quote": "thought it not robbery to be equal with God",
+      "suggested_fix": "Remplacer « n’a point regardé son égalité avec Dieu comme une proie à arracher » par « n’a pas considéré comme une usurpation le fait d’être égal à Dieu ».",
+      "translation_quote": "n’a point regardé son égalité avec Dieu comme une proie à arracher"
+    },
+    {
+      "location": "html, citation de Hébreux 12:12-15, versets internes 12-13",
+      "severity": "major",
+      "source_quote": "the feeble knees; 13 And make straight paths for your feet, lest that which is lame be turned out of the way; but let it rather be healed",
+      "suggested_fix": "Remplacer le passage par « les genoux affaiblis ; 13 et faites des sentiers droits pour vos pieds, afin que ce qui est boiteux ne soit pas détourné du chemin, mais soit plutôt guéri ».",
+      "translation_quote": "les genoux inflexibles ; 13 et mettez droit vos pas, loin que quelqu’un ne se fasse boiter ; mais plutôt qu’il soit guéri"
+    },
+    {
+      "location": "html, adresse au lecteur dans les premiers paragraphes, puis à partir de « Tu ne dois jamais penser »",
+      "severity": "minor",
+      "source_quote": "You should never think that Christ is in some unapproachable place, and unavailable to you.",
+      "suggested_fix": "Harmoniser l’adresse au lecteur en conservant le vouvoiement employé au début : « Vous ne devez jamais penser que Christ se trouve dans un lieu inaccessible et hors de votre portée. » Appliquer ce même choix aux autres adresses directes dans la prose, sans modifier le registre propre des citations bibliques.",
+      "translation_quote": "Savez-vous que vos péchés sont pardonnés […] Tu ne dois jamais penser que Christ se trouve dans un lieu inaccessible et hors de ta portée."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

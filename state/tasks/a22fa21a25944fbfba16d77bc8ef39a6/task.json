@@ -5,11 +5,229 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 3227,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 29,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9353,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8250,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12580
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, Zaburi 1:3 quotation",
+      "severity": "major",
+      "source_quote": "and whatsoever he doeth shall prosper",
+      "suggested_fix": "Badilisha “na atakaye kosa atafanikiwa” kuwa “na kila atendalo litafanikiwa”.",
+      "translation_quote": "na atakaye kosa atafanikiwa"
+    },
+    {
+      "location": "html, Yohana 4:14 quotation",
+      "severity": "major",
+      "source_quote": "shall never thirst",
+      "suggested_fix": "Badilisha “hatakasirika kamwe” kuwa “hataona kiu kamwe”.",
+      "translation_quote": "hatakasirika kamwe"
+    },
+    {
+      "location": "html, heading “Where does Fulfillment Begin?” and following paragraph",
+      "severity": "major",
+      "source_quote": "Where does Fulfillment Begin? / Fulfillment starts in your relationship with God.",
+      "suggested_fix": "Tumia “Kuridhika kwa moyo huanzia wapi?” katika kichwa na “Kuridhika kwa moyo huanza katika uhusiano wako na Mungu.” katika sentensi inayofuata.",
+      "translation_quote": "Fulfillment inaanzia wapi? / Ukamalifu unaanza katika uhusiano wako na Mungu."
+    },
+    {
+      "location": "html, Warumi 10:6-10 quotation",
+      "severity": "major",
+      "source_quote": "to bring up Christ again from the dead",
+      "suggested_fix": "Badilisha kifungu hicho kuwa “yaani, kumleta Kristo tena kutoka kwa wafu”.",
+      "translation_quote": "kumletea Kristo tena kutoka kwa wafu"
+    },
+    {
+      "location": "html, paragraph beginning “You should never think”",
+      "severity": "major",
+      "source_quote": "Christ is in some unapproachable place, and unavailable to you ... disobedience ... He will wash away your sin and receive you as his child. Christ came to this earth to reconcile us to God.",
+      "suggested_fix": "Rekebisha sehemu hizi kuwa “Kristo yuko mahali pasipoweza kufikiwa, wala hawezi kupatikana kwako”; “kutotii”; “Ataosha dhambi yako na kukupokea kama mtoto wake”; na “Kristo alikuja duniani kutupatanisha na Mungu”.",
+      "translation_quote": "Kristo yuko mahali pazidi kufikiwa, na hana kwako ... kutokuwa wafuata ... Yeye atawaoshea dhambi zako na akutakase kuwa mtoto wake. Kristo alikuja duniani kutuweka upya kwa Mungu."
+    },
+    {
+      "location": "html, paragraph citing 1 Yohana 1:9",
+      "severity": "major",
+      "source_quote": "if we confess our sins, He will forgive us ... It is impossible for God to lie",
+      "suggested_fix": "Badilisha kuwa “tukiziungama dhambi zetu, atatusamehe” na “Haiwezekani Mungu kusema uongo”.",
+      "translation_quote": "tukituhumiwa dhambi zetu, atatusamehe ... Ni vigumu kwa Mungu kulegeza uwongo"
+    },
+    {
+      "location": "html, paragraph beginning “With our hearts full”",
+      "severity": "major",
+      "source_quote": "all the prophecies",
+      "suggested_fix": "Badilisha “manabii yote” kuwa “unabii wote”.",
+      "translation_quote": "manabii yote"
+    },
+    {
+      "location": "html, paragraph beginning “We also need a surrendered heart”",
+      "severity": "major",
+      "source_quote": "There is no area in which we choose to neglect or disobey. We need to have confessed our sins",
+      "suggested_fix": "Tumia “Hakuna eneo ambalo tunachagua kupuuza au kutotii. Tunahitaji kuwa tumeziungama dhambi zetu”.",
+      "translation_quote": "Hakuna eneo ambalo tunaamua kuachwa au kukataa. Tunahitaji kuwa tumeitaja dhambi zetu"
+    },
+    {
+      "location": "html, prayer instructions",
+      "severity": "major",
+      "source_quote": "widows and widowers",
+      "suggested_fix": "Badilisha “wajane na wajomba” kuwa “wanawake na wanaume waliofiwa na wenzi wao”.",
+      "translation_quote": "wajane na wajomba"
+    },
+    {
+      "location": "html, paragraph beginning “Study the Word”",
+      "severity": "major",
+      "source_quote": "Study the Word. Memorize it and read it to others.",
+      "suggested_fix": "Tumia “Jifunze Neno. Likariri na uwasomee wengine.”",
+      "translation_quote": "Soma Neno. Ukumbuke mstari na usome kwa wengine."
+    },
+    {
+      "location": "html, Warumi 15:9 quotation",
+      "severity": "minor",
+      "source_quote": "and laud him, all ye people",
+      "suggested_fix": "Badilisha “na kumuenziere, ninyi watu wote” kuwa “na mumsifu yeye, ninyi watu wote”.",
+      "translation_quote": "na kumuenziere, ninyi watu wote"
+    },
+    {
+      "location": "html, Waebrania 13:5 quotation",
+      "severity": "major",
+      "source_quote": "Let your conversation be without covetousness ... I will not fear what man shall do unto me",
+      "suggested_fix": "Tumia “Mwenendo wenu usiwe na tamaa ya mali” na “sitaogopa atakachonitenda mwanadamu”.",
+      "translation_quote": "Mwandani mwenu muwe bila tamaa ya mali ... sitoguogopa nini mwanadamu atayenifanya"
+    },
+    {
+      "location": "html, paragraph beginning “God has given us desires”",
+      "severity": "major",
+      "source_quote": "if our heart is surrendered",
+      "suggested_fix": "Badilisha “ikiwa moyo wetu umejisimamia” kuwa “ikiwa moyo wetu umejitoa kwa Mungu”.",
+      "translation_quote": "ikiwa moyo wetu umejisimamia"
+    },
+    {
+      "location": "html, paragraph beginning “Be careful with your expectations”",
+      "severity": "major",
+      "source_quote": "Be careful with your expectations ... even if you feel like God has revealed it to you by his Spirit",
+      "suggested_fix": "Badilisha mwanzo kuwa “Kuwa mwangalifu kuhusu matarajio yako.” na kifungu cha baadaye kuwa “hata kama unahisi kwamba Mungu amekufunulia jambo hilo kwa Roho wake”.",
+      "translation_quote": "Tekeleza matarajio yako kwa uangalifu ... hata kama unahisi kwamba Mungu amevekuawazi kwa Roho wake"
+    },
+    {
+      "location": "html, Fellowship introductory paragraph",
+      "severity": "major",
+      "source_quote": "Don’t isolate yourself",
+      "suggested_fix": "Badilisha “Usijitegemee” kuwa “Usijitenge”.",
+      "translation_quote": "Usijitegemee"
+    },
+    {
+      "location": "html, Matendo 2:41 quotation",
+      "severity": "major",
+      "source_quote": "gladly received his word ... there were added unto them about three thousand souls ... continued steadfastly",
+      "suggested_fix": "Tumia “waliolipokea neno lake kwa furaha”; “wakaongezewa watu wapatao elfu tatu”; na “waliendelea kwa uthabiti”.",
+      "translation_quote": "waliopokea neno kwa moyo mmoja ... takriban roho elfu tatu zilikuzwa ... waliendelea kwaza"
+    },
+    {
+      "location": "html, first Identity paragraph",
+      "severity": "major",
+      "source_quote": "Where do I fit in? ... a strong desire to be married but are not",
+      "suggested_fix": "Badilisha kuwa “Nina nafasi gani miongoni mwa wengine?” na “hamu kubwa ya kuwa katika ndoa lakini bado hujafunga ndoa”.",
+      "translation_quote": "Ninaendaje? ... tamaa kubwa ya kuolewa lakini haupo"
+    },
+    {
+      "location": "html, second Identity paragraph",
+      "severity": "major",
+      "source_quote": "don’t condemn yourself as not good enough ... to be adopted as His child ... to the praise of his glory",
+      "suggested_fix": "Tumia “usijihukumu kuwa hufai vya kutosha”; “kufanywa mtoto wake kwa kuasiliwa”; na “kwa sifa ya utukufu wake”.",
+      "translation_quote": "usijitime kama haupo vizuri vya kutosha ... kutanganywa kuwa mtoto Wake ... kwa utukufu wa heshima yake"
+    },
+    {
+      "location": "html, Purpose paragraph",
+      "severity": "major",
+      "source_quote": "You are a part of His kingdom that you can put time and energy into.",
+      "suggested_fix": "Badilisha sentensi kuwa “Wewe ni sehemu ya ufalme wake, ambao unaweza kuutolea muda na nguvu zako.”",
+      "translation_quote": "Uwe sehemu ya ufalme Wake ambayo unaweza kuwekeza muda na nguvu."
+    },
+    {
+      "location": "html, Wafilipi 2:4 quotation",
+      "severity": "major",
+      "source_quote": "Let this mind be in you ... thought it not robbery to be equal with God",
+      "suggested_fix": "Badilisha kuwa “Iweni na nia hii ndani yenu” na “hakuona kuwa sawa na Mungu kuwa unyang’anyi”.",
+      "translation_quote": "Nafasi hii iwe ndani yenu ... hakuwahesabu kuwa nyakuwi kuwa sawa na Mungu"
+    },
+    {
+      "location": "html, autobiographical paragraph following Wafilipi quotation",
+      "severity": "major",
+      "source_quote": "Jena pursued midwifery ... places where few people have been",
+      "suggested_fix": "Tumia “Jena alijishughulisha na ukunga” na “maeneo ambayo watu wachache wamewahi kufika”.",
+      "translation_quote": "Jena alifuata taaluma ya kuwachukua wajawazito ... sehemu ambazo watu wazuri wachache wamekuwa"
+    },
+    {
+      "location": "html, Waebrania 12:1-3 quotation",
+      "severity": "major",
+      "source_quote": "at the right hand of the throne of God ... endured such contradiction of sinners against himself",
+      "suggested_fix": "Tumia “upande wa kuume wa kiti cha enzi cha Mungu” na “aliyestahimili upinzani mkubwa namna hiyo kutoka kwa wenye dhambi dhidi yake”.",
+      "translation_quote": "mkononi mwa taji la Mungu ... aliyependwa vivyo hivyo na wana dhambi dhidi yake"
+    },
+    {
+      "location": "html, Waebrania 12:12-15 quotation",
+      "severity": "major",
+      "source_quote": "lift up the hands which hang down, and the feeble knees ... make straight paths ... but let it rather be healed ... any root of bitterness springing up trouble you",
+      "suggested_fix": "Rekebisha vipande hivyo kuwa “inueni mikono iliyolegea na magoti dhaifu”; “tengenezeni njia zilizonyooka kwa miguu yenu”; “bali badala yake kiponywe”; na “mzizi wowote wa uchungu usije ukachipuka na kuwasumbua, na kwa huo wengi wakatiwa unajisi”.",
+      "translation_quote": "ininyanyeni mikono iliyoteleza, na jino mchanga ... fafanua njia ... bali aoachane na hilo apone ... mzizi wowote wa uchungu ukikatika na kuwachafua wengi"
+    },
+    {
+      "location": "html, final Waebrania 12;28 quotation",
+      "severity": "major",
+      "source_quote": "serve God acceptably",
+      "suggested_fix": "Badilisha “tumpokee Mungu kwa kufaulu” kuwa “tumtumikie Mungu kwa namna inayompendeza”.",
+      "translation_quote": "tumpokee Mungu kwa kufaulu"
+    },
+    {
+      "location": "section",
+      "severity": "major",
+      "source_quote": "INSPIRATIONS FOR YOUTH",
+      "suggested_fix": "Tumia “HAMASA KWA VIJANA”.",
+      "translation_quote": "FIKRA ZA KUMTOSHA KIJANA"
+    },
+    {
+      "location": "subtitle",
+      "severity": "minor",
+      "source_quote": "for the Unmarried",
+      "suggested_fix": "Tumia “kwa Wasio katika Ndoa” ili kujumuisha wanaume na wanawake na kuondoa marudio yenye tahajia isiyo sahihi.",
+      "translation_quote": "kwa Wasiooa/Wasióa"
+    },
+    {
+      "location": "html, opening paragraph",
+      "severity": "minor",
+      "source_quote": "Must I go through life ... Have I not prayed enough, surrendered enough",
+      "suggested_fix": "Badilisha “lazima nishiwe maisha” kuwa “lazima nipitie maisha” na “sijalisali vya kutosha, kusalimisha vya kutosha” kuwa “sijaomba vya kutosha, sijajisalimisha vya kutosha”.",
+      "translation_quote": "lazima nishiwe maisha ... sijalisali vya kutosha, kusalimisha vya kutosha"
+    },
+    {
+      "location": "html, paragraph beginning “God has a path provided”",
+      "severity": "minor",
+      "source_quote": "God wants to fill your heart with his desires and purposes. He longs for you to seek after his will and plan.",
+      "suggested_fix": "Tumia “Mungu anataka kuujaza moyo wako matamanio na makusudi yake. Anatamani utafute mapenzi yake na mpango wake.”",
+      "translation_quote": "Mungu anataka kujaa moyo wako kwa tamaa zake na kusudi zake. Anatamani ukiwe unamtafuta mapenzi yake na mpango wake."
+    }
+  ],
   "id": "a22fa21a25944fbfba16d77bc8ef39a6",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "swa",
@@ -98,11 +316,13 @@
     }
   },
   "protected": false,
+  "quality_score": 45,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/a5fa4336ac24fe4ded7bc5c6695694845b2e95ac589cd5689bedc4b3e79ef2b1.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +335,7 @@
     "total_reserved_usd": 0.761356,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "2780d41d80f578475e27d5e54969bef54c79aef92fae3008a281d5b3d0e475c3",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

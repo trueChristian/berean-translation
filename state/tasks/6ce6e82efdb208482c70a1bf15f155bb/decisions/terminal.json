@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "translation.html: Scripture references in the paragraphs quoting 1 Corinthians 9:24–25, Philippians 3:13–14, and 1 John 3:2",
+      "severity": "minor",
+      "source_quote": "–1Co 9:24; –1Co 9:25; –Php 3:13-14; –1Jn 3:2",
+      "suggested_fix": "Use conventional Afrikaans book abbreviations at these four locations: “–1 Kor. 9:24”, “–1 Kor. 9:25”, “–Fil. 3:13-14”, and “–1 Joh. 3:2”, retaining the existing HTML and verse numbers.",
+      "translation_quote": "–1Co 9:24; –1Co 9:25; –Php 3:13-14; –1Jn 3:2"
+    },
+    {
+      "location": "translation.html: paragraph beginning “Het jy dieselfde dryfkrag”",
+      "severity": "minor",
+      "source_quote": "your softball glove",
+      "suggested_fix": "Replace “sagtebalkolfhandskoen” with “sagtebalhandskoen”.",
+      "translation_quote": "jou sagtebalkolfhandskoen"
+    },
+    {
+      "location": "translation.html: paragraph beginning “My liewe vriend”",
+      "severity": "minor",
+      "source_quote": "if you do not persevere in disciplining your spiritual life, <u>you</u> <u>will</u> <u>lose!</u>",
+      "suggested_fix": "Correct the main-clause word order while retaining the emphasis tags: “as jy nie volhard om jou geestelike lewe te dissiplineer nie, <u>sal</u> <u>jy</u> <u>verloor!</u>”",
+      "translation_quote": "as jy nie volhard om jou geestelike lewe te dissiplineer nie, <u>jy</u> <u>sal</u> <u>verloor!</u>"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[66]: source /article[1]/p[20]/em[1] ('start', 'em', ()); translation /article[1]/p[20] ('end', 'p')",
+  "stage": "terminal"
+}

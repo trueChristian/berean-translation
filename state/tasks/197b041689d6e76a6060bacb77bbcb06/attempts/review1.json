@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:51+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, paragraf tentang Pentakosta (Kis 2:37-38)\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Then Peter said unto them, Repent ... and ye shall receive the gift of the Holy Ghost –Act 2:37-38.\",\n      \"suggested_fix\": \"Tutup tanda petik setelah perkataan Petrus: “maka kamu akan menerima karunia Roh Kudus” –Kis 2:37-38.\",\n      \"translation_quote\": \"Lalu Petrus berkata kepada mereka, “Bertobatlah ... maka kamu akan menerima karunia Roh Kudus –Kis 2:37-38.\"\n    },\n    {\n      \"location\": \"translation.html, paragraf yang dimulai dengan “Sekarang ada banyak penjahat”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"That is not my concern today, but rather my concern is for the church of Jesus Christ.\",\n      \"suggested_fix\": \"Ganti “Itulah bukan yang menjadi perhatian saya hari ini” dengan “Bukan itu yang menjadi perhatian saya hari ini”.\",\n      \"translation_quote\": \"Itulah bukan yang menjadi perhatian saya hari ini; perhatian saya adalah gereja Yesus Kristus.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 98\n}",
+    "content_bytes": 1135,
+    "content_evidence_truncated": false,
+    "content_sha256": "6436fbe01eedc609108c0fc0e863803a14a42e9d8b90808ac4af7725b743fe9d",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 352,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 40,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9101,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7998,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9453
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

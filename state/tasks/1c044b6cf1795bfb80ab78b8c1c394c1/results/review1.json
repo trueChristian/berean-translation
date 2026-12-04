@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "88b7f6b3-aea2-4ede-9521-f004df61a6bc",
+    "response_id": "chatcmpl-ErL3KVi44oAlwd40fSJTdFaBrDU3e",
+    "usage": {
+      "completion_tokens": 226,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 77,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8251,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7148,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8477
+    }
+  },
+  "received_at": "2026-12-04T10:52:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, avsnittet som begynner «Mens vi fortsatt snakket»",
+        "severity": "major",
+        "source_quote": "two men from a neighboring gang approached on motorbikes",
+        "suggested_fix": "Erstatt «to menn fra en rivaliserende gjeng» med «to menn fra en gjeng i nærheten».",
+        "translation_quote": "kom to menn fra en rivaliserende gjeng på motorsykler"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

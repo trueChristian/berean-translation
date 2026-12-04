@@ -5,11 +5,68 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 650,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 66,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9849,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8746,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10499
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html — seção “Humildade é necessária”, parágrafo sobre extrato vegetal",
+      "severity": "major",
+      "source_quote": "your mother’s cousin took milkweed extract",
+      "suggested_fix": "Substituir “extrato de planta-podre” por “extrato de asclépia”.",
+      "translation_quote": "o primo da sua mãe ter tomado extrato de planta-podre"
+    },
+    {
+      "location": "html — seção “Os médicos podem identificar situações perigosas”, telefonema do laboratório",
+      "severity": "major",
+      "source_quote": "“Dr. Waldron,” the voice on the other end said.",
+      "suggested_fix": "Substituir “Dra. Waldron” por “Dr. Waldron”, preservando a identificação do médico narrador.",
+      "translation_quote": "“Dra. Waldron,” disse a voz do outro lado."
+    },
+    {
+      "location": "html — citação de Provérbios 4:5-9",
+      "severity": "minor",
+      "source_quote": "She shall give to thine head an ornament of grace",
+      "suggested_fix": "Substituir “Ela dará à tua cabeça uma graciosidade” por “Ela dará à tua cabeça um ornamento de graça”.",
+      "translation_quote": "Ela dará à tua cabeça uma graciosidade"
+    },
+    {
+      "location": "html — parágrafo sobre o acrônimo CARS",
+      "severity": "minor",
+      "source_quote": "helps sort out whether information on a website is valid. Credibility, past Accuracy, Reasonableness, and Supporting information are all important",
+      "suggested_fix": "Usar “ajuda a determinar se a informação em um site é válida” e “Credibilidade, precisão passada, razoabilidade e informações de suporte são aspectos importantes”.",
+      "translation_quote": "ajuda a separar se a informação em um site é válida. Credibilidade, Precisão passada, Razoabilidade e Informações de suporte são tudo importante"
+    },
+    {
+      "location": "html — seção “Os médicos podem identificar situações perigosas”, resultado de Jenny",
+      "severity": "minor",
+      "source_quote": "Jenny’s hemoglobin was 4.6",
+      "suggested_fix": "Substituir “O hemoglobina de Jenny” por “A hemoglobina de Jenny”.",
+      "translation_quote": "O hemoglobina de Jenny era 4,6"
+    }
+  ],
   "id": "197e6cb08626ce04131de2e106609acd",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "por",
@@ -98,11 +155,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/6a174f90d4349eed5395b954b6464250e64e874608b754c80cbaf37735556faf.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +174,7 @@
     "total_reserved_usd": 0.786821,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "e438e2a5dbbb36ddf11340e0d96ac331f86b42c4c964f5787972c99d3487ba67",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

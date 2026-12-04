@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "54d1baea-71c1-4d7a-b858-31f753a3c4fb",
+    "response_id": "chatcmpl-ErL4K1xspiiPYaWidBnCBtcbL0lrx",
+    "usage": {
+      "completion_tokens": 470,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 101,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3500,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2397,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3970
+    }
+  },
+  "received_at": "2026-12-04T10:52:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html، چوتھا پیراگراف",
+        "severity": "minor",
+        "source_quote": "Just before I bit into it",
+        "suggested_fix": "اس فقرے کو ”ابھی میں اسے دانت سے کاٹنے ہی والا تھا“ کریں۔",
+        "translation_quote": "ابھی میں نے اسے کاٹنے ہی والا تھا"
+      },
+      {
+        "location": "translation.html، figure img کا alt",
+        "severity": "minor",
+        "source_quote": "A crate of peaches on weathered wood",
+        "suggested_fix": "alt کا متن ”موسم کے اثرات سے بوسیدہ لکڑی پر آڑوؤں کی ایک پیٹی“ کریں؛ باقی ٹیگ اور صفات برقرار رکھیں۔",
+        "translation_quote": "دھندلی لکڑی پر آڑوؤں کی ایک پیٹی"
+      },
+      {
+        "location": "translation.html، دسواں پیراگراف",
+        "severity": "minor",
+        "source_quote": "There above the hole hung a yellow jacket nest.",
+        "suggested_fix": "جملہ ”سوراخ کے اوپر زرد دھاری دار بھڑوں کا چھتہ لٹک رہا تھا۔“ کریں۔ اصل میں بھڑ کی قسم بیان ہوئی ہے، چھتے کا پیلا رنگ نہیں۔",
+        "translation_quote": "سوراخ کے اوپر بھڑوں کا پیلا چھتہ لٹک رہا تھا۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

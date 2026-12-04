@@ -1,0 +1,185 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "57c8fb7a-f19b-4fff-8fbc-c0fc7cc803aa",
+    "response_id": "chatcmpl-ErL3WimOv7zNnJDsoAoMlGCNUWO4u",
+    "usage": {
+      "completion_tokens": 3757,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 51,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7034,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5931,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10791
+    }
+  },
+  "received_at": "2026-12-04T10:52:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html > blockquote > p",
+        "severity": "critical",
+        "source_quote": "“O the depth of the riches both of the wisdom and knowledge of God! ... For of Him, and through Him, and to him, are all things: to whom be glory for ever. Amen” (Rom. 11:33–36).",
+        "suggested_fix": "החליפו את תוכן הפסקה בתרגום ברור: ״מה עמוקים עושר חוכמתו ודעתו של אלוהים! כמה נשגבים משפטיו מחקר ודרכיו מגילוי! כי מי ידע את מחשבת האדון? או מי היה יועצו? או מי נתן לו תחילה, כך שעליו להשיב לו? כי ממנו, דרכו ואליו הכול; לו הכבוד לעולמים. אמן״ (רומים 11:33–36).",
+        "translation_quote": "״הוּא עֲמֻקְּתָהּ שְׁאִיפַת הָעֹשֶׁר ... הֲמִיֹּתִים חֲקוֹרוֹת שִׁפּוּטָיו ... מִי־נָתַן לּוֹ לִפְנֵי שֶׁיַּקּוֹם עַל־יוֹתוֹ שְׁנִית? כִּי מִמֶּנּוּ וְדְרָכָיו וְאֵלָיו הַכֹּל—לְמִי יִהְיֶה הַכָּבוֹד לָעַד. אָמֵן״ (Rom. 11:33–36)."
+      },
+      {
+        "location": "html > section[aria-labelledby='bridges-lyrics'] > stanza 3",
+        "severity": "critical",
+        "source_quote": "that wars may cease, absorbed in prayer and praise: / His reign shall know no end, and round His pierced feet / Fair flowers of paradise extend their fragrance ever sweet.",
+        "suggested_fix": "החליפו את שלוש השורות ב: ״מקוטב לקוטב, כדי שהמלחמות ייפסקו ויפנו מקום לתפילה ולהלל:<br> למלכותו לא יהיה סוף, וסביב רגליו המנוקבות<br> פרחי גן עדן יפים יפיצו את ניחוחם המתוק לעד.״",
+        "translation_quote": "שתופענה המלחמות, טבועות בתפילה ובהלל: / ממלכתו לא תדע סוף, וסביב רגליו המעוקרות / פרחים משמיים מרחיבים את ריחם המתוק לעד."
+      },
+      {
+        "location": "html > section[aria-labelledby='thring-lyrics'] > stanza 5, line 2",
+        "severity": "critical",
+        "source_quote": "Who once on earth, the incarnate Word, for ransomed sinners slain,",
+        "suggested_fix": "החליפו את השורה ב: ״אשר בעבר על הארץ, הדבר שהתגלם בבשר, הומת למען חוטאים שנפדו,״",
+        "translation_quote": "אשר פעם על־הארץ, המילה שהתגלמה, עבור חוטאים שנקנו ונשחטו;"
+      },
+      {
+        "location": "html > p beginning 'What an exuberant'",
+        "severity": "major",
+        "source_quote": "let’s keep our minds alert and hearts open to see the hand of God at work.",
+        "suggested_fix": "החליפו ב: ״נשמור על מחשבה ערנית ועל לב פתוח כדי לראות את יד אלוהים בפעולה.״",
+        "translation_quote": "נְהָיְה נִכָּנִים וּמְלֵאֵי לֵבָב כדי לראות את ידם של האלוהים בפעולה."
+      },
+      {
+        "location": "html > p beginning 'Matthew Bridges was born'",
+        "severity": "major",
+        "source_quote": "From here, I will continue with the story by giving a brief history of the church life of our hymnodist.",
+        "suggested_fix": "החליפו את ״מכאן אתקדש להמשיך בסיפור״ ב״מכאן אמשיך בסיפור״.",
+        "translation_quote": "מכאן אתקדש להמשיך בסיפור"
+      },
+      {
+        "location": "html > p beginning 'As sadly'",
+        "severity": "major",
+        "source_quote": "his decision was made in all good conscience toward God",
+        "suggested_fix": "החליפו את ״ההחלטה שלו נעשתה מכל הלב לפני האל״ ב״החלטתו התקבלה במצפון נקי לפני אלוהים״.",
+        "translation_quote": "ההחלטה שלו נעשתה מכל הלב לפני האל"
+      },
+      {
+        "location": "html > p beginning 'Matthew Bridges originally penned'",
+        "severity": "major",
+        "source_quote": "Rev. 19:12: “ ... and on His head were many crowns.” ... the Blessed Virgin Mary.",
+        "suggested_fix": "החליפו את ההפניה והציטוט ב״<em>ההתגלות 19:12</em>: ׳... ועל ראשו היו כתרים רבים.׳״; החליפו את ״לבתולה המבורכת״ ב״למרים הבתולה המבורכת״.",
+        "translation_quote": "<em>Rev. 19:12</em>: \"... and on His head were many crowns.\" ... לבתולה המבורכת."
+      },
+      {
+        "location": "html > p beginning 'The 12 stanzas'",
+        "severity": "major",
+        "source_quote": "of the six verses most commonly appearing in hymnals today, three were written by Bridges and three by Thring.",
+        "suggested_fix": "החליפו את ״שבעשרת הבתים ששכיחים ביותר״ ב״שמבין ששת הבתים השכיחים ביותר״.",
+        "translation_quote": "שבעשרת הבתים ששכיחים ביותר בספרי מזמורים כיום, שלושה נכתבו על ידי ברידג'ס ושלושה על ידי טרינג."
+      },
+      {
+        "location": "html > section[aria-labelledby='bridges-lyrics'] > stanza 2, lines 2–3",
+        "severity": "major",
+        "source_quote": "Whose arm those crimson trophies won which now His brow adorn! / Fruit of the mystic Rose as of that Rose the Stem:",
+        "suggested_fix": "החליפו בשתי השורות: ״שזרועו זכתה באותות הניצחון הארגמניים המעטרים כעת את מצחו!<br> פרי השושנה המסתורית, וגם גבעולה של אותה שושנה:״",
+        "translation_quote": "שזרועו היא שהשיגה אותות אדמדמות אלה שעכשיו מקשטים מצחו! / פרי השושנה המסתורית כמו מן הגבעול של אותה שושנה:"
+      },
+      {
+        "location": "html > section[aria-labelledby='bridges-lyrics'] > stanza 4",
+        "severity": "major",
+        "source_quote": "Behold His hands and side— / Rich wounds, yet visible above, in beauty glorified: ... his burning eye",
+        "suggested_fix": "החליפו את ״הנה ידיו וצדקתו״ ב״הביטו בידיו ובצידו״; את ״פצעים עשירים, אך נראים למעלה, במלכותם המהודרת״ ב״פצעים רבי ערך, שעדיין נראים במרומים, עטורי יופי וכבוד״; ואת ״עינו האלוהית בלהט״ ב״עינו הבוערת״.",
+        "translation_quote": "הנה ידיו וצדקתו— / פצעים עשירים, אך נראים למעלה, במלכותם המהודרת ... עינו האלוהית בלהט"
+      },
+      {
+        "location": "html > section[aria-labelledby='bridges-lyrics'] > stanza 5",
+        "severity": "major",
+        "source_quote": "Creator of the rolling spheres, ineffably sublime! ... Who lives—and loves—and saves.",
+        "suggested_fix": "החליפו את ״במאור הגדול שאין לתאר״ ב״נשגב מעבר לכל תיאור״ ואת ״שחי—ושֶׁאָהַב—ושׁוֹמֵעַ״ ב״שחי—ואוהב—ומושיע״.",
+        "translation_quote": "בורא הכדורים הסובבים, במאור הגדול שאין לתאר! ... שחי—ושֶׁאָהַב—ושׁוֹמֵעַ."
+      },
+      {
+        "location": "html > section[aria-labelledby='bridges-lyrics'] > stanza 6, lines 1–2",
+        "severity": "major",
+        "source_quote": "One with the Father known, / And the blest Spirit, through Him given from yonder triune throne!",
+        "suggested_fix": "החליפו את שתי השורות ב: ״עטרוהו אדון השמיים! הנודע כאחד עם האב,<br> ועם הרוח המבורכת, הניתנת דרכו מכס השילוש שבמרומים!״",
+        "translation_quote": "אחד עם האב הידוע, / ועם רוח הקודש המבורך הניתנת דרכו מהכס האחד השלישתי משם!"
+      },
+      {
+        "location": "html > section[aria-labelledby='thring-lyrics'] > stanza 1, line 2",
+        "severity": "major",
+        "source_quote": "Crown Him, ye martyred saints of old, the Lamb once slain for all;",
+        "suggested_fix": "החליפו את השורה ב: ״עטרוהו, קדושי העבר שמתו על אמונתם, את השה שנשחט פעם למען הכול;״",
+        "translation_quote": "עטרוהו, אתם הקדושים הנרצחים של פעם, השה שהומתק לכל־הם;"
+      },
+      {
+        "location": "html > section[aria-labelledby='thring-lyrics'] > stanza 2, lines 3–4",
+        "severity": "major",
+        "source_quote": "Who every grief hath known that wrings the human breast, / And takes and bears them for His own, that all in Him may rest.",
+        "suggested_fix": "החליפו בשתי השורות: ״אשר הכיר כל יגון המייסר את לב האדם,<br> ולוקח ונושא אותם כשלו, כדי שכולם ימצאו בו מנוחה.״",
+        "translation_quote": "אשר ידע כל ייסור שמצמצם את החזה האנושי, / ולקח ושאתם לעצמו, כדי שכל־הנחים בו יזכו למנוחה."
+      },
+      {
+        "location": "html > section[aria-labelledby='thring-lyrics'] > stanza 3, line 2",
+        "severity": "major",
+        "source_quote": "In robes of glory infinite His fiery flag unfurled.",
+        "suggested_fix": "החליפו את ״נָטַל את דגלו הבוער״ ב״פרש את דגלו הבוער״.",
+        "translation_quote": "בבגדי הדר אין־קץ נָטַל את דגלו הבוער."
+      },
+      {
+        "location": "html > section[aria-labelledby='thring-lyrics'] > stanza 4, lines 3–4",
+        "severity": "major",
+        "source_quote": "His glories now we sing Who died, and rose on high. / Who died, eternal life to bring and lives that death may die.",
+        "suggested_fix": "החליפו בשתי השורות: ״כעת אנו שרים את תהילותיו של מי שמת וקם למרומים.<br> הוא מת כדי להביא חיי נצח, וחי כדי שהמוות ימות.״",
+        "translation_quote": "כעת שירת תהילותיו אנו שרים שחלל ומת ועלה לשחקים. / שחלל, להביא חיים נצחיים, וחי כדי המוות יתמוטט."
+      },
+      {
+        "location": "html > section[aria-labelledby='thring-lyrics'] > stanza 6, line 1",
+        "severity": "major",
+        "source_quote": "Crown Him the Lord of heaven, enthroned in worlds above;",
+        "suggested_fix": "החליפו את ״מושב עליונים״ ב״היושב על כס מלכות בעולמות העליונים״.",
+        "translation_quote": "עטרוהו אדון השמיים, מושב עליונים;"
+      },
+      {
+        "location": "html > p beginning 'Matthew Bridges lived'",
+        "severity": "major",
+        "source_quote": "one of the greatest hymns in our hands today.",
+        "suggested_fix": "החליפו את ״אחד ממזמורי התקווה הגדולים ביותר של ימינו״ ב״אחד המזמורים הגדולים ביותר המצויים בידינו כיום״.",
+        "translation_quote": "אחד ממזמורי התקווה הגדולים ביותר של ימינו."
+      },
+      {
+        "location": "html > p beginning 'A great part', Watson quotation",
+        "severity": "major",
+        "source_quote": "“Diademata makes a magnificent setting for the text, march-like and joyful without ever becoming mechanical or strident.”",
+        "suggested_fix": "החליפו את הציטוט ב: ״<em>Diademata</em> מעניקה לטקסט מסגרת מוזיקלית נהדרת, דמוית מארש ושמחה, בלי להפוך אי פעם למכנית או צורמת.״",
+        "translation_quote": "\"<em>Diademata</em> יוצר כינוס גדול לטקסט, במעמד מרצד ושמח בלי אף פעם להפוך למכני או צורם.\""
+      },
+      {
+        "location": "html > final exhortation paragraph",
+        "severity": "major",
+        "source_quote": "continue our practice of corporate, whole-hearted singing",
+        "suggested_fix": "החליפו את ״ימשיכו בלימוד השירה הקולקטיבית מלב שלם״ ב״ימשיכו במנהגנו לשיר יחד מכל הלב״.",
+        "translation_quote": "ימשיכו בלימוד השירה הקולקטיבית מלב שלם"
+      },
+      {
+        "location": "html > both section.lyrics > h2; figure > img alt",
+        "severity": "minor",
+        "source_quote": "Crown Him with Many Crowns; Sheet music for Crown Him with Many Crowns",
+        "suggested_fix": "השתמשו בכותרת העברית שכבר מופיעה במטא־נתונים בשתי כותרות h2: ״עטרוהו בכתרים רבים״; שנו את ערך alt ל״תווים למזמור עטרוהו בכתרים רבים״, בלי לשנות תכונות אחרות.",
+        "translation_quote": "<h2 id=\"bridges-lyrics\">Crown Him with Many Crowns</h2>; <h2 id=\"thring-lyrics\">Crown Him with Many Crowns</h2>; alt=\"תווים לשיר Crown Him with Many Crowns\""
+      },
+      {
+        "location": "html > opening commentary and Bridges stanza 1",
+        "severity": "minor",
+        "source_quote": "exuberant and expressive exclamation; the Lamb upon His throne; sing of Him who died for thee",
+        "suggested_fix": "החליפו את ״קריאת התפעלות מפוצצת ורגשית״ ב״קריאת התפעלות נלהבת ומלאת הבעה״; הסירו את ״הכּסא״ המיותר אחרי ״כסאו״ ואת ״מת״ המיותר אחרי ״בשבילך״.",
+        "translation_quote": "קריאת התפעלות מפוצצת ורגשית; השה על כסאו הכּסא; ושירי על מי שמת בשבילך מת"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 43
+  }
+}

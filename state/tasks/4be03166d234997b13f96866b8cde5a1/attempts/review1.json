@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:56+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, avsnittet under «6. Uselviskhet», andre setning\",\n      \"severity\": \"major\",\n      \"source_quote\": \"love will not attempt to snatch that which belongs to me, even by right\",\n      \"suggested_fix\": \"Erstatt setningen med: «Eller vi kan si det slik: Kjærligheten prøver ikke å tilrive seg det som tilhører meg, selv om jeg har rett på det.»\",\n      \"translation_quote\": \"Kjærligheten prøver ikke å ta fra meg det som tilhører meg, selv ikke det jeg har rett på.\"\n    },\n    {\n      \"location\": \"html, første avsnitt under «7. Godt lynne»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"These all make up the character of a loveless soul.\",\n      \"suggested_fix\": \"Erstatt setningen med: «Alt dette kjennetegner en kjærlighetsløs sjel.» «Loveless» betyr uten kjærlighet, ikke uten sjel.\",\n      \"translation_quote\": \"Alt dette utgjør karakteren til en sjelløs person.\"\n    },\n    {\n      \"location\": \"html, andre avsnitt under «5. Høflighet»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Married brothers... / Courtesy is the grace that shows a special tenderness and respect for a fellow human being.\",\n      \"suggested_fix\": \"Erstatt «Giftesøsken …» med «Gifte brødre …» og «en medmenneske» med «et medmenneske».\",\n      \"translation_quote\": \"Giftesøsken … / Høflighet er nåden som viser en medmenneske særlig ømhet og respekt.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 93\n}",
+    "content_bytes": 1511,
+    "content_evidence_truncated": false,
+    "content_sha256": "71ec740e4497ef0e712e5d3ec27f6168609e1fa7e66a4658ceb8ebf59a5aef69",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 509,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 78,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11565,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10462,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12074
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — h2 « Les exigences de ton temps »",
+      "severity": "minor",
+      "source_quote": "The Demand for Your Time",
+      "suggested_fix": "<h2>Les sollicitations qui accaparent ton temps</h2>",
+      "translation_quote": "<h2>Les exigences de ton temps</h2>"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[66]: source /article[1]/p[20]/em[1] ('start', 'em', ()); translation /article[1]/p[20] ('end', 'p')",
+  "stage": "terminal"
+}

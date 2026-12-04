@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, নবম অনুচ্ছেদের শেষ বাক্য",
+      "severity": "major",
+      "source_quote": "unless we are serious about our walk with God, we will become lukewarm….",
+      "suggested_fix": "“আমরা ঈশ্বরের প্রতি শীতল হয়ে পড়ব” বদলে লিখুন “আমরা ঈশ্বরের প্রতি ঈষদুষ্ণ হয়ে পড়ব”।",
+      "translation_quote": "ঈশ্বরের সঙ্গে আমাদের চলার ব্যাপারে আমরা আন্তরিক না হলে, আমরা ঈশ্বরের প্রতি শীতল হয়ে পড়ব…।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

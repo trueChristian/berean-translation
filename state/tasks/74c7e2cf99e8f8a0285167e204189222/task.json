@@ -5,11 +5,194 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 2954,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 48,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5822,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4719,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8776
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, paragraph 1, Deuteronomy 3:25,26 quotation",
+      "severity": "major",
+      "source_quote": "I pray thee, let me go over, and see the good land ... Let it suffice thee",
+      "suggested_fix": "Badili kuwa: “Nakuomba, niruhusu nivuke niione nchi nzuri . . . Lakini Bwana . . . hakunisikia; naye Bwana akaniambia, Inakutosha; usiseme nami tena kuhusu jambo hili”.",
+      "translation_quote": "Na nimkuombee mnipatie nishuke nijione nchi nzuri ... Imeridhisha"
+    },
+    {
+      "location": "html, paragraph 2, opening tag and Scripture quotations",
+      "severity": "major",
+      "source_quote": "<p>In Deuteronomy 1:42 ... Go not up, neither fight ... nor give ear unto you",
+      "suggested_fix": "Rekebisha mwanzo kuwa “<p>Katika Kumbukumbu la Torati 1:42”. Katika nukuu tumia “Naye Bwana akaniambia, Waambie, Msipande, wala msipigane” na “Mkarudi mkalia mbele za Bwana; lakini Bwana hakuisikiliza sauti yenu, wala hakuwategea sikio”. Hifadhi marejeo yaliyopo.",
+      "translation_quote": "<pKatika Kumbukumbu la Torati 1:42 ... Naye Bwana akanijiambia ... Msikwe; wala msipigate vita ... Mlikarudi ... wala hakuwapea kumsikia"
+    },
+    {
+      "location": "html, paragraphs 3 and 7, thorn and exaltation wording",
+      "severity": "major",
+      "source_quote": "lest I should be exalted above measure ... a thorn in the flesh ... lest I should be exalted above measure",
+      "suggested_fix": "Katika aya ya 3 tumia “Na ili nisijivune kupita kiasi kwa sababu ya wingi wa mafunuo, nilipewa mwiba katika mwili, mjumbe wa Shetani wa kunipiga, ili nisijivune kupita kiasi.” Katika aya ya 7 badili “ghurufu kwa mwili” kuwa “mwiba katika mwili” na nukuu kuwa “ili nisijivune kupita kiasi”.",
+      "translation_quote": "ili nipingwe pasipo kupitiliza ... [ghurufu] kwa mwili ... asije nikaongezeka kupitiliza; ghurufu kwa mwili ... ili nisiwe nikaongezeka kupitiliza"
+    },
+    {
+      "location": "html, paragraph 3, concluding Scripture sentence",
+      "severity": "major",
+      "source_quote": "Most gladly therefore will I glory in my infirmities, that the power of Christ may rest upon me",
+      "suggested_fix": "Tumia “Kwa hiyo nitajisifia udhaifu wangu kwa furaha nyingi, ili nguvu za Kristo zikae juu yangu”.",
+      "translation_quote": "Kwa hiyo kwa furaha nitajibadilsha huko kwa udhaifu wangu, ili nguvu ya Kristo ikawalie mimi"
+    },
+    {
+      "location": "html, paragraph 4",
+      "severity": "major",
+      "source_quote": "Let us focus our attention upon prayerful Paul’s acceptance of God’s “no.”",
+      "suggested_fix": "Tumia “Tuelekeze fikira zetu katika jinsi Paulo, mtu wa maombi, alivyokubali ‘hapana’ la Mungu.”",
+      "translation_quote": "Tuwalilie umakini wetu katika kukubaliwa kwa Paulo aliye na sala kwa moyo wake la “hapana” la Mungu."
+    },
+    {
+      "location": "html, paragraph 8, 2 Corinthians 12:10",
+      "severity": "major",
+      "source_quote": "for when I am weak, then am I strong",
+      "suggested_fix": "Badili kuwa “kwa maana ninapokuwa dhaifu, ndipo ninapokuwa mwenye nguvu”.",
+      "translation_quote": "kwa maana ninapotokuwa dhaifu, basi ndipo mimi ni mwenye nguvu"
+    },
+    {
+      "location": "html, paragraph 9",
+      "severity": "major",
+      "source_quote": "allowed the power of Christ to rest upon him ... Therefore, Christ, not Paul, was glorified.",
+      "suggested_fix": "Tumia “udhaifu wa Paulo uliruhusu nguvu za Kristo kukaa juu yake” na “Kwa hiyo, Kristo, si Paulo, ndiye aliyetukuzwa.”",
+      "translation_quote": "umeruhusu nguvu za Kristo kuhimili juu yake ... Kristo, si Paulo, ndiye aliyefanywa mwonga"
+    },
+    {
+      "location": "html, paragraph 10",
+      "severity": "major",
+      "source_quote": "God’s love and acceptance of us",
+      "suggested_fix": "Badili “Upendo wa Mungu na kukubali kwetu” kuwa “Upendo wa Mungu kwetu na jinsi anavyotukubali”.",
+      "translation_quote": "Upendo wa Mungu na kukubali kwetu"
+    },
+    {
+      "location": "html, paragraph 11",
+      "severity": "major",
+      "source_quote": "allowed God’s power to rest upon him ... displayed and magnified divine power ... human adequacy and personal sufficiency",
+      "suggested_fix": "Tumia “hili liliruhusu nguvu za Mungu kukaa juu yake. Udhaifu wa Paulo ulionyesha na kudhihirisha ukuu wa nguvu za Mungu kwa namna ambayo uwezo wa kibinadamu na kujitosheleza kwa mtu binafsi havingeweza kamwe kufanya.”",
+      "translation_quote": "limeruhusu nguvu za Mungu kumwinua ... ulionyesha na kueneza nguvu za kiungu ... utimilifu wa kibinadamu na utaalamu wa mtu mmoja"
+    },
+    {
+      "location": "html, paragraph 12",
+      "severity": "major",
+      "source_quote": "Paul was the vessel, the sufferer",
+      "suggested_fix": "Badili “Paulo alikuwa chombo, msalabani” kuwa “Paulo alikuwa chombo, mtu aliyeteseka”.",
+      "translation_quote": "Paulo alikuwa chombo, msalabani"
+    },
+    {
+      "location": "html, paragraph 15, Genesis 18:25 quotation",
+      "severity": "major",
+      "source_quote": "Shall not the Judge of all the earth do right?",
+      "suggested_fix": "Tumia “Je, Hakimu wa dunia yote hatatenda haki?”",
+      "translation_quote": "Je, msimamizi wa nchi yote hatafanya haki?"
+    },
+    {
+      "location": "html, paragraph 16, child illustration",
+      "severity": "minor",
+      "source_quote": "a great place to ride a tricycle",
+      "suggested_fix": "Badili “pikipiki ya watoto” kuwa “baiskeli ya magurudumu matatu”.",
+      "translation_quote": "mahali pazuri sana pa kuchezea pikipiki ya watoto"
+    },
+    {
+      "location": "html, paragraph 17",
+      "severity": "major",
+      "source_quote": "an attempt to manipulate the will of God ... the suffering Savior cried",
+      "suggested_fix": "Tumia “jaribio la kuyageuza mapenzi ya Mungu yafuate matakwa yetu” na “‘Si mapenzi yangu, bali Yako yatendeke,’ alilia Mwokozi aliyekuwa akiteseka”.",
+      "translation_quote": "jaribio la kumdanganya mapenzi ya Mungu ... alisema Mwokozi aliye mtumwa kwa mateso"
+    },
+    {
+      "location": "html, paragraph 18, confinement duration",
+      "severity": "major",
+      "source_quote": "Two years of confinement",
+      "suggested_fix": "Badili “Miezi miwili ya kifungo” kuwa “Miaka miwili ya kifungo”.",
+      "translation_quote": "Miezi miwili ya kifungo"
+    },
+    {
+      "location": "html, paragraph 18, imprisonment and voyage imagery",
+      "severity": "major",
+      "source_quote": "the bars of incarceration ... the jaws of death ... a hopeless sea voyage",
+      "suggested_fix": "Badili “mfuniko wa kifungo” kuwa “nondo za gereza”, “sindano za kifo” kuwa “taya za kifo”, na “safari ya baharini iliyoonekana kuwa haikuwezekana” kuwa “safari ya baharini isiyokuwa na tumaini”.",
+      "translation_quote": "mfuniko wa kifungo ... sindano za kifo ... safari ya baharini iliyoonekana kuwa haikuwezekana"
+    },
+    {
+      "location": "html, paragraph 19, cliff illustration",
+      "severity": "major",
+      "source_quote": "God does not will that one to fall off a cliff",
+      "suggested_fix": "Tumia “Si mapenzi ya Mungu kwamba mtu aanguke kutoka kwenye mwamba wenye mteremko mkali”.",
+      "translation_quote": "Mungu hasemi mtu apate kuanguka mtoni"
+    },
+    {
+      "location": "html, paragraph 19, prayer quotation",
+      "severity": "major",
+      "source_quote": "Give us this day our daily bread",
+      "suggested_fix": "Tumia “Utupe leo mkate wetu wa kila siku”; rekebisha viwakilishi vinavyofuata kuwa “kuupata”, “kuupata”, na “hataupata” ili vipatane na “mkate”.",
+      "translation_quote": "Tupatie leo loaves zetu za kila siku"
+    },
+    {
+      "location": "html, paragraph 19, concluding blessing",
+      "severity": "minor",
+      "source_quote": "We often are blessed by the material laws of God",
+      "suggested_fix": "Tumia “Mara nyingi tunabarikiwa kupitia sheria za Mungu zinazotawala ulimwengu wa kimwili”.",
+      "translation_quote": "Mara nyingi tu umbarikiwa kwa sheria za mali za Mungu"
+    },
+    {
+      "location": "html, paragraph 20, Job's suffering and legacy",
+      "severity": "major",
+      "source_quote": "unparalleled human calamity and agony and torture of mind, body, and soul. His faithfulness and steadfast endurance have blessed thirty centuries of sorrowing humanity.",
+      "suggested_fix": "Tumia “misiba isiyo na kifani ya kibinadamu, uchungu na mateso ya akili, mwili na roho. Uaminifu wake na uvumilivu wake thabiti vimekuwa baraka kwa wanadamu wenye huzuni kwa karne thelathini.”",
+      "translation_quote": "taabu za kibinadamu zisizolingana na mateso ya akili, mwili, na roho. Uaminifu wake na uvumilivu thabiti vimebarikiwa karne thelathini za wanadamu walioteseka."
+    },
+    {
+      "location": "html, paragraph 20, Stephen and James",
+      "severity": "major",
+      "source_quote": "met untimely, violent deaths",
+      "suggested_fix": "Badili “walikufa kwa ukatili bila kupangwa” kuwa “walikufa mapema kwa vifo vya kikatili”.",
+      "translation_quote": "walikufa kwa ukatili bila kupangwa"
+    },
+    {
+      "location": "html, paragraph 20, concluding sentence",
+      "severity": "major",
+      "source_quote": "multiplied millions ... rather than denounce their faith and hope of eternal life",
+      "suggested_fix": "Badili “maelfu na maelfu” kuwa “mamilioni mengi” na “badala ya kutetema imani yao” kuwa “badala ya kuikana imani yao”.",
+      "translation_quote": "maelfu na maelfu ... badala ya kutetema imani yao na tumaini la uzima wa milele"
+    },
+    {
+      "location": "html, paragraph 21",
+      "severity": "major",
+      "source_quote": "in the hope that maketh not ashamed ... were subject to bondage",
+      "suggested_fix": "Badili “katika tumaini lisiloitukuka” kuwa “katika tumaini lisilotia aibu”, na “tulitawalwa na ufalme wa utumwa” kuwa “tulikuwa chini ya utumwa”.",
+      "translation_quote": "katika tumaini lisiloitukuka ... tulitawalwa na ufalme wa utumwa"
+    },
+    {
+      "location": "html, figure img alt",
+      "severity": "minor",
+      "source_quote": "An old house and bare trees in a snowy field",
+      "suggested_fix": "Tumia alt=\"Nyumba ya zamani na miti isiyo na majani katika uwanja wenye theluji\".",
+      "translation_quote": "Nyumba ya zamani na miti walio kavu katika uwanja wa theluji"
+    }
+  ],
   "id": "74c7e2cf99e8f8a0285167e204189222",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "swa",
@@ -98,11 +281,13 @@
     }
   },
   "protected": false,
+  "quality_score": 45,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/40b205584b70dea6ea3ff3f4c41c6fd1ddfe0f0185df69fefa6b9552a41d435d.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +300,7 @@
     "total_reserved_usd": 0.719148,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "bf998429e527907a20f711c821e9bb6ad50ba4d154d9f55d397877de1bb521c0",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

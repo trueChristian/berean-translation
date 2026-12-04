@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "5f3b0b23-ce5c-4257-b222-a5faf4f78223",
+    "response_id": "chatcmpl-ErL3nSPT5n12DrF8MQrMJMKKSihV0",
+    "usage": {
+      "completion_tokens": 223,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 94,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5655,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4552,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5878
+    }
+  },
+  "received_at": "2026-12-04T10:52:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, второй абзац",
+        "severity": "minor",
+        "source_quote": "Other times the questions come as bold intruders, stalking into my peaceful world.",
+        "suggested_fix": "Заменить «вторгающимися в мой мирный мир» на «вторгающимися в мой спокойный мир».",
+        "translation_quote": "В другие разы вопросы являются смелыми незваными гостями, вторгающимися в мой мирный мир."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

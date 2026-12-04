@@ -5,11 +5,110 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1552,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 100,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5600,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4497,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7152
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html، الفقرة الأولى، اقتباس تثنية 3:25،26",
+      "severity": "major",
+      "source_quote": "I pray thee, let me go over, and see the good land . . . But the Lord . . . would not hear me",
+      "suggested_fix": "استبدل الجزء المقابل بـ«أتوسل إليك أن تدعني أعبر وأرى الأرض الجيدة... لكن الرب... لم يسمع لي»، مع إبقاء بقية الاقتباس والمرجع.",
+      "translation_quote": "فقلت أسترح قليلاً على الطريق وأبصر أرضا جيدة. فأبَدَّ لي الرب عن الكلام"
+    },
+    {
+      "location": "translation.html، الفقرة الثالثة، اقتباس 2 كورنثوس 12:7-9",
+      "severity": "major",
+      "source_quote": "Most gladly therefore will I glory in my infirmities, that the power of Christ may rest upon me",
+      "suggested_fix": "أضف قبل علامة إغلاق الاقتباس: «فبكل سرور أفتخر بالحري بضعفاتي، لكي تحلّ عليّ قوة المسيح».",
+      "translation_quote": "لأن قوتي تُتمَّ في الضعف.» (2 كورنثوس 12:7-9)."
+    },
+    {
+      "location": "translation.html، الفقرتان الثالثة والسادسة، طلب بولس",
+      "severity": "major",
+      "source_quote": "through the abundance of the revelations ... that it might depart from me",
+      "suggested_fix": "في الفقرة الثالثة استبدل «من جِهَة الوحي» بـ«بسبب كثرة الإعلانات»، واستبدل «أن يَزِلَّ عني» في الفقرتين بـ«أن تفارقني هذه الشوكة».",
+      "translation_quote": "من جِهَة الوحي ... أن يَزِلَّ عني"
+    },
+    {
+      "location": "translation.html، الفقرة الرابعة",
+      "severity": "major",
+      "source_quote": "prayerful Paul’s acceptance",
+      "suggested_fix": "استبدل «قبول بولس الصائم في الصلاة» بـ«قبول بولس المواظب على الصلاة». فالنص لا يذكر صيامه.",
+      "translation_quote": "قبول بولس الصائم في الصلاة"
+    },
+    {
+      "location": "translation.html، الفقرة السادسة عشرة، اقتباس إشعياء 55:8،9",
+      "severity": "major",
+      "source_quote": "For my thoughts are not your thoughts, neither are your ways my ways, saith the Lord.",
+      "suggested_fix": "استبدل الجملة الأولى من الاقتباس بـ«لأن أفكاري ليست أفكاركم، ولا طرقكم طرقي، يقول الرب». احذف العبارة المضافة عن الأفكار التي يفتكرها الله عن المخاطبين، فهي غير واردة في الاقتباس المطبوع.",
+      "translation_quote": "لأني أنا أعلمُ الأفكارَ التي أفتكرُها عنكم، يقول الرب: أفكاري ليست أفكاركم، ولا طرقكم هي طريقتي."
+    },
+    {
+      "location": "translation.html، الفقرتان الثالثة والعاشرة",
+      "severity": "minor",
+      "source_quote": "My grace is sufficient for thee",
+      "suggested_fix": "استبدل «كفايتيك نعمتي» في الموضعين بـ«تكفيك نعمتي».",
+      "translation_quote": "كفايتيك نعمتي"
+    },
+    {
+      "location": "translation.html، الفقرة السابعة",
+      "severity": "minor",
+      "source_quote": "Unlike Paul, however, we may not know the purpose for God’s “no,”",
+      "suggested_fix": "استبدل «ومع أننا قد لا نعرف سبب» بـ«لكننا، بخلاف بولس، قد لا نعرف الغرض من».",
+      "translation_quote": "ومع أننا قد لا نعرف سبب «لا» الله"
+    },
+    {
+      "location": "translation.html، الفقرة الثامنة",
+      "severity": "minor",
+      "source_quote": "Paul’s weakness, as a result of God’s “no,” made him strong.",
+      "suggested_fix": "استبدل الجملة بـ«رابعًا، إن ضعف بولس الناتج عن قول الله «لا» جعله قويًّا».",
+      "translation_quote": "رابعًا، جعل ضعف بولس، نتيجةً لـ«لا» الله، قوّته."
+    },
+    {
+      "location": "translation.html، الفقرة الحادية عشرة",
+      "severity": "major",
+      "source_quote": "Paul gloried in his infirmities ... Paul’s weakness displayed and magnified divine power in a manner that human adequacy and personal sufficiency could never accomplish.",
+      "suggested_fix": "استبدل «تمجّد بولس في عاهاته» بـ«افتخر بولس بضعفاته»، واستبدل الجملة الأخيرة بـ«لقد أظهر ضعف بولس القوة الإلهية وعظّمها على نحو لا تستطيع الكفاءة البشرية والاكتفاء الذاتي تحقيقه أبدًا».",
+      "translation_quote": "تمجّد بولس في عاهاته ... ضعف بولس عرض وأعظّم القوة الإلهية بطريقة لا يمكن لأي كفاية بشرية أو قِدْرٍ ذاتي أن يحققها."
+    },
+    {
+      "location": "translation.html، الفقرة التاسعة عشرة",
+      "severity": "minor",
+      "source_quote": "in the various and diverse orders of physical life",
+      "suggested_fix": "استبدل «في تنوعات وأوامر الحياة الفيزيائية» بـ«في أنظمة الحياة المادية المتعددة والمتنوعة».",
+      "translation_quote": "في تنوعات وأوامر الحياة الفيزيائية"
+    },
+    {
+      "location": "translation.html، الفقرتان العشرون والحادية والعشرون",
+      "severity": "minor",
+      "source_quote": "Stephen and James ... Stephen and James",
+      "suggested_fix": "استبدل «ستيفن» بـ«استفانوس» في الموضعين، وهو الاسم العربي المتعارف عليه للشخص المذكور في أعمال الرسل 7.",
+      "translation_quote": "ستيفن ويعقوب ... لستيفن ويعقوب"
+    }
+  ],
   "id": "72b4ecec589c9f52e4a69143494359a5",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "ara",
@@ -98,11 +197,13 @@
     }
   },
   "protected": false,
+  "quality_score": 77,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/40b205584b70dea6ea3ff3f4c41c6fd1ddfe0f0185df69fefa6b9552a41d435d.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +216,7 @@
     "total_reserved_usd": 0.723898,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "bf998429e527907a20f711c821e9bb6ad50ba4d154d9f55d397877de1bb521c0",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

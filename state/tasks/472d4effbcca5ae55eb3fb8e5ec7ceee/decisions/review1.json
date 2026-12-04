@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, последний абзац, ссылка на псалом",
+      "severity": "major",
+      "source_quote": "–Psalms 16:8, 9.",
+      "suggested_fix": "Заменить ссылку на «–Псалтирь 16:8, 9.», сохранив номера, напечатанные в оригинале.",
+      "translation_quote": "–Псалтирь 15:8, 9."
+    },
+    {
+      "location": "translation.html, последний абзац, цитата из псалма",
+      "severity": "major",
+      "source_quote": "Therefore my heart is glad, and my glory rejoiceth",
+      "suggested_fix": "Заменить «Оттого возрадовалось сердце моё и возвеселился язык мой» на «Поэтому радуется сердце моё и ликует слава моя», передав текст цитаты именно в том виде, в каком он приведён в оригинале.",
+      "translation_quote": "Оттого возрадовалось сердце моё и возвеселился язык мой"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

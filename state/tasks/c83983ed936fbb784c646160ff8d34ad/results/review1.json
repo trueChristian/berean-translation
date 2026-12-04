@@ -1,0 +1,94 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "566fee2a-cd93-46eb-a837-59802b7609b9",
+    "response_id": "chatcmpl-ErL47Pum4GUTFr6wwuMPgRdOanGTl",
+    "usage": {
+      "completion_tokens": 1225,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 103,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2127,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1024,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3352
+    }
+  },
+  "received_at": "2026-12-04T10:53:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, poem stanza 1, lines 3–4",
+        "severity": "major",
+        "source_quote": "What joy the happy earth to greet / In new, bright raiment clad!",
+        "suggested_fix": "Replace these lines with: “Ni furaha iliyoje kuisalimu dunia yenye shangwe<br>\n    Iliyovaa mavazi mapya, yenye kung'aa!”",
+        "translation_quote": "Furaha gani kufahamu dunia yenye shangwe / Ikiwa imevaliwa mavazi mapya, yaliyoangazwa!"
+      },
+      {
+        "location": "html, poem stanzas 2 and 5, addresses to the Redeemer",
+        "severity": "major",
+        "source_quote": "Divine Redeemer, Thee I bless; / Divine Redeemer, graciously",
+        "suggested_fix": "Render “Divine Redeemer” consistently as “Mkombozi wa kimungu” in both locations, preserving the remaining words and tags.",
+        "translation_quote": "Mkombozi Mtukufu, Ninakubariki; / Mkombozi wa Mungu, kwa neema"
+      },
+      {
+        "location": "html, poem stanza 2, line 2",
+        "severity": "major",
+        "source_quote": "I greet Thy going forth;",
+        "suggested_fix": "Replace the line with “Naisalimu kutoka Kwako;” to preserve the movement outward rather than changing it into a coming.",
+        "translation_quote": "Ninakaribisha kuja Kwako;"
+      },
+      {
+        "location": "html, poem stanza 2, lines 3–4; stanza 5, line 4",
+        "severity": "major",
+        "source_quote": "I love Thee in the loveliness / Of Thy renewed earth. / Renew this heart of mine.",
+        "suggested_fix": "In stanza 2 use “Nakupenda katika uzuri<br>\n    Wa dunia Yako iliyofanywa upya.” In stanza 5 replace “Rudisha” with “Fanya upya”. The source describes renewal, not refilling the earth or returning the heart.",
+        "translation_quote": "Nakupenda kwa uzuri / Wa dunia Yako iliyojazwa upya. / Rudisha moyo huu wangu."
+      },
+      {
+        "location": "html, poem stanza 4, lines 1–2",
+        "severity": "major",
+        "source_quote": "This new-born glow of faith so strong, / This bloom of love so fair,",
+        "suggested_fix": "Replace with “Mng'ao huu mpya wa imani yenye nguvu sana,<br>\n    Ua hili la upendo lenye kupendeza sana,” to retain the glow and bloom imagery and the intensity of the praise.",
+        "translation_quote": "Hii ishara mpya ya imani yenye nguvu, / Hii maua ya upendo yenye uzuri kiasi,"
+      },
+      {
+        "location": "html, poem stanza 5, lines 1–2",
+        "severity": "major",
+        "source_quote": "Creator Spirit, work in me / These wonders sweet of Thine;",
+        "suggested_fix": "Replace with “Roho Muumba, tenda ndani yangu<br>\n    Maajabu haya Yako matamu;” to preserve the request for the Spirit's inward transforming work.",
+        "translation_quote": "Roho Muumba, nifanyie kazi / Maajabu haya tamu yaako;"
+      },
+      {
+        "location": "html, poem stanza 6, lines 1–2",
+        "severity": "major",
+        "source_quote": "Still, let new life and strength upspring, / Still, let new joy be given;",
+        "suggested_fix": "Replace with “Daima, acha uzima mpya na nguvu vichipuke,<br>\n    Daima, acha furaha mpya itolewe;”. Here “Still” expresses continuation, not a command to remain.",
+        "translation_quote": "Baki, na ulete uzima mpya na nguvu ijenguke, / Baki, na ulete furaha mpya itolewe;"
+      },
+      {
+        "location": "html, poem stanza 3, line 4",
+        "severity": "minor",
+        "source_quote": "These new births more divine:",
+        "suggested_fix": "Replace with “Kuzaliwa huku kupya kuliko kwa kimungu zaidi:” to express new births with grammatical agreement.",
+        "translation_quote": "Haya uzazi mpya ya kimungu zaidi:"
+      },
+      {
+        "location": "html, figure img alt",
+        "severity": "minor",
+        "source_quote": "White orchids with purple centers",
+        "suggested_fix": "Replace the alt text with “Orchidi nyeupe zenye sehemu za katikati za zambarau”. The source specifies purple centers, not purple circles.",
+        "translation_quote": "Orchidi nyeupe zenye miduara ya zambarau"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 73
+  }
+}

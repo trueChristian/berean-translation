@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:18+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, stycke 2\",\n      \"severity\": \"major\",\n      \"source_quote\": \"“Probably about 50.” Adrianna glanced lazily at the thermometer. “Hey, it’s 65 degrees! Mom, may we eat lunch outside?”\",\n      \"suggested_fix\": \"Översätt replikerna: \\\"Antagligen omkring 50 grader.\\\" Adrianna tittade slött på termometern. \\\"Oj, det är 65 grader! Mamma, får vi äta lunch ute?\\\"\",\n      \"translation_quote\": \"\\\"Probably about 50.\\\" Adrianna tittade slött på termometern. \\\"Hey, it’s 65 degrees! Mom, may we eat lunch outside?\\\"\"\n    },\n    {\n      \"location\": \"translation.html, stycke 11\",\n      \"severity\": \"major\",\n      \"source_quote\": \"“You could hunt for us,” she told Asher.\",\n      \"suggested_fix\": \"Ändra repliken till: \\\"Du kan jaga åt oss,\\\" sa hon till Asher.\",\n      \"translation_quote\": \"\\\"Du kan leta åt oss,\\\" sa hon till Asher.\"\n    },\n    {\n      \"location\": \"translation.html, stycke 13\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"She threw her apple core to the dogs\",\n      \"suggested_fix\": \"Byt \\\"äppelskal\\\" mot \\\"äppelskrutt\\\".\",\n      \"translation_quote\": \"Hon kastade sitt äppelskal till hundarna\"\n    },\n    {\n      \"location\": \"translation.html, styckena 5, 13 och 15\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"a shopping bag; her shopping bag; her shopping bag\",\n      \"suggested_fix\": \"Byt \\\"handelsväska\\\" mot det idiomatiska \\\"kasse\\\" på alla tre ställena: \\\"i en kasse\\\", \\\"sin kasse\\\" och \\\"sin kasse\\\".\",\n      \"translation_quote\": \"i en handelsväska; sin handelsväska; sin handelsväska\"\n    },\n    {\n      \"location\": \"translation.html, sista styckets sista mening\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"It is more fun to give up my way and do what everyone else wants to.\",\n      \"suggested_fix\": \"Ändra till: \\\"Det är roligare att avstå från att få min vilja igenom och göra det som alla andra vill.\\\" Ta också bort det avslutande citattecknet, eftersom tanken inte inleds med något citattecken.\",\n      \"translation_quote\": \"Det är roligare att ge upp mitt sätt och göra det som alla andra vill.\\\"\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 88\n}",
+    "content_bytes": 2228,
+    "content_evidence_truncated": false,
+    "content_sha256": "b1d4d36397649cd4abe8132ea9aa182b518fae1e00e6407c2d9d76c03dc27383",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 695,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 67,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4072,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2969,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4767
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

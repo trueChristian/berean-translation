@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "html, aya kuhusu Luka: maelezo ya ziara ya Gabrieli",
+      "severity": "major",
+      "source_quote": "her inner thoughts concerning the virgin birth",
+      "suggested_fix": "Badilisha “mawazo yake ya ndani kuhusu kuzaliwa kwa bikira” kuwa “mawazo yake ya ndani kuhusu kuzaliwa kwa Yesu na bikira”.",
+      "translation_quote": "mawazo yake ya ndani kuhusu kuzaliwa kwa bikira"
+    },
+    {
+      "location": "html, nukuu ya Zekaria 12:10-14",
+      "severity": "major",
+      "source_quote": "they shall look upon me whom they have pierced",
+      "suggested_fix": "Badilisha “watamtazama yeye waliyemchoma” kuwa “watanitazama mimi waliyemchoma”, ukihifadhi alama za HTML na sehemu nyingine za nukuu.",
+      "translation_quote": "watamtazama yeye waliyemchoma"
+    },
+    {
+      "location": "html, aya inayoanza “Ingawa machozi yao”",
+      "severity": "major",
+      "source_quote": "I would suggest that these are Jerusalem sympathizers",
+      "suggested_fix": "Badilisha “Ningesema hawa walikuwa wafadhili wa Yerusalemu” kuwa “Ningesema hawa walikuwa watu wa Yerusalemu waliomhurumia”. “Wafadhili” huleta maana ya kutoa msaada wa kifedha badala ya kuonyesha huruma.",
+      "translation_quote": "Ningesema hawa walikuwa wafadhili wa Yerusalemu"
+    },
+    {
+      "location": "html, sehemu “…Wenye Dhambi Wasio Tubu”",
+      "severity": "major",
+      "source_quote": "Lo, the infatuated one scoffs at the voice that warns him",
+      "suggested_fix": "Badilisha “Tazama, huyo mpumbavu amepagawa anadhihaki sauti inayomwonya” kuwa “Tazama, huyo aliyepumbazwa na dhambi anadhihaki sauti inayomwonya”. Chanzo hakisemi kwamba mtu huyo amepagawa.",
+      "translation_quote": "Tazama, huyo mpumbavu amepagawa anadhihaki sauti inayomwonya"
+    },
+    {
+      "location": "html, kichwa chenye “mateso” na aya mbili zinazofuata",
+      "severity": "minor",
+      "source_quote": "When we behold the suffering of our Lord; to conquer the sin of the world; conquered sin",
+      "suggested_fix": "Rekebisha upatanisho wa kisarufi: “Tunapoutazama mateso” kuwa “Tunapoyatazama mateso”; “kuushinda dhambi ya ulimwengu” kuwa “kuishinda dhambi ya ulimwengu”; na “akaushinda dhambi” kuwa “akaishinda dhambi”.",
+      "translation_quote": "Tunapoutazama mateso; kuushinda dhambi ya ulimwengu; akaushinda dhambi"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "html, второй гимн, строка 3",
+      "severity": "major",
+      "source_quote": "Good Christians, fear, for sinners here",
+      "suggested_fix": "Заменить строку на: «Добрые христиане, трепещите: за грешников здесь».",
+      "translation_quote": "Добрые христиане, не бойтесь: за грешников здесь"
+    },
+    {
+      "location": "html, первый абзац, обозначения летосчисления",
+      "severity": "major",
+      "source_quote": "The years before His birth are known as B.C. or “Before Christ”, while the years following are known as A.D. (Anno Domini, Latin for “The year of our Lord”).",
+      "suggested_fix": "Заменить предложение на: «Годы до Его рождения обозначаются как B.C. — “до Рождества Христова”, а годы после него — как A.D. (Anno Domini, по-латыни “год Господень”)».",
+      "translation_quote": "Годы до Его рождения обозначаются как до н. э., то есть «до Рождества Христова», а годы после него — как н. э. (Anno Domini, по-латыни «год Господень»)."
+    },
+    {
+      "location": "html, раздел «…Спаситель», первый абзац",
+      "severity": "minor",
+      "source_quote": "It can breathe its icy breath upon the fairest of flowers and wilt them in an instant.",
+      "suggested_fix": "Заменить «и в один миг увянуть их» на «и в один миг заставить их увянуть».",
+      "translation_quote": "Он может ледяным дыханием коснуться самых прекрасных цветов и в один миг увянуть их."
+    },
+    {
+      "location": "html, первый гимн, строка 3",
+      "severity": "minor",
+      "source_quote": "Whom angels greet with anthems sweet,",
+      "suggested_fix": "Заменить строку на: «Которого ангелы приветствуют сладкими песнями,»",
+      "translation_quote": "Которому ангелы сладкими песнями приветствуют,"
+    },
+    {
+      "location": "html, раздел «…Спаситель», последний абзац перед первым гимном",
+      "severity": "minor",
+      "source_quote": "If Christ is not our Lord, then neither is He our Savior.",
+      "suggested_fix": "Заменить предложение на: «Если Христос не Господь наш, то Он и не Спаситель наш».",
+      "translation_quote": "Если Христос не Господь наш, то Он не и Спаситель наш."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

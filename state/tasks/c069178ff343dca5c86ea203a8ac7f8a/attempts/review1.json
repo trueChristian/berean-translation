@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:13+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, kutipan Kejadian 12:13\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Say, I pray thee, thou art my sister\",\n      \"suggested_fix\": \"Ganti bagian ini dengan: “Tolong katakan bahwa engkau saudara perempuanku”. Pertahankan tag dan rujukannya.\",\n      \"translation_quote\": \"Berbudaya katakanlah engkau saudaraku\"\n    },\n    {\n      \"location\": \"html, kutipan 1 Petrus 3:6\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Sara obeyed Abraham, calling him lord: whose daughters ye are\",\n      \"suggested_fix\": \"Ganti bagian ini dengan: “Sara taat kepada Abraham dan menyebutnya tuan; kamu adalah anak-anak perempuannya”. Pertahankan kelanjutan kutipan dan rujukannya.\",\n      \"translation_quote\": \"Sara taat kepada Abraham, menyapanya: Hai tuan; terhadap anak-anakmu engkaulah anak-anaknya\"\n    },\n    {\n      \"location\": \"html, paragraf yang dimulai dengan “Inti dari kisah ini”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"It was Sarah’s faith, not Abraham’s, which protected her.\",\n      \"suggested_fix\": \"Ganti kalimat tersebut dengan: “Iman Saralah, bukan iman Abraham, yang melindunginya.”\",\n      \"translation_quote\": \"Perlindungan yang menyelamatkan Sara bukanlah dari Abraham, melainkan dari iman Sara sendiri.\"\n    },\n    {\n      \"location\": \"html, paragraf yang dimulai dengan kutipan tentang keinginan kepada suami\",\n      \"severity\": \"major\",\n      \"source_quote\": \"although driven by desire, that desire may go unfulfilled\",\n      \"suggested_fix\": \"Ganti bagian tersebut dengan: “meskipun didorong oleh kerinduan itu, kerinduan tersebut mungkin tidak terpenuhi”. Dalam uraian ini, yang dimaksud adalah kerinduan hati akan hubungan dan peneguhan, bukan khususnya nafsu.\",\n      \"translation_quote\": \"meskipun didorong oleh nafsu, nafsu itu mungkin tidak terpenuhi\"\n    },\n    {\n      \"location\": \"html, paragraf doa dan persekutuan dengan Allah\",\n      \"severity\": \"major\",\n      \"source_quote\": \"His Spirit prompts your spirit with nuggets of truth from the Scriptures\",\n      \"suggested_fix\": \"Ganti bagian tersebut dengan: “Roh-Nya menggerakkan rohmu dengan mutiara-mutiara kebenaran dari Kitab Suci”.\",\n      \"translation_quote\": \"Roh-Nya membangkitkan hati nuranimu dengan mutiara kebenaran dari Kitab Suci\"\n    },\n    {\n      \"location\": \"html, paragraf tentang pengaruh perempuan dalam masyarakat\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"forming the fabric of society and of the Christian community\",\n      \"suggested_fix\": \"Ganti “membentuk kain masyarakat dan komunitas Kristen” dengan “membentuk tatanan masyarakat dan komunitas Kristen”.\",\n      \"translation_quote\": \"membentuk kain masyarakat dan komunitas Kristen\"\n    },\n    {\n      \"location\": \"html, paragraf yang dimulai dengan “Hati seorang perempuan”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Thy desire shall be\",\n      \"suggested_fix\": \"Perbaiki salah ketik “Naftsumu” menjadi “Nafsumu”.\",\n      \"translation_quote\": \"Naftsumu akan tertarik\"\n    },\n    {\n      \"location\": \"html, paragraf tentang Maria yang mendengarkan Yesus\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"as He revealed to her the purpose of His life and His future destiny\",\n      \"suggested_fix\": \"Ganti bagian tersebut dengan: “ketika Ia menyingkapkan kepadanya tujuan hidup-Nya dan apa yang akan dialami-Nya kelak”. Huruf kecil pada “kepadanya” menunjukkan bahwa penerimanya adalah Maria.\",\n      \"translation_quote\": \"ketika Ia membuka kepada-Nya tujuan hidup-Nya dan masa depan takdir-Nya\"\n    },\n    {\n      \"location\": \"translation.section\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Christian Discipleship\",\n      \"suggested_fix\": \"Ganti dengan “Pemuridan Kristen”.\",\n      \"translation_quote\": \"Kristen Pemuridan\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 88\n}",
+    "content_bytes": 3904,
+    "content_evidence_truncated": false,
+    "content_sha256": "5f7b7fd08e9ee8a1635f2c06161ddaaf036a1f324715ac2b84d1c0ce99f0e893",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1088,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 75,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9016,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7913,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10104
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

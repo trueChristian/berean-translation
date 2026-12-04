@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:50+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: الفقرة الأخيرة، اقتباس مزامير 16:8، 9\",\n      \"severity\": \"major\",\n      \"source_quote\": \"my flesh also shall rest in hope\",\n      \"suggested_fix\": \"استبدل «وجسدي أيضًا يسكن مطمئنًا» بـ«وجسدي أيضًا يستريح على رجاء»، مع إبقاء وسوم HTML والمرجع كما هي.\",\n      \"translation_quote\": \"وجسدي أيضًا يسكن مطمئنًا\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 96\n}",
+    "content_bytes": 558,
+    "content_evidence_truncated": false,
+    "content_sha256": "047e8f3a050911b1521d550dd8a3ad56de4ec9a979b4a1c9f84f7ccb642b4950",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 275,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 118,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4803,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3700,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5078
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

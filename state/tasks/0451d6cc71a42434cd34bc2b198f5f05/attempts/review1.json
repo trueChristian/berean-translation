@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:48+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, sección «Propósito», primer párrafo\",\n      \"severity\": \"major\",\n      \"source_quote\": \"God has a purpose for you to fulfill.\",\n      \"suggested_fix\": \"Sustituir «Dios tiene un propósito que quieres cumplir» por «Dios tiene un propósito para que lo cumplas».\",\n      \"translation_quote\": \"Dios tiene un propósito que quieres cumplir.\"\n    },\n    {\n      \"location\": \"translation.html, cita de Filipenses 2:4 en el párrafo autobiográfico\",\n      \"severity\": \"major\",\n      \"source_quote\": \"thought it not robbery to be equal with God\",\n      \"suggested_fix\": \"Sustituir «no estimó el ser igual a Dios como cosa a que aferrarse» por «no consideró una usurpación el ser igual a Dios», conservando el resto de la cita y su referencia.\",\n      \"translation_quote\": \"no estimó el ser igual a Dios como cosa a que aferrarse\"\n    },\n    {\n      \"location\": \"translation.html, encabezado «¿Dónde comienza el cumplimiento?», párrafo siguiente, primer párrafo de «Comunidad» y párrafo autobiográfico\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Where does Fulfillment Begin? / Fulfillment starts in your relationship with God. / the pathway to fulfillment / a pathway to joy and fulfillment as an unmarried person\",\n      \"suggested_fix\": \"Usar «plenitud» en estas cuatro apariciones: «¿Dónde comienza la plenitud?», «La plenitud comienza en tu relación con Dios», «el camino hacia la plenitud» y «un camino hacia la alegría y la plenitud siendo soltero».\",\n      \"translation_quote\": \"¿Dónde comienza el cumplimiento? / El cumplimiento comienza en tu relación con Dios. / el camino hacia el cumplimiento / un camino hacia la alegría y el cumplimiento siendo soltero\"\n    },\n    {\n      \"location\": \"translation.html, cita de Hechos 2:41\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Then they that gladly received his word were baptized\",\n      \"suggested_fix\": \"Añadir el matiz omitido: «Y los que recibieron con alegría su palabra fueron bautizados».\",\n      \"translation_quote\": \"Y los que recibieron su palabra fueron bautizados\"\n    },\n    {\n      \"location\": \"translation.html, cita de Hebreos 12:1-3\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Jesus the author and finisher of our faith\",\n      \"suggested_fix\": \"Sustituir «autor y consumador de la fe» por «autor y consumador de nuestra fe».\",\n      \"translation_quote\": \"Jesús, autor y consumador de la fe\"\n    },\n    {\n      \"location\": \"translation.html, párrafo «Estudia la Palabra»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Memorize it\",\n      \"suggested_fix\": \"Corregir la acentuación: «Memorízala».\",\n      \"translation_quote\": \"Memorizala\"\n    },\n    {\n      \"location\": \"translation.html, párrafo anterior a «Maneras prácticas de caminar con Dios»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"his Word and promises can always be trusted\",\n      \"suggested_fix\": \"Sustituir «su Palabra y sus promesas siempre pueden ser confiadas» por «siempre se puede confiar en su Palabra y en sus promesas».\",\n      \"translation_quote\": \"su Palabra y sus promesas siempre pueden ser confiadas\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 91\n}",
+    "content_bytes": 3284,
+    "content_evidence_truncated": false,
+    "content_sha256": "9dedfdae401b52c176e319342dedee4e4d1654744d4d28afe0a0b7230ecfbd0f",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 937,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 116,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8838,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7735,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9775
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

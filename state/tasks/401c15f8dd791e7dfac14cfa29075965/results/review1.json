@@ -1,0 +1,80 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "d4880ecc-1e50-4477-b5c1-4166fb63d844",
+    "response_id": "chatcmpl-ErL4iGDB5JeTSKWYQ59Yl6seDjSJ6",
+    "usage": {
+      "completion_tokens": 1011,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 146,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6652,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5549,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7663
+    }
+  },
+  "received_at": "2026-12-04T10:52:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, παράγραφος 6",
+        "severity": "major",
+        "source_quote": "Paul “besought the Lord thrice, that it might depart from me.”",
+        "suggested_fix": "Ο Παύλος «παρακάλεσε τρεις φορές τον Κύριο να απομακρυνθεί από μένα αυτό το αγκάθι».",
+        "translation_quote": "Ο Παύλος «παρακάλεσε τρεις φορές τον Κύριο να φύγει από μένα»."
+      },
+      {
+        "location": "translation.html, τελευταία παράγραφος, πρόταση για τη λύτρωση",
+        "severity": "major",
+        "source_quote": "It came through Him that is able to deliver us who, through fear of death, were subject to bondage.",
+        "suggested_fix": "Ήρθε μέσω Εκείνου που έχει τη δύναμη να λυτρώσει εμάς που, εξαιτίας του φόβου του θανάτου, ήμασταν υποδουλωμένοι.",
+        "translation_quote": "Ήρθε μέσω Εκείνου που έχει τη δύναμη να μας λυτρώσει, εμείς που, από φόβο του θανάτου, ήμασταν υποκείμενοι σε δέσμευση."
+      },
+      {
+        "location": "translation.html, παράγραφος 4",
+        "severity": "minor",
+        "source_quote": "Let us focus our attention upon prayerful Paul’s acceptance of God’s “no.”",
+        "suggested_fix": "Ας εστιάσουμε την προσοχή μας στο πώς ο Παύλος, άνθρωπος της προσευχής, αποδέχτηκε το «όχι» του Θεού.",
+        "translation_quote": "Ας εστιάσουμε την προσοχή μας στην προσευχητική αποδοχή του Θεού «όχι» από τον Παύλο."
+      },
+      {
+        "location": "translation.html, παράγραφος 17, λόγια του Σωτήρα",
+        "severity": "minor",
+        "source_quote": "“Not my will, but thine, be done,”",
+        "suggested_fix": "«Όχι το δικό μου θέλημα, αλλά το δικό Σου να γίνει»",
+        "translation_quote": "«Ούτε το θέλημά μου, αλλά το θέλημά Σου να γίνει»"
+      },
+      {
+        "location": "translation.html, παράγραφος 20",
+        "severity": "minor",
+        "source_quote": "Hence, multiplied millions have been emboldened",
+        "suggested_fix": "Έτσι, πολλά εκατομμύρια άνθρωποι πήραν θάρρος",
+        "translation_quote": "Έτσι, πολλαπλάσιοι εκατομμύρια ενισχύθηκαν"
+      },
+      {
+        "location": "translation.html, τελευταία παράγραφος, περιγραφή της ελπίδας",
+        "severity": "minor",
+        "source_quote": "but it came in unquenchable hope",
+        "suggested_fix": "αλλά ήρθε μέσα από μια άσβεστη ελπίδα",
+        "translation_quote": "αλλά ήρθε σε απεριόριστη ελπίδα"
+      },
+      {
+        "location": "translation.html, τελευταία παράγραφος, τελική παράθεση",
+        "severity": "minor",
+        "source_quote": "“Thanks be unto God for his unspeakable gift.”",
+        "suggested_fix": "«Ευχαριστούμε τον Θεό για το ανείπωτο δώρο Του».",
+        "translation_quote": "«Δόξα τω Θεώ διά το ανείπωτο αυτού δώρον.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

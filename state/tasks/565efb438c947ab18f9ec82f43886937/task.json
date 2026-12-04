@@ -5,11 +5,117 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1380,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 81,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3314,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2211,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4694
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, paragraph 2",
+      "severity": "major",
+      "source_quote": "With new ball bearings, they whizzed along with hardly any effort being applied to the pedals.",
+      "suggested_fix": "Met nuwe kogellagers het hulle vinnig voortgesnel terwyl die seuns skaars moeite met die trappers hoef te doen.",
+      "translation_quote": "Met nuwe kogellagers het hulle swaaiend aangedreun met byna geen moeite wat op die trappers toegepas is nie."
+    },
+    {
+      "location": "translation.html, paragraph 4",
+      "severity": "major",
+      "source_quote": "which really is only for squeaks",
+      "suggested_fix": "wat eintlik net vir piepgeluide is",
+      "translation_quote": "wat eintlik net vir piepies is"
+    },
+    {
+      "location": "translation.html, paragraph 9",
+      "severity": "major",
+      "source_quote": "Yapping loudly, Nellie zoomed around the silo as fast as her four little legs could carry her.",
+      "suggested_fix": "Nellie het luid keffend om die silo gehardloop, so vinnig as wat haar vier beentjies haar kon dra.",
+      "translation_quote": "Hard kwiefend het Nellie rondom die silo gysel soos vinnig as haar vier klein bene haar kon dra."
+    },
+    {
+      "location": "translation.html, paragraph 2",
+      "severity": "minor",
+      "source_quote": "the chip-and seal road",
+      "suggested_fix": "die pad met sy klipslag-en-bitumenoppervlak",
+      "translation_quote": "die chip-en-seal-pad"
+    },
+    {
+      "location": "translation.html, paragraph 2",
+      "severity": "minor",
+      "source_quote": "Even though there did not seem to be much difference between the bicycles",
+      "suggested_fix": "Al het dit gelyk of daar nie veel verskil tussen die fietse was nie",
+      "translation_quote": "Al het dit nie baie verskil tussen die fietse gelyk nie"
+    },
+    {
+      "location": "translation.html, paragraphs 3–4",
+      "severity": "minor",
+      "source_quote": "freshly sprayed WD40; Schwinn’s high-test bicycle oil",
+      "suggested_fix": "Vervang “pas gespuitde WD40” met “vars aangespuite WD40” en “Schwinn se hoëbekwame fietsolie” met “Schwinn se hoëgehalte-fietsolie”.",
+      "translation_quote": "pas gespuitde WD40; Schwinn se hoëbekwame fietsolie"
+    },
+    {
+      "location": "translation.html, paragraph 8",
+      "severity": "minor",
+      "source_quote": "One, two, three, GO and they were off! Down the hill they came, pedaling for all they were worth.",
+      "suggested_fix": "Een, twee, drie, WEG en daar trek hulle! Hulle het teen die heuwel afgekom en so hard getrap as wat hulle kon.",
+      "translation_quote": "Eén, twee, drie, GO en hulle was weg! Af die heuwel af het hulle gekom, trapend met alles wat hulle werd was."
+    },
+    {
+      "location": "translation.html, paragraph 9",
+      "severity": "minor",
+      "source_quote": "Little Davy’s rat terrier dog; barking loudly to try to make it stop. Poor Nellie did not realize another bicycle was trying to pass up the first one.",
+      "suggested_fix": "Gebruik “Klein Davy se rat-terriër”; vervang die slotsinne met “Sy het reguit na Groot David se voorste fiets gehardloop en hard geblaf om dit te probeer laat stop. Arme Nellie het nie besef dat ’n ander fiets die eerste een probeer verbysteek nie.”",
+      "translation_quote": "Klein Davy se ratte-terriër-hond; hard geblaf om te probeer laat stop. Arme Nellie het nie besef dat ’n ander fiets probeer verbygesteek het nie."
+    },
+    {
+      "location": "translation.html, paragraph 10",
+      "severity": "minor",
+      "source_quote": "Crash, bang",
+      "suggested_fix": "Kraak, boem",
+      "translation_quote": "Krag! boom"
+    },
+    {
+      "location": "translation.html, paragraph 11",
+      "severity": "minor",
+      "source_quote": "over the handlebars; scratched and streaked with tar. Nellie limped back beside the silo",
+      "suggested_fix": "Vervang “oor die stuurwiele” met “oor die fietssture”, “gekrap en met teer gestreepte” met “vol krapmerke en teerstrepe”, en “by die silo teruggestruikel” met “teruggehink tot langs die silo”.",
+      "translation_quote": "oor die stuurwiele; gekrap en met teer gestreepte. Nellie het by die silo teruggestruikel"
+    },
+    {
+      "location": "translation.html, paragraph 13",
+      "severity": "minor",
+      "source_quote": "but no more races",
+      "suggested_fix": "maar geen wedrenne meer nie",
+      "translation_quote": "maar geen meer wedlope nie"
+    },
+    {
+      "location": "translation.html, paragraph 14",
+      "severity": "minor",
+      "source_quote": "Little Davy is now a grandpa",
+      "suggested_fix": "Klein Davy nou ’n oupa is",
+      "translation_quote": "Klein Davy nou ’n grootjie"
+    }
+  ],
   "id": "565efb438c947ab18f9ec82f43886937",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "afr",
@@ -98,11 +204,13 @@
     }
   },
   "protected": false,
+  "quality_score": 81,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/b3f16398a20747d67e66eb67dbc050ebc81f356a674a0f664b03d16556ad5ae2.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +223,7 @@
     "total_reserved_usd": 0.691514,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "b2d358ce80d345919a9aeec61b0c0a38e5f8adb553e707efe8d7b1d08ee3bf17",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

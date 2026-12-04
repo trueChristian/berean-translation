@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:01+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html، بند 1، سطر 1\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"the fallen snow\",\n      \"suggested_fix\": \"«گIRI ہوئی برف» کو «گری ہوئی برف» سے بدلیں۔\",\n      \"translation_quote\": \"گIRI ہوئی برف\"\n    },\n    {\n      \"location\": \"translation.html، بند 1، سطر 3؛ بند 2، سطر 4\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"through leafless boughs, the sharp winds blow; and clothes each branch with glittering wreaths\",\n      \"suggested_fix\": \"متعلقہ سطروں میں «بے برگ شاخوں میں سے تیز ہوائیں گزرتی ہیں،» اور «اور ہر شاخ کو چمکتے ہاروں سے سجاتی ہے۔» لکھیں۔\",\n      \"translation_quote\": \"بنا پتے والے شاخوں سے تیز ہوائیں چلتی ہیں،؛ اور ہر شاخ کو چمکتی ہاروں سے سجاتی ہے۔\"\n    },\n    {\n      \"location\": \"translation.html، بند 2، سطر 3\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"his beauty paints the crimson dawn\",\n      \"suggested_fix\": \"اس سطر کو «اس کا حسن صبح کو قرمزی رنگ دیتا ہے،» سے بدلیں؛ اصل میں خون کا ذکر نہیں ہے۔\",\n      \"translation_quote\": \"اس کی خوبصورتی خونِ سرخ صبح کو رنگ دیتی ہے،\"\n    },\n    {\n      \"location\": \"translation.html، بند 3، سطور 1–2\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"And though abroad the sharp winds blow, / and skies are chill, and frosts are keen,\",\n      \"suggested_fix\": \"ان سطروں کو «اور اگرچہ باہر تیز ہوائیں چلتی ہیں،<br>\\n  اور آسمان سرد ہے، اور پالا سخت ہے،» سے بدلیں تاکہ رعایتی مفہوم اور رواں اردو برقرار رہیں۔\",\n      \"translation_quote\": \"اور اگر باہر تیز ہوائیں چلیں،<br>\\n  اور آسمان ٹھنڈے ہیں، اور سخت جمی ہوئی یخ بستگی ہے،\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 95\n}",
+    "content_bytes": 2149,
+    "content_evidence_truncated": false,
+    "content_sha256": "8f8ed58894bec842be61d679a8e64737e7fa9f9c07feb3b259da7779c9a217eb",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 677,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 128,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1995,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 892,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2672
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

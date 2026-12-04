@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "ddff592a-30b7-4a83-91ff-efac79e417bb",
+    "response_id": "chatcmpl-ErL3W7iNNcBM9qx4HkurN9rCCQazR",
+    "usage": {
+      "completion_tokens": 324,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 104,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2052,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 949,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2376
+    }
+  },
+  "received_at": "2026-12-04T10:53:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, bait puisi, baris 5",
+        "severity": "major",
+        "source_quote": "We can’t afford the feast today that brings tomorrow’s fast;",
+        "suggested_fix": "Kita tak boleh berpesta hari ini hingga esok terpaksa berpuasa;",
+        "translation_quote": "Kita tak boleh berpesta hari ini lalu berpuasa esok hari;"
+      },
+      {
+        "location": "translation.html, bait puisi, baris 7",
+        "severity": "minor",
+        "source_quote": "or tempt a serpent’s bite;",
+        "suggested_fix": "Ganti “atau menggoda gigitan ular” dengan “atau memancing ular untuk menggigit”.",
+        "translation_quote": "atau menggoda gigitan ular;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

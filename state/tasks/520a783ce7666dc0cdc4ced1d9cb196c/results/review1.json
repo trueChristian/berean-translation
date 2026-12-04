@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "e14298f8-decc-444b-9a11-f3c69cbd048a",
+    "response_id": "chatcmpl-ErL3k9XvPnxfcEy55BVwydxvlrNGF",
+    "usage": {
+      "completion_tokens": 376,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 62,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9339,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8236,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9715
+    }
+  },
+  "received_at": "2026-12-04T10:52:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html: Luka 2:8-14 quotation and Luka 2:14 quotation under “…Wimbo”",
+        "severity": "major",
+        "source_quote": "and on earth peace, good will toward men",
+        "suggested_fix": "Katika nukuu zote mbili, badili “na duniani iwe amani, kwa watu aliowaridhia” kuwa “na duniani iwe amani, nia njema kwa watu”.",
+        "translation_quote": "na duniani iwe amani, kwa watu aliowaridhia"
+      },
+      {
+        "location": "translation.html: paragraph about Stephen, Joseph, and Moses",
+        "severity": "major",
+        "source_quote": "of Joseph being sold out of his home, vs.9",
+        "suggested_fix": "Badili “kuhusu Yusufu kuuzwa akiwa mbali na nyumbani, mst. 9” kuwa “kuhusu Yusufu kuuzwa na kuondolewa nyumbani kwake, mst. 9”. Chanzo kinaeleza kuondolewa nyumbani kwa kuuzwa, si kwamba alikuwa mbali na nyumbani alipouzwa.",
+        "translation_quote": "kuhusu Yusufu kuuzwa akiwa mbali na nyumbani, mst. 9"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, stycke 2",
+      "severity": "major",
+      "source_quote": "“Probably about 50.” Adrianna glanced lazily at the thermometer. “Hey, it’s 65 degrees! Mom, may we eat lunch outside?”",
+      "suggested_fix": "Översätt replikerna: \"Antagligen omkring 50 grader.\" Adrianna tittade slött på termometern. \"Oj, det är 65 grader! Mamma, får vi äta lunch ute?\"",
+      "translation_quote": "\"Probably about 50.\" Adrianna tittade slött på termometern. \"Hey, it’s 65 degrees! Mom, may we eat lunch outside?\""
+    },
+    {
+      "location": "translation.html, stycke 11",
+      "severity": "major",
+      "source_quote": "“You could hunt for us,” she told Asher.",
+      "suggested_fix": "Ändra repliken till: \"Du kan jaga åt oss,\" sa hon till Asher.",
+      "translation_quote": "\"Du kan leta åt oss,\" sa hon till Asher."
+    },
+    {
+      "location": "translation.html, stycke 13",
+      "severity": "minor",
+      "source_quote": "She threw her apple core to the dogs",
+      "suggested_fix": "Byt \"äppelskal\" mot \"äppelskrutt\".",
+      "translation_quote": "Hon kastade sitt äppelskal till hundarna"
+    },
+    {
+      "location": "translation.html, styckena 5, 13 och 15",
+      "severity": "minor",
+      "source_quote": "a shopping bag; her shopping bag; her shopping bag",
+      "suggested_fix": "Byt \"handelsväska\" mot det idiomatiska \"kasse\" på alla tre ställena: \"i en kasse\", \"sin kasse\" och \"sin kasse\".",
+      "translation_quote": "i en handelsväska; sin handelsväska; sin handelsväska"
+    },
+    {
+      "location": "translation.html, sista styckets sista mening",
+      "severity": "minor",
+      "source_quote": "It is more fun to give up my way and do what everyone else wants to.",
+      "suggested_fix": "Ändra till: \"Det är roligare att avstå från att få min vilja igenom och göra det som alla andra vill.\" Ta också bort det avslutande citattecknet, eftersom tanken inte inleds med något citattecken.",
+      "translation_quote": "Det är roligare att ge upp mitt sätt och göra det som alla andra vill.\""
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

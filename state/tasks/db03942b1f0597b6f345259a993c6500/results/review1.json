@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "9ca2111f-ad45-44c4-bf8d-ff8ee1995e3c",
+    "response_id": "chatcmpl-ErL4OWJltOuLYZpyI6Murmp39Y9pn",
+    "usage": {
+      "completion_tokens": 272,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 83,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7646,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6543,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7918
+    }
+  },
+  "received_at": "2026-12-04T10:53:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, παράγραφος που αρχίζει «Όμως ξαφνικά», τελευταία πρόταση",
+        "severity": "minor",
+        "source_quote": "forcing families to start entertaining themselves and each other at home.",
+        "suggested_fix": "Αντικαταστήστε το «να αρχίσουν να ψυχαγωγούν τον εαυτό τους και η μία την άλλη στο σπίτι» με «να αρχίσουν να διασκεδάζουν στο σπίτι, με τα μέλη τους να ψυχαγωγούν τον εαυτό τους και το ένα το άλλο».",
+        "translation_quote": "αναγκάζοντας τις οικογένειες να αρχίσουν να ψυχαγωγούν τον εαυτό τους και η μία την άλλη στο σπίτι."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

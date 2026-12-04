@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "9f5e9377-c6b4-40c8-a36b-df255785f6f4",
+    "response_id": "chatcmpl-ErL4KhI9FWfWTFVBp7NVIcJZ7Ioha",
+    "usage": {
+      "completion_tokens": 402,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 49,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8096,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6993,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8498
+    }
+  },
+  "received_at": "2026-12-04T10:53:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: अनाबैपटिस्ट पूर्वजों के प्रवास वाला अनुच्छेद",
+        "severity": "major",
+        "source_quote": "During the 1600s and the 1700s, our Anabaptist forefathers emigrated from Europe",
+        "suggested_fix": "“1600 और 1700 के दशकों में” को “सत्रहवीं और अठारहवीं शताब्दियों में” से बदलें।",
+        "translation_quote": "1600 और 1700 के दशकों में, हमारे अनाबैपटिस्ट पूर्वज यूरोप से"
+      },
+      {
+        "location": "html: अंतिम से तीसरा अनुच्छेद, जॉन एस. और मारिया कुर्ट्ज़ का वंश-संबंध",
+        "severity": "major",
+        "source_quote": "John S. and Maria (Horning) Kurtz were my great, great grandparents.",
+        "suggested_fix": "वाक्य को “जॉन एस. और मारिया (हॉर्निंग) कुर्ट्ज़ मेरे परदादा-परदादी के माता-पिता की पीढ़ी के पूर्वज थे।” करें, ताकि मूल में बताए गए चार पीढ़ी पुराने संबंध को बनाए रखा जाए।",
+        "translation_quote": "जॉन एस. और मारिया (हॉर्निंग) कुर्ट्ज़ मेरे परदादा-परदादी थे।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

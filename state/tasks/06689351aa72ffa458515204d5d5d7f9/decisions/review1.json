@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html: Lukas 2:8-14 quotation and repeated Lukas 2:14 quotation under “…’n Lied”",
+      "severity": "major",
+      "source_quote": "on earth peace, good will toward men",
+      "suggested_fix": "Vervang in albei aanhalings “en vrede op aarde vir die mense in wie Hy ’n welbehae het” met “en vrede op aarde, welwillendheid teenoor mense”. Behou die bestaande HTML en Skrifverwysings.",
+      "translation_quote": "en vrede op aarde vir die mense in wie Hy ’n welbehae het"
+    },
+    {
+      "location": "translation.html: paragraph under “…’n Teken” beginning “Die feit dat hierdie kind”",
+      "severity": "major",
+      "source_quote": "No mother would choose a cattle lot for a birthing suite",
+      "suggested_fix": "Vervang “’n veestal as geboortekamer” met “’n veekraal as geboortekamer”. Die bron verwys na ’n terrein vir vee, nie ’n stalgebou nie; die volgende paragraaf beklemtoon juis dat die Skrif geen stal vermeld nie.",
+      "translation_quote": "Geen moeder sou ’n veestal as geboortekamer kies"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

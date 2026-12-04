@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "4da4dcf9-8e90-4c05-9876-d85b93a77b81",
+    "response_id": "chatcmpl-ErL3zOdKEFLu4IPkHtXCGVAYCcZUR",
+    "usage": {
+      "completion_tokens": 243,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 105,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2340,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1237,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2583
+    }
+  },
+  "received_at": "2026-12-04T10:52:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html — سطر القصيدة «اذهب إلى جيرانك، فما زال الوقت لم يفت!»",
+        "severity": "minor",
+        "source_quote": "‘Go to your neighbors, it’s still not too late!’",
+        "suggested_fix": "استبدل «فما زال الوقت لم يفت!» بـ«فلم يفت الأوان بعد!» مع إبقاء وسم <br> كما هو.",
+        "translation_quote": "«اذهب إلى جيرانك، فما زال الوقت لم يفت!»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

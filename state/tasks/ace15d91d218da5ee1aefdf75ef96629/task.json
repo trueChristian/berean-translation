@@ -5,11 +5,40 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 327,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 52,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13078,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11975,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13405
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html: “সামনে এগিয়ে যাওয়া ও লক্ষ্যের দিকে ধাবিত হওয়া” শিরোনামের পর দ্বিতীয় অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "God calls that lukewarmness ... He will vomit a lukewarm person out of His mouth ... There is no room for lukewarmness in the kingdom of God!",
+      "suggested_fix": "এই অনুচ্ছেদের দুটি “উষ্ণমনা” বদলে “আত্মিকভাবে ঈষদুষ্ণ” এবং শেষের “উষ্ণমনা থাকার” বদলে “আত্মিকভাবে ঈষদুষ্ণ থাকার” লিখুন। এতে উদাসীন, অর্ধহৃদয় বিশ্বাসের বিরুদ্ধে উৎসের সতর্কতা বজায় থাকবে।",
+      "translation_quote": "ঈশ্বর একে বলেন উষ্ণমনা থাকা ... তিনি উষ্ণমনা ব্যক্তিকে তাঁর মুখ থেকে উদ্গীরণ করবেন ... ঈশ্বরের রাজ্যে উষ্ণমনা থাকার কোনো স্থান নেই!"
+    }
+  ],
   "id": "ace15d91d218da5ee1aefdf75ef96629",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "ben",
@@ -98,11 +127,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/9212878d9903b55c6f8ce131ec4ce1c097dbedd5b5e58506db3fa61a73dd59c7.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +146,7 @@
     "total_reserved_usd": 0.860684,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "f9a03af7f8bdd10cb2787f84e1719152da6649fcbd7e8f5cf7ba8e8ce50c94f2",
   "translation_model_actual": "gpt-6-luna"

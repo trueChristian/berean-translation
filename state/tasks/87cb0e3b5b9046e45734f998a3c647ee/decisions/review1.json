@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, 첫 번째 p.drop-cap",
+      "severity": "major",
+      "source_quote": "What are plain mothers of today telling their daughters",
+      "suggested_fix": "“오늘날 평범한 어머니들은”을 “오늘날 소박한 복장과 생활을 지키는 신앙 공동체의 어머니들은”으로 수정하십시오.",
+      "translation_quote": "오늘날 평범한 어머니들은"
+    },
+    {
+      "location": "translation.html, “바디 스프레이는 향수로 바뀌고”로 시작하는 문단",
+      "severity": "major",
+      "source_quote": "and—God forbid—occasionally glinting with highlights.",
+      "suggested_fix": "“하나님께서 금하신 일이지만”을 “그런 일은 없기를 바라지만”으로 수정하여, 저자의 강한 거부감을 나타내는 관용 표현을 하나님이 명시적으로 금하신 사항이라는 주장으로 바꾸지 않도록 하십시오.",
+      "translation_quote": "하나님께서 금하신 일이지만 때로는 머리카락에 하이라이트까지 반짝입니다."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

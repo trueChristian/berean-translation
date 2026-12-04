@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "html: Skriftcitatet i stycket efter rubriken ”Iakttagelse nr 1” (1 Kor 9:25)",
+      "severity": "major",
+      "source_quote": "And every man that striveth for the mastery is temperate in all things.",
+      "suggested_fix": "Ändra citatets första mening till: ”Var och en som tävlar utövar självbehärskning i allt.” Behåll em-taggen och resten av citatet.",
+      "translation_quote": "Var och en som tävlar måste avhålla sig från allt."
+    },
+    {
+      "location": "html: stycket som börjar ”Helvetet är frånvaron av Gud”",
+      "severity": "major",
+      "source_quote": "No bottom of gravity—only falling.",
+      "suggested_fix": "Ersätt ”Ingen tyngdkraft – bara fallande” med ”Ingen botten att nå – bara fortsatt fallande”. Källans bild är ett bottenlöst fall, inte frånvaro av tyngdkraft.",
+      "translation_quote": "Ingen tyngdkraft – bara fallande."
+    },
+    {
+      "location": "html: stycket med Dwight L. Moodys sista ord",
+      "severity": "minor",
+      "source_quote": "Can this be death? Why, it is better than living!",
+      "suggested_fix": "Ersätt ”Kan detta vara döden? Varför, det är bättre än livet!” med ”Kan detta vara döden? Det är ju bättre än att leva!” Här är ”Why” ett utrop, inte frågeordet ”varför”.",
+      "translation_quote": "Kan detta vara döden? Varför, det är bättre än livet!"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

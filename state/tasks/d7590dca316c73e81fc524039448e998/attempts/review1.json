@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:16+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, paragraph 10, Hebrews 7:12 quotation\",\n      \"severity\": \"major\",\n      \"source_quote\": \"For the priesthood being changed, there is made of necessity a change also of the law\",\n      \"suggested_fix\": \"Replace the quotation text inside the existing <em> element with contemporary Hebrew: כאשר הכהונה משתנה, מתחייב מכך גם שינוי בחוק — העברים 7:12.\",\n      \"translation_quote\": \"כִּי שֻׁנָּה הַכְּהוּנָּה, יֵצֵא בִּצְרִיכוּת שִׁנּוּי גַּם בַּחֹק\"\n    },\n    {\n      \"location\": \"html, paragraph 10, Ephesians 4:14 quotation\",\n      \"severity\": \"major\",\n      \"source_quote\": \"That we [should] henceforth be no more children, tossed to and fro, and carried about with every wind of doctrine…\",\n      \"suggested_fix\": \"Replace the quotation text inside the existing <em> element with: כדי שמעתה לא נהיה עוד ילדים, המיטלטלים אנה ואנה ונישאים עם כל רוח של הוראה… — אפסים 4:14.\",\n      \"translation_quote\": \"כְּלָכִי לֹא נְהִי יַתְמוּמִים עוֹד, נָעוּ בְּכָל־רוּחַ בְּתוֹרָה…\"\n    },\n    {\n      \"location\": \"html, paragraph 11, Matthew 24:12-13 quotation\",\n      \"severity\": \"major\",\n      \"source_quote\": \"And because iniquity shall abound, the love of many shall wax cold. But he that shall endure unto the end, the same shall be saved\",\n      \"suggested_fix\": \"Replace the quotation text inside the existing <em> element with: ומכיוון שהרשע יתרבה, אהבתם של רבים תתקרר. אבל מי שיחזיק מעמד עד הסוף ייוושע — מתי 24:12-13.\",\n      \"translation_quote\": \"וְיֶחֱשֵׁף רָעָה רְבָבָה, וְיָקָר תִּתְקַרֵרָּה אַהֲבַת רַבִּים; וְהַמַּהֲדֶה עַד־הַסּוֹף, הוּא יִנָּצֵל\"\n    },\n    {\n      \"location\": \"html, paragraph 1, Donny Brechbill description\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Donny Brechbill, who together with his wife teaches multiple marriage seminars each year, endeavors to zone in on a challenging subject\",\n      \"suggested_fix\": \"Use: דוני ברכביל, שמעביר יחד עם אשתו כמה סמינרים בנושא נישואין מדי שנה, שואף להתמקד בנושא מאתגר\",\n      \"translation_quote\": \"דוני ברכביל, שלצדו אשתו מעביר כמה סמינריונים בנושא נישואין מדי שנה, שואף למקד נושא מאתגר\"\n    },\n    {\n      \"location\": \"html, paragraph 4\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"During the last 1 to 2 years\",\n      \"suggested_fix\": \"Replace בשנתיים האחרונות with בשנה–שנתיים האחרונות to preserve the approximate interval.\",\n      \"translation_quote\": \"בשנתיים האחרונות\"\n    },\n    {\n      \"location\": \"html, paragraph 7, tractor wiring description\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"most tractors are equipped with a computer and seemingly miles of wires and electronic this and electronic that\",\n      \"suggested_fix\": \"Use: רוב הטרקטורים מצוידים במחשב ובמה שנראה כקילומטרים של חוטים ובשלל רכיבים אלקטרוניים.\",\n      \"translation_quote\": \"רוב הטרקטורים מצוידים במחשב ונראים כמעין \\\"קילומטרים\\\" של חוטים ואלקטרוניקה זו וזו\"\n    },\n    {\n      \"location\": \"html, paragraph 8\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"and that we are not losing our “saltiness”\",\n      \"suggested_fix\": \"Replace ושהנו with ושאיננו.\",\n      \"translation_quote\": \"ושהנו לא מאבדים את \\\"מליחותנו\\\"\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 79\n}",
+    "content_bytes": 3967,
+    "content_evidence_truncated": false,
+    "content_sha256": "df5857a0115c10d07ad9f1a1abc0059499d6cc6e6a81abbc5e4e4547115a898e",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1138,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 73,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3765,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2662,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4903
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

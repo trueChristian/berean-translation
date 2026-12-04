@@ -1,0 +1,56 @@
+{
+  "findings": [
+    {
+      "location": "html, paragraph 10, Hebrews 7:12 quotation",
+      "severity": "major",
+      "source_quote": "For the priesthood being changed, there is made of necessity a change also of the law",
+      "suggested_fix": "Replace the quotation text inside the existing <em> element with contemporary Hebrew: כאשר הכהונה משתנה, מתחייב מכך גם שינוי בחוק — העברים 7:12.",
+      "translation_quote": "כִּי שֻׁנָּה הַכְּהוּנָּה, יֵצֵא בִּצְרִיכוּת שִׁנּוּי גַּם בַּחֹק"
+    },
+    {
+      "location": "html, paragraph 10, Ephesians 4:14 quotation",
+      "severity": "major",
+      "source_quote": "That we [should] henceforth be no more children, tossed to and fro, and carried about with every wind of doctrine…",
+      "suggested_fix": "Replace the quotation text inside the existing <em> element with: כדי שמעתה לא נהיה עוד ילדים, המיטלטלים אנה ואנה ונישאים עם כל רוח של הוראה… — אפסים 4:14.",
+      "translation_quote": "כְּלָכִי לֹא נְהִי יַתְמוּמִים עוֹד, נָעוּ בְּכָל־רוּחַ בְּתוֹרָה…"
+    },
+    {
+      "location": "html, paragraph 11, Matthew 24:12-13 quotation",
+      "severity": "major",
+      "source_quote": "And because iniquity shall abound, the love of many shall wax cold. But he that shall endure unto the end, the same shall be saved",
+      "suggested_fix": "Replace the quotation text inside the existing <em> element with: ומכיוון שהרשע יתרבה, אהבתם של רבים תתקרר. אבל מי שיחזיק מעמד עד הסוף ייוושע — מתי 24:12-13.",
+      "translation_quote": "וְיֶחֱשֵׁף רָעָה רְבָבָה, וְיָקָר תִּתְקַרֵרָּה אַהֲבַת רַבִּים; וְהַמַּהֲדֶה עַד־הַסּוֹף, הוּא יִנָּצֵל"
+    },
+    {
+      "location": "html, paragraph 1, Donny Brechbill description",
+      "severity": "minor",
+      "source_quote": "Donny Brechbill, who together with his wife teaches multiple marriage seminars each year, endeavors to zone in on a challenging subject",
+      "suggested_fix": "Use: דוני ברכביל, שמעביר יחד עם אשתו כמה סמינרים בנושא נישואין מדי שנה, שואף להתמקד בנושא מאתגר",
+      "translation_quote": "דוני ברכביל, שלצדו אשתו מעביר כמה סמינריונים בנושא נישואין מדי שנה, שואף למקד נושא מאתגר"
+    },
+    {
+      "location": "html, paragraph 4",
+      "severity": "minor",
+      "source_quote": "During the last 1 to 2 years",
+      "suggested_fix": "Replace בשנתיים האחרונות with בשנה–שנתיים האחרונות to preserve the approximate interval.",
+      "translation_quote": "בשנתיים האחרונות"
+    },
+    {
+      "location": "html, paragraph 7, tractor wiring description",
+      "severity": "minor",
+      "source_quote": "most tractors are equipped with a computer and seemingly miles of wires and electronic this and electronic that",
+      "suggested_fix": "Use: רוב הטרקטורים מצוידים במחשב ובמה שנראה כקילומטרים של חוטים ובשלל רכיבים אלקטרוניים.",
+      "translation_quote": "רוב הטרקטורים מצוידים במחשב ונראים כמעין \"קילומטרים\" של חוטים ואלקטרוניקה זו וזו"
+    },
+    {
+      "location": "html, paragraph 8",
+      "severity": "minor",
+      "source_quote": "and that we are not losing our “saltiness”",
+      "suggested_fix": "Replace ושהנו with ושאיננו.",
+      "translation_quote": "ושהנו לא מאבדים את \"מליחותנו\""
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

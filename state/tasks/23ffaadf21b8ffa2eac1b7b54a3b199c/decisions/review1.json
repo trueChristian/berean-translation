@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, paragraf yang dimulai dengan “Semprotan tubuh berubah menjadi parfum”",
+      "severity": "major",
+      "source_quote": "and—God forbid—occasionally glinting with highlights",
+      "suggested_fix": "Ganti “dan—Tuhan melarang—sesekali berkilau dengan highlight” menjadi “dan—jangan sampai terjadi—sesekali berkilau dengan highlight”.",
+      "translation_quote": "dan—Tuhan melarang—sesekali berkilau dengan highlight"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

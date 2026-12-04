@@ -1,0 +1,84 @@
+{
+  "findings": [
+    {
+      "location": "html: paragraph beginning “Vaders speel”",
+      "severity": "major",
+      "source_quote": "Abusive fathers, absent fathers, and indifferent fathers",
+      "suggested_fix": "Replace “Mishandelde vaders, afwesige vaders en onverskrokke vaders” with “Vaders wat mishandel, afwesige vaders en onverskillige vaders”.",
+      "translation_quote": "Mishandelde vaders, afwesige vaders en onverskrokke vaders"
+    },
+    {
+      "location": "html: paragraph beginning “Wat moet 'n vrou doen”",
+      "severity": "major",
+      "source_quote": "if her husband is unwilling or unable to satisfy her heart’s desire",
+      "suggested_fix": "Replace “onwillig of onmoontlik is” with “onwillig of nie in staat is nie”.",
+      "translation_quote": "as haar man onwillig of onmoontlik is om die begeerte van haar hart te bevredig"
+    },
+    {
+      "location": "html: Genesis 12:13 quotation",
+      "severity": "major",
+      "source_quote": "Say, I pray thee, thou art my sister",
+      "suggested_fix": "Replace “Sê tog asseblief vir my, jy is my suster” with “Sê tog asseblief dat jy my suster is”. Abraham asks Sarah to make this claim, not to say it to him.",
+      "translation_quote": "Sê tog asseblief vir my, jy is my suster"
+    },
+    {
+      "location": "html: 1 Peter 3:6 quotation",
+      "severity": "major",
+      "source_quote": "Sara obeyed Abraham, calling him lord: whose daughters ye are",
+      "suggested_fix": "Replace “hom aangespreek het as Here: aan wie julle dogters is” with “hom heer genoem het: wie se dogters julle is”. This preserves a human title and the relationship to Sarah.",
+      "translation_quote": "Sara aan Abraham gehoorsaam was en hom aangespreek het as Here: aan wie julle dogters is"
+    },
+    {
+      "location": "html: paragraph beginning “Marta aan die ander kant”",
+      "severity": "major",
+      "source_quote": "Martha on the other hand was “cumbered about much serving”.",
+      "suggested_fix": "Replace “skaars oor baie bediening” with “besig en beswaard met al die bedieningswerk”.",
+      "translation_quote": "Marta aan die ander kant was “skaars oor baie bediening”."
+    },
+    {
+      "location": "html: paragraph beginning “Die Bybel is vol”",
+      "severity": "minor",
+      "source_quote": "When she encountered the spies",
+      "suggested_fix": "Replace “die speurders” with “die verkenners”.",
+      "translation_quote": "Toe sy die speurders teëgekom het"
+    },
+    {
+      "location": "html: paragraph beginning “Vaders speel”, final sentence",
+      "severity": "minor",
+      "source_quote": "efforts to be chaste and modest",
+      "suggested_fix": "Replace “pogings om kuis en skaam te wees” with “pogings om kuis en ingetoë te wees”. “Skaam” denotes embarrassment or shyness rather than modest conduct.",
+      "translation_quote": "pogings om kuis en skaam te wees"
+    },
+    {
+      "location": "html: Luke 10:42 quotation",
+      "severity": "minor",
+      "source_quote": "which shall not be taken away from her",
+      "suggested_fix": "Replace “wat van haar nie weggenaak sal word nie” with “wat nie van haar weggeneem sal word nie”.",
+      "translation_quote": "wat van haar nie weggenaak sal word nie"
+    },
+    {
+      "location": "html: purpose section, paragraph beginning “Wanneer mans dink”",
+      "severity": "minor",
+      "source_quote": "When men think of living purposefully, they envision",
+      "suggested_fix": "Replace “Wanneer mans dink aan doelbewust lewe, beeld hulle in” with “Wanneer mans aan doelgerigte lewe dink, stel hulle hulle voor”.",
+      "translation_quote": "Wanneer mans dink aan doelbewust lewe, beeld hulle in"
+    },
+    {
+      "location": "html: paragraph beginning “Waarheen het Maria”",
+      "severity": "minor",
+      "source_quote": "Where did Mary get this understanding?",
+      "suggested_fix": "Replace “Waarheen” with “Waarvandaan”.",
+      "translation_quote": "Waarheen het Maria hierdie begrip gekry?"
+    },
+    {
+      "location": "html: summary, paragraph under “Vir die welstand van jou kinders”",
+      "severity": "minor",
+      "source_quote": "who can project onto their children that walking with God is real and satisfying",
+      "suggested_fix": "Replace “wat aan hul kinders kunt projekteer dat stap met God werklik en bevredigend is” with “wat aan hul kinders kan oordra dat 'n wandel met God werklik en bevredigend is”.",
+      "translation_quote": "wat aan hul kinders kunt projekteer dat stap met God werklik en bevredigend is"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

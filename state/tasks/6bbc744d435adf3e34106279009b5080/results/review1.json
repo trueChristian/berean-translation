@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "642c886a-90b0-4746-aab4-439493de905b",
+    "response_id": "chatcmpl-ErL4d6oFADbrMxbIMAiy8o1RtNDL1",
+    "usage": {
+      "completion_tokens": 735,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 97,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11800,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10697,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12535
+    }
+  },
+  "received_at": "2026-12-04T10:53:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: παράγραφος που αρχίζει «Δεν θα κατακρίνουμε τη φυσική τους συμπόνια»",
+        "severity": "major",
+        "source_quote": "our passionate tears are flowing from a heart of flesh",
+        "suggested_fix": "Αντικαταστήστε το «πηγάζουν από καρδιά σαρκική» με «πηγάζουν από μια ζωντανή, ευαίσθητη καρδιά».",
+        "translation_quote": "τα θερμά μας δάκρυα πηγάζουν από καρδιά σαρκική"
+      },
+      {
+        "location": "html: παράγραφος κάτω από τον τίτλο «…Την αμαρτία του έθνους»",
+        "severity": "major",
+        "source_quote": "anti-abortion/anti-gay agendas",
+        "suggested_fix": "Αντικαταστήστε το «πολιτικές ατζέντες κατά των αμβλώσεων και κατά των δικαιωμάτων των ομοφυλοφίλων» με «πολιτικές ατζέντες κατά των αμβλώσεων και της ομοφυλοφιλίας», χωρίς την προσθήκη αναφοράς σε δικαιώματα.",
+        "translation_quote": "πολιτικές ατζέντες κατά των αμβλώσεων και κατά των δικαιωμάτων των ομοφυλοφίλων"
+      },
+      {
+        "location": "html: πρώτη παράγραφος κάτω από τον τίτλο «…Τον εαυτό σας»",
+        "severity": "minor",
+        "source_quote": "Eloi, Eloi, lama sabachthani (Mar 15:34)",
+        "suggested_fix": "Αποδώστε την παρατιθέμενη φράση ως «<em>Ελωΐ, Ελωΐ, λαμά σαβαχθανί</em> (Μάρκ. 15:34)», διατηρώντας τη μορφή του ονόματος που παραθέτει το πρωτότυπο.",
+        "translation_quote": "<em>Ηλί, Ηλί, λαμά σαβαχθανί</em> (Μάρκ. 15:34)"
+      },
+      {
+        "location": "html: επικεφαλίδα «…Τους συνανθρώπους πιστούς»",
+        "severity": "minor",
+        "source_quote": "…Fellow Believers",
+        "suggested_fix": "Αντικαταστήστε την επικεφαλίδα με «<h3>…Τους αδελφούς μας στην πίστη</h3>».",
+        "translation_quote": "…Τους συνανθρώπους πιστούς"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

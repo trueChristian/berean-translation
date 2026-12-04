@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — figure/img/@alt",
+      "severity": "minor",
+      "source_quote": "An open Bible resting on a table",
+      "suggested_fix": "החליפו את טקסט ה־alt ל־\"ספר כתבי הקודש פתוח מונח על שולחן\"; השאירו את יתר מאפייני התמונה ללא שינוי.",
+      "translation_quote": "תנ״ך פתוח מונח על שולחן"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

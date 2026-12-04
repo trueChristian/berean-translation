@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:49+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, Absatz mit Deuteronomium 6,5-7\",\n      \"severity\": \"major\",\n      \"source_quote\": \"and shalt talk of them when thou sittest in thine house\",\n      \"suggested_fix\": \"Ersetze „und darfst davon reden, wenn du sittst in deinem Hause“ durch „und sollst davon reden, wenn du in deinem Haus sitzt“.\",\n      \"translation_quote\": \"und darfst davon reden, wenn du sittst in deinem Hause\"\n    },\n    {\n      \"location\": \"html, Absatz „Eines Tages las ich einen Artikel“\",\n      \"severity\": \"major\",\n      \"source_quote\": \"it is important to get the memory work out of the short-term memory and into the long-term memory\",\n      \"suggested_fix\": \"Ersetze „das Gedächtnis aus dem Kurzzeitgedächtnis ins Langzeitgedächtnis zu bringen“ durch „das Gelernte aus dem Kurzzeitgedächtnis ins Langzeitgedächtnis zu übertragen“.\",\n      \"translation_quote\": \"es sei wichtig, das Gedächtnis aus dem Kurzzeitgedächtnis ins Langzeitgedächtnis zu bringen\"\n    },\n    {\n      \"location\": \"title\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"I Will Hide God’s Word in My (Child’s) Heart\",\n      \"suggested_fix\": \"Formuliere den Titel grammatisch korrekt und bewahre beide Bezugsmöglichkeiten: „Ich will Gottes Wort in meinem Herzen (und im Herzen meines Kindes) bewahren“.\",\n      \"translation_quote\": \"Ich will Gottes Wort in mein (Kindes) Herz verbergen\"\n    },\n    {\n      \"location\": \"html, zweiter und dritter Absatz\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"the first evening of Bible School; these teachers and this Bible School; The Bible School from my childhood\",\n      \"suggested_fix\": \"Ersetze alle drei Vorkommen von „BIBelwoche“ durch „Bibelwoche“.\",\n      \"translation_quote\": \"Am ersten Abend der BIBelwoche; diesen Lehrern und der BIBelwoche; Die BIBelwoche aus meiner Kindheit\"\n    },\n    {\n      \"location\": \"html, Absatz „Jeden Tag sprechen wir“\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"results in the family having the passage memorized in about three to four weeks\",\n      \"suggested_fix\": \"Ersetze den Schlusssatz durch: „Ich habe festgestellt, dass die Familie den Abschnitt auf diese Weise nach etwa drei bis vier Wochen auswendig kann.“\",\n      \"translation_quote\": \"dass wir auf diese Weise den Abschnitt in etwa drei bis vier Wochen im Gedächtnis behalten\"\n    },\n    {\n      \"location\": \"html, Absatz „Als es Zeit wurde“\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"as well as the passages I wanted them to memorize. This started a routine that we still do today.\",\n      \"suggested_fix\": \"Ersetze diese Stelle durch „sowie die Abschnitte, die sie nach meinem Wunsch noch auswendig lernen sollten. Daraus entstand eine Routine, die wir bis heute beibehalten.“\",\n      \"translation_quote\": \"sowie die Abschnitte, die ich wollte, dass sie lernen. Das begann eine Routine, die wir bis heute beibehalten.\"\n    },\n    {\n      \"location\": \"html, Absatz „Wir lernen als Familie“\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"or at least memorized to their ability; so verbal Bible memory was hardly possible\",\n      \"suggested_fix\": \"Ersetze „oder zumindest bis zu seiner Fähigkeit“ durch „oder ihn zumindest so gut kann, wie es seinen Fähigkeiten entspricht“ und „sodass verbales Bibelgedächtnis kaum möglich war“ durch „sodass das mündliche Aufsagen von Bibelversen kaum möglich war“.\",\n      \"translation_quote\": \"oder zumindest bis zu seiner Fähigkeit; sodass verbales Bibelgedächtnis kaum möglich war\"\n    },\n    {\n      \"location\": \"html, Belohnungsabsatz; Absatz „Das sind die Methoden“; Deuteronomium-Zitat; vorletzter Absatz\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"a new pack of crayons; Children often do only as well as we expect them to; thou shalt teach them diligently unto thy children; we will be glad to take time\",\n      \"suggested_fix\": \"Korrigiere die Stellen zu „eine neue Packung Buntstifte“, „Kinder leisten oft nur so viel, wie wir ihnen zutrauen“, „du sollst sie deine Kinder gewissenhaft lehren“ und „werden wir uns gern Zeit nehmen“.\",\n      \"translation_quote\": \"ein neues Packung Buntstifte; Kinder tun oft nur so gut, wie wir es von ihnen erwarten; du sollst sie deinen Kindern fleißig lehren; werden wir gern Zeit nehmen\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 89\n}",
+    "content_bytes": 4435,
+    "content_evidence_truncated": false,
+    "content_sha256": "f8addb8305f2e57f5ed08710239b9c761039c0f57d656bb30a36c61335c3deb5",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1217,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 101,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5956,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4853,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7173
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

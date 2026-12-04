@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "1bae01cb-ee20-479d-8f10-729c6d6b0db5",
+    "response_id": "chatcmpl-ErL3MjJ132WdhNDbKV7oPRrKqRcZO",
+    "usage": {
+      "completion_tokens": 630,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 122,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11731,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10628,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12361
+    }
+  },
+  "received_at": "2026-12-04T10:53:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Citazioni bibliche: Filippesi 3:13-14; Apocalisse 3:16; Ebrei 12:1; 1 Giovanni 3:2",
+        "severity": "minor",
+        "source_quote": "–Php 3:13-14; (see Rev. 3:16); –Heb 12:1; –1Jn 3:2",
+        "suggested_fix": "Usare denominazioni italiane dei libri, mantenendo numeri e collocazione: «–Fil 3:13-14», «(vedi Ap 3:16)», «–Eb 12:1», «–1Gv 3:2».",
+        "translation_quote": "–Php 3:13-14; (vedi Rev. 3:16); –Heb 12:1; –1Jn 3:2"
+      },
+      {
+        "location": "Citazione dell’atleta, sesto paragrafo",
+        "severity": "minor",
+        "source_quote": "All the hard work will be worth it, though, to simply compete in front of a home crowd",
+        "suggested_fix": "Sostituire «Tutto il duro lavoro ne sarà valsa la pena, però» con «Sarà però valsa la pena di affrontare tutto quel duro lavoro».",
+        "translation_quote": "Tutto il duro lavoro ne sarà valsa la pena, però"
+      },
+      {
+        "location": "Titolo «Le richieste del tuo tempo» e prima frase del paragrafo successivo alla poesia",
+        "severity": "minor",
+        "source_quote": "The Demand for Your Time; The demands for our time could not be greater.",
+        "suggested_fix": "Rendere esplicita la richiesta di dedicare tempo: «Le richieste che assorbono il tuo tempo» e «Le richieste che assorbono il nostro tempo non potrebbero essere maggiori». Conservare i tag esistenti.",
+        "translation_quote": "Le richieste del tuo tempo; Le richieste del nostro tempo non potrebbero essere maggiori."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

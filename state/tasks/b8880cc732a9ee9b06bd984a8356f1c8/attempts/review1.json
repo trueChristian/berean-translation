@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:12+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, párrafo bajo «Disposición a sufrir»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"a faith that people showed by their life, and their death was something worth dying for\",\n      \"suggested_fix\": \"Sustituir «una fe que la gente mostraba por su vida, y su muerte era algo por lo que valía la pena morir» por «una fe que la gente demostraba con su vida y con su muerte, una fe por la que valía la pena morir».\",\n      \"translation_quote\": \"una fe que la gente mostraba por su vida, y su muerte era algo por lo que valía la pena morir\"\n    },\n    {\n      \"location\": \"html, lista bajo «Sumisión»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"<ul>\\n  <li>to God (Jas. 4:7).</li>\",\n      \"suggested_fix\": \"Restaurar las etiquetas <li> y </li> en lugar de <p> y </p> en los cuatro elementos de esta lista, conservando su texto y el contenedor <ul>.\",\n      \"translation_quote\": \"<ul>\\n  <p>a Dios (Sant. 4:7).</p>\"\n    },\n    {\n      \"location\": \"html, primer párrafo bajo «Obediencia»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"we will want to obey it\",\n      \"suggested_fix\": \"Sustituir «querrremos obedecerlo» por «querremos obedecerlo».\",\n      \"translation_quote\": \"querrremos obedecerlo\"\n    },\n    {\n      \"location\": \"html, párrafo bajo «Disposición a sufrir»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"make a good living\",\n      \"suggested_fix\": \"Sustituir «ganan bien la vida» por «se ganan bien la vida».\",\n      \"translation_quote\": \"ganan bien la vida\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1641,
+    "content_evidence_truncated": false,
+    "content_sha256": "d3527fe1bd48593901ffa537d5f8a6426ef2cf19ffbeb33deb7698f033ebb093",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 568,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 90,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7801,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6698,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8369
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "4a81bf54-f41d-4909-b3a2-6249320f8a5d",
+    "response_id": "chatcmpl-ErL3OhI1TqI6xThKncTOPNxdju3gp",
+    "usage": {
+      "completion_tokens": 406,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 131,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1966,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 863,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2372
+    }
+  },
+  "received_at": "2026-12-04T10:53:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html، المقطع الشعري الأول، السطران الأخيران",
+        "severity": "major",
+        "source_quote": "The true thy chartered freemen are / of every age and clime:",
+        "suggested_fix": "استبدل «مواطنوكَ الأحرار الحقيقيون هم<br>\n  من كل عصر ومناخ:» بـ«أهل الصدق هم مواطنوكِ الأحرار بموجب ميثاقكِ،<br>\n  من كل عصر ومناخ:».",
+        "translation_quote": "مواطنوكَ الأحرار الحقيقيون هم<br>\n  من كل عصر ومناخ:"
+      },
+      {
+        "location": "html، المقطع الشعري الأول، السطر الأول",
+        "severity": "minor",
+        "source_quote": "City of God, how broad and far / outspread thy walls sublime!",
+        "suggested_fix": "استبدل «كم رحبتي وامتدت جدرانكِ السامية!» بـ«ما أرحب جدرانكِ السامية وأبعد امتدادها!» مع الإبقاء على الوسوم.",
+        "translation_quote": "يا مدينة الله، كم رحبتي وامتدت جدرانكِ السامية!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

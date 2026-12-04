@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, avsnittet som begynner «Anns og min reaksjon»",
+      "severity": "major",
+      "source_quote": "My, Ann’s response to Mark’s repentance was full and free forgiveness.",
+      "suggested_fix": "Min reaksjon, som Ann, på Marks omvendelse var å tilgi ham fullt og helt.",
+      "translation_quote": "Anns og min reaksjon på Marks omvendelse var å tilgi ham fullt og helt."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

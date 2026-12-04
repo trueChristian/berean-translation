@@ -1,0 +1,189 @@
+{
+  "findings": [
+    {
+      "location": "html: seizure terminology throughout paragraphs beginning “Asubuhi moja”, “Tupige 911?”, “Tulikuwa na njia”, “Mara tu”, “Hii ilikuwa”, “Sala zetu”, “Siku iliyofuata”, “Kilele”, “Kisha”, and “Binti yetu”",
+      "severity": "major",
+      "source_quote": "“She’s having a seizure!”; “while our daughter was seizing”; “stopped seizing”; “a second, milder seizure”; “febrile seizure”; “world of seizures”; “another seizure”; “febrile seizures”; “seizure activity”; “causing her seizures”; “seizure medications”; “she had a seizure”; “Dealing with seizures”",
+      "suggested_fix": "Use “degedege” consistently for seizures: “Anapata degedege!”; “wakati binti yetu alikuwa akipata degedege”; “alikuwa ameacha kupata degedege”; “degedege la pili, lisilo kali sana”; “degedege linalotokana na homa”; “ulimwengu wa degedege”; “alipata degedege tena”; “degedege zinazotokana na homa”; “shughuli za degedege”; “chanzo cha degedege zake”; “dawa zake za kuzuia degedege”; “alipata degedege”; and “Kukabiliana na degedege”. Apply these replacements at every quoted occurrence, retaining the existing HTML.",
+      "translation_quote": "“Anapata kitanzi!”; “alikuwa akitanda”; “imesitisha kuumwa”; “kitanzi cha pili, kidogo na dhaifu”; “kitanzi cha homa”; “ulimwengu wa kitanzi”; “alikua tena kitanzi”; “kitanzi za homa”; “shughuli za kitanzi”; “chanzo cha kitanzi”; “dawa zake za kitanzi”; “alipata kitanzi”; “Kukabiliana na vinyweleo”"
+    },
+    {
+      "location": "html: paragraph beginning “Asubuhi moja”",
+      "severity": "major",
+      "source_quote": "“a rhythmical scratch-thunk”; “I got curious enough”; “An uneasy suspicion reared its head in the back of my mind”",
+      "suggested_fix": "Replace these spans with “sauti ya kukwaruza na kugonga iliyojirudia kwa mpangilio”; “udadisi ukanisukuma”; and “Shaka iliyonitia wasiwasi ilianza kujitokeza akilini mwangu”.",
+      "translation_quote": "“mluku-muku wa kuuma-na-kugonga kwa mpangilio”; “nilipata uvivu wa kutosha”; “Tofauti isiyopendeza ilianza kujitokeza kifuani mwangu”"
+    },
+    {
+      "location": "html: paragraph beginning “Tupige 911?”",
+      "severity": "major",
+      "source_quote": "“Ivan was a firefighter”; “After hearing countless calls over the years”",
+      "suggested_fix": "Use “Ivan alikuwa zimamoto” and “Baada ya kusikia miito mingi sana ya dharura kwa miaka mingi”.",
+      "translation_quote": "“Ivan alikuwa mwanajeshi wa zima moto”; “Baada ya kusikia alama nyingi kwa miaka”"
+    },
+    {
+      "location": "html: paragraph beginning “Judy bado”",
+      "severity": "major",
+      "source_quote": "“handed her to me so he could get his keys. Holding Judy close, I headed for the door.”",
+      "suggested_fix": "Replace with “akanikabidhi Judy ili aweze kuchukua funguo zake. Nikimkumbatia Judy, nilielekea mlangoni.”",
+      "translation_quote": "“kunipeleka kwake ili aweze kuchukua funguo zake. Nikimshika Judy karibu, nileteleo la mfuko, nilielekea mlango.”"
+    },
+    {
+      "location": "html: paragraph beginning “Judy bado”",
+      "severity": "major",
+      "source_quote": "“as I hurried stocking-footed down the porch steps”; “Coming down the short, steep hill”; “I landed halfway under the truck with one leg forward and the other one bent back under me”; “I got to my feet”",
+      "suggested_fix": "Restore the action with “nilipoharakisha kushuka ngazi za baraza nikiwa nimevaa soksi tu”; “Nilipokuwa nikishuka mteremko mfupi na mkali”; “nikaanguka nusu ya mwili wangu ikiwa chini ya gari, mguu mmoja ukiwa mbele na mwingine ukiwa umekunjika nyuma chini yangu”; and “nilisimama”.",
+      "translation_quote": "“nikimwita kwa haraka nimepita mlango wa veranda”; “Nikipanda mteremko mfupi na mkali”; “niligonga chini nikiwa nimesimama nusu chini ya lori ... mwingine umeokolewa nyuma chini yangu”; “nilinuka”"
+    },
+    {
+      "location": "html: paragraph beginning “Judy bado”",
+      "severity": "major",
+      "source_quote": "“Why, oh why doesn’t Ivan drive faster?”; “It was pointed hard right.”",
+      "suggested_fix": "Use “Kwa nini, jamani, Ivan haendeshi kwa kasi zaidi?” and “Sindano yake ilikuwa imeelekea kabisa upande wa kulia.”",
+      "translation_quote": "“Kwa nini, oh kwa nini Ivan hasiimami kwa kasi zaidi?”; “Ilikuwa imegeukia haki kabisa.”"
+    },
+    {
+      "location": "html: paragraph beginning “Tulikuwa na njia”",
+      "severity": "major",
+      "source_quote": "“yelled over my shoulder to bring my shoes along in”; “semi-comatose”",
+      "suggested_fix": "Use “nikaita nyuma yangu amletee viatu vyangu ndani” with the imperative phrased as “nikaita nyuma yangu, ‘Leta viatu vyangu ndani,’” and replace “akiwa nusu katika hali ya usingizi” with “akiwa katika hali ya kupoteza fahamu kwa kiasi”.",
+      "translation_quote": "“nikamwambia kwa sauti atoe viatu vyangu”; “akiwa nusu katika hali ya usingizi”"
+    },
+    {
+      "location": "html: paragraph beginning “Sala zetu”",
+      "severity": "major",
+      "source_quote": "“Our prayers were getting more earnest”; “Our faith in God came into play as we tried to resign ourselves to His will.”; “Friends, family, and acquaintances all joined us in prayer.”",
+      "suggested_fix": "Use “Sala zetu zilizidi kuwa za dhati”; “Tulitegemea imani yetu kwa Mungu tulipojaribu kujisalimisha kwa mapenzi Yake”; and “Marafiki, familia, na watu tuliowafahamu wote waliungana nasi katika sala.”",
+      "translation_quote": "“Sala zetu ziliwahi kuwa za dhati zaidi”; “Imani yetu kwa Mungu ilitokea tulijaribu kujisadikisha kwa mapenzi Yake.”; “Marafiki, familia, na wajane wote walitushirikisha kwa sala.”"
+    },
+    {
+      "location": "html: paragraph beginning “Sikutaka”",
+      "severity": "major",
+      "source_quote": "“but who was I to tell Him what to do?”",
+      "suggested_fix": "Replace with “lakini mimi nilikuwa nani hata nimwambie afanye nini?”",
+      "translation_quote": "“lakini mimi ni nani kumwambia Ashirikie nini?”"
+    },
+    {
+      "location": "html: paragraph beginning “Tulipompeleka Judy”",
+      "severity": "major",
+      "source_quote": "“a small amount of bleeding on her brain”; “bleeding on the brain is very serious”; “His response was noncommittal”",
+      "suggested_fix": "Use “kutokwa na damu kidogo kwenye ubongo wake”; “kutokwa na damu kwenye ubongo ni jambo la hatari kubwa”; and “Jibu lake halikuonyesha msimamo wowote”.",
+      "translation_quote": "“kiasi kidogo cha damu kwenye ubongo wake”; “damu ndani ya ubongo ni jambo la hatari kubwa”; “Jibu lake ulikuwa wa kutokamua”"
+    },
+    {
+      "location": "html: paragraph beginning “Kilele cha majira”",
+      "severity": "major",
+      "source_quote": "“That summer, we weaned her off her seizure medications”",
+      "suggested_fix": "Replace the opening clause with “Katika majira hayo ya joto, tulimpunguzia dawa zake za kuzuia degedege hatua kwa hatua hadi akaacha kuzitumia”.",
+      "translation_quote": "“Kilele cha majira ya joto, tumemfutia dawa zake za kitanzi”"
+    },
+    {
+      "location": "html: paragraph beginning “Kisha, wiki moja”",
+      "severity": "major",
+      "source_quote": "“I felt betrayed.”",
+      "suggested_fix": "Replace with “Nilihisi nimesalitiwa.”",
+      "translation_quote": "“Nilihisi nimetuzwa.”"
+    },
+    {
+      "location": "html: paragraph beginning “Msongamano wa hisia”",
+      "severity": "major",
+      "source_quote": "“I felt let down and shaken in my faith.”",
+      "suggested_fix": "Replace with “Nilihisi nimekatishwa tamaa na imani yangu imetikisika.”",
+      "translation_quote": "“Nilihisi nimeachwa na kushikwa imani yangu.”"
+    },
+    {
+      "location": "html: paragraph beginning “Binti yetu mpendwa”",
+      "severity": "major",
+      "source_quote": "“at only three and a half years old”",
+      "suggested_fix": "Replace “miaka tiga na nusu” with “miaka mitatu na nusu”.",
+      "translation_quote": "“akiwa na umri wa miaka tiga na nusu tu”"
+    },
+    {
+      "location": "html: final paragraph",
+      "severity": "major",
+      "source_quote": "“He allows us our heart’s desire.”",
+      "suggested_fix": "Replace with “Anatujalia tunachotamani mioyoni mwetu.” Remove the unsupported universal “kila”.",
+      "translation_quote": "“Anaturuhusu kila tamaa ya moyo wetu.”"
+    },
+    {
+      "location": "html: first image alt",
+      "severity": "minor",
+      "source_quote": "“A sleeping newborn baby wearing a thin headband”",
+      "suggested_fix": "Use “Mtoto mchanga aliyelala akiwa amevaa utepe mwembamba kichwani”.",
+      "translation_quote": "“Mtoto mchanga amelala amevaa upinde mwembamba wa kichwani”"
+    },
+    {
+      "location": "html: paragraph beginning “Mwezi Mei”",
+      "severity": "minor",
+      "source_quote": "“Did you hear Ivans have a girl?”; “We named her ... and called her”",
+      "suggested_fix": "Use “Je, umesikia familia ya Ivan imepata mtoto wa kike?” and the narrative past “Tulimwita Judith Irene kwa jina la bibi yake na tukamwita Judy kwa kifupi.”",
+      "translation_quote": "“Je, umesikia Ivans wamepata msichana?”; “Tumemuita ... tumemwita”"
+    },
+    {
+      "location": "html: paragraph beginning “Asubuhi moja”",
+      "severity": "minor",
+      "source_quote": "“I was in the living room”; “What is that noise?”; “rocking chair”; “I had never seen”",
+      "suggested_fix": "Use “nilikuwa sebuleni”; “Hiyo ni sauti gani?”; “kiti changu cha kubembea”; and “Sikuwa nimewahi kumwona”.",
+      "translation_quote": "“nilikuwa akiwa ndani ya chumba cha kuishi”; “Iyo ni sauti gani?”; “kiti cha kuzungusha”; “Sikuwa nimwahi kumuona”"
+    },
+    {
+      "location": "html: paragraph beginning “Tulikuwa na duka”",
+      "severity": "minor",
+      "source_quote": "“we appreciated their sincerity”; “to lay hands on Judy and pray for her healing”",
+      "suggested_fix": "Use “tulithamini unyoofu wao” and “kumwekea Judy mikono na kuomba apone”.",
+      "translation_quote": "“tulithamini unyenyekevu wao”; “kuwawekea mikono Judy na kuomba kupata uponyaji”"
+    },
+    {
+      "location": "html: paragraph beginning “Usiku ule”",
+      "severity": "minor",
+      "source_quote": "“They specifically asked that the doctors wouldn’t find anything when they did the angiogram.”; “Although not used to praying out loud”; “voiced our acceptance”",
+      "suggested_fix": "Use “Waliomba hasa kwamba madaktari wasipate chochote watakapofanya angiogram”; “Ingawa hatukuwa tumezoea kuomba kwa sauti”; and “tukaeleza kwamba tunakubali”.",
+      "translation_quote": "“Walikuwa hasa waomba daktari wasipate chochote walipofanya angiogram.”; “Ingawa sote hatukawa wa kawaida kuomba kwa sauti”; “tukatoa sauti ya kukubali kwetu”"
+    },
+    {
+      "location": "html: paragraph beginning “Siku mbili baadaye”",
+      "severity": "minor",
+      "source_quote": "“Praise God!”",
+      "suggested_fix": "Replace with “Mungu asifiwe!”",
+      "translation_quote": "“Sifuaye Mungu!”"
+    },
+    {
+      "location": "html: paragraph beginning “Walimpangia Judy”",
+      "severity": "minor",
+      "source_quote": "“I wasn’t planning to need that MRI or appointment”",
+      "suggested_fix": "Use “Sikutarajia kuhitaji MRI au miadi hiyo”.",
+      "translation_quote": "“Sikuwa nikipanga kulazimika MRI au miadi hiyo”"
+    },
+    {
+      "location": "html: paragraph beginning “Kisha, wiki moja”",
+      "severity": "minor",
+      "source_quote": "“All I could ask was”; “what were we going to do?”",
+      "suggested_fix": "Use “Jambo pekee nililoweza kuuliza lilikuwa” and “tungefanya nini?”",
+      "translation_quote": "“Jambo pekee ningeweza kuuliza alikuwa”; “tutaenda kufanya nini?”"
+    },
+    {
+      "location": "html: paragraph beginning “Je, mpango Wake”",
+      "severity": "minor",
+      "source_quote": "“What if there was someone we would encounter through our medical journey who needed to see Christ in us?”",
+      "suggested_fix": "Use “Je, ikiwa kulikuwa na mtu ambaye tungekutana naye katika safari yetu ya matibabu aliyehitaji kumwona Kristo ndani yetu?”",
+      "translation_quote": "“Je, ungeweza kuwa mtu tutakayekutana naye katika safari yetu ya matibabu aliyekuwa anahitaji kumuona Kristo ndani yetu?”"
+    },
+    {
+      "location": "html: paragraph beginning “Binti yetu mpendwa”",
+      "severity": "minor",
+      "source_quote": "“the ‘whys’ we ask might not be revealed”",
+      "suggested_fix": "Use “majibu ya maswali yetu ya ‘kwa nini’ huenda yasifunuliwe”.",
+      "translation_quote": "“‘kwa nini’ tunavyojiuliza huenda visitolewe”"
+    },
+    {
+      "location": "html: final paragraph",
+      "severity": "minor",
+      "source_quote": "“I say yes, He does.”; “trust Him to know what is best”",
+      "suggested_fix": "Use “Nasema ndiyo, Anajibu.” and “nitumaini kwamba anajua kilicho bora”.",
+      "translation_quote": "“Nasema ndiyo, Anaifanya.”; “kumtumaini anajua kile ambacho ni bora”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

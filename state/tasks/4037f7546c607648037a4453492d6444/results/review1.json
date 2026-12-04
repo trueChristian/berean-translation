@@ -1,0 +1,192 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "2acd1f71-8dd3-45ab-888d-afe3b67d5e6c",
+    "response_id": "chatcmpl-ErL3W5XwXZ1cKR77EYEx3sXjpnnE7",
+    "usage": {
+      "completion_tokens": 3345,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 54,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9700,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8597,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13045
+    }
+  },
+  "received_at": "2026-12-04T10:52:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: الفقرة الافتتاحية",
+        "severity": "major",
+        "source_quote": "has not been offended at one time or another",
+        "suggested_fix": "استبدل «لم تُسْتَخْطَئْ» بـ«لم تشعر بالإساءة» واحذف الألف الزائدة بعد حرف الاستهلال، لتصبح البداية: «<span class=\"drop-cap\">أ</span>شكُّ أنَّ هناك نفسًا حيةً لم تشعر بالإساءة في وقتٍ من الأوقات».",
+        "translation_quote": "لم تُسْتَخْطَئْ في وقتٍ من الأوقات"
+      },
+      {
+        "location": "html: الفقرة الافتتاحية",
+        "severity": "major",
+        "source_quote": "soft and effeminate",
+        "suggested_fix": "استبدل «لينين ومُدَنَّثين» بـ«لينين ومتأنثين»؛ فالمصدر لا يصفهم بالدنس.",
+        "translation_quote": "لينين ومُدَنَّثين"
+      },
+      {
+        "location": "html: الفقرة الثانية",
+        "severity": "major",
+        "source_quote": "the dry-eyed prophets ... real people between the ears that they are chopping off in the process",
+        "suggested_fix": "استبدل الجملة بـ«ويلٌ للأنبياء الذين لا تدمع عيونهم، ويشهرون سيف الرب دون أدنى اعتبار لأن بين الآذان التي يقطعونها في أثناء ذلك أناسًا حقيقيين».",
+        "translation_quote": "للنبيّين ذوي العيون الناقِصة ... ناسٍ حقيقيين بين آذانهم يُقَطَّعُون في العملية"
+      },
+      {
+        "location": "html: الفقرة الثالثة والفقرة التالية لها",
+        "severity": "major",
+        "source_quote": "the sinless Christ offended many ... Jesus offended His own countrymen ... No one is as sinless in their offending as Christ",
+        "suggested_fix": "استخدم تعبيرًا يدل على استياء الآخرين دون نسبة الإساءة الأخلاقية إلى المسيح: «أن المسيح، وهو بلا خطية، أثار استياء كثيرين»، و«وأثار يسوع استياء أهل بلده»، و«ليس أحد بلا خطية كالمسيح حين يثير استياء الآخرين».",
+        "translation_quote": "المسيح بلا خطية أساء إلى كثيرين ... وأساء يسوع إلى أهل بلده ... لا أحد بريء في إحداث الإساءة كما المسيح"
+      },
+      {
+        "location": "html: أول اقتباس تحت «اسْلُكَ بِكَرَامَة»",
+        "severity": "major",
+        "source_quote": "I therefore, the prisoner of the Lord",
+        "suggested_fix": "استبدل «أَنَا إذًا أَسِيرُ مَسْبُوكٌ بِالرَّبِّ» بـ«فأنا إذًا، أسير الرب».",
+        "translation_quote": "أَنَا إذًا أَسِيرُ مَسْبُوكٌ بِالرَّبِّ"
+      },
+      {
+        "location": "html: اقتباس أمثال 16:18",
+        "severity": "major",
+        "source_quote": "Pride goeth before destruction, and an haughty spirit before a fall",
+        "suggested_fix": "استبدل الاقتباس بـ«الكبرياء تسبق الهلاك، والروح المتكبرة تسبق السقوط». فالصياغة الحالية تجعل السقوط والهلاك يسبقان الكبرياء، خلافًا للمصدر.",
+        "translation_quote": "الْكِبْرِياءُ يَسْبِقُهَا السُّقُوطُ، وَالرّوحُ الْمُتَكَبِّرُ يَسْبِقُهُ الْهَلاَكُ"
+      },
+      {
+        "location": "html: اقتباس إشعياء 57:14-15",
+        "severity": "major",
+        "source_quote": "take up the stumbling block out of the way of my people",
+        "suggested_fix": "استبدل «ابْرِزُوا حَجَرَ العِثْرَةِ مِن طَرِيقِ شَعْبي» بـ«أزيلوا حجر العثرة من طريق شعبي».",
+        "translation_quote": "ابْرِزُوا حَجَرَ العِثْرَةِ مِن طَرِيقِ شَعْبي"
+      },
+      {
+        "location": "html: اقتباس إشعياء 40:31",
+        "severity": "major",
+        "source_quote": "they shall mount up with wings as eagles ... they shall walk, and not faint",
+        "suggested_fix": "استبدل الاقتباس بـ«يحلّقون بأجنحة كالنسور؛ يركضون ولا يتعبون؛ ويمشون ولا يعيون».",
+        "translation_quote": "يَرْتَقِبُونَ بِأَجْنِحَةٍ كالنُّسُورِ ... يَسِيرُونَ وَلَا يَضْجَرُونَ"
+      },
+      {
+        "location": "html: فقرة «اسْلُكْ بِالمَحَبَّة»",
+        "severity": "major",
+        "source_quote": "King Ahasuerus counseled of Haman on how to honor a worthy man",
+        "suggested_fix": "استبدل الجملة بـ«استشار الملك أحشويروش هامان في كيفية تكريم رجل جدير».",
+        "translation_quote": "نصح الملك أحشويروش هامان بكيفية تكريم رجلٍ جدير"
+      },
+      {
+        "location": "html: فقرة «اسْلُكْ بِالمَحَبَّة»",
+        "severity": "major",
+        "source_quote": "was hung upon the gallows of his own creation ... Somebody wronged them",
+        "suggested_fix": "استبدل «وُلِِيَّ على مشنقة من خلق يده» بـ«شُنق على المشنقة التي صنعها بنفسه»، واستبدل «أخطأهم أحدٌ ما» بـ«ظلمهم أحدٌ ما».",
+        "translation_quote": "وُلِِيَّ على مشنقة من خلق يده ... أخطأهم أحدٌ ما"
+      },
+      {
+        "location": "html: اقتباس أفسس 5:8-11",
+        "severity": "major",
+        "source_quote": "proving what is acceptable unto the Lord ... but rather reprove them",
+        "suggested_fix": "استبدل «مُبْتَهِينَ مَا هُوَ مَقْبُولٌ عِنْدَ الرَّبِّ» بـ«مميّزين ما هو مقبول عند الرب»، واستبدل «بَلْ لِنُعَيِّرْهَا» بـ«بل بالحري وبّخوها».",
+        "translation_quote": "مُبْتَهِينَ مَا هُوَ مَقْبُولٌ عِنْدَ الرَّبِّ ... بَلْ لِنُعَيِّرْهَا"
+      },
+      {
+        "location": "html: اقتباس تيموثاوس الثانية 4:3-4",
+        "severity": "major",
+        "source_quote": "itching ears; and they shall turn away their ears from the truth, and shall be turned unto fables",
+        "suggested_fix": "استبدل الاقتباس بـ«آذانهم تستحكّ؛ فيصرفون مسامعهم عن الحق وينحرفون إلى الخرافات»، مع حذف الإضافة غير الموجودة في المصدر «فيفرطون بالسماع».",
+        "translation_quote": "تَحِكُّ آذانُهُمْ، فَيَفْرُطُونَ بِالسَّمَاعِ، فَيَنْقَلِبُونَ عَنِ الحَقِّ إِلَى الأَسَاطِيرِ"
+      },
+      {
+        "location": "html: اقتباس يوحنا 16:1-4",
+        "severity": "major",
+        "source_quote": "should not be offended",
+        "suggested_fix": "استبدل «لا يَحْتَرِقُوا» بـ«لا يعثروا».",
+        "translation_quote": "لا يَحْتَرِقُوا"
+      },
+      {
+        "location": "html: فقرة يوحنا المعمدان، اقتباس يوحنا 5:35",
+        "severity": "major",
+        "source_quote": "were willing for a season to rejoice in his light",
+        "suggested_fix": "استبدل «مَرْغُوبِينَ لِمُدَّةٍ لِيَفْرَحُوا فِي نُورِهِ» بـ«راغبين إلى حين في الابتهاج بنوره».",
+        "translation_quote": "مَرْغُوبِينَ لِمُدَّةٍ لِيَفْرَحُوا فِي نُورِهِ"
+      },
+      {
+        "location": "html: فقرة فلتئيل",
+        "severity": "major",
+        "source_quote": "no man has the right to receive what another has no right to give",
+        "suggested_fix": "استبدل الجملة بـ«لا يحق لأي رجل أن يأخذ ما لا يحق لغيره أن يعطيه».",
+        "translation_quote": "لا يَحِقُّ لأي رجل أن يتلقَّى ما لا يحقّ لمن يعطيه"
+      },
+      {
+        "location": "html: اقتباس كورنثوس الأولى 14:20",
+        "severity": "critical",
+        "source_quote": "howbeit in malice be ye children, but in understanding be men",
+        "suggested_fix": "استبدل الاقتباس كاملًا بـ«لا تكونوا أطفالًا في الفهم؛ بل كونوا أطفالًا في الشر، وأما في الفهم فكونوا رجالًا». فالنص الحالي يأمر بأن يكونوا أشرارًا، عكس المصدر.",
+        "translation_quote": "إِنْ كُنْتُمْ أَوْلاَدًا فِي الرَّدِيءِ فَكُونُوا أَشْرَارًا، أَمَّا فِي الفَهْمِ فَكُونُوا رِجَالًا"
+      },
+      {
+        "location": "html: أول فقرة تحت «اسْلُكْ بِتَدَبُّر»",
+        "severity": "major",
+        "source_quote": "Circumspect is a compound word formed from the Latin words circum (around) and spectare (to behold)",
+        "suggested_fix": "استبدل بداية الجملة بـ«الكلمة الإنجليزية الدالة على التدبّر، circumspect، مركبة من الكلمتين اللاتينيتين circum (حول) وspectare (يشاهد)». فالاشتقاق ليس للكلمة العربية «تدبّر».",
+        "translation_quote": "كلمة «تَدَبُّر» مركبة من اللاتينية circum (حول) و spectare (يُشاهِد)"
+      },
+      {
+        "location": "html: فقرة ميخال",
+        "severity": "major",
+        "source_quote": "God had no sympathy for it",
+        "suggested_fix": "استبدل «لم يكن لدى الله شفقةٌ عليه» بـ«لم يكن الله متعاطفًا مع ذلك التحيّز» لإبقاء الإحالة إلى التحيز، لا إلى داود.",
+        "translation_quote": "لم يكن لدى الله شفقةٌ عليه"
+      },
+      {
+        "location": "html: اقتباس الأمثال 18:19",
+        "severity": "major",
+        "source_quote": "A brother offended is harder to be won than a strong city",
+        "suggested_fix": "استبدل «الأَخُ المُتَعَثِّرُ أَصْعَبُ أَنْ يُغْوَى مِنْ مَدِينَةِ حِصْنٍ» بـ«الأخ المستاء أصعب استمالةً من فتح مدينة حصينة». فالمقصود استعادته للمصالحة لا إغواؤه.",
+        "translation_quote": "الأَخُ المُتَعَثِّرُ أَصْعَبُ أَنْ يُغْوَى مِنْ مَدِينَةِ حِصْنٍ"
+      },
+      {
+        "location": "html: اقتباس تسالونيكي الأولى 3:3",
+        "severity": "major",
+        "source_quote": "that no man should be moved by these afflictions",
+        "suggested_fix": "استبدل «لكي لا يُزْحَزِحَنَّ أَحَدٌ بِتِلْكَ الضِّيقَاتِ» بـ«لكي لا يتزعزع أحد بسبب هذه الضيقات».",
+        "translation_quote": "لكي لا يُزْحَزِحَنَّ أَحَدٌ بِتِلْكَ الضِّيقَاتِ"
+      },
+      {
+        "location": "html: اقتباس أفسس 5:15",
+        "severity": "minor",
+        "source_quote": "See then that ye walk circumspectly",
+        "suggested_fix": "استبدل «فَانْظُرُوا أَيُّنَ تَسْلُكُونَ بِتَدَبُّرٍ» بـ«فانظروا إذًا أن تسلكوا بتدبّر».",
+        "translation_quote": "فَانْظُرُوا أَيُّنَ تَسْلُكُونَ بِتَدَبُّرٍ"
+      },
+      {
+        "location": "html: اقتباس بطرس الأولى 2:20",
+        "severity": "minor",
+        "source_quote": "But if, when ye do well",
+        "suggested_fix": "احذف التكرار واجعل العبارة «ولكن إذا صنعتم خيرًا».",
+        "translation_quote": "وَلَكِنْ إِذَا إِذَا عِنْدَمَا تَصْنَعُونَ خَيْرًا"
+      },
+      {
+        "location": "html: الفقرة الأخيرة",
+        "severity": "minor",
+        "source_quote": "nurse hurts",
+        "suggested_fix": "استبدل «نُرضع الجراح» بـ«نغذّي مشاعر الجرح».",
+        "translation_quote": "نُرضع الجراح"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 55
+  }
+}

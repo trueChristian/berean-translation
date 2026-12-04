@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, paragraf yang dimulai dengan “Suami saya kelelahan”",
+      "severity": "major",
+      "source_quote": "to “heap on coals of fire” by giving the angry army officer a solar panel and a transformer",
+      "suggested_fix": "Ganti “untuk ‘membalas kebaikan’” dengan “untuk ‘menumpukkan bara api di atas kepalanya’”. Pertahankan uraian pemberian panel surya dan transformator sesudahnya.",
+      "translation_quote": "untuk “membalas kebaikan” dengan memberikan panel surya dan transformator kepada perwira tentara yang marah itu"
+    },
+    {
+      "location": "translation.html, paragraf pertama",
+      "severity": "minor",
+      "source_quote": "As I slowly crawled out of the hole I was in a hole I never realized I had fallen into until it was too late for an easy remedy",
+      "suggested_fix": "Gunakan “Saat saya perlahan merangkak keluar dari lubang itu—yang baru saya sadari telah saya masuki ketika keadaan sudah terlalu parah untuk diatasi dengan mudah—”.",
+      "translation_quote": "Saat saya perlahan merangkak keluar dari lubang yang tidak saya sadari pernah saya jatuh ke dalamnya sampai terlambat untuk obat yang mudah"
+    },
+    {
+      "location": "translation.html, paragraf di bawah “Bicara dengan ceria”",
+      "severity": "minor",
+      "source_quote": "cantankerous personalities",
+      "suggested_fix": "Ganti “pribadi yang cerewet” dengan “orang-orang yang mudah marah dan suka bertengkar” agar sifat yang dimaksud tidak sekadar terdengar banyak bicara.",
+      "translation_quote": "pribadi yang cerewet"
+    },
+    {
+      "location": "translation.html, paragraf di bawah “Menyajikan makanan dengan selera”",
+      "severity": "minor",
+      "source_quote": "what you can find in glassware and other beautiful dishes that brighten your table",
+      "suggested_fix": "Ganti “apa yang bisa Anda temukan dalam gelas dan piring cantik lainnya” dengan “berbagai peralatan makan dari kaca serta wadah cantik lainnya yang bisa Anda temukan”.",
+      "translation_quote": "apa yang bisa Anda temukan dalam gelas dan piring cantik lainnya yang mencerahkan meja Anda"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

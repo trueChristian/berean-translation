@@ -5,11 +5,47 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 447,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 158,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3383,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2280,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3830
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, paragraphe 5, citation d’Ecclésiaste 12:12",
+      "severity": "major",
+      "source_quote": "“And further, by these, my son, be admonished: of making many books there is no end; and much study is a weariness of the flesh”",
+      "suggested_fix": "Remplacer la citation par : « De plus, mon fils, laisse-toi avertir par ces choses : on ne finit pas de faire des livres, et beaucoup d’étude fatigue le corps. » Conserver la référence Ecclésiaste 12:12.",
+      "translation_quote": "« Et encore, mon fils, sois averti; car il n’y a point de fin à la multiplicité des livres, et la réflexion s’épuise pour la chair. »"
+    },
+    {
+      "location": "translation.html, paragraphe 1, deuxième phrase",
+      "severity": "minor",
+      "source_quote": "Five hundred years ago, a monumental event in the history of the Christian church occurred.",
+      "suggested_fix": "Remplacer « s’est produite un événement monumental » par « s’est produit un événement monumental ».",
+      "translation_quote": "Il y a cinq cents ans s’est produite un événement monumental dans l’histoire de l’Église chrétienne."
+    }
+  ],
   "id": "21adf75017fd69c0700331ddc6290216",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "fra",
@@ -98,11 +134,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/901933390bbab68b30ba65d224e53d69f0af822b49f3cdb694876c259f4bd250.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +153,7 @@
     "total_reserved_usd": 0.697361,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "a8b13667ad0bdee6e94fb75c94d958fc5f824dbcd185202cd5cc7be6e9274a4c",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

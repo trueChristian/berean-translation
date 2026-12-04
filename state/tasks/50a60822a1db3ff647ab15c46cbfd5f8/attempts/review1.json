@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:57+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, paragrafo dell’incidente, ultima frase\",\n      \"severity\": \"major\",\n      \"source_quote\": \"was taken home to his mother, who sympathetically and lovingly washed and patched his wounds\",\n      \"suggested_fix\": \"Sostituire «fu accompagnato a casa da sua madre» con «fu accompagnato a casa, da sua madre», oppure, per evitare ambiguità, «fu riportato a casa dalla madre, la quale gli lavò e medicò le ferite con affetto e comprensione» con «fu riportato a casa, dove sua madre gli lavò e medicò le ferite con affetto e comprensione».\",\n      \"translation_quote\": \"fu accompagnato a casa da sua madre, che gli lavò e medicò le ferite con affetto e comprensione.\"\n    },\n    {\n      \"location\": \"html, blockquote\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Children, obey your parents in all things: for this is well pleasing unto the Lord\",\n      \"suggested_fix\": \"Usare italiano contemporaneo mantenendo i tag: <strong><em>Figli, obbedite ai vostri genitori in ogni cosa:</em></strong><em> perché questo è gradito al Signore. –Colossesi 3:20.</em>\",\n      \"translation_quote\": \"Figliuoli, ubbidite a’ padri e madri, in ogni cosa; poichè questo è accettevole al Signore.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1324,
+    "content_evidence_truncated": false,
+    "content_sha256": "4a7d7d34e7dc2e675d65a386141b73f57b33693c9dcdc12c1171aae2d6134558",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 428,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 58,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3672,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2569,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4100
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

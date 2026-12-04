@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, নবম অনুচ্ছেদের শেষ বাক্য\",\"severity\":\"major\",\"source_quote\":\"unless we are serious about our walk with God, we will become lukewarm….\",\"suggested_fix\":\"“আমরা ঈশ্বরের প্রতি শীতল হয়ে পড়ব” বদলে লিখুন “আমরা ঈশ্বরের প্রতি ঈষদুষ্ণ হয়ে পড়ব”।\",\"translation_quote\":\"ঈশ্বরের সঙ্গে আমাদের চলার ব্যাপারে আমরা আন্তরিক না হলে, আমরা ঈশ্বরের প্রতি শীতল হয়ে পড়ব…।\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 793,
+    "content_evidence_truncated": false,
+    "content_sha256": "893ecf796eaecfa84c6bb49c98d1ba7649df52c4f8732aa05b52dca312aeb7ee",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 190,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 40,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5245,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4142,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5435
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

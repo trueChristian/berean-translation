@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:51+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, Schriftzitat unter „Das Zeichen des Tieres“ (Offenbarung 13,16-18)\",\n      \"severity\": \"major\",\n      \"source_quote\": \"save he that had the mark, or the name of the beast, or the number of his name\",\n      \"suggested_fix\": \"Ersetze „wenn er nicht das Zeichen hat, nämlich den Namen des Tieres oder die Zahl seines Namens“ durch „wenn er nicht das Zeichen oder den Namen des Tieres oder die Zahl seines Namens hat“.\",\n      \"translation_quote\": \"wenn er nicht das Zeichen hat, nämlich den Namen des Tieres oder die Zahl seines Namens\"\n    },\n    {\n      \"location\": \"translation.html, letzter Absatz unter „Die unmittelbar drohenden Gefahren der Täuschung“\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"and this one needs some thorough exposure to deliver us from its snares\",\n      \"suggested_fix\": \"Ersetze „und dieser müssen wir uns gründlich widmen“ durch „und diese List muss gründlich aufgedeckt werden“.\",\n      \"translation_quote\": \"und dieser müssen wir uns gründlich widmen, damit wir von ihren Fallstricken befreit werden\"\n    },\n    {\n      \"location\": \"translation.html, Absatz über Alternativmedizin und Hausmittel\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"even among the plain people\",\n      \"suggested_fix\": \"Ersetze „selbst unter den schlichten Leuten“ durch „selbst unter Angehörigen der schlicht lebenden täuferischen Gemeinschaften“.\",\n      \"translation_quote\": \"selbst unter den schlichten Leuten\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1613,
+    "content_evidence_truncated": false,
+    "content_sha256": "e13418a789c59d427451c4854a8cb399997f9bfd997a9e9da899ce1385941b44",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 465,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 63,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7522,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6419,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7987
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

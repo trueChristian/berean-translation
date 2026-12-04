@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, второй абзац\",\"severity\":\"minor\",\"source_quote\":\"Other times the questions come as bold intruders, stalking into my peaceful world.\",\"suggested_fix\":\"Заменить «вторгающимися в мой мирный мир» на «вторгающимися в мой спокойный мир».\",\"translation_quote\":\"В другие разы вопросы являются смелыми незваными гостями, вторгающимися в мой мирный мир.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 596,
+    "content_evidence_truncated": false,
+    "content_sha256": "e208573af8135983ed13903a0e9197f83688810d24735c2af27be668b677ea8f",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 223,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 94,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5655,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4552,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5878
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

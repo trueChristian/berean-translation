@@ -1,0 +1,115 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "e3d5e19e-7b09-4f10-b645-f9204a8caf9b",
+    "response_id": "chatcmpl-ErL3VxjvmcMgBT5HanaG1pHeo57qm",
+    "usage": {
+      "completion_tokens": 1665,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 72,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6978,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5875,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8643
+    }
+  },
+  "received_at": "2026-12-04T10:53:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, avsnittet før «Medfølelse»",
+        "severity": "major",
+        "source_quote": "after the cold harsh removal of the green tree",
+        "suggested_fix": "Erstatt «etter det kalde, harde bruddet med det grønne tre» med «etter at det grønne treet var blitt fjernet på så kaldt og brutalt vis».",
+        "translation_quote": "etter det kalde, harde bruddet med det grønne tre"
+      },
+      {
+        "location": "html, sitatet fra 1 Kongebok 1:6",
+        "severity": "major",
+        "source_quote": "his father had not displeased him at any time in saying, Why hast thou done so?",
+        "suggested_fix": "Erstatt sitatet med «hans far hadde aldri irettesatt ham og sagt: Hvorfor har du gjort dette?»",
+        "translation_quote": "hans far hadde ikke irettesatt ham når som helst og sagt: Hvorfor har du gjort slik?"
+      },
+      {
+        "location": "html, første avsnitt under «Takknemlighet»",
+        "severity": "minor",
+        "source_quote": "Absence makes the heart grow fonder.",
+        "suggested_fix": "Erstatt setningen med «Fravær får kjærligheten til å vokse.»",
+        "translation_quote": "Fravær gjør hjertet mer kjært."
+      },
+      {
+        "location": "html, avsnittet om vinterkulden",
+        "severity": "minor",
+        "source_quote": "winter is generally despised by the normal inhabitants of this earth",
+        "suggested_fix": "Erstatt «foraktet vinteren vanligvis» med «blir vinteren vanligvis foraktet».",
+        "translation_quote": "foraktet vinteren vanligvis av jordens vanlige innbyggere"
+      },
+      {
+        "location": "html, første avsnitt under «Styrkende»",
+        "severity": "minor",
+        "source_quote": "a luthier ... most have resolved that the wood of the day had been seasoned by difficult winters",
+        "suggested_fix": "Erstatt «lutbygger» med «fiolinbygger» og «har de fleste besunnet seg at tidens tre var herdet av vanskelige vintre, og produserte en kvalitet» med «har de fleste kommet til at datidens trevirke var blitt herdet av harde vintre og dermed hadde fått en kvalitet».",
+        "translation_quote": "en lutbygger ... har de fleste besunnet seg at tidens tre var herdet av vanskelige vintre, og produserte en kvalitet"
+      },
+      {
+        "location": "html, overskriften «Sammenhet» og første avsnitt under denne",
+        "severity": "minor",
+        "source_quote": "Togetherness; There is no need for such togetherness",
+        "suggested_fix": "Erstatt overskriften «Sammenhet» med «Samhold» og «Slik sammenhet» med «Slik nærhet».",
+        "translation_quote": "Sammenhet; Slik sammenhet er ikke nødvendig"
+      },
+      {
+        "location": "html, andre avsnitt under «Sammenhet»",
+        "severity": "minor",
+        "source_quote": "sage and simpleton pull together in the same yoke ... the separating curtains of the long-standing conflict between Isaac and Ishmael abated",
+        "suggested_fix": "Erstatt «trekker sammen i samme oksebyrde» med «trekker sammen under samme åk» og «de skilende gardinene fra langvarig strid mellom Isak og Ismael stilnet» med «skilleveggene som den langvarige striden mellom Isak og Ismael hadde reist, falt».",
+        "translation_quote": "klok og enfoldig trekker sammen i samme oksebyrde ... de skilende gardinene fra langvarig strid mellom Isak og Ismael stilnet"
+      },
+      {
+        "location": "html, avsnittet før «Medfølelse»",
+        "severity": "minor",
+        "source_quote": "striving to be the greatest ... with one accord in Solomon’s porch",
+        "suggested_fix": "Erstatt «strove om å være størst» med «kjempet om å være størst» og «enkelt i ett sinn i Salomos søylegang» med «samlet i enighet i Salomos søylegang».",
+        "translation_quote": "strove om å være størst ... enkelt i ett sinn i Salomos søylegang"
+      },
+      {
+        "location": "html, første avsnitt under «Medfølelse»",
+        "severity": "minor",
+        "source_quote": "Any acquaintances that remotely fail their discrimination are categorized as suspect, and avoided.",
+        "suggested_fix": "Erstatt setningen med «Enhver bekjent som ikke helt oppfyller deres krav, blir betraktet som mistenkelig og unngått.»",
+        "translation_quote": "Enhver bekjent som på en eller annen måte faller utenfor deres diskriminering blir kategorisert som mistenkelig og unngått."
+      },
+      {
+        "location": "html, andre avsnitt under «Medfølelse»",
+        "severity": "minor",
+        "source_quote": "the wayward soul who is reaping the cold reality of his folly-filled life that he has sown in his youth",
+        "suggested_fix": "Erstatt «den vankelmodige sjel som høster den kalde realiteten av sitt ungdommelig sådde dårskap» med «den villfarne sjelen som høster den kalde virkeligheten av det dåraktige livet han sådde i ungdommen».",
+        "translation_quote": "den vankelmodige sjel som høster den kalde realiteten av sitt ungdommelig sådde dårskap"
+      },
+      {
+        "location": "html, siste avsnitt, Matteus 24:12",
+        "severity": "minor",
+        "source_quote": "Because iniquity shall abound",
+        "suggested_fix": "Erstatt «Fordi lovløsheten skal bli mange» med «Fordi lovløsheten skal ta overhånd».",
+        "translation_quote": "Fordi lovløsheten skal bli mange"
+      },
+      {
+        "location": "html, avsnittene om sommerens vitnesbyrd og vinterens åndelige betydning",
+        "severity": "minor",
+        "source_quote": "the warmth of the pleasant sunshine ... the seasons of life that parallel its existence",
+        "suggested_fix": "Erstatt «den behagelige solskinnet» med «det behagelige solskinnet» og «livets årstider som paralleller dens tilværelse» med «livets årstider som svarer til den».",
+        "translation_quote": "den behagelige solskinnet ... livets årstider som paralleller dens tilværelse"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 87
+  }
+}

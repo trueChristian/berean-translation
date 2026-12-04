@@ -5,11 +5,48 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 472,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 140,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8910,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7807,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9382
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, 여섯 번째 문단 첫 문장",
+      "severity": "minor",
+      "source_quote": "There are principles given in God’s Word that, if we have not embraced them, we will also ‘reel in a tizzy’",
+      "suggested_fix": "첫 문장을 “하나님의 말씀에는 여러 원칙이 주어져 있습니다. 우리가 그 원칙들을 받아들이지 않았다면, 팬데믹처럼 완전히 통제할 수 없는 일들을 마주할 때 우리도 ‘혼란에 빠져 휘청거릴’ 것입니다.”로 고치십시오. 기존 <p> 구조는 유지하십시오.",
+      "translation_quote": "하나님의 말씀에는 우리가 받아들이지 않았다면 팬데믹처럼 완전히 통제할 수 없는 일들을 마주할 때 우리도 ‘혼란에 빠져 휘청거릴’ 원칙들이 있습니다."
+    },
+    {
+      "location": "translation.html, 마지막 문단의 관계 형성 권면",
+      "severity": "minor",
+      "source_quote": "Spend time building relationships with those you are closest to and have been encouraged to stay home with.",
+      "suggested_fix": "“가장 가까운 이들, 곧 집에서 함께 지내도록 권고받은 이들과 관계를 쌓는 데 시간을 쓰십시오.”로 고치십시오.",
+      "translation_quote": "가장 가까운 이들, 또 집에 머물도록 권고받은 이들과 관계를 쌓는 데 시간을 쓰십시오."
+    }
+  ],
+  "finished_at": "2026-12-04T10:53:10+00:00",
   "id": "a96d8bf6d8295c0c85a266eca49353a0",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "kor",
@@ -98,9 +135,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/87f48a5d662ba24787b099332cafd89c32bc7e704365e5699c245c0036ebb3b5.json",
   "stage": "review1",
   "stage_budget": {
@@ -115,7 +154,7 @@
     "total_reserved_usd": 0.769189,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 0,
   "translation_key": "70e9ca7234600ef7ccf8e8e8fe9937db2aa9ef42a90f47c7e9d5a9c54c069516",
   "translation_model_actual": "gpt-6-luna"

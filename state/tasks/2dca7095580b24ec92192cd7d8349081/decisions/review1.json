@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "translation.html：开头第一段及结尾经文第26节",
+      "severity": "major",
+      "source_quote": "for fear, and for looking after those things which are coming on the earth",
+      "suggested_fix": "两处均将“并因盼望那将要临到世界的事”改为“并因忧虑那将要临到世界的事”。",
+      "translation_quote": "因惧怕，并因盼望那将要临到世界的事"
+    },
+    {
+      "location": "translation.html：结尾经文第36节",
+      "severity": "major",
+      "source_quote": "that ye may be accounted worthy to escape all these things that shall come to pass",
+      "suggested_fix": "将“使你们能逃避这一切要来的事”改为“使你们被算为配得逃避这一切要来的事”，保留原文“被算为配得”的含义。",
+      "translation_quote": "使你们能逃避这一切要来的事"
+    },
+    {
+      "location": "translation.html：讨论另类医学的段落",
+      "severity": "minor",
+      "source_quote": "even among the plain people",
+      "suggested_fix": "将“甚至在朴素人群中”改为“甚至在生活简朴的传统再洗礼派群体中”，明确这里指特定宗教群体，而非泛指朴素的人。",
+      "translation_quote": "甚至在朴素人群中"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

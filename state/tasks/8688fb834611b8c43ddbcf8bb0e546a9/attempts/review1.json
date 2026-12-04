@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:05+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"Citazioni bibliche: Filippesi 3:13-14; Apocalisse 3:16; Ebrei 12:1; 1 Giovanni 3:2\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"–Php 3:13-14; (see Rev. 3:16); –Heb 12:1; –1Jn 3:2\",\n      \"suggested_fix\": \"Usare denominazioni italiane dei libri, mantenendo numeri e collocazione: «–Fil 3:13-14», «(vedi Ap 3:16)», «–Eb 12:1», «–1Gv 3:2».\",\n      \"translation_quote\": \"–Php 3:13-14; (vedi Rev. 3:16); –Heb 12:1; –1Jn 3:2\"\n    },\n    {\n      \"location\": \"Citazione dell’atleta, sesto paragrafo\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"All the hard work will be worth it, though, to simply compete in front of a home crowd\",\n      \"suggested_fix\": \"Sostituire «Tutto il duro lavoro ne sarà valsa la pena, però» con «Sarà però valsa la pena di affrontare tutto quel duro lavoro».\",\n      \"translation_quote\": \"Tutto il duro lavoro ne sarà valsa la pena, però\"\n    },\n    {\n      \"location\": \"Titolo «Le richieste del tuo tempo» e prima frase del paragrafo successivo alla poesia\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"The Demand for Your Time; The demands for our time could not be greater.\",\n      \"suggested_fix\": \"Rendere esplicita la richiesta di dedicare tempo: «Le richieste che assorbono il tuo tempo» e «Le richieste che assorbono il nostro tempo non potrebbero essere maggiori». Conservare i tag esistenti.\",\n      \"translation_quote\": \"Le richieste del tuo tempo; Le richieste del nostro tempo non potrebbero essere maggiori.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 97\n}",
+    "content_bytes": 1623,
+    "content_evidence_truncated": false,
+    "content_sha256": "ca02ce0c82736e59bb1ca46710eb11740d05bb616cbdbe9a4960564a09e3e637",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 630,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 122,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11731,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10628,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12361
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

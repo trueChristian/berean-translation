@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:49+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, alinea beginnend met ‘Mijn beste vriend’\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"if you do not persevere in disciplining your spiritual life, you will lose!\",\n      \"suggested_fix\": \"Vervang ‘<u>je</u> <u>zult</u> <u>verliezen!</u>’ door ‘<u>zul</u> <u>je</u> <u>verliezen!</u>’.\",\n      \"translation_quote\": \"als je niet volhardt in het disciplineren van je geestelijke leven, <u>je</u> <u>zult</u> <u>verliezen!</u>\"\n    },\n    {\n      \"location\": \"html, alinea beginnend met ‘Misschien moet je wanhopig’\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Maybe you need to get desperate with God.\",\n      \"suggested_fix\": \"Vervang de eerste zin door: ‘Misschien moet je je in diepe ernst tot God wenden.’\",\n      \"translation_quote\": \"Misschien moet je wanhopig tot God worden.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 97\n}",
+    "content_bytes": 937,
+    "content_evidence_truncated": false,
+    "content_sha256": "c6c72c4f59dff6ca4e80d8ce56c1eeccfe33374cdf45cc4e617e8cd676655581",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 375,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 73,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11398,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10295,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11773
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

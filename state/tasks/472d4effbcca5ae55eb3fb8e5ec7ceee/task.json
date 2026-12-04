@@ -5,11 +5,47 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:56+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 316,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 75,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4785,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3682,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5101
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, последний абзац, ссылка на псалом",
+      "severity": "major",
+      "source_quote": "–Psalms 16:8, 9.",
+      "suggested_fix": "Заменить ссылку на «–Псалтирь 16:8, 9.», сохранив номера, напечатанные в оригинале.",
+      "translation_quote": "–Псалтирь 15:8, 9."
+    },
+    {
+      "location": "translation.html, последний абзац, цитата из псалма",
+      "severity": "major",
+      "source_quote": "Therefore my heart is glad, and my glory rejoiceth",
+      "suggested_fix": "Заменить «Оттого возрадовалось сердце моё и возвеселился язык мой» на «Поэтому радуется сердце моё и ликует слава моя», передав текст цитаты именно в том виде, в каком он приведён в оригинале.",
+      "translation_quote": "Оттого возрадовалось сердце моё и возвеселился язык мой"
+    }
+  ],
   "id": "472d4effbcca5ae55eb3fb8e5ec7ceee",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "rus",
@@ -98,11 +134,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/db672b88db7ac1a73fa51050b3b0d2743d20a0fd2adcbe9db5fd9da071a74cc2.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +153,7 @@
     "total_reserved_usd": 0.721805,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "9ea9ca2e6ca2535eb81fffe7e7a9d7a7b70294c3f61cd7aa67870a24643f38b1",
   "translation_model_actual": "gpt-6-luna"

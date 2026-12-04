@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:06+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"Paragraphe commençant par « J’avais du mal à croire »\",\n      \"severity\": \"major\",\n      \"source_quote\": \"The power of God was real. I could not overcome it by myself, as none of us can\",\n      \"suggested_fix\": \"Remplacer « Je ne pouvais pas la vaincre par moi-même » par « Je ne pouvais pas vaincre le péché par moi-même ».\",\n      \"translation_quote\": \"La puissance de Dieu était réelle. Je ne pouvais pas la vaincre par moi-même\"\n    },\n    {\n      \"location\": \"Section « Une volonté de souffrir », deuxième paragraphe\",\n      \"severity\": \"major\",\n      \"source_quote\": \"a faith that people showed by their life, and their death was something worth dying for\",\n      \"suggested_fix\": \"Remplacer ce passage par « une foi que les gens manifestaient par leur vie et par leur mort, une foi pour laquelle il valait la peine de mourir » afin de restituer le sens de cette phrase anglaise maladroite.\",\n      \"translation_quote\": \"une foi que les gens montraient par leur vie, et leur mort était quelque chose pour lequel il valait la peine de mourir\"\n    },\n    {\n      \"location\": \"Section « Soumission », dernier paragraphe\",\n      \"severity\": \"major\",\n      \"source_quote\": \"nothing could stop his eventual victory\",\n      \"suggested_fix\": \"Remplacer « sa victoire éventuelle » par « sa victoire finale » : le texte affirme que la victoire finirait par arriver, non qu’elle était simplement possible.\",\n      \"translation_quote\": \"rien ne pourrait arrêter sa victoire éventuelle\"\n    },\n    {\n      \"location\": \"Sections « Renoncement à soi », « Soumission » et « Amour »\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"deny them; deny ourselves; denied themselves; denying ourselves for each other\",\n      \"suggested_fix\": \"Employer systématiquement « renoncer à » plutôt que « renier » pour le renoncement à soi : « renoncer à ces désirs », « renoncer à nous-mêmes », « Une fois que nous avons renoncé à nous-mêmes », « Quand nous avons réellement renoncé à nous-mêmes », « et avons renoncé à nous-mêmes », « renoncer à soi pour les autres ». Appliquer aussi ce changement aux phrases sur l’entraînement militaire et sur le combat avec les frères.\",\n      \"translation_quote\": \"les renier ; nous avons appris à nous renier ; Nous devons nous renier ; Une fois que nous nous renions ; Quand nous nous sommes réellement reniés ; et nous être reniés ; se renier pour les autres\"\n    },\n    {\n      \"location\": \"Références bibliques dans les paragraphes et la liste\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"(Eph. 5:27); (1 John 1:9); (Jas. 4:7); (Heb. 13:17); (Eph. 5:21); (John 13:35)\",\n      \"suggested_fix\": \"Employer des noms ou abréviations français : « Éph. 5:27 », « 1 Jean 1:9 », « Jacq. 4:7 », « Héb. 13:17 », « Éph. 5:21 » et « Jean 13:35 », sans modifier les nombres ni déplacer les références.\",\n      \"translation_quote\": \"(Eph. 5:27); (1 John 1:9); (Jas. 4:7); (Heb. 13:17); (Eph. 5:21); (John 13:35)\"\n    },\n    {\n      \"location\": \"Témoignage de conversion et deuxième paragraphe après la liste de la section « Soumission »\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"was given a clean slate and a clean heart; When getting our own way isn’t important to us; As we lay down our lives for each other\",\n      \"suggested_fix\": \"Remplacer respectivement par « j’ai reçu un nouveau départ et un cœur pur », « Quand obtenir ce que nous voulons n’est plus important pour nous » et « Tandis que nous donnons notre vie les uns pour les autres ». Les formulations actuelles sont des calques peu intelligibles en français.\",\n      \"translation_quote\": \"on m’a donné une ardoise propre et un cœur pur ; Quand obtenir son propre chemin n’est plus important pour nous ; Tandis que nous posons nos vies les uns pour les autres\"\n    },\n    {\n      \"location\": \"Section « Renoncement à soi », premier paragraphe après la citation biblique\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"He gave us desires and passions\",\n      \"suggested_fix\": \"Remplacer « Il nous a donnés des désirs et des passions » par « Il nous a donné des désirs et des passions ».\",\n      \"translation_quote\": \"Il nous a donnés des désirs et des passions\"\n    },\n    {\n      \"location\": \"Premier paragraphe\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"<em>Sola scriptura</em>\",\n      \"suggested_fix\": \"Rétablir la balise de mise en forme : « <em>Sola scriptura</em> (les Écritures seules) ».\",\n      \"translation_quote\": \"Sola scriptura (les Écritures seules)\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 87\n}",
+    "content_bytes": 4738,
+    "content_evidence_truncated": false,
+    "content_sha256": "5f265d43cc658fb2237ced5a98167edd3c0ce50293d8d0f654ac914e70344896",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1347,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 131,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8155,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7052,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9502
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

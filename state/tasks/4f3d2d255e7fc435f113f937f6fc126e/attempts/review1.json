@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:57+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, párrafo 4, cita de Job 15:21, 22\",\n      \"severity\": \"major\",\n      \"source_quote\": \"in prosperity the destroyer shall come upon him\",\n      \"suggested_fix\": \"Sustituir «en la prosperidad vendrá sobre él el destruido» por «en la prosperidad vendrá sobre él el destructor».\",\n      \"translation_quote\": \"en la prosperidad vendrá sobre él el destruido\"\n    },\n    {\n      \"location\": \"html, lista de ejemplos de oración, Naomi\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Call me Mara\",\n      \"suggested_fix\": \"Sustituir «Calladme Mara» por «Llamadme Mara».\",\n      \"translation_quote\": \"Calladme Mara\"\n    },\n    {\n      \"location\": \"html, lista de ejemplos de oración, Hezekiah\",\n      \"severity\": \"major\",\n      \"source_quote\": \"He will cut me off with pining sickness\",\n      \"suggested_fix\": \"Sustituir «Me cortarás con enfermedad ansiosa» por «Él acabará conmigo mediante una enfermedad que me consume».\",\n      \"translation_quote\": \"Me cortarás con enfermedad ansiosa\"\n    },\n    {\n      \"location\": \"html, párrafo posterior a la lista de ejemplos de oración\",\n      \"severity\": \"major\",\n      \"source_quote\": \"This lack of boldness and abundance of fear is more tempting to God\",\n      \"suggested_fix\": \"Sustituir «es más tentadora para Dios» por «pone más a prueba a Dios», conservando la comparación restante.\",\n      \"translation_quote\": \"Esta falta de audacia y abundancia de miedo es más tentadora para Dios\"\n    },\n    {\n      \"location\": \"html, sección «La paz engendra amor», segundo párrafo\",\n      \"severity\": \"major\",\n      \"source_quote\": \"the eyes through which he views his Father's character can only enlist replication\",\n      \"suggested_fix\": \"Sustituir «los ojos con los que contempla el carácter de su Padre solo pueden alistar la réplica» por «la manera en que contempla el carácter de su Padre solo puede impulsarlo a imitarlo».\",\n      \"translation_quote\": \"los ojos con los que contempla el carácter de su Padre solo pueden alistar la réplica\"\n    },\n    {\n      \"location\": \"html, sección «La gratitud engendra una mente sana», primer párrafo\",\n      \"severity\": \"major\",\n      \"source_quote\": \"We each may think ourselves into a deep cave, but we must thank ourselves out.\",\n      \"suggested_fix\": \"Sustituir la oración por «Cada uno de nosotros puede acabar en una cueva profunda por sus pensamientos, pero debemos salir de ella mediante la gratitud».\",\n      \"translation_quote\": \"Cada uno de nosotros puede pensarse en una cueva profunda, pero debemos agradecernos fuera de ella.\"\n    },\n    {\n      \"location\": \"html, sección «La gratitud engendra una mente sana», cita de Isaías 8:12, 13\",\n      \"severity\": \"major\",\n      \"source_quote\": \"neither fear ye their fear, nor be afraid. Sanctify the LORD of hosts himself; and let him be your fear, and let him be your dread.\",\n      \"suggested_fix\": \"Sustituir el texto de la cita por «... no temáis lo que ellos temen, ni tengáis miedo. Santificad a Jehová de los ejércitos mismo; sea él vuestro temor y vuestro espanto». Conservar la referencia y la estructura existentes.\",\n      \"translation_quote\": \"ni tengáis en cuenta el temor de ellos, ni tengáis miedo. Santificad a Jehová de los ejércitos; él será vuestro temor, y él será vuestra admiración.\"\n    },\n    {\n      \"location\": \"html, párrafo 6; sección «La gratitud engendra una mente sana», párrafos 2 y 3\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"our grief; This offended soul; subconscious recesses\",\n      \"suggested_fix\": \"Corregir «nuestro aflicción» a «nuestra aflicción», «Este alma ofendida» a «Esta alma ofendida» y «recovecos subconsientes» a «recovecos subconscientes».\",\n      \"translation_quote\": \"nuestro aflicción; Este alma ofendida; recovecos subconsientes\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 85\n}",
+    "content_bytes": 3953,
+    "content_evidence_truncated": false,
+    "content_sha256": "da2ed3472baf5ee479d0b3c6e2858a735dce8bb34d44a174a6109cb7123651bb",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1120,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 115,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7535,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6432,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8655
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

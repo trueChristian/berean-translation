@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "65064af9-feac-4152-b12f-ecd1154339b7",
+    "response_id": "chatcmpl-ErL3cR3H2UTuMpWFf8D9wgnFmmNIk",
+    "usage": {
+      "completion_tokens": 893,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 95,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6160,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5057,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7053
+    }
+  },
+  "received_at": "2026-12-04T10:52:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, 베드로전서 4:14 인용문",
+        "severity": "major",
+        "source_quote": "on their part he is evil spoken of, but on your part he is glorified.",
+        "suggested_fix": "인용문 끝의 “저희는 악을 말하되 너희는 선을 말하리라”를 “그들 편에서는 그분이 비방을 받으시나 너희 편에서는 영광을 받으시느니라”로 수정하십시오.",
+        "translation_quote": "저희는 악을 말하되 너희는 선을 말하리라."
+      },
+      {
+        "location": "translation.html, 로마서 8:36 인용문",
+        "severity": "major",
+        "source_quote": "As it is written, For thy sake we are killed all the day long; we are accounted as sheep for the slaughter.",
+        "suggested_fix": "“기록된 바 우리가 온종일 죽임을 당하며”를 “기록된 바 주를 위하여 우리가 온종일 죽임을 당하며”로 수정하여 고난의 이유를 복원하십시오.",
+        "translation_quote": "기록된 바 우리가 온종일 죽임을 당하며 도살할 양으로 여김을 받는도다"
+      },
+      {
+        "location": "translation.html, 마태복음 13:22 인용문",
+        "severity": "major",
+        "source_quote": "He also that received seed among the thorns is he that heareth the word; and the care of this world, and the deceitfulness of riches, choke the word, and he becometh unfruitful",
+        "suggested_fix": "인용문을 “가시떨기 가운데 씨를 받은 자는 말씀을 듣지만 세상의 염려와 재물의 유혹이 말씀을 막아 결실하지 못하는 자”로 수정하여 말씀을 들었다는 내용을 복원하십시오.",
+        "translation_quote": "가시떨기 가운데 뿌린 자는 세상의 염려와 재물의 유혹이 말씀을 막아 결실이 없게 되는 자"
+      },
+      {
+        "location": "translation.html, 마태복음 9:36-38 인용문",
+        "severity": "major",
+        "source_quote": "because they fainted, and were scattered abroad, as sheep having no shepherd",
+        "suggested_fix": "“이는 저희가 목자 없는 양과 같아서 힘이 없고 기진함이라”를 “이는 저희가 목자 없는 양처럼 기진하고 흩어져 있었기 때문이라”로 수정하십시오.",
+        "translation_quote": "이는 저희가 목자 없는 양과 같아서 힘이 없고 기진함이라"
+      },
+      {
+        "location": "translation.html, 투옥된 젊은 아나바프티스트에 관한 문단",
+        "severity": "major",
+        "source_quote": "he had to keep quiet and not speak out against sin in the state church",
+        "suggested_fix": "“국가 교회에 대하여 죄를 책망하지 않고 조용히 있으라고”를 “국가 교회 안의 죄를 공개적으로 책망하지 말고 조용히 있으라고”로 수정하십시오.",
+        "translation_quote": "국가 교회에 대하여 죄를 책망하지 않고 조용히 있으라고"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

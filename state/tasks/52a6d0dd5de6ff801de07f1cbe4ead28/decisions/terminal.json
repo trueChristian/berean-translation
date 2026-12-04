@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, aya ya 3",
+      "severity": "minor",
+      "source_quote": "It starts out with",
+      "suggested_fix": "Badilisha “Unaaanza” kuwa “Unaanza”.",
+      "translation_quote": "Unaaanza kwa kusema"
+    },
+    {
+      "location": "translation.html, aya ya 4",
+      "severity": "minor",
+      "source_quote": "Or are we only doing just enough so that we can get by?",
+      "suggested_fix": "Au tunafanya tu kiwango cha chini kinachohitajika ili tuonekane tumetimiza wajibu wetu?",
+      "translation_quote": "Au tunafanya tu kiasi cha kutosha ili tuendelee kuishi?"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "700112e5-d4fd-4797-b578-9ebac93aedbc",
+    "response_id": "chatcmpl-ErL3flDVfhQ027BAfOrPNEx1Iul88",
+    "usage": {
+      "completion_tokens": 459,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 107,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11531,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10428,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11990
+    }
+  },
+  "received_at": "2026-12-04T10:52:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Citation initiale de 1 Corinthiens 13 ; section 8, titre et dernière phrase ; section 9, dernière phrase",
+        "severity": "major",
+        "source_quote": "“thinketh no evil” ; “8. Quality or ability to ‘think no evil’” ; “Thinking no evil is a normal attitude of love.” ; “Rejoicing in righteousness and thinking NO EVIL is a normal and final attitude of love.”",
+        "suggested_fix": "Dans la citation initiale, remplacer « il ne tient pas compte du mal » par « il ne soupçonne pas le mal ». Dans le titre de la section 8, remplacer « ne pas tenir compte du mal » par « ne pas soupçonner le mal ». Dans sa dernière phrase, écrire « Ne pas soupçonner le mal est une attitude normale de l’amour. » Dans la dernière phrase de la section 9, remplacer « ne penser à AUCUN mal » par « ne soupçonner AUCUN mal ». Conserver les balises existantes.",
+        "translation_quote": "« il ne tient pas compte du mal » ; « 8. La qualité, ou la capacité de “ne pas tenir compte du mal” » ; « Ne pas tenir compte du mal est une attitude normale de l’amour. » ; « Se réjouir de la justice et ne penser à AUCUN mal est une attitude normale et ultime de l’amour. »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

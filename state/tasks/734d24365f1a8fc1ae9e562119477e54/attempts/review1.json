@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:03+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, הפסקה הפותחת „ג׳ון ס׳ ומריה”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"John S. and Maria (Horning) Kurtz were my great, great grandparents.\",\n      \"suggested_fix\": \"החליפו את „היו סבי־רבי” ב„היו סבא וסבתא של סבי או סבתי”.\",\n      \"translation_quote\": \"ג׳ון ס׳ ומריה (הורנינג) קורץ היו סבי־רבי.\"\n    },\n    {\n      \"location\": \"translation.html, הפסקה הפותחת „כפי שאמרתי קודם”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Let’s not lose sight of our future home in heaven\",\n      \"suggested_fix\": \"החליפו ב„הבה לא נאבד מעינינו את ביתנו העתידי שבשמים”.\",\n      \"translation_quote\": \"הבה לא נאבד את עינינו מביתנו העתידי שבשמים\"\n    },\n    {\n      \"location\": \"translation.html, הפסקה הפותחת „עבור רבים”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"‘Six feet’ has become a well-recognized unit of measurement.\",\n      \"suggested_fix\": \"תקנו ל„״שש רגל״ הפכה ליחידת מידה מוכרת היטב.”\",\n      \"translation_quote\": \"״שישה רגל״ הפכה ליחידת מידה מוכרת היטב.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1425,
+    "content_evidence_truncated": false,
+    "content_sha256": "208f7a66f38fb494fee8e0186b68b7fa5584031a66654540cac4d60406b470f4",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 504,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 118,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7888,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6785,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8392
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

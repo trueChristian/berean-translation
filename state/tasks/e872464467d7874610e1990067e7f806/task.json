@@ -5,11 +5,117 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 2226,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 61,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10412,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9309,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12638
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html، اقتباس يوحنا 4:14",
+      "severity": "major",
+      "source_quote": "whosoever drinketh of the water that I shall give him shall never thirst",
+      "suggested_fix": "استبدل «وَمَنْ شَرِبَ مِنَ الْمَاءِ الَّذِي أُعْطِيهِ يَشْتَاقُ إِلَيْهِ» بـ«وَمَنْ يَشْرَبْ مِنَ الْمَاءِ الَّذِي أُعْطِيهِ فَلَنْ يَعْطَشَ أَبَدًا».",
+      "translation_quote": "وَمَنْ شَرِبَ مِنَ الْمَاءِ الَّذِي أُعْطِيهِ يَشْتَاقُ إِلَيْهِ"
+    },
+    {
+      "location": "translation.html، اقتباس أعمال 2:41",
+      "severity": "major",
+      "source_quote": "they continued steadfastly in the apostles’ doctrine and fellowship, and in breaking of bread",
+      "suggested_fix": "استبدل هذا الجزء بـ«وَكَانُوا يُوَاظِبُونَ عَلَى تَعْلِيمِ الرُّسُلِ وَالشَّرِكَةِ وَكَسْرِ الْخُبْزِ»، مع إبقاء رقم الآية والإحالة وبقية الاقتباس.",
+      "translation_quote": "وَكَانُوا مُثَابِتِينَ فِي تَعَلُّمِ التَّلاَوَاتِ وَالاصْطِلاَفِ، وَفِي تَقْدِيمِ الْخُبْزِ"
+    },
+    {
+      "location": "translation.html، اقتباس فيلبي، الآيتان 5 و6",
+      "severity": "major",
+      "source_quote": "Let this mind be in you, which was also in Christ Jesus: 6 Who, being in the form of God, thought it not robbery to be equal with God",
+      "suggested_fix": "استبدل الآيتين بـ«5 لِيَكُنْ فِيكُمْ هذَا الْفِكْرُ الَّذِي كَانَ أَيْضًا فِي الْمَسِيحِ يَسُوعَ: 6 الَّذِي، إِذْ كَانَ فِي صُورَةِ اللهِ، لَمْ يَحْسَبْ مُسَاوَاتَهُ لِلَّهِ اخْتِلَاسًا».",
+      "translation_quote": "5 لِيَكُنْ هذَا الْمَوْعِظَةُ فِيكُمْ الَّتِي فِي الْمَسِيحِ يَسُوعَ: 6 الَّذِي بِصُورَةِ اللهِ كَانَ، وَلَمْ يَحْسِبِ الْمُعَادَلَةَ لَهُ غَنِيمَةً أَنْ يَكُونَ مَعَ اللهِ"
+    },
+    {
+      "location": "translation.html، نهاية اقتباس فيلبي وبداية شهادة الكاتب",
+      "severity": "major",
+      "source_quote": "(Philippians 2:4)My wife and I recently celebrated our third anniversary.",
+      "suggested_fix": "أعد الإحالة إلى «(فيلبي 2:4)» كما وردت في المصدر، وأزل الفصل المستحدث بين الفقرتين بحيث تبقى الشهادة والاقتباس في عنصر <p> واحد.",
+      "translation_quote": "(فيلبي 2:4-7)</p>\n\n  <p>احتفلت أنا وزوجتي مؤخرًا بذكرى زواجنا الثالثة."
+    },
+    {
+      "location": "translation.html، اقتباس عبرانيين 12:12-15، الآيتان 12 و13",
+      "severity": "major",
+      "source_quote": "lift up the hands which hang down, and the feeble knees; 13 And make straight paths for your feet, lest that which is lame be turned out of the way; but let it rather be healed",
+      "suggested_fix": "استبدل هذا الجزء بـ«فَارْفَعُوا الْأَيَادِيَ الْمُسْتَرْخِيَةَ وَالرُّكَبَ الضَّعِيفَةَ؛ 13 وَاصْنَعُوا لِأَقْدَامِكُمْ مَسَالِكَ مُسْتَقِيمَةً، لِئَلَّا يَنْحَرِفَ الْأَعْرَجُ عَنِ الطَّرِيقِ، بَلْ بِالْحَرِيِّ لِيُشْفَى».",
+      "translation_quote": "فَارْفَعُوا الْأَيْدِيَةَ الْمُتَدَلِّيَةَ، وَالثِّقَالَةَ الْمُتَضَعْفَةَ، 13 وَصَوِّرُوا رِجْلَيْكُمْ مَسَالِكَ مُسْتَقِيمَةً لِتَعْجَلَ الْعَاجِزَةُ عَنْ الطَّرِيقِ، بَلْ لِتَشْفَى"
+    },
+    {
+      "location": "translation.html، اقتباس عبرانيين 12:12-15، الآية 15",
+      "severity": "major",
+      "source_quote": "lest any root of bitterness springing up trouble you, and thereby many be defiled",
+      "suggested_fix": "استبدل هذا الجزء بـ«لِئَلَّا يَنْبُتَ أَيُّ أَصْلِ مَرَارَةٍ فَيُزْعِجَكُمْ وَيَتَنَجَّسَ بِهِ كَثِيرُونَ».",
+      "translation_quote": "وَحَتَّى لا يَنْبُتَ لَكُمْ رَأْسُ مَرَارَةٍ يُهَيِّجُكُمْ، فَتَتَدَنَّسُوا بِهِ كَثِيرًا"
+    },
+    {
+      "location": "translation.html، الفقرة الأخيرة من الشهادة الشخصية",
+      "severity": "major",
+      "source_quote": "many of the people in the Bible lived and walked",
+      "suggested_fix": "استبدل «كثيرون من أهل الكتاب» بـ«كثيرون من الشخصيات المذكورة في الكتاب المقدس»؛ فعبارة «أهل الكتاب» تحمل دلالة دينية مختلفة.",
+      "translation_quote": "عاش فيها ومشى بها كثيرون من أهل الكتاب"
+    },
+    {
+      "location": "translation.subtitle",
+      "severity": "major",
+      "source_quote": "for the Unmarried",
+      "suggested_fix": "استبدل العنوان الفرعي بـ«لغير المتزوجين» ليشمل الرجال والنساء كما في الأصل.",
+      "translation_quote": "لِلْعَزْبَاءِ"
+    },
+    {
+      "location": "translation.html، فقرة الدعوة إلى الصلاة",
+      "severity": "minor",
+      "source_quote": "widows and widowers",
+      "suggested_fix": "استبدل «والأرامل والأرامل» بـ«والنساء الأرامل والرجال الأرامل» لإظهار الفئتين دون تكرار مبهم.",
+      "translation_quote": "والأرامل والأرامل"
+    },
+    {
+      "location": "translation.html، الفقرة الثالثة",
+      "severity": "minor",
+      "source_quote": "God wants to fill your heart with his desires and purposes.",
+      "suggested_fix": "استبدل «بشهواته وأغراضه» بـ«برغباته ومقاصده» لتجنب الإيحاء بالشهوة الحسية عند الحديث عن الله.",
+      "translation_quote": "يريد الله أن يملأ قلبك بشهواته وأغراضه."
+    },
+    {
+      "location": "translation.html، فقرة التسبيح؛ تعريف الطمع؛ مثال متى 20؛ الشهادة الشخصية",
+      "severity": "minor",
+      "source_quote": "God has been so merciful to you. / What is covetousness? / he was paying his workers / we are human and did come short at times",
+      "suggested_fix": "صحح المواضع على الترتيب إلى «لقد كان الله رحيمًا جدًا بك»، و«ما هو الطمع؟»، و«حين كان يدفع أجور عمّاله»، و«لكننا بشر وقد قصّرنا أحيانًا».",
+      "translation_quote": "لقد كان الله رحمًا جدًا معك. / ما هي الطمع؟ / حين كان يُدْفِعُ لأعماله / لكننا بشر وأعجزنا أحيانًا"
+    },
+    {
+      "location": "translation.html، اقتباس رومية 8:1",
+      "severity": "minor",
+      "source_quote": "There is therefore now no condemnation",
+      "suggested_fix": "استبدل «فَالآنَ لَيْسَ هُوَذَا أَيُّ دِينُونَةٍ» بـ«إِذًا لَا دَيْنُونَةَ الآنَ».",
+      "translation_quote": "فَالآنَ لَيْسَ هُوَذَا أَيُّ دِينُونَةٍ"
+    }
+  ],
   "id": "e872464467d7874610e1990067e7f806",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "ara",
@@ -98,11 +204,13 @@
     }
   },
   "protected": false,
+  "quality_score": 72,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/a5fa4336ac24fe4ded7bc5c6695694845b2e95ac589cd5689bedc4b3e79ef2b1.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +223,7 @@
     "total_reserved_usd": 0.777758,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "2780d41d80f578475e27d5e54969bef54c79aef92fae3008a281d5b3d0e475c3",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

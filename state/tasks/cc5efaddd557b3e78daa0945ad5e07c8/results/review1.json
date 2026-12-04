@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "f9a1e1fd-c395-4846-8c30-e7ceae1348fb",
+    "response_id": "chatcmpl-ErL4FadngwewG24c0vsb1TJ2hHMwx",
+    "usage": {
+      "completion_tokens": 221,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 93,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4908,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3805,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5129
+    }
+  },
+  "received_at": "2026-12-04T10:53:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, siste avsnitt, sitatet fra Salmene 16:8, 9",
+        "severity": "major",
+        "source_quote": "my flesh also shall rest in hope",
+        "suggested_fix": "Erstatt «også min kropp kan bo i trygghet» med «også min kropp skal hvile i håp». Behold em-taggen og skriftstedshenvisningen.",
+        "translation_quote": "også min kropp kan bo i trygghet"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

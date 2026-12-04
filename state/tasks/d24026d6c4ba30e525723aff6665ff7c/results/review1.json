@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "e5ef9178-735c-48a9-8fb4-86bc1bba2269",
+    "response_id": "chatcmpl-ErL3OvPy7xDcI1ZgseDs7gcHH9awc",
+    "usage": {
+      "completion_tokens": 735,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 64,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3748,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2645,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4483
+    }
+  },
+  "received_at": "2026-12-04T10:53:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, παράγραφος 2",
+        "severity": "minor",
+        "source_quote": "With new ball bearings",
+        "suggested_fix": "Αντικαταστήστε το «Με καινούργιους ρουλεμάν» με «Με καινούργια ρουλεμάν».",
+        "translation_quote": "Με καινούργιους ρουλεμάν"
+      },
+      {
+        "location": "translation.html, παράγραφοι 6–7",
+        "severity": "minor",
+        "source_quote": "whose bike is really the fastest; where the other boys were sitting",
+        "suggested_fix": "Αντικαταστήστε το «ποιος ποδήλατο» με «ποιανού το ποδήλατο» και το «όπου καθόταν τα άλλα αγόρια» με «όπου κάθονταν τα άλλα αγόρια».",
+        "translation_quote": "ποιος ποδήλατο είναι πραγματικά το πιο γρήγορο· όπου καθόταν τα άλλα αγόρια"
+      },
+      {
+        "location": "translation.html, παράγραφοι 9–10",
+        "severity": "minor",
+        "source_quote": "around the silo; the passing bicycle hit the dog",
+        "suggested_fix": "Αντικαταστήστε το «γύρω από τον σιλό» με «γύρω από το σιλό» και το «το προσπερνώντας ποδήλατο» με «το ποδήλατο που προσπερνούσε».",
+        "translation_quote": "γύρω από τον σιλό· το προσπερνώντας ποδήλατο χτύπησε το σκυλί"
+      },
+      {
+        "location": "translation.html, παράγραφος 11",
+        "severity": "minor",
+        "source_quote": "They were lying on a heap",
+        "suggested_fix": "Αντικαταστήστε το «Ξαπλώθηκαν σε μια στοίβα» με «Ήταν πεσμένα το ένα πάνω στο άλλο».",
+        "translation_quote": "Ξαπλώθηκαν σε μια στοίβα"
+      },
+      {
+        "location": "translation.html, παράγραφος 14",
+        "severity": "minor",
+        "source_quote": "bragging and showing off usually comes to a crashing end",
+        "suggested_fix": "Αντικαταστήστε το «το καυχημένο και το επιδεικτικό συνήθως καταλήγουν σε συντριπτικό τέλος» με «οι καυχησιές και οι επιδείξεις συνήθως καταλήγουν σε καταστροφή».",
+        "translation_quote": "το καυχημένο και το επιδεικτικό συνήθως καταλήγουν σε συντριπτικό τέλος"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 95
+  }
+}

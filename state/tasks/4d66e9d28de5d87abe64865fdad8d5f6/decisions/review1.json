@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "html, Absatz unter „Das Gewissen in der Krise“",
+      "severity": "major",
+      "source_quote": "while other Christians’ consciences will not allow them peace while ‘forsaking the assembling of themselves together’",
+      "suggested_fix": "während andere Christen keinen Frieden finden, wenn sie „das Zusammenkommen versäumen“.",
+      "translation_quote": "während andere Christen keinen Frieden finden, wenn sie „das Zusammenkommen nicht versäumen“."
+    },
+    {
+      "location": "html, erster Satz unter „Weitere Veränderungen“",
+      "severity": "minor",
+      "source_quote": "Over the last year or two we have pursued various ways of streamlining our production efforts.",
+      "suggested_fix": "In den vergangenen ein bis zwei Jahren haben wir verschiedene Möglichkeiten verfolgt, unsere Produktionsabläufe effizienter zu gestalten.",
+      "translation_quote": "Im vergangenen oder vorvergangenen Jahr haben wir verschiedene Möglichkeiten verfolgt, unsere Produktionsabläufe effizienter zu gestalten."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

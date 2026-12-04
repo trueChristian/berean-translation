@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html: blockquote > p",
+      "severity": "major",
+      "source_quote": "Children, obey your parents in all things: for this is well pleasing unto the Lord –Col 3:20.",
+      "suggested_fix": "<p><strong><em>ילדים, צייתו להוריכם בכל דבר:</em></strong><em> כי הדבר רצוי בעיני האדון – קולוסים 3:20.</em></p>",
+      "translation_quote": "<p><strong><em>הבנים שמעו אל ילדיכם בכל דבר כי הוא לרצון לאדנינו׃</em></strong><em> – קולוסים 3:20.</em></p>"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

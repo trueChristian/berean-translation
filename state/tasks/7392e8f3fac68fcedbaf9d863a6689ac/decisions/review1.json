@@ -1,0 +1,56 @@
+{
+  "findings": [
+    {
+      "location": "translation.html: blockquote > p",
+      "severity": "major",
+      "source_quote": "“O the depth of the riches both of the wisdom and knowledge of God! ... For of Him, and through Him, and to him, are all things: to whom be glory for ever. Amen” (Rom. 11:33–36).",
+      "suggested_fix": "पूरे अनुच्छेद को हिंदी में करें: <p>“आहा! परमेश्वर की बुद्धि और ज्ञान का धन कितना गहरा है! उसके निर्णय कितने अगम और उसके मार्ग कितने अगोचर हैं! क्योंकि प्रभु का मन किसने जाना है? या उसका सलाहकार कौन हुआ है? या किसने पहले उसे कुछ दिया है कि उसे फिर बदले में दिया जाए? क्योंकि सब कुछ उसी से, उसी के द्वारा और उसी के लिए है। उसकी महिमा सदा होती रहे। आमीन” (रोमियों 11:33–36)।</p>",
+      "translation_quote": "“O the depth of the riches both of the wisdom and knowledge of God! ... For of Him, and through Him, and to him, are all things: to whom be glory for ever. Amen” (Rom. 11:33–36)."
+    },
+    {
+      "location": "translation.html: section[aria-labelledby=\"bridges-lyrics\"], all six stanza paragraphs",
+      "severity": "major",
+      "source_quote": "“Crown Him with many crowns, the Lamb upon His throne”; “Crown Him the Virgin’s Son! The God Incarnate born”; “Crown Him the Lord of peace!”; “Crown Him the Lord of love!”; “Crown Him the Lord of years!”; “Crown Him the Lord of heaven!”",
+      "suggested_fix": "सभी छह छंदों का अनुवाद करें; मौजूदा section, शीर्षक के attributes और श्रेय का स्थान बनाए रखें। छंदों के लिए: <p>अनेक मुकुट पहनाओ उसे, अपने सिंहासन पर विराजमान मेम्ने को;<br>सुनो! कैसे स्वर्गीय स्तुतिगान अपने सिवा हर संगीत को दबा देते हैं;<br>जाग, हे मेरे प्राण, और उसका गीत गा जो तेरे लिए मरा,<br>और अनंत काल तक उसे अपना अनुपम राजा मानकर जयजयकार कर।</p><p>उसे मुकुट पहनाओ, कुँवारी के पुत्र को! देहधारी होकर जन्मे परमेश्वर को—<br>जिसकी भुजा ने वे रक्तिम विजय-चिह्न जीते, जो अब उसका मस्तक सुशोभित करते हैं!<br>वह रहस्यमय गुलाब का फल भी है और उसी गुलाब का तना भी:<br>वह जड़, जिससे दया सदा बहती है—बैतलहम का शिशु!</p><p>उसे मुकुट पहनाओ, शांति के प्रभु को! जिसकी सामर्थ्य राजदंड चलाती है,<br>एक ध्रुव से दूसरे ध्रुव तक, ताकि युद्ध थम जाएँ और सब प्रार्थना तथा स्तुति में लीन हों:<br>उसके राज्य का अंत न होगा, और उसके बिंधे हुए चरणों के चारों ओर<br>स्वर्ग के सुंदर फूल अपनी सदा मधुर सुगंध फैलाते हैं।</p><p>उसे मुकुट पहनाओ, प्रेम के प्रभु को! उसके हाथ और पंजर देखो—<br>वे बहुमूल्य घाव, जो अब भी ऊपर दिखाई देते हैं, सुंदरता में महिमामंडित हैं:<br>आकाश का कोई स्वर्गदूत उस दृश्य को पूरी तरह सह नहीं सकता,<br>पर इतने उज्ज्वल रहस्यों के सामने अपनी दहकती आँखें नीचे झुका लेता है!</p><p>उसे मुकुट पहनाओ, युगों के प्रभु को! समय के अधिपति को—<br>घूमते खगोलीय गोलों के सृष्टिकर्ता को, जिसकी महानता अवर्णनीय है!<br>प्रकाश के सागर में उसका प्रतिबिंब झलकता है, जहाँ अनंत लहरें<br>उसके सिंहासन को प्रतिबिंबित करती हैं—उस अनंत का, जो जीवित है, प्रेम करता है और उद्धार करता है।</p><p>उसे मुकुट पहनाओ, स्वर्ग के प्रभु को! जो पिता के साथ एक जाना जाता है,<br>और उस धन्य आत्मा के साथ भी, जो वहाँ के त्रिएक सिंहासन से उसके द्वारा दिया गया है!<br>जय हो! हे उद्धारकर्ता, जय हो! क्योंकि तू मेरे लिए मरा है;<br>अनंत काल तक तेरी स्तुति कभी, कभी बंद न होगी!</p>",
+      "translation_quote": "All six stanzas remain in English, beginning “Crown Him with many crowns”, “Crown Him the Virgin’s Son!”, “Crown Him the Lord of peace!”, “Crown Him the Lord of love!”, “Crown Him the Lord of years!”, and “Crown Him the Lord of heaven!”"
+    },
+    {
+      "location": "translation.html: section[aria-labelledby=\"thring-lyrics\"], all six stanza paragraphs",
+      "severity": "major",
+      "source_quote": "“Crown Him with crowns of gold, all nations great and small”; “Crown Him the Son of God before the worlds began”; “Crown Him the Lord of light”; “Crown Him the Lord of life”; “Crown Him of lords the Lord”; “Crown Him the Lord of heaven, enthroned in worlds above”",
+      "suggested_fix": "सभी छह छंदों का अनुवाद करें; मौजूदा section, शीर्षक के attributes और श्रेय का स्थान बनाए रखें। छंदों के लिए: <p>हे सब छोटे-बड़े राष्ट्रों, उसे सोने के मुकुट पहनाओ,<br>हे प्राचीन काल के शहीद संतों, उसे मुकुट पहनाओ, उस मेम्ने को जो एक बार सबके लिए वध किया गया;<br>उस मेम्ने को, जो एक बार उनके लिए वध किया गया जो अब अपनी स्तुतियाँ लाते हैं,<br>उस मुकुट के रत्नों के समान, जो उसके पवित्र मस्तक को घेरे हुए है।</p><p>उसे मुकुट पहनाओ, जो लोकों के आरंभ से पहले परमेश्वर का पुत्र है,<br>और तुम, जो उसके पदचिह्नों पर चलते हो, उसे मनुष्य के पुत्र के रूप में मुकुट पहनाओ;<br>उसने हर उस शोक को जाना है जो मानव हृदय को मरोड़ता है,<br>और उन दुःखों को अपना मानकर लेता और उठाता है, ताकि सब उसमें विश्राम पाएँ।</p><p>उसे मुकुट पहनाओ, ज्योति के प्रभु को, जिसने अंधकारमय संसार के ऊपर<br>अनंत महिमा के वस्त्र पहने अपना अग्निमय ध्वज फहराया।<br>और उसे ऊँचा उठाए रखा, स्वर्ग में, पृथ्वी पर और नीचे भी,<br>सबके लिए शैतान, पाप और मृत्यु पर विजय के चिह्न के रूप में।</p><p>उसे मुकुट पहनाओ, जीवन के प्रभु को, जिसने कब्र पर जय पाई,<br>और जिन्हें बचाने वह आया था, उनके लिए संघर्ष में विजयी होकर जी उठा;<br>अब हम उसकी महिमा गाते हैं, जो मरा और ऊपर उठ गया।<br>जो अनंत जीवन देने के लिए मरा और जीवित है ताकि मृत्यु का अंत हो।</p><p>उसे मुकुट पहनाओ, प्रभुओं के प्रभु को, जो सब पर राज्य करता है,<br>जो एक बार पृथ्वी पर देहधारी वचन था और छुड़ाए गए पापियों के लिए वध किया गया,<br>अब वह ज्योति के लोकों में जीवित है, जहाँ संत स्वर्गदूतों के साथ<br>अपने परमेश्वर, उद्धारकर्ता और राजा के सामने दिन-रात गीत गाते हैं।</p><p>उसे मुकुट पहनाओ, स्वर्ग के प्रभु को, जो ऊपर के लोकों में सिंहासन पर विराजमान है;<br>उसे राजा के रूप में मुकुट पहनाओ, जिसे प्रेम का अद्भुत नाम दिया गया है,<br>उसे अनेक मुकुट पहनाओ, जब सिंहासन उसके सामने गिर पड़ते हैं।<br>हे राजाओ, उसे अनेक मुकुट पहनाओ, क्योंकि वह सबका राजा है।</p>",
+      "translation_quote": "All six stanzas remain in English, beginning “Crown Him with crowns of gold”, “Crown Him the Son of God”, “Crown Him the Lord of light”, “Crown Him the Lord of life”, “Crown Him of lords the Lord”, and “Crown Him the Lord of heaven, enthroned in worlds above”."
+    },
+    {
+      "location": "translation.html: paragraph beginning “मैथ्यू ब्रिजेस ने मूल रूप से”",
+      "severity": "major",
+      "source_quote": "all based upon Rev. 19:12: “ ... and on His head were many crowns.”",
+      "suggested_fix": "संबंधित अंश बदलें: “सभी प्रकाशितवाक्य 19:12 पर आधारित थे: ‘... और उसके सिर पर अनेक मुकुट थे।’”",
+      "translation_quote": "सभी प्रकाशित (Rev. 19:12) पर आधारित: “... and on His head were many crowns.”"
+    },
+    {
+      "location": "translation.html: paragraph describing the Oxford Movement’s studies",
+      "severity": "major",
+      "source_quote": "its doctrine, and especially its liturgy",
+      "suggested_fix": "“उसकी सिद्धांत और विशेषकर उसकी पूजा-दशा (liturgy)” को “उसके सिद्धांतों और विशेषकर उसकी आराधना-पद्धति” से बदलें।",
+      "translation_quote": "उसकी सिद्धांत और विशेषकर उसकी पूजा-दशा (liturgy)"
+    },
+    {
+      "location": "translation.title; translation.section; translation.html: h2#bridges-lyrics, h2#thring-lyrics, figure > img@alt",
+      "severity": "minor",
+      "source_quote": "title: “Crown Him with Many Crowns”; section: “HYMN HISTORY”; both h2 headings: “Crown Him with Many Crowns”; alt: “Sheet music for Crown Him with Many Crowns”",
+      "suggested_fix": "शीर्षक और दोनों h2 का पाठ “उसे अनेक मुकुट पहनाओ”, अनुभाग का पाठ “भजन का इतिहास”, और चित्र का alt “ ‘उसे अनेक मुकुट पहनाओ’ की स्वरलिपि” करें। h2 के id तथा img के अन्य attributes न बदलें।",
+      "translation_quote": "title: “Crown Him with Many Crowns”; section: “HYMN HISTORY”; both h2 headings: “Crown Him with Many Crowns”; alt: “Sheet music for Crown Him with Many Crowns”"
+    },
+    {
+      "location": "translation.html: p.source-note",
+      "severity": "minor",
+      "source_quote": "Sourced from: A Treasury of Hymn Stories, hymnary.org, umc-discipleship.org, FBC",
+      "suggested_fix": "केवल “Sourced from:” को “स्रोत:” करें; em टैग और स्रोतों के नाम यथावत रखें।",
+      "translation_quote": "Sourced from: A Treasury of Hymn Stories, hymnary.org, umc-discipleship.org, FBC"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

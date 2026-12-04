@@ -1,0 +1,80 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "16fb5f19-0f19-4adf-a15d-a19d0422b72a",
+    "response_id": "chatcmpl-ErL3OdLgBV6YVrNJ4YWqhlc0LYkoh",
+    "usage": {
+      "completion_tokens": 937,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 116,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8838,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7735,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9775
+    }
+  },
+  "received_at": "2026-12-04T10:52:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, sección «Propósito», primer párrafo",
+        "severity": "major",
+        "source_quote": "God has a purpose for you to fulfill.",
+        "suggested_fix": "Sustituir «Dios tiene un propósito que quieres cumplir» por «Dios tiene un propósito para que lo cumplas».",
+        "translation_quote": "Dios tiene un propósito que quieres cumplir."
+      },
+      {
+        "location": "translation.html, cita de Filipenses 2:4 en el párrafo autobiográfico",
+        "severity": "major",
+        "source_quote": "thought it not robbery to be equal with God",
+        "suggested_fix": "Sustituir «no estimó el ser igual a Dios como cosa a que aferrarse» por «no consideró una usurpación el ser igual a Dios», conservando el resto de la cita y su referencia.",
+        "translation_quote": "no estimó el ser igual a Dios como cosa a que aferrarse"
+      },
+      {
+        "location": "translation.html, encabezado «¿Dónde comienza el cumplimiento?», párrafo siguiente, primer párrafo de «Comunidad» y párrafo autobiográfico",
+        "severity": "minor",
+        "source_quote": "Where does Fulfillment Begin? / Fulfillment starts in your relationship with God. / the pathway to fulfillment / a pathway to joy and fulfillment as an unmarried person",
+        "suggested_fix": "Usar «plenitud» en estas cuatro apariciones: «¿Dónde comienza la plenitud?», «La plenitud comienza en tu relación con Dios», «el camino hacia la plenitud» y «un camino hacia la alegría y la plenitud siendo soltero».",
+        "translation_quote": "¿Dónde comienza el cumplimiento? / El cumplimiento comienza en tu relación con Dios. / el camino hacia el cumplimiento / un camino hacia la alegría y el cumplimiento siendo soltero"
+      },
+      {
+        "location": "translation.html, cita de Hechos 2:41",
+        "severity": "minor",
+        "source_quote": "Then they that gladly received his word were baptized",
+        "suggested_fix": "Añadir el matiz omitido: «Y los que recibieron con alegría su palabra fueron bautizados».",
+        "translation_quote": "Y los que recibieron su palabra fueron bautizados"
+      },
+      {
+        "location": "translation.html, cita de Hebreos 12:1-3",
+        "severity": "minor",
+        "source_quote": "Jesus the author and finisher of our faith",
+        "suggested_fix": "Sustituir «autor y consumador de la fe» por «autor y consumador de nuestra fe».",
+        "translation_quote": "Jesús, autor y consumador de la fe"
+      },
+      {
+        "location": "translation.html, párrafo «Estudia la Palabra»",
+        "severity": "minor",
+        "source_quote": "Memorize it",
+        "suggested_fix": "Corregir la acentuación: «Memorízala».",
+        "translation_quote": "Memorizala"
+      },
+      {
+        "location": "translation.html, párrafo anterior a «Maneras prácticas de caminar con Dios»",
+        "severity": "minor",
+        "source_quote": "his Word and promises can always be trusted",
+        "suggested_fix": "Sustituir «su Palabra y sus promesas siempre pueden ser confiadas» por «siempre se puede confiar en su Palabra y en sus promesas».",
+        "translation_quote": "su Palabra y sus promesas siempre pueden ser confiadas"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

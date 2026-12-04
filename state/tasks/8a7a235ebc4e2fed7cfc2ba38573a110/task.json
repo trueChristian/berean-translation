@@ -5,11 +5,61 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 642,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 90,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9782,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8679,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10424
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html: paragraph beginning “הלוויות הן סיבה מסורתית לבכי”",
+      "severity": "major",
+      "source_quote": "All the vain things that have charmed us most lay mortified within the vault.",
+      "suggested_fix": "החליפו את המשפט ב־“כל דברי ההבל שקסמו לנו יותר מכול מונחים מתים בתוך חדר הקבורה.”",
+      "translation_quote": "כל הדברים הבלתי־נשגבים שקסמו לנו יותר מכול מונחים מתים בכספת."
+    },
+    {
+      "location": "html: paragraph under “…חוטאים שאינם חוזרים בתשובה”",
+      "severity": "major",
+      "source_quote": "Lo, the infatuated one scoffs at the voice that warns him",
+      "suggested_fix": "החליפו ב־“הנה, המסונוור מאשליותיו לועג לקול המזהיר אותו”.",
+      "translation_quote": "הנה, האובד שובה הלב לועג לקול המזהיר אותו"
+    },
+    {
+      "location": "html: paragraph beginning “איש לא יגנה”",
+      "severity": "minor",
+      "source_quote": "the tears of these women were only muddying up the path",
+      "suggested_fix": "החליפו ב־“אך דמעותיהן של הנשים האלה רק הפכו את הדרך לבוצית”.",
+      "translation_quote": "אך דמעותיהן של הנשים האלה רק בוציות את הדרך"
+    },
+    {
+      "location": "html: opening sentence under “…חוטאים שאינם חוזרים בתשובה”",
+      "severity": "minor",
+      "source_quote": "should indeed reserve them for the souls to whom death is but the beginning of evils",
+      "suggested_fix": "החליפו את פתיחת המשפט ב־“מי מאיתנו שמוצא דמעות למען המושיע הגוסס, אכן ראוי שישמור אותן לנפשות שעבורן המוות”, והשאירו את המשך המשפט בתוך תגית ההדגשה הקיימת.",
+      "translation_quote": "ראוי שיישמרו לו הדמעות לנפשות שהמוות <em>אינו אלא תחילת הרעות."
+    }
+  ],
   "id": "8a7a235ebc4e2fed7cfc2ba38573a110",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "heb",
@@ -98,11 +148,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/0d71cef6e4973b4915f76e0d16675df12a4b50274687d1472c0a6487362f54dd.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +167,7 @@
     "total_reserved_usd": 0.775696,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "7fa09a16a8af66ad09eb74b6c474f6619dc6b91cded4fa3d09504dc621de72bb",
   "translation_model_actual": "gpt-6-luna"

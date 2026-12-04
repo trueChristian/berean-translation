@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — “…একটি গান” অংশের দ্বিতীয় অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "but does not coincide with that of the babe in the meager manger.",
+      "suggested_fix": "“কিন্তু স্বল্পসম্বল গোয়ালঘরের শিশুটির শান্তির সঙ্গে মেলে না” বদলে লিখুন “কিন্তু অনাড়ম্বর পশুখাদ্যের পাত্রে শোয়ানো শিশুটির শান্তির সঙ্গে মেলে না”। বিদ্যমান HTML অপরিবর্তিত রাখুন।",
+      "translation_quote": "কিন্তু স্বল্পসম্বল গোয়ালঘরের শিশুটির শান্তির সঙ্গে মেলে না।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

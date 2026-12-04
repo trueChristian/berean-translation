@@ -1,0 +1,157 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "ba762315-855f-41ae-8286-1623546c2213",
+    "response_id": "chatcmpl-ErL3nEJp9RrXaVDGzfFjYIIbivNBi",
+    "usage": {
+      "completion_tokens": 2515,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 101,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6580,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5477,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9095
+    }
+  },
+  "received_at": "2026-12-04T10:53:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html > blockquote > p",
+        "severity": "major",
+        "source_quote": "how unsearchable are His judgments",
+        "suggested_fix": "Erstatt «Hvor uforsonlige er hans dommer» med «Hvor uransakelige er hans dommer».",
+        "translation_quote": "Hvor uforsonlige er hans dommer"
+      },
+      {
+        "location": "html > section[aria-labelledby=\"bridges-lyrics\"] > p, strofe 2, linje 1",
+        "severity": "major",
+        "source_quote": "Crown Him the Virgin’s Son!",
+        "suggested_fix": "Erstatt «Kron Ham, Marias Sønn!» med «Kron Ham, jomfruens Sønn!» for å bevare den uttrykkelige henvisningen til jomfrufødselen.",
+        "translation_quote": "Kron Ham, Marias Sønn!"
+      },
+      {
+        "location": "html > section[aria-labelledby=\"bridges-lyrics\"] > p, strofe 3, linje 3",
+        "severity": "major",
+        "source_quote": "round His pierced feet",
+        "suggested_fix": "Erstatt «rundt hans gjennomborende føtter» med «rundt hans gjennomborede føtter».",
+        "translation_quote": "rundt hans gjennomborende føtter"
+      },
+      {
+        "location": "html > section[aria-labelledby=\"bridges-lyrics\"] > p, strofe 5, linje 3",
+        "severity": "major",
+        "source_quote": "Glassed in a sea of light",
+        "suggested_fix": "Erstatt «Innkapslet i et hav av lys» med «Speilet i et hav av lys».",
+        "translation_quote": "Innkapslet i et hav av lys"
+      },
+      {
+        "location": "source.title / translation.title; begge h2 i salmetekstseksjonene; figure > img alt",
+        "severity": "major",
+        "source_quote": "title: Crown Him with Many Crowns; <h2 id=\"bridges-lyrics\">Crown Him with Many Crowns</h2>; <h2 id=\"thring-lyrics\">Crown Him with Many Crowns</h2>; alt=\"Sheet music for Crown Him with Many Crowns\"",
+        "suggested_fix": "Oversett artikkeltittelen og begge h2-overskriftene til «Kron ham med mange kroner». Bruk alt=\"Noter til «Kron ham med mange kroner»\". Behold begge h2-elementenes id-attributter uendret. Engelske verkstitler i den løpende bibliografiske omtalen kan beholdes.",
+        "translation_quote": "title: Crown Him with Many Crowns; <h2 id=\"bridges-lyrics\">Crown Him with Many Crowns</h2>; <h2 id=\"thring-lyrics\">Crown Him with Many Crowns</h2>; alt=\"Noteark for Crown Him with Many Crowns\""
+      },
+      {
+        "location": "html > p etter blockquote",
+        "severity": "minor",
+        "source_quote": "What an exuberant and expressive exclamation",
+        "suggested_fix": "Erstatt «For et utsynsrikt og uttrykksfullt utrop» med «For et jublende og uttrykksfullt utrop».",
+        "translation_quote": "For et utsynsrikt og uttrykksfullt utrop"
+      },
+      {
+        "location": "html > p om splittelser i kirken",
+        "severity": "minor",
+        "source_quote": "As sadly, we find many factions in the Christian church today, so also was the scope of things going on in the mid–1800s.",
+        "suggested_fix": "Erstatt setningen med «Slik vi dessverre finner mange grupperinger i den kristne kirke i dag, var det også på midten av 1800-tallet.»",
+        "translation_quote": "Like trist som det er at vi finner mange bruddstykker i den kristne kirke i dag, var også omfanget av ting som skjedde midt på 1800-tallet."
+      },
+      {
+        "location": "html > p om Oxfordbevegelsens salmefunn",
+        "severity": "minor",
+        "source_quote": "a wealth of Greek and Latin hymnody",
+        "suggested_fix": "Erstatt «et rike av gresk og latinsk salmeskatt» med «en rik skatt av greske og latinske salmer».",
+        "translation_quote": "et rike av gresk og latinsk salmeskatt"
+      },
+      {
+        "location": "html > p om konverteringen",
+        "severity": "minor",
+        "source_quote": "and, wanting to share in the rich hymnic tradition of the Protestant Church, began writing original hymns",
+        "suggested_fix": "Erstatt «og, ønskende å ta del i den rike hymntradisjonen fra den protestantiske kirke, begynte å skrive originale salmer» med «og begynte å skrive egne salmer fordi han ønsket å ta del i den protestantiske kirkens rike salmetradisjon».",
+        "translation_quote": "og, ønskende å ta del i den rike hymntradisjonen fra den protestantiske kirke, begynte å skrive originale salmer"
+      },
+      {
+        "location": "html > section[aria-labelledby=\"bridges-lyrics\"] > p, strofe 1, linje 2",
+        "severity": "minor",
+        "source_quote": "Hark! how the heavenly anthems drowns all music but its own",
+        "suggested_fix": "Erstatt linjen med «Hør hvordan de himmelske lovsangene overdøver all annen musikk;», og behold br-elementet.",
+        "translation_quote": "Hør! hvordan de himmelske anthemer drukner all musikk uten sin egen;"
+      },
+      {
+        "location": "html > section[aria-labelledby=\"bridges-lyrics\"] > p, strofe 5, linje 1–2",
+        "severity": "minor",
+        "source_quote": "Crown Him the Lord of years! The Potentate of time— / Creator of the rolling spheres, ineffably sublime!",
+        "suggested_fix": "Bruk «Kron Ham, årenes Herre! Tidens hersker—» og «Skaperen av de rullende sfærer, uutsigelig opphøyet!» i de to linjene, med eksisterende br-element bevart.",
+        "translation_quote": "Kron Ham, årens Herre! Tidens Mægtige— / Skaperen av de rullende sfærer, uutsigelig sublimer!"
+      },
+      {
+        "location": "html > section[aria-labelledby=\"bridges-lyrics\"] > p, strofe 6, linje 3",
+        "severity": "minor",
+        "source_quote": "All hail! Redeemer—Hail!",
+        "suggested_fix": "Erstatt «All helsning! Frelser—Hils!» med «Vær hilset! Frelser—vær hilset!»",
+        "translation_quote": "All helsning! Frelser—Hils!"
+      },
+      {
+        "location": "html > section[aria-labelledby=\"thring-lyrics\"] > p, strofe 1, linje 2; strofe 2, linje 2",
+        "severity": "minor",
+        "source_quote": "Crown Him, ye martyred saints of old; And ye, who tread where He hath trod, crown Him the Son of man",
+        "suggested_fix": "Bruk «Kron Ham, dere hellige som led martyrdøden i gammel tid» i første forekomst. Erstatt den andre linjens innledning med «Og dere som går der Han har gått, kron Ham som Menneskesønnen;».",
+        "translation_quote": "Krone Ham, dere martyriske helgener fra gammel tid; Og dere som trår hvor Han har trampet, krone Ham Menneskesønnen"
+      },
+      {
+        "location": "html > section[aria-labelledby=\"thring-lyrics\"] > p, strofe 3, linje 1",
+        "severity": "minor",
+        "source_quote": "o’er a darkened world",
+        "suggested_fix": "Erstatt «over en tilslørt verden» med «over en formørket verden».",
+        "translation_quote": "over en tilslørt verden"
+      },
+      {
+        "location": "html > section[aria-labelledby=\"thring-lyrics\"] > p, strofe 4, linje 3",
+        "severity": "minor",
+        "source_quote": "His glories now we sing Who died, and rose on high.",
+        "suggested_fix": "Erstatt linjen med «Nå lovsynger vi herligheten til Ham som døde og steg opp til det høye.»",
+        "translation_quote": "Hans herligheter synger vi nå Som døde, og stod opp på høydet."
+      },
+      {
+        "location": "html > section[aria-labelledby=\"thring-lyrics\"] > p, strofe 5, linje 2",
+        "severity": "minor",
+        "source_quote": "for ransomed sinners slain",
+        "suggested_fix": "Erstatt «for løsepengede syndere ble drept» med «ble drept for frikjøpte syndere».",
+        "translation_quote": "for løsepengede syndere ble drept"
+      },
+      {
+        "location": "html > p om melodien",
+        "severity": "minor",
+        "source_quote": "This refrain was written",
+        "suggested_fix": "Erstatt «Denne refrengen ble skrevet» med «Dette refrenget ble skrevet».",
+        "translation_quote": "Denne refrengen ble skrevet"
+      },
+      {
+        "location": "html > avsluttende p før kildenoten",
+        "severity": "minor",
+        "source_quote": "May our congregations continue our practice of corporate, whole-hearted singing, lifting our voices in praise to the Lord",
+        "suggested_fix": "Erstatt «Må våre menigheter fortsette vår praksis med fellessang, helhjertet, løftende våre stemmer i lovsang til Herren» med «Må våre menigheter fortsette med helhjertet fellessang og løfte stemmene i lovsang til Herren».",
+        "translation_quote": "Må våre menigheter fortsette vår praksis med fellessang, helhjertet, løftende våre stemmer i lovsang til Herren"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 78
+  }
+}

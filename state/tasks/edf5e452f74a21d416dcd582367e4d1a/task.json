@@ -5,11 +5,138 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:51+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 2341,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 49,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4536,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3433,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6877
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, paragraph 2",
+      "severity": "major",
+      "source_quote": "It can indeed rid the soul of its normal God-given sense of guilt as the standards of right and wrong are modified.",
+      "suggested_fix": "Replace this sentence with: “Kwa kweli, inaweza kuiondolea nafsi hisia yake ya kawaida ya hatia iliyopewa na Mungu, viwango vya mema na mabaya vinapobadilishwa.”",
+      "translation_quote": "Hata inaweza kuondoa nafsi hisia yake ya hatia iliyotolewa na Mungu kwa kawaida wakati viwango vya haki na kuwahi kubadilishwa."
+    },
+    {
+      "location": "html, paragraph 2",
+      "severity": "major",
+      "source_quote": "Some who previously respected their parents’, the church’s, and God’s authority ... If the goal is pleasure",
+      "suggested_fix": "Change “Wale waliowahi” to “Baadhi ya wale waliowahi” to retain the limited scope. Change “Ikiwa lengo ni tamaa” to “Ikiwa lengo ni kujifurahisha”.",
+      "translation_quote": "Wale waliowahi kuheshimu mamlaka za wazazi wao, kanisa, na Mungu ... Ikiwa lengo ni tamaa"
+    },
+    {
+      "location": "html, paragraph 5",
+      "severity": "major",
+      "source_quote": "everyone is born again, born together in the group ... among all ages who are part of a group",
+      "suggested_fix": "Use “kila mtu anazaliwa upya, wakizaliwa pamoja katika kikundi” and “miongoni mwa watu wa rika zote ambao ni sehemu ya kikundi”.",
+      "translation_quote": "kila mtu anazaliwa upya, akiungana pamoja katika kikundi ... miongoni mwa makundi ya rika zote ambayo ni sehemu ya kikundi"
+    },
+    {
+      "location": "html, paragraphs 6, 7, 9, and 11",
+      "severity": "major",
+      "source_quote": "group dynamics ... very effective group dynamics ... strong group dynamics ... how their group dynamics work",
+      "suggested_fix": "Replace the structural terminology with wording about group influence: “nguvu ya ushawishi wa kikundi”, “nguvu ya ushawishi wa kikundi yenye ufanisi mkubwa”, “nguvu kubwa ya ushawishi wa kikundi”, and “jinsi nguvu ya ushawishi wa makundi yao inavyofanya kazi”, respectively.",
+      "translation_quote": "miundo ya kikundi ... miundo yenye nguvu ya kikundi ... miundo thabiti ya kikundi ... jinsi miundo ya kikundi inavyofanya kazi"
+    },
+    {
+      "location": "html, paragraph 7",
+      "severity": "major",
+      "source_quote": "the group ready to offer sacrifices to Paul as a god ... a group yelling ... most of the people didn’t even know what the fuss was about",
+      "suggested_fix": "Use “kundi lililokuwa tayari kumtolea Paulo dhabihu kana kwamba ni mungu”, “kundi lililokuwa likipaza sauti”, and “wengi wa watu hawakujua hata sababu ya vurugu hizo”. Preserve the source’s printed Scripture references.",
+      "translation_quote": "kundi likiitikia kuwatolea Paulo dhabihu kama mungu ... kundi lililokuwa likiliimba ... wengi wa watu hawakujua hata kilichokuwa cha kupinga"
+    },
+    {
+      "location": "html, paragraph 7",
+      "severity": "major",
+      "source_quote": "possibly not even one individual really stopped to seriously consider what was morally right or wrong. They were taking up the cause of the group. It gave a sense of “rightness” and belonging, just to be a contributing supporter of the cause. But stop and think—the cause, the action, and the consequences should always be carefully considered.",
+      "suggested_fix": "Replace these sentences with: “Katika mifano hii, huenda hakuna hata mtu mmoja aliyesimama kweli kutafakari kwa uzito ni nini kilikuwa chema au kibaya kimaadili. Walikuwa wakiunga mkono lengo la kikundi. Kuwa tu mfuasi anayechangia katika kuunga mkono lengo hilo kuliwapa hisia ya ‘kuwa sahihi’ na ya kuwa sehemu ya kikundi. Lakini simama na ufikiri—lengo, tendo, na matokeo yanapaswa kuzingatiwa kwa makini kila wakati.”",
+      "translation_quote": "huenda hata mmoja mpambanaji hakuwahi kusimama kwa umakini kuzirai kwa nini kitu kilikuwa haki au kosa kimaadili. Walikuwa wanachukua sababu ya kikundi. Ilitoa hisia ya “kusawa” na ya kuwa sehemu, tu kwa kuwa mchangiaji wa sababu hiyo. Lakini simama na fikiria—sabababu, tendo, na matokeo yanafaa kuzingatiwa kwa makini kila mara."
+    },
+    {
+      "location": "html, paragraph 8",
+      "severity": "major",
+      "source_quote": "what the group believed or did",
+      "suggested_fix": "Replace “yale ambayo kikundi kilikuwa kimedai au kilifanya” with “yale ambayo kikundi kiliamini au kilifanya”.",
+      "translation_quote": "yale ambayo kikundi kilikuwa kimedai au kilifanya"
+    },
+    {
+      "location": "html, paragraph 9",
+      "severity": "major",
+      "source_quote": "the biblical books of the Kings and the Chronicles",
+      "suggested_fix": "Replace “vitabu vya Biblia vya Wafalme na Kristo” with “vitabu vya Biblia vya Wafalme na Mambo ya Nyakati”.",
+      "translation_quote": "vitabu vya Biblia vya Wafalme na Kristo"
+    },
+    {
+      "location": "html, paragraph 9",
+      "severity": "major",
+      "source_quote": "There were a few exceptions—a few people who thought for themselves—whose allegiance to God was greater than their allegiance to the king or nation.",
+      "suggested_fix": "Replace this sentence with: “Kulikuwa na wachache waliokuwa tofauti—watu wachache waliofikiri kwa kujitegemea—ambao uaminifu wao kwa Mungu ulikuwa mkubwa kuliko uaminifu wao kwa mfalme au taifa.”",
+      "translation_quote": "Kulikuwa na baadhi ya wawapo tofauti—watu wachache waliowezekana waliokuwa wanawaza kwa kujitegemea—wacha utii wao kwa Mungu ulikuwa mkubwa kuliko utii wao kwa mfalme au taifa."
+    },
+    {
+      "location": "html, paragraph 10",
+      "severity": "major",
+      "source_quote": "or it can explain away the Bible’s concepts of good and evil",
+      "suggested_fix": "Replace “au linaweza kutafsiri upya dhana za Biblia za mema na mabaya” with “au linaweza kutoa maelezo yanayopuuza dhana za Biblia za mema na mabaya”.",
+      "translation_quote": "au linaweza kutafsiri upya dhana za Biblia za mema na mabaya"
+    },
+    {
+      "location": "html, paragraph 11",
+      "severity": "major",
+      "source_quote": "There should be a major difference",
+      "suggested_fix": "Replace “Kutakuwa na tofauti kubwa” with “Kunapaswa kuwa na tofauti kubwa”.",
+      "translation_quote": "Kutakuwa na tofauti kubwa"
+    },
+    {
+      "location": "html, paragraph 11",
+      "severity": "major",
+      "source_quote": "Jesus Christ as revealed in His Word ... not the other way around ... unscriptural modern doctrines",
+      "suggested_fix": "Replace “Yesu Kristo kama ametolewa katika Neno Lake” with “Yesu Kristo kama alivyofunuliwa katika Neno Lake”; replace “si hivyo sivyo” with “si kinyume chake”; replace “mafundisho ya kisasa yasiyo ya Kikristo” with “mafundisho ya kisasa yasiyopatana na Maandiko”.",
+      "translation_quote": "Yesu Kristo kama ametolewa katika Neno Lake ... si hivyo sivyo ... mafundisho ya kisasa yasiyo ya Kikristo"
+    },
+    {
+      "location": "html, paragraph 12",
+      "severity": "major",
+      "source_quote": "May each one of us, both collectively and individually, focus our faith on Jesus Christ.",
+      "suggested_fix": "Replace the paragraph text with: “Kila mmoja wetu, kwa pamoja na kibinafsi, na aelekeze imani yake kwa Yesu Kristo.”",
+      "translation_quote": "Tunapoomba kila mmoja wetu, kwa pamoja na kibinafsi, tujaze imani yetu kwa Yesu Kristo."
+    },
+    {
+      "location": "section",
+      "severity": "minor",
+      "source_quote": "Featured Article",
+      "suggested_fix": "Use “Makala Teule”.",
+      "translation_quote": "Makala Iliyotajwa"
+    },
+    {
+      "location": "html, paragraphs 2, 4, 6, 9, 10, and 11",
+      "severity": "minor",
+      "source_quote": "a common focus or goal; will thoroughly examine; a sense of belonging and a cause to support; turned; The Christian church itself; its leaders; allow the church",
+      "suggested_fix": "Use “mwelekeo au lengo la pamoja” for “malengo au lengo la pamoja”; “atakayechunguza” for “ataechunguza”; “hisia ya kuwa sehemu ya kikundi na lengo la kuunga mkono” for “hisia ya kuwa sehemu na sababu ya kuikuza”; “liligeukia” for both occurrences of “lili-geukia”; “Kanisa la Kikristo lenyewe” for “Kanisa la Kikristo la wenyewe”; “viongozi” for “waongozi”; and “kuliruhusu kanisa” for “kumruhusu kanisa”.",
+      "translation_quote": "malengo au lengo la pamoja; ataechunguza; hisia ya kuwa sehemu na sababu ya kuikuza; lili-geukia; Kanisa la Kikristo la wenyewe; waongozi; kumruhusu kanisa"
+    }
+  ],
   "id": "edf5e452f74a21d416dcd582367e4d1a",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "swa",
@@ -98,11 +225,13 @@
     }
   },
   "protected": false,
+  "quality_score": 71,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/007fc316198faf474d16a29be6ce55b2d1edd73a2740466b844468e370ef99fd.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +244,7 @@
     "total_reserved_usd": 0.708899,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "1f7c34bc947a663a71aab745b050e25b087d38fd1ef4f605c7cdf8255d9c68b7",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

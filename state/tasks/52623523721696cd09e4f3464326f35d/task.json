@@ -5,11 +5,55 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:54+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 470,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 101,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3500,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2397,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3970
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html، چوتھا پیراگراف",
+      "severity": "minor",
+      "source_quote": "Just before I bit into it",
+      "suggested_fix": "اس فقرے کو ”ابھی میں اسے دانت سے کاٹنے ہی والا تھا“ کریں۔",
+      "translation_quote": "ابھی میں نے اسے کاٹنے ہی والا تھا"
+    },
+    {
+      "location": "translation.html، figure img کا alt",
+      "severity": "minor",
+      "source_quote": "A crate of peaches on weathered wood",
+      "suggested_fix": "alt کا متن ”موسم کے اثرات سے بوسیدہ لکڑی پر آڑوؤں کی ایک پیٹی“ کریں؛ باقی ٹیگ اور صفات برقرار رکھیں۔",
+      "translation_quote": "دھندلی لکڑی پر آڑوؤں کی ایک پیٹی"
+    },
+    {
+      "location": "translation.html، دسواں پیراگراف",
+      "severity": "minor",
+      "source_quote": "There above the hole hung a yellow jacket nest.",
+      "suggested_fix": "جملہ ”سوراخ کے اوپر زرد دھاری دار بھڑوں کا چھتہ لٹک رہا تھا۔“ کریں۔ اصل میں بھڑ کی قسم بیان ہوئی ہے، چھتے کا پیلا رنگ نہیں۔",
+      "translation_quote": "سوراخ کے اوپر بھڑوں کا پیلا چھتہ لٹک رہا تھا۔"
+    }
+  ],
+  "finished_at": "2026-12-04T10:52:57+00:00",
   "id": "52623523721696cd09e4f3464326f35d",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "urd",
@@ -98,9 +142,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/e3beb81221e24fb7edf745b287b1a293c166349a5772e1451dc761a3ac359e6d.json",
   "stage": "review1",
   "stage_budget": {
@@ -115,7 +161,7 @@
     "total_reserved_usd": 0.697091,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 0,
   "translation_key": "c17970925962b55af78cbd0b58f7e539f4a0c941b50485e7efff43c48a936d64",
   "translation_model_actual": "gpt-6-luna"

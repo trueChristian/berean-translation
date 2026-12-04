@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "b2d66eeb-a691-44f4-9b63-e2f5215a66f9",
+    "response_id": "chatcmpl-ErL3WYdeaxYnqqxKOTjruzjl1BQ4S",
+    "usage": {
+      "completion_tokens": 253,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 108,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3667,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2564,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3920
+    }
+  },
+  "received_at": "2026-12-04T10:53:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html، فقرة حادث الدراجة، عبارة «بطل التل»",
+        "severity": "minor",
+        "source_quote": "Our little, humbled “hero” of the hill was taken home to his mother",
+        "suggested_fix": "استبدل «أُخذ «بطل» التل الصغير المتواضع» بـ «أُخذ «بطل» التل الصغير، وقد انكسر غروره،».",
+        "translation_quote": "أُخذ «بطل» التل الصغير المتواضع إلى البيت عند أمه"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:56+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, sección «…Un Salvador», primer párrafo\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Those who have managed to break free ... can easily see their narrow escape from the mad society about them.\",\n      \"suggested_fix\": \"Sustituir «pueden ver fácilmente lo cerca que estuvieron de escapar de la sociedad enloquecida que los rodea» por «pueden ver fácilmente que escaparon por poco de la sociedad enloquecida que los rodea».\",\n      \"translation_quote\": \"Quienes han logrado liberarse ... pueden ver fácilmente lo cerca que estuvieron de escapar de la sociedad enloquecida que los rodea.\"\n    },\n    {\n      \"location\": \"html, sección «…Una Señal», párrafo que comienza «El hecho de que este niño»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"No mother would choose a cattle lot for a birthing suite\",\n      \"suggested_fix\": \"Sustituir «elegiría un establo para dar a luz» por «elegiría un corral de ganado para dar a luz». El original distingue este lugar de un establo, cuya existencia no afirma.\",\n      \"translation_quote\": \"Ninguna madre elegiría un establo para dar a luz\"\n    },\n    {\n      \"location\": \"html, sección «…Una Señal», párrafo que comienza «Los pastores despreciados»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"including most of its ever-popular celebration of Christ’s birth\",\n      \"suggested_fix\": \"Sustituir «incluida la celebración de su nacimiento, siempre tan popular» por «incluida la mayor parte de su siempre tan popular celebración del nacimiento de Cristo».\",\n      \"translation_quote\": \"incluida la celebración de su nacimiento, siempre tan popular\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 93\n}",
+    "content_bytes": 1774,
+    "content_evidence_truncated": false,
+    "content_sha256": "3ce0e1592440c9657a15ec53c14ee118f11a9d84ea0e0d1742326c2e922fe36d",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 527,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 83,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8808,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7705,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9335
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

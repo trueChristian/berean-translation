@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, абзац 2",
+      "severity": "minor",
+      "source_quote": "with hardly any effort being applied to the pedals",
+      "suggested_fix": "Заменить «требуя почти никакого усилия при нажатии на педали» на «почти не требуя усилий при вращении педалей».",
+      "translation_quote": "требуя почти никакого усилия при нажатии на педали"
+    },
+    {
+      "location": "translation.html, абзац 9",
+      "severity": "minor",
+      "source_quote": "Little Davy’s rat terrier dog, Nellie",
+      "suggested_fix": "Уточнить породу: «собаку Маленького Дэви породы рэт-терьер по кличке Нелли».",
+      "translation_quote": "терьера Дэви по кличке Нелли"
+    },
+    {
+      "location": "translation.html, абзац 9",
+      "severity": "minor",
+      "source_quote": "Yapping loudly, Nellie zoomed around the silo",
+      "suggested_fix": "Заменить инфинитив «нестись» на форму прошедшего времени «помчалась».",
+      "translation_quote": "Резко лая, Нелли нестись вокруг силоса"
+    },
+    {
+      "location": "translation.html, абзацы 9 и 11",
+      "severity": "minor",
+      "source_quote": "around the silo; back beside the silo",
+      "suggested_fix": "В обоих местах назвать сооружение: «вокруг силосной башни» и «вернулась к силосной башне». Русское «силос» обозначает корм, а не башню для его хранения.",
+      "translation_quote": "вокруг силоса; вернулась к силосу"
+    },
+    {
+      "location": "translation.html, абзац 9",
+      "severity": "minor",
+      "source_quote": "Big David’s bicycle in the front",
+      "suggested_fix": "Заменить «к велосипеду Большого Дэвида спереди» на «к велосипеду Большого Дэвида, который ехал впереди», чтобы ясно передать положение участника гонки.",
+      "translation_quote": "к велосипеду Большого Дэвида спереди"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

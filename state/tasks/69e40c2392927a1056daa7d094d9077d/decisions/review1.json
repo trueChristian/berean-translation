@@ -1,0 +1,63 @@
+{
+  "findings": [
+    {
+      "location": "translation.html: opening paragraph, first sentence",
+      "severity": "major",
+      "source_quote": "This hymn is universally thought to be one of the greatest hymns ever authored by a woman.",
+      "suggested_fix": "यह भजन सर्वसम्मति से किसी महिला द्वारा रचे गए अब तक के महानतम भजनों में से एक माना जाता है।",
+      "translation_quote": "यह भजन सामान्यतः उस महिलाओं में से एक महान भजन माना जाता है जिसने लिखा था।"
+    },
+    {
+      "location": "translation.title; translation.html: all five hymn stanzas, Boston and Palestine accounts, flood and Titanic accounts, and image alt text",
+      "severity": "major",
+      "source_quote": "Nearer, my God, to Thee / Nearer to Thee!",
+      "suggested_fix": "सभी संबंधित स्थानों पर भजन के शीर्षक और आवर्ती पंक्ति को “हे मेरे परमेश्वर, तेरे और निकट” करें तथा अकेली आवर्ती पंक्ति “तुझसे निकट!” को “तेरे और निकट!” करें। मौजूदा HTML संरचना और attributes बनाए रखें।",
+      "translation_quote": "मेरे परमेश्वर, तुझसे निकट / तुझसे निकट!"
+    },
+    {
+      "location": "translation.html: paragraph about the sisters’ contributions to the hymnal",
+      "severity": "major",
+      "source_quote": "Together, they contributed thirteen texts and sixty-two new tunes.",
+      "suggested_fix": "“साथ मिलकर, उन्होंने तेरह भजनों के बोल और बासठ नई धुनें दीं।”",
+      "translation_quote": "साथ मिलकर, उन्होंने तेरह गीत-श्लोक और बासठ नई धुनें दीं।"
+    },
+    {
+      "location": "translation.html: Johnstown flood paragraph, description of the railroad car",
+      "severity": "major",
+      "source_quote": "a railroad car which was turned up on end",
+      "suggested_fix": "“उस रेल-डिब्बे में फँस गए थे जो एक सिरे के बल खड़ा हो गया था” करें।",
+      "translation_quote": "रेल-कार में फँस गए थे जो उल्टा-पुल्टा हो गया था"
+    },
+    {
+      "location": "translation.html: Johnstown flood paragraph",
+      "severity": "minor",
+      "source_quote": "the unfolding tragedy",
+      "suggested_fix": "“उस unfolding त्रासदी” को “उस घटित होती त्रासदी” करें।",
+      "translation_quote": "उस unfolding त्रासदी"
+    },
+    {
+      "location": "translation.html: paragraph introducing the hymn’s composition",
+      "severity": "minor",
+      "source_quote": "this Old Testament narrative",
+      "suggested_fix": "“इस प्राचीन आख्यान” को “पुराने नियम के इस आख्यान” करें।",
+      "translation_quote": "इस प्राचीन आख्यान"
+    },
+    {
+      "location": "translation.html: quotation about Professor Hitchcock",
+      "severity": "minor",
+      "source_quote": "affected him more than any singing he had ever heard before",
+      "suggested_fix": "“और उस गायन ने उन्हें पहले सुने हुए किसी भी गायन से अधिक प्रभावित किया था।”",
+      "translation_quote": "और उसने उन्हें किसी भी अन्य गायन से अधिक प्रभावित पाया जो उसने तब तक सुना था।"
+    },
+    {
+      "location": "translation.html: opening paragraph, hymn stanzas two, four, and five, and concluding paragraph",
+      "severity": "minor",
+      "source_quote": "a person whose “exalted character”; My rest a stone; So by my woes; on joyful wing; in the timeless possession of the old-time hymns",
+      "suggested_fix": "क्रमशः “ऐसी व्यक्ति जिनके ‘उदात्त चरित्र ने’”, “मेरा विश्राम एक पत्थर”, “यों अपने दुखों के द्वारा”, “आनंद-भरे पंखों पर”, और “पुराने ज़माने के भजनों की कालातीत धरोहर के रूप में” करें।",
+      "translation_quote": "ऐसी व्यक्तित्व जिसकी \"श्रेष्ठ चरित्र ने\"; मेरी विश्राम एक पत्थर; तो अपनी दुखों द्वारा; आनंद-भरी पंखों पर; पुराने जमाने के भजनों के कालातीत धरोहर के रूप में"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

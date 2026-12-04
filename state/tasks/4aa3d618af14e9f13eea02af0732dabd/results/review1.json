@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "e7b8c2bf-ab81-4c3e-b782-d33656cb4f8d",
+    "response_id": "chatcmpl-ErL46R2RzuxbderZST0qR4gO3yoAg",
+    "usage": {
+      "completion_tokens": 433,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 130,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1912,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 809,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2345
+    }
+  },
+  "received_at": "2026-12-04T10:52:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, div.poem, strof 7, rad 1",
+        "severity": "major",
+        "source_quote": "We all know the Bible—no work, no eat.",
+        "suggested_fix": "Vi känner alla Bibeln—den som inte arbetar får inte heller äta.",
+        "translation_quote": "Vi känner alla Bibeln—ingen arbetar — ingen äter."
+      },
+      {
+        "location": "html, div.poem, strof 7, rad 2",
+        "severity": "major",
+        "source_quote": "But money will bind us until death we meet.",
+        "suggested_fix": "Men pengar binder oss tills vi möter döden.",
+        "translation_quote": "Men pengar binder oss tills döden är satt."
+      },
+      {
+        "location": "html, div.poem, strof 9, rad 1",
+        "severity": "minor",
+        "source_quote": "Lying to yourself is a foolish thing—",
+        "suggested_fix": "Att ljuga för sig själv är dåraktigt—",
+        "translation_quote": "Att ljuga för sig själv är ett fåfängt ting—"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

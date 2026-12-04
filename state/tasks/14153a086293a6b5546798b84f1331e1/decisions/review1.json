@@ -1,0 +1,161 @@
+{
+  "findings": [
+    {
+      "location": "html, абзац 1, цитата Исайи",
+      "severity": "major",
+      "source_quote": "“Thine eyes shall see the king in his beauty: they shall behold the land that is very far off” (Isaiah 33:17).",
+      "suggested_fix": "Перевести цитату и название книги: «Твои глаза увидят Царя в Его красоте; они увидят землю, которая очень далеко» (Исаия 33:17).",
+      "translation_quote": "“Thine eyes shall see the king in his beauty: they shall behold the land that is very far off” (Isaiah 33:17)."
+    },
+    {
+      "location": "html, абзац 2, цитата псалма",
+      "severity": "major",
+      "source_quote": "“One thing have I desired of the LORD, that will I seek after; that I may dwell in the house of the LORD all the days of my life, to behold the beauty of the LORD, and to inquire in his temple” (Psalm 27:4).",
+      "suggested_fix": "Перевести: «Одного я просил у Господа, того и буду искать: чтобы пребывать мне в доме Господа во все дни моей жизни, созерцать красоту Господа и искать наставления в Его храме» (Псалом 27:4).",
+      "translation_quote": "“One thing have I desired of the LORD, that will I seek after; that I may dwell in the house of the LORD all the days of my life, to behold the beauty of the LORD, and to inquire in his temple” (Psalm 27:4)."
+    },
+    {
+      "location": "html, раздел «Через Евангелие», первая цитата",
+      "severity": "major",
+      "source_quote": "“In whom the god of this world hath blinded the minds of them which believe not ... For we preach not ourselves, but Christ Jesus the Lord ...” (2 Corinthians 4:4-6).",
+      "suggested_fix": "Перевести всю цитату: «У неверующих бог этого мира ослепил умы, чтобы им не воссиял свет славного Евангелия Христа, Который есть образ Бога. Ибо мы проповедуем не себя, но Христа Иисуса как Господа, а себя — как ваших слуг ради Иисуса. Ведь Бог, повелевший свету воссиять из тьмы, воссиял в наших сердцах, чтобы дать свет познания славы Божьей в лице Иисуса Христа» (2 Коринфянам 4:4-6).",
+      "translation_quote": "“In whom the god of this world hath blinded the minds of them which believe not ... For we preach not ourselves, but Christ Jesus the Lord ...” (2 Corinthians 4:4-6)."
+    },
+    {
+      "location": "html, раздел «Через Евангелие», абзац о Марии и учениках",
+      "severity": "major",
+      "source_quote": "around the cross that held the lifeless body of their beloved Master",
+      "suggested_fix": "Заменить на «у креста, на котором висело безжизненное тело их возлюбленного Учителя».",
+      "translation_quote": "у креста, на котором лежало безжизненное тело их возлюбленного Учителя"
+    },
+    {
+      "location": "html, раздел «Через Евангелие», цитата 1 Коринфянам",
+      "severity": "major",
+      "source_quote": "“For now we see through a glass, darkly; but then face to face: now I know in part; but then shall I know even as also I am known” (1 Corinthians 13:12).",
+      "suggested_fix": "Перевести: «Теперь мы видим словно в зеркале, неясно, а тогда — лицом к лицу; теперь я знаю лишь отчасти, а тогда познаю так же, как и сам познан» (1 Коринфянам 13:12).",
+      "translation_quote": "“For now we see through a glass, darkly; but then face to face: now I know in part; but then shall I know even as also I am known” (1 Corinthians 13:12)."
+    },
+    {
+      "location": "html, раздел «Через Евангелие», цитата Исайи 61:3",
+      "severity": "major",
+      "source_quote": "“To appoint unto them that mourn in Zion, to give unto them beauty for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness; that they might be called trees of righteousness, the planting of the LORD, that He might be glorified” (Isaiah 61:3).",
+      "suggested_fix": "Перевести: «Чтобы даровать скорбящим на Сионе красоту вместо пепла, елей радости вместо плача, одежду хвалы вместо духа уныния, чтобы их называли деревьями праведности, насаждением Господа, к Его прославлению» (Исаия 61:3).",
+      "translation_quote": "“To appoint unto them that mourn in Zion, to give unto them beauty for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness; that they might be called trees of righteousness, the planting of the LORD, that He might be glorified” (Isaiah 61:3)."
+    },
+    {
+      "location": "html, раздел «Через Творение», первый абзац, обе цитаты",
+      "severity": "major",
+      "source_quote": "“The heavens declare the glory of God; and the firmament showeth His handy work” (Psalm 19:1). ... “For the invisible things of Him from the creation of the world are clearly seen . . .” (Romans 1:20).",
+      "suggested_fix": "Перевести обе цитаты на их прежних местах: «Небеса возвещают славу Божью, и небесный свод являет дело Его рук» (Псалом 19:1). И: «Ибо Его невидимые свойства ясно видны от сотворения мира…» (Римлянам 1:20).",
+      "translation_quote": "“The heavens declare the glory of God; and the firmament showeth His handy work” (Psalm 19:1). ... “For the invisible things of Him from the creation of the world are clearly seen . . .” (Romans 1:20)."
+    },
+    {
+      "location": "html, раздел «Через Творение», перечисление примеров красоты",
+      "severity": "major",
+      "source_quote": "a lovely rose",
+      "suggested_fix": "Заменить «милый розовый цветок» на «прекрасная роза».",
+      "translation_quote": "милый розовый цветок"
+    },
+    {
+      "location": "html, раздел «Через Творение», второй абзац",
+      "severity": "major",
+      "source_quote": "God has designed us to be creative, using the resources of His creation and our intellectual abilities to make life practical.",
+      "suggested_fix": "Заменить на «Бог наделил нас способностью творить, чтобы мы использовали ресурсы Его творения и свои интеллектуальные способности для обустройства жизни».",
+      "translation_quote": "Бог создал нас творческими, используя ресурсы Своего творения и наши интеллектуальные способности, чтобы сделать жизнь практичной."
+    },
+    {
+      "location": "html, раздел «Через музыку и звук», начальная цитата",
+      "severity": "major",
+      "source_quote": "“And I heard a voice from heaven, as the voice of many waters, and as the voice of a great thunder: and I heard the voice of harpers harping with their harps” (Revelation 14:2)",
+      "suggested_fix": "Перевести: «И услышал я голос с неба, подобный шуму многих вод и раскату сильного грома; и услышал я звук арфистов, играющих на своих арфах» (Откровение 14:2).",
+      "translation_quote": "“And I heard a voice from heaven, as the voice of many waters, and as the voice of a great thunder: and I heard the voice of harpers harping with their harps” (Revelation 14:2)"
+    },
+    {
+      "location": "html, раздел «Через музыку и звук», второй абзац",
+      "severity": "major",
+      "source_quote": "The person who loves God will be drawn to Him whenever He is serenaded by pleasing sounds",
+      "suggested_fix": "Заменить на «Человека, любящего Бога, будут привлекать к Нему приятные звуки всякий раз, когда он их слышит».",
+      "translation_quote": "Человек, любящий Бога, будет притягиваться к Нему всякий раз, когда Его убаюкают приятные звуки"
+    },
+    {
+      "location": "html, раздел «Через Церковь:», первый абзац, перечисление",
+      "severity": "major",
+      "source_quote": "“Zion,” “The Temple,” “The Mountain of God,” “Jerusalem,” and“The Church”",
+      "suggested_fix": "Перевести перечисление: «Сион», «Храм», «Гора Божья», «Иерусалим» и «Церковь».",
+      "translation_quote": "“Zion,” “The Temple,” “The Mountain of God,” “Jerusalem,” and“The Church”"
+    },
+    {
+      "location": "html, раздел «Через Церковь:», цитата псалма",
+      "severity": "major",
+      "source_quote": "“Great is the LORD, and greatly to be praised in the city of our God, in the mountain of His holiness. Beautiful for situation, the joy of the whole earth, is Mount Zion, on the sides of the north, the city of the great King” (Psalm 48:1-2).",
+      "suggested_fix": "Перевести: «Велик Господь и весьма достоин хвалы в городе нашего Бога, на Его святой горе. Прекрасная своим расположением, радость всей земли — гора Сион, на северной стороне, город великого Царя» (Псалом 48:1-2).",
+      "translation_quote": "“Great is the LORD, and greatly to be praised in the city of our God, in the mountain of His holiness. Beautiful for situation, the joy of the whole earth, is Mount Zion, on the sides of the north, the city of the great King” (Psalm 48:1-2)."
+    },
+    {
+      "location": "html, раздел «Через Церковь:», абзац о Соломоне",
+      "severity": "minor",
+      "source_quote": "2 Chronicles 7:1 says",
+      "suggested_fix": "Заменить на «во 2 Паралипоменон 7:1 сказано».",
+      "translation_quote": "2 Chronicles 7:1 говорит"
+    },
+    {
+      "location": "html, раздел «Через Церковь:», абзац «Сегодня ни скиния…»",
+      "severity": "major",
+      "source_quote": "Today, neither the tabernacle nor the temple hosts the presence of God but rather His divine passion is concentrated on the church of Jesus Christ.",
+      "suggested_fix": "Заменить предложение на «Сегодня ни скиния, ни храм не являются местом пребывания Бога; Его пламенная божественная любовь сосредоточена на церкви Иисуса Христа». Удалить отсутствующую в оригинале оговорку «в том же смысле».",
+      "translation_quote": "Сегодня ни скиния, ни храм не хостят присутствие Бога в том же смысле, наоборот Его божественная страсть сосредоточена на церкви Иисуса Христа."
+    },
+    {
+      "location": "html, раздел «Через Церковь:», цитата Откровения 21:2-3",
+      "severity": "major",
+      "source_quote": "“And I John saw the holy city, New Jerusalem, coming down from God out of heaven, prepared as a bride adorned for her husband. And I heard a great voice out of heaven saying, Behold, the tabernacle of God is with men, and he will dwell with them, and they shall be His people, and God Himself shall be with them, and be their God” (Revelation 21:2-3).",
+      "suggested_fix": "Перевести: «И я, Иоанн, увидел святой город, Новый Иерусалим, сходящий от Бога с неба, приготовленный как невеста, украшенная для своего мужа. И услышал я громкий голос с неба, говорящий: вот, скиния Бога с людьми, и Он будет обитать с ними; они будут Его народом, и Сам Бог будет с ними и будет их Богом» (Откровение 21:2-3).",
+      "translation_quote": "“And I John saw the holy city, New Jerusalem, coming down from God out of heaven, prepared as a bride adorned for her husband. And I heard a great voice out of heaven saying, Behold, the tabernacle of God is with men, and he will dwell with them, and they shall be His people, and God Himself shall be with them, and be their God” (Revelation 21:2-3)."
+    },
+    {
+      "location": "html, предпоследний текстовый абзац, цитата Евреям",
+      "severity": "major",
+      "source_quote": "let us “lift up the hands which hang down and the feeble knees” (Hebrews 12:12)",
+      "suggested_fix": "Заменить соответствующий фрагмент на «давайте „укрепим опустившиеся руки и ослабевшие колени“ (Евреям 12:12)».",
+      "translation_quote": "давайте “lift up the hands which hang down and the feeble knees” (Hebrews 12:12)"
+    },
+    {
+      "location": "html, последний текстовый абзац, цитата псалма",
+      "severity": "major",
+      "source_quote": "“Delight thyself also in the LORD; and He shall give thee the desires of thine heart” (Psalm 37:4).",
+      "suggested_fix": "Перевести: «Находи радость в Господе, и Он исполнит желания твоего сердца» (Псалом 37:4).",
+      "translation_quote": "“Delight thyself also in the LORD; and He shall give thee the desires of thine heart” (Psalm 37:4)."
+    },
+    {
+      "location": "subtitle",
+      "severity": "major",
+      "source_quote": "Out of Zion, the perfection of beauty, God hath shined. Psalms 50:2",
+      "suggested_fix": "Заменить на «Из Сиона, совершенства красоты, воссиял Бог. Псалом 50:2».",
+      "translation_quote": "Из Сиона восияло совершенство красоты; Бог явил Себя. Псалом 50:2"
+    },
+    {
+      "location": "html, первый абзац",
+      "severity": "minor",
+      "source_quote": "when we feast our eyes on the magnificent beauty of our God",
+      "suggested_fix": "Заменить «когда мы сможем уставиться глазами на великолепную красоту нашего Бога» на «когда мы сможем насладиться созерцанием великолепной красоты нашего Бога».",
+      "translation_quote": "когда мы сможем уставиться глазами на великолепную красоту нашего Бога"
+    },
+    {
+      "location": "html, последний текстовый абзац",
+      "severity": "minor",
+      "source_quote": "By delighting in Him. ... The greatest fulfillment in life",
+      "suggested_fix": "Заменить «Упиваясь Им» на «Находя в Нем радость», а «Наивысшее исполнение в жизни» — на «Глубочайшее удовлетворение в жизни».",
+      "translation_quote": "Упиваясь Им. ... Наивысшее исполнение в жизни"
+    },
+    {
+      "location": "html, последнее изображение, alt",
+      "severity": "minor",
+      "source_quote": "A puffball fungus growing on a mossy forest floor",
+      "suggested_fix": "Заменить значение alt на «Гриб-дождевик, растущий на покрытой мхом лесной подстилке», сохранив остальные атрибуты изображения.",
+      "translation_quote": "Пуховик-гриб, растущий на мшистом лесном полу"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

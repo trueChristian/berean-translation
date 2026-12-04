@@ -1,0 +1,49 @@
+{
+  "findings": [
+    {
+      "location": "html, avsnittet som begynner «Mannen min er utslitt»",
+      "severity": "major",
+      "source_quote": "to “heap on coals of fire” by giving the angry army officer a solar panel and a transformer",
+      "suggested_fix": "Erstatt «bære kull på hodet» med «sanke glødende kull på hans hode».",
+      "translation_quote": "for å \"bære kull på hodet\" ved å gi den sinte offiseren et solcellepanel og en transformator"
+    },
+    {
+      "location": "html, avsnittet under «Å bruke tid på å verdsette naturens skjønnhet»",
+      "severity": "major",
+      "source_quote": "It’s cold (45 degrees or colder in the morning).",
+      "suggested_fix": "Endre parentesen til «7 °C eller kaldere om morgenen».",
+      "translation_quote": "Det er kaldt (rundt 7 °C om morgenen)."
+    },
+    {
+      "location": "html, siste hovedavsnitt",
+      "severity": "minor",
+      "source_quote": "It can’t be all about happy things, peace, and serendipity",
+      "suggested_fix": "Erstatt «lykkelige ting, fred og tilfeldigheter» med «lykkelige ting, fred og gledelige tilfeldigheter».",
+      "translation_quote": "Det kan ikke bare handle om lykkelige ting, fred og tilfeldigheter"
+    },
+    {
+      "location": "html, p.source-note, begge span-elementene",
+      "severity": "minor",
+      "source_quote": "<span>The Heartbeat of the Remnant</span> ... <span>Earthen Vessels</span>",
+      "suggested_fix": "Behold de etablerte publikasjonstitlene uten de misvisende norske tilleggene: <span>The Heartbeat of the Remnant</span> og <span>Earthen Vessels</span>.",
+      "translation_quote": "<span>Hjerteslaget til de Troende (The Heartbeat of the Remnant)</span> ... <span>Jordiske Beholdere (Earthen Vessels)</span>"
+    },
+    {
+      "location": "html, avsnittet under «Å rydde av alle horisontale flater»",
+      "severity": "minor",
+      "source_quote": "I function so much better if my house is a restful, orderly place. Even though with five children, restful and orderly are relative terms ... It makes the clean floor all the more amazing and thankworthy",
+      "suggested_fix": "Bruk «et rolig og ryddig sted», og fortsett med «Selv om ro og orden er relative begreper med fem barn, lærer jeg ...». Endre siste formulering til «Det gjør det rene gulvet enda mer fantastisk og til noe å være takknemlig for».",
+      "translation_quote": "Jeg fungerer så mye bedre hvis huset mitt er et hvilende, ordnet sted. Selv om med fem barn er hvilende og ordnet relative begreper ... Det gjør det rene gulvet enda mer fantastisk og takknemlig"
+    },
+    {
+      "location": "html, avsnittene under «Å skrive», «Å bruke tid på å verdsette naturens skjønnhet» og «Å øve takknemlighet», samt de to siste hovedavsnittene",
+      "severity": "minor",
+      "source_quote": "My focus is so easily honed in on ... This rests my mind ... he was insulted with hours of irrational anger ... life hasn’t brought a lot of serendipity my way ... in this little crevice of life",
+      "suggested_fix": "Rett henholdsvis til «Oppmerksomheten min fester seg så lett ved», «Dette gir sinnet mitt hvile», «han ble møtt med timevis med irrasjonelt raseri», «livet har ikke brakt meg mange tilfeldige gledesøyeblikk» og «i denne lille sprekken i livet».",
+      "translation_quote": "Fokuset mitt fanger seg så lett på ... Dette hviler mitt sinn ... han ble møtt med timer av irrasjonell raseri ... livet har ikke brakt meg mye tilfeldige gledesøyeblikk ... i denne lille sprekk av livet"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

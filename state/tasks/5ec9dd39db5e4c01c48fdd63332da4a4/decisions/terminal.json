@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html: párrafo en negrita «Y así, los reprende…»",
+      "severity": "minor",
+      "source_quote": "And so, He deftly rebukes them—Weep Not!",
+      "suggested_fix": "<p><strong>Y así, las reprende con destreza: ¡No lloren!</strong></p>",
+      "translation_quote": "<p><strong>Y así, los reprende con destreza: ¡No lloren!</strong></p>"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[30]: source /article[1]/p[5]/em[5] ('start', 'em', ()); translation /article[1]/p[5] ('end', 'p')",
+  "stage": "terminal"
+}

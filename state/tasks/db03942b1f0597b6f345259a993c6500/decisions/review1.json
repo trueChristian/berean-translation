@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, παράγραφος που αρχίζει «Όμως ξαφνικά», τελευταία πρόταση",
+      "severity": "minor",
+      "source_quote": "forcing families to start entertaining themselves and each other at home.",
+      "suggested_fix": "Αντικαταστήστε το «να αρχίσουν να ψυχαγωγούν τον εαυτό τους και η μία την άλλη στο σπίτι» με «να αρχίσουν να διασκεδάζουν στο σπίτι, με τα μέλη τους να ψυχαγωγούν τον εαυτό τους και το ένα το άλλο».",
+      "translation_quote": "αναγκάζοντας τις οικογένειες να αρχίσουν να ψυχαγωγούν τον εαυτό τους και η μία την άλλη στο σπίτι."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

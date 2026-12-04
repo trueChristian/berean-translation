@@ -5,11 +5,110 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:51+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1361,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 214,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6557,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5454,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7918
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, paragraph about the Johnstown flood",
+      "severity": "major",
+      "source_quote": "a railroad car which was turned up on end",
+      "suggested_fix": "σε ένα βαγόνι τρένου που είχε ανασηκωθεί κατακόρυφα στη μία άκρη του",
+      "translation_quote": "σε ένα βαγόνι τρένου που αναποδογύρισε"
+    },
+    {
+      "location": "translation.html, occurrences of «ύμνολογιο», «ύμνολογίου», and «ύμνολιό»",
+      "severity": "minor",
+      "source_quote": "nearly every hymnal; a new hymnal; our hymnal; in the hymn book",
+      "suggested_fix": "Διορθώστε αντίστοιχα σε «υμνολόγιο», «υμνολογίου», «υμνολόγιό» και «υμνολόγιο».",
+      "translation_quote": "κάθε ύμνολογιο; ενός νέου ύμνολογίου; στο ύμνολιό μας; στο ύμνολογιο"
+    },
+    {
+      "location": "translation.html, paragraph introducing the proposed sermon",
+      "severity": "minor",
+      "source_quote": "to conclude a sermon he was preparing to preach",
+      "suggested_fix": "για να κλείσει ένα κήρυγμα που ετοίμαζε να εκφωνήσει",
+      "translation_quote": "για να κλείσει ένα σκεπτόμενο κήρυγμα που ετοίμαζε"
+    },
+    {
+      "location": "translation.html, lyrics, second stanza",
+      "severity": "minor",
+      "source_quote": "The sun gone down",
+      "suggested_fix": "Ο ήλιος έχει δύσει,",
+      "translation_quote": "Ο ήλιος δυσεύγει,"
+    },
+    {
+      "location": "translation.html, lyrics, third stanza",
+      "severity": "minor",
+      "source_quote": "Steps unto heaven",
+      "suggested_fix": "Σκαλοπάτια προς τον ουρανό:",
+      "translation_quote": "Βήματα προς τον ουρανό:"
+    },
+    {
+      "location": "translation.html, lyrics, fourth stanza",
+      "severity": "minor",
+      "source_quote": "Out of my stony griefs / Bethel I’ll raise;",
+      "suggested_fix": "Διατηρήστε την πρώτη γραμμή και αντικαταστήστε μόνο τη δεύτερη με «Ένα Βαιθήλ θα υψώσω·».",
+      "translation_quote": "Από τις πετρώδεις λύπες μου<br>\n    Από τις πετρώδεις λύπες μου θα υψώσω ένα Βηθὲλ,"
+    },
+    {
+      "location": "translation.html, paragraph about the Johnstown flood",
+      "severity": "minor",
+      "source_quote": "A young woman, prepared to be a missionary",
+      "suggested_fix": "Μια νέα γυναίκα, που είχε προετοιμαστεί να υπηρετήσει ως ιεραπόστολος",
+      "translation_quote": "Μια νέα γυναίκα, προοριζόμενη να γίνει αποστολίδα"
+    },
+    {
+      "location": "translation.html, paragraph about the Titanic",
+      "severity": "minor",
+      "source_quote": "before the cold waves of the Atlantic Ocean silenced her forever",
+      "suggested_fix": "πριν τα παγωμένα κύματα του Ατλαντικού Ωκεανού σιγήσουν το πλοίο για πάντα",
+      "translation_quote": "πριν οι ψυχρές κυματώδεις του Ατλαντικού σιωπήσουν το πλοίο μια για πάντα"
+    },
+    {
+      "location": "translation.html, concluding paragraph, opening sentence",
+      "severity": "minor",
+      "source_quote": "how much music and singing affect us",
+      "suggested_fix": "πόσο πολύ μας επηρεάζουν η μουσική και το τραγούδι",
+      "translation_quote": "πόσο πολύ η μουσική και το ψαλμό επηρεάζουν εμάς"
+    },
+    {
+      "location": "translation.html, paragraph about the theologians in Palestine",
+      "severity": "minor",
+      "source_quote": "they heard the faint strains of “Bethany”",
+      "suggested_fix": "άκουσαν τους αχνούς ήχους της «Bethany»",
+      "translation_quote": "άκουσαν τους αχνά ήχους της «Bethany»"
+    },
+    {
+      "location": "translation.html, paragraph introducing the hymn stanzas",
+      "severity": "minor",
+      "source_quote": "this Old Testament narrative",
+      "suggested_fix": "αυτής της αφήγησης της Παλαιάς Διαθήκης",
+      "translation_quote": "αυτής της Παλαιάς Διαθήκης αφήγησης"
+    }
+  ],
   "id": "b0dbdf9f49f2168e7e42dd29a61f3c55",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "ell",
@@ -98,11 +197,13 @@
     }
   },
   "protected": false,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/bdacc95910a7433231bb636adde27ced309ebbaf33d26f4288193a37ef1ecead.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +216,7 @@
     "total_reserved_usd": 0.73445,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "529627b867a50e286116891ac48830f9194ac5c383794aa0c674aa93ff18825d",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

@@ -1,0 +1,87 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "427fa616-0a9e-418e-aa8c-496912f2570b",
+    "response_id": "chatcmpl-ErL3cuGZfk4Xziw0EMkQL97wuHMUU",
+    "usage": {
+      "completion_tokens": 960,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 73,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10317,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9214,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11277
+    }
+  },
+  "received_at": "2026-12-04T10:53:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, Absatz über die Ankunft am Bach Besor",
+        "severity": "major",
+        "source_quote": "when a third of his men gave up",
+        "suggested_fix": "Ersetzen Sie „als sich ein Drittel seiner Männer ergab“ durch „als ein Drittel seiner Männer nicht mehr weiterkonnte“.",
+        "translation_quote": "als sich ein Drittel seiner Männer ergab"
+      },
+      {
+        "location": "html, Zitat aus 1. Samuel 30:23,24",
+        "severity": "major",
+        "source_quote": "but as his part is that goeth down to the battle, so shall his part be that tarrieth by the stuff: they shall part alike.",
+        "suggested_fix": "Ersetzen Sie den betreffenden Zitatteil durch: „Wer in die Schlacht zieht, soll denselben Anteil erhalten wie der, der beim Gepäck bleibt: Sie sollen zu gleichen Teilen teilen.“",
+        "translation_quote": "Aber wie ist sein Anteil des, der in die Schlacht hinabzieht, so soll sein Anteil sein des, der bei dem Geraume bleibt: es soll ein Recht sein unter ihnen."
+      },
+      {
+        "location": "html, erster Absatz über das Tote Meer",
+        "severity": "minor",
+        "source_quote": "very few",
+        "suggested_fix": "Ersetzen Sie „very wenige“ durch „sehr wenige“.",
+        "translation_quote": "very wenige"
+      },
+      {
+        "location": "html, Fahrzeugvergleich unter „Was ist Burnout?“",
+        "severity": "minor",
+        "source_quote": "a screeching noise comes from the engine",
+        "suggested_fix": "Ersetzen Sie „es beginnt zu quitschen im Motor“ durch „aus dem Motor kommt ein quietschendes Geräusch“.",
+        "translation_quote": "es beginnt zu quitschen im Motor"
+      },
+      {
+        "location": "html, Absatz über die Gründe für das frühzeitige Erkennen von Burnout",
+        "severity": "minor",
+        "source_quote": "It is important to realize that you are heading down this road for several reasons.",
+        "suggested_fix": "Ersetzen Sie den ersten Satz durch: „Aus mehreren Gründen ist es wichtig zu erkennen, wenn Sie sich auf diesem Weg befinden.“",
+        "translation_quote": "Es ist wichtig zu erkennen, dass Sie deshalb auf diesem Weg sind, aus mehreren Gründen."
+      },
+      {
+        "location": "html, Abschnitt über Selbstfürsorge, zweiter Absatz",
+        "severity": "minor",
+        "source_quote": "Doing these things takes time",
+        "suggested_fix": "Ersetzen Sie „Diese Dinge dauern Zeit“ durch „Diese Dinge brauchen Zeit“.",
+        "translation_quote": "Diese Dinge dauern Zeit"
+      },
+      {
+        "location": "html, Überschrift und erster Absatz des Abschnitts über bewusste Ruhe",
+        "severity": "minor",
+        "source_quote": "Be Intentional about Rest / One of the messages of the Old Testament",
+        "suggested_fix": "Ändern Sie die Überschrift zu „Planen Sie Ruhe bewusst ein“ und den Satzanfang zu „Eine der Botschaften des Alten Testaments“; behalten Sie die vorhandenen HTML-Tags bei.",
+        "translation_quote": "Seien Sie absichtlich in Bezug auf Ruhe / Eines der Botschaften des Alten Testaments"
+      },
+      {
+        "location": "html, erster Mythos unter „Glauben Sie nicht an Mythen“",
+        "severity": "minor",
+        "source_quote": "rather than spend time teaching someone else how to do it",
+        "suggested_fix": "Ersetzen Sie „statt jemandem Zeit zu nehmen, um ihn einzuarbeiten“ durch „statt sich Zeit zu nehmen, jemand anderem zu zeigen, wie es geht“.",
+        "translation_quote": "statt jemandem Zeit zu nehmen, um ihn einzuarbeiten"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

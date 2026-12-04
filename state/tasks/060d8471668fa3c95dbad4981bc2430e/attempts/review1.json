@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:48+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, alinea 8\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Down the hill they came, pedaling for all they were worth.\",\n      \"suggested_fix\": \"Vervang deze zin door: \\\"Ze kwamen de heuvel af, trappend uit alle macht.\\\"\",\n      \"translation_quote\": \"Heen en weer roetsjten ze de heuvel af, trampend alsof hun leven ervan afhing.\"\n    },\n    {\n      \"location\": \"translation.html, alinea 12\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"“Are you okay?” they asked.\",\n      \"suggested_fix\": \"Vervang \\\"Gaan jullie wel?\\\" door \\\"Gaat het met jullie?\\\"\",\n      \"translation_quote\": \"\\\"Gaan jullie wel?\\\" vroegen ze.\"\n    },\n    {\n      \"location\": \"translation.html, alinea 2\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"These bicycles glided smoothly on the chip-and seal road without a rattle.\",\n      \"suggested_fix\": \"Vervang \\\"over de chip- and seal-weg\\\" door \\\"over de met steenslag en bitumen verharde weg\\\".\",\n      \"translation_quote\": \"Deze fietsen gleden soepel over de chip- and seal-weg zonder te rammelen.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1172,
+    "content_evidence_truncated": false,
+    "content_sha256": "a9dc443611cf7a2ff3e3e0c0be4f378c9c0fd34c8f970b27200f3c4b941502f6",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 457,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 123,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3184,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2081,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3641
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

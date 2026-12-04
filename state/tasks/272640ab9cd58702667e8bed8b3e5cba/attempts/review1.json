@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:52+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, aya kuhusu Luka: maelezo ya ziara ya Gabrieli\",\n      \"severity\": \"major\",\n      \"source_quote\": \"her inner thoughts concerning the virgin birth\",\n      \"suggested_fix\": \"Badilisha “mawazo yake ya ndani kuhusu kuzaliwa kwa bikira” kuwa “mawazo yake ya ndani kuhusu kuzaliwa kwa Yesu na bikira”.\",\n      \"translation_quote\": \"mawazo yake ya ndani kuhusu kuzaliwa kwa bikira\"\n    },\n    {\n      \"location\": \"html, nukuu ya Zekaria 12:10-14\",\n      \"severity\": \"major\",\n      \"source_quote\": \"they shall look upon me whom they have pierced\",\n      \"suggested_fix\": \"Badilisha “watamtazama yeye waliyemchoma” kuwa “watanitazama mimi waliyemchoma”, ukihifadhi alama za HTML na sehemu nyingine za nukuu.\",\n      \"translation_quote\": \"watamtazama yeye waliyemchoma\"\n    },\n    {\n      \"location\": \"html, aya inayoanza “Ingawa machozi yao”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"I would suggest that these are Jerusalem sympathizers\",\n      \"suggested_fix\": \"Badilisha “Ningesema hawa walikuwa wafadhili wa Yerusalemu” kuwa “Ningesema hawa walikuwa watu wa Yerusalemu waliomhurumia”. “Wafadhili” huleta maana ya kutoa msaada wa kifedha badala ya kuonyesha huruma.\",\n      \"translation_quote\": \"Ningesema hawa walikuwa wafadhili wa Yerusalemu\"\n    },\n    {\n      \"location\": \"html, sehemu “…Wenye Dhambi Wasio Tubu”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Lo, the infatuated one scoffs at the voice that warns him\",\n      \"suggested_fix\": \"Badilisha “Tazama, huyo mpumbavu amepagawa anadhihaki sauti inayomwonya” kuwa “Tazama, huyo aliyepumbazwa na dhambi anadhihaki sauti inayomwonya”. Chanzo hakisemi kwamba mtu huyo amepagawa.\",\n      \"translation_quote\": \"Tazama, huyo mpumbavu amepagawa anadhihaki sauti inayomwonya\"\n    },\n    {\n      \"location\": \"html, kichwa chenye “mateso” na aya mbili zinazofuata\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"When we behold the suffering of our Lord; to conquer the sin of the world; conquered sin\",\n      \"suggested_fix\": \"Rekebisha upatanisho wa kisarufi: “Tunapoutazama mateso” kuwa “Tunapoyatazama mateso”; “kuushinda dhambi ya ulimwengu” kuwa “kuishinda dhambi ya ulimwengu”; na “akaushinda dhambi” kuwa “akaishinda dhambi”.\",\n      \"translation_quote\": \"Tunapoutazama mateso; kuushinda dhambi ya ulimwengu; akaushinda dhambi\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 91\n}",
+    "content_bytes": 2496,
+    "content_evidence_truncated": false,
+    "content_sha256": "2dcb5784bb42a561d842c2f503f4f2154d9f660fd939cb812b9fc23c5e90b886",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 906,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 189,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10104,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9001,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11010
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

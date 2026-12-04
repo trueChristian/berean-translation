@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "eb85271a-9463-4eae-8202-024e0d3f5dbd",
+    "response_id": "chatcmpl-ErL3OMxS2Mzu1AIegHipGmrnzQ0rb",
+    "usage": {
+      "completion_tokens": 573,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 202,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8001,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6898,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8574
+    }
+  },
+  "received_at": "2026-12-04T10:53:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, aya inayoanza “Tukiwa waaminifu”",
+        "severity": "minor",
+        "source_quote": "many, if not most, of the ‘stories’",
+        "suggested_fix": "Badilisha “nyingi, kama si nyingi zaidi” kuwa “nyingi, ikiwa si nyingi kati ya zote”.",
+        "translation_quote": "nyingi, kama si nyingi zaidi, za ‘simulizi’"
+      },
+      {
+        "location": "html, aya inayoanza “Kuna maswali”",
+        "severity": "minor",
+        "source_quote": "Am I being advised to join others in standing up for our ‘rights’?",
+        "suggested_fix": "Je, ninashauriwa kuungana na wengine kutetea ‘haki’ zetu?",
+        "translation_quote": "Je, nashauriwe kuungana na wengine kutetea ‘haki’ zetu?"
+      },
+      {
+        "location": "html, aya inayoanza “Hadithi ya watoto”",
+        "severity": "minor",
+        "source_quote": "Only John S. Kurtz survived, but was joined by two younger siblings later on.",
+        "suggested_fix": "Ni John S. Kurtz pekee aliyenusurika, lakini baadaye ndugu zake wawili wadogo walizaliwa.",
+        "translation_quote": "Ni John S. Kurtz pekee aliyenusurika, lakini baadaye alijiunga na ndugu wawili wadogo."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

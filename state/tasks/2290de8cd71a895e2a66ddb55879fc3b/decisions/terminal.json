@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, второй абзац",
+      "severity": "minor",
+      "source_quote": "Other times the questions come as bold intruders, stalking into my peaceful world.",
+      "suggested_fix": "Заменить «вторгающимися в мой мирный мир» на «вторгающимися в мой спокойный мир».",
+      "translation_quote": "В другие разы вопросы являются смелыми незваными гостями, вторгающимися в мой мирный мир."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

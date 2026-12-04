@@ -5,11 +5,70 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 735,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 64,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3748,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2645,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4483
+      }
+    }
+  ],
+  "failure": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[33]: source /article[1]/figure[1]/figcaption[1]/br[2] ('start', 'br', ()); translation /article[1]/figure[1]/figcaption[1] ('end', 'figcaption')",
+  "failure_kind": "invalid_result",
+  "findings": [
+    {
+      "location": "translation.html, παράγραφος 2",
+      "severity": "minor",
+      "source_quote": "With new ball bearings",
+      "suggested_fix": "Αντικαταστήστε το «Με καινούργιους ρουλεμάν» με «Με καινούργια ρουλεμάν».",
+      "translation_quote": "Με καινούργιους ρουλεμάν"
+    },
+    {
+      "location": "translation.html, παράγραφοι 6–7",
+      "severity": "minor",
+      "source_quote": "whose bike is really the fastest; where the other boys were sitting",
+      "suggested_fix": "Αντικαταστήστε το «ποιος ποδήλατο» με «ποιανού το ποδήλατο» και το «όπου καθόταν τα άλλα αγόρια» με «όπου κάθονταν τα άλλα αγόρια».",
+      "translation_quote": "ποιος ποδήλατο είναι πραγματικά το πιο γρήγορο· όπου καθόταν τα άλλα αγόρια"
+    },
+    {
+      "location": "translation.html, παράγραφοι 9–10",
+      "severity": "minor",
+      "source_quote": "around the silo; the passing bicycle hit the dog",
+      "suggested_fix": "Αντικαταστήστε το «γύρω από τον σιλό» με «γύρω από το σιλό» και το «το προσπερνώντας ποδήλατο» με «το ποδήλατο που προσπερνούσε».",
+      "translation_quote": "γύρω από τον σιλό· το προσπερνώντας ποδήλατο χτύπησε το σκυλί"
+    },
+    {
+      "location": "translation.html, παράγραφος 11",
+      "severity": "minor",
+      "source_quote": "They were lying on a heap",
+      "suggested_fix": "Αντικαταστήστε το «Ξαπλώθηκαν σε μια στοίβα» με «Ήταν πεσμένα το ένα πάνω στο άλλο».",
+      "translation_quote": "Ξαπλώθηκαν σε μια στοίβα"
+    },
+    {
+      "location": "translation.html, παράγραφος 14",
+      "severity": "minor",
+      "source_quote": "bragging and showing off usually comes to a crashing end",
+      "suggested_fix": "Αντικαταστήστε το «το καυχημένο και το επιδεικτικό συνήθως καταλήγουν σε συντριπτικό τέλος» με «οι καυχησιές και οι επιδείξεις συνήθως καταλήγουν σε καταστροφή».",
+      "translation_quote": "το καυχημένο και το επιδεικτικό συνήθως καταλήγουν σε συντριπτικό τέλος"
+    }
+  ],
+  "finished_at": "2026-12-04T10:53:15+00:00",
   "id": "d24026d6c4ba30e525723aff6665ff7c",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "ell",
@@ -98,9 +157,11 @@
     }
   },
   "protected": false,
+  "quality_score": 95,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/b3f16398a20747d67e66eb67dbc050ebc81f356a674a0f664b03d16556ad5ae2.json",
   "stage": "review1",
   "stage_budget": {
@@ -115,7 +176,7 @@
     "total_reserved_usd": 0.698851,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 0,
   "translation_key": "b2d358ce80d345919a9aeec61b0c0a38e5f8adb553e707efe8d7b1d08ee3bf17",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

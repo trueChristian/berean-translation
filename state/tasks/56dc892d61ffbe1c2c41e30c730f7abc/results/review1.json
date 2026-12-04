@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "a3b424a8-2b6d-466d-8350-39435f9f9353",
+    "response_id": "chatcmpl-ErL3LtPHSxWel2aCwTTKqANmDuGXp",
+    "usage": {
+      "completion_tokens": 319,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 54,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3091,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1988,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3410
+    }
+  },
+  "received_at": "2026-12-04T10:52:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html، نظم کا دسواں بند، پہلی دو سطریں",
+        "severity": "major",
+        "source_quote": "While we thank God for freedom here,<br>\n    They praise their Lord on high.",
+        "suggested_fix": "جہاں ہم یہاں کی آزادی کے لیے خدا کا شکر ادا کرتے ہیں،<br>\n    وہ اپنے خداوند کی، جو آسمان پر ہے، حمد کرتے ہیں۔",
+        "translation_quote": "یہاں کی آزادی کے لیے خدا کا شکر ادا کرتے ہوئے،<br>\n    وہ اپنے خداوند کی حمد کرتے ہیں۔"
+      },
+      {
+        "location": "translation.html، نظم کا دوسرا بند، پہلی سطر",
+        "severity": "minor",
+        "source_quote": "Indeed, they were not perfect souls,",
+        "suggested_fix": "بے شک، وہ کامل انسان نہ تھے،",
+        "translation_quote": "بے شک، وہ کامل جانیں نہ تھے،"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

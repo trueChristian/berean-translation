@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "e43de1bc-dd92-4338-a720-bfbe26bc70b2",
+    "response_id": "chatcmpl-ErL4ITEY30gRtVPnY1NIHmU5w6xbC",
+    "usage": {
+      "completion_tokens": 266,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 53,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3755,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2652,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4021
+    }
+  },
+  "received_at": "2026-12-04T10:53:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, ubeti wa 12, mstari wa 3",
+        "severity": "minor",
+        "source_quote": "No longer demanding my wants now,",
+        "suggested_fix": "Sikudai tena nitimiziwe matamanio yangu,",
+        "translation_quote": "Sikutaka tena kudai mahitaji yangu,"
+      },
+      {
+        "location": "translation.html, ubeti wa 13, mstari wa 2",
+        "severity": "minor",
+        "source_quote": "Not a cloud in my heart could prevail.",
+        "suggested_fix": "Hakuna wingu lililoweza kuutawala moyo wangu.",
+        "translation_quote": "Hakuna wingu lililoweza kuitawala moyo wangu."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:08+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, Abschnitt „…Eine persönliche Beziehung zu Gott“, zweiter Absatz\",\n      \"severity\": \"major\",\n      \"source_quote\": \"While we do not promote child evangelism\",\n      \"suggested_fix\": \"Auch wenn wir Kinderevangelisation nicht befürworten\",\n      \"translation_quote\": \"Auch wenn wir Kinder nicht evangelisieren\"\n    },\n    {\n      \"location\": \"html, Bibelverweise in den Abschnitten „…Empathie entwickeln“ und „…Gehorsam entwickeln“\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"–2Ti 3:2. / –Pro 29:15.\",\n      \"suggested_fix\": \"Die Buchabkürzungen durch gebräuchliche deutsche Formen ersetzen: „–2Tim 3:2.“ und „–Spr 29:15.“ Zahlen und Positionen unverändert lassen.\",\n      \"translation_quote\": \"–2Ti 3:2. / –Pro 29:15.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 892,
+    "content_evidence_truncated": false,
+    "content_sha256": "4ada87491123af112015ae6896466f3eb3d29f29d18aeabda2a2b80b61223e9f",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 354,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 94,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9099,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7996,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9453
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

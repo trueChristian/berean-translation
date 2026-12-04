@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "a86c5e96-e2a1-4f60-9a39-8bbceee0f0b5",
+    "response_id": "chatcmpl-ErL43BYyk9eKw4JaYsgPjA5AHJBeT",
+    "usage": {
+      "completion_tokens": 608,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 103,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11279,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10176,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11887
+    }
+  },
+  "received_at": "2026-12-04T10:53:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: «Σωματική επαφή», πρώτη παράγραφος",
+        "severity": "major",
+        "source_quote": "babies were whisked away to the nursery for “professional” care the moment they were born",
+        "suggested_fix": "Αντικαταστήστε το «στο βρεφοκομείο» με το «στον θάλαμο νεογνών».",
+        "translation_quote": "τα μωρά τα έπαιρναν αμέσως στο βρεφοκομείο για «επαγγελματική» φροντίδα μόλις γεννιούνταν"
+      },
+      {
+        "location": "html: «…Προσωπική σχέση με τον Θεό», δεύτερη παράγραφος",
+        "severity": "major",
+        "source_quote": "A child who is under conviction is sometimes sullen, withdrawn, and not very cooperative.",
+        "suggested_fix": "Αντικαταστήστε το «που αισθάνεται την καταδίκη για την αμαρτία» με το «που βιώνει έλεγχο στη συνείδησή του για την αμαρτία του». Το χωρίο αναφέρεται στη συνειδητοποίηση της αμαρτίας που οδηγεί σε μετάνοια, όχι σε καταδίκη.",
+        "translation_quote": "Ένα παιδί που αισθάνεται την καταδίκη για την αμαρτία είναι μερικές φορές κακόκεφο, αποτραβηγμένο και όχι πολύ συνεργάσιμο."
+      },
+      {
+        "location": "html: «…Ανάπτυξη υπακοής», πρώτη παράγραφος",
+        "severity": "minor",
+        "source_quote": "walk in unquestioning obedience to God",
+        "suggested_fix": "Αντικαταστήστε το «με αδιαμφισβήτητη υπακοή στον Θεό» με το «με υπακοή στον Θεό χωρίς αμφισβήτηση».",
+        "translation_quote": "με αδιαμφισβήτητη υπακοή στον Θεό"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

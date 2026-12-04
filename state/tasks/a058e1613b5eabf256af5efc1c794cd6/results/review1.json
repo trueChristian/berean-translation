@@ -1,0 +1,94 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "b9a52a3f-6ace-4388-91ca-28276695be1e",
+    "response_id": "chatcmpl-ErL3fBDjqGDZg7PeX426CiNiShECz",
+    "usage": {
+      "completion_tokens": 1255,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 94,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5883,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4780,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7138
+    }
+  },
+  "received_at": "2026-12-04T10:53:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html، الفقرة 14، اقتباس 1 بطرس 4:14",
+        "severity": "major",
+        "source_quote": "happy are ye; for the spirit of glory and of God resteth upon you: on their part he is evil spoken of, but on your part he is glorified.",
+        "suggested_fix": "استبدل هذا الجزء بـ: «فطوبى لكم، لأن روح المجد وروح الله يستقر عليكم؛ أما من جهتهم فيُجدَّف عليه، وأما من جهتكم فيُمجَّد.»",
+        "translation_quote": "فَأَنْتُمْ طُوبَى، بِقَـدَرِ أَنْ يَحِلَّ عَلَيْكُمْ رُوحُ الْمَجْدِ وَاللَّهِ؛ عِنْدَهُمْ يُبْغَضُ، وَعِنْدَكُمْ يُمَجَّدُ."
+      },
+      {
+        "location": "html، الفقرة 6، اقتباس متى 13:22",
+        "severity": "major",
+        "source_quote": "the care of this world, and the deceitfulness of riches, choke the word, and he becometh unfruitful",
+        "suggested_fix": "استبدل بـ: «ثم إن هموم هذا العالم وخداع الغنى يخنقان الكلمة، فيصبح هو بلا ثمر».",
+        "translation_quote": "ثم تأتي هموم هذا العالم وخداع الغنى وتختنق الكلمة وتصبح بلا ثمر"
+      },
+      {
+        "location": "html، الفقرة 4، رواية اعتقال التلاميذ",
+        "severity": "major",
+        "source_quote": "the authorities captured the disciples and said they could go free if they would only be quiet",
+        "suggested_fix": "استبدل الجملة بـ: «في إحدى الروايات، اعتقلت السلطات التلاميذ وقالت لهم إن بإمكانهم أن يُطلَق سراحهم إن التزموا الصمت فحسب.»",
+        "translation_quote": "في رواية واحدة أسرَّت السلطات التلاميذ وقالت لهم إنهم يمكن أن يذهبوا أحرارًا لو صمَّت أفواههم."
+      },
+      {
+        "location": "html، الفقرة 7، سؤال العمال",
+        "severity": "minor",
+        "source_quote": "The hungry workers asked the old man why he had scared away their only chance at a sale.",
+        "suggested_fix": "استبدل الجملة بـ: «سأل العمال الجائعون الرجل المسن لماذا أخاف الزبون وأضاع عليهم فرصتهم الوحيدة للبيع.»",
+        "translation_quote": "سأل العمال الجائعون الرجل المسن لماذا أخاف الزبون الوحيد وقد خيفتهم فرصتهم الوحيدة للبيع."
+      },
+      {
+        "location": "html، الفقرة 1، الجملة الافتتاحية",
+        "severity": "minor",
+        "source_quote": "When I was converted",
+        "suggested_fix": "استبدل «عندما تحولت» بـ«عندما آمنت بالمسيح» لتوضيح معنى الاهتداء الديني في السياق.",
+        "translation_quote": "عندما تحولت"
+      },
+      {
+        "location": "html، الفقرة 9",
+        "severity": "minor",
+        "source_quote": "So, what do we do with the verse about a quiet and peaceable life?",
+        "suggested_fix": "استبدل الجملة بـ: «فكيف نتعامل مع الآية التي تتحدث عن حياة هادئة ومسالمة؟»",
+        "translation_quote": "فما الذي نفعل به بشأن الآية عن الحياة الهادئة والمسالمَة؟"
+      },
+      {
+        "location": "html، الفقرة 13",
+        "severity": "minor",
+        "source_quote": "To hear them make a stand for following truth made me happy.",
+        "suggested_fix": "استبدل الجملة بـ: «أسعدني أن أسمعهما يقفان بثبات من أجل اتباع الحق.»",
+        "translation_quote": "أن يسمعهما يقفان بثبات من أجل اتباع الحق أسعدني."
+      },
+      {
+        "location": "html، الفقرة 13، وصف الزي المدرسي",
+        "severity": "minor",
+        "source_quote": "the school her children attended wore uniforms and the girls were required to wear pants",
+        "suggested_fix": "استبدل هذا الجزء بـ: «أن المدرسة التي يرتادها أطفالها تفرض زيًا مدرسيًا، وأن البنات مطالبات بارتداء السراويل».",
+        "translation_quote": "أن المدرسة التي تذهب إليها أطفالها كان عليهم فيها ارتداء زي مدرسي والبنات مطالبات بارتداء بنطلون"
+      },
+      {
+        "location": "html، الفقرة 15",
+        "severity": "minor",
+        "source_quote": "We have something everyone needs.",
+        "suggested_fix": "استبدل «لدينا شيئًا» بـ«لدينا شيءٌ».",
+        "translation_quote": "لدينا شيئًا يحتاجه الجميع."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 87
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:09+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, второй гимн, строка 3\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Good Christians, fear, for sinners here\",\n      \"suggested_fix\": \"Заменить строку на: «Добрые христиане, трепещите: за грешников здесь».\",\n      \"translation_quote\": \"Добрые христиане, не бойтесь: за грешников здесь\"\n    },\n    {\n      \"location\": \"html, первый абзац, обозначения летосчисления\",\n      \"severity\": \"major\",\n      \"source_quote\": \"The years before His birth are known as B.C. or “Before Christ”, while the years following are known as A.D. (Anno Domini, Latin for “The year of our Lord”).\",\n      \"suggested_fix\": \"Заменить предложение на: «Годы до Его рождения обозначаются как B.C. — “до Рождества Христова”, а годы после него — как A.D. (Anno Domini, по-латыни “год Господень”)».\",\n      \"translation_quote\": \"Годы до Его рождения обозначаются как до н. э., то есть «до Рождества Христова», а годы после него — как н. э. (Anno Domini, по-латыни «год Господень»).\"\n    },\n    {\n      \"location\": \"html, раздел «…Спаситель», первый абзац\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"It can breathe its icy breath upon the fairest of flowers and wilt them in an instant.\",\n      \"suggested_fix\": \"Заменить «и в один миг увянуть их» на «и в один миг заставить их увянуть».\",\n      \"translation_quote\": \"Он может ледяным дыханием коснуться самых прекрасных цветов и в один миг увянуть их.\"\n    },\n    {\n      \"location\": \"html, первый гимн, строка 3\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Whom angels greet with anthems sweet,\",\n      \"suggested_fix\": \"Заменить строку на: «Которого ангелы приветствуют сладкими песнями,»\",\n      \"translation_quote\": \"Которому ангелы сладкими песнями приветствуют,\"\n    },\n    {\n      \"location\": \"html, раздел «…Спаситель», последний абзац перед первым гимном\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"If Christ is not our Lord, then neither is He our Savior.\",\n      \"suggested_fix\": \"Заменить предложение на: «Если Христос не Господь наш, то Он и не Спаситель наш».\",\n      \"translation_quote\": \"Если Христос не Господь наш, то Он не и Спаситель наш.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 3048,
+    "content_evidence_truncated": false,
+    "content_sha256": "159a4f923764b1d5aad971e253ca62cb10a74bd262e8934dced02ef2d009cb58",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 701,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 50,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9111,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8008,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9812
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

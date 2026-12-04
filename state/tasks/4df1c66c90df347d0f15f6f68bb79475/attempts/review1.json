@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, ‘…좋은 학습 습관’ 아래 두 번째 문단\",\"severity\":\"minor\",\"source_quote\":\"sound Christian values that align with our Kingdom perspective\",\"suggested_fix\":\"‘우리 왕국의 관점과 조화를 이루는’을 ‘우리가 지닌 하나님 나라의 관점과 조화를 이루는’으로 수정하십시오.\",\"translation_quote\":\"우리 왕국의 관점과 조화를 이루는 건전한 기독교적 가치\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 523,
+    "content_evidence_truncated": false,
+    "content_sha256": "cc7f162a9604b38250240bb1fee0263a7fb8b8153f76c9a04860d13a61029cda",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 232,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 101,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9649,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8546,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9881
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

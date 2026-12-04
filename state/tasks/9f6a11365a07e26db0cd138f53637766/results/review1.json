@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "c773d8d5-d29d-4e80-9c89-3946faf44ad2",
+    "response_id": "chatcmpl-ErL3bxLuVK9jQkJeo6qWoqsiWK1jH",
+    "usage": {
+      "completion_tokens": 407,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 85,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6831,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5728,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7238
+    }
+  },
+  "received_at": "2026-12-04T10:53:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: openingsalinea en alinea beginnend met ‘Als de moeders en vrouwen’",
+        "severity": "major",
+        "source_quote": "“What are plain mothers of today telling their daughters ...?”; “The plain churches as a whole are on a terrible slide of immodesty”",
+        "suggested_fix": "Vertaal ‘plain mothers’ als ‘moeders uit geloofsgemeenschappen die een sobere levensstijl voorstaan’ en ‘The plain churches’ als ‘De kerken die een sobere levensstijl voorstaan’. Zo blijft duidelijk dat het om een specifieke godsdienstige traditie gaat, niet om gewone moeders of eenvoudige kerken.",
+        "translation_quote": "‘Wat vertellen gewone moeders van vandaag hun dochters ...?’; ‘De eenvoudige kerken als geheel glijden op verschrikkelijke wijze af naar onbescheidenheid’"
+      },
+      {
+        "location": "html: voorlaatste alinea",
+        "severity": "minor",
+        "source_quote": "“the clear difference that God says should exist”",
+        "suggested_fix": "Vervang ‘welk duidelijke verschil’ door ‘welk duidelijk verschil’.",
+        "translation_quote": "‘welk duidelijke verschil God zegt dat er moet bestaan’"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

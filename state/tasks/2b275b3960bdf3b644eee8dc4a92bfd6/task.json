@@ -5,11 +5,229 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 3018,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 42,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10807,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9704,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13825
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "major",
+      "source_quote": "The message was brief.",
+      "suggested_fix": "Use <span class=\"drop-cap\">U</span>jumbe ulikuwa mfupi.",
+      "translation_quote": "<span class=\"drop-cap\">S</span>omo lilikuwa fupi."
+    },
+    {
+      "location": "Paragraph 2",
+      "severity": "major",
+      "source_quote": "I was puzzled. ... she was seeing a specialist",
+      "suggested_fix": "Replace with “Nilishangaa.” and “alikuwa akipata huduma kwa daktari bingwa”.",
+      "translation_quote": "Nilikasirika. ... alikuwa akimtazama mtaalam"
+    },
+    {
+      "location": "Paragraphs 2 and 4",
+      "severity": "major",
+      "source_quote": "ordering any labs ... losing a lot of fluid, enough that she couldn’t keep up",
+      "suggested_fix": "Use “kuagiza vipimo vyovyote vya maabara” and “alikuwa akipoteza maji mengi mwilini kiasi kwamba hakuweza kufidia maji aliyopoteza”.",
+      "translation_quote": "kuagiza maabara yoyote ... akipoteza kiasi kikubwa cha maji mwilini, vya kutosha kwamba hakuweza kuyafuatilia"
+    },
+    {
+      "location": "Dead Sea explanation",
+      "severity": "major",
+      "source_quote": "has no outlet. The Jordan River drains into it, carrying fresh water, and then sits in a basin.",
+      "suggested_fix": "Use “haina njia ya maji kutoka. Mto Yordani humwaga humo maji yasiyo na chumvi, ambayo hubaki katika bonde hilo.”",
+      "translation_quote": "haina njia ya kutiririka. Mto Yordani unaingia ndani yake, ukileta maji safi, kisha ukalala kwenye bakuli."
+    },
+    {
+      "location": "Everyone has Limits, paragraph about Brook Besor",
+      "severity": "major",
+      "source_quote": "they were “too faint” to cross the brook",
+      "suggested_fix": "Replace with “walikuwa ‘wamedhoofika mno’ hata wasiweze kuvuka kijito”.",
+      "translation_quote": "walikuwa “wapuuzaji” kupita kiasi kutavuka mto"
+    },
+    {
+      "location": "Everyone has Limits, paragraph beginning “So it was”",
+      "severity": "major",
+      "source_quote": "looked down on the men who had been faint. ... all the spoil would be reserved for those who had won the victory.",
+      "suggested_fix": "Use “waliwadharau wale waliokuwa wamedhoofika” and “lakini nyara zote zingekuwa za wale waliopata ushindi pekee”.",
+      "translation_quote": "waliwaangalia wale waliokuwa wamelala moyo. ... washindi wangehifadhiwa kila kitu cha mafao."
+    },
+    {
+      "location": "Quotation of 1 Samuel 30:23,24",
+      "severity": "major",
+      "source_quote": "Ye shall not do so ... who hath preserved us, and delivered the company that came against us into our hand ... they shall part alike.",
+      "suggested_fix": "Replace the quotation text with “Msifanye hivyo, ndugu zangu, kwa vile ambavyo Bwana ametupa; ametulinda na kulitia mikononi mwetu kundi lililotushambulia. Kwa maana ni nani atakayewasikiliza katika jambo hili? Sehemu ya yule anayekwenda vitani itakuwa sawa na sehemu ya yule anayebaki kulinda mizigo; watagawana kwa usawa.” Preserve the reference.",
+      "translation_quote": "Hamfanyi hivyo ... amewatunza na akatuokoa; nami ameweka wapinzani walioingia kwetu mikononi mwetu ... wote watagawana pamoja."
+    },
+    {
+      "location": "Identify Early Signs, paragraph about disposition",
+      "severity": "major",
+      "source_quote": "now you are discouraged, not only about the present but also the future",
+      "suggested_fix": "Replace with “sasa umevunjika moyo, si kuhusu hali ya sasa tu bali pia kuhusu wakati ujao”.",
+      "translation_quote": "sasa umechoshwa, siyo tu kuhusu sasa bali pia kuhusu siku za usoni"
+    },
+    {
+      "location": "Identify Early Signs, physician paragraph",
+      "severity": "major",
+      "source_quote": "until they could no longer ignore it ... It would have been easier to correct if they came in with the first symptom.",
+      "suggested_fix": "Use “mpaka waliposhindwa kuendelea kulipuuza” and “Ingekuwa rahisi zaidi kulirekebisha kama wangekuja dalili ya kwanza ilipojitokeza.”",
+      "translation_quote": "mpaka wakiwa hawawezi tena kuizuia ... Ingeninga kwa urahisi zaidi iwapo wangekuja wakiwa na dalili ya kwanza."
+    },
+    {
+      "location": "Make First Things First, first paragraph",
+      "severity": "major",
+      "source_quote": "prayer and devotions",
+      "suggested_fix": "Replace “sala na maombi” with “sala na ibada binafsi”.",
+      "translation_quote": "sala na maombi"
+    },
+    {
+      "location": "Take Time Apart, Mark 6:46 quotation",
+      "severity": "major",
+      "source_quote": "And when he had sent them away, he departed into a mountain to pray.",
+      "suggested_fix": "Replace the quotation with “Naye alipokuwa amewaaga, alikwenda mlimani kusali.”",
+      "translation_quote": "Na baada ya kuwa wamemwacha, yeye peke yake alikwenda juu ya mlima kulilia."
+    },
+    {
+      "location": "Take Time Apart, second paragraph",
+      "severity": "major",
+      "source_quote": "Jesus even left His closest followers behind",
+      "suggested_fix": "Replace with “Yesu hata aliwaacha nyuma wafuasi Wake wa karibu zaidi”.",
+      "translation_quote": "Yesu hata alimuacha waabudu wake wa karibu nyuma"
+    },
+    {
+      "location": "Put Down Technology, first and third paragraphs",
+      "severity": "major",
+      "source_quote": "Phones and electronic tablets ... immensely distracting",
+      "suggested_fix": "Replace “vidonge vya elektroniki” with “kompyuta kibao” and “vichocheo vikubwa” with “vyanzo vikubwa vya kuvuruga umakini”.",
+      "translation_quote": "Simu na vidonge vya elektroniki ... vichocheo vikubwa"
+    },
+    {
+      "location": "Put Down Technology, final paragraph",
+      "severity": "major",
+      "source_quote": "can still access social media ... put his phone away and ignore it",
+      "suggested_fix": "Use “bado tunaweza kutumia mitandao ya kijamii” and “anayeweza kuweka simu yake pembeni na kutoishughulikia”.",
+      "translation_quote": "bado tunafikika mitandao ya kijamii ... anayeeza kuweka simu yake mbali na kuisiacha"
+    },
+    {
+      "location": "Build Breaks into Your Day, second paragraph",
+      "severity": "major",
+      "source_quote": "you will come back refreshed",
+      "suggested_fix": "Replace with “utarudi ukiwa umepata nguvu mpya”.",
+      "translation_quote": "utafika umechoka kidogo"
+    },
+    {
+      "location": "Build Breaks into Your Day, third paragraph",
+      "severity": "major",
+      "source_quote": "Chowing down a bag of potato chips or eating a couple candy bars is not likely to produce the desired results.",
+      "suggested_fix": "Replace the sentence with “Kumaliza mfuko wa chipsi za viazi au kula vipande viwili vya peremende hakutaleta matokeo yanayotarajiwa.”",
+      "translation_quote": "Kula chipsi za viazi au micro ya sukari siyo matokeo yanayotarajiwa."
+    },
+    {
+      "location": "Build Breaks into Your Day, final paragraph",
+      "severity": "major",
+      "source_quote": "get frustrated when they not measure up to that standard",
+      "suggested_fix": "Replace with “hufadhaika wanaposhindwa kufikia kiwango hicho”.",
+      "translation_quote": "huzunguka wanaposhindwa kufikia kiwango hicho"
+    },
+    {
+      "location": "Be Intentional about Rest, first paragraph",
+      "severity": "major",
+      "source_quote": "His disciples for picking grain",
+      "suggested_fix": "Use “wanafunzi Wake walipochuma nafaka”.",
+      "translation_quote": "mwanafunzi wake alipochuma nafaka"
+    },
+    {
+      "location": "Be Intentional about Rest, Mark 6:31 quotation",
+      "severity": "major",
+      "source_quote": "Come ye yourselves apart into a desert place, and rest a while",
+      "suggested_fix": "Replace with “Njooni ninyi wenyewe faraghani mahali pasipo watu, mpumzike kidogo”.",
+      "translation_quote": "Nanyi tujiondoe kidogo kwa mahali penye upweke, mkapumzike"
+    },
+    {
+      "location": "Don’t Buy into Myths, first quoted myth",
+      "severity": "major",
+      "source_quote": "I’m the only one who can do this task.",
+      "suggested_fix": "Replace with “Mimi pekee ndiye ninayeweza kufanya kazi hii.”",
+      "translation_quote": "Mimi ndiye tu anayefanya kazi hii."
+    },
+    {
+      "location": "Don’t Buy into Myths, second quoted myth discussion",
+      "severity": "major",
+      "source_quote": "I hate to be the bearer of bad news",
+      "suggested_fix": "Replace with “Sipendi kuwa mleta habari mbaya”.",
+      "translation_quote": "Napenda kuleta habari mbaya"
+    },
+    {
+      "location": "Don’t Buy into Myths, Scripture-promises paragraph",
+      "severity": "major",
+      "source_quote": "I do not read anywhere in Scripture",
+      "suggested_fix": "Replace “Mhandisi siwezi kusoma mahali popote katika Maandiko” with “Sioni mahali popote katika Maandiko panaposema”.",
+      "translation_quote": "Mhandisi siwezi kusoma mahali popote katika Maandiko"
+    },
+    {
+      "location": "Don’t Buy into Myths, doctors paragraph",
+      "severity": "major",
+      "source_quote": "because we did not take care of them when they needed help",
+      "suggested_fix": "Replace with “kwa sababu hatukuwahudumia walipohitaji msaada”.",
+      "translation_quote": "kwa sababu hatukuwa tayari kumsaidia alipohitaji"
+    },
+    {
+      "location": "Conclusion, paragraph citing Matthew 11:28-30",
+      "severity": "major",
+      "source_quote": "His yoke is easy, and His burden is light ... whether we have Jesus’ yoke",
+      "suggested_fix": "Use “nira Yake ni laini, na mzigo Wake ni mwepesi” and replace “yoke ya Yesu” with “nira ya Yesu”.",
+      "translation_quote": "mzigo Wake ni mwepesi, na mzigo Wake ni mwepesi ... yoke ya Yesu"
+    },
+    {
+      "location": "Final image alt text",
+      "severity": "major",
+      "source_quote": "A hiker with a bright green backpack",
+      "suggested_fix": "Replace “Mtembezi mlevi mwenye begi la kijani kibichi” with “Mtembea milimani mwenye begi la mgongoni la kijani kibichi”. Preserve the rest of the alt text and image attributes.",
+      "translation_quote": "Mtembezi mlevi mwenye begi la kijani kibichi"
+    },
+    {
+      "location": "Identify Early Signs, irritability paragraph",
+      "severity": "minor",
+      "source_quote": "you find yourself smothering angry retorts",
+      "suggested_fix": "Replace with “unajikuta ukizuia majibu ya hasira”.",
+      "translation_quote": "unajikuta ukitulia majibu ya hasira"
+    },
+    {
+      "location": "Paragraph following the Dead Sea analogy",
+      "severity": "minor",
+      "source_quote": "Neither situation is healthy",
+      "suggested_fix": "Replace with “Hakuna hali yoyote kati ya hizi iliyo nzuri kiafya”.",
+      "translation_quote": "Hakuna mojawapo ya hali hizi za afya"
+    },
+    {
+      "location": "Kidney-treatment and kidney-burnout paragraphs",
+      "severity": "minor",
+      "source_quote": "her kidneys would shut down completely ... putting out more than they were taking in",
+      "suggested_fix": "Use “figo zake zingeacha kufanya kazi kabisa” and “zinatoa zaidi ya zinavyopokea”.",
+      "translation_quote": "figo zake zingefunga kabisa ... zinatoa zaidi ya zinavyopokelewa"
+    }
+  ],
   "id": "2b275b3960bdf3b644eee8dc4a92bfd6",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "swa",
@@ -98,11 +316,13 @@
     }
   },
   "protected": false,
+  "quality_score": 57,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/424016ec077ce60b7ce19dc1c1e702f6403927db5e19e2310bed3e34f10db986.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +335,7 @@
     "total_reserved_usd": 0.779759,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "28073e361d20840e4b86554b9fb0dc665e6272c0d3acf705cd41f2c5576aaa35",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

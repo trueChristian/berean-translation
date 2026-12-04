@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "translation.html: 성경 읽기와 기도에 시간을 내라고 권하는 문단",
+      "severity": "minor",
+      "source_quote": "Take time to read your Bible—your life depends on it for survival!",
+      "suggested_fix": "성경을 읽을 <strong>시간</strong>을 내십시오. 여러분의 생존이 성경 읽기에 달려 있습니다!",
+      "translation_quote": "성경을 읽을 <strong>시간</strong>을 내십시오. 살아남으려면 여러분의 생명이 달려 있습니다!"
+    },
+    {
+      "location": "translation.html: WhatsApp을 소개하는 문단",
+      "severity": "minor",
+      "source_quote": "It’s an app that lets you tell others “what’s up”.",
+      "suggested_fix": "다른 사람들에게 “어떻게 지내는지” 알려 줄 수 있게 해 주는 앱입니다.",
+      "translation_quote": "다른 사람들에게 “무슨 일이야?”라고 알릴 수 있게 해 주는 앱입니다."
+    },
+    {
+      "location": "translation.html: 드와이트 L. 무디의 마지막 말",
+      "severity": "minor",
+      "source_quote": "Can this be death? Why, it is better than living!",
+      "suggested_fix": "이것이 죽음인가? 아, 사는 것보다 더 낫구나!",
+      "translation_quote": "이것이 죽음인가? 왜, 사는 것보다 더 낫구나!"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

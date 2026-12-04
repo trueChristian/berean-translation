@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "d0723008-5713-476e-8986-478643ad6223",
+    "response_id": "chatcmpl-ErL3mr8syZRM3zn9nSiGlnpiWZ0x7",
+    "usage": {
+      "completion_tokens": 410,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 112,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5301,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4198,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5711
+    }
+  },
+  "received_at": "2026-12-04T10:53:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, Absatz 8, Weizensorte",
+        "severity": "major",
+        "source_quote": "wheat developed specifically by the Mennonites: Turkey Red Wheat",
+        "suggested_fix": "Ersetzen Sie „einer von den Mennoniten speziell angebauten Weizensorte“ durch „einer eigens von den Mennoniten entwickelten Weizensorte“.",
+        "translation_quote": "einer von den Mennoniten speziell angebauten Weizensorte bestellt: Turkey Red Wheat"
+      },
+      {
+        "location": "translation.html, Absatz 8, letzter Satz",
+        "severity": "minor",
+        "source_quote": "these people also were wealthy beyond most peasants’ dreams",
+        "suggested_fix": "Ersetzen Sie „wohlhabender, als es den meisten Bauern je erschaudern konnte“ durch „wohlhabender, als die meisten Bauern es sich je hätten erträumen können“.",
+        "translation_quote": "diese Menschen waren darüber hinaus wohlhabender, als es den meisten Bauern je erschaudern konnte"
+      },
+      {
+        "location": "translation.html, letzter Absatz, erster Satz",
+        "severity": "minor",
+        "source_quote": "who was accused of treason",
+        "suggested_fix": "Ersetzen Sie „der der Landesverrat angeklagt war“ durch „der des Landesverrats angeklagt war“.",
+        "translation_quote": "der der Landesverrat angeklagt war"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

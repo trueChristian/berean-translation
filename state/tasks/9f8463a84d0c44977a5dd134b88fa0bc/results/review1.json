@@ -1,0 +1,80 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "211744b3-b7a4-462b-9130-1a1c0b4d75d8",
+    "response_id": "chatcmpl-ErL3NPjleworJaBWDZ9trGFYrv57E",
+    "usage": {
+      "completion_tokens": 1042,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 117,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8799,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7696,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9841
+    }
+  },
+  "received_at": "2026-12-04T10:53:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html (throughout) and translation.title",
+        "severity": "major",
+        "source_quote": "A Sanctified Home; For the unbelieving husband is sanctified by the wife",
+        "suggested_fix": "Réparer l’encodage dans tout le HTML et dans le titre : remplacer les séquences corrompues contenant un caractère nul par les caractères français attendus, supprimer les résidus d’encodage des tirets et préserver toutes les balises et tous les attributs. Le titre doit notamment devenir « Un foyer sanctifié » et le début de la citation « Car l’époux incrédule est sanctifié par la femme ».",
+        "translation_quote": "Un foyer sanctifi\u0000e9; Car l\u0000epoux incr\u0000e9dule est sanctifi\u0000e9 par la femme"
+      },
+      {
+        "location": "translation.html, paragraph beginning « Si prompts »",
+        "severity": "major",
+        "source_quote": "those who see not, and hate not, the secret sin that is lodged within",
+        "suggested_fix": "Remplacer « ceux qui ne voient pas, et n’aiment pas, le péché secret » par « ceux qui ne voient pas et ne haïssent pas le péché secret ».",
+        "translation_quote": "ceux qui ne voient pas, et n'aiment pas, le p\u0000e9ch\u0000e9 secret"
+      },
+      {
+        "location": "translation.html, quotation of 1 Peter 3:1-7",
+        "severity": "major",
+        "source_quote": "they also may without the word be won by the conversation of the wives",
+        "suggested_fix": "Remplacer « par la conversation de leurs femmes » par « par la conduite de leurs femmes ». Ici, « conversation » désigne le comportement, non les paroles.",
+        "translation_quote": "ils soient gagn\u0000e9s sans parole par la conversation de leurs femmes"
+      },
+      {
+        "location": "translation.html, first paragraph under the second h2",
+        "severity": "major",
+        "source_quote": "When the heart of the believer is dealt with first",
+        "suggested_fix": "Remplacer le début de la phrase par « Quand on s’occupe d’abord du cœur du croyant ».",
+        "translation_quote": "Quand le coeur du croyant est d\u0000e9pourvu en premier lieu"
+      },
+      {
+        "location": "translation.html, quotation of 1 Peter 3:1-7, description of outward adornment",
+        "severity": "minor",
+        "source_quote": "of wearing of gold, or of putting on of apparel",
+        "suggested_fix": "Remplacer « de l’emploi d’or ou de l’attire » par « du port de bijoux en or ou de vêtements ».",
+        "translation_quote": "de l'emploi d'or ou de l'attire"
+      },
+      {
+        "location": "translation.html, quotation of Psalm 1:1",
+        "severity": "minor",
+        "source_quote": "nor standeth in the way of sinners",
+        "suggested_fix": "Remplacer « qui ne s’étient pas dans la voie des pécheurs » par « qui ne se tient pas dans la voie des pécheurs ».",
+        "translation_quote": "qui ne s'\u0000e9tient pas dans la voie des p\u0000e9cheurs"
+      },
+      {
+        "location": "translation.html, paragraph beginning « Qu’est-ce donc »",
+        "severity": "minor",
+        "source_quote": "merely being a believer; countless miniscule details",
+        "suggested_fix": "Remplacer « le fait être simplement croyant » par « le fait d’être simplement croyant » et « d’innombrables détails minces » par « d’innombrables détails infimes ».",
+        "translation_quote": "le fait \u0000eatre simplement croyant; d'innombrables d\u0000e9tails minces"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 70
+  }
+}

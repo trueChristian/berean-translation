@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "c1d41049-a5cc-41f7-9299-16aa58dd83ef",
+    "response_id": "chatcmpl-ErL3RJKv72nTbmAOzdvaS8JuVkdN4",
+    "usage": {
+      "completion_tokens": 314,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 120,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6556,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5453,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6870
+    }
+  },
+  "received_at": "2026-12-04T10:52:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: הפסקה המתחילה „אבל לפתע מה שהיה פעם רגיל נעלם”",
+        "severity": "minor",
+        "source_quote": "take care of themselves and each other at home ... entertaining themselves and each other at home",
+        "suggested_fix": "להחליף את „לדאוג לעצמן זו לזו בבית” ב„לדאוג בבית לצרכים האישיים של כל אחד מבני המשפחה ולצורכי האחרים”, ואת „לבדר את עצמן זו את זו בבית” ב„לבדר את עצמם וזה את זה בבית” (ובהתאם: „ואילצו את בני המשפחות להתחיל לבדר…”).",
+        "translation_quote": "לדאוג לעצמן זו לזו בבית ... לבדר את עצמן זו את זו בבית"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

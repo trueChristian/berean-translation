@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, paragrafo dopo «Perché ora sono così felici?»",
+      "severity": "major",
+      "source_quote": "God didn’t give up on them. He said He wouldn’t; and He didn’t.",
+      "suggested_fix": "Sostituire «Dio non si arrese a loro» con «Dio non smise di credere nella loro possibilità di cambiare e non li abbandonò».",
+      "translation_quote": "Dio non si arrese a loro. Aveva detto che non l’avrebbe fatto, e non lo fece."
+    },
+    {
+      "location": "translation.html, penultimo paragrafo, frase iniziale",
+      "severity": "major",
+      "source_quote": "My, Ann’s response to Mark’s repentance was full and free forgiveness.",
+      "suggested_fix": "Sostituire la frase con «Io, Ann, risposi al pentimento di Mark con un perdono pieno e generoso», conservando il passaggio alla testimonianza personale di Ann.",
+      "translation_quote": "La risposta di Ann al pentimento di Mark fu un perdono pieno e generoso."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

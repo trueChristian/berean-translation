@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:54+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: الافتتاحية، اقتباس أفسس 1:17-18\",\n      \"severity\": \"major\",\n      \"source_quote\": \"the spirit of wisdom and revelation in the knowledge of him\",\n      \"suggested_fix\": \"استبدل «روح الحكمة والوحي في معرفة هذا» بـ«روح الحكمة والإعلان في معرفته».\",\n      \"translation_quote\": \"روح الحكمة والوحي في معرفة هذا\"\n    },\n    {\n      \"location\": \"html: الفقرة الثانية، والفقرة التي تبدأ «للعودة إلى سؤالي»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"having personal devotions every day; having personal devotions once a day\",\n      \"suggested_fix\": \"استبدل «وتمارس التقشف الشخصي كل يوم» بـ«وتخصص وقتًا شخصيًا للصلاة والتأمل كل يوم»، واستبدل «وتمارس تقشفًا شخصيًا مرة في اليوم» بـ«وتخصص وقتًا شخصيًا للصلاة والتأمل مرة في اليوم». فالحديث عن التعبد الشخصي لا عن التقشف.\",\n      \"translation_quote\": \"وتمارس التقشف الشخصي كل يوم؛ وتمارس تقشفًا شخصيًا مرة في اليوم\"\n    },\n    {\n      \"location\": \"html: الفقرة الثانية\",\n      \"severity\": \"major\",\n      \"source_quote\": \"as a volunteer or as a missionary\",\n      \"suggested_fix\": \"استبدل «كمتطوعين أو كبعثيين» بـ«كمتطوعين أو كمبشرين». فكلمة «بعثيين» تدل على انتماء سياسي، لا على العمل التبشيري.\",\n      \"translation_quote\": \"كمتطوعين أو كبعثيين\"\n    },\n    {\n      \"location\": \"html: اقتباس لوقا 19:12-13\",\n      \"severity\": \"major\",\n      \"source_quote\": \"to receive for himself a kingdom ... delivered them ten pounds\",\n      \"suggested_fix\": \"استبدل «ليأخذ لأنفسه ملكًا» بـ«لينال لنفسه مُلكًا»، و«وعطاهم عشرة أرطال» بـ«وأعطاهم عشرة أمناء». المقصود مبلغ نقدي يُستثمر، لا أرطال وزن.\",\n      \"translation_quote\": \"ليأخذ لأنفسه ملكًا ... وعطاهم عشرة أرطال\"\n    },\n    {\n      \"location\": \"html: الفقرة تحت «المسؤولية الشخصية»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"The consideration should be whether I am actually seeing those opportunities or missing them because I am not looking for them.\",\n      \"suggested_fix\": \"استبدل الجملة بـ«وينبغي أن أسأل نفسي ما إذا كنت أرى تلك الفرص فعلًا أم أفوّتها لأنني لا أبحث عنها».\",\n      \"translation_quote\": \"والإعتبار ينبغي أن يكون ما إذا كنت أراك حقيقة تلك الفرص أم أنني أفوتها لأنني لا أبحث عنها.\"\n    },\n    {\n      \"location\": \"html: اقتباس عبرانيين 12:1-2، بدايته\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Wherefore seeing we also are compassed about with so great a cloud of witnesses\",\n      \"suggested_fix\": \"استبدل «فَمَذَا نَرَى أَنَّنَا مُحَاطُونَ بِسَحَابَةٍ كَبِيرَةٍ مِنَ الشُّهُودِ» بـ«لذلك، إذ نحن أيضًا محاطون بسحابة عظيمة كهذه من الشهود». فالأصل يقدم تعليلًا للحث التالي، لا سؤالًا عما نراه.\",\n      \"translation_quote\": \"فَمَذَا نَرَى أَنَّنَا مُحَاطُونَ بِسَحَابَةٍ كَبِيرَةٍ مِنَ الشُّهُودِ\"\n    },\n    {\n      \"location\": \"html: اقتباس عبرانيين 12:1-2، وصف احتمال المسيح للصليب\",\n      \"severity\": \"major\",\n      \"source_quote\": \"endured the cross, despising the shame\",\n      \"suggested_fix\": \"استبدل «تَحَمَّلَ الصَّلِيبَ وَهَانَ مِنَ العَارِ» بـ«تحمّل الصليب مستهينًا بالعار». فالمسيح استهان بالعار، وليس المعنى أنه هان بسببه.\",\n      \"translation_quote\": \"تَحَمَّلَ الصَّلِيبَ وَهَانَ مِنَ العَارِ\"\n    },\n    {\n      \"location\": \"html: الفقرة الأخيرة، اقتباس رومية 15:13\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Now the God of hope fill you with all joy and peace in believing\",\n      \"suggested_fix\": \"استبدل «وَالْإِلَهُ رَجَاءُ يُمَلِّئُكُمْ كُلَّ مَلئِ الْفَرَحِ وَالسَّلاَمِ فِي الإِيمَانِ» بـ«وليملأكم إله الرجاء بكل فرح وسلام في الإيمان».\",\n      \"translation_quote\": \"وَالْإِلَهُ رَجَاءُ يُمَلِّئُكُمْ كُلَّ مَلئِ الْفَرَحِ وَالسَّلاَمِ فِي الإِيمَانِ\"\n    },\n    {\n      \"location\": \"html: الفقرة التي تبدأ «شيء آخر ينبغي أن تفعله»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"then our time spent pursuing God’s Kingdom will also become a higher priority\",\n      \"suggested_fix\": \"استبدل «فسوف تصبح أيضًا أولوية أعلى للوقت الذي نقضيه في متابعة ملكوت الله» بـ«فسيصبح الوقت الذي نقضيه في السعي لخدمة ملكوت الله أيضًا أولوية أعلى».\",\n      \"translation_quote\": \"فسوف تصبح أيضًا أولوية أعلى للوقت الذي نقضيه في متابعة ملكوت الله\"\n    },\n    {\n      \"location\": \"html: figure > img، السمة alt\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"alt=\\\"\\\"\",\n      \"suggested_fix\": \"أعد السمة إلى alt=\\\"\\\"؛ فالمصدر لا يتضمن وصفًا للصورة لترجمته.\",\n      \"translation_quote\": \"alt=\\\"صورة مقال\\\"\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 80\n}",
+    "content_bytes": 6150,
+    "content_evidence_truncated": false,
+    "content_sha256": "c88e4377932d290151e1d3af752e3f400678601c0c03efa08834a4eb36bba4f2",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1529,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 78,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5557,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4454,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7086
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

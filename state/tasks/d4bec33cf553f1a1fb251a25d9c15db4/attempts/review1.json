@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:16+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, paragrafo su Eunice e Timoteo\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Eunice was a Jewess ... her mother Lois, and that affected Eunice.\",\n      \"suggested_fix\": \"Sostituire entrambe le occorrenze di «Euodia» con «Eunice», preservando il resto del paragrafo.\",\n      \"translation_quote\": \"Euodia era una giudea ... sua madre Loide, e che ciò influenzò Euodia.\"\n    },\n    {\n      \"location\": \"translation.html, citazione di Giovanni 17:6-17\",\n      \"severity\": \"major\",\n      \"source_quote\": \"that they might have my joy fulfilled in themselves\",\n      \"suggested_fix\": \"Sostituire «affinché la loro gioia sia compiuta in sé» con «affinché abbiano in se stessi la pienezza della mia gioia».\",\n      \"translation_quote\": \"affinché la loro gioia sia compiuta in sé\"\n    },\n    {\n      \"location\": \"translation.html, citazione di Salmo 1:1\",\n      \"severity\": \"major\",\n      \"source_quote\": \"nor sitteth in the seat of the scornful\",\n      \"suggested_fix\": \"Sostituire «né siede nel banco degli stolti» con «né siede nel consesso degli schernitori».\",\n      \"translation_quote\": \"né siede nel banco degli stolti\"\n    },\n    {\n      \"location\": \"translation.html, citazione iniziale di 1 Corinzi 7:14-16\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"For what knowest thou, O wife, whether thou shalt save thy husband?\",\n      \"suggested_fix\": \"Sostituire la domanda con «Infatti, che sai tu, o moglie, se salverai tuo marito?»\",\n      \"translation_quote\": \"Perché ciò che tu sai, o moglie, se salverai tuo marito?\"\n    },\n    {\n      \"location\": \"translation.html, paragrafo su Eunice e Timoteo, transizione alla preghiera\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Here brings us to the other vital dimension of home sanctification.\",\n      \"suggested_fix\": \"Sostituire «Qui ci conduce» con «Questo ci conduce».\",\n      \"translation_quote\": \"Qui ci conduce all’altra dimensione vitale della santificazione della casa.\"\n    },\n    {\n      \"location\": \"translation.html, paragrafo successivo alla prima intestazione, sulla conoscenza del proprio cuore\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"However quick-sighted they are in other things; Christ calls them blind.\",\n      \"suggested_fix\": \"Sostituire la frase con «Per quanto possano essere perspicaci in altre cose, Cristo li chiama ciechi.»\",\n      \"translation_quote\": \"Per quanto rapida possa essere la loro vista in altre cose; Cristo li chiama ciechi.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 90\n}",
+    "content_bytes": 2613,
+    "content_evidence_truncated": false,
+    "content_sha256": "6ecba471e7929e977eddd9d6321e45678af5f4732f3bd54f16df9ad52a06ba8a",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 806,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 100,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7246,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6143,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8052
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

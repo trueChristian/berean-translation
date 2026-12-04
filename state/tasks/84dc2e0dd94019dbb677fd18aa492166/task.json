@@ -5,11 +5,82 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1013,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 84,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8404,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7301,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9417
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, 첫 번째 문단",
+      "severity": "major",
+      "source_quote": "live for God and others instead of themselves",
+      "suggested_fix": "“교인들이 자신들 대신 하나님을 위해 살도록”을 “교인들이 자신을 위해서가 아니라 하나님과 다른 사람들을 위해 살도록”으로 수정하십시오.",
+      "translation_quote": "교인들이 자신들 대신 하나님을 위해 살도록"
+    },
+    {
+      "location": "html, ‘고난을 기꺼이 받는 것’ 아래 두 번째 문단",
+      "severity": "major",
+      "source_quote": "when the church suffered persecution and did so willingly and joyfully",
+      "suggested_fix": "“교회가 핍박을 받고 기꺼이 기쁨으로 그리스도를 위해 살았을 때”를 “교회가 핍박을 기꺼이 기쁨으로 감당했을 때”로 수정하십시오.",
+      "translation_quote": "교회가 핍박을 받고 기꺼이 기쁨으로 그리스도를 위해 살았을 때"
+    },
+    {
+      "location": "html, ‘복종’ 아래 목록의 네 번째 항목",
+      "severity": "major",
+      "source_quote": "one to another in the fear of God (Eph. 5:21).",
+      "suggested_fix": "“하나님의 두려움으로 서로에게”를 “하나님을 경외함으로 서로에게”로 수정하고 성경 참조는 유지하십시오.",
+      "translation_quote": "하나님의 두려움으로 서로에게(엡 5:21)."
+    },
+    {
+      "location": "html, ‘순종’ 아래 문단의 마지막 문장",
+      "severity": "major",
+      "source_quote": "God forbid if we begin to believe that we are better off doing things alone without our brothers.",
+      "suggested_fix": "마지막 문장을 “형제들과 함께하지 않고 혼자서 하는 것이 더 낫다고 믿기 시작하는 일은 결코 없어야 한다.”로 수정하십시오. 원문은 어떤 사건을 예고하는 것이 아니라 그러한 생각을 강하게 경계합니다.",
+      "translation_quote": "만약 우리가 형제들과 함께하지 않고 혼자서 하는 것이 더 낫다고 믿기 시작한다면, 하나님이 금하신 일이 일어날 것이다."
+    },
+    {
+      "location": "html, 하나님의 능력과 요한일서 1:9을 다루는 문단",
+      "severity": "minor",
+      "source_quote": "he is faithful and just; no one except those who are living in defeat",
+      "suggested_fix": "“믿하시고”를 “신실하시고”로, “사람들만이 제외하다”를 “사람들만은 예외이다”로 수정하십시오.",
+      "translation_quote": "그는 믿하시고 의로우사; 사람들만이 제외하다"
+    },
+    {
+      "location": "html, 여섯 살 아들의 반응을 묘사하는 문단",
+      "severity": "minor",
+      "source_quote": "he gasped",
+      "suggested_fix": "“그는 숨을 쉬며 말했다”를 “아이는 놀라 숨을 들이켜며 말했다”로 수정하십시오.",
+      "translation_quote": "그는 숨을 쉬며 말했다"
+    },
+    {
+      "location": "html, ‘사랑’ 아래 끝에서 두 번째 문단",
+      "severity": "minor",
+      "source_quote": "Suffering for and with each other; We can’t afford to miss our opportunities",
+      "suggested_fix": "문단 첫머리를 “서로를 위해, 또 서로와 함께 고난받고 서로를 위해 자기를 부인하는 것은”으로 수정하고, “놓칠余력이 없다”를 “놓칠 여력이 없다”로 수정하십시오.",
+      "translation_quote": "서로를 위해 고난받고 서로를 위해 자기를 부인하는 것은; 놓칠余력이 없다"
+    }
+  ],
   "id": "84dc2e0dd94019dbb677fd18aa492166",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "kor",
@@ -98,11 +169,13 @@
     }
   },
   "protected": false,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/59d4849e1c86348caee3bfc73f9939e2ea68bc740d52161ef37989eff904e79d.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +188,7 @@
     "total_reserved_usd": 0.76002,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "717da8d77d6092ac85798d90532d1ee4a9c48672d09b7616b1eb527cfd86d893",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

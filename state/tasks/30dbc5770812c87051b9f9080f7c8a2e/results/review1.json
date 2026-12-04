@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "ae61ecf9-444d-4cd8-9f41-2851c1341acd",
+    "response_id": "chatcmpl-ErL3odanKAoXmD0u1XCKzU89df5GY",
+    "usage": {
+      "completion_tokens": 446,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 68,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6693,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5590,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7139
+    }
+  },
+  "received_at": "2026-12-04T10:52:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, parágrafo inicial",
+        "severity": "major",
+        "source_quote": "What are plain mothers of today telling their daughters",
+        "suggested_fix": "Substituir “as mães comuns de hoje” por “as mães de hoje que seguem a simplicidade cristã”.",
+        "translation_quote": "O que as mães comuns de hoje estão dizendo às suas filhas"
+      },
+      {
+        "location": "translation.html, parágrafo que começa com “Minnie riu com Krista”",
+        "severity": "major",
+        "source_quote": "When I was a young woman, I didn’t struggle with wanting to wear perfume or jewelry or even make-up.",
+        "suggested_fix": "Substituir a frase por “Quando eu era jovem, não lutava contra a vontade de usar perfume, joias ou mesmo maquiagem.”",
+        "translation_quote": "Quando eu era jovem, não tinha dificuldade em querer usar perfume, joias ou mesmo maquiagem."
+      },
+      {
+        "location": "translation.html, parágrafo que começa com “A Bíblia diz”",
+        "severity": "major",
+        "source_quote": "if something causes you to offend, or be offended, cast it far from you.",
+        "suggested_fix": "Substituir o trecho por “se algo leva você a causar tropeço ou a tropeçar, afaste isso para bem longe de si.”",
+        "translation_quote": "se algo faz você tropeçar, ou faz outros tropeçarem, afaste isso para bem longe de si."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "e2650e55-f476-4383-81b0-735e6efe88c2",
+    "response_id": "chatcmpl-ErL3jo0YUIPZ0W5Rccx1eT9Hc920M",
+    "usage": {
+      "completion_tokens": 3794,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 31,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11274,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10171,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15068
+    }
+  },
+  "received_at": "2026-12-04T10:53:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title; all occurrences of ব্রেনআউট, including headings and kidney/digital burnout",
+        "severity": "major",
+        "source_quote": "Burnout; kidney burnout; Digital burnout",
+        "suggested_fix": "সর্বত্র “ব্রেনআউট” বদলে “বার্নআউট” লিখুন; সংশ্লিষ্ট যৌগিক শব্দ ও বিভক্তিতেও একই সংশোধন করুন।",
+        "translation_quote": "ব্রেনআউট; কিডনি-ব্রেনআউট; ডিজিটাল ব্রেনআউট"
+      },
+      {
+        "location": "html, paragraph beginning আমি চার্ট",
+        "severity": "major",
+        "source_quote": "my eye went to my patient’s kidney function",
+        "suggested_fix": "“আমার চোখ patient's কিডনি ফাংশনের দিকে” বদলে “আমার চোখ আমার রোগীর কিডনির কার্যক্ষমতার দিকে” লিখুন।",
+        "translation_quote": "আমার চোখ patient's কিডনি ফাংশনের দিকে"
+      },
+      {
+        "location": "html, IV fluids paragraph",
+        "severity": "major",
+        "source_quote": "Without that, her kidneys would shut down completely.",
+        "suggested_fix": "“তা না হলে তাঁর কিডনি সম্পূর্ণভাবে কাজ করা বন্ধ করে দিত।” লিখুন।",
+        "translation_quote": "তা না হলে তার কিডনি সম্পূর্ণভাবে বন্ধ হয়ে যেতে পারে।"
+      },
+      {
+        "location": "html, kidney burnout analogy",
+        "severity": "major",
+        "source_quote": "a situation where they were putting out more than they were taking in and suffering as a result",
+        "suggested_fix": "ড্যাশের পর লিখুন: “এমন এক অবস্থা, যেখানে কিডনি গ্রহণের চেয়ে বেশি তরল বের করে দিচ্ছিল এবং তার ফলে ক্ষতিগ্রস্ত হচ্ছিল।”",
+        "translation_quote": "যেখানে তারা যে পরিমাণ পাম্প করছে তা তার চেয়ে কম ইনপুট পাচ্ছে এবং ফলস্বরূপ কষ্ট পাচ্ছে"
+      },
+      {
+        "location": "html, introduction to Dead Sea",
+        "severity": "major",
+        "source_quote": "my mind went to the Dead Sea",
+        "suggested_fix": "“আমার মৃত সাগরের কথা মনে পড়ল।” লিখুন।",
+        "translation_quote": "আমার মনে ডেড সি এলাপ্স হল"
+      },
+      {
+        "location": "html, first two paragraphs under Everyone has Limits",
+        "severity": "major",
+        "source_quote": "I Samuel 30 tells the story of David returning to Ziklag. ... David and his men had been gone three days",
+        "suggested_fix": "প্রথম বাক্যটি “১ শমূয়েল ৩০-এ দায়ূদের সিক্লগে ফিরে আসার ঘটনা বলা হয়েছে।” করুন। পরের অনুচ্ছেদের শুরু করুন: “দায়ূদ ও তাঁর লোকেরা তিন দিন বাইরে ছিলেন এবং আফেকে যাওয়া-আসার যাত্রায় ইতিমধ্যেই ক্লান্ত হয়ে পড়েছিলেন”। এই ব্যক্তির নাম অন্য স্থানেও একইভাবে লিখুন।",
+        "translation_quote": "১ শমুয়েল ৩০-এ ডাবে বসবাসরত জিকলাগে ফেরার গল্প বলা আছে। ... ডেভিড ও তাঁর পুরুষরা তিন দিন পরত"
+      },
+      {
+        "location": "html, Brook Besor paragraph",
+        "severity": "major",
+        "source_quote": "a third of his men gave up ... physically and mentally exhausted ... Even if they had been able to hold things together for another day",
+        "suggested_fix": "সংশ্লিষ্ট অংশগুলো লিখুন: “তাঁর লোকদের এক-তৃতীয়াংশ আর এগোতে পারল না”; “তারা শারীরিক ও মানসিকভাবে সম্পূর্ণ অবসন্ন ছিল”; “আরও এক দিন কোনোভাবে টিকে থাকতে পারলেও”।",
+        "translation_quote": "তার তিনভাগের একভাগ হতাশ হয়ে পড়ে ... শারীরিক ও মানসিকভাবে নিঃসৃত ... আরেকদিন ধরে বিশ্বস্ত থাকা ক্ষমতা থাকলেও"
+      },
+      {
+        "location": "html, David’s quotation and following paragraph",
+        "severity": "major",
+        "source_quote": "delivered the company that came against us into our hand ... as his part is that goeth down to the battle, so shall his part be that tarrieth by the stuff: they shall part alike. ... those who had tried but did not have the strength to make it through to the final battle",
+        "suggested_fix": "উদ্ধৃতিটি করুন: “আমার ভাইয়েরা, সদাপ্রভু আমাদের যা দিয়েছেন তা নিয়ে তোমরা এমন কোরো না। তিনিই আমাদের রক্ষা করেছেন এবং আমাদের বিরুদ্ধে আসা দলটিকে আমাদের হাতে তুলে দিয়েছেন। এ বিষয়ে তোমাদের কথা কে শুনবে? যে যুদ্ধে যায় এবং যে মালপত্রের কাছে থাকে, উভয়ের অংশ সমান হবে; তারা সমানভাবে ভাগ করে নেবে।” পরের অনুচ্ছেদ করুন: “যারা চেষ্টা করেছিল কিন্তু শেষ যুদ্ধ পর্যন্ত পৌঁছানোর শক্তি ছিল না, দায়ূদ তাদের শাস্তি দিতে চাননি।” বিদ্যমান অনুচ্ছেদ ও উদ্ধৃতির কাঠামো রাখুন।",
+        "translation_quote": "আমাদের হাতে এসে পড়েছিলো আমাদের বিরুদ্ধে যুক্ত কোম্পানিকে তিনি দিয়েছেন ... যে লড়াই এ যাওয়ার অংশ ... তারা একত্রে ভাগ করে নেবে ... শেষ যুদ্ধ পর্যন্ত বল বোধ করা হয়নি"
+      },
+      {
+        "location": "html, paragraph beginning ব্রেনআউটের কিনারায়",
+        "severity": "major",
+        "source_quote": "feel hopeless ... You used to have a sunny disposition",
+        "suggested_fix": "“নিরাশাব্যঞ্জক অনুভব করে” বদলে “আশাহীন বোধ করেন” এবং “আগে আপনার স্বভাব হালকাভাবে মেজাজি ছিল” বদলে “আগে আপনার স্বভাব ছিল হাসিখুশি” লিখুন।",
+        "translation_quote": "নিরাশাব্যঞ্জক অনুভব করে ... আগে আপনার স্বভাব হালকাভাবে মেজাজি ছিল"
+      },
+      {
+        "location": "html, irritability paragraph and following paragraph",
+        "severity": "major",
+        "source_quote": "more irritable ... It is important to realize that you are heading down this road for several reasons. ... your “grumpiness.”",
+        "suggested_fix": "“বেশি জিদপূর্ণ বা জ্বালাময়ী” বদলে “বেশি খিটখিটে”; “এটি বুঝা গুরুত্বপূর্ণ যে আপনি এ পথে যাচ্ছে এর কয়েকটি কারণ আছে” বদলে “আপনি যে এই পথে এগোচ্ছেন তা বুঝতে পারা কয়েকটি কারণে গুরুত্বপূর্ণ”; এবং “কটাক্ষ” বদলে “খিটখিটে মেজাজ” লিখুন।",
+        "translation_quote": "বেশি জিদপূর্ণ বা জ্বালাময়ী ... এটি বুঝা গুরুত্বপূর্ণ যে আপনি এ পথে যাচ্ছে এর কয়েকটি কারণ আছে ... আপনার “কটাক্ষ”"
+      },
+      {
+        "location": "html, self-care paragraph",
+        "severity": "major",
+        "source_quote": "We grab unhealthy food on the go",
+        "suggested_fix": "“আমরা চলতে-ফিরতে অস্বাস্থ্যকর খাবার খেয়ে নিই” লিখুন।",
+        "translation_quote": "আমরা চলতি রাস্তার খাবার নিয়ে খাই"
+      },
+      {
+        "location": "html, Mark 6:46 quotation",
+        "severity": "major",
+        "source_quote": "And when he had sent them away, he departed into a mountain to pray.",
+        "suggested_fix": "উদ্ধৃতিটি করুন: “তাদের বিদায় দেওয়ার পর তিনি প্রার্থনা করতে পাহাড়ে গেলেন।”",
+        "translation_quote": "তাঁরা বিচ্ছিন্ন করে পাঠানোর পরে, তিনি একপৰ্বতবরগো পেরিয়ে প্রার্থনার জন্য উঠলেন।"
+      },
+      {
+        "location": "html, final paragraph under Put Down Technology",
+        "severity": "major",
+        "source_quote": "focus on recharging ourselves",
+        "suggested_fix": "“নিজেরা পুনরায়充電ে মনোনিবেশ করতে পারি” বদলে “নিজেদের শক্তি ফিরিয়ে আনার দিকে মনোনিবেশ করতে পারি” লিখুন।",
+        "translation_quote": "নিজেরা পুনরায়充電ে মনোনিবেশ করতে পারি"
+      },
+      {
+        "location": "html, first paragraph under Be Intentional about Rest",
+        "severity": "major",
+        "source_quote": "in the New Testament period ... Didn’t Paul say ... Didn’t Jesus defend His disciples for picking grain on the Sabbath?",
+        "suggested_fix": "“নতুন নিবন্ধে” বদলে “নতুন নিয়মের যুগে” লিখুন। প্রশ্নগুলো করুন: “পৌল কি বলেননি যে একটি দিন অন্য দিনের মতোই? বিশ্রামবারে শস্যের শিষ তোলার জন্য যীশু কি তাঁর শিষ্যদের পক্ষ সমর্থন করেননি?”",
+        "translation_quote": "নতুন নিবন্ধে ... পল কি বলেছিলেন ... যীশু কি তাঁর অনুচরদের শববাতে ধান তুলতে দেওয়ার জন্য রক্ষার করেছেন না?"
+      },
+      {
+        "location": "html, paragraph beginning বিশ্রাম কেবল",
+        "severity": "major",
+        "source_quote": "sleeping till 10 am ... recharge our depleted batteries",
+        "suggested_fix": "“সকাল ১০টায় ঘুমিয়ে থাকা” বদলে “সকাল ১০টা পর্যন্ত ঘুমানো” এবং “আমাদের নিম্নমানের ব্যাটারিগুলো” বদলে “আমাদের নিঃশেষিত ব্যাটারিগুলো” লিখুন।",
+        "translation_quote": "সকাল ১০টায় ঘুমিয়ে থাকা ... আমাদের নিম্নমানের ব্যাটারিগুলো"
+      },
+      {
+        "location": "html, Mark 6:31 quotation",
+        "severity": "major",
+        "source_quote": "Come ye yourselves apart into a desert place, and rest a while",
+        "suggested_fix": "উদ্ধৃতিটি করুন: “তোমরা নিজেরা আলাদা হয়ে এক নির্জন স্থানে এসো এবং কিছুক্ষণ বিশ্রাম করো”।",
+        "translation_quote": "নিজেরা একা কোথাও বেরিয়ে একটু বিশ্রাম কর"
+      },
+      {
+        "location": "html, paragraph beginning ঈশ্বর কখনওও",
+        "severity": "major",
+        "source_quote": "I do not read anywhere in Scripture",
+        "suggested_fix": "“আমি শরীয়তে কোথাও পড়ি না” বদলে “আমি পবিত্র শাস্ত্রের কোথাও পড়ি না” লিখুন।",
+        "translation_quote": "আমি শরীয়তে কোথাও পড়ি না"
+      },
+      {
+        "location": "html, Scripture references throughout",
+        "severity": "minor",
+        "source_quote": "(I Samuel 30:23,24); Mark 6:46; (Mark 2:27); (Mark 6:31); (I Corinthians 10:13); (Hebrews 13:5); (Matt, 11:28-30)",
+        "suggested_fix": "প্রচলিত বাংলা নাম ব্যবহার করে যথাক্রমে লিখুন: “(১ শমূয়েল ৩০:২৩,২৪)”, “মার্ক ৬:৪৬”, “(মার্ক ২:২৭)”, “(মার্ক ৬:৩১)”, “(১ করিন্থীয় ১০:১৩)”, “(ইব্রীয় ১৩:৫)”, “(মথি ১১:২৮-৩০)”। উল্লেখগুলোর অবস্থান ও সংখ্যা অপরিবর্তিত রাখুন।",
+        "translation_quote": "(I Samuel 30:23,24); মার্ক 6:46; (Mark 2:27); (Mark 6:31); (I Corinthians 10:13); (Hebrews 13:5); (Matt, 11:28-30)"
+      },
+      {
+        "location": "html, conclusion paragraph about past preachers",
+        "severity": "major",
+        "source_quote": "famous preachers ... had an emotional breakdown ... This cycle continued for their whole ministry.",
+        "suggested_fix": "“বিখ্যাত বক্তাদের” বদলে “বিখ্যাত প্রচারকদের”, “আবেগীয়ভাবে নেমে গিয়েছিল” বদলে “মানসিকভাবে ভেঙে পড়েছিলেন”, এবং শেষ বাক্যটি “তাঁদের সমগ্র পরিচর্যাকাল জুড়ে এই চক্র চলতে থাকত।” করুন।",
+        "translation_quote": "বিখ্যাত বক্তাদের ... আবেগীয়ভাবে নেমে গিয়েছিল ... এই চাকা তাদের সারাবৃত্তি মন্ত্রণালয়ব্যাপী চলল।"
+      },
+      {
+        "location": "html, conclusion paragraph about Jesus’ yoke",
+        "severity": "major",
+        "source_quote": "His yoke is easy ... whether we have Jesus’ yoke",
+        "suggested_fix": "উভয় স্থানে “যোক” বদলে “জোয়াল” লিখুন।",
+        "translation_quote": "তাঁর যোক সহজ ... যীশুর যোক কি নিয়েছি"
+      },
+      {
+        "location": "section; headings Everyone has Limits, Be Intentional about Rest, Don’t Buy into Myths",
+        "severity": "minor",
+        "source_quote": "A WORD FROM A DOCTOR; Everyone has Limits; Be Intentional about Rest; Don’t Buy into Myths",
+        "suggested_fix": "যথাক্রমে “একজন চিকিৎসকের কথা”, “সবারই সীমা আছে”, “সচেতনভাবে বিশ্রামের ব্যবস্থা করুন”, এবং “ভুল ধারণায় বিশ্বাস করবেন না” লিখুন; শিরোনামের HTML ট্যাগ বজায় রাখুন।",
+        "translation_quote": "একজন ডাক্তার থেকে কথা; প্রতিজনকের সীমা আছে; বিরাম সম্পর্কে উদ্দেশ্যপ্রণোদিত হন; মিথের পাশে পড়বেন না"
+      },
+      {
+        "location": "html, paragraphs about life’s two poles, spoils, and priorities",
+        "severity": "minor",
+        "source_quote": "one pole or the other; all the spoil; feeling scattered; a recipe for disaster",
+        "suggested_fix": "“বিকারগুলোর একটি মেরুবিন্দুর দিকে” বদলে “একটি বা অন্য চরমের দিকে”; “সমস্ত ন্যাটক বা লুণ্ঠিত বিষয়গুলো” বদলে “সমস্ত লুণ্ঠিত সম্পদ”; “ছড়িয়ে পড়ে মেলে” বদলে “দিশেহারা বোধ করেন”; “অভিশাপের রেসিপি” বদলে “বিপর্যয় ডেকে আনার উপায়” লিখুন।",
+        "translation_quote": "বিকারগুলোর একটি মেরুবিন্দুর দিকে; সমস্ত ন্যাটক বা লুণ্ঠিত বিষয়গুলো; ছড়িয়ে পড়ে মেলে; অভিশাপের রেসিপি"
+      },
+      {
+        "location": "html, self-care timing paragraph; first and last paragraphs under Build Breaks into Your Day",
+        "severity": "minor",
+        "source_quote": "that is exactly what we think we don’t have; it often feels like too much; when they not measure up to that standard",
+        "suggested_fix": "সংশ্লিষ্ট অংশগুলো করুন: “শক্তির শেষ সীমায় চলতে থাকলে আমাদের মনে হয় ঠিক সেই সময়টুকুই আমাদের নেই”; “প্রায়ই মনে হয় বরাদ্দ ২৪ ঘণ্টায় এত কাজ করা সম্ভব নয়”; “যখন তাঁরা সেই মানদণ্ড পূরণ করতে পারেন না”।",
+        "translation_quote": "ঠিক সেই সময়কেই আমরা জানি না আমাদের আছে; থকায় যেন সেই বরাদ্দ ২৪ ঘণ্টার জন্য খুব বেশি মনে হয়; যখন সেই মান অনুযায়ী নিজেকে সীমিত দেখতে পায়"
+      },
+      {
+        "location": "html, first paragraph under Identify Early Signs; second paragraph under Take Time Apart",
+        "severity": "minor",
+        "source_quote": "We need to know ourselves; the solitary aspect",
+        "suggested_fix": "“আমাদের নিজের পরিচয় জানা দরকার” বদলে “আমাদের নিজেদের ভালোভাবে জানা দরকার” এবং “নিরবা বা একান্ত দিকটিতে” বদলে “নির্জনতার দিকটিতে” লিখুন।",
+        "translation_quote": "আমাদের নিজের পরিচয় জানা দরকার; নিরবা বা একান্ত দিকটিতে"
+      },
+      {
+        "location": "html, final image alt text",
+        "severity": "minor",
+        "source_quote": "A hiker with a bright green backpack",
+        "suggested_fix": "alt-এর “ব্যাকপ্যাক পড়া” বদলে “ব্যাকপ্যাক পরা” লিখুন; অন্য attributes অপরিবর্তিত রাখুন।",
+        "translation_quote": "উজ্জ্বল সবুজ ব্যাকপ্যাক পড়া"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 55
+  }
+}

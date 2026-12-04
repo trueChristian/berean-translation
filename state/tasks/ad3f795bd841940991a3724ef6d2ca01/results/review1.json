@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "0c442169-bd2f-4fe7-92bb-0085987e98c5",
+    "response_id": "chatcmpl-ErL49CZCt1COtc6kMul91bbomIj3Y",
+    "usage": {
+      "completion_tokens": 443,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 67,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12374,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11271,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12817
+    }
+  },
+  "received_at": "2026-12-04T10:53:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html: 성경 읽기와 기도에 시간을 내라고 권하는 문단",
+        "severity": "minor",
+        "source_quote": "Take time to read your Bible—your life depends on it for survival!",
+        "suggested_fix": "성경을 읽을 <strong>시간</strong>을 내십시오. 여러분의 생존이 성경 읽기에 달려 있습니다!",
+        "translation_quote": "성경을 읽을 <strong>시간</strong>을 내십시오. 살아남으려면 여러분의 생명이 달려 있습니다!"
+      },
+      {
+        "location": "translation.html: WhatsApp을 소개하는 문단",
+        "severity": "minor",
+        "source_quote": "It’s an app that lets you tell others “what’s up”.",
+        "suggested_fix": "다른 사람들에게 “어떻게 지내는지” 알려 줄 수 있게 해 주는 앱입니다.",
+        "translation_quote": "다른 사람들에게 “무슨 일이야?”라고 알릴 수 있게 해 주는 앱입니다."
+      },
+      {
+        "location": "translation.html: 드와이트 L. 무디의 마지막 말",
+        "severity": "minor",
+        "source_quote": "Can this be death? Why, it is better than living!",
+        "suggested_fix": "이것이 죽음인가? 아, 사는 것보다 더 낫구나!",
+        "translation_quote": "이것이 죽음인가? 왜, 사는 것보다 더 낫구나!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "689c6dd1-3d83-40eb-a7a4-8e4f147b07b2",
+    "response_id": "chatcmpl-ErL4aCI7JIMWPl1CGwqWxIO3VwXmA",
+    "usage": {
+      "completion_tokens": 369,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 102,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5607,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4504,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5976
+    }
+  },
+  "received_at": "2026-12-04T10:53:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, avsnittet som begynner «Her må vi få fram et balanserende perspektiv»",
+        "severity": "major",
+        "source_quote": "appeal to God or our authorities to consider changing our current painful situation",
+        "suggested_fix": "Erstatt «ber Gud eller myndighetene våre om» med «ber Gud eller dem som har myndighet over oss, om».",
+        "translation_quote": "ber Gud eller myndighetene våre om å vurdere å endre den smertefulle situasjonen vi står i"
+      },
+      {
+        "location": "translation.html, avsnittet som begynner «På det første punktet»",
+        "severity": "minor",
+        "source_quote": "Many of us claim (give lip service) to trust and believe God in all things",
+        "suggested_fix": "Erstatt «hevder (betaler leppeservice)» med «hevder (med tomme ord)». «Betaler leppeservice» er en unaturlig direkteoversettelse av det engelske uttrykket.",
+        "translation_quote": "Mange av oss hevder (betaler leppeservice) at vi stoler på og tror på Gud i alle ting"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

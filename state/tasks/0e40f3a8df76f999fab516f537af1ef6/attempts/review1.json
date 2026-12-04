@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:50+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, paragraphes 1, 7 et 12\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"on the road bank / the road bank where the other boys were sitting / stood on the bank\",\n      \"suggested_fix\": \"Remplacer « la berge de la route » par « le talus au bord de la route » aux paragraphes 1 et 7, et « sur la berge » par « sur le talus » au paragraphe 12.\",\n      \"translation_quote\": \"sur la berge de la route / la berge de la route où les autres garçons étaient assis / sur la berge\"\n    },\n    {\n      \"location\": \"translation.html, paragraphe 2\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"glided smoothly on the chip-and seal road without a rattle\",\n      \"suggested_fix\": \"Remplacer cette proposition par « Ces bicyclettes roulaient tout en douceur sur la route gravillonnée et bitumée, sans le moindre cliquetis. »\",\n      \"translation_quote\": \"glissaient sans à-coup sur la route recouverte de gravillons et de scellant\"\n    },\n    {\n      \"location\": \"translation.html, paragraphe 7\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"“You bet!” Paul agreed.\",\n      \"suggested_fix\": \"Remplacer « Pariez ! » par « Et comment ! ».\",\n      \"translation_quote\": \"«Pariez !» acquiesça Paul.\"\n    },\n    {\n      \"location\": \"translation.html, paragraphe 9\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Little Davy’s rat terrier dog, Nellie\",\n      \"suggested_fix\": \"Remplacer « le terrier de Little Davy, Nellie » par « Nellie, la chienne rat-terrier du petit Davy » afin de conserver la précision sur la race et la désignation déjà employée pour Davy.\",\n      \"translation_quote\": \"le terrier de Little Davy, Nellie\"\n    },\n    {\n      \"location\": \"translation.html, paragraphe 11\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"They were lying on a heap\",\n      \"suggested_fix\": \"Remplacer « Elles étaient gisant en tas » par « Elles gisaient en tas ».\",\n      \"translation_quote\": \"Elles étaient gisant en tas\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 95\n}",
+    "content_bytes": 2100,
+    "content_evidence_truncated": false,
+    "content_sha256": "833c42b4912c858c5e040f5f964706783a7e4f894c9e7146b0d8ab2991ae630a",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 713,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 138,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3269,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2166,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3982
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

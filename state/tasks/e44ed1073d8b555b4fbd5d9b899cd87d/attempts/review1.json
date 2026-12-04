@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, paragrafo dopo «Perché ora sono così felici?»\",\"severity\":\"major\",\"source_quote\":\"God didn’t give up on them. He said He wouldn’t; and He didn’t.\",\"suggested_fix\":\"Sostituire «Dio non si arrese a loro» con «Dio non smise di credere nella loro possibilità di cambiare e non li abbandonò».\",\"translation_quote\":\"Dio non si arrese a loro. Aveva detto che non l’avrebbe fatto, e non lo fece.\"},{\"location\":\"translation.html, penultimo paragrafo, frase iniziale\",\"severity\":\"major\",\"source_quote\":\"My, Ann’s response to Mark’s repentance was full and free forgiveness.\",\"suggested_fix\":\"Sostituire la frase con «Io, Ann, risposi al pentimento di Mark con un perdono pieno e generoso», conservando il passaggio alla testimonianza personale di Ann.\",\"translation_quote\":\"La risposta di Ann al pentimento di Mark fu un perdono pieno e generoso.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 959,
+    "content_evidence_truncated": false,
+    "content_sha256": "71595530783b4db59a41b72f15f0218000b36569e1572d8d7505c5f527ef18ba",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 341,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 85,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4371,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3268,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4712
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

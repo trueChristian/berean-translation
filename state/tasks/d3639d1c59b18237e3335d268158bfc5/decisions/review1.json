@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, Strophe 3, Zeile 3",
+      "severity": "minor",
+      "source_quote": "To love, laugh with, and cherish,",
+      "suggested_fix": "den ich lieben und wertschätzen kann und mit dem ich lachen kann",
+      "translation_quote": "Mit dem ich lieben, lachen und ihn wertschätzen kann"
+    },
+    {
+      "location": "translation.html, Strophe 16",
+      "severity": "minor",
+      "source_quote": "So now instead of praying / For things of earthly ease, / I thank the Lord for sending things / That brought me to my knees.",
+      "suggested_fix": "So bitte ich jetzt nicht mehr<br>\n    um irdische Bequemlichkeit,<br>\n    sondern danke dem Herrn für die Dinge,<br>\n    die Er sandte und die mich in die Knie zwangen.",
+      "translation_quote": "So bete ich jetzt, statt<br>\n    um irdische Bequemlichkeit zu bitten,<br>\n    danke ich dem Herrn für die Dinge, die Er sendet<br>\n    und die mich in die Knie zwangen."
+    },
+    {
+      "location": "translation.html, Strophe 20, letzte Zeile",
+      "severity": "minor",
+      "source_quote": "And the real source of True Life superb.",
+      "suggested_fix": "und die wahre Quelle des herrlichen, wahren Lebens.",
+      "translation_quote": "und die wahre Quelle des großartigen Lebens."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:15+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, laatste alinea\",\n      \"severity\": \"critical\",\n      \"source_quote\": \"It came through Him that is able to deliver us who, through fear of death, were subject to bondage.\",\n      \"suggested_fix\": \"Vervang de zin door: “Die kwam door Hem die ons kan verlossen, ons die door angst voor de dood aan slavernij onderworpen waren.”\",\n      \"translation_quote\": \"Die kwam door Hem die ons kan verlossen, die ons, door de vrees voor de dood, dienstbaar maakte aan slavernij.\"\n    },\n    {\n      \"location\": \"translation.html, tweede alinea, verwijzing na het tweede citaat\",\n      \"severity\": \"major\",\n      \"source_quote\": \"(Deuteronomy 1:45)\",\n      \"suggested_fix\": \"Vervang de verwijzing na het tweede citaat door “(Deuteronomium 1:45)”; de verwijzing naar 1:42 staat al op de juiste plaats aan het begin van de alinea.\",\n      \"translation_quote\": \"(Deuteronomium 1:42,45)\"\n    },\n    {\n      \"location\": \"translation.html, derde en zesde alinea\",\n      \"severity\": \"major\",\n      \"source_quote\": \"For this thing I besought the Lord thrice, that it might depart from me. / Paul “besought the Lord thrice, that it might depart from me.”\",\n      \"suggested_fix\": \"Vervang in de derde alinea “Hiervoor heb ik de Heere driemaal aangebeden” door “Hierom heb ik de Heere driemaal gesmeekt”. Vervang in de zesde alinea “de Heere driemaal aangebeden” door “de Heere driemaal gesmeekt”. Het gaat om een dringend verzoek, niet om aanbidding.\",\n      \"translation_quote\": \"Hiervoor heb ik de Heere driemaal aangebeden, dat het van mij zou weggaan. / Paulus heeft “de Heere driemaal aangebeden, dat het van mij zou weggaan.”\"\n    },\n    {\n      \"location\": \"translation.html, tweede alinea\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"but they rebelled at His “no.”\",\n      \"suggested_fix\": \"Vervang “zij verzette zich” door “zij verzetten zich”.\",\n      \"translation_quote\": \"maar zij verzette zich tegen Zijn “nee.”\"\n    },\n    {\n      \"location\": \"translation.section\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"BIBLE DOCTRINES\",\n      \"suggested_fix\": \"Gebruik “BIJBELSE LEERSTELLINGEN”.\",\n      \"translation_quote\": \"BIJBELSE LEERSTELLEN\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 87\n}",
+    "content_bytes": 2330,
+    "content_evidence_truncated": false,
+    "content_sha256": "75850070fe96d8ff57e811cfa98805ccec1cd394631fbddac51c0ddcedd2f659",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 729,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 85,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5506,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4403,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6235
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

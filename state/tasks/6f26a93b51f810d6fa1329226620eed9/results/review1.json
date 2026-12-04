@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "2edb93ef-beec-4da3-b4c5-cdb894ed8462",
+    "response_id": "chatcmpl-ErL3yPm3n6MjmErSsRF44hYEo53QA",
+    "usage": {
+      "completion_tokens": 304,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 136,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3973,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2870,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4277
+    }
+  },
+  "received_at": "2026-12-04T10:53:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html، نظم کا انیسواں بند، آخری دو سطریں",
+        "severity": "major",
+        "source_quote": "But it’s found when in Christ we are rooted,<br>\n    Not moved through fire or strife.",
+        "suggested_fix": "بلکہ وہ تب ملتی ہے جب ہم مسیح میں جڑ پکڑے ہوں،<br>\n    اور آگ یا مصیبت میں بھی ڈگمگائیں نہیں۔",
+        "translation_quote": "بلکہ وہ ہمیں مسیح میں جڑ پکڑنے سے ملتی ہے،<br>\n    نہ کہ آگ یا مصیبت سے ڈگمگانے سے۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "7b71de50-19af-90a0-9ae1-a55690399f34",
+    "response_id": "chatcmpl-ErL4XTsQpCRR2H4jJwQUs29aJ5iDA",
+    "usage": {
+      "completion_tokens": 984,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 105,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6103,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5000,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7087
+    }
+  },
+  "received_at": "2026-12-04T10:53:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, citazione di Salmo 119:9-11",
+        "severity": "major",
+        "source_quote": "O let me not wander from thy commandments. Thy word have I hid in mine heart",
+        "suggested_fix": "Sostituire con «Non lasciare che mi allontani dai tuoi comandamenti. Ho custodito la tua parola nel mio cuore».",
+        "translation_quote": "lasciami non smarrire i tuoi comandamenti. Nella mia mente ho custodito la tua parola"
+      },
+      {
+        "location": "translation.title",
+        "severity": "major",
+        "source_quote": "I Will Hide God’s Word in My (Child’s) Heart",
+        "suggested_fix": "Nasconderò la Parola di Dio nel mio cuore (e in quello di mio figlio)",
+        "translation_quote": "Nasconderò la Parola di Dio nel mio (figlio) cuore"
+      },
+      {
+        "location": "translation.html, terzo paragrafo",
+        "severity": "minor",
+        "source_quote": "if my children were going to memorize Scripture, I would need to make it happen",
+        "suggested_fix": "Sostituire con «perché i miei figli imparassero a memoria le Scritture, avrei dovuto occuparmene io». Il testo descrive la necessità dell’iniziativa materna, non un desiderio già espresso dai figli.",
+        "translation_quote": "se i miei figli volevano memorizzare le Scritture, sarei dovuta essere io a farlo accadere"
+      },
+      {
+        "location": "translation.html, paragrafi sui premi e sulle abitudini quotidiane",
+        "severity": "minor",
+        "source_quote": "Back-to-school sales are nice as well / Because we value them, we make them happen.",
+        "suggested_fix": "Sostituire rispettivamente con «Anche le offerte per il ritorno a scuola sono utili» e «Poiché diamo loro valore, ci assicuriamo di farle».",
+        "translation_quote": "Anche le vendite per il ritorno a scuola sono carine / Perché le valutiamo, le realizziamo."
+      },
+      {
+        "location": "translation.html, paragrafi sulla scuola biblica, sui primi passi memorizzati, sulla recitazione individuale, sulle capacità dei bambini, sul tema annuale e sulle aspettative",
+        "severity": "minor",
+        "source_quote": "wealth of verses / short verses / a few verses / 19 verses / Memorize 100 Verses / a verse or two",
+        "suggested_fix": "Usare il termine biblico convenzionale «versetti» al posto di «versi» e «versetto» al posto di «verso» in tutte queste occorrenze.",
+        "translation_quote": "ricchezza di versi / versi brevi / pochi versi / 19 versi / Memorizzare 100 versi / un verso o due"
+      },
+      {
+        "location": "translation.html, paragrafo sulla memorizzazione secondo le capacità dei bambini",
+        "severity": "minor",
+        "source_quote": "Some children will stumble through a passage and need lots of clue words",
+        "suggested_fix": "Sostituire con «Alcuni bambini recitano un passo con difficoltà e hanno bisogno di molte parole di suggerimento».",
+        "translation_quote": "Alcuni bambini balbettano attraverso un passo e hanno bisogno di molte parole-indizio"
+      },
+      {
+        "location": "translation.section",
+        "severity": "minor",
+        "source_quote": "Sister to Sister",
+        "suggested_fix": "Da sorella a sorella",
+        "translation_quote": "Sorella a sorella"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html, sección 5. Cortesía, primer párrafo",
+      "severity": "major",
+      "source_quote": "The word ‘gentleman’ is a compound word, and it literally means “gentle man”.",
+      "suggested_fix": "Sustituir las dos oraciones sobre «caballero» por: «Quiero que todos pensemos en una palabra en particular: “caballero”, que en inglés se dice gentleman. La palabra inglesa gentleman se compone de gentle y man, y literalmente significa “hombre gentil”». Mantener el resto del párrafo y sus etiquetas.",
+      "translation_quote": "Quiero que todos pensemos en una palabra en particular: «caballero». La palabra «caballero» se compone de dos partes y, literalmente, significa «hombre gentil»."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

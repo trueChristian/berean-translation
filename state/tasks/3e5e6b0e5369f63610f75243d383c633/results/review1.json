@@ -1,0 +1,87 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "c2d780bb-8324-48ef-b4a7-6a71e7e714b1",
+    "response_id": "chatcmpl-ErL3KjZN0O1WLOGyz2dXAmQDizFuX",
+    "usage": {
+      "completion_tokens": 963,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 78,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4774,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3671,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5737
+    }
+  },
+  "received_at": "2026-12-04T10:52:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html > p.drop-cap",
+        "severity": "major",
+        "source_quote": "the “problem” of how to overcome the sense of guilt, which he believed to be the negative by-product of religious teaching",
+        "suggested_fix": "সিগমুন্ড ফ্রয়েড অপরাধবোধ কীভাবে কাটিয়ে ওঠা যায়, সেই “সমস্যা” নিয়ে চিন্তা করতে অনেক সময় ব্যয় করেছিলেন; তিনি এই অপরাধবোধকে ধর্মীয় শিক্ষার নেতিবাচক উপজাত বলে মনে করতেন।",
+        "translation_quote": "ওই “অপরাধবোধ”–কেন তাকে এড়ানো যায় না এবং এটি ধর্মীয় শিক্ষার নেতিবাচক পার্শ্বফল—এই সমস্যাটির উপর চিন্তা করে"
+      },
+      {
+        "location": "html > p:nth-of-type(2)",
+        "severity": "major",
+        "source_quote": "If the goal is pleasure, “It isn’t right for (any authority or any rule) to interfere.”",
+        "suggested_fix": "যদি লক্ষ্য হয় আনন্দ, তবে “(কোনো কর্তৃপক্ষ বা কোনো নিয়মের) তাতে বাধা দেওয়া ঠিক নয়।”",
+        "translation_quote": "যদি লক্ষ্য হয় আনন্দ, তখন “কাউকে (কোনো কর্তৃপক্ষ বা নিয়মকে) ব্যাহত করা উচিত নয়” — এমন মনোভাব তৈরি হতে পারে।"
+      },
+      {
+        "location": "html > p:nth-of-type(6)",
+        "severity": "major",
+        "source_quote": "give them a sense of belonging and a cause to support",
+        "suggested_fix": "তিনি কেবল তাদের গোষ্ঠীর অন্তর্ভুক্ত হওয়ার অনুভূতি এবং সমর্থন করার মতো একটি উদ্দেশ্যই দিতে সক্ষম হননি,",
+        "translation_quote": "তিনি কেবল তাদের মাঝে আত্মসম্মান ও সমর্থনের কারণ দেয়া সীমাবদ্ধ করেননি,"
+      },
+      {
+        "location": "html > p:nth-of-type(11)",
+        "severity": "major",
+        "source_quote": "unscriptural modern doctrines",
+        "suggested_fix": "“অসংগত আধুনিক মতবাদ” বদলে “শাস্ত্রবিরোধী আধুনিক মতবাদ” লিখুন।",
+        "translation_quote": "অসংগত আধুনিক মতবাদ"
+      },
+      {
+        "location": "html > p:nth-of-type(11), Jude quotation",
+        "severity": "major",
+        "source_quote": "the faith which was once delivered unto the saints –Jude 1:3.",
+        "suggested_fix": "শেষাংশটি লিখুন: এবং চার্চ <em>…সেই বিশ্বাসে সুস্থির থাকবে, যা একবার পবিত্রজনদের কাছে অর্পিত হয়েছিল –যিহূদা 1:3।</em>",
+        "translation_quote": "চার্চ <em>…যে বিশ্বাস একবার পৌরোহিতদের কাছে সরবরাহ করা হয়েছে সেই বিশ্বাসে</em> টিকে থাকবে – যিহূদা 1:3।"
+      },
+      {
+        "location": "html > p:nth-of-type(5)",
+        "severity": "minor",
+        "source_quote": "This can easily be observed among all ages who are part of a group by virtue of common interests.",
+        "suggested_fix": "অভিন্ন আগ্রহের ভিত্তিতে কোনো গোষ্ঠীর অন্তর্ভুক্ত সব বয়সের মানুষের মধ্যেই এটি সহজে দেখা যায়।",
+        "translation_quote": "সাধারণ স্বার্থের ভিত্তিতে গোষ্ঠীর অংশ যারা তারা তাদের মধ্যে সহজেই এটি দেখা যায়।"
+      },
+      {
+        "location": "html > p:nth-of-type(9)",
+        "severity": "minor",
+        "source_quote": "the biblical books of the Kings and the Chronicles; When an evil king came to power",
+        "suggested_fix": "“রাজাদের বই এবং ইতিহাসগ্রন্থগুলিতে” বদলে “বাইবেলের রাজাবলি ও বংশাবলি গ্রন্থগুলিতে” এবং “যখন একটি কুফল রাজা ক্ষমতায় আসত” বদলে “যখন কোনো দুষ্ট রাজা ক্ষমতায় আসত” লিখুন।",
+        "translation_quote": "রাজাদের বই এবং ইতিহাসগ্রন্থগুলিতে; যখন একটি কুফল রাজা ক্ষমতায় আসত"
+      },
+      {
+        "location": "section",
+        "severity": "minor",
+        "source_quote": "Featured Article",
+        "suggested_fix": "নির্বাচিত প্রবন্ধ",
+        "translation_quote": "বৈশিষ্ট্য নিবন্ধ"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 83
+  }
+}

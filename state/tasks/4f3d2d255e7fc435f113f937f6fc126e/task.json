@@ -5,11 +5,89 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:54+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1120,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 115,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7535,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6432,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8655
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, párrafo 4, cita de Job 15:21, 22",
+      "severity": "major",
+      "source_quote": "in prosperity the destroyer shall come upon him",
+      "suggested_fix": "Sustituir «en la prosperidad vendrá sobre él el destruido» por «en la prosperidad vendrá sobre él el destructor».",
+      "translation_quote": "en la prosperidad vendrá sobre él el destruido"
+    },
+    {
+      "location": "html, lista de ejemplos de oración, Naomi",
+      "severity": "major",
+      "source_quote": "Call me Mara",
+      "suggested_fix": "Sustituir «Calladme Mara» por «Llamadme Mara».",
+      "translation_quote": "Calladme Mara"
+    },
+    {
+      "location": "html, lista de ejemplos de oración, Hezekiah",
+      "severity": "major",
+      "source_quote": "He will cut me off with pining sickness",
+      "suggested_fix": "Sustituir «Me cortarás con enfermedad ansiosa» por «Él acabará conmigo mediante una enfermedad que me consume».",
+      "translation_quote": "Me cortarás con enfermedad ansiosa"
+    },
+    {
+      "location": "html, párrafo posterior a la lista de ejemplos de oración",
+      "severity": "major",
+      "source_quote": "This lack of boldness and abundance of fear is more tempting to God",
+      "suggested_fix": "Sustituir «es más tentadora para Dios» por «pone más a prueba a Dios», conservando la comparación restante.",
+      "translation_quote": "Esta falta de audacia y abundancia de miedo es más tentadora para Dios"
+    },
+    {
+      "location": "html, sección «La paz engendra amor», segundo párrafo",
+      "severity": "major",
+      "source_quote": "the eyes through which he views his Father's character can only enlist replication",
+      "suggested_fix": "Sustituir «los ojos con los que contempla el carácter de su Padre solo pueden alistar la réplica» por «la manera en que contempla el carácter de su Padre solo puede impulsarlo a imitarlo».",
+      "translation_quote": "los ojos con los que contempla el carácter de su Padre solo pueden alistar la réplica"
+    },
+    {
+      "location": "html, sección «La gratitud engendra una mente sana», primer párrafo",
+      "severity": "major",
+      "source_quote": "We each may think ourselves into a deep cave, but we must thank ourselves out.",
+      "suggested_fix": "Sustituir la oración por «Cada uno de nosotros puede acabar en una cueva profunda por sus pensamientos, pero debemos salir de ella mediante la gratitud».",
+      "translation_quote": "Cada uno de nosotros puede pensarse en una cueva profunda, pero debemos agradecernos fuera de ella."
+    },
+    {
+      "location": "html, sección «La gratitud engendra una mente sana», cita de Isaías 8:12, 13",
+      "severity": "major",
+      "source_quote": "neither fear ye their fear, nor be afraid. Sanctify the LORD of hosts himself; and let him be your fear, and let him be your dread.",
+      "suggested_fix": "Sustituir el texto de la cita por «... no temáis lo que ellos temen, ni tengáis miedo. Santificad a Jehová de los ejércitos mismo; sea él vuestro temor y vuestro espanto». Conservar la referencia y la estructura existentes.",
+      "translation_quote": "ni tengáis en cuenta el temor de ellos, ni tengáis miedo. Santificad a Jehová de los ejércitos; él será vuestro temor, y él será vuestra admiración."
+    },
+    {
+      "location": "html, párrafo 6; sección «La gratitud engendra una mente sana», párrafos 2 y 3",
+      "severity": "minor",
+      "source_quote": "our grief; This offended soul; subconscious recesses",
+      "suggested_fix": "Corregir «nuestro aflicción» a «nuestra aflicción», «Este alma ofendida» a «Esta alma ofendida» y «recovecos subconsientes» a «recovecos subconscientes».",
+      "translation_quote": "nuestro aflicción; Este alma ofendida; recovecos subconsientes"
+    }
+  ],
   "id": "4f3d2d255e7fc435f113f937f6fc126e",
   "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
   "language": "spa",
@@ -98,11 +176,13 @@
     }
   },
   "protected": false,
+  "quality_score": 85,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/26b7a664a367b633bc68dce4ce41099ba34f55c7da13d83df0ec0180ed003d97.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +195,7 @@
     "total_reserved_usd": 0.748826,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "b862596e1902f47704d5b4543248cd118dbbf01a8d05be354c99504278ee33ab",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

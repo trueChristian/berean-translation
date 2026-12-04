@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:18+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, अनुच्छेद 1\",\n      \"severity\": \"major\",\n      \"source_quote\": \"I would sit with the condemned men\",\n      \"suggested_fix\": \"“मैं निंदा किए गए पुरुषों के साथ बैठता” को “मैं सज़ा पाए हुए कैदियों के साथ बैठता” से बदलें।\",\n      \"translation_quote\": \"मैं निंदा किए गए पुरुषों के साथ बैठता\"\n    },\n    {\n      \"location\": \"html, अनुच्छेद 2, पहला वाक्य\",\n      \"severity\": \"major\",\n      \"source_quote\": \"people who do not confess to be born again\",\n      \"suggested_fix\": \"“जो यह स्वीकार नहीं करते कि वे नवजात हुए हैं” के स्थान पर “जो अपने नया जन्म पाने का दावा नहीं करते” लिखें। यहाँ शारीरिक नवजात अवस्था नहीं, आत्मिक नए जन्म की बात है।\",\n      \"translation_quote\": \"जो यह स्वीकार नहीं करते कि वे नवजात हुए हैं\"\n    },\n    {\n      \"location\": \"html, अनुच्छेद 2, यूहन्ना 10:1-2 का परिचय\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Jesus' words in John 10:1-2 about entering the sheepfold\",\n      \"suggested_fix\": \"“यीशु के शाबक-ख़ाने में प्रवेश के शब्दों” को “भेड़शाला में प्रवेश के विषय में यीशु के शब्दों” से बदलें।\",\n      \"translation_quote\": \"यीशु के शाबक-ख़ाने में प्रवेश के शब्दों\"\n    },\n    {\n      \"location\": \"html, अनुच्छेद 4, यूहन्ना 6:27 का उद्धरण\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Labour not for the meat which perisheth, but for that meat which endureth unto everlasting life, which the Son of man shall give unto you: for him hath God the Father sealed\",\n      \"suggested_fix\": \"उद्धरण को इस प्रकार सुधारें: “नाश हो जाने वाले भोजन के लिए परिश्रम मत करो, बल्कि उस भोजन के लिए जो अनन्त जीवन तक बना रहता है, जिसे मनुष्य का पुत्र तुम्हें देगा; क्योंकि पिता परमेश्वर ने उसी पर अपनी मुहर लगाई है”। इससे भोजन, उसके नश्वर होने और मनुष्य के पुत्र पर मुहर लगाए जाने का अर्थ स्पष्ट रहेगा।\",\n      \"translation_quote\": \"बेकार वस्तु के लिए परिश्रम मत करो, परन्तु उस वस्तु के लिए परिश्रम करो जो अनन्त जीवन तक टिकी रहती है, जिसे मनुष्य का पुत्र तुम्हें देगा: क्योंकि जिसे पिता परमेश्वर ने चिन्हित किया है और मुहर लगा दी है\"\n    },\n    {\n      \"location\": \"html, अनुच्छेद 10, 2 कुरिन्थियों 5:2 का उद्धरण\",\n      \"severity\": \"major\",\n      \"source_quote\": \"earnestly desiring to be clothed upon with our house which is from heaven\",\n      \"suggested_fix\": \"“उत्सुकतापूर्वक आकांक्षा रखते हुए कि हम स्वर्ग से प्राप्त अपने तन के वस्त्र धारण करें” को “इस उत्कट अभिलाषा के साथ कि हम अपने स्वर्गिक निवास को वस्त्र की तरह धारण कर लें” से बदलें। मूल में स्वर्ग से मिलने वाले निवास को धारण करने का रूपक है, तन के वस्त्रों का नहीं।\",\n      \"translation_quote\": \"उत्सुकतापूर्वक आकांक्षा रखते हुए कि हम स्वर्ग से प्राप्त अपने तन के वस्त्र धारण करें\"\n    },\n    {\n      \"location\": \"html, अनुच्छेद 7\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"choose to obey Him; to please Him\",\n      \"suggested_fix\": \"“उसे आज्ञा मानना चुनते हैं” को “उसकी आज्ञा मानने का चुनाव करते हैं” और “उसके प्रसन्न करने के लिए” को “उसे प्रसन्न करने के लिए” करें।\",\n      \"translation_quote\": \"उसे आज्ञा मानना चुनते हैं; उसके प्रसन्न करने के लिए\"\n    },\n    {\n      \"location\": \"html, अनुच्छेद 9\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"I trust you are growing up “. . . into him in all things, which is the head, even Christ” (Ephesians 4:15).\",\n      \"suggested_fix\": \"वाक्य को व्याकरणसम्मत बनाएँ: “मुझे विश्वास है कि तुम ‘...सब बातों में उसमें, जो सिर है, अर्थात् मसीह में, बढ़ते जा रहे हो’ (इफिसियों 4:15)।”\",\n      \"translation_quote\": \"मैं आशा करता हूँ कि तुम “...उस में सब बातों में बढ़कर, जो सिर है, वही मसीह है” में बढ़ रहे हो (इफिसियों 4:15)।\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 82\n}",
+    "content_bytes": 6573,
+    "content_evidence_truncated": false,
+    "content_sha256": "b3e15a1de9ce07be5c32a60b4665e0de21d8d41c82ea785993d32927604c3e4b",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1209,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 85,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3767,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2664,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4976
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

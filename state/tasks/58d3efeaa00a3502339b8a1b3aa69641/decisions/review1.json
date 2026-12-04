@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "translation.html، پیراگراف 4",
+      "severity": "major",
+      "source_quote": "I acquired a new job",
+      "suggested_fix": "مجھے ایک نئی ملازمت ملی",
+      "translation_quote": "مجھے نوکری بدلنی پڑی"
+    },
+    {
+      "location": "translation.html، پیراگراف 8",
+      "severity": "major",
+      "source_quote": "there are help wanted signs everywhere",
+      "suggested_fix": "ہر طرف ”کارکن درکار ہیں“ کے اعلانات نظر آتے ہیں",
+      "translation_quote": "ہر طرف \"ہیلپ وانٹڈ\" یعنی ملازمت درکار کے اعلانات نظر آتے ہیں"
+    },
+    {
+      "location": "translation.html، پیراگراف 10، عبرانیوں کا اقتباس",
+      "severity": "major",
+      "source_quote": "For the priesthood being changed, there is made of necessity a change also of the law",
+      "suggested_fix": "کہانت کے بدل جانے کے سبب لازم ہے کہ شریعت میں بھی تبدیلی ہو",
+      "translation_quote": "قربانیوں کے منصب کے بدل جانے کے سبب لازم ہے کہ شریعت میں بھی تبدیلی ہو"
+    },
+    {
+      "location": "translation.html، پیراگراف 1، لی روفینر کے مضمون کا تعارف",
+      "severity": "minor",
+      "source_quote": "some expository teaching",
+      "suggested_fix": "کچھ تشریحی تعلیمات",
+      "translation_quote": "بعض بیانیہ تعلیمات"
+    },
+    {
+      "location": "translation.html، پیراگراف 10 اور 11، صحیفے کے تینوں حوالے",
+      "severity": "minor",
+      "source_quote": "Hebrews 7:12; Ephesians 4:14; Matthew 24:12-13",
+      "suggested_fix": "کتابوں کے نام بالترتیب ”عبرانیوں 7:12“، ”افسیوں 4:14“ اور ”متی 24:12-13“ کریں؛ حوالوں کی موجودہ جگہیں اور اعداد برقرار رکھیں۔",
+      "translation_quote": "Hebrews 7:12؛ Ephesians 4:14؛ Matthew 24:12-13"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

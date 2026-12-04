@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, הפסקה המתחילה ״אם המטיפים״",
+      "severity": "major",
+      "source_quote": "It entrenches complacent legalism into the core of the heart of man.",
+      "suggested_fix": "הוא מטמיע לגליזם שאנן עמוק בלב האדם.",
+      "translation_quote": "הוא מטמיע חוקיות שאננה עמוק בלב האדם."
+    },
+    {
+      "location": "translation.html, הציטוט בפסקה הראשונה",
+      "severity": "minor",
+      "source_quote": "How beautiful are the feet of them that preach the gospel of peace",
+      "suggested_fix": "מה יפות רגליהם של מבשרי בשורת השלום",
+      "translation_quote": "מה יפים רגליהם של מבשרי בשורת השלום"
+    },
+    {
+      "location": "translation.html, הפסקה האחרונה",
+      "severity": "minor",
+      "source_quote": "sensual flesh",
+      "suggested_fix": "החליפו את ״בשר חוטא״ ב״בשר הנשלט בידי תאוות״.",
+      "translation_quote": "בשר חוטא"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

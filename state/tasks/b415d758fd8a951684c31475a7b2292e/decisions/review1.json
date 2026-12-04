@@ -1,0 +1,63 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, aya ya 1",
+      "severity": "major",
+      "source_quote": "or face being banished from their homes",
+      "suggested_fix": "Badilisha “au kukumbwa na adhabu ya kuachwa nyumbani” kuwa “au kukabiliwa na adhabu ya kufukuzwa kutoka katika nyumba zao”.",
+      "translation_quote": "au kukumbwa na adhabu ya kuachwa nyumbani"
+    },
+    {
+      "location": "translation.html, aya ya 6, ushuhuda ulionukuliwa",
+      "severity": "major",
+      "source_quote": "we all take turns reading the magazine in church. A very edifying magazine.",
+      "suggested_fix": "Badilisha sentensi hizo kuwa “sote tunasoma jarida kwa zamu kanisani. Ni jarida linalojenga sana kiroho.”",
+      "translation_quote": "sote tunageuza kusoma jarida kanisani. Jarida lenye kunyoosha moyo."
+    },
+    {
+      "location": "translation.html, aya ya 7",
+      "severity": "major",
+      "source_quote": "were both first printed in 2019",
+      "suggested_fix": "Badilisha “zote zilibadilishwa kwanza mwaka 2019” kuwa “zote zilichapishwa kwa mara ya kwanza mwaka 2019”.",
+      "translation_quote": "zote zilibadilishwa kwanza mwaka 2019"
+    },
+    {
+      "location": "translation.html, aya ya 3",
+      "severity": "minor",
+      "source_quote": "in a little over 12 hours",
+      "suggested_fix": "Badilisha “ndani ya takriban saa 12” kuwa “kwa muda unaozidi kidogo saa 12”.",
+      "translation_quote": "ndani ya takriban saa 12"
+    },
+    {
+      "location": "translation.html, aya ya 3",
+      "severity": "minor",
+      "source_quote": "many states in the U.S.",
+      "suggested_fix": "Badilisha “mikoa mingi nchini Marekani” kuwa “majimbo mengi nchini Marekani”.",
+      "translation_quote": "mikoa mingi nchini Marekani"
+    },
+    {
+      "location": "translation.html, aya ya 5, nukuu ya Mhubiri 12:12",
+      "severity": "minor",
+      "source_quote": "And further, by these, my son, be admonished",
+      "suggested_fix": "Badilisha “Zaidi ya hayo, mwanangu, kaeni ukumbushwe” kuwa “Zaidi ya hayo, mwanangu, onywa na mambo haya”.",
+      "translation_quote": "Zaidi ya hayo, mwanangu, kaeni ukumbushwe"
+    },
+    {
+      "location": "translation.html, aya ya 1",
+      "severity": "minor",
+      "source_quote": "asked Conrad Grebel to baptize him",
+      "suggested_fix": "Sahihisha “amkubatishe” kuwa “ambatize”.",
+      "translation_quote": "aliomba Conrad Grebel amkubatishe"
+    },
+    {
+      "location": "translation.html, aya ya 3, 5, na 7",
+      "severity": "minor",
+      "source_quote": "each page had to be set up; when he wrote; May our churches demonstrate",
+      "suggested_fix": "Badilisha “kila ukurasa ilikuwa inatakiwa” kuwa “kila ukurasa ulipaswa”; “alipyoandika” kuwa “alipoandika”; na “Na kanisa zetu ziakisi” kuwa “Na makanisa yetu yaakisi”.",
+      "translation_quote": "kila ukurasa ilikuwa inatakiwa; alipyoandika; Na kanisa zetu ziakisi"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

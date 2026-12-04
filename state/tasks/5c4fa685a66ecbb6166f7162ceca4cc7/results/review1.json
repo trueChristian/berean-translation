@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "e3c2c03e-f52e-460a-aece-68ceab537d9f",
+    "response_id": "chatcmpl-ErL3S5Cq4Bd9om33Kb7AB48Q19oqI",
+    "usage": {
+      "completion_tokens": 331,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 120,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4620,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3517,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4951
+    }
+  },
+  "received_at": "2026-12-04T10:52:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, चौथा अनुच्छेद: “मार्क ने…” के बाद का वाक्य",
+        "severity": "minor",
+        "source_quote": "He allowed his heart and eyes to look at the allurements of the world and the deception of Satan. Her strong opinions and domineering attitude only added to the problem.",
+        "suggested_fix": "“उसकी दृढ़ राय और दबंग रवैये ने समस्या को और बढ़ा दिया।” को बदलकर “उसकी पत्नी की दृढ़ राय और दबंग रवैये ने समस्या को और बढ़ा दिया।” करें, ताकि स्पष्ट रहे कि यह पत्नी के रवैये का वर्णन है।",
+        "translation_quote": "मार्क ने अपने मन और आँखों को संसार के आकर्षणों और शैतान के छल की ओर जाने दिया। उसकी दृढ़ राय और दबंग रवैये ने समस्या को और बढ़ा दिया।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

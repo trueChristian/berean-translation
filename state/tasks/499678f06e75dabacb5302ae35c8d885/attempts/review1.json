@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:56+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, paragraph beginning “John S. en Maria”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"John S. and Maria (Horning) Kurtz were my great, great grandparents.\",\n      \"suggested_fix\": \"John S. en Maria (Horning) Kurtz was my betou pagrootjie en betou magrootjie.\",\n      \"translation_quote\": \"John S. en Maria (Horning) Kurtz was my oupagrootjie en oumagrootjie.\"\n    },\n    {\n      \"location\": \"html, paragraph beginning “Wat my betref”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"double the recommended dose of steroids\",\n      \"suggested_fix\": \"Vervang “’n dubbele dosis steroïede” met “dubbel die aanbevole dosis steroïede”.\",\n      \"translation_quote\": \"’n dubbele dosis steroïede\"\n    },\n    {\n      \"location\": \"html, paragraph beginning “’n Aantal uitgawes gelede”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"as balanced of a view as possible\",\n      \"suggested_fix\": \"Vervang “’n so gebalanseerde moontlike siening” met “’n so gebalanseerd moontlike siening”.\",\n      \"translation_quote\": \"’n so gebalanseerde moontlike siening\"\n    },\n    {\n      \"location\": \"html, final blessing paragraph\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"ever darker and more chaotic\",\n      \"suggested_fix\": \"Vervang “al hoe donkerder en chaotischer” met “al hoe donkerder en meer chaoties”.\",\n      \"translation_quote\": \"al hoe donkerder en chaotischer\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 93\n}",
+    "content_bytes": 1545,
+    "content_evidence_truncated": false,
+    "content_sha256": "249210d01a21c914da984dbf8d4e3d75ba64554df7b32de667b4988a36329cd0",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 515,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 85,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7944,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6841,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8459
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

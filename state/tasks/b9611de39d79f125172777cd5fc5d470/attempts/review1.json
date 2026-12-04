@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, h2\",\"severity\":\"major\",\"source_quote\":\"A Biblical View of Mental, Emotional, Marriage, and Sexual Abuse Issues\",\"suggested_fix\":\"<h2>«Una prospettiva biblica sulle problematiche mentali, emotive e coniugali e sugli abusi sessuali»</h2>\",\"translation_quote\":\"«Una prospettiva biblica sui problemi di abuso mentale, emotivo, coniugale e sessuale»\"},{\"location\":\"translation.title; translation.section\",\"severity\":\"minor\",\"source_quote\":\"FROM THE EDITOR\",\"suggested_fix\":\"Usare «DAL DIRETTORE» in entrambi i campi: in questo contesto editor indica il responsabile editoriale, non l’editore della pubblicazione.\",\"translation_quote\":\"DALL’EDITORE\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 751,
+    "content_evidence_truncated": false,
+    "content_sha256": "f7d59059e0b8bbc2b35c74547837b21e94a6b7940717fe9e5af48c8cc994c389",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 270,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 68,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3524,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2421,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3794
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,143 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "a54b36a2-112b-4f37-8d95-9c69c4f973a9",
+    "response_id": "chatcmpl-ErL3gueqL4H36TGGWaJBnU8k4bSsa",
+    "usage": {
+      "completion_tokens": 1950,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 55,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7784,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6681,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9734
+    }
+  },
+  "received_at": "2026-12-04T10:53:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, Scripture references throughout",
+        "severity": "major",
+        "source_quote": "2 Timothy 1:7; Job 15:21, 22; 2 Corinthians 7:5; Philippians 4:6 7; Job 23:1-6; 1 Samuel 1:16; Lamentations 3:15; Ruth 1:20; Isaiah 38:12; Matthew 27:46; 1 John 4:18; 1 John 4:19, 20; Isaiah 8:12, 13; 1 Peter 1:13; Philippians 4:7, 8",
+        "suggested_fix": "Replace the book names at these locations, respectively, with: 2. Timotheus; Hiob; 2. Korinther; Philipper; Hiob; 1. Samuel; Klagelieder; Rut; Jesaja; Matthäus; 1. Johannes; 1. Johannes; Jesaja; 1. Petrus; Philipper. Preserve all printed chapter and verse numbers and the placement of each reference.",
+        "translation_quote": "2 Timothy 1:7; Job 15:21, 22; 2 Corinthians 7:5; Philippians 4:6 7; Job 23:1-6; 1 Samuel 1:16; Lamentations 3:15; Ruth 1:20; Isaiah 38:12; Matthew 27:46; 1 John 4:18; 1 John 4:19, 20; Isaiah 8:12, 13; 1 Peter 1:13; Philippians 4:7, 8"
+      },
+      {
+        "location": "translation.html, paragraph beginning “Wir müssen nicht weit schauen”",
+        "severity": "major",
+        "source_quote": "the motto, <em>\"No fear!\"</em>",
+        "suggested_fix": "Translate the quoted motto as <em>„Keine Angst!“</em>.",
+        "translation_quote": "den Wahlspruch <em>\"No fear!\"</em>"
+      },
+      {
+        "location": "translation.html, paragraph beginning “Die Furcht, unsere Gesundheit”",
+        "severity": "major",
+        "source_quote": "The world is constantly asking, \"Are we having fun yet?\" The answer is, \"No\".",
+        "suggested_fix": "Replace with: Die Welt fragt ständig: „Haben wir denn schon Spaß?“ Die Antwort lautet: „Nein“.",
+        "translation_quote": "Die Welt fragt ständig: \"Are we having fun yet?\" Die Antwort ist: \"No\"."
+      },
+      {
+        "location": "translation.html, paragraph beginning “All diese”",
+        "severity": "major",
+        "source_quote": "This lack of boldness and abundance of fear is more tempting to God than the abundance of bitterness in our complaint",
+        "suggested_fix": "Replace with: Dieser Mangel an Kühnheit und dieses Übermaß an Furcht stellen Gott eher auf die Probe als die große Bitterkeit unserer Klage.",
+        "translation_quote": "Dieser Mangel an Kühnheit und Fülle der Furcht ist für Gott eher verlockender als die Fülle der Bitterkeit in unserem Klagen"
+      },
+      {
+        "location": "translation.html, paragraph beginning “All diese”",
+        "severity": "major",
+        "source_quote": "It was faithless Ahab",
+        "suggested_fix": "Replace „der unglaubwürdige Ahab“ with „der ungläubige Ahab“. Retain the source's name rather than correcting its historical identification.",
+        "translation_quote": "Es war der unglaubwürdige Ahab"
+      },
+      {
+        "location": "translation.html, Job 15 quotation",
+        "severity": "major",
+        "source_quote": "and he is waited for of the sword",
+        "suggested_fix": "Replace „und er wartet des Schwertes“ with „und das Schwert lauert auf ihn“.",
+        "translation_quote": "und er wartet des Schwertes"
+      },
+      {
+        "location": "translation.html, paragraph beginning “Wovor fürchten wir uns?”",
+        "severity": "major",
+        "source_quote": "The things that supply us with earth's greatest vanguard are all vulnerable to the risks of loss.",
+        "suggested_fix": "Replace with: Die Dinge, die uns auf Erden den größten Schutz bieten, können wir allesamt verlieren.",
+        "translation_quote": "Die Dinge, die uns die größte Vorhut der Erde liefern, sind alle dem Risiko des Verlustes ausgesetzt."
+      },
+      {
+        "location": "translation.html, paragraph beginning “Wovor fürchten wir uns?”",
+        "severity": "major",
+        "source_quote": "we can in no wise increase our stature",
+        "suggested_fix": "Replace „können wir in keiner Weise unsere Stellung vergrößern“ with „können wir unsere Körpergröße keineswegs vermehren“.",
+        "translation_quote": "können wir in keiner Weise unsere Stellung vergrößern"
+      },
+      {
+        "location": "translation.html, quotation beginning “Wir lieben”",
+        "severity": "major",
+        "source_quote": "We love him, because he first loved us.",
+        "suggested_fix": "Restore the object of love: „Wir lieben ihn, weil er uns zuerst geliebt hat.“",
+        "translation_quote": "Wir lieben, weil er uns zuerst geliebt hat."
+      },
+      {
+        "location": "translation.html, Hiskia list item",
+        "severity": "major",
+        "source_quote": "He will cut me off with pining sickness: from day even to night wilt thou make an end of me.",
+        "suggested_fix": "Replace the quotation with: „Er wird mich durch eine auszehrende Krankheit hinwegraffen: vom Tag bis in die Nacht wirst du mir ein Ende machen.“ Preserve the list item and reference.",
+        "translation_quote": "Er wird mich wegnehmen mit Schwäche des Körpers: von Tag bis Nacht wirst du ein Ende machen."
+      },
+      {
+        "location": "translation.html, paragraph beginning “Die Furcht, unsere Gesundheit”",
+        "severity": "major",
+        "source_quote": "a savior to come and fix the other party",
+        "suggested_fix": "Replace „der kommt und die andere Partei richtet“ with „der kommt und die andere Partei zurechtbringt“.",
+        "translation_quote": "einem Retter zu suchen, der kommt und die andere Partei richtet"
+      },
+      {
+        "location": "translation.html, second paragraph",
+        "severity": "minor",
+        "source_quote": "the great dinner bell",
+        "suggested_fix": "Replace „die große Abendglocke“ with „die große Essensglocke“.",
+        "translation_quote": "die große Abendglocke"
+      },
+      {
+        "location": "translation.html, opening paragraph",
+        "severity": "minor",
+        "source_quote": "fell desperately ill with a strange fever",
+        "suggested_fix": "Replace „erkrankte verzweifelt an einem seltsamen Fieber“ with „erkrankte lebensgefährlich an einem seltsamen Fieber“.",
+        "translation_quote": "erkrankte verzweifelt an einem seltsamen Fieber"
+      },
+      {
+        "location": "translation.html, paragraph beginning “Wir müssen nicht lange”",
+        "severity": "minor",
+        "source_quote": "We are oftentimes discouraged in our way",
+        "suggested_fix": "Replace „Oftmals sind wir verängstigt auf unserem Weg“ with „Oftmals sind wir auf unserem Weg entmutigt“.",
+        "translation_quote": "Oftmals sind wir verängstigt auf unserem Weg"
+      },
+      {
+        "location": "translation.html, paragraph beginning “Die Furcht, unsere Gesundheit”",
+        "severity": "minor",
+        "source_quote": "This may be logical thinking",
+        "suggested_fix": "Replace „Das mag logisch denken sein“ with „Das mag logisches Denken sein“.",
+        "translation_quote": "Das mag logisch denken sein"
+      },
+      {
+        "location": "translation.section",
+        "severity": "minor",
+        "source_quote": "VICTORIOUS CHRISTIAN LIVING",
+        "suggested_fix": "Use „SIEGREICHES CHRISTLICHES LEBEN“.",
+        "translation_quote": "SIEGREICH CHRISTLICHES LEBEN"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 78
+  }
+}

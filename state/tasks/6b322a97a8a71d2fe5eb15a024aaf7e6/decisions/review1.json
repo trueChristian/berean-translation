@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, sjette strofe, siste linje",
+      "severity": "minor",
+      "source_quote": "“Be an example to the world; / You need not tell the way.”",
+      "suggested_fix": "Endre «du trenger ikke å vise vei.» til «du trenger ikke å fortelle om veien.» for å bevare kontrasten mellom å være et eksempel og å forkynne med ord.",
+      "translation_quote": "«Vær et eksempel for verden;<br>\n    du trenger ikke å vise vei.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

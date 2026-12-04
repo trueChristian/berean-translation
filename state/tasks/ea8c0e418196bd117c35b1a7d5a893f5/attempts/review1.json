@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html: первый абзац и абзац, начинающийся «Если матери и женщины»\",\"severity\":\"major\",\"source_quote\":\"“What are plain mothers of today telling their daughters…”; “The plain churches as a whole are on a terrible slide of immodesty”\",\"suggested_fix\":\"Передать plain как обозначение принятой в этих общинах простой, скромной жизни и одежды, а не обыкновенности матерей или оценки церквей: «Что матери наших дней из общин, придерживающихся простоты в одежде и образе жизни, говорят своим дочерям…»; «Наши церкви, придерживающиеся простоты в одежде и образе жизни, в целом стремительно скатываются к ужасной нескромности — и внутри, и снаружи».\",\"translation_quote\":\"«О чём простые матери наших дней говорят своим дочерям…»; «Наши скромные церкви в целом стремительно скатываются к ужасной нескромности»\"},{\"location\":\"html: абзац, начинающийся «Мысль о зубчатом лезвии»\",\"severity\":\"minor\",\"source_quote\":\"There are dangers in this big world he can’t imagine\",\"suggested_fix\":\"Заменить «о которых он не может и представить» на «которых он не может себе и представить».\",\"translation_quote\":\"В этом большом мире есть опасности, о которых он не может и представить\"},{\"location\":\"html: абзац, начинающийся «Чему мы их учим?»\",\"severity\":\"minor\",\"source_quote\":\"when they pull a snug little shrug from the sweater rack\",\"suggested_fix\":\"Заменить «вытаскивают с полки свитера короткое облегающее болеро» на «берут со стойки со свитерами короткое облегающее болеро».\",\"translation_quote\":\"когда они вытаскивают с полки свитера короткое облегающее болеро\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 2493,
+    "content_evidence_truncated": false,
+    "content_sha256": "28113d004f79f0c87bf00437cd19d7f9e636fa5aa8b9c8e9adbf18040ebbf339",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 530,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 81,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7038,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5935,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7568
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

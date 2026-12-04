@@ -1,0 +1,112 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, blockquote, Romans 8:19-23",
+      "severity": "major",
+      "source_quote": "the manifestation of the sons of God ... not willingly ... the whole creation groaneth and travaileth in pain together until now ... the first fruits of the Spirit",
+      "suggested_fix": "Αντικαταστήστε το κείμενο μέσα στο υπάρχον <p> με: «Γιατί η δημιουργία περιμένει με λαχτάρα τη φανέρωση των παιδιών του Θεού. Η δημιουργία υποτάχθηκε στη ματαιότητα, όχι με τη θέλησή της, αλλά εξαιτίας εκείνου που την υπέταξε, με την ελπίδα ότι και η ίδια η δημιουργία θα ελευθερωθεί από τη δουλεία της φθοράς και θα αποκτήσει την ένδοξη ελευθερία των παιδιών του Θεού. Γιατί ξέρουμε ότι ολόκληρη η δημιουργία στενάζει μαζί και υποφέρει σαν γυναίκα που γεννά μέχρι τώρα. Και όχι μόνο αυτή, αλλά κι εμείς οι ίδιοι, που έχουμε τους πρώτους καρπούς του Πνεύματος, στενάζουμε μέσα μας, περιμένοντας την υιοθεσία, δηλαδή την απολύτρωση των σωμάτων μας» (Ρωμαίους 8:19-23).",
+      "translation_quote": "την αποκατάστασιν των υιών του Θεού ... ου χρισθείσα εκ ιδίας θελήσεως ... όλη η κτίσις στέναζε και συνεπαραστενάζει ... τα πρώτα καρποφόρα του Πνεύματος"
+    },
+    {
+      "location": "translation.html, Genesis 3:15 quotation",
+      "severity": "major",
+      "source_quote": "it shall bruise thy head, and thou shalt bruise his heel",
+      "suggested_fix": "Αποδώστε τη φράση σε σύγχρονα ελληνικά: «αυτό θα πληγώσει το κεφάλι σου, κι εσύ θα πληγώσεις τη φτέρνα του». Στην αρχή της ίδιας παράθεσης, αντικαταστήστε το «Και θέσω» με «Και θα βάλω».",
+      "translation_quote": "αυτό θέλει συντρίψει την κεφαλή σου, και συ θέλεις κονιορτοποιήσει τη φτέρνα του"
+    },
+    {
+      "location": "translation.html, first paragraph under Disease",
+      "severity": "major",
+      "source_quote": "avoid many preventable sicknesses",
+      "suggested_fix": "Αντικαταστήστε το «πολλές προληπτικές ασθένειες» με «πολλές ασθένειες που μπορούν να προληφθούν».",
+      "translation_quote": "να αποφεύγει πολλές προληπτικές ασθένειες"
+    },
+    {
+      "location": "translation.html, second paragraph under Death, final sentence",
+      "severity": "major",
+      "source_quote": "God’s faithfulness in providing physical death",
+      "suggested_fix": "Αντικαταστήστε το «την πίστη του Θεού» με «την πιστότητα του Θεού».",
+      "translation_quote": "την πίστη του Θεού στο να παρέχει τον φυσικό θάνατο"
+    },
+    {
+      "location": "translation.html, first paragraph under Decomposition and Decay",
+      "severity": "major",
+      "source_quote": "squirrels gather the acorns that fall to the ground each autumn",
+      "suggested_fix": "Αντικαταστήστε το αντίστοιχο τμήμα με «οι σκίουροι μαζεύουν τα βελανίδια που πέφτουν στο έδαφος κάθε φθινόπωρο».",
+      "translation_quote": "τα σκίουροι μαζεύουν τις βελανιδιές που πέφτουν κάθε φθινόπωρο"
+    },
+    {
+      "location": "translation.html, first paragraph under Decomposition and Decay, soil measurement",
+      "severity": "major",
+      "source_quote": "about 8 billion soil microbes in a single tablespoon",
+      "suggested_fix": "Αντικαταστήστε το «σε ένα μόνο κουταλάκι του γλυκού» με «σε μία μόνο κουταλιά της σούπας».",
+      "translation_quote": "περίπου 8 δισεκατομμύρια μικροοργανισμούς σε ένα μόνο κουταλάκι του γλυκού"
+    },
+    {
+      "location": "translation.html, second figure alt and caption; heading Dominance of Thorns and Thistles; following medicinal-plant paragraph",
+      "severity": "major",
+      "source_quote": "A pile of green artichokes; This is an artichoke plant ... its cousin, the Cardoon; Dominance of Thorns and Thistles; We grow the artichoke ... Blessed Thistle, Milk Thistle, Teasel",
+      "suggested_fix": "Χρησιμοποιήστε «αγκινάρες» στο alt, «φυτό αγκινάρας» στη λεζάντα και «την αγκινάρα» στην παράγραφο καλλιέργειας, διατηρώντας την καρδούνα ως συγγενικό αλλά διαφορετικό φυτό. Αποδώστε τον τίτλο ως «Κυριαρχία αγκαθιών και γαϊδουράγκαθων». Αντικαταστήστε τις επινοημένες ονομασίες των βοτάνων με «κνίκος ο ευλογημένος (Blessed Thistle), γαϊδουράγκαθο (Milk Thistle), δίψακος (Teasel)».",
+      "translation_quote": "Ένας σωρός από πράσινες αγριαγκινάρες; φυτό αγριαγκινάρας ... τον συγγενή του, την καρδούνα; Κυριαρχία αγκαθιών και αγριαγκινάρων; Καλλιεργούμε την αγριαγκινάρα ... Αγκάθι της Ευλογίας ... Γάλακτος Αγκάθι ... Διπλή Κεντρίδα"
+    },
+    {
+      "location": "translation.html, first paragraph under Disease",
+      "severity": "minor",
+      "source_quote": "He was also interested in our spiritual condition.",
+      "suggested_fix": "Αντικαταστήστε την πρόταση με «Ενδιαφερόταν επίσης για την πνευματική μας κατάσταση».",
+      "translation_quote": "Επίσης ενδιέφερε την πνευματική μας κατάσταση."
+    },
+    {
+      "location": "translation.html, opening paragraph",
+      "severity": "minor",
+      "source_quote": "was perfect in every way ... chose to disobey God",
+      "suggested_fix": "Χρησιμοποιήστε «ήταν τέλειος από κάθε άποψη» και «επέλεξε να παρακούσει τον Θεό», αντίστοιχα.",
+      "translation_quote": "ήταν τέλειος σε κάθε τρόπο ... επέλεξε να παραβεί τον Θεό"
+    },
+    {
+      "location": "translation.html, six-D introduction and references under Death and Decomposition and Decay",
+      "severity": "minor",
+      "source_quote": "the six “D’s” of the curse; the one “D”; another “D”",
+      "suggested_fix": "Διευκρινίστε στην εισαγωγή: «Θα αναφερθούμε σήμερα σε αυτά ως τις έξι πτυχές της κατάρας που στα αγγλικά αρχίζουν από D». Στις δύο μεταγενέστερες αναφορές χρησιμοποιήστε «η μία πτυχή» και «μία ακόμη πτυχή», αντίστοιχα.",
+      "translation_quote": "τις έξι «Δ» της κατάρας; το ένα «Δ»; ένα ακόμη «Δ»"
+    },
+    {
+      "location": "translation.html, paragraph under Deterioration and destruction",
+      "severity": "minor",
+      "source_quote": "the rocks worn smooth ... self-centered and greedy practices ... Bless our gracious Maker!",
+      "suggested_fix": "Διορθώστε σε «τα λειασμένα βράχια», «εγωιστικές και πλεονεκτικές πρακτικές» και «Ας ευλογούμε τον σπλαχνικό Δημιουργό μας!», αντίστοιχα.",
+      "translation_quote": "τα λείασμένα βράχια ... εγωιστικές και πλεονεξίες πρακτικές ... Ευλογημένος ο ευγενικός Δημιουργός μας!"
+    },
+    {
+      "location": "translation.html, first paragraph under Dominance of Thorns and Thistles",
+      "severity": "minor",
+      "source_quote": "In all fairness ... we see God mercifully providing for us",
+      "suggested_fix": "Αντικαταστήστε το «Με την πλήρη δικαιοσύνη» με «Για να είμαστε δίκαιοι» και το τελικό τμήμα με «βλέπουμε τον Θεό να μεριμνά σπλαχνικά για εμάς».",
+      "translation_quote": "Με την πλήρη δικαιοσύνη ... βλέπουμε τον Θεό να παρέχει ελεήμονα για εμάς"
+    },
+    {
+      "location": "translation.html, second paragraph under Death",
+      "severity": "minor",
+      "source_quote": "no separation, no tears, no more suffering ... sinful, dying state",
+      "suggested_fix": "Χρησιμοποιήστε «κανένας αποχωρισμός, κανένα δάκρυ, κανένα πια βάσανο» και «στην τωρινή αμαρτωλή, θνητή του κατάσταση», αντίστοιχα.",
+      "translation_quote": "καμία αποχώρηση, καμία δάκρυα, κανένα περισσότερο πάθημα ... στην τωρινή αμαρτωλή, τρωτή κατάσταση"
+    },
+    {
+      "location": "translation.html, first figure alt; final figure alt",
+      "severity": "minor",
+      "source_quote": "Ruins of Hiroshima after the atomic bombing; A row of weathered gravestones",
+      "suggested_fix": "Αποδώστε τα alt ως «Ερείπια της Χιροσίμα μετά τον ατομικό βομβαρδισμό» και «Μια σειρά επιτύμβιων πλακών φθαρμένων από τις καιρικές συνθήκες». Διατηρήστε όλα τα υπόλοιπα γνωρίσματα των εικόνων.",
+      "translation_quote": "Ερείπια της Χιροσίμα μετά τη ριπή της ατομικής βόμβας; Μια σειρά φθαρμένων μνημάτων τάφων"
+    },
+    {
+      "location": "translation.html, first paragraph under Distress and Pain",
+      "severity": "minor",
+      "source_quote": "torn ligaments",
+      "suggested_fix": "Αντικαταστήστε το «ραγισμένοι σύνδεσμοι» με «ρήξεις συνδέσμων».",
+      "translation_quote": "ραγισμένοι σύνδεσμοι"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

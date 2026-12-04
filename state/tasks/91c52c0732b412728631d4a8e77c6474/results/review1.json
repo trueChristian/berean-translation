@@ -1,0 +1,122 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "d1f05499-e6c6-468c-a3fe-719290f16708",
+    "response_id": "chatcmpl-ErL3mLFHpb2hH6AEatDxAC5RdwetV",
+    "usage": {
+      "completion_tokens": 1573,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 114,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3533,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2430,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5106
+    }
+  },
+  "received_at": "2026-12-04T10:53:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, paragraph 2, introduction to John 10:1-2",
+        "severity": "major",
+        "source_quote": "about entering the sheepfold",
+        "suggested_fix": "Replace \"על הכניסה ללב המטע\" with \"על הכניסה למכלאת הצאן\".",
+        "translation_quote": "על הכניסה ללב המטע"
+      },
+      {
+        "location": "html, paragraph 2, John 3:3 quotation",
+        "severity": "major",
+        "source_quote": "except a man be born again, he cannot see the kingdom of God",
+        "suggested_fix": "Replace the quotation with \"...אם אדם לא נולד מחדש, הוא אינו יכול לראות את מלכות האלוהים\".",
+        "translation_quote": "אלא אם־לא יולד אדם שנית, לא יוכל לראות את מלכות האלוהים"
+      },
+      {
+        "location": "html, paragraph 4, Romans 8:24 quotation",
+        "severity": "major",
+        "source_quote": "but hope that is seen is not hope: for what a man seeth, why doth he yet hope for?",
+        "suggested_fix": "Replace this portion with \"אבל תקווה לדבר שכבר רואים אינה תקווה, כי מדוע שאדם ימשיך לקוות למה שהוא כבר רואה?\".",
+        "translation_quote": "ואם התקווה הנראית אינה תקווה—כי איך עוד יייחל לּמה שרואים?"
+      },
+      {
+        "location": "html, paragraph 4, John 6:27 quotation",
+        "severity": "major",
+        "source_quote": "for him hath God the Father sealed",
+        "suggested_fix": "Replace \"כי אותו חתם אב־הכל\" with \"כי עליו הטביע אלוהים האב את חותמו\".",
+        "translation_quote": "כי אותו חתם אב־הכל"
+      },
+      {
+        "location": "html, paragraph 5, John 6:28-29 quotation",
+        "severity": "major",
+        "source_quote": "this is the work of God, that ye believe on him whom he hath sent",
+        "suggested_fix": "Replace \"זה מעשה האלוהים שתאמינו בו על אשר שלח\" with \"זהו מעשה האלוהים: שתאמינו במי שהוא שלח\".",
+        "translation_quote": "זה מעשה האלוהים שתאמינו בו על אשר שלח"
+      },
+      {
+        "location": "html, paragraph 5, sentence citing Mark 1:15",
+        "severity": "major",
+        "source_quote": "Another condition of salvation is repentance",
+        "suggested_fix": "Replace the mixed-script word \"תوبة\" with \"חזרה בתשובה\".",
+        "translation_quote": "תנאי נוסף של הישועה הוא תوبة"
+      },
+      {
+        "location": "html, paragraph 5, Mark 8:34 quotation",
+        "severity": "major",
+        "source_quote": "let him deny himself",
+        "suggested_fix": "Replace \"ידע את עצמו\" with \"שיתכחש לעצמו\".",
+        "translation_quote": "ידע את עצמו"
+      },
+      {
+        "location": "html, paragraph 10, 2 Corinthians 5:2 quotation",
+        "severity": "major",
+        "source_quote": "in this we groan, earnestly desiring to be clothed upon with our house which is from heaven",
+        "suggested_fix": "Replace the quotation with \"...בזה אנו נאנחים ומשתוקקים מאוד להתעטף בביתנו שמן השמיים\". This preserves the printed metaphor without adding clothes belonging to the house.",
+        "translation_quote": "בזה אנחנו גועשים, משתוקקים בלחץ להתלבש בבגדי ביתנו אשר מן־השמיים"
+      },
+      {
+        "location": "html, paragraph 1, narrator's role",
+        "severity": "minor",
+        "source_quote": "When I worked in a prison as an assistant chaplain",
+        "suggested_fix": "Replace \"כשהייתי עובד בכלא כסגנית כומר\" with \"כשעבדתי בכלא כעוזר לכומר\" to keep the narrator's grammatical gender consistent.",
+        "translation_quote": "כשהייתי עובד בכלא כסגנית כומר"
+      },
+      {
+        "location": "html, paragraph 2, descriptions of misplaced hope",
+        "severity": "minor",
+        "source_quote": "Some hope in their church membership. Some people hope in their good works",
+        "suggested_fix": "Replace these sentences with \"יש התולים את תקוותם בחברותם בכנסייה. יש התולים את תקוותם במעשיהם הטובים\".",
+        "translation_quote": "חלקם מקווים על חברותם בכנסייה. יש אנשים שמקווים במעשי הטוב שלהם"
+      },
+      {
+        "location": "html, paragraph 4, opening of John 6:27 quotation",
+        "severity": "minor",
+        "source_quote": "Labour not for the meat which perisheth, but for that meat which endureth unto everlasting life",
+        "suggested_fix": "Replace this portion with \"אל תעמלו למען המזון המתכלה, אלא למען המזון הנשאר לחיי עולם\" to correct the broken imperative construction.",
+        "translation_quote": "אל תעבדו למאכל האובֶד, אלא לעבוד למאכל הנשאר לחיי עולם"
+      },
+      {
+        "location": "html, paragraph 6",
+        "severity": "minor",
+        "source_quote": "We do not work for our salvation",
+        "suggested_fix": "Replace \"איננו עובדים עבור הישועתנו\" with \"איננו עובדים למען ישועתנו\".",
+        "translation_quote": "איננו עובדים עבור הישועתנו"
+      },
+      {
+        "location": "html, paragraph 9",
+        "severity": "minor",
+        "source_quote": "I trust you are growing up “. . . into him in all things, which is the head, even Christ”",
+        "suggested_fix": "Replace the sentence, retaining its reference, with \"אני מאמין שאתה צומח ׳...בכל דבר אל מי שהוא הראש — המשיח׳ (אפסיים 4:15).\"",
+        "translation_quote": "אני מייחל שאתה מתבגר \"...לתוכו בכל־הדברים, ההוא הוא הראש—המשיח\""
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 66
+  }
+}

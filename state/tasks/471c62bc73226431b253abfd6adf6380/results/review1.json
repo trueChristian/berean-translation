@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "ab125bc8-630c-46a4-b484-9fb8224e1b9d",
+    "response_id": "chatcmpl-ErL3ydlwxxLbNjlHJK5rxlMVo4Elr",
+    "usage": {
+      "completion_tokens": 527,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 83,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8808,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7705,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9335
+    }
+  },
+  "received_at": "2026-12-04T10:52:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, sección «…Un Salvador», primer párrafo",
+        "severity": "major",
+        "source_quote": "Those who have managed to break free ... can easily see their narrow escape from the mad society about them.",
+        "suggested_fix": "Sustituir «pueden ver fácilmente lo cerca que estuvieron de escapar de la sociedad enloquecida que los rodea» por «pueden ver fácilmente que escaparon por poco de la sociedad enloquecida que los rodea».",
+        "translation_quote": "Quienes han logrado liberarse ... pueden ver fácilmente lo cerca que estuvieron de escapar de la sociedad enloquecida que los rodea."
+      },
+      {
+        "location": "html, sección «…Una Señal», párrafo que comienza «El hecho de que este niño»",
+        "severity": "major",
+        "source_quote": "No mother would choose a cattle lot for a birthing suite",
+        "suggested_fix": "Sustituir «elegiría un establo para dar a luz» por «elegiría un corral de ganado para dar a luz». El original distingue este lugar de un establo, cuya existencia no afirma.",
+        "translation_quote": "Ninguna madre elegiría un establo para dar a luz"
+      },
+      {
+        "location": "html, sección «…Una Señal», párrafo que comienza «Los pastores despreciados»",
+        "severity": "major",
+        "source_quote": "including most of its ever-popular celebration of Christ’s birth",
+        "suggested_fix": "Sustituir «incluida la celebración de su nacimiento, siempre tan popular» por «incluida la mayor parte de su siempre tan popular celebración del nacimiento de Cristo».",
+        "translation_quote": "incluida la celebración de su nacimiento, siempre tan popular"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

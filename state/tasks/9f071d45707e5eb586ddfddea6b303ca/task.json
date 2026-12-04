@@ -5,11 +5,47 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:56+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 368,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 47,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9644,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8541,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10012
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html، عنوان «…ایک نشان» کے تحت دوسرا پیراگراف، ابتدائی جملہ",
+      "severity": "major",
+      "source_quote": "this child was conceived by the Holy Ghost as detailed in Matthew 1:20",
+      "suggested_fix": "«یہ بچہ روح القدس سے پیدا ہوا تھا» کی جگہ «یہ بچہ روح القدس سے حمل میں آیا تھا» لکھیں؛ متی 1:20 کا حوالہ برقرار رکھیں۔",
+      "translation_quote": "یہ بچہ روح القدس سے پیدا ہوا تھا، جیسا کہ متی 1:20 میں بیان ہے"
+    },
+    {
+      "location": "html، عنوان «…ایک نشان» کے تحت دوسرا پیراگراف، نشان کی وضاحت",
+      "severity": "major",
+      "source_quote": "The tell-tale sign of this event is marked by the cradle of the infant.",
+      "suggested_fix": "اس جملے کو یوں درست کریں: «اس واقعے کا نمایاں نشان شیرخوار بچے کا پنگھوڑا ہے۔» اس کے بعد چرنی کی وضاحت والا جملہ برقرار رکھیں۔",
+      "translation_quote": "اس واقعے کا نمایاں نشان بچے کی جائے پیدائش ہے۔"
+    }
+  ],
   "id": "9f071d45707e5eb586ddfddea6b303ca",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "urd",
@@ -98,11 +134,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/987c22546d249eaa171b80baeb34775131d66283ed71347046719ccf80748e39.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +153,7 @@
     "total_reserved_usd": 0.782988,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "dd3d93febfdf8a1c6f472dac36953108ff27886b83894e7e9e2a9e984b4511c4",
   "translation_model_actual": "gpt-6-luna"

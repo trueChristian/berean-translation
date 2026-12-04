@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "9fc3a1ea-03e7-4e10-8e0c-c6e48c2af1b6",
+    "response_id": "chatcmpl-ErL49dN2XV5byXAcxZcOQEWFbVLeW",
+    "usage": {
+      "completion_tokens": 327,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 52,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13078,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11975,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13405
+    }
+  },
+  "received_at": "2026-12-04T10:53:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: “সামনে এগিয়ে যাওয়া ও লক্ষ্যের দিকে ধাবিত হওয়া” শিরোনামের পর দ্বিতীয় অনুচ্ছেদ",
+        "severity": "major",
+        "source_quote": "God calls that lukewarmness ... He will vomit a lukewarm person out of His mouth ... There is no room for lukewarmness in the kingdom of God!",
+        "suggested_fix": "এই অনুচ্ছেদের দুটি “উষ্ণমনা” বদলে “আত্মিকভাবে ঈষদুষ্ণ” এবং শেষের “উষ্ণমনা থাকার” বদলে “আত্মিকভাবে ঈষদুষ্ণ থাকার” লিখুন। এতে উদাসীন, অর্ধহৃদয় বিশ্বাসের বিরুদ্ধে উৎসের সতর্কতা বজায় থাকবে।",
+        "translation_quote": "ঈশ্বর একে বলেন উষ্ণমনা থাকা ... তিনি উষ্ণমনা ব্যক্তিকে তাঁর মুখ থেকে উদ্গীরণ করবেন ... ঈশ্বরের রাজ্যে উষ্ণমনা থাকার কোনো স্থান নেই!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

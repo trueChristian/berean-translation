@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "e58c43ac-ae3a-46d6-811b-3315013fea1b",
+    "response_id": "chatcmpl-ErL3MKWkhvIz6rsg2MWbFsO6jOldf",
+    "usage": {
+      "completion_tokens": 393,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 95,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5951,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4848,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6344
+    }
+  },
+  "received_at": "2026-12-04T10:53:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, הפסקה המתחילה „האח מוז היה מנהיג אמיתי” — שלושת האזכורים של ministers",
+        "severity": "major",
+        "source_quote": "“fellow ministers preaching alongside him”; “seek out the council of fellow ministers”; “the annual ministers’ meetings held in Indiana”",
+        "suggested_fix": "להחליף את „שרים עמיתים” ב„משרתי קהילה עמיתים”, את „לעמיתיו השרים” ב„לעמיתיו לשירות בקהילה”, ואת „במפגשי השרים השנתיים” ב„במפגשים השנתיים של משרתי הקהילות”.",
+        "translation_quote": "„הטיפו לצדו שרים עמיתים”; „פנה לעיתים קרובות לעמיתיו השרים וביקש את עצתם”; „במפגשי השרים השנתיים שהתקיימו באינדיאנה”"
+      },
+      {
+        "location": "html, הפסקה המתחילה „מי שהיו לצד האח מוז”",
+        "severity": "minor",
+        "source_quote": "about a dozen churches",
+        "suggested_fix": "להחליף את „בכשנים עשר כנסיות” ב„בכשתים עשרה כנסיות”.",
+        "translation_quote": "בכשנים עשר כנסיות"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

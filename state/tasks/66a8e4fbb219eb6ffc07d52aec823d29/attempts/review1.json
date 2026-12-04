@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:01+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, h3 «…obekännande syndare»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"…Impenitent Sinners\",\n      \"suggested_fix\": \"Ändra rubriken till «…obotfärdiga syndare».\",\n      \"translation_quote\": \"…obekännande syndare\"\n    },\n    {\n      \"location\": \"translation.html, paragraph following the first poem\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"While these shortsighted ancient words call us to weep over our Lord, He himself does not.\",\n      \"suggested_fix\": \"Förtydliga slutet: «Medan dessa kortsynta, gamla ord uppmanar oss att gråta över vår Herre, uppmanar han själv oss inte till det.» Nuvarande formulering kan läsas som att Herren själv inte gråter.\",\n      \"translation_quote\": \"Medan dessa kortsynta, gamla ord uppmanar oss att gråta över vår Herre, gör han det inte själv.\"\n    },\n    {\n      \"location\": \"translation.html, quotation under «…obekännande syndare»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"safely landed on the Rock of Ages\",\n      \"suggested_fix\": \"Ersätt «Åldrarnas klippa» med «den eviga klippan». «Åldrarnas» för tanken till levnadsåldrar snarare än Kristi evighet.\",\n      \"translation_quote\": \"tryggt har nått Åldrarnas klippa\"\n    },\n    {\n      \"location\": \"translation.html, article opening tag\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"data-article-id=\\\"41c0e71a-9a5a-4c3e-a3fa-f235c4b00c3d\\\"\",\n      \"suggested_fix\": \"Återställ attributet till data-article-id=\\\"41c0e71a-9a5a-4c3e-a3fa-f235c4b00c3d\\\".\",\n      \"translation_quote\": \"data-article-id=\\\"41c0e71a-9a5c-4a3e-a3fa-f235c4b00c3d\\\"\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1747,
+    "content_evidence_truncated": false,
+    "content_sha256": "4bc611a3860aff875cc8fc5d56eb470e841e2ec0d3e1fe42fe10bca510322f42",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 711,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 173,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9911,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8808,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10622
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

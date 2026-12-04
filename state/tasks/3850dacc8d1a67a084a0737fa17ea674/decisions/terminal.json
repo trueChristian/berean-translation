@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, paragrafo 5",
+      "severity": "minor",
+      "source_quote": "This can easily be observed among all ages who are part of a group by virtue of common interests.",
+      "suggested_fix": "Sostituire la frase con: «Questo si può osservare facilmente tra persone di tutte le età che fanno parte di un gruppo in virtù di interessi comuni.»",
+      "translation_quote": "Questo può essere osservato facilmente in tutte le età che fanno parte di un gruppo per virtù di interessi comuni."
+    },
+    {
+      "location": "translation.html, paragrafo 8, citazione di Romani 2:5-6",
+      "severity": "minor",
+      "source_quote": "<strong>according to his <u>deeds</u></strong>",
+      "suggested_fix": "Ripristinare i tag di enfasi: «<strong>secondo le sue <u>opere</u></strong>».",
+      "translation_quote": "secondo le sue opere"
+    },
+    {
+      "location": "translation.html, paragrafo 11, citazione di Giuda 1:3",
+      "severity": "minor",
+      "source_quote": "the church will remain sound in <em>…the faith which was once delivered unto the saints",
+      "suggested_fix": "Correggere il raccordo grammaticale in «la chiesa rimarrà salda nella <em>…fede che una volta è stata consegnata ai santi», mantenendo invariato il resto della citazione.",
+      "translation_quote": "la chiesa rimarrà salda in <em>…la fede che una volta è stata consegnata ai santi"
+    },
+    {
+      "location": "translation.html, paragrafo 12",
+      "severity": "minor",
+      "source_quote": "May each one of us, both collectively and individually, focus our faith on Jesus Christ.",
+      "suggested_fix": "Correggere la concordanza: «Possa ciascuno di noi, collettivamente e individualmente, concentrare la propria fede su Gesù Cristo.»",
+      "translation_quote": "Possa ciascuno di noi, collettivamente e individualmente, concentrare la nostra fede su Gesù Cristo."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[17]: source /article[1]/p[8]/em[1]/strong[1] ('start', 'strong', ()); translation /article[1]/p[8]/em[1] ('end', 'em')",
+  "stage": "terminal"
+}

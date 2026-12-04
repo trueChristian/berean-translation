@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, चौथा अनुच्छेद: “मार्क ने…” के बाद का वाक्य",
+      "severity": "minor",
+      "source_quote": "He allowed his heart and eyes to look at the allurements of the world and the deception of Satan. Her strong opinions and domineering attitude only added to the problem.",
+      "suggested_fix": "“उसकी दृढ़ राय और दबंग रवैये ने समस्या को और बढ़ा दिया।” को बदलकर “उसकी पत्नी की दृढ़ राय और दबंग रवैये ने समस्या को और बढ़ा दिया।” करें, ताकि स्पष्ट रहे कि यह पत्नी के रवैये का वर्णन है।",
+      "translation_quote": "मार्क ने अपने मन और आँखों को संसार के आकर्षणों और शैतान के छल की ओर जाने दिया। उसकी दृढ़ राय और दबंग रवैये ने समस्या को और बढ़ा दिया।"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

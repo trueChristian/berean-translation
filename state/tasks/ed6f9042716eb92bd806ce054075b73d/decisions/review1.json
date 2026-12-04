@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "html，大卫与拔示巴的叙述段",
+      "severity": "minor",
+      "source_quote": "Was David innocent even at this time?",
+      "suggested_fix": "将“大卫在那时真的毫无所知吗？”改为“大卫即使在这时也是无辜的吗？”",
+      "translation_quote": "大卫在那时真的毫无所知吗？"
+    },
+    {
+      "location": "html，退休警长的叙述段及其下一段",
+      "severity": "minor",
+      "source_quote": "back then, men’s consciences still worked. / Today there are many criminals on the run, and men everywhere comfortably living in sin.",
+      "suggested_fix": "分别将“那时候，男人的良心还起作用”改为“那时候，人们的良心还起作用”，将“各地都有男人安然地活在罪中”改为“各地都有人安然地活在罪中”。此处 men 泛指人，而非专指男性。",
+      "translation_quote": "那时候，男人的良心还起作用。／如今有许多罪犯在逃，各地都有男人安然地活在罪中。"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

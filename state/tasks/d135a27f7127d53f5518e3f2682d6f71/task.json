@@ -5,11 +5,40 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 324,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 58,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10185,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9082,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10509
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html: h3 “…A sense of personal worth” এবং তার অধীনে দ্বিতীয় অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "…A sense of personal worth; A sense of personal worth results when a child discovers that “I can do things” and “I can contribute to my family and my community”.",
+      "suggested_fix": "শিরোনামটি করুন “...নিজের মূল্য সম্পর্কে বোধ”। সংশ্লিষ্ট অনুচ্ছেদে “তখন তার মধ্যে ব্যক্তিগত মূল্যবোধের অনুভূতি জন্মায়” বদলে লিখুন “তখন তার মধ্যে নিজের মূল্য সম্পর্কে বোধ জন্মায়”। বিদ্যমান HTML কাঠামো অপরিবর্তিত রাখুন।",
+      "translation_quote": "…ব্যক্তিগত মূল্যবোধ; শিশু যখন আবিষ্কার করে, “আমি কাজ করতে পারি” এবং “আমি আমার পরিবার ও সমাজে অবদান রাখতে পারি”, তখন তার মধ্যে ব্যক্তিগত মূল্যবোধের অনুভূতি জন্মায়।"
+    }
+  ],
   "id": "d135a27f7127d53f5518e3f2682d6f71",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "ben",
@@ -98,11 +127,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/65785ce7b082d19dffcb2a3d623a53de85d2467ed7c2f2dbf511d1de1c4d9df2.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +146,7 @@
     "total_reserved_usd": 0.827223,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "fa715b378ed9f0043127807f4a71e2ad651107ad3e42b48d2ea6601d6baa699a",
   "translation_model_actual": "gpt-6-luna"

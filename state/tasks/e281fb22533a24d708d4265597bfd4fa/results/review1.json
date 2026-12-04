@@ -1,0 +1,80 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "63843bed-8854-4c25-b101-75e615bdf08c",
+    "response_id": "chatcmpl-ErL3vVNIY2Y8JncJVK8KU7qh4dMYA",
+    "usage": {
+      "completion_tokens": 1106,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 80,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2080,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 977,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3186
+    }
+  },
+  "received_at": "2026-12-04T10:53:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, div.poem, stroferna 2 och 5, rad 1 respektive 3",
+        "severity": "major",
+        "source_quote": "Divine Redeemer, Thee I bless; / Divine Redeemer, graciously",
+        "suggested_fix": "Byt ”Gode Frälsare” mot ”Gudomlige Frälsare” på båda ställena för att bevara det uttryckliga påståendet om Frälsarens gudomlighet.",
+        "translation_quote": "Gode Frälsare, Dig jag prisar; / Gode Frälsare, nådigt gör"
+      },
+      {
+        "location": "html, div.poem, strof 1, rad 3–4",
+        "severity": "major",
+        "source_quote": "What joy the happy earth to greet / In new, bright raiment clad!",
+        "suggested_fix": "Ändra raderna till ”Vilken glädje att hälsa den glada jorden / Klädd i ny och ljus dräkt!” så att glädjen gäller att hälsa jorden, inte något jorden själv känner.",
+        "translation_quote": "Vad glädje jorden känner nu / I sin nya, ljusa dräkt!"
+      },
+      {
+        "location": "html, div.poem, strof 3, rad 4",
+        "severity": "major",
+        "source_quote": "These new births more divine:",
+        "suggested_fix": "Ändra till ”Dessa nya födelser, mer gudomliga:” för att bevara hänvisningen till födelser eller andlig pånyttfödelse, inte till nyfödda varelser.",
+        "translation_quote": "De nyfödda mer gudomliga:"
+      },
+      {
+        "location": "html, div.poem, strof 4, rad 2",
+        "severity": "minor",
+        "source_quote": "This bloom of love so fair,",
+        "suggested_fix": "Ändra till ”Denna kärlekens blomning, så skön,”.",
+        "translation_quote": "Den bloom av kärlek, så skön,"
+      },
+      {
+        "location": "html, div.poem, strof 1 rad 2; strof 3 rad 1–2; strof 4 rad 1; strof 6 rad 3–4",
+        "severity": "minor",
+        "source_quote": "The newborn life, how glad! / But O these wonders of Thy grace, / These nobler works of Thine, / This new-born glow of faith so strong, / And grant the glad new song to ring / Through the new earth and Heaven.",
+        "suggested_fix": "Rätta böjning och syntax: ”Det nyfödda livet, så glatt!”, ”Men ack, dessa under av Din nåd, / Dessa Dina ädlare verk,”, ”Den nyfödda glöden av tro, så stark,” och ”Och låt den glada nya sången klinga / Genom den nya jorden och himlen.” Bevara befintliga radbrytningstaggar.",
+        "translation_quote": "Nyfödd liv, så glad! / Men ack, de under av Din nåd, / De högre verk av Dig, / Det nyfödda glödet av tro, så starkt, / Och giv att glada nya sången klinga / Genom den nya jord och Himlen."
+      },
+      {
+        "location": "html, div.poem, strof 5, rad 4",
+        "severity": "minor",
+        "source_quote": "Renew this heart of mine.",
+        "suggested_fix": "Ändra ”Detta hjärta nytt och rent.” till ”Mitt hjärta nytt.” så att ägandeförhållandet bevaras och tillägget om renhet tas bort.",
+        "translation_quote": "Detta hjärta nytt och rent."
+      },
+      {
+        "location": "html, div.poem, strof 6, rad 1",
+        "severity": "minor",
+        "source_quote": "Still, let new life and strength upspring,",
+        "suggested_fix": "Ändra till ”Låt ännu nytt liv och ny styrka spira,” för att återge fortsatt förnyelse snarare än ”allt” nytt liv.",
+        "translation_quote": "Låt allt nytt liv och styrka spira,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 83
+  }
+}

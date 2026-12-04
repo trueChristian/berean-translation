@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:54+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, avsnittet som begynner «Lukas er den eneste evangelisten»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"notice is made of the fulfillment of prophecy by the female gender\",\n      \"suggested_fix\": \"Endre til: «Det er derfor ikke overraskende at det blir lagt merke til hvordan profetien oppfylles gjennom kvinnene». Behold den påfølgende sitatteksten og HTML-strukturen.\",\n      \"translation_quote\": \"oppfyllelsen av profetien blir lagt merke til av kvinnene\"\n    },\n    {\n      \"location\": \"html, avsnittet som begynner «Selv om tårene deres»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"not directed to His followers (they were instructed to flee) but to the resistant Jews\",\n      \"suggested_fix\": \"Erstatt «de motstandsdyktige jødene» med «jødene som satte seg imot ham». «Motstandsdyktige» betyr robuste eller resistente og formidler ikke motstanden mot Kristus som omtales her.\",\n      \"translation_quote\": \"ikke rettet mot hans etterfølgere (de fikk beskjed om å flykte), men mot de motstandsdyktige jødene\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1170,
+    "content_evidence_truncated": false,
+    "content_sha256": "01a74157af32621934aced23dbd849c6319a9577648a8ebe24276ef9e4f62e74",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 425,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 101,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9838,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8735,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10263
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

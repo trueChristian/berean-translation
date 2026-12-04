@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:14+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, הפסקה המתחילה ״אם המטיפים״\",\n      \"severity\": \"major\",\n      \"source_quote\": \"It entrenches complacent legalism into the core of the heart of man.\",\n      \"suggested_fix\": \"הוא מטמיע לגליזם שאנן עמוק בלב האדם.\",\n      \"translation_quote\": \"הוא מטמיע חוקיות שאננה עמוק בלב האדם.\"\n    },\n    {\n      \"location\": \"translation.html, הציטוט בפסקה הראשונה\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"How beautiful are the feet of them that preach the gospel of peace\",\n      \"suggested_fix\": \"מה יפות רגליהם של מבשרי בשורת השלום\",\n      \"translation_quote\": \"מה יפים רגליהם של מבשרי בשורת השלום\"\n    },\n    {\n      \"location\": \"translation.html, הפסקה האחרונה\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"sensual flesh\",\n      \"suggested_fix\": \"החליפו את ״בשר חוטא״ ב״בשר הנשלט בידי תאוות״.\",\n      \"translation_quote\": \"בשר חוטא\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1190,
+    "content_evidence_truncated": false,
+    "content_sha256": "1ddcb4b2d7606a210f26f6cea2511cf913bf26d39788147957e839b70958f883",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 444,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 131,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4929,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3826,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5373
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

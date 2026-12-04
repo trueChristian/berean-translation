@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:02+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, दूसरा अनुच्छेद, अंतिम वाक्य\",\n      \"severity\": \"major\",\n      \"source_quote\": \"we have no reason to doubt God will do the same for us in 2024.\",\n      \"suggested_fix\": \"सदियों से मनुष्य के प्रति परमेश्वर की निष्ठा को देखते हुए, हमारे पास इस बात पर संदेह करने का कोई कारण नहीं है कि परमेश्वर 2024 में हमारे लिए भी ऐसा ही करेंगे।\",\n      \"translation_quote\": \"हमारे पास कोई कारण नहीं है यह संदेह करने का कि परमेश्वर 2024 में हमारे साथ ऐसा ही नहीं करेंगे।\"\n    },\n    {\n      \"location\": \"translation.html, div.poem, तीसरी पंक्ति\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Transported with the view, I’m lost\",\n      \"suggested_fix\": \"उस दृश्य से भावविभोर होकर, मैं खो जाता हूँ\",\n      \"translation_quote\": \"उस दर्शन से लीजित होकर, मैं खो जाता हूँ\"\n    },\n    {\n      \"location\": \"translation.html, तीसरा अनुच्छेद\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"We face burnout.\",\n      \"suggested_fix\": \"हम अत्यधिक मानसिक और शारीरिक थकावट (बर्नआउट) का सामना करते हैं।\",\n      \"translation_quote\": \"हम जलने (बर्नआउट) का सामना करते हैं।\"\n    },\n    {\n      \"location\": \"translation.html, समापन का मुख्य अनुच्छेद\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"May we give our all to Him and to the work of His kingdom in heartfelt thanksgiving for His unspeakable gift.\",\n      \"suggested_fix\": \"हम उसके अवर्णनीय उपहार के लिए हृदय से धन्यवाद देते हुए अपना सब कुछ उसे और उसके राज्य के कार्य को समर्पित करें।\",\n      \"translation_quote\": \"क्या हम अपने सबकुछ उसे और उसके राज्य के कार्य को समर्पित करें, हृदय से धन्यवाद के साथ उसके अवर्णनीय उपहार के लिए।\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 92\n}",
+    "content_bytes": 2861,
+    "content_evidence_truncated": false,
+    "content_sha256": "1ab7846a09d2bf4bfb10cf1eca77c7ca99c2201443602ab304b079c3acbf06d9",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 594,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 97,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3632,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2529,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4226
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

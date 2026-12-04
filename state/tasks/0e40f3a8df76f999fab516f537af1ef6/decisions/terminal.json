@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, paragraphes 1, 7 et 12",
+      "severity": "minor",
+      "source_quote": "on the road bank / the road bank where the other boys were sitting / stood on the bank",
+      "suggested_fix": "Remplacer « la berge de la route » par « le talus au bord de la route » aux paragraphes 1 et 7, et « sur la berge » par « sur le talus » au paragraphe 12.",
+      "translation_quote": "sur la berge de la route / la berge de la route où les autres garçons étaient assis / sur la berge"
+    },
+    {
+      "location": "translation.html, paragraphe 2",
+      "severity": "minor",
+      "source_quote": "glided smoothly on the chip-and seal road without a rattle",
+      "suggested_fix": "Remplacer cette proposition par « Ces bicyclettes roulaient tout en douceur sur la route gravillonnée et bitumée, sans le moindre cliquetis. »",
+      "translation_quote": "glissaient sans à-coup sur la route recouverte de gravillons et de scellant"
+    },
+    {
+      "location": "translation.html, paragraphe 7",
+      "severity": "minor",
+      "source_quote": "“You bet!” Paul agreed.",
+      "suggested_fix": "Remplacer « Pariez ! » par « Et comment ! ».",
+      "translation_quote": "«Pariez !» acquiesça Paul."
+    },
+    {
+      "location": "translation.html, paragraphe 9",
+      "severity": "minor",
+      "source_quote": "Little Davy’s rat terrier dog, Nellie",
+      "suggested_fix": "Remplacer « le terrier de Little Davy, Nellie » par « Nellie, la chienne rat-terrier du petit Davy » afin de conserver la précision sur la race et la désignation déjà employée pour Davy.",
+      "translation_quote": "le terrier de Little Davy, Nellie"
+    },
+    {
+      "location": "translation.html, paragraphe 11",
+      "severity": "minor",
+      "source_quote": "They were lying on a heap",
+      "suggested_fix": "Remplacer « Elles étaient gisant en tas » par « Elles gisaient en tas ».",
+      "translation_quote": "Elles étaient gisant en tas"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[34]: source /article[1]/figure[1]/figcaption[1]/br[3] ('start', 'br', ()); translation /article[1]/figure[1]/figcaption[1] ('end', 'figcaption')",
+  "stage": "terminal"
+}

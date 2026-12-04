@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "9b0979b9-551f-465c-a1c7-b9b20c324cb3",
+    "response_id": "chatcmpl-ErL3Ks5kWomLvGn0bA2lDsmuEZ4gG",
+    "usage": {
+      "completion_tokens": 247,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 102,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4686,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3583,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4933
+    }
+  },
+  "received_at": "2026-12-04T10:52:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, parágrafo que começa com “O quebrantamento é uma escolha difícil”",
+        "severity": "minor",
+        "source_quote": "it’s a painful journey in which we give up, and give up, and give up again",
+        "suggested_fix": "Substituir “na qual desistimos, e desistimos, e desistimos novamente” por “na qual nos rendemos, e nos rendemos, e nos rendemos novamente”.",
+        "translation_quote": "é uma jornada dolorosa na qual desistimos, e desistimos, e desistimos novamente"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

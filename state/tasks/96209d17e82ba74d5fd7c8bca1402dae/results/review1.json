@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "d0368140-6e58-4bf8-b17a-90850265b666",
+    "response_id": "chatcmpl-ErL3bZ2GMOM3rSrDX2cuCvIrPGm4p",
+    "usage": {
+      "completion_tokens": 254,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 90,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7756,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6653,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8010
+    }
+  },
+  "received_at": "2026-12-04T10:53:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, stycket som börjar ”John S. och Maria (Horning) Kurtz”",
+        "severity": "major",
+        "source_quote": "John S. and Maria (Horning) Kurtz were my great, great grandparents.",
+        "suggested_fix": "Ersätt ”mina farfars farföräldrar” med ”mina förfäder fyra generationer tillbaka”.",
+        "translation_quote": "John S. och Maria (Horning) Kurtz var mina farfars farföräldrar."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

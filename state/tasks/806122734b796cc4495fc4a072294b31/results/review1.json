@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "7250526c-072e-4d39-839b-d621ba3041a6",
+    "response_id": "chatcmpl-ErL3MfhBXITTTZWrEk5OJ7LsQfxkV",
+    "usage": {
+      "completion_tokens": 340,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 80,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1939,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 836,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2279
+    }
+  },
+  "received_at": "2026-12-04T10:53:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, primera estrofa, versos 3–4",
+        "severity": "major",
+        "source_quote": "The true thy chartered freemen are<br>\n  of every age and clime:",
+        "suggested_fix": "Los fieles son tus ciudadanos libres por derecho,<br>\n  de toda época y región:",
+        "translation_quote": "Tus verdaderos liberados son<br>\n  de toda edad y clima:"
+      },
+      {
+        "location": "html, primera estrofa, versos 1–2",
+        "severity": "minor",
+        "source_quote": "City of God, how broad and far<br>\n  outspread thy walls sublime!",
+        "suggested_fix": "Ciudad de Dios, ¡cuán ampliamente<br>\n  se extienden tus muros sublimes!",
+        "translation_quote": "Ciudad de Dios, ¡qué vasta y ancha<br>\n  se alzan tus muros sublimes!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "c099f58c-13e7-4f8d-8703-757e2ccf5b42",
+    "response_id": "chatcmpl-ErL3Nl0XSQuI1HwLm0yOti4NYUSdz",
+    "usage": {
+      "completion_tokens": 559,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 82,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12348,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11245,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12907
+    }
+  },
+  "received_at": "2026-12-04T10:53:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, paragraph under “Mahali Palipotayarishwa”, first sentence",
+        "severity": "major",
+        "source_quote": "this perfect eternal place of peace and rest that Jesus is preparing",
+        "suggested_fix": "Badilisha “ambapo Yesu anapajitayarisha” kuwa “ambapo Yesu anapatayarisha”.",
+        "translation_quote": "mahali hapa kamilifu, pa milele, pa amani na pumziko ambapo Yesu anapajitayarisha"
+      },
+      {
+        "location": "html, paragraph about Sir Julian Huxley",
+        "severity": "major",
+        "source_quote": "an English evolutionist, biologist, and staunch atheist",
+        "suggested_fix": "Badilisha “mwanamageuzi wa Kiingereza” kuwa “Mwingereza aliyeunga mkono nadharia ya mageuzi”.",
+        "translation_quote": "mwanamageuzi wa Kiingereza, mwanabiolojia na asiyeamini Mungu kwa dhati"
+      },
+      {
+        "location": "html, paragraph immediately before “Hakuna Mtu Anayejua Wakati”",
+        "severity": "major",
+        "source_quote": "Maybe you need to get desperate with God.",
+        "suggested_fix": "Badilisha sentensi kuwa “Huenda unahitaji kumtafuta Mungu kwa bidii kubwa ukitambua uhitaji wako mkubwa kwake.”",
+        "translation_quote": "Huenda unahitaji kumtafuta Mungu kwa bidii na kwa hali ya kukata tamaa."
+      },
+      {
+        "location": "html, second and third paragraphs",
+        "severity": "minor",
+        "source_quote": "my ever-present pager; Some nights my pager never sounded. Other nights, the pager would beep loudly",
+        "suggested_fix": "Katika maeneo haya yote, tumia “kifaa changu cha kupokea miito ya dharura” badala ya “paja langu la mwito wa dharura” au “paja langu la mwito”, na “kifaa hicho” badala ya “paja hilo”; rekebisha upatanisho wa kisarufi ipasavyo.",
+        "translation_quote": "paja langu la mwito wa dharura; Usiku mwingine paja langu la mwito halikutoa mlio wowote. Usiku mwingine, paja hilo lililia kwa sauti kubwa"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

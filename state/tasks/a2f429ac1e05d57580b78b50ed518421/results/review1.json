@@ -1,0 +1,206 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "82de35cf-f732-4044-9e44-11e3aad0fe7f",
+    "response_id": "chatcmpl-ErL3VSX3IJJfdOnfnw5LcIMFUd6dK",
+    "usage": {
+      "completion_tokens": 3264,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 44,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10699,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9596,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13963
+    }
+  },
+  "received_at": "2026-12-04T10:53:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, first two paragraphs",
+        "severity": "major",
+        "source_quote": "“So, what brings you in today?” ... “The biggest one is that I am always tired ... my knees hurt some in the mornings.”",
+        "suggested_fix": "Translate both paragraphs: <p class=\"lead\"><span class=\"drop-cap\">“B</span>asi, nini kimekuleta leo?” nilimuuliza Ben, mwanamume mwenye umri wa miaka 40 aliyekuwa ameketi mbele yangu.</p><p>“Naam,” akajibu. “Nina dalili kadhaa tofauti. Kubwa zaidi ni kwamba mimi huchoka kila wakati, lakini pia nimekuwa nikiongezeka uzito, na magoti yangu huniuma kidogo asubuhi.”</p>",
+        "translation_quote": "“So, what brings you in today?” I asked Ben ... “my knees hurt some in the mornings.”"
+      },
+      {
+        "location": "translation.html, paragraph listing requested tests",
+        "severity": "major",
+        "source_quote": "a blood count and thyroid level",
+        "suggested_fix": "Replace “kiwango cha tezi ya kichwa” with “kiwango cha homoni za tezi ya shingo”.",
+        "translation_quote": "hesabu ya damu na kiwango cha tezi ya kichwa"
+      },
+      {
+        "location": "translation.html, paragraph about doctors' imperfections",
+        "severity": "major",
+        "source_quote": "high priests ... the Holiest of Holies of medical information ... botch procedures",
+        "suggested_fix": "Render the metaphor and procedural failures as “Madaktari si makuhani wakuu waliopewa haki maalumu za kuingia Patakatifu pa Patakatifu pa taarifa za kitabibu” and “hukosea katika kutekeleza taratibu za matibabu”.",
+        "translation_quote": "mapadre wa hekalu ... Siri ya Tiba ... wanaweza kufanyaboresha taratibu"
+      },
+      {
+        "location": "translation.html, quotation of Proverbs 4:5-9",
+        "severity": "major",
+        "source_quote": "neither decline from the words of my mouth ... when thou dost embrace her ... an ornament of grace: a crown of glory shall she deliver to thee",
+        "suggested_fix": "Replace the corrupted quotation with: “Pata hekima, pata ufahamu; usisahau wala kugeuka kutoka maneno ya kinywa changu. Usiache hekima, nayo itakulinda; ipende, nayo itakutunza. Hekima ndiyo jambo kuu; kwa hiyo pata hekima, na katika yote unayopata, pata ufahamu. Itukuze, nayo itakuinua; itakuletea heshima ukiikumbatia. Itakuvika kichwani pambo la neema; itakupa taji la utukufu.”",
+        "translation_quote": "usietee maneno ... unapoijitia ... uvumba wa neema: atakutoa taji"
+      },
+      {
+        "location": "translation.html, Solomon paragraph",
+        "severity": "major",
+        "source_quote": "offered him whatever he desired ... wisely lead such a great people",
+        "suggested_fix": "Use “Mungu alimtokea na kumwahidi kumpa chochote alichotamani” and “awaongoze kwa hekima watu wengi hivyo”.",
+        "translation_quote": "kumtakia chochote alichotaka ... kuwatawala watu wakuu kwa busara"
+      },
+      {
+        "location": "translation.html, wealthy supplement-promoting doctor paragraph",
+        "severity": "major",
+        "source_quote": "supplements (that he sells) ... stated in a 2017 affidavit",
+        "suggested_fix": "Replace “ambavyo yeye huvina” with “ambavyo yeye huuza” and “alifafanua katika waraka wa 2017” with “alisema katika hati ya kiapo ya mwaka 2017”.",
+        "translation_quote": "virutubisho (ambavyo yeye huvina) ... alifafanua katika waraka wa 2017"
+      },
+      {
+        "location": "translation.html, first paragraph under Confirmation Bias",
+        "severity": "major",
+        "source_quote": "I see this when people read the Bible ... modesty of dress ... all things of the Scripture",
+        "suggested_fix": "Use “Ninaona hili watu wanaposoma Biblia” instead of “Nchi hii inaonekana hata wakati watu wanasoma Biblia”; replace “heshima ya mavazi” with “kujisitiri kwa mavazi” and “Scriptura” with “Maandiko”.",
+        "translation_quote": "Nchi hii inaonekana hata wakati watu wanasoma Biblia ... heshima ya mavazi ... Scriptura"
+      },
+      {
+        "location": "translation.html, paragraph about Long COVID clinics",
+        "severity": "major",
+        "source_quote": "those marketing them will confidently claim",
+        "suggested_fix": "Replace “wanaoimasimamia” with “wanaoyatangaza matibabu hayo kwa ajili ya kuyauza”.",
+        "translation_quote": "wanaoimasimamia watadai kwa uhakika"
+      },
+      {
+        "location": "translation.html, paragraph explaining the purpose of a medical provider",
+        "severity": "major",
+        "source_quote": "sort out the likely things from the unlikely ones ... objectively decide",
+        "suggested_fix": "Replace “kuzungusha mambo yanayowezekana na yasiyowezekana” with “kutofautisha hali zinazowezekana zaidi na zisizowezekana sana”, and “kwa njia ya utaratibu” with “bila kuathiriwa na hisia”.",
+        "translation_quote": "kuzungusha mambo yanayowezekana na yasiyowezekana ... kwa njia ya utaratibu kuamua"
+      },
+      {
+        "location": "translation.html, first three Jenny paragraphs and subsequent sinus-infection mentions",
+        "severity": "major",
+        "source_quote": "sinus infection ... a pounding sensation in her head ... She didn’t really have any drainage or fever and none of the typical symptoms of a sinus infection",
+        "suggested_fix": "Use “maambukizi ya sinasi” instead of “maambukizi ya pua” throughout this episode. Replace “mwenendo wa kupiga kichwa” with “hisia ya kudunda kichwani”. Restore the malformed paragraph as <p>Kwa kweli hakuwa na ute unaotoka puani wala homa, na hakuwa na dalili zozote za kawaida za maambukizi ya sinasi, lakini huo ndio ulioonekana kwake kuwa utambuzi unaowezekana zaidi.</p>",
+        "translation_quote": "maambukizi ya pua ... mwenendo wa kupiga kichwa ... <pHakuna drainage au homa ya kawaida za sinusitis"
+      },
+      {
+        "location": "translation.html, Jenny examination paragraph",
+        "severity": "major",
+        "source_quote": "she was extremely pale",
+        "suggested_fix": "Replace “alikuwa mweusi kabisa” with “alikuwa amepauka sana”.",
+        "translation_quote": "alikuwa mweusi kabisa"
+      },
+      {
+        "location": "translation.html, doctor's instructions to Jenny and laboratory call",
+        "severity": "major",
+        "source_quote": "I will talk to you once I get the results back ... We have a critical lab result for you",
+        "suggested_fix": "Replace “nitakuongezea” with “nitazungumza nawe”, and render the laboratory message as “Tuna matokeo ya maabara yanayoashiria hali hatari ambayo tunahitaji kukujulisha…”",
+        "translation_quote": "nitakuongezea baada ya kupata matokeo ... Tuna matokeo muhimu ya maabara kwa daktari"
+      },
+      {
+        "location": "translation.html, chest-pain paragraph",
+        "severity": "major",
+        "source_quote": "esophageal reflux (acid in the esophagus) or inflammation in a rib or muscle",
+        "suggested_fix": "Use “kurudi kwa tindikali kwenye umio (asidi katika umio) au uvimbe katika ubavu au misuli”.",
+        "translation_quote": "reflux ya esophagus (asidi kwenye koo) au uvimbe kwenye kibua au misuli"
+      },
+      {
+        "location": "translation.html, paragraph preceding 'At best, an online resource'",
+        "severity": "major",
+        "source_quote": "which direction to indicate for a person to seek after reviewing their symptoms",
+        "suggested_fix": "Replace the second sentence with “Sijui injini ya utafutaji mtandaoni itajuaje ni hatua gani ya kutafuta huduma imwelekeze mtu kuchukua baada ya kuchunguza dalili zake.” Leave the following paragraph to convey the separate emergency-services/local-doctor statement.",
+        "translation_quote": "itakavyoweza kuelekeza mtu ni kutafuta huduma ya dharura au daktari wa eneo lao"
+      },
+      {
+        "location": "translation.html, paragraph on bedside manner",
+        "severity": "major",
+        "source_quote": "judge them based on their “bedside manner.”",
+        "suggested_fix": "Replace “mtazamo wa kitandani” with “namna wanavyowatendea na kuwasiliana na wagonjwa”.",
+        "translation_quote": "umemhukumu kwa “mtazamo wa kitandani.”"
+      },
+      {
+        "location": "translation.html, vehicle analogy",
+        "severity": "major",
+        "source_quote": "healthcare providers can hook up and generate all of the error codes",
+        "suggested_fix": "Replace “wauguzi” with “watoa huduma za afya” and “kutengeneza nambari zote za hitilafu” with “kupata misimbo yote ya hitilafu”.",
+        "translation_quote": "wauguzi wanaweza kuunganisha na kutengeneza nambari zote za hitilafu"
+      },
+      {
+        "location": "translation.html, quoted promise to research a treatment",
+        "severity": "minor",
+        "source_quote": "I will call you later this week",
+        "suggested_fix": "Replace “mwishoni mwa wiki hii” with “baadaye wiki hii”.",
+        "translation_quote": "nitakupigia simu mwishoni mwa wiki hii"
+      },
+      {
+        "location": "translation.html, Dunning-Kruger paragraph",
+        "severity": "major",
+        "source_quote": "significantly overestimate their abilities ... Statistically, this isn’t possible",
+        "suggested_fix": "Replace “wanakadiria vibaya uwezo wao” with “wanakadiria uwezo wao kuwa mkubwa sana kuliko ulivyo”, and “Kimaandishi” with “Kitakwimu”.",
+        "translation_quote": "wanakadiria vibaya uwezo wao ... Kimaandishi, hili haliwezekani"
+      },
+      {
+        "location": "translation.html, milkweed paragraph",
+        "severity": "minor",
+        "source_quote": "they were just going to get better anyway, regardless of what they took",
+        "suggested_fix": "Replace “walikuwa wangepona kiholela tu bila kujali walichokula” with “wangepona hata hivyo, bila kujali walichotumia”.",
+        "translation_quote": "walikuwa wangepona kiholela tu bila kujali walichokula"
+      },
+      {
+        "location": "translation.html, Psalm 103:3 quotation",
+        "severity": "major",
+        "source_quote": "Who forgiveth all thine iniquities",
+        "suggested_fix": "Replace “Ane migosho yote ya dhambi zako” with “Akusameheaye maovu yako yote”.",
+        "translation_quote": "Ane migosho yote ya dhambi zako"
+      },
+      {
+        "location": "translation.html, healing paragraph",
+        "severity": "major",
+        "source_quote": "and makes things whole again",
+        "suggested_fix": "Replace “na kutufanya kuwa wamoja tena” with “na kurejesha hali ya uzima tena”.",
+        "translation_quote": "na kutufanya kuwa wamoja tena"
+      },
+      {
+        "location": "translation.html, James 5:16 paragraph",
+        "severity": "major",
+        "source_quote": "the effective, fervent prayer of righteous men and women",
+        "suggested_fix": "Replace “sala yenye ufanisi, yenye juhudi za watu wakweli” with “maombi yenye nguvu na bidii ya wanaume na wanawake wenye haki”. Preserve the reference.",
+        "translation_quote": "sala yenye ufanisi, yenye juhudi za watu wakweli"
+      },
+      {
+        "location": "translation.html, three image alt attributes",
+        "severity": "minor",
+        "source_quote": "A stack of old Bibles and books; A gloved hand holding blood sample tubes; A wide collage showing healthcare professionals and a pharmacy",
+        "suggested_fix": "Use respectively “Rundo la Biblia za zamani na vitabu”, “Mkono uliovaa glavu ukishikilia mirija ya sampuli za damu”, and “Kolagi pana inayoonyesha wataalamu wa afya na duka la dawa”. Preserve all other image attributes.",
+        "translation_quote": "Kifurushi cha Biblia za zamani na vitabu; Mkono umevaliwa glovu ukishikilia tube za sampuli za damu; Kollazi pana inayomwaga wahudumu wa afya na duka la dawa"
+      },
+      {
+        "location": "translation.title",
+        "severity": "minor",
+        "source_quote": "The Googlification of Medicine",
+        "suggested_fix": "Translate the translatable coinage, for example “Tiba katika Enzi ya Google”.",
+        "translation_quote": "Googlification ya Tiba"
+      },
+      {
+        "location": "translation.html, recurring grammar and untranslated common medical vocabulary",
+        "severity": "minor",
+        "source_quote": "I mentally began ... these are tests ... start seeing patients ... transfusion ... a couple of patients every day",
+        "suggested_fix": "Correct the corresponding phrases to “Nilianza kupitia akilini”, “hivi ni vipimo”, “kuanza kuwahudumia wagonjwa”, “kuongezewa damu”, and “wagonjwa wawili hivi kila siku”.",
+        "translation_quote": "Nilikaanza kwa akili ... hizi ni vipimo ... kuanza kumwona wagonjwa ... transfusion ... wagonjwa couple kila siku"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 48
+  }
+}

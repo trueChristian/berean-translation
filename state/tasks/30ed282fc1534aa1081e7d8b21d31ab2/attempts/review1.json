@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:53+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html，第一个长篇说明段\",\n      \"severity\": \"major\",\n      \"source_quote\": \"This does not mean that every desire that you may have comes to pass\",\n      \"suggested_fix\": \"将“这并不意味着你所有的私欲都会成就”改为“这并不意味着你的每一个愿望都会实现”。\",\n      \"translation_quote\": \"这并不意味着你所有的私欲都会成就\"\n    },\n    {\n      \"location\": \"html，罗马书10:6-10引文\",\n      \"severity\": \"major\",\n      \"source_quote\": \"The word is nigh thee, even in thy mouth, and in thy heart\",\n      \"suggested_fix\": \"将“话说：在你口里，在你心里”改为“这道离你不远，就在你口里，在你心里”。\",\n      \"translation_quote\": \"话说：在你口里，在你心里\"\n    },\n    {\n      \"location\": \"html，提及约翰一书1:9的段落\",\n      \"severity\": \"major\",\n      \"source_quote\": \"In 1 John 1:9 God has said that if we confess our sins, He will forgive us.\",\n      \"suggested_fix\": \"将该句改为“在约翰一书 1:9，神说，我们若承认自己的罪，他就会赦免我们。”删除原文没有的经文扩写及译按。\",\n      \"translation_quote\": \"在约翰一书 1:9 神说我们若认我们的罪，他是信实的、公义的，必要赦免我们的罪，洗净我们一切的不义（译按：保留原文宣告的要义）。\"\n    },\n    {\n      \"location\": \"html，“与神同行的实际方法”下的罗马书8:1引文\",\n      \"severity\": \"major\",\n      \"source_quote\": \"There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit\",\n      \"suggested_fix\": \"保留现有blockquote及p标签，将引文改为“如今，那些在基督耶稣里、不随从肉体而随从圣灵生活的人，就不被定罪了。”并保留“（罗马书 8:1）”。\",\n      \"translation_quote\": \"如今那些在基督耶稣里的人，就不定罪了；因为赐生命圣灵的律在基督耶稣里释放了我等，使我等脱离罪与死的律。\"\n    },\n    {\n      \"location\": \"html，“知足”首段\",\n      \"severity\": \"major\",\n      \"source_quote\": \"You can never be fulfilled if you aren’t content in knowing that you are in the will of God.\",\n      \"suggested_fix\": \"将该句改为“如果你不能因知道自己处在神的旨意中而知足，就永远无法感到满足。”\",\n      \"translation_quote\": \"如果你不能确信自己处在神的旨意中，你就永远无法感到满足。\"\n    },\n    {\n      \"location\": \"html，希伯来书13、使徒行传2及腓立比书2的引文出处\",\n      \"severity\": \"major\",\n      \"source_quote\": \"(Hebrews 13:5); (Acts 2:41); (Philippians 2:4)\",\n      \"suggested_fix\": \"依照原文印出的引用范围，分别将“希伯来书 13:5-6”改为“希伯来书 13:5”，“使徒行传 2:41-42”改为“使徒行传 2:41”，“腓立比书 2:4-7”改为“腓立比书 2:4”。不要因引文涵盖后续经节而自行扩大出处范围。\",\n      \"translation_quote\": \"（希伯来书 13:5-6）；（使徒行传 2:41-42）；（腓立比书 2:4-7）\"\n    },\n    {\n      \"location\": \"html，马太福音二十章的工钱例子\",\n      \"severity\": \"major\",\n      \"source_quote\": \"a penny for a day’s work; gave them each a penny; more than a penny\",\n      \"suggested_fix\": \"将本段三处“一两银子”均改为“一便士”，忠实保留本文所印的货币和金额，而非采用其他圣经译本的表达。\",\n      \"translation_quote\": \"一两银子作日工的工钱；每人也给一两银子；超过一两银子\"\n    },\n    {\n      \"location\": \"html，“身份”第二段结尾\",\n      \"severity\": \"major\",\n      \"source_quote\": \"you are to be “to the praise of his glory!”\",\n      \"suggested_fix\": \"将“你被神所接纳，为要‘称他荣耀的夸耀！’”改为“你被神所接纳，为要‘使他的荣耀得着颂赞！’”。\",\n      \"translation_quote\": \"你被神所接纳，为要“称他荣耀的夸耀！”\"\n    },\n    {\n      \"location\": \"html，作者婚姻经历段\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"I wish I could say that we always lived out the things that I wrote in this article\",\n      \"suggested_fix\": \"将“我希望能说我们常常活出”改为“我希望能说我们始终活出”。\",\n      \"translation_quote\": \"我希望能说我们常常活出\"\n    },\n    {\n      \"location\": \"html，使徒行传引文开头\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Then they that gladly received his word were baptized\",\n      \"suggested_fix\": \"将“领受他道的人就受了洗”改为“欢喜领受他道的人就受了洗”。\",\n      \"translation_quote\": \"领受他道的人就受了洗\"\n    },\n    {\n      \"location\": \"html，希伯来书12:12-15引文开头\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"lift up the hands which hang down, and the feeble knees\",\n      \"suggested_fix\": \"将“当竭力扶衬软弱的手，坚固跛脚的膝”改为“要把下垂的手举起来，使软弱的膝坚挺起来”。\",\n      \"translation_quote\": \"当竭力扶衬软弱的手，坚固跛脚的膝\"\n    },\n    {\n      \"location\": \"html，作者婚姻经历段中耶娜的工作\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Jena pursued midwifery\",\n      \"suggested_fix\": \"将“耶娜追随产科护理的道路”改为“耶娜投身助产工作”。\",\n      \"translation_quote\": \"耶娜追随产科护理的道路\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 80\n}",
+    "content_bytes": 5610,
+    "content_evidence_truncated": false,
+    "content_sha256": "6afece3d425c02b5e6da1dad7e68e3a5307af9df63609780101d584972b778fd",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1803,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 170,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8916,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7813,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10719
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

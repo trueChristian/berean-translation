@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "065e40c2-3a1c-492a-af54-bd317bb5dfc1",
+    "response_id": "chatcmpl-ErL4BZxr7UahgMbWEJ0JAH1WTnRb6",
+    "usage": {
+      "completion_tokens": 221,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 67,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4307,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3204,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4528
+    }
+  },
+  "received_at": "2026-12-04T10:53:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, avsnittet som begynner «Anns og min reaksjon»",
+        "severity": "major",
+        "source_quote": "My, Ann’s response to Mark’s repentance was full and free forgiveness.",
+        "suggested_fix": "Min reaksjon, som Ann, på Marks omvendelse var å tilgi ham fullt og helt.",
+        "translation_quote": "Anns og min reaksjon på Marks omvendelse var å tilgi ham fullt og helt."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

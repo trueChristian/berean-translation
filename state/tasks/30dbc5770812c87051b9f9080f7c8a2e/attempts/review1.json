@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:53+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, parágrafo inicial\",\n      \"severity\": \"major\",\n      \"source_quote\": \"What are plain mothers of today telling their daughters\",\n      \"suggested_fix\": \"Substituir “as mães comuns de hoje” por “as mães de hoje que seguem a simplicidade cristã”.\",\n      \"translation_quote\": \"O que as mães comuns de hoje estão dizendo às suas filhas\"\n    },\n    {\n      \"location\": \"translation.html, parágrafo que começa com “Minnie riu com Krista”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"When I was a young woman, I didn’t struggle with wanting to wear perfume or jewelry or even make-up.\",\n      \"suggested_fix\": \"Substituir a frase por “Quando eu era jovem, não lutava contra a vontade de usar perfume, joias ou mesmo maquiagem.”\",\n      \"translation_quote\": \"Quando eu era jovem, não tinha dificuldade em querer usar perfume, joias ou mesmo maquiagem.\"\n    },\n    {\n      \"location\": \"translation.html, parágrafo que começa com “A Bíblia diz”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"if something causes you to offend, or be offended, cast it far from you.\",\n      \"suggested_fix\": \"Substituir o trecho por “se algo leva você a causar tropeço ou a tropeçar, afaste isso para bem longe de si.”\",\n      \"translation_quote\": \"se algo faz você tropeçar, ou faz outros tropeçarem, afaste isso para bem longe de si.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 92\n}",
+    "content_bytes": 1502,
+    "content_evidence_truncated": false,
+    "content_sha256": "2260f74a701483a8c10d1590b3b2991b45b1916f8219d42518d95f1d2fdc8850",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 446,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 68,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6693,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5590,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7139
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, ১৭তম অনুচ্ছেদ, ২ তীমথিয় ৪:৩-এর উদ্ধৃতি\",\"severity\":\"major\",\"source_quote\":\"but after their own lusts shall they heap to themselves teachers, having itching ears\",\"suggested_fix\":\"“বরং নিজেদের কামনা অনুসারে, নিজেদের কান চুলকায় বলে তারা নিজেদের জন্য শিক্ষক জড়ো করবে” লিখুন, যাতে বোঝা যায় শ্রোতারাই নিজেদের পছন্দের কথা শুনতে চাইছে। বিদ্যমান <em> ট্যাগ ও শাস্ত্র-উল্লেখ অপরিবর্তিত রাখুন।\",\"translation_quote\":\"বরং নিজেদের কামনা অনুসারে, কান চুলকায় এমন শিক্ষক নিজেদের জন্য জমা করবে\"},{\"location\":\"translation.html, ২৪তম অনুচ্ছেদ, শিষ্যদের কষ্টভোগের বাক্য\",\"severity\":\"minor\",\"source_quote\":\"Consider the disciples, each one of them suffered for their Ultimately, they couldn’t but speak of the things they had seen and heard.\",\"suggested_fix\":\"“শিষ্যদের কথা ভাবুন—তাঁদের প্রত্যেকেই কষ্টভোগ করেছিলেন।” লিখুন। মূলের অসম্পূর্ণ “for their” অংশ থেকে কষ্টভোগের কোনো নির্দিষ্ট উপকারভোগী অনুমান করবেন না; পরের বাক্য অপরিবর্তিত রাখুন।\",\"translation_quote\":\"শিষ্যদের কথা ভাবুন—তাঁদের প্রত্যেকেই তাঁদের জন্য কষ্টভোগ করেছিলেন।\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 2119,
+    "content_evidence_truncated": false,
+    "content_sha256": "0329d789a9a2312088c21b3b0d4b570904f79015a82f260faa1aaf6390482a32",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 546,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 207,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9207,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8104,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9753
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

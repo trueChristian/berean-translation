@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:57+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: الفقرة التي تبدأ «زوجي مُنهك»؛ اقتباس الجمر\",\n      \"severity\": \"major\",\n      \"source_quote\": \"to “heap on coals of fire” by giving the angry army officer a solar panel and a transformer\",\n      \"suggested_fix\": \"استبدال «ليُقدّم حسب التعبير الإنجليزي 'heap on coals of fire'» بـ«ليَجمع «جمر نار» على رأس الضابط الغاضب»، مع إبقاء بقية الجملة التي تصف إعطاءه اللوح الشمسي والمحوّل.\",\n      \"translation_quote\": \"ليُقدّم حسب التعبير الإنجليزي 'heap on coals of fire' بإعطاء الضابط الغاضب لوحًا شمسيًا ومحولًا\"\n    },\n    {\n      \"location\": \"html: الفقرة التي تبدأ «زوجي مُنهك»؛ جملة التسليم\",\n      \"severity\": \"major\",\n      \"source_quote\": \"As I surrender things dear to my heart, I’m emptied of my own desires.\",\n      \"suggested_fix\": \"حين أسلّم ما هو عزيز على قلبي، أُفرَغ من رغباتي الخاصة.\",\n      \"translation_quote\": \"بينما أستسلم للأشياء العزيزة على قلبي، أفرغ من رغباتي الخاصة.\"\n    },\n    {\n      \"location\": \"html: فقرة الحفاظ على البيت\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"replace the dirty, the dingy, and the ugly\",\n      \"suggested_fix\": \"استبدال «المتقشِّع» بـ«الباهت»؛ فالكلمة الحالية لا تصف الأشياء التي فقدت نضارتها.\",\n      \"translation_quote\": \"استبدال القذر، والمتقشِّع، والقبيح\"\n    },\n    {\n      \"location\": \"html: نهاية فقرة «التحدث بمرح»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"if I give in to peevish attitudes\",\n      \"suggested_fix\": \"إذا استسلمتُ للتذمر والامتعاض\",\n      \"translation_quote\": \"إذا رضخت لمواقف الناقِمة\"\n    },\n    {\n      \"location\": \"html: figure/img/@alt\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Winter greenery and a pinecone arranged by a window\",\n      \"suggested_fix\": \"أغصان خضراء شتوية وكوز صنوبر منسّقان بجانب نافذة\",\n      \"translation_quote\": \"تنسيق أخضر شتوي وصنوبر موضوعان بجانب النافذة\"\n    },\n    {\n      \"location\": \"html: نهاية فقرة تقدير جمال الطبيعة\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"that little spot in my backyard during this dry season refreshes my heart\",\n      \"suggested_fix\": \"فتلك البقعة الصغيرة في حديقتي الخلفية خلال موسم الجفاف تنعش قلبي\",\n      \"translation_quote\": \"فذاك البقعة الصغيرة في حديقتي الخلفية خلال موسم الجفاف تنعش قلبي\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 92\n}",
+    "content_bytes": 3049,
+    "content_evidence_truncated": false,
+    "content_sha256": "fb5fcae2aa8d58c8b26e301fa34fa5828557f70b1505e17564587ce8572c3c4a",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 813,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 89,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6383,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5280,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7196
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

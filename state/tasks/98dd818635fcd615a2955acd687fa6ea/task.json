@@ -5,11 +5,47 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:56+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 366,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3914,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2811,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4280
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, divine speech after “তোমার প্রয়োজন আর আকাঙ্ক্ষার কথা আমি শুনেছি”",
+      "severity": "major",
+      "source_quote": "Your prayers did not fall unheard.",
+      "suggested_fix": "Replace “তোমার প্রার্থনাগুলো অনুত্তরিত থাকেনি।” with “তোমার প্রার্থনাগুলো অশ্রুত থাকেনি।”",
+      "translation_quote": "তোমার প্রার্থনাগুলো অনুত্তরিত থাকেনি।"
+    },
+    {
+      "location": "translation.html, between the stanza ending “আরাম যা চাইত, তার চেয়ে ভিন্ন কিছু।” and the stanza beginning “তুমি যে দুর্গম পথ ধরে চলেছ”",
+      "severity": "major",
+      "source_quote": "<p>You prayed for clear skies and sunshine,<br>\n    For cool breezes and flowers to start.<br>\n    But I saw that just these would not yield you<br>\n    The real peace you sought in your heart.</p>",
+      "suggested_fix": "Insert the omitted stanza: <p>তুমি প্রার্থনা করেছিলে নির্মল আকাশ আর রোদের জন্য,<br>\n    প্রথমেই চেয়েছিলে শীতল বাতাস আর ফুল।<br>\n    কিন্তু আমি দেখেছিলাম, শুধু এগুলো তোমাকে দিতে পারবে না<br>\n    সেই প্রকৃত শান্তি, যা তুমি অন্তরে খুঁজছিলে।</p>",
+      "translation_quote": "আরাম যা চাইত, তার চেয়ে ভিন্ন কিছু।</p>\n\n    <p>তুমি যে দুর্গম পথ ধরে চলেছ, তা আমিই নির্ধারণ করেছি,"
+    }
+  ],
   "id": "98dd818635fcd615a2955acd687fa6ea",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "ben",
@@ -98,11 +134,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/8518be006699d10e3e2d64df41c659fb10c9ac4a210156c22bbf03e9d7302254.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +153,7 @@
     "total_reserved_usd": 0.706022,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "70b32a8a1a0b2475272aa47aa35aa79dec178c46d6dfb0df964e4afa9b65902b",
   "translation_model_actual": "gpt-6-luna"

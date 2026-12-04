@@ -1,0 +1,77 @@
+{
+  "findings": [
+    {
+      "location": "html, παράγραφος 15",
+      "severity": "major",
+      "source_quote": "Before this retreating army ran those that had looked to it for their deliverance.",
+      "suggested_fix": "Μπροστά από αυτόν τον στρατό που υποχωρούσε έτρεχαν εκείνοι που είχαν προσβλέψει σ’ αυτόν για τη σωτηρία τους.",
+      "translation_quote": "Πριν αυτή η οπισθοχωρούσα στρατιά έτρεχε, έτρεξαν κι εκείνοι που είχαν προσβλέψει σ' αυτήν για τη λύτρωσή τους."
+    },
+    {
+      "location": "html, παράγραφος 14",
+      "severity": "major",
+      "source_quote": "gave their bodies at the stake and sword",
+      "suggested_fix": "είχαν παραδώσει τα σώματά τους στη φωτιά της πυράς και στο σπαθί",
+      "translation_quote": "είχαν προσφέρει τα σώματά τους στο μαρτύριο — στο παλούκι και στο σπαθί"
+    },
+    {
+      "location": "html, παράγραφος 1",
+      "severity": "minor",
+      "source_quote": "many of the same temptations and pitfalls",
+      "suggested_fix": "πολλούς από τους ίδιους πειρασμούς και πολλές από τις ίδιες παγίδες",
+      "translation_quote": "πολλές από τις ίδιες πειρασμούς και παγίδες"
+    },
+    {
+      "location": "html, παράγραφος 5",
+      "severity": "minor",
+      "source_quote": "in the 1870s; their Russian peasant neighbors",
+      "suggested_fix": "Αντικαταστήστε το «τις δεκαετίες του 1870» με «τη δεκαετία του 1870» και το «τους ρωσικούς αγροτικούς τους γείτονες» με «τους Ρώσους αγρότες γείτονές τους».",
+      "translation_quote": "τις δεκαετίες του 1870; τους ρωσικούς αγροτικούς τους γείτονες"
+    },
+    {
+      "location": "html, παράγραφος 6",
+      "severity": "minor",
+      "source_quote": "Unbeknownst to them, a full-scale revolution that would reshape Russia as a country was just around the corner.",
+      "suggested_fix": "Χωρίς να το γνωρίζουν, μια επανάσταση μεγάλης κλίμακας που θα αναμόρφωνε τη Ρωσία ως χώρα ήταν προ των πυλών.",
+      "translation_quote": "Αγνοώντας το, μια ολοκληρωτική επανάσταση που θα αναμορφωνόταν τη Ρωσία ως χώρα ήταν προ των πυλών."
+    },
+    {
+      "location": "html, παράγραφος 9",
+      "severity": "minor",
+      "source_quote": "As the civil war raged over Mennonite lands; livestock and grain plundered; survived the destruction",
+      "suggested_fix": "Χρησιμοποιήστε αντίστοιχα «Καθώς ο εμφύλιος πόλεμος μαινόταν στις γαίες των Μεννονιτών», «τα ζώα και τα σιτηρά λεηλατήθηκαν» και «επέζησαν από την καταστροφή». Το livestock περιλαμβάνει γενικά τα εκτρεφόμενα ζώα, όχι μόνο τα βοοειδή.",
+      "translation_quote": "Καθώς ο εμφύλιος πόλεμος μάχονταν πάνω στις μεννονιτικές γαίες; τα βοοειδή και τα σιτηρά λεηλατήθηκαν; επιβίωσαν την καταστροφή"
+    },
+    {
+      "location": "html, παράγραφος 10",
+      "severity": "minor",
+      "source_quote": "With the label of kulak; Religious services",
+      "suggested_fix": "Αντικαταστήστε το «Με την επιγραφή του κουλάκ» με «Με τη ρετσινιά του κουλάκου» και το «Οι θρησκευτικές λατρείες» με «Οι θρησκευτικές ακολουθίες».",
+      "translation_quote": "Με την επιγραφή του κουλάκ; Οι θρησκευτικές λατρείες"
+    },
+    {
+      "location": "html, παράγραφος 11",
+      "severity": "minor",
+      "source_quote": "In a historical eye blink",
+      "suggested_fix": "Σε μια ιστορική στιγμή",
+      "translation_quote": "Σε ιστορικό νεύμα"
+    },
+    {
+      "location": "html, παράγραφος 12",
+      "severity": "minor",
+      "source_quote": "But further tests were yet ahead for those who endured the first 25 years of the Soviet persecution.",
+      "suggested_fix": "Αλλά περίμεναν κι άλλες δοκιμασίες όσους είχαν αντέξει τα πρώτα 25 χρόνια των σοβιετικών διώξεων.",
+      "translation_quote": "Αλλά περαιτέρω δοκιμασίες επεφύλασσαν για όσους άντεξαν τα πρώτα 25 χρόνια της σοβιετικής διωγής."
+    },
+    {
+      "location": "html, τελευταία παράγραφος",
+      "severity": "minor",
+      "source_quote": "described in his tomes",
+      "suggested_fix": "που περιγράφει στους τόμους του",
+      "translation_quote": "που περιγράφει στα τομείς του"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "17697883-5f00-4b2a-bf2f-c584d83a6688",
+    "response_id": "chatcmpl-ErL3lya3SbkLIDlnfomD9biYWVS0s",
+    "usage": {
+      "completion_tokens": 153,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 37,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6523,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5420,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6676
+    }
+  },
+  "received_at": "2026-12-04T10:53:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, bibelhänvisningen i andra stycket",
+        "severity": "minor",
+        "source_quote": "–2Pe 3:3-4.",
+        "suggested_fix": "Ändra hänvisningen till ”–2 Pet 3:3–4.” så att boknamnet följer vedertagen svensk förkortning.",
+        "translation_quote": "–2Pe 3:3-4."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

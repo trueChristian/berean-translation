@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, div.poem 첫 번째 연 마지막 행\",\"severity\":\"minor\",\"source_quote\":\"The true thy chartered freemen are<br>\\n  of every age and clime:\",\"suggested_fix\":\"해당 행을 다음 두 행으로 바꾸어 ‘참된 이들’이 도시의 공인된 자유 시민이라는 관계와 원문의 행 구분을 살리십시오: 참된 이들은 그대의 헌장이 보장하는 자유 시민들이니<br>\\n  모든 시대와 땅에서 왔도다:\",\"translation_quote\":\"모든 시대와 지방의 참된 그대 자유인들이 있도다:\"},{\"location\":\"translation.html, div.poem 세 번째 연 첫 번째 행\",\"severity\":\"minor\",\"source_quote\":\"How purely hath thy speech come down<br>\\n  from man's primaeval youth!\",\"suggested_fix\":\"능동형 ‘전하였는가’를 ‘전해 내려왔는가’로 바로잡고 원문의 두 행을 살리십시오: 그대의 말은 얼마나 순수하게 전해 내려왔는가<br>\\n  인류의 태초 시절로부터!\",\"translation_quote\":\"그대의 말은 얼마나 순수하게 인류의 태초의 젊음으로부터 전하였는가!\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 1163,
+    "content_evidence_truncated": false,
+    "content_sha256": "1354e4694219d25b454d34ccae679ff119fba99ec950c54e116c6d9936542115",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 541,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 236,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2019,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 916,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2560
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:49+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html: opening paragraph and paragraph beginning “Ikiwa akina mama”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"“plain mothers of today”; “The plain churches as a whole”\",\n      \"suggested_fix\": \"Tafsiri “plain” kama utambulisho wa maisha na imani ya jumuiya hizi, si “kawaida”: tumia “akina mama wa siku hizi wa jumuiya zinazofuata maisha ya usahili” na “makanisa yanayofuata maisha ya usahili kwa ujumla”.\",\n      \"translation_quote\": \"“Akina mama wa kawaida wa siku hizi”; “Kwa ujumla, makanisa ya kawaida”\"\n    },\n    {\n      \"location\": \"translation.html: quotations of Mathayo 18:7 and Yakobo 3:13\",\n      \"severity\": \"major\",\n      \"source_quote\": \"“woe to that [wo]man by whom the offence cometh!”; “Who is a wise [wo]man and endued with knowledge among you?”\",\n      \"suggested_fix\": \"Ondoa ubainishaji wa wanaume unaopotosha matumizi haya yanayowahusu wanawake pia: “ole wake mtu yule ambaye kwa njia yake kosa hilo linakuja!” na “Ni nani mwenye hekima na maarifa miongoni mwenu?” Hifadhi marejeo na alama za HTML.\",\n      \"translation_quote\": \"“ole wake yule [mwa]namume ambaye kwa njia yake kosa hilo linakuja!”; “Ni nani aliye [mwa]namume mwenye hekima na maarifa miongoni mwenu?”\"\n    },\n    {\n      \"location\": \"translation.html: paragraph beginning “Biblia inasema”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"“if something causes you to offend, or be offended, cast it far from you.”\",\n      \"suggested_fix\": \"Badili sehemu hiyo iwe: “ikiwa kitu fulani kinakufanya utende dhambi, au kinakukwaza, kitupilie mbali.” Hii inahifadhi tofauti kati ya kutenda dhambi na kukwazwa badala ya kuingiza mtu mwingine.\",\n      \"translation_quote\": \"“ikiwa kitu fulani kinakufanya utende dhambi, au kikamkosesha mwingine, kitupilie mbali nacho.”\"\n    },\n    {\n      \"location\": \"translation.html: Minnie's first question\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"“Would you let your girls use them?”\",\n      \"suggested_fix\": \"Unganisha neno lililotenganishwa kimakosa: “Ungewaruhusu binti zako wazitumie?”\",\n      \"translation_quote\": \"“Ungew aruhusu binti zako wazitumie?”\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 91\n}",
+    "content_bytes": 2319,
+    "content_evidence_truncated": false,
+    "content_sha256": "e5ad6e51cb6338ffeceb80cf292f0de26089b80ffef7a1b0b5f8adc5a09fc9a2",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 711,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 68,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7319,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6216,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8030
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

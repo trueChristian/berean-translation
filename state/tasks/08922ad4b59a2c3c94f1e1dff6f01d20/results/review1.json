@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "7fab3f1a-4c14-4836-9d35-c87da047e9ee",
+    "response_id": "chatcmpl-ErL3rXNSjqOg3wXJtUZgE542OHKRw",
+    "usage": {
+      "completion_tokens": 623,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 138,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3219,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2116,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3842
+    }
+  },
+  "received_at": "2026-12-04T10:52:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, letzter Absatz vor <figure>",
+        "severity": "major",
+        "source_quote": "on that long ago Sunday afternoon",
+        "suggested_fix": "Ersetze „an jenem langen Sonntagnachmittag“ durch „an jenem lange zurückliegenden Sonntagnachmittag“.",
+        "translation_quote": "an jenem langen Sonntagnachmittag"
+      },
+      {
+        "location": "html, Absätze 1, 7 und 12",
+        "severity": "minor",
+        "source_quote": "sitting on the road bank; pointing to the road bank; stood on the bank",
+        "suggested_fix": "Verwende für die Böschung am Straßenrand durchgehend „Straßenböschung“: „auf der Straßenböschung“, „auf die Straßenböschung“ und „auf der Böschung“.",
+        "translation_quote": "auf dem Straßenbord; auf das Straßenbord; standen … am Bord"
+      },
+      {
+        "location": "html, Absatz 2",
+        "severity": "minor",
+        "source_quote": "With new ball bearings, they whizzed along with hardly any effort being applied to the pedals.",
+        "suggested_fix": "Ersetze den Satz durch: „Dank der neuen Kugellager sausten sie dahin, ohne dass man kräftig in die Pedale treten musste.“",
+        "translation_quote": "Mit neuen Kugellagern sausten sie dahin, obwohl kaum Mühe auf die Pedale ausgeübt wurde."
+      },
+      {
+        "location": "html, letzter Absatz vor <figure>",
+        "severity": "minor",
+        "source_quote": "bragging and showing off usually comes to a crashing end",
+        "suggested_fix": "Ersetze „dass Prahlen und Angeberei meist mit einem jähen Ende enden“ durch „dass Prahlen und Angeberei meist ein jähes Ende nehmen“.",
+        "translation_quote": "dass Prahlen und Angeberei meist mit einem jähen Ende enden"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

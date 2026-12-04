@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:07+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, erster Absatz\",\n      \"severity\": \"major\",\n      \"source_quote\": \"to live for God and others instead of themselves\",\n      \"suggested_fix\": \"für Gott und andere zu leben und nicht für sich selbst\",\n      \"translation_quote\": \"für Gott zu leben und nicht für sich selbst\"\n    },\n    {\n      \"location\": \"html, Absatz „Ich konnte kaum glauben …“\",\n      \"severity\": \"major\",\n      \"source_quote\": \"The power of God was real. I could not overcome it by myself, as none of us can\",\n      \"suggested_fix\": \"Die Kraft Gottes war real. Ich konnte meine Sucht nicht aus eigener Kraft überwinden, so wie keiner von uns es kann\",\n      \"translation_quote\": \"Die Kraft Gottes war real. Ich konnte sie nicht allein überwinden, so wie keiner von uns es kann\"\n    },\n    {\n      \"location\": \"html, Absatz „Bevor ich bekehrt wurde …“\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"The hand of the almighty God got ahold of me ... was given a clean slate and a clean heart\",\n      \"suggested_fix\": \"Die Hand des allmächtigen Gottes ergriff mich und öffnete mir die Augen. Ich bereute meine Sünden und durfte mit einem reinen Herzen ganz neu anfangen.\",\n      \"translation_quote\": \"Die Hand des allmächtigen Gottes faßte mich ... bekam eine saubere Tafel und ein reines Herz\"\n    },\n    {\n      \"location\": \"html, Absatz „Ich bezeugte einem Mann …“\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"I was witnessing to a man ... and he gasped\",\n      \"suggested_fix\": \"Ich erzählte einem Mann von meinem Glauben, als er ziemlich laut sagte: „Gott ist nicht real!“ Der Mund meines sechsjährigen Sohnes stand offen, und er stieß entsetzt hervor: „Papa, er hat gerade gelogen!“\",\n      \"translation_quote\": \"Ich bezeugte einem Mann ... und er schnappte\"\n    },\n    {\n      \"location\": \"html, Absatz „Dieses Etwas …“\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Wretched sinners are forgiven\",\n      \"suggested_fix\": \"Elenden Sündern wird vergeben\",\n      \"translation_quote\": \"Armselige Sünder werden vergeben\"\n    },\n    {\n      \"location\": \"html, Absatz über den ersten Tag der militärischen Ausbildung\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"if the United States of America had sent us off to battle that first day\",\n      \"suggested_fix\": \"wenn die Vereinigten Staaten von Amerika uns an diesem ersten Tag in den Kampf geschickt hätten\",\n      \"translation_quote\": \"wenn die Vereinigten Staaten von Amerika uns an diesem ersten Tag in den Kampf hätten schicken können\"\n    },\n    {\n      \"location\": \"html, Absatz „Der König lachte …“\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"He marched them straight toward a sheer cliff.\",\n      \"suggested_fix\": \"Er ließ sie geradewegs auf eine steil abfallende Klippe zumarschieren.\",\n      \"translation_quote\": \"Er marschierte sie geradewegs auf eine steile Klippe zu.\"\n    },\n    {\n      \"location\": \"html, Absatz „Wenn wir uns entschieden haben …“\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"We will not allow ourselves to become offended.\",\n      \"suggested_fix\": \"Wir werden nicht zulassen, dass wir daran Anstoß nehmen.\",\n      \"translation_quote\": \"Wir werden uns nicht leicht verletzen lassen.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 90\n}",
+    "content_bytes": 3360,
+    "content_evidence_truncated": false,
+    "content_sha256": "9e3065d4117cec644496fc3bcabe11b560d66ef241c82c3dd06422dac588c4e9",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 894,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 77,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7983,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6880,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8877
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,112 @@
+{
+  "findings": [
+    {
+      "location": "html, paragraph beginning אני ובעלי; subsequent occurrences of family devotions/devotion time",
+      "severity": "major",
+      "source_quote": "during our family devotions; during our devotion time",
+      "suggested_fix": "בכל חמשת המופעים, החליפו את „בשעת העדות המשפחתית”, „בזמן העדות שלנו” ו„בזמן העדות המשפחתית” ב„בזמן התפילה והלימוד המשפחתי שלנו”.",
+      "translation_quote": "בשעת העדות המשפחתית; בזמן העדות שלנו; בזמן העדות המשפחתית; בזמן העדות המשפחתית; בזמן העדות שלנו"
+    },
+    {
+      "location": "html, paragraph beginning אני ובעלי",
+      "severity": "major",
+      "source_quote": "I was quite surprised when they memorized this passage quickly and easily.",
+      "suggested_fix": "הופתעתי מאוד כשהם למדו את הקטע בעל פה במהירות ובקלות.",
+      "translation_quote": "הופעתי כששיננו את הקטע במהירות ובקלות."
+    },
+    {
+      "location": "html, paragraph beginning נמשכתי לכך",
+      "severity": "major",
+      "source_quote": "the crucifixion account found in John 19:1-19",
+      "suggested_fix": "תיאור הצליבה שביוחנן 19:1-19",
+      "translation_quote": "חשבון הצליבה שביוחנן 19:1-19"
+    },
+    {
+      "location": "html, paragraph beginning כשנכנס הזמן",
+      "severity": "major",
+      "source_quote": "as well as the passages I wanted them to memorize",
+      "suggested_fix": "וכן קטעים שרציתי שילמדו בעל פה",
+      "translation_quote": "וכן קטעים שרציתי שירים"
+    },
+    {
+      "location": "html, paragraph beginning זה עשוי להישמע",
+      "severity": "major",
+      "source_quote": "I spend about five minutes a day working on memory work.",
+      "suggested_fix": "אני מקדישה כחמש דקות ביום לתרגול שינון.",
+      "translation_quote": "אני מקדישה כעשר דקות? חמש דקות ביום לעבודת שינון."
+    },
+    {
+      "location": "html, paragraph beginning ככל שעבר הזמן",
+      "severity": "major",
+      "source_quote": "I found myself becoming discouraged at how quickly the children would forget a memorized passage.",
+      "suggested_fix": "התחלתי להתייאש כשראיתי כמה מהר הילדים שוכחים קטע שלמדו בעל פה.",
+      "translation_quote": "מצאתי עצמי מת discouraged מתגלה נואשת כמה מהר הילדים שוכחים קטע ששונן."
+    },
+    {
+      "location": "html, first blockquote, Psalm 119:9-11",
+      "severity": "major",
+      "source_quote": "by taking heed thereto according to thy word. With my whole heart have I sought thee",
+      "suggested_fix": "החליפו את שני המשפטים ב„בכך שיקפיד לחיות לפי דברך. בכל לבי חיפשתי אותך”.",
+      "translation_quote": "בעשייתם לפי דבריך. מכל־לב חפצתי בך"
+    },
+    {
+      "location": "html, Deuteronomy quotation",
+      "severity": "major",
+      "source_quote": "And <strong>thou shalt teach them diligently unto thy children,</strong>",
+      "suggested_fix": "ו<strong>עליך ללמד אותם בשקידה את ילדיך,</strong>",
+      "translation_quote": "ו<strong>והדרכתם לבניך</strong>"
+    },
+    {
+      "location": "html, final blockquote, Galatians 6:9",
+      "severity": "major",
+      "source_quote": "And let us not be weary in well doing: for in due season we shall reap, if we faint not",
+      "suggested_fix": "אל נתעייף מעשיית הטוב, כי בבוא העת נקצור, אם לא נרפה",
+      "translation_quote": "וְלֹא נְעִפוּ בְּטוֹבָה, כִּי בְּעִתּוֹ נִקְצֹר אִם לֹא נַעֲצְלָה"
+    },
+    {
+      "location": "title",
+      "severity": "major",
+      "source_quote": "I Will Hide God’s Word in My (Child’s) Heart",
+      "suggested_fix": "אטמין את דבר אלוהים בלבי (ובלב ילדי)",
+      "translation_quote": "אחבא את דבר ה׳ בלב (של) ילדי"
+    },
+    {
+      "location": "html, lead and paragraph beginning בערב הראשון",
+      "severity": "minor",
+      "source_quote": "many, many Scripture verses; a vacation Bible School which I attended each summer; During the first evening of Bible School",
+      "suggested_fix": "החליפו את „פסוקים רבים ושׁוֹפע” ב„פסוקים רבים מאוד”, את „בית ספר תנכ\"י של חופשה (Vacation Bible School)” ב„קייטנה ללימוד כתבי הקודש”, ואת „בערב הראשון של בית ספר התנ\"כי” ב„בערב הראשון של הקייטנה ללימוד כתבי הקודש”.",
+      "translation_quote": "פסוקים רבים ושׁוֹפע; בית ספר תנכ\"י של חופשה (Vacation Bible School); בערב הראשון של בית ספר התנ\"כי"
+    },
+    {
+      "location": "html, paragraph beginning בהתחלת קטע חדש",
+      "severity": "minor",
+      "source_quote": "Eventually, I just get them started and only help as they need help. When I think they know the passage I have them recite it to me one by one.",
+      "suggested_fix": "בסופו של דבר אני רק פותחת עבורם את הקטע ועוזרת לפי הצורך. כשאני חושבת שהם יודעים את הקטע, אני מבקשת מכל אחד לומר לי אותו בנפרד.",
+      "translation_quote": "בסוף אני רק נותנת להם להתחיל ולעזור רק כשצריך. כשאני חושבת שהם יודעים את הקטע אני מבקשת שכל אחד מהם יאמרו לי אותו אחד־אחד."
+    },
+    {
+      "location": "html, paragraph beginning אני גם אוהבת",
+      "severity": "minor",
+      "source_quote": "The Sermon on the Mount",
+      "suggested_fix": "הדרשה על ההר",
+      "translation_quote": "ההרצאה על ההר"
+    },
+    {
+      "location": "html, paragraph beginning לאחר שיש לנו",
+      "severity": "minor",
+      "source_quote": "The writer of Deuteronomy sums this up well",
+      "suggested_fix": "מחבר ספר דברים מסכם זאת היטב",
+      "translation_quote": "כותב דברים חוזר על כך היטב בספר דברים"
+    },
+    {
+      "location": "html, Psalm 1:1-3 blockquote",
+      "severity": "minor",
+      "source_quote": "Blessed is the man that walketh not in the counsel of the ungodly ... and whatsoever he doeth shall prosper",
+      "suggested_fix": "בהתאם להנחיה להשתמש בעברית מודרנית, החליפו את נוסח הציטוט בתוך תגי ה־em ב„אשרי האדם שאינו הולך לפי עצת הרשעים, אינו עומד בדרכם של חוטאים ואינו יושב בחברת לועגים. הוא מוצא הנאה בתורת ה׳ והוגה בה יומם ולילה. הוא יהיה כעץ הנטוע ליד פלגי מים, הנותן את פריו בעונתו, שעליו אינם נובלים ושכל מה שהוא עושה מצליח –תהילים 1:1-3.”",
+      "translation_quote": "אַשְׁרֵי הָאִישׁ אֲשֶׁר לֹא הָלַךְ בַּעֲצַת רְשָׁעִים ... וְכֹל אֲשֶׁר־יַעֲשֶׂה יַצְלִיחַ"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

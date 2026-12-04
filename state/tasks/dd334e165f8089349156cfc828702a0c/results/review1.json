@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "c4fc340e-647c-420a-9606-a12728d2b2cc",
+    "response_id": "chatcmpl-ErL4VLg6p9H2TVRJbVlOjRcZEKWvU",
+    "usage": {
+      "completion_tokens": 390,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 114,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7417,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6314,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7807
+    }
+  },
+  "received_at": "2026-12-04T10:53:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: الفقرة التالية لعنوان «الأخطار الوشيكة للخداع»",
+        "severity": "minor",
+        "source_quote": "and sooner or later, contradicts what the Word of God actually says",
+        "suggested_fix": "استبدال «وسرعان ما يناقضانه» بـ«وعاجلًا أم آجلًا يناقضانه».",
+        "translation_quote": "وسرعان ما يناقضانه"
+      },
+      {
+        "location": "html: الفقرة الأخيرة تحت عنوان «سمة الوحش»",
+        "severity": "minor",
+        "source_quote": "not something we are deceived into getting, only to realize later that it is the mark of the beast",
+        "suggested_fix": "استبدال العبارة بـ«لا شيئًا نُخدع فنقبله، ثم ندرك لاحقًا أنه سمة الوحش».",
+        "translation_quote": "لا شيئًا يُخدع بنا إلى قبوله ثم ندرك لاحقًا أنه سمة الوحش"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

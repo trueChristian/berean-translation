@@ -1,0 +1,133 @@
+{
+  "findings": [
+    {
+      "location": "translation.title; all five hymn stanzas; hymn-title quotations in the Boston/Syria, Johnstown, and Titanic paragraphs; image alt",
+      "severity": "major",
+      "source_quote": "Nearer, my God, to Thee; Nearer to Thee!",
+      "suggested_fix": "החליפו את שם המזמור בכל המקומות האלה ב״קרוב יותר אליך, אלוהיי״, ואת שורת הפזמון הקצרה ב״קרוב יותר אליך!״. הכיוון במקור הוא התקרבות הדובר לאלוהים, לא התקרבות אלוהים לדובר. שמרו על תגי ה־HTML ועל מעברי השורות.",
+      "translation_quote": "קרוב אלי, אלוהי; קרוב אלי!"
+    },
+    {
+      "location": "Hymn, fourth stanza",
+      "severity": "major",
+      "source_quote": "Out of my stony griefs / Bethel I’ll raise;",
+      "suggested_fix": "החליפו את שתי השורות ב״מתוך יגוניי הקשים כאבן<br>\n    אקים בית־אל;״.",
+      "translation_quote": "מתוך יגוני הסלעי / אביתן אביא;"
+    },
+    {
+      "location": "Second paragraph; figure caption",
+      "severity": "major",
+      "source_quote": "Sarah Flower Adam ... Benjamin and Eliza Flower; Sarah F. Adams, 1840",
+      "suggested_fix": "תקנו בפסקה ל״שרה פלאואר אדם״ ול״בנימין ואליזה פלאואר״. בכיתוב התמונה השיבו את שם המשפחה המודפס במקור: ״Sarah F. Adams, 1840״.",
+      "translation_quote": "שרה פאוור אדם ... לבנימין ואליזה פאוור; Sarah F. Adam, 1840"
+    },
+    {
+      "location": "Paragraph introducing the hymn stanzas",
+      "severity": "major",
+      "source_quote": "Soon she had versified the complete Biblical story into these five stanzas",
+      "suggested_fix": "החליפו ב״במהרה עיבדה את הסיפור המקראי כולו לשירה בחמשת הבתים האלה״.",
+      "translation_quote": "במהרה היא הפתה את סיפור המקרא המלא לחמישה בתים"
+    },
+    {
+      "location": "Paragraph about publication and Lowell Mason",
+      "severity": "major",
+      "source_quote": "At that point the hymn was wedded with the present-day tune",
+      "suggested_fix": "החליפו את ״אז הלחן זוהה עם הלחן הידוע כיום״ ב״אז הותאם המזמור ללחן המוכר כיום״.",
+      "translation_quote": "אז הלחן זוהה עם הלחן הידוע כיום"
+    },
+    {
+      "location": "Johnstown flood paragraph",
+      "severity": "major",
+      "source_quote": "A young woman, prepared to be a missionary, and on her way to the far east",
+      "suggested_fix": "החליפו ב״צעירה שהוכשרה להיות מיסיונרית והייתה בדרכה למזרח הרחוק״.",
+      "translation_quote": "צעירה שהייתה בדרכה להיות משימתית, ובדרך למזרח הרחוק"
+    },
+    {
+      "location": "Johnstown flood paragraph",
+      "severity": "major",
+      "source_quote": "an unfortunate railroad train rushed into the swirling flood waters",
+      "suggested_fix": "החליפו ב״רכבת שנקלעה לאסון דהרה אל מי השיטפון המסתחררים״; אין במקור טענה שהרכבת הושלכה אל המים.",
+      "translation_quote": "רכבת אומללה נזרקה אל מי השיטפון הסוערים"
+    },
+    {
+      "location": "Johnstown flood paragraph",
+      "severity": "major",
+      "source_quote": "the awe-struck crowd as they gazed helplessly at the unfolding tragedy as the car sank",
+      "suggested_fix": "החליפו ב״ההמון ההמום, שצפה בחוסר אונים בטרגדיה המתחוללת בעת שהקרון שקע״.",
+      "translation_quote": "ההמון המוטרף שעמד בהלם וצפה בטרגדיה המתרחשת כשהקרון שקוע"
+    },
+    {
+      "location": "Titanic paragraph",
+      "severity": "major",
+      "source_quote": "before the cold waves of the Atlantic Ocean silenced her forever",
+      "suggested_fix": "החליפו ב״לפני שגליו הקרים של האוקיינוס האטלנטי השתיקו אותה לעד״. אין במקור קרן או צופר.",
+      "translation_quote": "לפני שהגלים הקרים של האוקיינוס האטלנטי החרישו את קרנה לעד"
+    },
+    {
+      "location": "Boston/Syria paragraph opening; concluding paragraph",
+      "severity": "major",
+      "source_quote": "Many very interesting accounts have been recorded; As we have seen from some of these accounts",
+      "suggested_fix": "תקנו ל״תועדו סיפורים רבים ומעניינים מאוד״ ול״כפי שראינו מכמה מן הסיפורים האלה״, בהתאמה.",
+      "translation_quote": "נרשמו חשבונות רבים ומעניינים; כפי שראינו מנספחים מסוימים אלה"
+    },
+    {
+      "location": "Figure caption, Scripture reference",
+      "severity": "minor",
+      "source_quote": "-Jas. 4:8",
+      "suggested_fix": "החליפו את שם הספר האנגלי בשם העברי המקובל: ״-יעקב 4:8״.",
+      "translation_quote": "-Jas. 4:8"
+    },
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "a woman of great ambition and enjoyment; a person full of life ... whose “exalted character always made a deep impression upon all who knew her”; it was short, hastened on by her delicate and frail constitution",
+      "suggested_fix": "תקנו מקומית ל״אישה מלאת שאפתנות ושמחת חיים; אישה מלאת חיות, נמרצת, יפה ומוכשרת, ש׳אופייה הנעלה הותיר תמיד רושם עמוק על כל מכריה׳״ ול״חייה היו קצרים בשל מבנה גופה העדין והחלש״.",
+      "translation_quote": "אישה שחיה מלאה שאיפה והנאה; אדם מלא חיות, נמרץ, יפה, מוכשר ... אופיו הנשא ... הם היו קצרים, מואצים על־ידי טבעה העדין והחלש"
+    },
+    {
+      "location": "Second paragraph, introduction to quotation",
+      "severity": "minor",
+      "source_quote": "Speaking of the hymn writer I quote from",
+      "suggested_fix": "החליפו את ״בדבריה על כותבת המזמור אני מצטט״ ב״על כותבת המזמור אני מצטט מתוך״.",
+      "translation_quote": "בדבריה על כותבת המזמור אני מצטט מ־"
+    },
+    {
+      "location": "Paragraph about compiling the hymnal; following dialogue",
+      "severity": "minor",
+      "source_quote": "soon were busily occupied in helping him complete the song book; Sarah, now there’s an excellent idea",
+      "suggested_fix": "תקנו ל״ועד מהרה היו עסוקות בסיוע לו בהשלמת ספר השירים״ ול״שרה, זה רעיון מצוין״.",
+      "translation_quote": "ובקרוב נשאבו בעבודה בסיועו להשלמת ספר השירים; שרה, זאת רעיון מצוין"
+    },
+    {
+      "location": "Hymn, first, third, and fifth stanzas",
+      "severity": "minor",
+      "source_quote": "E’en though it be a cross; There let the way appear; Upwards I fly",
+      "suggested_fix": "תקנו בהתאמה ל״אפילו אם זה צלב״, ״שם תתגלה הדרך״ ו״מעלה אני עף״.",
+      "translation_quote": "אפילו אם זו צלב; שם יתגלה הדרך; מעלה אני טוס"
+    },
+    {
+      "location": "Publication paragraph; Boston/Syria paragraph",
+      "severity": "minor",
+      "source_quote": "was a composition of Eliza; those who sang it; was sung by 50,000 voices; Professor Hitchcock, speaking afterward of the event",
+      "suggested_fix": "תקנו בהתאמה ל״היה יצירה של אליזה״, ״אלה ששרו אותו״, ״הושר בפי 50,000 איש״ ו״פרופסור היצ'קוק, שדיבר לאחר מכן על האירוע״.",
+      "translation_quote": "היה הרכב של אליזה; אלה ששיתפו בשירתו; נשא ... בידי 50,000 קולות; פרופסור היצ'קוק, דבר שאמר אחרי האירוע"
+    },
+    {
+      "location": "Johnstown flood paragraph, closing sentences",
+      "severity": "minor",
+      "source_quote": "the grieving and sympathizing throng; her God whom she loved",
+      "suggested_fix": "תקנו ל״ההמון האבל והחומל״ ול״אלוהיה שאותו אהבה״.",
+      "translation_quote": "המון האבלה והחומל; אלוהיה שאותה אהבה"
+    },
+    {
+      "location": "Concluding paragraph",
+      "severity": "minor",
+      "source_quote": "May they never lose their luster in our lives or in the lives of our posterity",
+      "suggested_fix": "החליפו ב״מי ייתן שלעולם לא יאבדו את זוהרם בחיינו או בחיי צאצאינו״.",
+      "translation_quote": "שימרו שלא יאבדו זוהרן בחיינו או בחיי בני־נינו"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

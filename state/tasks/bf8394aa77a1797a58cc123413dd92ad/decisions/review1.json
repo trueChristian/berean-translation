@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, paragraf 7, kutipan Efesus 5:11-13",
+      "severity": "major",
+      "source_quote": "for whatsoever doth make manifest is light",
+      "suggested_fix": "Ganti “sebab semua yang menjadi nyata adalah terang” dengan “sebab segala sesuatu yang menyingkapkan adalah terang”.",
+      "translation_quote": "sebab semua yang menjadi nyata adalah terang"
+    },
+    {
+      "location": "translation.html, paragraf 24, kalimat tentang penderitaan para murid",
+      "severity": "major",
+      "source_quote": "Consider the disciples, each one of them suffered for their Ultimately, they couldn’t but speak",
+      "suggested_fix": "Karena kalimat sumber terputus tanpa menyebutkan alasan penderitaan, jangan menambahkan penerima manfaat. Gunakan: “Pikirkan para murid; masing-masing dari mereka menderita … Pada akhirnya, mereka tidak dapat tidak berbicara”.",
+      "translation_quote": "Pikirkan para murid; masing-masing dari mereka menderita demi mereka. Pada akhirnya, mereka tidak dapat tidak berbicara"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,108 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "f450b611-f370-4c71-bfce-a0b8b6eab252",
+    "response_id": "chatcmpl-ErL3Kjs7daQXBEgn6cb2gMyPGGWhL",
+    "usage": {
+      "completion_tokens": 1763,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 59,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10678,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9575,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12441
+    }
+  },
+  "received_at": "2026-12-04T10:52:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, quotation following h2 «קבל חכמה!»",
+        "severity": "major",
+        "source_quote": "“neither decline from the words of my mouth ... Exalt her, and she shall promote thee: she shall bring thee to honour ... a crown of glory shall she deliver to thee.”",
+        "suggested_fix": "Replace the quotation, retaining its paragraph and reference, with contemporary Hebrew: “רכוש חכמה ורכוש בינה; אל תשכח ואל תסטה מדברי פי. אל תעזוב את החכמה, והיא תגן עליך; אהב אותה, והיא תשמור עליך. החכמה היא הדבר החשוב ביותר; לכן רכוש חכמה, ובכל מה שאתה רוכש, רכוש גם בינה. רומם אותה, והיא תרומם אותך; היא תעניק לך כבוד כשתאמץ אותה אליך. היא תניח על ראשך עיטור של חן ותעניק לך כתר של תפארת.”",
+        "translation_quote": "“וְאַל־תָּסוּר מִפִּי ... הַרְאֵהָ וְתַעֲלֶה וְתָשִׂימְךָ כְּשָׁכֶל בְּחָבְקְךָּ ... וּמְלוּאָה כָּבוֹד תִּתֵּן־לָךְ.”"
+      },
+      {
+        "location": "html, paragraph beginning «הריפוי אינו»",
+        "severity": "major",
+        "source_quote": "Healing doesn’t come from antibiotics or chemotherapy. It doesn’t come from taking the right supplements or even eating a healthy diet.",
+        "suggested_fix": "Remove both additions of «רק»: «הריפוי אינו מגיע מאנטיביוטיקה או מכימותרפיה. הוא אינו מגיע מנטילת התוספים הנכונים או אפילו מתזונה בריאה.»",
+        "translation_quote": "הריפוי אינו מגיע רק מאנטיביוטיקה או כימותרפיה. הוא לא מגיע רק מנטילת התוספים הנכונים"
+      },
+      {
+        "location": "html, Long COVID paragraph",
+        "severity": "major",
+        "source_quote": "suffering from things like mental fog and fatigue",
+        "suggested_fix": "Replace «ממטוש מקרי מוח ועייפות» with «מתופעות כמו ערפול מחשבתי ועייפות».",
+        "translation_quote": "סובלים ממטוש מקרי מוח ועייפות"
+      },
+      {
+        "location": "html, final paragraph before h2 «חכמה אמיתית»",
+        "severity": "major",
+        "source_quote": "your mother’s cousin took milkweed extract ... Whether the milkweed extract helped them",
+        "suggested_fix": "Replace «הדוד של אמא שלך לקח תמצית חלב־צמחים» with «בן הדוד של אמא שלך לקח תמצית אסקלפיאס», and replace the subsequent «התמצית» with «תמצית האסקלפיאס» to preserve the repeated plant identification.",
+        "translation_quote": "הדוד של אמא שלך לקח תמצית חלב־צמחים ... האם התמצית עזרה לו"
+      },
+      {
+        "location": "html, paragraph about practitioners reviewing symptoms",
+        "severity": "major",
+        "source_quote": "They don’t deal with the emotional overlay that patients do",
+        "suggested_fix": "Replace the clause with «הם אינם נתונים לאותה מעורבות רגשית שהמטופלים חווים».",
+        "translation_quote": "הם לא מטפלים בכיסוי הרגשי שהמטופלים חווים"
+      },
+      {
+        "location": "html, paragraph citing James 5:16",
+        "severity": "major",
+        "source_quote": "the effective, fervent prayer of righteous men and women",
+        "suggested_fix": "Replace «תפילה פעילה ויעילה» with «תפילה נלהבת ורבת־השפעה».",
+        "translation_quote": "תפילה פעילה ויעילה של גברים ונשים צדיקים"
+      },
+      {
+        "location": "html, paragraph about Solomon",
+        "severity": "minor",
+        "source_quote": "early in his reign ... In his humility, Solomon asked for an understanding heart",
+        "suggested_fix": "Use «בתחילת מלכותו» in place of «בתוך שלטונו המוקדם», and replace «בענווהו ביקש שלמה לב לקבל לב להבין» with «בענוותו ביקש שלמה לב מבין». Replace «עם עם גדול כל כך» with «עם גדול כל כך».",
+        "translation_quote": "בתוך שלטונו המוקדם ... בענווהו ביקש שלמה לב לקבל לב להבין ... עם עם גדול כל כך"
+      },
+      {
+        "location": "html, second image alt",
+        "severity": "minor",
+        "source_quote": "A gloved hand holding blood sample tubes",
+        "suggested_fix": "Set alt to «יד עטויה כפפה אוחזת במבחנות של דגימות דם».",
+        "translation_quote": "יד מגנה אוחזת במבחנות דגימת דם"
+      },
+      {
+        "location": "html, chest-pain hospital-referral paragraph",
+        "severity": "minor",
+        "source_quote": "but a few of them need to be sent urgently",
+        "suggested_fix": "Replace the Arabic word «منهم» with «מהם».",
+        "translation_quote": "אבל מעטים منهم צריכים להישלח בדחיפות"
+      },
+      {
+        "location": "html, references, fourth cite",
+        "severity": "minor",
+        "source_quote": "above average in intelligence: Results of two nationally representative surveys",
+        "suggested_fix": "Replace «בחוכמה» with «באינטליגנציה» and «שני סקרי ייצוג לאומי» with «שני סקרים המייצגים את האוכלוסייה הארצית».",
+        "translation_quote": "מעל הממוצע בחוכמה: תוצאות של שני סקרי ייצוג לאומי"
+      },
+      {
+        "location": "html, scattered grammatical and lexical defects",
+        "severity": "minor",
+        "source_quote": "This is a lot of testing; start seeing patients; Six things; what is being claimed; prescribe medicines; I took one look at her; the voice ... said; clones of each other; Maybe someday we will have some type of genetic testing; The longer I practice medicine",
+        "suggested_fix": "Correct respectively to «אלה הרבה בדיקות», «ולהתחיל לקבל מטופלים», «שישה דברים», «במה שנטען», «רושמים תרופות», «העפתי בה מבט אחד», «אמר הקול», «שיבוטים זה של זה», «אולי יום אחד יהיו לנו בדיקות גנטיות שיגידו לנו מיד מהי התרופה», and «ככל שאני עוסק ברפואה זמן רב יותר».",
+        "translation_quote": "זו הרבה בדיקות; ולתחיל לראות מטופלים; שש דברים; במה שמטען; מרשימים תרופות; ראיתי אותה לאותו מבט; אמרה הקול; שיבוטים של זה וזה; אולי יום אחד יהיה לנו בדיקות גנטיות שיגידו לנו ישר מהו התרופה; ככל שאני מתרגל רפואה זמן רב יותר"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 79
+  }
+}

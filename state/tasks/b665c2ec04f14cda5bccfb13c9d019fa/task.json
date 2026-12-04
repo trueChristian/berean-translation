@@ -5,11 +5,56 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 674,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 111,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6022,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4919,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6696
+      }
+    }
+  ],
+  "failure": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[41]: source /article[1]/p[17]/em[1]/strong[1] ('start', 'strong', ()); translation /article[1]/p[17]/em[1] ('end', 'em')",
+  "failure_kind": "invalid_result",
+  "findings": [
+    {
+      "location": "translation.html, styckena om pärmen, barnens förmåga och dagliga vanor",
+      "severity": "minor",
+      "source_quote": "I use a paper clip … Don’t assume … It is too valuable to skip.",
+      "suggested_fix": "Ändra ”en gem” till ”ett gem”, ”göra. anta inte” till ”göra. Anta inte” och ”för att hoppas över” till ”för att hoppa över”.",
+      "translation_quote": "Jag använder en gem … göra. anta inte … Det är för värdefullt för att hoppas över."
+    },
+    {
+      "location": "translation.html, styckena om barnens talförmåga och belöningar",
+      "severity": "minor",
+      "source_quote": "verbal Bible memory was hardly possible … Back-to-school sales",
+      "suggested_fix": "Ersätt ”muntligt bibelminne var knappt möjligt” med ”det var knappast möjligt för dem att lära sig bibeltexter utantill och återge dem muntligt” och ”Tillbaka-till-skolan-reor” med ”Skolstartsreor”.",
+      "translation_quote": "muntligt bibelminne var knappt möjligt … Tillbaka-till-skolan-reor"
+    },
+    {
+      "location": "translation.html, citatet ur Femte Moseboken 6:5-7",
+      "severity": "minor",
+      "source_quote": "<strong>thou shalt love the LORD thy God</strong> … <strong>these words, which I command thee this day, shall be in thine heart:</strong> … <strong>thou shalt teach them diligently unto thy children,</strong>",
+      "suggested_fix": "Återställ de tre <strong>-markeringarna kring motsvarande svenska fraser: ”du skall älska HERREN, din Gud”, ”dessa ord, som jag i dag bjuder dig, skola vara i ditt hjärta;” och ”du skall inpränta dem i dina barn,”. Behåll det omgivande <em>-elementet.",
+      "translation_quote": "du skall älska HERREN, din Gud … dessa ord, som jag i dag bjuder dig, skola vara i ditt hjärta; … du skall inpränta dem i dina barn,"
+    }
+  ],
+  "finished_at": "2026-12-04T10:53:12+00:00",
   "id": "b665c2ec04f14cda5bccfb13c9d019fa",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "swe",
@@ -98,9 +143,11 @@
     }
   },
   "protected": false,
+  "quality_score": 95,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/f34407a6165fb7e7a04ea7f397fc8013deb4a8e803dafc6f028dc9f7c426249a.json",
   "stage": "review1",
   "stage_budget": {
@@ -115,7 +162,7 @@
     "total_reserved_usd": 0.727981,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 0,
   "translation_key": "acee92c005287a538cca2ea8301c5c01a8922523349a8b855f3e2b33bcddbab6",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

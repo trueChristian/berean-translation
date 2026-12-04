@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:15+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: Absatz über David und Batseba, Satz mit „zur Abendzeit“\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Maybe he had been tempted before, ‘at even tide’, to look over toward Bathsheba’s home.\",\n      \"suggested_fix\": \"Vielleicht war er schon zuvor „zur Abendzeit“ versucht gewesen, zu Batsebas Haus hinüberzuschauen.\",\n      \"translation_quote\": \"Vielleicht hatte er schon zuvor, „zur Abendzeit“, versucht, zu Batsebas Haus hinüberzuschauen.\"\n    },\n    {\n      \"location\": \"html: Absatz über David und Batseba, unmittelbar nach „hindern wir den Geist“\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"So, David is just hanging around\",\n      \"suggested_fix\": \"David hing also einfach herum;\",\n      \"translation_quote\": \"David hielt sich also einfach herum;\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 96\n}",
+    "content_bytes": 916,
+    "content_evidence_truncated": false,
+    "content_sha256": "108aac5d2f66f86cbe65a3c7d488af6fe29b36a9d2482b1a677227e854ef940e",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 342,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 99,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8840,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7737,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9182
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

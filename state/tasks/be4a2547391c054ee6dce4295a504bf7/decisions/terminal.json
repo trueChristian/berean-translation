@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html，第一个 p.poem，第8–9行",
+      "severity": "minor",
+      "source_quote": "Will all ugliness take<br>\n  Away from my heart,",
+      "suggested_fix": "将这两行改为“要将一切丑陋，<br>\n  从我的心中除去，”，明确被除去的是心中的丑陋。",
+      "translation_quote": "要除去一切丑陋，<br>\n  远离我的心，"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[15]: source /article[1]/p[1]/br[11] ('start', 'br', ()); translation /article[1]/p[1] ('end', 'p')",
+  "stage": "terminal"
+}

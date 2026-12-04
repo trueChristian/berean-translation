@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:05+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html، فقرة «معظم الناس في هذه المنطقة مسلمون»، الاقتباس الختامي\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Faith is one of the basic ingredients in getting right with God. We come into the Christian life (and receive the forgiveness of sins) through faith. . . We abandon all hope for saving ourselves by our own abilities, and instead, we put complete trust in Jesus Christ for our eternal safety.\",\n      \"suggested_fix\": \"ترجم الاقتباس كاملًا: «الإيمان أحد المقومات الأساسية لنكون في علاقة صحيحة مع الله. ندخل الحياة المسيحية (وننال مغفرة الخطايا) بالإيمان... نتخلى عن كل رجاء في تخليص أنفسنا بقدراتنا الخاصة، ونضع بدلًا من ذلك ثقتنا الكاملة في يسوع المسيح من أجل سلامتنا الأبدية.»\",\n      \"translation_quote\": \"Faith is one of the basic ingredients in getting right with God. We come into the Christian life (and receive the forgiveness of sins) through faith. . . We abandon all hope for saving ourselves by our own abilities, and instead, we put complete trust in Jesus Christ for our eternal safety.\"\n    },\n    {\n      \"location\": \"html، الفقرة التي تبدأ بـ «بينما نزرع حدائقنا»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"For as the earth bringeth forth her bud, and as the garden causeth the things that are sown in it to spring forth; so the Lord GOD will cause righteousness and praise to spring forth before all the nations\",\n      \"suggested_fix\": \"ترجم الاقتباس: «فكما تُخرج الأرض براعمها، وكما يُنبت البستان ما زُرع فيه، هكذا يُنبت السيد الرب البر والتسبيح أمام جميع الأمم».\",\n      \"translation_quote\": \"For as the earth bringeth forth her bud, and as the garden causeth the things that are sown in it to spring forth; so the Lord GOD will cause righteousness and praise to spring forth before all the nations\"\n    },\n    {\n      \"location\": \"html، فقرة «معظم الناس في هذه المنطقة مسلمون»، الجملة التي تسبق التعريف بكاتب المقال\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Our works can never bring us into right standing with God.\",\n      \"suggested_fix\": \"استبدل الجملة بـ «لا يمكن لأعمالنا أبدًا أن تجعلنا في علاقة صحيحة مع الله.»\",\n      \"translation_quote\": \"أعمالنا لا تستطيع أن تدخلنا في حالة صِحّة أمام الله.\"\n    },\n    {\n      \"location\": \"html، مراجع الكتاب المقدس الثلاثة\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"(Psalms 98:8-9); (John 4:14); (Isaiah 61:11)\",\n      \"suggested_fix\": \"استخدم أسماء الأسفار العربية مع إبقاء الأرقام والمواضع كما هي: (المزامير 98:8-9)، (يوحنا 4:14)، (إشعياء 61:11).\",\n      \"translation_quote\": \"(Psalms 98:8-9); (John 4:14); (Isaiah 61:11)\"\n    },\n    {\n      \"location\": \"html، الفقرة الأولى، وصف النباتات وأصوات الطيور\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Hyacinths are trying their noble best ... as they honk and quack\",\n      \"suggested_fix\": \"استبدل «زهور الزيزيون» بـ «زهور الياقوتية»، واستبدل «وهي تنقنق وتزمجر» بـ «وهي تطلق أصوات الإوز وبطبطات البط».\",\n      \"translation_quote\": \"تحاول زهور الزيزيون بذل قصارى جهدها ... وهي تنقنق وتزمجر\"\n    },\n    {\n      \"location\": \"html، الفقرة الثانية، تقديم اقتباس المزامير\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"when the Psalmist wrote\",\n      \"suggested_fix\": \"استبدل «كتب المزمور» بـ «كتب صاحب المزامير».\",\n      \"translation_quote\": \"كتب المزمور\"\n    },\n    {\n      \"location\": \"html، figure > img، السمة alt\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"White blossoms beside a small bird nesting in a bowl\",\n      \"suggested_fix\": \"استبدل قيمة alt بـ «أزهار بيضاء بجانب طائر صغير يعشش في وعاء»، مع إبقاء بقية سمات الصورة دون تغيير.\",\n      \"translation_quote\": \"زهور بيضاء بجانب عش طائر صغير في إناء\"\n    },\n    {\n      \"location\": \"html، blockquote.poem، السطر الرابع\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"More deep I’ll drink above:\",\n      \"suggested_fix\": \"استبدل السطر بـ «وفي العُلى سأشرب منها بعمق أكبر:» لإيضاح معنى الشرب الأعمق في السماء.\",\n      \"translation_quote\": \"أعمق سأشرب فوق:\"\n    },\n    {\n      \"location\": \"html، الفقرة الأخيرة قبل التحية، تقديم اقتباس إشعياء\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"let us be reminded of the words of the prophet Isaiah\",\n      \"suggested_fix\": \"استبدل «فلنذكر بكلمات النبي أشعيا» بـ «فلنتذكر كلمات النبي إشعياء».\",\n      \"translation_quote\": \"فلنذكر بكلمات النبي أشعيا\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 78\n}",
+    "content_bytes": 5607,
+    "content_evidence_truncated": false,
+    "content_sha256": "7c59b7c8228a397f1abaa1eef574544fe55695fc1250af76354a1a703e077958",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1381,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 112,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3444,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2341,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4825
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

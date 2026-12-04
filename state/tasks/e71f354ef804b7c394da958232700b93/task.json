@@ -5,11 +5,47 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 415,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 75,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3486,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2383,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3901
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html，第2段，约翰福音10:1-2的引文",
+      "severity": "major",
+      "source_quote": "“But he that entereth in by the door is the shepherd of the sheep.”",
+      "suggested_fix": "将该引文改为：“从门进去的，才是羊的牧人。”保留原有经文出处及其位置。",
+      "translation_quote": "“惟有从门进去的，才是牧人。羊听他的声音，他也按着名叫出自己的羊来。”"
+    },
+    {
+      "location": "translation.html，最后一段，哥林多后书5:2的引文",
+      "severity": "major",
+      "source_quote": "“. . . in this we groan, earnestly desiring to be clothed upon with our house which is from heaven”",
+      "suggested_fix": "将该引文改为：“……我们在这其中叹息，切望穿上那从天上来的房屋。”删除原文没有的“外邦的帐棚”，并保留房屋如衣服般被穿上的比喻。",
+      "translation_quote": "“我们在这外邦的帐棚里叹息，切望披上从天上来的家园。”"
+    }
+  ],
   "id": "e71f354ef804b7c394da958232700b93",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "cmn",
@@ -98,11 +134,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/8a99b566d1f7a4b71f671efc977b9e895b89fc48e4520caf1214f243e2083ab5.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +153,7 @@
     "total_reserved_usd": 0.69422,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "d21eb9a2e384c54d8451d42bc7b07528a6bfe6b701385ff6d901ec268b981022",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

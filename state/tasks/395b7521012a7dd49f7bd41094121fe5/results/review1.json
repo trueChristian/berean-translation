@@ -1,0 +1,101 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "e2c4e0a2-5bd9-45b3-ad87-dbe7818a6ad7",
+    "response_id": "chatcmpl-ErL3KREv4jitkjvWVploOgC8kFW3D",
+    "usage": {
+      "completion_tokens": 1529,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 78,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5557,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4454,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7086
+    }
+  },
+  "received_at": "2026-12-04T10:52:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: الافتتاحية، اقتباس أفسس 1:17-18",
+        "severity": "major",
+        "source_quote": "the spirit of wisdom and revelation in the knowledge of him",
+        "suggested_fix": "استبدل «روح الحكمة والوحي في معرفة هذا» بـ«روح الحكمة والإعلان في معرفته».",
+        "translation_quote": "روح الحكمة والوحي في معرفة هذا"
+      },
+      {
+        "location": "html: الفقرة الثانية، والفقرة التي تبدأ «للعودة إلى سؤالي»",
+        "severity": "major",
+        "source_quote": "having personal devotions every day; having personal devotions once a day",
+        "suggested_fix": "استبدل «وتمارس التقشف الشخصي كل يوم» بـ«وتخصص وقتًا شخصيًا للصلاة والتأمل كل يوم»، واستبدل «وتمارس تقشفًا شخصيًا مرة في اليوم» بـ«وتخصص وقتًا شخصيًا للصلاة والتأمل مرة في اليوم». فالحديث عن التعبد الشخصي لا عن التقشف.",
+        "translation_quote": "وتمارس التقشف الشخصي كل يوم؛ وتمارس تقشفًا شخصيًا مرة في اليوم"
+      },
+      {
+        "location": "html: الفقرة الثانية",
+        "severity": "major",
+        "source_quote": "as a volunteer or as a missionary",
+        "suggested_fix": "استبدل «كمتطوعين أو كبعثيين» بـ«كمتطوعين أو كمبشرين». فكلمة «بعثيين» تدل على انتماء سياسي، لا على العمل التبشيري.",
+        "translation_quote": "كمتطوعين أو كبعثيين"
+      },
+      {
+        "location": "html: اقتباس لوقا 19:12-13",
+        "severity": "major",
+        "source_quote": "to receive for himself a kingdom ... delivered them ten pounds",
+        "suggested_fix": "استبدل «ليأخذ لأنفسه ملكًا» بـ«لينال لنفسه مُلكًا»، و«وعطاهم عشرة أرطال» بـ«وأعطاهم عشرة أمناء». المقصود مبلغ نقدي يُستثمر، لا أرطال وزن.",
+        "translation_quote": "ليأخذ لأنفسه ملكًا ... وعطاهم عشرة أرطال"
+      },
+      {
+        "location": "html: الفقرة تحت «المسؤولية الشخصية»",
+        "severity": "major",
+        "source_quote": "The consideration should be whether I am actually seeing those opportunities or missing them because I am not looking for them.",
+        "suggested_fix": "استبدل الجملة بـ«وينبغي أن أسأل نفسي ما إذا كنت أرى تلك الفرص فعلًا أم أفوّتها لأنني لا أبحث عنها».",
+        "translation_quote": "والإعتبار ينبغي أن يكون ما إذا كنت أراك حقيقة تلك الفرص أم أنني أفوتها لأنني لا أبحث عنها."
+      },
+      {
+        "location": "html: اقتباس عبرانيين 12:1-2، بدايته",
+        "severity": "major",
+        "source_quote": "Wherefore seeing we also are compassed about with so great a cloud of witnesses",
+        "suggested_fix": "استبدل «فَمَذَا نَرَى أَنَّنَا مُحَاطُونَ بِسَحَابَةٍ كَبِيرَةٍ مِنَ الشُّهُودِ» بـ«لذلك، إذ نحن أيضًا محاطون بسحابة عظيمة كهذه من الشهود». فالأصل يقدم تعليلًا للحث التالي، لا سؤالًا عما نراه.",
+        "translation_quote": "فَمَذَا نَرَى أَنَّنَا مُحَاطُونَ بِسَحَابَةٍ كَبِيرَةٍ مِنَ الشُّهُودِ"
+      },
+      {
+        "location": "html: اقتباس عبرانيين 12:1-2، وصف احتمال المسيح للصليب",
+        "severity": "major",
+        "source_quote": "endured the cross, despising the shame",
+        "suggested_fix": "استبدل «تَحَمَّلَ الصَّلِيبَ وَهَانَ مِنَ العَارِ» بـ«تحمّل الصليب مستهينًا بالعار». فالمسيح استهان بالعار، وليس المعنى أنه هان بسببه.",
+        "translation_quote": "تَحَمَّلَ الصَّلِيبَ وَهَانَ مِنَ العَارِ"
+      },
+      {
+        "location": "html: الفقرة الأخيرة، اقتباس رومية 15:13",
+        "severity": "major",
+        "source_quote": "Now the God of hope fill you with all joy and peace in believing",
+        "suggested_fix": "استبدل «وَالْإِلَهُ رَجَاءُ يُمَلِّئُكُمْ كُلَّ مَلئِ الْفَرَحِ وَالسَّلاَمِ فِي الإِيمَانِ» بـ«وليملأكم إله الرجاء بكل فرح وسلام في الإيمان».",
+        "translation_quote": "وَالْإِلَهُ رَجَاءُ يُمَلِّئُكُمْ كُلَّ مَلئِ الْفَرَحِ وَالسَّلاَمِ فِي الإِيمَانِ"
+      },
+      {
+        "location": "html: الفقرة التي تبدأ «شيء آخر ينبغي أن تفعله»",
+        "severity": "minor",
+        "source_quote": "then our time spent pursuing God’s Kingdom will also become a higher priority",
+        "suggested_fix": "استبدل «فسوف تصبح أيضًا أولوية أعلى للوقت الذي نقضيه في متابعة ملكوت الله» بـ«فسيصبح الوقت الذي نقضيه في السعي لخدمة ملكوت الله أيضًا أولوية أعلى».",
+        "translation_quote": "فسوف تصبح أيضًا أولوية أعلى للوقت الذي نقضيه في متابعة ملكوت الله"
+      },
+      {
+        "location": "html: figure > img، السمة alt",
+        "severity": "minor",
+        "source_quote": "alt=\"\"",
+        "suggested_fix": "أعد السمة إلى alt=\"\"؛ فالمصدر لا يتضمن وصفًا للصورة لترجمته.",
+        "translation_quote": "alt=\"صورة مقال\""
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 80
+  }
+}

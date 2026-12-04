@@ -1,0 +1,199 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "a06fc986-f4d9-4d87-a7cd-ad8c453e0ee5",
+    "response_id": "chatcmpl-ErL3q3wxye1cRYQb39DvR28TFWGjX",
+    "usage": {
+      "completion_tokens": 4798,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 60,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8977,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7874,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13775
+    }
+  },
+  "received_at": "2026-12-04T10:53:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, lead paragraph",
+        "severity": "major",
+        "source_quote": "Ministers of the Gospel today are expected to be soft and effeminate",
+        "suggested_fix": "Badilisha kuwa: “Wahudumu wa Injili leo wanatarajiwa kuwa wapole na wenye tabia za kike”.",
+        "translation_quote": "Wao wa Injili leo wanatarajiwa kuwa laini na wa kifalme"
+      },
+      {
+        "location": "translation.html, paragraph 2, opening sentences",
+        "severity": "major",
+        "source_quote": "I wish to give no license to hardhearted preachers ... Woe be unto the dry-eyed prophets ... real people between the ears that they are chopping off",
+        "suggested_fix": "Tumia: “Sitaki kuwapa ruhusa wahubiri wenye mioyo migumu ambao hawana huruma wala machozi. Ole wao manabii wasiolengwalengwa na machozi, wanaoutumia upanga wa Bwana bila kujali hata kidogo kwamba kati ya masikio wanayoyakata kuna watu halisi.”",
+        "translation_quote": "Nisiwekitoleo kwa wachungaji ... Je, mbaya iwe ... watu halisi kati ya masikio ambao wanavamiwa kwa kukatwa"
+      },
+      {
+        "location": "translation.html, paragraph 2",
+        "severity": "major",
+        "source_quote": "surpassed the bubonic plague ... broken and strained relationships ... “then shall many be offended”",
+        "suggested_fix": "Badilisha “mafua” kuwa “tauni ya kuvimba mitoki”; “uhusiano uliovunwa na kupasuka” kuwa “mahusiano yaliyovunjika na yenye mvutano”; na nukuu kuwa “ndipo wengi watakapokwazika ... nao watachukiana”, ukihifadhi Mathayo 24:10.",
+        "translation_quote": "limezidi mafua ... uhusiano uliovunwa na kupasuka ... “kisha watu wengi watadanganyika”"
+      },
+      {
+        "location": "translation.html, paragraph 3",
+        "severity": "major",
+        "source_quote": "“Woe unto the world because of offences!” ... the inner 12 that had stuck with Him ... their vain worship ... “a stumbling block” ... stumble ... the molehill",
+        "suggested_fix": "Tumia “Ole wake ulimwengu kwa sababu ya makwazo!”, “wale kumi na wawili wa karibu waliobaki naye”, “ibada yao ya bure”, na “kikwazo”. Sentensi ya mwisho isome: “Tatizo ni kwamba wengi leo hujikwaa kwa kizuizi kidogo kabisa njiani, na kichuguu hugeuka mlima.”",
+        "translation_quote": "“Je, mbaya iwe kwa ulimwengu kwa ajili ya dhambi!” ... waliomwangalia ... ibada yao ya ubinafsi ... “kinachosababisha kukanyaga” ... watakanyaga ... mfereji mdogo"
+      },
+      {
+        "location": "translation.html, paragraph 4, Psalm quotation and following explanation",
+        "severity": "major",
+        "source_quote": "“Great peace have they which love thy law: and nothing shall offend them” ... without going down every time a discomfiting obstacle arises",
+        "suggested_fix": "Tumia: “Wanaipenda sheria yako wana amani kuu; hakuna kitakachowakwaza” (Zaburi 119:165). Kisha: “Hawa ni watu waliojifunza kutembea katika njia yenye miamba ya maisha bila kuanguka kila wanapokutana na kikwazo kinachowasumbua.”",
+        "translation_quote": "“Amani kuu watakayo wapenda sheria yako: wala wala watadhalilishwa” ... kimbadiliko kinapojitokeza"
+      },
+      {
+        "location": "translation.html, paragraph 4, word comparison and Matthew quotation",
+        "severity": "major",
+        "source_quote": "sensual, which is very similar in its roots and means natural ... “not root in himself, but dureth for a while”",
+        "suggested_fix": "Eleza dai la mwandishi kuwa: “Neno la karibu zaidi tunaloweza kupata humo ni ‘wa tabia ya asili’ (sensual), ambalo lina mizizi inayofanana sana na neno sensitive na humaanisha ‘wa asili’.” Rudisha nukuu kamili ndani ya alama za kunukuu: “hana mzizi ndani yake, bali hudumu kwa muda; kwa maana dhiki au mateso yanapotokea kwa ajili ya neno, mara moja hukwazika”.",
+        "translation_quote": "la kihisia (sensual), ambalo linadumu mizizi yake ... kuwa haina mzizi ndani yake, “bali husema kwa muda”"
+      },
+      {
+        "location": "translation.html, paragraph 4, James quotation and concluding argument",
+        "severity": "major",
+        "source_quote": "“In many things, we offend all” ... No one is as sinless in their offending as Christ ... we all would be much further down the road if ... stumbling stones that greet us daily",
+        "suggested_fix": "Tumia “Sote hukosea katika mambo mengi”; “Hakuna mtu ambaye, anapowakwaza wengine, hana dhambi kama Kristo”; na “Ninaona kwamba sote tungekuwa tumepiga hatua zaidi kama tungepunguza huruma fulani tunayowaonyesha waliokwazika na kutumia nguvu zetu kuwafundisha kutembea wima katika njia ya maisha, licha ya mawe mengi makali ya kukwaza tunayokutana nayo kila siku.”",
+        "translation_quote": "“sisi sote tunajichukulia kosa” ... Hakuna mtu mtakatifu katika kunyima haki kama Kristo ... tusingeendelea mbele kama sivyo ... mawe ... yanayotuliza"
+      },
+      {
+        "location": "translation.html, image alt attribute",
+        "severity": "major",
+        "source_quote": "A wooden gate in a stone archway beside a wooden railing",
+        "suggested_fix": "Badilisha thamani ya alt pekee kuwa “Lango la mbao katika upinde wa mawe kando ya uzio wa mbao”.",
+        "translation_quote": "Mlango wa mbao katika mnara wa jiwe kando ya reli ya mbao"
+      },
+      {
+        "location": "translation.html, Scripture reference book names throughout",
+        "severity": "major",
+        "source_quote": "Ephesians; Isaiah; Esther; 2 Timothy; John; Luke; 2 Samuel; 1 Peter; 1 Corinthians; 2 Corinthians; 1 Thessalonians",
+        "suggested_fix": "Katika marejeo yote husika tumia majina ya Kiswahili: Waefeso 4:1-2, 5:2-4, 5:8-11 na 5:15; Isaya 57:14-15 na 40:31; Esta 6:6; 2 Timotheo 4:3-4; Yohana 16:1-4 na 5:35; Luka 7:20-23; 2 Samweli 3:15-16, 6:16 na 6:23; 1 Petro 2:20; 1 Wakorintho 14:20; 2 Wakorintho 5:13; 1 Wathesalonike 3:3. Hifadhi mahali na namba za kila rejeo.",
+        "translation_quote": "(Ephesians 4:1-2); (Isaiah 57:14-15); (Isaiah 40:31); (Ephesians 5:2-4); (Esther 6:6); (Ephesians 5:8-11); (2 Timothy 4:3-4); (John 16:1-4); (John 5:35); (Luke 7:20-23); (2 Samuel 3:15-16); (1 Peter 2:20); (Ephesians 5:15); (1 Corinthians 14:20); (2 Samuel 6:16); (2 Corinthians 5:13); (2 Samuel 6:23); (1 Thessalonians 3:3)"
+      },
+      {
+        "location": "translation.html, first paragraph under “Tembea Ustahili”",
+        "severity": "major",
+        "source_quote": "an haughty spirit ... appraise our worth ... when derided ... less stumble ... these falsities ... Offense arises ... the extent we tout ourselves",
+        "suggested_fix": "Tumia “roho ya majivuno” badala ya “mtukufu wa roho”; “Kadiri tunavyotathmini thamani yetu kwa uaminifu zaidi, ndivyo tutakavyokwazika kidogo tunapodhihakiwa. Unyenyekevu zaidi humaanisha kujikwaa kidogo.” Badilisha “kulaani kupitishwa kupita kiasi” kuwa “kulalamikia kutia chumvi”, “uongozi uliopelekwa kwetu” kuwa “madai haya ya uongo dhidi yetu”, na sentensi ya mwisho kuwa “Kukwazika hutokea wakati maoni ya mwingine hayafikii kiwango tunachojisifu nacho.”",
+        "translation_quote": "mtukufu wa roho ... tunavyojiangalia kwa uwazi ... tunapokatiliwa ... kukanyaga kidogo ... kulaani kupitishwa kupita kiasi ... uongozi uliopelekwa kwetu ... Uchokozi ... tunajidanganya"
+      },
+      {
+        "location": "translation.html, Isaiah 57:14-15 quotation and explanation",
+        "severity": "major",
+        "source_quote": "Cast ye up, cast ye up ... the high and lofty One ... a contrite and humble spirit ... revive the spirit ... revive the heart",
+        "suggested_fix": "Rekebisha nukuu kuwa: “Inueni, inueni, tengenezeni njia, ondoeni kikwazo katika njia ya watu wangu. Kwa maana hivi asema Aliye Juu na Aliyetukuka, akaaye milele, ambaye jina lake ni Mtakatifu: Nakaa mahali pa juu na patakatifu, pamoja pia na mwenye roho iliyopondeka na yenye unyenyekevu, ili kuhuisha roho ya wanyenyekevu na kuhuisha mioyo ya waliopondeka.” Katika maelezo yanayofuata tumia pia “roho iliyopondeka na yenye unyenyekevu”.",
+        "translation_quote": "Piga, piga ... Aliye Juu na Aliye Mtakatifu ... roho ya kugaluliwa ... nikuinue ... nikuboreshe ... walioghalalika"
+      },
+      {
+        "location": "translation.html, end of second paragraph under “Tembea Ustahili”",
+        "severity": "major",
+        "source_quote": "mount up with wings as eagles ... our pride which stands in the way of our successful journey",
+        "suggested_fix": "Badilisha kuwa “watapaa kwa mabawa kama tai” na “Ni hasa kiburi chetu kinachozuia mafanikio ya safari yetu, wala si kutendewa vibaya.”",
+        "translation_quote": "watainuka kwa mapacha kama tai ... kiburi chetu ndicho kinachoshikilia safari yetu yenye mafanikio"
+      },
+      {
+        "location": "translation.html, “Tembea kwa Upendo”",
+        "severity": "major",
+        "source_quote": "fornication ... covetousness ... This selfish ambition ... The trail of sins ... King Ahasuerus counseled of Haman ... was hung upon the gallows",
+        "suggested_fix": "Tumia “uasherati” na “tamaa ya kumiliki” katika nukuu; “Tamaa hii ya kibinafsi ya kupata marafiki, mali na ukwasi hakika itamwangusha mtu wakati fulani. Msururu wa dhambi zilizotajwa hapa hufuata kujiridhisha mwenyewe. Mfalme Ahasuero alimwomba Hamani ushauri kuhusu jinsi ya kumheshimu mtu anayestahili.” Badilisha kifo cha Hamani kuwa “alinyongwa kwenye mti wa kunyong ea alioutengeneza mwenyewe”, ukiandika “kunyongea” kama neno moja.",
+        "translation_quote": "uzinzi ... tamaa za pesa ... Ubahati wa kutaka ... Lafu ya dhambi ... alimuikubali Haman ... aliteswa kwa mti wa kifo"
+      },
+      {
+        "location": "translation.html, first paragraph under “Tembea kama Watoto wa Mwangaza”",
+        "severity": "major",
+        "source_quote": "proving what is acceptable ... rather reprove them ... itching ears ... when it happened",
+        "suggested_fix": "Tumia “mkipambanua yanayokubalika kwa Bwana”, “bali zikemeeni”, na “masikio yanayowasha; nao watayageuza masikio yao kutoka kwenye kweli na kugeukia hadithi za kutungwa”. Badilisha “wakati kitendawili hicho kitendeke” kuwa “jambo hilo litakapotokea”.",
+        "translation_quote": "mkitafuta yale yanayofaa ... bali zizihoji ... masikio yanayotaka kuumwa; wamegeuka ... wakati kitendawili hicho kitendeke"
+      },
+      {
+        "location": "translation.html, John the Baptist paragraph, Luke 7:20-23 quotation",
+        "severity": "critical",
+        "source_quote": "the lame walk, the lepers are cleansed ... blessed is he, whosoever shall not be offended in me",
+        "suggested_fix": "Badilisha sehemu hizo za nukuu kuwa “viwete wanatembea, wenye ukoma wanatakaswa” na “heri mtu yeyote asiyekwazika kwa sababu yangu”.",
+        "translation_quote": "wapotovu wanavyotembea, waziofukuzwa wanavyosafishwa ... amefariki ni yule ambaye hatachukizwa kwangu"
+      },
+      {
+        "location": "translation.html, John the Baptist paragraph, surrounding prose",
+        "severity": "major",
+        "source_quote": "multitudes ... these like passions provided the fodder for the flames of discouragement ... evil had enveloped the nation",
+        "suggested_fix": "Badilisha “maelfu” kuwa “umati wa watu”; tumia “hisia hizi zinazofanana zilichochea moto wa kukata tamaa”; na “Ilionekana kwa Yohana kwamba uovu ulikuwa umelizingira taifa na Mungu hakuwa akitimiza sehemu yake.”",
+        "translation_quote": "maelfu ... tamaa kama hizi zilikuwa mzizi wa miiba ya moyo ... uovu ulikuwa umemzimia taifa"
+      },
+      {
+        "location": "translation.html, Phaltiel paragraph, narrative",
+        "severity": "major",
+        "source_quote": "He had been given Michal by King Saul himself. The princess ... doubled the dowry with two hundred Philistine foreskins ... enjoyed her company",
+        "suggested_fix": "Tumia “Mfalme Sauli mwenyewe alikuwa amempa Michali. Binti huyo wa mfalme bila shaka alikuwa zawadi maridadi na ya kupendeza.” Rekebisha tendo la Daudi kuwa “alihatarisha maisha yake na kutoa mahari mara mbili, yaani magovi mia mbili ya Wafilisti, ili amwoe”, na “kufurahia kampeni yake” kuwa “kufurahia kuwa pamoja naye”.",
+        "translation_quote": "Alimpatwa Michali kwa mfalme Sauli ... Malkia ... kuongezea morgongo kwa kanuni za mafungu mia mbili za Waafilisti ... kufurahia kampeni yake"
+      },
+      {
+        "location": "translation.html, Phaltiel paragraph, 1 Peter 2:20 quotation",
+        "severity": "major",
+        "source_quote": "For what glory is it, if, when ye be buffeted for your faults, ye shall take it patiently? But if, when ye do well, and suffer for it, ye take it patiently, this is acceptable with God",
+        "suggested_fix": "Tumia: “Kwa maana kuna sifa gani ikiwa mnapopigwa kwa makosa yenu mnastahimili kwa subira? Lakini ikiwa mnatenda mema na kuteseka kwa ajili yake, nanyi mnastahimili kwa subira, jambo hilo linakubalika kwa Mungu”.",
+        "translation_quote": "Kwa maana ni heri ikiwa, mkiugandamana kwa makosa yenu, mkatambulia kwa subira? ... mkiyetenda ... mkatambulia"
+      },
+      {
+        "location": "translation.html, first paragraph under “Tembea kwa Kuweka Tahadhari”",
+        "severity": "major",
+        "source_quote": "Be not children in understanding ... Circumspect is a compound word ... over a dozen solid scriptures",
+        "suggested_fix": "Tumia “Msiwe watoto katika ufahamu”. Eleza asili ya neno kwa kusema “Neno la Kiingereza circumspect, lenye maana ya kuwa mwangalifu, limeundwa kutokana na maneno ya Kilatini circum (kuzunguka) na spectare (kutazama).” Badilisha dai la idadi kuwa “Kuna maandiko thabiti zaidi ya kumi na mawili”.",
+        "translation_quote": "Msimwagee mtoto kwa akili ... Tahadhari ni neno la mseto lililotokana na maneno ya Kilatini ... maandiko zaidi ya kumi ya moyo yasiyopindukia"
+      },
+      {
+        "location": "translation.html, Michal paragraph, opening and Scripture quotations",
+        "severity": "major",
+        "source_quote": "fell prey to rash judgment ... the ark ... came into the city ... leaping ... exuberantly thankful ... whether we be beside ourselves",
+        "suggested_fix": "Tumia “baadaye alinaswa na kutoa hukumu ya haraka”; katika nukuu, “safina ya BWANA ilipoingia katika mji” na “akirukaruka na kucheza”; katika maelezo, “Daudi alikuwa amejaa shukrani kubwa”; na katika nukuu ya 2 Wakorintho 5:13, “ikiwa tumerukwa na akili, ni kwa ajili ya Mungu”.",
+        "translation_quote": "akamwangukia hukumu ya haraka ... safina ya Bwana ilipopofuka ... akikimbizwa ... mtegemeo wa shukrani ... ikiwa sisi ni wajinga"
+      },
+      {
+        "location": "translation.html, Michal paragraph, interpretation of her accusation",
+        "severity": "major",
+        "source_quote": "his offended and sarcastic wife ... While the accusation carried a dimension of truth ... no matter how blatant the accusation",
+        "suggested_fix": "Badilisha “mke wake aliyekuwa amechukizwa na matusi” kuwa “mke wake aliyekwazika na mwenye kejeli”; “Ingawa kosa lilikuwa na kipengele cha kweli” kuwa “Ingawa shtaka lilikuwa na kiasi fulani cha ukweli”; na “hata tu kosa likiwa wazi” kuwa “hata shtaka likiwa la wazi kiasi gani”.",
+        "translation_quote": "mke wake aliyekuwa amechukizwa na matusi ... Ingawa kosa lilikuwa na kipengele cha kweli ... hata tu kosa likiwa wazi"
+      },
+      {
+        "location": "translation.html, final paragraph",
+        "severity": "major",
+        "source_quote": "bars of a castle ... sour and shriveled soul ... that no man should be moved by these afflictions ... bars of a castle",
+        "suggested_fix": "Katika sehemu zote mbili badilisha “nanga za ngome” kuwa “makomeo ya ngome”. Tumia “nafsi yetu iliyojaa uchungu na iliyonyauka”, na katika nukuu ya 1 Wathesalonike 3:3 tumia “ili mtu yeyote asitikiswe na mateso haya”.",
+        "translation_quote": "nanga za ngome ... nafsi yetu iliyochoka na kuharibika ... kwa kuwa mtu asizungushwe na mateso haya ... nanga za ngome"
+      },
+      {
+        "location": "translation.title",
+        "severity": "major",
+        "source_quote": "Nothing Shall Offend Them",
+        "suggested_fix": "Badilisha kichwa kuwa “Hakuna Kitakachowakwaza”.",
+        "translation_quote": "Hakuna Atakayewachukiza"
+      },
+      {
+        "location": "translation.html, grammar and idiom throughout",
+        "severity": "minor",
+        "source_quote": "a soul alive ... fellow believers ... Walk Worthy ... the vocation wherewith ye are called ... lest we fall into condemnation",
+        "suggested_fix": "Rekebisha pia sarufi katika maeneo haya: “nafsi hai ambayo haijawahi”, “waumini wenzao”, “Tembea kwa Ustahili”, “wito mlioitiwa”, na “ili tusiangukie hukumu”.",
+        "translation_quote": "nafsi hai ambayo hajawahi ... waumini wenzake ... Tembea Ustahili ... wito nanyi ulioitwa ... ili tusijengenewe hukumu"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 35
+  }
+}

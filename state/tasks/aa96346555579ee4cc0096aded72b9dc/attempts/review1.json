@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:10+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, paragraph beginning “문제는 무너진 틈에 서는 일이”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"He is looking for a man clad in a robe of “purple principles” that won’t be shed when the temperatures get hot.\",\n      \"suggested_fix\": \"마지막 문장을 “하나님께서는 열기가 뜨거워져도 벗어 던지지 않을 ‘자주색 원칙’의 옷을 입은 사람을 찾고 계십니다.”로 수정하십시오.\",\n      \"translation_quote\": \"하나님께서는 기온이 오르면 벗어 던질 “자주색 원칙”의 옷을 입지 않은 사람을 찾고 계십니다.\"\n    },\n    {\n      \"location\": \"html, paragraph beginning “오늘날”, first three sentences\",\n      \"severity\": \"major\",\n      \"source_quote\": \"“Get the credit you deserve.” It is no secret that the credit that many deserve is zero credit. But we have all been impacted by the subliminal message that everybody deserves credit.\",\n      \"suggested_fix\": \"첫 세 문장에서 금융상의 신용을 뜻하는 credit을 ‘인정’으로 옮긴 부분을 수정하십시오: “오늘날 ‘당신에게 마땅한 신용 혜택을 받으세요’라는 문구가 적힌 우편물을 받는 일은 흔합니다. 많은 이들에게 마땅히 허용될 신용 한도가 전혀 없다는 사실은 비밀이 아닙니다. 그러나 누구나 신용을 제공받을 자격이 있다는 은연중의 메시지는 우리 모두에게 영향을 미쳤습니다.”\",\n      \"translation_quote\": \"“당신이 마땅히 받아야 할 인정을 받으세요” ... 많은 이들이 마땅히 받아야 할 인정이 전혀 없다는 사실은 비밀이 아닙니다. 그러나 누구나 인정을 받을 만하다는 은연중의 메시지는 우리 모두에게 영향을 미쳤습니다.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 93\n}",
+    "content_bytes": 1926,
+    "content_evidence_truncated": false,
+    "content_sha256": "4d9ae235358c42d69712d38b2df16c116e722d9466f85c42e832c799744b7cf4",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 608,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 127,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8876,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7773,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9484
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — المقطع الأخير من الترنيمة، السطر الثاني",
+      "severity": "minor",
+      "source_quote": "Come, peasant, king, to own him.",
+      "suggested_fix": "تعالوا، يا فلاحين ويا ملوك، واعترفوا به.",
+      "translation_quote": "تعالوا، يا فقراء ويا ملوك، واعترفوا به."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

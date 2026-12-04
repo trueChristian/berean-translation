@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "c1ec13a8-50a0-4f83-93de-7cfa68e3729d",
+    "response_id": "chatcmpl-ErL3Zp38GdMr6qjBHAL1CajG7yAXk",
+    "usage": {
+      "completion_tokens": 270,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 68,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3524,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2421,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3794
+    }
+  },
+  "received_at": "2026-12-04T10:53:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, h2",
+        "severity": "major",
+        "source_quote": "A Biblical View of Mental, Emotional, Marriage, and Sexual Abuse Issues",
+        "suggested_fix": "<h2>«Una prospettiva biblica sulle problematiche mentali, emotive e coniugali e sugli abusi sessuali»</h2>",
+        "translation_quote": "«Una prospettiva biblica sui problemi di abuso mentale, emotivo, coniugale e sessuale»"
+      },
+      {
+        "location": "translation.title; translation.section",
+        "severity": "minor",
+        "source_quote": "FROM THE EDITOR",
+        "suggested_fix": "Usare «DAL DIRETTORE» in entrambi i campi: in questo contesto editor indica il responsabile editoriale, non l’editore della pubblicazione.",
+        "translation_quote": "DALL’EDITORE"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "findings": [
+    {
+      "location": "html, paragraph 1",
+      "severity": "major",
+      "source_quote": "The story of His life and His gospel were to be preached unto all the world",
+      "suggested_fix": "Replace the clause with: ״על אלה שקראו לו אדון הוטל להכריז בכל העולם את סיפור חייו ואת בשורתו.״",
+      "translation_quote": "סיפור חייו ובשורתו היו להיטחל לכל העולם"
+    },
+    {
+      "location": "html, paragraph 1, John quotation",
+      "severity": "major",
+      "source_quote": "If I will that he [John] tarry till I come, what is that to thee? follow thou me.",
+      "suggested_fix": "Within the existing em element, use: ״אם רצוני שהוא [יוחנן] יישאר עד שאבוא, מה לך ולזה? אתה, לך בעקבותיי. יוחנן כ״א:כ״ב.״",
+      "translation_quote": "אם אדרש כי יֵשׁאר הוּא עד בואי מה לך? אתה בעקבותיי."
+    },
+    {
+      "location": "html, paragraph 2",
+      "severity": "major",
+      "source_quote": "a swift and triumphant return of their Lord",
+      "suggested_fix": "Replace ״לשובה המהיר והנצחי של האדון שלהם״ with ״לשובו המהיר והמנצח של אדונם״.",
+      "translation_quote": "לשובה המהיר והנצחי של האדון שלהם"
+    },
+    {
+      "location": "html, paragraph 3",
+      "severity": "major",
+      "source_quote": "two thousand years",
+      "suggested_fix": "Replace ״אלף-שתי אלפים שנים״ with ״אלפיים שנה״.",
+      "translation_quote": "אלף-שתי אלפים שנים"
+    },
+    {
+      "location": "html, paragraphs 3, 4, and 20",
+      "severity": "major",
+      "source_quote": "the prophetic portions of Scripture; misinterpretation of prophecy in the Bible; Biblical clarity",
+      "suggested_fix": "Use ״קטעי הנבואה בכתבי הקודש״ in paragraph 3, ״פרשנות שגויה של נבואה בכתבי הקודש״ in paragraph 4, and ״בהירות מתוך כתבי הקודש״ in paragraph 20. Here Scripture includes the New Testament, not only the Hebrew Bible.",
+      "translation_quote": "חלקי הנבואה בתנ״ך; פרשנות השגויה המוכרת ביותר של נבואה בתנ״ך; בהירות תנ״כית"
+    },
+    {
+      "location": "html, paragraph 4",
+      "severity": "major",
+      "source_quote": "a sudden and triumphant extermination of the Roman troops and influence from their lands",
+      "suggested_fix": "Replace the corresponding phrase with ״חיסול פתאומי ומנצח של הכוחות הרומיים ושל השפעת רומא בארצם״.",
+      "translation_quote": "השמדת כוחות רומים ונפלאותיה מתוך ארצם"
+    },
+    {
+      "location": "html, paragraph 4",
+      "severity": "major",
+      "source_quote": "would lead them astray so that they did not even recognize or acknowledge the true Redeemer that was sent to them",
+      "suggested_fix": "Replace with ״הובילה אותם שולל, עד שאפילו לא זיהו את הגואל האמיתי שנשלח אליהם ולא הכירו בו״.",
+      "translation_quote": "הובילה אותם למטעה עד שלא זיהו ולא הכירו באותם מושיע משוחחים שנשלח אליהם"
+    },
+    {
+      "location": "html, paragraph 7",
+      "severity": "major",
+      "source_quote": "to be His servants in sanctifying His children ... the responsibilities ... were divvied out",
+      "suggested_fix": "Replace ״לשמשו בקדושתו את בניו״ with ״לשרת אותו בקידוש ילדיו״ and ״האחריות להנהגת בני ישראל הוחלקה״ with ״תחומי האחריות להנהגת בני ישראל חולקו״.",
+      "translation_quote": "לשמשו בקדושתו את בניו ... האחריות להנהגת בני ישראל הוחלקה"
+    },
+    {
+      "location": "html, paragraph 9",
+      "severity": "major",
+      "source_quote": "holding the common people hostage",
+      "suggested_fix": "Replace ״העם השכיר״ with ״פשוטי העם״.",
+      "translation_quote": "מחזיקים את העם השכיר כבני־שבי"
+    },
+    {
+      "location": "html, paragraph 10",
+      "severity": "major",
+      "source_quote": "one that would rebuke and chastise them ... Their view of prophecy had been so twisted and corrupted ... even the miracle of a resurrection could not sway them",
+      "suggested_fix": "Replace these clauses with ״כזה שיוכיח אותם וייסר אותם על צביעותם, חמדנותם ושאפתנותם האנוכית. תפיסת הנבואה שלהם התעוותה והושחתה כל כך בשל אורח חייהם, עד שאפילו נס של תחיית מתים לא הצליח לשכנע אותם שכוחו של המשיח בא מאלוהים.״",
+      "translation_quote": "כזה שייגדף ויחנך אותם ... פרשנותם לנבואה שולשה ושחוטה ... לא השכין בהם לראות בכוחו של המשיח מקור אלוהי"
+    },
+    {
+      "location": "html, paragraph 10",
+      "severity": "major",
+      "source_quote": "a conquering commander, riding a horse of war over the political enemies of these elites was pandered to the common Jew as well",
+      "suggested_fix": "Replace the sentence with ״ציפייה מוטעית זו למצביא כובש, הרוכב על סוס מלחמה ורומס את אויביהן הפוליטיים של האליטות האלה, שווקה גם ליהודי הפשוט.״",
+      "translation_quote": "למשיח מנצח, רוכב פרס על אויביו הפוליטיים של האליטה, נרוותה גם ביהודי הפשוט"
+    },
+    {
+      "location": "html, paragraph 10",
+      "severity": "major",
+      "source_quote": "Centuries of fighting for just the freedom to worship",
+      "suggested_fix": "Replace ״מאבקים מאות ומאות בשנים למען חירות פוליטית״ with ״מאות שנים של מאבק למען עצם חופש הפולחן״.",
+      "translation_quote": "מאבקים מאות ומאות בשנים למען חירות פוליטית"
+    },
+    {
+      "location": "html, paragraph 10",
+      "severity": "major",
+      "source_quote": "The ones who bought into it the most were the ones who received the most from this system",
+      "suggested_fix": "Replace the sentence opening with ״אלה שאימצו את התפיסה הזאת בהתלהבות הרבה ביותר היו אלה שהפיקו את התועלת הרבה ביותר מן המערכת הזאת״.",
+      "translation_quote": "אלו שהרוויחו הכי הרבה מהמערכת ... היו אלה שקנו לתוכה את עצמם"
+    },
+    {
+      "location": "html, paragraph 11",
+      "severity": "major",
+      "source_quote": "a lowly Greek Christian, Helena",
+      "suggested_fix": "Replace ״אם נוצרייה יוונית נחותה, הלנה״ with ״אם נוצרייה יוונית ממעמד נמוך, הלנה״. The source describes social standing, not personal inferiority.",
+      "translation_quote": "אם נוצרייה יוונית נחותה, הלנה"
+    },
+    {
+      "location": "html, paragraph 14",
+      "severity": "major",
+      "source_quote": "a peace previously unheard of was gifted to these hounded believers",
+      "suggested_fix": "Replace the final sentence with ״כמעט בן־לילה זכו המאמינים הנרדפים האלה לשלווה שכמותה לא הכירו קודם לכן.״",
+      "translation_quote": "ניתנה לו לאלה המואשמים שלווה שמעולם לא נודעה להם"
+    },
+    {
+      "location": "html, paragraph 18",
+      "severity": "major",
+      "source_quote": "ravening wolves",
+      "suggested_fix": "Replace ״זאבים רדופים״ with ״זאבים טורפים״.",
+      "translation_quote": "זאבים רדופים"
+    },
+    {
+      "location": "html, paragraph 19",
+      "severity": "major",
+      "source_quote": "In a matter more recently related to us as Anabaptists ... the infamous Muensterites",
+      "suggested_fix": "Replace the opening with ״בדוגמה מתקופה מאוחרת יותר, הנוגעת לנו כאנאבפטיסטים, סיפורם של אנשי מינסטר הידועים לשמצה״.",
+      "translation_quote": "במקרה שקשור אלינו יותר כאנאבפטיסטים ... המוןסטריטים המפורסמים"
+    },
+    {
+      "location": "html, paragraph 20",
+      "severity": "major",
+      "source_quote": "Persecution would deprive a congregation of their leaders, who were often those most targeted by the authorities",
+      "suggested_fix": "Replace the sentence with ״הרדיפה הייתה מותירה קהילות ללא מנהיגיהן, שלעתים קרובות היו המטרה העיקרית של השלטונות.״ No poisoning is stated in the source.",
+      "translation_quote": "הרדיפה פגעה בעדרים בכך שהרעילה מנהיגיהם, שלעתים היו המושכים ביותר בעיניהם של השלטונות"
+    },
+    {
+      "location": "html, paragraph 22",
+      "severity": "major",
+      "source_quote": "on the receiving end of this minor diaspora",
+      "suggested_fix": "Replace ״שנמצאה בצד המקבל של ההסתה הקטנה הזו״ with ״שקלטה אנשים במסגרת הפיזור המצומצם הזה״.",
+      "translation_quote": "שנמצאה בצד המקבל של ההסתה הקטנה הזו"
+    },
+    {
+      "location": "html, paragraph 28",
+      "severity": "major",
+      "source_quote": "proclaiming a vision was given to him for a deliverance of the city ... to parade outside, proclaiming a swift delivery of the enemy into his hands",
+      "suggested_fix": "Replace the first sentence with ״בתוך העיר הכריז יאן מטיס שניתן לו חזון על הצלת העיר; הוא יצא אל מחוץ לחומות וצעד שם בהפגנתיות, בהכריזו שהאויב יימסר במהרה לידיו.״",
+      "translation_quote": "שהכריז שחזה הוענק לו על־מנת לשחרר את העיר ... לרקד בחוצות, הכריז על שחרור מהיר של האויב לידיו"
+    },
+    {
+      "location": "html, paragraph 30",
+      "severity": "major",
+      "source_quote": "were captured, tortured, and killed. Their bodies were hung in iron cages",
+      "suggested_fix": "Replace ״נתפסו, נערפו וחוסלו״ with ״נתפסו, עונו ונהרגו״ and ״בכלוב ברזל״ with ״בכלובי ברזל״. The source does not state that these leaders were beheaded.",
+      "translation_quote": "נתפסו, נערפו וחוסלו. גופותיהם נתלו בכלוב ברזל"
+    },
+    {
+      "location": "html, paragraph 31",
+      "severity": "major",
+      "source_quote": "the will of God for His children",
+      "suggested_fix": "Replace ״מרצון אלוהים כלפי אחיו״ with ״מרצון אלוהים עבור ילדיו״.",
+      "translation_quote": "מרצון אלוהים כלפי אחיו"
+    },
+    {
+      "location": "html, paragraph 33",
+      "severity": "minor",
+      "source_quote": "Matthew 24:14",
+      "suggested_fix": "Use the conventional Hebrew book name: ״מתי כ״ד:י״ד״.",
+      "translation_quote": "מתיו כ״ד:י״ד"
+    },
+    {
+      "location": "html, paragraphs 1, 5, 7, 12, 16, 17, 18, 20, 23, 25, 26, 27, 29, 30, 31, and 32",
+      "severity": "minor",
+      "source_quote": "a harbinger of these end times; this misinterpreted view; the high priest’s office; he turned his eyes; Christians eager for the return of Christ; And rule he did; its original identity as sheep; sincere and interconnected groups; the tensions ... Dirk and Obbe; contacting the new leaders; this apocalyptic return; an apocalyptic return; sixteen wives; determined to see; troubled visions and interpretations; In our time",
+      "suggested_fix": "Correct the corresponding Hebrew phrases to ״מבשר של אחרית הימים״; ״התפיסה השגויה הזאת״; ״משרת הכהן הגדול, שבה״ and ״התפקיד הזה״; ״הפנה את מבטו״; ״נוצרים שציפו בכיליון עיניים לשובו של המשיח״; ״והוא אכן שלט״; ״לאחר שנפרדה מזהותה המקורית כצאן בעולם, במאות הבאות הפכו ה׳נוצרים׳״; ״הקבוצות הכנות והמלוכדות ביותר״; ״הגיע המתח״ and ״דירק ואובה״; ״יצרו קשרים״; ״משובו האפוקליפטי״; ״הייתה שיבה אפוקליפטית באופק, אך לא שיבתו של המשיח״; ״שש עשרה נשים״; ״שהיו נחושים לראות״; ״חזיונותיהם ופרשנויותיהם המעורערים״; ״בזמננו״.",
+      "translation_quote": "כנביא לבאו של הזמן ההוא; לראותות השגויה הזאת; במשרתם של כהני־הגדול, שבהו ... המשרד הזה; הכוונו עיניו; נוצרים השמחים לשובתו של המשיח; ומלכן הוא אכן שלט; כעת נפרדה זהותה המקורית כצאן בעולם, וּבאותם המאות הבאות ראו; הקבוצות הכנות והקושרות ביותר; הגיעה המתח ... דריק ואובי; יצירת קשרים; משובה האפוקליפטי; היה שובה אפוקליפטי ... לא שובה של המשיח; שש עשר נשים; שבטוחים לראות; חזיונות ופרשנויות מוטלטלות; בעיתנו"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

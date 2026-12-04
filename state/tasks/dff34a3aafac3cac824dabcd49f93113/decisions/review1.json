@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, bibelhänvisningen i andra stycket",
+      "severity": "minor",
+      "source_quote": "–2Pe 3:3-4.",
+      "suggested_fix": "Ändra hänvisningen till ”–2 Pet 3:3–4.” så att boknamnet följer vedertagen svensk förkortning.",
+      "translation_quote": "–2Pe 3:3-4."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

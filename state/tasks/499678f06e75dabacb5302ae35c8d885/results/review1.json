@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "3c4d0617-e053-4f87-b7b7-877f379f059f",
+    "response_id": "chatcmpl-ErL41HppbsiFxob9KpZCAwOVRGBoA",
+    "usage": {
+      "completion_tokens": 515,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 85,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7944,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6841,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8459
+    }
+  },
+  "received_at": "2026-12-04T10:52:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, paragraph beginning “John S. en Maria”",
+        "severity": "major",
+        "source_quote": "John S. and Maria (Horning) Kurtz were my great, great grandparents.",
+        "suggested_fix": "John S. en Maria (Horning) Kurtz was my betou pagrootjie en betou magrootjie.",
+        "translation_quote": "John S. en Maria (Horning) Kurtz was my oupagrootjie en oumagrootjie."
+      },
+      {
+        "location": "html, paragraph beginning “Wat my betref”",
+        "severity": "major",
+        "source_quote": "double the recommended dose of steroids",
+        "suggested_fix": "Vervang “’n dubbele dosis steroïede” met “dubbel die aanbevole dosis steroïede”.",
+        "translation_quote": "’n dubbele dosis steroïede"
+      },
+      {
+        "location": "html, paragraph beginning “’n Aantal uitgawes gelede”",
+        "severity": "minor",
+        "source_quote": "as balanced of a view as possible",
+        "suggested_fix": "Vervang “’n so gebalanseerde moontlike siening” met “’n so gebalanseerd moontlike siening”.",
+        "translation_quote": "’n so gebalanseerde moontlike siening"
+      },
+      {
+        "location": "html, final blessing paragraph",
+        "severity": "minor",
+        "source_quote": "ever darker and more chaotic",
+        "suggested_fix": "Vervang “al hoe donkerder en chaotischer” met “al hoe donkerder en meer chaoties”.",
+        "translation_quote": "al hoe donkerder en chaotischer"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

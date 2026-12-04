@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, הפסקה הפותחת „ג׳ון ס׳ ומריה”",
+      "severity": "major",
+      "source_quote": "John S. and Maria (Horning) Kurtz were my great, great grandparents.",
+      "suggested_fix": "החליפו את „היו סבי־רבי” ב„היו סבא וסבתא של סבי או סבתי”.",
+      "translation_quote": "ג׳ון ס׳ ומריה (הורנינג) קורץ היו סבי־רבי."
+    },
+    {
+      "location": "translation.html, הפסקה הפותחת „כפי שאמרתי קודם”",
+      "severity": "minor",
+      "source_quote": "Let’s not lose sight of our future home in heaven",
+      "suggested_fix": "החליפו ב„הבה לא נאבד מעינינו את ביתנו העתידי שבשמים”.",
+      "translation_quote": "הבה לא נאבד את עינינו מביתנו העתידי שבשמים"
+    },
+    {
+      "location": "translation.html, הפסקה הפותחת „עבור רבים”",
+      "severity": "minor",
+      "source_quote": "‘Six feet’ has become a well-recognized unit of measurement.",
+      "suggested_fix": "תקנו ל„״שש רגל״ הפכה ליחידת מידה מוכרת היטב.”",
+      "translation_quote": "״שישה רגל״ הפכה ליחידת מידה מוכרת היטב."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

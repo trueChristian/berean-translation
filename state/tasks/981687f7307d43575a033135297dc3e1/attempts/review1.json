@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, baris terakhir puisi\",\"severity\":\"minor\",\"source_quote\":\"He could hardly wait, to be who God made him to be.\",\"suggested_fix\":\"Ia tak sabar menjadi pribadi sesuai dengan maksud Allah saat menciptakannya.\",\"translation_quote\":\"Ia tak sabar menjadi pribadi yang Allah ciptakan baginya.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 381,
+    "content_evidence_truncated": false,
+    "content_sha256": "572a5cc980defa0fdeae44358e92148b9b5ac179215cbb437a987a41d6bb57df",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 261,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 157,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2328,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1225,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2589
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,101 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "b9ac0047-7370-49ae-82e8-93c2ccbe5f1f",
+    "response_id": "chatcmpl-ErL3zfsyHvnuBJXC8sDGsLYLRw4oP",
+    "usage": {
+      "completion_tokens": 2416,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 114,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6667,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5564,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9083
+    }
+  },
+  "received_at": "2026-12-04T10:52:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html: section#bridges-lyrics-এর অধীন ছয়টি গীতপদ",
+        "severity": "major",
+        "source_quote": "“Crown Him with many crowns, the Lamb upon His throne”; “Crown Him the Virgin’s Son!”; “Crown Him the Lord of peace!”; “Crown Him the Lord of love!”; “Crown Him the Lord of years!”; “Crown Him the Lord of heaven!”",
+        "suggested_fix": "ব্রিজেসের ছয়টি স্তবকের প্রত্যেকটি সম্পূর্ণ বাংলায় অনুবাদ করুন; কেবল শিরোনাম বা প্রথম পঙ্‌ক্তি নয়। শুরুগুলো যথাক্রমে হতে পারে: “সিংহাসনে আসীন মেষশাবককে বহু মুকুট পরাও”; “কুমারীর পুত্রকে মুকুট পরাও!”; “শান্তির প্রভুকে মুকুট পরাও!”; “প্রেমের প্রভুকে মুকুট পরাও!”; “যুগসমূহের প্রভুকে মুকুট পরাও!”; “স্বর্গের প্রভুকে মুকুট পরাও!”। প্রতিটি স্তবকের বাকি সমস্ত পঙ্‌ক্তির অর্থও অনুবাদ করুন এবং বিদ্যমান section, p ও br ট্যাগ এবং attributes অক্ষুণ্ণ রাখুন।",
+        "translation_quote": "“Crown Him with many crowns, the Lamb upon His throne”; “Crown Him the Virgin’s Son!”; “Crown Him the Lord of peace!”; “Crown Him the Lord of love!”; “Crown Him the Lord of years!”; “Crown Him the Lord of heaven!”"
+      },
+      {
+        "location": "translation.html: section#thring-lyrics-এর অধীন ছয়টি গীতপদ",
+        "severity": "major",
+        "source_quote": "“Crown Him with crowns of gold, all nations great and small”; “Crown Him the Son of God before the worlds began”; “Crown Him the Lord of light”; “Crown Him the Lord of life”; “Crown Him of lords the Lord”; “Crown Him the Lord of heaven, enthroned in worlds above”",
+        "suggested_fix": "থ্রিংয়ের ছয়টি স্তবকের সমস্ত পঙ্‌ক্তি বাংলায় অনুবাদ করুন। শুরুগুলো যথাক্রমে হতে পারে: “ছোট-বড় সকল জাতি, তাঁকে সোনার মুকুট পরাও”; “জগৎ সৃষ্টির পূর্ব থেকেই যিনি ঈশ্বরের পুত্র, তাঁকে মুকুট পরাও”; “আলোর প্রভুকে মুকুট পরাও”; “জীবনের প্রভুকে মুকুট পরাও”; “প্রভুদের প্রভুকে মুকুট পরাও”; “ঊর্ধ্বলোকের সিংহাসনে আসীন স্বর্গের প্রভুকে মুকুট পরাও”। প্রতিটি স্তবকের বাকি পঙ্‌ক্তিগুলিও বিশ্বস্তভাবে অনুবাদ করে বিদ্যমান HTML কাঠামো অপরিবর্তিত রাখুন।",
+        "translation_quote": "“Crown Him with crowns of gold, all nations great and small”; “Crown Him the Son of God before the worlds began”; “Crown Him the Lord of light”; “Crown Him the Lord of life”; “Crown Him of lords the Lord”; “Crown Him the Lord of heaven, enthroned in worlds above”"
+      },
+      {
+        "location": "translation.html: blockquote p",
+        "severity": "major",
+        "source_quote": "“For who hath known the mind of the Lord? Or who hath been his counsellor? Or who hath first given to him, and it shall be recompensed unto him again?”",
+        "suggested_fix": "এই অংশটি করুন: “কারণ কে প্রভুর মন জেনেছে? অথবা কে তাঁর উপদেষ্টা হয়েছে? অথবা কে তাঁকে আগে কিছু দিয়েছে, যার প্রতিদান তাকে ফিরিয়ে দিতে হবে?”",
+        "translation_quote": "“কারণ কে প্রভুর মন জানিয়েছে? অথবা কে তাঁকে উপদেষ্টা ছিল? অথবা কে প্রথমে তাকে দান করেছে, এবং সেটি আবার তার প্রতিদান হবে?”"
+      },
+      {
+        "location": "translation.html: অক্সফোর্ড আন্দোলনবিষয়ক পরপর দুটি অনুচ্ছেদ",
+        "severity": "major",
+        "source_quote": "“Around the middle of the 19th century”; “in the mid–1800s”",
+        "suggested_fix": "উভয় স্থানে “উনিশশ শতকের” বদলে “উনিশ শতকের” লিখুন।",
+        "translation_quote": "“উনিশশ শতকের মধ্যভাগে”; “উনিশশ শতকের মাঝামাঝি সময়েও”"
+      },
+      {
+        "location": "translation.html: “দুঃখজনকভাবে” দিয়ে শুরু অনুচ্ছেদ",
+        "severity": "major",
+        "source_quote": "“yet he also seemed to have a real, living faith in our Lord and Savior Jesus Christ”",
+        "suggested_fix": "সংশ্লিষ্ট অংশটি করুন: “তবু মনে হয়, আমাদের প্রভু ও পরিত্রাতা যীশু খ্রিষ্টে তাঁর প্রকৃত, জীবন্ত বিশ্বাসও ছিল।” এতে লেখকের পর্যবেক্ষণকে ব্রিজেসের নিজের অভিমত হিসেবে দেখানো হবে না।",
+        "translation_quote": "“তবু তিনি মনে করেন যে তাঁর জীবন্ত ও প্রকৃত বিশ্বাস ছিল আমাদের প্রভু ও পরিত্রাতা যীশু খ্রিষ্টে।”"
+      },
+      {
+        "location": "translation.html: ১৮৫১ সালে রচনাসংক্রান্ত অনুচ্ছেদ",
+        "severity": "major",
+        "source_quote": "“where he referenced the Blessed Virgin Mary”",
+        "suggested_fix": "লিখুন: “যেখানে তিনি ধন্যা কুমারী মরিয়মের উল্লেখ করেছিলেন।”",
+        "translation_quote": "“যেখানে তিনি শুভ কন্যামাতাকে উল্লেখ করেছিলেন।”"
+      },
+      {
+        "location": "translation.html: blockquote-এর reference এবং ১৮৫১ সালের অনুচ্ছেদের reference",
+        "severity": "minor",
+        "source_quote": "“(Rom. 11:33–36)”; “Rev. 19:12”",
+        "suggested_fix": "প্রচলিত বাংলা পুস্তকনাম ব্যবহার করে লিখুন “(রোমীয় 11:33–36)” এবং “প্রকাশিত বাক্য 19:12”; বর্তমান দ্বিতীয় reference-এর আগে থাকা “প্রকাশিত প্রকাশক্রম” বাদ দিন।",
+        "translation_quote": "“(Rom. 11:33–36)”; “প্রকাশিত প্রকাশক্রম 19:12”"
+      },
+      {
+        "location": "translation.html: ভূমিকা ও ঐতিহাসিক আলোচনায় hymn/hymn writer/hymnologist-এর পরিভাষা; translation.section",
+        "severity": "minor",
+        "source_quote": "“a new hymn and hymn writer”; “our hymnodist”; “According to hymnologist Albert Bailey”; “Hymnology scholar J. R. Watson”; “HYMN HISTORY”",
+        "suggested_fix": "গান বোঝাতে ব্যবহৃত “স্তবক” শব্দগুলো “স্তবগান” করুন; stanza বোঝানো “স্তবক” অপরিবর্তিত রাখুন। “স্তবলোচক” হওয়া উচিত “স্তবগান রচয়িতা”, এবং “স্তবকবিষয়ক” হওয়া উচিত “স্তবগানবিশারদ” বা “স্তবগানবিষয়ক”। section-এ “স্তবগানের ইতিহাস” লিখুন।",
+        "translation_quote": "“একটি নতুন স্তবক ও স্তবলোচক”; “আমাদের স্তবলোচকের”; “স্তবকবিষয়ক আলবার্ট বেইলি”; “স্তবকবিষয়ক পণ্ডিত জে. আর. ওয়াটসন”; “গীতি ইতিহাস”"
+      },
+      {
+        "location": "translation.html: প্রথম ভূমিকা অনুচ্ছেদ এবং সুরবিষয়ক অনুচ্ছেদ",
+        "severity": "minor",
+        "source_quote": "“What an exuberant and expressive exclamation”; “was given the name of <em>Diademata</em>”; “<em>Diademata</em> makes a magnificent setting for the text”",
+        "suggested_fix": "“বিস্ময়বাদন” বদলে “বিস্ময়োক্তি” লিখুন। সুরের নামকরণের অংশটি করুন “এবং এর নাম রাখা হয় <em>Diademata</em>”; উৎসের অন্য দুই স্থানেও নামটির em ট্যাগ ফিরিয়ে দিন। উদ্ধৃতির শুরুটি করুন “<em>Diademata</em> গীতকথার জন্য এক মহিমান্বিত সুররূপ দেয়”।",
+        "translation_quote": "“উল্লাসপূর্ণ ও ভাবপ্রকাশী বিস্ময়বাদন”; “এবং Diademata নামানো হয়”; “Diademata টেক্সটের জন্য একটি মহিমান্বিত পরিবেশ করে”"
+      },
+      {
+        "location": "translation.html: দুই lyrics section-এর h2 এবং figure img-এর alt",
+        "severity": "minor",
+        "source_quote": "“<h2 id=\"bridges-lyrics\">Crown Him with Many Crowns</h2>”; “<h2 id=\"thring-lyrics\">Crown Him with Many Crowns</h2>”; “Sheet music for Crown Him with Many Crowns”",
+        "suggested_fix": "দুই h2-এর পাঠ translation.title-এর সঙ্গে মিলিয়ে “অনেক মুকুট দিয়ে তাঁকে মুকুট পরাও” করুন, id অপরিবর্তিত রেখে। alt করুন “‘অনেক মুকুট দিয়ে তাঁকে মুকুট পরাও’ গানের স্বরলিপি”; উৎসে পিয়ানোর নির্দিষ্ট উল্লেখ নেই।",
+        "translation_quote": "“<h2 id=\"bridges-lyrics\">Crown Him with Many Crowns</h2>”; “<h2 id=\"thring-lyrics\">Crown Him with Many Crowns</h2>”; “Crown Him with Many Crowns-এর পিয়ানো বা শীট মিউজিক”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 44
+  }
+}

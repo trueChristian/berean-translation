@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:18+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: الفقرة الافتتاحية والفقرة التي تبدأ «إن لم يكن لدى الأمهات والنساء»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"“What are plain mothers of today telling their daughters…” / “The plain churches as a whole are on a terrible slide of immodesty”\",\n      \"suggested_fix\": \"استبدال «الأمهات العاديات» بـ«الأمهات المنتميات إلى جماعات البساطة في الملبس والحياة»، و«الكنائس البسيطة» بـ«الكنائس الملتزمة بالبساطة في الملبس والحياة»، لإبقاء الدلالة على التقليد الكنسي المقصود لا على الأمهات العاديات أو الكنائس البسيطة عمومًا.\",\n      \"translation_quote\": \"«ما الذي تخبر به الأمهات العاديات اليوم بناتهن…» / «وتنحدر الكنائس البسيطة عمومًا انحدارًا مريعًا نحو انعدام الاحتشام»\"\n    },\n    {\n      \"location\": \"html: الفقرة التي تقتبس مرقس 9:47، الجملة الأخيرة\",\n      \"severity\": \"major\",\n      \"source_quote\": \"if something causes you to offend, or be offended, cast it far from you.\",\n      \"suggested_fix\": \"استبدال العبارة بـ«إن كان شيء ما يجعلك تُعثرين غيرك أو يجعلك تتعثرين، فأبعديه عنك بعيدًا.»\",\n      \"translation_quote\": \"إن كان شيء ما يجعلك تخطئين أو يجعلك سبب عثرة، فأبعديه عنك بعيدًا.\"\n    },\n    {\n      \"location\": \"html: الفقرة التي تبدأ «يتحول بخاخ الجسم إلى عطر»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"titles a married woman should blush to see, let alone a young girl possess\",\n      \"suggested_fix\": \"استبدال المقطع بـ«أسماء ينبغي لامرأة متزوجة أن تخجل من رؤيتها، فكيف باقتناء فتاة صغيرة عطرًا يحملها».\",\n      \"translation_quote\": \"أسماء ينبغي لامرأة متزوجة أن تخجل من رؤيتها، فضلًا عن فتاة صغيرة\"\n    },\n    {\n      \"location\": \"html: الفقرة التي تبدأ «أومأت كريستا من جديد، هذه المرة بيقين»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"then she shrugged off a closing comment\",\n      \"suggested_fix\": \"استبدال «ثم تخلت عن تعليق ختامي» بـ«ثم هزت كتفيها وألقت تعليقًا ختاميًا».\",\n      \"translation_quote\": \"ثم تخلت عن تعليق ختامي\"\n    },\n    {\n      \"location\": \"html: الفقرة التي تبدأ «تحتاج فتياتنا إلى إجابات»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"The downward spiral of decaying standards is about to spin with a vengeance\",\n      \"suggested_fix\": \"تصحيح «أوشك دوامة» إلى «أوشكت دوامة».\",\n      \"translation_quote\": \"أوشك دوامة تدهور المعايير على أن تدور بعنف\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 93\n}",
+    "content_bytes": 3285,
+    "content_evidence_truncated": false,
+    "content_sha256": "2788002ed8531a387ff6923b6ed517e9b2d922b8fe1adc6870bd03f7c14f71f8",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 864,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 118,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6975,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5872,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7839
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html، نظم کا دسواں بند، پہلی دو سطریں",
+      "severity": "major",
+      "source_quote": "While we thank God for freedom here,<br>\n    They praise their Lord on high.",
+      "suggested_fix": "جہاں ہم یہاں کی آزادی کے لیے خدا کا شکر ادا کرتے ہیں،<br>\n    وہ اپنے خداوند کی، جو آسمان پر ہے، حمد کرتے ہیں۔",
+      "translation_quote": "یہاں کی آزادی کے لیے خدا کا شکر ادا کرتے ہوئے،<br>\n    وہ اپنے خداوند کی حمد کرتے ہیں۔"
+    },
+    {
+      "location": "translation.html، نظم کا دوسرا بند، پہلی سطر",
+      "severity": "minor",
+      "source_quote": "Indeed, they were not perfect souls,",
+      "suggested_fix": "بے شک، وہ کامل انسان نہ تھے،",
+      "translation_quote": "بے شک، وہ کامل جانیں نہ تھے،"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

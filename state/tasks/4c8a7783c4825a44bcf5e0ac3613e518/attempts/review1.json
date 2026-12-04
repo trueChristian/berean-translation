@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:56+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, абзац 9\",\n      \"severity\": \"major\",\n      \"source_quote\": \"people executed or driven off\",\n      \"suggested_fix\": \"Заменить «людей казнили или выжигали» на «людей казнили или изгоняли».\",\n      \"translation_quote\": \"людей казнили или выжигали\"\n    },\n    {\n      \"location\": \"html, абзац 15\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Before this retreating army ran those that had looked to it for their deliverance.\",\n      \"suggested_fix\": \"Заменить предложение на: «Впереди этого отступающего войска бежали те, кто надеялся найти в нём избавление».\",\n      \"translation_quote\": \"За этим отступающим войском бежали те, кто надеялся на его избавление.\"\n    },\n    {\n      \"location\": \"html, абзац 2\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"New Russia, as it was then called\",\n      \"suggested_fix\": \"Использовать общепринятое русское историческое название: «Новороссии, как тогда называли эти земли».\",\n      \"translation_quote\": \"Новой России, как тогда называли эти земли\"\n    },\n    {\n      \"location\": \"html, абзац 3\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"the “Old Colony” was established at Chortitza\",\n      \"suggested_fix\": \"Заменить «Старшая колония» на «Старая колония».\",\n      \"translation_quote\": \"«Старшая колония» была основана в Хортице\"\n    },\n    {\n      \"location\": \"html, абзац 8\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"This must have been a two-fold insult\",\n      \"suggested_fix\": \"Заменить «двойственным оскорблением» на «двойным оскорблением»: речь о двух причинах обиды, а не о неоднозначности.\",\n      \"translation_quote\": \"это, должно быть, было двойственным оскорблением\"\n    },\n    {\n      \"location\": \"html, абзацы 1, 4, 5 и 12\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"have both experienced; in their new homeland; chose to stay; With the memory of their easy lives still fresh ... that valued those groups\",\n      \"suggested_fix\": \"Исправить соответствующие фрагменты на «обе группы пережили», «на своей новой родине», «решили остаться» и «Пока воспоминания об их прежней лёгкой жизни были ещё свежи, наступление Второй мировой войны принесло…»; согласовать сказуемое с «правительство»: «которое ценило те группы».\",\n      \"translation_quote\": \"и оба пережили; в своей новой родине; выбрали остаться; С памятью об их лёгких жизнях ещё свежей ... которое ценила те группы\"\n    },\n    {\n      \"location\": \"html, img/@alt\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"A historical photograph of windmills, people, and livestock\",\n      \"suggested_fix\": \"Уточнить тип мельниц: «Историческая фотография ветряных мельниц, людей и скота».\",\n      \"translation_quote\": \"Историческая фотография мельниц, людей и скота\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 89\n}",
+    "content_bytes": 3880,
+    "content_evidence_truncated": false,
+    "content_sha256": "3c30cef04e202b28c79386de96014f3054cc23b2bba061ae9422f47f2020e6fb",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 906,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 86,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5309,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4206,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6215
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

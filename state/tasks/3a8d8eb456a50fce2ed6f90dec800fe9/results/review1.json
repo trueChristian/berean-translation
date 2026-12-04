@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "8abbe8d0-2b4a-4fee-bb96-d05e660b49a7",
+    "response_id": "chatcmpl-ErL3KHx6XE5ZXLYmfBGayL1ASzU61",
+    "usage": {
+      "completion_tokens": 695,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 71,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4346,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3243,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5041
+    }
+  },
+  "received_at": "2026-12-04T10:52:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html، الفقرة الأولى، اقتباس فرويد",
+        "severity": "major",
+        "source_quote": "only through the solidarity of all the participants (of a group) could the sense of guilt be assuaged.",
+        "suggested_fix": "استبدل نص الاقتباس بـ«لا يمكن تخفيف الشعور بالذنب إلا من خلال تضامن جميع المشاركين (في المجموعة)».",
+        "translation_quote": "الفداء من شعور الذنب لا يتحقق إلا من خلال تضامن جميع المشاركين (في المجموعة)"
+      },
+      {
+        "location": "html، الفقرة السابعة، هتاف الجماعة في أعمال الرسل 19",
+        "severity": "major",
+        "source_quote": "Great is Diana of the Ephesians",
+        "suggested_fix": "استبدل الهتاف بـ«عظيمة هي ديانا، إلهة الأفسسيين».",
+        "translation_quote": "عظيمة آلهة أفسس"
+      },
+      {
+        "location": "html، الفقرة التاسعة، أسماء الأسفار",
+        "severity": "major",
+        "source_quote": "in the biblical books of the Kings and the Chronicles",
+        "suggested_fix": "استبدل «في أسفار الملوك والتواريخ الكتابية» بـ«في أسفار الملوك وأخبار الأيام».",
+        "translation_quote": "في أسفار الملوك والتواريخ الكتابية"
+      },
+      {
+        "location": "html، الفقرة العاشرة، الجملة الأخيرة",
+        "severity": "major",
+        "source_quote": "or it can explain away the Bible’s concepts of good and evil.",
+        "suggested_fix": "استبدل العبارة بـ«أو أن تسوّغ تجاهل مفاهيم الكتاب المقدس عن الخير والشر».",
+        "translation_quote": "أو أن تبرر مفاهيم الكتاب المقدس عن الخير والشر"
+      },
+      {
+        "location": "html، الفقرات الرابعة والسابعة والتاسعة",
+        "severity": "minor",
+        "source_quote": "will automatically have that resistance broken down; The Bible also records; Israel, as a nation, functioned; There were a few exceptions",
+        "suggested_fix": "صحّح العبارات على الترتيب إلى «ستنكسر مقاومته تلقائيًا»، و«يسجل الكتاب المقدس أيضًا»، و«كانت إسرائيل، كأمة، تعمل»، و«كانت هناك استثناءات قليلة».",
+        "translation_quote": "سينكسر مقاومته تلقائيًا؛ تسجل الكتاب المقدس أيضًا؛ كان إسرائيل، كأمة، تعمل؛ كان هناك استثناءات قليلة"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 87
+  }
+}

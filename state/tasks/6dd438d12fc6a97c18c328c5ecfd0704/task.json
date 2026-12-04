@@ -5,11 +5,47 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 588,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 133,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9642,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8539,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10230
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html — heading “…ללמוד סיפורים מן התנ״ך” and the second paragraph beneath it",
+      "severity": "major",
+      "source_quote": "…Learn Bible stories / the wonderful stories of the Bible. There are many Bible story books available. / Bible stories impressed upon the mind of a child will go with them for life.",
+      "suggested_fix": "בכותרת ובפסקה זו החליפו את ״סיפורים מן התנ״ך״ ב״סיפורים מכתבי הקודש״, את ״הסיפורים הנפלאים שבתנ״ך״ ב״הסיפורים הנפלאים שבכתבי הקודש״ ואת ״סיפורי התנ״ך״ ב״סיפורי כתבי הקודש״. כך תישמר ההתייחסות למכלול כתבי הקודש הנוצריים, לרבות הברית החדשה.",
+      "translation_quote": "…ללמוד סיפורים מן התנ״ך / את הסיפורים הנפלאים שבתנ״ך. ישנם ספרי סיפורים רבים מן התנ״ך. / סיפורי התנ״ך שנחרתים בתודעתו של הילד ילוו אותו כל חייו."
+    },
+    {
+      "location": "translation.html — second paragraph under “…קשר אישי עם אלוהים”",
+      "severity": "minor",
+      "source_quote": "A child who is under conviction is sometimes sullen, withdrawn, and not very cooperative.",
+      "suggested_fix": "החליפו את ״ילד שנמצא תחת הרשעה״ ב״ילד שחש הכרה בחטאו״, כדי לבטא בעברית טבעית את ההכרה הרוחנית בחטא ולא הרשעה משפטית.",
+      "translation_quote": "ילד שנמצא תחת הרשעה עשוי להיות לפעמים שתקן, מסוגר ולא משתף פעולה במיוחד."
+    }
+  ],
   "id": "6dd438d12fc6a97c18c328c5ecfd0704",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "heb",
@@ -98,11 +134,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/65785ce7b082d19dffcb2a3d623a53de85d2467ed7c2f2dbf511d1de1c4d9df2.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +153,7 @@
     "total_reserved_usd": 0.782859,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "fa715b378ed9f0043127807f4a71e2ad651107ad3e42b48d2ea6601d6baa699a",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:07+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, παράθεμα Ρωμ 8:4-6\",\n      \"severity\": \"major\",\n      \"source_quote\": \"That the righteousness of the law might be fulfilled in us\",\n      \"suggested_fix\": \"Αντικαταστήστε το «η δικαίωση του νόμου» με «η δίκαιη απαίτηση του νόμου».\",\n      \"translation_quote\": \"Ώστε η δικαίωση του νόμου να εκπληρωθεί σε εμάς\"\n    },\n    {\n      \"location\": \"translation.html, παράγραφος για τη μουσική του κόσμου\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"to feed and exercise the spiritual man\",\n      \"suggested_fix\": \"Αντικαταστήστε το «να τρέψει» με «να θρέψει».\",\n      \"translation_quote\": \"για να τρέψει και να εξασκήσει τον πνευματικό άνθρωπο\"\n    },\n    {\n      \"location\": \"translation.html, πρώτη παράγραφος μετά το παράθεμα Φιλ 3:13-14\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"There’s a pressing and a reaching that must happen in your Christian life\",\n      \"suggested_fix\": \"Αντικαταστήστε το «<em>προσπάθεια</em> και <em>προέκταση</em>» με «<em>επίμονη προσπάθεια</em> και <em>τέντωμα προς τα εμπρός</em>», ώστε να αποδίδεται κατανοητά η εικόνα του αγωνιζόμενου δρομέα.\",\n      \"translation_quote\": \"πρέπει να υπάρχει <em>προσπάθεια</em> και <em>προέκταση</em>\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1749,
+    "content_evidence_truncated": false,
+    "content_sha256": "2639a80a644e8db488fd01e358788d506b3262ad58a3cf0a064a16e2fc0e0ba8",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 550,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 105,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14169,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13066,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14719
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

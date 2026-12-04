@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:07+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, stycket som börjar ”John S. och Maria (Horning) Kurtz”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"John S. and Maria (Horning) Kurtz were my great, great grandparents.\",\n      \"suggested_fix\": \"Ersätt ”mina farfars farföräldrar” med ”mina förfäder fyra generationer tillbaka”.\",\n      \"translation_quote\": \"John S. och Maria (Horning) Kurtz var mina farfars farföräldrar.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 96\n}",
+    "content_bytes": 536,
+    "content_evidence_truncated": false,
+    "content_sha256": "87bb108c9814549b43a0e86a99036788be7900efff16bc7bd5f05bcd18a95ee9",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 254,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 90,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7756,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6653,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8010
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

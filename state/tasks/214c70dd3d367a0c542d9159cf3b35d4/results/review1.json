@@ -1,0 +1,108 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "b5b84d87-b3de-4abd-ade3-19dc3242e3bb",
+    "response_id": "chatcmpl-ErL3XsDyMnQfrOrR6oqPtYDEJxUgL",
+    "usage": {
+      "completion_tokens": 1555,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 169,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8698,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7595,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10253
+    }
+  },
+  "received_at": "2026-12-04T10:52:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html > p:nth-of-type(1), living for others",
+        "severity": "major",
+        "source_quote": "live for God and others instead of themselves",
+        "suggested_fix": "متعلقہ فقرہ یوں کریں: «وہ اپنی ذات کے بجائے خدا اور دوسروں کے لیے جئیں»۔",
+        "translation_quote": "وہ خدا کے لیے اور خود کے بجائے جئیں"
+      },
+      {
+        "location": "html > p:nth-of-type(1), explanation of Sola scriptura",
+        "severity": "major",
+        "source_quote": "Sola scriptura (scripture alone)",
+        "suggested_fix": "«(صرف لکھاوٹ)» کو «(صرف کلامِ مقدس)» سے بدلیں۔",
+        "translation_quote": "Sola scriptura</em> (صرف لکھاوٹ)"
+      },
+      {
+        "location": "html > p:nth-of-type(5), Matthew 16:18 quotation",
+        "severity": "major",
+        "source_quote": "That thou art Peter, and upon this rock I will build my church",
+        "suggested_fix": "«کہ تُو پتھر ہے» کی جگہ «کہ تُو پطرس ہے» لکھیں؛ اگلے فقرے میں چٹان کا ذکر برقرار رکھیں۔",
+        "translation_quote": "کہ تُو پتھر ہے، اور اس چٹان پر میں اپنی چرچ کو تعمیر کروں گا"
+      },
+      {
+        "location": "html > p:nth-of-type(6), opening",
+        "severity": "major",
+        "source_quote": "Before I was converted",
+        "suggested_fix": "ابتدائی فقرہ «مسیح پر ایمان لانے سے پہلے، میں یقیناً گناہ کا غلام تھا» کریں۔",
+        "translation_quote": "اس کے بدلنے سے پہلے، میں یقیناً گناہ کا غلام تھا"
+      },
+      {
+        "location": "html > p:nth-of-type(6), treatment facilities",
+        "severity": "major",
+        "source_quote": "I went to counseling and rehab facilities all over America",
+        "suggested_fix": "جملہ یوں درست کریں: «میں امریکہ بھر میں مشاورت اور ترکِ منشیات کے مراکز گیا»۔ «نشہ خانے» علاج کے مراکز کا مفہوم نہیں دیتا۔",
+        "translation_quote": "میں امریکہ بھر میں کونسلنگ اور نشہ خانے گیا"
+      },
+      {
+        "location": "html > heading «مصیبت سہنے کی آمادگی» کے تحت دونوں پیراگراف",
+        "severity": "major",
+        "source_quote": "shall suffer persecution (2 Tim. 3:12); when the church suffered persecution; Let’s not be afraid to suffer for Christ today",
+        "suggested_fix": "اقتباس میں «وہ سب ستائش پاۓ گا» کو «وہ سب ایذا رسانی برداشت کریں گے» کریں۔ اگلے پیراگراف میں «رضاکارانہ اور خوشدلانہ انداز میں ستائش برداشت کی» کو «خوشی اور رضامندی سے ایذا رسانی برداشت کی» اور «مسیح کے لیے ستائش سہنے» کو «مسیح کے لیے مصیبت سہنے» سے بدلیں۔",
+        "translation_quote": "وہ سب ستائش پاۓ گا (2 تموتھیس 3:12)؛ چرچ نے رضاکارانہ اور خوشدلانہ انداز میں ستائش برداشت کی؛ مسیح کے لیے ستائش سہنے سے نہ گھبرائیں"
+      },
+      {
+        "location": "html > Alexander narrative, approach to the city",
+        "severity": "major",
+        "source_quote": "approached a strongly fortified, walled city",
+        "suggested_fix": "ابتدائی جملہ کریں: «کہا جاتا ہے کہ سکندر اور اُس کے چند فوجی ایک مضبوط قلعہ بند، فصیل والے شہر کے قریب پہنچے۔»",
+        "translation_quote": "ایک مضبوط محصور شہر کے قریب پہنچنا تھا"
+      },
+      {
+        "location": "section",
+        "severity": "major",
+        "source_quote": "MUSINGS OF A MISSIONARY",
+        "suggested_fix": "عنوانِ شعبہ کا ترجمہ «ایک مشنری کے تأملات» کریں، محض انگریزی کی صوتی نقل نہ رکھیں۔",
+        "translation_quote": "مِیوزنگز آف اے مشنری"
+      },
+      {
+        "location": "html > penultimate paragraph, opening",
+        "severity": "minor",
+        "source_quote": "Suffering for and with each other, plus denying ourselves for each other",
+        "suggested_fix": "ابتدائی عبارت کریں: «ایک دوسرے کے لیے اور ایک دوسرے کے ساتھ مصیبت سہنے، اور ایک دوسرے کی خاطر اپنے نفس کا انکار کرنے سے»۔",
+        "translation_quote": "ایک دوسرے کے لیے مصیبت سہنے، اور ایک دوسرے کے لیے اپنے آپ کا انکار کرنے سے"
+      },
+      {
+        "location": "html > paragraph beginning «جب ہم خدا کی بادشاہی کا حصہ بنتے ہیں»",
+        "severity": "minor",
+        "source_quote": "A body of believers can all have good intentions",
+        "suggested_fix": "متعلقہ فقرہ کریں: «ایمان داروں کی ایک جماعت کے سب افراد کی نیتیں نیک ہو سکتی ہیں»۔",
+        "translation_quote": "ایک ایمان کے جسد کے سب کے نیک مقاصد ہو سکتے ہیں"
+      },
+      {
+        "location": "html > first prose paragraph under «تابع داری», final sentence",
+        "severity": "minor",
+        "source_quote": "It is easy for us to drift away from sound doctrine when we believe we can figure everything out on our own.",
+        "suggested_fix": "جملہ کریں: «جب ہم سمجھتے ہیں کہ ہم سب کچھ خود ہی سمجھ سکتے ہیں تو ہم آسانی سے صحیح تعلیم سے بھٹک سکتے ہیں۔»",
+        "translation_quote": "جب ہم سمجھتے ہیں کہ ہم سب کچھ خود ہی معلوم کر سکتے ہیں تو ہماری آسانی سے صحیح عقیدے سے بہاؤ ہو سکتا ہے۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 73
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "9ae00e12-74a8-44a9-b538-dad1eed479d4",
+    "response_id": "chatcmpl-ErL3YzNjFbZhtvAuMtSAHphembFqa",
+    "usage": {
+      "completion_tokens": 719,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 182,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9005,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7902,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9724
+    }
+  },
+  "received_at": "2026-12-04T10:53:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, second div.hymn, third line",
+        "severity": "major",
+        "source_quote": "Good Christians, fear, for sinners here",
+        "suggested_fix": "Replace ״נוצרים טובים, אל תיראו, כי בעד החוטאים״ with ״נוצרים טובים, יראו, כי כאן בעד החוטאים״, preserving the line break.",
+        "translation_quote": "נוצרים טובים, אל תיראו, כי בעד החוטאים"
+      },
+      {
+        "location": "html, opening paragraph, calendar explanation",
+        "severity": "minor",
+        "source_quote": "B.C. or “Before Christ”",
+        "suggested_fix": "Retain the conventional Hebrew designation but preserve the explicit explanation: ״לפנה״ס, כלומר לפני הספירה — לפני הולדת המשיח״.",
+        "translation_quote": "לפנה״ס, כלומר ״לפני הספירה״"
+      },
+      {
+        "location": "html, third paragraph",
+        "severity": "minor",
+        "source_quote": "the significance of the virgin birth",
+        "suggested_fix": "Replace ״משמעות לידת הבתולה״ with ״משמעות לידתו של ישוע מבתולה״ to avoid suggesting the birth of the virgin herself.",
+        "translation_quote": "משמעות לידת הבתולה"
+      },
+      {
+        "location": "html, opening paragraph and first paragraph under …מושיע",
+        "severity": "minor",
+        "source_quote": "lies the incarnate birth; His birth has been utterly cluttered; wilt them in an instant; the sincere bloom of youth",
+        "suggested_fix": "Correct ״נמצא הולדתו״ to ״נמצאת הולדתו״; ״התכסית״ to ״התכסתה״; ״ולקמול אותם״ to ״ולגרום להם לקמול״; and ״פריחתה הכנה של הנעורים״ to ״פריחתם הכנה של הנעורים״.",
+        "translation_quote": "נמצא הולדתו; הולדתו התכסית; ולקמול אותם בן רגע; פריחתה הכנה של הנעורים"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

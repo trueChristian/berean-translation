@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "html: चेज़ारे बोर्जिया के अंतिम शब्दों वाला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "Now I must die, and I am totally unprepared and unprovided.",
+      "suggested_fix": "उद्धरण के अंतिम वाक्य को करें: “अब मुझे मरना है, और मैं पूरी तरह से अप्रस्तुत हूँ तथा मैंने कोई प्रबंध नहीं किया है।”",
+      "translation_quote": "अब मुझे मरना है, और मैं पूरी तरह से तैयार और बिना किसी तैयारी के हूँ।"
+    },
+    {
+      "location": "html: खिलाड़ी का उद्धरण, छठा अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "to simply compete in front of a home crowd",
+      "suggested_fix": "“घर पर मौजूद दर्शकों के सामने” के स्थान पर “अपने देश के दर्शकों के सामने” करें। यहाँ आशय घरेलू दर्शकों के समर्थन के बीच प्रतिस्पर्धा करने से है, घर बैठे दर्शकों से नहीं।",
+      "translation_quote": "घर पर मौजूद दर्शकों के सामने मुकाबला करने के लिए"
+    },
+    {
+      "location": "html: दैनिक आत्मिक अभ्यास वाला अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "Read your Bible as though your life depends on it",
+      "suggested_fix": "“अपना बाइबल ऐसे पढ़ो” को “अपनी बाइबल ऐसे पढ़ो” करें।",
+      "translation_quote": "अपना बाइबल ऐसे पढ़ो मानो तुम्हारा जीवन इस पर निर्भर करता हो"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

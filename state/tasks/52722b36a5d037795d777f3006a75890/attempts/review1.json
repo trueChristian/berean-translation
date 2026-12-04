@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:57+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: פסקת הפתיחה; הפסקה הפותחת „עצוב שכיום”; הפסקה הפותחת „כשאנחנו מגיבים”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"“people in the Bible”; “use the Bible to try to justify their wrongdoing”; “if we turn just a few pages in our Bibles we see another response”\",\n      \"suggested_fix\": \"להחליף בהתאמה ל„אנשים בכתבי הקודש”, „משתמשים בכתבי הקודש כדי לנסות להצדיק את מעשיהם הרעים”, ו„אם נדפדף רק כמה עמודים בכתבי הקודש שלנו”. התנ״ך אינו כולל את הברית החדשה, ובמקרה האחרון מדובר במפורש בדפדוף בין פרקים במעשי השליחים.\",\n      \"translation_quote\": \"„אנשים בתנ״ך”; „משתמשים בתנ״ך כדי לנסות להצדיק את מעשיהם הרעים”; „אם נדפדף רק כמה עמודים בתנ״ך שלנו, נראה תגובה אחרת”\"\n    },\n    {\n      \"location\": \"html: הפסקה הפותחת „במעשי השליחים, פרק ה׳”, הציטוט ממעשי השליחים ה׳:32–33\",\n      \"severity\": \"major\",\n      \"source_quote\": \"<strong>When they heard that, they were cut to the heart</strong>, and took counsel to slay them\",\n      \"suggested_fix\": \"להחליף את הטקסט המודגש ב־<strong>כששמעו זאת, חשו דקירה בלבם</strong>. כך יישמר הדימוי שבמקור והקשר לטענת המחבר שגם כאן המצפון התעורר, אך התגובה הייתה רצחנית.\",\n      \"translation_quote\": \"<strong>כששמעו זאת, נמלאו זעם</strong> ונטלו עצה להרגם\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 92\n}",
+    "content_bytes": 1878,
+    "content_evidence_truncated": false,
+    "content_sha256": "aa26b5f8f435573fc36d410f1868d4a396079f12b506a10de94476dcec63304f",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 544,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 66,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8981,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7878,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9525
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

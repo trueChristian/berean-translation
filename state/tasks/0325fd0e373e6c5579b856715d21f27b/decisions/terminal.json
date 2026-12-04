@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "html, paragraph beginning “Die somer is inderdaad hier”",
+      "severity": "minor",
+      "source_quote": "have a mental picture of what is happening",
+      "suggested_fix": "Vervang “vorm ons ’n geestelike beeld van wat gebeur” met “vorm ons ’n beeld in ons gedagtes van wat gebeur”.",
+      "translation_quote": "vorm ons ’n geestelike beeld van wat gebeur"
+    },
+    {
+      "location": "html, paragraph beginning “Oor die eerste punt”",
+      "severity": "minor",
+      "source_quote": "–2Co 5:7",
+      "suggested_fix": "Gebruik die Afrikaanse boekafkorting: “–2 Kor 5:7”.",
+      "translation_quote": "–2Co 5:7"
+    },
+    {
+      "location": "html, final h3 heading",
+      "severity": "minor",
+      "source_quote": "Estimated Average Costs Per Quarter (ongoing)",
+      "suggested_fix": "Vervang “(voortgesit)” met “(deurlopend)” om aan te dui dat die koste voortduur, eerder as dat die opskrif ’n voortsetting is.",
+      "translation_quote": "Geskatte gemiddelde koste per kwartaal</u> (voortgesit)"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

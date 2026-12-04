@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:53+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html：路加福音2:8-14引文；“……一首歌”下的路加福音2:14引文\",\n      \"severity\": \"major\",\n      \"source_quote\": \"and on earth peace, good will toward men\",\n      \"suggested_fix\": \"两处均将“在地上平安归与祂所喜悦的人！”改为“地上有平安，向人有善意！”以保留原文分别表达的平安与向人的善意。\",\n      \"translation_quote\": \"在地上平安归与祂所喜悦的人！\"\n    },\n    {\n      \"location\": \"html：“……一首歌”下引用彼得前书4:4的段落\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Others …think it strange that ye run not with them to the same excess of riot, speaking evil of you\",\n      \"suggested_fix\": \"改为“别人<em>……因你们不与他们同奔那放荡无度的路，就以为怪，毁谤你们。——彼得前书4:4。</em>”，明确不随从放荡行为的是“你们”，而不是“别人”。\",\n      \"translation_quote\": \"别人<em>……以为怪，不与他们同奔那放荡无度的路，就毁谤你们。——彼得前书4:4。</em>\"\n    },\n    {\n      \"location\": \"html：“……一个记号”下以“To visit the Christ child”开头的段落\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"To visit the Christ child\",\n      \"suggested_fix\": \"将“去探望基督的婴孩”改为“去探望还是婴孩的基督”。\",\n      \"translation_quote\": \"去探望基督的婴孩\"\n    },\n    {\n      \"location\": \"html：第二段圣诗第三、四行\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Good Christians, fear, for sinners here / The silent Word is pleading.\",\n      \"suggested_fix\": \"将这两行改为“基督徒啊，当敬畏，因为那默然的道<br>\\n    正在此为罪人祈求。”，保留原文称基督为“道”的用语。\",\n      \"translation_quote\": \"基督徒啊，当敬畏，因为祂为罪人<br>\\n    在此默默祈求。\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 93\n}",
+    "content_bytes": 2037,
+    "content_evidence_truncated": false,
+    "content_sha256": "879abaebe3ed66cd142e43fcb92c4bfe5f478e846242215c482f907781f43409",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 752,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 149,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8898,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7795,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9650
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

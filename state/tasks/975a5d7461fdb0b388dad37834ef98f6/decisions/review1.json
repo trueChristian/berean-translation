@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, paragraph beginning “Hatujui kwa kutokujua”",
+      "severity": "major",
+      "source_quote": "We are not ignorant of Satan’s devices",
+      "suggested_fix": "Replace “Hatujui kwa kutokujua hila za Shetani” with “Hatukosi kuzijua hila za Shetani”.",
+      "translation_quote": "Hatujui kwa kutokujua hila za Shetani"
+    },
+    {
+      "location": "translation.html, paragraph about alternative medicine and home remedies",
+      "severity": "minor",
+      "source_quote": "even among the plain people",
+      "suggested_fix": "Replace “hata miongoni mwa watu wa kawaida” with “hata miongoni mwa jamii za Kikristo zinazoishi kwa usahili”. Here “plain people” identifies religious communities, not ordinary people generally.",
+      "translation_quote": "hata miongoni mwa watu wa kawaida"
+    },
+    {
+      "location": "translation.html, quotation of Revelation 22:20-21",
+      "severity": "minor",
+      "source_quote": "The grace of our Lord Jesus Christ be with you all.",
+      "suggested_fix": "Replace “Neema ya Bwana Yesu na iwe pamoja nanyi nyote” with “Neema ya Bwana wetu Yesu Kristo na iwe pamoja nanyi nyote”.",
+      "translation_quote": "Neema ya Bwana Yesu na iwe pamoja nanyi nyote."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

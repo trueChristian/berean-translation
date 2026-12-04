@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:54+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, Absatz 4\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Roughly four hundred years of relative silence from God precluded His entry into the world\",\n      \"suggested_fix\": \"Die hinzugefügte Verneinung entfernen und das gedruckte „precluded“ wiedergeben: „Ungefähr vierhundert Jahre relativen Schweigens Gottes verhinderten seinen Eintritt in die Welt in einem leiblichen, menschlichen Körper.“\",\n      \"translation_quote\": \"Ungefähr vierhundert Jahre relativer Stille von Gott hinderten sein Eintreten in die Welt in einem leiblichen, menschlichen Körper nicht.\"\n    },\n    {\n      \"location\": \"html, Absatz 10\",\n      \"severity\": \"major\",\n      \"source_quote\": \"This misconstrued expectation ... was pandered to the common Jew as well.\",\n      \"suggested_fix\": \"Den Satzschluss ersetzen durch: „Diese irrige Erwartung eines siegreichen Feldherrn, der auf einem Kriegspferd über die politischen Feinde dieser Eliten hinwegziehen würde, wurde auch unter den einfachen Juden gezielt genährt.“\",\n      \"translation_quote\": \"Diese fehlgelehnte Erwartung ... wurde auch dem einfachen Juden geschmeichelt.\"\n    },\n    {\n      \"location\": \"html, Absatz 10\",\n      \"severity\": \"major\",\n      \"source_quote\": \"this system of exclusive access to God and His promises\",\n      \"suggested_fix\": \"„dieses Systems des ausgeschlossenen Zugangs zu Gott und seinen Verheißungen“ durch „dieses Systems eines exklusiven Zugangs zu Gott und seinen Verheißungen“ ersetzen.\",\n      \"translation_quote\": \"dieses Systems des ausgeschlossenen Zugangs zu Gott und seinen Verheißungen\"\n    },\n    {\n      \"location\": \"html, Absatz 19\",\n      \"severity\": \"major\",\n      \"source_quote\": \"In a matter more recently related to us as Anabaptists\",\n      \"suggested_fix\": \"Den Satzanfang ersetzen durch: „In einem zeitlich näher bei uns Täufern liegenden Fall liefert die Geschichte der berüchtigten Münsteriter …“\",\n      \"translation_quote\": \"In einem Fall, der uns in jüngerer Zeit als Täufer (Anabaptisten) berichtet wird\"\n    },\n    {\n      \"location\": \"html, Absatz 30\",\n      \"severity\": \"major\",\n      \"source_quote\": \"with a heavy slaughter being carried out against its inhabitants\",\n      \"suggested_fix\": \"„und eine schwere Blutung an den Einwohnern verübt wurde“ durch „und unter ihren Einwohnern ein großes Blutbad angerichtet wurde“ ersetzen.\",\n      \"translation_quote\": \"und eine schwere Blutung an den Einwohnern verübt wurde\"\n    },\n    {\n      \"location\": \"html, Absatz 4\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Now, the Jews seethed under Roman rule\",\n      \"suggested_fix\": \"„Die Juden aber gären unter römischer Herrschaft“ durch „Unter den Juden aber gärte es angesichts der römischen Herrschaft“ ersetzen.\",\n      \"translation_quote\": \"Die Juden aber gären unter römischer Herrschaft\"\n    },\n    {\n      \"location\": \"html, Absatz 7\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"large, influential, and wealthy families\",\n      \"suggested_fix\": \"„einflussiven“ durch „einflussreichen“ ersetzen.\",\n      \"translation_quote\": \"großen, einflussiven und wohlhabenden Familien\"\n    },\n    {\n      \"location\": \"html, Absatz 18\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Now separated from its original identity as sheep in this world ... destroying, killing, and corrupting.\",\n      \"suggested_fix\": \"Den zweiten Satz ersetzen durch: „Nachdem die Kirche ihre ursprüngliche Identität als Schafe in dieser Welt aufgegeben hatte, sollten die kommenden Jahrhunderte erleben, wie ‚Christen‘ zu reißenden Wölfen wurden, die zerstörten, töteten und Verderben verbreiteten.“\",\n      \"translation_quote\": \"Getrennt von seiner ursprünglichen Identität als Schafe in dieser Welt, würden die folgenden Jahrhunderte sehen, wie „Christen“ zu reißenden Wölfen wurden, die zerstörten, töteten und korrupten.\"\n    },\n    {\n      \"location\": \"html, Absatz 22\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"One of the groups ... was the fledging Dutch Anabaptist church.\",\n      \"suggested_fix\": \"„Einer der Gruppen ... war“ zu „Eine der Gruppen ... war“ korrigieren.\",\n      \"translation_quote\": \"Einer der Gruppen, die von dieser kleinen Diaspora betroffen waren, war\"\n    },\n    {\n      \"location\": \"html, Absatz 26\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"at this “New Jerusalem”\",\n      \"suggested_fix\": \"„in dieser ‚Neuen Jerusalem‘“ durch „in diesem ‚Neuen Jerusalem‘“ ersetzen.\",\n      \"translation_quote\": \"in dieser „Neuen Jerusalem“\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 84\n}",
+    "content_bytes": 4715,
+    "content_evidence_truncated": false,
+    "content_sha256": "fef43d8a96cae6b3d823868251e9a54a216906c222330becd9c10682e24bb088",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1289,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 135,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8621,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7518,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9910
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "html: kutipan pembuka, 1 Korintus 13:3",
+      "severity": "major",
+      "source_quote": "And though I bestow all my goods to feed the poor",
+      "suggested_fix": "Ubah menjadi: “Sekalipun aku membagi-bagikan segala sesuatu yang ada padaku untuk memberi makan orang miskin”. Pertahankan tag dan teks lain dalam paragraf.",
+      "translation_quote": "Sekalipun aku membagi-bagikan segala sesuatu yang ada padaku"
+    },
+    {
+      "location": "html: kutipan pembuka; judul bagian 8; kalimat terakhir bagian 8; kalimat terakhir bagian 9",
+      "severity": "major",
+      "source_quote": "thinketh no evil; / 8. Quality or ability to “think no evil” / Thinking no evil is a normal attitude of love. / Rejoicing in righteousness and thinking NO EVIL is a normal and final attitude of love.",
+      "suggested_fix": "Selaraskan keempat bagian dengan makna tidak berprasangka buruk yang dijelaskan penulis: gunakan “tidak berprasangka buruk” dalam kutipan pembuka; “8. Sifat atau kemampuan untuk ‘tidak berprasangka buruk’” pada judul; “Tidak berprasangka buruk adalah sikap yang wajar dari kasih.” pada penutup bagian 8; dan “Bersukacita dalam kebenaran dan TIDAK BERPRASANGKA BURUK adalah sikap kasih yang wajar dan terakhir.” pada penutup bagian 9. Pertahankan tag HTML yang ada.",
+      "translation_quote": "tidak menyimpan kesalahan orang lain. / 8. Sifat atau kemampuan untuk “tidak menyimpan kesalahan” / Tidak menyimpan kesalahan adalah sikap yang wajar dari kasih. / Bersukacita dalam kebenaran dan TIDAK MENYIMPAN KESALAHAN adalah sikap kasih yang wajar dan terakhir."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -5,11 +5,68 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:54+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 695,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 67,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4072,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2969,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4767
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, stycke 2",
+      "severity": "major",
+      "source_quote": "“Probably about 50.” Adrianna glanced lazily at the thermometer. “Hey, it’s 65 degrees! Mom, may we eat lunch outside?”",
+      "suggested_fix": "Översätt replikerna: \"Antagligen omkring 50 grader.\" Adrianna tittade slött på termometern. \"Oj, det är 65 grader! Mamma, får vi äta lunch ute?\"",
+      "translation_quote": "\"Probably about 50.\" Adrianna tittade slött på termometern. \"Hey, it’s 65 degrees! Mom, may we eat lunch outside?\""
+    },
+    {
+      "location": "translation.html, stycke 11",
+      "severity": "major",
+      "source_quote": "“You could hunt for us,” she told Asher.",
+      "suggested_fix": "Ändra repliken till: \"Du kan jaga åt oss,\" sa hon till Asher.",
+      "translation_quote": "\"Du kan leta åt oss,\" sa hon till Asher."
+    },
+    {
+      "location": "translation.html, stycke 13",
+      "severity": "minor",
+      "source_quote": "She threw her apple core to the dogs",
+      "suggested_fix": "Byt \"äppelskal\" mot \"äppelskrutt\".",
+      "translation_quote": "Hon kastade sitt äppelskal till hundarna"
+    },
+    {
+      "location": "translation.html, styckena 5, 13 och 15",
+      "severity": "minor",
+      "source_quote": "a shopping bag; her shopping bag; her shopping bag",
+      "suggested_fix": "Byt \"handelsväska\" mot det idiomatiska \"kasse\" på alla tre ställena: \"i en kasse\", \"sin kasse\" och \"sin kasse\".",
+      "translation_quote": "i en handelsväska; sin handelsväska; sin handelsväska"
+    },
+    {
+      "location": "translation.html, sista styckets sista mening",
+      "severity": "minor",
+      "source_quote": "It is more fun to give up my way and do what everyone else wants to.",
+      "suggested_fix": "Ändra till: \"Det är roligare att avstå från att få min vilja igenom och göra det som alla andra vill.\" Ta också bort det avslutande citattecknet, eftersom tanken inte inleds med något citattecken.",
+      "translation_quote": "Det är roligare att ge upp mitt sätt och göra det som alla andra vill.\""
+    }
+  ],
   "id": "e3e5a0931e345ca2d41f7d69ab669e83",
   "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
   "language": "swe",
@@ -98,11 +155,13 @@
     }
   },
   "protected": false,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/d59e6cc034714ade3629f9e4dd10e75a09cff16eb5d3255ed698b76288fda97d.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +174,7 @@
     "total_reserved_usd": 0.700003,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "dcfff2a5364081c6a6817377a0d3ad1649eaec0276399a4b9a70adc9f0fe19d1",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

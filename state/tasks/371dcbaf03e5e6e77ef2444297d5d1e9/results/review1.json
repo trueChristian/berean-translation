@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "d1f98f7c-8c00-48d3-a793-b0fcea0f9d71",
+    "response_id": "chatcmpl-ErL4G9n10JGoGUNnz9HZM4U4T1q0q",
+    "usage": {
+      "completion_tokens": 231,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 110,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5341,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4238,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5572
+    }
+  },
+  "received_at": "2026-12-04T10:52:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html — figure/img/@alt",
+        "severity": "minor",
+        "source_quote": "An open Bible resting on a table",
+        "suggested_fix": "החליפו את טקסט ה־alt ל־\"ספר כתבי הקודש פתוח מונח על שולחן\"; השאירו את יתר מאפייני התמונה ללא שינוי.",
+        "translation_quote": "תנ״ך פתוח מונח על שולחן"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

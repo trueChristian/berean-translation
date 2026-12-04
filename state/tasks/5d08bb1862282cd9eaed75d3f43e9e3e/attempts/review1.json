@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:59+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, citazione di 2 Corinzi 4:4-6\",\n      \"severity\": \"major\",\n      \"source_quote\": \"God, who commanded the light to shine out of darkness\",\n      \"suggested_fix\": \"Sostituire «Dalla luce risplenda la luce» con «Dalle tenebre risplenda la luce».\",\n      \"translation_quote\": \"Dio, che ha detto: «Dalla luce risplenda la luce»\"\n    },\n    {\n      \"location\": \"translation.html, primo paragrafo sotto «Attraverso la creazione»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"“For the invisible things of Him from the creation of the world are clearly seen . . .” (Romans 1:20).\",\n      \"suggested_fix\": \"Rendere soltanto il testo citato dalla fonte, mantenendo l'ellissi: “Infatti le sue realtà invisibili si vedono chiaramente fin dalla creazione del mondo . . .” (Romani 1:20).\",\n      \"translation_quote\": \"“Perché le cose invisibili di lui, dalla creazione del mondo, si distinguono mediante le opere, essendo percepite, le sue qualità eterne e la sua divinità” (Romans 1:20).\"\n    },\n    {\n      \"location\": \"translation.html, primo paragrafo sotto «Attraverso la musica e il suono»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"the new song by the one hundred and forty four thousand\",\n      \"suggested_fix\": \"Sostituire «centocinquantaquattromila» con «centoquarantaquattromila».\",\n      \"translation_quote\": \"il nuovo canto dei centocinquantaquattromila\"\n    },\n    {\n      \"location\": \"translation.subtitle\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Out of Zion, the perfection of beauty, God hath shined. Psalms 50:2\",\n      \"suggested_fix\": \"Da Sion, perfezione della bellezza, Dio ha fatto risplendere la sua luce. Salmi 50:2\",\n      \"translation_quote\": \"Da Sion è uscita la perfezione della bellezza; Dio ha rischiarato. Salmi 50:2\"\n    },\n    {\n      \"location\": \"translation.html, nomi dei libri in tutti i riferimenti biblici\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Isaiah 33:17; Psalm 27:4; 2 Corinthians 4:4-6; 1 Corinthians 13:12; Isaiah 61:3; Psalm 19:1; Romans 1:20; Revelation 14:2; Psalm 48:1-2; 2 Chronicles 7:1; Revelation 21:2-3; Hebrews 12:12; Psalm 37:4\",\n      \"suggested_fix\": \"Localizzare i riferimenti, nelle rispettive posizioni, come: Isaia 33:17; Salmi 27:4; 2 Corinzi 4:4-6; 1 Corinzi 13:12; Isaia 61:3; Salmi 19:1; Romani 1:20; Apocalisse 14:2; Salmi 48:1-2; 2 Cronache 7:1; Apocalisse 21:2-3; Ebrei 12:12; Salmi 37:4.\",\n      \"translation_quote\": \"Isaiah 33:17; Psalm 27:4; 2 Corinthians 4:4-6; 1 Corinthians 13:12; Isaiah 61:3; Psalm 19:1; Romans 1:20; Revelation 14:2; Psalm 48:1-2; 2 Chronicles 7:1; Revelation 21:2-3; Hebrews 12:12; Psalm 37:4\"\n    },\n    {\n      \"location\": \"translation.html, secondo paragrafo sotto «Attraverso la musica e il suono»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"The person who loves God will be drawn to Him whenever He is serenaded by pleasing sounds\",\n      \"suggested_fix\": \"La persona che ama Dio sarà attratta a Lui ogni volta che sarà allietata da suoni gradevoli\",\n      \"translation_quote\": \"La persona che ama Dio sarà attratta a Lui ogni volta che sarà serenato da suoni gradevoli\"\n    },\n    {\n      \"location\": \"translation.html, ultimo paragrafo\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"“Delight thyself also in the LORD; and He shall give thee the desires of thine heart” ... by delighting in what He delights in\",\n      \"suggested_fix\": \"Sostituire «Deléitatevi del SIGNORE» con «Deliziatevi nel SIGNORE» e «deliziandoci in ciò che Lui delizia» con «deliziandoci in ciò in cui Egli si delizia».\",\n      \"translation_quote\": \"“Deléitatevi del SIGNORE ed egli appagherà i desideri del vostro cuore” ... deliziandoci in ciò che Lui delizia\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 87\n}",
+    "content_bytes": 3869,
+    "content_evidence_truncated": false,
+    "content_sha256": "35b2265c759798783c9cf0e354d7c278575dea10945cdd3af5d9cdb4e270ec57",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1239,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 55,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7154,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6051,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8393
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

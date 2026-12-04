@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:10+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: blockquote\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Children, obey your parents in all things: for this is well pleasing unto the Lord –Col 3:20.\",\n      \"suggested_fix\": \"<p><strong><em>Barn, lyd era föräldrar i allting:</em></strong><em> för detta behagar Herren. – Kol 3:20.</em></p>\",\n      \"translation_quote\": \"<p><strong><em>I barn, varer edra föräldrar lydige i all ting;</em></strong><em> ty det täckes väl Herranom. – Kol 3:20.</em></p>\"\n    },\n    {\n      \"location\": \"html: paragraph describing the accident\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"was taken home to his mother\",\n      \"suggested_fix\": \"Ändra ”bars hem till sin mor” till ”fördes hem till sin mor”; källtexten anger inte att han blev buren.\",\n      \"translation_quote\": \"bars hem till sin mor\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 97\n}",
+    "content_bytes": 941,
+    "content_evidence_truncated": false,
+    "content_sha256": "50134092a2857eea164082e61c938ac05926a7b2920d7187c3f83e545269e649",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 353,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 73,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3592,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2489,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3945
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

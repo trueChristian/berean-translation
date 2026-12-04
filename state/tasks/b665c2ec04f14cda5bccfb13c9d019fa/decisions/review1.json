@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, styckena om pärmen, barnens förmåga och dagliga vanor",
+      "severity": "minor",
+      "source_quote": "I use a paper clip … Don’t assume … It is too valuable to skip.",
+      "suggested_fix": "Ändra ”en gem” till ”ett gem”, ”göra. anta inte” till ”göra. Anta inte” och ”för att hoppas över” till ”för att hoppa över”.",
+      "translation_quote": "Jag använder en gem … göra. anta inte … Det är för värdefullt för att hoppas över."
+    },
+    {
+      "location": "translation.html, styckena om barnens talförmåga och belöningar",
+      "severity": "minor",
+      "source_quote": "verbal Bible memory was hardly possible … Back-to-school sales",
+      "suggested_fix": "Ersätt ”muntligt bibelminne var knappt möjligt” med ”det var knappast möjligt för dem att lära sig bibeltexter utantill och återge dem muntligt” och ”Tillbaka-till-skolan-reor” med ”Skolstartsreor”.",
+      "translation_quote": "muntligt bibelminne var knappt möjligt … Tillbaka-till-skolan-reor"
+    },
+    {
+      "location": "translation.html, citatet ur Femte Moseboken 6:5-7",
+      "severity": "minor",
+      "source_quote": "<strong>thou shalt love the LORD thy God</strong> … <strong>these words, which I command thee this day, shall be in thine heart:</strong> … <strong>thou shalt teach them diligently unto thy children,</strong>",
+      "suggested_fix": "Återställ de tre <strong>-markeringarna kring motsvarande svenska fraser: ”du skall älska HERREN, din Gud”, ”dessa ord, som jag i dag bjuder dig, skola vara i ditt hjärta;” och ”du skall inpränta dem i dina barn,”. Behåll det omgivande <em>-elementet.",
+      "translation_quote": "du skall älska HERREN, din Gud … dessa ord, som jag i dag bjuder dig, skola vara i ditt hjärta; … du skall inpränta dem i dina barn,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

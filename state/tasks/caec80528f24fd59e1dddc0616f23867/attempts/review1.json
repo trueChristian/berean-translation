@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:14+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, second div.hymn, third line\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Good Christians, fear, for sinners here\",\n      \"suggested_fix\": \"Replace ״נוצרים טובים, אל תיראו, כי בעד החוטאים״ with ״נוצרים טובים, יראו, כי כאן בעד החוטאים״, preserving the line break.\",\n      \"translation_quote\": \"נוצרים טובים, אל תיראו, כי בעד החוטאים\"\n    },\n    {\n      \"location\": \"html, opening paragraph, calendar explanation\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"B.C. or “Before Christ”\",\n      \"suggested_fix\": \"Retain the conventional Hebrew designation but preserve the explicit explanation: ״לפנה״ס, כלומר לפני הספירה — לפני הולדת המשיח״.\",\n      \"translation_quote\": \"לפנה״ס, כלומר ״לפני הספירה״\"\n    },\n    {\n      \"location\": \"html, third paragraph\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"the significance of the virgin birth\",\n      \"suggested_fix\": \"Replace ״משמעות לידת הבתולה״ with ״משמעות לידתו של ישוע מבתולה״ to avoid suggesting the birth of the virgin herself.\",\n      \"translation_quote\": \"משמעות לידת הבתולה\"\n    },\n    {\n      \"location\": \"html, opening paragraph and first paragraph under …מושיע\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"lies the incarnate birth; His birth has been utterly cluttered; wilt them in an instant; the sincere bloom of youth\",\n      \"suggested_fix\": \"Correct ״נמצא הולדתו״ to ״נמצאת הולדתו״; ״התכסית״ to ״התכסתה״; ״ולקמול אותם״ to ״ולגרום להם לקמול״; and ״פריחתה הכנה של הנעורים״ to ״פריחתם הכנה של הנעורים״.\",\n      \"translation_quote\": \"נמצא הולדתו; הולדתו התכסית; ולקמול אותם בן רגע; פריחתה הכנה של הנעורים\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 93\n}",
+    "content_bytes": 2103,
+    "content_evidence_truncated": false,
+    "content_sha256": "80051440e126faea15ad6147e1791da56d3547529d3c16bfc57192794d33efe1",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 719,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 182,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9005,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7902,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9724
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

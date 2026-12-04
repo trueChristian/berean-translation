@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:51+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html: blockquote > p\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Children, obey your parents in all things: for this is well pleasing unto the Lord –Col 3:20.\",\n      \"suggested_fix\": \"<p><strong><em>ילדים, צייתו להוריכם בכל דבר:</em></strong><em> כי הדבר רצוי בעיני האדון – קולוסים 3:20.</em></p>\",\n      \"translation_quote\": \"<p><strong><em>הבנים שמעו אל ילדיכם בכל דבר כי הוא לרצון לאדנינו׃</em></strong><em> – קולוסים 3:20.</em></p>\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 92\n}",
+    "content_bytes": 679,
+    "content_evidence_truncated": false,
+    "content_sha256": "471b2027c376b799dde730ad1be22fec03bc3ae9cd62f4e6d9dcf7e77635b657",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 253,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 51,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3670,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2567,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3923
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, paragrafo che inizia «A un numero sempre maggiore di famiglie»",
+      "severity": "minor",
+      "source_quote": "Domestic Violence would rise",
+      "suggested_fix": "Sostituire «sarebbero aumentate la» con «sarebbe aumentata la», lasciando invariati i tag HTML.",
+      "translation_quote": "sarebbero aumentate la <strong><em>violenza domestica</em></strong>"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

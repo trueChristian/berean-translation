@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "html, paragraph beginning “Exercise must be an everyday occurrence for a Christian”",
+      "severity": "minor",
+      "source_quote": "Exercise must be an everyday occurrence for a Christian.",
+      "suggested_fix": "Ganti kalimat pembuka menjadi “Latihan rohani harus menjadi bagian dari keseharian seorang Kristen.”",
+      "translation_quote": "Seorang Kristen harus berolahraga setiap hari."
+    },
+    {
+      "location": "html, Dwight L. Moody quotation",
+      "severity": "minor",
+      "source_quote": "“Can this be death? Why, it is better than living!”",
+      "suggested_fix": "Ganti “Inikah kematian? Mengapa, ini lebih baik daripada hidup!” menjadi “Inikah kematian? Wah, ini lebih baik daripada hidup!” agar seruan “Why” tidak terbaca sebagai pertanyaan tentang alasan.",
+      "translation_quote": "“Inikah kematian? Mengapa, ini lebih baik daripada hidup!”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

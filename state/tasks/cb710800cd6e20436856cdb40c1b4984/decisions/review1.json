@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "html: div.poem, stanza 1, lines 3–4",
+      "severity": "major",
+      "source_quote": "The true thy chartered freemen are / of every age and clime:",
+      "suggested_fix": "Walio waaminifu ndio raia wako wenye haki za uhuru<br>\n  wa kila enzi na kila pembe ya dunia:",
+      "translation_quote": "Wa kweli ni raia walioteuliwa, wa kila umri na eneo:<br>\n  wa kila umri na mkoa:"
+    },
+    {
+      "location": "html: div.poem, stanza 3, lines 1–2",
+      "severity": "major",
+      "source_quote": "How purely hath thy speech come down / from man's primaeval youth!",
+      "suggested_fix": "Jinsi maneno yako yalivyotufikia yakiwa safi<br>\n  tangu siku za mwanzo za mwanadamu!",
+      "translation_quote": "Kwa uzuri gani hotuba yako imetoka<br>\n  tangu utotoni pa mwanadamu!"
+    },
+    {
+      "location": "html: div.poem, stanza 4, line 1",
+      "severity": "major",
+      "source_quote": "How gleam thy watch-fires through the night",
+      "suggested_fix": "Jinsi mioto yako ya ulinzi inavyong'aa usiku kucha",
+      "translation_quote": "Jivuni vako vya kuangalia vinaangaza kupitia usiku"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

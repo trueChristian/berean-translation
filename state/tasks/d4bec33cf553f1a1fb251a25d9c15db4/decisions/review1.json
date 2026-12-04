@@ -1,0 +1,49 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, paragrafo su Eunice e Timoteo",
+      "severity": "major",
+      "source_quote": "Eunice was a Jewess ... her mother Lois, and that affected Eunice.",
+      "suggested_fix": "Sostituire entrambe le occorrenze di «Euodia» con «Eunice», preservando il resto del paragrafo.",
+      "translation_quote": "Euodia era una giudea ... sua madre Loide, e che ciò influenzò Euodia."
+    },
+    {
+      "location": "translation.html, citazione di Giovanni 17:6-17",
+      "severity": "major",
+      "source_quote": "that they might have my joy fulfilled in themselves",
+      "suggested_fix": "Sostituire «affinché la loro gioia sia compiuta in sé» con «affinché abbiano in se stessi la pienezza della mia gioia».",
+      "translation_quote": "affinché la loro gioia sia compiuta in sé"
+    },
+    {
+      "location": "translation.html, citazione di Salmo 1:1",
+      "severity": "major",
+      "source_quote": "nor sitteth in the seat of the scornful",
+      "suggested_fix": "Sostituire «né siede nel banco degli stolti» con «né siede nel consesso degli schernitori».",
+      "translation_quote": "né siede nel banco degli stolti"
+    },
+    {
+      "location": "translation.html, citazione iniziale di 1 Corinzi 7:14-16",
+      "severity": "minor",
+      "source_quote": "For what knowest thou, O wife, whether thou shalt save thy husband?",
+      "suggested_fix": "Sostituire la domanda con «Infatti, che sai tu, o moglie, se salverai tuo marito?»",
+      "translation_quote": "Perché ciò che tu sai, o moglie, se salverai tuo marito?"
+    },
+    {
+      "location": "translation.html, paragrafo su Eunice e Timoteo, transizione alla preghiera",
+      "severity": "minor",
+      "source_quote": "Here brings us to the other vital dimension of home sanctification.",
+      "suggested_fix": "Sostituire «Qui ci conduce» con «Questo ci conduce».",
+      "translation_quote": "Qui ci conduce all’altra dimensione vitale della santificazione della casa."
+    },
+    {
+      "location": "translation.html, paragrafo successivo alla prima intestazione, sulla conoscenza del proprio cuore",
+      "severity": "minor",
+      "source_quote": "However quick-sighted they are in other things; Christ calls them blind.",
+      "suggested_fix": "Sostituire la frase con «Per quanto possano essere perspicaci in altre cose, Cristo li chiama ciechi.»",
+      "translation_quote": "Per quanto rapida possa essere la loro vista in altre cose; Cristo li chiama ciechi."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

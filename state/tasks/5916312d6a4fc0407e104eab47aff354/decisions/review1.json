@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "html, paragraphe sur la médecine alternative",
+      "severity": "minor",
+      "source_quote": "even among the plain people",
+      "suggested_fix": "Remplacer « même parmi les gens simples » par « même parmi les communautés anabaptistes au mode de vie simple et traditionnel ».",
+      "translation_quote": "même parmi les gens simples"
+    },
+    {
+      "location": "html, citation d’Apocalypse 22:20-21",
+      "severity": "minor",
+      "source_quote": "The grace of our Lord Jesus Christ be with you all.",
+      "suggested_fix": "Remplacer cette phrase par « Que la grâce de notre Seigneur Jésus-Christ soit avec vous tous ! »",
+      "translation_quote": "Que la grâce du Seigneur Jésus soit avec vous tous !"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

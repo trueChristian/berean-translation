@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:14+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, poem stanza 1, lines 3–4\",\n      \"severity\": \"major\",\n      \"source_quote\": \"What joy the happy earth to greet / In new, bright raiment clad!\",\n      \"suggested_fix\": \"Replace these lines with: “Ni furaha iliyoje kuisalimu dunia yenye shangwe<br>\\n    Iliyovaa mavazi mapya, yenye kung'aa!”\",\n      \"translation_quote\": \"Furaha gani kufahamu dunia yenye shangwe / Ikiwa imevaliwa mavazi mapya, yaliyoangazwa!\"\n    },\n    {\n      \"location\": \"html, poem stanzas 2 and 5, addresses to the Redeemer\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Divine Redeemer, Thee I bless; / Divine Redeemer, graciously\",\n      \"suggested_fix\": \"Render “Divine Redeemer” consistently as “Mkombozi wa kimungu” in both locations, preserving the remaining words and tags.\",\n      \"translation_quote\": \"Mkombozi Mtukufu, Ninakubariki; / Mkombozi wa Mungu, kwa neema\"\n    },\n    {\n      \"location\": \"html, poem stanza 2, line 2\",\n      \"severity\": \"major\",\n      \"source_quote\": \"I greet Thy going forth;\",\n      \"suggested_fix\": \"Replace the line with “Naisalimu kutoka Kwako;” to preserve the movement outward rather than changing it into a coming.\",\n      \"translation_quote\": \"Ninakaribisha kuja Kwako;\"\n    },\n    {\n      \"location\": \"html, poem stanza 2, lines 3–4; stanza 5, line 4\",\n      \"severity\": \"major\",\n      \"source_quote\": \"I love Thee in the loveliness / Of Thy renewed earth. / Renew this heart of mine.\",\n      \"suggested_fix\": \"In stanza 2 use “Nakupenda katika uzuri<br>\\n    Wa dunia Yako iliyofanywa upya.” In stanza 5 replace “Rudisha” with “Fanya upya”. The source describes renewal, not refilling the earth or returning the heart.\",\n      \"translation_quote\": \"Nakupenda kwa uzuri / Wa dunia Yako iliyojazwa upya. / Rudisha moyo huu wangu.\"\n    },\n    {\n      \"location\": \"html, poem stanza 4, lines 1–2\",\n      \"severity\": \"major\",\n      \"source_quote\": \"This new-born glow of faith so strong, / This bloom of love so fair,\",\n      \"suggested_fix\": \"Replace with “Mng'ao huu mpya wa imani yenye nguvu sana,<br>\\n    Ua hili la upendo lenye kupendeza sana,” to retain the glow and bloom imagery and the intensity of the praise.\",\n      \"translation_quote\": \"Hii ishara mpya ya imani yenye nguvu, / Hii maua ya upendo yenye uzuri kiasi,\"\n    },\n    {\n      \"location\": \"html, poem stanza 5, lines 1–2\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Creator Spirit, work in me / These wonders sweet of Thine;\",\n      \"suggested_fix\": \"Replace with “Roho Muumba, tenda ndani yangu<br>\\n    Maajabu haya Yako matamu;” to preserve the request for the Spirit's inward transforming work.\",\n      \"translation_quote\": \"Roho Muumba, nifanyie kazi / Maajabu haya tamu yaako;\"\n    },\n    {\n      \"location\": \"html, poem stanza 6, lines 1–2\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Still, let new life and strength upspring, / Still, let new joy be given;\",\n      \"suggested_fix\": \"Replace with “Daima, acha uzima mpya na nguvu vichipuke,<br>\\n    Daima, acha furaha mpya itolewe;”. Here “Still” expresses continuation, not a command to remain.\",\n      \"translation_quote\": \"Baki, na ulete uzima mpya na nguvu ijenguke, / Baki, na ulete furaha mpya itolewe;\"\n    },\n    {\n      \"location\": \"html, poem stanza 3, line 4\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"These new births more divine:\",\n      \"suggested_fix\": \"Replace with “Kuzaliwa huku kupya kuliko kwa kimungu zaidi:” to express new births with grammatical agreement.\",\n      \"translation_quote\": \"Haya uzazi mpya ya kimungu zaidi:\"\n    },\n    {\n      \"location\": \"html, figure img alt\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"White orchids with purple centers\",\n      \"suggested_fix\": \"Replace the alt text with “Orchidi nyeupe zenye sehemu za katikati za zambarau”. The source specifies purple centers, not purple circles.\",\n      \"translation_quote\": \"Orchidi nyeupe zenye miduara ya zambarau\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 73\n}",
+    "content_bytes": 4077,
+    "content_evidence_truncated": false,
+    "content_sha256": "90dd3f927ad4a49c259e101b530e29b846e043c0087e3643b983cdc88d969dfc",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1225,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 103,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2127,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1024,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3352
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

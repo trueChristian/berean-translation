@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:18+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: цитата Зах 12:10-14 в абзаце о повествовании Луки\",\n      \"severity\": \"major\",\n      \"source_quote\": \"they shall look upon me whom they have pierced, and they shall mourn for him\",\n      \"suggested_fix\": \"Заменить начало цитаты на: «…и они воззрят на Меня, Которого пронзили, и будут рыдать о Нём».\",\n      \"translation_quote\": \"и они воззрят на Того, Которого пронзили, и будут рыдать о Нём\"\n    },\n    {\n      \"location\": \"html: цитата Ис 53:10-11 в абзаце «В Его страданиях за нас…»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"when thou shalt make his soul an offering for sin, he shall see his seed, he shall prolong his days\",\n      \"suggested_fix\": \"Заменить соответствующий фрагмент, сохранив остальную цитату и разметку: «когда Ты сделаешь душу Его жертвой за грех, Он увидит Своё потомство и продлит Свои дни».\",\n      \"translation_quote\": \"когда же душа Его принесёт жертву умилостивления, Он узрит потомство долговечное\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1464,
+    "content_evidence_truncated": false,
+    "content_sha256": "a78102f41dec8af1a080d994a07a5031a64478f7d905a2776e94dbbe6067c597",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 469,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 124,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9967,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8864,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10436
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

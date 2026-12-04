@@ -5,11 +5,54 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 444,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 131,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4929,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3826,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5373
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, הפסקה המתחילה ״אם המטיפים״",
+      "severity": "major",
+      "source_quote": "It entrenches complacent legalism into the core of the heart of man.",
+      "suggested_fix": "הוא מטמיע לגליזם שאנן עמוק בלב האדם.",
+      "translation_quote": "הוא מטמיע חוקיות שאננה עמוק בלב האדם."
+    },
+    {
+      "location": "translation.html, הציטוט בפסקה הראשונה",
+      "severity": "minor",
+      "source_quote": "How beautiful are the feet of them that preach the gospel of peace",
+      "suggested_fix": "מה יפות רגליהם של מבשרי בשורת השלום",
+      "translation_quote": "מה יפים רגליהם של מבשרי בשורת השלום"
+    },
+    {
+      "location": "translation.html, הפסקה האחרונה",
+      "severity": "minor",
+      "source_quote": "sensual flesh",
+      "suggested_fix": "החליפו את ״בשר חוטא״ ב״בשר הנשלט בידי תאוות״.",
+      "translation_quote": "בשר חוטא"
+    }
+  ],
   "id": "c741f54aa5df6f1cc2f93b13f87bd998",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "heb",
@@ -98,11 +141,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/deeb05dd5e227c175a637f12c89669f292320db5c05e0f183aa1d9a12827f789.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +160,7 @@
     "total_reserved_usd": 0.716605,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "37891a503d515e8f9e6fe8e156ec96931b94e5563cb567ed68cf31a5066708d7",
   "translation_model_actual": "gpt-6-luna"

@@ -5,11 +5,54 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:56+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 638,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 123,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8123,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7020,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8761
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html، روحانی فریب کے بارے میں پیراگراف: «یہ لوگ روحانی جنگ...»",
+      "severity": "major",
+      "source_quote": "false teachings about ‘casting out’ sin, rather than ‘putting it away’, ‘putting it off ’, or ‘turning away from’",
+      "suggested_fix": "«گناہ کو ’’دور پھینکنے‘‘ سے متعلق جھوٹی تعلیمات» کو «گناہ کو بدروح کی طرح ’’نکالنے‘‘ سے متعلق جھوٹی تعلیمات» سے بدلیں، اور باقی عبارت برقرار رکھیں۔",
+      "translation_quote": "گناہ کو ’’دور پھینکنے‘‘ سے متعلق جھوٹی تعلیمات ... گناہ کو ’’چھوڑ دیں‘‘، ’’اتار پھینکیں‘‘ یا ’’اُس سے منہ موڑ لیں‘‘"
+    },
+    {
+      "location": "translation.html، آخری پیراگراف، لوقا 21:34",
+      "severity": "major",
+      "source_quote": "lest at any time your hearts be overcharged with surfeiting, and drunkenness, and cares of this life",
+      "suggested_fix": "«بے فکری، نشے اور زندگی کی فکروں» کو «حد سے زیادہ کھانے پینے، نشے اور زندگی کی فکروں» سے بدلیں۔",
+      "translation_quote": "ایسا نہ ہو کہ تمہارے دل بے فکری، نشے اور زندگی کی فکروں سے بوجھل ہو جائیں"
+    },
+    {
+      "location": "translation.html، مکاشفہ 22:20-21 کے اقتباس کا آخری جملہ",
+      "severity": "minor",
+      "source_quote": "The grace of our Lord Jesus Christ be with you all.",
+      "suggested_fix": "«خداوند یسوع کا فضل تم سب کے ساتھ ہو» کو «ہمارے خداوند یسوع مسیح کا فضل تم سب کے ساتھ ہو» سے بدلیں۔",
+      "translation_quote": "خداوند یسوع کا فضل تم سب کے ساتھ ہو۔"
+    }
+  ],
   "id": "16525fe7a0770b3712959f056439acf2",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "urd",
@@ -98,11 +141,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/5711dbbc388f0ac6446891cf92db6beb061e753a286cd63ac62fe35114fea684.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +160,7 @@
     "total_reserved_usd": 0.764497,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "c7425675b0884240983d8d4f36cc9eaf5860a12e57f59db43d0dacdcaebe92cb",
   "translation_model_actual": "gpt-6-luna"

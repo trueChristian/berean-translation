@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, avsnitt 9, sitatet fra 1 Timoteus 2:1–2",
+      "severity": "major",
+      "source_quote": "supplications, prayers, intercessions, and giving of thanks",
+      "suggested_fix": "Erstatt «forbønner, bønner, ukrenkelige bønner og takksigelser» med «inderlige bønner, bønner, forbønner og takksigelser».",
+      "translation_quote": "forbønner, bønner, ukrenkelige bønner og takksigelser"
+    },
+    {
+      "location": "translation.html, avsnitt 14, sitatet fra 1 Peter 4:14",
+      "severity": "major",
+      "source_quote": "If ye be reproached for the name of Christ, happy are ye; for the spirit of glory and of God resteth upon you: on their part he is evil spoken of, but on your part he is glorified.",
+      "suggested_fix": "Rett sitatet til: «Hvis dere blir hånet for Kristi navns skyld, er dere salige; for herlighetens og Guds Ånd hviler over dere. Av dem blir han spottet, men av dere blir han herliggjort.» Dette gjenoppretter både meningen i «reproached», omtalen av Ånden og skillet mellom dem som spotter, og dem som herliggjør.",
+      "translation_quote": "Hvis dere blir smyttet for Kristi navn skyld, så er dere salige; for Guds herlighets Ånd og hans Ånd hviler over dere. På deres side blir han spottet, men på deres side blir han herliggjort."
+    },
+    {
+      "location": "translation.html, avsnitt 3 og 4",
+      "severity": "minor",
+      "source_quote": "they fainted, and were scattered abroad; Later they were silenced—by death.",
+      "suggested_fix": "I avsnitt 3, rett «de var trett og hjelpeløse» til «de var trette og hjelpeløse». I avsnitt 4, rett «Senere ble de taus—ved døden» til «Senere ble de brakt til taushet – ved døden».",
+      "translation_quote": "de var trett og hjelpeløse; Senere ble de taus—ved døden."
+    },
+    {
+      "location": "translation.html, avsnitt 13",
+      "severity": "minor",
+      "source_quote": "the Haitians’ testimonies",
+      "suggested_fix": "Erstatt «haitienes vitnesbyrd» med «haitiernes vitnesbyrd».",
+      "translation_quote": "haitienes vitnesbyrd"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

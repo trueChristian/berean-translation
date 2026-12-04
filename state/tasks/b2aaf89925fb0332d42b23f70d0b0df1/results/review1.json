@@ -1,0 +1,80 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "a144ab03-8f0d-4bcd-bdea-2b206d74b122",
+    "response_id": "chatcmpl-ErL4WA1Ye4wZEm5xHeZ7C7hcUOhec",
+    "usage": {
+      "completion_tokens": 1238,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 74,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4319,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3216,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5557
+    }
+  },
+  "received_at": "2026-12-04T10:53:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, paragraph 11",
+        "severity": "major",
+        "source_quote": "As abruptly as the storm began, it calmed.",
+        "suggested_fix": "Replace the opening sentence with: “הסופה נרגעה באותה פתאומיות שבה החלה.”",
+        "translation_quote": "באותו רגע שבו הסופה החלה פתאומית, כך גם נרגעה."
+      },
+      {
+        "location": "html, paragraph 13",
+        "severity": "major",
+        "source_quote": "the gable ends stoically stood there, holding up nothing",
+        "suggested_fix": "Replace “וקצות החרטום עמדו יציבים, מחזיקים כלום” with “וקירות הגמלון נותרו עומדים שם איתנים, בלי לתמוך בדבר”. Gable ends are the end walls beneath the roof, not a bow or prow.",
+        "translation_quote": "וקצות החרטום עמדו יציבים, מחזיקים כלום"
+      },
+      {
+        "location": "html, paragraph 20",
+        "severity": "major",
+        "source_quote": "He is in control of everything that happens.",
+        "suggested_fix": "Replace “והוא שולט בכל מה שקרה” with “והוא שולט בכל מה שקורה” to preserve the statement of God's ongoing control.",
+        "translation_quote": "והוא שולט בכל מה שקרה"
+      },
+      {
+        "location": "html, paragraphs 17–18",
+        "severity": "major",
+        "source_quote": "dozens of cattle; many of the steers could not be saved; “All I can think about is those poor steers!”",
+        "suggested_fix": "Use “עשרות ראשי בקר” instead of “עשרות פרות”, and “להציל כמה שיותר ראשי בקר” instead of “להציל את מה שניתן מהפרות”. Translate the repeated “steers” consistently as “שוורים”: “רבים מהשוורים”, “השוורים המתים”, and “כל מה שאני חושב עליו זה השוורים המסכנים האלה!”",
+        "translation_quote": "עשרות פרות; להציל את מה שניתן מהפרות; רבים מהפרים; הפרים המתים; “כל מה שאני חושב עליו זה אותם הפרות המסכנות!”"
+      },
+      {
+        "location": "html, paragraphs 2, 6, 7, 10, 13, 18",
+        "severity": "minor",
+        "source_quote": "Ellie’s mother had been cleaning; they had a good vantage point; in all her seven years; break the glass; Upon hearing this; their next-door neighbors; It was hard, grim work; When lunch time came",
+        "suggested_fix": "Correct the respective forms to “אימה של אלה ניקתה”, “הייתה להם נקודת תצפית טובה”, “בכל שבע שנותיה”, “ישבור את הזכוכית”, “כששמעה זאת”, “השכנים שגרו בסמוך אליהם”, “זו הייתה עבודה קשה וקודרת”, and “כשהגיעה השעה לארוחת הצהריים”.",
+        "translation_quote": "אימה של אלה ניקה; שהיה להם נקודת תצפית טובה; בן כל שבע שנותיה; יזבור את הזכוכית; בהשמעו זאת; השכן שמצדידם; זה היה עבודה קשה ומרירה; כשנגיעה השעה לארוחת הצהריים"
+      },
+      {
+        "location": "html, paragraphs 4, 5, 8, 18",
+        "severity": "minor",
+        "source_quote": "gusts of wind that began to stir up the dust; Put away your toys; a sheet of tin; how awful the smell was",
+        "suggested_fix": "Use the idiomatic expressions “משבי רוח שהחלו להעלות אבק”, “סדרו את הצעצועים במקום”, “לוח פח”, and “כמה הריח היה נורא”, respectively.",
+        "translation_quote": "רוחות שזעזעו את האבק; שימו את הצעצועים; גיליון פח; כמה הניחוח היה נוראי"
+      },
+      {
+        "location": "html, paragraph 19",
+        "severity": "minor",
+        "source_quote": "every time the rumble of thunder was heard or she heard the words; a knot would settle in her stomach; How she dreaded each storm! She wished they would all just pass by their home.",
+        "suggested_fix": "Replace the affected clauses with “בכל פעם שנשמע רעם או שהיא שמעה את המילים”, “ובטנה התכווצה מפחד”, and “כמה היא חששה מכל סופה! היא קיוותה שכל הסופות יחלפו על פני ביתם בלי לפגוע בו.”",
+        "translation_quote": "בכל פעם ששמעו את נהימת הרעם או את המילים; וצורת חניקה התיישבה בקיבה שלה; כמה היא חששה כל סופה! היא קיוותה שכולן יעברו סתם ליד ביתם."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 85
+  }
+}

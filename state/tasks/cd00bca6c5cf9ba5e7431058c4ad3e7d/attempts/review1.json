@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:14+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html، الفقرتان الأولى والثانية\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Anabaptism ... Anabaptist history\",\n      \"suggested_fix\": \"استخدم «حركة تجديد المعمودية» بدلاً من «الحركة المعمدية الجديدة» في موضعيها في الفقرة الأولى، و«تاريخ حركة تجديد المعمودية» بدلاً من «تاريخ المعمدانية» في الفقرة الثانية، لتمييز هذه الحركة عن المعمدانية.\",\n      \"translation_quote\": \"الحركة المعمدية الجديدة ... تاريخ المعمدانية\"\n    },\n    {\n      \"location\": \"translation.html، الفقرة الأخيرة قبل التحية\",\n      \"severity\": \"major\",\n      \"source_quote\": \"were both first printed in 2019\",\n      \"suggested_fix\": \"استبدل الجملة بـ: «نُشر كل من \\\"A Glorious Church\\\" لِـ Barry Grant و\\\"Joy in the Crevices\\\" لِـ Sheryl Zeiset للمرة الأولى عام 2019.»\",\n      \"translation_quote\": \"نُعيد نشر كل من \\\"A Glorious Church\\\" لِـ Barry Grant و\\\"Joy in the Crevices\\\" لِـ Sheryl Zeiset أولاً عام 2019.\"\n    },\n    {\n      \"location\": \"translation.html، الفقرة الأخيرة قبل التحية\",\n      \"severity\": \"major\",\n      \"source_quote\": \"May our churches demonstrate the virtues and our homes radiate the beauty that is portrayed in these timeless articles.\",\n      \"suggested_fix\": \"استبدل الجملة بـ: «لتُظهر كنائسنا الفضائلَ ولتشعّ بيوتنا بالجمال الذي يصوّره هذان المقالان اللذان لا يبليهما الزمن.»\",\n      \"translation_quote\": \"ليُظهر قُرانا فضائلَهم ولتُضيء بيوتنا بالجمال المبثوث في هذين المقالين الخالدين.\"\n    },\n    {\n      \"location\": \"translation.html، الفقرة الأولى\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"A small group of radical Christians quietly gathered\",\n      \"suggested_fix\": \"استبدل «جمعت مجموعة صغيرة» بـ«اجتمعت مجموعة صغيرة».\",\n      \"translation_quote\": \"جمعت مجموعة صغيرة من المسيحيين المتشددين بهدوء\"\n    },\n    {\n      \"location\": \"translation.html، الصورة: alt وfigcaption\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Gutenberg Bible on display at the U.S. Library of Congress\",\n      \"suggested_fix\": \"استبدل نص alt بـ«نسخة غوتنبرغ من الكتاب المقدس معروضة في مكتبة الكونغرس الأمريكية»، ونص التعليق بـ«نسخة غوتنبرغ من الكتاب المقدس معروضة في مكتبة الكونغرس الأمريكية.» مع الحفاظ على الوسوم والسمات.\",\n      \"translation_quote\": \"alt=\\\"كتاب غوتنبرغ المُعرض في مكتبة الكونغرس الأمريكية\\\" ... <em>كتاب غوتنبرغ المعروض في مكتبة الكونغرس الأمريكية.</em>\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 88\n}",
+    "content_bytes": 3270,
+    "content_evidence_truncated": false,
+    "content_sha256": "dad80e88b21b1ba257f3458ca395ff760d97f5474ace65cf4d5780b7e87fab11",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 787,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 67,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3403,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2300,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4190
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

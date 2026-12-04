@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "html, avsnittet som begynner «Sammenhengen for dette verset»",
+      "severity": "major",
+      "source_quote": "Do your daughters fall outside that label?",
+      "suggested_fix": "Endre spørsmålet til: «Faller døtrene dine utenfor den betegnelsen?»",
+      "translation_quote": "Faller ikke døtrene dine utenfor den betegnelsen?"
+    },
+    {
+      "location": "html, innledningsavsnittet og avsnittet som begynner «Hvis mødrene og kvinnene»",
+      "severity": "major",
+      "source_quote": "“What are plain mothers of today telling their daughters ...”; “The plain churches as a whole are on a terrible slide of immodesty”",
+      "suggested_fix": "Bevar henvisningen til det særskilte kristne miljøet med enkel klesdrakt og livsførsel. Erstatt «vanlige mødre» med «mødre i kristne miljøer med enkel klesdrakt og livsførsel», og «De konservative menighetene» med «Menighetene som legger vekt på enkel klesdrakt og livsførsel».",
+      "translation_quote": "«Hva forteller vanlige mødre i dag døtrene sine ...»; «De konservative menighetene som helhet er på en fryktelig kurs mot større usømmelighet»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

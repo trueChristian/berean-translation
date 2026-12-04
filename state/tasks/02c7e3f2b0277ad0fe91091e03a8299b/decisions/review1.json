@@ -1,0 +1,98 @@
+{
+  "findings": [
+    {
+      "location": "translation.title; blockquote.lyrics، پانچوں بندوں کا مکرر مصرع؛ ترانے کے عنوان کے تمام متنی حوالے",
+      "severity": "major",
+      "source_quote": "Nearer, my God, to Thee / Nearer to Thee!",
+      "suggested_fix": "عنوان اور متن میں عنوان کے تمام حوالوں کو «اے میرے خدا، تیرے اور قریب» کریں۔ پانچوں بندوں میں مکرر مصرعوں کو «اے میرے خدا، تیرے اور قریب،<br>تیرے اور قریب!» کریں۔",
+      "translation_quote": "میرے خدائے قریب‌تر؛ میرے خدائے قریب تر، تجھ سے قریبی، / تجھ سے قریبی!"
+    },
+    {
+      "location": "ابتدائی پیراگراف، مصنفہ کے کردار کی توصیف",
+      "severity": "major",
+      "source_quote": "whose “exalted character always made a deep impression upon all who knew her”",
+      "suggested_fix": "اقتباس کو «اعلیٰ کردار نے ہمیشہ ان تمام لوگوں پر گہرا اثر چھوڑا جو اسے جانتے تھے» کریں؛ یہاں سماجی حیثیت نہیں بلکہ کردار کی تعریف ہے۔",
+      "translation_quote": "جس کی \"بلند حیثیت نے ہمیشہ ان تمام لوگوں پر گہرا اثر چھوڑا جو اسے جانتے تھے\""
+    },
+    {
+      "location": "ابتدائی پیراگراف، آخری جملہ",
+      "severity": "major",
+      "source_quote": "heavenward, to the immortal realities beyond this life",
+      "suggested_fix": "متعلقہ عبارت کو «آسمان کی طرف، اس زندگی کے بعد کی ابدی حقیقتوں کی طرف» کریں۔",
+      "translation_quote": "آسمان کی طرف، اس زندگی کے مافوق الفطرت حقائق کی طرف"
+    },
+    {
+      "location": "blockquote.lyrics، دوسرا بند",
+      "severity": "major",
+      "source_quote": "Yet in my dreams I’d be / Nearer, my God, to Thee",
+      "suggested_fix": "«پھر بھی میرے خوابوں میں میں ہوگا» کو «پھر بھی اپنے خوابوں میں مَیں ہوں گا» کریں، اور اگلا مصرع «اے میرے خدا، تیرے اور قریب» رکھیں تاکہ خواب میں خدا کے قریب ہونے کا مفہوم مکمل ہو۔",
+      "translation_quote": "پھر بھی میرے خوابوں میں میں ہوگا / میرے خدائے قریب تر، تجھ سے قریبی"
+    },
+    {
+      "location": "blockquote.lyrics، تیسرا بند",
+      "severity": "major",
+      "source_quote": "Steps unto heaven",
+      "suggested_fix": "«آسمان تک قدم» کو «آسمان تک جانے والی سیڑھیاں» کریں؛ یعقوب کے خواب میں آسمان تک پہنچنے والے راستے کا مفہوم برقرار رکھیں۔",
+      "translation_quote": "آسمان تک قدم"
+    },
+    {
+      "location": "بوسٹن اور فلسطین کے واقعات والا پیراگراف، آخری اقتباس",
+      "severity": "major",
+      "source_quote": "affected him more than any singing he had ever heard before",
+      "suggested_fix": "آخری فقرہ «اور اس گائیکی نے انہیں پہلے کبھی سنی ہوئی کسی بھی گائیکی سے زیادہ متاثر کیا» کریں۔",
+      "translation_quote": "اور اس نے انہیں اس سے زیادہ متاثر کیا جتنا انہوں نے کبھی سنا تھا"
+    },
+    {
+      "location": "جانزٹاؤن کے سیلاب والا پیراگراف، نوجوان عورت کا تعارف",
+      "severity": "major",
+      "source_quote": "A young woman, prepared to be a missionary, and on her way to the far east",
+      "suggested_fix": "عبارت کو «ایک نوجوان عورت، جو مشنری خدمت کے لیے تیار ہو چکی تھی اور مشرقِ بعید جا رہی تھی» کریں۔",
+      "translation_quote": "ایک نوجوان عورت، جو مشنری بننے کی تیاری کر رہی تھی اور بعید مشرق جانے والی تھی"
+    },
+    {
+      "location": "آخری پیراگراف، پرانے ترانوں کا ذکر",
+      "severity": "major",
+      "source_quote": "in the timeless possession of the old-time hymns",
+      "suggested_fix": "«پرانے زمانے کے ہمنالوں کی لازوال ملکیت میں» کو «پرانے ترانوں کے لازوال ورثے کی صورت میں» کریں؛ مراد ترانے ہیں، ترانوں کی کتابیں نہیں۔",
+      "translation_quote": "پرانے زمانے کے ہمنالوں کی لازوال ملکیت میں"
+    },
+    {
+      "location": "ابتدائی پیراگراف، پہلے تین جملے",
+      "severity": "minor",
+      "source_quote": "universally thought to be one of the greatest hymns ... a woman of great ambition and enjoyment",
+      "suggested_fix": "پہلا جملہ «اس ترانے کو بالعموم کسی خاتون کے لکھے ہوئے عظیم ترین ترانوں میں شمار کیا جاتا ہے» کریں۔ «اس نظم نگارہ نے بڑھتی ہوئی خواہشات اور زندگی سے لطف اندوزی میں کمال حاصل کیا» کو «اس ترانے کی مصنفہ بلند عزائم رکھنے والی اور زندگی سے لطف اندوز ہونے والی خاتون تھیں» کریں۔",
+      "translation_quote": "یہ نظم عام طور پر اس خیال کے ساتھ سمجھی جاتی ہے ... اس نظم نگارہ نے بڑھتی ہوئی خواہشات اور زندگی سے لطف اندوزی میں کمال حاصل کیا"
+    },
+    {
+      "location": "یعقوب اور عیسو کے خطبے والا پیراگراف؛ دھن کی اشاعت والا پیراگراف؛ سیلاب والے پیراگراف کا آغاز",
+      "severity": "minor",
+      "source_quote": "Jacob and Esau; Lowell Mason; Johnstown City Flood",
+      "suggested_fix": "«ایسو» کو روایتی بائبلی نام «عیسو»، «لولو میسن» کو «لوئل میسن»، اور «جان ٹاؤن سٹی سیلاب» کو «جانزٹاؤن شہر کے سیلاب» کریں۔",
+      "translation_quote": "یعقوب اور ایسو؛ لولو میسن؛ جان ٹاؤن سٹی سیلاب"
+    },
+    {
+      "location": "چھٹے نثری پیراگراف اور blockquote.lyrics کے پہلے اور پانچویں بند",
+      "severity": "minor",
+      "source_quote": "these five stanzas; That raiseth me; Or if on joyful wing",
+      "suggested_fix": "«ان پانچ ابیات» کو «ان پانچ بندوں»، «جو مجھے اٹھاتا ہے» کو «جو مجھے بلند کرتی ہے»، اور «یا اگر خوشی کے پر پر کر کے» کو «یا اگر مسرت کے پروں پر» کریں۔",
+      "translation_quote": "ان پانچ ابیات؛ جو مجھے اٹھاتا ہے؛ یا اگر خوشی کے پر پر کر کے"
+    },
+    {
+      "location": "فلسطین کے واقعے والا پیراگراف؛ سیلاب والا پیراگراف؛ اختتامی پیراگراف",
+      "severity": "minor",
+      "source_quote": "reach their ears; railroad train; whom she loved and desired to serve; in our lives or in the lives of our posterity",
+      "suggested_fix": "«اپنی کانوں» کو «اپنے کانوں»، «ریلوے گاری» کو «ریل گاڑی»، «جسے وہ محبت کرتی اور خدمت کرنا چاہتی تھی» کو «جس سے وہ محبت کرتی تھی اور جس کی خدمت کرنا چاہتی تھی»، اور «ہماری آنے والی نسلوں کی زندگیاں میں» کو «ہماری آنے والی نسلوں کی زندگیوں میں» کریں۔",
+      "translation_quote": "اپنی کانوں؛ ریلوے گاری؛ جسے وہ محبت کرتی اور خدمت کرنا چاہتی تھی؛ ہماری آنے والی نسلوں کی زندگیاں میں"
+    },
+    {
+      "location": "figure img کا alt",
+      "severity": "minor",
+      "source_quote": "Sheet music for Nearer, My God, to Thee",
+      "suggested_fix": "src اور دیگر attributes برقرار رکھتے ہوئے alt کو «اے میرے خدا، تیرے اور قریب کی موسیقی کی تحریری نت نویسی» کریں۔",
+      "translation_quote": "Nearer, My God, to Thee کے شیٹ میوزک"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

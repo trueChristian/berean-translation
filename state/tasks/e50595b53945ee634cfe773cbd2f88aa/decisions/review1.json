@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "html: цитата Зах 12:10-14 в абзаце о повествовании Луки",
+      "severity": "major",
+      "source_quote": "they shall look upon me whom they have pierced, and they shall mourn for him",
+      "suggested_fix": "Заменить начало цитаты на: «…и они воззрят на Меня, Которого пронзили, и будут рыдать о Нём».",
+      "translation_quote": "и они воззрят на Того, Которого пронзили, и будут рыдать о Нём"
+    },
+    {
+      "location": "html: цитата Ис 53:10-11 в абзаце «В Его страданиях за нас…»",
+      "severity": "major",
+      "source_quote": "when thou shalt make his soul an offering for sin, he shall see his seed, he shall prolong his days",
+      "suggested_fix": "Заменить соответствующий фрагмент, сохранив остальную цитату и разметку: «когда Ты сделаешь душу Его жертвой за грех, Он увидит Своё потомство и продлит Свои дни».",
+      "translation_quote": "когда же душа Его принесёт жертву умилостивления, Он узрит потомство долговечное"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, Absatz über die Flutkatastrophe in Johnstown",
+      "severity": "major",
+      "source_quote": "A young woman, prepared to be a missionary, and on her way to the far east",
+      "suggested_fix": "Ersetzen durch: „Eine junge Frau, die auf den Missionsdienst vorbereitet und auf dem Weg in den Fernen Osten war,“.",
+      "translation_quote": "Eine junge Frau, die auf dem Weg war, Missionarin zu werden und in den Fernen Osten reisen wollte"
+    },
+    {
+      "location": "translation.html, vierte Liedstrophe, Zeilen 1–2",
+      "severity": "minor",
+      "source_quote": "Then, with my waking thoughts / Bright with Thy praise,",
+      "suggested_fix": "Ersetzen durch: „Dann, wenn beim Erwachen meine Gedanken<br>\n    Vom Lob für Dich erstrahlen,“.",
+      "translation_quote": "Dann, mit meinen wachen Gedanken<br>\n    Hell durch Deinen Lobpreis,"
+    },
+    {
+      "location": "translation.html, vierte Liedstrophe, letzte drei Zeilen",
+      "severity": "minor",
+      "source_quote": "So by my woes to be / Nearer, my God, to Thee, / Nearer to Thee!",
+      "suggested_fix": "Die Zeilen grammatisch verbinden: „So komme ich durch meine Leiden<br>\n    Näher, mein Gott, zu Dir,<br>\n    Näher zu Dir!“",
+      "translation_quote": "So durch meine Leiden sein<br>\n    Näher, mein Gott, zu Dir,<br>\n    Näher zu Dir!"
+    },
+    {
+      "location": "translation.html, Absatz über das Boston Peace Jubilee",
+      "severity": "minor",
+      "source_quote": "which commemorated the end of the civil war",
+      "suggested_fix": "Ersetzen durch: „bei dem des Endes des Bürgerkriegs gedacht wurde“.",
+      "translation_quote": "das das Ende des Bürgerkriegs gedachte"
+    },
+    {
+      "location": "translation.html, erster Satz des Titanic-Absatzes",
+      "severity": "minor",
+      "source_quote": "Last, but not least, in the wee hours of April 15th, 1912, the story of the sinking of the proud and ill-fated ship, the <em>Titanic</em>, brings this song to our memory yet again.",
+      "suggested_fix": "Ersetzen durch: „Nicht zuletzt erinnert uns die Geschichte vom Untergang des stolzen und unglückseligen Schiffs <em>Titanic</em> in den frühen Morgenstunden des 15. April 1912 erneut an dieses Lied.“ Dabei die Hervorhebung des Schiffsnamens wiederherstellen.",
+      "translation_quote": "Zuletzt, aber nicht weniger bedeutend, kehrt uns in den frühen Morgenstunden des 15. April 1912 die Geschichte vom Untergang des stolzen und unglückseligen Schiffs Titanic dieses Lied wieder ins Gedächtnis."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

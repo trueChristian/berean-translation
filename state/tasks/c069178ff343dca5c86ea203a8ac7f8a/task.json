@@ -5,11 +5,96 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:51+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1088,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 75,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9016,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7913,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10104
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, kutipan Kejadian 12:13",
+      "severity": "major",
+      "source_quote": "Say, I pray thee, thou art my sister",
+      "suggested_fix": "Ganti bagian ini dengan: “Tolong katakan bahwa engkau saudara perempuanku”. Pertahankan tag dan rujukannya.",
+      "translation_quote": "Berbudaya katakanlah engkau saudaraku"
+    },
+    {
+      "location": "html, kutipan 1 Petrus 3:6",
+      "severity": "major",
+      "source_quote": "Sara obeyed Abraham, calling him lord: whose daughters ye are",
+      "suggested_fix": "Ganti bagian ini dengan: “Sara taat kepada Abraham dan menyebutnya tuan; kamu adalah anak-anak perempuannya”. Pertahankan kelanjutan kutipan dan rujukannya.",
+      "translation_quote": "Sara taat kepada Abraham, menyapanya: Hai tuan; terhadap anak-anakmu engkaulah anak-anaknya"
+    },
+    {
+      "location": "html, paragraf yang dimulai dengan “Inti dari kisah ini”",
+      "severity": "major",
+      "source_quote": "It was Sarah’s faith, not Abraham’s, which protected her.",
+      "suggested_fix": "Ganti kalimat tersebut dengan: “Iman Saralah, bukan iman Abraham, yang melindunginya.”",
+      "translation_quote": "Perlindungan yang menyelamatkan Sara bukanlah dari Abraham, melainkan dari iman Sara sendiri."
+    },
+    {
+      "location": "html, paragraf yang dimulai dengan kutipan tentang keinginan kepada suami",
+      "severity": "major",
+      "source_quote": "although driven by desire, that desire may go unfulfilled",
+      "suggested_fix": "Ganti bagian tersebut dengan: “meskipun didorong oleh kerinduan itu, kerinduan tersebut mungkin tidak terpenuhi”. Dalam uraian ini, yang dimaksud adalah kerinduan hati akan hubungan dan peneguhan, bukan khususnya nafsu.",
+      "translation_quote": "meskipun didorong oleh nafsu, nafsu itu mungkin tidak terpenuhi"
+    },
+    {
+      "location": "html, paragraf doa dan persekutuan dengan Allah",
+      "severity": "major",
+      "source_quote": "His Spirit prompts your spirit with nuggets of truth from the Scriptures",
+      "suggested_fix": "Ganti bagian tersebut dengan: “Roh-Nya menggerakkan rohmu dengan mutiara-mutiara kebenaran dari Kitab Suci”.",
+      "translation_quote": "Roh-Nya membangkitkan hati nuranimu dengan mutiara kebenaran dari Kitab Suci"
+    },
+    {
+      "location": "html, paragraf tentang pengaruh perempuan dalam masyarakat",
+      "severity": "minor",
+      "source_quote": "forming the fabric of society and of the Christian community",
+      "suggested_fix": "Ganti “membentuk kain masyarakat dan komunitas Kristen” dengan “membentuk tatanan masyarakat dan komunitas Kristen”.",
+      "translation_quote": "membentuk kain masyarakat dan komunitas Kristen"
+    },
+    {
+      "location": "html, paragraf yang dimulai dengan “Hati seorang perempuan”",
+      "severity": "minor",
+      "source_quote": "Thy desire shall be",
+      "suggested_fix": "Perbaiki salah ketik “Naftsumu” menjadi “Nafsumu”.",
+      "translation_quote": "Naftsumu akan tertarik"
+    },
+    {
+      "location": "html, paragraf tentang Maria yang mendengarkan Yesus",
+      "severity": "minor",
+      "source_quote": "as He revealed to her the purpose of His life and His future destiny",
+      "suggested_fix": "Ganti bagian tersebut dengan: “ketika Ia menyingkapkan kepadanya tujuan hidup-Nya dan apa yang akan dialami-Nya kelak”. Huruf kecil pada “kepadanya” menunjukkan bahwa penerimanya adalah Maria.",
+      "translation_quote": "ketika Ia membuka kepada-Nya tujuan hidup-Nya dan masa depan takdir-Nya"
+    },
+    {
+      "location": "translation.section",
+      "severity": "minor",
+      "source_quote": "Christian Discipleship",
+      "suggested_fix": "Ganti dengan “Pemuridan Kristen”.",
+      "translation_quote": "Kristen Pemuridan"
+    }
+  ],
   "id": "c069178ff343dca5c86ea203a8ac7f8a",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "ind",
@@ -98,11 +183,13 @@
     }
   },
   "protected": false,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/8cfe76a75d2704a515e0bc44af297afb5a26a042a45e137da71cec303c344e97.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +202,7 @@
     "total_reserved_usd": 0.767349,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "84afe7c1fae039864478445557b2cd71f3647f31db181086b533ee7c5b51637a",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

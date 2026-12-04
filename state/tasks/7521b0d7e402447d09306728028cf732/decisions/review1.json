@@ -1,0 +1,63 @@
+{
+  "findings": [
+    {
+      "location": "translation.html، پہلا بند، تیسری اور چوتھی سطر",
+      "severity": "major",
+      "source_quote": "What joy the happy earth to greet / In new, bright raiment clad!",
+      "suggested_fix": "خوش زمین کو نئے، روشن لباس میں ملبوس دیکھ کر<br>\n    اس کا استقبال کرنا کیا خوشی ہے!",
+      "translation_quote": "خوش زمین کو سلام کیسا ہے<br>\n    نئے، روشن چمکتے لباس میں!"
+    },
+    {
+      "location": "translation.html، دوسرا بند، دوسری سطر",
+      "severity": "major",
+      "source_quote": "I greet Thy going forth;",
+      "suggested_fix": "میں تیرے نکلنے کا خیرمقدم کرتا/کرتی ہوں؛",
+      "translation_quote": "میں تیری آمد کا استقبال کرتا/کرتی ہوں؛"
+    },
+    {
+      "location": "translation.html، img کا alt",
+      "severity": "minor",
+      "source_quote": "White orchids with purple centers",
+      "suggested_fix": "سفید آرکڈ جن کے وسطی حصے بنفشی ہیں",
+      "translation_quote": "بیلے کے سفید آرکِڈ جن کے مرکز بنفشی ہیں"
+    },
+    {
+      "location": "translation.html، دوسرے اور پانچویں بند میں خطاب",
+      "severity": "minor",
+      "source_quote": "Divine Redeemer",
+      "suggested_fix": "دونوں مقامات پر «الٰہی فدائندہ» کی جگہ «الٰہی نجات دہندہ» لکھیں۔",
+      "translation_quote": "الٰہی فدائندہ"
+    },
+    {
+      "location": "translation.html، تیسرا بند، تیسری سطر",
+      "severity": "minor",
+      "source_quote": "These marvels sweeter far to trace,",
+      "suggested_fix": "یہ عجائب جن کا کھوج لگانا کہیں زیادہ شیریں ہے،",
+      "translation_quote": "یہ عجائب جو دریافت کرنے میں کہیں زیادہ مٹھاس ہے،"
+    },
+    {
+      "location": "translation.html، چوتھا بند، تیسری سطر",
+      "severity": "minor",
+      "source_quote": "This new-born ecstasy of song,",
+      "suggested_fix": "گیت کی یہ نوخیز بے خودی،",
+      "translation_quote": "گیت کی یہ نوخیز بے خودی اتنی برپاک،"
+    },
+    {
+      "location": "translation.html، پانچواں بند، پہلی، دوسری اور چوتھی سطر",
+      "severity": "minor",
+      "source_quote": "Creator Spirit, work in me / These wonders sweet of Thine; / ... / Renew this heart of mine.",
+      "suggested_fix": "پہلی دو سطریں یوں کریں: «اے خالق روح، میرے اندر ظاہر کر<br>\n    اپنے یہ شیریں عجائبات؛» اور آخری سطر یوں کریں: «میرے اس دل کی تجدید فرما۔»",
+      "translation_quote": "اے روحِ خالق، میرے اندر کام کر<br>\n    یہ تیرے میٹھے عجائبات؛ ... میرے اس دِل کو تجدید فرما۔"
+    },
+    {
+      "location": "translation.html، آخری بند، پہلی دو سطریں",
+      "severity": "minor",
+      "source_quote": "Still, let new life and strength upspring, / Still, let new joy be given;",
+      "suggested_fix": "نئی زندگی اور قوت سدا ابھرتی رہیں،<br>\n    نئی خوشی سدا عطا ہوتی رہے؛",
+      "translation_quote": "پھر بھی نئی زندگی اور طاقت ابھریں،<br>\n    پھر بھی نئی خوشی عطا کی جائے؛"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

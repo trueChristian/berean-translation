@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html, paragraphe « La Bible dit… », dernière phrase\",\"severity\":\"major\",\"source_quote\":\"if something causes you to offend, or be offended, cast it far from you\",\"suggested_fix\":\"si quelque chose t’amène à pécher ou te fait tomber, éloigne-le de toi\",\"translation_quote\":\"si quelque chose t’amène à pécher ou à devenir une occasion de chute, éloigne-le de toi\"},{\"location\":\"html, paragraphe « Ses yeux brillaient de triomphe… », dernière phrase\",\"severity\":\"minor\",\"source_quote\":\"Should I take the moment to teach another lesson or should I take the chance he wouldn’t get hurt?\",\"suggested_fix\":\"Devais-je profiter de l’occasion pour lui enseigner une nouvelle leçon, ou courir le risque en espérant qu’il ne se ferait pas mal ?\",\"translation_quote\":\"Devais-je profiter de l’occasion pour lui enseigner une nouvelle leçon, ou prendre le risque qu’il ne se fasse pas mal ?\"},{\"location\":\"html, premier paragraphe et paragraphe « Si les mères et les femmes… »\",\"severity\":\"minor\",\"source_quote\":\"plain mothers of today; The plain churches as a whole\",\"suggested_fix\":\"Remplacer « les mères simples » par « les mères attachées à la sobriété vestimentaire » et « les Églises simples » par « les Églises attachées à la sobriété vestimentaire », afin de rendre le sens communautaire de « plain » dans ce contexte.\",\"translation_quote\":\"les mères simples ; Dans leur ensemble, les Églises simples\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 1537,
+    "content_evidence_truncated": false,
+    "content_sha256": "23123b8ef1f35d6a659bb81646cf78b715a243952ae0ca42ec1955eadc57cedd",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 541,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 173,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6995,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5892,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7536
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

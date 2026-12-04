@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:52+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, הפסקה המצטטת את אפסים 5:11-13, סוף הציטוט\",\n      \"severity\": \"major\",\n      \"source_quote\": \"for whatsoever doth make manifest is light\",\n      \"suggested_fix\": \"יש להחליף את ״כי כל דבר שמתגלה הוא אור״ ב״כי כל מה שמגלה את הדברים הוא אור״, תוך שמירת תגיות הציטוט וההפניה.\",\n      \"translation_quote\": \"כי כל דבר שמתגלה הוא אור\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 582,
+    "content_evidence_truncated": false,
+    "content_sha256": "b2f30ec93c54cd6b389f562d152f09e6e25126ac953df70719c092985b528722",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 298,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 134,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8687,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7584,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8985
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

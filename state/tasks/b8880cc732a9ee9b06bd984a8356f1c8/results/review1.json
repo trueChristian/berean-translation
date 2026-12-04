@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "6073eba9-c6dc-4ce9-9795-aa3063bbd969",
+    "response_id": "chatcmpl-ErL3VDu1m4dGGubzQVW02gEzv04ge",
+    "usage": {
+      "completion_tokens": 568,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 90,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7801,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6698,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8369
+    }
+  },
+  "received_at": "2026-12-04T10:53:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, párrafo bajo «Disposición a sufrir»",
+        "severity": "major",
+        "source_quote": "a faith that people showed by their life, and their death was something worth dying for",
+        "suggested_fix": "Sustituir «una fe que la gente mostraba por su vida, y su muerte era algo por lo que valía la pena morir» por «una fe que la gente demostraba con su vida y con su muerte, una fe por la que valía la pena morir».",
+        "translation_quote": "una fe que la gente mostraba por su vida, y su muerte era algo por lo que valía la pena morir"
+      },
+      {
+        "location": "html, lista bajo «Sumisión»",
+        "severity": "minor",
+        "source_quote": "<ul>\n  <li>to God (Jas. 4:7).</li>",
+        "suggested_fix": "Restaurar las etiquetas <li> y </li> en lugar de <p> y </p> en los cuatro elementos de esta lista, conservando su texto y el contenedor <ul>.",
+        "translation_quote": "<ul>\n  <p>a Dios (Sant. 4:7).</p>"
+      },
+      {
+        "location": "html, primer párrafo bajo «Obediencia»",
+        "severity": "minor",
+        "source_quote": "we will want to obey it",
+        "suggested_fix": "Sustituir «querrremos obedecerlo» por «querremos obedecerlo».",
+        "translation_quote": "querrremos obedecerlo"
+      },
+      {
+        "location": "html, párrafo bajo «Disposición a sufrir»",
+        "severity": "minor",
+        "source_quote": "make a good living",
+        "suggested_fix": "Sustituir «ganan bien la vida» por «se ganan bien la vida».",
+        "translation_quote": "ganan bien la vida"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:14+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: کھلاڑی کا اقتباس، پیراگراف 6\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"to simply compete in front of a home crowd\",\n      \"suggested_fix\": \"صرف اپنے ملک کے تماشائیوں کے سامنے مقابلہ کرنے کا موقع مل جائے\",\n      \"translation_quote\": \"اگر صرف اپنے گھر کے لوگوں کے سامنے مقابلہ کرنے کا موقع مل جائے\"\n    },\n    {\n      \"location\": \"html: دنیا کی موسیقی سے متعلق پیراگراف\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Listening to the world’s music\",\n      \"suggested_fix\": \"دنیا کی موسیقی سننے سے\",\n      \"translation_quote\": \"دنیا کا موسیقی سننے سے\"\n    },\n    {\n      \"location\": \"html: عنوان «وقت کوئی انسان نہیں جانتا» کے تحت پہلے دو پیراگراف\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"on God’s calendar; listed on God’s calendar; another appointed date on God’s calendar\",\n      \"suggested_fix\": \"ان تینوں مقامات پر «خدا کے تقویم میں» کی جگہ «خدا کی تقویم میں» لکھیں، کیونکہ «تقویم» مؤنث ہے۔\",\n      \"translation_quote\": \"خدا کے تقویم میں ہم سب کے لیے؛ خدا کے تقویم میں درج ہے؛ خدا کے تقویم میں ایک اور مقررہ تاریخ\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 96\n}",
+    "content_bytes": 1552,
+    "content_evidence_truncated": false,
+    "content_sha256": "e373ecb02076366ade03bf894a167ab2cec779099ec2e5758c22914121a1ebc8",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 447,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 86,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12755,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11652,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13202
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

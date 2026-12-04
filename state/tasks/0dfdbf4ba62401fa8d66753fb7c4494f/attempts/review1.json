@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:50+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, paragraph 2, bicycle description\",\n      \"severity\": \"major\",\n      \"source_quote\": \"shiny chrome fenders ... Big David’s was a gleaming chestnut brown\",\n      \"suggested_fix\": \"החליפו את „דפי כרום מבריקים” ב„מגני בוץ מצופי כרום מבריק”, ואת „חומניים בוהקים בצבע שזיף” ב„בצבע חום־ערמון בוהק”.\",\n      \"translation_quote\": \"דפי כרום מבריקים ... אלה של דוד הגדול היו חומניים בוהקים בצבע שזיף\"\n    },\n    {\n      \"location\": \"html, paragraph 4\",\n      \"severity\": \"major\",\n      \"source_quote\": \"WD40, which really is only for squeaks\",\n      \"suggested_fix\": \"החליפו את „שזה באמת בשביל צלצולים” ב„שבעצם מיועד רק לטיפול בחריקות”.\",\n      \"translation_quote\": \"WD40, שזה באמת בשביל צלצולים\"\n    },\n    {\n      \"location\": \"html, paragraph 7\",\n      \"severity\": \"major\",\n      \"source_quote\": \"“You bet!” Paul agreed.\",\n      \"suggested_fix\": \"החליפו את „בין השורות!” ב„בטח!”.\",\n      \"translation_quote\": \"\\\"בין השורות!\\\" הסכים פול.\"\n    },\n    {\n      \"location\": \"html, paragraphs 9 and 11\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Nellie zoomed around the silo ... Nellie limped back beside the silo\",\n      \"suggested_fix\": \"בשני המקומות החליפו את „האורווה” ב„ממגורת התבואה”.\",\n      \"translation_quote\": \"נלי יללה והתרוצצה סביב האורווה ... נלי חזרה צולעת לצד האורווה\"\n    },\n    {\n      \"location\": \"html, paragraph 11\",\n      \"severity\": \"major\",\n      \"source_quote\": \"scratched and streaked with tar\",\n      \"suggested_fix\": \"החליפו את „מפוספסים וכתומים מזפת” ב„שרוטים ומוכתמים בפסי זפת”.\",\n      \"translation_quote\": \"מפוספסים וכתומים מזפת\"\n    },\n    {\n      \"location\": \"html, paragraph 13\",\n      \"severity\": \"major\",\n      \"source_quote\": \"“I’ll be okay,” Paul said slowly\",\n      \"suggested_fix\": \"החליפו את „אהיה טוב” ב„אני אהיה בסדר”.\",\n      \"translation_quote\": \"\\\"אהיה טוב,\\\" אמר פול באיטיות\"\n    },\n    {\n      \"location\": \"html, paragraph 14\",\n      \"severity\": \"major\",\n      \"source_quote\": \"bragging and showing off usually comes to a crashing end\",\n      \"suggested_fix\": \"החליפו את „שהתפארות והראות בדרך כלל מגיעות לסיום מתרסק” ב„שהתפארות והתרברבות בדרך כלל מסתיימות בהתרסקות”.\",\n      \"translation_quote\": \"שהתפארות והראות בדרך כלל מגיעות לסיום מתרסק\"\n    },\n    {\n      \"location\": \"html, figure img alt\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Two boys racing bicycles downhill\",\n      \"suggested_fix\": \"החליפו בתוך מאפיין alt את „שני בנים מרוצים על אופניים בירידה” ב„שני בנים מתחרים במרוץ אופניים במורד הגבעה”, תוך שימור יתר המאפיין והתג.\",\n      \"translation_quote\": \"שני בנים מרוצים על אופניים בירידה\"\n    },\n    {\n      \"location\": \"html, paragraph 1\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"It was the time of year ... He felt like jumping up and down\",\n      \"suggested_fix\": \"החליפו את „היה זה עונת השנה” ב„זו הייתה עונת השנה”, ואת „הוא חש כאילו רוצה לקפוץ למעלה ולמטה” ב„התחשק לו לקפוץ מעלה ומטה”.\",\n      \"translation_quote\": \"היה זה עונת השנה ... הוא חש כאילו רוצה לקפוץ למעלה ולמטה\"\n    },\n    {\n      \"location\": \"html, paragraphs 2–3\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"three speeds ... With my longer legs, and freshly sprayed WD40\",\n      \"suggested_fix\": \"החליפו את „שלוש הילוכים” ב„שלושה הילוכים”, ואת „עם הרגליים הארוכות שלי, וב‑WD40 שנרוסס עכשיו כראוי” ב„עם הרגליים הארוכות יותר שלי ועם ה‑WD40 שריססתי זה עתה”.\",\n      \"translation_quote\": \"שלוש הילוכים ... עם הרגליים הארוכות שלי, וב‑WD40 שנרוסס עכשיו כראוי\"\n    },\n    {\n      \"location\": \"html, paragraphs 6 and 13\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"whose bike is really the fastest ... whose bike is the fastest\",\n      \"suggested_fix\": \"בפסקה 6 כתבו „ונראה של מי האופניים שבאמת הכי מהירים”; בפסקה 13 כתבו „למי בכלל אכפת של מי האופניים הכי מהירים”.\",\n      \"translation_quote\": \"ונראה מי האופניים האמיתיים המהירים ... למי בכלל אכפת מי האופניים המהירים ביותר\"\n    },\n    {\n      \"location\": \"html, paragraph 9\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Little Davy’s rat terrier dog ... barking loudly\",\n      \"suggested_fix\": \"החליפו את „כלבת ראט־טרייר של דייבי הקטן” ב„כלבת הראט־טרייר של דייבי הקטן”, ואת „נבחנה חזק” ב„ונבחה בקול”.\",\n      \"translation_quote\": \"כלבת ראט־טרייר של דייבי הקטן ... נבחנה חזק\"\n    },\n    {\n      \"location\": \"html, figcaption\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"AND AN HAUGHTY SPIRIT BEFORE A FALL\",\n      \"suggested_fix\": \"החליפו את „ורוח יהיר לפני נפילה” ב„ורוח יהירה קודמת לנפילה”, תוך שימור תגי הכיתוב ומעבר השורה.\",\n      \"translation_quote\": \"ורוח יהיר לפני נפילה\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 75\n}",
+    "content_bytes": 6110,
+    "content_evidence_truncated": false,
+    "content_sha256": "6987168c10f01cae91e632a28125b493c2d3488f287a6a7de6f9a0a9c45846df",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1558,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 53,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3286,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2183,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4844
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:08+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, paragraph beginning “Hatujui kwa kutokujua”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"We are not ignorant of Satan’s devices\",\n      \"suggested_fix\": \"Replace “Hatujui kwa kutokujua hila za Shetani” with “Hatukosi kuzijua hila za Shetani”.\",\n      \"translation_quote\": \"Hatujui kwa kutokujua hila za Shetani\"\n    },\n    {\n      \"location\": \"translation.html, paragraph about alternative medicine and home remedies\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"even among the plain people\",\n      \"suggested_fix\": \"Replace “hata miongoni mwa watu wa kawaida” with “hata miongoni mwa jamii za Kikristo zinazoishi kwa usahili”. Here “plain people” identifies religious communities, not ordinary people generally.\",\n      \"translation_quote\": \"hata miongoni mwa watu wa kawaida\"\n    },\n    {\n      \"location\": \"translation.html, quotation of Revelation 22:20-21\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"The grace of our Lord Jesus Christ be with you all.\",\n      \"suggested_fix\": \"Replace “Neema ya Bwana Yesu na iwe pamoja nanyi nyote” with “Neema ya Bwana wetu Yesu Kristo na iwe pamoja nanyi nyote”.\",\n      \"translation_quote\": \"Neema ya Bwana Yesu na iwe pamoja nanyi nyote.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1373,
+    "content_evidence_truncated": false,
+    "content_sha256": "34ec72ce8faf8c099e3c7576c1513a96c0f7a9e7fdbc922f4055c4e2235885fb",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 467,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 95,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7913,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6810,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8380
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "2c3b17fd-6c18-4244-8b1e-445bb1c0075e",
+    "response_id": "chatcmpl-ErL3hebUz5iQ0gLhBnMuC5bmy5UG7",
+    "usage": {
+      "completion_tokens": 746,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 141,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2013,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 910,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2759
+    }
+  },
+  "received_at": "2026-12-04T10:52:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, प्रथम पद्यांश, पंक्तियाँ 1–2",
+        "severity": "minor",
+        "source_quote": "City of God, how broad and far / outspread thy walls sublime!",
+        "suggested_fix": "इन पंक्तियों को करें: “ईश्वर के नगर, कितनी दूर-दूर तक<br>\n  फैली हैं तेरी भव्य दीवारें!”",
+        "translation_quote": "ईश्वर का नगर, कितना विस्तृत और विशाल<br>\n  फैले तेरे प्राचण्ड दीवारें!"
+      },
+      {
+        "location": "translation.html, प्रथम पद्यांश, पंक्तियाँ 3–4",
+        "severity": "minor",
+        "source_quote": "The true thy chartered freemen are / of every age and clime:",
+        "suggested_fix": "नागरिकों का आशय और वाक्य-संबंध स्पष्ट करें: “हर युग और हर देश के सत्यनिष्ठ जन<br>\n  तेरे अधिकार-प्राप्त स्वतंत्र नागरिक हैं:”",
+        "translation_quote": "सच्चे तेरे लिखित अधिकार वाले स्वाधीन हैं<br>\n  हर युग और हर देश के लोग:"
+      },
+      {
+        "location": "translation.html, तृतीय पद्यांश, पंक्ति 2",
+        "severity": "minor",
+        "source_quote": "from man's primaeval youth!",
+        "suggested_fix": "“मानव की प्राचीन यौवन से!” को “मानव के आदिम यौवन से!” करें।",
+        "translation_quote": "मानव की प्राचीन यौवन से!"
+      },
+      {
+        "location": "translation.html, अंतिम पद्यांश",
+        "severity": "minor",
+        "source_quote": "In vain the surge's angry shock, / in vain the drifting sands: / unharmed upon the eternal Rock / the eternal city stands.",
+        "suggested_fix": "वचन-सामंजस्य सुधारें और मूल की चार पंक्तियाँ बनाए रखें: “निष्फल हैं समुद्र के क्रुद्ध आघात,<br>\n  निष्फल हैं उड़ती रेत के ढेर:<br>\n  अनन्त चट्टान पर अक्षत<br>\n  खड़ी है वह अनन्त नगरी।”",
+        "translation_quote": "निष्फल है समुद्र के क्रुद्ध आघात,<br>\n  निष्फल हैं बहते रेत के ढेर:<br>\n  अनन्त चट्टान पर अविनष्ट खड़ी है वह अनन्त नगरी।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 95
+  }
+}

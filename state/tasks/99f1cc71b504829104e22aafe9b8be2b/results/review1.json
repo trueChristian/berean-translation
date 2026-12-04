@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "7b9e28a1-5604-4d1c-b76a-4465ec5fbc64",
+    "response_id": "chatcmpl-ErL3NJtWyNjVOyzoInJNtYA8Ge10M",
+    "usage": {
+      "completion_tokens": 352,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 139,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4343,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3240,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4695
+    }
+  },
+  "received_at": "2026-12-04T10:53:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, quatrième paragraphe, « Ses opinions tranchées… »",
+        "severity": "major",
+        "source_quote": "He allowed his heart and eyes to look at the allurements of the world and the deception of Satan. Her strong opinions and domineering attitude only added to the problem.",
+        "suggested_fix": "Remplacer « Ses opinions tranchées et son attitude autoritaire » par « Les opinions tranchées et l’attitude autoritaire de son épouse » afin de préserver explicitement l’attribution.",
+        "translation_quote": "Il laissa son cœur et ses yeux se tourner vers les attraits du monde et les tromperies de Satan. Ses opinions tranchées et son attitude autoritaire ne firent qu’aggraver le problème."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

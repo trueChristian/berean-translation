@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:03+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, p.drop-cap\",\n      \"severity\": \"major\",\n      \"source_quote\": \"What are plain mothers of today telling their daughters\",\n      \"suggested_fix\": \"Ersetze „ungeschminkte Mütter von heute“ durch „Mütter aus unseren auf Schlichtheit bedachten Gemeinden heute“.\",\n      \"translation_quote\": \"Was erzählen ungeschminkte Mütter von heute ihren Töchtern\"\n    },\n    {\n      \"location\": \"translation.html, Absatz beginnend „Wenn die Mütter und Frauen“\",\n      \"severity\": \"major\",\n      \"source_quote\": \"The plain churches as a whole are on a terrible slide of immodesty, both inside and out.\",\n      \"suggested_fix\": \"Ersetze den Satz durch: „Die auf Schlichtheit bedachten Gemeinden insgesamt befinden sich auf einer erschreckenden Talfahrt hin zu immer weniger Sittsamkeit – sowohl innerlich als auch äußerlich.“\",\n      \"translation_quote\": \"Die schlichten Gemeinden insgesamt befinden sich auf einem schrecklichen Weg in die Unzüchtigkeit, sowohl innerhalb als auch außerhalb.\"\n    },\n    {\n      \"location\": \"translation.html, Absatz beginnend „Und du sagst“\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"a mother unable to pass her principles on to her teenage daughters\",\n      \"suggested_fix\": \"Ersetze „die ihren Grundsätzen ihren Teenagertöchtern nicht vermitteln kann“ durch „die ihren Teenagertöchtern ihre Grundsätze nicht vermitteln kann“.\",\n      \"translation_quote\": \"die ihren Grundsätzen ihren Teenagertöchtern nicht vermitteln kann\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1631,
+    "content_evidence_truncated": false,
+    "content_sha256": "c6794d5fbed9b0f7d3ea8e938bdcde16ea8e6544ba3e0227633657bcae55bcc4",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 516,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 117,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6912,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5809,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7428
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

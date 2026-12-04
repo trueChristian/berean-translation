@@ -1,0 +1,136 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "74fb72a3-8ad7-42c0-88ac-8f4e8f7a5640",
+    "response_id": "chatcmpl-ErL3Mbg6TGYq9wMa16ogYPLMUFDMt",
+    "usage": {
+      "completion_tokens": 2092,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 52,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11115,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10012,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13207
+    }
+  },
+  "received_at": "2026-12-04T10:53:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "article > p:nth-of-type(1–12), from the lead through the paragraph immediately before the first h2",
+        "severity": "critical",
+        "source_quote": "“So, what brings you in today?” ... “either you need a healthy dose of humility or a new doctor— or maybe both.”",
+        "suggested_fix": "প্রথম বারোটি অনুচ্ছেদ সম্পূর্ণ বাংলায় অনুবাদ করুন। বেনের সঙ্গে কথোপকথন, পরীক্ষার তালিকা, চিকিৎসকের যুক্তি, ChatGPT-সংক্রান্ত তথ্য ও রসিকতা এবং নম্রতা বা নতুন চিকিৎসকের প্রয়োজনসংক্রান্ত উপসংহার অক্ষুণ্ণ রাখুন। বিদ্যমান span, sup এবং অন্য সব HTML কাঠামো বজায় রাখুন।",
+        "translation_quote": "“So, what brings you in today?” ... “either you need a healthy dose of humility or a new doctor— or maybe both.”"
+      },
+      {
+        "location": "Paragraph beginning “দুর্ভাগ্যবশত”",
+        "severity": "major",
+        "source_quote": "trying to sell books, supplements, and a variety of other products ... managed to accrue enough money through the process",
+        "suggested_fix": "“বই, দৈনিকপত্র, সাপ্লিমেন্ট” থেকে “দৈনিকপত্র” বাদ দিন এবং পরের বাক্যে স্পষ্ট করুন: “এই প্রক্রিয়ায় তিনি এত অর্থ সঞ্চয় করেছিলেন যে ২০১৭ সালের এক শপথনামায় তাঁর সম্পদের পরিমাণ ১০০ মিলিয়ন ডলারেরও বেশি বলে জানিয়েছিলেন।”",
+        "translation_quote": "বই, দৈনিকপত্র, সাপ্লিমেন্ট ... এক পর্যায়ে ২০১৭ সালের এক শপথনামায় বলেছেন"
+      },
+      {
+        "location": "Long COVID paragraph",
+        "severity": "major",
+        "source_quote": "not a single medication that has done better than sugar pills in studies to get rid of those symptoms",
+        "suggested_fix": "শেষ অংশটি করুন: “বরং এর অর্থ হলো, গবেষণায় এই উপসর্গগুলো দূর করতে কোনো ওষুধই চিনির বড়ি বা প্লাসেবোর চেয়ে ভালো ফল দেখায়নি।”",
+        "translation_quote": "এমন কোনো একক ওষুধ নেই যে গবেষণায় সেগুলোকে ছকিয়ে বা প্লাসেবো থেকে অনেক ভালো ফল দেখিয়েছে"
+      },
+      {
+        "location": "Paragraph on catastrophizing",
+        "severity": "major",
+        "source_quote": "they have cancer with only days or weeks to live ... set their house in order",
+        "suggested_fix": "সংশ্লিষ্ট অংশ করুন: “তারা সিদ্ধান্তে পৌঁছে যায় যে তাদের ক্যান্সার হয়েছে এবং তারা আর মাত্র কয়েক দিন বা কয়েক সপ্তাহ বাঁচবে। ঈশ্বর হিষ্কিয়কে যেমন বলেছিলেন, এখন তাদের সাংসারিক বিষয়গুলো গুছিয়ে নেওয়ার সময়।”",
+        "translation_quote": "কয়েক দিনের বা কয়েক সপ্তাহের মধ্যে তারা ক্যান্সারে আক্রান্ত এবং মৃত্যুর সুযোগ কম শুনে ... তাদের বাড়ি ঠিক করতে হবে"
+      },
+      {
+        "location": "Paragraph beginning “একজন চিকিৎসক দ্বারা”",
+        "severity": "major",
+        "source_quote": "sort out the likely things from the unlikely ones ... objectively decide",
+        "suggested_fix": "“সম্ভাব্য জিনিসগুলোকে অনাবশ্যকগুলো থেকে” বদলে “সম্ভাব্য কারণগুলোকে কম সম্ভাব্য কারণগুলো থেকে” এবং “উদ্দেশ্যমূলকভাবে” বদলে “নিরপেক্ষভাবে” লিখুন।",
+        "translation_quote": "সম্ভাব্য জিনিসগুলোকে অনাবশ্যকগুলো থেকে ... উদ্দেশ্যমূলকভাবে নির্ধারণ"
+      },
+      {
+        "location": "First paragraph under “চিকিৎসক বিপজ্জনক পরিস্থিতি চিনে নিতে পারেন”",
+        "severity": "major",
+        "source_quote": "She was in her 20s",
+        "suggested_fix": "“তাঁর বয়স ছিল বিশের কোঠায়” লিখুন।",
+        "translation_quote": "তিনি বিশ-বছর বয়সী ছিলেন"
+      },
+      {
+        "location": "Jenny’s hemoglobin paragraph",
+        "severity": "major",
+        "source_quote": "she ended up getting a transfusion",
+        "suggested_fix": "“তাঁকে শেষ পর্যন্ত রক্ত দিতে হয়েছিল” লিখুন। “রক্তসংক্রমণ” রক্ত দেওয়া বোঝায় না।",
+        "translation_quote": "তাঁর রক্তসংক্রমণ দেয়া হলো"
+      },
+      {
+        "location": "Chest pain paragraph",
+        "severity": "major",
+        "source_quote": "esophageal reflux (acid in the esophagus)",
+        "suggested_fix": "“খাদ্যনালিতে অ্যাসিড উঠে আসা (ইসোফেজিয়াল রিফ্লাক্স)” লিখুন।",
+        "translation_quote": "আসফাল্টিক রিফ্লাক্স (অ্যাসিড ইসোফেগাসে)"
+      },
+      {
+        "location": "Paragraph on genetic testing",
+        "severity": "major",
+        "source_quote": "tells us right off what the perfect medication or treatment plan is for a given illness",
+        "suggested_fix": "সংশ্লিষ্ট অংশ করুন: “যা সঙ্গে সঙ্গেই বলে দেবে কোনো নির্দিষ্ট অসুখের জন্য কোন ওষুধ বা চিকিৎসা পরিকল্পনা সবচেয়ে উপযুক্ত”।",
+        "translation_quote": "বলবে কোন অসংগতিতে কোন সুন্দর ওষুধ বা চিকিৎসা পরিকল্পনা নির্ভুল হবে"
+      },
+      {
+        "location": "True Wisdom, paragraph beginning “নিরাময়”",
+        "severity": "major",
+        "source_quote": "Healing doesn’t come from antibiotics or chemotherapy.",
+        "suggested_fix": "“নিরাময় অ্যান্টিবায়োটিক বা কেমোথেরাপি থেকে আসে না।” লিখুন; “থেকেই” বাদ দিন, যাতে মূলের সরাসরি অস্বীকৃতি বজায় থাকে।",
+        "translation_quote": "নিরাময় অ্যান্টিবায়োটিক বা কেমোথেরাপি থেকেই আসে না।"
+      },
+      {
+        "location": "Paragraph citing James 5:16",
+        "severity": "major",
+        "source_quote": "the effective, fervent prayer of righteous men and women",
+        "suggested_fix": "“ধার্মিক পুরুষ ও নারীদের কার্যকর, আন্তরিক ও আকুল প্রার্থনার মাধ্যমে” লিখুন।",
+        "translation_quote": "ধার্মিক পুরুষ ও নারীদের কার্যকর, উগ্র প্রার্থনার মাধ্যমে"
+      },
+      {
+        "location": "Penultimate paragraph",
+        "severity": "major",
+        "source_quote": "get puffed up with pride",
+        "suggested_fix": "“আমাদের এত জ্ঞানের কারণে সহজেই আমরা অহংকারে ফুলে উঠতে পারি” লিখুন।",
+        "translation_quote": "আমাদের সকল জ্ঞানের মধ্যে দিয়ে আমাদের হুঁশ উড়ে যেতে পারে"
+      },
+      {
+        "location": "Final paragraph",
+        "severity": "major",
+        "source_quote": "Maybe the reason why the fear of the Lord is the beginning of wisdom is because it is the first step to us laying aside our pride",
+        "suggested_fix": "বাক্যের শুরু করুন: “প্রভুর ভয় প্রজ্ঞার শুরু হওয়ার কারণ হয়তো এই যে, এটি আমাদের অহংকার ত্যাগ করার এবং আমরা সৃষ্টির একটি ক্ষুদ্র অংশ মাত্র তা উপলব্ধি করার প্রথম ধাপ।”",
+        "translation_quote": "হয়তো ঈশ্বর ভয়ের কারণেই প্রজ্ঞার শুরু—কারণ এটি আমাদের অহংকার ত্যাগ করার প্রথম ধাপ"
+      },
+      {
+        "location": "Bengali prose throughout, particularly knowledge, physician assessment, and milkweed paragraphs",
+        "severity": "minor",
+        "source_quote": "make sense of the knowledge ... whether they are dealing with someone who will help them ... regardless of what they took",
+        "suggested_fix": "যথাক্রমে “অর্জিত জ্ঞান বুঝে নিতে পারি”, “যে চিকিৎসকের কাছে যাচ্ছেন তিনি তাঁদের সাহায্য করতে পারবেন কি না, তা রোগীদের পক্ষে বোঝা এখনও কঠিন”, এবং “তারা যা-ই নিক না কেন, এমনিতেই সেরে উঠত কি না” লিখুন।",
+        "translation_quote": "অধিগৃহীত জ্ঞানকে অর্থবোধ করি ... তারা যে কোন ধরনের চিকিৎসকের সাথে কাজ করছে যে পারে তাদের সাহায্য করবে কিনা ... তাঁরা এবড়ো-থেবড়ো ছাড়া নিজেই ভাল হয়ে যাওয়ার পথে ছিল"
+      },
+      {
+        "location": "First figure alt text",
+        "severity": "minor",
+        "source_quote": "A stack of old Bibles and books",
+        "suggested_fix": "alt=\"পুরোনো বাইবেল ও অন্যান্য বইয়ের একটি স্তূপ\" ব্যবহার করুন; অন্য attributes অপরিবর্তিত রাখুন।",
+        "translation_quote": "এক টাওয়ার পুরোনো বাইবেল ও বইয়ের স্ট্যাক"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 52
+  }
+}

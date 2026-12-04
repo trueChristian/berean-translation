@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:07+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, paragraf yang dimulai dengan “Suami saya kelelahan”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"to “heap on coals of fire” by giving the angry army officer a solar panel and a transformer\",\n      \"suggested_fix\": \"Ganti “untuk ‘membalas kebaikan’” dengan “untuk ‘menumpukkan bara api di atas kepalanya’”. Pertahankan uraian pemberian panel surya dan transformator sesudahnya.\",\n      \"translation_quote\": \"untuk “membalas kebaikan” dengan memberikan panel surya dan transformator kepada perwira tentara yang marah itu\"\n    },\n    {\n      \"location\": \"translation.html, paragraf pertama\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"As I slowly crawled out of the hole I was in a hole I never realized I had fallen into until it was too late for an easy remedy\",\n      \"suggested_fix\": \"Gunakan “Saat saya perlahan merangkak keluar dari lubang itu—yang baru saya sadari telah saya masuki ketika keadaan sudah terlalu parah untuk diatasi dengan mudah—”.\",\n      \"translation_quote\": \"Saat saya perlahan merangkak keluar dari lubang yang tidak saya sadari pernah saya jatuh ke dalamnya sampai terlambat untuk obat yang mudah\"\n    },\n    {\n      \"location\": \"translation.html, paragraf di bawah “Bicara dengan ceria”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"cantankerous personalities\",\n      \"suggested_fix\": \"Ganti “pribadi yang cerewet” dengan “orang-orang yang mudah marah dan suka bertengkar” agar sifat yang dimaksud tidak sekadar terdengar banyak bicara.\",\n      \"translation_quote\": \"pribadi yang cerewet\"\n    },\n    {\n      \"location\": \"translation.html, paragraf di bawah “Menyajikan makanan dengan selera”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"what you can find in glassware and other beautiful dishes that brighten your table\",\n      \"suggested_fix\": \"Ganti “apa yang bisa Anda temukan dalam gelas dan piring cantik lainnya” dengan “berbagai peralatan makan dari kaca serta wadah cantik lainnya yang bisa Anda temukan”.\",\n      \"translation_quote\": \"apa yang bisa Anda temukan dalam gelas dan piring cantik lainnya yang mencerahkan meja Anda\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 93\n}",
+    "content_bytes": 2285,
+    "content_evidence_truncated": false,
+    "content_sha256": "fc1f2c3bd407a349356f7e145b3ff56ac9a1b924b6f3c0fd8ffea9d508b1ad24",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 660,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 88,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6370,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5267,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7030
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

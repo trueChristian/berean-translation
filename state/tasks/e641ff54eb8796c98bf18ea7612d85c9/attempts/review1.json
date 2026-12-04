@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html: aside > p, ইফ্রাটা খ্রিস্টীয় ফেলোশিপের প্রকাশনার দায়িত্ব গ্রহণের বাক্য\",\"severity\":\"minor\",\"source_quote\":\"Ephrata Christian Fellowship with Mose as one of its leaders, took on the publishing of the magazine as their own effort.\",\"suggested_fix\":\"ইফ্রাটা খ্রিস্টীয় ফেলোশিপ, যার অন্যতম নেতা ছিলেন মোজ, পত্রিকাটির প্রকাশনার দায়িত্ব নিজেদের উদ্যোগে গ্রহণ করে।\",\"translation_quote\":\"মোজ তাঁদের নেতাদের একজন হিসেবে ইফ্রাটা খ্রিস্টীয় ফেলোশিপ পত্রিকাটির প্রকাশনার দায়িত্ব নিজেদের উদ্যোগে গ্রহণ করে।\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1095,
+    "content_evidence_truncated": false,
+    "content_sha256": "f984546b41b20367ef7a93632f3856aed52dd57bb29d3ac6345c4181f6303954",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 239,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 62,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6395,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5292,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6634
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

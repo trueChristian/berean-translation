@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, blockquote",
+      "severity": "minor",
+      "source_quote": "Children, obey your parents in all things: for this is well pleasing unto the Lord –Col 3:20.",
+      "suggested_fix": "<p><strong><em>Kinderen, gehoorzaam jullie ouders in alles,</em></strong><em> want dat behaagt de Heer. – Kolossenzen 3:20.</em></p>",
+      "translation_quote": "<p><strong><em>Gij kinderen, zijt uw ouderen gehoorzaam in alles,</em></strong><em> want dat is de Heere welbehagelijk. – Kolossenzen 3:20.</em></p>"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

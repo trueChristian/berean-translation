@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "b24916cf-93bf-4baa-92b2-51b802c99d30",
+    "response_id": "chatcmpl-ErL3gB0e95FNvebopGN7suoXbcG4n",
+    "usage": {
+      "completion_tokens": 469,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 124,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9967,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8864,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10436
+    }
+  },
+  "received_at": "2026-12-04T10:53:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: цитата Зах 12:10-14 в абзаце о повествовании Луки",
+        "severity": "major",
+        "source_quote": "they shall look upon me whom they have pierced, and they shall mourn for him",
+        "suggested_fix": "Заменить начало цитаты на: «…и они воззрят на Меня, Которого пронзили, и будут рыдать о Нём».",
+        "translation_quote": "и они воззрят на Того, Которого пронзили, и будут рыдать о Нём"
+      },
+      {
+        "location": "html: цитата Ис 53:10-11 в абзаце «В Его страданиях за нас…»",
+        "severity": "major",
+        "source_quote": "when thou shalt make his soul an offering for sin, he shall see his seed, he shall prolong his days",
+        "suggested_fix": "Заменить соответствующий фрагмент, сохранив остальную цитату и разметку: «когда Ты сделаешь душу Его жертвой за грех, Он увидит Своё потомство и продлит Свои дни».",
+        "translation_quote": "когда же душа Его принесёт жертву умилостивления, Он узрит потомство долговечное"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

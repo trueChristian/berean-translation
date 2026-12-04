@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:15+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, Strophe 3, Zeile 3\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"To love, laugh with, and cherish,\",\n      \"suggested_fix\": \"den ich lieben und wertschätzen kann und mit dem ich lachen kann\",\n      \"translation_quote\": \"Mit dem ich lieben, lachen und ihn wertschätzen kann\"\n    },\n    {\n      \"location\": \"translation.html, Strophe 16\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"So now instead of praying / For things of earthly ease, / I thank the Lord for sending things / That brought me to my knees.\",\n      \"suggested_fix\": \"So bitte ich jetzt nicht mehr<br>\\n    um irdische Bequemlichkeit,<br>\\n    sondern danke dem Herrn für die Dinge,<br>\\n    die Er sandte und die mich in die Knie zwangen.\",\n      \"translation_quote\": \"So bete ich jetzt, statt<br>\\n    um irdische Bequemlichkeit zu bitten,<br>\\n    danke ich dem Herrn für die Dinge, die Er sendet<br>\\n    und die mich in die Knie zwangen.\"\n    },\n    {\n      \"location\": \"translation.html, Strophe 20, letzte Zeile\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"And the real source of True Life superb.\",\n      \"suggested_fix\": \"und die wahre Quelle des herrlichen, wahren Lebens.\",\n      \"translation_quote\": \"und die wahre Quelle des großartigen Lebens.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 96\n}",
+    "content_bytes": 1381,
+    "content_evidence_truncated": false,
+    "content_sha256": "96ab57d34806550a1a3965216f19c5f547d608dfd38d225bd02808a9c1b945a1",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 435,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 59,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3673,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2570,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4108
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

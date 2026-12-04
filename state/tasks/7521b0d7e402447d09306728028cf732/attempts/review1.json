@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:03+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html، پہلا بند، تیسری اور چوتھی سطر\",\n      \"severity\": \"major\",\n      \"source_quote\": \"What joy the happy earth to greet / In new, bright raiment clad!\",\n      \"suggested_fix\": \"خوش زمین کو نئے، روشن لباس میں ملبوس دیکھ کر<br>\\n    اس کا استقبال کرنا کیا خوشی ہے!\",\n      \"translation_quote\": \"خوش زمین کو سلام کیسا ہے<br>\\n    نئے، روشن چمکتے لباس میں!\"\n    },\n    {\n      \"location\": \"translation.html، دوسرا بند، دوسری سطر\",\n      \"severity\": \"major\",\n      \"source_quote\": \"I greet Thy going forth;\",\n      \"suggested_fix\": \"میں تیرے نکلنے کا خیرمقدم کرتا/کرتی ہوں؛\",\n      \"translation_quote\": \"میں تیری آمد کا استقبال کرتا/کرتی ہوں؛\"\n    },\n    {\n      \"location\": \"translation.html، img کا alt\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"White orchids with purple centers\",\n      \"suggested_fix\": \"سفید آرکڈ جن کے وسطی حصے بنفشی ہیں\",\n      \"translation_quote\": \"بیلے کے سفید آرکِڈ جن کے مرکز بنفشی ہیں\"\n    },\n    {\n      \"location\": \"translation.html، دوسرے اور پانچویں بند میں خطاب\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Divine Redeemer\",\n      \"suggested_fix\": \"دونوں مقامات پر «الٰہی فدائندہ» کی جگہ «الٰہی نجات دہندہ» لکھیں۔\",\n      \"translation_quote\": \"الٰہی فدائندہ\"\n    },\n    {\n      \"location\": \"translation.html، تیسرا بند، تیسری سطر\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"These marvels sweeter far to trace,\",\n      \"suggested_fix\": \"یہ عجائب جن کا کھوج لگانا کہیں زیادہ شیریں ہے،\",\n      \"translation_quote\": \"یہ عجائب جو دریافت کرنے میں کہیں زیادہ مٹھاس ہے،\"\n    },\n    {\n      \"location\": \"translation.html، چوتھا بند، تیسری سطر\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"This new-born ecstasy of song,\",\n      \"suggested_fix\": \"گیت کی یہ نوخیز بے خودی،\",\n      \"translation_quote\": \"گیت کی یہ نوخیز بے خودی اتنی برپاک،\"\n    },\n    {\n      \"location\": \"translation.html، پانچواں بند، پہلی، دوسری اور چوتھی سطر\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Creator Spirit, work in me / These wonders sweet of Thine; / ... / Renew this heart of mine.\",\n      \"suggested_fix\": \"پہلی دو سطریں یوں کریں: «اے خالق روح، میرے اندر ظاہر کر<br>\\n    اپنے یہ شیریں عجائبات؛» اور آخری سطر یوں کریں: «میرے اس دل کی تجدید فرما۔»\",\n      \"translation_quote\": \"اے روحِ خالق، میرے اندر کام کر<br>\\n    یہ تیرے میٹھے عجائبات؛ ... میرے اس دِل کو تجدید فرما۔\"\n    },\n    {\n      \"location\": \"translation.html، آخری بند، پہلی دو سطریں\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Still, let new life and strength upspring, / Still, let new joy be given;\",\n      \"suggested_fix\": \"نئی زندگی اور قوت سدا ابھرتی رہیں،<br>\\n    نئی خوشی سدا عطا ہوتی رہے؛\",\n      \"translation_quote\": \"پھر بھی نئی زندگی اور طاقت ابھریں،<br>\\n    پھر بھی نئی خوشی عطا کی جائے؛\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 89\n}",
+    "content_bytes": 3681,
+    "content_evidence_truncated": false,
+    "content_sha256": "51dedcc588ffe33df2d740786f912c54c29e5ee1618e5b5b1a8d4c9232e0cf21",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1021,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 130,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2149,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1046,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3170
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "9593cb0f-23e7-4e04-941f-7c6b3379f7a5",
+    "response_id": "chatcmpl-ErL3MtUyRzdbKt2LG7LxwbuubsSrj",
+    "usage": {
+      "completion_tokens": 767,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 175,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8888,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7785,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9655
+    }
+  },
+  "received_at": "2026-12-04T10:53:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, Abschnitt „…Ein Zeichen“, Absatz über Windeln und die Futterkrippe",
+        "severity": "major",
+        "source_quote": "No mother would choose a cattle lot for a birthing suite",
+        "suggested_fix": "Ersetzen Sie „einen Viehstall als Geburtszimmer“ durch „einen Viehplatz als Geburtsort“.",
+        "translation_quote": "Keine Mutter würde einen Viehstall als Geburtszimmer wählen"
+      },
+      {
+        "location": "html, erste Liedstrophe, dritte Zeile",
+        "severity": "minor",
+        "source_quote": "Whom angels greet with anthems sweet,",
+        "suggested_fix": "Ersetzen Sie die Zeile durch „das Engel mit lieblichen Lobgesängen begrüßen,“ und behalten Sie den anschließenden <br>-Tag bei.",
+        "translation_quote": "Dem Engel süße Lieder singt,"
+      },
+      {
+        "location": "html, Abschnitt „…Ein Zeichen“, Hiob 38:7",
+        "severity": "minor",
+        "source_quote": "When the morning stars sang together, and all the sons of God shouted for joy",
+        "suggested_fix": "Ersetzen Sie den Zitattext vor der Stellenangabe durch „Als die Morgensterne miteinander sangen und alle Söhne Gottes vor Freude jauchzten“.",
+        "translation_quote": "Als mich die Morgensterne miteinander lobten und jauchzten alle Kinder Gottes"
+      },
+      {
+        "location": "html, Abschnitt „…Ein Zeichen“, Jesaja 53:1-3",
+        "severity": "minor",
+        "source_quote": "a man of sorrows, and acquainted with grief",
+        "suggested_fix": "Ersetzen Sie „mit Krankheit vertraut“ durch „mit Leid vertraut“.",
+        "translation_quote": "ein Mann der Schmerzen und mit Krankheit vertraut"
+      },
+      {
+        "location": "html, Abschnitt „…Ein Lied“, Philipper 3:10",
+        "severity": "minor",
+        "source_quote": "partake in …the fellowship of his sufferings, being made conformable unto his death",
+        "suggested_fix": "Ersetzen Sie im Zitat „indem ich seinem Tod gleichgestaltet werde“ durch „und seinem Tod gleichgestaltet werden“, damit die Aussage ohne unbegründeten Wechsel zur ersten Person an den einleitenden Satz anschließt.",
+        "translation_quote": "teilhaben an …der Gemeinschaft seiner Leiden, indem ich seinem Tod gleichgestaltet werde"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

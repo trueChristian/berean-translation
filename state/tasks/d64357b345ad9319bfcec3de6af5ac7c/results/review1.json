@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "e4ab00b2-f49d-498c-b233-a8270342a91c",
+    "response_id": "chatcmpl-ErL4DZQkfXTZrKwWAIztzSBzpTFdy",
+    "usage": {
+      "completion_tokens": 979,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 133,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3451,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2348,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4430
+    }
+  },
+  "received_at": "2026-12-04T10:53:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: पहला और सातवाँ अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "one of those Sunday afternoons in late spring ... sitting on the road bank ... the road bank where the other boys were sitting",
+        "suggested_fix": "पहले वाक्य को “वह वसंत के अंतिम दिनों के एक रविवार की दोपहर थी, जब सूरज आखिरकार गरम धूप बिखेर रहा था।” करें। दोनों अनुच्छेदों में “सड़क की किनार” को “सड़क के किनारे” करें और पहले अनुच्छेद में “ऊछलने-कूदने” को “उछलने-कूदने” करें।",
+        "translation_quote": "वह देर वसंत का एक रविवार दोपहर था जब सूरज अंततः गर्मजोशी से चमक रहा था। ... सड़क की किनार ... उस सड़क की किनार"
+      },
+      {
+        "location": "html: दूसरा अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "brand-new bicycles ... beautiful Vista bicycles with gleaming new paint, shiny chrome fenders",
+        "suggested_fix": "“नए-नए साइकिल” को “नई-नई साइकिलें” और वर्णन को “वे खूबसूरत विस्टा साइकिलें थीं, जिनका नया पेंट और क्रोम के फेंडर चमक रहे थे” करें।",
+        "translation_quote": "नए-नए साइकिल ... खूबसूरत विंस्टा साइकिलें थीं जिनकी नई पेंट चमक रही थी, क्रोम के फेंडर तले झिलमिला रहे थे"
+      },
+      {
+        "location": "html: सातवाँ अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "Billy’s hill",
+        "suggested_fix": "व्यक्तिनाम स्पष्ट करने के लिए “बिल्ली की ढलान” को “बिली की पहाड़ी की ढलान” करें।",
+        "translation_quote": "बिल्ली की ढलान"
+      },
+      {
+        "location": "html: दसवाँ और चौदहवाँ अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "Thump, the passing bicycle hit the dog! Crash, bang, the two bicycles ran into each other! ... bragging and showing off usually comes to a crashing end.",
+        "suggested_fix": "टक्कर के वाक्यों को “धप्प! आगे निकलने की कोशिश कर रही साइकिल कुत्ते से टकरा गई! धड़ाम! दोनों साइकिलें आपस में टकरा गईं!” करें। अंतिम सीख को “घमंड और दिखावे का अंत आमतौर पर बुरी तरह होता है” करें।",
+        "translation_quote": "थंप, पार करने वाली साइकिल ने कुत्ते को ठोंका! क्रैश, बैंग, दोनों साइकिल आपस में टकरा गए! ... घमंड और दिखावा आमतौर पर क्रैशिंग अंत तक पहुंचते हैं।"
+      },
+      {
+        "location": "html: figure > img का alt",
+        "severity": "minor",
+        "source_quote": "Two boys racing bicycles downhill while a small dog runs into the road",
+        "suggested_fix": "alt को “ढलान पर नीचे की ओर साइकिलों की दौड़ लगाते दो लड़के, जबकि एक छोटी कुतिया दौड़कर सड़क पर आ रही है” करें।",
+        "translation_quote": "नीचे की ढलान पर साइकिल दौड़ते दो लड़के और सड़क में कूदती एक छोटी कुतिया"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 95
+  }
+}

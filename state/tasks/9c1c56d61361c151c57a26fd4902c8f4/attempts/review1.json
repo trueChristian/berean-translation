@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:08+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, first paragraph under «Ο καθένας έχει όρια»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"the Amalekites had invaded Philistine territory\",\n      \"suggested_fix\": \"Αντικαταστήστε το «είχαν εισβάλει σε ξένη περιοχή» με «είχαν εισβάλει στην περιοχή των Φιλισταίων».\",\n      \"translation_quote\": \"οι Αμαληκίτες είχαν εισβάλει σε ξένη περιοχή\"\n    },\n    {\n      \"location\": \"html, first paragraph under «Να είστε σκόπιμοι σχετικά με την ανάπαυση»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Didn’t Paul say that one day was like the other?\",\n      \"suggested_fix\": \"Αντικαταστήστε την ερώτηση με «Δεν είπε ο Παύλος ότι η μια μέρα είναι σαν την άλλη;». Το «Ουδέποτε» σημαίνει «ποτέ» και αντιστρέφει τη ρητορική ερώτηση.\",\n      \"translation_quote\": \"Ουδέποτε ο Παύλος είπε ότι μια μέρα είναι σαν την άλλη;\"\n    },\n    {\n      \"location\": \"html, paragraph beginning «Τόσο συχνά το βαρύ φορτίο»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Suppose I choose to put too many patients on my schedule\",\n      \"suggested_fix\": \"Αντικαταστήστε το «να βάλω υπερβολικούς ασθενείς στο πρόγραμμα» με «να βάλω υπερβολικά πολλούς ασθενείς στο πρόγραμμα». Το κείμενο αναφέρεται στον αριθμό των ασθενών, όχι στη συμπεριφορά τους.\",\n      \"translation_quote\": \"Αν επιλέξω να βάλω υπερβολικούς ασθενείς στο πρόγραμμα\"\n    },\n    {\n      \"location\": \"html, second paragraph under «Συμπέρασμα»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"some of the famous preachers of the past\",\n      \"suggested_fix\": \"Αντικαταστήστε το «μερικούς από τους διάσημους κηρυγμένους του παρελθόντος» με «μερικούς από τους διάσημους ιεροκήρυκες του παρελθόντος».\",\n      \"translation_quote\": \"μερικούς από τους διάσημους κηρυγμένους του παρελθόντος\"\n    },\n    {\n      \"location\": \"html, first figure, img alt\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"An open Bible, a potted plant, and a cup of coffee on a dark table\",\n      \"suggested_fix\": \"Διορθώστε την τιμή του alt σε «Μια ανοιχτή Βίβλος, ένα φυτό σε γλάστρα και ένα φλιτζάνι καφέ πάνω σε ένα σκούρο τραπέζι», διατηρώντας τα υπόλοιπα γνωρίσματα της εικόνας.\",\n      \"translation_quote\": \"Ένα ανοιχτό Βιβλίο, ένα φυτεμένο φυτό σε γλάστρα και ένα φλιτζάνι καφέ πάνω σε ένα σκοτεινό τραπέζι\"\n    },\n    {\n      \"location\": \"html, vehicle analogy under «Τι είναι η εξουθένωση;»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"the car starts to slow down\",\n      \"suggested_fix\": \"Αντικαταστήστε το «το αυτοκίνητο αρχίζει να σβήνει» με «το αυτοκίνητο αρχίζει να επιβραδύνει».\",\n      \"translation_quote\": \"το αυτοκίνητο αρχίζει να σβήνει\"\n    },\n    {\n      \"location\": \"html, paragraph beginning «Μπορεί να σας λείπει το κίνητρο»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"you are going through the motions\",\n      \"suggested_fix\": \"Αντικαταστήστε το «απλώς περνάτε από τις κινήσεις» με «απλώς λειτουργείτε μηχανικά».\",\n      \"translation_quote\": \"απλώς περνάτε από τις κινήσεις\"\n    },\n    {\n      \"location\": \"html, physician paragraph under «Εντοπίστε πρώιμα σημάδια»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"it will take a major procedure to set things right\",\n      \"suggested_fix\": \"Αντικαταστήστε το «θα χρειαστεί μια μεγάλη διαδικασία για να επαναφέρουμε τα πράγματα» με «θα χρειαστεί μια σοβαρή ιατρική επέμβαση για να αντιμετωπιστεί το πρόβλημα».\",\n      \"translation_quote\": \"θα χρειαστεί μια μεγάλη διαδικασία για να επαναφέρουμε τα πράγματα\"\n    },\n    {\n      \"location\": \"html, fourth paragraph; Dead Sea paragraph; paragraph about dividing the spoil; first paragraph under «Ενσωματώστε διαλείμματα στην ημέρα σας»; third paragraph under «Συμπέρασμα»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"losing a lot of fluid; other than a few microorganisms; all the spoil; a certain amount of work; His yoke is easy … whether we have Jesus’ yoke\",\n      \"suggested_fix\": \"Διορθώστε αντίστοιχα σε «έχανε πολλά υγρά», «πέρα από κάποιους μικροοργανισμούς», «όλα τα λάφυρα θα κρατηθούν», «Υπάρχει ένας ορισμένος φόρτος εργασίας», «ο ζυγός Του είναι εύκολος» και «αν έχουμε τον ζυγό του Ιησού».\",\n      \"translation_quote\": \"έχανε πολλούς υγρούς; πέρα από κάποια μικροοργανισμούς; όλη η λάφυρο θα κρατηθεί; Υπάρχει ένα ορισμένο φόρτο εργασίας; το ζυγός Του είναι εύκολο … αν έχουμε το ζυγός του Ιησού\"\n    },\n    {\n      \"location\": \"section\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"A WORD FROM A DOCTOR\",\n      \"suggested_fix\": \"Αντικαταστήστε το με «Δυο λόγια από έναν γιατρό», ώστε να αποδοθεί ιδιωματικά ο τίτλος της στήλης.\",\n      \"translation_quote\": \"Λέξη από έναν γιατρό\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 87\n}",
+    "content_bytes": 6633,
+    "content_evidence_truncated": false,
+    "content_sha256": "c080e3ac74eae4b7f2b85f033d8b2474ecc3888e27c7ceb0922ef6f8fff0b4dd",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1584,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 93,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12510,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11407,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14094
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

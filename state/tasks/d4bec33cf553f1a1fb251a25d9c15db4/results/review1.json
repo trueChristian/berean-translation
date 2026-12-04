@@ -1,0 +1,73 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "5f493672-09a2-4092-b961-b177beba5587",
+    "response_id": "chatcmpl-ErL3OTo5pXX2mO1rRJ1pztLEACOJo",
+    "usage": {
+      "completion_tokens": 806,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 100,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7246,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6143,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8052
+    }
+  },
+  "received_at": "2026-12-04T10:53:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, paragrafo su Eunice e Timoteo",
+        "severity": "major",
+        "source_quote": "Eunice was a Jewess ... her mother Lois, and that affected Eunice.",
+        "suggested_fix": "Sostituire entrambe le occorrenze di «Euodia» con «Eunice», preservando il resto del paragrafo.",
+        "translation_quote": "Euodia era una giudea ... sua madre Loide, e che ciò influenzò Euodia."
+      },
+      {
+        "location": "translation.html, citazione di Giovanni 17:6-17",
+        "severity": "major",
+        "source_quote": "that they might have my joy fulfilled in themselves",
+        "suggested_fix": "Sostituire «affinché la loro gioia sia compiuta in sé» con «affinché abbiano in se stessi la pienezza della mia gioia».",
+        "translation_quote": "affinché la loro gioia sia compiuta in sé"
+      },
+      {
+        "location": "translation.html, citazione di Salmo 1:1",
+        "severity": "major",
+        "source_quote": "nor sitteth in the seat of the scornful",
+        "suggested_fix": "Sostituire «né siede nel banco degli stolti» con «né siede nel consesso degli schernitori».",
+        "translation_quote": "né siede nel banco degli stolti"
+      },
+      {
+        "location": "translation.html, citazione iniziale di 1 Corinzi 7:14-16",
+        "severity": "minor",
+        "source_quote": "For what knowest thou, O wife, whether thou shalt save thy husband?",
+        "suggested_fix": "Sostituire la domanda con «Infatti, che sai tu, o moglie, se salverai tuo marito?»",
+        "translation_quote": "Perché ciò che tu sai, o moglie, se salverai tuo marito?"
+      },
+      {
+        "location": "translation.html, paragrafo su Eunice e Timoteo, transizione alla preghiera",
+        "severity": "minor",
+        "source_quote": "Here brings us to the other vital dimension of home sanctification.",
+        "suggested_fix": "Sostituire «Qui ci conduce» con «Questo ci conduce».",
+        "translation_quote": "Qui ci conduce all’altra dimensione vitale della santificazione della casa."
+      },
+      {
+        "location": "translation.html, paragrafo successivo alla prima intestazione, sulla conoscenza del proprio cuore",
+        "severity": "minor",
+        "source_quote": "However quick-sighted they are in other things; Christ calls them blind.",
+        "suggested_fix": "Sostituire la frase con «Per quanto possano essere perspicaci in altre cose, Cristo li chiama ciechi.»",
+        "translation_quote": "Per quanto rapida possa essere la loro vista in altre cose; Cristo li chiama ciechi."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

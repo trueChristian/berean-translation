@@ -1,0 +1,157 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "74c407a8-417b-436f-93b2-f92ed4bd5e2f",
+    "response_id": "chatcmpl-ErL3oMIaYxYgQv29XknfDa7xmiUMR",
+    "usage": {
+      "completion_tokens": 2530,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 127,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7169,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6066,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9699
+    }
+  },
+  "received_at": "2026-12-04T10:52:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: ابتدائی اقتباس، رومیوں 11:33–36",
+        "severity": "major",
+        "source_quote": "For of Him, and through Him, and to him, are all things",
+        "suggested_fix": "متعلقہ فقرہ یوں کریں: ”کیونکہ سب چیزیں اُسی کی طرف سے، اُسی کے وسیلے سے اور اُسی کے لیے ہیں“۔",
+        "translation_quote": "کیونکہ اسی کے نزدیک، اسی کے وسیلے اور اسی کے لیے ہیں سب چیزیں"
+      },
+      {
+        "location": "html: بریجز کی کتابوں والا پیراگراف اور رومی کیتولک ایمان اختیار کرنے والا پیراگراف",
+        "severity": "major",
+        "source_quote": "The Passion of Jesus",
+        "suggested_fix": "دونوں مقامات پر عنوان ”یِسوع کے دکھ (The Passion of Jesus)“ کریں؛ یہاں Passion سے مراد مسیح کے دکھ ہیں، جنون نہیں۔",
+        "translation_quote": "یِسوع کا جنون (The Passion of Jesus)"
+      },
+      {
+        "location": "html: آکسفورڈ تحریک پر دوسرے پیراگراف کی ابتدا",
+        "severity": "major",
+        "source_quote": "so also was the scope of things going on in the mid–1800s",
+        "suggested_fix": "متعلقہ جملہ یوں کریں: ”اسی طرح انیسویں صدی کے وسط میں بھی صورتِ حال تھی۔“",
+        "translation_quote": "اسی طرح 1800 کے وسط میں بھی حالات کا دائرہ وسیع تھا"
+      },
+      {
+        "location": "html: bridges-lyrics، پہلا بند، پہلی سطر؛ thring-lyrics، پہلا بند، دوسری اور تیسری سطر",
+        "severity": "major",
+        "source_quote": "the Lamb upon His throne; / the Lamb once slain for all; / The Lamb once slain for them",
+        "suggested_fix": "بریجز کی سطر میں ”تخت پر بیٹھے برّے کو“ لکھیں۔ تھرنگ کی متعلقہ سطروں میں ”وہ برّہ جو ایک بار سب کے لیے ذبح ہوا“ اور ”وہ برّہ جو ایک بار اُن کے لیے ذبح ہوا“ لکھیں۔",
+        "translation_quote": "وہ مینڈھے والا تخت پر؛ / وہ مینڈھا جو ایک بار سب کے لیے ذبح ہوا؛ / وہ مینڈھا جو کبھی اُن کے لیے ذبح ہوا"
+      },
+      {
+        "location": "html: bridges-lyrics، پہلا بند، دوسری سطر",
+        "severity": "major",
+        "source_quote": "Hark! how the heavenly anthems drowns all music but its own",
+        "suggested_fix": "سطر یوں کریں: ”سنو! آسمانی ترانے اپنی آواز کے سوا ہر موسیقی کو کیسے دبا دیتے ہیں؛“",
+        "translation_quote": "سنو! کس طرح آسمانی ترانوں نے اپنی ہی موسیقی کو دبا دیا"
+      },
+      {
+        "location": "html: bridges-lyrics، دوسرا بند، تیسری سطر",
+        "severity": "major",
+        "source_quote": "Fruit of the mystic Rose as of that Rose the Stem",
+        "suggested_fix": "سطر یوں کریں: ”وہ پُراسرار گلاب کا پھل بھی ہے اور اُسی گلاب کا تنا بھی؛“",
+        "translation_quote": "رازدار گلاب کا پھل، جیسا کہ اس گلاب کی شاخ"
+      },
+      {
+        "location": "html: bridges-lyrics، چوتھا بند، آخری سطر",
+        "severity": "major",
+        "source_quote": "But downward bends his burning eye at mysteries so bright!",
+        "suggested_fix": "سطر یوں کریں: ”بلکہ ایسے درخشاں بھیدوں کے سامنے اپنی تابناک نگاہ نیچی کر لیتا ہے!“",
+        "translation_quote": "مگر نیچے جھک کر اپنی جلتی ہوئی نظر وہیں ڈالتا ہے ایسی روشن رہائشوں پر!"
+      },
+      {
+        "location": "html: thring-lyrics، پہلا بند، آخری سطر",
+        "severity": "major",
+        "source_quote": "As jewels for the diadem that girds His sacred brow",
+        "suggested_fix": "سطر یوں کریں: ”اُس تاج کے لیے جواہرات کی مانند جو اُس کی مقدس پیشانی کو گھیرے ہوئے ہے۔“",
+        "translation_quote": "جیسے موتی دیادیماٹا کے لیے جواہرات جو اس کی مقدس پیشانی کو گھیرے ہوئے ہیں"
+      },
+      {
+        "location": "html: thring-lyrics، دوسرا بند، آخری سطر",
+        "severity": "major",
+        "source_quote": "And takes and bears them for His own, that all in Him may rest",
+        "suggested_fix": "سطر یوں کریں: ”اور اپنے لوگوں کی خاطر اُن غموں کو اُٹھاتا اور سہتا ہے، تاکہ سب اُس میں آرام پائیں۔“",
+        "translation_quote": "اور انہیں اپنے لیے لیا اور برداشت کیا تاکہ سب اس میں آرام پائیں"
+      },
+      {
+        "location": "html: thring-lyrics، چوتھا بند، آخری دو سطریں",
+        "severity": "major",
+        "source_quote": "His glories now we sing Who died, and rose on high. / Who died, eternal life to bring and lives that death may die.",
+        "suggested_fix": "دونوں سطریں یوں کریں، درمیان کا <br> برقرار رکھتے ہوئے: ”اب ہم اُس کا جلال گاتے ہیں جس نے موت پائی اور بلندی پر جی اُٹھا۔<br>جو ابدی زندگی دینے کے لیے مرا، اور زندہ ہے تاکہ موت مر جائے۔“",
+        "translation_quote": "ہم اس کی عظمتیں ٹھہراتے ہیں جس نے موت پائی اور بلندی کو چُھو لیا۔ / جس نے موت کو فنا کرنے کے لیے ازلِی حیات لانے کے لیے مرنا تھا اور زندہ رہنا تاکہ موت مر جائے۔"
+      },
+      {
+        "location": "html: thring-lyrics، پانچواں بند، دوسری سطر",
+        "severity": "major",
+        "source_quote": "Who once on earth, the incarnate Word, for ransomed sinners slain",
+        "suggested_fix": "سطر یوں کریں: ”جو کبھی زمین پر مجسم کلام تھا، اور فدیہ دے کر چھڑائے گئے گنہگاروں کی خاطر قتل ہوا؛“",
+        "translation_quote": "جو کبھی زمین پر، جسم میں کلام بنا، کفارہ کے لیے جان دیے گئے گنہگاروں کے لیے مارا گیا"
+      },
+      {
+        "location": "html: آخری دعائیہ پیراگراف",
+        "severity": "major",
+        "source_quote": "for he is worthy!",
+        "suggested_fix": "اختتامی فقرہ ”کیونکہ وہ لائق ہے!“ کریں۔",
+        "translation_quote": "کیونکہ وہ قابلِ شرافت ہے!"
+      },
+      {
+        "location": "html: ابتدائی اقتباس کے فوراً بعد والا پیراگراف",
+        "severity": "minor",
+        "source_quote": "What an exuberant and expressive exclamation written by Apostle Paul!",
+        "suggested_fix": "جملہ یوں کریں: ”رسول پولس نے کیسا پُرجوش اور پُراثر کلمۂ تحسین لکھا ہے!“",
+        "translation_quote": "کیا پُرجوش اور بیان فگار تاثر ہے جو رسول پولس نے لکھا!"
+      },
+      {
+        "location": "html: بریجز کی پیدائش اور کتابوں والا پیراگراف",
+        "severity": "minor",
+        "source_quote": "two small volumes of hymns",
+        "suggested_fix": "فقرہ ”حمدوں کے دو چھوٹے مجموعے“ کریں۔",
+        "translation_quote": "دو چھوٹے ہَموں کے مجموعے"
+      },
+      {
+        "location": "html: آکسفورڈ تحریک پر پہلا پیراگراف، البرٹ بیلی کا اقتباس",
+        "severity": "minor",
+        "source_quote": "Claiming for their Anglican Church lineal descent from the original Apostolic Church.",
+        "suggested_fix": "اقتباس یوں کریں: ”یہ دعویٰ کرنا کہ اُن کی انگلیکن کلیسیا اصل رسولی کلیسیا کا براہِ راست تسلسل ہے۔“",
+        "translation_quote": "اپنی انگلکن چرچ کے لیے اصل رسولی چرچ سے براہِ راست نسلِ وارث ہونے کا دعویٰ کرنا۔"
+      },
+      {
+        "location": "html: رومی کیتولک ایمان اختیار کرنے والا پیراگراف",
+        "severity": "minor",
+        "source_quote": "Mr. Bridges’ hymns are marked by spirituality and genuine power. One of his hymns we love and enjoy",
+        "suggested_fix": "متعلقہ عبارت یوں کریں: ”مسٹر بریجز کی حمدیں روحانیت اور حقیقی قوت سے بھرپور ہیں۔ اُن کی ایک حمد جو ہمیں پسند ہے اور جس سے ہم لطف اندوز ہوتے ہیں“۔",
+        "translation_quote": "مسٹر بریجز کے حمد روحانیت اور حقیقی قوت سے بھرے ہوئے ہیں۔ اُن میں سے ایک حمد جو ہمیں پسند ہے اور ہم سے لطف اندوز ہوتے ہیں"
+      },
+      {
+        "location": "html: دھن سے متعلق پیراگراف، جے۔ آر۔ واٹسن کا اقتباس",
+        "severity": "minor",
+        "source_quote": "makes a magnificent setting for the text, march-like and joyful without ever becoming mechanical or strident",
+        "suggested_fix": "اقتباس میں متعلقہ عبارت یوں کریں: ”متن کے لیے ایک شاندار موسیقائی قالب فراہم کرتی ہے، جو مارچ جیسا اور پُرمسرت ہے، مگر کبھی بےروح یا کرخت نہیں ہوتا“۔",
+        "translation_quote": "متن کے لیے ایک شاندار سیٹنگ بناتی ہے، مارچ نما اور خوشی سے بھرپور بغیر کبھی میکانیکی یا تیز ہو جائے"
+      },
+      {
+        "location": "html: figure > img کا alt وصف",
+        "severity": "minor",
+        "source_quote": "Sheet music for Crown Him with Many Crowns",
+        "suggested_fix": "باقی تمام attributes برقرار رکھتے ہوئے alt کو ”اسے کئی تاجوں سے تاج پوش کرو کی موسیقی کا تحریری نوٹیشن“ کریں۔",
+        "translation_quote": "Crown Him with Many Crowns کے لئے شیٹ موسیقی"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 65
+  }
+}

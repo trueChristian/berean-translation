@@ -1,0 +1,122 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "c8c34f78-ccda-4c1e-9568-771469da249e",
+    "response_id": "chatcmpl-ErL4a4vghj7Htt1o3xt5XUZNmAKQ8",
+    "usage": {
+      "completion_tokens": 2664,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 65,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6905,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5802,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9569
+    }
+  },
+  "received_at": "2026-12-04T10:52:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "브리지스 가사 2–6연 첫 행 및 쓰링 가사 2–4연 첫 행",
+        "severity": "major",
+        "source_quote": "Crown Him the Virgin’s Son!; Crown Him the Lord of peace!; Crown Him the Lord of love!; Crown Him the Lord of years!; Crown Him the Lord of heaven!; Crown Him the Son of God ... crown Him the Son of man; Crown Him the Lord of light; Crown Him the Lord of life",
+        "suggested_fix": "각 구절을 그리스도의 칭호를 관처럼 씌운다는 표현이 아니라 그 칭호를 지니신 그리스도께 관을 씌우라는 뜻으로 고치십시오: “동정녀의 아들이신 그에게 관을 씌우라!”, “평화의 주이신 그에게 관을 씌우라!”, “사랑의 주이신 그에게 관을 씌우라!”, “세월의 주이신 그에게 관을 씌우라!”, “하늘의 주이신 그에게 관을 씌우라!”, “세상이 시작되기 전부터 하나님의 아들이신 그에게 관을 씌우라”, “인자이신 그에게 관을 씌우라”, “빛의 주이신 그에게 관을 씌우라”, “생명의 주이신 그에게 관을 씌우라”. 기존 <br>과 문단 구조는 유지하십시오.",
+        "translation_quote": "그에게 처녀의 아들을 씌우라!; 그에게 평화의 주를 씌우라!; 그에게 사랑의 주를 씌우라!; 그에게 연대의 주를 씌우라!; 그에게 하늘의 주를 씌우라!; 그에게 세상이 시작되기 전부터 하나님의 아들을 씌우라 ... 사람의 아들을 씌우라; 그에게 광명의 주를 씌우라; 그에게 생명의 주를 씌우라"
+      },
+      {
+        "location": "성공회 및 옥스퍼드 운동을 소개하는 문단 첫 문장",
+        "severity": "major",
+        "source_quote": "The hymn writer we are studying in this article was a part of the Anglican Church of England.",
+        "suggested_fix": "“이 글에서 다루는 찬송 작가는 잉글랜드 성공회의 일원이었습니다.”로 고치십시오.",
+        "translation_quote": "이 글에서 다루는 찬송가는 잉글랜드 성공회의 일원으로 있었습니다."
+      },
+      {
+        "location": "브리지스 가사 2연 3행",
+        "severity": "major",
+        "source_quote": "Fruit of the mystic Rose as of that Rose the Stem:",
+        "suggested_fix": "“신비로운 장미의 열매이시며 동시에 그 장미의 줄기이신 분;”으로 고쳐, 그리스도가 열매이면서 줄기라는 두 진술을 모두 보존하십시오.",
+        "translation_quote": "신비의 장미의 열매, 그 장미의 줄기에서 난 것;"
+      },
+      {
+        "location": "브리지스 가사 3연 1–2행",
+        "severity": "major",
+        "source_quote": "Whose power a scepter sways, / From pole to pole, that wars may cease, absorbed in prayer and praise:",
+        "suggested_fix": "해당 부분을 “그의 권능이 홀로 다스리시니,<br>\n    이 극에서 저 극까지 전쟁이 그치고 기도와 찬양에 잠기게 하시네:”처럼 고치십시오. 여기서 ‘홀’은 왕권을 뜻하는 지팡이임이 드러나도록 필요하면 “왕의 홀로 온 땅을 다스리시니”로 표현하십시오.",
+        "translation_quote": "그의 권능이 홀을 잡아 흔들며,<br>\n    극지까지 전쟁이 멈추고 기도와 찬양에 흡수되게 하도다:"
+      },
+      {
+        "location": "브리지스 가사 4연 3–4행",
+        "severity": "major",
+        "source_quote": "No angel in the sky can fully bear that sight, / But downward bends his burning eye at mysteries so bright!",
+        "suggested_fix": "“하늘의 어느 천사도 그 광경을 온전히 감당하지 못하여,<br>\n    그토록 찬란한 신비 앞에 불타는 눈길을 아래로 떨구네!”로 고치십시오.",
+        "translation_quote": "하늘의 어느 천사도 그 광경을 완전히 견딜 수 없고,<br>\n    그러나 그 불타는 눈을 아래로 숙여 그토록 빛나는 신비를 보도다!"
+      },
+      {
+        "location": "브리지스 가사 5연 2–4행",
+        "severity": "major",
+        "source_quote": "Creator of the rolling spheres ... Glassed in a sea of light, where everlasting waves / Reflect His throne—the Infinite!",
+        "suggested_fix": "해당 부분을 “운행하는 천체들의 창조주, 형언할 수 없이 숭고하신 분!<br>\n    빛의 바다에 비치시니, 그곳의 영원한 물결이<br>\n    그의 보좌를 비추네—무한하신 분!”으로 고치고 마지막의 “사시고 사랑하시며 구원하시네”는 유지하십시오.",
+        "translation_quote": "구르는 구의 창조자, 형언할 수 없이 숭고하도다!<br>\n    영원한 파도가 비치는 빛의 바다에 거울처럼 비쳐,<br>\n    그의 보좌를 반사하도다—무한한 이!"
+      },
+      {
+        "location": "브리지스 가사 6연 1–3행",
+        "severity": "major",
+        "source_quote": "One with the Father known, / And the blest Spirit, through Him given from yonder triune throne! / All hail! Redeemer—Hail!",
+        "suggested_fix": "첫 행의 관을 씌우라는 명령에 이어 “성부와 하나이시며,<br>\n    저 삼위일체의 보좌에서 그를 통해 주어지는 복된 성령과도 하나이신 분!<br>\n    찬양하라! 구속자여, 찬양받으소서!”로 고치십시오.",
+        "translation_quote": "아버지와 함께 하나로 알려지고,<br>\n    그리고 위 삼위의 보좌로부터 그를 통해 주어진 복된 성령!<br>\n    만유여! 구속자—영광 있으라!"
+      },
+      {
+        "location": "쓰링 가사 4연 1–2행",
+        "severity": "major",
+        "source_quote": "Who triumphed o’er the grave, / And rose victorious in the strife for those He came to save;",
+        "suggested_fix": "“무덤을 이기신 분,<br>\n    구원하러 오신 그 사람들을 위해 싸움에서 승리하여 부활하신 분;”으로 고치십시오. ‘구원하러 오신 이’는 그리스도가 아니라 그가 구원하실 사람들을 가리키도록 바로잡아야 합니다.",
+        "translation_quote": "무덤을 이기고 삼승하신 자여,<br>\n    구원하려 이 땅에 오신 이를 위해 싸움에서 승리하여 일어나셨도다;"
+      },
+      {
+        "location": "쓰링 가사 4연 3–4행",
+        "severity": "major",
+        "source_quote": "His glories now we sing Who died, and rose on high. / Who died, eternal life to bring and lives that death may die.",
+        "suggested_fix": "“죽으셨다가 높이 살아나신 그의 영광을 이제 우리가 노래하네.<br>\n    영원한 생명을 주시려 죽으셨고 죽음을 멸하시려 살아 계시는 분.”으로 고쳐 부활과 현재 살아 계심을 모두 보존하십시오.",
+        "translation_quote": "우리가 이제 그의 영광을 노래하노니 그가 죽고 높이 올라가셨네.<br>\n    그가 죽어 영원한 생명을 주려 함이라, 죽음이 죽게 하려 함이라."
+      },
+      {
+        "location": "쓰링 가사 6연 1–3행",
+        "severity": "major",
+        "source_quote": "Crown Him the Lord of heaven, enthroned in worlds above; / Crown Him the King, to whom is given the wondrous name of Love, / Crown Him with many crowns, as thrones before Him fall.",
+        "suggested_fix": "“하늘 높은 곳 보좌에 앉으신 하늘의 주께 관을 씌우라;<br>\n    사랑이라는 놀라운 이름을 받으신 왕께 관을 씌우라,<br>\n    보좌들이 그 앞에 무너져 내릴 때 그에게 많은 관을 씌우라.”로 고치십시오.",
+        "translation_quote": "그에게 하늘의 주의 관을 씌우라, 위 세계에 보좌에 앉으신 이여;<br>\n    사랑이라는 놀라운 이름이 주어진 이 왕을 관으로 씌우리라,<br>\n    많은 관으로 그를 씌우라, 마치 그의 앞의 보좌들이 무너지는 것 같이."
+      },
+      {
+        "location": "브리지스의 찬송 작품 소개 문단",
+        "severity": "minor",
+        "source_quote": "Undoubtedly, his greatest hymn is",
+        "suggested_fix": "“그의 가장 위대한 찬송은 의심할 여지없이”로 고치십시오.",
+        "translation_quote": "그의 가장 유명한 찬송은 의심할 여지없이"
+      },
+      {
+        "location": "첫 성경 인용 다음 문단",
+        "severity": "minor",
+        "source_quote": "What an exuberant and expressive exclamation written by Apostle Paul!",
+        "suggested_fix": "“사도 바울이 기록한 이 감탄에는 얼마나 벅찬 기쁨과 풍부한 표현이 담겨 있습니까!”처럼 자연스러운 존대 문장으로 고치십시오.",
+        "translation_quote": "사도 바울이 쓴 이 얼마나 넘쳐나는 표현의 감탄사인가!"
+      },
+      {
+        "location": "찬송집 제목 및 곡명에 적용된 강조 태그",
+        "severity": "minor",
+        "source_quote": "<em>Hymns of the Heart</em>; <em>The Passion of Jesus</em> (두 곳); <em>Hymns and Sacred Lyrics</em>; <em>Hymns of the Church</em>; <em>Diademata</em> (두 곳); <em>diademata</em>",
+        "suggested_fix": "각 위치의 해당 제목과 곡명에 원문과 동일하게 <em>...</em> 태그를 복원하십시오. 제목 자체를 바꿀 필요는 없습니다.",
+        "translation_quote": "Hymns of the Heart; The Passion of Jesus (두 곳); Hymns and Sacred Lyrics; Hymns of the Church; Diademata (두 곳); diademata"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 73
+  }
+}

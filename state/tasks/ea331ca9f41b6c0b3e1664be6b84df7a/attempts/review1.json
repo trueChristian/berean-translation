@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, första strofen, rad 2\",\"severity\":\"minor\",\"source_quote\":\"Tomorrow may not be.\",\"suggested_fix\":\"Ändra raden till ”Morgondagen kanske inte finns.”\",\"translation_quote\":\"I morgon kanske inte finns.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 300,
+    "content_evidence_truncated": false,
+    "content_sha256": "cac3586a92f721752cad7fd4d7a09da4a684af7f1995bcf8645fde518fe403c2",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 267,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 179,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2335,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1232,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2602
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:04+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, citazione di Salmo 119:9-11\",\n      \"severity\": \"major\",\n      \"source_quote\": \"O let me not wander from thy commandments. Thy word have I hid in mine heart\",\n      \"suggested_fix\": \"Sostituire con «Non lasciare che mi allontani dai tuoi comandamenti. Ho custodito la tua parola nel mio cuore».\",\n      \"translation_quote\": \"lasciami non smarrire i tuoi comandamenti. Nella mia mente ho custodito la tua parola\"\n    },\n    {\n      \"location\": \"translation.title\",\n      \"severity\": \"major\",\n      \"source_quote\": \"I Will Hide God’s Word in My (Child’s) Heart\",\n      \"suggested_fix\": \"Nasconderò la Parola di Dio nel mio cuore (e in quello di mio figlio)\",\n      \"translation_quote\": \"Nasconderò la Parola di Dio nel mio (figlio) cuore\"\n    },\n    {\n      \"location\": \"translation.html, terzo paragrafo\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"if my children were going to memorize Scripture, I would need to make it happen\",\n      \"suggested_fix\": \"Sostituire con «perché i miei figli imparassero a memoria le Scritture, avrei dovuto occuparmene io». Il testo descrive la necessità dell’iniziativa materna, non un desiderio già espresso dai figli.\",\n      \"translation_quote\": \"se i miei figli volevano memorizzare le Scritture, sarei dovuta essere io a farlo accadere\"\n    },\n    {\n      \"location\": \"translation.html, paragrafi sui premi e sulle abitudini quotidiane\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Back-to-school sales are nice as well / Because we value them, we make them happen.\",\n      \"suggested_fix\": \"Sostituire rispettivamente con «Anche le offerte per il ritorno a scuola sono utili» e «Poiché diamo loro valore, ci assicuriamo di farle».\",\n      \"translation_quote\": \"Anche le vendite per il ritorno a scuola sono carine / Perché le valutiamo, le realizziamo.\"\n    },\n    {\n      \"location\": \"translation.html, paragrafi sulla scuola biblica, sui primi passi memorizzati, sulla recitazione individuale, sulle capacità dei bambini, sul tema annuale e sulle aspettative\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"wealth of verses / short verses / a few verses / 19 verses / Memorize 100 Verses / a verse or two\",\n      \"suggested_fix\": \"Usare il termine biblico convenzionale «versetti» al posto di «versi» e «versetto» al posto di «verso» in tutte queste occorrenze.\",\n      \"translation_quote\": \"ricchezza di versi / versi brevi / pochi versi / 19 versi / Memorizzare 100 versi / un verso o due\"\n    },\n    {\n      \"location\": \"translation.html, paragrafo sulla memorizzazione secondo le capacità dei bambini\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Some children will stumble through a passage and need lots of clue words\",\n      \"suggested_fix\": \"Sostituire con «Alcuni bambini recitano un passo con difficoltà e hanno bisogno di molte parole di suggerimento».\",\n      \"translation_quote\": \"Alcuni bambini balbettano attraverso un passo e hanno bisogno di molte parole-indizio\"\n    },\n    {\n      \"location\": \"translation.section\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Sister to Sister\",\n      \"suggested_fix\": \"Da sorella a sorella\",\n      \"translation_quote\": \"Sorella a sorella\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 91\n}",
+    "content_bytes": 3331,
+    "content_evidence_truncated": false,
+    "content_sha256": "327d2a8294c2ffbca58fb88aec4ec9a919263dc4f53d31b3b73700995e26caa2",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 984,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 105,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6103,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5000,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7087
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

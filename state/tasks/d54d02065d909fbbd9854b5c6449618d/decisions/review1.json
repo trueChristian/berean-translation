@@ -1,0 +1,140 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, paragraphs 3 and 6",
+      "severity": "major",
+      "source_quote": "resting in a hammock out on the lawn ... Dad was no longer sleeping on the hammock. The wind had almost toppled it over and him along with it!",
+      "suggested_fix": "Replace “kwenye mtaro” in both paragraphs with “kwenye bembea ya kulalia”. In paragraph 6 use “Baba hakuwa tena amelala kwenye bembea ya kulalia. Upepo ulikuwa karibu kuipindua pamoja naye!”",
+      "translation_quote": "akipumzika kwenye mtaro ... Baba hakuwahi tena kulala kwenye mtaro. Upepo ulikuwa karibu kuufyatua pamoja naye!"
+    },
+    {
+      "location": "translation.html, paragraph 3",
+      "severity": "major",
+      "source_quote": "the rest of the family tried to find the most comfortable place to seek relief from the heat",
+      "suggested_fix": "Replace with “washiriki wengine wa familia walijaribu kutafuta mahali penye starehe zaidi pa kujikinga na joto”.",
+      "translation_quote": "familia yote ilijaribu kupata sehemu yenye msongamano mdogo zaidi ili kupata faraja kutokana na joto"
+    },
+    {
+      "location": "translation.html, paragraph 5",
+      "severity": "minor",
+      "source_quote": "“Quickly, children!” called Mom. “Put away your toys; it’s about to storm!”",
+      "suggested_fix": "Use “Mama aliita” and “Wekeni vitu vyenu vya kuchezea mahali pake; dhoruba inakaribia!”",
+      "translation_quote": "“Haraka, watoto!” Mama alipiga mlio. “Weka mbali vitu vyenu vya kuchezea; mvua inakaribia!”"
+    },
+    {
+      "location": "translation.html, paragraph 6",
+      "severity": "minor",
+      "source_quote": "It was getting dark very quickly ... The wind was blowing with a force",
+      "suggested_fix": "Replace “Ilikuwa ikizimia haraka sana” with “Giza lilikuwa likiingia haraka sana” and “Upepo ulikua kwa nguvu” with “Upepo ulikuwa ukivuma kwa nguvu”.",
+      "translation_quote": "Ilikuwa ikizimia haraka sana ... Upepo ulikua kwa nguvu"
+    },
+    {
+      "location": "translation.html, paragraph 7",
+      "severity": "major",
+      "source_quote": "Great sheets of rain were being driven against the windows",
+      "suggested_fix": "Replace with “Mvua kubwa ilikuwa ikisukumwa na upepo na kuyapiga madirisha”.",
+      "translation_quote": "Mavazi makubwa ya mvua yalikuwa yakipigwa dhidi ya madirisha"
+    },
+    {
+      "location": "translation.html, paragraphs 8–9",
+      "severity": "major",
+      "source_quote": "“What was that?” exclaimed Mom ... a sheet of tin whizzed past ... said Dad in disbelief",
+      "suggested_fix": "Use “ ‘Hicho kilikuwa nini?’ Mama alisema kwa mshangao” and “bati liliporuka kwa kasi mbele ya madirisha ya veranda na kutoweka upande wa pili wa bustani”; replace the father's response wording with “Baba alisema huku akishindwa kuamini alichokiona”.",
+      "translation_quote": "“Ile nini hicho?” Mama alikemea ... kifunika cha bati kiliporota ... Baba alisema asiyekiona vya wazi"
+    },
+    {
+      "location": "translation.html, paragraph 10",
+      "severity": "minor",
+      "source_quote": "stand by the cellar door. If things got worse, down they would go! ... Would their house blow away?",
+      "suggested_fix": "Use “wasimame karibu na mlango wa chumba cha chini ya ardhi”, “Ikiwa hali ingezidi kuwa mbaya, wangeshuka humo!” and “Je, nyumba yao ingepeperushwa na upepo?”",
+      "translation_quote": "wamesimame kando ya mlango wa ghorofa ya chini ... wangepanda chini! ... nyumba yao itavuliwa na upepo?"
+    },
+    {
+      "location": "translation.html, paragraph 12",
+      "severity": "major",
+      "source_quote": "The garage roof is gone and so is the south wall!",
+      "suggested_fix": "Replace with “Paa la gereji limeondoka, na ukuta wa kusini pia!”",
+      "translation_quote": "Paa la gereji lipo mbali na ukuta wa kusini pia umeondoka!"
+    },
+    {
+      "location": "translation.html, paragraphs 13–14",
+      "severity": "minor",
+      "source_quote": "the gable ends stoically stood there, holding up nothing ... The wail of sirens ... smoke just beyond some trees",
+      "suggested_fix": "Use “sehemu za juu za kuta za pembetatu kwenye ncha za nyumba zilibaki zimesimama imara bila kushikilia chochote”, “Milio ya ving'ora”, and “moshi nyuma kidogo ya miti”.",
+      "translation_quote": "ncha za gable zilikaa pale, zikinyanyua hewa bila kuunga kitu chochote ... Kelele za sirens ... moshi kando ya miti"
+    },
+    {
+      "location": "translation.html, paragraph 15",
+      "severity": "minor",
+      "source_quote": "exclaimed Dad. “I’m going to go see what I can do to help.”",
+      "suggested_fix": "Replace with “Baba alisema kwa mshangao. ‘Nitaenda kuona ninachoweza kufanya ili kusaidia.’”",
+      "translation_quote": "Baba alipigina. “Nitakuja kuona ni kitu gani ninaweza kufanya kusaidia.”"
+    },
+    {
+      "location": "translation.html, paragraph 16",
+      "severity": "major",
+      "source_quote": "some electric poles were blown over ... there were no lights or fans",
+      "suggested_fix": "Replace “baadhi ya nguzo za umeme zilifunguka” with “baadhi ya nguzo za umeme ziliangushwa na upepo” and “taa wala mashabiki” with “taa wala feni”.",
+      "translation_quote": "baadhi ya nguzo za umeme zilifunguka ... hakukuwa na taa wala mashabiki"
+    },
+    {
+      "location": "translation.html, paragraph 17",
+      "severity": "major",
+      "source_quote": "Of special interest was our neighbor Melvin. His barn had collapsed on top of dozens of cattle",
+      "suggested_fix": "Replace with “Hali ya jirani yetu Melvin ilistahili kuangaliwa kwa pekee. Banda lake lilikuwa limeanguka juu ya ng'ombe wengi, waliofikia makumi kadhaa”. This preserves the narrator's focus without inventing a claim that Melvin was uniquely sorrowful.",
+      "translation_quote": "Mtu wa pekee aliyekuwa mwenye masikitiko maalum alikuwa jirani wetu Melvin. Banda lake lilikuwa limeanguka juu ya ng'ombe kadhaa"
+    },
+    {
+      "location": "translation.html, paragraphs 17–18",
+      "severity": "minor",
+      "source_quote": "steers ... steers ... those poor steers",
+      "suggested_fix": "Where the source specifies “steers”, use “ng'ombe dume waliohasiwa” rather than generic “ng'ombe”; in the child's quotation use “wale ng'ombe dume waliohasiwa wanaosikitisha”.",
+      "translation_quote": "ng'ombe wengi ... ng'ombe waliokufa ... zile ng'ombe maskini"
+    },
+    {
+      "location": "translation.html, paragraph 19",
+      "severity": "major",
+      "source_quote": "And scary! ... a knot would settle in her stomach.",
+      "suggested_fix": "Replace “Na kuogesha!” with “Na yenye kutisha!” and “tumbo lake likaanza kujaa fimbo” with “alihisi tumbo likimkaza kwa hofu”.",
+      "translation_quote": "Na kuogesha! ... tumbo lake likaanza kujaa fimbo."
+    },
+    {
+      "location": "translation.html, paragraph 19",
+      "severity": "major",
+      "source_quote": "Throughout that summer and for many summers after ... She wished they would all just pass by their home.",
+      "suggested_fix": "Use “Katika majira hayo yote ya kiangazi na majira mengi ya kiangazi yaliyofuata” and “Alitamani dhoruba zote zipite bila kuikumba nyumba yao.”",
+      "translation_quote": "Wakati wote wa majira hayo na kwa majira mengi yaliyofuata ... Alitamani zote zingepita tu karibu na nyumba yao."
+    },
+    {
+      "location": "translation.html, paragraph 19",
+      "severity": "minor",
+      "source_quote": "another barn or house burn down ... every time the rumble of thunder was heard",
+      "suggested_fix": "Replace “bande” with “banda” and “kila mara aliwasikia radi kupiga” with “kila mara aliposikia mngurumo wa radi”.",
+      "translation_quote": "bande au nyumba nyingine zingewaka ... kila mara aliwasikia radi kupiga"
+    },
+    {
+      "location": "translation.html, paragraph 20",
+      "severity": "major",
+      "source_quote": "He might not always keep us from experiencing frightening times, but He is always there to take care of us.",
+      "suggested_fix": "Replace with “Huenda asituepushe kila wakati na hali za kutisha, lakini Yeye yupo daima kututunza.” This preserves God as the subject and distinguishes not always preventing frightening experiences from inability to save.",
+      "translation_quote": "Huwezi tu kutuokoa kila wakati kwa kipindi cha kuogopesha, lakini yeye daima yupo kututunza."
+    },
+    {
+      "location": "translation.html, paragraph 20",
+      "severity": "minor",
+      "source_quote": "He’s the One who made the weather",
+      "suggested_fix": "Replace with “Yeye ndiye aliyeumba hali ya hewa”.",
+      "translation_quote": "Yeye ndiye Aliyemuumba hali ya hewa"
+    },
+    {
+      "location": "translation.title and translation.html, final paragraph",
+      "severity": "major",
+      "source_quote": "Thunder, Twisters, and Trust ... Learning to replace fear with trust always brings peace to the heart.",
+      "suggested_fix": "Use the title “Radi, Vimbunga, na Kumwamini Mungu” and the closing sentence “Kujifunza kuondoa hofu na badala yake kumwamini Mungu daima huleta amani moyoni.” “Uaminifu” means faithfulness or reliability, not the act of trusting emphasized here.",
+      "translation_quote": "Radi, Kimbunga, na Uaminifu ... Kujifunza kubadilisha hofu kuwa uaminifu daima huleta amani moyoni."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

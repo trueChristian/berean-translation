@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "8fcc567d-da96-4f15-8403-c871c11d7527",
+    "response_id": "chatcmpl-ErL4QG14JHmJlGC7uV58IhU02gk4G",
+    "usage": {
+      "completion_tokens": 352,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 40,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9101,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7998,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9453
+    }
+  },
+  "received_at": "2026-12-04T10:52:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, paragraf tentang Pentakosta (Kis 2:37-38)",
+        "severity": "minor",
+        "source_quote": "Then Peter said unto them, Repent ... and ye shall receive the gift of the Holy Ghost –Act 2:37-38.",
+        "suggested_fix": "Tutup tanda petik setelah perkataan Petrus: “maka kamu akan menerima karunia Roh Kudus” –Kis 2:37-38.",
+        "translation_quote": "Lalu Petrus berkata kepada mereka, “Bertobatlah ... maka kamu akan menerima karunia Roh Kudus –Kis 2:37-38."
+      },
+      {
+        "location": "translation.html, paragraf yang dimulai dengan “Sekarang ada banyak penjahat”",
+        "severity": "minor",
+        "source_quote": "That is not my concern today, but rather my concern is for the church of Jesus Christ.",
+        "suggested_fix": "Ganti “Itulah bukan yang menjadi perhatian saya hari ini” dengan “Bukan itu yang menjadi perhatian saya hari ini”.",
+        "translation_quote": "Itulah bukan yang menjadi perhatian saya hari ini; perhatian saya adalah gereja Yesus Kristus."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

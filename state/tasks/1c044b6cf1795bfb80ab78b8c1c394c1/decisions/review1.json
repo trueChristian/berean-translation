@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, avsnittet som begynner «Mens vi fortsatt snakket»",
+      "severity": "major",
+      "source_quote": "two men from a neighboring gang approached on motorbikes",
+      "suggested_fix": "Erstatt «to menn fra en rivaliserende gjeng» med «to menn fra en gjeng i nærheten».",
+      "translation_quote": "kom to menn fra en rivaliserende gjeng på motorsykler"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

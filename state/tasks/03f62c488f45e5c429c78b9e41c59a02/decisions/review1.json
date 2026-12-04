@@ -1,0 +1,49 @@
+{
+  "findings": [
+    {
+      "location": "translation.html，第1、2、3段中关于 Bible School 的称呼",
+      "severity": "major",
+      "source_quote": "a vacation Bible School which I attended each summer; During the first evening of Bible School; these teachers and this Bible School; The Bible School from my childhood",
+      "suggested_fix": "将这些位置的“主日学”统一改为“暑期圣经学校”，保留每年暑假参加及第一晚发放背诵功课的叙述。",
+      "translation_quote": "我每年暑假参加的主日学；在主日学的第一个晚上；那些老师和那所主日学；童年的主日学"
+    },
+    {
+      "location": "translation.html，第2段末句",
+      "severity": "major",
+      "source_quote": "I give these teachers and this Bible School the credit for the wealth of verses I memorized during those years.",
+      "suggested_fix": "改为“那些年我能背下那么多经文，要归功于这些老师和这所暑期圣经学校。”",
+      "translation_quote": "我把那些老师和那所主日学归功于那几年我所记住的丰富经文。"
+    },
+    {
+      "location": "translation.html，第一处 blockquote，诗篇119:9-11引文",
+      "severity": "major",
+      "source_quote": "With my whole heart have I sought thee: O let me not wander from thy commandments. Thy word have I hid in mine heart",
+      "suggested_fix": "将对应部分改为“我曾全心寻求你，求你不要让我偏离你的命令。我已将你的话藏在心里”，保留其余引文、标签及经文出处。",
+      "translation_quote": "我要全心寻求你，愿我不偏离你的命令。我要将你的话藏在心里"
+    },
+    {
+      "location": "translation.html，第13段，奖励费用",
+      "severity": "minor",
+      "source_quote": "I often do not spend much more than a dollar.",
+      "suggested_fix": "改为“我通常花的钱也就一美元多一点。”",
+      "translation_quote": "我通常花费不超过一美元。"
+    },
+    {
+      "location": "translation.html，第13段，奖品例子",
+      "severity": "minor",
+      "source_quote": "a new pack of crayons",
+      "suggested_fix": "将“一包新的彩色笔”改为“一盒新的蜡笔”。",
+      "translation_quote": "一包新的彩色笔"
+    },
+    {
+      "location": "translation.html，申命记6:5-7引文的HTML结构",
+      "severity": "minor",
+      "source_quote": "<strong>these words, which I command thee this day, shall be in thine heart:</strong> And <strong>thou shalt teach them diligently unto thy children,</strong>",
+      "suggested_fix": "删除这两处<strong>外额外添加的内层<em>及对应</em>，保留包裹整段引文的外层<em>和现有<strong>标签。",
+      "translation_quote": "<em><strong>我今日所吩咐你的话记在心上</strong></em>。也要<em><strong>殷勤教导你的儿女，</strong></em>"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

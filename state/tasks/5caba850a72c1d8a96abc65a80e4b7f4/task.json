@@ -5,11 +5,166 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:50+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 4525,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 95,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7923,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6820,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12448
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "প্রথম অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "the line that he had scratched into the piece of plywood with a nail",
+      "suggested_fix": "“তিনি পেরেক দিয়ে প্লাইউডের টুকরোটিতে যে রেখা এঁকেছিলেন” লিখুন।",
+      "translation_quote": "তিনি নখ দিয়ে প্লাইউডের টুকরোতে খুঁচানো রেখা"
+    },
+    {
+      "location": "চতুর্থ অনুচ্ছেদের শেষ উদ্ধৃতি",
+      "severity": "major",
+      "source_quote": "It’s not for my family, but if others want to do that, its fine.",
+      "suggested_fix": "“এটা আমার পরিবারের জন্য নয়, কিন্তু অন্যরা যদি এটা করতে চায়, তাহলে ঠিক আছে।”",
+      "translation_quote": "এটা আমার পরিবারের ব্যাপার না, কিন্তু অন্যরা যদি এটা করতে চায়, তাহলে ঠিক আছে।"
+    },
+    {
+      "location": "অষ্টম অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "the carpenter at the beginning of this article",
+      "suggested_fix": "“এই প্রবন্ধের শুরুর সেই কাঠমিস্ত্রি” লিখুন; “কাঠুরে” অন্য পেশা বোঝায়।",
+      "translation_quote": "এই প্রবন্ধের শুরুতে যে কাঠুরে"
+    },
+    {
+      "location": "পঞ্চম ও নবম অনুচ্ছেদের em এবং Brotherly love শিরোনামের পরের em",
+      "severity": "major",
+      "source_quote": "For whosoever will save his life shall lose it ... –Matthew 16:25.; If ye love me, keep my commandments –John 14:15. And, He that saith, I know him ... –1 John 2:4.; By this shall all men know ... –John 13:35.",
+      "suggested_fix": "বিদ্যমান em ট্যাগে যথাক্রমে লিখুন: “কারণ যে নিজের জীবন রক্ষা করতে চায়, সে তা হারাবে; আর যে আমার জন্য নিজের জীবন হারায়, সে তা পাবে –মথি 16:25।” “তোমরা যদি আমাকে ভালোবাসো, তবে আমার আজ্ঞা পালন করো –যোহন 14:15। আর, যে বলে, আমি তাঁকে জানি, অথচ তাঁর আজ্ঞা পালন করে না, সে মিথ্যাবাদী, এবং তার মধ্যে সত্য নেই –১ যোহন 2:4।” “তোমাদের পরস্পরের প্রতি ভালোবাসা থাকলে, তা থেকেই সকলে জানবে যে তোমরা আমার শিষ্য –যোহন 13:35।”",
+      "translation_quote": "For whosoever will save his life shall lose it ... –Matthew 16:25.; If ye love me, keep my commandments –John 14:15. And, He that saith, I know him ... –1 John 2:4.; By this shall all men know ... –John 13:35."
+    },
+    {
+      "location": "তিনটি h2",
+      "severity": "major",
+      "source_quote": "Brotherly love; Dress; Pleasure",
+      "suggested_fix": "বিদ্যমান h2 ট্যাগ অক্ষুণ্ণ রেখে যথাক্রমে “ভ্রাতৃপ্রেম”, “পোশাক” এবং “ভোগসুখ” লিখুন।",
+      "translation_quote": "Brotherly love; Dress; Pleasure"
+    },
+    {
+      "location": "Brotherly love অংশের প্রথম মূল অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "People have visited our church and asked if we practice the holy kiss. ... They have become independent.",
+      "suggested_fix": "অনুচ্ছেদটি অনুবাদ করুন: “লোকেরা আমাদের মণ্ডলীতে এসে জিজ্ঞাসা করেছেন, আমরা পবিত্র চুম্বনের প্রথা পালন করি কি না। আমি বলি, আমরা করি; তবে তার আগে পরস্পরকে ভালোবাসার প্রয়োজন বোঝা দরকার। অনেক মণ্ডলী পবিত্র চুম্বনের প্রথা তুলে দিচ্ছে, যদিও ঈশ্বরের বাক্যে এর স্পষ্ট নির্দেশ আছে। আর তা যেন মানানসইও মনে হয়, কারণ তারা পরস্পরকে ভালোবাসা বন্ধ করেছে। আমার মনে হয় না আমরা এই বিষয়টির—পরস্পরের প্রতি ভালোবাসা থাকার—গুরুত্ব বুঝি। আমাদের ভালোবাসা যখন আমাদের পরস্পরের জন্য কষ্ট সহ্য করতে চালিত করে, তখন জগৎ তা দেখতে পায়। প্রায়ই কোনো ভ্রাতৃসমাজে পারস্পরিক ভালোবাসা থেমে যাওয়ার কারণ হলো, তারা আর ‘একসঙ্গে’ সংগ্রাম করছে না। তারা প্রত্যেকে স্বতন্ত্র হয়ে গেছে।”",
+      "translation_quote": "People have visited our church and asked if we practice the holy kiss. ... They have become independent."
+    },
+    {
+      "location": "Brotherly love অংশের দ্বিতীয় মূল অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "Some of the greatest acts of showing love for one another have happened on the battlefield. ... I now choose to suffer for my Lord.",
+      "suggested_fix": "অনুচ্ছেদটি অনুবাদ করুন: “পরস্পরের প্রতি ভালোবাসা প্রকাশের কয়েকটি শ্রেষ্ঠ দৃষ্টান্ত যুদ্ধক্ষেত্রে ঘটেছে। সহযোদ্ধাদের বাঁচাতে মানুষ গ্রেনেডের ওপর ঝাঁপিয়ে পড়েছে, গুলির সামনে গিয়ে দাঁড়িয়েছে। একসঙ্গে যুদ্ধ করেছে বলেই তারা পরস্পরের খেয়াল রাখে। যুদ্ধে যাওয়ার পথে কোনো সৈনিক যদি দেখে, তার সহযোদ্ধার বন্দুক থেকে গুলির ম্যাগাজিন পড়ে যাচ্ছে, তবে সে কী করবে? সহযোদ্ধা রেগে যেতে পারে বলে কি সে চুপ থাকবে? অথবা তার নিজেরও সমস্যা আছে বলে কি চুপ থাকবে? না। সে তার ভাইকে সাহায্য করবে। যুদ্ধক্ষেত্রে ঈশ্বরভক্তিহীন মানুষেরা যদি এমন করতে পারে, তবে মণ্ডলীতে ঈশ্বরের লোকেরা তা পারে না কেন? খ্রিষ্টবিশ্বাসী হওয়ার আগে আমি সামরিক বাহিনীতে ছিলাম। আমি দেশের জন্য কষ্ট সহ্য করা বেছে নিয়েছিলাম। এখন আমি খ্রিষ্টবিশ্বাসী; এখন আমি আমার প্রভুর জন্য কষ্ট সহ্য করা বেছে নিই।”",
+      "translation_quote": "Some of the greatest acts of showing love for one another have happened on the battlefield. ... I now choose to suffer for my Lord."
+    },
+    {
+      "location": "Pleasure অংশের প্রথম তিনটি em অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "Ye have lived in pleasure on the earth ... –James 5:5-6.; And that which fell among thorns ... –Luke 8:14.; This know also, that in the last days ... –2 Timothy 3:1-5.",
+      "suggested_fix": "তিনটি em-এর পাঠ যথাক্রমে অনুবাদ করুন: “তোমরা পৃথিবীতে ভোগসুখে ও বিলাসিতায় জীবন কাটিয়েছ; বধের দিনের মতো নিজেদের হৃদয় পরিতৃপ্ত করেছ। তোমরা ধার্মিককে দোষী সাব্যস্ত করে হত্যা করেছ; তিনি তোমাদের প্রতিরোধ করেন না –যাকোব 5:5-6।” “আর কাঁটাঝোপের মধ্যে যা পড়েছিল, তারা সেই লোক, যারা বাক্য শোনার পর চলে যায় এবং এই জীবনের চিন্তা, ধনসম্পদ ও ভোগসুখে রুদ্ধ হয়; তাদের ফল পরিপক্ব হয় না –লূক 8:14।” “এও জেনে রেখো, শেষকালে ভয়ংকর সময় আসবে। কারণ মানুষেরা হবে আত্মপ্রেমিক, অর্থলোভী, আত্মশ্লাঘী, অহংকারী, নিন্দুক, পিতামাতার অবাধ্য, অকৃতজ্ঞ, অপবিত্র, স্বাভাবিক স্নেহহীন, সন্ধিভঙ্গকারী, মিথ্যা অপবাদদাতা, অসংযমী, হিংস্র, সৎলোকদের ঘৃণাকারী, বিশ্বাসঘাতক, হঠকারী, গর্বোদ্ধত, ঈশ্বরের চেয়ে ভোগসুখকে বেশি ভালোবাসে এমন লোক; তারা ঈশ্বরভক্তির বাহ্যিক রূপ ধরে রাখবে, কিন্তু তার শক্তি অস্বীকার করবে। এদের কাছ থেকে সরে থাকো –২ তীমথিয় 3:1-5।”",
+      "translation_quote": "Ye have lived in pleasure on the earth ... –James 5:5-6.; And that which fell among thorns ... –Luke 8:14.; This know also, that in the last days ... –2 Timothy 3:1-5."
+    },
+    {
+      "location": "Pleasure অংশের চতুর্থ অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "When we are given to pleasure, we separate ourselves from the sufferings we have been called to, therefore separating us from the reward received from suffering.",
+      "suggested_fix": "“আমরা যখন ভোগসুখে মগ্ন হই, তখন যে কষ্টভোগের জন্য আমাদের আহ্বান করা হয়েছে, তা থেকে নিজেদের সরিয়ে নিই; ফলে কষ্টভোগের মধ্য দিয়ে পাওয়া পুরস্কার থেকেও নিজেদের বঞ্চিত করি।”",
+      "translation_quote": "When we are given to pleasure, we separate ourselves from the sufferings we have been called to, therefore separating us from the reward received from suffering."
+    },
+    {
+      "location": "Pleasure অংশের দীর্ঘ অনুচ্ছেদ, Remember থেকে Revelation পর্যন্ত",
+      "severity": "major",
+      "source_quote": "Remember, when we give in a little on any issue during our generation ... I will spue thee out of my mouth –Revelation 3:15-16.",
+      "suggested_fix": "বিদ্যমান p ও em অক্ষুণ্ণ রেখে অনুবাদ করুন: “মনে রাখবেন, আমাদের প্রজন্মে কোনো বিষয়ে আমরা সামান্য ছাড় দিলে আমাদের সন্তানেরা সেই পথে আরও দূরে যাবে। আমাদের সন্তানেরা যদি কেবল পরে ভলিবল খেলার আয়োজন আছে বলে মণ্ডলীতে যেতে আনন্দ পায়, তবে তা ভালো নয়। সমুদ্রের আনন্দ উপভোগের জন্য তারা মিশনযাত্রায় যেতে চাইলে তা ভালো নয়। আমি বলছি না যে এসব মন্দ; কিন্তু এগুলোই মূল আকর্ষণ হয়ে উঠলে আমাদের গুরুতর সমস্যা আছে। ঈশ্বর যেসব কাজে আনন্দ পান, সেসব কাজে কি আমরা আনন্দ পাই? আমরা কি এখনও একসঙ্গে স্তবগান গাইতে আনন্দ পাই? দরিদ্রদের সাহায্য করতে কি আনন্দ পাই? বিধবাদের দেখতে যাওয়ার বিষয়ে কী বলব? আমি বিশ্বাস করি, পিতারা যদি সঠিক বিষয়কে অগ্রাধিকার দেন এবং দেহের কষ্ট হলেও ঈশ্বরের কাজ করতে সত্যিই ভালোবাসেন, তবে আমাদের সন্তানেরাও—পরবর্তী প্রজন্ম, যাদের জন্য আমরাই দায়ী—তেমনই করবে। আমি প্রায়ই লোকদের বলি, যীশুকে অনুসরণ করতে তারা বাধ্য নয়। তারা জগৎ ও এই জীবনের ভোগসুখকে ভালোবাসতে পারে, কিন্তু আমাদের মণ্ডলীতে বসে থেকে খ্রিষ্টবিশ্বাসী হওয়ার ভান করতে পারে না। লোকে হয়তো বলবে, কথাটা বড় কঠোর; কিন্তু আমি বিশ্বাস করি, যীশুও একই কথা বলেছেন। <em>আমি তোমার কাজ জানি: তুমি ঠান্ডাও নও, গরমও নও। তুমি ঠান্ডা বা গরম হলেই ভালো হতো। তাই তুমি যেহেতু কুসুম গরম, গরমও নও, ঠান্ডাও নও, আমি তোমাকে আমার মুখ থেকে বমি করে ফেলে দেব –প্রকাশিত বাক্য 3:15-16।</em>”",
+      "translation_quote": "Remember, when we give in a little on any issue during our generation ... I will spue thee out of my mouth –Revelation 3:15-16."
+    },
+    {
+      "location": "This is not a complete list দিয়ে শুরু হওয়া অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "This is not a complete list ... Remember a little leaven leavens the lump. (1 Corinthians 5)",
+      "suggested_fix": "“এটি পূর্ণাঙ্গ তালিকা নয়, কারণ আরও অনেকভাবে মণ্ডলী জগতের দিকে সরে যাচ্ছে। আমার প্রার্থনা, প্রথমত আমরা যেন সমস্যাটি দেখতে পাই, এবং দ্বিতীয়ত তার মোকাবিলা করতে পারি। মনে রাখবেন, সামান্য খামির পুরো ময়দার তালকে খামিরযুক্ত করে। (১ করিন্থীয় 5)”",
+      "translation_quote": "This is not a complete list ... Remember a little leaven leavens the lump. (1 Corinthians 5)"
+    },
+    {
+      "location": "There is a battle দিয়ে শুরু হওয়া অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "There is a battle that’s raging ... fight the good fight of faith.",
+      "suggested_fix": "“প্রচণ্ড যুদ্ধ চলছে; অন্ধকারের রাজ্য এগিয়ে আসছে। শয়তান সত্যিই জানে, তার সময় অল্প। আসুন, আমরা রুখে দাঁড়াই, সাদা পতাকা নামিয়ে রেখে তলোয়ার তুলে নিই। মণ্ডলীতে ঢুকে পড়া বিশ্বাসঘাতকদের, জগতের প্রভাব ও পাপকে দূর করি। মণ্ডলীকে শুচি করি এবং বিশ্বাসের উত্তম সংগ্রামে লড়ি।”",
+      "translation_quote": "There is a battle that’s raging ... fight the good fight of faith."
+    },
+    {
+      "location": "How do we stop the drift দিয়ে শুরু হওয়া অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "How do we stop the drift? ... Meeting on Sundays only, I believe, shows where our priorities are.",
+      "suggested_fix": "“এই বিচ্যুতি আমরা কীভাবে থামাব? কীভাবে একটি বিশ্বস্ত প্রজন্ম রেখে যাব? প্রথমত, পিতাদের নিজেদের সন্তানদের শিক্ষা দিতে হবে, এবং মণ্ডলীর নেতাদের তাদের সকলকে শিক্ষা দিতে হবে। প্রথম যুগের অনাবাপটিস্টরা যতবার সম্ভব একত্র হতেন; সাধারণত কোথাও বনের মধ্যে খোলা আকাশের নিচেই তা হতো। এখানে আমাদের মণ্ডলী সপ্তাহে পাঁচবার মিলিত হয়। আমি মনে করি, কেবল রবিবারে মিলিত হওয়া দেখিয়ে দেয় আমরা কোন বিষয়কে অগ্রাধিকার দিই।”",
+      "translation_quote": "How do we stop the drift? ... Meeting on Sundays only, I believe, shows where our priorities are."
+    },
+    {
+      "location": "শেষের Ephesians উদ্ধৃতি এবং তার পরের অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "And he gave some, apostles ... – Ephesians 4:11-13.; It seems that God would give us teachers, pastors, evangelists, prophets, and apostles if we would use them.",
+      "suggested_fix": "em-এর মধ্যে লিখুন: “আর তিনি কাউকে প্রেরিত, কাউকে ভাববাদী, কাউকে সুসমাচারপ্রচারক, কাউকে পালক ও শিক্ষক করে দিয়েছেন; যেন পবিত্রজনেরা পরিপূর্ণ হয়ে পরিচর্যার কাজ করতে পারেন এবং খ্রিষ্টের দেহ গড়ে ওঠে; যতদিন না আমরা সকলে বিশ্বাসে ও ঈশ্বরের পুত্রের জ্ঞানে ঐক্য লাভ করি, পরিণত মানুষ হয়ে উঠি এবং খ্রিষ্টের পূর্ণতার পরিণতির মাপে পৌঁছাই –ইফিষীয় 4:11-13।” পরের p-তে লিখুন: “মনে হয়, আমরা যদি তাঁদের কাজে লাগাই, তবে ঈশ্বর আমাদের শিক্ষক, পালক, সুসমাচারপ্রচারক, ভাববাদী ও প্রেরিত দেবেন।”",
+      "translation_quote": "And he gave some, apostles ... – Ephesians 4:11-13.; It seems that God would give us teachers, pastors, evangelists, prophets, and apostles if we would use them."
+    },
+    {
+      "location": "শেষ অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "Let’s make this personal—there could be areas of drift in my life. ... May God bless us all in a deeper walk with Him.",
+      "suggested_fix": "“আসুন, বিষয়টি ব্যক্তিগতভাবে নিই—আমার জীবনেও বিচ্যুতির ক্ষেত্র থাকতে পারে। আমরা সকলে ভেসে গিয়ে ধ্বংস হওয়ার আগেই পরস্পরকে সাহায্য করা দরকার। হয়তো আমরা নিজেদের অবস্থান ধরে রাখতে পারব, কিন্তু আমাদের সন্তানদের নিয়েও ভাবতে হবে। শাস্ত্র স্পষ্টভাবে কী শেখায়, সে বিষয়ে আমরা যদি একত্র হয়ে নিজেদের ও পরস্পরের কাছে সৎ হতে পারি, তবে আরও সতর্ক হব। খোলা হৃদয় ও মন নিয়ে আমরা যদি একসঙ্গে ঈশ্বরের বাক্য অধ্যয়ন করি, তবে আমার বিশ্বাস, যা অবশিষ্ট আছে তা শক্তিশালী করতে পারব। আমি বিশ্বাস করি, আমরা যদি ঈশ্বরের সামনে উপুড় হয়ে পড়ি, তিনি আমাদের মণ্ডলীগুলোকে সুস্থ করবেন। তাঁর সঙ্গে আরও গভীরভাবে চলার জন্য ঈশ্বর আমাদের সকলকে আশীর্বাদ করুন।”",
+      "translation_quote": "Let’s make this personal—there could be areas of drift in my life. ... May God bless us all in a deeper walk with Him."
+    },
+    {
+      "location": "দ্বিতীয় অনুচ্ছেদের প্রথম বাক্য",
+      "severity": "minor",
+      "source_quote": "Is this what we are doing as the church, the bride of Christ?",
+      "suggested_fix": "“মণ্ডলী হিসেবে, খ্রিষ্টের কনে হিসেবে, আমরাও কি এমনই করছি?”",
+      "translation_quote": "এটাই কি আমরা করা হচ্ছে হিসেবে চার্চ, খ্রিষ্টের কনের?"
+    },
+    {
+      "location": "প্রথম অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "attempted to cut a large sheet of plywood in half; wasn’t too concerned about making the cut straight; casually guide the old handsaw",
+      "suggested_fix": "যথাক্রমে “একটি বড় প্লাইউডের শিট দুই ভাগে কাটার চেষ্টা করছিলেন”, “সোজাভাবে কাটার বিষয়ে খুব একটা যত্নবান ছিলেন না” এবং “বিষয়টি স্বাভাবিক দেখিয়ে পুরোনো হাতকরাতটিকে রেখার দিকে ফেরানোর চেষ্টা করলেন” ব্যবহার করুন।",
+      "translation_quote": "একটি বড় প্লাইউডের শিট অর্ধে কাটা চেষ্টা; সোজা কাটতে নিয়ে খুব গুরুতর নন; আলপথে পুরনো করাতকে"
+    },
+    {
+      "location": "Dress অংশের প্রথম অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "The world used to dress modestly",
+      "suggested_fix": "“জগতের লোকেরা আগে শালীন পোশাক পরত” লিখুন।",
+      "translation_quote": "বিশ্ব আগে লাজুকভাবে পোশাক পরত"
+    },
+    {
+      "location": "Dress অংশের দ্বিতীয় অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "First remove a pleat here or a gather there; The men untuck the shirt; the “cool” name brand shoes",
+      "suggested_fix": "যথাক্রমে “প্রথমে এখানে একটি ভাঁজ বা ওখানে কিছু কুঁচি কমিয়ে দিন”, “পুরুষেরা শার্ট গুঁজে পরা ছেড়ে দেয়” এবং “‘দারুণ’ বলে বিবেচিত নামী ব্র্যান্ডের জুতা” লিখুন।",
+      "translation_quote": "প্রথমে এখানে একটি ভাঁজ কমান বা সেখানে জমা টেনে নাও; পুরুষরা শার্ট টাকানো ছাড়ে; “কুল” নামের ব্র্যান্ডের একটি জুতা"
+    }
+  ],
   "id": "5caba850a72c1d8a96abc65a80e4b7f4",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "ben",
@@ -98,11 +253,13 @@
     }
   },
   "protected": false,
+  "quality_score": 38,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/930958d5d08150faddf8cc6d4ba6c22ee28be341e3250f81368856d9c75f0afc.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +272,7 @@
     "total_reserved_usd": 0.770982,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "8dd5d606c1d8d9cf5603a40e68a843196a12e272a0bd52717b5de07e6983516a",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

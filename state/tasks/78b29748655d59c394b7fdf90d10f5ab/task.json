@@ -5,11 +5,68 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:51+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 624,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 48,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4261,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3158,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4885
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, абзац 15",
+      "severity": "major",
+      "source_quote": "“That’s got to be Melvin’s barn burning!”",
+      "suggested_fix": "Заменить реплику на: «Это, должно быть, горит сарай Мелвина!»",
+      "translation_quote": "«Наверное, это сгорел сарай Мелвина!»"
+    },
+    {
+      "location": "translation.html, абзац 20",
+      "severity": "major",
+      "source_quote": "He’s the One who made the weather, and He is in control of everything that happens.",
+      "suggested_fix": "Заменить соответствующее предложение на: «Именно Он создал погоду, и всё происходящее находится под Его контролем.»",
+      "translation_quote": "Он тот, кто управляет погодой, и всё у Него под контролем."
+    },
+    {
+      "location": "translation.html, абзац 1",
+      "severity": "minor",
+      "source_quote": "“My, it’s warm!” exclaimed Mom.",
+      "suggested_fix": "Заменить на: «Ну и жара!» — воскликнула мама.",
+      "translation_quote": "«Как теплее!» воскликнула мама."
+    },
+    {
+      "location": "translation.html, абзац 13",
+      "severity": "minor",
+      "source_quote": "Mom pointed toward their next-door neighbors. “Why, look! The entire roof is gone from their house!”",
+      "suggested_fix": "Заменить этот фрагмент на: «Мама указала в сторону соседнего дома. «Да посмотрите! У них полностью сорвана крыша!»» — сохранив внешнее оформление абзаца.",
+      "translation_quote": "мама указала в сторону соседей по дому. «Да посмотрите! У них полностью сорвано кровлю!»"
+    },
+    {
+      "location": "translation.html, абзац 21",
+      "severity": "minor",
+      "source_quote": "Learning to replace fear with trust always brings peace to the heart.",
+      "suggested_fix": "Заменить последнее предложение на: «Когда учишься заменять страх доверием, это всегда приносит сердцу покой.»",
+      "translation_quote": "Научиться заменять страх доверием всегда приносит покой в сердце."
+    }
+  ],
   "id": "78b29748655d59c394b7fdf90d10f5ab",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "rus",
@@ -98,11 +155,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/1896269e1d50cee8808d069728099a272936b67afb461b50cf790049cb1e46b5.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +174,7 @@
     "total_reserved_usd": 0.712741,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "ea6f4c2c1d99d58d1a9f3a20171db73a83fd2eecbd0478f01bb5f8591bf41415",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

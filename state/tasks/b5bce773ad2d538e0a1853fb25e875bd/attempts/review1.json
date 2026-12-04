@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:11+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html، ساتویں بند کی آخری سطر\",\n      \"severity\": \"major\",\n      \"source_quote\": \"This path, before me, He traversed.\",\n      \"suggested_fix\": \"کہ وہ مجھ سے پہلے اس راستے سے گزر چکا ہے۔\",\n      \"translation_quote\": \"کہ وہ میرے سامنے سے اس راستے پر گزر چکا ہے۔\"\n    },\n    {\n      \"location\": \"translation.html، پہلے بند کی آخری سطر\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Come My child, your burden I’ll bear.\",\n      \"suggested_fix\": \"”آؤ، میرے بچے، میں تمہارا بوجھ اٹھاؤں گا۔“\",\n      \"translation_quote\": \"”آؤ، میرے بچو، میں تمہارا بوجھ اٹھاؤں گا۔“\"\n    },\n    {\n      \"location\": \"translation.html، دسویں بند کی آخری سطر\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"And look forward to His eternal jubilee!\",\n      \"suggested_fix\": \"اور اُس کے ابدی جشنِ مسرت کا انتظار کروں گی!\",\n      \"translation_quote\": \"اور اُس کی ابدی جشنِ مسرت کا انتظار کروں گی!\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1267,
+    "content_evidence_truncated": false,
+    "content_sha256": "8a766f198948363cf515dae722802769be8dccc03c2a048746481b9dcd0371b1",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 412,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 91,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2943,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1840,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3355
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,98 @@
+{
+  "findings": [
+    {
+      "location": "html: første blockquote",
+      "severity": "major",
+      "source_quote": "For the unbelieving husband is sanctified by the wife ... –1 Corinthians 7:14-16.",
+      "suggested_fix": "Behold <p><em>-strukturen og erstatt innholdet med: «For den ikke-troende mannen er helliget ved sin kone, og den ikke-troende konen er helliget ved sin mann. Ellers ville barna deres vært urene, men nå er de hellige … For hvordan vet du, kone, om du vil frelse mannen din? Eller hvordan vet du, mann, om du vil frelse konen din? –1. Korinterbrev 7:14-16.»",
+      "translation_quote": "For the unbelieving husband is sanctified by the wife ... –1 Corinthians 7:14-16."
+    },
+    {
+      "location": "html: blockquote før første h2",
+      "severity": "major",
+      "source_quote": "Woe unto you, scribes and Pharisees, hypocrites! ... –Matthew 23:25-26.",
+      "suggested_fix": "Behold HTML-strukturen og oversett sitatet: «Ve dere, skriftlærde og fariseere, hyklere! Dere rengjør utsiden av begeret og fatet, men innvendig er de fulle av rov og umåtehold. Du blinde fariseer, rens først innsiden av begeret og fatet, så også utsiden kan bli ren –Matteus 23:25-26.»",
+      "translation_quote": "Woe unto you, scribes and Pharisees, hypocrites! ... –Matthew 23:25-26."
+    },
+    {
+      "location": "html: blockquote med 1 Peter 3:1-7",
+      "severity": "major",
+      "source_quote": "Likewise, ye wives, be in subjection to your own husbands ... that your prayers be not hindered –1 Peter 3:1-7.",
+      "suggested_fix": "Behold HTML-strukturen og oversett hele sitatet: «Likeså skal dere koner underordne dere deres egne menn, slik at også de som ikke adlyder ordet, kan bli vunnet uten ord ved konenes livsførsel, når de ser deres rene livsførsel i ærefrykt. La ikke deres pryd være den ytre, med flettet hår, gullsmykker eller klær, men hjertets skjulte menneske, med en mild og stille ånds uforgjengelige pryd, som er svært verdifull i Guds øyne. For slik pyntet også de hellige kvinnene seg i tidligere tider, de som satte sitt håp til Gud og underordnet seg sine egne menn. Slik adlød Sara Abraham og kalte ham herre. Hennes døtre er dere når dere gjør det gode og ikke lar dere skremme av noe. Likeså skal dere menn leve sammen med konene deres med innsikt og vise kvinnen ære som det svakere kar og som medarving til livets nåde, så bønnene deres ikke blir hindret –1. Petersbrev 3:1-7.»",
+      "translation_quote": "Likewise, ye wives, be in subjection to your own husbands ... that your prayers be not hindered –1 Peter 3:1-7."
+    },
+    {
+      "location": "html: siste em i avsnittet om Eunike og siste em i artikkelen",
+      "severity": "major",
+      "source_quote": "For it is sanctified by the word of God and prayer –1 Timothy 4:5.",
+      "suggested_fix": "Erstatt teksten i begge em-elementene med: «For det blir helliget ved Guds ord og bønn –1. Timoteusbrev 4:5.»",
+      "translation_quote": "For it is sanctified by the word of God and prayer –1 Timothy 4:5."
+    },
+    {
+      "location": "html: blockquote før andre h2",
+      "severity": "major",
+      "source_quote": "And that from a child thou hast known the holy scriptures ... –2 Timothy 3:15-16.",
+      "suggested_fix": "Behold HTML-strukturen og oversett sitatet: «Og helt fra du var barn, har du kjent de hellige skriftene, som kan gjøre deg vis til frelse ved troen på Kristus Jesus. Hele Skriften er inspirert av Gud og nyttig til undervisning, til irettesettelse, til rettledning og til opplæring i rettferdighet –2. Timoteusbrev 3:15-16.»",
+      "translation_quote": "And that from a child thou hast known the holy scriptures ... –2 Timothy 3:15-16."
+    },
+    {
+      "location": "html: blockquote med Ephesians 5:25-27",
+      "severity": "major",
+      "source_quote": "Husbands, love your wives, even as Christ also loved the church ... –Ephesians 5:25-27.",
+      "suggested_fix": "Behold HTML-strukturen og oversett sitatet: «Dere menn, elsk konene deres, slik også Kristus elsket menigheten og ga seg selv for den, for å hellige og rense den ved vannbadet i ordet, så han kunne stille den fram for seg som en herlig menighet, uten flekk eller rynke eller noe slikt, men hellig og uten feil –Efeserne 5:25-27.»",
+      "translation_quote": "Husbands, love your wives, even as Christ also loved the church ... –Ephesians 5:25-27."
+    },
+    {
+      "location": "html: blockquote med Psalm 1:1",
+      "severity": "major",
+      "source_quote": "Blessed is the man that walketh not in the counsel of the ungodly ... –Psalm 1:1.",
+      "suggested_fix": "Behold HTML-strukturen og oversett sitatet: «Salig er den som ikke følger de ugudeliges råd, ikke står på synderes vei og ikke sitter blant spottere –Salme 1:1.»",
+      "translation_quote": "Blessed is the man that walketh not in the counsel of the ungodly ... –Psalm 1:1."
+    },
+    {
+      "location": "html: siste blockquote",
+      "severity": "major",
+      "source_quote": "I have manifested thy name unto the men which thou gavest me out of the world ... Sanctify them through thy truth: thy word is truth –John 17:6-17.",
+      "suggested_fix": "Behold HTML-strukturen og oversett hele sitatet: «Jeg har åpenbart ditt navn for de menneskene du ga meg fra verden. De var dine, og du ga meg dem, og de har holdt ditt ord. Nå har de forstått at alt du har gitt meg, er fra deg. For jeg har gitt dem de ordene du ga meg, og de har tatt imot dem og virkelig forstått at jeg kom fra deg, og de har trodd at du sendte meg. Jeg ber for dem. Jeg ber ikke for verden, men for dem du har gitt meg, for de er dine. Alt mitt er ditt, og ditt er mitt, og jeg er herliggjort i dem. Nå er jeg ikke lenger i verden, men de er i verden, og jeg kommer til deg. Hellige Far, bevar i ditt eget navn dem du har gitt meg, så de kan være ett, slik vi er ett. Mens jeg var hos dem i verden, bevarte jeg dem i ditt navn. Dem du ga meg, har jeg bevart, og ingen av dem er gått fortapt, uten fortapelsens sønn, for at Skriften skulle bli oppfylt. Nå kommer jeg til deg, og dette sier jeg mens jeg er i verden, for at de skal ha min glede fullt ut i seg. Jeg har gitt dem ditt ord, og verden har hatet dem fordi de ikke er av verden, slik jeg ikke er av verden. Jeg ber ikke om at du skal ta dem ut av verden, men at du skal bevare dem fra det onde. De er ikke av verden, slik jeg ikke er av verden. Hellig dem ved din sannhet. Ditt ord er sannhet –Johannes 17:6-17.»",
+      "translation_quote": "I have manifested thy name unto the men which thou gavest me out of the world ... Sanctify them through thy truth: thy word is truth –John 17:6-17."
+    },
+    {
+      "location": "html: begge h2 og strong-avsnittet før siste blockquote",
+      "severity": "major",
+      "source_quote": "The Inside Sanctified by Faith and Prayer; The Outside Sanctified by the Word; Here is Christ’s summation of His home.",
+      "suggested_fix": "Oversett tekstinnholdet uten å endre taggene: første h2 til «Det indre helliget ved tro og bønn», andre h2 til «Det ytre helliget ved Ordet» og strong-teksten til «Her er Kristi oppsummering av sitt hjem.»",
+      "translation_quote": "The Inside Sanctified by Faith and Prayer; The Outside Sanctified by the Word; Here is Christ’s summation of His home."
+    },
+    {
+      "location": "html: avsnittet om hjertets skjulte synd, siste em",
+      "severity": "minor",
+      "source_quote": "–Proverbs 4:23.",
+      "suggested_fix": "Erstatt referansen med «–Ordspråkene 4:23.»",
+      "translation_quote": "–Proverbs 4:23."
+    },
+    {
+      "location": "html: avsnittet om Eunike",
+      "severity": "minor",
+      "source_quote": "We have no record that his father was added to the faith",
+      "suggested_fix": "Erstatt «Vi har ingen beretning om at hans far ble utadd til troen» med «Vi har ingen beretning om at hans far kom til tro».",
+      "translation_quote": "Vi har ingen beretning om at hans far ble utadd til troen"
+    },
+    {
+      "location": "html: avsnittet som begynner «Hva er det da»; første avsnitt etter andre h2; avsnittet om foreldres lederskap",
+      "severity": "minor",
+      "source_quote": "that which is impure; the budding child of God; ask children to do without what others are partaking in",
+      "suggested_fix": "Rett henholdsvis til «det som er urent», «det gryende Guds barn» og «be barn om å klare seg uten det andre tar del i».",
+      "translation_quote": "det som er uren; den gryende Guds barn; be barn om å gjøre uten det andre deltar i"
+    },
+    {
+      "location": "html: avsnittet om hjertets skjulte synd",
+      "severity": "minor",
+      "source_quote": "the secret lusts that lurk in the soul, unseen and unobserved",
+      "suggested_fix": "Erstatt «usett og uobserverbart» med «usette og ubemerkede», slik at teksten ikke sier at lystene er umulige å observere.",
+      "translation_quote": "de skjulte lyster som ligger i sjelen, usett og uobserverbart"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

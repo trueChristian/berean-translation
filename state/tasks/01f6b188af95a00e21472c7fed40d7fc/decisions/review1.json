@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, secondo div.hymn, terzo verso",
+      "severity": "major",
+      "source_quote": "Good Christians, fear, for sinners here",
+      "suggested_fix": "Sostituire il verso con: «Buoni cristiani, temete: per i peccatori qui<br>», mantenendo invariato il verso successivo.",
+      "translation_quote": "Buoni cristiani, non temete: per i peccatori"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

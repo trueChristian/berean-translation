@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:04+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, абзац 15\",\n      \"severity\": \"major\",\n      \"source_quote\": \"“That’s got to be Melvin’s barn burning!”\",\n      \"suggested_fix\": \"Заменить реплику на: «Это, должно быть, горит сарай Мелвина!»\",\n      \"translation_quote\": \"«Наверное, это сгорел сарай Мелвина!»\"\n    },\n    {\n      \"location\": \"translation.html, абзац 20\",\n      \"severity\": \"major\",\n      \"source_quote\": \"He’s the One who made the weather, and He is in control of everything that happens.\",\n      \"suggested_fix\": \"Заменить соответствующее предложение на: «Именно Он создал погоду, и всё происходящее находится под Его контролем.»\",\n      \"translation_quote\": \"Он тот, кто управляет погодой, и всё у Него под контролем.\"\n    },\n    {\n      \"location\": \"translation.html, абзац 1\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"“My, it’s warm!” exclaimed Mom.\",\n      \"suggested_fix\": \"Заменить на: «Ну и жара!» — воскликнула мама.\",\n      \"translation_quote\": \"«Как теплее!» воскликнула мама.\"\n    },\n    {\n      \"location\": \"translation.html, абзац 13\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Mom pointed toward their next-door neighbors. “Why, look! The entire roof is gone from their house!”\",\n      \"suggested_fix\": \"Заменить этот фрагмент на: «Мама указала в сторону соседнего дома. «Да посмотрите! У них полностью сорвана крыша!»» — сохранив внешнее оформление абзаца.\",\n      \"translation_quote\": \"мама указала в сторону соседей по дому. «Да посмотрите! У них полностью сорвано кровлю!»\"\n    },\n    {\n      \"location\": \"translation.html, абзац 21\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Learning to replace fear with trust always brings peace to the heart.\",\n      \"suggested_fix\": \"Заменить последнее предложение на: «Когда учишься заменять страх доверием, это всегда приносит сердцу покой.»\",\n      \"translation_quote\": \"Научиться заменять страх доверием всегда приносит покой в сердце.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 92\n}",
+    "content_bytes": 2704,
+    "content_evidence_truncated": false,
+    "content_sha256": "c1c52d194c3855bd313447d27f1a810423f65c1c82a655fb17e9d08ce6a32ed6",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 624,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 48,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4261,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3158,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4885
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

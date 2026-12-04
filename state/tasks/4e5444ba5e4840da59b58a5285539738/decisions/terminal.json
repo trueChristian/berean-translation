@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, 넬리가 깨어나 달리는 문단",
+      "severity": "minor",
+      "source_quote": "Yapping loudly, Nellie zoomed around the silo as fast as her four little legs could carry her.",
+      "suggested_fix": "해당 문장을 “넬리는 요란스럽게 짖으며 네 개의 작은 다리로 낼 수 있는 최대한의 속도로 사일로 주위를 내달렸다.”로 수정하세요.",
+      "translation_quote": "요란스럽게 짖으며 넬리는 네 개의 작은 다리로 실로처럼 실컷 달려 사일로를 빙글빙글 돌았다."
+    },
+    {
+      "location": "translation.html, 충돌 직후 두 소년이 떨어지는 문장",
+      "severity": "minor",
+      "source_quote": "Two boys flew over the handlebars and landed hard on the road.",
+      "suggested_fix": "“두 소년이 핸들바 너머로 튕겨 나가 도로에 세게 떨어졌다.”로 수정하세요.",
+      "translation_quote": "두 소년이 핸들바를 넘겨 도로에 세게 떨어졌다."
+    },
+    {
+      "location": "translation.html, 사고 후 폴의 마지막 대사",
+      "severity": "minor",
+      "source_quote": "Who even cares whose bike is the fastest.",
+      "suggested_fix": "“누구의 자전거가 제일 빠른지 누가 신경 쓰겠어.”로 수정하세요.",
+      "translation_quote": "누가 자전거가 더 빠른지 누가 신경 쓰겠어."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[34]: source /article[1]/figure[1]/figcaption[1]/br[3] ('start', 'br', ()); translation /article[1]/figure[1]/figcaption[1] ('end', 'figcaption')",
+  "stage": "terminal"
+}

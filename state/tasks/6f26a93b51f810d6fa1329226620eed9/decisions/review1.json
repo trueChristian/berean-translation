@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html، نظم کا انیسواں بند، آخری دو سطریں",
+      "severity": "major",
+      "source_quote": "But it’s found when in Christ we are rooted,<br>\n    Not moved through fire or strife.",
+      "suggested_fix": "بلکہ وہ تب ملتی ہے جب ہم مسیح میں جڑ پکڑے ہوں،<br>\n    اور آگ یا مصیبت میں بھی ڈگمگائیں نہیں۔",
+      "translation_quote": "بلکہ وہ ہمیں مسیح میں جڑ پکڑنے سے ملتی ہے،<br>\n    نہ کہ آگ یا مصیبت سے ڈگمگانے سے۔"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

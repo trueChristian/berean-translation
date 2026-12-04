@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "5c5d0a28-c936-4b6f-8ad9-007c8b954974",
+    "response_id": "chatcmpl-ErL42Jd0B1UvtW0dxcAKeOqQvsbBv",
+    "usage": {
+      "completion_tokens": 906,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 189,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10104,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9001,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11010
+    }
+  },
+  "received_at": "2026-12-04T10:52:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, aya kuhusu Luka: maelezo ya ziara ya Gabrieli",
+        "severity": "major",
+        "source_quote": "her inner thoughts concerning the virgin birth",
+        "suggested_fix": "Badilisha “mawazo yake ya ndani kuhusu kuzaliwa kwa bikira” kuwa “mawazo yake ya ndani kuhusu kuzaliwa kwa Yesu na bikira”.",
+        "translation_quote": "mawazo yake ya ndani kuhusu kuzaliwa kwa bikira"
+      },
+      {
+        "location": "html, nukuu ya Zekaria 12:10-14",
+        "severity": "major",
+        "source_quote": "they shall look upon me whom they have pierced",
+        "suggested_fix": "Badilisha “watamtazama yeye waliyemchoma” kuwa “watanitazama mimi waliyemchoma”, ukihifadhi alama za HTML na sehemu nyingine za nukuu.",
+        "translation_quote": "watamtazama yeye waliyemchoma"
+      },
+      {
+        "location": "html, aya inayoanza “Ingawa machozi yao”",
+        "severity": "major",
+        "source_quote": "I would suggest that these are Jerusalem sympathizers",
+        "suggested_fix": "Badilisha “Ningesema hawa walikuwa wafadhili wa Yerusalemu” kuwa “Ningesema hawa walikuwa watu wa Yerusalemu waliomhurumia”. “Wafadhili” huleta maana ya kutoa msaada wa kifedha badala ya kuonyesha huruma.",
+        "translation_quote": "Ningesema hawa walikuwa wafadhili wa Yerusalemu"
+      },
+      {
+        "location": "html, sehemu “…Wenye Dhambi Wasio Tubu”",
+        "severity": "major",
+        "source_quote": "Lo, the infatuated one scoffs at the voice that warns him",
+        "suggested_fix": "Badilisha “Tazama, huyo mpumbavu amepagawa anadhihaki sauti inayomwonya” kuwa “Tazama, huyo aliyepumbazwa na dhambi anadhihaki sauti inayomwonya”. Chanzo hakisemi kwamba mtu huyo amepagawa.",
+        "translation_quote": "Tazama, huyo mpumbavu amepagawa anadhihaki sauti inayomwonya"
+      },
+      {
+        "location": "html, kichwa chenye “mateso” na aya mbili zinazofuata",
+        "severity": "minor",
+        "source_quote": "When we behold the suffering of our Lord; to conquer the sin of the world; conquered sin",
+        "suggested_fix": "Rekebisha upatanisho wa kisarufi: “Tunapoutazama mateso” kuwa “Tunapoyatazama mateso”; “kuushinda dhambi ya ulimwengu” kuwa “kuishinda dhambi ya ulimwengu”; na “akaushinda dhambi” kuwa “akaishinda dhambi”.",
+        "translation_quote": "Tunapoutazama mateso; kuushinda dhambi ya ulimwengu; akaushinda dhambi"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

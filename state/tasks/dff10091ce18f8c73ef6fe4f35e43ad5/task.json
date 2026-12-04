@@ -5,11 +5,55 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:54+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 430,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 98,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6579,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5476,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7009
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, párrafo sobre el matrimonio de Ken",
+      "severity": "minor",
+      "source_quote": "She was hurt, and Ken’s own hurt soul was attracted to her.",
+      "suggested_fix": "Cambiar «el propio alma herida de Ken» por «la propia alma herida de Ken».",
+      "translation_quote": "Ella estaba herida, y el propio alma herida de Ken se sintió atraída por ella."
+    },
+    {
+      "location": "html, párrafo sobre el matrimonio de Ken",
+      "severity": "minor",
+      "source_quote": "and so he tried his best to stay together",
+      "suggested_fix": "Sustituir «hizo todo lo posible por mantenerse unido» por «hizo todo lo posible por que siguieran juntos».",
+      "translation_quote": "así que hizo todo lo posible por mantenerse unido"
+    },
+    {
+      "location": "html, párrafo que comienza «Casi cada mes»",
+      "severity": "minor",
+      "source_quote": "Nearly every month, he would fluctuate between hope and despair",
+      "suggested_fix": "Corregir «fluctUaba» a «fluctuaba».",
+      "translation_quote": "Casi cada mes, fluctUaba entre esperanza y desesperación"
+    }
+  ],
+  "finished_at": "2026-12-04T10:53:17+00:00",
   "id": "dff10091ce18f8c73ef6fe4f35e43ad5",
   "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
   "language": "spa",
@@ -98,9 +142,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/0c059a0312fc4bb7c1d9113fe70aaa013f3daaefdb55449ee68204bcbaa1c79e.json",
   "stage": "review1",
   "stage_budget": {
@@ -115,7 +161,7 @@
     "total_reserved_usd": 0.736867,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 0,
   "translation_key": "03b22514685d6a7ad7deac3ffaa8f1b8ef1c721672234bc6d07e819f653dfc18",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

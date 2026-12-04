@@ -1,0 +1,192 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "9a216932-4d93-412e-9b1f-ff2f0322f2c2",
+    "response_id": "chatcmpl-ErL3KeCPRSDK1gRRHnkkY3Vf2PhbB",
+    "usage": {
+      "completion_tokens": 3543,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 45,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7176,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6073,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10719
+    }
+  },
+  "received_at": "2026-12-04T10:52:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening Scripture quotation and paragraph under “Baridi”",
+        "severity": "major",
+        "source_quote": "the feast of the dedication; a feast of dedication",
+        "suggested_fix": "Katika sehemu zote mbili, badili “sikukuu ya kujitolea” kuwa “Sikukuu ya Kuwekwa Wakfu kwa Hekalu”, ukihifadhi marejeo na alama za HTML.",
+        "translation_quote": "sikukuu ya kujitolea"
+      },
+      {
+        "location": "First prose paragraph",
+        "severity": "major",
+        "source_quote": "man turns his collar to the cold and damp ... a formidable authority ... winter gets stronger",
+        "suggested_fix": "Rekebisha kuwa “mtu hupandisha kola yake kujikinga na baridi na unyevunyevu”; eleza kwamba msimu humkuta katika udhaifu wake na kumvunja moyo asiufurahie uhai; tumia “mamlaka ya kutisha” badala ya “mamlaka ya kusisimua”, na “msimu wa baridi unazidi kuwa mkali” badala ya “msimu wa baridi unaponyooka”.",
+        "translation_quote": "mtu hunyanyua kifua chake ... kumchanganya kwa hamu ya maisha ... mamlaka ya kusisimua ... msimu wa baridi unaponyooka"
+      },
+      {
+        "location": "Paragraph beginning “Baridi ni msimu”",
+        "severity": "major",
+        "source_quote": "drives the frost deeper and thickens the ice on the ponds ... We grimace under the menacing icy grip",
+        "suggested_fix": "Tumia “unaofanya ardhi kuganda kwa kina zaidi na kuongeza unene wa barafu kwenye mabwawa” na “Tunakunja nyuso chini ya mshiko wa barafu wenye kutisha unaotushikilia mateka, tukitamani kwa hamu kuachiliwa hatimaye.”",
+        "translation_quote": "unaofanya ukandazi kupenya ndani na kuimarisha theluji kwenye mabwawa ... Tunatoka mdomoni chini ya kifungo kidogo cha theluji"
+      },
+      {
+        "location": "Paragraph beginning “Majira ya kuchipua”",
+        "severity": "major",
+        "source_quote": "the robins must get snowed on three times ... The autumn days carry their nostalgic enchantment ... in their sheaves",
+        "suggested_fix": "Tumia “ndege wa robin lazima waangukiwe na theluji mara tatu”; badili “Siku za kudorora zinabeba mashairi ya kumbukumbu” kuwa “Siku za majira ya kupukutika kwa majani zina mvuto unaoamsha kumbukumbu za zamani”; badili “katika vimbili vyao” kuwa “katika miganda yake”.",
+        "translation_quote": "apatikane akiangaziwa na theluji mara tatu ... Siku za kudorora zinabeba mashairi ya kumbukumbu ... katika vimbili vyao"
+      },
+      {
+        "location": "Paragraph under “Baridi”",
+        "severity": "major",
+        "source_quote": "Confusion reigned ... Jesus had just healed a blind man, and the Jews cast him out of the temple ... had hardened the hearts ... The beloved disciple wasted no words",
+        "suggested_fix": "Tumia “Machafuko yalitawala kila upande. Yesu alikuwa ametoka tu kumponya mtu kipofu, na Wayahudi wakamfukuza hekaluni”; “Mshiko wa dhambi wenye baridi kama barafu ulikuwa umeifanya mioyo ya wanadamu kuwa migumu”; na “Mwanafunzi mpendwa hakutumia maneno mengi alipotueleza ukweli kwamba”.",
+        "translation_quote": "Mchanganyiko ulikuwa ... Yesu alipokuwa ameamsha mtu kipofu, Wayahudi walimtenga katika hekalu ... ilijaza mioyo ... Disipu maarufu hakuchelewa maneno"
+      },
+      {
+        "location": "Paragraph beginning “Ni rahisi kuamini”",
+        "severity": "major",
+        "source_quote": "draw our hearts to the Giver by a thousand invisible filaments of life",
+        "suggested_fix": "Rejesha mlengwa aliyeachwa: “huivuta mioyo yetu kwa Mpaji kupitia nyuzi elfu zisizoonekana za uhai”.",
+        "translation_quote": "huvutia mioyo yetu kwa nyuzi elfu zisizoonekana za uhai"
+      },
+      {
+        "location": "Paragraph before “Shukrani”",
+        "severity": "major",
+        "source_quote": "I obviously speak not to the season within nature but to the seasons of life ... our apathetic souls",
+        "suggested_fix": "Tumia “Ni wazi kwamba sizungumzii msimu wa asili, bali misimu ya maisha inayofanana nao” na badili “roho zetu za wanyonge” kuwa “nafsi zetu zisizojali”.",
+        "translation_quote": "sizungumzii msimu wa asili pekee bali misimu ya maisha ... roho zetu za wanyonge"
+      },
+      {
+        "location": "First paragraph under “Shukrani”",
+        "severity": "major",
+        "source_quote": "We would be blind if summer were perpetually present ... the stark bareness of bankruptcy",
+        "suggested_fix": "Tumia “Tusingeona thamani ya majira ya joto kama yangekuwapo daima” na “hali tupu kabisa ya kufilisika”. Rekebisha pia “Baada msimu wa baridi unapotekeleza pumzi yao ya mwisho” kuwa “Msimu wa baridi unapochukua hatimaye pumzi yao ya mwisho”.",
+        "translation_quote": "Tungekuwa wepesi kupotoka ... uholela wa kufilisika ... Baada msimu wa baridi unapotekeleza pumzi yao ya mwisho"
+      },
+      {
+        "location": "Second paragraph under “Shukrani”",
+        "severity": "major",
+        "source_quote": "John the Baptist ... the dark and cold prison cell was difficult for him to appreciate",
+        "suggested_fix": "Badili jina kuwa “Yohana Mbatizaji” na sentensi inayofuata kuwa “Lakini ilikuwa vigumu kwake kuthamini seli ya gereza yenye giza na baridi.”",
+        "translation_quote": "Yohana Mtoza Anabataraji ... seli ya giza na baridi ilimfanya apotee maana yake"
+      },
+      {
+        "location": "First paragraph under “Kuimarisha”, opening",
+        "severity": "major",
+        "source_quote": "In the 1700s, a luthier by the name of Stradivari created violins",
+        "suggested_fix": "Tumia “Katika miaka ya 1700, mtengenezaji wa ala za nyuzi aitwaye Stradivari alitengeneza fidla zilizokuwa bora kupita nyingine kwa uzuri wa sauti.”",
+        "translation_quote": "Mnamo karne ya 1700, mchongaji wa vioo aitwaye Stradivari alitengeneza vionjo"
+      },
+      {
+        "location": "First paragraph under “Kuimarisha”, remainder",
+        "severity": "major",
+        "source_quote": "the birds are busy singing ... fling back the covers ... makes a failure out of many good intentions",
+        "suggested_fix": "Badili “ndege wanawasongesha” kuwa “ndege wanaimba kwa bidii”; “kutupa pazia” kuwa “kutupa nyuma mablanketi”; na mwisho kuwa “Inahitaji azimio thabiti ili kufaulu, na nia njema nyingi hushindwa mbele ya changamoto hiyo.” Badili pia “kufungua kitanda” kuwa “kuamka kitandani”.",
+        "translation_quote": "ndege wanawasongesha ... kutupa pazia ... hunifanya nia njema nyingi zikate tamaa ... kufungua kitanda"
+      },
+      {
+        "location": "Both paragraphs under “Kuimarisha”",
+        "severity": "major",
+        "source_quote": "a great demand upon our will ... a weakening of the will ... conquer their will",
+        "suggested_fix": "Katika miktadha hii, tumia “utashi” badala ya “mapenzi”: “huupa utashi wetu changamoto kubwa”, “kudhoofika kwa utashi”, na “Wale wanaoweza kuutawala utashi wao”.",
+        "translation_quote": "mahitaji makubwa kwa mapenzi yetu ... udhaifu wa mapenzi ... kumshinda mapenzi yao"
+      },
+      {
+        "location": "First paragraph under “Ushirikiano”",
+        "severity": "major",
+        "source_quote": "The crackling stove ... household members ... We speak in the same breath, of hearth and home",
+        "suggested_fix": "Tumia “Jiko lenye moto unaotoa milio ya kupasuka huwavutia sana watu wa nyumbani”; na “Tunapozungumzia makaa ya moto, tunazungumzia pia nyumbani”.",
+        "translation_quote": "Jiko linalokasirika ... wanachumba wa nyumba ... Tunazungumza kwa nifsi moja kuhusu nyumbani na jiko"
+      },
+      {
+        "location": "Second paragraph under “Ushirikiano”, opening",
+        "severity": "major",
+        "source_quote": "There are but shallow relationships ... known no hardship ... Adversity levels the playing field ... in the same yoke",
+        "suggested_fix": "Tumia “Mahusiano ya wale ambao hawajawahi kupitia shida huwa ya kijuujuu tu. Ukali mkubwa wa baridi ndio huamsha uwezo wa ajabu wa upendo katika mioyo yetu. Dhiki huwaweka watu katika hali sawa, huku mwenye hekima na mjinga wakivuta pamoja katika nira moja.”",
+        "translation_quote": "Mahusiano ya wazi tu ... hawajawahi kuzaa shida ... Magumu yanatenganisha uwanja wa mchezo ... kwenye pazi moja"
+      },
+      {
+        "location": "Second paragraph under “Ushirikiano”, deathbed and Abraham quotation",
+        "severity": "major",
+        "source_quote": "loved ones rush to the bedside ... Abraham gave up the ghost, and died in a good old age",
+        "suggested_fix": "Tumia “wapendwa hukimbilia kando ya kitanda” na “Abrahamu akakata roho, akafa akiwa amezeeka sana”, ukihifadhi rejeo la Mwanzo 25:8.",
+        "translation_quote": "wapendwa hurushwa hadi kitanda ... Abrahamu alipumua, akafariki akiwa mzee mwenye umri mzuri"
+      },
+      {
+        "location": "Third paragraph under “Ushirikiano”, opening",
+        "severity": "major",
+        "source_quote": "none of us shall ever hope for ... our carnal church divisions ... Christ was the vehicle upon whom it rode in",
+        "suggested_fix": "Tumia “Ingawa hakuna hata mmoja wetu anayetumaini kamwe kutokea kwa machafuko ya kisiasa ambayo yangeleta mateso na kuondoa uhuru wa kidini katika nchi yetu, bado ninaamini kwamba migawanyiko yetu ya makanisa inayotokana na mwili itakoma machafuko hayo yatakapokuja. Baridi ndiyo inayotuunganisha, na Kristo alikuwa chombo ambacho kupitia kwake baridi hiyo ilikuja.”",
+        "translation_quote": "hakutakuwa matumaini kwa yeyote wetu kwa machafuko ... mgawanyiko wetu wa carnal wa kanisa ... Kristo alikuwa gari ambalo alitumia kuja kwake humo"
+      },
+      {
+        "location": "First paragraph under “Huruma”, Good Samaritan",
+        "severity": "major",
+        "source_quote": "so thoroughly moved ... the man in the ditch ... hatred and disdain",
+        "suggested_fix": "Tumia “aguswe moyo kwa kina hivyo na hali ya mtu aliyekuwa mtaroni” na “chuki na dharau” badala ya “chuki na kutotii”.",
+        "translation_quote": "kuhamishwa sana ... mtu shambani ... chuki na kutotii"
+      },
+      {
+        "location": "First paragraph under “Huruma”, closing sentences",
+        "severity": "major",
+        "source_quote": "ill-treatment ... harden the heart ... reclusive fashion, with bitterness and spite ... Any acquaintances that remotely fail their discrimination",
+        "suggested_fix": "Tumia “Kwa wengine, kutendewa vibaya huelekea kuifanya mioyo yao kuwa migumu. Hawa huishi kwa kujitenga, wakiongozwa na uchungu na nia ya kuwadhuru wengine. Watu wowote wanaowafahamu ambao hata kwa kiasi kidogo hawakidhi vigezo vyao huonekana kuwa wa kutiliwa shaka na huepukwa.”",
+        "translation_quote": "uonevu wa matibabu ... kuimarisha moyo ... kwa kujihami, na chuki na wivu ... Mawasiliano yoyote yanayokosolewa kidogo"
+      },
+      {
+        "location": "Second paragraph under “Huruma”, opening",
+        "severity": "major",
+        "source_quote": "There are others who have endured the cold blast of winter",
+        "suggested_fix": "Badili mwanzo kuwa “Kuna wengine ambao wamevumilia upepo mkali wa msimu wa baridi”.",
+        "translation_quote": "Kuna wengine waliyoa anguka la baridi"
+      },
+      {
+        "location": "Second paragraph under “Huruma”, closing questions",
+        "severity": "major",
+        "source_quote": "stir to charity ... mercy to extend to the wayward soul ... his folly-filled life that he has sown in his youth",
+        "suggested_fix": "Tumia “kuamshwa kutenda kwa upendo” badala ya “kushtuka kwa neema”; badili swali la mwisho kuwa “Je, hakuna hazina ya rehema ya kumwonyesha mtu aliyepotea njia, anayevuna matokeo makali ya maisha yaliyojaa upumbavu aliyoyapanda ujana wake?”",
+        "translation_quote": "kushtuka kwa neema ... rehema ya kumfurahisha roho ... maisha yake ya uzembe aliyoyaongea utotoni"
+      },
+      {
+        "location": "Final paragraph",
+        "severity": "major",
+        "source_quote": "choose to despise this barren wilderness ... shall readily acknowledge ... allow it to have its perfecting work",
+        "suggested_fix": "Tumia “Wale miongoni mwetu wanaochagua kuudharau huu uwanda usiozaa wanaweza kuishi kwa kujitenga wakitaka. Sisi wengine tutakiri kwa hiari kwamba Mungu wetu ameumba ... msimu wa baridi, na kuuruhusu ufanye kazi yake ya kutukamilisha mioyoni mwetu.”",
+        "translation_quote": "waliochagua kupuuza jangwani humo ... tutatangamana kuwa ... tumruhusu afanye kazi yake ya kukamilisha"
+      },
+      {
+        "location": "translation.section",
+        "severity": "minor",
+        "source_quote": "FEATURED ARTICLE",
+        "suggested_fix": "Badili kuwa “MAKALA MAALUM”.",
+        "translation_quote": "MAKALA ILIYOTAJWA"
+      },
+      {
+        "location": "Image alt attribute",
+        "severity": "minor",
+        "source_quote": "Snow-covered evergreen trees",
+        "suggested_fix": "Badili thamani ya alt pekee kuwa “Miti inayobaki ya kijani mwaka mzima iliyofunikwa kwa theluji”.",
+        "translation_quote": "Miti ya kijani iliyofunikwa kwa theluji"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 45
+  }
+}

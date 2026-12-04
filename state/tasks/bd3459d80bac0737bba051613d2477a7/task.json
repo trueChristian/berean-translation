@@ -5,11 +5,48 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:48+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 283,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 32,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3602,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2499,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3885
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, innledende bibelsitat",
+      "severity": "minor",
+      "source_quote": "Children, obey your parents in all things: for this is well pleasing unto the Lord",
+      "suggested_fix": "Bruk moderne bokmål: «Barn, vær lydige mot foreldrene deres i alle ting, for dette er til glede for Herren.» Behold eksisterende HTML-elementer og skriftstedshenvisningen.",
+      "translation_quote": "I barn! vær lydige mot eders foreldre i alle ting! for dette er velbehagelig i Herren."
+    },
+    {
+      "location": "translation.html, avsnittet som begynner ««Juhuu» og siste avsnitt",
+      "severity": "minor",
+      "source_quote": "around his little block again and again; around his little block of houses",
+      "suggested_fix": "Endre henholdsvis til «rundt det lille kvartalet sitt igjen og igjen» og «rundt det lille kvartalet med hus».",
+      "translation_quote": "rundt den lille kvartalen sin igjen og igjen; rundt den lille kvartalen med hus"
+    }
+  ],
+  "finished_at": "2026-12-04T10:53:12+00:00",
   "id": "bd3459d80bac0737bba051613d2477a7",
   "issue_id": "749fd67f-e1cb-556f-b9a4-ab27a8dd2b36",
   "language": "nob",
@@ -98,9 +135,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/adfa157c4d7e290e1f1b2fc5030e6ac56d85371df0046b9b1fc4bd67bb432dcd.json",
   "stage": "review1",
   "stage_budget": {
@@ -115,7 +154,7 @@
     "total_reserved_usd": 0.696365,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 0,
   "translation_key": "8bde92f80b1a3c32a79c226692b7615146514462d062a155fa4deb957f1ccc87",
   "translation_model_actual": "gpt-6-luna"

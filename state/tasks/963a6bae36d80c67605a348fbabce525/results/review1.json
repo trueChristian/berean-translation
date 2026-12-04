@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "fe4c509f-3461-46ee-8fc8-0c10398fd46f",
+    "response_id": "chatcmpl-ErL3uqCzxk7eByrLQSjgraWcCsJeZ",
+    "usage": {
+      "completion_tokens": 550,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 105,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14169,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13066,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14719
+    }
+  },
+  "received_at": "2026-12-04T10:53:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, παράθεμα Ρωμ 8:4-6",
+        "severity": "major",
+        "source_quote": "That the righteousness of the law might be fulfilled in us",
+        "suggested_fix": "Αντικαταστήστε το «η δικαίωση του νόμου» με «η δίκαιη απαίτηση του νόμου».",
+        "translation_quote": "Ώστε η δικαίωση του νόμου να εκπληρωθεί σε εμάς"
+      },
+      {
+        "location": "translation.html, παράγραφος για τη μουσική του κόσμου",
+        "severity": "minor",
+        "source_quote": "to feed and exercise the spiritual man",
+        "suggested_fix": "Αντικαταστήστε το «να τρέψει» με «να θρέψει».",
+        "translation_quote": "για να τρέψει και να εξασκήσει τον πνευματικό άνθρωπο"
+      },
+      {
+        "location": "translation.html, πρώτη παράγραφος μετά το παράθεμα Φιλ 3:13-14",
+        "severity": "minor",
+        "source_quote": "There’s a pressing and a reaching that must happen in your Christian life",
+        "suggested_fix": "Αντικαταστήστε το «<em>προσπάθεια</em> και <em>προέκταση</em>» με «<em>επίμονη προσπάθεια</em> και <em>τέντωμα προς τα εμπρός</em>», ώστε να αποδίδεται κατανοητά η εικόνα του αγωνιζόμενου δρομέα.",
+        "translation_quote": "πρέπει να υπάρχει <em>προσπάθεια</em> και <em>προέκταση</em>"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

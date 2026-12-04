@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:10+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, paragraph 4, Hebrews 1:10–12 quotation\",\n      \"severity\": \"major\",\n      \"source_quote\": \"And as a vesture shalt thou fold them up, and they shall be changed\",\n      \"suggested_fix\": \"החליפו את ״כלבוש תחליפם ויחלפו״ ב״וכמו בגד תקפל אותם, והם ישתנו״, תוך שמירת תגיות ההדגשה וההפניה.\",\n      \"translation_quote\": \"כלבוש תחליפם ויחלפו\"\n    },\n    {\n      \"location\": \"html, paragraph beginning ״נוסף על כך״\",\n      \"severity\": \"major\",\n      \"source_quote\": \"yet the Bible tells us to be anxious for nothing and to cast all our cares upon our Lord\",\n      \"suggested_fix\": \"החליפו את ״אך התנ״ך אומר לנו״ ב״אך כתבי הקודש אומרים לנו״. ההוראות המצוטטות כאן הן מן הברית החדשה, ולא מן התנ״ך.\",\n      \"translation_quote\": \"אך התנ״ך אומר לנו\"\n    },\n    {\n      \"location\": \"html, paragraph 4, opening sentence\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"was designed, created, and expected by Him to be only a temporary reality\",\n      \"suggested_fix\": \"החליפו את ״תוכנן, נברא, וציפה שהוא יהיה מציאות זמנית בלבד״ ב״תוכנן ונברא על ידיו מתוך כוונה שיהיה מציאות זמנית בלבד״.\",\n      \"translation_quote\": \"תוכנן, נברא, וציפה שהוא יהיה מציאות זמנית בלבד\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 92\n}",
+    "content_bytes": 1616,
+    "content_evidence_truncated": false,
+    "content_sha256": "13bbbba79ae812dd5ebc285a97d4d0958165f7abc1015513770a5bc3ca284d8d",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 455,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 34,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5617,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4514,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6072
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

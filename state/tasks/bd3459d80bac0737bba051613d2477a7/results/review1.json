@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "dd26bbea-8bfc-4395-a7d1-a10807ee030e",
+    "response_id": "chatcmpl-ErL3NdAZQSWlzBJDkvn2oLLZ9YcPH",
+    "usage": {
+      "completion_tokens": 283,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 32,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3602,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2499,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3885
+    }
+  },
+  "received_at": "2026-12-04T10:53:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, innledende bibelsitat",
+        "severity": "minor",
+        "source_quote": "Children, obey your parents in all things: for this is well pleasing unto the Lord",
+        "suggested_fix": "Bruk moderne bokmål: «Barn, vær lydige mot foreldrene deres i alle ting, for dette er til glede for Herren.» Behold eksisterende HTML-elementer og skriftstedshenvisningen.",
+        "translation_quote": "I barn! vær lydige mot eders foreldre i alle ting! for dette er velbehagelig i Herren."
+      },
+      {
+        "location": "translation.html, avsnittet som begynner ««Juhuu» og siste avsnitt",
+        "severity": "minor",
+        "source_quote": "around his little block again and again; around his little block of houses",
+        "suggested_fix": "Endre henholdsvis til «rundt det lille kvartalet sitt igjen og igjen» og «rundt det lille kvartalet med hus».",
+        "translation_quote": "rundt den lille kvartalen sin igjen og igjen; rundt den lille kvartalen med hus"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

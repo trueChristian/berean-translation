@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "1e518c7e-7675-405d-b28c-dfeaaebda6ab",
+    "response_id": "chatcmpl-ErL47WVBSWhSCdPLDPPDktRrZeEUW",
+    "usage": {
+      "completion_tokens": 458,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 108,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4128,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3025,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4586
+    }
+  },
+  "received_at": "2026-12-04T10:53:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, parágrafo 2",
+        "severity": "minor",
+        "source_quote": "Two rows from the front of the auditorium",
+        "suggested_fix": "Substituir “Duas filas à frente do auditório” por “Na segunda fila a contar da frente do auditório”.",
+        "translation_quote": "Duas filas à frente do auditório"
+      },
+      {
+        "location": "translation.html, parágrafo 3",
+        "severity": "minor",
+        "source_quote": "Dirk diligently searched the church house to find Brother Silas’ whereabouts",
+        "suggested_fix": "Substituir “procurava diligentemente pelo corpo da igreja” por “procurava atentamente por toda a igreja”.",
+        "translation_quote": "Dirk procurava diligentemente pelo corpo da igreja para descobrir onde o Irmão Silas estava"
+      },
+      {
+        "location": "translation.html, parágrafo 14",
+        "severity": "minor",
+        "source_quote": "Did you ever stop to think",
+        "suggested_fix": "Substituir “Já paraste para pensar” por “Já parou para pensar”, mantendo o tratamento por “você” empregado pelo pai no restante do diálogo.",
+        "translation_quote": "Já paraste para pensar"
+      },
+      {
+        "location": "translation.html, parágrafo 16",
+        "severity": "minor",
+        "source_quote": "the unmistakable twinkle in Brother Silas’ eyes",
+        "suggested_fix": "Substituir “o piscar de olhos inconfundível do Irmão Silas” por “o brilho inconfundível nos olhos do Irmão Silas”.",
+        "translation_quote": "o piscar de olhos inconfundível do Irmão Silas"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 95
+  }
+}

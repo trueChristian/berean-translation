@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, अनुच्छेद 6, अंतिम वाक्य",
+      "severity": "major",
+      "source_quote": "Without revoke and aside from choice, upon the conscience of the hearer is laid either damnation or assurance.",
+      "suggested_fix": "अंतिम वाक्य को करें: “सुननेवाले के चुनाव से स्वतंत्र, उसके विवेक पर अपरिवर्तनीय रूप से या तो दण्ड या आश्वासन रख दिया जाता है।”",
+      "translation_quote": "न तो इसे वापस लिया जा सकता है, न ही चुनाव से बचा जा सकता है: सुननेवाले के विवेक पर या तो दण्ड की निश्चितता या आश्वासन रख दिया जाता है।"
+    },
+    {
+      "location": "translation.html, अनुच्छेद 8, अंतिम वाक्य",
+      "severity": "major",
+      "source_quote": "passionate urgency must fill the preacher’s heart to convince, to convict, and to pierce the darkness of today.",
+      "suggested_fix": "वाक्य का अंतिम भाग करें: “लेकिन लोगों को कायल करने, उन्हें पाप का बोध कराने और आज के अन्धकार को भेदने के लिए प्रचारक का हृदय जोशभरी तत्परता से भरा होना चाहिए।”",
+      "translation_quote": "लेकिन आज के अन्धकार को समझाने, दोषी ठहराने और भेदने के लिए प्रचारक के हृदय में जोशभरी तत्परता होनी चाहिए।"
+    },
+    {
+      "location": "translation.section",
+      "severity": "minor",
+      "source_quote": "THE NEW TESTAMENT CHURCH",
+      "suggested_fix": "नए नियम की कलीसिया",
+      "translation_quote": "नया नियम की कलीसिया"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "html: paragraph beginning “הלוויות הן סיבה מסורתית לבכי”",
+      "severity": "major",
+      "source_quote": "All the vain things that have charmed us most lay mortified within the vault.",
+      "suggested_fix": "החליפו את המשפט ב־“כל דברי ההבל שקסמו לנו יותר מכול מונחים מתים בתוך חדר הקבורה.”",
+      "translation_quote": "כל הדברים הבלתי־נשגבים שקסמו לנו יותר מכול מונחים מתים בכספת."
+    },
+    {
+      "location": "html: paragraph under “…חוטאים שאינם חוזרים בתשובה”",
+      "severity": "major",
+      "source_quote": "Lo, the infatuated one scoffs at the voice that warns him",
+      "suggested_fix": "החליפו ב־“הנה, המסונוור מאשליותיו לועג לקול המזהיר אותו”.",
+      "translation_quote": "הנה, האובד שובה הלב לועג לקול המזהיר אותו"
+    },
+    {
+      "location": "html: paragraph beginning “איש לא יגנה”",
+      "severity": "minor",
+      "source_quote": "the tears of these women were only muddying up the path",
+      "suggested_fix": "החליפו ב־“אך דמעותיהן של הנשים האלה רק הפכו את הדרך לבוצית”.",
+      "translation_quote": "אך דמעותיהן של הנשים האלה רק בוציות את הדרך"
+    },
+    {
+      "location": "html: opening sentence under “…חוטאים שאינם חוזרים בתשובה”",
+      "severity": "minor",
+      "source_quote": "should indeed reserve them for the souls to whom death is but the beginning of evils",
+      "suggested_fix": "החליפו את פתיחת המשפט ב־“מי מאיתנו שמוצא דמעות למען המושיע הגוסס, אכן ראוי שישמור אותן לנפשות שעבורן המוות”, והשאירו את המשך המשפט בתוך תגית ההדגשה הקיימת.",
+      "translation_quote": "ראוי שיישמרו לו הדמעות לנפשות שהמוות <em>אינו אלא תחילת הרעות."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

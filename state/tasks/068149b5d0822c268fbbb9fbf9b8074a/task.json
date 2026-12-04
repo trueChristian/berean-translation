@@ -5,11 +5,48 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 353,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 48,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5718,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4615,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6071
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, paragraph beginning “यदि हमने अब तक ऐसा नहीं किया है”",
+      "severity": "minor",
+      "source_quote": "ALL who live godly in Christ Jesus WILL suffer persecution.",
+      "suggested_fix": "Replace “जो कोई मसीह यीशु में भक्तिपूर्वक जीवन बिताना चाहेगा, वह सताव सहेंगे ही” with “वे सभी जो मसीह यीशु में भक्तिपूर्वक जीवन बिताएँगे, सताव सहेंगे ही”.",
+      "translation_quote": "जो कोई मसीह यीशु में भक्तिपूर्वक जीवन बिताना चाहेगा, वह सताव सहेंगे ही"
+    },
+    {
+      "location": "translation.html, paragraph beginning “आइए, संसार और चुने हुए सरकारी अधिकारियों”",
+      "severity": "minor",
+      "source_quote": "How well do we know our Bible? How well do we know our Savior?",
+      "suggested_fix": "Change both occurrences of “कितना अच्छी तरह” to “कितनी अच्छी तरह”.",
+      "translation_quote": "हम अपनी बाइबल को कितना अच्छी तरह जानते हैं? अपने उद्धारकर्ता को कितना अच्छी तरह जानते हैं?"
+    }
+  ],
+  "finished_at": "2026-12-04T10:52:49+00:00",
   "id": "068149b5d0822c268fbbb9fbf9b8074a",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "hin",
@@ -98,9 +135,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/e6374334d6e72ef0337761efa27ba0d4b445710a6cd11331ff241df7b97827d8.json",
   "stage": "review1",
   "stage_budget": {
@@ -115,7 +154,7 @@
     "total_reserved_usd": 0.749116,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 0,
   "translation_key": "d56a246ad170b9c51e9e4f40e039d6e2b3acf9ba19d2e7456f06481105949f0e",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,77 @@
+{
+  "findings": [
+    {
+      "location": "html, Absatz 4",
+      "severity": "major",
+      "source_quote": "Roughly four hundred years of relative silence from God precluded His entry into the world",
+      "suggested_fix": "Die hinzugefügte Verneinung entfernen und das gedruckte „precluded“ wiedergeben: „Ungefähr vierhundert Jahre relativen Schweigens Gottes verhinderten seinen Eintritt in die Welt in einem leiblichen, menschlichen Körper.“",
+      "translation_quote": "Ungefähr vierhundert Jahre relativer Stille von Gott hinderten sein Eintreten in die Welt in einem leiblichen, menschlichen Körper nicht."
+    },
+    {
+      "location": "html, Absatz 10",
+      "severity": "major",
+      "source_quote": "This misconstrued expectation ... was pandered to the common Jew as well.",
+      "suggested_fix": "Den Satzschluss ersetzen durch: „Diese irrige Erwartung eines siegreichen Feldherrn, der auf einem Kriegspferd über die politischen Feinde dieser Eliten hinwegziehen würde, wurde auch unter den einfachen Juden gezielt genährt.“",
+      "translation_quote": "Diese fehlgelehnte Erwartung ... wurde auch dem einfachen Juden geschmeichelt."
+    },
+    {
+      "location": "html, Absatz 10",
+      "severity": "major",
+      "source_quote": "this system of exclusive access to God and His promises",
+      "suggested_fix": "„dieses Systems des ausgeschlossenen Zugangs zu Gott und seinen Verheißungen“ durch „dieses Systems eines exklusiven Zugangs zu Gott und seinen Verheißungen“ ersetzen.",
+      "translation_quote": "dieses Systems des ausgeschlossenen Zugangs zu Gott und seinen Verheißungen"
+    },
+    {
+      "location": "html, Absatz 19",
+      "severity": "major",
+      "source_quote": "In a matter more recently related to us as Anabaptists",
+      "suggested_fix": "Den Satzanfang ersetzen durch: „In einem zeitlich näher bei uns Täufern liegenden Fall liefert die Geschichte der berüchtigten Münsteriter …“",
+      "translation_quote": "In einem Fall, der uns in jüngerer Zeit als Täufer (Anabaptisten) berichtet wird"
+    },
+    {
+      "location": "html, Absatz 30",
+      "severity": "major",
+      "source_quote": "with a heavy slaughter being carried out against its inhabitants",
+      "suggested_fix": "„und eine schwere Blutung an den Einwohnern verübt wurde“ durch „und unter ihren Einwohnern ein großes Blutbad angerichtet wurde“ ersetzen.",
+      "translation_quote": "und eine schwere Blutung an den Einwohnern verübt wurde"
+    },
+    {
+      "location": "html, Absatz 4",
+      "severity": "minor",
+      "source_quote": "Now, the Jews seethed under Roman rule",
+      "suggested_fix": "„Die Juden aber gären unter römischer Herrschaft“ durch „Unter den Juden aber gärte es angesichts der römischen Herrschaft“ ersetzen.",
+      "translation_quote": "Die Juden aber gären unter römischer Herrschaft"
+    },
+    {
+      "location": "html, Absatz 7",
+      "severity": "minor",
+      "source_quote": "large, influential, and wealthy families",
+      "suggested_fix": "„einflussiven“ durch „einflussreichen“ ersetzen.",
+      "translation_quote": "großen, einflussiven und wohlhabenden Familien"
+    },
+    {
+      "location": "html, Absatz 18",
+      "severity": "minor",
+      "source_quote": "Now separated from its original identity as sheep in this world ... destroying, killing, and corrupting.",
+      "suggested_fix": "Den zweiten Satz ersetzen durch: „Nachdem die Kirche ihre ursprüngliche Identität als Schafe in dieser Welt aufgegeben hatte, sollten die kommenden Jahrhunderte erleben, wie ‚Christen‘ zu reißenden Wölfen wurden, die zerstörten, töteten und Verderben verbreiteten.“",
+      "translation_quote": "Getrennt von seiner ursprünglichen Identität als Schafe in dieser Welt, würden die folgenden Jahrhunderte sehen, wie „Christen“ zu reißenden Wölfen wurden, die zerstörten, töteten und korrupten."
+    },
+    {
+      "location": "html, Absatz 22",
+      "severity": "minor",
+      "source_quote": "One of the groups ... was the fledging Dutch Anabaptist church.",
+      "suggested_fix": "„Einer der Gruppen ... war“ zu „Eine der Gruppen ... war“ korrigieren.",
+      "translation_quote": "Einer der Gruppen, die von dieser kleinen Diaspora betroffen waren, war"
+    },
+    {
+      "location": "html, Absatz 26",
+      "severity": "minor",
+      "source_quote": "at this “New Jerusalem”",
+      "suggested_fix": "„in dieser ‚Neuen Jerusalem‘“ durch „in diesem ‚Neuen Jerusalem‘“ ersetzen.",
+      "translation_quote": "in dieser „Neuen Jerusalem“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

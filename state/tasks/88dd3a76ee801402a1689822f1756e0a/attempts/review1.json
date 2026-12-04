@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:06+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, opening paragraph, greeting\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"the worthy name of the Lord Jesus Christ\",\n      \"suggested_fix\": \"Vervang “die waardevolle naam” met “die waardige Naam”.\",\n      \"translation_quote\": \"die waardevolle naam van die Here Jesus Christus\"\n    },\n    {\n      \"location\": \"html, opening paragraph, final question\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Will the losing party resort to protests and rioting?\",\n      \"suggested_fix\": \"Sal die verloorkant tot betogings en oproer oorgaan?\",\n      \"translation_quote\": \"Sal die verloorende party tot betogings en plundery verval?\"\n    },\n    {\n      \"location\": \"html, paragraph beginning “Ten spyte van God se getrouheid”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Family members get sick\",\n      \"suggested_fix\": \"Vervang “Familieny” met “Familielede”.\",\n      \"translation_quote\": \"Familieny word siek\"\n    },\n    {\n      \"location\": \"html, tractor incident paragraph, foot and shoe descriptions\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"My foot somehow got caught under the pedal ... My foot slipped out of my shoe ... with my shoe still wedged under the pedal.\",\n      \"suggested_fix\": \"Gebruik onderskeidelik “My voet het op een of ander manier onder die pedaal vasgehaak”, “My voet het uit my skoen geglip” en “met my skoen steeds onder die pedaal vasgekeer”.\",\n      \"translation_quote\": \"My voet het op een of ander wyse onder die pedaal vasgekeer ... My voet het uit my skoen geslipper ... met my skoen steeds tussen die pedaal vasgekeer.\"\n    },\n    {\n      \"location\": \"html, tractor incident paragraph, Scripture quotation\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"and shall keep thy foot from being taken\",\n      \"suggested_fix\": \"Vervang “en hy sal jou voet daarvan bewaar dat dit geneem word” met “en Hy sal jou voet daarvan bewaar dat dit vasgevang word”.\",\n      \"translation_quote\": \"en hy sal jou voet daarvan bewaar dat dit geneem word\"\n    },\n    {\n      \"location\": \"html, div.poem, quoted stanza\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"When all Thy mercies, O my God,\\nMy rising soul surveys,\\nTransported with the view, I’m lost\\nIn wonder, love and praise.\",\n      \"suggested_fix\": \"Behou die bestaande <p><em>- en <br>-struktuur, maar gebruik: “Wanneer my opstygende siel, o my God,<br>al U ontferminge aanskou,<br>raak ek, meegevoer deur dié gesig, verlore<br>in verwondering, liefde en lof.”\",\n      \"translation_quote\": \"Wanneer al U ontferminge, o my God,\\nMy opstygende siel bekyk,\\nVerheug oor die gesig, ek verlore raak\\nIn verwondering, liefde en lof.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 95\n}",
+    "content_bytes": 2798,
+    "content_evidence_truncated": false,
+    "content_sha256": "28875284dedf7adb9fc900510544b4d26ed59f5a06942e766354d2e403564fc9",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 946,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 198,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3511,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2408,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4457
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

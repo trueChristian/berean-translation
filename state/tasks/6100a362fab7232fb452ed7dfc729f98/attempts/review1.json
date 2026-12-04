@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, paragraf terakhir, kutipan Mazmur 16:8, 9\",\"severity\":\"major\",\"source_quote\":\"my flesh also shall rest in hope\",\"suggested_fix\":\"Ganti “tubuhku pun akan beristirahat dengan tenteram” dengan “tubuhku pun akan beristirahat dalam pengharapan”.\",\"translation_quote\":\"tubuhku pun akan beristirahat dengan tenteram\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 415,
+    "content_evidence_truncated": false,
+    "content_sha256": "29e57cf08e2c08214acfa79ff776f52effc011fab91a49816f35b2e92403837c",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 173,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 48,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4883,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3780,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5056
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

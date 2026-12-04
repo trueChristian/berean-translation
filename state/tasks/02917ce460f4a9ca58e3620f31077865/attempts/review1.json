@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:48+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, citation de 1 Pierre 3:6\",\n      \"severity\": \"major\",\n      \"source_quote\": \"whose daughters ye are, as long as ye do well, and are not afraid with any amazement\",\n      \"suggested_fix\": \"Remplacer ce segment par : « vous êtes ses filles, si vous faites le bien sans vous laisser troubler par aucune crainte ».\",\n      \"translation_quote\": \"soyez, comme elles, des filles qui font le bien et ne laissez aucune crainte vous troubler\"\n    },\n    {\n      \"location\": \"html, paragraphe présentant Rahab\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Bible scholars cannot agree that she was worthy of that title\",\n      \"suggested_fix\": \"Remplacer par : « Les spécialistes de la Bible ne s’accordent pas sur le fait que cette appellation lui convenait ».\",\n      \"translation_quote\": \"Les érudits bibliques ne s’accordent pas toujours sur la dignité de ce titre\"\n    },\n    {\n      \"location\": \"html, paragraphe commençant par « L’appel à être une femme de foi »\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"to embrace what in the eyes of the world is a futile remedy\",\n      \"suggested_fix\": \"Remplacer par : « à embrasser ce qui, aux yeux du monde, est un remède futile ».\",\n      \"translation_quote\": \"à embrasser ce que, aux yeux du monde, est un remède futile\"\n    },\n    {\n      \"location\": \"html, paragraphe sur la sensibilité émotionnelle\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Their emotional sensitivity makes them more attune to the many realities of relational problems than many men are.\",\n      \"suggested_fix\": \"Remplacer par : « Leur sensibilité émotionnelle les rend plus attentives que beaucoup d’hommes aux nombreuses réalités des problèmes relationnels. »\",\n      \"translation_quote\": \"Leur sensibilité émotionnelle les rend plus attentives à nombreuses réalités des problèmes relationnels que beaucoup d’hommes.\"\n    },\n    {\n      \"location\": \"html, récit de l’onction dans la maison de Simon\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"entered, and knelt and anointed Jesus’ feet\",\n      \"suggested_fix\": \"Remplacer « oint » par « oignit » pour conserver le passé simple du récit.\",\n      \"translation_quote\": \"entra, se mit à genoux et oint les pieds de Jésus\"\n    },\n    {\n      \"location\": \"html, paragraphe commençant par « La vie d’une épouse »\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Defuse your life of stress and anxiety by spending time listening for the voice of Jesus—that “still small voice” that Elijah finally heard.\",\n      \"suggested_fix\": \"Remplacer la phrase par : « Désamorcez le stress et l’anxiété dans votre vie en prenant le temps d’écouter la voix de Jésus — cette “petite voix tranquille” qu’Élie entendit finalement. »\",\n      \"translation_quote\": \"Désamorcez votre vie de stress et d’anxiété en passant du temps à écouter la voix de Jésus — cette « petite voix tranquille » que Élie entendit finalement.\"\n    },\n    {\n      \"location\": \"html, paragraphe sous « Pour le bien-être de tes enfants »\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"who can project onto their children that walking with God is real and satisfying\",\n      \"suggested_fix\": \"Remplacer par : « qui puissent faire comprendre à leurs enfants que marcher avec Dieu est une réalité qui comble le cœur ».\",\n      \"translation_quote\": \"qui puissent projeter sur leurs enfants que marcher avec Dieu est réel et satisfaisant\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 3624,
+    "content_evidence_truncated": false,
+    "content_sha256": "aac21128bfb186b9fda46ac4c82fa9f52d5de0edca5a502181ad1bf2be2b87a6",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 951,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 84,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9024,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7921,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9975
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

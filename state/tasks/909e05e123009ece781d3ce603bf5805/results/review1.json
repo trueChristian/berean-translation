@@ -1,0 +1,87 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "c4825df7-0c74-4b7c-a9da-0900fb8b101f",
+    "response_id": "chatcmpl-ErL3ibXXAUbythrAePMUnzpK8iuzO",
+    "usage": {
+      "completion_tokens": 894,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 77,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7983,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6880,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8877
+    }
+  },
+  "received_at": "2026-12-04T10:53:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, erster Absatz",
+        "severity": "major",
+        "source_quote": "to live for God and others instead of themselves",
+        "suggested_fix": "für Gott und andere zu leben und nicht für sich selbst",
+        "translation_quote": "für Gott zu leben und nicht für sich selbst"
+      },
+      {
+        "location": "html, Absatz „Ich konnte kaum glauben …“",
+        "severity": "major",
+        "source_quote": "The power of God was real. I could not overcome it by myself, as none of us can",
+        "suggested_fix": "Die Kraft Gottes war real. Ich konnte meine Sucht nicht aus eigener Kraft überwinden, so wie keiner von uns es kann",
+        "translation_quote": "Die Kraft Gottes war real. Ich konnte sie nicht allein überwinden, so wie keiner von uns es kann"
+      },
+      {
+        "location": "html, Absatz „Bevor ich bekehrt wurde …“",
+        "severity": "minor",
+        "source_quote": "The hand of the almighty God got ahold of me ... was given a clean slate and a clean heart",
+        "suggested_fix": "Die Hand des allmächtigen Gottes ergriff mich und öffnete mir die Augen. Ich bereute meine Sünden und durfte mit einem reinen Herzen ganz neu anfangen.",
+        "translation_quote": "Die Hand des allmächtigen Gottes faßte mich ... bekam eine saubere Tafel und ein reines Herz"
+      },
+      {
+        "location": "html, Absatz „Ich bezeugte einem Mann …“",
+        "severity": "minor",
+        "source_quote": "I was witnessing to a man ... and he gasped",
+        "suggested_fix": "Ich erzählte einem Mann von meinem Glauben, als er ziemlich laut sagte: „Gott ist nicht real!“ Der Mund meines sechsjährigen Sohnes stand offen, und er stieß entsetzt hervor: „Papa, er hat gerade gelogen!“",
+        "translation_quote": "Ich bezeugte einem Mann ... und er schnappte"
+      },
+      {
+        "location": "html, Absatz „Dieses Etwas …“",
+        "severity": "minor",
+        "source_quote": "Wretched sinners are forgiven",
+        "suggested_fix": "Elenden Sündern wird vergeben",
+        "translation_quote": "Armselige Sünder werden vergeben"
+      },
+      {
+        "location": "html, Absatz über den ersten Tag der militärischen Ausbildung",
+        "severity": "minor",
+        "source_quote": "if the United States of America had sent us off to battle that first day",
+        "suggested_fix": "wenn die Vereinigten Staaten von Amerika uns an diesem ersten Tag in den Kampf geschickt hätten",
+        "translation_quote": "wenn die Vereinigten Staaten von Amerika uns an diesem ersten Tag in den Kampf hätten schicken können"
+      },
+      {
+        "location": "html, Absatz „Der König lachte …“",
+        "severity": "minor",
+        "source_quote": "He marched them straight toward a sheer cliff.",
+        "suggested_fix": "Er ließ sie geradewegs auf eine steil abfallende Klippe zumarschieren.",
+        "translation_quote": "Er marschierte sie geradewegs auf eine steile Klippe zu."
+      },
+      {
+        "location": "html, Absatz „Wenn wir uns entschieden haben …“",
+        "severity": "minor",
+        "source_quote": "We will not allow ourselves to become offended.",
+        "suggested_fix": "Wir werden nicht zulassen, dass wir daran Anstoß nehmen.",
+        "translation_quote": "Wir werden uns nicht leicht verletzen lassen."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

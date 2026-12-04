@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, bibelhänvisningen i andra stycket\",\"severity\":\"minor\",\"source_quote\":\"–2Pe 3:3-4.\",\"suggested_fix\":\"Ändra hänvisningen till ”–2 Pet 3:3–4.” så att boknamnet följer vedertagen svensk förkortning.\",\"translation_quote\":\"–2Pe 3:3-4.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 344,
+    "content_evidence_truncated": false,
+    "content_sha256": "d60b6b621d5096a01a239827e6eb9ca678b5ee980dad861bfbbfcb089f62fe18",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 153,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 37,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6523,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5420,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6676
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

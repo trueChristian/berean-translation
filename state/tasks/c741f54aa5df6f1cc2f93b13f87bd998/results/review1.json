@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "84f0dc82-f3e3-45f6-a3a6-dcbdd4d64a90",
+    "response_id": "chatcmpl-ErL3oON67sO4wAdNM0aLxJDRjQTtk",
+    "usage": {
+      "completion_tokens": 444,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 131,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4929,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3826,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5373
+    }
+  },
+  "received_at": "2026-12-04T10:53:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, הפסקה המתחילה ״אם המטיפים״",
+        "severity": "major",
+        "source_quote": "It entrenches complacent legalism into the core of the heart of man.",
+        "suggested_fix": "הוא מטמיע לגליזם שאנן עמוק בלב האדם.",
+        "translation_quote": "הוא מטמיע חוקיות שאננה עמוק בלב האדם."
+      },
+      {
+        "location": "translation.html, הציטוט בפסקה הראשונה",
+        "severity": "minor",
+        "source_quote": "How beautiful are the feet of them that preach the gospel of peace",
+        "suggested_fix": "מה יפות רגליהם של מבשרי בשורת השלום",
+        "translation_quote": "מה יפים רגליהם של מבשרי בשורת השלום"
+      },
+      {
+        "location": "translation.html, הפסקה האחרונה",
+        "severity": "minor",
+        "source_quote": "sensual flesh",
+        "suggested_fix": "החליפו את ״בשר חוטא״ ב״בשר הנשלט בידי תאוות״.",
+        "translation_quote": "בשר חוטא"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

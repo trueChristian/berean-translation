@@ -5,11 +5,61 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 711,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 139,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12308,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11205,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13019
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html — الاقتباس من عبرانيين 12:1",
+      "severity": "major",
+      "source_quote": "let us run with patience the race that is set before us",
+      "suggested_fix": "استبدل «وَلْنَحْضِرْ بِصَبْرٍ فِي الْجِهَادِ الْمَوْضُوعِ أَمَامَنَا» بـ«وَلْنَرْكُضْ بِصَبْرٍ فِي السِّبَاقِ الْمَوْضُوعِ أَمَامَنَا»، مع إبقاء الوسوم والمرجع.",
+      "translation_quote": "وَلْنَحْضِرْ بِصَبْرٍ فِي الْجِهَادِ الْمَوْضُوعِ أَمَامَنَا"
+    },
+    {
+      "location": "translation.html — الفقرة التي تبدأ «ربما تحتاج إلى أن تلحّ»",
+      "severity": "major",
+      "source_quote": "Maybe you need to get desperate with God.",
+      "suggested_fix": "استبدل الجملة بـ«ربما تحتاج إلى أن تتضرع إلى الله بإلحاح شديد». فالمقصود شدة الافتقار والإلحاح، لا اليأس.",
+      "translation_quote": "ربما تحتاج إلى أن تلحّ على الله بيأس."
+    },
+    {
+      "location": "translation.html — الفقرتان الثانية والثالثة",
+      "severity": "minor",
+      "source_quote": "My boots were parked by the door. / Every second counted.",
+      "suggested_fix": "استبدل «وكانت حذائيّ عند الباب» بـ«وكان حذاءاي عند الباب»، و«كان كل ثانية لها أهميتها» بـ«كانت لكل ثانية أهميتها».",
+      "translation_quote": "وكانت حذائيّ عند الباب / كان كل ثانية لها أهميتها"
+    },
+    {
+      "location": "translation.html — كلمات دوايت ل. مودي الأخيرة",
+      "severity": "minor",
+      "source_quote": "Why, it is better than living!",
+      "suggested_fix": "استبدل «لماذا، إنه أفضل من الحياة!» بـ«بل إنه أفضل من الحياة!»؛ فكلمة Why هنا تعجبية وليست سؤالًا عن السبب.",
+      "translation_quote": "لماذا، إنه أفضل من الحياة!"
+    }
+  ],
   "id": "a43fbb2b8df360276a9b12fc19fde943",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "ara",
@@ -98,11 +148,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/9212878d9903b55c6f8ce131ec4ce1c097dbedd5b5e58506db3fa61a73dd59c7.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +167,7 @@
     "total_reserved_usd": 0.811414,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "f9a03af7f8bdd10cb2787f84e1719152da6649fcbd7e8f5cf7ba8e8ce50c94f2",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "66e40303-cecc-45e4-8073-d1337f89eb56",
+    "response_id": "chatcmpl-ErL3iAmHfrfryjRxHp95cpPGrcwMJ",
+    "usage": {
+      "completion_tokens": 451,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 203,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7608,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6505,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8059
+    }
+  },
+  "received_at": "2026-12-04T10:53:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html، الفقرة الثانية تحت عنوان «جدير بالاهتمام»",
+        "severity": "major",
+        "source_quote": "John S. and Maria (Horning) Kurtz were my great, great grandparents.",
+        "suggested_fix": "كان جون س. وماريا (هورنينغ) كيرتز جدَّ جدّي وجدّةَ جدّي.",
+        "translation_quote": "كان جون س. وماريا (هورنينغ) كيرتز من أسلافي، أي من أجداد جدّيّ الأكبرين."
+      },
+      {
+        "location": "html، الفقرة الثالثة",
+        "severity": "minor",
+        "source_quote": "Through it all, many have suffered in various ways.",
+        "suggested_fix": "وخلال كل ذلك، عانى كثيرون بطرق مختلفة.",
+        "translation_quote": "وعلى الرغم من كل ذلك، عانى كثيرون بطرق مختلفة."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

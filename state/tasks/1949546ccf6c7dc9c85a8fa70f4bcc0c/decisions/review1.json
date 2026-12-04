@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, Schriftzitat unter „Das Zeichen des Tieres“ (Offenbarung 13,16-18)",
+      "severity": "major",
+      "source_quote": "save he that had the mark, or the name of the beast, or the number of his name",
+      "suggested_fix": "Ersetze „wenn er nicht das Zeichen hat, nämlich den Namen des Tieres oder die Zahl seines Namens“ durch „wenn er nicht das Zeichen oder den Namen des Tieres oder die Zahl seines Namens hat“.",
+      "translation_quote": "wenn er nicht das Zeichen hat, nämlich den Namen des Tieres oder die Zahl seines Namens"
+    },
+    {
+      "location": "translation.html, letzter Absatz unter „Die unmittelbar drohenden Gefahren der Täuschung“",
+      "severity": "minor",
+      "source_quote": "and this one needs some thorough exposure to deliver us from its snares",
+      "suggested_fix": "Ersetze „und dieser müssen wir uns gründlich widmen“ durch „und diese List muss gründlich aufgedeckt werden“.",
+      "translation_quote": "und dieser müssen wir uns gründlich widmen, damit wir von ihren Fallstricken befreit werden"
+    },
+    {
+      "location": "translation.html, Absatz über Alternativmedizin und Hausmittel",
+      "severity": "minor",
+      "source_quote": "even among the plain people",
+      "suggested_fix": "Ersetze „selbst unter den schlichten Leuten“ durch „selbst unter Angehörigen der schlicht lebenden täuferischen Gemeinschaften“.",
+      "translation_quote": "selbst unter den schlichten Leuten"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

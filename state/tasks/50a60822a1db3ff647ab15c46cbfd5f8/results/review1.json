@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "8bd0c138-9631-4eba-a1b7-affa854f7273",
+    "response_id": "chatcmpl-ErL3fuheDgqLuK0d9EDoRb3xbLDhE",
+    "usage": {
+      "completion_tokens": 428,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 58,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3672,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2569,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4100
+    }
+  },
+  "received_at": "2026-12-04T10:52:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, paragrafo dell’incidente, ultima frase",
+        "severity": "major",
+        "source_quote": "was taken home to his mother, who sympathetically and lovingly washed and patched his wounds",
+        "suggested_fix": "Sostituire «fu accompagnato a casa da sua madre» con «fu accompagnato a casa, da sua madre», oppure, per evitare ambiguità, «fu riportato a casa dalla madre, la quale gli lavò e medicò le ferite con affetto e comprensione» con «fu riportato a casa, dove sua madre gli lavò e medicò le ferite con affetto e comprensione».",
+        "translation_quote": "fu accompagnato a casa da sua madre, che gli lavò e medicò le ferite con affetto e comprensione."
+      },
+      {
+        "location": "html, blockquote",
+        "severity": "minor",
+        "source_quote": "Children, obey your parents in all things: for this is well pleasing unto the Lord",
+        "suggested_fix": "Usare italiano contemporaneo mantenendo i tag: <strong><em>Figli, obbedite ai vostri genitori in ogni cosa:</em></strong><em> perché questo è gradito al Signore. –Colossesi 3:20.</em>",
+        "translation_quote": "Figliuoli, ubbidite a’ padri e madri, in ogni cosa; poichè questo è accettevole al Signore."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

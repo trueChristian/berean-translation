@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:13+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, blockquote.lyrics, quarta strofa\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Out of my stony griefs / Bethel I’ll raise\",\n      \"suggested_fix\": \"Sostituire «Dalle mie ferree afflizioni» con «Dalle pietre delle mie afflizioni», mantenendo il tag <br>.\",\n      \"translation_quote\": \"Dalle mie ferree afflizioni<br>\\n    Betel innalzerò\"\n    },\n    {\n      \"location\": \"translation.html, paragrafo sull'alluvione di Johnstown\",\n      \"severity\": \"major\",\n      \"source_quote\": \"an unfortunate railroad train rushed into the swirling flood waters ... a railroad car which was turned up on end\",\n      \"suggested_fix\": \"Rendere i due passaggi con «uno sfortunato treno si precipitò nelle acque vorticose dell'alluvione» e «un vagone ferroviario che si era impennato in posizione verticale», preservando il resto del paragrafo.\",\n      \"translation_quote\": \"un sfortunato treno ferroviario fu travolto dalle acque vorticosamente in movimento ... un carro ferroviario che si capovolse\"\n    },\n    {\n      \"location\": \"translation.html, primo paragrafo\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Although she had a full and productive life, it was short, hastened on by her delicate and frail constitution.\",\n      \"suggested_fix\": \"Sostituire la frase con «Sebbene la sua vita fosse piena e produttiva, fu breve, abbreviata dalla sua costituzione delicata e fragile.»\",\n      \"translation_quote\": \"Sebbene avesse una vita piena e produttiva, fu breve, accelerata dalla sua costituzione delicata e fragile.\"\n    },\n    {\n      \"location\": \"translation.html, primo paragrafo; paragrafo sulla compilazione della raccolta; dialogo di Eliza; paragrafo sulla pubblicazione del 1841\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"hymnal; a new hymnal; our hymnal; the hymn book\",\n      \"suggested_fix\": \"Correggere tutte e quattro le occorrenze di «innoario» in «innario».\",\n      \"translation_quote\": \"ogni innoario; un nuovo innoario; nostro innoario; nell'innoario\"\n    },\n    {\n      \"location\": \"translation.html, blockquote.lyrics, terza strofa\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"There let the way appear\",\n      \"suggested_fix\": \"Sostituire «Là lasci che appaia la via» con «Là fa' che appaia la via».\",\n      \"translation_quote\": \"Là lasci che appaia la via\"\n    },\n    {\n      \"location\": \"translation.html, paragrafo conclusivo\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"from praise to peril\",\n      \"suggested_fix\": \"Sostituire «dal lode al pericolo» con «dalla lode al pericolo».\",\n      \"translation_quote\": \"dal lode al pericolo\"\n    },\n    {\n      \"location\": \"translation.html, figure/figcaption\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"-Jas. 4:8\",\n      \"suggested_fix\": \"Sostituire «-Jas. 4:8» con «-Gc 4:8», usando l'abbreviazione italiana di Giacomo e mantenendo invariati capitolo e versetto.\",\n      \"translation_quote\": \"-Jas. 4:8\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 91\n}",
+    "content_bytes": 3069,
+    "content_evidence_truncated": false,
+    "content_sha256": "e373e78b86e4e5a66d810370525e59add335237083ff7be4941c5762aa499813",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 928,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 77,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5656,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4553,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6584
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -5,11 +5,82 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 895,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 67,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10210,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9107,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11105
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, paragraf penutup",
+      "severity": "major",
+      "source_quote": "realizing that we are a tiny part of Creation",
+      "suggested_fix": "Ganti “bagian kecil dari Sang Pencipta” dengan “bagian kecil dari ciptaan”.",
+      "translation_quote": "menyadari bahwa kita hanyalah bagian kecil dari Sang Pencipta"
+    },
+    {
+      "location": "html, p.lead dan paragraf kedua",
+      "severity": "major",
+      "source_quote": "“So, what brings you in today?” I asked Ben, a 40-year-old man who was sitting across from me. / “Well,” he answered.",
+      "suggested_fix": "Terjemahkan paragraf pembuka menjadi <p class=\"lead\"><span class=\"drop-cap\">“J</span>adi, apa yang membuat Anda datang hari ini?” tanya saya kepada Ben, seorang pria berusia 40 tahun yang duduk di hadapan saya.</p> Pada paragraf kedua, ganti “he answered” dengan “jawabnya”.",
+      "translation_quote": "“Sudah, apa yang membawamu datang hari ini?” I asked Ben, a 40-year-old man who was sitting across from me. / “Nah,” he answered."
+    },
+    {
+      "location": "html, paragraf terakhir sebelum gambar ketiga",
+      "severity": "major",
+      "source_quote": "At best, an online resource will refer a user to seek emergency services or their local doctor.",
+      "suggested_fix": "Ganti “Paling tidak” dengan “Paling jauh” untuk mempertahankan makna batas kemampuan sumber daring.",
+      "translation_quote": "Paling tidak, sumber daya daring akan merujuk pengguna untuk mencari layanan darurat atau dokter setempat mereka."
+    },
+    {
+      "location": "html, paragraf tentang akses pasien terhadap informasi medis",
+      "severity": "major",
+      "source_quote": "access the Holiest of Holies of medical information",
+      "suggested_fix": "Ganti “mengakses Yang Maha Kudus dari informasi medis” dengan “memasuki Ruang Mahakudus informasi medis”.",
+      "translation_quote": "mengakses Yang Maha Kudus dari informasi medis"
+    },
+    {
+      "location": "html, bagian Tidak Semua Dokter Sama, paragraf kedua",
+      "severity": "minor",
+      "source_quote": "you tend to judge them based on their “bedside manner.”",
+      "suggested_fix": "Ganti “sikap di samping tempat tidur” dengan “cara mereka berinteraksi dengan pasien”.",
+      "translation_quote": "Anda cenderung menilai mereka berdasarkan “sikap di samping tempat tidur” mereka."
+    },
+    {
+      "location": "html, bagian Bias Konfirmasi, paragraf tentang Hizkia",
+      "severity": "minor",
+      "source_quote": "it is time for them to set their house in order",
+      "suggested_fix": "Ganti “menata rumah mereka” dengan “membereskan segala urusan mereka sebelum meninggal”.",
+      "translation_quote": "sudah waktunya bagi mereka untuk menata rumah mereka"
+    },
+    {
+      "location": "html, bagian Hikmat Sejati, paragraf tentang Yakobus 5:16",
+      "severity": "minor",
+      "source_quote": "the effective, fervent prayer",
+      "suggested_fix": "Ganti “doa yang effektif dan bergelora” dengan “doa yang efektif dan sungguh-sungguh”.",
+      "translation_quote": "doa yang effektif dan bergelora"
+    }
+  ],
   "id": "884615463f31cb4184b3accfd7c5c850",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "ind",
@@ -98,11 +169,13 @@
     }
   },
   "protected": false,
+  "quality_score": 86,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/6a174f90d4349eed5395b954b6464250e64e874608b754c80cbaf37735556faf.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +188,7 @@
     "total_reserved_usd": 0.78906,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "e438e2a5dbbb36ddf11340e0d96ac331f86b42c4c964f5787972c99d3487ba67",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

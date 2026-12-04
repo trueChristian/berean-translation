@@ -5,11 +5,41 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 294,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 66,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7073,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5970,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7367
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html: paragrafo iniziale; paragrafo sulle acconciature; paragrafo sulla modestia delle chiese",
+      "severity": "minor",
+      "source_quote": "“plain mothers of today”; “a plain dress”; “The plain churches as a whole”",
+      "suggested_fix": "Rendere più esplicito il significato religioso di «plain»: sostituire rispettivamente con «le madri di oggi delle comunità che praticano la sobrietà nell’abbigliamento», «il vestito sobrio» e «Le chiese che praticano questa sobrietà nel loro insieme», mantenendo invariata la struttura HTML.",
+      "translation_quote": "«le madri semplici di oggi»; «il vestito semplice»; «Le chiese semplici nel loro insieme»"
+    }
+  ],
+  "finished_at": "2026-12-04T10:53:04+00:00",
   "id": "7c825538068cc0be141cf835aaf98672",
   "issue_id": "749fd67f-e1cb-556f-b9a4-ab27a8dd2b36",
   "language": "ita",
@@ -98,9 +128,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/384fee6199d82382510c1a656eed9887eca60dc73b74f4938b8388375f83178c.json",
   "stage": "review1",
   "stage_budget": {
@@ -115,7 +147,7 @@
     "total_reserved_usd": 0.738154,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 0,
   "translation_key": "a26fc0f22b6357e9064d79cc3f4f47df37d40a388abff843b46c8799820b601c",
   "translation_model_actual": "gpt-6-luna"

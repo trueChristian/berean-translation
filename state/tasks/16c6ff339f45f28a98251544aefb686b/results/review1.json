@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "8dce1822-e1f9-4a53-ac92-5efa3a1de72d",
+    "response_id": "chatcmpl-ErL44I2QrjKtMoiodI6WugvQOBq7R",
+    "usage": {
+      "completion_tokens": 201,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 83,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9212,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8109,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9413
+    }
+  },
+  "received_at": "2026-12-04T10:52:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, पाँचवाँ अनुच्छेद, दूसरा वाक्य",
+        "severity": "major",
+        "source_quote": "We are commanded to not borrow tomorrow’s troubles.",
+        "suggested_fix": "हमें आज ही कल की परेशानियों का बोझ न उठाने की आज्ञा दी गई है।",
+        "translation_quote": "हमें आज की परेशानियाँ कल के लिए जमा न करने की आज्ञा दी गई है।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "8f1ed671-7251-47a3-bbef-0a5a42d16f73",
+    "response_id": "chatcmpl-ErL4otSAPZq1c5DLUlcUNwstdFSP7",
+    "usage": {
+      "completion_tokens": 201,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 50,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5201,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4098,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5402
+    }
+  },
+  "received_at": "2026-12-04T10:53:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html — “নম্র মনোভাব” শিরোনামের পরের শাস্ত্র-উদ্ধৃতি",
+        "severity": "minor",
+        "source_quote": "the ornament of a <strong>meek</strong> and quiet spirit",
+        "suggested_fix": "উদ্ধৃতিতে “নম্র” শব্দটির জোর পুনরুদ্ধার করুন: “কিন্তু তা হোক … <strong>নম্র</strong> ও শান্ত মনোভাবের অলংকার…”।",
+        "translation_quote": "নম্র ও শান্ত মনোভাবের অলংকার"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

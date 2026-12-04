@@ -1,0 +1,206 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "ae21ddb6-88e9-4de7-afd0-b1f8667b6342",
+    "response_id": "chatcmpl-ErL3w8bkflN3ESgPU3Bg1953RpV5h",
+    "usage": {
+      "completion_tokens": 2875,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 75,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8755,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7652,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11630
+    }
+  },
+  "received_at": "2026-12-04T10:53:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, абзац о Фалтииле",
+        "severity": "major",
+        "source_quote": "He had been given Michal by King Saul himself.",
+        "suggested_fix": "Заменить предложение на: «Сам царь Саул отдал ему Михаль».",
+        "translation_quote": "Ему прежде дала Михаль сама дочь Саула."
+      },
+      {
+        "location": "html, абзац о Фалтииле",
+        "severity": "major",
+        "source_quote": "doubled the dowry with two hundred Philistine foreskins",
+        "suggested_fix": "Заменить на: «удвоил брачный выкуп, дав двести крайних плотей филистимлян».",
+        "translation_quote": "утроил приданое, дав двести филистимских мошонок"
+      },
+      {
+        "location": "html, раздел «Ходить в любви», рассказ об Амане",
+        "severity": "major",
+        "source_quote": "King Ahasuerus counseled of Haman on how to honor a worthy man.",
+        "suggested_fix": "Заменить на: «Царь Ахашверош спросил совета у Амана, как почтить достойного человека».",
+        "translation_quote": "Царь Ахашверош советовал Аману, как почтить достойного человека."
+      },
+      {
+        "location": "html, третий абзац, Марка 14:27",
+        "severity": "major",
+        "source_quote": "All ye shall be offended because of me this night",
+        "suggested_fix": "Заменить цитату на: «Все вы соблазнитесь из-за Меня в эту ночь», а название книги оформить как «Марка».",
+        "translation_quote": "Все вы собьётесь с пути по мне в ту ночь» (Марк 14:27)"
+      },
+      {
+        "location": "html, конец третьего абзаца",
+        "severity": "major",
+        "source_quote": "the molehill becomes a mountain",
+        "suggested_fix": "Заменить на: «из маленького холмика вырастает гора».",
+        "translation_quote": "куриная грудка становится горой"
+      },
+      {
+        "location": "html, четвёртый абзац, Матфея 13:20–21",
+        "severity": "major",
+        "source_quote": "not root in himself, but dureth for a while: for when tribulation or persecution ariseth because of the word, by and by he is offended",
+        "suggested_fix": "Передать цитату связно: «не имеет корня в себе, но держится лишь некоторое время; когда же из-за слова приходят скорбь или гонение, он тотчас соблазняется».",
+        "translation_quote": "у кого не было корня в себе, и он выдержал недолго; когда же пришла скорбь или гонение ради слова, тот скоро преступился"
+      },
+      {
+        "location": "html, раздел «Жить достойно», первый абзац",
+        "severity": "major",
+        "source_quote": "When we are accused of a wrong, it always hurts.",
+        "suggested_fix": "Заменить на: «Когда нас обвиняют в проступке, это всегда причиняет боль». Не добавлять, что обвинение обязательно несправедливо.",
+        "translation_quote": "Когда нас обвиняют несправедливо, это всегда ранит."
+      },
+      {
+        "location": "html, раздел «Жить достойно», Исаия 57:14–15",
+        "severity": "major",
+        "source_quote": "Cast ye up, cast ye up, prepare the way",
+        "suggested_fix": "Заменить начало цитаты на: «Насыпайте, насыпайте, готовьте путь».",
+        "translation_quote": "Подготовьте путь, приготовьте внизу путь"
+      },
+      {
+        "location": "html, раздел «Ходить в любви», Ефесянам 5:2–4",
+        "severity": "major",
+        "source_quote": "But fornication, and all uncleanness, or covetousness, let it not be once named among you",
+        "suggested_fix": "Заменить на: «Но блуд, всякая нечистота и корыстолюбие пусть даже не упоминаются среди вас».",
+        "translation_quote": "Но прелюбодеяние и всякая нечистота или корыстолюбие да и не произносится и́менем вашим"
+      },
+      {
+        "location": "html, раздел «Ходить как дети света», первый абзац",
+        "severity": "major",
+        "source_quote": "they would be put out of the synagogues",
+        "suggested_fix": "Заменить на: «их отлучат от синагог».",
+        "translation_quote": "их выведут из синагог"
+      },
+      {
+        "location": "html, абзац об Иоанне Крестителе",
+        "severity": "major",
+        "source_quote": "Like his Old Testament counterpart, Elijah",
+        "suggested_fix": "Заменить на: «Как и у его ветхозаветного предшественника Илии».",
+        "translation_quote": "Как и его иудейский прообраз, Илия"
+      },
+      {
+        "location": "html, абзац о Фалтииле",
+        "severity": "major",
+        "source_quote": "if we dismiss ourselves from his emotional avalanche, we must declare him faulty",
+        "suggested_fix": "Заменить на: «если мы отстранимся от захлестнувших его чувств, то должны будем признать его неправым».",
+        "translation_quote": "если отвергнуть его эмоциональную лавину, мы должны называть его ошибочным"
+      },
+      {
+        "location": "html, раздел «Ходить благоразумно», Ефесянам 5:15 и 1 Коринфянам 14:20",
+        "severity": "major",
+        "source_quote": "See then that ye walk circumspectly, not as fools, but as wise ... Be not children in understanding: howbeit in malice be ye children, but in understanding be men",
+        "suggested_fix": "Заменить цитаты на: «Итак, смотрите, поступайте осмотрительно, не как неразумные, но как мудрые» и «Не будьте детьми в понимании; на злое будьте детьми, а в понимании будьте зрелыми». Сохранить обе ссылки.",
+        "translation_quote": "Итак смотрите пешие, как мудро поступаете, не как неразумные, но как мудрые ... Не будьте дети в рассуждении; в же разумейте, — будьте детьми во зле, а в разумении — мужчинами"
+      },
+      {
+        "location": "html, раздел «Ходить благоразумно», объяснение этимологии",
+        "severity": "major",
+        "source_quote": "Circumspect is a compound word formed from the Latin words circum (around) and spectare (to behold).",
+        "suggested_fix": "Заменить на: «Английское слово circumspect („осмотрительный“) образовано от латинских circum („вокруг“) и spectare („смотреть“)».",
+        "translation_quote": "Благоразумие — слово, образованное от латинских circum (вокруг) и spectare (созерцать)."
+      },
+      {
+        "location": "html, раздел «Ходить благоразумно», абзац о Михаль",
+        "severity": "major",
+        "source_quote": "during David's ecstatic dancing in his loin cloth",
+        "suggested_fix": "Заменить «в попоне» на «в набедренной повязке».",
+        "translation_quote": "в экстатическом танце в попоне"
+      },
+      {
+        "location": "html, последний абзац, цитата Притчей 18:19 и её последующее применение",
+        "severity": "major",
+        "source_quote": "their contentions are like the bars of a castle ... these contentions serve to lock the soul like the bars of a castle",
+        "suggested_fix": "В цитате заменить на «их распри — словно засовы крепости»; в последующем предложении — на «эти распри запирают душу, словно засовы крепости».",
+        "translation_quote": "их раздор как колья города ... эти раздоры запирают душу, как колья города"
+      },
+      {
+        "location": "html, первый абзац",
+        "severity": "minor",
+        "source_quote": "Ministers of the Gospel",
+        "suggested_fix": "Исправить на «проповедников Благой вести».",
+        "translation_quote": "проповедников Благая Весть"
+      },
+      {
+        "location": "html, второй абзац",
+        "severity": "minor",
+        "source_quote": "I speak to the outbreak",
+        "suggested_fix": "Исправить на «Я говорю о вспышке».",
+        "translation_quote": "Я говорю об вспышке"
+      },
+      {
+        "location": "html, четвёртый абзац",
+        "severity": "minor",
+        "source_quote": "Great peace have they ... In many things, we offend all ... stumbling stones",
+        "suggested_fix": "Исправить соответственно на «Велик мир у тех», «Все мы во многом согрешаем» и «камни преткновения».",
+        "translation_quote": "Велики мир тем ... Во многих мы все иногда согрешаем ... спотыкающиеся камни"
+      },
+      {
+        "location": "html, figure/img/@alt",
+        "severity": "minor",
+        "source_quote": "beside a wooden railing",
+        "suggested_fix": "Исправить на «рядом с деревянными перилами».",
+        "translation_quote": "рядом с деревянным перилами"
+      },
+      {
+        "location": "html, раздел «Жить достойно», первый абзац",
+        "severity": "minor",
+        "source_quote": "The more pride-laden our vessel ... doesn't measure up to the extent we tout ourselves",
+        "suggested_fix": "Исправить на «Чем больше наш сосуд наполнен гордостью» и «не соответствует той высокой оценке, которую мы имеем о себе».",
+        "translation_quote": "Чем более исполнено наш судно гордости ... не соответствует той высокой оценки"
+      },
+      {
+        "location": "html, раздел «Ходить в любви»",
+        "severity": "minor",
+        "source_quote": "to observe the stumblings of a selfish fool",
+        "suggested_fix": "Заменить на «заметить, как спотыкается эгоистичный глупец».",
+        "translation_quote": "заметить спотыкаясь эгоистичного глупца"
+      },
+      {
+        "location": "html, раздел «Ходить как дети света», Ефесянам 5:8–11",
+        "severity": "minor",
+        "source_quote": "have no fellowship with the unfruitful works of darkness",
+        "suggested_fix": "Заменить на «не участвуйте в бесплодных делах тьмы».",
+        "translation_quote": "не участвуйте с не плодотворными делами тьмы"
+      },
+      {
+        "location": "html, абзац о Фалтииле",
+        "severity": "minor",
+        "source_quote": "no man has the right",
+        "suggested_fix": "Исправить на «ни один человек не имеет права».",
+        "translation_quote": "ни один человек не имеет право"
+      },
+      {
+        "location": "html, последний абзац, Притчи 18:19",
+        "severity": "minor",
+        "source_quote": "A brother offended is harder to be won than a strong city",
+        "suggested_fix": "Заменить на «Обиженного брата труднее вернуть, чем завоевать укреплённый город».",
+        "translation_quote": "Обиженный брат труднее быть возвращён, нежели крепкий город"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 62
+  }
+}

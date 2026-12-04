@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:58+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html، نظم کا دسواں بند، پہلی دو سطریں\",\n      \"severity\": \"major\",\n      \"source_quote\": \"While we thank God for freedom here,<br>\\n    They praise their Lord on high.\",\n      \"suggested_fix\": \"جہاں ہم یہاں کی آزادی کے لیے خدا کا شکر ادا کرتے ہیں،<br>\\n    وہ اپنے خداوند کی، جو آسمان پر ہے، حمد کرتے ہیں۔\",\n      \"translation_quote\": \"یہاں کی آزادی کے لیے خدا کا شکر ادا کرتے ہوئے،<br>\\n    وہ اپنے خداوند کی حمد کرتے ہیں۔\"\n    },\n    {\n      \"location\": \"translation.html، نظم کا دوسرا بند، پہلی سطر\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Indeed, they were not perfect souls,\",\n      \"suggested_fix\": \"بے شک، وہ کامل انسان نہ تھے،\",\n      \"translation_quote\": \"بے شک، وہ کامل جانیں نہ تھے،\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1067,
+    "content_evidence_truncated": false,
+    "content_sha256": "535325e7b755b373b050277ce8f8624b34f74bbc1ee0a13b04bdeb23ed595993",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 319,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 54,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3091,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1988,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3410
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

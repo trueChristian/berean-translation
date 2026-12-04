@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "ca9692c8-c275-447e-aa74-6bb77ee365f2",
+    "response_id": "chatcmpl-ErL44zTjmjBL2cziTOQMOn5AHb1qz",
+    "usage": {
+      "completion_tokens": 498,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 85,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7011,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5908,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7509
+    }
+  },
+  "received_at": "2026-12-04T10:53:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Inledningsstycket samt stycket som börjar ”Om de mödrar och kvinnor”",
+        "severity": "major",
+        "source_quote": "“plain mothers”; “The plain churches as a whole”",
+        "suggested_fix": "Återge ”plain” som en religiös livshållning, inte som ”vanlig” eller allmänt ”enkel”: exempelvis ”mödrar i församlingar som betonar enkel livsföring” respektive ”Församlingarna som betonar enkel livsföring befinner sig som helhet”.",
+        "translation_quote": "”vanliga mödrar”; ”De enkla församlingarna som helhet”"
+      },
+      {
+        "location": "Stycket efter den tredje bilden",
+        "severity": "major",
+        "source_quote": "“the serrated dangers of this lustful world”",
+        "suggested_fix": "Ändra ”den här lustfyllda världens vassa faror” till ”den här begärsstyrda världens tandade faror”.",
+        "translation_quote": "”den här lustfyllda världens vassa faror”"
+      },
+      {
+        "location": "Stycket som börjar ”Kroppsspray blir till parfym”",
+        "severity": "minor",
+        "source_quote": "“occasionally glinting with highlights”",
+        "suggested_fix": "Ändra ”får ibland blonda slingor” till ”glimmar ibland av slingor” så att ingen särskild hårfärg läggs till.",
+        "translation_quote": "”får ibland blonda slingor”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

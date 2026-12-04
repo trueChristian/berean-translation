@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "html: blockquote",
+      "severity": "minor",
+      "source_quote": "Children, obey your parents in all things: for this is well pleasing unto the Lord –Col 3:20.",
+      "suggested_fix": "<p><strong><em>Barn, lyd era föräldrar i allting:</em></strong><em> för detta behagar Herren. – Kol 3:20.</em></p>",
+      "translation_quote": "<p><strong><em>I barn, varer edra föräldrar lydige i all ting;</em></strong><em> ty det täckes väl Herranom. – Kol 3:20.</em></p>"
+    },
+    {
+      "location": "html: paragraph describing the accident",
+      "severity": "minor",
+      "source_quote": "was taken home to his mother",
+      "suggested_fix": "Ändra ”bars hem till sin mor” till ”fördes hem till sin mor”; källtexten anger inte att han blev buren.",
+      "translation_quote": "bars hem till sin mor"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

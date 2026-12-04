@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "1ebc4989-c772-4027-8b61-972ef1ebab81",
+    "response_id": "chatcmpl-ErL3KeNErAoip9UduWhlzvDk1tZKg",
+    "usage": {
+      "completion_tokens": 621,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 115,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11582,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10479,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12203
+    }
+  },
+  "received_at": "2026-12-04T10:52:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, sezione 6 «Altruismo», seconda frase",
+        "severity": "major",
+        "source_quote": "love will not attempt to snatch that which belongs to me, even by right",
+        "suggested_fix": "Sostituire con: «O potremmo dirlo così: l’amore non cercherà di accaparrarsi ciò che mi appartiene, anche quando mi spetta di diritto».",
+        "translation_quote": "l’amore non cercherà di sottrarmi ciò che mi appartiene, neppure quando ne ha diritto"
+      },
+      {
+        "location": "translation.html, citazione iniziale di 1 Corinzi 13; titolo e conclusione della sezione 8; conclusione della sezione 9",
+        "severity": "major",
+        "source_quote": "thinketh no evil; 8. Quality or ability to “think no evil”; Thinking no evil is a normal attitude of love.; Rejoicing in righteousness and thinking NO EVIL is a normal and final attitude of love.",
+        "suggested_fix": "Rendere coerentemente il pensiero espresso dall’autore, che riguarda il non presumere intenzioni malvagie negli altri, anziché il non contabilizzare il male ricevuto. Nella citazione iniziale usare «non pensa il male»; nel titolo «8. La capacità di “non pensare male degli altri”»; nella conclusione della sezione 8 «Non pensare male degli altri è un atteggiamento normale dell’amore»; nella conclusione della sezione 9 «Rallegrarsi della giustizia e NON PENSARE MALE DEGLI ALTRI è un atteggiamento normale e conclusivo dell’amore». Conservare i tag esistenti.",
+        "translation_quote": "non tiene conto del male; 8. La capacità di «non tenere conto del male»; Non tenere conto del male è un atteggiamento normale dell’amore.; Rallegrarsi della giustizia e NON TENERE CONTO DEL MALE è un atteggiamento normale e conclusivo dell’amore."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

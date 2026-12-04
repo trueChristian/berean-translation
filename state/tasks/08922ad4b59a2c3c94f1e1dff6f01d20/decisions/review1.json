@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "html, letzter Absatz vor <figure>",
+      "severity": "major",
+      "source_quote": "on that long ago Sunday afternoon",
+      "suggested_fix": "Ersetze „an jenem langen Sonntagnachmittag“ durch „an jenem lange zurückliegenden Sonntagnachmittag“.",
+      "translation_quote": "an jenem langen Sonntagnachmittag"
+    },
+    {
+      "location": "html, Absätze 1, 7 und 12",
+      "severity": "minor",
+      "source_quote": "sitting on the road bank; pointing to the road bank; stood on the bank",
+      "suggested_fix": "Verwende für die Böschung am Straßenrand durchgehend „Straßenböschung“: „auf der Straßenböschung“, „auf die Straßenböschung“ und „auf der Böschung“.",
+      "translation_quote": "auf dem Straßenbord; auf das Straßenbord; standen … am Bord"
+    },
+    {
+      "location": "html, Absatz 2",
+      "severity": "minor",
+      "source_quote": "With new ball bearings, they whizzed along with hardly any effort being applied to the pedals.",
+      "suggested_fix": "Ersetze den Satz durch: „Dank der neuen Kugellager sausten sie dahin, ohne dass man kräftig in die Pedale treten musste.“",
+      "translation_quote": "Mit neuen Kugellagern sausten sie dahin, obwohl kaum Mühe auf die Pedale ausgeübt wurde."
+    },
+    {
+      "location": "html, letzter Absatz vor <figure>",
+      "severity": "minor",
+      "source_quote": "bragging and showing off usually comes to a crashing end",
+      "suggested_fix": "Ersetze „dass Prahlen und Angeberei meist mit einem jähen Ende enden“ durch „dass Prahlen und Angeberei meist ein jähes Ende nehmen“.",
+      "translation_quote": "dass Prahlen und Angeberei meist mit einem jähen Ende enden"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

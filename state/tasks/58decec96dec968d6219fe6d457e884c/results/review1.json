@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "7d1b5cb1-cbb7-4256-b796-9a01398f7c2b",
+    "response_id": "chatcmpl-ErL3Lxfq8D4woceJ5gYKdynVYRnjh",
+    "usage": {
+      "completion_tokens": 502,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 110,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7576,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6473,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8078
+    }
+  },
+  "received_at": "2026-12-04T10:52:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: paragraph beginning “একসময় যারা জগতের নারীদের অভ্যাস…”",
+        "severity": "major",
+        "source_quote": "The plain churches as a whole are on a terrible slide of immodesty, both inside and out.",
+        "suggested_fix": "“সামগ্রিকভাবে সাধারণ গির্জাগুলো” বদলে “সামগ্রিকভাবে সাদাসিধে পোশাক ও জীবনযাপন অনুসরণকারী গির্জাগুলো” লিখুন।",
+        "translation_quote": "সামগ্রিকভাবে সাধারণ গির্জাগুলো শালীনতার ভয়াবহ অবক্ষয়ের দিকে গড়িয়ে চলেছে—ভেতরে ও বাইরে, দুই দিকেই।"
+      },
+      {
+        "location": "html: paragraph beginning “নিজের লাজুক স্বীকারোক্তি…”",
+        "severity": "minor",
+        "source_quote": "Minnie chuckled with Krista over her sheepish confession before explaining herself.",
+        "suggested_fix": "প্রথম বাক্যটি করুন: “ক্রিস্টার লজ্জামিশ্রিত স্বীকারোক্তি শুনে তার সঙ্গে হেসে নিল মিনি, তারপর নিজের কথা খুলে বলল।”",
+        "translation_quote": "নিজের লাজুক স্বীকারোক্তি নিয়ে ক্রিস্টার সঙ্গে হেসে নিল মিনি, তারপর নিজের কথা খুলে বলল।"
+      },
+      {
+        "location": "html: Matthew 18:7 quotation",
+        "severity": "minor",
+        "source_quote": "…woe to that [wo]man by whom the offence cometh!",
+        "suggested_fix": "“সেই [নারী] ধিক্!” বদলে “সেই [নারীকে] ধিক্!” লিখুন।",
+        "translation_quote": "…যার দ্বারা সেই অপরাধ ঘটে, সেই [নারী] ধিক্!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

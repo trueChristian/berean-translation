@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "90c478f6-1d89-4140-b163-fa02c37fd092",
+    "response_id": "chatcmpl-ErL4KZjiRqUsKbNtxrg4JayQxhs9X",
+    "usage": {
+      "completion_tokens": 481,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 168,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9875,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8772,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10356
+    }
+  },
+  "received_at": "2026-12-04T10:53:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html，“……你们的儿女”标题下，以西结书 14:13-20 引文",
+        "severity": "major",
+        "source_quote": "when the land sinneth against me by trespassing grievously, then will I stretch out mine hand upon it",
+        "suggested_fix": "将“若我使那地因罪孽大大干犯我”改为“若那地犯下重罪，干犯了我”，保留后文及经文引用。",
+        "translation_quote": "若我使那地因罪孽大大干犯我，我就伸手攻击那地"
+      },
+      {
+        "location": "translation.html，第三段，路加福音 8:3 引文",
+        "severity": "minor",
+        "source_quote": "which ministered unto him of their substance",
+        "suggested_fix": "将“都用自己的财物供给耶稣和门徒”改为“都用自己的财物供给耶稣”，以忠实保留本文所引英文的供给对象。",
+        "translation_quote": "都用自己的财物供给耶稣和门徒"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

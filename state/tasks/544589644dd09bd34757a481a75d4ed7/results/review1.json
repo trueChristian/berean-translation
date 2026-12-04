@@ -1,0 +1,206 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "82b4d234-5b2b-42f0-bfc2-8bd15f5fef2b",
+    "response_id": "chatcmpl-ErL3K5jbSsRKxrCWUhD6b6yTKOdJ1",
+    "usage": {
+      "completion_tokens": 4110,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 90,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7354,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6251,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11464
+    }
+  },
+  "received_at": "2026-12-04T10:52:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html > blockquote[1]",
+        "severity": "critical",
+        "source_quote": "is sanctified ... else were your children unclean; but now are they holy … For what knowest thou",
+        "suggested_fix": "Rekebisha nukuu iwe: “Kwa maana mume asiyeamini hutakaswa kwa mke, na mke asiyeamini hutakaswa kwa mume: la sivyo watoto wenu wangekuwa najisi; lakini sasa ni watakatifu … Kwa maana wewe mke, unajuaje kama utamwokoa mume wako? Au wewe mume, unajuaje kama utamwokoa mke wako? –1 Wakorintho 7:14-16.” Hifadhi tagi zilizopo.",
+        "translation_quote": "anasagirishwa ... watoto wenu wangekuwa wasafi; lakini sasa wao wamesemwa watakatifu … ni nini unasikiwazi"
+      },
+      {
+        "location": "html > p beginning “Hata wakimwona”",
+        "severity": "critical",
+        "source_quote": "these must first be recognized, mortified, and subdued",
+        "suggested_fix": "Badili “hizi lazima kwanza zitambuliwe, zifufuliwe, na zitawaliwe” kuwa “hizi lazima kwanza zitambuliwe, zifishwe, na kutiishwa”.",
+        "translation_quote": "hizi lazima kwanza zitambuliwe, zifufuliwe, na zitawaliwe"
+      },
+      {
+        "location": "html > blockquote containing 1 Petro 3:1-7",
+        "severity": "critical",
+        "source_quote": "ye wives, be in subjection to your own husbands ... holy women ... being in subjection unto their own husbands ... Likewise, ye husbands",
+        "suggested_fix": "Badili “ninyi wake, muwe chini ya wake zenu” kuwa “ninyi wake, watiini waume zenu wenyewe”; “walijipamba wake kwa kuwa chini ya wake zao” kuwa “walijipamba kwa kuwatii waume zao wenyewe”; na “Vivyo hivyo ninyi wake, baki nao” kuwa “Vivyo hivyo ninyi waume, kaeni nao”.",
+        "translation_quote": "ninyi wake, muwe chini ya wake zenu ... walijipamba wake kwa kuwa chini ya wake zao ... Vivyo hivyo ninyi wake, baki nao"
+      },
+      {
+        "location": "html > p.lead",
+        "severity": "major",
+        "source_quote": "little understood and even less employed ... the unbelieving spouse",
+        "suggested_fix": "Badili “haieleweki vya kutosha na haitekelezeki mara nyingi” kuwa “inaeleweka kwa wachache na kutumiwa na wachache zaidi”; na “mke asiyeamini” katika sentensi ya dhamana kuwa “mwenzi wa ndoa asiyeamini”.",
+        "translation_quote": "haieleweki vya kutosha na haitekelezeki mara nyingi ... mke asiyeamini"
+      },
+      {
+        "location": "html > p beginning “Udhaifu wetu”",
+        "severity": "major",
+        "source_quote": "Faith in God alone is inevitably a powerful force ... Abraham and Hagar’s attempts to produce a holy and sanctified child",
+        "suggested_fix": "Badili “ni nguvu isiyoweza kuzuilika” kuwa “bila shaka ni nguvu kubwa”; na “matamanio ya Abrahamu na Hagar kuyajenga mtoto mtakatifu na mtakasishi” kuwa “majaribio ya Ibrahimu na Hajiri ya kumpata mtoto mtakatifu na aliyetakaswa”.",
+        "translation_quote": "ni nguvu isiyoweza kuzuilika ... matamanio ya Abrahamu na Hagar kuyajenga mtoto mtakatifu na mtakasishi"
+      },
+      {
+        "location": "html > paragraphs containing “mja”",
+        "severity": "major",
+        "source_quote": "every sincere believer ... a true believer ... merely being a believer ... the heart of the believer",
+        "suggested_fix": "Tumia “muumini” badala ya “mja” katika maeneo haya: “kila muumini mnyofu”, “muumini wa kweli”, “kuwa muumini tu”, na “moyo wa muumini”. “Mja” pekee haielezi kuwa mtu ni mwamini.",
+        "translation_quote": "kila mja wa kweli ... mja wa kweli ... kuwa mja peke yake ... moyo wa mja"
+      },
+      {
+        "location": "html > blockquote containing Mathayo 23:25-26",
+        "severity": "major",
+        "source_quote": "Woe unto you ... full of extortion and excess. Thou blind Pharisee",
+        "suggested_fix": "Badili “Je, ninyi mnaomboleza” kuwa “Ole wenu”; “zimejaa wizi na unyonyaji wa kupindukia” kuwa “vimejaa unyang'anyi na kutokuwa na kiasi”; na “Wewe Mfarisi mwepesi wa macho” kuwa “Wewe Mfarisayo kipofu”.",
+        "translation_quote": "Je, ninyi mnaomboleza ... zimejaa wizi na unyonyaji wa kupindukia. Wewe Mfarisi mwepesi wa macho"
+      },
+      {
+        "location": "html > p beginning “Ni jambo la upumbavu”",
+        "severity": "major",
+        "source_quote": "those that would spoil their reputation with men ... renders them odious to the pure and holy God ... surface details and inconsistencies from the lives of their helpmate",
+        "suggested_fix": "Badili “zisizopendeza kwa watu” kuwa “ambazo zingeharibu sifa zao mbele ya watu”; “Hili ndilo linawaleta wadhambi kwa Mungu mtakatifu na safi” kuwa “Hili ndilo linalowafanya kuwa wa kuchukiza mbele za Mungu aliye safi na mtakatifu”; na “maelezo ya uso na kutokubaliana kwa maisha ya mpenzi wao” kuwa “mambo ya juu juu na mienendo isiyolingana na imani katika maisha ya mwenzi wao wa ndoa”.",
+        "translation_quote": "zisizopendeza kwa watu ... Hili ndilo linawaleta wadhambi kwa Mungu mtakatifu na safi ... maelezo ya uso na kutokubaliana kwa maisha ya mpenzi wao"
+      },
+      {
+        "location": "html > p beginning “Hata wakimwona”",
+        "severity": "major",
+        "source_quote": "wickedness of their own hearts—those who see not, and hate not, the secret sin",
+        "suggested_fix": "Badili “ujeuri wa mioyo yao wenyewe—wale wasioona, na wasiotaka, dhambi za siri” kuwa “uovu wa mioyo yao wenyewe—wale wasioona wala kuchukia dhambi ya siri”.",
+        "translation_quote": "ujeuri wa mioyo yao wenyewe—wale wasioona, na wasiotaka, dhambi za siri"
+      },
+      {
+        "location": "html > blockquote containing 1 Petro 3:1-7",
+        "severity": "major",
+        "source_quote": "if any obey not the word ... be won by the conversation of the wives; While they behold your chaste conversation coupled with fear",
+        "suggested_fix": "Badili sehemu hiyo kuwa “ili, ikiwa wengine hawalitii neno, wavutwe bila neno kwa mwenendo wa wake zao, wanapoutazama mwenendo wenu safi wenye hofu ya Mungu”.",
+        "translation_quote": "ikiwa kunaaye asikiliza neno, nao pia bila neno wapewe kwa mazungumzo ya wake; Wakati wakiwaona mkewe habashisi pamoja na woga"
+      },
+      {
+        "location": "html > blockquote containing 1 Petro 3:1-7",
+        "severity": "major",
+        "source_quote": "Whose adorning let it not be ... plaiting the hair ... who trusted in God ... as long as ye do well, and are not afraid with any amazement",
+        "suggested_fix": "Badili “Ashrafu yao hawezi kuwa” kuwa “Mapambo yenu yasiwe”; “kufumua nywele” kuwa “kusuka nywele”; “waliomwaminifu Mungu” kuwa “waliomtumaini Mungu”; na “msipojuwa mabaya, na msikubhuni kwa hofu yoyote” kuwa “mkitenda mema bila kuogopeshwa na tisho lolote”.",
+        "translation_quote": "Ashrafu yao hawezi kuwa ... kufumua nywele ... waliomwaminifu Mungu ... msipojuwa mabaya, na msikubhuni kwa hofu yoyote"
+      },
+      {
+        "location": "html > p beginning “Hapa Petro”",
+        "severity": "major",
+        "source_quote": "found herself in an unequal yoke with a Greek ... had a sanctifying effect on young Timothy",
+        "suggested_fix": "Badili “alijikuta mbele ya panga lisilolingana na Mgiriki” kuwa “alijikuta katika nira isiyolingana na Mgiriki”; na “iliwaathiri Watimeo mdogo” kuwa “ilikuwa na athari ya kumtakasa Timotheo mchanga”.",
+        "translation_quote": "alijikuta mbele ya panga lisilolingana na Mgiriki ... iliwaathiri Watimeo mdogo"
+      },
+      {
+        "location": "html > p beginning “Hapa Petro”",
+        "severity": "major",
+        "source_quote": "circumcised not her son but rather committed him to prayer ... she apparently had won his respect enough",
+        "suggested_fix": "Badili “akamfikia sio kumkalia mtoto wake bali kumtegemea kwa sala” kuwa “hakumtia tohara mwanawe bali alimkabidhi kwa Mungu katika maombi”; na “alionekana kumshinda kwa heshima vya kutosha” kuwa “yaonekana alikuwa amepata heshima ya mume wake kiasi cha kutosha”.",
+        "translation_quote": "akamfikia sio kumkalia mtoto wake bali kumtegemea kwa sala ... alionekana kumshinda kwa heshima vya kutosha"
+      },
+      {
+        "location": "html > p beginning “Wakati moyo”",
+        "severity": "major",
+        "source_quote": "Worldly influences have little appeal for the budding child of God",
+        "suggested_fix": "Badili sentensi kuwa “Mvuto wa mambo ya kidunia haumpendezi sana mtoto wa Mungu anayechipua kiroho.”",
+        "translation_quote": "Mwitikio wa dunia hakuna mvuto mkubwa kwa mtoto aliyekua katika Mungu."
+      },
+      {
+        "location": "html > blockquote containing Waefeso 5:25-27",
+        "severity": "major",
+        "source_quote": "and gave himself for it; That he might sanctify and cleanse it ... present it to himself ... not having spot, or wrinkle",
+        "suggested_fix": "Badili sehemu kuanzia “nawe akajitoa” kuwa “naye akajitoa kwa ajili yake; ili alitakase na kulisafisha kwa kuliosha kwa maji kwa neno, ili ajiletee kanisa lenye utukufu, lisilo na doa wala kunyanzi wala kitu cha namna hiyo; bali liwe takatifu na lisilo na mawaa”. Hifadhi rejeo na tagi zilizopo.",
+        "translation_quote": "nawe akajitoa ... Ili atakayetatakisha na kuyasafisha ... Ili ampresente yeye mbele yake ... lisilo na doa, wala wembe"
+      },
+      {
+        "location": "html > p beginning “Wakati Neno”",
+        "severity": "major",
+        "source_quote": "evil communications, which will corrupt good manners",
+        "suggested_fix": "Badili “ambayo yatakavyosha maadili mema” kuwa “ambayo yataharibu maadili mema”.",
+        "translation_quote": "mawasiliano mabaya yote, ambayo yatakavyosha maadili mema"
+      },
+      {
+        "location": "html > blockquote containing Zaburi 1:1",
+        "severity": "major",
+        "source_quote": "sinners ... the scornful",
+        "suggested_fix": "Badili “njia za wanafiki” kuwa “njia ya wenye dhambi” na “kiti cha wachokozi” kuwa “kiti cha wenye dhihaka”.",
+        "translation_quote": "njia za wanafiki ... kiti cha wachokozi"
+      },
+      {
+        "location": "html > p beginning “Watu ndani”",
+        "severity": "major",
+        "source_quote": "uncomfortable and inconvenient to ask children to do without what others are partaking in",
+        "suggested_fix": "Badili “ni jambo lisilotabasamu na lisilofaa kuwataka watoto wajiachilie kile ambacho wengine wanakishiriki” kuwa “si jambo la kustarehesha wala rahisi kuwaomba watoto wajinyime mambo ambayo wengine wanayafurahia”.",
+        "translation_quote": "ni jambo lisilotabasamu na lisilofaa kuwataka watoto wajiachilie kile ambacho wengine wanakishiriki"
+      },
+      {
+        "location": "html > p beginning “Watu ndani”",
+        "severity": "major",
+        "source_quote": "We dare not apologize for the authority we give to the Word, nor slack from its use",
+        "suggested_fix": "Badili sentensi kuwa “Hatupaswi kuomba radhi kwa mamlaka tunayolipa Neno, wala kulegea katika kulitumia.”",
+        "translation_quote": "Hatuwezi kusikitishwa kwa mamlaka tunayompa Neno, wala kusita kuutilia uzito."
+      },
+      {
+        "location": "html > blockquote containing Yohana 17:6-17",
+        "severity": "major",
+        "source_quote": "the words which thou gavest me ... I pray for them ... I am glorified in them",
+        "suggested_fix": "Badili “maneno uliyoniagiza” kuwa “maneno uliyonipa”; “Naamini kwa ajili yao” kuwa “Ninawaombea”; na “nimeshuhuriwa kwao” kuwa “nimetukuzwa ndani yao”.",
+        "translation_quote": "maneno uliyoniagiza ... Naamini kwa ajili yao ... nimeshuhuriwa kwao"
+      },
+      {
+        "location": "html > blockquote containing Yohana 17:6-17",
+        "severity": "major",
+        "source_quote": "I pray not that thou shouldest take them out of the world, but that thou shouldest keep them from the evil ... Sanctify them through thy truth",
+        "suggested_fix": "Badili “Siwezi kuomba uwatakeeze kutoka ulimwenguni, bali uwahifadhi na yule mwovu” kuwa “Siombi uwatoe ulimwenguni, bali uwalinde na uovu”; na “Watakasishwe kwa kweli yako” kuwa “Uwatakase kwa kweli yako”.",
+        "translation_quote": "Siwezi kuomba uwatakeeze kutoka ulimwenguni, bali uwahifadhi na yule mwovu ... Watakasishwe kwa kweli yako"
+      },
+      {
+        "location": "html > p beginning “Kristo, kama kichwa”",
+        "severity": "major",
+        "source_quote": "they stumbled at it, wrestled inwardly, and misunderstood Him ... prudent reasoning",
+        "suggested_fix": "Badili “walinigomea, wakipingana ndani, na wakamkosea” kuwa “walijikwaa kwa sababu ya Neno, wakapambana ndani yao, na wakamwelewa vibaya”; na “hoja tata za busara” kuwa “hoja za busara”.",
+        "translation_quote": "walinigomea, wakipingana ndani, na wakamkosea ... hoja tata za busara"
+      },
+      {
+        "location": "section",
+        "severity": "minor",
+        "source_quote": "The Godly Home",
+        "suggested_fix": "Tumia “Nyumba Inayomcha Mungu” ili kutofautisha uchaji wa Mungu na utakatifu unaotajwa katika kichwa cha makala.",
+        "translation_quote": "Nyumba Mtakatifu"
+      },
+      {
+        "location": "html > p beginning “Basi ni nini” and both h2 elements",
+        "severity": "minor",
+        "source_quote": "To sanctify ... The Inside Sanctified by Faith and Prayer ... The Outside Sanctified by the Word",
+        "suggested_fix": "Tumia maumbo sanifu ya “kutakasa”: “Kutakasa” na “kinachotakaswa” katika aya; vichwa viwe “Ndani Inayotakaswa kwa Imani na Maombi” na “Nje Inayotakaswa kwa Neno”.",
+        "translation_quote": "Kutakatisha ... kinachotakatishwa ... Ndani Inayotakatishwa kwa Imani na Maombi ... Nje Inayotakatishwa kwa Neno"
+      },
+      {
+        "location": "html > p containing Methali 4:23; p containing first 1 Timotheo 4:5; final p",
+        "severity": "minor",
+        "source_quote": "<em>…for out of it are the issues of life –Proverbs 4:23.</em> ... <em>For it is sanctified by the word of God and prayer –1 Timothy 4:5.</em>",
+        "suggested_fix": "Rudisha tagi za <em> kuzunguka nukuu ya Methali 4:23 na nukuu zote mbili za 1 Timotheo 4:5, kama zilivyo katika chanzo.",
+        "translation_quote": "…kwa kuwa kutoka ndani yake hutiririka mambo ya uzima –Methali 4:23. ... Kwa maana imetakatishwa kwa neno la Mungu na sala –1 Timotheo 4:5."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 39
+  }
+}

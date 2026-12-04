@@ -1,0 +1,136 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "10dbc0ac-1b5b-4d3b-9823-82eea83081b7",
+    "response_id": "chatcmpl-ErL3tSYEFpMv2iNh8PtTUWZfnwkim",
+    "usage": {
+      "completion_tokens": 2588,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 41,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6680,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5577,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9268
+    }
+  },
+  "received_at": "2026-12-04T10:53:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, paragraph 1, Deuteronomy quotation",
+        "severity": "major",
+        "source_quote": "I pray thee, let me go over, and see the good land . . . Let it suffice thee; speak no more unto me of this matter",
+        "suggested_fix": "Replace the quotation with intelligible contemporary Hebrew: \"אנא, הרשה לי לעבור ולראות את הארץ הטובה . . . אך ה' . . . לא שמע לי, ואמר לי: די לך; אל תדבר אליי עוד בעניין הזה\". Preserve the existing reference.",
+        "translation_quote": "אֲבָרְכָהֲךָּ אֶעֱבֹר עַל־בְּאֶרֶץ הַטּוֹבָה וְאֶרְאֶהָ . . . הַרְבֵּה־לְךָ לְכָה אַל־תְּדַבֵּר־בִּי עוֹד בָּעֵינָה זֹאת"
+      },
+      {
+        "location": "html, paragraph 3, 2 Corinthians 12:7–9 quotation",
+        "severity": "major",
+        "source_quote": "lest I should be exalted above measure through the abundance of the revelations ... the messenger of Satan to buffet me ... Most gladly therefore will I glory in my infirmities, that the power of Christ may rest upon me",
+        "suggested_fix": "Replace the quotation with: \"וכדי שלא אתגאה יתר על המידה בשל שפע ההתגלויות, ניתן לי קוץ בבשר, שליח של השטן שיכה בי, כדי שלא אתגאה יתר על המידה. בעניין הזה התחננתי לאדון שלוש פעמים שיסור ממני. והוא אמר לי: חסדי מספיק לך, כי כוחי מגיע לשלמות בחולשה. לכן אתפאר בשמחה רבה בחולשותיי, כדי שכוח המשיח ישרה עליי\". Keep the reference as \"קורינתים ב' יב:ז־ט\".",
+        "translation_quote": "שֶׁלֹּא־אֶגְדַּל מִּלְּמַד־הַהַרְבֵּה־הַתְּגָלוּיוֹת ... לְכַבֵּדֵנִי ... עַל־כֵּן אִשְׂמַח בְּחַלְשׁוֹתִי וּבְהַשְׁפָּלוֹתִי וּבְצָרָתִי וּבִרְדָפִים עַל־מְנַת־הַמָּשִׁיחַ כִּי כְּשֶׁאֲנִי רָפוּא אָז־אָנִי חָזָק"
+      },
+      {
+        "location": "html, paragraph 7",
+        "severity": "major",
+        "source_quote": "lest I should be exalted above measure",
+        "suggested_fix": "Replace the quoted words with \"כדי שלא אתגאה יתר על המידה\".",
+        "translation_quote": "לְמַעַן לֹא־אֶגְדַּל מִּלְּמַד־הַמִּדָּה"
+      },
+      {
+        "location": "html, paragraph 8, 2 Corinthians 12:10 quotation",
+        "severity": "major",
+        "source_quote": "in distresses for Christ’s sake: for when I am weak, then am I strong",
+        "suggested_fix": "Render the quotation as \"לכן אני שמח בחולשות, בחרפות, במחסור, ברדיפות ובמצוקות למען המשיח; כי כשאני חלש, אז אני חזק\". Preserve the verse reference.",
+        "translation_quote": "בְּצָרִים מוּל־הַמָּשִׁיחַ: כִּי בְּמָה שֶׁאֲנִי רָפוּא — אָז־אָנִי חָזָק"
+      },
+      {
+        "location": "html, paragraph 9",
+        "severity": "major",
+        "source_quote": "Paul’s strength was seen to be of God.",
+        "suggested_fix": "Replace the sentence with \"ניכר היה שכוחו של פולוס בא מאלוהים.\"",
+        "translation_quote": "כוחו של פולוס נִרְאָה כאנדרטה של אלוהים."
+      },
+      {
+        "location": "html, paragraph 15",
+        "severity": "major",
+        "source_quote": "he may not, as Job did not, understand",
+        "suggested_fix": "Replace \"ייתכן שלא יבין, כפי שאי־שם אי־שם\" with \"ייתכן שלא יבין, כפי שגם איוב לא הבין\".",
+        "translation_quote": "ייתכן שלא יבין, כפי שאי־שם אי־שם"
+      },
+      {
+        "location": "html, paragraph 16, Isaiah reference",
+        "severity": "major",
+        "source_quote": "(Isaiah 55:8,9)",
+        "suggested_fix": "Change the reference to \"(ישעיהו נה:ח־ט)\".",
+        "translation_quote": "(ישעיהו נד:ח־ט)"
+      },
+      {
+        "location": "html, paragraph 16, child analogy",
+        "severity": "major",
+        "source_quote": "when his mother pulls him from the road (It is such a great place to ride a tricycle!) ... He, like the child’s parent, knows danger the child may not be able to comprehend or appreciate fully",
+        "suggested_fix": "Replace the analogy with \"כשם שילד קטן בוכה במחאה כשאמו מושכת אותו מן הכביש (זה מקום נהדר לרכוב בו על תלת־אופן!), כך גם אנחנו עשויים לבכות כשאלוהים אומר 'לא'. אך הוא, כמו ההורה של הילד, מכיר סכנה שהילד אולי אינו מסוגל להבין או להעריך במלואה.\"",
+        "translation_quote": "כשההורה מושך אותו מן הכביש (זהו מקום נהדר לנסוע עליו את האופניים!) ... אך הוא, כשם שהורה הילד יודע סכנה שהילד לא יכול לתפוס או להעריך במלואה."
+      },
+      {
+        "location": "html, paragraph 20, Job’s suffering and duration",
+        "severity": "major",
+        "source_quote": "unparalleled human calamity and agony and torture of mind, body, and soul ... blessed thirty centuries of sorrowing humanity",
+        "suggested_fix": "Replace the first two sentences with \"לסיכום, איוב הקדמון נשא אסונות אנושיים שאין להם אח ורע וייסורים ועינויים בנפש, בגוף וברוח. נאמנותו ועמידתו האיתנה בסבל היו לברכה לאנושות הסובלת במשך שלושת אלפים שנה.\"",
+        "translation_quote": "רעה אנושית שלא נתקדמו כמוהן, וטירוף הגוף, הנפש והנשמה ... ברכו שלושים דורות של אנושות הסובלת"
+      },
+      {
+        "location": "html, paragraph 20, Stephen and James and the early disciples",
+        "severity": "major",
+        "source_quote": "Stephen and James met untimely, violent deaths ... the early disciples were shown the power of the new faith",
+        "suggested_fix": "Replace \"סטפנוס ומה שלמהּ\" with \"סטפנוס ויעקב\" and replace \"הודגשה לדור המאמינים החדש כוח האמונה החדשה\" with \"הומחש לתלמידים הראשונים כוחה של האמונה החדשה\".",
+        "translation_quote": "סטפנוס ומה שלמהּ מתו ... הודגשה לדור המאמינים החדש כוח האמונה החדשה"
+      },
+      {
+        "location": "html, paragraph 20, final sentence",
+        "severity": "major",
+        "source_quote": "rather than denounce their faith and hope of eternal life",
+        "suggested_fix": "Replace \"ולא הפריכו את אמונתם ותקוותם לחיי הנצח\" with \"במקום להתכחש לאמונתם ולתקוותם לחיי נצח\".",
+        "translation_quote": "ולא הפריכו את אמונתם ותקוותם לחיי הנצח"
+      },
+      {
+        "location": "html, paragraph 21, servants and hope",
+        "severity": "major",
+        "source_quote": "nor to suffering servants such as Job, of like precious faith ... in unquenchable hope",
+        "suggested_fix": "Replace \"ולא לשירותים הסובלים כגון איוב, בעלי אמונה יקרה דומה\" with \"וגם לא למשרתים סובלים כגון איוב, בעלי אמונה יקרה דומה\" and \"בתקווה בלתי־נצחית\" with \"בתקווה שאינה דועכת\".",
+        "translation_quote": "ולא לשירותים הסובלים כגון איוב, בעלי אמונה יקרה דומה ... בתקווה בלתי־נצחית"
+      },
+      {
+        "location": "html, paragraph 21, deliverance",
+        "severity": "major",
+        "source_quote": "through Him that is able to deliver us who, through fear of death, were subject to bondage",
+        "suggested_fix": "Replace the sentence with \"היא באה באמצעות מי שיכול לשחרר אותנו, שהיינו נתונים בשעבוד בגלל הפחד מפני המוות.\"",
+        "translation_quote": "באמצעות אותו היכול להציל אותנו מאלה, שָׁבְאִים בְּפַחַד הַמָּוֶת"
+      },
+      {
+        "location": "html, paragraph 21, closing quotation",
+        "severity": "major",
+        "source_quote": "Thanks be unto God for his unspeakable gift.",
+        "suggested_fix": "Replace the quotation with \"תודה לאלוהים על מתנתו שאין מילים לתארה.\"",
+        "translation_quote": "הוֹדוּ לֵאלֹהִים עַל־נְדִיבָתוֹ הָאָֽמְנָה."
+      },
+      {
+        "location": "html, paragraphs 1, 6, 8, 10, 11, 17",
+        "severity": "minor",
+        "source_quote": "like to be told; besought; some endure; acceptance of us; personal sufficiency; prayer has a chief purpose; the suffering Savior",
+        "suggested_fix": "Correct respectively to \"אוהבים שאומרים לנו\", \"התחנן\", \"שיש הסובלים\", \"קבלתו אותנו\", \"הסתפקות בכוחות עצמנו\", \"שלתפילה יש מטרה עיקרית\", and \"המושיע הסובל\".",
+        "translation_quote": "אוהבים שיש לנו אומרים; התחננן; שחלקים סובלים; קבלתו אתנו; די עצמית; שתפילת יש לה מטרה עליונה; הישוע הסובל"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 48
+  }
+}

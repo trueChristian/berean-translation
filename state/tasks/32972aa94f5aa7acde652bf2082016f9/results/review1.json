@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "42806afd-ffe3-4020-a6fa-2bb68b769ce1",
+    "response_id": "chatcmpl-ErL40ZUbf6qrutBPr2m6dJ4aFTfnl",
+    "usage": {
+      "completion_tokens": 485,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 108,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10645,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9542,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11130
+    }
+  },
+  "received_at": "2026-12-04T10:52:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, 마지막 본문 단락의 시편 56:8 인용 도입부",
+        "severity": "major",
+        "source_quote": "If God were to …put thou my tears into thy bottle… –Psa 56:8, what would He label it?",
+        "suggested_fix": "해당 문장을 “하나님께서 <em>…내 눈물을 주의 병에 담으소서… –시 56:8</em>라는 간구대로 내 눈물을 병에 담으신다면, 그 병에는 무엇이라고 이름 붙이시겠습니까?”로 수정하십시오.",
+        "translation_quote": "하나님께서 <em>…내 눈물을 주의 병에 담으소서… –시 56:8</em>라고 하신다면, 그 병에는 무엇이라고 이름 붙이시겠습니까?"
+      },
+      {
+        "location": "html, ‘…회개하지 않는 죄인들을 위하여’ 아래 단락 첫 문장",
+        "severity": "major",
+        "source_quote": "the souls to whom death …is but the beginning of evils",
+        "suggested_fix": "“다만 악의 시작일 뿐인 영혼들”을 “다만 고통의 시작일 뿐인 영혼들”로 수정하여, 죽음 이후에 시작되는 고통을 뜻한다는 점을 보존하십시오.",
+        "translation_quote": "죽음이 <em>다만 악의 시작일 뿐인 영혼들"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

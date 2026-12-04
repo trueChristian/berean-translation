@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:56+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, div.poem, strof 7, rad 1\",\n      \"severity\": \"major\",\n      \"source_quote\": \"We all know the Bible—no work, no eat.\",\n      \"suggested_fix\": \"Vi känner alla Bibeln—den som inte arbetar får inte heller äta.\",\n      \"translation_quote\": \"Vi känner alla Bibeln—ingen arbetar — ingen äter.\"\n    },\n    {\n      \"location\": \"html, div.poem, strof 7, rad 2\",\n      \"severity\": \"major\",\n      \"source_quote\": \"But money will bind us until death we meet.\",\n      \"suggested_fix\": \"Men pengar binder oss tills vi möter döden.\",\n      \"translation_quote\": \"Men pengar binder oss tills döden är satt.\"\n    },\n    {\n      \"location\": \"html, div.poem, strof 9, rad 1\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Lying to yourself is a foolish thing—\",\n      \"suggested_fix\": \"Att ljuga för sig själv är dåraktigt—\",\n      \"translation_quote\": \"Att ljuga för sig själv är ett fåfängt ting—\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 92\n}",
+    "content_bytes": 1038,
+    "content_evidence_truncated": false,
+    "content_sha256": "4c4d6c891b1337e8002e4ffe52f84e0930d54cd56e49729ee1fdba2fffd1218d",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 433,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 130,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1912,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 809,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2345
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

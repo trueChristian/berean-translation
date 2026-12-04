@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:11+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, aya ya 1\",\n      \"severity\": \"major\",\n      \"source_quote\": \"or face being banished from their homes\",\n      \"suggested_fix\": \"Badilisha “au kukumbwa na adhabu ya kuachwa nyumbani” kuwa “au kukabiliwa na adhabu ya kufukuzwa kutoka katika nyumba zao”.\",\n      \"translation_quote\": \"au kukumbwa na adhabu ya kuachwa nyumbani\"\n    },\n    {\n      \"location\": \"translation.html, aya ya 6, ushuhuda ulionukuliwa\",\n      \"severity\": \"major\",\n      \"source_quote\": \"we all take turns reading the magazine in church. A very edifying magazine.\",\n      \"suggested_fix\": \"Badilisha sentensi hizo kuwa “sote tunasoma jarida kwa zamu kanisani. Ni jarida linalojenga sana kiroho.”\",\n      \"translation_quote\": \"sote tunageuza kusoma jarida kanisani. Jarida lenye kunyoosha moyo.\"\n    },\n    {\n      \"location\": \"translation.html, aya ya 7\",\n      \"severity\": \"major\",\n      \"source_quote\": \"were both first printed in 2019\",\n      \"suggested_fix\": \"Badilisha “zote zilibadilishwa kwanza mwaka 2019” kuwa “zote zilichapishwa kwa mara ya kwanza mwaka 2019”.\",\n      \"translation_quote\": \"zote zilibadilishwa kwanza mwaka 2019\"\n    },\n    {\n      \"location\": \"translation.html, aya ya 3\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"in a little over 12 hours\",\n      \"suggested_fix\": \"Badilisha “ndani ya takriban saa 12” kuwa “kwa muda unaozidi kidogo saa 12”.\",\n      \"translation_quote\": \"ndani ya takriban saa 12\"\n    },\n    {\n      \"location\": \"translation.html, aya ya 3\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"many states in the U.S.\",\n      \"suggested_fix\": \"Badilisha “mikoa mingi nchini Marekani” kuwa “majimbo mengi nchini Marekani”.\",\n      \"translation_quote\": \"mikoa mingi nchini Marekani\"\n    },\n    {\n      \"location\": \"translation.html, aya ya 5, nukuu ya Mhubiri 12:12\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"And further, by these, my son, be admonished\",\n      \"suggested_fix\": \"Badilisha “Zaidi ya hayo, mwanangu, kaeni ukumbushwe” kuwa “Zaidi ya hayo, mwanangu, onywa na mambo haya”.\",\n      \"translation_quote\": \"Zaidi ya hayo, mwanangu, kaeni ukumbushwe\"\n    },\n    {\n      \"location\": \"translation.html, aya ya 1\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"asked Conrad Grebel to baptize him\",\n      \"suggested_fix\": \"Sahihisha “amkubatishe” kuwa “ambatize”.\",\n      \"translation_quote\": \"aliomba Conrad Grebel amkubatishe\"\n    },\n    {\n      \"location\": \"translation.html, aya ya 3, 5, na 7\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"each page had to be set up; when he wrote; May our churches demonstrate\",\n      \"suggested_fix\": \"Badilisha “kila ukurasa ilikuwa inatakiwa” kuwa “kila ukurasa ulipaswa”; “alipyoandika” kuwa “alipoandika”; na “Na kanisa zetu ziakisi” kuwa “Na makanisa yetu yaakisi”.\",\n      \"translation_quote\": \"kila ukurasa ilikuwa inatakiwa; alipyoandika; Na kanisa zetu ziakisi\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 85\n}",
+    "content_bytes": 3066,
+    "content_evidence_truncated": false,
+    "content_sha256": "72d3bee69012ea6e406fc36241297e6674355cb3280c41d9a3d30e6c6576e26c",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 987,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 108,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3521,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2418,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4508
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

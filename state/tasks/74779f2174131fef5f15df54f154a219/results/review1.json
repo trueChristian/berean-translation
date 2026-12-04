@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "de693d2f-749a-4e85-9a87-35e37407fdab",
+    "response_id": "chatcmpl-ErL3hXSRjNu7WNhARuCAN3qTQFrn8",
+    "usage": {
+      "completion_tokens": 329,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 118,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4619,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3516,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4948
+    }
+  },
+  "received_at": "2026-12-04T10:53:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html، چوتھا پیراگراف، بیوی کے عہد کا اقتباس",
+        "severity": "major",
+        "source_quote": "her commitment to “whither thou goest, I will go” began a miracle.",
+        "suggested_fix": "اقتباس کو بیوی کی اپنے شوہر سے وابستگی کے مطابق کریں: ”تو جہاں جائے گا، میں بھی وہاں جاؤں گی“۔",
+        "translation_quote": "اس کے عہد ”تو جہاں جائے گی، میں بھی وہاں جاؤں گا“ نے ایک معجزے کا آغاز کیا۔"
+      },
+      {
+        "location": "html، پہلا پیراگراف",
+        "severity": "minor",
+        "source_quote": "Flushed with excitement",
+        "suggested_fix": "”جوش سے تمتماے ہوئے“ کی املا درست کرکے ”جوش سے تمتمائے ہوئے“ کریں۔",
+        "translation_quote": "جوش سے تمتماے ہوئے"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

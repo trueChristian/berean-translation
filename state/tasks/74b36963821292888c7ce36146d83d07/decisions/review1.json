@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, derde alinea",
+      "severity": "minor",
+      "source_quote": "differences ... that left them wondering which way they should think",
+      "suggested_fix": "Vervang ‘hen deden afvragen’ door ‘hen zich deden afvragen’.",
+      "translation_quote": "de meningsverschillen die van tijd tot tijd tijdens kerkelijke bijeenkomsten ontstonden en hen deden afvragen welke kant ze moesten kiezen"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "525b13a8-0d52-4547-8541-8d259a064c93",
+    "response_id": "chatcmpl-ErL3XI5j9VBY9pbubPnD61IOwGX4T",
+    "usage": {
+      "completion_tokens": 504,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 118,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7888,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6785,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8392
+    }
+  },
+  "received_at": "2026-12-04T10:53:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, הפסקה הפותחת „ג׳ון ס׳ ומריה”",
+        "severity": "major",
+        "source_quote": "John S. and Maria (Horning) Kurtz were my great, great grandparents.",
+        "suggested_fix": "החליפו את „היו סבי־רבי” ב„היו סבא וסבתא של סבי או סבתי”.",
+        "translation_quote": "ג׳ון ס׳ ומריה (הורנינג) קורץ היו סבי־רבי."
+      },
+      {
+        "location": "translation.html, הפסקה הפותחת „כפי שאמרתי קודם”",
+        "severity": "minor",
+        "source_quote": "Let’s not lose sight of our future home in heaven",
+        "suggested_fix": "החליפו ב„הבה לא נאבד מעינינו את ביתנו העתידי שבשמים”.",
+        "translation_quote": "הבה לא נאבד את עינינו מביתנו העתידי שבשמים"
+      },
+      {
+        "location": "translation.html, הפסקה הפותחת „עבור רבים”",
+        "severity": "minor",
+        "source_quote": "‘Six feet’ has become a well-recognized unit of measurement.",
+        "suggested_fix": "תקנו ל„״שש רגל״ הפכה ליחידת מידה מוכרת היטב.”",
+        "translation_quote": "״שישה רגל״ הפכה ליחידת מידה מוכרת היטב."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

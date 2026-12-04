@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:14+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: div.poem, stanza 1, lines 3–4\",\n      \"severity\": \"major\",\n      \"source_quote\": \"The true thy chartered freemen are / of every age and clime:\",\n      \"suggested_fix\": \"Walio waaminifu ndio raia wako wenye haki za uhuru<br>\\n  wa kila enzi na kila pembe ya dunia:\",\n      \"translation_quote\": \"Wa kweli ni raia walioteuliwa, wa kila umri na eneo:<br>\\n  wa kila umri na mkoa:\"\n    },\n    {\n      \"location\": \"html: div.poem, stanza 3, lines 1–2\",\n      \"severity\": \"major\",\n      \"source_quote\": \"How purely hath thy speech come down / from man's primaeval youth!\",\n      \"suggested_fix\": \"Jinsi maneno yako yalivyotufikia yakiwa safi<br>\\n  tangu siku za mwanzo za mwanadamu!\",\n      \"translation_quote\": \"Kwa uzuri gani hotuba yako imetoka<br>\\n  tangu utotoni pa mwanadamu!\"\n    },\n    {\n      \"location\": \"html: div.poem, stanza 4, line 1\",\n      \"severity\": \"major\",\n      \"source_quote\": \"How gleam thy watch-fires through the night\",\n      \"suggested_fix\": \"Jinsi mioto yako ya ulinzi inavyong'aa usiku kucha\",\n      \"translation_quote\": \"Jivuni vako vya kuangalia vinaangaza kupitia usiku\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 86\n}",
+    "content_bytes": 1225,
+    "content_evidence_truncated": false,
+    "content_sha256": "6b9b87a0a338c98cf49f576668722a6aa7dcedf63ebe2d54dfc1be3a67afb264",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 453,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 77,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1997,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 894,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2450
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

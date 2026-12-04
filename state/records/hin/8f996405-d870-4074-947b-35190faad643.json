@@ -19,6 +19,12 @@
       "event": "automatic_requested",
       "previous_task": "d33b206a874809b4f42e2d15158dc2f1",
       "task": "1253c6c5bac3290aca50a0b1436ee14c"
+    },
+    {
+      "at": "2026-12-04T10:52:50+00:00",
+      "event": "not_ready",
+      "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[28]: source /article[1]/div[1]/p[5]/br[3] ('start', 'br', ()); translation /article[1]/div[1]/p[5] ('end', 'p')",
+      "task": "1253c6c5bac3290aca50a0b1436ee14c"
     }
   ],
   "language": "hin",

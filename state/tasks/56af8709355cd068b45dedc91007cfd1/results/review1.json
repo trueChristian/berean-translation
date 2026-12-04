@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "d44b2121-28d8-4c1d-972d-2826730a6493",
+    "response_id": "chatcmpl-ErL3jNgX1f8E9IvQ1EH5ZCdHyk7yH",
+    "usage": {
+      "completion_tokens": 680,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 112,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11795,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10692,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12475
+    }
+  },
+  "received_at": "2026-12-04T10:52:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, avsnitt 2",
+        "severity": "major",
+        "source_quote": "My car was backed up to the house",
+        "suggested_fix": "Bilen sto rygget inn mot huset",
+        "translation_quote": "Bilen sto med fronten mot huset"
+      },
+      {
+        "location": "translation.html, første avsnitt etter sitatet fra Fil 3:13–14",
+        "severity": "minor",
+        "source_quote": "There’s a pressing and a reaching that must happen in your Christian life",
+        "suggested_fix": "Du må <em>anstrenge deg</em> og <em>strekke deg fram</em> i ditt kristne liv",
+        "translation_quote": "Det må skje en <em>anstrengelse</em> og en <em>strekning</em> i ditt kristne liv"
+      },
+      {
+        "location": "translation.html, avsnittet som begynner «Kjære venn»",
+        "severity": "minor",
+        "source_quote": "if you do not persevere in disciplining your spiritual life, you will lose!",
+        "suggested_fix": "Hvis du ikke holder ut og disiplinerer ditt åndelige liv, <u>vil</u> <u>du</u> <u>tape!</u>",
+        "translation_quote": "Hvis du ikke holder ut og disiplinerer ditt åndelige liv, <u>du</u> <u>vil</u> <u>tape!</u>"
+      },
+      {
+        "location": "translation.html, andre avsnitt under «Kravene til tiden din»",
+        "severity": "minor",
+        "source_quote": "fight the intense spiritual battles with the enemy",
+        "suggested_fix": "utkjempe de intense åndelige kampene mot fienden",
+        "translation_quote": "kjempe mot fiendens intense åndelige kamper"
+      },
+      {
+        "location": "translation.html, sitatet fra Dwight L. Moody",
+        "severity": "minor",
+        "source_quote": "Can this be death? Why, it is better than living!",
+        "suggested_fix": "Kan dette være døden? Jo, dette er bedre enn å leve!",
+        "translation_quote": "Kan dette være døden? Hvorfor, det er bedre enn å leve!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

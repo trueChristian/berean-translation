@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:17+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, stanza 5, lines 1–2\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Creator Spirit, work in me<br>\\n    These wonders sweet of Thine;\",\n      \"suggested_fix\": \"רוח בוראת, חוללי בי<br>\\n    את נפלאותייך המתוקות הללו;\",\n      \"translation_quote\": \"רוח היוצר, עבוד בי<br>\\n    את הנפלאות המתוקות הללו שלך;\"\n    },\n    {\n      \"location\": \"html, stanza 5, line 3\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Divine Redeemer, graciously\",\n      \"suggested_fix\": \"גואל אלוהי, בחסדך\",\n      \"translation_quote\": \"גואל אלוהי, ברחמיך חסד\"\n    },\n    {\n      \"location\": \"html, stanza 3, line 3\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"These marvels sweeter far to trace,\",\n      \"suggested_fix\": \"הפלאים הללו, שכה מתוק להתבונן בהם,\",\n      \"translation_quote\": \"פלאים שהם מתוקים יותר למעקב,\"\n    },\n    {\n      \"location\": \"html, stanza 6, line 4\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Through the new earth and Heaven.\",\n      \"suggested_fix\": \"ברחבי הארץ החדשה והשמים החדשים.\",\n      \"translation_quote\": \"ברחבי הארץ החדשה ובשמים.\"\n    },\n    {\n      \"location\": \"html, stanza 2, lines 3–4\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"I love Thee in the loveliness<br>\\n    Of Thy renewed earth.\",\n      \"suggested_fix\": \"אני אוהב אותך ביופייה<br>\\n    של אדמתך המתחדשת.\",\n      \"translation_quote\": \"אני אוהב אותך ביופיה של אדמתך המתחדשת.<br>\\n    \"\n    },\n    {\n      \"location\": \"html, figure/img/@alt\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"White orchids with purple centers\",\n      \"suggested_fix\": \"סחלבים לבנים עם מרכזים סגולים\",\n      \"translation_quote\": \"סחלב לבן עם מרכזים סגולים\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 93\n}",
+    "content_bytes": 2077,
+    "content_evidence_truncated": false,
+    "content_sha256": "ade8cf2a9f311cc043313b5abf1066970b4fa6db21285ec5e4b0660630f98f25",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 749,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 191,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2093,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 990,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2842
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -5,11 +5,48 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 539,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 112,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8430,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7327,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8969
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "HTML, alinea 6, eerste zin",
+      "severity": "minor",
+      "source_quote": "There are principles given in God’s Word that, if we have not embraced them, we will also ‘reel in a tizzy’",
+      "suggested_fix": "Vervang het begin van de zin door: ‘In Gods Woord staan beginselen. Als we die niet hebben omarmd, zullen ook wij ‘in rep en roer raken’ wanneer we te maken krijgen met dingen als de pandemie, waarover we helemaal geen controle hebben.’",
+      "translation_quote": "In Gods Woord staan beginselen die we, als we ze niet hebben omarmd, ons ook ‘in rep en roer zullen brengen’"
+    },
+    {
+      "location": "HTML, Schriftverwijzingen in alinea 3, 4, 9, 10 en 17",
+      "severity": "minor",
+      "source_quote": "1Pe 3:15; Luk 21:26 (tweemaal); Luk 14:26; Php 1:23-24; 1Ti 2:1-3",
+      "suggested_fix": "Gebruik gangbare Nederlandse boekafkortingen: ‘1 Petr. 3:15’, ‘Luc. 21:26’ (op beide plaatsen), ‘Luc. 14:26’, ‘Fil. 1:23-24’ en ‘1 Tim. 2:1-3’. Behoud de plaatsing en alle hoofdstuk- en versnummers.",
+      "translation_quote": "1Pe 3:15; Luk 21:26 (tweemaal); Luk 14:26; Php 1:23-24; 1Ti 2:1-3"
+    }
+  ],
+  "finished_at": "2026-12-04T10:52:54+00:00",
   "id": "31bddaae2070b5a1a592c68f54d47973",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "nld",
@@ -98,9 +135,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/87f48a5d662ba24787b099332cafd89c32bc7e704365e5699c245c0036ebb3b5.json",
   "stage": "review1",
   "stage_budget": {
@@ -115,7 +154,7 @@
     "total_reserved_usd": 0.764656,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 0,
   "translation_key": "70e9ca7234600ef7ccf8e8e8fe9937db2aa9ef42a90f47c7e9d5a9c54c069516",
   "translation_model_actual": "gpt-6-luna"

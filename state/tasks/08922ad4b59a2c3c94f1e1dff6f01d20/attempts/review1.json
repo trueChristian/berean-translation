@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:49+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, letzter Absatz vor <figure>\",\n      \"severity\": \"major\",\n      \"source_quote\": \"on that long ago Sunday afternoon\",\n      \"suggested_fix\": \"Ersetze „an jenem langen Sonntagnachmittag“ durch „an jenem lange zurückliegenden Sonntagnachmittag“.\",\n      \"translation_quote\": \"an jenem langen Sonntagnachmittag\"\n    },\n    {\n      \"location\": \"html, Absätze 1, 7 und 12\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"sitting on the road bank; pointing to the road bank; stood on the bank\",\n      \"suggested_fix\": \"Verwende für die Böschung am Straßenrand durchgehend „Straßenböschung“: „auf der Straßenböschung“, „auf die Straßenböschung“ und „auf der Böschung“.\",\n      \"translation_quote\": \"auf dem Straßenbord; auf das Straßenbord; standen … am Bord\"\n    },\n    {\n      \"location\": \"html, Absatz 2\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"With new ball bearings, they whizzed along with hardly any effort being applied to the pedals.\",\n      \"suggested_fix\": \"Ersetze den Satz durch: „Dank der neuen Kugellager sausten sie dahin, ohne dass man kräftig in die Pedale treten musste.“\",\n      \"translation_quote\": \"Mit neuen Kugellagern sausten sie dahin, obwohl kaum Mühe auf die Pedale ausgeübt wurde.\"\n    },\n    {\n      \"location\": \"html, letzter Absatz vor <figure>\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"bragging and showing off usually comes to a crashing end\",\n      \"suggested_fix\": \"Ersetze „dass Prahlen und Angeberei meist mit einem jähen Ende enden“ durch „dass Prahlen und Angeberei meist ein jähes Ende nehmen“.\",\n      \"translation_quote\": \"dass Prahlen und Angeberei meist mit einem jähen Ende enden\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1823,
+    "content_evidence_truncated": false,
+    "content_sha256": "e927dc5c84429a977fa230afb1faf3c9f79b7fb734c98d8154d5bc302746e7d2",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 623,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 138,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3219,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2116,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3842
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

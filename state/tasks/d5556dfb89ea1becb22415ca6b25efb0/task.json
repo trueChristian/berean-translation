@@ -5,11 +5,68 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 953,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 125,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7192,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6089,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8145
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, erster Absatz, Evas Ungehorsam",
+      "severity": "major",
+      "source_quote": "doing the only thing that God had lovingly asked her not to do",
+      "suggested_fix": "Ersetze „indem sie genau das tat, wozu Gott sie liebevoll nicht aufgefordert hatte“ durch „indem sie genau das tat, was Gott ihr liebevoll untersagt hatte“.",
+      "translation_quote": "indem sie genau das tat, wozu Gott sie liebevoll nicht aufgefordert hatte"
+    },
+    {
+      "location": "translation.html, Absatz über Heilpflanzen unter „Vorherrschaft von Dornen und Disteln“",
+      "severity": "minor",
+      "source_quote": "Blessed Thistle, Milk Thistle, Teasel",
+      "suggested_fix": "Ersetze „Blessed Thistle (Gesegnete Distel)“ durch die deutsche Pflanzenbezeichnung „Benediktenkraut“.",
+      "translation_quote": "Blessed Thistle (Gesegnete Distel), Mariendistel, Karde"
+    },
+    {
+      "location": "translation.html, Erklärung nach der Liste sowie Abschnitte „Tod“ und „Zersetzung und Verwesung“",
+      "severity": "minor",
+      "source_quote": "the six “D’s” of the curse; This is the one “D”; another “D” of the curse",
+      "suggested_fix": "Erläutere bei der ersten Nennung: „Wir werden sie heute die sechs ‚D‘ des Fluchs nennen – nach den Anfangsbuchstaben der englischen Begriffe.“ Die späteren Rückverweise können dann unverändert bleiben.",
+      "translation_quote": "die sechs „D“ des Fluchs; Das ist das eine „D“; ein weiteres „D“ des Fluchs"
+    },
+    {
+      "location": "translation.html, Römer-Zitat im blockquote",
+      "severity": "minor",
+      "source_quote": "the whole creation groaneth and travaileth in pain together until now",
+      "suggested_fix": "Ersetze „dass die ganze Schöpfung bis jetzt mit uns zusammen seufzt und in Wehen liegt“ durch „dass die ganze Schöpfung bis jetzt gemeinsam seufzt und in Wehen liegt“.",
+      "translation_quote": "dass die ganze Schöpfung bis jetzt mit uns zusammen seufzt und in Wehen liegt"
+    },
+    {
+      "location": "translation.html, Abschnitte „Verfall und Zerstörung“, „Tod“ und „Zersetzung und Verwesung“",
+      "severity": "minor",
+      "source_quote": "But add to that what man has done ...; In the midst of the curse given to Eve ...; Here, it returns to the soil as it decays and decomposes.",
+      "suggested_fix": "Korrigiere die drei grammatisch fehlerhaften Stellen zu: „Hinzu kommt jedoch, was der Mensch den Pflanzen, Tieren, dem Boden und seinen Mitmenschen angetan hat.“; „Mitten in dem Fluch, der über Eva ausgesprochen wurde, offenbart sich die erste Prophezeiung des Messias.“; „Hier kehrt sie zum Boden zurück, während sie verrottet und zerfällt.“",
+      "translation_quote": "Aber fügt man hinzu, was der Mensch den Pflanzen, Tieren, dem Boden und einander angetan hat.; Mitte des Fluchs, der Eva gegeben wurde, offenbart sich die erste Prophezeiung des Messias.; Hier kehrt sie als sie verrottet und zerfällt zum Boden zurück."
+    }
+  ],
   "id": "d5556dfb89ea1becb22415ca6b25efb0",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "deu",
@@ -98,11 +155,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/35b2c7029cc42ee53f5ba53e917d6f4f13fd2ec89b436bb9b340de5e3d8adc44.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +174,7 @@
     "total_reserved_usd": 0.744761,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "3526d7232367f018301aa220868e7605f6dcc0608e6b2e5d5a6771923f6938fe",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

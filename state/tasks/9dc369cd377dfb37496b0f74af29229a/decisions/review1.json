@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "html, Abschnitt „…Eine persönliche Beziehung zu Gott“, zweiter Absatz",
+      "severity": "major",
+      "source_quote": "While we do not promote child evangelism",
+      "suggested_fix": "Auch wenn wir Kinderevangelisation nicht befürworten",
+      "translation_quote": "Auch wenn wir Kinder nicht evangelisieren"
+    },
+    {
+      "location": "html, Bibelverweise in den Abschnitten „…Empathie entwickeln“ und „…Gehorsam entwickeln“",
+      "severity": "minor",
+      "source_quote": "–2Ti 3:2. / –Pro 29:15.",
+      "suggested_fix": "Die Buchabkürzungen durch gebräuchliche deutsche Formen ersetzen: „–2Tim 3:2.“ und „–Spr 29:15.“ Zahlen und Positionen unverändert lassen.",
+      "translation_quote": "–2Ti 3:2. / –Pro 29:15."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

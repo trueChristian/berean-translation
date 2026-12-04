@@ -5,11 +5,68 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 906,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 189,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10104,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9001,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11010
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, aya kuhusu Luka: maelezo ya ziara ya Gabrieli",
+      "severity": "major",
+      "source_quote": "her inner thoughts concerning the virgin birth",
+      "suggested_fix": "Badilisha “mawazo yake ya ndani kuhusu kuzaliwa kwa bikira” kuwa “mawazo yake ya ndani kuhusu kuzaliwa kwa Yesu na bikira”.",
+      "translation_quote": "mawazo yake ya ndani kuhusu kuzaliwa kwa bikira"
+    },
+    {
+      "location": "html, nukuu ya Zekaria 12:10-14",
+      "severity": "major",
+      "source_quote": "they shall look upon me whom they have pierced",
+      "suggested_fix": "Badilisha “watamtazama yeye waliyemchoma” kuwa “watanitazama mimi waliyemchoma”, ukihifadhi alama za HTML na sehemu nyingine za nukuu.",
+      "translation_quote": "watamtazama yeye waliyemchoma"
+    },
+    {
+      "location": "html, aya inayoanza “Ingawa machozi yao”",
+      "severity": "major",
+      "source_quote": "I would suggest that these are Jerusalem sympathizers",
+      "suggested_fix": "Badilisha “Ningesema hawa walikuwa wafadhili wa Yerusalemu” kuwa “Ningesema hawa walikuwa watu wa Yerusalemu waliomhurumia”. “Wafadhili” huleta maana ya kutoa msaada wa kifedha badala ya kuonyesha huruma.",
+      "translation_quote": "Ningesema hawa walikuwa wafadhili wa Yerusalemu"
+    },
+    {
+      "location": "html, sehemu “…Wenye Dhambi Wasio Tubu”",
+      "severity": "major",
+      "source_quote": "Lo, the infatuated one scoffs at the voice that warns him",
+      "suggested_fix": "Badilisha “Tazama, huyo mpumbavu amepagawa anadhihaki sauti inayomwonya” kuwa “Tazama, huyo aliyepumbazwa na dhambi anadhihaki sauti inayomwonya”. Chanzo hakisemi kwamba mtu huyo amepagawa.",
+      "translation_quote": "Tazama, huyo mpumbavu amepagawa anadhihaki sauti inayomwonya"
+    },
+    {
+      "location": "html, kichwa chenye “mateso” na aya mbili zinazofuata",
+      "severity": "minor",
+      "source_quote": "When we behold the suffering of our Lord; to conquer the sin of the world; conquered sin",
+      "suggested_fix": "Rekebisha upatanisho wa kisarufi: “Tunapoutazama mateso” kuwa “Tunapoyatazama mateso”; “kuushinda dhambi ya ulimwengu” kuwa “kuishinda dhambi ya ulimwengu”; na “akaushinda dhambi” kuwa “akaishinda dhambi”.",
+      "translation_quote": "Tunapoutazama mateso; kuushinda dhambi ya ulimwengu; akaushinda dhambi"
+    }
+  ],
   "id": "272640ab9cd58702667e8bed8b3e5cba",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "swa",
@@ -98,11 +155,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/0d71cef6e4973b4915f76e0d16675df12a4b50274687d1472c0a6487362f54dd.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +174,7 @@
     "total_reserved_usd": 0.767634,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "7fa09a16a8af66ad09eb74b6c474f6619dc6b91cded4fa3d09504dc621de72bb",
   "translation_model_actual": "gpt-6-luna"

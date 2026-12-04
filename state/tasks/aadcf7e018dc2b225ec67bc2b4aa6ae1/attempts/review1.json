@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:10+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: «Σωματική επαφή», πρώτη παράγραφος\",\n      \"severity\": \"major\",\n      \"source_quote\": \"babies were whisked away to the nursery for “professional” care the moment they were born\",\n      \"suggested_fix\": \"Αντικαταστήστε το «στο βρεφοκομείο» με το «στον θάλαμο νεογνών».\",\n      \"translation_quote\": \"τα μωρά τα έπαιρναν αμέσως στο βρεφοκομείο για «επαγγελματική» φροντίδα μόλις γεννιούνταν\"\n    },\n    {\n      \"location\": \"html: «…Προσωπική σχέση με τον Θεό», δεύτερη παράγραφος\",\n      \"severity\": \"major\",\n      \"source_quote\": \"A child who is under conviction is sometimes sullen, withdrawn, and not very cooperative.\",\n      \"suggested_fix\": \"Αντικαταστήστε το «που αισθάνεται την καταδίκη για την αμαρτία» με το «που βιώνει έλεγχο στη συνείδησή του για την αμαρτία του». Το χωρίο αναφέρεται στη συνειδητοποίηση της αμαρτίας που οδηγεί σε μετάνοια, όχι σε καταδίκη.\",\n      \"translation_quote\": \"Ένα παιδί που αισθάνεται την καταδίκη για την αμαρτία είναι μερικές φορές κακόκεφο, αποτραβηγμένο και όχι πολύ συνεργάσιμο.\"\n    },\n    {\n      \"location\": \"html: «…Ανάπτυξη υπακοής», πρώτη παράγραφος\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"walk in unquestioning obedience to God\",\n      \"suggested_fix\": \"Αντικαταστήστε το «με αδιαμφισβήτητη υπακοή στον Θεό» με το «με υπακοή στον Θεό χωρίς αμφισβήτηση».\",\n      \"translation_quote\": \"με αδιαμφισβήτητη υπακοή στον Θεό\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 2150,
+    "content_evidence_truncated": false,
+    "content_sha256": "90c9aa2a5683c387351936c9ae49977d93ff5d7c94e50323266eeb74da506661",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 608,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 103,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11279,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10176,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11887
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

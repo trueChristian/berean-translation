@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:48+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: абзац с цитатой Матфея 26:12\",\n      \"severity\": \"major\",\n      \"source_quote\": \"For in that she hath poured this ointment on my body, she did it for my burial –Matthew 26:12.\",\n      \"suggested_fix\": \"Заменить текст внутри соответствующего <em> на: «Излив это благовоние на Моё тело, она сделала это для Моего погребения – Матфея 26:12.» Не добавлять отсутствующие в оригинале слова следующего стиха.\",\n      \"translation_quote\": \"Ибо, так как она помазала тело Моё к погребению, то говорю вам, где бы ни проповедано было сие по всему миру, и о том, что она сделала, будет воспоминаться в её память – Матфея 26:12.\"\n    },\n    {\n      \"location\": \"html: абзац с цитатой 1 Петра 3:6\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Sara obeyed Abraham, calling him lord: whose daughters ye are, as long as ye do well, and are not afraid with any amazement\",\n      \"suggested_fix\": \"Заменить соответствующий фрагмент цитаты на: «Сара повиновалась Аврааму, называя его господином; вы — её дочери, если делаете добро и не поддаётесь никакому страху». Сохранить тег <em> и ссылку.\",\n      \"translation_quote\": \"Сара повиновалась Аврааму, называя его господином: которых вы дочь, так долго как добро творите и не боитесь никакого стыда\"\n    },\n    {\n      \"location\": \"html: первый абзац, цитата 2 Тимофею 1:4-7\",\n      \"severity\": \"major\",\n      \"source_quote\": \"thou stir up the gift of God\",\n      \"suggested_fix\": \"Заменить «чтобы ты привела в действие дар Божий» на «чтобы ты разжигал дар Божий»: обращение адресовано Тимофею, а не женщине.\",\n      \"translation_quote\": \"чтобы ты привела в действие дар Божий\"\n    },\n    {\n      \"location\": \"html: абзац о багряной нити и крови Иисуса\",\n      \"severity\": \"major\",\n      \"source_quote\": \"it is a beautiful type of the blood of Jesus\",\n      \"suggested_fix\": \"Заменить «является прекрасным образцом крови Иисуса» на «является прекрасным прообразом крови Иисуса». Здесь речь о библейском прообразе, а не об образце.\",\n      \"translation_quote\": \"является прекрасным образцом крови Иисуса\"\n    },\n    {\n      \"location\": \"html: абзац «Современные женщины завалены голосами…»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"As with their mother Eve, many of these voices appeal to her feminine spirit\",\n      \"suggested_fix\": \"Заменить предложение до «но» на: «Как и в случае с их праматерью Евой, многие из этих голосов взывают к женской природе». Нынешний оборот грамматически уподобляет Еве сами голоса.\",\n      \"translation_quote\": \"Подобно их матери Еве, многие из этих голосов обращаются к её женственному духу\"\n    },\n    {\n      \"location\": \"html: абзац об ожиданиях женщины от мужа\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Most women marry thinking that they have at last found their “savior” and rightly so.\",\n      \"suggested_fix\": \"Заменить «и таково их право» на «и для этого есть основания», сохранив одобрение обоснованности ожидания, а не формулировку права.\",\n      \"translation_quote\": \"Большинство женщин выходят замуж, думая, что наконец нашли своего «спасителя», и таково их право.\"\n    },\n    {\n      \"location\": \"html: абзац об отце и абзац об ожиданиях от мужа\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"A father who affirms his daughter’s godly femininity; love, affirmation, protection, and provision\",\n      \"suggested_fix\": \"Заменить «утвердительно относится к богобоязненной женственности своей дочери» на «поддерживает благочестивую женственность своей дочери», а «любви, подтверждения, защиты и обеспечения» — на «любви, признания её ценности, защиты и обеспечения».\",\n      \"translation_quote\": \"Отец, который утвердительно относится к богобоязненной женственности своей дочери; любви, подтверждения, защиты и обеспечения\"\n    },\n    {\n      \"location\": \"html: абзац, начинающийся «Матфей сообщает…»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"a woman, thought to be Mary of Bethany\",\n      \"suggested_fix\": \"Заменить «женщина, по мысли — Мария Вифанская» на «женщина, предположительно Мария из Вифании».\",\n      \"translation_quote\": \"женщина, по мысли — Мария Вифанская\"\n    },\n    {\n      \"location\": \"html: абзац о смысле и цели жизни\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Living purposefully blesses us and others\",\n      \"suggested_fix\": \"Заменить «Жить целеустремлённо — благословляет нас и других» на «Осмысленная жизнь приносит благословение нам и другим».\",\n      \"translation_quote\": \"Жить целеустремлённо — благословляет нас и других\"\n    },\n    {\n      \"location\": \"html: заключительное предложение\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Your peaceful, joyful countenance of a soul that’s at rest in Jesus is an influence that is rivaled by little else in this world.\",\n      \"suggested_fix\": \"Заменить предложение на: «Ваш спокойный, радостный облик, отражающий покой души в Иисусе, оказывает влияние, с которым мало что может сравниться в этом мире».\",\n      \"translation_quote\": \"Ваш спокойный, радостный облик души, пребывающей в покое у Иисуса, оказывает влияние, которому мало что может сравниться в этом мире.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 85\n}",
+    "content_bytes": 7562,
+    "content_evidence_truncated": false,
+    "content_sha256": "a32fb01a721a99e106c5fb0378235c11be56683a517b2f7914461a43b2a8fa9a",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1577,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 97,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9213,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8110,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10790
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

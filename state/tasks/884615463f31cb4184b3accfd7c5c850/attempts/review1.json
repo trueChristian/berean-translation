@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:06+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, paragraf penutup\",\n      \"severity\": \"major\",\n      \"source_quote\": \"realizing that we are a tiny part of Creation\",\n      \"suggested_fix\": \"Ganti “bagian kecil dari Sang Pencipta” dengan “bagian kecil dari ciptaan”.\",\n      \"translation_quote\": \"menyadari bahwa kita hanyalah bagian kecil dari Sang Pencipta\"\n    },\n    {\n      \"location\": \"html, p.lead dan paragraf kedua\",\n      \"severity\": \"major\",\n      \"source_quote\": \"“So, what brings you in today?” I asked Ben, a 40-year-old man who was sitting across from me. / “Well,” he answered.\",\n      \"suggested_fix\": \"Terjemahkan paragraf pembuka menjadi <p class=\\\"lead\\\"><span class=\\\"drop-cap\\\">“J</span>adi, apa yang membuat Anda datang hari ini?” tanya saya kepada Ben, seorang pria berusia 40 tahun yang duduk di hadapan saya.</p> Pada paragraf kedua, ganti “he answered” dengan “jawabnya”.\",\n      \"translation_quote\": \"“Sudah, apa yang membawamu datang hari ini?” I asked Ben, a 40-year-old man who was sitting across from me. / “Nah,” he answered.\"\n    },\n    {\n      \"location\": \"html, paragraf terakhir sebelum gambar ketiga\",\n      \"severity\": \"major\",\n      \"source_quote\": \"At best, an online resource will refer a user to seek emergency services or their local doctor.\",\n      \"suggested_fix\": \"Ganti “Paling tidak” dengan “Paling jauh” untuk mempertahankan makna batas kemampuan sumber daring.\",\n      \"translation_quote\": \"Paling tidak, sumber daya daring akan merujuk pengguna untuk mencari layanan darurat atau dokter setempat mereka.\"\n    },\n    {\n      \"location\": \"html, paragraf tentang akses pasien terhadap informasi medis\",\n      \"severity\": \"major\",\n      \"source_quote\": \"access the Holiest of Holies of medical information\",\n      \"suggested_fix\": \"Ganti “mengakses Yang Maha Kudus dari informasi medis” dengan “memasuki Ruang Mahakudus informasi medis”.\",\n      \"translation_quote\": \"mengakses Yang Maha Kudus dari informasi medis\"\n    },\n    {\n      \"location\": \"html, bagian Tidak Semua Dokter Sama, paragraf kedua\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"you tend to judge them based on their “bedside manner.”\",\n      \"suggested_fix\": \"Ganti “sikap di samping tempat tidur” dengan “cara mereka berinteraksi dengan pasien”.\",\n      \"translation_quote\": \"Anda cenderung menilai mereka berdasarkan “sikap di samping tempat tidur” mereka.\"\n    },\n    {\n      \"location\": \"html, bagian Bias Konfirmasi, paragraf tentang Hizkia\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"it is time for them to set their house in order\",\n      \"suggested_fix\": \"Ganti “menata rumah mereka” dengan “membereskan segala urusan mereka sebelum meninggal”.\",\n      \"translation_quote\": \"sudah waktunya bagi mereka untuk menata rumah mereka\"\n    },\n    {\n      \"location\": \"html, bagian Hikmat Sejati, paragraf tentang Yakobus 5:16\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"the effective, fervent prayer\",\n      \"suggested_fix\": \"Ganti “doa yang effektif dan bergelora” dengan “doa yang efektif dan sungguh-sungguh”.\",\n      \"translation_quote\": \"doa yang effektif dan bergelora\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 86\n}",
+    "content_bytes": 3273,
+    "content_evidence_truncated": false,
+    "content_sha256": "6cf94be2ae02ddff851dbe78a7490ed73a949455bd3cfb13c41bb31c28739d9d",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 895,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 67,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10210,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9107,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11105
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

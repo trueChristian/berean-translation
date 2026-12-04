@@ -5,11 +5,48 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:54+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 361,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 37,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6325,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5222,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6686
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, Bijbelverwijzing in de tweede alinea",
+      "severity": "minor",
+      "source_quote": "–2Pe 3:3-4",
+      "suggested_fix": "Vervang ‘–2Pe 3:3-4’ door ‘–2 Petrus 3:3-4’.",
+      "translation_quote": "–2Pe 3:3-4"
+    },
+    {
+      "location": "translation.html, alinea die begint met ‘Volgens het nieuwsartikel’",
+      "severity": "minor",
+      "source_quote": "According to the news article, the sense that they [children] are in control of their own lives and can handle disruptions on their own [is] a crucial element of emotional well-being.",
+      "suggested_fix": "Verwijder het eerste ‘is’: ‘Volgens het nieuwsartikel <em>het gevoel’ wordt ‘Volgens het nieuwsartikel <em>het gevoel’ niet; gebruik in plaats daarvan ‘Volgens het nieuwsartikel is <em>het gevoel dat ze</em> [kinderen] <em>zelf hun leven in de hand hebben en verstoringen zelf aankunnen een cruciaal onderdeel van emotioneel welzijn.</em>’.",
+      "translation_quote": "Volgens het nieuwsartikel is <em>het gevoel dat ze</em> [kinderen] <em>zelf hun leven in de hand hebben en verstoringen zelf aankunnen</em> [is] <em>een cruciaal onderdeel van emotioneel welzijn.</em>"
+    }
+  ],
+  "finished_at": "2026-12-04T10:52:54+00:00",
   "id": "39b1797481dcbb294f1b83a69e6f7dcb",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "nld",
@@ -98,9 +135,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/b7ff765f8559bfa449bcc3fa96998af8c080e379e2aabf4990c01d10eb68d98c.json",
   "stage": "review1",
   "stage_budget": {
@@ -115,7 +154,7 @@
     "total_reserved_usd": 0.735691,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 0,
   "translation_key": "2278bba221fce4c7f455fbe76f70569dee5c08465296c08eaa606e4d04a36e48",
   "translation_model_actual": "gpt-6-luna"

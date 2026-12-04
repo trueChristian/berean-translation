@@ -5,11 +5,96 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:50+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1256,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 72,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6760,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5657,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8016
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, bridges-lyrics, строфа 3, строка 1",
+      "severity": "major",
+      "source_quote": "Whose power a scepter sways",
+      "suggested_fix": "Заменить «Чьей властью скипетр владеет» на «Чья власть простирает скипетр».",
+      "translation_quote": "Чьей властью скипетр владеет"
+    },
+    {
+      "location": "translation.html, bridges-lyrics, строфа 4, строка 3",
+      "severity": "major",
+      "source_quote": "No angel in the sky can fully bear that sight",
+      "suggested_fix": "Заменить строку на «Ни один ангел на небе не в силах вполне вынести это зрелище,» — речь о созерцании прославленных ран, а не о чьём-либо взоре.",
+      "translation_quote": "Ни один ангел на небе не в силах полностью вынести тот взор"
+    },
+    {
+      "location": "translation.html, bridges-lyrics, строфа 6, строки 1–2",
+      "severity": "major",
+      "source_quote": "Crown Him the Lord of heaven! One with the Father known, / And the blest Spirit, through Him given from yonder triune throne!",
+      "suggested_fix": "Заменить эти строки, сохранив <br>, на «Венчайте Его, Господа небес! Он един с Отцом<br>\n    И благословенным Духом, через Него дарованным с того троичного престола!»",
+      "translation_quote": "Венчайте Его, Господа небес! Единого, познанного с Отцом,<br>\n    И блаженного Духа, через Него дарованного с того троичного престола!"
+    },
+    {
+      "location": "translation.html, абзац о мелодии Diademata, цитата Уотсона",
+      "severity": "major",
+      "source_quote": "Diademata makes a magnificent setting for the text, march-like and joyful without ever becoming mechanical or strident.",
+      "suggested_fix": "Сохранить <em>Diademata</em> и заменить остальную часть цитаты на «служит великолепным музыкальным обрамлением текста — маршевым и радостным, но никогда не становящимся механическим или резким».",
+      "translation_quote": "Diademata делает великолепную обстановку для текста, маршеобразную и радостную, не становясь при этом механической или резкой"
+    },
+    {
+      "location": "translation.html, первый абзац после blockquote",
+      "severity": "minor",
+      "source_quote": "What an exuberant and expressive exclamation written by Apostle Paul! As we look at a new hymn and hymn writer again",
+      "suggested_fix": "Заменить начало абзаца на «Какое восторженное и выразительное восклицание написал апостол Павел! Вновь обращаясь к новому гимну и его автору,»; далее сохранить текст начиная с «будем».",
+      "translation_quote": "Какой же это восторженный и выразительный восклик Павла апостола! Рассматривая новую гимн и автора гимна,"
+    },
+    {
+      "location": "translation.html, абзацы о выборе и сочетании строф",
+      "severity": "minor",
+      "source_quote": "The selection of verses depends on the hymnal. / most commonly appearing in hymnals today",
+      "suggested_fix": "Заменить «зависит от гимналья» на «зависит от сборника гимнов», а «в современных гимнальях» — на «в современных сборниках гимнов».",
+      "translation_quote": "Выбор строф зависит от гимналья. / наиболее часто появляющихся в современных гимнальях"
+    },
+    {
+      "location": "translation.html, bridges-lyrics, строфа 5, строка 2",
+      "severity": "minor",
+      "source_quote": "ineffably sublime",
+      "suggested_fix": "Заменить «неизримо возвышенного» на «неизреченно возвышенного».",
+      "translation_quote": "неизримо возвышенного"
+    },
+    {
+      "location": "translation.html, заключительный абзац",
+      "severity": "minor",
+      "source_quote": "for he is worthy!",
+      "suggested_fix": "Заменить «ибо Он достоиний!» на «ибо Он достоин!»",
+      "translation_quote": "ибо Он достоиний!"
+    },
+    {
+      "location": "translation.html, figure/img/@alt",
+      "severity": "minor",
+      "source_quote": "Sheet music for Crown Him with Many Crowns",
+      "suggested_fix": "Заменить значение alt на «Ноты гимна „Венчайте Его множеством венцов“», сохранив остальные атрибуты изображения.",
+      "translation_quote": "Нотная запись для 'Crown Him with Many Crowns'"
+    }
+  ],
   "id": "1d7851efa596aeb4304a6f6d40f7c86c",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "rus",
@@ -98,11 +183,13 @@
     }
   },
   "protected": false,
+  "quality_score": 87,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/abeb1f35c1949ea978d144c1eae3a8c74b9cda2edc2ef460b0d918ec0851fa83.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +202,7 @@
     "total_reserved_usd": 0.743597,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "01644cf9abc17411f3b235a99895bb87e8eec445a9ac28e6394d4afb94966251",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

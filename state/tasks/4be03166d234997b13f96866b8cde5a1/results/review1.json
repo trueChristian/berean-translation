@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "9e2131f4-ff0a-49d6-828c-60d45df8fef3",
+    "response_id": "chatcmpl-ErL46YRDX1CD20hxkGFO1a9xhAWlN",
+    "usage": {
+      "completion_tokens": 509,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 78,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11565,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10462,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12074
+    }
+  },
+  "received_at": "2026-12-04T10:52:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, avsnittet under «6. Uselviskhet», andre setning",
+        "severity": "major",
+        "source_quote": "love will not attempt to snatch that which belongs to me, even by right",
+        "suggested_fix": "Erstatt setningen med: «Eller vi kan si det slik: Kjærligheten prøver ikke å tilrive seg det som tilhører meg, selv om jeg har rett på det.»",
+        "translation_quote": "Kjærligheten prøver ikke å ta fra meg det som tilhører meg, selv ikke det jeg har rett på."
+      },
+      {
+        "location": "html, første avsnitt under «7. Godt lynne»",
+        "severity": "major",
+        "source_quote": "These all make up the character of a loveless soul.",
+        "suggested_fix": "Erstatt setningen med: «Alt dette kjennetegner en kjærlighetsløs sjel.» «Loveless» betyr uten kjærlighet, ikke uten sjel.",
+        "translation_quote": "Alt dette utgjør karakteren til en sjelløs person."
+      },
+      {
+        "location": "html, andre avsnitt under «5. Høflighet»",
+        "severity": "minor",
+        "source_quote": "Married brothers... / Courtesy is the grace that shows a special tenderness and respect for a fellow human being.",
+        "suggested_fix": "Erstatt «Giftesøsken …» med «Gifte brødre …» og «en medmenneske» med «et medmenneske».",
+        "translation_quote": "Giftesøsken … / Høflighet er nåden som viser en medmenneske særlig ømhet og respekt."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

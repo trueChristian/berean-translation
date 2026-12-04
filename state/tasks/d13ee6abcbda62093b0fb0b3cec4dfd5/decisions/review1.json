@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, παράγραφος 4",
+      "severity": "minor",
+      "source_quote": "her commitment to “whither thou goest, I will go” began a miracle",
+      "suggested_fix": "Αντικαταστήστε το «η δέσμευσή της να «όπου πας, θα πάω κι εγώ»» με «η προσήλωσή της στην υπόσχεση «όπου πας, θα πάω κι εγώ»».",
+      "translation_quote": "η δέσμευσή της να «όπου πας, θα πάω κι εγώ» έφερε ένα θαύμα"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

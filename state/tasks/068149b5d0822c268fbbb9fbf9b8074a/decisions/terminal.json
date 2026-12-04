@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, paragraph beginning “यदि हमने अब तक ऐसा नहीं किया है”",
+      "severity": "minor",
+      "source_quote": "ALL who live godly in Christ Jesus WILL suffer persecution.",
+      "suggested_fix": "Replace “जो कोई मसीह यीशु में भक्तिपूर्वक जीवन बिताना चाहेगा, वह सताव सहेंगे ही” with “वे सभी जो मसीह यीशु में भक्तिपूर्वक जीवन बिताएँगे, सताव सहेंगे ही”.",
+      "translation_quote": "जो कोई मसीह यीशु में भक्तिपूर्वक जीवन बिताना चाहेगा, वह सताव सहेंगे ही"
+    },
+    {
+      "location": "translation.html, paragraph beginning “आइए, संसार और चुने हुए सरकारी अधिकारियों”",
+      "severity": "minor",
+      "source_quote": "How well do we know our Bible? How well do we know our Savior?",
+      "suggested_fix": "Change both occurrences of “कितना अच्छी तरह” to “कितनी अच्छी तरह”.",
+      "translation_quote": "हम अपनी बाइबल को कितना अच्छी तरह जानते हैं? अपने उद्धारकर्ता को कितना अच्छी तरह जानते हैं?"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

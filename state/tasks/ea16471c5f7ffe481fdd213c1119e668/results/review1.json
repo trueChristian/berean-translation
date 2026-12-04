@@ -1,0 +1,178 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "6b3580dc-76aa-4873-80f9-85f0c7244154",
+    "response_id": "chatcmpl-ErL3PrG09L6i0glMNFMUpxUfl9nh0",
+    "usage": {
+      "completion_tokens": 2804,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 55,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5588,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4485,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8392
+    }
+  },
+  "received_at": "2026-12-04T10:53:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "source.html p[2]",
+        "severity": "major",
+        "source_quote": "upon the urgings of the Viceroy Potemkin ... eager to populate the land with foreign settlers",
+        "suggested_fix": "Badili kuwa “kwa himizo la Makamu wa Mfalme Potemkin” na “alikuwa na hamu ya kuijaza ardhi hiyo kwa walowezi wa kigeni”.",
+        "translation_quote": "kwa shinikizo la Vicero Potemkin ... alikuwa na hamu ya kuwakaa wakulima wa kigeni katika ardhi hiyo"
+      },
+      {
+        "location": "source.html p[5]",
+        "severity": "major",
+        "source_quote": "groups it had invited to settle its land ... were not the only ones targeted",
+        "suggested_fix": "Tumia “vikundi vingi ilivyokuwa imevialika kuja kuishi katika ardhi yake” na “Wamennonite hawakuwa pekee waliolengwa”.",
+        "translation_quote": "vikundi vingi ilivyokuwa yaalikwa kuja kuabiri ardhi yake ... hawakuwa pekee waliondaliwa"
+      },
+      {
+        "location": "source.html p[6], opening sentence",
+        "severity": "major",
+        "source_quote": "Unbeknownst to them, a full-scale revolution that would reshape Russia as a country was just around the corner.",
+        "suggested_fix": "Badili sentensi kuwa “Bila wao kujua, mapinduzi makubwa ambayo yangeibadili Urusi kama taifa yalikuwa karibu kutokea.”",
+        "translation_quote": "Wakijua au wasijui, mapinduzi ya kikamili yaliyorushia mabadiliko ya Urusi kama taifa yalikuwa karibu."
+      },
+      {
+        "location": "source.html p[6]",
+        "severity": "major",
+        "source_quote": "was deposed and exiled ... A civil war broke out",
+        "suggested_fix": "Tumia “aliondolewa madarakani na kupelekwa uhamishoni” na “Vita vya wenyewe kwa wenyewe vilizuka”.",
+        "translation_quote": "aliondolewa madarakani na kutawanywa ... Vita vya wenyewe kwa wenyewe vilivuka"
+      },
+      {
+        "location": "source.html p[7] and p[12]",
+        "severity": "major",
+        "source_quote": "killed for their race ... promoted the well-being of the German race",
+        "suggested_fix": "Badili “ukoo wake” kuwa “rangi yake” katika aya ya 7, na “ustawi wa ukoo wa Kijerumani” kuwa “ustawi wa watu wa jamii ya Wajerumani” katika aya ya 12.",
+        "translation_quote": "kuuliwa kwa sababu ya ukoo wake ... iliyokuza ustawi wa ukoo wa Kijerumani"
+      },
+      {
+        "location": "source.html p[8]",
+        "severity": "major",
+        "source_quote": "its vast fields sown with wheat developed specifically by the Mennonites",
+        "suggested_fix": "Badili kuwa “mashamba yake makubwa yakiwa yamepandwa ngano ya aina iliyoendelezwa mahsusi na Wamennonite”.",
+        "translation_quote": "mashamba yake makubwa yakiwa yameibwa ngano iliyotengenezwa mahsusi na Mennonites"
+      },
+      {
+        "location": "source.html p[8]",
+        "severity": "major",
+        "source_quote": "villages of comfort and, at times, extravagance",
+        "suggested_fix": "Badili “unyenyekevu wa kupindukia” kuwa “anasa za kupindukia”.",
+        "translation_quote": "vijiji vya starehe na, wakati mwingine, unyenyekevu wa kupindukia"
+      },
+      {
+        "location": "source.html p[10]",
+        "severity": "major",
+        "source_quote": "the agricultural communities that had fed Russia and many others besides ... Many of their churches ceased to exist entirely",
+        "suggested_fix": "Tumia “jamii za kilimo zilizokuwa zimeilisha Urusi na wengine wengi pia” na “Makanisa yao mengi yalikoma kuwapo kabisa”.",
+        "translation_quote": "jamii za kilimo zilizokuwa zikiliwahi kula Urusi na wengine wengi ... Makanisa mengi yalisimama kutokuwepo kabisa"
+      },
+      {
+        "location": "source.html p[11]",
+        "severity": "major",
+        "source_quote": "In a historical eye blink, the wealthy become the poor, and the favored become the hated.",
+        "suggested_fix": "Badili sentensi kuwa “Kwa kufumba na kufumbua katika historia, matajiri wanakuwa maskini, na waliopendelewa wanakuwa wanaochukiwa.”",
+        "translation_quote": "Kwa kiganjo cha kihistoria, matajiri wakawa masikini, na waliopewa walivyokuwa chukiwa."
+      },
+      {
+        "location": "source.html p[12], final clause",
+        "severity": "major",
+        "source_quote": "this must have seemed to be a God sent miracle to deliver them from their burdensome exile",
+        "suggested_fix": "Badili kuwa “hili lazima lilionekana kama muujiza uliotumwa na Mungu ili kuwaokoa kutoka uhamishoni mwao kulikowalemea”.",
+        "translation_quote": "hili lilionekana kama muujiza uliotumwa na Mungu kuwatoa kwenye uchomoro wao wa kifungo"
+      },
+      {
+        "location": "source.html p[14], opening sentence",
+        "severity": "major",
+        "source_quote": "the descendants of those helpless believers who gave their bodies at the stake and sword",
+        "suggested_fix": "Badili kuwa “wazao wa waumini wale wasio na uwezo wa kujilinda waliotoa miili yao kuuawa kwa kuchomwa kwenye nguzo na kwa upanga”.",
+        "translation_quote": "mabaki ya waumini wasio na msaada waliokuwa waliweka miili yao katika mwiba na upanga"
+      },
+      {
+        "location": "source.html p[14], second sentence",
+        "severity": "major",
+        "source_quote": "would win back their earthly heritage and riches, and it was in this might that they trusted",
+        "suggested_fix": "Badili kuwa “zingewarejeshea urithi wao wa kidunia na utajiri wao, nao walizitegemea nguvu hizo”.",
+        "translation_quote": "zitanirejesha urithi wao wa kidunia na utajiri, na ndiyo katika nguvu hizi walitamani"
+      },
+      {
+        "location": "source.html p[15]",
+        "severity": "major",
+        "source_quote": "the German army was eventually beaten back to its own borders ... Before this retreating army ran those that had looked to it for their deliverance.",
+        "suggested_fix": "Badili sehemu hii kuwa “hatimaye jeshi la Ujerumani lilisukumwa nyuma hadi mipakani mwake, kisha likasukumwa mbali zaidi na zaidi ndani ya nchi ya Ujerumani. Wale waliokuwa wamelitegemea liwaokoe walikimbia wakilitangulia jeshi hilo lililokuwa likirudi nyuma.”",
+        "translation_quote": "jeshi la Kijerumani hatimaye likashindwa kurudishwa hadi mipaka yake mwenyewe ... Kabla ya jeshi hili lilipojirejesha, walitoroka wale waliotegemea kwa wokovu wao."
+      },
+      {
+        "location": "source.html p[16]",
+        "severity": "major",
+        "source_quote": "accused of treason ... the treatment and exile of those who had opposed the USSR",
+        "suggested_fix": "Tumia “aliyeshtakiwa kwa uhaini” na “jinsi wale waliokuwa wameipinga USSR walivyotendewa na kupelekwa uhamishoni”.",
+        "translation_quote": "aliyedaiwa kuwa mwasi ... matibabu na kutawanywa kwa wale waliokataa USSR"
+      },
+      {
+        "location": "source.html p[1]",
+        "severity": "minor",
+        "source_quote": "The people we commonly refer to as the Russian Mennonites",
+        "suggested_fix": "Badili kuwa “Watu ambao kwa kawaida tunawaita Wamennonite wa Urusi”.",
+        "translation_quote": "Watu tunaowaambia kwa kawaida Mennonites wa Kirusi"
+      },
+      {
+        "location": "source.html p[2]",
+        "severity": "minor",
+        "source_quote": "The residents ... were mostly nomads ... two brothers ... were sent",
+        "suggested_fix": "Badili “waliokuwa zaidi wahamaji” kuwa “walikuwa hasa wahamaji”, na “ndugu wawili kutoka kanisa la Danzig waliotumwa” kuwa “ndugu wawili kutoka kanisa la Danzig walitumwa”.",
+        "translation_quote": "Wakazi ... waliokuwa zaidi wahamaji ... ndugu wawili kutoka kanisa la Danzig waliotumwa"
+      },
+      {
+        "location": "source.html p[3] and p[4]",
+        "severity": "minor",
+        "source_quote": "the “Old Colony” ... the barren plains and steppes",
+        "suggested_fix": "Tumia “Koloni la Kale” na “tambarare tasa na nyika za nyasi”.",
+        "translation_quote": "“Colony ya Kale” ... tambarare za utupu na steppes"
+      },
+      {
+        "location": "source.html p[4], p[5], p[7], p[9], p[10], p[13]",
+        "severity": "minor",
+        "source_quote": "the first years were hard ... As these pressures increased ... Russian ... burnt and decimated ... Eventually ... generally defenseless ... wholesale support",
+        "suggested_fix": "Sahihisha kwa mtiririko huo: “miaka ya mwanzo ilikuwa migumu”; “Kadiri mashinikizo haya yalivyozidi”; “Kirusi”; “vilichomwa moto na kuharibiwa”; “Hatimaye, kipindi hiki cha mapigano kilifikia mwisho”; “kwa ujumla kutokuwa na uwezo wa kujitetea”; “uungaji mkono kamili”.",
+        "translation_quote": "miaka ya mwanzo yalikuwa ngumu ... Kadri vishinikizo hivi vilivyozidi ... Kirusha ... vilichomwa moto na kulaharibiwa ... kipindi hiki cha mapigano kilikuja kikamalie ... kuto uwezo wa kujitetea ... maungwa mkono kwa wingi"
+      },
+      {
+        "location": "source.html p[11]",
+        "severity": "minor",
+        "source_quote": "to a people accustomed for generations",
+        "suggested_fix": "Badili “kwa people waliokuwa wamezoea” kuwa “kwa watu waliokuwa wamezoea”.",
+        "translation_quote": "kwa people waliokuwa wamezoea"
+      },
+      {
+        "location": "source.html figure img@alt",
+        "severity": "minor",
+        "source_quote": "A historical photograph of windmills, people, and livestock",
+        "suggested_fix": "Badili maelezo ya alt kuwa “Picha ya kihistoria ya vinu vya upepo, watu, na mifugo”.",
+        "translation_quote": "Picha ya kihistoria ya magurudumu ya upepo, watu, na mifugo"
+      },
+      {
+        "location": "source.html p[16], concluding exhortation and quotation",
+        "severity": "minor",
+        "source_quote": "lest we, too, fall in the pursuit of prosperity. “Ponder the path of thy feet, and let all thy ways be established”",
+        "suggested_fix": "Tumia “tusije nasi tukaanguka katika kutafuta ustawi. ‘Tafakari njia ya miguu yako, na njia zako zote ziimarishwe’”. Hifadhi rejeo la Mithali 4:26.",
+        "translation_quote": "isiwe hivyo nasi pia tushuke katika kutafuta ustawi. “Tafakari njia za miguu yako, na yawe njia zako zote zimarishwe”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 58
+  }
+}

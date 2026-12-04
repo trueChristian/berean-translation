@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:57+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, citatet ur Matteus 23:25–26\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Woe unto you, scribes and Pharisees, hypocrites!\",\n      \"suggested_fix\": \"Ersätt ”Ve er, skrifter och fariséer” med ”Ve er, skriftlärda och fariséer”.\",\n      \"translation_quote\": \"Ve er, skrifter och fariséer, ni hycklare!\"\n    },\n    {\n      \"location\": \"html, stycket som börjar ”Hur skarpsynta”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"these must first be recognized, mortified, and subdued\",\n      \"suggested_fix\": \"Ersätt ”erkännas, förnekas och undertryckas” med ”erkännas, dödas och underkuvas”. Här avses att döda syndiga begär, inte att förneka dem.\",\n      \"translation_quote\": \"dessa måste först erkännas, förnekas och undertryckas\"\n    },\n    {\n      \"location\": \"html, citatet ur Ordspråksboken 4:23\",\n      \"severity\": \"major\",\n      \"source_quote\": \"for out of it are the issues of life\",\n      \"suggested_fix\": \"Ersätt ”ty därifrån utgå sprången till livet” med ”ty därifrån utgår livet”.\",\n      \"translation_quote\": \"ty därifrån utgå sprången till livet\"\n    },\n    {\n      \"location\": \"html, stycket om Eunike\",\n      \"severity\": \"major\",\n      \"source_quote\": \"circumcised not her son but rather committed him to prayer\",\n      \"suggested_fix\": \"Ersätt ”icke omskar sin son utan hellre ålade sig bön” med ”inte omskar sin son utan i stället anförtrodde honom åt Gud i bön”.\",\n      \"translation_quote\": \"icke omskar sin son utan hellre ålade sig bön\"\n    },\n    {\n      \"location\": \"html, citatet ur Efesierbrevet 5:25–27\",\n      \"severity\": \"major\",\n      \"source_quote\": \"but that it should be holy and without blemish\",\n      \"suggested_fix\": \"Ersätt ”utan att hon måtte vara helig och fläckfri” med ”utan i stället vara helig och fläckfri”. Den nuvarande formuleringen säger att församlingen inte ska vara helig.\",\n      \"translation_quote\": \"utan att hon måtte vara helig och fläckfri\"\n    },\n    {\n      \"location\": \"html, citatet ur Johannes 17:6–17\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Holy Father, keep through thine own name those whom thou hast given me\",\n      \"suggested_fix\": \"Ersätt meningen med ”Helige Fader, bevara i ditt eget namn dem som du har gett mig, så att de blir ett, liksom vi är ett.” Det är människorna, inte namnet, som enligt den tryckta källtexten har getts till Jesus.\",\n      \"translation_quote\": \"Helige Fader, bevara dem genom ditt namn som du har givit mig, för att de må bliva ett, såsom vi äro.\"\n    },\n    {\n      \"location\": \"html, näst sista stycket\",\n      \"severity\": \"major\",\n      \"source_quote\": \"the keeping force rested not on the laurels of convincing words\",\n      \"suggested_fix\": \"Ersätt ”vilade icke på lovord” med ”vilade inte på framgången hos övertygande ord”.\",\n      \"translation_quote\": \"den bevarande kraften vilade icke på lovord\"\n    },\n    {\n      \"location\": \"html, genomgående språkbruk i löptext och citat\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"now are they holy; wearing of gold; the grace of life; We read; Most of us have received\",\n      \"suggested_fix\": \"Använd samtida svenska konsekvent: exempelvis ”nu är de heliga”, ”bärande av guld”, ”livets nåd”, ”Vi läser” och ”De flesta av oss har tagit emot”. Modernisera motsvarande ålderdomliga stavningar och pluralböjda verb genom hela artikeln.\",\n      \"translation_quote\": \"nu äro de heliga; bärande af guld; lifvets nåd; Vi läsa; De flesta av oss hava tagit emot\"\n    },\n    {\n      \"location\": \"html, flera stycken och citatet ur 1 Petrus 3:1–7\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"a rebellious child; a powerful force; moral decay; their own hearts; are not afraid with any amazement; the weaker vessel; honored her head; the heart of the believer\",\n      \"suggested_fix\": \"Ändra uttrycken till ”ett upproriskt barn”, ”en stark kraft”, ”moraliskt förfall”, ”sina egna hjärtans”, ”inte låter er skrämmas av något”, ”det svagare kärlet”, ”hedrade sitt överhuvud” och ”den troendes hjärta först tas om hand”.\",\n      \"translation_quote\": \"en upprorisk unge; en kraftfull kraft; moralisk förfall; sin egen hjärtas; icke frukten för nagon förskräckelse; en svagare behållare; hedrade sin överhuvud; den troendes hjärta först blir tagen om hand\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 78\n}",
+    "content_bytes": 4560,
+    "content_evidence_truncated": false,
+    "content_sha256": "5849a4c2048cc39bffa84a9d1d226f574016739e23a179669019864ba4b60470",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1385,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 109,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7266,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6163,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8651
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

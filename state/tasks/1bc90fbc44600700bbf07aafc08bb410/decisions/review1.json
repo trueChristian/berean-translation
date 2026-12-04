@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html، پیراگراف 24، شاگردوں کے دکھ اٹھانے کا جملہ",
+      "severity": "major",
+      "source_quote": "Consider the disciples, each one of them suffered for their Ultimately, they couldn’t but speak of the things they had seen and heard.",
+      "suggested_fix": "جملہ یوں کریں: ”شاگردوں پر غور کریں؛ اُن میں سے ہر ایک نے دکھ اٹھایا۔“ اصل انگریزی میں ”for their“ کے بعد عبارت نامکمل ہے؛ اس لیے کسی غیرمذکور شخص یا مقصد کو دکھ اٹھانے کی وجہ نہ بنائیں۔",
+      "translation_quote": "شاگردوں پر غور کریں؛ اُن میں سے ہر ایک نے اُن کے لیے دکھ اٹھایا۔"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

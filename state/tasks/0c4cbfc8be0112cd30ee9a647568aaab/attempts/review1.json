@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:49+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, párrafo que comienza «La bruma corporal se convierte en perfume»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"titles a married woman should blush to see, let alone a young girl possess\",\n      \"suggested_fix\": \"Sustituir «nombres que una mujer casada debería ruborizarse de ver, y mucho más una niña» por «nombres que deberían hacer sonrojar a una mujer casada con solo verlos, y con mayor razón a una jovencita que posea esos perfumes».\",\n      \"translation_quote\": \"nombres que una mujer casada debería ruborizarse de ver, y mucho más una niña\"\n    },\n    {\n      \"location\": \"translation.html, cita de 1 Pe 3:4-5\",\n      \"severity\": \"major\",\n      \"source_quote\": \"But let it [the adornment] be the hidden man of the heart\",\n      \"suggested_fix\": \"Sustituir «Mas el hombre escondido del corazón» por «Que vuestro adorno sea el ser interior del corazón», conservando el resto de la cita y su etiqueta <em>.\",\n      \"translation_quote\": \"Mas el hombre escondido del corazón\"\n    },\n    {\n      \"location\": \"translation.html, párrafo que comienza «¿Qué les estamos enseñando?»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"for the third or three-hundredth time\",\n      \"suggested_fix\": \"Sustituir «por tercera o por trescientas veces» por «por tercera o tricentésima vez».\",\n      \"translation_quote\": \"por tercera o por trescientas veces\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1522,
+    "content_evidence_truncated": false,
+    "content_sha256": "eebe8346ff8542f557132d6c6f2ac0da4c8d035e4ef4b718bb4ec5e7f212bde9",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 517,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 111,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6766,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5663,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7283
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

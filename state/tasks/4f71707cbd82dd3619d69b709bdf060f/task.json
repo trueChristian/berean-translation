@@ -5,11 +5,68 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:48+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 789,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 86,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4433,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3330,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5222
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, aya ya mwisho",
+      "severity": "major",
+      "source_quote": "restore to [us] the years that the locust hath eaten!",
+      "suggested_fix": "Rudisha nukuu iliyokosekana pamoja na tagi yake kabla ya rejeo: <em>kuturudishia miaka iliyoliwa na nzige!</em>",
+      "translation_quote": "Kwa kweli Mungu ametimiza ahadi yake ya … (Yoeli 2:25a)"
+    },
+    {
+      "location": "translation.html, aya ya 4, kauli ya kujitoa kwa mume",
+      "severity": "major",
+      "source_quote": "her commitment to “whither thou goest, I will go” began a miracle",
+      "suggested_fix": "Badilisha kauli kuwa “uendako, nitakwenda” ili ihifadhi ahadi ya kumfuata mwenzake.",
+      "translation_quote": "kujitoa kwake kwa kauli “niendako, nitakwenda” kulianza muujiza"
+    },
+    {
+      "location": "translation.html, aya ya 4, utambulisho wa wahusika",
+      "severity": "major",
+      "source_quote": "The devil was hard at work ... He allowed his heart and eyes ... Her strong opinions ... He was neither repentant nor asking forgiveness, but she continually forgave",
+      "suggested_fix": "Weka wahusika wazi: “Mume aliruhusu moyo na macho yake kuvutiwa…”; “Maoni ya mke yenye msimamo mkali na tabia yake ya kutawala…”; na “Mume hakutubu wala kuomba msamaha, lakini mke aliendelea kusamehe…”.",
+      "translation_quote": "Ibilisi alikuwa akifanya kazi kwa bidii ... Aliruhusu moyo na macho yake ... Maoni yake yenye msimamo mkali ... Yeye hakutubu wala kuomba msamaha, lakini yeye aliendelea kusamehe"
+    },
+    {
+      "location": "translation.html, aya mbili za mwisho",
+      "severity": "major",
+      "source_quote": "powerful in rebuilding trust; beautiful in building trust",
+      "suggested_fix": "Badilisha “katika kujenga upya tumaini” kuwa “katika kujenga upya kuaminiana”, na “katika kujenga tumaini na uhusiano” kuwa “katika kujenga kuaminiana na uhusiano”.",
+      "translation_quote": "katika kujenga upya tumaini; katika kujenga tumaini na uhusiano"
+    },
+    {
+      "location": "translation.html, mwanzo wa aya ya pili kutoka mwisho",
+      "severity": "minor",
+      "source_quote": "My, Ann’s response to Mark’s repentance",
+      "suggested_fix": "Badilisha mwanzo kuwa “Mwitikio wangu mimi Ann kwa toba ya Mark” ili kuhifadhi simulizi la Ann katika nafsi ya kwanza.",
+      "translation_quote": "Mwitikio wa Ann kwa toba ya Mark"
+    }
+  ],
   "id": "4f71707cbd82dd3619d69b709bdf060f",
   "issue_id": "749fd67f-e1cb-556f-b9a4-ab27a8dd2b36",
   "language": "swa",
@@ -98,11 +155,13 @@
     }
   },
   "protected": false,
+  "quality_score": 87,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/c54fa4226bc3571d72d5ba970bfd4c62db65eb663495f74611d338b1b68642ab.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +174,7 @@
     "total_reserved_usd": 0.706907,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "1bf5c8554764ed4471c47995f49aa02fe7d6bf91d9d43e527de9f8a46981246f",
   "translation_model_actual": "gpt-6-luna"

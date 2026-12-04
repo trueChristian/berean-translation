@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "5d928cc7-88a4-4bdb-8955-fd53fd1c3236",
+    "response_id": "chatcmpl-ErL3OUY9hwGKwbiTpH6Eggo3vhX9z",
+    "usage": {
+      "completion_tokens": 729,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 85,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5506,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4403,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6235
+    }
+  },
+  "received_at": "2026-12-04T10:53:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, laatste alinea",
+        "severity": "critical",
+        "source_quote": "It came through Him that is able to deliver us who, through fear of death, were subject to bondage.",
+        "suggested_fix": "Vervang de zin door: “Die kwam door Hem die ons kan verlossen, ons die door angst voor de dood aan slavernij onderworpen waren.”",
+        "translation_quote": "Die kwam door Hem die ons kan verlossen, die ons, door de vrees voor de dood, dienstbaar maakte aan slavernij."
+      },
+      {
+        "location": "translation.html, tweede alinea, verwijzing na het tweede citaat",
+        "severity": "major",
+        "source_quote": "(Deuteronomy 1:45)",
+        "suggested_fix": "Vervang de verwijzing na het tweede citaat door “(Deuteronomium 1:45)”; de verwijzing naar 1:42 staat al op de juiste plaats aan het begin van de alinea.",
+        "translation_quote": "(Deuteronomium 1:42,45)"
+      },
+      {
+        "location": "translation.html, derde en zesde alinea",
+        "severity": "major",
+        "source_quote": "For this thing I besought the Lord thrice, that it might depart from me. / Paul “besought the Lord thrice, that it might depart from me.”",
+        "suggested_fix": "Vervang in de derde alinea “Hiervoor heb ik de Heere driemaal aangebeden” door “Hierom heb ik de Heere driemaal gesmeekt”. Vervang in de zesde alinea “de Heere driemaal aangebeden” door “de Heere driemaal gesmeekt”. Het gaat om een dringend verzoek, niet om aanbidding.",
+        "translation_quote": "Hiervoor heb ik de Heere driemaal aangebeden, dat het van mij zou weggaan. / Paulus heeft “de Heere driemaal aangebeden, dat het van mij zou weggaan.”"
+      },
+      {
+        "location": "translation.html, tweede alinea",
+        "severity": "minor",
+        "source_quote": "but they rebelled at His “no.”",
+        "suggested_fix": "Vervang “zij verzette zich” door “zij verzetten zich”.",
+        "translation_quote": "maar zij verzette zich tegen Zijn “nee.”"
+      },
+      {
+        "location": "translation.section",
+        "severity": "minor",
+        "source_quote": "BIBLE DOCTRINES",
+        "suggested_fix": "Gebruik “BIJBELSE LEERSTELLINGEN”.",
+        "translation_quote": "BIJBELSE LEERSTELLEN"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 87
+  }
+}

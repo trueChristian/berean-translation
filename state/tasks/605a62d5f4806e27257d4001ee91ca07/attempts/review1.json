@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:00+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html，亚伯拉罕与撒拉前往埃及的段落，创世记12:13引文\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Say, I pray thee, thou art my sister: that it may be well with me for thy sake; and my soul shall live because of thee\",\n      \"suggested_fix\": \"将该处<em>内的引文改为：“请你说你是我的妹妹，使我因你的缘故得平安，我的性命也因你得以保全──创世记 12:13。”\",\n      \"translation_quote\": \"你既为我有益，我必因此得存性命──创世记 12:13。\"\n    },\n    {\n      \"location\": \"translation.html，撒拉顺服亚伯拉罕的段落，彼得前书3:6引文\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Sara obeyed Abraham, calling him lord: whose daughters ye are, as long as ye do well, and are not afraid with any amazement\",\n      \"suggested_fix\": \"将该处<em>内的引文改为：“……撒拉顺服亚伯拉罕，称他为主；你们若行善，不因任何惊吓而惧怕，就是撒拉的女儿了──彼得前书 3:6。”\",\n      \"translation_quote\": \"……撒拉顺服亚伯拉罕，称他为主人：你们若行善、不叫人惧怕什么惊吓的事，就是这样你们的女儿──彼得前书 3:6。\"\n    },\n    {\n      \"location\": \"translation.html，首段提摩太后书1:4-7引文\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"the gift of God, which is in thee by the putting on of my hands\",\n      \"suggested_fix\": \"将“神所赐你们的恩赐”改为“神所赐你的恩赐”，保持对提摩太个人的称呼。\",\n      \"translation_quote\": \"神所赐你们的恩赐\"\n    },\n    {\n      \"location\": \"translation.html，喇合信心根基的段落\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"His plan to judge her people\",\n      \"suggested_fix\": \"将“祂审判她列民计划”改为“祂审判她同胞的计划”。\",\n      \"translation_quote\": \"祂审判她列民计划\"\n    },\n    {\n      \"location\": \"translation.html，“呼召众妇成为有信心的妇人”标题后的段落\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"They have found the deepest longings of their feminine heart met in Him.\",\n      \"suggested_fix\": \"将该句改为：“她们女性心灵最深的渴望已在祂里面得到满足。”\",\n      \"translation_quote\": \"她们已在祂里面找到女性心灵最深的渴望。\"\n    },\n    {\n      \"location\": \"translation.html，马大忙于服侍的段落\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"But Jesus chided her with “Martha, Martha”.\",\n      \"suggested_fix\": \"将该句改为：“但耶稣轻责她说：‘马大，马大。’”以保留原文既有责备又带亲切的语气。\",\n      \"translation_quote\": \"但耶稣称她“马大，马大”。\"\n    },\n    {\n      \"location\": \"translation.html，朱红线预表耶稣宝血的段落\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"it is a beautiful type of the blood of Jesus\",\n      \"suggested_fix\": \"将“它是耶稣血的美好型象”改为“它是耶稣宝血的美好预表”。\",\n      \"translation_quote\": \"它是耶稣血的美好型象\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 88\n}",
+    "content_bytes": 3254,
+    "content_evidence_truncated": false,
+    "content_sha256": "69de78b9f2f2f2a12ec54afc7b7c4e5c269f456b9e693fb26ae04739da241c13",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1056,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 91,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8900,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7797,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9956
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

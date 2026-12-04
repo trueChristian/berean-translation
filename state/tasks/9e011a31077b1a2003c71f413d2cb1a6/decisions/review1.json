@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, erster Absatz",
+      "severity": "minor",
+      "source_quote": "The eyes of your understanding being enlightened; <strong>that ye may know what is the hope of his calling…</strong>",
+      "suggested_fix": "Die doppelte Wiedergabe entfernen: „erleuchte die Augen eures Herzens, <strong>damit ihr wisst, was die Hoffnung seiner Berufung ist…</strong>“.",
+      "translation_quote": "erleuchte die Augen eures Herzens, damit ihr wisst, was die Hoffnung seiner Berufung ist… <strong>dass ihr wisset, was die Hoffnung seiner Berufung ist…</strong>"
+    },
+    {
+      "location": "translation.html, dritter Absatz, erste zwei Sätze",
+      "severity": "minor",
+      "source_quote": "What is purpose? Do you have purpose?",
+      "suggested_fix": "„Was bedeutet es, ein Ziel im Leben zu haben? Hast du ein solches Ziel?“ Damit bleibt die zunächst allgemeine Frage nach der Zielorientierung erhalten, die anschließend anhand von Sport, Beruf und Hobby erläutert wird.",
+      "translation_quote": "Was ist Zielsetzung bzw. Berufung? Hast du eine Berufung?"
+    },
+    {
+      "location": "translation.html, Zitat aus Hebräer 12,1-2",
+      "severity": "minor",
+      "source_quote": "Wherefore seeing we also are compassed about with so great a cloud of witnesses, let us lay aside every weight, and the sin which doth so easily beset us, and let us run with patience the race that is set before us, Looking unto Jesus",
+      "suggested_fix": "Den grammatisch unvollständigen Satzanfang korrigieren: „Darum lasst uns, weil auch wir eine so große Wolke von Zeugen um uns haben, jede Last und die Sünde ablegen, die uns so leicht umstrickt, und mit Geduld den Wettlauf laufen, der vor uns liegt, und dabei auf Jesus blicken“. Den anschließenden Zitattext und die Referenz beibehalten.",
+      "translation_quote": "Darum wir auch, weil wir eine so große Wolke von Zeugen um uns haben, ablegen alles Gewicht und die Sünde, die uns so leicht umstrickt, und laufen mit Geduld in dem vorgestellten Wettlauf, und blicken auf Jesus"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

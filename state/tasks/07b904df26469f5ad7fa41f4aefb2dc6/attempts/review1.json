@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:49+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html，第1段\",\n      \"severity\": \"major\",\n      \"source_quote\": \"live for God and others instead of themselves\",\n      \"suggested_fix\": \"将“为神而活，而不是为自己”改为“为神和他人而活，而不是为自己”。\",\n      \"translation_quote\": \"为神而活，而不是为自己\"\n    },\n    {\n      \"location\": \"html，引用以弗所书5:27的段落\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Jesus is coming back for “. . .a glorious church, not having spot, or wrinkle, or any such thing; but that it should be holy and without blemish”\",\n      \"suggested_fix\": \"将该句改为：使徒保罗说，耶稣将要再来，迎接“……一个荣耀的教会，没有玷污、皱纹或任何这类缺陷，而是圣洁、没有瑕疵的”（弗5:27）。\",\n      \"translation_quote\": \"使徒保罗说耶稣是为“……要用圣洁洁净的教会，毫无玷污、皱纹等类的病，乃要使她成为圣洁没有瑕疵”（弗5:27）。\"\n    },\n    {\n      \"location\": \"html，“爱”标题下第2段\",\n      \"severity\": \"major\",\n      \"source_quote\": \"“charity (love) beareth all things, believeth all things, hopeth all things, endureth all things” (1 Cor. 13:7)\",\n      \"suggested_fix\": \"将引文及出处改为“爱凡事包容，凡事相信，凡事盼望，凡事忍耐”（林前13:7），删除原文没有引用的第4节内容。\",\n      \"translation_quote\": \"“爱是恒久忍耐，又有恩慈；爱是不嫉妒，不自夸，不张狂……凡事包容，凡事相信，凡事盼望，凡事忍耐”（林前13:4,7）\"\n    },\n    {\n      \"location\": \"html，亚历山大来到城外的段落\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Alexander raised his voice and demanded to see the king.\",\n      \"suggested_fix\": \"将“高声命令人见国王”改为“高声要求见国王”。\",\n      \"translation_quote\": \"他站在城墙外，高声命令人见国王。\"\n    },\n    {\n      \"location\": \"html，倒数第2段\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Suffering for and with each other, plus denying ourselves for each other\",\n      \"suggested_fix\": \"将“为彼此受苦，并为彼此舍己”改为“为彼此受苦、与彼此一同受苦，并为彼此舍己”。\",\n      \"translation_quote\": \"为彼此受苦，并为彼此舍己\"\n    },\n    {\n      \"location\": \"html，“愿意受苦”标题下第2段\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"a faith that people showed by their life, and their death was something worth dying for\",\n      \"suggested_fix\": \"将破折号后的文字改为“人们以生与死彰显一种值得为之舍命的信仰”。\",\n      \"translation_quote\": \"人们用生命来显明信心，他们的死是值得为之而死的事\"\n    },\n    {\n      \"location\": \"html，“顺服”标题下列表第3项\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"to every ordinance of man for the Lord’s sake\",\n      \"suggested_fix\": \"将“顺服各人的制度”改为“顺服人所设立的一切制度”，保留现有经文出处。\",\n      \"translation_quote\": \"为主的缘故，顺服各人的制度（彼前2:13）。\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 87\n}",
+    "content_bytes": 3294,
+    "content_evidence_truncated": false,
+    "content_sha256": "5ef726a36de55a6965f9fd6fab188063e40b4eccd38bf429c9695b33260257d2",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1069,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 129,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7765,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6662,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8834
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

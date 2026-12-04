@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "5b39bbd5-ec4e-4d1c-9947-f96b30decb87",
+    "response_id": "chatcmpl-ErL4MClGjbIGTC5Z9aGl97Pxel755",
+    "usage": {
+      "completion_tokens": 484,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 146,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5199,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4096,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5683
+    }
+  },
+  "received_at": "2026-12-04T10:53:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, paragraphs 2 and 3",
+        "severity": "major",
+        "source_quote": "“The Bible mentions several types of spirits”; “the type of spirit that is defined in the Bible.”",
+        "suggested_fix": "בשני המקומות החליפו את ״התנ״ך״ ב״כתבי הקודש״, כך שהמונח יכלול גם את הברית החדשה שממנה מובאים הפסוקים בהמשך.",
+        "translation_quote": "״התנ״ך מזכיר כמה סוגי רוחות״; ״בסוג הרוח המתואר בתנ״ך״"
+      },
+      {
+        "location": "translation.html, final paragraph, Psalms 16:8, 9 quotation",
+        "severity": "major",
+        "source_quote": "my flesh also shall rest in hope",
+        "suggested_fix": "החליפו את ״אַף בְּשָׂרִי יִשְׁכֹּן לָבֶטַח״ ב״גם גופי ינוח בתקווה״, כדי לשמר את משמעות הנוסח האנגלי המצוטט.",
+        "translation_quote": "אַף בְּשָׂרִי יִשְׁכֹּן לָבֶטַח"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

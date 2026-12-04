@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, दूसरा अनुच्छेद, अंतिम वाक्य",
+      "severity": "major",
+      "source_quote": "we have no reason to doubt God will do the same for us in 2024.",
+      "suggested_fix": "सदियों से मनुष्य के प्रति परमेश्वर की निष्ठा को देखते हुए, हमारे पास इस बात पर संदेह करने का कोई कारण नहीं है कि परमेश्वर 2024 में हमारे लिए भी ऐसा ही करेंगे।",
+      "translation_quote": "हमारे पास कोई कारण नहीं है यह संदेह करने का कि परमेश्वर 2024 में हमारे साथ ऐसा ही नहीं करेंगे।"
+    },
+    {
+      "location": "translation.html, div.poem, तीसरी पंक्ति",
+      "severity": "major",
+      "source_quote": "Transported with the view, I’m lost",
+      "suggested_fix": "उस दृश्य से भावविभोर होकर, मैं खो जाता हूँ",
+      "translation_quote": "उस दर्शन से लीजित होकर, मैं खो जाता हूँ"
+    },
+    {
+      "location": "translation.html, तीसरा अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "We face burnout.",
+      "suggested_fix": "हम अत्यधिक मानसिक और शारीरिक थकावट (बर्नआउट) का सामना करते हैं।",
+      "translation_quote": "हम जलने (बर्नआउट) का सामना करते हैं।"
+    },
+    {
+      "location": "translation.html, समापन का मुख्य अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "May we give our all to Him and to the work of His kingdom in heartfelt thanksgiving for His unspeakable gift.",
+      "suggested_fix": "हम उसके अवर्णनीय उपहार के लिए हृदय से धन्यवाद देते हुए अपना सब कुछ उसे और उसके राज्य के कार्य को समर्पित करें।",
+      "translation_quote": "क्या हम अपने सबकुछ उसे और उसके राज्य के कार्य को समर्पित करें, हृदय से धन्यवाद के साथ उसके अवर्णनीय उपहार के लिए।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

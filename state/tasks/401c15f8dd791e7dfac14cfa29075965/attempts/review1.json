@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:55+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, παράγραφος 6\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Paul “besought the Lord thrice, that it might depart from me.”\",\n      \"suggested_fix\": \"Ο Παύλος «παρακάλεσε τρεις φορές τον Κύριο να απομακρυνθεί από μένα αυτό το αγκάθι».\",\n      \"translation_quote\": \"Ο Παύλος «παρακάλεσε τρεις φορές τον Κύριο να φύγει από μένα».\"\n    },\n    {\n      \"location\": \"translation.html, τελευταία παράγραφος, πρόταση για τη λύτρωση\",\n      \"severity\": \"major\",\n      \"source_quote\": \"It came through Him that is able to deliver us who, through fear of death, were subject to bondage.\",\n      \"suggested_fix\": \"Ήρθε μέσω Εκείνου που έχει τη δύναμη να λυτρώσει εμάς που, εξαιτίας του φόβου του θανάτου, ήμασταν υποδουλωμένοι.\",\n      \"translation_quote\": \"Ήρθε μέσω Εκείνου που έχει τη δύναμη να μας λυτρώσει, εμείς που, από φόβο του θανάτου, ήμασταν υποκείμενοι σε δέσμευση.\"\n    },\n    {\n      \"location\": \"translation.html, παράγραφος 4\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Let us focus our attention upon prayerful Paul’s acceptance of God’s “no.”\",\n      \"suggested_fix\": \"Ας εστιάσουμε την προσοχή μας στο πώς ο Παύλος, άνθρωπος της προσευχής, αποδέχτηκε το «όχι» του Θεού.\",\n      \"translation_quote\": \"Ας εστιάσουμε την προσοχή μας στην προσευχητική αποδοχή του Θεού «όχι» από τον Παύλο.\"\n    },\n    {\n      \"location\": \"translation.html, παράγραφος 17, λόγια του Σωτήρα\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"“Not my will, but thine, be done,”\",\n      \"suggested_fix\": \"«Όχι το δικό μου θέλημα, αλλά το δικό Σου να γίνει»\",\n      \"translation_quote\": \"«Ούτε το θέλημά μου, αλλά το θέλημά Σου να γίνει»\"\n    },\n    {\n      \"location\": \"translation.html, παράγραφος 20\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Hence, multiplied millions have been emboldened\",\n      \"suggested_fix\": \"Έτσι, πολλά εκατομμύρια άνθρωποι πήραν θάρρος\",\n      \"translation_quote\": \"Έτσι, πολλαπλάσιοι εκατομμύρια ενισχύθηκαν\"\n    },\n    {\n      \"location\": \"translation.html, τελευταία παράγραφος, περιγραφή της ελπίδας\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"but it came in unquenchable hope\",\n      \"suggested_fix\": \"αλλά ήρθε μέσα από μια άσβεστη ελπίδα\",\n      \"translation_quote\": \"αλλά ήρθε σε απεριόριστη ελπίδα\"\n    },\n    {\n      \"location\": \"translation.html, τελευταία παράγραφος, τελική παράθεση\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"“Thanks be unto God for his unspeakable gift.”\",\n      \"suggested_fix\": \"«Ευχαριστούμε τον Θεό για το ανείπωτο δώρο Του».\",\n      \"translation_quote\": \"«Δόξα τω Θεώ διά το ανείπωτο αυτού δώρον.»\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 91\n}",
+    "content_bytes": 3655,
+    "content_evidence_truncated": false,
+    "content_sha256": "e7e00e43cec62dea2f013fdd2f5ae1ec76adaaaffde91810108bdecc0a58778f",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1011,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 146,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6652,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5549,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7663
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

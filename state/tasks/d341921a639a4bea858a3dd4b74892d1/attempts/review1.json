@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:15+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html：第二个小标题后的第二段，原则引语及其后括注\",\n      \"severity\": \"major\",\n      \"source_quote\": \"The rule is, “Cleanse first that which is within, to get cleansed from the filthiness of the spirit.”\",\n      \"suggested_fix\": \"将“原则是”之后的引语及括注替换为：原则是：“先洁净里面，除去心灵的污秽。”保留本段末尾原有的箴言 4:23 引用，不在此另加经文出处。\",\n      \"translation_quote\": \"原则是：“当先保守你的心，胜过保守一切，因为一生的泉源由心发出——箴言 4:23。”（意合上下文并在中文常见译法中保留经节编号。）\"\n    },\n    {\n      \"location\": \"html：彼得前书 3:1-7 引文\",\n      \"severity\": \"major\",\n      \"source_quote\": \"they also may without the word be won by the conversation of the wives ... in that which is not corruptible ... whose daughters ye are\",\n      \"suggested_fix\": \"将相应部分分别改为“也可以不借言语，因妻子的品行而被感化过来”、“惟要以里面隐藏的人，就是那不能朽坏、温柔安静的心为妆饰，这在神面前极其宝贵”以及“就作撒拉的女儿”。保留现有引文标签和经文出处。\",\n      \"translation_quote\": \"也可以因妻子的规行而被感化过来……惟要存着在神面前极宝贵的温柔安静的心为内在的人作妆饰……就作她们的女儿\"\n    },\n    {\n      \"location\": \"html：彼得前书引文之后，尤妮基的叙述\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Eunice was a Jewess, who, upon embracing faith in Christ, found herself in an unequal yoke with a Greek.\",\n      \"suggested_fix\": \"改为：“尤妮基（Eunice）是一位犹太女子；她信靠基督后，发现自己与身为希腊人的丈夫处在不相配的婚姻关系中。”\",\n      \"translation_quote\": \"犹太女子尤妮基（Eunice）在信主后与一位希腊人结了不相称的约。\"\n    },\n    {\n      \"location\": \"html：提摩太后书 3:15-16 引文首句\",\n      \"severity\": \"major\",\n      \"source_quote\": \"And that from a child thou hast known the holy scriptures, which are able to make thee wise unto salvation through faith which is in Christ Jesus.\",\n      \"suggested_fix\": \"将首句改为：“并且你从小就明白圣经；这圣经能使你有智慧，借着信靠基督耶稣而得救。”\",\n      \"translation_quote\": \"并且从小明白圣经，就是那能使你因信基督耶稣得救的智慧。\"\n    },\n    {\n      \"location\": \"html：约翰福音 17:6-17 引文首句及“败坏之子”处\",\n      \"severity\": \"major\",\n      \"source_quote\": \"the men which thou gavest me out of the world ... but the son of perdition\",\n      \"suggested_fix\": \"将首句改为“我已经将你的名显明给你从世界中赐给我的那些人”；将“那命定要败坏之子”改为“那灭亡之子”，避免增添原文未说出的命定解释。\",\n      \"translation_quote\": \"我已经将你的名指示你所赐给我的人……除了那命定要败坏之子以外\"\n    },\n    {\n      \"location\": \"html：关于神的话过滤外界影响的段落\",\n      \"severity\": \"major\",\n      \"source_quote\": \"the influences of all evil communications, which will corrupt good manners\",\n      \"suggested_fix\": \"将“一切邪恶通讯的影响”改为“一切不良交往的影响”。\",\n      \"translation_quote\": \"一切邪恶通讯的影响，这些会败坏良好的行为举止\"\n    },\n    {\n      \"location\": \"html：以弗所书及约翰福音引文\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"holy and without blemish ... as we are\",\n      \"suggested_fix\": \"按简体中文要求，将“聖潔沒有瑕疵”改为“圣洁没有瑕疵”，将“我們一樣”改为“我们一样”。\",\n      \"translation_quote\": \"聖潔沒有瑕疵……像我們一樣\"\n    },\n    {\n      \"location\": \"html：开篇 lead 段末句\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"an avenue of grace is poured into the pathway of all who dwell therein\",\n      \"suggested_fix\": \"将“并在所有居住其中的人生命道路上倒出恩典的通道”改为“并为所有住在其中的人开出一条通道，使恩典倾注在他们的人生道路上”。\",\n      \"translation_quote\": \"并在所有居住其中的人生命道路上倒出恩典的通道\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 83\n}",
+    "content_bytes": 4491,
+    "content_evidence_truncated": false,
+    "content_sha256": "8f22489a81d8227a5cc31ed1021fea4922d317de28fcb836d94fac54999767ca",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1381,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 114,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7017,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5914,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8398
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:49+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: “A Point of Interest” শিরোনামের পর দ্বিতীয় অনুচ্ছেদ\",\n      \"severity\": \"major\",\n      \"source_quote\": \"John S. and Maria (Horning) Kurtz were my great, great grandparents.\",\n      \"suggested_fix\": \"জন এস. ও মারিয়া (হর্নিং) কার্টজ ছিলেন আমার চার প্রজন্ম আগের পূর্বপুরুষ দম্পতি।\",\n      \"translation_quote\": \"জন এস. ও মারিয়া (হর্নিং) কার্টজ ছিলেন আমার প্রপিতামহ-প্রপিতামহী।\"\n    },\n    {\n      \"location\": \"html: “ভাইরাস যখন ঘরে আঘাত হানে” অংশের তৃতীয় অনুচ্ছেদ\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Mose Stoltzfus\",\n      \"suggested_fix\": \"নামটি “মোজেস স্টল্টজফাসের” না লিখে “মোজ স্টল্টজফাসের” লিখুন।\",\n      \"translation_quote\": \"মোজেস স্টল্টজফাসের\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1305,
+    "content_evidence_truncated": false,
+    "content_sha256": "9f58333b3898d536b654fb77c7c3856927656b1d1de4bc74e891f48bb23ed283",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 510,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 220,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8281,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7178,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8791
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

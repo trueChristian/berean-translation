@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "html, 5. 예의, 첫 번째 문단",
+      "severity": "major",
+      "source_quote": "The word ‘gentleman’ is a compound word, and it literally means “gentle man”.",
+      "suggested_fix": "해당 두 문장을 “바로 영어 단어 ‘gentleman’(신사)입니다. ‘gentleman’은 합성어로, 문자 그대로 ‘온유한 남자’라는 뜻입니다.”로 수정하여 영어 단어에 관한 설명임을 명확히 하십시오.",
+      "translation_quote": "바로 “신사”라는 말입니다. ‘신사’는 합성어로, 문자 그대로 “부드러운 사람”이라는 뜻입니다."
+    },
+    {
+      "location": "html, 5. 예의, 두 번째 문단",
+      "severity": "major",
+      "source_quote": "The groom’s brash boast was that his in-laws may as well get to know him sooner than later.",
+      "suggested_fix": "“신랑은 장인·장모가 어차피 자신을 알게 될 테니 나중보다 일찍 아는 편이 낫다며 뻔뻔스럽게 큰소리쳤습니다.”로 수정하십시오.",
+      "translation_quote": "신랑은 장인·장모가 자신을 일찍 알게 되든 늦게 알게 되든 상관없다는 거친 자랑을 했습니다."
+    },
+    {
+      "location": "html, 6. 이타심, 본문 중 권리 포기를 설명하는 문장",
+      "severity": "major",
+      "source_quote": "Only for the great and noble purposes of divine love can we justify the waste of having given up that which we naturally perceive belongs to us by right.",
+      "suggested_fix": "“본래 당연히 우리의 권리라고 여기는 것을 포기하는 손실은 오직 신성한 사랑의 위대하고 고귀한 목적을 위해서만 정당화될 수 있습니다.”로 수정하십시오. 원문은 권리 포기를 헛되다고 판단하는 것이 아니라, 사랑의 목적이 그 손실을 정당화한다고 말합니다.",
+      "translation_quote": "신성한 사랑의 위대하고 고귀한 목적을 위해서만, 본래 내 권리라고 여겼던 것을 포기한 일이 헛된 것이라고 정당화할 수 있습니다."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

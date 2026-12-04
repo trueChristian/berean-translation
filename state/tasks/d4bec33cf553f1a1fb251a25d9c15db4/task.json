@@ -5,11 +5,75 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:52+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 806,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 100,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7246,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6143,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8052
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, paragrafo su Eunice e Timoteo",
+      "severity": "major",
+      "source_quote": "Eunice was a Jewess ... her mother Lois, and that affected Eunice.",
+      "suggested_fix": "Sostituire entrambe le occorrenze di «Euodia» con «Eunice», preservando il resto del paragrafo.",
+      "translation_quote": "Euodia era una giudea ... sua madre Loide, e che ciò influenzò Euodia."
+    },
+    {
+      "location": "translation.html, citazione di Giovanni 17:6-17",
+      "severity": "major",
+      "source_quote": "that they might have my joy fulfilled in themselves",
+      "suggested_fix": "Sostituire «affinché la loro gioia sia compiuta in sé» con «affinché abbiano in se stessi la pienezza della mia gioia».",
+      "translation_quote": "affinché la loro gioia sia compiuta in sé"
+    },
+    {
+      "location": "translation.html, citazione di Salmo 1:1",
+      "severity": "major",
+      "source_quote": "nor sitteth in the seat of the scornful",
+      "suggested_fix": "Sostituire «né siede nel banco degli stolti» con «né siede nel consesso degli schernitori».",
+      "translation_quote": "né siede nel banco degli stolti"
+    },
+    {
+      "location": "translation.html, citazione iniziale di 1 Corinzi 7:14-16",
+      "severity": "minor",
+      "source_quote": "For what knowest thou, O wife, whether thou shalt save thy husband?",
+      "suggested_fix": "Sostituire la domanda con «Infatti, che sai tu, o moglie, se salverai tuo marito?»",
+      "translation_quote": "Perché ciò che tu sai, o moglie, se salverai tuo marito?"
+    },
+    {
+      "location": "translation.html, paragrafo su Eunice e Timoteo, transizione alla preghiera",
+      "severity": "minor",
+      "source_quote": "Here brings us to the other vital dimension of home sanctification.",
+      "suggested_fix": "Sostituire «Qui ci conduce» con «Questo ci conduce».",
+      "translation_quote": "Qui ci conduce all’altra dimensione vitale della santificazione della casa."
+    },
+    {
+      "location": "translation.html, paragrafo successivo alla prima intestazione, sulla conoscenza del proprio cuore",
+      "severity": "minor",
+      "source_quote": "However quick-sighted they are in other things; Christ calls them blind.",
+      "suggested_fix": "Sostituire la frase con «Per quanto possano essere perspicaci in altre cose, Cristo li chiama ciechi.»",
+      "translation_quote": "Per quanto rapida possa essere la loro vista in altre cose; Cristo li chiama ciechi."
+    }
+  ],
   "id": "d4bec33cf553f1a1fb251a25d9c15db4",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "ita",
@@ -98,11 +162,13 @@
     }
   },
   "protected": false,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/54ee0eee893e8f116003f464d27484aec73d193d6d0149063d036fb9fd416e93.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +181,7 @@
     "total_reserved_usd": 0.743608,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "70ee1b1d710de512ea89ec934930eb1c2b6800a8dcbc40df2712b76ac2d1b4e0",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

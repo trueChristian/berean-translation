@@ -19,6 +19,12 @@
       "event": "automatic_requested",
       "previous_task": "bbc6e13ac5320df5c18a90a14f1a8a8e",
       "task": "6e1e9967da92e4a285080e272565d7af"
+    },
+    {
+      "at": "2026-12-04T10:53:02+00:00",
+      "event": "not_ready",
+      "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[12]: source /article[1]/p[4]/em[2] ('start', 'em', ()); translation /article[1]/p[4] ('end', 'p')",
+      "task": "6e1e9967da92e4a285080e272565d7af"
     }
   ],
   "language": "ben",

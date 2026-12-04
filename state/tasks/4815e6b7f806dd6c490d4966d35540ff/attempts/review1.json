@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:56+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: paragraph beginning “আবারও দেখি, ঈশ্বর কথা বলছেন”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"we avoid people that speak truth and say the hard things that God wants us to hear\",\n      \"suggested_fix\": \"Replace “তেমনি ঈশ্বর আমাদের যে কঠিন কথাগুলো শুনতে চান এবং যারা সত্য কথা বলে, আমরা তাদের এড়িয়ে চলি” with “তেমনি যারা সত্য কথা বলে এবং ঈশ্বর আমাদের যে কঠিন কথাগুলো শোনাতে চান সেগুলো বলে, আমরা তাদের এড়িয়ে চলি”.\",\n      \"translation_quote\": \"তেমনি ঈশ্বর আমাদের যে কঠিন কথাগুলো শুনতে চান এবং যারা সত্য কথা বলে, আমরা তাদের এড়িয়ে চলি\"\n    },\n    {\n      \"location\": \"html: sheriff anecdote and following paragraph\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"back then, men’s consciences still worked / men everywhere comfortably living in sin\",\n      \"suggested_fix\": \"Replace “তখনও পুরুষদের বিবেক কাজ করত” with “তখনও মানুষের বিবেক কাজ করত”, and “আর সর্বত্র পুরুষেরা স্বচ্ছন্দে পাপের মধ্যে বাস করে” with “আর সর্বত্র মানুষ স্বচ্ছন্দে পাপের মধ্যে বাস করে”. Here “men” refers generically to people, not specifically to males.\",\n      \"translation_quote\": \"তখনও পুরুষদের বিবেক কাজ করত / আর সর্বত্র পুরুষেরা স্বচ্ছন্দে পাপের মধ্যে বাস করে\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 2200,
+    "content_evidence_truncated": false,
+    "content_sha256": "c0c25fab4dc6e3bc6ac147fc9435776364456eeade6f74945c69d31ca902cce1",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 529,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 147,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9694,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8591,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10223
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

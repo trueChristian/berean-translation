@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, paragraaf 12, aangehaalde Skrifopdrag",
+      "severity": "major",
+      "source_quote": "follow the scripture mandate, “casting down imaginations.”",
+      "suggested_fix": "Vervang “elke gedagte gevange neem” met “redenasies afbreek”.",
+      "translation_quote": "volg eerder die opdrag in die Skrif: “elke gedagte gevange neem.”"
+    },
+    {
+      "location": "translation.html, Skrifverwysings in paragrawe 3, 10 en 17",
+      "severity": "minor",
+      "source_quote": "–1Pe 3:15; –Php 1:23-24; –1Ti 2:1-3",
+      "suggested_fix": "Gebruik die Afrikaanse boekafkortings: “–1 Pet 3:15”, “–Fil 1:23-24” en “–1 Tim 2:1-3”. Behou die bestaande versnommers, posisies en HTML.",
+      "translation_quote": "–1Pe 3:15; –Php 1:23-24; –1Ti 2:1-3"
+    },
+    {
+      "location": "translation.html, paragraaf 6, eerste sin",
+      "severity": "minor",
+      "source_quote": "There are principles given in God’s Word that, if we have not embraced them, we will also ‘reel in a tizzy’",
+      "suggested_fix": "Herstel die sinsbou: “God se Woord gee beginsels; as ons dit nie aangeneem het nie, sal ons ook heeltemal deurmekaar raak wanneer ons voor dinge te staan kom soos die pandemie, wat heeltemal buite ons beheer is.”",
+      "translation_quote": "God se Woord gee beginsels wat, as ons dit nie aangeneem het nie, ons ook heeltemal deurmekaar sal raak"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:53+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html：开头第一段及结尾经文第26节\",\n      \"severity\": \"major\",\n      \"source_quote\": \"for fear, and for looking after those things which are coming on the earth\",\n      \"suggested_fix\": \"两处均将“并因盼望那将要临到世界的事”改为“并因忧虑那将要临到世界的事”。\",\n      \"translation_quote\": \"因惧怕，并因盼望那将要临到世界的事\"\n    },\n    {\n      \"location\": \"translation.html：结尾经文第36节\",\n      \"severity\": \"major\",\n      \"source_quote\": \"that ye may be accounted worthy to escape all these things that shall come to pass\",\n      \"suggested_fix\": \"将“使你们能逃避这一切要来的事”改为“使你们被算为配得逃避这一切要来的事”，保留原文“被算为配得”的含义。\",\n      \"translation_quote\": \"使你们能逃避这一切要来的事\"\n    },\n    {\n      \"location\": \"translation.html：讨论另类医学的段落\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"even among the plain people\",\n      \"suggested_fix\": \"将“甚至在朴素人群中”改为“甚至在生活简朴的传统再洗礼派群体中”，明确这里指特定宗教群体，而非泛指朴素的人。\",\n      \"translation_quote\": \"甚至在朴素人群中\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1391,
+    "content_evidence_truncated": false,
+    "content_sha256": "63273eaaf4f3f787436a75ad233f7dd2f4dcb6190364df62d30e5b37c0db5292",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 462,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 67,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7213,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6110,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7675
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

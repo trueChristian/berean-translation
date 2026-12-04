@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "99bf44fb-fcc0-4891-834c-9f9d58700cf1",
+    "response_id": "chatcmpl-ErL4Ar0gliVyftzUKVLOCkR66vd17",
+    "usage": {
+      "completion_tokens": 332,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 71,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7458,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6355,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7790
+    }
+  },
+  "received_at": "2026-12-04T10:52:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, Absatz unter „Das Gewissen in der Krise“",
+        "severity": "major",
+        "source_quote": "while other Christians’ consciences will not allow them peace while ‘forsaking the assembling of themselves together’",
+        "suggested_fix": "während andere Christen keinen Frieden finden, wenn sie „das Zusammenkommen versäumen“.",
+        "translation_quote": "während andere Christen keinen Frieden finden, wenn sie „das Zusammenkommen nicht versäumen“."
+      },
+      {
+        "location": "html, erster Satz unter „Weitere Veränderungen“",
+        "severity": "minor",
+        "source_quote": "Over the last year or two we have pursued various ways of streamlining our production efforts.",
+        "suggested_fix": "In den vergangenen ein bis zwei Jahren haben wir verschiedene Möglichkeiten verfolgt, unsere Produktionsabläufe effizienter zu gestalten.",
+        "translation_quote": "Im vergangenen oder vorvergangenen Jahr haben wir verschiedene Möglichkeiten verfolgt, unsere Produktionsabläufe effizienter zu gestalten."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

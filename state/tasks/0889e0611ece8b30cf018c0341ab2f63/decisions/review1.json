@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "html: абзац «Иисус сказал…» в разделе «Никто не знает времени»",
+      "severity": "major",
+      "source_quote": "Therefore be ye also ready: for in such an hour as ye think not the Son of man cometh –Mat 24:44.",
+      "suggested_fix": "Заменить текст внутри <em> на: «Потому и вы будьте готовы: ибо в час, когда вы не ожидаете, придет Сын Человеческий –Мф 24:44.»",
+      "translation_quote": "Итак, бодрствуйте, потому что не знаете, в который час Господь ваш придет –Мф 24:44."
+    },
+    {
+      "location": "html: абзацы «Как христианин, ты растишь…» и «Дорогой друг, остается простой факт…»",
+      "severity": "major",
+      "source_quote": "As a Christian, what you feed will grow. [...] So, what are you exercising and feeding—your flesh or the Spirit?",
+      "suggested_fix": "Первое предложение заменить на «В твоей христианской жизни будет расти то, что ты питаешь». Вопрос во втором указанном абзаце заменить на «Итак, что ты укрепляешь упражнениями и питаешь — свою плоть или Дух?»",
+      "translation_quote": "Как христианин, ты растишь то, чем питаешься. [...] Итак, что ты укрепляешь упражнениями и чем питаешься — плотью или Духом?"
+    },
+    {
+      "location": "html: предсмертные слова Чарльза Сперджена и Дуайта Л. Муди",
+      "severity": "minor",
+      "source_quote": "This is my coronation day. [В обеих цитатах.]",
+      "suggested_fix": "В обеих цитатах заменить «Сегодня день моего торжества» на «Сегодня день моего увенчания». Это сохранит образ получения венца, а не только общего торжества.",
+      "translation_quote": "Сегодня день моего торжества. [В обеих цитатах.]"
+    },
+    {
+      "location": "html: первый абзац раздела «Никто не знает времени»",
+      "severity": "minor",
+      "source_quote": "It could be that you have only one more week here on this earth.",
+      "suggested_fix": "Заменить «на земле тебе осталось всего одна неделя» на «на земле тебе осталась всего одна неделя».",
+      "translation_quote": "Возможно, на земле тебе осталось всего одна неделя."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

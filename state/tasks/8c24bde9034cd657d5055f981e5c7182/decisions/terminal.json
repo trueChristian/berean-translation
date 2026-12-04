@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, párrafo que comienza «Entonces, mientras te preparas...»",
+      "severity": "minor",
+      "source_quote": "enough for you to fight the intense spiritual battles with the enemy?",
+      "suggested_fix": "Sustituir «para luchar contra las intensas batallas espirituales con el enemigo» por «para librar las intensas batallas espirituales contra el enemigo».",
+      "translation_quote": "para luchar contra las intensas batallas espirituales con el enemigo?"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[66]: source /article[1]/p[20]/em[1] ('start', 'em', ()); translation /article[1]/p[20] ('end', 'p')",
+  "stage": "terminal"
+}

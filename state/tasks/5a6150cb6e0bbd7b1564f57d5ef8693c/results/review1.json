@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "0897e663-6268-4fd6-90e3-2a6d44ace0a2",
+    "response_id": "chatcmpl-ErL3LvObsiwKIAugXA2PdKF606ezK",
+    "usage": {
+      "completion_tokens": 230,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 52,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3500,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2397,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3730
+    }
+  },
+  "received_at": "2026-12-04T10:52:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, blockquote",
+        "severity": "minor",
+        "source_quote": "Children, obey your parents in all things: for this is well pleasing unto the Lord –Col 3:20.",
+        "suggested_fix": "<p><strong><em>Kinderen, gehoorzaam jullie ouders in alles,</em></strong><em> want dat behaagt de Heer. – Kolossenzen 3:20.</em></p>",
+        "translation_quote": "<p><strong><em>Gij kinderen, zijt uw ouderen gehoorzaam in alles,</em></strong><em> want dat is de Heere welbehagelijk. – Kolossenzen 3:20.</em></p>"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

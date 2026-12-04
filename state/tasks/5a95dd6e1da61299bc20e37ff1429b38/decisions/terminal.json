@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html: הפסקה המתחילה „אבל לפתע מה שהיה פעם רגיל נעלם”",
+      "severity": "minor",
+      "source_quote": "take care of themselves and each other at home ... entertaining themselves and each other at home",
+      "suggested_fix": "להחליף את „לדאוג לעצמן זו לזו בבית” ב„לדאוג בבית לצרכים האישיים של כל אחד מבני המשפחה ולצורכי האחרים”, ואת „לבדר את עצמן זו את זו בבית” ב„לבדר את עצמם וזה את זה בבית” (ובהתאם: „ואילצו את בני המשפחות להתחיל לבדר…”).",
+      "translation_quote": "לדאוג לעצמן זו לזו בבית ... לבדר את עצמן זו את זו בבית"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

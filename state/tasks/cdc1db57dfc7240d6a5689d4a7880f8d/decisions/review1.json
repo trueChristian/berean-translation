@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html، پہلی نسل کے مسیحیوں سے متعلق پیراگراف",
+      "severity": "minor",
+      "source_quote": "first generation Christians being “on fire” for their Lord",
+      "suggested_fix": "”اپنے خداوند کے لیے ’آگ میں جل رہے‘ ہوتے ہیں“ کی جگہ ”اپنے خداوند کے لیے نہایت پُرجوش ہوتے ہیں“ لکھیں۔",
+      "translation_quote": "پہلی نسل کے مسیحی اپنے خداوند کے لیے ”آگ میں جل رہے“ ہوتے ہیں۔"
+    },
+    {
+      "location": "translation.html، ذہنی صحت کی سرخی سے پہلے آخری پیراگراف",
+      "severity": "minor",
+      "source_quote": "in favor of following a Jesus who will not let anything bad happen to you",
+      "suggested_fix": "”ایسے یسوع کی پیروی کی جائے گا جو“ کو ”ایسے یسوع کی پیروی کی جائے جو“ کریں۔",
+      "translation_quote": "ایسے یسوع کی پیروی کی جائے گا جو آپ کے ساتھ کبھی کچھ برا نہیں ہونے دے گا۔"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

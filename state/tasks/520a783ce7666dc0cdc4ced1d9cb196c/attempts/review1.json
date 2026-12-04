@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:57+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html: Luka 2:8-14 quotation and Luka 2:14 quotation under “…Wimbo”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"and on earth peace, good will toward men\",\n      \"suggested_fix\": \"Katika nukuu zote mbili, badili “na duniani iwe amani, kwa watu aliowaridhia” kuwa “na duniani iwe amani, nia njema kwa watu”.\",\n      \"translation_quote\": \"na duniani iwe amani, kwa watu aliowaridhia\"\n    },\n    {\n      \"location\": \"translation.html: paragraph about Stephen, Joseph, and Moses\",\n      \"severity\": \"major\",\n      \"source_quote\": \"of Joseph being sold out of his home, vs.9\",\n      \"suggested_fix\": \"Badili “kuhusu Yusufu kuuzwa akiwa mbali na nyumbani, mst. 9” kuwa “kuhusu Yusufu kuuzwa na kuondolewa nyumbani kwake, mst. 9”. Chanzo kinaeleza kuondolewa nyumbani kwa kuuzwa, si kwamba alikuwa mbali na nyumbani alipouzwa.\",\n      \"translation_quote\": \"kuhusu Yusufu kuuzwa akiwa mbali na nyumbani, mst. 9\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1061,
+    "content_evidence_truncated": false,
+    "content_sha256": "10831a0a0d0a40a332d6421cbfbdbb11ff18258fda2880533222e2b470fe9f0e",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 376,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 62,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9339,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8236,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9715
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

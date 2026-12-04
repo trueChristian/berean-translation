@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, ubeti wa pili, mstari wa pili",
+      "severity": "major",
+      "source_quote": "Straight or crooked, one of twain;",
+      "suggested_fix": "Badilisha mstari kuwa: “Iwe nyoofu au iliyopotoka, moja kati ya mbili;” huku ukihifadhi <br>.",
+      "translation_quote": "Iwe nyororo au yenye kupinda, moja kati ya mbili;"
+    },
+    {
+      "location": "translation.html, ubeti wa tatu, mstari wa pili",
+      "severity": "major",
+      "source_quote": "Lean upon your Savior’s breast;",
+      "suggested_fix": "Badilisha “Egeukeni juu ya kifua cha Mwokozi wenu;” kuwa “Egemeeni kifua cha Mwokozi wenu;”. Hii inahifadhi maana ya kumtegemea Mwokozi badala ya kugeuka.",
+      "translation_quote": "Egeukeni juu ya kifua cha Mwokozi wenu;"
+    },
+    {
+      "location": "translation.html, ubeti wa tatu, mistari ya kwanza, tatu na nne",
+      "severity": "minor",
+      "source_quote": "O dear souls! upon life’s pathway, / There no foe can e’er molest you, / ‘Til you reach eternal rest.",
+      "suggested_fix": "Sawazisha wingi na “Mwokozi wenu”: badilisha “Ewe roho mpenzi!” kuwa “Enyi roho wapendwa!”, “atakayekuudhi” kuwa “atakayewaudhi”, na “ufikie” kuwa “mfikie”. Hifadhi muundo na vitenganishi vya mistari.",
+      "translation_quote": "Ewe roho mpenzi! kwenye njia ya maisha, / Hakuna adui atakayekuudhi huko, / Hadi ufikie mapumziko ya milele."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

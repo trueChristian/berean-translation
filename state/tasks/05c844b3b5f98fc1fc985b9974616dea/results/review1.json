@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "0bc1e056-9c91-42da-aef7-e102038703ee",
+    "response_id": "chatcmpl-ErL3RXRWRwaHztlcEubVEIogvxXaJ",
+    "usage": {
+      "completion_tokens": 310,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 78,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5050,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3947,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5360
+    }
+  },
+  "received_at": "2026-12-04T10:52:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html، تیسرا پیراگراف",
+        "severity": "major",
+        "source_quote": "If we let them, unhealthy emotions can become monstrous and pull us downward",
+        "suggested_fix": "”اگر ہم انہیں روکنے نہ دیں“ کی جگہ ”اگر ہم انہیں ایسا کرنے دیں“ لکھیں۔",
+        "translation_quote": "اگر ہم انہیں روکنے نہ دیں تو غیر صحت مند جذبات دیوہیکل بن سکتے ہیں اور ہمیں پستی کی طرف"
+      },
+      {
+        "location": "translation.html، ”معتدل روح“ کے تحت تیسرا پیراگراف",
+        "severity": "minor",
+        "source_quote": "I was at a place of limbo and uncertainty",
+        "suggested_fix": "”میں بے یقینی اور غیر یقینی کے عالم میں تھی“ کی جگہ ”میں تعطل اور بے یقینی کی کیفیت میں تھی“ لکھیں تاکہ تعطل کا مفہوم بھی منتقل ہو اور تکرار دور ہو۔",
+        "translation_quote": "میں بے یقینی اور غیر یقینی کے عالم میں تھی"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

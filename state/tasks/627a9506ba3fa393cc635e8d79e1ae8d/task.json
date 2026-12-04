@@ -5,11 +5,215 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 4607,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 49,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11299,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10196,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 15906
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, Psalm 16:11 quotation",
+      "severity": "major",
+      "source_quote": "in thy presence is fulness of joy",
+      "suggested_fix": "החליפו את הציטוט ב: “אתה תראה לי את דרך החיים; בנוכחותך יש שמחה מלאה; לימינך יש תענוגות לנצח” (תהלים 16:11).",
+      "translation_quote": "בְּנִכְרוֹתֶךָ שִׂמְחָה מְלֵאָה"
+    },
+    {
+      "location": "html, Psalm 1:3 quotation",
+      "severity": "major",
+      "source_quote": "a tree planted by the rivers of water",
+      "suggested_fix": "החליפו את “כְּעֵץ נָטוּעַ עַל־פַּתְחוֹת מָיִם” ב“כעץ נטוע על גדות פלגי מים”.",
+      "translation_quote": "כְּעֵץ נָטוּעַ עַל־פַּתְחוֹת מָיִם"
+    },
+    {
+      "location": "html, John 4:14 quotation",
+      "severity": "major",
+      "source_quote": "shall be in him a well of water springing up into everlasting life",
+      "suggested_fix": "החליפו את הציטוט ב: “אבל כל מי שישתה מן המים שאתן לו לא יצמא לעולם; המים שאתן לו יהיו בו למעיין מים הנובעים לחיי עולם” (יוחנן 4:14).",
+      "translation_quote": "יִהְיוּ־בּוֹ בְּאֹמֶץ מַיִם הַזָּרִים לְחַיֵּי עוֹלָם"
+    },
+    {
+      "location": "html, Romans 10:6-10 quotation",
+      "severity": "major",
+      "source_quote": "But what saith it? ... For with the heart man believeth unto righteousness",
+      "suggested_fix": "החליפו את “וּמַה־אָמְרוּ הַדְּבָרִים הָאֵלֶּה?” ב“אך מה אומרת הצדקה שמן האמונה?” ואת משפט פסוק 10 ב“10 כי בלב מאמינים לשם צדקה, ובפה מודים לשם ישועה”.",
+      "translation_quote": "וּמַה־אָמְרוּ הַדְּבָרִים הָאֵלֶּה? ... כִּי בְּהַשְׁתַּחֲווּת לֵב נִאֱמַן־אִישׁ לְצְדָקָה"
+    },
+    {
+      "location": "html, repeated references to the Bible throughout the prose",
+      "severity": "major",
+      "source_quote": "his will as revealed in the Bible; directions from the Bible; all that God has spoken to us in the Bible; believe everything in the Bible; direction in the Bible; direction given in the Bible; promised in the Bible",
+      "suggested_fix": "בכל ההופעות שבהן Bible תורגם ל“תנ״ך”, השתמשו ב“כתבי הקודש”, הכוללים בהקשר הנוצרי גם את הברית החדשה. הדבר חל גם על “לימודי תנ״ך” ועל “הדמויות בתנ״ך” בפסקת הסיום.",
+      "translation_quote": "כפי שנתגלה בתנ\"ך; הכוונות מהתנ\"ך; שאלוהים דבר אלינו בתנ\"ך; לכל דבר בתנ\"ך; הכוונה שבתנ\"ך; להנחיות שבתנ\"ך; הבטיח בתנ\"ך; לימודי תנ\"ך; הדמויות בתנ\"ך"
+    },
+    {
+      "location": "html, paragraph defining repentance",
+      "severity": "major",
+      "source_quote": "Repentance is turning away from our own selfish will and our sinful ways",
+      "suggested_fix": "החליפו ב“תשובה היא פנייה עורף לרצוננו האנוכי ולדרכינו החוטאות, ובחירה לציית לאלוהים ולדברו”.",
+      "translation_quote": "התשובה היא סיבוב מהירה מהרצון האגואיסטי שלנו ומהדרכים החוטאיות שלנו"
+    },
+    {
+      "location": "html, same paragraph, 1 John 1:9",
+      "severity": "major",
+      "source_quote": "In 1 John 1:9 ... if we confess our sins",
+      "suggested_fix": "החליפו ב“באיגרת יוחנן הראשונה 1:9 אמר אלוהים שאם נתוודה על חטאינו, הוא יסלח לנו”.",
+      "translation_quote": "בִּאֶחד יוחנן 1:9 ... אם נתוודע על חטאינו"
+    },
+    {
+      "location": "html, same paragraph, final sentence",
+      "severity": "major",
+      "source_quote": "It is impossible for God to lie",
+      "suggested_fix": "החליפו את “קשה שאלוהים ישקר” ב“לא ייתכן שאלוהים ישקר”.",
+      "translation_quote": "קשה שאלוהים ישקר"
+    },
+    {
+      "location": "html, Romans 8:1 quotation",
+      "severity": "major",
+      "source_quote": "no condemnation to them which are in Christ Jesus",
+      "suggested_fix": "החליפו את הציטוט ב“לכן כעת אין הרשעה למי שנמצאים במשיח ישוע, שאינם הולכים לפי הבשר אלא לפי הרוח” (רומים 8:1).",
+      "translation_quote": "אֵין־הָרְשָׁעָה לַהֲמֻשָּׁעִים בַּמָּשִׁיחַ יֵשׁוּעַ"
+    },
+    {
+      "location": "html, Romans 15:9 quotation",
+      "severity": "major",
+      "source_quote": "And that the Gentiles might glorify God for his mercy",
+      "suggested_fix": "החליפו את פתיחת הציטוט ב“וכדי שהגויים יכבדו את אלוהים על רחמיו”.",
+      "translation_quote": "וּכְּדֵי שֶׁהָגֵיוּ גּוֹיִם לְכַבֵּד אֶת־הָאֱלֹהִים עַל־רַחֲמָיו"
+    },
+    {
+      "location": "html, Contentment heading and opening paragraph",
+      "severity": "major",
+      "source_quote": "Contentment ... Another big step in the pathway to a fulfilled heart is contentment.",
+      "suggested_fix": "שנו את הכותרת ל“הסתפקות” ואת תחילת הפסקה ל“צעד גדול נוסף בדרך ללב מלא הוא הסתפקות. אינך יכול/ה לחוש סיפוק אם אינך מסתפק/ת בידיעה שאת/ה חי/ה בהתאם לרצון אלוהים”.",
+      "translation_quote": "<h2>תוכן</h2> ... contentment — שובע והסכמה פנימית"
+    },
+    {
+      "location": "html, Hebrews 13:5 quotation",
+      "severity": "major",
+      "source_quote": "Let your conversation be without covetousness ... I will never leave thee, nor forsake thee",
+      "suggested_fix": "החליפו את הציטוט ב“יהיו חייכם נקיים מחמדנות, והסתפקו במה שיש לכם, כי הוא אמר: לעולם לא אעזוב אותך ולא אנטוש אותך. 6 לכן נוכל לומר בביטחון: האדון הוא עוזרי, ולא אפחד ממה שאדם יעשה לי” (עברים 13:5).",
+      "translation_quote": "יִהְיֶה שִׂיחֵכֶם בְּלִי־חִמָּה ... לֹא אוּסִפְּךָ וְלֹא אֶנָּחֵךְ"
+    },
+    {
+      "location": "html, Matthew 20 illustration",
+      "severity": "major",
+      "source_quote": "promised his workers a penny for a day’s work ... gave them each a penny ... more than a penny, they murmured against him",
+      "suggested_fix": "החליפו את התיאור המשובש ב“למשל, במתי 20 מסופר על בעל בית שהבטיח לפועליו פני אחד תמורת יום עבודה. בהמשך היום הוא שכר פועלים נוספים. בערב שילם לפועליו, החל באלה שנשכרו אחרונים, ונתן לכל אחד פני אחד. בגלל נדיבותו ציפו הפועלים הראשונים ליותר משהבטיח להם. מכיוון שציפו שייתן להם יותר מפני אחד, הם התלוננו עליו”. השאירו את המשך הפסקה במקומו.",
+      "translation_quote": "די־נק לתשלום ליום ... כשפדה את עובדי משמרתו, התחיל משלמי החל מאחרונים ושילם לכל אחד נטו ... יותר מטרצה, הם קיפחו עליו"
+    },
+    {
+      "location": "html, Acts 2:41 quotation",
+      "severity": "major",
+      "source_quote": "they that gladly received his word were baptized ... continued steadfastly in the apostles’ doctrine",
+      "suggested_fix": "החליפו את הציטוט ב“אז נטבלו אלה שקיבלו את דברו בשמחה, ובאותו יום נוספו אליהם כשלושת אלפים נפשות. 42 הם התמידו בתורת השליחים, בשותפות, בבציעת הלחם ובתפילות” (מעשי השליחים 2:41).",
+      "translation_quote": "וּמְשְׁבַעַת קִבֵּלוּ אֶת־דְּבָרָיו וְהָיוּ נָתוּן לָהֶם ... בְּדִקְלוּת הַתּוֹרָה הַשְּׁלֹשׁ־הַשָּׁלוֹשׁ"
+    },
+    {
+      "location": "html, Identity section, second paragraph",
+      "severity": "major",
+      "source_quote": "don’t condemn yourself as not good enough",
+      "suggested_fix": "החליפו את הצירוף ב“אך אל תשפט/י את עצמך כמי שאינו/ה טוב/ה מספיק ושאחרים אינם מקבלים אותו/ה”.",
+      "translation_quote": "אל תאשימי/תאשימי את עצמך כרע/ה מספיק"
+    },
+    {
+      "location": "html, Philippians 2:4 quotation",
+      "severity": "major",
+      "source_quote": "thought it not robbery to be equal with God ... made himself of no reputation",
+      "suggested_fix": "החליפו את פסוקים 6–7 ב“6 הוא, שהיה בדמות אלוהים, לא ראה בשוויונו לאלוהים גזל; 7 אלא ויתר על כבודו, לבש דמות עבד ונעשה בדמות בני אדם”.",
+      "translation_quote": "לֹא חָשַׁב הֲרָהֹם שֶׁלִּהְיוֹת שָׁוֶה־עִם־הָאֱלֹהִים לִגְנֹב ... הִשְׁתַּמֵּם מֵכָּבוֹד"
+    },
+    {
+      "location": "html, personal testimony after Philippians quotation",
+      "severity": "major",
+      "source_quote": "we were blessed with a sweet little girl ... Jena pursued midwifery and sacrificed a lot ... best of all, Jesus",
+      "suggested_fix": "שנו ל“באביב האחרון התברכנו בתינוקת מתוקה”; “ג'נה פנתה למיילדות והקריבה רבות כדי לשרת אמהות ותינוקות”; ו“ומעל לכול, ישוע”, בהתאמה.",
+      "translation_quote": "ברכנו בתינוקת מתוקה ... ג'נה רדפה אחרי התמחות בלידת נשים ותרמה רבות ... ובִּטוּב־לב ישוע"
+    },
+    {
+      "location": "html, Hebrews 12:1-3 quotation",
+      "severity": "major",
+      "source_quote": "compassed about with so great a cloud of witnesses ... Jesus the author and finisher of our faith ... at the right hand of the throne of God",
+      "suggested_fix": "החליפו את הציטוט ב“לכן, מאחר שגם אותנו מקיף ענן עדים גדול כל כך, נסיר כל משא ואת החטא הלוכד אותנו בקלות, ונרוץ בהתמדה במרוץ המונח לפנינו, 2 כשמבטנו אל ישוע, מכונן אמונתנו ומשלימה. למען השמחה שהייתה מונחת לפניו הוא סבל את הצלב, בז לבושה וישב לימין כיסא אלוהים. 3 התבוננו במי שסבל התנגדות כזאת מצד חוטאים, כדי שלא תתעייפו ולא תיפול רוחכם . . . ” (עברים 12:1-3).",
+      "translation_quote": "כִּי רָאִינוּ כֹּה כִּסָּה־עֵדִים ... הַמְחִיל וּבֹשֵׁל אֶת־אֱמוּנָתֵנוּ ... בִּימִינוֹ שְׁמוּת־הָאֱלֹהִים"
+    },
+    {
+      "location": "html, Hebrews 12:12-15 quotation",
+      "severity": "major",
+      "source_quote": "make straight paths ... lest that which is lame be turned out of the way ... any root of bitterness",
+      "suggested_fix": "החליפו את הציטוט ב“לכן הרימו את הידיים הרפות וחזקו את הברכיים החלשות; 13 וישרו את הנתיבים לרגליכם, כדי שהצולע לא יסטה מן הדרך אלא יירפא. 14 רדפו שלום עם כל אדם ואת הקדושה, שבלעדיה איש לא יראה את האדון. 15 הקפידו שאיש לא יחמיץ את חסד אלוהים, ושלא יצמח שורש מרירות שיטריד אתכם ויטמא רבים . . . ” (עברים 12:12-15).",
+      "translation_quote": "דְּרָכִים עַל־פִּי רַגְלֵיכֶם ... הָעוּרָעֲלוּת ... שָׁרַשׁ שִׁפְחָה"
+    },
+    {
+      "location": "html, Hebrews 12:28 quotation",
+      "severity": "major",
+      "source_quote": "we receiving a kingdom ... serve God acceptably with reverence and godly fear",
+      "suggested_fix": "החליפו את הציטוט ב“לכן, מאחר שאנו מקבלים מלכות שאינה יכולה להתמוטט, נאחז בחסד, שבאמצעותו נוכל לעבוד את אלוהים באופן הרצוי לו, בכבוד וביראת אלוהים” (עברים 12:28).",
+      "translation_quote": "עוֹמְדִים לָקַחַת מַלְכוּת ... בְּרָצִיוּת בְּיִרְאָה וְחָסִידוּת"
+    },
+    {
+      "location": "html, all four Hebrews references",
+      "severity": "minor",
+      "source_quote": "Hebrews 13:5; Hebrews 12:1-3; Hebrews 12:12-15; Hebrews 12;28",
+      "suggested_fix": "השתמשו בשם הספר העברי “עברים” בכל ארבע ההפניות, תוך שמירת מספרי הפרקים והפסוקים.",
+      "translation_quote": "ע Hebrews 13:5; ע Hebrews 12:1-3; ע Hebrews 12:12-15; ע Hebrews 12:28"
+    },
+    {
+      "location": "html, first image alt attribute",
+      "severity": "minor",
+      "source_quote": "A woman in a red dress walking away along a snowy wooded path",
+      "suggested_fix": "שנו רק את ערך alt ל“אישה בשמלה אדומה מתרחקת לאורך שביל מושלג ביער”.",
+      "translation_quote": "אישה בשמלה אדומה הולכת באורח נסתר לאורך שביל מושלג ביער"
+    },
+    {
+      "location": "html, opening paragraph and first explanatory paragraph",
+      "severity": "minor",
+      "source_quote": "barren and unrealized; carrying a cross of pain and loneliness; surrendered enough; walk on his pathway",
+      "suggested_fix": "שנו ל“נותרים שוממים ולא ממומשים”; “נושא/ת צלב של כאב ובדידות”; “לא נכנעתי לרצונו מספיק”; ו“אם תלך/י בנתיבו”, בהתאמה.",
+      "translation_quote": "שוממים ובלתי-ממשים; כשהנושא של כאב ובדידות הוא צלב שאני נושא/ת; לא ויתרתי מספיק; אם תצעדי/תצעוד בשבילו"
+    },
+    {
+      "location": "html, relationship and practical-instructions paragraphs",
+      "severity": "minor",
+      "source_quote": "you are accepted as His child; This is the first step; There are spiritual prerequisites; If we don’t have; Memorize it and read it to others",
+      "suggested_fix": "תקנו ל“שהתקבלת כילדו/ילדתו”; “זה הצעד הראשון”; “ישנן דרישות רוחניות מקדימות”; “אם אין לנו”; ו“שנן/י אותו וקרא/י אותו לאחרים”, בהתאמה.",
+      "translation_quote": "שאתה/התקבל/ה כבנו/בתו; זו הצעד הראשון; ישנם דרישות רוחניות נדרשות; אם לא יש לנו; שיננו אותו ולקרוא אותו לאחרים"
+    },
+    {
+      "location": "html, covetousness, fellowship, and purpose prose",
+      "severity": "minor",
+      "source_quote": "become a workaholic; make yourself a part of God’s people; an important member; put time and energy into; a listening ear",
+      "suggested_fix": "תקנו ל“תהפוך/י למכור/ה לעבודה”; “הצטרף/י לעם אלוהים”; “חבר/ה חשוב/ה”; “את/ה חלק מממלכתו ויכול/ה להשקיע בה זמן ואנרגיה”; ו“הטה/י אוזן קשבת”, בהתאמה.",
+      "translation_quote": "תהפוך לעבודת יתר; הצטרף/י לעמכם של אלוהים; חבר/ה חשובה/ה; את/ה חלק מממלכתו שלהשקיע בה זמן ואנרגיה; אזן/י אוזן קשבת"
+    },
+    {
+      "location": "html, personal testimony",
+      "severity": "minor",
+      "source_quote": "recently celebrated; joy and fulfillment; in a different measure; many of the people",
+      "suggested_fix": "תקנו ל“אשתי ואני חגגנו לאחרונה”; “שמחה וסיפוק”; “ללמוד את כתבי הקודש מזווית אחרת”; ו“רבות מהדמויות”, בהתאמה.",
+      "translation_quote": "אשתי ואני חוגגים לאחרונה; שמחה ומילוי; במידה שונה; רבים מהדמויות"
+    }
+  ],
   "id": "627a9506ba3fa393cc635e8d79e1ae8d",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "heb",
@@ -98,11 +302,13 @@
     }
   },
   "protected": false,
+  "quality_score": 39,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/a5fa4336ac24fe4ded7bc5c6695694845b2e95ac589cd5689bedc4b3e79ef2b1.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +321,7 @@
     "total_reserved_usd": 0.776644,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "2780d41d80f578475e27d5e54969bef54c79aef92fae3008a281d5b3d0e475c3",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

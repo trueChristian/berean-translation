@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.title; translation.section",
+      "severity": "minor",
+      "source_quote": "From the Editor; FROM THE EDITOR",
+      "suggested_fix": "Usare «Dal direttore» per il titolo e «DAL DIRETTORE» per la sezione: qui “editor” indica un ruolo redazionale, non l’editore della pubblicazione.",
+      "translation_quote": "Dall’editore; DALL’EDITORE"
+    },
+    {
+      "location": "translation.html, citazione di Eb 1:10-12",
+      "severity": "minor",
+      "source_quote": "They shall perish; but thou remainest; and they all shall wax old as doth a garment; And as a vesture shalt thou fold them up",
+      "suggested_fix": "Modernizzare la citazione mantenendo il tag <em> e il riferimento invariati: «E tu, Signore, in principio hai fondato la terra, e i cieli sono opera delle tue mani. Essi periranno, ma tu rimani; tutti invecchieranno come un abito. Li ripiegherai come una veste e saranno cambiati; ma tu sei sempre lo stesso e i tuoi anni non avranno mai fine. – Eb 1:10-12.»",
+      "translation_quote": "Essi periranno, ma tu dimori; ed invecchieranno tutti, a guisa di vestimento. E tu li piegherai come una vesta"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

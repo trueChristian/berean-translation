@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "8ad1f909-ed87-4c82-b48c-6291585b9c15",
+    "response_id": "chatcmpl-ErL3o5Cd7zUzJ2GL4iluUePYXaXZt",
+    "usage": {
+      "completion_tokens": 626,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 85,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11258,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10155,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11884
+    }
+  },
+  "received_at": "2026-12-04T10:52:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html، القسم 8، الفقرة الثانية، القول المقتبس",
+        "severity": "major",
+        "source_quote": "Sisters, a happy wife sometimes has the best husband, but more often she makes the best out of the husband she has.",
+        "suggested_fix": "استبدل القول بـ: «أيتها الأخوات، تكون للزوجة السعيدة أحيانًا أفضل الأزواج، لكنها في أغلب الأحيان تُخرج أفضل ما في الزوج الذي لديها».",
+        "translation_quote": "أيتها الأخوات، الزوج السعيد قد تكون زوجته هي أفضل زوجة له، ولكنها في أغلب الأحيان تصنع أفضل ما يمكن من الزوج الذي لديها"
+      },
+      {
+        "location": "html، القسم 4، اقتباس أمثال 29:23",
+        "severity": "major",
+        "source_quote": "A man’s pride shall bring him low: but honour shall uphold the humble in spirit –Proverbs 29:23.",
+        "suggested_fix": "استبدل نص الفقرة مع الحفاظ على مرجعها بـ: <p>كبرياء الإنسان تخفضه، أما الكرامة فترفع المتواضع الروح. –أمثال 29:23.</p>",
+        "translation_quote": "كِبْرِيَاءُ الإِنْسَانِ تُخْفِضُهُ، وَالرُّوحُ الْمُتَوَاضِعَةُ تُمَسِّكُ الْمَجْدَ. –أمثال 29:23."
+      },
+      {
+        "location": "html، القسم 5، الفقرة الأولى، شرح كلمة gentleman",
+        "severity": "minor",
+        "source_quote": "It is the word “gentleman.” The word ‘gentleman’ is a compound word, and it literally means “gentle man”.",
+        "suggested_fix": "وضح أن التحليل يخص اللفظ الإنجليزي: «وهي الكلمة الإنجليزية gentleman، أي «رجل مهذب». وهذه الكلمة مركبة، ومعناها الحرفي «رجل لطيف»».",
+        "translation_quote": "وهي كلمة «رجل مهذب». والكلمة مركبة، ومعناها الحرفي «رجل لطيف»."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

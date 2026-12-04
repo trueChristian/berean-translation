@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "29f26225-0c2a-4b18-aded-0c53b1d21b13",
+    "response_id": "chatcmpl-ErL3KNeS0lgLASHRj7PF66iPzdMhY",
+    "usage": {
+      "completion_tokens": 237,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 73,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7576,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6473,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7813
+    }
+  },
+  "received_at": "2026-12-04T10:52:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, первый абзац раздела «Теории заговора», заключительная реплика",
+        "severity": "major",
+        "source_quote": "“Surely, the ideas that I am passing on are not a conspiracy theory!”",
+        "suggested_fix": "«Конечно же, идеи, которые я передаю другим, не являются теорией заговора!»",
+        "translation_quote": "«Неужели идеи, которые я передаю другим, не являются теорией заговора!»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, paragraph beginning “Daar blyk ’n hoofstroomvertelling”",
+      "severity": "minor",
+      "source_quote": "Then the accepted narrative censors the experts and the science",
+      "suggested_fix": "Replace “Dan sensor die aanvaarde vertelling” with “Dan sensureer die aanvaarde vertelling”.",
+      "translation_quote": "Dan sensor die aanvaarde vertelling die kenners en die wetenskap"
+    },
+    {
+      "location": "translation.html, paragraph beginning “Aan die teenoorgestelde kant”",
+      "severity": "minor",
+      "source_quote": "even among the plain people",
+      "suggested_fix": "Replace “selfs onder die eenvoudige mense” with “selfs onder die tradisioneel soberlewende Anabaptiste” to preserve the reference to the religious community rather than suggest ordinary or unsophisticated people.",
+      "translation_quote": "selfs onder die eenvoudige mense"
+    },
+    {
+      "location": "translation.html, quotation of Openbaring 13:16-18",
+      "severity": "minor",
+      "source_quote": "Six hundred threescore and six",
+      "suggested_fix": "Replace “ses honderd ses en sestig” with “seshonderd ses-en-sestig”.",
+      "translation_quote": "ses honderd ses en sestig"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

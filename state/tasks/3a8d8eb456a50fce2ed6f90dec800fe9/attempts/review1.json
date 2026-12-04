@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:54+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html، الفقرة الأولى، اقتباس فرويد\",\n      \"severity\": \"major\",\n      \"source_quote\": \"only through the solidarity of all the participants (of a group) could the sense of guilt be assuaged.\",\n      \"suggested_fix\": \"استبدل نص الاقتباس بـ«لا يمكن تخفيف الشعور بالذنب إلا من خلال تضامن جميع المشاركين (في المجموعة)».\",\n      \"translation_quote\": \"الفداء من شعور الذنب لا يتحقق إلا من خلال تضامن جميع المشاركين (في المجموعة)\"\n    },\n    {\n      \"location\": \"html، الفقرة السابعة، هتاف الجماعة في أعمال الرسل 19\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Great is Diana of the Ephesians\",\n      \"suggested_fix\": \"استبدل الهتاف بـ«عظيمة هي ديانا، إلهة الأفسسيين».\",\n      \"translation_quote\": \"عظيمة آلهة أفسس\"\n    },\n    {\n      \"location\": \"html، الفقرة التاسعة، أسماء الأسفار\",\n      \"severity\": \"major\",\n      \"source_quote\": \"in the biblical books of the Kings and the Chronicles\",\n      \"suggested_fix\": \"استبدل «في أسفار الملوك والتواريخ الكتابية» بـ«في أسفار الملوك وأخبار الأيام».\",\n      \"translation_quote\": \"في أسفار الملوك والتواريخ الكتابية\"\n    },\n    {\n      \"location\": \"html، الفقرة العاشرة، الجملة الأخيرة\",\n      \"severity\": \"major\",\n      \"source_quote\": \"or it can explain away the Bible’s concepts of good and evil.\",\n      \"suggested_fix\": \"استبدل العبارة بـ«أو أن تسوّغ تجاهل مفاهيم الكتاب المقدس عن الخير والشر».\",\n      \"translation_quote\": \"أو أن تبرر مفاهيم الكتاب المقدس عن الخير والشر\"\n    },\n    {\n      \"location\": \"html، الفقرات الرابعة والسابعة والتاسعة\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"will automatically have that resistance broken down; The Bible also records; Israel, as a nation, functioned; There were a few exceptions\",\n      \"suggested_fix\": \"صحّح العبارات على الترتيب إلى «ستنكسر مقاومته تلقائيًا»، و«يسجل الكتاب المقدس أيضًا»، و«كانت إسرائيل، كأمة، تعمل»، و«كانت هناك استثناءات قليلة».\",\n      \"translation_quote\": \"سينكسر مقاومته تلقائيًا؛ تسجل الكتاب المقدس أيضًا؛ كان إسرائيل، كأمة، تعمل؛ كان هناك استثناءات قليلة\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 87\n}",
+    "content_bytes": 2855,
+    "content_evidence_truncated": false,
+    "content_sha256": "e6b26601483b699de118d997df4c7224fe16fee47eb39b8c72c986e6d2a768f7",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 695,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 71,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4346,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3243,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5041
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

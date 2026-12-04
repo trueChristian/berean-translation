@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:04+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, primera estrofa, versos 3–4\",\n      \"severity\": \"major\",\n      \"source_quote\": \"The true thy chartered freemen are<br>\\n  of every age and clime:\",\n      \"suggested_fix\": \"Los fieles son tus ciudadanos libres por derecho,<br>\\n  de toda época y región:\",\n      \"translation_quote\": \"Tus verdaderos liberados son<br>\\n  de toda edad y clima:\"\n    },\n    {\n      \"location\": \"html, primera estrofa, versos 1–2\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"City of God, how broad and far<br>\\n  outspread thy walls sublime!\",\n      \"suggested_fix\": \"Ciudad de Dios, ¡cuán ampliamente<br>\\n  se extienden tus muros sublimes!\",\n      \"translation_quote\": \"Ciudad de Dios, ¡qué vasta y ancha<br>\\n  se alzan tus muros sublimes!\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 862,
+    "content_evidence_truncated": false,
+    "content_sha256": "4250cf73088db8aadb5f33e4a71c2aa9ab87b98701dc1b99ca79a67b49547fd2",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 340,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 80,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1939,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 836,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2279
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -5,11 +5,55 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 573,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 202,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8001,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6898,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8574
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, aya inayoanza “Tukiwa waaminifu”",
+      "severity": "minor",
+      "source_quote": "many, if not most, of the ‘stories’",
+      "suggested_fix": "Badilisha “nyingi, kama si nyingi zaidi” kuwa “nyingi, ikiwa si nyingi kati ya zote”.",
+      "translation_quote": "nyingi, kama si nyingi zaidi, za ‘simulizi’"
+    },
+    {
+      "location": "html, aya inayoanza “Kuna maswali”",
+      "severity": "minor",
+      "source_quote": "Am I being advised to join others in standing up for our ‘rights’?",
+      "suggested_fix": "Je, ninashauriwa kuungana na wengine kutetea ‘haki’ zetu?",
+      "translation_quote": "Je, nashauriwe kuungana na wengine kutetea ‘haki’ zetu?"
+    },
+    {
+      "location": "html, aya inayoanza “Hadithi ya watoto”",
+      "severity": "minor",
+      "source_quote": "Only John S. Kurtz survived, but was joined by two younger siblings later on.",
+      "suggested_fix": "Ni John S. Kurtz pekee aliyenusurika, lakini baadaye ndugu zake wawili wadogo walizaliwa.",
+      "translation_quote": "Ni John S. Kurtz pekee aliyenusurika, lakini baadaye alijiunga na ndugu wawili wadogo."
+    }
+  ],
+  "finished_at": "2026-12-04T10:53:13+00:00",
   "id": "c44063544cb082d9573f4fc31c9e2e6a",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "swa",
@@ -98,9 +142,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/4af622d98c100e4b0cb81d504c08079e6a93ecb5ce25809290d362e252199796.json",
   "stage": "review1",
   "stage_budget": {
@@ -115,7 +161,7 @@
     "total_reserved_usd": 0.751316,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 0,
   "translation_key": "494851d24964865b032530a53a090c443379996d0d46c6ed8f6592714ea3a923",
   "translation_model_actual": "gpt-6-luna"

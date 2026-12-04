@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:17+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html，第7段及第10段\",\n      \"severity\": \"major\",\n      \"source_quote\": \"The Lodgepole Pine Tree seeds require a forest fire ... We don’t try to convince the Lodgepole Pine that the fire is doing a good thing.\",\n      \"suggested_fix\": \"将这两处“高山松”均改为“扭叶松”，保留其余文字和HTML结构。\",\n      \"translation_quote\": \"高山松的种子需要森林火灾……我们不会试图说服高山松，告诉它火灾其实是好事。\"\n    },\n    {\n      \"location\": \"translation.html，第12段\",\n      \"severity\": \"major\",\n      \"source_quote\": \"We can face the shattering of dreams, a world-wide pandemic, or death by persecutors.\",\n      \"suggested_fix\": \"将“或被迫害者杀害”改为“或遭迫害者杀害”。现译的“被迫害者”指受迫害的人，颠倒了施害者的身份。\",\n      \"translation_quote\": \"我们可以面对梦想破灭、全球性疫情，或被迫害者杀害。\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1080,
+    "content_evidence_truncated": false,
+    "content_sha256": "50e8d966fbe2ff3dbb618bd10e76aca9e082f6381f07d607021aeda2bab9b17f",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 371,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 67,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5621,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4518,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5992
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

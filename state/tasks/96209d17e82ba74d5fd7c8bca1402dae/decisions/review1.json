@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, stycket som börjar ”John S. och Maria (Horning) Kurtz”",
+      "severity": "major",
+      "source_quote": "John S. and Maria (Horning) Kurtz were my great, great grandparents.",
+      "suggested_fix": "Ersätt ”mina farfars farföräldrar” med ”mina förfäder fyra generationer tillbaka”.",
+      "translation_quote": "John S. och Maria (Horning) Kurtz var mina farfars farföräldrar."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:09+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html، الفقرة الثانية تحت عنوان «جدير بالاهتمام»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"John S. and Maria (Horning) Kurtz were my great, great grandparents.\",\n      \"suggested_fix\": \"كان جون س. وماريا (هورنينغ) كيرتز جدَّ جدّي وجدّةَ جدّي.\",\n      \"translation_quote\": \"كان جون س. وماريا (هورنينغ) كيرتز من أسلافي، أي من أجداد جدّيّ الأكبرين.\"\n    },\n    {\n      \"location\": \"html، الفقرة الثالثة\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Through it all, many have suffered in various ways.\",\n      \"suggested_fix\": \"وخلال كل ذلك، عانى كثيرون بطرق مختلفة.\",\n      \"translation_quote\": \"وعلى الرغم من كل ذلك، عانى كثيرون بطرق مختلفة.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 96\n}",
+    "content_bytes": 991,
+    "content_evidence_truncated": false,
+    "content_sha256": "c5db93601720c46a51bd7859f54eb61a10e33676344b89f8ee4c98c141af0c8b",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 451,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 203,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7608,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6505,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8059
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

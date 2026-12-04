@@ -1,0 +1,80 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "62e41f42-9c11-4261-be4e-a2b66b612f65",
+    "response_id": "chatcmpl-ErL3MWTxDDqi8A5Y91APaEU8XChFQ",
+    "usage": {
+      "completion_tokens": 888,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 122,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5637,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4534,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6525
+    }
+  },
+  "received_at": "2026-12-04T10:52:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html，第4段，使徒行传4:20引文",
+        "severity": "major",
+        "source_quote": "For we cannot but speak the things which we have seen and heard",
+        "suggested_fix": "将引文改为：“因为我们不能不说所看见、所听见的事”。",
+        "translation_quote": "因为我们不能不说所看见的事"
+      },
+      {
+        "location": "html，第5段，罗马书8:36引文",
+        "severity": "major",
+        "source_quote": "we are accounted as sheep for the slaughter",
+        "suggested_fix": "将“人看我们如宰羊之人”改为“人看我们如将宰的羊”。",
+        "translation_quote": "人看我们如宰羊之人"
+      },
+      {
+        "location": "html，第10段",
+        "severity": "major",
+        "source_quote": "not speak out against sin in the state church",
+        "suggested_fix": "将“不得在国教面前指责罪恶”改为“不得公开指责国教中的罪恶”。原文指罪恶存在于国教之中，而非在国教面前发言。",
+        "translation_quote": "不得在国教面前指责罪恶"
+      },
+      {
+        "location": "html，第14段，彼得前书4:14引文末句",
+        "severity": "major",
+        "source_quote": "on their part he is evil spoken of, but on your part he is glorified",
+        "suggested_fix": "将末句改为：“在他们那一方面，他被毁谤；在你们这一方面，他却得荣耀。”保留原文以神为被毁谤和得荣耀者的指向。",
+        "translation_quote": "这是他们辱骂你们，你们却得荣耀"
+      },
+      {
+        "location": "html，第15段",
+        "severity": "major",
+        "source_quote": "deny ourselves, take up the cross, and follow Him",
+        "suggested_fix": "将“否认自己”改为“舍己”，使其表达放下自我、跟随基督，而非否认自身。",
+        "translation_quote": "否认自己，背起十字架，跟随他"
+      },
+      {
+        "location": "html，第13段首句",
+        "severity": "minor",
+        "source_quote": "When we were living in Haiti, we taught our church about the cost of following Jesus.",
+        "suggested_fix": "改为：“当我们住在海地时，我们教导教会的会众，让他们明白跟随耶稣的代价。”",
+        "translation_quote": "当我们住在海地时，我们教会的会众有关跟随耶稣代价的教导。"
+      },
+      {
+        "location": "html，第1段",
+        "severity": "minor",
+        "source_quote": "my brother and I",
+        "suggested_fix": "将“我和我弟弟”改为“我和我的兄弟”，避免添加原文未说明的长幼关系。",
+        "translation_quote": "我和我弟弟"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 84
+  }
+}

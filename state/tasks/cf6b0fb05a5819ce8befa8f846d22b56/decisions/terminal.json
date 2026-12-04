@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, Scripture quotation in the second paragraph",
+      "severity": "minor",
+      "source_quote": "–2Pe 3:3-4",
+      "suggested_fix": "Use the conventional Afrikaans reference form: “–2 Pet. 3:3-4”.",
+      "translation_quote": "–2Pe 3:3-4"
+    },
+    {
+      "location": "translation.html, paragraph beginning “Volgens een ouer”",
+      "severity": "minor",
+      "source_quote": "has given them something to bond over",
+      "suggested_fix": "Replace “het dit hulle iets gegee om oor ’n band te vorm” with “het dit hulle iets gegee wat hulle nader aan mekaar bring”, retaining the <em> tags.",
+      "translation_quote": "het dit hulle iets gegee om oor ’n band te vorm"
+    },
+    {
+      "location": "translation.html, paragraph beginning “Volgens die nuusberig”",
+      "severity": "minor",
+      "source_quote": "According to the news article, the sense that they [children] are in control of their own lives and can handle disruptions on their own [is] a crucial element of emotional well-being.",
+      "suggested_fix": "Remove the introductory “is” after “Volgens die nuusberig”, retaining the later “[is]” and all existing emphasis tags.",
+      "translation_quote": "Volgens die nuusberig is <em>die gevoel dat hulle</em> [kinders] <em>beheer oor hul eie lewens het en ontwrigtings op hul eie kan hanteer</em> [is] <em>’n noodsaaklike element van emosionele welstand.</em>"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[9]: source /article[1]/p[2]/em[2] ('start', 'em', ()); translation /article[1]/p[2] ('end', 'p')",
+  "stage": "terminal"
+}

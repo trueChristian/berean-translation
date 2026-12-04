@@ -5,11 +5,63 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 746,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 141,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2013,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 910,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2759
+      }
+    }
+  ],
+  "failure": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[28]: source /article[1]/div[1]/p[5]/br[3] ('start', 'br', ()); translation /article[1]/div[1]/p[5] ('end', 'p')",
+  "failure_kind": "invalid_result",
+  "findings": [
+    {
+      "location": "translation.html, प्रथम पद्यांश, पंक्तियाँ 1–2",
+      "severity": "minor",
+      "source_quote": "City of God, how broad and far / outspread thy walls sublime!",
+      "suggested_fix": "इन पंक्तियों को करें: “ईश्वर के नगर, कितनी दूर-दूर तक<br>\n  फैली हैं तेरी भव्य दीवारें!”",
+      "translation_quote": "ईश्वर का नगर, कितना विस्तृत और विशाल<br>\n  फैले तेरे प्राचण्ड दीवारें!"
+    },
+    {
+      "location": "translation.html, प्रथम पद्यांश, पंक्तियाँ 3–4",
+      "severity": "minor",
+      "source_quote": "The true thy chartered freemen are / of every age and clime:",
+      "suggested_fix": "नागरिकों का आशय और वाक्य-संबंध स्पष्ट करें: “हर युग और हर देश के सत्यनिष्ठ जन<br>\n  तेरे अधिकार-प्राप्त स्वतंत्र नागरिक हैं:”",
+      "translation_quote": "सच्चे तेरे लिखित अधिकार वाले स्वाधीन हैं<br>\n  हर युग और हर देश के लोग:"
+    },
+    {
+      "location": "translation.html, तृतीय पद्यांश, पंक्ति 2",
+      "severity": "minor",
+      "source_quote": "from man's primaeval youth!",
+      "suggested_fix": "“मानव की प्राचीन यौवन से!” को “मानव के आदिम यौवन से!” करें।",
+      "translation_quote": "मानव की प्राचीन यौवन से!"
+    },
+    {
+      "location": "translation.html, अंतिम पद्यांश",
+      "severity": "minor",
+      "source_quote": "In vain the surge's angry shock, / in vain the drifting sands: / unharmed upon the eternal Rock / the eternal city stands.",
+      "suggested_fix": "वचन-सामंजस्य सुधारें और मूल की चार पंक्तियाँ बनाए रखें: “निष्फल हैं समुद्र के क्रुद्ध आघात,<br>\n  निष्फल हैं उड़ती रेत के ढेर:<br>\n  अनन्त चट्टान पर अक्षत<br>\n  खड़ी है वह अनन्त नगरी।”",
+      "translation_quote": "निष्फल है समुद्र के क्रुद्ध आघात,<br>\n  निष्फल हैं बहते रेत के ढेर:<br>\n  अनन्त चट्टान पर अविनष्ट खड़ी है वह अनन्त नगरी।"
+    }
+  ],
+  "finished_at": "2026-12-04T10:52:50+00:00",
   "id": "1253c6c5bac3290aca50a0b1436ee14c",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "hin",
@@ -98,9 +150,11 @@
     }
   },
   "protected": false,
+  "quality_score": 95,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/d3ca99062c7b8454e6587c9b32705a7d35c0d70cbcf6c1f6f8eaefeb762c95bf.json",
   "stage": "review1",
   "stage_budget": {
@@ -115,7 +169,7 @@
     "total_reserved_usd": 0.678509,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 0,
   "translation_key": "63f32eb5571bce4d8b82e7103273aaf0a3a4bf91449228454d16a781256867bd",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

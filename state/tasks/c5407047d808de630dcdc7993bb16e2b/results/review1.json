@@ -1,0 +1,206 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "7bb6b1e9-2de4-4761-9518-8be384bb1d30",
+    "response_id": "chatcmpl-ErL3mMI6rUKARTn85OT92pJR0VQnt",
+    "usage": {
+      "completion_tokens": 2905,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 49,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7956,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6853,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10861
+    }
+  },
+  "received_at": "2026-12-04T10:53:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, Scripture quotations in paragraphs 5, 9, 12, 19–21, 23, and 27",
+        "severity": "major",
+        "source_quote": "“For whosoever will save his life…”; “If ye love me…” and “He that saith, I know him…”; “By this shall all men know…”; “Ye have lived in pleasure…”; “And that which fell among thorns…”; “This know also…”; “I know thy works…”; “And he gave some, apostles…”",
+        "suggested_fix": "Translate every quoted passage into Kiswahili within its existing <em> tags, preserving its complete printed meaning. Use these corresponding references: Mathayo 16:25; Yohana 14:15 and 1 Yohana 2:4; Yohana 13:35; Yakobo 5:5-6; Luka 8:14; 2 Timotheo 3:1-5; Ufunuo 3:15-16; Waefeso 4:11-13. Do not leave the quoted prose in English.",
+        "translation_quote": "“For whosoever will save his life…”; “If ye love me…” and “He that saith, I know him…”; “By this shall all men know…”; “Ye have lived in pleasure…”; “And that which fell among thorns…”; “This know also…”; “I know thy works…”; “And he gave some, apostles…”"
+      },
+      {
+        "location": "html, paragraph 1",
+        "severity": "major",
+        "source_quote": "a large sheet of plywood ... the line that he had scratched ... he pretended to ignore him ... the old handsaw",
+        "suggested_fix": "Replace the affected phrases with “bamba kubwa la mbao za tabaka”, “mstari aliokuwa amekwaruza kwenye bamba hilo kwa msumari”, “alijifanya kutomsikia”, and “msumeno wa zamani wa mkono”, respectively.",
+        "translation_quote": "karatasi kubwa ya plywood ... mstari aliozikia ... alitajwa kuanza kuwasahau ... mswaki wa mikono"
+      },
+      {
+        "location": "html, paragraph 2",
+        "severity": "major",
+        "source_quote": "We are not too serious about drifting off the straight and narrow way",
+        "suggested_fix": "Use “Hatuchukulii kwa uzito mkubwa kupotoka kutoka katika njia iliyonyooka na nyembamba”.",
+        "translation_quote": "Hatuwe na mzaha mkubwa kuhusu kuongoka kutoka njia nyembamba na iliyo sawa"
+      },
+      {
+        "location": "html, paragraph 4",
+        "severity": "major",
+        "source_quote": "Yes, I would never allow that",
+        "suggested_fix": "Use “Ndiyo, nisingeruhusu hilo kamwe”.",
+        "translation_quote": "Ndiyo, ningekataa hilo kamwe"
+      },
+      {
+        "location": "html, paragraph 5",
+        "severity": "major",
+        "source_quote": "The conservative, Anabaptist people ... ways that draw attention to ourselves",
+        "suggested_fix": "Use “Waanabaptisti wanaoshikilia mapokeo” for the people described, and “kwa njia zinazovuta fikira za watu kwetu wenyewe” for the stated effect of their behavior.",
+        "translation_quote": "Watu wa Kikomavu, watu wa Anabaptisti ... kwa njia zinazoruhusu kupendeza kwa sisi"
+      },
+      {
+        "location": "html, paragraph 8",
+        "severity": "major",
+        "source_quote": "the carpenter at the beginning of this article",
+        "suggested_fix": "Replace “mkarani” with “seremala”.",
+        "translation_quote": "mkarani aliyekuwa mwanzoni mwa makala hii"
+      },
+      {
+        "location": "html, paragraph 9",
+        "severity": "major",
+        "source_quote": "at least as long as you smile and say you love Jesus",
+        "suggested_fix": "Use “angalau mradi unatabasamu na kusema kwamba unampenda Yesu”.",
+        "translation_quote": "angalau mradi unacheka na kusema unapompenda Yesu"
+      },
+      {
+        "location": "html, heading “Brotherly love”",
+        "severity": "minor",
+        "source_quote": "Brotherly love",
+        "suggested_fix": "Use “Upendo wa kindugu”.",
+        "translation_quote": "Upendo wa kirafiki"
+      },
+      {
+        "location": "html, paragraph following John 13:35",
+        "severity": "major",
+        "source_quote": "People have visited our church and asked ... they have stopped loving one another ... causes us to suffer for one another",
+        "suggested_fix": "Use “Watu wamelitembelea kanisa letu na kuuliza”, “wameacha kupendana”, and “unapotufanya tuteseke kwa ajili ya wenzetu”, respectively.",
+        "translation_quote": "Watu wamekutembelea kanisa yetu na kukuuliza ... wametoa upendo miongoni mwao ... unatusababisha kuathirika kwa ajili ya kila mmoja"
+      },
+      {
+        "location": "html, battlefield paragraph",
+        "severity": "major",
+        "source_quote": "on the battlefield ... a fellow soldier’s ammunition clip fall from his gun",
+        "suggested_fix": "Use “kwenye uwanja wa vita” at both occurrences of “uwanjani”, and render the equipment incident as “kasha la risasi la mwanajeshi mwenzake likianguka kutoka kwenye bunduki yake”.",
+        "translation_quote": "uwanjani ... karanga ya risasi ya mwenzake ikiondoka kutoka kwenye bunduki yake ... uwanjani"
+      },
+      {
+        "location": "html, battlefield paragraph",
+        "severity": "major",
+        "source_quote": "Before I was converted ... I chose to suffer for my country",
+        "suggested_fix": "Use “Kabla sijaongoka” and “Nilichagua kuteseka kwa ajili ya nchi yangu”.",
+        "translation_quote": "Kabla sijabadilika ... Nilichagua kuvumilia kwa ajili ya nchi yangu"
+      },
+      {
+        "location": "html, first paragraph under “Mavazi”",
+        "severity": "major",
+        "source_quote": "Are the Anabaptists falling for this? ... a cape dress that is form-fitting ... a little covering hanging skimpily on the back of her head",
+        "suggested_fix": "Use “Je, Waanabaptisti wanadanganyika na hili?”; describe the dress as “gauni lenye kitambaa cha ziada cha kufunika mabega na kifua, linalobana mwili”; and describe the covering as “kifuniko kidogo kinachoning’inia nyuma ya kichwa chake na kufunika sehemu ndogo tu”.",
+        "translation_quote": "Je, Anabaptisti wanapigwa na hili? ... gauni lenye cape linaloweza kuonyesha mwili ... kifuniko kidogo kinachotawanyika nyuma ya kichwa chake"
+      },
+      {
+        "location": "html, second paragraph under “Mavazi”",
+        "severity": "major",
+        "source_quote": "First remove a pleat here or a gather there ... The men untuck the shirt",
+        "suggested_fix": "Use “Kwanza ondoa mkunjo hapa au mshono wa kukusanya kitambaa pale” and “Wanaume huacha mashati yao nje ya suruali”.",
+        "translation_quote": "Kwanza ondoa pleati hapa au kukusanya pale ... Wanaume wanatupa shati ndani"
+      },
+      {
+        "location": "html, second paragraph under “Mavazi”",
+        "severity": "major",
+        "source_quote": "If you boil the water that contains the frog, he will slowly cook to death.",
+        "suggested_fix": "Use “Ukiyachemsha maji ambayo chura yumo ndani yake, ataiva polepole hadi kufa.”",
+        "translation_quote": "Ukapika maji ambayo yanamnyonyesha chura, ataungua polepole hadi kufa."
+      },
+      {
+        "location": "html, second paragraph under “Mavazi”",
+        "severity": "major",
+        "source_quote": "it is the heart that counts",
+        "suggested_fix": "Use “moyo ndio ulio muhimu”.",
+        "translation_quote": "moyo ndio unaoheshimiwa"
+      },
+      {
+        "location": "html, paragraph immediately following 2 Timothy 3:1-5",
+        "severity": "major",
+        "source_quote": "the sufferings we have been called to",
+        "suggested_fix": "Use “mateso tuliyoitwa kuyapitia”.",
+        "translation_quote": "mateso tulioitwa kuyashuhudia"
+      },
+      {
+        "location": "html, long paragraph under “Starehe”",
+        "severity": "major",
+        "source_quote": "when we give in a little on any issue ... visiting the widows ... for which WE are responsible",
+        "suggested_fix": "Use “tunapolegeza msimamo kidogo kuhusu jambo lolote”, “kuwatembelea wajane”, and “ambacho SISI tunawajibika nacho”, respectively.",
+        "translation_quote": "tunapoteremsha kidogo jambo lolote ... kutembelea mzaziwa ... kwa ajili yao SISI tumejibu"
+      },
+      {
+        "location": "html, long paragraph under “Starehe”",
+        "severity": "minor",
+        "source_quote": "Do we enjoy hymn sings anymore?",
+        "suggested_fix": "Use “Je, bado tunafurahia mikusanyiko ya kuimba tenzi?” to retain the reference to communal hymn singing.",
+        "translation_quote": "Je, tunafurahia nyimbo za kanisa tena?"
+      },
+      {
+        "location": "html, paragraph beginning “Hii sio orodha kamili”",
+        "severity": "major",
+        "source_quote": "a little leaven leavens the lump. (1 Corinthians 5)",
+        "suggested_fix": "Use “chachu kidogo huchachusha donge lote la unga. (1 Wakorintho 5)”.",
+        "translation_quote": "chachu kidogo huchafua unga mzima. (1 Corinthians 5)"
+      },
+      {
+        "location": "html, paragraph beginning “Kuna vita”",
+        "severity": "major",
+        "source_quote": "The devil truly knows ... put down our white flags",
+        "suggested_fix": "Use “Ibilisi anajua kweli kwamba ana muda mfupi tu” and “tushushe bendera zetu nyeupe”. Remove the added designation “Yule mwizi”.",
+        "translation_quote": "Yule mwizi, Ibilisi, anajua ... tuchome bendera zetu nyeupe"
+      },
+      {
+        "location": "html, paragraph beginning “Je, tunawezaje”",
+        "severity": "major",
+        "source_quote": "How do we leave behind a faithful generation?",
+        "suggested_fix": "Use “Tunawezaje kuacha nyuma yetu kizazi cha watu waaminifu?”",
+        "translation_quote": "Je, tunaweza kuiachia kizazi cha uaminifu?"
+      },
+      {
+        "location": "html, paragraph following Ephesians 4:11-13",
+        "severity": "major",
+        "source_quote": "evangelists",
+        "suggested_fix": "Replace “waimbaji wa injili” with “wainjilisti”.",
+        "translation_quote": "waimbaji wa injili"
+      },
+      {
+        "location": "html, final paragraph",
+        "severity": "major",
+        "source_quote": "if we would fall on our faces before God",
+        "suggested_fix": "Use “ikiwa tungesujudu kifudifudi mbele za Mungu”.",
+        "translation_quote": "ikiwa tungeanguka kifuani mbele za Mungu"
+      },
+      {
+        "location": "section",
+        "severity": "minor",
+        "source_quote": "MUSINGS OF A MISSIONARY",
+        "suggested_fix": "Use “TAFAKARI ZA MMISIONARI”.",
+        "translation_quote": "MAFIKIRI YA MISSIONARI"
+      },
+      {
+        "location": "html, first paragraph under “Mavazi”",
+        "severity": "minor",
+        "source_quote": "the world is laughing at us",
+        "suggested_fix": "Use “ulimwengu unatucheka”.",
+        "translation_quote": "dunia inatusema vicheko"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 43
+  }
+}

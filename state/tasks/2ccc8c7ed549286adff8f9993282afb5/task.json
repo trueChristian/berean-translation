@@ -5,11 +5,103 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1562,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 97,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9061,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7958,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10623
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.section",
+      "severity": "major",
+      "source_quote": "INSPIRATIONS FOR YOUTH",
+      "suggested_fix": "Vervang de sectietekst door “INSPIRATIE VOOR JONGEREN”. Laat de afzonderlijke ondertitel “voor Ongehuwden” staan.",
+      "translation_quote": "voor Ongehuwden"
+    },
+    {
+      "location": "html, citaat Romeinen 10:6-10",
+      "severity": "major",
+      "source_quote": "that is, to bring Christ down from above:",
+      "suggested_fix": "Vervang “dat is, Christus ten dage te brengen” door “dat wil zeggen: Christus van boven naar beneden te brengen”.",
+      "translation_quote": "dat is, Christus ten dage te brengen"
+    },
+    {
+      "location": "html, alinea onder Tevredenheid die begint met “Wat is geldgierigheid?”",
+      "severity": "major",
+      "source_quote": "What is covetousness? My definition of covetousness is having a strong desire for something that is outside of God’s will for me right now. Normally, covetousness will drive you ... For instance, if you are covetous of money",
+      "suggested_fix": "Gebruik in de eerste drie zinnen “begeerte” in plaats van “geldgierigheid”. Vervang vervolgens “als je geldgierig bent naar geld” door “als je naar geld verlangt”. De algemene begeerte omvat hier ook andere verlangens dan geld.",
+      "translation_quote": "Wat is geldgierigheid? Mijn definitie van geldgierigheid is een sterk verlangen hebben naar iets dat op dit moment buiten Gods wil voor mij ligt. Normaal gesproken zal geldgierigheid je ertoe drijven ... Bijvoorbeeld, als je geldgierig bent naar geld"
+    },
+    {
+      "location": "html, citaat Handelingen 2:41",
+      "severity": "major",
+      "source_quote": "Then they that gladly received his word were baptized",
+      "suggested_fix": "Vervang de openingszin door “Zij die zijn woord met vreugde aannamen, werden gedoopt”.",
+      "translation_quote": "Die dan op die woorden vriendelijk ontvingen, werden gedoopt"
+    },
+    {
+      "location": "html, citaat Filippenzen 2:4, vers 5",
+      "severity": "major",
+      "source_quote": "Let this mind be in you, which was also in Christ Jesus",
+      "suggested_fix": "Vervang “Gij zijt dit gemoed in u, dat ook in Christus Jezus was” door “Laat dezelfde gezindheid in u zijn die ook in Christus Jezus was”.",
+      "translation_quote": "Gij zijt dit gemoed in u, dat ook in Christus Jezus was"
+    },
+    {
+      "location": "html, citaat Hebreeën 12:1-3, vers 2",
+      "severity": "major",
+      "source_quote": "Looking unto Jesus the author and finisher of our faith",
+      "suggested_fix": "Vervang “zrndende op Jezus, den ervarenen en voleinder des geloofs” door “terwijl wij onze blik richten op Jezus, de grondlegger en voleinder van ons geloof”.",
+      "translation_quote": "zrndende op Jezus, den ervarenen en voleinder des geloofs"
+    },
+    {
+      "location": "html, citaat Hebreeën 12:12-15, verzen 12-13",
+      "severity": "major",
+      "source_quote": "Wherefore lift up the hands which hang down, and the feeble knees; 13 And make straight paths for your feet, lest that which is lame be turned out of the way; but let it rather be healed.",
+      "suggested_fix": "Vervang dit gedeelte door “Hef daarom de neerhangende handen op en versterk de slappe knieën; 13 en maak rechte paden voor uw voeten, zodat wat kreupel is niet van de weg raakt, maar juist genezen wordt.”",
+      "translation_quote": "Daarom, hijphijsende de handen, die neerhangende zijn, en de slappe knieën; 13 En rechte banen maakt uw voeten, opdat die manke niet omgekeerd wordt, maar veeleer genezen worde."
+    },
+    {
+      "location": "html, citaat Hebreeën 12:12-15, vers 15",
+      "severity": "minor",
+      "source_quote": "lest any root of bitterness springing up trouble you, and thereby many be defiled",
+      "suggested_fix": "Vervang “dat enige wortel der bitterheid niet opgroeie en u stooren, en door die velen bezoedelen” door “dat er geen wortel van bitterheid opschiet die u problemen bezorgt en waardoor velen verontreinigd worden”.",
+      "translation_quote": "dat enige wortel der bitterheid niet opgroeie en u stooren, en door die velen bezoedelen"
+    },
+    {
+      "location": "html, tweede afbeelding, alt-attribuut",
+      "severity": "minor",
+      "source_quote": "A tree with snow-covered reddish-brown leaves",
+      "suggested_fix": "Vervang de alt-tekst door “Een boom met roodbruine bladeren die met sneeuw bedekt zijn”. Behoud het img-element en het src-attribuut.",
+      "translation_quote": "Een boom met sneeuwwitte, roodbruine bladeren"
+    },
+    {
+      "location": "html, openingsalinea; alinea over Gods pad; gebedsalinea; lofprijzingsalinea; persoonlijke slotalinea",
+      "severity": "minor",
+      "source_quote": "Have I not ... been obedient enough? / He desires that you experience / Pray for God to send workers / Sing praises to God! / our third anniversary",
+      "suggested_fix": "Corrigeer respectievelijk naar “Ben ik niet gehoorzaam genoeg geweest?”, “Hij verlangt dat u”, “Bid dat God arbeiders in de wijngaard zendt”, “Zing lofliederen voor God!” en “onze derde huwelijksverjaardag”.",
+      "translation_quote": "Heb ik ... niet genoeg gehoorzaam geweest? / Hij verlanget dat u / Bid dat God arbeiders in de wijngaard zend. / Zing lofzingen tot God! / ons derde huwelijksverjaardag"
+    }
+  ],
   "id": "2ccc8c7ed549286adff8f9993282afb5",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "nld",
@@ -98,11 +190,13 @@
     }
   },
   "protected": false,
+  "quality_score": 79,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/a5fa4336ac24fe4ded7bc5c6695694845b2e95ac589cd5689bedc4b3e79ef2b1.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +209,7 @@
     "total_reserved_usd": 0.763973,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "2780d41d80f578475e27d5e54969bef54c79aef92fae3008a281d5b3d0e475c3",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

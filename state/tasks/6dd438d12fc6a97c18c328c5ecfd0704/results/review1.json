@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "4df0e078-7179-46c8-a545-b27e5a11462c",
+    "response_id": "chatcmpl-ErL40ZK4O7DVEJ44idEOEydCd2caR",
+    "usage": {
+      "completion_tokens": 588,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 133,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9642,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8539,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10230
+    }
+  },
+  "received_at": "2026-12-04T10:53:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html — heading “…ללמוד סיפורים מן התנ״ך” and the second paragraph beneath it",
+        "severity": "major",
+        "source_quote": "…Learn Bible stories / the wonderful stories of the Bible. There are many Bible story books available. / Bible stories impressed upon the mind of a child will go with them for life.",
+        "suggested_fix": "בכותרת ובפסקה זו החליפו את ״סיפורים מן התנ״ך״ ב״סיפורים מכתבי הקודש״, את ״הסיפורים הנפלאים שבתנ״ך״ ב״הסיפורים הנפלאים שבכתבי הקודש״ ואת ״סיפורי התנ״ך״ ב״סיפורי כתבי הקודש״. כך תישמר ההתייחסות למכלול כתבי הקודש הנוצריים, לרבות הברית החדשה.",
+        "translation_quote": "…ללמוד סיפורים מן התנ״ך / את הסיפורים הנפלאים שבתנ״ך. ישנם ספרי סיפורים רבים מן התנ״ך. / סיפורי התנ״ך שנחרתים בתודעתו של הילד ילוו אותו כל חייו."
+      },
+      {
+        "location": "translation.html — second paragraph under “…קשר אישי עם אלוהים”",
+        "severity": "minor",
+        "source_quote": "A child who is under conviction is sometimes sullen, withdrawn, and not very cooperative.",
+        "suggested_fix": "החליפו את ״ילד שנמצא תחת הרשעה״ ב״ילד שחש הכרה בחטאו״, כדי לבטא בעברית טבעית את ההכרה הרוחנית בחטא ולא הרשעה משפטית.",
+        "translation_quote": "ילד שנמצא תחת הרשעה עשוי להיות לפעמים שתקן, מסוגר ולא משתף פעולה במיוחד."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

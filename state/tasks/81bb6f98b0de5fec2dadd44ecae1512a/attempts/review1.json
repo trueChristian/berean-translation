@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, aya ya mwisho, nukuu ya Warumi 8:28\",\"severity\":\"major\",\"source_quote\":\"…we know that all things work together for good to them that love God, to them who are the called according to his purpose –Rom 8:28.\",\"suggested_fix\":\"Badili nukuu hiyo pekee iwe: <em>…tunajua kwamba mambo yote hufanya kazi pamoja kwa ajili ya mema kwa wale wampendao Mungu, wale walioitwa kulingana na kusudi lake –Warumi 8:28.</em>\",\"translation_quote\":\"…tunajua ya kuwa katika mambo yote Mungu hufanya kazi pamoja na wale wampendao, yaani, wale walioitwa kwa kusudi lake –Warumi 8:28.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 671,
+    "content_evidence_truncated": false,
+    "content_sha256": "adf6fbba679b87146e8714374432005410b417b94a6ec0a2c3d89fc998a89b10",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 326,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 129,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8847,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7744,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9173
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html: paragrafo iniziale; paragrafo sulle acconciature; paragrafo sulla modestia delle chiese",
+      "severity": "minor",
+      "source_quote": "“plain mothers of today”; “a plain dress”; “The plain churches as a whole”",
+      "suggested_fix": "Rendere più esplicito il significato religioso di «plain»: sostituire rispettivamente con «le madri di oggi delle comunità che praticano la sobrietà nell’abbigliamento», «il vestito sobrio» e «Le chiese che praticano questa sobrietà nel loro insieme», mantenendo invariata la struttura HTML.",
+      "translation_quote": "«le madri semplici di oggi»; «il vestito semplice»; «Le chiese semplici nel loro insieme»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

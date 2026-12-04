@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "d7b4c057-d96a-4677-9bf8-62c88e1831f1",
+    "response_id": "chatcmpl-ErL3NCjduqigDj9md2pOFdD6SE8wQ",
+    "usage": {
+      "completion_tokens": 535,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 101,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8631,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7528,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9166
+    }
+  },
+  "received_at": "2026-12-04T10:53:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, avsnitt 3, sitatet fra 1 Pet 3:15",
+        "severity": "major",
+        "source_quote": "But sanctify the Lord God in your hearts",
+        "suggested_fix": "Erstatt «Men hell Herren Gud i hjertene deres» med «Men hold Herren Gud hellig i hjertene deres».",
+        "translation_quote": "Men hell Herren Gud i hjertene deres"
+      },
+      {
+        "location": "translation.html, avsnitt 6, første setning",
+        "severity": "major",
+        "source_quote": "There are principles given in God’s Word that, if we have not embraced them, we will also ‘reel in a tizzy’ when faced with things like the pandemic that is completely out of our control.",
+        "suggested_fix": "Endre setningen til: «Guds ord gir oss prinsipper. Hvis vi ikke har tatt dem til oss, vil også vi bli «rystet og satt ut» når vi møter ting som pandemien, som er helt utenfor vår kontroll.»",
+        "translation_quote": "Guds ord gir prinsipper som vi også vil bli «rystet og satt ut» av når vi møter ting som pandemien, som er helt utenfor vår kontroll, dersom vi ikke har tatt dem til oss."
+      },
+      {
+        "location": "translation.html, avsnitt 15, siste setning",
+        "severity": "minor",
+        "source_quote": "then we will need to stand and “obey God rather than men.”",
+        "suggested_fix": "Erstatt «lydigere Gud enn mennesker» med «lyde Gud mer enn mennesker».",
+        "translation_quote": "Da må vi stå fast og «lydigere Gud enn mennesker»."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

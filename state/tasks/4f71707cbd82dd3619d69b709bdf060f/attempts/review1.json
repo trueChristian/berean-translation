@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:57+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, aya ya mwisho\",\n      \"severity\": \"major\",\n      \"source_quote\": \"restore to [us] the years that the locust hath eaten!\",\n      \"suggested_fix\": \"Rudisha nukuu iliyokosekana pamoja na tagi yake kabla ya rejeo: <em>kuturudishia miaka iliyoliwa na nzige!</em>\",\n      \"translation_quote\": \"Kwa kweli Mungu ametimiza ahadi yake ya … (Yoeli 2:25a)\"\n    },\n    {\n      \"location\": \"translation.html, aya ya 4, kauli ya kujitoa kwa mume\",\n      \"severity\": \"major\",\n      \"source_quote\": \"her commitment to “whither thou goest, I will go” began a miracle\",\n      \"suggested_fix\": \"Badilisha kauli kuwa “uendako, nitakwenda” ili ihifadhi ahadi ya kumfuata mwenzake.\",\n      \"translation_quote\": \"kujitoa kwake kwa kauli “niendako, nitakwenda” kulianza muujiza\"\n    },\n    {\n      \"location\": \"translation.html, aya ya 4, utambulisho wa wahusika\",\n      \"severity\": \"major\",\n      \"source_quote\": \"The devil was hard at work ... He allowed his heart and eyes ... Her strong opinions ... He was neither repentant nor asking forgiveness, but she continually forgave\",\n      \"suggested_fix\": \"Weka wahusika wazi: “Mume aliruhusu moyo na macho yake kuvutiwa…”; “Maoni ya mke yenye msimamo mkali na tabia yake ya kutawala…”; na “Mume hakutubu wala kuomba msamaha, lakini mke aliendelea kusamehe…”.\",\n      \"translation_quote\": \"Ibilisi alikuwa akifanya kazi kwa bidii ... Aliruhusu moyo na macho yake ... Maoni yake yenye msimamo mkali ... Yeye hakutubu wala kuomba msamaha, lakini yeye aliendelea kusamehe\"\n    },\n    {\n      \"location\": \"translation.html, aya mbili za mwisho\",\n      \"severity\": \"major\",\n      \"source_quote\": \"powerful in rebuilding trust; beautiful in building trust\",\n      \"suggested_fix\": \"Badilisha “katika kujenga upya tumaini” kuwa “katika kujenga upya kuaminiana”, na “katika kujenga tumaini na uhusiano” kuwa “katika kujenga kuaminiana na uhusiano”.\",\n      \"translation_quote\": \"katika kujenga upya tumaini; katika kujenga tumaini na uhusiano\"\n    },\n    {\n      \"location\": \"translation.html, mwanzo wa aya ya pili kutoka mwisho\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"My, Ann’s response to Mark’s repentance\",\n      \"suggested_fix\": \"Badilisha mwanzo kuwa “Mwitikio wangu mimi Ann kwa toba ya Mark” ili kuhifadhi simulizi la Ann katika nafsi ya kwanza.\",\n      \"translation_quote\": \"Mwitikio wa Ann kwa toba ya Mark\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 87\n}",
+    "content_bytes": 2539,
+    "content_evidence_truncated": false,
+    "content_sha256": "6fa9beabb1f4efd1f7472ffaee0727f4cd70f97c3a4a3ec41aa3858e5966aba8",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 789,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 86,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4433,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3330,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5222
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

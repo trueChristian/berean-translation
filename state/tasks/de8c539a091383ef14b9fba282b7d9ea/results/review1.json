@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "dbe911aa-203e-4de1-8c58-498c1cd2307e",
+    "response_id": "chatcmpl-ErL3XgVxP0o9hA70dKvWjZpGBZyvF",
+    "usage": {
+      "completion_tokens": 348,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 103,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2034,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 931,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2382
+    }
+  },
+  "received_at": "2026-12-04T10:53:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html: কবিতার দ্বিতীয় স্তবক, প্রথম পঙ্‌ক্তি",
+        "severity": "major",
+        "source_quote": "One holy church, one army strong,",
+        "suggested_fix": "পঙ্‌ক্তিটি করুন: এক পবিত্র মণ্ডলী, এক শক্তিশালী বাহিনী,",
+        "translation_quote": "এক পবিত্র মণ্ডলী, এক নির্মোম বাহিনী,"
+      },
+      {
+        "location": "translation.html: কবিতার প্রথম স্তবক, তৃতীয় ও চতুর্থ পঙ্‌ক্তি",
+        "severity": "major",
+        "source_quote": "The true thy chartered freemen are<br>\n  of every age and clime:",
+        "suggested_fix": "দুটি পঙ্‌ক্তি করুন: সত্যনিষ্ঠরাই তোমার সনদপ্রাপ্ত মুক্ত নাগরিক,<br>\n  সকল যুগ ও সকল দেশের:",
+        "translation_quote": "সত্যিকারের তোমার সংবিধিবদ্ধ মুক্ত নাগরিকেরা<br>\n  প্রত্যেক যুগ ও অঞ্চলের লোকেরা:"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

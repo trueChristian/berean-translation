@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, kutipan Wahyu 13:16-18",
+      "severity": "major",
+      "source_quote": "save he that had the mark, or the name of the beast, or the number of his name",
+      "suggested_fix": "Ganti “selain mereka yang memakai tanda itu, yaitu nama binatang itu atau bilangan namanya” dengan “selain mereka yang memiliki tanda itu, atau nama binatang itu, atau bilangan namanya”.",
+      "translation_quote": "selain mereka yang memakai tanda itu, yaitu nama binatang itu atau bilangan namanya"
+    },
+    {
+      "location": "translation.html, paragraf tentang pengobatan alternatif",
+      "severity": "minor",
+      "source_quote": "even among the plain people",
+      "suggested_fix": "Ganti “bahkan di kalangan orang-orang sederhana” dengan “bahkan di kalangan komunitas Anabaptis yang menjalani pola hidup sederhana”. Dalam konteks ini, istilah tersebut menunjuk komunitas keagamaan tertentu, bukan orang sederhana pada umumnya.",
+      "translation_quote": "bahkan di kalangan orang-orang sederhana"
+    },
+    {
+      "location": "translation.html, paragraf setelah pembahasan pengalaman subjektif",
+      "severity": "minor",
+      "source_quote": "We are not ignorant of Satan’s devices",
+      "suggested_fix": "Ganti “Kita tidak mengabaikan tipu daya Iblis” dengan “Kita bukan tidak mengetahui tipu daya Iblis” untuk mempertahankan pernyataan tentang pengetahuan, bukan tindakan mengabaikan.",
+      "translation_quote": "Kita tidak mengabaikan tipu daya Iblis"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

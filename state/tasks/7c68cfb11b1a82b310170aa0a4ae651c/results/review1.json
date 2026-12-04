@@ -1,0 +1,94 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "91863fde-28d2-4508-b13c-9130a516a742",
+    "response_id": "chatcmpl-ErL4bbTpLwIn5ol7YcaSKuBB1pCN1",
+    "usage": {
+      "completion_tokens": 1608,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 118,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5864,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4761,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7472
+    }
+  },
+  "received_at": "2026-12-04T10:53:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html، پیراگراف 1، استثنا 3:25,26 کا اقتباس",
+        "severity": "major",
+        "source_quote": "But the Lord . . . would not hear me",
+        "suggested_fix": "اس حصے کو یوں کریں: «مگر خداوند۔۔۔ میری بات سننے پر راضی نہ ہوا»۔",
+        "translation_quote": "مگر یہوداہ کا خدا میری بات نہ سنے"
+      },
+      {
+        "location": "html، پیراگراف 7",
+        "severity": "major",
+        "source_quote": "Unlike Paul, however, we may not know the purpose for God’s “no,”",
+        "suggested_fix": "«البتہ پولُس کے برعکس، ہوسکتا ہے کہ ہم خدا کے “نہیں” کا مقصد نہ جان پائیں» لکھیں۔",
+        "translation_quote": "البتہ ہم، پولُس کی طرح، ہوسکتا ہے خدا کے “نہیں” کا مقصد نہ جان پائیں"
+      },
+      {
+        "location": "html، پیراگراف 11",
+        "severity": "major",
+        "source_quote": "Paul gloried in his infirmities",
+        "suggested_fix": "«پولُس نے اپنی کمزوریوں پر فخر کیا» لکھیں؛ یہاں جلال پانے کے بجائے اپنی کمزوریوں پر فخر کرنے کا مفہوم ہے۔",
+        "translation_quote": "پولُس نے اپنی کمزوریوں میں جلال پایا"
+      },
+      {
+        "location": "html، پیراگراف 15، پیدائش 18:25 کا اقتباس",
+        "severity": "major",
+        "source_quote": "Shall not the Judge of all the earth do right?",
+        "suggested_fix": "«کیا ساری زمین کا منصف انصاف نہ کرے گا؟» لکھیں۔",
+        "translation_quote": "کیا زمین کے سارے قاضی نہ حق کریں گے؟"
+      },
+      {
+        "location": "html، پیراگراف 21",
+        "severity": "major",
+        "source_quote": "nor to suffering servants such as Job, of like precious faith",
+        "suggested_fix": "متعلقہ حصے کو یوں کریں: «نہ ایوب جیسے مصیبت کش خادموں کے لیے، جو ویسے ہی گراں قدر ایمان رکھتے تھے»۔",
+        "translation_quote": "نہ ایوب جیسے مصیبت کش خادموں کے لیے"
+      },
+      {
+        "location": "html، تمام کتابِ مقدس کے حوالہ جات: پیراگراف 1–3، 6، 8، 12، 15، 16، 18–20",
+        "severity": "minor",
+        "source_quote": "Deuteronomy 3:25,26; Deuteronomy 1:42; Deuteronomy 1:45; 2 Corinthians 12:7-9; Luke 18:1-8; 2 Corinthians 12:10; 2 Co 4:7-11; Gal 4:13,14; 6:14,17; Deuteronomy 32:4; Genesis 18:25; Isaiah 55:8,9; Psalms 139:6; Acts 19:21; 23:11; Acts 24:27; 27:20; Acts 28:16; Matthew 5:45; Acts 14:17; 1 Timothy 5:23; Acts 7; 12",
+        "suggested_fix": "ہر حوالے کی موجودہ جگہ، اعداد اور حدود برقرار رکھتے ہوئے کتابوں کے نام اردو میں کریں: Deuteronomy → استثنا؛ 2 Corinthians اور 2 Co → 2 کرنتھیوں؛ Luke → لوقا؛ Gal → گلتیوں؛ Genesis → پیدائش؛ Isaiah → یسعیاہ؛ Psalms → زبور؛ Acts → اعمال؛ Matthew → متی؛ 1 Timothy → 1 تیمتھیس۔",
+        "translation_quote": "Deuteronomy 3:25,26; Deuteronomy 1:42; Deuteronomy 1:45; 2 Corinthians 12:7-9; Luke 18:1-8; 2 Corinthians 12:10; 2 Co 4:7-11; Gal 4:13,14; 6:14,17; Deuteronomy 32:4; Genesis 18:25; Isaiah 55:8,9; Psalms 139:6; Acts 19:21; 23:11; Acts 24:27; 27:20; Acts 28:16; Matthew 5:45; Acts 14:17; 1 Timothy 5:23; Acts 7; 12"
+      },
+      {
+        "location": "html، پیراگراف 3 اور 7، جسم کے کانٹے کا مقصد",
+        "severity": "major",
+        "source_quote": "lest I should be exalted above measure",
+        "suggested_fix": "پیراگراف 3 میں دونوں مقامات اور پیراگراف 7 میں دہرائے گئے اقتباس کو «تاکہ میں حد سے زیادہ مغرور نہ ہو جاؤں» کے مفہوم میں درست کریں۔",
+        "translation_quote": "کہ کہیں میرے پاس مکاشفوں کی کثرت کی وجہ سے میں نہ بڑھ جاؤں؛ کہ کہیں میں حد سے بڑھ کر نہ بڑہوں؛ کہ کہیں میں حد سے بڑھ کر نہ بڑہوں"
+      },
+      {
+        "location": "html، پیراگراف 18",
+        "severity": "minor",
+        "source_quote": "the bars of incarceration, the shackles of servitude ... nor was a hopeless sea voyage",
+        "suggested_fix": "متعلقہ تراکیب کو «قید کی سلاخیں، غلامی کی بیڑیاں» اور «نہ ہی ایسا سمندری سفر جس میں کوئی امید باقی نہ رہی تھی» کریں۔",
+        "translation_quote": "قید کی چھڑیاں، غلامی کے ہتھے ... اور نہ ہی ایک بگڑی ہوئی سمندری سفر"
+      },
+      {
+        "location": "html، پیراگراف 2 کا آغاز",
+        "severity": "minor",
+        "source_quote": "In Deuteronomy 1:42, God said “no” to Israel.",
+        "suggested_fix": "«اعتراضی طور پر،» حذف کریں؛ اصل میں اس نوعیت کی کوئی تمہید نہیں ہے۔",
+        "translation_quote": "اعتراضی طور پر، خدا نے اسرائیل کو بھی “نہیں” کہا"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 79
+  }
+}

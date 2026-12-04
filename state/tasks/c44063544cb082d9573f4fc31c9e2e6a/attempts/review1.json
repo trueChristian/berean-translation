@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:13+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, aya inayoanza “Tukiwa waaminifu”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"many, if not most, of the ‘stories’\",\n      \"suggested_fix\": \"Badilisha “nyingi, kama si nyingi zaidi” kuwa “nyingi, ikiwa si nyingi kati ya zote”.\",\n      \"translation_quote\": \"nyingi, kama si nyingi zaidi, za ‘simulizi’\"\n    },\n    {\n      \"location\": \"html, aya inayoanza “Kuna maswali”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Am I being advised to join others in standing up for our ‘rights’?\",\n      \"suggested_fix\": \"Je, ninashauriwa kuungana na wengine kutetea ‘haki’ zetu?\",\n      \"translation_quote\": \"Je, nashauriwe kuungana na wengine kutetea ‘haki’ zetu?\"\n    },\n    {\n      \"location\": \"html, aya inayoanza “Hadithi ya watoto”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Only John S. Kurtz survived, but was joined by two younger siblings later on.\",\n      \"suggested_fix\": \"Ni John S. Kurtz pekee aliyenusurika, lakini baadaye ndugu zake wawili wadogo walizaliwa.\",\n      \"translation_quote\": \"Ni John S. Kurtz pekee aliyenusurika, lakini baadaye alijiunga na ndugu wawili wadogo.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 96\n}",
+    "content_bytes": 1263,
+    "content_evidence_truncated": false,
+    "content_sha256": "ebfa9aa585630d6cd6307173869c89fc9c33d726aa88965fc256d6166dce8e43",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 573,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 202,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8001,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6898,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8574
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

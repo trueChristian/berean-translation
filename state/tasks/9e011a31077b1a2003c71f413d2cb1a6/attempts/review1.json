@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:09+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, erster Absatz\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"The eyes of your understanding being enlightened; <strong>that ye may know what is the hope of his calling…</strong>\",\n      \"suggested_fix\": \"Die doppelte Wiedergabe entfernen: „erleuchte die Augen eures Herzens, <strong>damit ihr wisst, was die Hoffnung seiner Berufung ist…</strong>“.\",\n      \"translation_quote\": \"erleuchte die Augen eures Herzens, damit ihr wisst, was die Hoffnung seiner Berufung ist… <strong>dass ihr wisset, was die Hoffnung seiner Berufung ist…</strong>\"\n    },\n    {\n      \"location\": \"translation.html, dritter Absatz, erste zwei Sätze\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"What is purpose? Do you have purpose?\",\n      \"suggested_fix\": \"„Was bedeutet es, ein Ziel im Leben zu haben? Hast du ein solches Ziel?“ Damit bleibt die zunächst allgemeine Frage nach der Zielorientierung erhalten, die anschließend anhand von Sport, Beruf und Hobby erläutert wird.\",\n      \"translation_quote\": \"Was ist Zielsetzung bzw. Berufung? Hast du eine Berufung?\"\n    },\n    {\n      \"location\": \"translation.html, Zitat aus Hebräer 12,1-2\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Wherefore seeing we also are compassed about with so great a cloud of witnesses, let us lay aside every weight, and the sin which doth so easily beset us, and let us run with patience the race that is set before us, Looking unto Jesus\",\n      \"suggested_fix\": \"Den grammatisch unvollständigen Satzanfang korrigieren: „Darum lasst uns, weil auch wir eine so große Wolke von Zeugen um uns haben, jede Last und die Sünde ablegen, die uns so leicht umstrickt, und mit Geduld den Wettlauf laufen, der vor uns liegt, und dabei auf Jesus blicken“. Den anschließenden Zitattext und die Referenz beibehalten.\",\n      \"translation_quote\": \"Darum wir auch, weil wir eine so große Wolke von Zeugen um uns haben, ablegen alles Gewicht und die Sünde, die uns so leicht umstrickt, und laufen mit Geduld in dem vorgestellten Wettlauf, und blicken auf Jesus\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 96\n}",
+    "content_bytes": 2188,
+    "content_evidence_truncated": false,
+    "content_sha256": "b32679eebba0ed9c4703d275c605530c51c5e8d4212c58f983b7146d7bd0407a",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 703,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 143,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5287,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4184,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5990
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

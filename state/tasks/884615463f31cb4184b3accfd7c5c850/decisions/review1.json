@@ -1,0 +1,56 @@
+{
+  "findings": [
+    {
+      "location": "html, paragraf penutup",
+      "severity": "major",
+      "source_quote": "realizing that we are a tiny part of Creation",
+      "suggested_fix": "Ganti “bagian kecil dari Sang Pencipta” dengan “bagian kecil dari ciptaan”.",
+      "translation_quote": "menyadari bahwa kita hanyalah bagian kecil dari Sang Pencipta"
+    },
+    {
+      "location": "html, p.lead dan paragraf kedua",
+      "severity": "major",
+      "source_quote": "“So, what brings you in today?” I asked Ben, a 40-year-old man who was sitting across from me. / “Well,” he answered.",
+      "suggested_fix": "Terjemahkan paragraf pembuka menjadi <p class=\"lead\"><span class=\"drop-cap\">“J</span>adi, apa yang membuat Anda datang hari ini?” tanya saya kepada Ben, seorang pria berusia 40 tahun yang duduk di hadapan saya.</p> Pada paragraf kedua, ganti “he answered” dengan “jawabnya”.",
+      "translation_quote": "“Sudah, apa yang membawamu datang hari ini?” I asked Ben, a 40-year-old man who was sitting across from me. / “Nah,” he answered."
+    },
+    {
+      "location": "html, paragraf terakhir sebelum gambar ketiga",
+      "severity": "major",
+      "source_quote": "At best, an online resource will refer a user to seek emergency services or their local doctor.",
+      "suggested_fix": "Ganti “Paling tidak” dengan “Paling jauh” untuk mempertahankan makna batas kemampuan sumber daring.",
+      "translation_quote": "Paling tidak, sumber daya daring akan merujuk pengguna untuk mencari layanan darurat atau dokter setempat mereka."
+    },
+    {
+      "location": "html, paragraf tentang akses pasien terhadap informasi medis",
+      "severity": "major",
+      "source_quote": "access the Holiest of Holies of medical information",
+      "suggested_fix": "Ganti “mengakses Yang Maha Kudus dari informasi medis” dengan “memasuki Ruang Mahakudus informasi medis”.",
+      "translation_quote": "mengakses Yang Maha Kudus dari informasi medis"
+    },
+    {
+      "location": "html, bagian Tidak Semua Dokter Sama, paragraf kedua",
+      "severity": "minor",
+      "source_quote": "you tend to judge them based on their “bedside manner.”",
+      "suggested_fix": "Ganti “sikap di samping tempat tidur” dengan “cara mereka berinteraksi dengan pasien”.",
+      "translation_quote": "Anda cenderung menilai mereka berdasarkan “sikap di samping tempat tidur” mereka."
+    },
+    {
+      "location": "html, bagian Bias Konfirmasi, paragraf tentang Hizkia",
+      "severity": "minor",
+      "source_quote": "it is time for them to set their house in order",
+      "suggested_fix": "Ganti “menata rumah mereka” dengan “membereskan segala urusan mereka sebelum meninggal”.",
+      "translation_quote": "sudah waktunya bagi mereka untuk menata rumah mereka"
+    },
+    {
+      "location": "html, bagian Hikmat Sejati, paragraf tentang Yakobus 5:16",
+      "severity": "minor",
+      "source_quote": "the effective, fervent prayer",
+      "suggested_fix": "Ganti “doa yang effektif dan bergelora” dengan “doa yang efektif dan sungguh-sungguh”.",
+      "translation_quote": "doa yang effektif dan bergelora"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

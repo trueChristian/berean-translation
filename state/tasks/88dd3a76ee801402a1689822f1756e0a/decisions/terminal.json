@@ -1,0 +1,49 @@
+{
+  "findings": [
+    {
+      "location": "html, opening paragraph, greeting",
+      "severity": "minor",
+      "source_quote": "the worthy name of the Lord Jesus Christ",
+      "suggested_fix": "Vervang “die waardevolle naam” met “die waardige Naam”.",
+      "translation_quote": "die waardevolle naam van die Here Jesus Christus"
+    },
+    {
+      "location": "html, opening paragraph, final question",
+      "severity": "minor",
+      "source_quote": "Will the losing party resort to protests and rioting?",
+      "suggested_fix": "Sal die verloorkant tot betogings en oproer oorgaan?",
+      "translation_quote": "Sal die verloorende party tot betogings en plundery verval?"
+    },
+    {
+      "location": "html, paragraph beginning “Ten spyte van God se getrouheid”",
+      "severity": "minor",
+      "source_quote": "Family members get sick",
+      "suggested_fix": "Vervang “Familieny” met “Familielede”.",
+      "translation_quote": "Familieny word siek"
+    },
+    {
+      "location": "html, tractor incident paragraph, foot and shoe descriptions",
+      "severity": "minor",
+      "source_quote": "My foot somehow got caught under the pedal ... My foot slipped out of my shoe ... with my shoe still wedged under the pedal.",
+      "suggested_fix": "Gebruik onderskeidelik “My voet het op een of ander manier onder die pedaal vasgehaak”, “My voet het uit my skoen geglip” en “met my skoen steeds onder die pedaal vasgekeer”.",
+      "translation_quote": "My voet het op een of ander wyse onder die pedaal vasgekeer ... My voet het uit my skoen geslipper ... met my skoen steeds tussen die pedaal vasgekeer."
+    },
+    {
+      "location": "html, tractor incident paragraph, Scripture quotation",
+      "severity": "minor",
+      "source_quote": "and shall keep thy foot from being taken",
+      "suggested_fix": "Vervang “en hy sal jou voet daarvan bewaar dat dit geneem word” met “en Hy sal jou voet daarvan bewaar dat dit vasgevang word”.",
+      "translation_quote": "en hy sal jou voet daarvan bewaar dat dit geneem word"
+    },
+    {
+      "location": "html, div.poem, quoted stanza",
+      "severity": "minor",
+      "source_quote": "When all Thy mercies, O my God,\nMy rising soul surveys,\nTransported with the view, I’m lost\nIn wonder, love and praise.",
+      "suggested_fix": "Behou die bestaande <p><em>- en <br>-struktuur, maar gebruik: “Wanneer my opstygende siel, o my God,<br>al U ontferminge aanskou,<br>raak ek, meegevoer deur dié gesig, verlore<br>in verwondering, liefde en lof.”",
+      "translation_quote": "Wanneer al U ontferminge, o my God,\nMy opstygende siel bekyk,\nVerheug oor die gesig, ek verlore raak\nIn verwondering, liefde en lof."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

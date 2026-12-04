@@ -1,0 +1,126 @@
+{
+  "findings": [
+    {
+      "location": "html: ציטוטי המקרא בפסקאות על קידום ישו, משמעת הכנסייה, אהבת אחים, תענוג, פושרות ותפקידי הנהגה",
+      "severity": "major",
+      "source_quote": "“For whosoever will save his life…”; “If ye love me…”; “He that saith, I know him…”; “By this shall all men know…”; “Ye have lived in pleasure…”; “And that which fell among thorns…”; “This know also…”; “I know thy works…”; “And he gave some, apostles…”",
+      "suggested_fix": "תרגמו את כל תשעת הציטוטים בתוך תגיות ה־em הקיימות, לרבות שמות הספרים, בלי לשנות את מספרי הפרקים והפסוקים. נוסחים מוצעים, לפי סדר הופעתם: (1) ״כי מי שירצה להציל את חייו יאבד אותם, ומי שיאבד את חייו למעני ימצא אותם –מתי 16:25.״ (2) ״אם אתם אוהבים אותי, שמרו את מצוותיי –יוחנן 14:15. וכן, מי שאומר 'אני מכיר אותו' ואינו שומר את מצוותיו הוא שקרן, והאמת אינה בו –יוחנן א׳ 2:4.״ (3) ״בזאת ידעו הכול שאתם תלמידיי, אם תהיה ביניכם אהבה –יוחנן 13:35.״ (4) ״חייתם בתענוגות על הארץ והתמסרתם להוללות; פיטמתם את לבבותיכם כמו ביום טבח. הרשעתם והרגתם את הצדיק, והוא אינו מתנגד לכם –יעקב 5:5-6.״ (5) ״ואלה שנפלו בין הקוצים הם השומעים, אך בהמשך דרכם הדאגות, העושר ותענוגות החיים האלה חונקים אותם, ופריים אינו מבשיל –לוקס 8:14.״ (6) ״דע גם זאת: באחרית הימים יבואו זמנים מסוכנים. כי בני האדם יהיו אוהבי עצמם, חמדנים, רברבנים, גאוותנים, מגדפים, בלתי ממושמעים להוריהם, כפויי טובה וחסרי קדושה; חסרי חיבה טבעית, מפרי ברית, מעלילי עלילות, חסרי ריסון עצמי, אכזריים ושונאי הטוב; בוגדים, פזיזים, יהירים ואוהבי תענוגות יותר משהם אוהבי אלוהים. תהיה להם מראית עין של יראת אלוהים, אך הם יתכחשו לכוחה; התרחק מאנשים כאלה –טימותיאוס ב׳ 3:1-5.״ (7) ״אני יודע את מעשיך, שאינך קר ואינך חם; הלוואי שהיית קר או חם. לכן, מפני שאתה פושר, ולא קר ולא חם, אקיא אותך מפי –ההתגלות 3:15-16.״ (8) ״והוא נתן לאחדים להיות שליחים, לאחרים נביאים, לאחרים מבשרים ולאחרים רועים ומורים, כדי להכשיר את הקדושים לעבודת השירות ולבניית גוף המשיח, עד שכולנו נגיע לאחדות האמונה ולהכרת בן האלוהים, לבגרות שלמה, למלוא שיעור קומתו של המשיח –אל האפסים 4:11-13.״",
+      "translation_quote": "כל הציטוטים הללו נותרו באנגלית: “For whosoever will save his life…”; “If ye love me…”; “He that saith, I know him…”; “By this shall all men know…”; “Ye have lived in pleasure…”; “And that which fell among thorns…”; “This know also…”; “I know thy works…”; “And he gave some, apostles…”"
+    },
+    {
+      "location": "html: הפסקה השנייה והפסקה האחרונה",
+      "severity": "major",
+      "source_quote": "“what the Bible teaches”; “what the scriptures clearly teach”",
+      "suggested_fix": "החליפו בהתאמה ל״מה שכתבי הקודש מלמדים״ ול״מה שכתבי הקודש מלמדים בבירור״. ״תנ״ך״ מציין בעברית את המקרא העברי בלבד ומצמצם כאן את היקף כתבי הקודש הנוצריים.",
+      "translation_quote": "״מה שהתנ״ך מלמד״; ״מה שהתנ״ך מלמד בבירור״"
+    },
+    {
+      "location": "html: הפסקה על אובדן הילדים והפסקה שאחרי הציטוט מאל האפסים",
+      "severity": "major",
+      "source_quote": "“why some pastors lose their children”; “teachers, pastors, evangelists, prophets, and apostles”",
+      "suggested_fix": "החליפו ל״מדוע כמה רועי קהילה מאבדים את ילדיהם״ ול״מורים, רועי קהילה, מבשרים, נביאים ושליחים״. יש לשמר את ההבחנה בין מבשרים לשליחים, ולא להציג רועי קהילות כרבנים.",
+      "translation_quote": "״מדוע כמה רָבִים מאבדים את ילדיהם״; ״מורים, רבנים, שליחים, נביאים ואפוסטולים״"
+    },
+    {
+      "location": "html: הפסקה על אובדן הילדים",
+      "severity": "major",
+      "source_quote": "“the fathers have lost a godly vision for their homes”",
+      "suggested_fix": "החליפו ל״האבות איבדו את החזון לחיי בית ביראת אלוהים״.",
+      "translation_quote": "״האבות איבדו חזון שפלתי לבתיהם״"
+    },
+    {
+      "location": "html: הפסקה על מסעות שליחות קצרים",
+      "severity": "major",
+      "source_quote": "“They haven’t been taught to deny the flesh; they haven’t seen their parents deny the flesh.”",
+      "suggested_fix": "החליפו ל״לא לימדו אותם להתכחש לתאוות הבשר; הם לא ראו את הוריהם מתכחשים לתאוות הבשר״. ״להכחיש״ כאן משמעו לשלול את קיומו של הבשר, לא לרסן את תשוקותיו.",
+      "translation_quote": "״הם לא נלמדו להכחיש את הבשר; הם לא ראו את הוריהם מכחישים את הבשר״"
+    },
+    {
+      "location": "html: סוף הפסקה על מסעות שליחות קצרים",
+      "severity": "major",
+      "source_quote": "“Some of us might be so far off the mark that we need to do like the carpenter”",
+      "suggested_fix": "החליפו ל״ייתכן שכמה מאיתנו סטו כל כך מן המטרה, שעלינו לעשות כמו הנגר״.",
+      "translation_quote": "״אולי אנחנו כמהים להיות כל כך רחוקים מן הסימן עד שאנו צריכים לעשות כמו הנגר״"
+    },
+    {
+      "location": "html: הפסקה על משמעת הכנסייה והפסקה הראשונה תחת ״הלבוש״",
+      "severity": "major",
+      "source_quote": "“their worldly ideas”; “The worldly church says”",
+      "suggested_fix": "החליפו ל״ברעיונותיהם המתאימים לרוח העולם״ ול״הכנסייה הנוהגת לפי רוח העולם אומרת״. אין לתרגם worldly כ״חולני״, המציין מחלה או עיוות.",
+      "translation_quote": "״ברעיונותיהם החולניים״; ״הכנסייה החולנית אומרת״"
+    },
+    {
+      "location": "html: הפסקה הראשונה תחת ״הלבוש״",
+      "severity": "major",
+      "source_quote": "“a little covering hanging skimpily on the back of her head”",
+      "suggested_fix": "החליפו ל״וכיסוי ראש קטן ודל המכסה בקושי את אחורי ראשה״.",
+      "translation_quote": "״ועם כיסוי קטן התלוי דל בד גבה״"
+    },
+    {
+      "location": "html: הפסקה הפותחת ״ישנה מלחמה״",
+      "severity": "major",
+      "source_quote": "“put down our white flags, and pick up our swords”",
+      "suggested_fix": "החליפו ל״נניח את הדגלים הלבנים שלנו ונרים את חרבותינו״.",
+      "translation_quote": "״נניח את דגלי הלבן שלנו, ונשוך את חרבותינו״"
+    },
+    {
+      "location": "html: הפסקה הראשונה",
+      "severity": "major",
+      "source_quote": "“the line that he had scratched into the piece of plywood with a nail”",
+      "suggested_fix": "החליפו ל״מהקו שחרט בלוח הלבוד באמצעות מסמר״.",
+      "translation_quote": "״מהקו ששרטט בנקבה בתוך הלוח״"
+    },
+    {
+      "location": "html: הפסקה על רשתות חברתיות",
+      "severity": "major",
+      "source_quote": "“The conservative, Anabaptist people are getting tangled up in social media, selfies, tweeting, Facebook, and you name it.”",
+      "suggested_fix": "החליפו ל״האנאבפטיסטים השמרנים הולכים ומסתבכים ברשתות חברתיות, בסלפי, בציוצים, בפייסבוק ובכל השאר״. המקור מתאר הסתבכות ומעורבות יתר, לא קושי להשתמש באמצעים האלה.",
+      "translation_quote": "״האנאבפטיסטים השמרנים מתקשים ברשתות החברתיות, סלפי, ציוץ, פייסבוק, וכל מה שנקרא״"
+    },
+    {
+      "location": "html: הפסקה השלישית",
+      "severity": "major",
+      "source_quote": "“have perfected a feel-good gospel”; “the teachings of Scripture”",
+      "suggested_fix": "החליפו ל״שכללו בשורה שנועדה לתת הרגשה טובה״ ול״את הוראת כתבי הקודש״. ״כתובה״ אינה מציינת את כתבי הקודש.",
+      "translation_quote": "״ומפתחי בשורת נעימות-עצמית״; ״את תורות הכתובה״"
+    },
+    {
+      "location": "html: הפסקה על הנשיקה הקדושה",
+      "severity": "major",
+      "source_quote": "“the holy kiss, which is clearly instructed in the Word”",
+      "suggested_fix": "החליפו ל״הנשיקה הקדושה, שעליה מצוּוה בבירור בדבר אלוהים״.",
+      "translation_quote": "״הנשיקה הקדושה, שברור שהיא מצווה במילה״"
+    },
+    {
+      "location": "html: הפסקה על השאור",
+      "severity": "minor",
+      "source_quote": "“Remember a little leaven leavens the lump. (1 Corinthians 5)”",
+      "suggested_fix": "החליפו ל״זכרו שמעט שאור מתפיח את כל הבצק. (קורינתים א׳ 5)״.",
+      "translation_quote": "״זכרו שמעט שמרים תופח את הבצק. (1 Corinthians 5)״"
+    },
+    {
+      "location": "html: הפסקה הראשונה תחת ״הלבוש״",
+      "severity": "minor",
+      "source_quote": "“This is the most obvious, but also the most overlooked.”",
+      "suggested_fix": "החליפו ל״זה התחום הבולט ביותר, אך גם זה שמתעלמים ממנו יותר מכול״.",
+      "translation_quote": "״זה הדבר הברור ביותר, אך גם הנראה פחות״"
+    },
+    {
+      "location": "html: הפסקה על מפגשי הכנסייה",
+      "severity": "minor",
+      "source_quote": "“usually out in the weather, in some woods somewhere”",
+      "suggested_fix": "החליפו ל״בדרך כלל בחוץ, חשופים לפגעי מזג האוויר, ביער כלשהו״ כדי לשמר גם את החשיפה לתנאי מזג האוויר.",
+      "translation_quote": "״בדרך כלל היה בחוץ, באמצע היער איפשהו״"
+    },
+    {
+      "location": "title; html: פסקאות הפתיחה, אהבת אחים, הלבוש והסיום",
+      "severity": "minor",
+      "source_quote": "“Drift”; “After he was several inches off”; “while continuing to talk”; “having love one for another”; “happened on the battlefield”; “grow out the hair a little”; “there could be areas of drift”; “with ourselves and with one another”; “if we would fall on our faces before God”",
+      "suggested_fix": "תקנו את הצורות המשובשות, בהתאמה: ״היסחפות״; ״לאחר שסטה כמה אינצ'ים״; ״בעודו ממשיך לשוחח״; ״לאהוב זה את זה״; ״התרחשו בשדה הקרב״; ״מאריכים מעט את השיער״; ״ייתכן שיש תחומים של היסחפות״; ״עם עצמנו וזה עם זה״; ״אם ניפול על פנינו לפני אלוהים״.",
+      "translation_quote": "״הסחפה״; ״אחרי שהשתמט למספר אינצ'ים״; ״בזמן שנמשך לשוחח״; ״להיות אהבה איש אל רעהו״; ״קרו שדה הקרב״; ״מגדילים קצת את השיער״; ״יכולות להיות תחומי הסחפות״; ״עם עצמנו ועם זה לזה״; ״אם נפל בפני אלוהים״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

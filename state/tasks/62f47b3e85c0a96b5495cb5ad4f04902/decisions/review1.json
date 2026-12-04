@@ -1,0 +1,56 @@
+{
+  "findings": [
+    {
+      "location": "translation.html، پیراگراف 2",
+      "severity": "major",
+      "source_quote": "then the establishment and their rules became the enemy of the group",
+      "suggested_fix": "متعلقہ عبارت بدلیں: ”تو پھر قائم شدہ مقتدر ادارے اور ان کے قواعد گروپ کے دشمن بن گئے۔“",
+      "translation_quote": "تو پھر اس قیام اور اس کے قواعد گروپ کے دشمن بن گئے۔"
+    },
+    {
+      "location": "translation.html، پیراگراف 7",
+      "severity": "major",
+      "source_quote": "and in the next verse they stoned him",
+      "suggested_fix": "عبارت یوں کریں: ”اور اگلی آیت میں انہوں نے اسے سنگسار کیا۔“ ہلاکت کا اضافہ حذف کریں؛ انگریزی متن موت واقع ہونے کا دعویٰ نہیں کرتا۔",
+      "translation_quote": "اور اگلے آیت میں انہوں نے اسے پتھر مار کر ہلاک کیا۔"
+    },
+    {
+      "location": "translation.html، پیراگراف 8، رومیوں 2:5-6 کا اقتباس",
+      "severity": "major",
+      "source_quote": "Who will render to every man according to his deeds",
+      "suggested_fix": "”جو ہر آدمی کو اس کے <strong><u>اعمال</u></strong> کے مطابق سزا دے گا“ کی جگہ ”جو ہر آدمی کو اس کے <strong><u>اعمال</u></strong> کے مطابق بدلہ دے گا“ لکھیں۔",
+      "translation_quote": "جو ہر آدمی کو اس کے <strong><u>اعمال</u></strong> کے مطابق سزا دے گا"
+    },
+    {
+      "location": "translation.html، پیراگراف 9",
+      "severity": "major",
+      "source_quote": "the biblical books of the Kings and the Chronicles",
+      "suggested_fix": "کتابوں کے نام یوں لکھیں: ”بائبل کی سلاطین اور تواریخ کی کتابوں میں“۔",
+      "translation_quote": "سلاطین اور رجال التواریخ کی کتابوں میں"
+    },
+    {
+      "location": "translation.html، پیراگراف 10",
+      "severity": "major",
+      "source_quote": "or it can explain away the Bible’s concepts of good and evil",
+      "suggested_fix": "متعلقہ شق یوں کریں: ”یا یہ تاویلیں پیش کر کے بائبل کے نیکی اور بدی کے تصورات کو بے اثر کر سکتی ہے۔“",
+      "translation_quote": "یا یہ بائبل کے اچھائی اور برائی کے تصورات کو آسانی سے بیان کر سکتی ہے۔"
+    },
+    {
+      "location": "translation.html، پیراگراف 11",
+      "severity": "major",
+      "source_quote": "to accept unscriptural modern doctrines",
+      "suggested_fix": "”غیر صحییح جدید عقائد“ کی جگہ ”کلامِ مقدس کے خلاف جدید عقائد“ لکھیں تاکہ عقائد کو پرکھنے کا اصل معیار محفوظ رہے۔",
+      "translation_quote": "غیر صحییح جدید عقائد قبول کرنے"
+    },
+    {
+      "location": "translation.html، پیراگراف 1، 4، 7، 8 اور 10",
+      "severity": "minor",
+      "source_quote": "negative by-product; his or her personal beliefs; my outlook and opinions; Paul; God’s judgement throne; for the right or the wrong",
+      "suggested_fix": "بالترتیب ”منفی ضمنی نتیجہ“، ”اپنے ذاتی عقائد“، ”میرا نظریہ اور میری آراء“، ”پولس“، ”خدا کے تختِ عدالت“ اور ”صحیح یا غلط سمت میں“ استعمال کریں۔",
+      "translation_quote": "منفی ضمنی شاخ؛ اپنی ذاتی عقائد؛ میری نظریہ اور رائے؛ پال؛ خدا کے عدل تختِ فیصل؛ سہی یا غلط سمت میں"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

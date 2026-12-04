@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Inledningsstycket samt stycket som börjar ”Om de mödrar och kvinnor”",
+      "severity": "major",
+      "source_quote": "“plain mothers”; “The plain churches as a whole”",
+      "suggested_fix": "Återge ”plain” som en religiös livshållning, inte som ”vanlig” eller allmänt ”enkel”: exempelvis ”mödrar i församlingar som betonar enkel livsföring” respektive ”Församlingarna som betonar enkel livsföring befinner sig som helhet”.",
+      "translation_quote": "”vanliga mödrar”; ”De enkla församlingarna som helhet”"
+    },
+    {
+      "location": "Stycket efter den tredje bilden",
+      "severity": "major",
+      "source_quote": "“the serrated dangers of this lustful world”",
+      "suggested_fix": "Ändra ”den här lustfyllda världens vassa faror” till ”den här begärsstyrda världens tandade faror”.",
+      "translation_quote": "”den här lustfyllda världens vassa faror”"
+    },
+    {
+      "location": "Stycket som börjar ”Kroppsspray blir till parfym”",
+      "severity": "minor",
+      "source_quote": "“occasionally glinting with highlights”",
+      "suggested_fix": "Ändra ”får ibland blonda slingor” till ”glimmar ibland av slingor” så att ingen särskild hårfärg läggs till.",
+      "translation_quote": "”får ibland blonda slingor”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

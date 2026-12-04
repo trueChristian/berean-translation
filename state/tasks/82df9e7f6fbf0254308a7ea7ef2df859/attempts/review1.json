@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:05+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, bait puisi, baris 5\",\n      \"severity\": \"major\",\n      \"source_quote\": \"We can’t afford the feast today that brings tomorrow’s fast;\",\n      \"suggested_fix\": \"Kita tak boleh berpesta hari ini hingga esok terpaksa berpuasa;\",\n      \"translation_quote\": \"Kita tak boleh berpesta hari ini lalu berpuasa esok hari;\"\n    },\n    {\n      \"location\": \"translation.html, bait puisi, baris 7\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"or tempt a serpent’s bite;\",\n      \"suggested_fix\": \"Ganti “atau menggoda gigitan ular” dengan “atau memancing ular untuk menggigit”.\",\n      \"translation_quote\": \"atau menggoda gigitan ular;\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 776,
+    "content_evidence_truncated": false,
+    "content_sha256": "cec71652565aaa92410274ffe38733d6e64000d64304f516edc47cd3b2946248",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 324,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 104,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2052,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 949,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2376
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

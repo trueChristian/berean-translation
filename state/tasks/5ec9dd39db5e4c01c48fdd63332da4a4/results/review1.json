@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "47a53b78-204e-4853-bcb1-5db13380b593",
+    "response_id": "chatcmpl-ErL40vbvlThaleqCHJTmQ36oO4xxd",
+    "usage": {
+      "completion_tokens": 310,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 176,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9440,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8337,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9750
+    }
+  },
+  "received_at": "2026-12-04T10:53:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html: párrafo en negrita «Y así, los reprende…»",
+        "severity": "minor",
+        "source_quote": "And so, He deftly rebukes them—Weep Not!",
+        "suggested_fix": "<p><strong>Y así, las reprende con destreza: ¡No lloren!</strong></p>",
+        "translation_quote": "<p><strong>Y así, los reprende con destreza: ¡No lloren!</strong></p>"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

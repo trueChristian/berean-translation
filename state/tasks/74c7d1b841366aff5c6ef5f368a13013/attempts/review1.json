@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:03+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html، پیراگراف 4، پال کا مکالمہ\",\n      \"severity\": \"major\",\n      \"source_quote\": \"WD40, which really is only for squeaks\",\n      \"suggested_fix\": \"جو دراصل صرف چرچراہٹ دور کرنے کے لیے ہے\",\n      \"translation_quote\": \"WD40 ... جو دراصل صرف چِھِڑچھاڑ کے لیے ہے\"\n    },\n    {\n      \"location\": \"html، پیراگراف 11، حادثے کے بعد سائیکلوں کی حالت\",\n      \"severity\": \"major\",\n      \"source_quote\": \"scratched and streaked with tar\",\n      \"suggested_fix\": \"ان پر خراشیں اور تارکول کی لکیریں پڑ گئی تھیں۔\",\n      \"translation_quote\": \"خراشیں کھا کر اور تار سے تِرچھے ہو چکی تھیں۔\"\n    },\n    {\n      \"location\": \"html، پیراگراف 2 اور 8، پیڈل چلانے کی تفصیل\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"they whizzed along with hardly any effort being applied to the pedals; pedaling for all they were worth\",\n      \"suggested_fix\": \"پیراگراف 2 میں متعلقہ جملہ یوں کریں: ”نئے بال بیئرنگز کی بدولت، پیڈل چلانے میں نہایت کم زور لگانے پر بھی وہ تیزی سے چلتی تھیں۔“ پیراگراف 8 میں ”پائیدل مار رہے تھے“ کو ”پیڈل مار رہے تھے“ کریں۔\",\n      \"translation_quote\": \"وہ کم از کم پنڈے ماریے تو تیزی سے چلتی تھیں؛ وہ اپنی پوری طاقت سے پائیدل مار رہے تھے\"\n    },\n    {\n      \"location\": \"html، پیراگراف 2، 3، 6 اور 14، بڑے ڈیوڈ کے نام کی نحوی صورت\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Big David’s; Big David began to brag; Big David said; Big David and Paul learned\",\n      \"suggested_fix\": \"متعلقہ مقامات پر ”بڑا ڈیوڈ کی“ کو ”بڑے ڈیوڈ کی“، ”بڑا ڈیوڈ متبختر ہو کر بولا“ کو ”بڑے ڈیوڈ نے شیخی بگھارتے ہوئے کہا“، ”بڑا ڈیوڈ نے کہا“ کو ”بڑے ڈیوڈ نے کہا“ اور ”بڑا ڈیوڈ اور پال نے سیکھا“ کو ”بڑے ڈیوڈ اور پال نے سیکھا“ کریں۔\",\n      \"translation_quote\": \"بڑا ڈیوڈ کی؛ بڑا ڈیوڈ متبختر ہو کر بولا؛ بڑا ڈیوڈ نے کہا؛ بڑا ڈیوڈ اور پال نے سیکھا\"\n    },\n    {\n      \"location\": \"html، آخری پیراگراف، کہانی کا سبق\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"bragging and showing off usually comes to a crashing end\",\n      \"suggested_fix\": \"شیخی بگھارنے اور دکھاوا کرنے کا انجام عموماً تباہ کن ہوتا ہے\",\n      \"translation_quote\": \"متکبرانہ دکھاوا اور بڑائی دکھانا عموماً ایک زور دار انجام پر ختم ہوتا ہے\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 89\n}",
+    "content_bytes": 3081,
+    "content_evidence_truncated": false,
+    "content_sha256": "7dd2d756f1fe5b9074ffbea8e269d4cef0ae5aebb7fd49f6a2a87d3c13c82776",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 898,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 129,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3499,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2396,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4397
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

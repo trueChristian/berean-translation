@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:07+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, Absatz unter „Zeit damit verbringen, die Schönheit der Natur zu genießen“\",\n      \"severity\": \"major\",\n      \"source_quote\": \"It’s cold (45 degrees or colder in the morning).\",\n      \"suggested_fix\": \"Es ist kalt (am Morgen 45 Grad Fahrenheit, also etwa 7 Grad Celsius, oder kälter).\",\n      \"translation_quote\": \"Es ist kalt (am Morgen 45 Grad oder kälter).\"\n    },\n    {\n      \"location\": \"html, Absatz beginnend mit „Das Leben hier in der Stadt“\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Even though we hadn’t lived in the village for over four years\",\n      \"suggested_fix\": \"Obwohl wir seit über vier Jahren nicht mehr im Dorf gelebt hatten\",\n      \"translation_quote\": \"Obwohl wir nicht mehr über vier Jahre im Dorf gelebt hatten\"\n    },\n    {\n      \"location\": \"html, p.source-note, beide span-Elemente\",\n      \"severity\": \"major\",\n      \"source_quote\": \"<span>The Heartbeat of the Remnant</span> ... <span>Earthen Vessels</span>\",\n      \"suggested_fix\": \"Die Publikationstitel als bibliografische Identifikatoren beibehalten: <span>The Heartbeat of the Remnant</span> und <span>Earthen Vessels</span>.\",\n      \"translation_quote\": \"<span>Der Herzschlag des Überrests</span> ... <span>Irdene Gefäße</span>\"\n    },\n    {\n      \"location\": \"html, vierter Absatz\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Being a mother and homemaker\",\n      \"suggested_fix\": \"Mutter und Hausfrau zu sein\",\n      \"translation_quote\": \"Mutter und Haushälterin zu sein\"\n    },\n    {\n      \"location\": \"html, Absatz unter „Ein halbwegs sauberes, angenehmes Haus erhalten“\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"the dirty, the dingy, and the ugly\",\n      \"suggested_fix\": \"das Schmutzige, Schäbige und Hässliche\",\n      \"translation_quote\": \"das Schmutzige, Verblühte und Hässliche\"\n    },\n    {\n      \"location\": \"html, Absatz unter „Heiter sprechen“\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Speak cheerfully—to the laundry lady, the house helper, or the neighbor. ... the produce vendor ... her voice\",\n      \"suggested_fix\": \"Den Anfang zu „Sprich heiter — zur Wäscherin, zur Haushaltshilfe oder zur Nachbarin.“ ändern; später „der Gemüseverkäufer“ durch „die Gemüseverkäuferin“ ersetzen, passend zu „ihre Stimme“.\",\n      \"translation_quote\": \"Spreche heiter — zur Wäscherein, zur Haushaltshilfe oder zur Nachbarin. ... der Gemüseverkäufer ... ihre Stimme\"\n    },\n    {\n      \"location\": \"html, erster Absatz unter „Dankbarkeit üben“\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"like looking out my kitchen window and seeing him sitting on a mat with the girls, just enjoying them\",\n      \"suggested_fix\": \"etwa wenn ich aus meinem Küchenfenster schaue und ihn mit den Mädchen auf einer Matte sitzen sehe, wie er einfach die Zeit mit ihnen genießt\",\n      \"translation_quote\": \"etwa ihn auf einer Matte mit den Mädchen sitzen zu sehen, wie er sie einfach genießt\"\n    },\n    {\n      \"location\": \"section\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"SISTER TO SISTER\",\n      \"suggested_fix\": \"VON SCHWESTER ZU SCHWESTER\",\n      \"translation_quote\": \"SISTER TO SISTER\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 90\n}",
+    "content_bytes": 3311,
+    "content_evidence_truncated": false,
+    "content_sha256": "dd86545701803c8cfe142265aae380b977eeca59cb67353d7d1ec1973747fb6d",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 978,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 109,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6322,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5219,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7300
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

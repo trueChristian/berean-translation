@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "6a3d2784-4de1-4fce-b5a0-7dc0ac03046c",
+    "response_id": "chatcmpl-ErL3PL9XxCO97QR6O8B8HmMCqOSgE",
+    "usage": {
+      "completion_tokens": 508,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 212,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7151,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6048,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7659
+    }
+  },
+  "received_at": "2026-12-04T10:53:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: openingsparagraaf en paragraaf wat begin “As die moeders en vroue…”",
+        "severity": "major",
+        "source_quote": "“What are plain mothers of today telling their daughters…”; “The plain churches as a whole are on a terrible slide of immodesty”",
+        "suggested_fix": "Gebruik ’n omskrywing wat die geloofsgemeenskappe se kenmerkende eenvoudige kleredrag en leefwyse aandui: vervang “gewone moeders” met “moeders uit geloofsgemeenskappe wat eenvoudige kleredrag en leefwyses voorstaan” en “Die eenvoudige kerke” met “Die kerke wat eenvoudige kleredrag en leefwyses voorstaan”.",
+        "translation_quote": "“Wat vertel gewone moeders van vandag vir hulle dogters…”; “Die eenvoudige kerke as geheel gly verskriklik af na onbeskeidenheid”"
+      },
+      {
+        "location": "html: paragraaf wat begin “En jy reageer…”",
+        "severity": "minor",
+        "source_quote": "“Is it the surrendering sigh of a mother…”",
+        "suggested_fix": "Vervang “die moedeloos sug” met “die moedelose sug”.",
+        "translation_quote": "“Is dit die moedeloos sug van ’n ma…”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

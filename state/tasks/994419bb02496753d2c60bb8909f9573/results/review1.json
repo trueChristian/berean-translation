@@ -1,0 +1,80 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "bdb20bc2-92d6-4bd7-bfd5-9ce573711eec",
+    "response_id": "chatcmpl-ErL3MuvIJMGQM9fXjSBy2RpQwAcBR",
+    "usage": {
+      "completion_tokens": 1074,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 95,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7103,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6000,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8177
+    }
+  },
+  "received_at": "2026-12-04T10:53:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, citaat van 1 Petrus 3:1-7",
+        "severity": "major",
+        "source_quote": "giving honour unto the wife, as unto the weaker vessel",
+        "suggested_fix": "Vervang „als bij de zwakker schepsel” door „en bewijst uw vrouw eer als het zwakkere vat”.",
+        "translation_quote": "als bij de zwakker schepsel"
+      },
+      {
+        "location": "html, alinea over Eunice",
+        "severity": "major",
+        "source_quote": "While she was not emboldened to teach her husband",
+        "suggested_fix": "Vervang door: „Hoewel zij niet de vrijmoedigheid had haar man te onderrichten”.",
+        "translation_quote": "Terwijl zij zich niet bekwaam voelde haar man te onderrichten"
+      },
+      {
+        "location": "html, tweede alinea onder ‘Het binnenste geheiligd door geloof en gebed’",
+        "severity": "major",
+        "source_quote": "these must first be recognized, mortified, and subdued",
+        "suggested_fix": "Vervang „herkend, gemortificeerd en onderdrukt” door „herkend, gedood en bedwongen”. „Gemortificeerd” brengt hier niet duidelijk het geestelijke doden van zondige verlangens over.",
+        "translation_quote": "deze moeten eerst herkend, gemortificeerd en onderdrukt worden"
+      },
+      {
+        "location": "html, alinea die begint met ‘Wat maakt dan het huis heilig?’",
+        "severity": "minor",
+        "source_quote": "Still, they were critically unsuccessful.",
+        "suggested_fix": "Vervang door: „Toch faalden zij op het wezenlijke punt.”",
+        "translation_quote": "Toch slaagden zij er kritisch niet in."
+      },
+      {
+        "location": "html, grammatica in verschillende alinea’s en citaten",
+        "severity": "minor",
+        "source_quote": "Our impotency; pride and moral decay; the ornament of a meek and quiet spirit; unfeigned faith; a glorious church; an erroneous Gospel; that thou shouldest keep them",
+        "suggested_fix": "Corrigeer respectievelijk naar „Ons onvermogen”, „trots en moreel bederf”, „het sieraad van een zachtmoedige en stille geest”, „oprecht geloof”, „een verheerlijkte gemeente”, „een dwalend evangelie” en „dat Gij ze bewaart”.",
+        "translation_quote": "Onze onvermogen; trots en morele bederf; de sieraad van een zachtmoedige en stille geest; oprechte geloof; een verheerlijkt gemeente; een dwalende evangelie; dat Gij ze bewaard"
+      },
+      {
+        "location": "html, alinea over Gods Woord als gezaghebbend beginsel",
+        "severity": "minor",
+        "source_quote": "the governing principle around which the home operates",
+        "suggested_fix": "Vervang „het gezaghebbende beginsel waarom het huis functioneert” door „het leidende beginsel waarnaar het gezinsleven wordt ingericht”.",
+        "translation_quote": "het gezaghebbende beginsel waarom het huis functioneert"
+      },
+      {
+        "location": "html, Spreuken 4:23 en beide citaten van 1 Timoteüs 4:5",
+        "severity": "minor",
+        "source_quote": "<em>…for out of it are the issues of life –Proverbs 4:23.</em>; <em>For it is sanctified by the word of God and prayer –1 Timothy 4:5.</em>",
+        "suggested_fix": "Herstel de oorspronkelijke <em>-markering rond „…want uit het hart komen de levensstromen –Spreuken 4:23.” en rond beide voorkomens van „Want het wordt geheiligd door het woord van God en gebed –1 Timoteüs 4:5.”.",
+        "translation_quote": "…want uit het hart komen de levensstromen –Spreuken 4:23.; Want het wordt geheiligd door het woord van God en gebed –1 Timoteüs 4:5."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

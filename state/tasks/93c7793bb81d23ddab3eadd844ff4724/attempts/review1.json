@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:07+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, bibelcitatet under ”Skaffa vishet!”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"“neither decline from the words of my mouth. Forsake her not, and she shall preserve thee ... Exalt her ... an ornament of grace”\",\n      \"suggested_fix\": \"Ändra de berörda delarna av citatet till: ”vik inte av från mina ord. Överge henne inte, så ska hon bevara dig” samt ”Upphöj henne” och ”en ljuvlig prydnad”. Behåll resten av styckets HTML och bibelhänvisningen.\",\n      \"translation_quote\": \"“och vika icke ifrån mina ord. Hör icke ifrån det, så skall hon bevara dig ... Upphäv henne ... ett härligt prydnad”\"\n    },\n    {\n      \"location\": \"html, sista stycket under ”Ödmjukhet behövs”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"“your mother’s cousin took milkweed extract ... Whether the milkweed extract helped them”\",\n      \"suggested_fix\": \"Ersätt ”utdrag av mjölkört” med ”extrakt av sidenört” och ”mjölkörtsextraktet” med ”sidenörtsextraktet”. Milkweed avser Asclepias, inte mjölkört.\",\n      \"translation_quote\": \"“din mammas kusin tog utdrag av mjölkört ... Huruvida mjölkörtsextraktet hjälpte dem”\"\n    },\n    {\n      \"location\": \"html, första stycket under ”Verklig vishet”, Psaltaren 103:3\",\n      \"severity\": \"major\",\n      \"source_quote\": \"“Who forgiveth all thine iniquities”\",\n      \"suggested_fix\": \"Ändra till ”Han som förlåter alla dina synder”.\",\n      \"translation_quote\": \"“Han som förlåter alla dina misstag”\"\n    },\n    {\n      \"location\": \"html, tredje stycket under ”Verklig vishet”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"“through the effective, fervent prayer of righteous men and women. (James 5:16)”\",\n      \"suggested_fix\": \"Ersätt ”genom den rättfärdiges böns verksamma, ivriga förbön” med ”genom rättfärdiga mäns och kvinnors verksamma, innerliga bön”. Behåll hänvisningen till Jakobsbrevet 5:16.\",\n      \"translation_quote\": \"“genom den rättfärdiges böns verksamma, ivriga förbön. (Jakobsbrevet 5:16)”\"\n    },\n    {\n      \"location\": \"html, stycket om ChatGPT\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"“the US Medical Licensure Exam ... open an office across the street from mine”\",\n      \"suggested_fix\": \"Ändra till ”det amerikanska läkarlegitimationsprovet (USMLE)” och ”öppna en mottagning tvärs över gatan från min”.\",\n      \"translation_quote\": \"“den amerikanska läkarlicensieringsprovet (USMLE) ... öppna ett mottagande tvärs över gatan från mitt”\"\n    },\n    {\n      \"location\": \"html, stycket om läkaren som säljer kosttillskott\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"“he stated in a 2017 affidavit”\",\n      \"suggested_fix\": \"Ersätt ”i en förklaring 2017” med ”i en skriftlig försäkran under ed från 2017”.\",\n      \"translation_quote\": \"“i en förklaring 2017 uppge”\"\n    },\n    {\n      \"location\": \"html, styckena om katastroftänkande, bröstsmärta, läkarbetyg och Dunning–Kruger-effekten\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"“prone to catastrophize”; “in a rib or muscle”; “treat an ailment”; “Fifty percent”\",\n      \"suggested_fix\": \"Ändra uttrycken till ”benägna att katastroftänka”, ”i ett revben eller en muskel”, ”behandla en åkomma” respektive ”Femtio procent”.\",\n      \"translation_quote\": \"“benägna att catastrophisera”; “i en revben eller muskel”; “behandla ett åkomma”; “Femtioprocent”\"\n    },\n    {\n      \"location\": \"html, stycket om vårdgivarens bedömning och stycket om läkares bemötande\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"“the practitioner can (hopefully) sort out the likely things from the unlikely ones”; “their ‘bedside manner’”\",\n      \"suggested_fix\": \"Ändra ”praktikern” till ”vårdpersonalen” och ”sängkantsmanér” till ”bemötande av patienter”.\",\n      \"translation_quote\": \"“praktikern kan (förhoppningsvis) sortera ut det troliga från det otroliga”; “deras ‘sängkantsmanér’”\"\n    },\n    {\n      \"location\": \"html, stycket om läkarutbildning under ”Ödmjukhet behövs”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"“another three years in a residency training program”\",\n      \"suggested_fix\": \"Ändra ”ytterligare tre år i ett AT- eller ST-program” till ”ytterligare tre års klinisk specialistutbildning” för att återge den amerikanska utbildningen utan att blanda ihop den med svensk AT.\",\n      \"translation_quote\": \"“ytterligare tre år i ett AT- eller ST-program”\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 86\n}",
+    "content_bytes": 4767,
+    "content_evidence_truncated": false,
+    "content_sha256": "b21afd556e221b265dc81002abd2b55083adf1889666147f63fbe927167259e5",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1467,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 120,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10535,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9432,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12002
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

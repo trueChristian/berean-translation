@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:18+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: абзац о Евнике и Тимофее\",\n      \"severity\": \"major\",\n      \"source_quote\": \"circumcised not her son but rather committed him to prayer\",\n      \"suggested_fix\": \"Заменить «не оскопила сына, но доверила его молитве» на «не обрезала сына, но вверила его Богу в молитве».\",\n      \"translation_quote\": \"не оскопила сына, но доверила его молитве\"\n    },\n    {\n      \"location\": \"html: начальная цитата, 1 Коринфянам 7:14–16\",\n      \"severity\": \"major\",\n      \"source_quote\": \"For what knowest thou, O wife, whether thou shalt save thy husband? or how knowest thou, O man, whether thou shalt save thy wife?\",\n      \"suggested_fix\": \"Заменить эти вопросы на «Ибо откуда ты знаешь, жена, спасёшь ли мужа? Или откуда ты знаешь, муж, спасёшь ли жену?»\",\n      \"translation_quote\": \"И кто ты, жена, чтобы знать, спасешь ли мужа? Или кто ты, муж, чтобы знать, спасешь ли жену?\"\n    },\n    {\n      \"location\": \"html: цитата Иоанна 17:6–17\",\n      \"severity\": \"major\",\n      \"source_quote\": \"For I have given unto them the words which thou gavest me; and they have received them, and have known surely that I came out from thee, and they have believed that thou didst send me.\",\n      \"suggested_fix\": \"Заменить соответствующее предложение на «Ибо Я передал им слова, которые Ты дал Мне; и они приняли их и достоверно познали, что Я вышел от Тебя, и уверовали, что Ты послал Меня».\",\n      \"translation_quote\": \"Ибо Я дал им слова Твои, и они приняли их, и уверовали, что Я вышел от Тебя, и узнали, что Ты послал Меня.\"\n    },\n    {\n      \"location\": \"html: цитата 1 Петра 3:1–7\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"in that which is not corruptible, even the ornament of a meek and quiet spirit\",\n      \"suggested_fix\": \"Заменить «невременный, украшение кроткого и смиренного духа» на «в нетленном украшении кроткого и тихого духа».\",\n      \"translation_quote\": \"невременный, украшение кроткого и смиренного духа\"\n    },\n    {\n      \"location\": \"html: первый абзац с class=\\\"lead\\\"\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"As we gaze across the thoroughfare of homes surrounding us\",\n      \"suggested_fix\": \"Заменить «Когда мы всматриваемся через проспект домов вокруг нас» на «Когда мы смотрим на дома вокруг нас».\",\n      \"translation_quote\": \"Когда мы всматриваемся через проспект домов вокруг нас\"\n    },\n    {\n      \"location\": \"html: абзац о фарисеях перед цитатой Матфея 23:25–26\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"They spent many a rigorous hour ... Still, they were critically unsuccessful.\",\n      \"suggested_fix\": \"Заменить «Они тратили множество строгих часов» на «Они проводили многие часы в кропотливых трудах», а «Тем не менее они критически потерпели неудачу» на «И всё же они потерпели серьёзную неудачу».\",\n      \"translation_quote\": \"Они тратили множество строгих часов ... Тем не менее они критически потерпели неудачу.\"\n    },\n    {\n      \"location\": \"html: цитата Матфея 23:25–26\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Thou blind Pharisee, cleanse first that which is within the cup and platter\",\n      \"suggested_fix\": \"Заменить «О слепые фарисеи! сначала очистите внутрь чаши и блюдо» на «Слепой фарисей! Сначала очисти внутренность чаши и блюда».\",\n      \"translation_quote\": \"О слепые фарисеи! сначала очистите внутрь чаши и блюдо\"\n    },\n    {\n      \"location\": \"html: абзац о ежедневном семейном благочестии\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"It is an erroneous Gospel to believe that souls are stifled who are held to the mandates within it.\",\n      \"suggested_fix\": \"Заменить предложение на «Верить, что требование соблюдать повеления Слова подавляет души, — значит придерживаться ошибочного понимания Евангелия».\",\n      \"translation_quote\": \"Ошибочно верить, что души душат, когда их держат под повелениями Слова.\"\n    },\n    {\n      \"location\": \"html: предпоследний абзац\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"the administration of God’s Word to those about Him ... the keeping force rested not on the laurels of convincing words\",\n      \"suggested_fix\": \"Заменить «через вершение Слова Божьего тем, кто был рядом» на «через наставление окружающих Словом Божьим», а «удерживающая сила не лежала на лаврах убедительных слов» на «сохраняющая их сила основывалась не на успехе убедительных слов».\",\n      \"translation_quote\": \"через вершение Слова Божьего тем, кто был рядом ... удерживающая сила не лежала на лаврах убедительных слов\"\n    },\n    {\n      \"location\": \"html: окончание абзаца о Евнике и заключительный абзац\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"<em>For it is sanctified by the word of God and prayer –1 Timothy 4:5.</em>\",\n      \"suggested_fix\": \"В обоих местах заключить цитату «Ибо это освящается словом Божьим и молитвой — 1 Тимофею 4:5.» в теги <em>...</em>, как в оригинале.\",\n      \"translation_quote\": \"Ибо это освящается словом Божьим и молитвой — 1 Тимофею 4:5.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 86\n}",
+    "content_bytes": 7032,
+    "content_evidence_truncated": false,
+    "content_sha256": "c77c299d9fbfcfb5c7d21c1b4d165f70c3b41f57ac4502a697ab6e69a7c9ecd4",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1526,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 66,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7074,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5971,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8600
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

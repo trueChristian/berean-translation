@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "8c420ea9-b31e-41e8-9981-d82c652cd5d0",
+    "response_id": "chatcmpl-ErL3NEMcAdvphz1KnDkdNNA1kS2aB",
+    "usage": {
+      "completion_tokens": 368,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 47,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9644,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8541,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10012
+    }
+  },
+  "received_at": "2026-12-04T10:53:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html، عنوان «…ایک نشان» کے تحت دوسرا پیراگراف، ابتدائی جملہ",
+        "severity": "major",
+        "source_quote": "this child was conceived by the Holy Ghost as detailed in Matthew 1:20",
+        "suggested_fix": "«یہ بچہ روح القدس سے پیدا ہوا تھا» کی جگہ «یہ بچہ روح القدس سے حمل میں آیا تھا» لکھیں؛ متی 1:20 کا حوالہ برقرار رکھیں۔",
+        "translation_quote": "یہ بچہ روح القدس سے پیدا ہوا تھا، جیسا کہ متی 1:20 میں بیان ہے"
+      },
+      {
+        "location": "html، عنوان «…ایک نشان» کے تحت دوسرا پیراگراف، نشان کی وضاحت",
+        "severity": "major",
+        "source_quote": "The tell-tale sign of this event is marked by the cradle of the infant.",
+        "suggested_fix": "اس جملے کو یوں درست کریں: «اس واقعے کا نمایاں نشان شیرخوار بچے کا پنگھوڑا ہے۔» اس کے بعد چرنی کی وضاحت والا جملہ برقرار رکھیں۔",
+        "translation_quote": "اس واقعے کا نمایاں نشان بچے کی جائے پیدائش ہے۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

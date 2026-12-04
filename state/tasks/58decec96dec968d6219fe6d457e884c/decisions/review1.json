@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "html: paragraph beginning “একসময় যারা জগতের নারীদের অভ্যাস…”",
+      "severity": "major",
+      "source_quote": "The plain churches as a whole are on a terrible slide of immodesty, both inside and out.",
+      "suggested_fix": "“সামগ্রিকভাবে সাধারণ গির্জাগুলো” বদলে “সামগ্রিকভাবে সাদাসিধে পোশাক ও জীবনযাপন অনুসরণকারী গির্জাগুলো” লিখুন।",
+      "translation_quote": "সামগ্রিকভাবে সাধারণ গির্জাগুলো শালীনতার ভয়াবহ অবক্ষয়ের দিকে গড়িয়ে চলেছে—ভেতরে ও বাইরে, দুই দিকেই।"
+    },
+    {
+      "location": "html: paragraph beginning “নিজের লাজুক স্বীকারোক্তি…”",
+      "severity": "minor",
+      "source_quote": "Minnie chuckled with Krista over her sheepish confession before explaining herself.",
+      "suggested_fix": "প্রথম বাক্যটি করুন: “ক্রিস্টার লজ্জামিশ্রিত স্বীকারোক্তি শুনে তার সঙ্গে হেসে নিল মিনি, তারপর নিজের কথা খুলে বলল।”",
+      "translation_quote": "নিজের লাজুক স্বীকারোক্তি নিয়ে ক্রিস্টার সঙ্গে হেসে নিল মিনি, তারপর নিজের কথা খুলে বলল।"
+    },
+    {
+      "location": "html: Matthew 18:7 quotation",
+      "severity": "minor",
+      "source_quote": "…woe to that [wo]man by whom the offence cometh!",
+      "suggested_fix": "“সেই [নারী] ধিক্!” বদলে “সেই [নারীকে] ধিক্!” লিখুন।",
+      "translation_quote": "…যার দ্বারা সেই অপরাধ ঘটে, সেই [নারী] ধিক্!"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

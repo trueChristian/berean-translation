@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "f03fafb0-332b-4eab-b992-1ddbfa1e3b14",
+    "response_id": "chatcmpl-ErL3MGIrrX8r856j6Pp6rIPD1WrnE",
+    "usage": {
+      "completion_tokens": 516,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 117,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6912,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5809,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7428
+    }
+  },
+  "received_at": "2026-12-04T10:53:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, p.drop-cap",
+        "severity": "major",
+        "source_quote": "What are plain mothers of today telling their daughters",
+        "suggested_fix": "Ersetze „ungeschminkte Mütter von heute“ durch „Mütter aus unseren auf Schlichtheit bedachten Gemeinden heute“.",
+        "translation_quote": "Was erzählen ungeschminkte Mütter von heute ihren Töchtern"
+      },
+      {
+        "location": "translation.html, Absatz beginnend „Wenn die Mütter und Frauen“",
+        "severity": "major",
+        "source_quote": "The plain churches as a whole are on a terrible slide of immodesty, both inside and out.",
+        "suggested_fix": "Ersetze den Satz durch: „Die auf Schlichtheit bedachten Gemeinden insgesamt befinden sich auf einer erschreckenden Talfahrt hin zu immer weniger Sittsamkeit – sowohl innerlich als auch äußerlich.“",
+        "translation_quote": "Die schlichten Gemeinden insgesamt befinden sich auf einem schrecklichen Weg in die Unzüchtigkeit, sowohl innerhalb als auch außerhalb."
+      },
+      {
+        "location": "translation.html, Absatz beginnend „Und du sagst“",
+        "severity": "minor",
+        "source_quote": "a mother unable to pass her principles on to her teenage daughters",
+        "suggested_fix": "Ersetze „die ihren Grundsätzen ihren Teenagertöchtern nicht vermitteln kann“ durch „die ihren Teenagertöchtern ihre Grundsätze nicht vermitteln kann“.",
+        "translation_quote": "die ihren Grundsätzen ihren Teenagertöchtern nicht vermitteln kann"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

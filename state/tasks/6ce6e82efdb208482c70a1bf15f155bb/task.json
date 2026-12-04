@@ -5,11 +5,56 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 635,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 133,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11997,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10894,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12632
+      }
+    }
+  ],
+  "failure": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[66]: source /article[1]/p[20]/em[1] ('start', 'em', ()); translation /article[1]/p[20] ('end', 'p')",
+  "failure_kind": "invalid_result",
+  "findings": [
+    {
+      "location": "translation.html: Scripture references in the paragraphs quoting 1 Corinthians 9:24–25, Philippians 3:13–14, and 1 John 3:2",
+      "severity": "minor",
+      "source_quote": "–1Co 9:24; –1Co 9:25; –Php 3:13-14; –1Jn 3:2",
+      "suggested_fix": "Use conventional Afrikaans book abbreviations at these four locations: “–1 Kor. 9:24”, “–1 Kor. 9:25”, “–Fil. 3:13-14”, and “–1 Joh. 3:2”, retaining the existing HTML and verse numbers.",
+      "translation_quote": "–1Co 9:24; –1Co 9:25; –Php 3:13-14; –1Jn 3:2"
+    },
+    {
+      "location": "translation.html: paragraph beginning “Het jy dieselfde dryfkrag”",
+      "severity": "minor",
+      "source_quote": "your softball glove",
+      "suggested_fix": "Replace “sagtebalkolfhandskoen” with “sagtebalhandskoen”.",
+      "translation_quote": "jou sagtebalkolfhandskoen"
+    },
+    {
+      "location": "translation.html: paragraph beginning “My liewe vriend”",
+      "severity": "minor",
+      "source_quote": "if you do not persevere in disciplining your spiritual life, <u>you</u> <u>will</u> <u>lose!</u>",
+      "suggested_fix": "Correct the main-clause word order while retaining the emphasis tags: “as jy nie volhard om jou geestelike lewe te dissiplineer nie, <u>sal</u> <u>jy</u> <u>verloor!</u>”",
+      "translation_quote": "as jy nie volhard om jou geestelike lewe te dissiplineer nie, <u>jy</u> <u>sal</u> <u>verloor!</u>"
+    }
+  ],
+  "finished_at": "2026-12-04T10:53:02+00:00",
   "id": "6ce6e82efdb208482c70a1bf15f155bb",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "afr",
@@ -98,9 +143,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/9212878d9903b55c6f8ce131ec4ce1c097dbedd5b5e58506db3fa61a73dd59c7.json",
   "stage": "review1",
   "stage_budget": {
@@ -115,7 +162,7 @@
     "total_reserved_usd": 0.791957,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 0,
   "translation_key": "f9a03af7f8bdd10cb2787f84e1719152da6649fcbd7e8f5cf7ba8e8ce50c94f2",
   "translation_model_actual": "gpt-6-luna"

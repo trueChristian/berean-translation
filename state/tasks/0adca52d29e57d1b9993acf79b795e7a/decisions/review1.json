@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "html: “A Point of Interest” শিরোনামের পর দ্বিতীয় অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "John S. and Maria (Horning) Kurtz were my great, great grandparents.",
+      "suggested_fix": "জন এস. ও মারিয়া (হর্নিং) কার্টজ ছিলেন আমার চার প্রজন্ম আগের পূর্বপুরুষ দম্পতি।",
+      "translation_quote": "জন এস. ও মারিয়া (হর্নিং) কার্টজ ছিলেন আমার প্রপিতামহ-প্রপিতামহী।"
+    },
+    {
+      "location": "html: “ভাইরাস যখন ঘরে আঘাত হানে” অংশের তৃতীয় অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "Mose Stoltzfus",
+      "suggested_fix": "নামটি “মোজেস স্টল্টজফাসের” না লিখে “মোজ স্টল্টজফাসের” লিখুন।",
+      "translation_quote": "মোজেস স্টল্টজফাসের"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

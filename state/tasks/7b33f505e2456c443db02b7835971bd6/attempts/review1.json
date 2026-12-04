@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:04+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, div.poem, ubeti wa 2, mstari wa 2\",\n      \"severity\": \"major\",\n      \"source_quote\": \"his life within the keen air breathes;\",\n      \"suggested_fix\": \"uhai wake unapumua katika hewa yenye baridi kali;\",\n      \"translation_quote\": \"uhai wake unakopevuka katika hewa yenye ukali;\"\n    },\n    {\n      \"location\": \"translation.html, div.poem, ubeti wa 3, mstari wa 3\",\n      \"severity\": \"major\",\n      \"source_quote\": \"home closer draws her circle now,\",\n      \"suggested_fix\": \"nyumba sasa huwaleta watu wake karibu zaidi,\",\n      \"translation_quote\": \"nyumbani sasa unazidisha ukanda wake wa karibu,\"\n    },\n    {\n      \"location\": \"translation.html, div.poem, ubeti wa 2, mstari wa 3\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"his beauty paints the crimson dawn,\",\n      \"suggested_fix\": \"uzuri wake unaipaka alfajiri rangi nyekundu iliyokolea,\",\n      \"translation_quote\": \"uzuri wake unapaka alfajiri ya rangi ya waridi,\"\n    },\n    {\n      \"location\": \"translation.html, div.poem, ubeti wa 2, mstari wa 4\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"and clothes each branch with glittering wreaths.\",\n      \"suggested_fix\": \"na kulivika kila tawi mashada yanayometameta.\",\n      \"translation_quote\": \"na kuifunika kila tawi kwa pete zenye kung'aa.\"\n    },\n    {\n      \"location\": \"translation.html, figure/img/@alt\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"A lone bare tree in a snowy field\",\n      \"suggested_fix\": \"Mti mmoja usio na majani katika uwanja uliofunikwa na theluji\",\n      \"translation_quote\": \"Mti mwekavu mpweke kwenye uwanja uliofunikwa na theluji\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 90\n}",
+    "content_bytes": 1729,
+    "content_evidence_truncated": false,
+    "content_sha256": "016bdcb2129fc80b21f7a8e761088e6a8d3c03e7cde61a5c084c56044686ae0b",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 615,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 107,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1963,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 860,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2578
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

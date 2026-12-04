@@ -5,11 +5,62 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 677,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 128,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1995,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 892,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2672
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html، بند 1، سطر 1",
+      "severity": "minor",
+      "source_quote": "the fallen snow",
+      "suggested_fix": "«گIRI ہوئی برف» کو «گری ہوئی برف» سے بدلیں۔",
+      "translation_quote": "گIRI ہوئی برف"
+    },
+    {
+      "location": "translation.html، بند 1، سطر 3؛ بند 2، سطر 4",
+      "severity": "minor",
+      "source_quote": "through leafless boughs, the sharp winds blow; and clothes each branch with glittering wreaths",
+      "suggested_fix": "متعلقہ سطروں میں «بے برگ شاخوں میں سے تیز ہوائیں گزرتی ہیں،» اور «اور ہر شاخ کو چمکتے ہاروں سے سجاتی ہے۔» لکھیں۔",
+      "translation_quote": "بنا پتے والے شاخوں سے تیز ہوائیں چلتی ہیں،؛ اور ہر شاخ کو چمکتی ہاروں سے سجاتی ہے۔"
+    },
+    {
+      "location": "translation.html، بند 2، سطر 3",
+      "severity": "minor",
+      "source_quote": "his beauty paints the crimson dawn",
+      "suggested_fix": "اس سطر کو «اس کا حسن صبح کو قرمزی رنگ دیتا ہے،» سے بدلیں؛ اصل میں خون کا ذکر نہیں ہے۔",
+      "translation_quote": "اس کی خوبصورتی خونِ سرخ صبح کو رنگ دیتی ہے،"
+    },
+    {
+      "location": "translation.html، بند 3، سطور 1–2",
+      "severity": "minor",
+      "source_quote": "And though abroad the sharp winds blow, / and skies are chill, and frosts are keen,",
+      "suggested_fix": "ان سطروں کو «اور اگرچہ باہر تیز ہوائیں چلتی ہیں،<br>\n  اور آسمان سرد ہے، اور پالا سخت ہے،» سے بدلیں تاکہ رعایتی مفہوم اور رواں اردو برقرار رہیں۔",
+      "translation_quote": "اور اگر باہر تیز ہوائیں چلیں،<br>\n  اور آسمان ٹھنڈے ہیں، اور سخت جمی ہوئی یخ بستگی ہے،"
+    }
+  ],
+  "finished_at": "2026-12-04T10:53:01+00:00",
   "id": "652b60a3cdc75765437cc5b40def9102",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "urd",
@@ -98,9 +149,11 @@
     }
   },
   "protected": false,
+  "quality_score": 95,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/1ed33a15abc99ca0a5621844be43f6764a1df6e4da098bed1eb0cbfbb0276cbd.json",
   "stage": "review1",
   "stage_budget": {
@@ -115,7 +168,7 @@
     "total_reserved_usd": 0.676603,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 0,
   "translation_key": "64cdf7082ea467a42d74808a22c2a82024cfedd4ef10b43183ee247b9c9bb712",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

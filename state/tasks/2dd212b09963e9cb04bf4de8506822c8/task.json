@@ -5,11 +5,75 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:51+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 855,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 40,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5857,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4754,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6712
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, blockquote.lyrics, 제3연",
+      "severity": "major",
+      "source_quote": "Angels to beckon me / Nearer, my God, to Thee",
+      "suggested_fix": "해당 행을 “천사들이 내게 손짓하여 부르게 하소서”로 고쳐, 천사들이 화자를 하나님께 더 가까이 부른다는 뜻을 보존하십시오.",
+      "translation_quote": "천사들이 나를 손짓하게 하소서"
+    },
+    {
+      "location": "translation.html, 존스타운 홍수 문단",
+      "severity": "major",
+      "source_quote": "A young woman, prepared to be a missionary, and on her way to the far east",
+      "suggested_fix": "“선교사가 될 준비를 마치고 극동으로 향하던 한 젊은 여성이”로 수정하십시오.",
+      "translation_quote": "동방 선교사가 되기 위해 떠나려던 한 젊은 여성이"
+    },
+    {
+      "location": "translation.html, 존스타운 홍수 문단",
+      "severity": "major",
+      "source_quote": "trapped in a railroad car which was turned up on end",
+      "suggested_fix": "“한쪽 끝이 위로 들려 수직으로 선 철도 차량에 갇혔다”로 수정하십시오. 원문은 차량이 거꾸로 뒤집혔다고 하지 않습니다.",
+      "translation_quote": "철도 차량에 갇혀 차량이 거꾸로 뒤집힌 채"
+    },
+    {
+      "location": "translation.html, 사라의 출생 문단, 자매의 협업 문단, 출판 경위 문단",
+      "severity": "minor",
+      "source_quote": "Sarah and her older sister Eliza; Sarah and her older sister Eliza; The elder sister being an accomplished musician; Sarah’s older sister",
+      "suggested_fix": "여성인 사라와 언니의 관계이므로 해당 위치의 “누나”를 모두 “언니”로 수정하십시오.",
+      "translation_quote": "사라와 그녀의 누나 엘리자도; 사라와 누나 엘리자는; 누나는 뛰어난 음악가였고; 사라의 누나 엘리자가"
+    },
+    {
+      "location": "translation.html, blockquote.lyrics, 제4연 첫 두 행",
+      "severity": "minor",
+      "source_quote": "Then, with my waking thoughts / Bright with Thy praise",
+      "suggested_fix": "두 행을 “그때 잠에서 깨어난 내 생각이<br>\n    주를 찬양하며 빛나는 가운데,”로 수정하여, 잠에서 깨어난 생각이 찬양으로 빛난다는 연결을 명확하게 하십시오.",
+      "translation_quote": "그때, 깨어 있을 때의 내 생각들로<br>\n    주의 찬양으로 빛나리니,"
+    },
+    {
+      "location": "translation.html, 타이타닉 문단",
+      "severity": "minor",
+      "source_quote": "the proud and ill-fated ship",
+      "suggested_fix": "“위풍당당했으나 비운을 맞은 선박”으로 수정하십시오. 여기서 proud는 배의 당당한 위용을 나타내며 자만심을 지녔다는 비난이 아닙니다.",
+      "translation_quote": "자만심 많고 운명에 불행했던 선박"
+    }
+  ],
   "id": "2dd212b09963e9cb04bf4de8506822c8",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "kor",
@@ -98,11 +162,13 @@
     }
   },
   "protected": false,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/bdacc95910a7433231bb636adde27ced309ebbaf33d26f4288193a37ef1ecead.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +181,7 @@
     "total_reserved_usd": 0.721273,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "529627b867a50e286116891ac48830f9194ac5c383794aa0c674aa93ff18825d",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

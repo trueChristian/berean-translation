@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "0c0dfe9a-efdc-4d77-a24f-f5182192db04",
+    "response_id": "chatcmpl-ErL3JzE3Ra3BRgAknvm1TfnyX1dTS",
+    "usage": {
+      "completion_tokens": 375,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 73,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11398,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10295,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11773
+    }
+  },
+  "received_at": "2026-12-04T10:52:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, alinea beginnend met ‘Mijn beste vriend’",
+        "severity": "minor",
+        "source_quote": "if you do not persevere in disciplining your spiritual life, you will lose!",
+        "suggested_fix": "Vervang ‘<u>je</u> <u>zult</u> <u>verliezen!</u>’ door ‘<u>zul</u> <u>je</u> <u>verliezen!</u>’.",
+        "translation_quote": "als je niet volhardt in het disciplineren van je geestelijke leven, <u>je</u> <u>zult</u> <u>verliezen!</u>"
+      },
+      {
+        "location": "html, alinea beginnend met ‘Misschien moet je wanhopig’",
+        "severity": "minor",
+        "source_quote": "Maybe you need to get desperate with God.",
+        "suggested_fix": "Vervang de eerste zin door: ‘Misschien moet je je in diepe ernst tot God wenden.’",
+        "translation_quote": "Misschien moet je wanhopig tot God worden."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

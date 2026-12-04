@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:00+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, Absatz über die Ankunft am Bach Besor\",\n      \"severity\": \"major\",\n      \"source_quote\": \"when a third of his men gave up\",\n      \"suggested_fix\": \"Ersetzen Sie „als sich ein Drittel seiner Männer ergab“ durch „als ein Drittel seiner Männer nicht mehr weiterkonnte“.\",\n      \"translation_quote\": \"als sich ein Drittel seiner Männer ergab\"\n    },\n    {\n      \"location\": \"html, Zitat aus 1. Samuel 30:23,24\",\n      \"severity\": \"major\",\n      \"source_quote\": \"but as his part is that goeth down to the battle, so shall his part be that tarrieth by the stuff: they shall part alike.\",\n      \"suggested_fix\": \"Ersetzen Sie den betreffenden Zitatteil durch: „Wer in die Schlacht zieht, soll denselben Anteil erhalten wie der, der beim Gepäck bleibt: Sie sollen zu gleichen Teilen teilen.“\",\n      \"translation_quote\": \"Aber wie ist sein Anteil des, der in die Schlacht hinabzieht, so soll sein Anteil sein des, der bei dem Geraume bleibt: es soll ein Recht sein unter ihnen.\"\n    },\n    {\n      \"location\": \"html, erster Absatz über das Tote Meer\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"very few\",\n      \"suggested_fix\": \"Ersetzen Sie „very wenige“ durch „sehr wenige“.\",\n      \"translation_quote\": \"very wenige\"\n    },\n    {\n      \"location\": \"html, Fahrzeugvergleich unter „Was ist Burnout?“\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"a screeching noise comes from the engine\",\n      \"suggested_fix\": \"Ersetzen Sie „es beginnt zu quitschen im Motor“ durch „aus dem Motor kommt ein quietschendes Geräusch“.\",\n      \"translation_quote\": \"es beginnt zu quitschen im Motor\"\n    },\n    {\n      \"location\": \"html, Absatz über die Gründe für das frühzeitige Erkennen von Burnout\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"It is important to realize that you are heading down this road for several reasons.\",\n      \"suggested_fix\": \"Ersetzen Sie den ersten Satz durch: „Aus mehreren Gründen ist es wichtig zu erkennen, wenn Sie sich auf diesem Weg befinden.“\",\n      \"translation_quote\": \"Es ist wichtig zu erkennen, dass Sie deshalb auf diesem Weg sind, aus mehreren Gründen.\"\n    },\n    {\n      \"location\": \"html, Abschnitt über Selbstfürsorge, zweiter Absatz\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Doing these things takes time\",\n      \"suggested_fix\": \"Ersetzen Sie „Diese Dinge dauern Zeit“ durch „Diese Dinge brauchen Zeit“.\",\n      \"translation_quote\": \"Diese Dinge dauern Zeit\"\n    },\n    {\n      \"location\": \"html, Überschrift und erster Absatz des Abschnitts über bewusste Ruhe\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Be Intentional about Rest / One of the messages of the Old Testament\",\n      \"suggested_fix\": \"Ändern Sie die Überschrift zu „Planen Sie Ruhe bewusst ein“ und den Satzanfang zu „Eine der Botschaften des Alten Testaments“; behalten Sie die vorhandenen HTML-Tags bei.\",\n      \"translation_quote\": \"Seien Sie absichtlich in Bezug auf Ruhe / Eines der Botschaften des Alten Testaments\"\n    },\n    {\n      \"location\": \"html, erster Mythos unter „Glauben Sie nicht an Mythen“\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"rather than spend time teaching someone else how to do it\",\n      \"suggested_fix\": \"Ersetzen Sie „statt jemandem Zeit zu nehmen, um ihn einzuarbeiten“ durch „statt sich Zeit zu nehmen, jemand anderem zu zeigen, wie es geht“.\",\n      \"translation_quote\": \"statt jemandem Zeit zu nehmen, um ihn einzuarbeiten\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 91\n}",
+    "content_bytes": 3608,
+    "content_evidence_truncated": false,
+    "content_sha256": "918d0dcc76ef02983720c2c73473d0eef2329fd3c282960da3f1eea0250c1722",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 960,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 73,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10317,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9214,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11277
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

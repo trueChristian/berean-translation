@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, παράγραφος «Η συντριβή είναι μια δύσκολη…», τελευταία πρόταση",
+      "severity": "major",
+      "source_quote": "we choose to believe good things of God even if there seems to be no good reason to",
+      "suggested_fix": "Αντικαταστήστε το «επιλέγουμε να πιστεύουμε ότι ο Θεός θα κάνει καλά πράγματα» με το «επιλέγουμε να πιστεύουμε στην αγαθότητα του Θεού».",
+      "translation_quote": "επιλέγουμε να πιστεύουμε ότι ο Θεός θα κάνει καλά πράγματα, ακόμη κι όταν δεν φαίνεται να υπάρχει κανένας καλός λόγος γι’ αυτό."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

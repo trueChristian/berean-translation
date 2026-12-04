@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:02+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html — heading “…ללמוד סיפורים מן התנ״ך” and the second paragraph beneath it\",\n      \"severity\": \"major\",\n      \"source_quote\": \"…Learn Bible stories / the wonderful stories of the Bible. There are many Bible story books available. / Bible stories impressed upon the mind of a child will go with them for life.\",\n      \"suggested_fix\": \"בכותרת ובפסקה זו החליפו את ״סיפורים מן התנ״ך״ ב״סיפורים מכתבי הקודש״, את ״הסיפורים הנפלאים שבתנ״ך״ ב״הסיפורים הנפלאים שבכתבי הקודש״ ואת ״סיפורי התנ״ך״ ב״סיפורי כתבי הקודש״. כך תישמר ההתייחסות למכלול כתבי הקודש הנוצריים, לרבות הברית החדשה.\",\n      \"translation_quote\": \"…ללמוד סיפורים מן התנ״ך / את הסיפורים הנפלאים שבתנ״ך. ישנם ספרי סיפורים רבים מן התנ״ך. / סיפורי התנ״ך שנחרתים בתודעתו של הילד ילוו אותו כל חייו.\"\n    },\n    {\n      \"location\": \"translation.html — second paragraph under “…קשר אישי עם אלוהים”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"A child who is under conviction is sometimes sullen, withdrawn, and not very cooperative.\",\n      \"suggested_fix\": \"החליפו את ״ילד שנמצא תחת הרשעה״ ב״ילד שחש הכרה בחטאו״, כדי לבטא בעברית טבעית את ההכרה הרוחנית בחטא ולא הרשעה משפטית.\",\n      \"translation_quote\": \"ילד שנמצא תחת הרשעה עשוי להיות לפעמים שתקן, מסוגר ולא משתף פעולה במיוחד.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1885,
+    "content_evidence_truncated": false,
+    "content_sha256": "f06ae9f332a3119ed7c1b160b613221cb4a5efe01d134ed54c1bc72de9944111",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 588,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 133,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9642,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8539,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10230
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

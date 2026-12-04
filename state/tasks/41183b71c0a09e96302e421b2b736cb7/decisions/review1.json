@@ -1,0 +1,105 @@
+{
+  "findings": [
+    {
+      "location": "html: paragraph on the author's Anabaptist viewpoint",
+      "severity": "major",
+      "source_quote": "from an Anabaptist viewpoint",
+      "suggested_fix": "استبدال «من منظور الألمانتيابيستي» بـ«من منظور حركة تجديد المعمودية».",
+      "translation_quote": "من منظور الألمانتيابيستي"
+    },
+    {
+      "location": "html: paragraph on the Oxford Movement's research",
+      "severity": "major",
+      "source_quote": "a wealth of Greek and Latin hymnody",
+      "suggested_fix": "استبدال «ثروة من الترميمات اليونانية واللاتينية» بـ«ثروة من الترانيم اليونانية واللاتينية».",
+      "translation_quote": "ثروة من الترميمات اليونانية واللاتينية"
+    },
+    {
+      "location": "html: Bridges lyrics, stanza 2, line 2",
+      "severity": "major",
+      "source_quote": "Whose arm those crimson trophies won which now His brow adorn!",
+      "suggested_fix": "استبدال السطر، مع إبقاء <br>، بـ«الذي أحرزت ذراعُه غنائمَ النصر القرمزية التي تزيّن جبينه الآن!»",
+      "translation_quote": "ذاك الذراع الذي نال بتلابيب القرمزية الدلالات التي تزيّن الآن جبينه!"
+    },
+    {
+      "location": "html: Bridges lyrics, stanza 5, line 2",
+      "severity": "major",
+      "source_quote": "Creator of the rolling spheres, ineffably sublime!",
+      "suggested_fix": "استبدال «ببساطةٍ تفوق الوصف» بـ«المتعالي بجلالٍ يفوق الوصف».",
+      "translation_quote": "خالقُ الكرات الدوّارة، ببساطةٍ تفوق الوصف!"
+    },
+    {
+      "location": "html: Bridges lyrics, stanza 6, line 3",
+      "severity": "major",
+      "source_quote": "All hail! Redeemer—Hail! For Thou hast died for me;",
+      "suggested_fix": "استبدال السطر، مع إبقاء <br>، بـ«لك كل التحية! أيها الفادي، لك التحية! لأنك متّ من أجلي؛».",
+      "translation_quote": "هلمّوا! يا مخلّص—هلمّوا! لأنك متّ من أجلي؛"
+    },
+    {
+      "location": "html: Thring lyrics, stanza 5, line 1",
+      "severity": "major",
+      "source_quote": "Crown Him of lords the Lord",
+      "suggested_fix": "استبدال «ربّ الربّ» بـ«ربّ الأرباب».",
+      "translation_quote": "تاجّوه ربّ الربّ"
+    },
+    {
+      "location": "html: paragraph explaining Diademata",
+      "severity": "major",
+      "source_quote": "means “a royal crown”",
+      "suggested_fix": "حذف «تجريدًا،» لتصبح العبارة «تعني كلمة diademata «تاجًا ملكيًا»».",
+      "translation_quote": "تعني كلمة diademata «تجريدًا، تاجًا ملكيًا»"
+    },
+    {
+      "location": "html: opening Scripture quotation",
+      "severity": "minor",
+      "source_quote": "how unsearchable are His judgments, and his ways past finding out!",
+      "suggested_fix": "استبدال الجملة بـ«ما أبعد أحكامه عن الاستقصاء، وطرقه عن الإدراك!» للمحافظة على معنى تعذّر الإحاطة، وتجنّب التركيب غير السليم «ما أعجز أن تُدرك».",
+      "translation_quote": "ما أصعب أن تُستقصى أحكامه، وما أعجز أن تُدرك طرقه!"
+    },
+    {
+      "location": "html: paragraph comparing nineteenth-century and present-day divisions",
+      "severity": "minor",
+      "source_quote": "many factions in the Christian church today",
+      "suggested_fix": "استبدال «جماعاتٍ عديدة» بـ«انقساماتٍ عديدة» لإبراز معنى التشرذم في السياق.",
+      "translation_quote": "جماعاتٍ عديدة في الكنيسة المسيحية اليوم"
+    },
+    {
+      "location": "title; html: hymn title in prose, both lyrics headings, every occurrence of the repeated imperative in both lyrics sections, closing exhortation, and image alt",
+      "severity": "minor",
+      "source_quote": "Crown Him",
+      "suggested_fix": "استبدال «تاجّوه» بـ«توّجوه» في جميع هذه المواضع، مع الحفاظ على الوسوم والسمات.",
+      "translation_quote": "تاجّوه"
+    },
+    {
+      "location": "html: Bridges lyrics, stanza 1, line 4",
+      "severity": "minor",
+      "source_quote": "And hail Him as thy matchless King",
+      "suggested_fix": "استبدال «واسجد له ملكًا» بـ«وحيّيه ملكَك»؛ فالخطاب ما زال موجّهًا إلى النفس بصيغة المؤنث، والفعل المطبوع يفيد التحية.",
+      "translation_quote": "واسجد له ملكًا لا مثيل له"
+    },
+    {
+      "location": "html: Bridges lyrics, stanza 4, line 1",
+      "severity": "minor",
+      "source_quote": "Behold His hands and side",
+      "suggested_fix": "استبدال «انظرْ يدايه وجنبه» بـ«انظرْ إلى يديه وجنبه».",
+      "translation_quote": "انظرْ يدايه وجنبه"
+    },
+    {
+      "location": "html: Bridges lyrics, stanza 6, lines 1–2",
+      "severity": "minor",
+      "source_quote": "One with the Father known, / And the blest Spirit, through Him given from yonder triune throne!",
+      "suggested_fix": "استبدال العبارة بـ«المعروف بأنه واحدٌ مع الآب،<br> ومع الروح المبارك، المُعطى به من عرش الثالوث هناك!» مع الحفاظ على بنية السطرين.",
+      "translation_quote": "واحدٌ معروفٌ مع الآب،<br>\n    ومع الروح المباركة، المعطاة به منه من عرش الثالوث هناك!"
+    },
+    {
+      "location": "html: book and tune titles originally marked with em",
+      "severity": "minor",
+      "source_quote": "<em>Hymns of the Heart</em>; <em>The Passion of Jesus</em>; <em>Hymns and Sacred Lyrics</em>; <em>Hymns of the Church</em>; <em>Diademata</em>; <em>diademata</em>",
+      "suggested_fix": "إعادة وسوم <em> حول عناوين الكتب وأسماء اللحن والكلمة اليونانية في المواضع المطابقة للأصل، بما فيها تكرارات The Passion of Jesus وDiademata. لا يلزم تغيير العناوين ذاتها.",
+      "translation_quote": "Hymns of the Heart; The Passion of Jesus; Hymns and Sacred Lyrics; Hymns of the Church; Diademata; diademata"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

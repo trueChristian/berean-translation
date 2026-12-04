@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:01+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: Skriftcitatet i stycket efter rubriken ”Iakttagelse nr 1” (1 Kor 9:25)\",\n      \"severity\": \"major\",\n      \"source_quote\": \"And every man that striveth for the mastery is temperate in all things.\",\n      \"suggested_fix\": \"Ändra citatets första mening till: ”Var och en som tävlar utövar självbehärskning i allt.” Behåll em-taggen och resten av citatet.\",\n      \"translation_quote\": \"Var och en som tävlar måste avhålla sig från allt.\"\n    },\n    {\n      \"location\": \"html: stycket som börjar ”Helvetet är frånvaron av Gud”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"No bottom of gravity—only falling.\",\n      \"suggested_fix\": \"Ersätt ”Ingen tyngdkraft – bara fallande” med ”Ingen botten att nå – bara fortsatt fallande”. Källans bild är ett bottenlöst fall, inte frånvaro av tyngdkraft.\",\n      \"translation_quote\": \"Ingen tyngdkraft – bara fallande.\"\n    },\n    {\n      \"location\": \"html: stycket med Dwight L. Moodys sista ord\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Can this be death? Why, it is better than living!\",\n      \"suggested_fix\": \"Ersätt ”Kan detta vara döden? Varför, det är bättre än livet!” med ”Kan detta vara döden? Det är ju bättre än att leva!” Här är ”Why” ett utrop, inte frågeordet ”varför”.\",\n      \"translation_quote\": \"Kan detta vara döden? Varför, det är bättre än livet!\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 93\n}",
+    "content_bytes": 1527,
+    "content_evidence_truncated": false,
+    "content_sha256": "71184c6c6147f9098067688dc46a7c75441ad69bc54848f991a23fdeff6b0e15",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 470,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 37,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11792,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10689,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12262
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

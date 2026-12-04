@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "d981a0eb-25e6-4889-aa21-44f201bc41c1",
+    "response_id": "chatcmpl-ErL4GQwZksCtuOvwuKLgrvGE0uT9w",
+    "usage": {
+      "completion_tokens": 787,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 67,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3403,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2300,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4190
+    }
+  },
+  "received_at": "2026-12-04T10:53:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html، الفقرتان الأولى والثانية",
+        "severity": "major",
+        "source_quote": "Anabaptism ... Anabaptist history",
+        "suggested_fix": "استخدم «حركة تجديد المعمودية» بدلاً من «الحركة المعمدية الجديدة» في موضعيها في الفقرة الأولى، و«تاريخ حركة تجديد المعمودية» بدلاً من «تاريخ المعمدانية» في الفقرة الثانية، لتمييز هذه الحركة عن المعمدانية.",
+        "translation_quote": "الحركة المعمدية الجديدة ... تاريخ المعمدانية"
+      },
+      {
+        "location": "translation.html، الفقرة الأخيرة قبل التحية",
+        "severity": "major",
+        "source_quote": "were both first printed in 2019",
+        "suggested_fix": "استبدل الجملة بـ: «نُشر كل من \"A Glorious Church\" لِـ Barry Grant و\"Joy in the Crevices\" لِـ Sheryl Zeiset للمرة الأولى عام 2019.»",
+        "translation_quote": "نُعيد نشر كل من \"A Glorious Church\" لِـ Barry Grant و\"Joy in the Crevices\" لِـ Sheryl Zeiset أولاً عام 2019."
+      },
+      {
+        "location": "translation.html، الفقرة الأخيرة قبل التحية",
+        "severity": "major",
+        "source_quote": "May our churches demonstrate the virtues and our homes radiate the beauty that is portrayed in these timeless articles.",
+        "suggested_fix": "استبدل الجملة بـ: «لتُظهر كنائسنا الفضائلَ ولتشعّ بيوتنا بالجمال الذي يصوّره هذان المقالان اللذان لا يبليهما الزمن.»",
+        "translation_quote": "ليُظهر قُرانا فضائلَهم ولتُضيء بيوتنا بالجمال المبثوث في هذين المقالين الخالدين."
+      },
+      {
+        "location": "translation.html، الفقرة الأولى",
+        "severity": "minor",
+        "source_quote": "A small group of radical Christians quietly gathered",
+        "suggested_fix": "استبدل «جمعت مجموعة صغيرة» بـ«اجتمعت مجموعة صغيرة».",
+        "translation_quote": "جمعت مجموعة صغيرة من المسيحيين المتشددين بهدوء"
+      },
+      {
+        "location": "translation.html، الصورة: alt وfigcaption",
+        "severity": "minor",
+        "source_quote": "Gutenberg Bible on display at the U.S. Library of Congress",
+        "suggested_fix": "استبدل نص alt بـ«نسخة غوتنبرغ من الكتاب المقدس معروضة في مكتبة الكونغرس الأمريكية»، ونص التعليق بـ«نسخة غوتنبرغ من الكتاب المقدس معروضة في مكتبة الكونغرس الأمريكية.» مع الحفاظ على الوسوم والسمات.",
+        "translation_quote": "alt=\"كتاب غوتنبرغ المُعرض في مكتبة الكونغرس الأمريكية\" ... <em>كتاب غوتنبرغ المعروض في مكتبة الكونغرس الأمريكية.</em>"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

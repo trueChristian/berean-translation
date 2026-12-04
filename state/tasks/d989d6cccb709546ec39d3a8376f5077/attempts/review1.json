@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:16+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, ubeti wa 12, mstari wa 3\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"No longer demanding my wants now,\",\n      \"suggested_fix\": \"Sikudai tena nitimiziwe matamanio yangu,\",\n      \"translation_quote\": \"Sikutaka tena kudai mahitaji yangu,\"\n    },\n    {\n      \"location\": \"translation.html, ubeti wa 13, mstari wa 2\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Not a cloud in my heart could prevail.\",\n      \"suggested_fix\": \"Hakuna wingu lililoweza kuutawala moyo wangu.\",\n      \"translation_quote\": \"Hakuna wingu lililoweza kuitawala moyo wangu.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 97\n}",
+    "content_bytes": 694,
+    "content_evidence_truncated": false,
+    "content_sha256": "4cddc684cddefde84b376434fa973f751356f3bac82e17dd9aabb6f6849614f5",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 266,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 53,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3755,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2652,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4021
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

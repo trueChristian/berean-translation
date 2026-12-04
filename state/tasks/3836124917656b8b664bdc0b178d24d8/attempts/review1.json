@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:54+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"source.html: paragraph beginning “They had only gone as far as the Brook Besor”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"They had only gone as far as the Brook Besor when a third of his men gave up. Scripture tells us they were “too faint” to cross the brook.\",\n      \"suggested_fix\": \"استبدل الجملتين بـ: «لم يصلوا إلا إلى وادي البسور حتى عجز ثلث رجاله عن المتابعة. يخبرنا الكتاب المقدس أنهم كانوا «أشد إعياءً من أن يعبروا الوادي».» مع إبقاء وسم الفقرة وبقيتها كما هما.\",\n      \"translation_quote\": \"لم يقطعوا مسافة طويلة حتى غدر بِصر، إذ استسلم ثلث رجاله. تخبرنا الآيات أنهم «أضعفوا» عن عبور الوادي.\"\n    },\n    {\n      \"location\": \"translation.html: paragraph beginning “لا حالتا الأمور صحيحتان”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Neither situation is healthy\",\n      \"suggested_fix\": \"استبدل «لا حالتا الأمور صحيحتان» بـ«كلتا الحالتين غير صحية».\",\n      \"translation_quote\": \"لا حالتا الأمور صحيحتان\"\n    },\n    {\n      \"location\": \"translation.html: first figure, img alt\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"An open Bible, a potted plant, and a cup of coffee on a dark table\",\n      \"suggested_fix\": \"اجعل نص alt: «كتاب مقدس مفتوح، ونبتة في إناء، وكوب قهوة على طاولة داكنة»، مع الحفاظ على سائر خصائص الصورة.\",\n      \"translation_quote\": \"إنجيل مفتوح، ونبتة في إناء، وكوب قهوة على طاولة مظلمة\"\n    },\n    {\n      \"location\": \"translation.html: paragraph beginning “في الواقع، إذا أخذت”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"if you take a five-minute break every few hours\",\n      \"suggested_fix\": \"استبدل «استراحة قصيرة كل بضع ساعات» بـ«استراحة مدتها خمس دقائق كل بضع ساعات».\",\n      \"translation_quote\": \"إذا أخذت استراحة قصيرة كل بضع ساعات\"\n    },\n    {\n      \"location\": \"translation.html: paragraph beginning “قم بشيء صحي”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Chowing down a bag of potato chips or eating a couple candy bars\",\n      \"suggested_fix\": \"استبدل «أو قضمتين من لوحين شوكولاتة» بـ«أو تناول لوحين من الحلوى».\",\n      \"translation_quote\": \"التهام كيس رقائق بطاطس أو قضمتين من لوحين شوكولاتة\"\n    },\n    {\n      \"location\": \"translation.html: quotation of Mark 6:31\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Come ye yourselves apart into a desert place, and rest a while\",\n      \"suggested_fix\": \"استبدل نص الاقتباس بـ«تعالوا أنتم على انفراد إلى موضع خلاء واستريحوا قليلاً»، مع إبقاء المرجع في مكانه.\",\n      \"translation_quote\": \"تعالوا أنتم المنفردون إلى موضع خلاء وارتحوا قليلاً\"\n    },\n    {\n      \"location\": \"translation.html: paragraph beginning “غالباً ما يكون لدينا وقت بعيد”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"So often, we have time away that is simply not restful.\",\n      \"suggested_fix\": \"استبدل «كثيراً ما يكون لدينا وقت بعيد لكنه ليس مُرتاحاً» بـ«كثيراً ما نأخذ وقتاً بعيداً عن العمل لكنه لا يمنحنا الراحة».\",\n      \"translation_quote\": \"كثيراً ما يكون لدينا وقت بعيد لكنه ليس مُرتاحاً\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 93\n}",
+    "content_bytes": 4010,
+    "content_evidence_truncated": false,
+    "content_sha256": "fbc9a3a3bcfbb68efc15b45edb29bb5d1857f6d9b0ed3b1d922c65c2accad7a9",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1082,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 179,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10280,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9177,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11362
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

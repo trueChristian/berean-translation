@@ -1,0 +1,196 @@
+{
+  "findings": [
+    {
+      "location": "html, lead paragraph, opening sentence",
+      "severity": "major",
+      "source_quote": "I doubt that there is a soul alive that has not been offended at one time or another.",
+      "suggested_fix": "Replace the opening with: <span class=\"drop-cap\">ס</span>פק בעיניי אם יש אדם חי שלא נעלב אי פעם.",
+      "translation_quote": "<span class=\"drop-cap\">א</span>ין לי ספק שיש נפש חיה שלא נעלבה לעתים מזומנות."
+    },
+    {
+      "location": "html, lead paragraph, ministers",
+      "severity": "major",
+      "source_quote": "Ministers of the Gospel today are expected to be soft and effeminate ... the bold and offensive minister.",
+      "suggested_fix": "Use „רכים ונשיים” for “soft and effeminate” and „משרת הבשורה הנועז והפוגע” for the concluding minister; do not identify him as a rabbi.",
+      "translation_quote": "משרתי הבשורה להיות רכים ונימיים ... הרב הנועז והמעליב"
+    },
+    {
+      "location": "html, paragraph 2, preachers, disease, and homes",
+      "severity": "major",
+      "source_quote": "hardhearted preachers who are void of tenderness and tears ... polio ... Divorce-riddled homes",
+      "suggested_fix": "Replace these expressions with „מטיפים קשי לב שאין בהם רוך ודמעות”, „מחלת הפוליו”, and „משפחות שסועות מגירושין”, respectively.",
+      "translation_quote": "לדרשות לב קשות הרסניות מהן חסרה עדינות ודמעות ... השיתוק ... בתי אב ממושבים בגרושות"
+    },
+    {
+      "location": "html, paragraph 2, Matthew 24:10 quotation",
+      "severity": "major",
+      "source_quote": "then shall many be offended . . . and shall hate one another",
+      "suggested_fix": "Replace the quotation with: „אז רבים ייכשלו . . . וישנאו זה את זה”. Keep the existing reference.",
+      "translation_quote": "אז יִמָּאַסוּ רַבִּים . . . וְיִשְׂנְאוּ אִישׁ אֶת־אִישׁ"
+    },
+    {
+      "location": "html, paragraph 3, Mark quotation and Pharisees",
+      "severity": "major",
+      "source_quote": "All ye shall be offended because of me this night ... exposed their vain worship ... simply by doing good",
+      "suggested_fix": "Use „כולכם תיכשלו בגללי הלילה הזה” for the quotation. Replace the following descriptions with „חשף את עבודת האל הריקה שלהם” and „ישוע פגע בבני ארצו פשוט בכך שעשה טוב”.",
+      "translation_quote": "כּוּלְּכֶם תִּמָּעֲצוּ בִּי הַלַּיְלָה הַזֶּה ... חשף את עבודתם הוורודה ... העליב אפילו את ארציו בגלוי כשהוא עושה טוב"
+    },
+    {
+      "location": "html, paragraph 3, Hebrew gloss",
+      "severity": "minor",
+      "source_quote": "In Hebrew, it means “a stumbling block”.",
+      "suggested_fix": "Remove the added alternative „או מְסַכֵּל”; write „בעברית פירושו ‘אבן נגף’.”",
+      "translation_quote": "בעברית זהו \"מכשול\" או \"מְסַכֵּל\" — \"אבן נגף\"."
+    },
+    {
+      "location": "html, paragraph 4, Psalm, Matthew, and James quotations",
+      "severity": "major",
+      "source_quote": "Great peace have they which love thy law: and nothing shall offend them ... not root in himself ... by and by he is offended ... In many things, we offend all",
+      "suggested_fix": "Replace the respective quotations with: „שלום רב לאוהבי תורתך, ושום דבר לא יכשיל אותם”; „אין לו שורש בתוכו, אלא הוא מחזיק מעמד זמן מה; וכשבאות צרה או רדיפה בגלל הדבר, הוא נכשל מיד”; and „כולנו נכשלים בדברים רבים”. Preserve all three references.",
+      "translation_quote": "רְוָחַת שָׁלוֹם ... עֵינָם לֹא־יִמֹּעוּ ... במהרה יעשו פח ... בְּרָבוֹת דְּבָרִים אֲנַחְנוּ כֹּל־נוֹעֲרִים"
+    },
+    {
+      "location": "html, paragraph 4, biblical terminology and Christ comparison",
+      "severity": "major",
+      "source_quote": "the word sensitive is not in the Bible ... No one is as sinless in their offending as Christ",
+      "suggested_fix": "Use „בכתבי הקודש” rather than „בתנ״ך”, since the source includes the New Testament. Replace the Christ comparison with „איש אינו חף מחטא כמו המשיח כשהוא פוגע באחרים”.",
+      "translation_quote": "המילה \"רגיש\" אינה נמצאת בתנ\"ך ... אין אדם סטרילי בחטא כפי שמשיח היה"
+    },
+    {
+      "location": "html, Walk Worthy, first paragraph, Ephesians and Proverbs quotations",
+      "severity": "major",
+      "source_quote": "I therefore, the prisoner of the Lord, beseech you that ye walk worthy ... with longsuffering ... Pride goeth before destruction, and an haughty spirit before a fall",
+      "suggested_fix": "Replace the quotations with „לכן אני, האסיר למען האדון, מפציר בכם לחיות כראוי לקריאה שנקראתם אליה, בכל ענווה ועדינות, באורך רוח, כשאתם נושאים זה את זה באהבה” and „הגאווה קודמת לחורבן, ורוח יהירה לנפילה”. Keep the references.",
+      "translation_quote": "אֲנִי עָנִי בַּאֲדֹנָי, אֲנַהֵג אֶתְכֶם לִלְכֹּד ... וּסְבִיבוּת ... וְרֹקַח רוּחַ לִנְפִילָה"
+    },
+    {
+      "location": "html, Walk Worthy, first paragraph, explanatory prose",
+      "severity": "major",
+      "source_quote": "as Paul describes it here ... the less offended we shall be ... reckon with ... stumble and walk around with consequential bruises",
+      "suggested_fix": "Replace the affected expressions with „כפי שפאולוס מתאר זאת כאן”, „כך ניעלב פחות”, „להתמודד עמו”, and „מועדים ומתהלכים עם החבורות שנגרמו מכך”, respectively.",
+      "translation_quote": "כפי שתקן פאולוס כאן ... כן ניעלם ההרגשה של העלבון ... שנחשוב איתו ... מעידים ומתהלכים עם חבורות מסכמות"
+    },
+    {
+      "location": "html, Walk Worthy, second paragraph, Isaiah quotations",
+      "severity": "major",
+      "source_quote": "Cast ye up, cast ye up, prepare the way, take up the stumbling block ... inhabiteth eternity ... to revive ... they shall mount up with wings as eagles",
+      "suggested_fix": "Replace Isaiah 57 quotation with „סללו, סללו, הכינו את הדרך, הסירו מכשול מדרך עמי. כי כך אומר הרם והנישא, השוכן לעד ושמו קדוש: אני שוכן במקום רם וקדוש, וגם עם בעל רוח שבורה וענווה, כדי להחיות את רוח הענווים ולהחיות את לב הנשברים”. Replace the later quotation with „יעלו בכנפיים כנשרים; ירוצו ולא יתעייפו; ילכו ולא יתעלפו”. Preserve references.",
+      "translation_quote": "הִכּוּ, הִכּוּ ... שִׂימוּ מִפֶּנֶת הָאִישׁ הָמִת־לְעַמִּי ... וְאֶשְׁפְּחָה לֵב ... יוּלִיכוּ בְּכָנְפֵי נֶשֶׁר"
+    },
+    {
+      "location": "html, Walk Worthy, second paragraph, application",
+      "severity": "major",
+      "source_quote": "The antidote is to be of a contrite and humble spirit ... rather than ill-treatment.",
+      "suggested_fix": "Replace with „התרופה היא להיות בעלי רוח שבורה וענווה” and conclude „ולא היחס הרע שאנו מקבלים”.",
+      "translation_quote": "הנוגדן הוא להיות בן־רוח חרוץ וענווה ... ולא הסבל שאנו חווים."
+    },
+    {
+      "location": "html, Walk In Love, Ephesians 5:2-4 quotation",
+      "severity": "major",
+      "source_quote": "And walk in love ... But fornication, and all uncleanness, or covetousness ... neither filthiness, nor foolish talking, nor jesting",
+      "suggested_fix": "Replace the quotation with „חיו באהבה, כפי שגם המשיח אהב אותנו ומסר את עצמו למעננו כמנחה וכקורבן לאלוהים לריח ניחוח. אבל זנות וכל טומאה או חמדנות — שלא יוזכרו בקרבכם כלל, כראוי לקדושים; גם לא גסות, דיבור שטות או התלוצצות . . .”. Preserve the reference.",
+      "translation_quote": "וְלַמֵּשׁ בְּאַהֲבָה ... וּבָזֹה וּבְטֻמְאָה וּבְתַאֲוָה בֹּשֶׁת ... כִּי־נְקִיּוּת כְּדֵי־קֹדֶשׁ"
+    },
+    {
+      "location": "html, Walk In Love, Ahasuerus and God",
+      "severity": "major",
+      "source_quote": "King Ahasuerus counseled of Haman ... God had other plans",
+      "suggested_fix": "Replace with „המלך אחשוורוש התייעץ עם המן כיצד לכבד איש ראוי” and „לאלוהים היו תוכניות אחרות”.",
+      "translation_quote": "המלך אחשורוש נתן עצה להמן ... לאלה היו תכניות אחרות"
+    },
+    {
+      "location": "html, Walk as Children of Light, first paragraph, quotations",
+      "severity": "major",
+      "source_quote": "unfruitful works of darkness ... itching ears ... turned unto fables ... should not be offended",
+      "suggested_fix": "Use „מעשי החושך שאינם מניבים פרי” in Ephesians. Replace the Timothy quotation with „שאוזניהם מגרדות לשמוע כרצונם; הם יפנו את אוזניהם מן האמת ויפנו אל אגדות” and the John quotation with „לא ייכשלו”. Preserve references.",
+      "translation_quote": "מְעָשִׂים שֶׁל־חֹשֶׁךְ הַשְׁלֵלִים ... שֶׁתֵּשַׁבְנָה אֹזְנֵיהֶם לָקַח ... אֶל־מִשְׁנָה ... לֹא יֵעָֽצָבוּ"
+    },
+    {
+      "location": "html, John the Baptist paragraph, Luke 7:20-23 quotation",
+      "severity": "major",
+      "source_quote": "the blind see, the lame walk, the lepers are cleansed, the deaf hear, the dead are raised, to the poor the gospel is preached ... blessed is he ...",
+      "suggested_fix": "Replace the quotation with „לכו וספרו ליוחנן את אשר ראיתם ושמעתם: עיוורים רואים, פיסחים הולכים, מצורעים נטהרים, חירשים שומעים, מתים קמים, ולעניים מבשרים את הבשורה ... ואשרי מי שלא ייכשל בגללי”. Preserve the reference.",
+      "translation_quote": "עֵוִרִים רוֹאִים וְכְמוֹכָם, הָאֵלֶּה נִרְפָּאָה, וּדְלָקִים יְהָלֵכוּ ... וְהַכְּסִילִים יִשְׁמְעוּ ... וְלַדַּרְכֵי־עֲנָוִים הִבְשִׂירוּ"
+    },
+    {
+      "location": "html, John the Baptist paragraph, interpretation",
+      "severity": "major",
+      "source_quote": "the aspirations of what John had in mind ... fodder for the flames of discouragement",
+      "suggested_fix": "Replace with „הציפיות שהיו ליוחנן” and „התשוקות הדומות האלה סיפקו דלק ללהבות הייאוש”. The source does not say John had described these expectations.",
+      "translation_quote": "התשוקות שיאוחנן תיאר ... חומר לגלי העצב והשקיעה"
+    },
+    {
+      "location": "html, Phaltiel paragraph, identity and receiving Michal",
+      "severity": "major",
+      "source_quote": "Phaltiel ... He had been given Michal by King Saul himself ... Phaltiel the son of Laish",
+      "suggested_fix": "Use the conventional name „פלטיאל” consistently throughout the paragraph and quotation, and „ליש” for his father. Replace the damaged sentence with „המלך שאול עצמו נתן לו את מיכל”.",
+      "translation_quote": "פתאל ... סרו לו מיכל במתנה במלך שאול עצמו ... פַּתְאֵל בֶּן־לָשׁ"
+    },
+    {
+      "location": "html, Phaltiel paragraph, 2 Samuel 3:15-16 quotation",
+      "severity": "major",
+      "source_quote": "And her husband went with her along weeping behind her",
+      "suggested_fix": "Restore the omitted continuation inside the existing quotation: „ובעלה הלך איתה ובכה מאחוריה”.",
+      "translation_quote": "וַיִּשְׁלְחוּ וַיִּקְחוּ אֹתָהּ מֵאִישָׁהּ, אַף מִפַּתְאֵל בֶּן־לָשׁ"
+    },
+    {
+      "location": "html, Phaltiel paragraph, 1 Peter 2:20 quotation",
+      "severity": "major",
+      "source_quote": "when ye be buffeted for your faults ... But if, when ye do well, and suffer for it, ye take it patiently",
+      "suggested_fix": "Replace the quotation with „איזה כבוד יש בכך שאתם סובלים בסבלנות כשמכים אתכם בגלל חטאיכם? אבל אם אתם עושים טוב וסובלים בשל כך ונושאים זאת בסבלנות, הדבר רצוי לפני אלוהים”. Keep the reference and following ellipsis.",
+      "translation_quote": "אִם־בְּהִתְּקָרְבוּ לָכֶם בְּטוּעוֹתֵיכֶם ... וְאִם־בְּטוֹבָה כִּי־תִסָּבְלוּ"
+    },
+    {
+      "location": "html, Walk Circumspectly, first paragraph, Corinthians quotation and Latin explanation",
+      "severity": "major",
+      "source_quote": "in malice be ye children ... Circumspect is a compound word formed from the Latin words ... over a dozen ... condemnation",
+      "suggested_fix": "Use „ברוע היו כילדים, אך בהבנתכם היו בוגרים”. Identify the etymologized word as „המילה האנגלית circumspect”, not the Hebrew word זהירות. Replace „יותר מעשרה” with „יותר מתריסר” and „לגילוי־דין” with „להרשעה”.",
+      "translation_quote": "בְּרַעְיוֹנִים יִהְיוּ כְּיְלָדִים ... זהירות היא מילה מורכבת מהלטינית ... יותר מעשרה ... לגילוי־דין"
+    },
+    {
+      "location": "html, Michal paragraph, 2 Samuel 6:16 and 6:23 quotations",
+      "severity": "major",
+      "source_quote": "Michal, Saul's daughter ... leaping and dancing ... despised him in her heart ... Michal the daughter of Saul had no child",
+      "suggested_fix": "Replace the first quotation with „כאשר ארון ה׳ בא לעיר דוד, מיכל בת שאול השקיפה מבעד לחלון וראתה את דוד המלך מפזז ורוקד לפני ה׳, ובזתה לו בלבה”. Replace the second with „ולכן למיכל בת שאול לא היה ילד עד יום מותה”. Preserve references.",
+      "translation_quote": "וַתִּבֶּט מִכָּל בַּחוּרִים ... מְרַקֵּד וּמְקַשֵּׁט ... וַתִּבְעַת בוּ לְבָהּ ... לֹא־יָלְדָה מִכָּל־שָׁאוּל"
+    },
+    {
+      "location": "html, Michal paragraph, David’s dancing and wife’s response",
+      "severity": "major",
+      "source_quote": "ecstatic dancing in his loin cloth, his discretion elapsed ... pent-up bigotry from his offended and sarcastic wife ... shameful prejudice",
+      "suggested_fix": "Replace the affected prose with „בריקודו הנלהב של דוד, כשהוא לבוש באזור חלציים, פג שיקול דעתו לרגע”; „התפרצות של דעות קדומות עצורות מצד אשתו הפגועה והסרקסטית”; and „דעה קדומה מבישה”.",
+      "translation_quote": "ריקודו השמימי של דוד בחגורתו, נעלמה דעתו ... נטיית־דעת מדוכת מאשתו המעליבה ... דעה מבזה"
+    },
+    {
+      "location": "html, Michal paragraph, final application",
+      "severity": "major",
+      "source_quote": "no matter how blatant the accusation ... a barren wasteland",
+      "suggested_fix": "Replace with „תהיה ההאשמה בוטה ככל שתהיה” and „שממה עקרה”, respectively.",
+      "translation_quote": "לא חשוב כמה מוזרקת ההאשמה ... למרחב שכחה"
+    },
+    {
+      "location": "html, final paragraph, Proverbs and Thessalonians quotations",
+      "severity": "major",
+      "source_quote": "A brother offended is harder to be won than a strong city: and their contentions are like the bars of a castle ... that no man should be moved by these afflictions",
+      "suggested_fix": "Replace the quotations with „קשה לרכוש מחדש את לבו של אח שנפגע יותר מלכבוש עיר מבוצרת, ומריבותיהם כסורגי מצודה” and „כדי שאיש לא יתערער בגלל הצרות האלה”. Preserve references.",
+      "translation_quote": "אָח נִפְגָּע קָשוּ לְהִשָּׁבֵר ... מִגְרְשֵׁי־מִגְדָּל ... כִּי־אִישׁ לֹא יוּתָּז בְּמַצָּרוֹת הָאֵל"
+    },
+    {
+      "location": "html, final paragraph, relationships, soul, and hurts",
+      "severity": "major",
+      "source_quote": "a sister, husband, wife, friend ... sour and shriveled soul ... nurse hurts",
+      "suggested_fix": "Replace with „אחות, בעל, אישה, חבר וכדומה”, „נשמתנו הממורמרת והמצומקת”, and „לטפח את תחושות הפגיעה”. The last expression must convey dwelling on hurt, not treating wounds.",
+      "translation_quote": "א Sister, בעלה, אשתו, חבר ... נשמתנו העמוסה והמצרפת ... לטפל בפצעים"
+    },
+    {
+      "location": "html, references, li",
+      "severity": "minor",
+      "source_quote": "Strongs Concordance",
+      "suggested_fix": "Correct the transliteration to „הקונקורדנציה של סטרונג”.",
+      "translation_quote": "קונקורדןציה של סטרונג"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,73 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "1905e842-a814-411e-807a-11e80583c783",
+    "response_id": "chatcmpl-ErL3UwJkZKfzBf5SOpZYWd4nhTjg6",
+    "usage": {
+      "completion_tokens": 813,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 89,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6383,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5280,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7196
+    }
+  },
+  "received_at": "2026-12-04T10:52:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: الفقرة التي تبدأ «زوجي مُنهك»؛ اقتباس الجمر",
+        "severity": "major",
+        "source_quote": "to “heap on coals of fire” by giving the angry army officer a solar panel and a transformer",
+        "suggested_fix": "استبدال «ليُقدّم حسب التعبير الإنجليزي 'heap on coals of fire'» بـ«ليَجمع «جمر نار» على رأس الضابط الغاضب»، مع إبقاء بقية الجملة التي تصف إعطاءه اللوح الشمسي والمحوّل.",
+        "translation_quote": "ليُقدّم حسب التعبير الإنجليزي 'heap on coals of fire' بإعطاء الضابط الغاضب لوحًا شمسيًا ومحولًا"
+      },
+      {
+        "location": "html: الفقرة التي تبدأ «زوجي مُنهك»؛ جملة التسليم",
+        "severity": "major",
+        "source_quote": "As I surrender things dear to my heart, I’m emptied of my own desires.",
+        "suggested_fix": "حين أسلّم ما هو عزيز على قلبي، أُفرَغ من رغباتي الخاصة.",
+        "translation_quote": "بينما أستسلم للأشياء العزيزة على قلبي، أفرغ من رغباتي الخاصة."
+      },
+      {
+        "location": "html: فقرة الحفاظ على البيت",
+        "severity": "minor",
+        "source_quote": "replace the dirty, the dingy, and the ugly",
+        "suggested_fix": "استبدال «المتقشِّع» بـ«الباهت»؛ فالكلمة الحالية لا تصف الأشياء التي فقدت نضارتها.",
+        "translation_quote": "استبدال القذر، والمتقشِّع، والقبيح"
+      },
+      {
+        "location": "html: نهاية فقرة «التحدث بمرح»",
+        "severity": "minor",
+        "source_quote": "if I give in to peevish attitudes",
+        "suggested_fix": "إذا استسلمتُ للتذمر والامتعاض",
+        "translation_quote": "إذا رضخت لمواقف الناقِمة"
+      },
+      {
+        "location": "html: figure/img/@alt",
+        "severity": "minor",
+        "source_quote": "Winter greenery and a pinecone arranged by a window",
+        "suggested_fix": "أغصان خضراء شتوية وكوز صنوبر منسّقان بجانب نافذة",
+        "translation_quote": "تنسيق أخضر شتوي وصنوبر موضوعان بجانب النافذة"
+      },
+      {
+        "location": "html: نهاية فقرة تقدير جمال الطبيعة",
+        "severity": "minor",
+        "source_quote": "that little spot in my backyard during this dry season refreshes my heart",
+        "suggested_fix": "فتلك البقعة الصغيرة في حديقتي الخلفية خلال موسم الجفاف تنعش قلبي",
+        "translation_quote": "فذاك البقعة الصغيرة في حديقتي الخلفية خلال موسم الجفاف تنعش قلبي"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

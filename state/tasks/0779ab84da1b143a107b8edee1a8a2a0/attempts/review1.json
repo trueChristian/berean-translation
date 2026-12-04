@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:49+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html، منادی کی نعمت والے پیراگراف میں\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"He preached in large churches and fellowship gatherings of saints\",\n      \"suggested_fix\": \"وہ بڑی کلیسیاؤں اور مقدسین کے رفاقتی اجتماعات میں بھی منادی کرتے\",\n      \"translation_quote\": \"وہ بڑی کلیسیاؤں اور مقدسین کی رفاقتی اجتماعات میں بھی منادی کرتے\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 98\n}",
+    "content_bytes": 604,
+    "content_evidence_truncated": false,
+    "content_sha256": "6db032cda3f505e079c8396f4649a6e32bd76baa18450d744f354dd284a78055",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 189,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 42,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6287,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5184,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6476
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

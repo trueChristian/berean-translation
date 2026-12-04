@@ -1,0 +1,119 @@
+{
+  "findings": [
+    {
+      "location": "html، فقرة الربيع والصيف والخريف",
+      "severity": "major",
+      "source_quote": "the robins must get snowed on three times",
+      "suggested_fix": "استبدال «السنونو» بـ«طيور أبي الحناء».",
+      "translation_quote": "إن السنونو يجب أن يتساقط عليه الثلج ثلاث مرات"
+    },
+    {
+      "location": "html، الفقرة الأولى تحت عنوان «الشتاء»",
+      "severity": "major",
+      "source_quote": "why hear ye him?",
+      "suggested_fix": "استبدال «فَمَاذَا تَسْمَعُونَهُ؟» بـ«فَلِمَاذَا تَسْمَعُونَ لَهُ؟».",
+      "translation_quote": "فَمَاذَا تَسْمَعُونَهُ؟"
+    },
+    {
+      "location": "html، الفقرة الأولى تحت عنوان «الشتاء»",
+      "severity": "major",
+      "source_quote": "The icy grips of sin had hardened the hearts of humanity",
+      "suggested_fix": "استبدال «قد صقلت قلوب البشرية» بـ«قد قسّت قلوب البشرية».",
+      "translation_quote": "كانت قبضة الخطيئة المتجمدة قد صقلت قلوب البشرية"
+    },
+    {
+      "location": "html، فقرة «من السهل أن نؤمن»",
+      "severity": "major",
+      "source_quote": "by a thousand invisible filaments of life",
+      "suggested_fix": "استبدال «عبر ألف خيوط مرئية وغير مرئية للحياة» بـ«عبر ألف خيط غير مرئي من خيوط الحياة».",
+      "translation_quote": "عبر ألف خيوط مرئية وغير مرئية للحياة"
+    },
+    {
+      "location": "html، الفقرة الأولى تحت عنوان «التقوية»",
+      "severity": "major",
+      "source_quote": "a luthier by the name of Stradivari",
+      "suggested_fix": "استبدال «نحات أوتار يدعى ستراديفاري» بـ«صانع آلات وترية يدعى ستراديفاري».",
+      "translation_quote": "نحات أوتار يدعى ستراديفاري"
+    },
+    {
+      "location": "html، الفقرة الأولى تحت عنوان «التقارب»، اقتباس جامعة 4:11",
+      "severity": "major",
+      "source_quote": "If two lie together, then they have heat: but how can one be warm alone?",
+      "suggested_fix": "تصحيح الاقتباس إلى «إذا اضطجع اثنان معًا فإنهما يتدفآن، أما الواحد فكيف يتدفأ وحده؟» مع إبقاء المرجع كما هو.",
+      "translation_quote": "إِنِ اضْطَجَعَا اثْنَانِ فَطَرِيقٌ لَهُمَا لِلْحَرَارَةِ. وَأَمَّا الْوَاحِدُ فَكَيْفَ يَتَدَفَّأُ؟"
+    },
+    {
+      "location": "html، الفقرة الثانية تحت عنوان «التقارب»",
+      "severity": "major",
+      "source_quote": "It takes the heavy austerity of winter to perform the genius of love in our hearts.",
+      "suggested_fix": "استبدال الجملة بـ«لا بد من قسوة الشتاء الشديدة لتُظهر المحبةُ براعتها في قلوبنا».",
+      "translation_quote": "يتطلب عباءة الشتاء القاسية عبقرية المحبة في قلوبنا."
+    },
+    {
+      "location": "html، الفقرة الثالثة تحت عنوان «التقارب»",
+      "severity": "major",
+      "source_quote": "Christ was the vehicle upon whom it rode in.",
+      "suggested_fix": "استبدال «وكان المسيح وسيلته التي رُكِبَتْ عليه» بـ«وكان المسيح الوسيلة التي أتى بها هذا الشتاء».",
+      "translation_quote": "وكان المسيح وسيلته التي رُكِبَتْ عليه"
+    },
+    {
+      "location": "html، الفقرة الثالثة تحت عنوان «التقارب»، اقتباس يوحنا 10:23",
+      "severity": "major",
+      "source_quote": "And Jesus walked in the temple in Solomon’s porch",
+      "suggested_fix": "استبدال «وَسَارَ يَسُوعُ فِي هَيْكَلِهِ» بـ«وَكَانَ يَسُوعُ يَتَمَشَّى فِي الْهَيْكَلِ».",
+      "translation_quote": "وَسَارَ يَسُوعُ فِي هَيْكَلِهِ فِي رِوَاقِ سُلَيْمَانَ"
+    },
+    {
+      "location": "html، الفقرة الأولى تحت عنوان «التعاطف»",
+      "severity": "major",
+      "source_quote": "Any acquaintances that remotely fail their discrimination are categorized as suspect, and avoided.",
+      "suggested_fix": "استبدال الجملة بـ«وكل من يعرفونهم ولا يستوفون معاييرهم، ولو بأدنى قدر، يصنّفونهم موضع شك ويتجنبونهم».",
+      "translation_quote": "أي معارف تقصر عن تمييزهم تُصَنَّف مشبوهة وتُتَجَنَّب."
+    },
+    {
+      "location": "html، الفقرة الختامية، اقتباس متى 24:12",
+      "severity": "major",
+      "source_quote": "Because iniquity shall abound, the love of many shall wax cold",
+      "suggested_fix": "تصحيح الاقتباس إلى «ولأن الإثم سيكثر، ستبرد محبة الكثيرين» مع إبقاء المرجع كما هو.",
+      "translation_quote": "وَإِذَا ازْدَادَتِ الإِثْمُ كَثْرَةً، بَارِدَةُ الْمَحَبَّةِ عِنْدَ كَثِيرِينَ تُبْرِدُ."
+    },
+    {
+      "location": "html، فقرة الربيع والصيف والخريف",
+      "severity": "minor",
+      "source_quote": "it bears a semblance of blessed fruitfulness on every side; The bounties of harvest provide an aura of rejoicing in their sheaves",
+      "suggested_fix": "استبدال «يحمل شبه مثمرة مباركة» بـ«يحمل مظهرًا من الإثمار المبارك»، واستبدال «توفر محاصيل الحصاد هالة من الفرح في حبلياتها» بـ«تضفي خيرات الحصاد، بحزمها، جوًا من الابتهاج».",
+      "translation_quote": "يحمل شبه مثمرة مباركة؛ توفر محاصيل الحصاد هالة من الفرح في حبلياتها"
+    },
+    {
+      "location": "html، الفقرة الأولى تحت عنوان «التقوية»",
+      "severity": "minor",
+      "source_quote": "As modern experts puzzled long over their inability to create a similar instrument",
+      "suggested_fix": "استبدال «بينما حَيَّرَ الخبراء المعاصرون طويلاً لعجزهم» بـ«وبعدما تحيّر الخبراء المعاصرون طويلًا بسبب عجزهم».",
+      "translation_quote": "بينما حَيَّرَ الخبراء المعاصرون طويلاً لعجزهم"
+    },
+    {
+      "location": "html، الفقرة الثانية تحت عنوان «التقوية»",
+      "severity": "minor",
+      "source_quote": "an innate strength ingrained in their character",
+      "suggested_fix": "استبدال «قوة فطرية منغورة في شخصياتهم» بـ«قوة فطرية متجذرة في شخصياتهم».",
+      "translation_quote": "قوة فطرية منغورة في شخصياتهم"
+    },
+    {
+      "location": "html، الفقرة الثانية تحت عنوان «التعاطف»",
+      "severity": "minor",
+      "source_quote": "loathe that any should have to experience the same; carry bias sympathy toward those of similar plight; greet our fellow man",
+      "suggested_fix": "استبدال «ويمقتها أن يضطر أحد أن يعيشها» بـ«ويكرهون أن يضطر أحد إلى خوض التجربة نفسها»، و«تحمل تحيّز رحيم تجاه أولئك في نفس المحنة» بـ«تميل بتعاطف خاص إلى من يعانون محنة مماثلة»، و«نستقبل قريبي الإنسان» بـ«نستقبل أخانا الإنسان».",
+      "translation_quote": "ويمقتها أن يضطر أحد أن يعيشها؛ تحمل تحيّز رحيم تجاه أولئك في نفس المحنة؛ نستقبل قريبي الإنسان"
+    },
+    {
+      "location": "html، الفقرة الأولى تحت عنوان «الشتاء»",
+      "severity": "minor",
+      "source_quote": "Our Lord experienced the fullness of it",
+      "suggested_fix": "استبدال «تجربه ربنا بكماله» بـ«اختبر ربنا الشتاء بكل شدته».",
+      "translation_quote": "تجربه ربنا بكماله"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

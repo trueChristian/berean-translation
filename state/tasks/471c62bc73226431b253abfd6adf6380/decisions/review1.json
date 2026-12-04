@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "html, sección «…Un Salvador», primer párrafo",
+      "severity": "major",
+      "source_quote": "Those who have managed to break free ... can easily see their narrow escape from the mad society about them.",
+      "suggested_fix": "Sustituir «pueden ver fácilmente lo cerca que estuvieron de escapar de la sociedad enloquecida que los rodea» por «pueden ver fácilmente que escaparon por poco de la sociedad enloquecida que los rodea».",
+      "translation_quote": "Quienes han logrado liberarse ... pueden ver fácilmente lo cerca que estuvieron de escapar de la sociedad enloquecida que los rodea."
+    },
+    {
+      "location": "html, sección «…Una Señal», párrafo que comienza «El hecho de que este niño»",
+      "severity": "major",
+      "source_quote": "No mother would choose a cattle lot for a birthing suite",
+      "suggested_fix": "Sustituir «elegiría un establo para dar a luz» por «elegiría un corral de ganado para dar a luz». El original distingue este lugar de un establo, cuya existencia no afirma.",
+      "translation_quote": "Ninguna madre elegiría un establo para dar a luz"
+    },
+    {
+      "location": "html, sección «…Una Señal», párrafo que comienza «Los pastores despreciados»",
+      "severity": "major",
+      "source_quote": "including most of its ever-popular celebration of Christ’s birth",
+      "suggested_fix": "Sustituir «incluida la celebración de su nacimiento, siempre tan popular» por «incluida la mayor parte de su siempre tan popular celebración del nacimiento de Cristo».",
+      "translation_quote": "incluida la celebración de su nacimiento, siempre tan popular"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

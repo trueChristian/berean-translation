@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "d231888b-00e2-4258-895e-2fecc70279fb",
+    "response_id": "chatcmpl-ErL3VjmBdxCZ35ZIBjtkhvhyId4Ur",
+    "usage": {
+      "completion_tokens": 588,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 101,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3413,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2310,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4001
+    }
+  },
+  "received_at": "2026-12-04T10:53:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, alinea over het tractorongeval, citaat van Spreuken 3:26",
+        "severity": "major",
+        "source_quote": "“For the LORD shall be thy confidence, and shall keep thy foot from being taken” (Proverbs 3:26).",
+        "suggested_fix": "Vervang het citaat door: “Want de HEERE zal uw vertrouwen zijn en uw voet ervoor bewaren verstrikt te raken” (Spreuken 3:26).",
+        "translation_quote": "“Want de HEERE zal uw vertrouwen zijn, en Hij zal uw voet bewaren, dat gij niet zult struikelen” (Spreuken 3:26)."
+      },
+      {
+        "location": "html, eerste alinea; alinea over het tractorongeval; laatste inhoudelijke alinea",
+        "severity": "minor",
+        "source_quote": "Will the losing party resort to protests and rioting? / in preparation for a new flock / across the tractor fender / May we give our all to Him",
+        "suggested_fix": "Corrigeer respectievelijk naar “Zal het verliezende kamp”, “ter voorbereiding op een nieuw koppel”, “over het spatbord van de trekker” en “Mogen wij ons geheel aan Hem”.",
+        "translation_quote": "Zult het verliezende kamp / ter voorbereiding op een nieuwe koppel / over de spatbord van de trekker / Moge wij ons geheel aan Hem"
+      },
+      {
+        "location": "html, alinea over het tractorongeval, zin over de wegrijdende trekker",
+        "severity": "minor",
+        "source_quote": "The tractor slowly headed off with my shoe still wedged under the pedal.",
+        "suggested_fix": "Vervang “met mijn schoen nog tussen het pedaal geklemd” door “met mijn schoen nog onder het pedaal geklemd”.",
+        "translation_quote": "De trekker reed langzaam weg met mijn schoen nog tussen het pedaal geklemd."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

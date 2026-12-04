@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:11+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: لوقا 8:3 کے اقتباس والا پیراگراف\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Joanna the wife of Chuza Herod’s steward\",\n      \"suggested_fix\": \"متعلقہ عبارت کو یوں درست کریں: «ہیرودیس کے مختار خوزہ کی بیوی یوآنا»۔ اقتباس کے باقی متن اور <em> ٹیگ کو برقرار رکھیں۔\",\n      \"translation_quote\": \"خوزہ کی بیوی یوآنا، جو ہیرودیس کی مختار تھی\"\n    },\n    {\n      \"location\": \"html: «…قوم کے گناہ کے لیے» کے تحت آخری پیراگراف\",\n      \"severity\": \"major\",\n      \"source_quote\": \"confessing our sin and the sin of our people Israel\",\n      \"suggested_fix\": \"«اپنے اور اپنی قوم کے گناہ کا اقرار کرنے» کو «اپنے گناہ اور اپنی قوم اسرائیل کے گناہ کا اقرار کرنے» سے بدلیں۔\",\n      \"translation_quote\": \"اپنے اور اپنی قوم کے گناہ کا اقرار کرنے\"\n    },\n    {\n      \"location\": \"html: لوقا کی بیان کردہ عورتوں کی فہرست\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"the Lord’s anointing by the woman who was a sinner\",\n      \"suggested_fix\": \"«اُس عورت کے ہاتھوں خداوند کی مسحیّت جو گنہگار تھی» کو «اُس گنہگار عورت کے ہاتھوں خداوند کو مسح کیے جانے» سے بدلیں؛ یہاں مراد مسح کرنے کا واقعہ ہے، مسیح ہونے کی حیثیت نہیں۔\",\n      \"translation_quote\": \"اُس عورت کے ہاتھوں خداوند کی مسحیّت جو گنہگار تھی\"\n    },\n    {\n      \"location\": \"html: «…اپنے لیے» کی سرخی سے پہلے موٹے حروف والا پیراگراف\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Weep not for me, but weep for...\",\n      \"suggested_fix\": \"«بلکہ اُن کے لیے روؤ...» کو «بلکہ روؤ...» سے بدلیں تاکہ آگے آنے والی «اپنے لیے» سمیت تمام سرخیوں سے جملہ درست طور پر جڑ سکے۔ <strong> ٹیگ برقرار رکھیں۔\",\n      \"translation_quote\": \"میرے لیے مت روؤ، بلکہ اُن کے لیے روؤ...\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 2431,
+    "content_evidence_truncated": false,
+    "content_sha256": "691b4662bfaf69cb40c802fcbc3911d3adcb781b504bd6278b8ac263bfff259a",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 710,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 119,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10595,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9492,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11305
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

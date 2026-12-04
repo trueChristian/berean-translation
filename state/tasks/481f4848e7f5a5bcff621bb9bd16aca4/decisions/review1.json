@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, Absatz 1",
+      "severity": "major",
+      "source_quote": "I would sit with the condemned men ... Even if they had a life sentence",
+      "suggested_fix": "Ersetze „mit den zum Tode Verurteilten“ durch „mit den verurteilten Männern“.",
+      "translation_quote": "saß ich mit den zum Tode Verurteilten"
+    },
+    {
+      "location": "translation.html, Absatz 10, Zitat aus 2. Korinther 5:2",
+      "severity": "major",
+      "source_quote": "earnestly desiring to be clothed upon with our house which is from heaven",
+      "suggested_fix": "Ersetze „mit unserem himmlischen Kleid überkleidet zu werden“ durch „mit unserer Behausung aus dem Himmel überkleidet zu werden“, um das im Ausgangstext gedruckte Bild der himmlischen Behausung zu bewahren.",
+      "translation_quote": "sehnen uns ernstlich danach, mit unserem himmlischen Kleid überkleidet zu werden"
+    },
+    {
+      "location": "translation.html, Absatz 7",
+      "severity": "minor",
+      "source_quote": "Our great eagerness keeps us from becoming weary",
+      "suggested_fix": "Ersetze „Unser großes Eifer“ durch „Unser großer Eifer“.",
+      "translation_quote": "Unser großes Eifer schützt uns davor, müde zu werden"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

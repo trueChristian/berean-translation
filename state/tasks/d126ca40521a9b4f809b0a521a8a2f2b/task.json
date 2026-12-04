@@ -5,11 +5,54 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 634,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 121,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9382,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8279,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10016
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, citation de Philippiens 2:4, verset interne 6",
+      "severity": "major",
+      "source_quote": "thought it not robbery to be equal with God",
+      "suggested_fix": "Remplacer « n’a point regardé son égalité avec Dieu comme une proie à arracher » par « n’a pas considéré comme une usurpation le fait d’être égal à Dieu ».",
+      "translation_quote": "n’a point regardé son égalité avec Dieu comme une proie à arracher"
+    },
+    {
+      "location": "html, citation de Hébreux 12:12-15, versets internes 12-13",
+      "severity": "major",
+      "source_quote": "the feeble knees; 13 And make straight paths for your feet, lest that which is lame be turned out of the way; but let it rather be healed",
+      "suggested_fix": "Remplacer le passage par « les genoux affaiblis ; 13 et faites des sentiers droits pour vos pieds, afin que ce qui est boiteux ne soit pas détourné du chemin, mais soit plutôt guéri ».",
+      "translation_quote": "les genoux inflexibles ; 13 et mettez droit vos pas, loin que quelqu’un ne se fasse boiter ; mais plutôt qu’il soit guéri"
+    },
+    {
+      "location": "html, adresse au lecteur dans les premiers paragraphes, puis à partir de « Tu ne dois jamais penser »",
+      "severity": "minor",
+      "source_quote": "You should never think that Christ is in some unapproachable place, and unavailable to you.",
+      "suggested_fix": "Harmoniser l’adresse au lecteur en conservant le vouvoiement employé au début : « Vous ne devez jamais penser que Christ se trouve dans un lieu inaccessible et hors de votre portée. » Appliquer ce même choix aux autres adresses directes dans la prose, sans modifier le registre propre des citations bibliques.",
+      "translation_quote": "Savez-vous que vos péchés sont pardonnés […] Tu ne dois jamais penser que Christ se trouve dans un lieu inaccessible et hors de ta portée."
+    }
+  ],
   "id": "d126ca40521a9b4f809b0a521a8a2f2b",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "fra",
@@ -98,11 +141,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/a5fa4336ac24fe4ded7bc5c6695694845b2e95ac589cd5689bedc4b3e79ef2b1.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +160,7 @@
     "total_reserved_usd": 0.767907,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "2780d41d80f578475e27d5e54969bef54c79aef92fae3008a281d5b3d0e475c3",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

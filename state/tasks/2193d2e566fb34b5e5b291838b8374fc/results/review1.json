@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "018396e5-2848-4445-ab11-90f866e5df06",
+    "response_id": "chatcmpl-ErL3bCE4KQSzIZX4J9o7VaylOIIZG",
+    "usage": {
+      "completion_tokens": 676,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 57,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3415,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2312,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4091
+    }
+  },
+  "received_at": "2026-12-04T10:52:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, paragraph beginning „Trotz unserer besten Bemühungen“",
+        "severity": "major",
+        "source_quote": "Last week I was cleaning out our broiler houses in preparation for a new flock.",
+        "suggested_fix": "Letzte Woche habe ich unsere Hähnchenmastställe ausgeräumt, um sie für eine neue Gruppe von Masthähnchen vorzubereiten.",
+        "translation_quote": "Letzte Woche habe ich unsere Bruthäuser ausgeräumt, um mich auf eine neue Herde vorzubereiten."
+      },
+      {
+        "location": "html, paragraph introducing the poem",
+        "severity": "major",
+        "source_quote": "let’s join the hymnwriter in worship, where he writes:",
+        "suggested_fix": "lasst uns mit dem Liederdichter Gott anbeten, der schreibt:",
+        "translation_quote": "lasst uns dem Dichter im Gotteslob im Lobpreis zustimmen, wo er schreibt:"
+      },
+      {
+        "location": "html, div.poem",
+        "severity": "major",
+        "source_quote": "When all Thy mercies, O my God, / My rising soul surveys, / Transported with the view, I’m lost / In wonder, love and praise.",
+        "suggested_fix": "<p><em>Wenn meine Seele sich erhebt, o mein Gott,<br>\n    Und all Deine Erbarmungen betrachtet,<br>\n    Bin ich von diesem Anblick hingerissen und versinke<br>\n    In Staunen, Liebe und Lobpreis.</em></p>",
+        "translation_quote": "Wenn alle Deine Gnaden, o mein Gott, / Meines aufsteigenden Herzens Blick durchgeh’n, / Transportiert von diesem Anblick, bin ich verloren / In Staunen, Liebe und Lobpreis."
+      },
+      {
+        "location": "html, first paragraph",
+        "severity": "minor",
+        "source_quote": "Will widespread fighting erupt across the Middle East?",
+        "suggested_fix": "Werden im Nahen Osten großflächig Kämpfe ausbrechen?",
+        "translation_quote": "Wird im Nahen Osten großflächig Kämpfe ausbrechen?"
+      },
+      {
+        "location": "html, third paragraph",
+        "severity": "minor",
+        "source_quote": "giving us practical and Biblical solutions to avoid or recover from burnout",
+        "suggested_fix": "gibt uns praktische sowie biblische Lösungen, um Burnout zu vermeiden oder uns davon zu erholen",
+        "translation_quote": "gibt uns praktische sowie biblische Lösungen, um Burnout zu vermeiden oder sich davon zu erholen"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

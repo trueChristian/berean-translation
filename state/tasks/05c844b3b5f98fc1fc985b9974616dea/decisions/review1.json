@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html، تیسرا پیراگراف",
+      "severity": "major",
+      "source_quote": "If we let them, unhealthy emotions can become monstrous and pull us downward",
+      "suggested_fix": "”اگر ہم انہیں روکنے نہ دیں“ کی جگہ ”اگر ہم انہیں ایسا کرنے دیں“ لکھیں۔",
+      "translation_quote": "اگر ہم انہیں روکنے نہ دیں تو غیر صحت مند جذبات دیوہیکل بن سکتے ہیں اور ہمیں پستی کی طرف"
+    },
+    {
+      "location": "translation.html، ”معتدل روح“ کے تحت تیسرا پیراگراف",
+      "severity": "minor",
+      "source_quote": "I was at a place of limbo and uncertainty",
+      "suggested_fix": "”میں بے یقینی اور غیر یقینی کے عالم میں تھی“ کی جگہ ”میں تعطل اور بے یقینی کی کیفیت میں تھی“ لکھیں تاکہ تعطل کا مفہوم بھی منتقل ہو اور تکرار دور ہو۔",
+      "translation_quote": "میں بے یقینی اور غیر یقینی کے عالم میں تھی"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

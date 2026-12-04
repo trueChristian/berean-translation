@@ -5,11 +5,47 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:56+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 486,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 112,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3653,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2550,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4139
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html — בין הבית המתחיל „שמעתי את צרכיך” לבית המתחיל „הובלתי אותך”",
+      "severity": "major",
+      "source_quote": "You prayed for clear skies and sunshine,<br>\n    For cool breezes and flowers to start.<br>\n    But I saw that just these would not yield you<br>\n    The real peace you sought in your heart.",
+      "suggested_fix": "להוסיף בין שני הבתים את הבית החסר: <p>התפללת לשמים בהירים ולאור שמש,<br>\n    לבריזות קרירות ולפרחים בתחילה.<br>\n    אבל ראיתי שאלה לבדם לא יעניקו לך<br>\n    את השלום האמיתי שחיפשת בלבך.</p>",
+      "translation_quote": "ממה שהנוחות הייתה מעדיפה.</p>\n\n    <p>הובלתי אותך בדרכים הקשות שבהן הלכת,"
+    },
+    {
+      "location": "translation.html — הבית הראשון, השורה הראשונה",
+      "severity": "minor",
+      "source_quote": "I used to pray for sunshine,",
+      "suggested_fix": "להחליף את „פעם התפללתי לשמש,” ב„פעם התפללתי לאור שמש,” כדי לדייק את הבקשה לאור שמש ולהימנע מהשתמעות של תפילה אל השמש.",
+      "translation_quote": "פעם התפללתי לשמש,"
+    }
+  ],
   "id": "5f9e5942cbebcf622e370823c1ce7e91",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "heb",
@@ -98,11 +134,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/8518be006699d10e3e2d64df41c659fb10c9ac4a210156c22bbf03e9d7302254.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +153,7 @@
     "total_reserved_usd": 0.69616,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "70b32a8a1a0b2475272aa47aa35aa79dec178c46d6dfb0df964e4afa9b65902b",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, पाँचवाँ अनुच्छेद, दूसरा वाक्य",
+      "severity": "major",
+      "source_quote": "We are commanded to not borrow tomorrow’s troubles.",
+      "suggested_fix": "हमें आज ही कल की परेशानियों का बोझ न उठाने की आज्ञा दी गई है।",
+      "translation_quote": "हमें आज की परेशानियाँ कल के लिए जमा न करने की आज्ञा दी गई है।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,63 @@
+{
+  "findings": [
+    {
+      "location": "html, абзац о молодом человеке, предложение «Он оправдал его…»",
+      "severity": "major",
+      "source_quote": "because it seemed that everyone was saying they had sin also, that they were not living in complete victory",
+      "suggested_fix": "Заменить придаточную часть на: «потому что, казалось, все говорили, что у них тоже есть грех и что они не живут в полной победе».",
+      "translation_quote": "потому что многим, казалось, говорили, что у них тоже есть грехи, что они не живут в полной победе"
+    },
+    {
+      "location": "html, раздел «Готовность страдать», второй абзац",
+      "severity": "major",
+      "source_quote": "a faith that people showed by their life, and their death was something worth dying for",
+      "suggested_fix": "Заменить соответствующую часть предложения на: «вера, которую люди являли своей жизнью и смертью и ради которой стоило умереть».",
+      "translation_quote": "вера, которую люди показывали своей жизнью, а их смерть была достойна того, чтобы за неё умереть"
+    },
+    {
+      "location": "html, абзац «Этим „нечто“ является…»",
+      "severity": "major",
+      "source_quote": "Wretched sinners are forgiven and living a transformed life.",
+      "suggested_fix": "Заменить предложение на: «Жалкие грешники получают прощение и живут преображённой жизнью».",
+      "translation_quote": "Непримиримые грешники прощены и живут преобразованной жизнью."
+    },
+    {
+      "location": "html, абзац о молодом человеке",
+      "severity": "minor",
+      "source_quote": "As he wrestled with God and pled for victory, he began to hear a recurring message from other professing Christians",
+      "suggested_fix": "Заменить фрагмент на: «Борясь с Богом и умоляя о победе, он начал слышать одни и те же слова от других людей, исповедующих христианство». «Исповедующиеся» означает участвующих в исповеди, а не называющих себя христианами.",
+      "translation_quote": "Бореясь с Богом и умоляя о победе, он начал слышать повторяющееся послание от других исповедующихся христиан"
+    },
+    {
+      "location": "html, первый заголовок «Послушание», непосредственно перед списком",
+      "severity": "minor",
+      "source_quote": "<h2>Submission</h2>",
+      "suggested_fix": "Заменить только первый такой заголовок на <h2>Подчинение</h2>, сохранив последующий заголовок «Послушание» для Obedience и различие между двумя темами.",
+      "translation_quote": "<h2>Послушание</h2>"
+    },
+    {
+      "location": "html, раздел «Любовь», абзац «Когда мы выбрали…»",
+      "severity": "minor",
+      "source_quote": "When we have chosen to suffer with the people of God and have denied ourselves, then we appreciate when a brother or sister speaks into our lives.",
+      "suggested_fix": "Заменить предложение на: «Когда мы решили страдать вместе с народом Божьим и отреклись от себя, мы ценим наставления брата или сестры, касающиеся нашей жизни». Слово «вмешиваются» придаёт положительно описанному наставлению нежелательный отрицательный оттенок.",
+      "translation_quote": "Когда мы выбрали страдать со народом Божьим и отречься от себя, тогда мы ценим, когда брат или сестра вмешиваются в нашу жизнь."
+    },
+    {
+      "location": "html, абзац «Проповедуем ли мы…»",
+      "severity": "minor",
+      "source_quote": "Many youth of today are confused.",
+      "suggested_fix": "Исправить согласование: «Многие сегодняшние молодые люди находятся в замешательстве».",
+      "translation_quote": "Многие сегодняшние молодые люди находится в замешательстве."
+    },
+    {
+      "location": "html, заключительный абзац",
+      "severity": "minor",
+      "source_quote": "The fields are white unto harvest.",
+      "suggested_fix": "Заменить на: «Поля уже побелели к жатве».",
+      "translation_quote": "Жатва уже бела к жнивью."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

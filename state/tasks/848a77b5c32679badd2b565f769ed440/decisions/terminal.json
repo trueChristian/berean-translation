@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html، پیراگراف جو «ایک والدین کے مطابق» سے شروع ہوتا ہے",
+      "severity": "minor",
+      "source_quote": "According to one parent",
+      "suggested_fix": "«ایک والدین کے مطابق» کی جگہ «ایک بچے کے والد یا والدہ کے مطابق» لکھیں۔",
+      "translation_quote": "ایک والدین کے مطابق"
+    },
+    {
+      "location": "translation.html، جذباتی آسودگی کے بارے میں اقتباس",
+      "severity": "minor",
+      "source_quote": "the sense that they [children] are in control of their own lives and can handle disruptions on their own [is] a crucial element of emotional well-being.",
+      "suggested_fix": "اردو جملے کی ترتیب درست کریں: <em>یہ احساس کہ وہ</em> [بچے] <em>اپنی زندگیوں پر اختیار رکھتے ہیں اور خود ہی خلل سے نمٹ سکتے ہیں، جذباتی آسودگی کا ایک نہایت اہم عنصر</em> [ہے]۔",
+      "translation_quote": "<em>یہ احساس کہ وہ</em> [بچے] <em>اپنی زندگیوں پر اختیار رکھتے ہیں اور خود ہی خلل سے نمٹ سکتے ہیں،</em> [ہے] <em>جذباتی آسودگی کا ایک نہایت اہم عنصر۔</em>"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

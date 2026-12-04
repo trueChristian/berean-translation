@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, Bijbelverwijzing in de tweede alinea",
+      "severity": "minor",
+      "source_quote": "–2Pe 3:3-4",
+      "suggested_fix": "Vervang ‘–2Pe 3:3-4’ door ‘–2 Petrus 3:3-4’.",
+      "translation_quote": "–2Pe 3:3-4"
+    },
+    {
+      "location": "translation.html, alinea die begint met ‘Volgens het nieuwsartikel’",
+      "severity": "minor",
+      "source_quote": "According to the news article, the sense that they [children] are in control of their own lives and can handle disruptions on their own [is] a crucial element of emotional well-being.",
+      "suggested_fix": "Verwijder het eerste ‘is’: ‘Volgens het nieuwsartikel <em>het gevoel’ wordt ‘Volgens het nieuwsartikel <em>het gevoel’ niet; gebruik in plaats daarvan ‘Volgens het nieuwsartikel is <em>het gevoel dat ze</em> [kinderen] <em>zelf hun leven in de hand hebben en verstoringen zelf aankunnen een cruciaal onderdeel van emotioneel welzijn.</em>’.",
+      "translation_quote": "Volgens het nieuwsartikel is <em>het gevoel dat ze</em> [kinderen] <em>zelf hun leven in de hand hebben en verstoringen zelf aankunnen</em> [is] <em>een cruciaal onderdeel van emotioneel welzijn.</em>"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

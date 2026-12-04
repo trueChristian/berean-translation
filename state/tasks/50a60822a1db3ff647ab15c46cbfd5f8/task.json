@@ -5,11 +5,47 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:48+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 428,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 58,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3672,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2569,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4100
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, paragrafo dell’incidente, ultima frase",
+      "severity": "major",
+      "source_quote": "was taken home to his mother, who sympathetically and lovingly washed and patched his wounds",
+      "suggested_fix": "Sostituire «fu accompagnato a casa da sua madre» con «fu accompagnato a casa, da sua madre», oppure, per evitare ambiguità, «fu riportato a casa dalla madre, la quale gli lavò e medicò le ferite con affetto e comprensione» con «fu riportato a casa, dove sua madre gli lavò e medicò le ferite con affetto e comprensione».",
+      "translation_quote": "fu accompagnato a casa da sua madre, che gli lavò e medicò le ferite con affetto e comprensione."
+    },
+    {
+      "location": "html, blockquote",
+      "severity": "minor",
+      "source_quote": "Children, obey your parents in all things: for this is well pleasing unto the Lord",
+      "suggested_fix": "Usare italiano contemporaneo mantenendo i tag: <strong><em>Figli, obbedite ai vostri genitori in ogni cosa:</em></strong><em> perché questo è gradito al Signore. –Colossesi 3:20.</em>",
+      "translation_quote": "Figliuoli, ubbidite a’ padri e madri, in ogni cosa; poichè questo è accettevole al Signore."
+    }
+  ],
   "id": "50a60822a1db3ff647ab15c46cbfd5f8",
   "issue_id": "749fd67f-e1cb-556f-b9a4-ab27a8dd2b36",
   "language": "ita",
@@ -98,11 +134,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/adfa157c4d7e290e1f1b2fc5030e6ac56d85371df0046b9b1fc4bd67bb432dcd.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +153,7 @@
     "total_reserved_usd": 0.697503,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "8bde92f80b1a3c32a79c226692b7615146514462d062a155fa4deb957f1ccc87",
   "translation_model_actual": "gpt-6-luna"

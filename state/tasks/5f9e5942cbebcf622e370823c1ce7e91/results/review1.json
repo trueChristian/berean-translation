@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "a0ef63ef-2390-4b5a-a0ab-6680db89effd",
+    "response_id": "chatcmpl-ErL47G76AgP4NVNLUiqDu7ZGgdvin",
+    "usage": {
+      "completion_tokens": 486,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 112,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3653,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2550,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4139
+    }
+  },
+  "received_at": "2026-12-04T10:53:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html — בין הבית המתחיל „שמעתי את צרכיך” לבית המתחיל „הובלתי אותך”",
+        "severity": "major",
+        "source_quote": "You prayed for clear skies and sunshine,<br>\n    For cool breezes and flowers to start.<br>\n    But I saw that just these would not yield you<br>\n    The real peace you sought in your heart.",
+        "suggested_fix": "להוסיף בין שני הבתים את הבית החסר: <p>התפללת לשמים בהירים ולאור שמש,<br>\n    לבריזות קרירות ולפרחים בתחילה.<br>\n    אבל ראיתי שאלה לבדם לא יעניקו לך<br>\n    את השלום האמיתי שחיפשת בלבך.</p>",
+        "translation_quote": "ממה שהנוחות הייתה מעדיפה.</p>\n\n    <p>הובלתי אותך בדרכים הקשות שבהן הלכת,"
+      },
+      {
+        "location": "translation.html — הבית הראשון, השורה הראשונה",
+        "severity": "minor",
+        "source_quote": "I used to pray for sunshine,",
+        "suggested_fix": "להחליף את „פעם התפללתי לשמש,” ב„פעם התפללתי לאור שמש,” כדי לדייק את הבקשה לאור שמש ולהימנע מהשתמעות של תפילה אל השמש.",
+        "translation_quote": "פעם התפללתי לשמש,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

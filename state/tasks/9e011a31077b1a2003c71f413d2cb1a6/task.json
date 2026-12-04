@@ -5,11 +5,55 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:51+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 703,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 143,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5287,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4184,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5990
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, erster Absatz",
+      "severity": "minor",
+      "source_quote": "The eyes of your understanding being enlightened; <strong>that ye may know what is the hope of his calling…</strong>",
+      "suggested_fix": "Die doppelte Wiedergabe entfernen: „erleuchte die Augen eures Herzens, <strong>damit ihr wisst, was die Hoffnung seiner Berufung ist…</strong>“.",
+      "translation_quote": "erleuchte die Augen eures Herzens, damit ihr wisst, was die Hoffnung seiner Berufung ist… <strong>dass ihr wisset, was die Hoffnung seiner Berufung ist…</strong>"
+    },
+    {
+      "location": "translation.html, dritter Absatz, erste zwei Sätze",
+      "severity": "minor",
+      "source_quote": "What is purpose? Do you have purpose?",
+      "suggested_fix": "„Was bedeutet es, ein Ziel im Leben zu haben? Hast du ein solches Ziel?“ Damit bleibt die zunächst allgemeine Frage nach der Zielorientierung erhalten, die anschließend anhand von Sport, Beruf und Hobby erläutert wird.",
+      "translation_quote": "Was ist Zielsetzung bzw. Berufung? Hast du eine Berufung?"
+    },
+    {
+      "location": "translation.html, Zitat aus Hebräer 12,1-2",
+      "severity": "minor",
+      "source_quote": "Wherefore seeing we also are compassed about with so great a cloud of witnesses, let us lay aside every weight, and the sin which doth so easily beset us, and let us run with patience the race that is set before us, Looking unto Jesus",
+      "suggested_fix": "Den grammatisch unvollständigen Satzanfang korrigieren: „Darum lasst uns, weil auch wir eine so große Wolke von Zeugen um uns haben, jede Last und die Sünde ablegen, die uns so leicht umstrickt, und mit Geduld den Wettlauf laufen, der vor uns liegt, und dabei auf Jesus blicken“. Den anschließenden Zitattext und die Referenz beibehalten.",
+      "translation_quote": "Darum wir auch, weil wir eine so große Wolke von Zeugen um uns haben, ablegen alles Gewicht und die Sünde, die uns so leicht umstrickt, und laufen mit Geduld in dem vorgestellten Wettlauf, und blicken auf Jesus"
+    }
+  ],
+  "finished_at": "2026-12-04T10:53:09+00:00",
   "id": "9e011a31077b1a2003c71f413d2cb1a6",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "deu",
@@ -98,9 +142,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/d4096c8e219a9ff87d56f7ba5b34e9e5d1258bfb4281edd00108b01120b10b28.json",
   "stage": "review1",
   "stage_budget": {
@@ -115,7 +161,7 @@
     "total_reserved_usd": 0.722395,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 0,
   "translation_key": "e60beaba9e12466f123cfd1ae7a96811ce97cb1cb87bf5ed6c8de7f6afdd6660",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

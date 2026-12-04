@@ -5,11 +5,61 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 585,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 100,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5154,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4051,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5739
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, último parágrafo",
+      "severity": "major",
+      "source_quote": "a book written by a Russian officer who was accused of treason",
+      "suggested_fix": "Substituir “um livro escrito por um autor russo acusado de traição” por “um livro escrito por um oficial russo acusado de traição”.",
+      "translation_quote": "um livro escrito por um autor russo acusado de traição"
+    },
+    {
+      "location": "html, parágrafo imediatamente anterior à imagem",
+      "severity": "major",
+      "source_quote": "Before this retreating army ran those that had looked to it for their deliverance.",
+      "suggested_fix": "Substituir a frase por “À frente desse exército em retirada, fugiam aqueles que nele haviam confiado para sua libertação.” O original descreve a posição dos fugitivos à frente do exército, não uma fuga anterior à retirada.",
+      "translation_quote": "Antes dessa retirada, fugiram aqueles que nele haviam confiado para sua libertação."
+    },
+    {
+      "location": "html, parágrafo iniciado por “E assim foi”",
+      "severity": "minor",
+      "source_quote": "those helpless believers who gave their bodies at the stake and sword",
+      "suggested_fix": "Substituir “que deram seus corpos na estaca e na espada” por “que entregaram seus corpos à fogueira e à espada”, tornando explícito o sentido idiomático de martírio.",
+      "translation_quote": "daqueles crentes desamparados que deram seus corpos na estaca e na espada"
+    },
+    {
+      "location": "html, último parágrafo",
+      "severity": "minor",
+      "source_quote": "well documented in various works, most famously in the",
+      "suggested_fix": "Substituir “bem documentadas em várias obras, mais famoso em” por “bem documentadas em várias obras, sobretudo em”.",
+      "translation_quote": "bem documentadas em várias obras, mais famoso em"
+    }
+  ],
   "id": "aa71d346a0ff6ed60e80924a4290ef9f",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "por",
@@ -98,11 +148,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/e6d5dd4085cebb3593cea88c0c7b399e589533f4996bbdc3712184dc25845fc4.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +167,7 @@
     "total_reserved_usd": 0.723197,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "eb6b57cc0ff9251672705de37bad2d751542487f4ae521b68aaf1b67b286861e",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

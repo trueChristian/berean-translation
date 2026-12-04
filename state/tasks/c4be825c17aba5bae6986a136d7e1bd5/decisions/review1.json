@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "html, kutipan Mikha 5:2",
+      "severity": "major",
+      "source_quote": "whose goings forth have been from of old, from everlasting",
+      "suggested_fix": "Ganti “asal-usul-Nya sudah sejak purbakala, sejak dahulu kala” dengan “asal-usul-Nya sudah sejak purbakala, sejak kekekalan”.",
+      "translation_quote": "asal-usul-Nya sudah sejak purbakala, sejak dahulu kala"
+    },
+    {
+      "location": "html, paragraf pertama di bawah “…Seorang Juruselamat”",
+      "severity": "major",
+      "source_quote": "implies that there is something that we need to be saved from.",
+      "suggested_fix": "Perbaiki klausa tersebut menjadi “menyiratkan bahwa ada sesuatu yang darinya kita perlu <u>diselamatkan.</u>”",
+      "translation_quote": "menyiratkan bahwa ada sesuatu yang perlu <u>diselamatkan dari.</u>"
+    },
+    {
+      "location": "html, paragraf tentang Stefanus, sebelum kutipan Kisah Para Rasul 7:57-60",
+      "severity": "major",
+      "source_quote": "This was the same despised church that Stephen took up membership in and thus he received the same treatment.",
+      "suggested_fix": "Ganti kalimat itu dengan “Stefanus menjadi anggota jemaat yang sama-sama dihina itu, sehingga ia pun menerima perlakuan yang sama.”",
+      "translation_quote": "Jemaat yang sama, yang dihina, itulah yang menjadi anggota jemaatnya Stefanus, sehingga ia pun menerima perlakuan yang sama."
+    },
+    {
+      "location": "html, paragraf yang diawali kutipan Ibrani 13:12-13",
+      "severity": "minor",
+      "source_quote": "attending a living nativity scene",
+      "suggested_fix": "Ganti “menghadiri adegan kelahiran Yesus hidup-hidup” dengan “menghadiri peragaan kelahiran Yesus oleh pemeran langsung”.",
+      "translation_quote": "menghadiri adegan kelahiran Yesus hidup-hidup"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

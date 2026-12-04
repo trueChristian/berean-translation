@@ -5,11 +5,82 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 888,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 122,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5637,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4534,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6525
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html，第4段，使徒行传4:20引文",
+      "severity": "major",
+      "source_quote": "For we cannot but speak the things which we have seen and heard",
+      "suggested_fix": "将引文改为：“因为我们不能不说所看见、所听见的事”。",
+      "translation_quote": "因为我们不能不说所看见的事"
+    },
+    {
+      "location": "html，第5段，罗马书8:36引文",
+      "severity": "major",
+      "source_quote": "we are accounted as sheep for the slaughter",
+      "suggested_fix": "将“人看我们如宰羊之人”改为“人看我们如将宰的羊”。",
+      "translation_quote": "人看我们如宰羊之人"
+    },
+    {
+      "location": "html，第10段",
+      "severity": "major",
+      "source_quote": "not speak out against sin in the state church",
+      "suggested_fix": "将“不得在国教面前指责罪恶”改为“不得公开指责国教中的罪恶”。原文指罪恶存在于国教之中，而非在国教面前发言。",
+      "translation_quote": "不得在国教面前指责罪恶"
+    },
+    {
+      "location": "html，第14段，彼得前书4:14引文末句",
+      "severity": "major",
+      "source_quote": "on their part he is evil spoken of, but on your part he is glorified",
+      "suggested_fix": "将末句改为：“在他们那一方面，他被毁谤；在你们这一方面，他却得荣耀。”保留原文以神为被毁谤和得荣耀者的指向。",
+      "translation_quote": "这是他们辱骂你们，你们却得荣耀"
+    },
+    {
+      "location": "html，第15段",
+      "severity": "major",
+      "source_quote": "deny ourselves, take up the cross, and follow Him",
+      "suggested_fix": "将“否认自己”改为“舍己”，使其表达放下自我、跟随基督，而非否认自身。",
+      "translation_quote": "否认自己，背起十字架，跟随他"
+    },
+    {
+      "location": "html，第13段首句",
+      "severity": "minor",
+      "source_quote": "When we were living in Haiti, we taught our church about the cost of following Jesus.",
+      "suggested_fix": "改为：“当我们住在海地时，我们教导教会的会众，让他们明白跟随耶稣的代价。”",
+      "translation_quote": "当我们住在海地时，我们教会的会众有关跟随耶稣代价的教导。"
+    },
+    {
+      "location": "html，第1段",
+      "severity": "minor",
+      "source_quote": "my brother and I",
+      "suggested_fix": "将“我和我弟弟”改为“我和我的兄弟”，避免添加原文未说明的长幼关系。",
+      "translation_quote": "我和我弟弟"
+    }
+  ],
   "id": "5893de68d163d4e69ad8807f278bf2eb",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "cmn",
@@ -98,11 +169,13 @@
     }
   },
   "protected": false,
+  "quality_score": 84,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/49a66e43316337366db2887d07eae4fb7d7398fb2cd2778c9d2eec656ecce583.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +188,7 @@
     "total_reserved_usd": 0.722242,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "22f19fd4059c839acdb0760ae4c1ea7697fd7ad4642cdb6da3779c88fc7b55d4",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

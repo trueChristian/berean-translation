@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "translation.html: खंड 5, पहला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "The word ‘gentleman’ is a compound word, and it literally means “gentle man”.",
+      "suggested_fix": "संबंधित वाक्यों को बदलें: “वह अंग्रेज़ी शब्द है ‘जेंटलमैन’ (सज्जन)। ‘जेंटलमैन’ दो शब्दों—‘जेंटल’ और ‘मैन’—से मिलकर बना है, जिनका शाब्दिक अर्थ है ‘कोमल पुरुष’।” शेष अनुच्छेद और HTML संरचना यथावत रखें।",
+      "translation_quote": "वह शब्द है “सज्जन”। ‘सज्जन’ शब्द दो शब्दों से मिलकर बना है, और इसका शाब्दिक अर्थ है “कोमल पुरुष”।"
+    },
+    {
+      "location": "translation.html: आरंभिक शास्त्र-उद्धरण; खंड 8 का शीर्षक और अंतिम वाक्य",
+      "severity": "major",
+      "source_quote": "thinketh no evil; / 8. Quality or ability to “think no evil” / Thinking no evil is a normal attitude of love.",
+      "suggested_fix": "आरंभिक उद्धरण में “बुरा नहीं मानता” को “बुरा नहीं सोचता” करें। खंड 8 का शीर्षक “8. ‘बुरा न सोचने’ का गुण या क्षमता” और अंतिम वाक्य “बुरा न सोचना प्रेम का स्वाभाविक भाव है।” करें। यह उस खंड में दूसरों के इरादों के बारे में बुरी धारणा न बनाने के अर्थ को सुरक्षित रखेगा।",
+      "translation_quote": "बुरा नहीं मानता। / 8. “बुरा न मानने” का गुण या क्षमता / बुरा न मानना प्रेम का स्वाभाविक भाव है।"
+    },
+    {
+      "location": "translation.html: अंतिम बड़े अनुच्छेद में आशा और विश्वास वाला वाक्य",
+      "severity": "minor",
+      "source_quote": "Place your hope and faith in the God of Love",
+      "suggested_fix": "“अपने आशा और विश्वास को” के स्थान पर “अपनी आशा और अपना विश्वास” लिखें।",
+      "translation_quote": "अपने आशा और विश्वास को प्रेम के परमेश्वर पर रखिए"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

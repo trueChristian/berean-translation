@@ -1,0 +1,70 @@
+{
+  "findings": [
+    {
+      "location": "translation.html، پہلا پیراگراف",
+      "severity": "major",
+      "source_quote": "Dirk scanned the sanctuary ... the fellowship’s oldest member",
+      "suggested_fix": "“ڈرک نے عبادت گاہ میں چاروں طرف نظر دوڑائی” اور “کلیسیا کے سب سے بزرگ رکن” لکھیں۔",
+      "translation_quote": "ڈرک نے منظرنامہ کا جائزہ لیا ... تنظیم کے سب سے بزرگ رکن"
+    },
+    {
+      "location": "translation.html، نواں پیراگراف",
+      "severity": "major",
+      "source_quote": "And then Dirk started fussing.",
+      "suggested_fix": "اس جملے کو “پھر ڈرک ضد کرتے ہوئے شکایت کرنے لگا۔” سے بدلیں؛ یہاں چغلی کرنا مراد نہیں۔",
+      "translation_quote": "اور پھر ڈرک چغلی کرنے لگا۔"
+    },
+    {
+      "location": "translation.html، دسواں پیراگراف",
+      "severity": "major",
+      "source_quote": "He would have gone on and on in this way if his parents had let him.",
+      "suggested_fix": "“اگر اس کے والدین اسے بولنے دیتے تو وہ اسی طرح بولتا ہی رہتا۔” لکھیں تاکہ شرط کا الٹا مطلب نہ نکلے۔",
+      "translation_quote": "وہ اسی طرح مزید بولتا رہتا اگر والدین نے اسے روکا ہوتا۔"
+    },
+    {
+      "location": "translation.html، گیارہواں پیراگراف، آخری جملہ",
+      "severity": "major",
+      "source_quote": "Dirk sniveled, using his sleeve as a handkerchief.",
+      "suggested_fix": "“ڈرک نے سسکتے ہوئے، اپنی آستین سے ناک پونچھ کر کہا۔” لکھیں۔",
+      "translation_quote": "ڈرک نے ناک کا رومال بناتے ہوئے رونا رُکا۔"
+    },
+    {
+      "location": "translation.html، بارہواں پیراگراف",
+      "severity": "major",
+      "source_quote": "“The Israelites, Dirk. They often complained and it did not please God,” she prompted.",
+      "suggested_fix": "“یہودیہ، ڈرک” کی جگہ “بنی اسرائیل، ڈرک” لکھیں؛ اصل متن میں قوم بنی اسرائیل مراد ہے، یہودیہ نہیں۔",
+      "translation_quote": "“یہودیہ، ڈرک۔ وہ اکثر شکایت کرتے تھے اور یہ خدا کو پسند نہ آیا،”"
+    },
+    {
+      "location": "translation.html، آخری پیراگراف",
+      "severity": "major",
+      "source_quote": "I quite missed being here",
+      "suggested_fix": "“مجھے یہاں آنے کی بہت کمی محسوس ہوتی رہی۔” لکھیں تاکہ غیرحاضری کے دوران محسوس ہونے والی کمی کا مطلب برقرار رہے۔",
+      "translation_quote": "میں یہاں رہ کر واقعی بے حد مس کر رہا تھا"
+    },
+    {
+      "location": "translation.html، عبادتی اجتماع کے متعدد تذکرے",
+      "severity": "minor",
+      "source_quote": "before the service began; after church service; church services; At the close of the service",
+      "suggested_fix": "ان مقامات پر بالترتیب “عبادت شروع ہونے سے پہلے”، “چرچ کی عبادت کے بعد”، “چرچ کی عبادت” اور “عبادت کے اختتام پر” استعمال کریں۔ متعلقہ بعد کے تمام “چرچ خدمات” بھی “چرچ کی عبادت” سے بدلیں۔",
+      "translation_quote": "خدمت شروع ہونے سے پہلے؛ چرچ کی خدمت کے بعد؛ چرچ خدمات؛ خدمت کے اختتام پر"
+    },
+    {
+      "location": "translation.html، پہلا، چوتھا، پانچواں، گیارہواں، بارہواں، سولہواں اور سترہواں پیراگراف",
+      "severity": "minor",
+      "source_quote": "crane his neck; his afternoon; the phone rang; We go to church services to worship God; he was sure ... plenty of examples; he felt a little shy; I missed seeing you",
+      "suggested_fix": "بالترتیب “گردن اٹھا کر”، “اپنی دوپہر”، “فون کی گھنٹی بجی”، “ہم چرچ اس لیے جاتے ہیں کہ خدا کی عبادت کریں”، “اسے یقین تھا کہ بائبل میں اس کی بہت سی مثالیں ہیں”، “وہ کچھ جھجک رہا تھا” اور “مجھے آپ کی کمی محسوس ہوئی” لکھیں۔",
+      "translation_quote": "اپنے گلے کو کھینچ کر؛ اپنا دوپہر؛ فون بولا؛ ہم چرچ اس لیے جاتی ہیں کہ ہم خدا کی عبادت کریں؛ وہ یقین تھا کہ بائبل میں اس کے بہت سے مثالیں ہیں؛ وہ تھوڑا شرم محسوس کر رہا تھا؛ میں آپ کو دیکھنے کو مس کیا"
+    },
+    {
+      "location": "translation.html، ٹافیوں کے تذکرے اور تصویر کا alt؛ translation.title",
+      "severity": "minor",
+      "source_quote": "mints; A glass jar spilling wrapped mints beside a potted plant; The Mint Man",
+      "suggested_fix": "وضاحت کے لیے جمع “منٹس” کو “پودینے کی ٹافیاں” اور واحد “منٹ” کو “پودینے کی ٹافی” سے بدلیں، جملے کے لحاظ سے حالت درست رکھیں۔ عنوان “پودینے کی ٹافیاں بانٹنے والا آدمی” اور alt “گملے میں لگے پودے کے پاس شیشے کا ایک مرتبان، جس سے ریپر میں لپٹی پودینے کی ٹافیاں بکھر رہی ہیں” کیا جا سکتا ہے۔ لائف سیورز کا برانڈ نام برقرار رکھیں۔",
+      "translation_quote": "منٹس؛ منٹ؛ ایک شیشے کا جار جس سے لپٹے ہوئے منٹس ایک گملے کے پودے کے پاس بکھر رہے ہیں؛ منٹ والا آدمی"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

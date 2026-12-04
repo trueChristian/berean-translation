@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "html: «Σωματική επαφή», πρώτη παράγραφος",
+      "severity": "major",
+      "source_quote": "babies were whisked away to the nursery for “professional” care the moment they were born",
+      "suggested_fix": "Αντικαταστήστε το «στο βρεφοκομείο» με το «στον θάλαμο νεογνών».",
+      "translation_quote": "τα μωρά τα έπαιρναν αμέσως στο βρεφοκομείο για «επαγγελματική» φροντίδα μόλις γεννιούνταν"
+    },
+    {
+      "location": "html: «…Προσωπική σχέση με τον Θεό», δεύτερη παράγραφος",
+      "severity": "major",
+      "source_quote": "A child who is under conviction is sometimes sullen, withdrawn, and not very cooperative.",
+      "suggested_fix": "Αντικαταστήστε το «που αισθάνεται την καταδίκη για την αμαρτία» με το «που βιώνει έλεγχο στη συνείδησή του για την αμαρτία του». Το χωρίο αναφέρεται στη συνειδητοποίηση της αμαρτίας που οδηγεί σε μετάνοια, όχι σε καταδίκη.",
+      "translation_quote": "Ένα παιδί που αισθάνεται την καταδίκη για την αμαρτία είναι μερικές φορές κακόκεφο, αποτραβηγμένο και όχι πολύ συνεργάσιμο."
+    },
+    {
+      "location": "html: «…Ανάπτυξη υπακοής», πρώτη παράγραφος",
+      "severity": "minor",
+      "source_quote": "walk in unquestioning obedience to God",
+      "suggested_fix": "Αντικαταστήστε το «με αδιαμφισβήτητη υπακοή στον Θεό» με το «με υπακοή στον Θεό χωρίς αμφισβήτηση».",
+      "translation_quote": "με αδιαμφισβήτητη υπακοή στον Θεό"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

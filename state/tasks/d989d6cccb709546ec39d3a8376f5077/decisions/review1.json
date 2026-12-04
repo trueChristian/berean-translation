@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, ubeti wa 12, mstari wa 3",
+      "severity": "minor",
+      "source_quote": "No longer demanding my wants now,",
+      "suggested_fix": "Sikudai tena nitimiziwe matamanio yangu,",
+      "translation_quote": "Sikutaka tena kudai mahitaji yangu,"
+    },
+    {
+      "location": "translation.html, ubeti wa 13, mstari wa 2",
+      "severity": "minor",
+      "source_quote": "Not a cloud in my heart could prevail.",
+      "suggested_fix": "Hakuna wingu lililoweza kuutawala moyo wangu.",
+      "translation_quote": "Hakuna wingu lililoweza kuitawala moyo wangu."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

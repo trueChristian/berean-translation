@@ -1,0 +1,133 @@
+{
+  "findings": [
+    {
+      "location": "html, paragraph 1",
+      "severity": "major",
+      "source_quote": "My girlfriend of seven years didn’t understand.",
+      "suggested_fix": "میری گرل فرینڈ، جس کے ساتھ میرا سات سال سے تعلق تھا، سمجھ نہ سکی۔",
+      "translation_quote": "میری سات سالہ گرل فرینڈ نے سمجھا ہی نہیں۔"
+    },
+    {
+      "location": "html, paragraph 3, Matthew 4:23 quotation",
+      "severity": "major",
+      "source_quote": "And Jesus went about all Galilee, teaching in their synagogues",
+      "suggested_fix": "اقتباس کے اس حصے کو یوں درست کریں: ”اور یسوع سارے گلیل میں پھرتا، اُن کے عبادت خانوں میں تعلیم دیتا“۔",
+      "translation_quote": "اور یسوع ساری جبلہ میں چلا پھر کر ان کی گھڑیاں میں پڑھاتا"
+    },
+    {
+      "location": "html, paragraph 3, Matthew 9 quotation",
+      "severity": "major",
+      "source_quote": "as sheep having no shepherd ... Pray ye therefore the Lord of the harvest, that he will send forth labourers into his harvest",
+      "suggested_fix": "متعلقہ حصے یوں درست کریں: ”جیسے ایسی بھیڑیں جن کا کوئی چرواہا نہ ہو“ اور ”پس فصل کے مالک سے دعا کرو کہ وہ اپنی فصل کاٹنے کے لیے مزدور بھیجے“۔",
+      "translation_quote": "جیسے بکریاں جن کا چراوہ نہ تھا ... لہٰذا تم نماز کرو کہ فصل کے مالک مزدور بھیجے۔"
+    },
+    {
+      "location": "html, paragraphs 3–6 and 14, Scripture references",
+      "severity": "major",
+      "source_quote": "(Matthew 9:36-38); (Acts 4:20); (Matt. 10:22); (Matt. 13:22); 1 Peter 4:14",
+      "suggested_fix": "اسی ترتیب اور انہی مقامات پر حوالہ جات کو (متی 9:36-38)، (اعمال 4:20)، (متی 10:22)، (متی 13:22)، اور 1 پطرس 4:14 لکھیں۔",
+      "translation_quote": "(Matthew 9:36-38); (Acts 4:20); (Matt. 10:22); (Matt. 13:22); 1 پتھر 4:14"
+    },
+    {
+      "location": "html, paragraph 4, final sentence",
+      "severity": "major",
+      "source_quote": "Later they were silenced—by death.",
+      "suggested_fix": "بعد میں انہیں خاموش کر دیا گیا—موت کے ذریعے۔",
+      "translation_quote": "بعد میں انہیں سنا دیا گیا—موت کے ذریعے۔"
+    },
+    {
+      "location": "html, paragraph 6",
+      "severity": "major",
+      "source_quote": "Jesus tells us in the parable of the sower",
+      "suggested_fix": "یسوع بیج بونے والے کی تمثیل میں ہمیں بتاتے ہیں",
+      "translation_quote": "یسوع لنافک بیج دینے والے کی تمثیل میں ہمیں بتاتے ہیں"
+    },
+    {
+      "location": "html, paragraph 9, opening and Scripture quotation",
+      "severity": "major",
+      "source_quote": "So, what do we do with the verse about a quiet and peaceable life? The verse is found in 1 Timothy 2:1-2 ... supplications, prayers, intercessions, and giving of thanks",
+      "suggested_fix": "آغاز یوں کریں: ”تو، ہم پرسکون اور پُرامن زندگی کے بارے میں اس آیت کو کیسے سمجھیں؟ یہ آیت 1 تیموتھی 2:1-2 میں ہے:“۔ اقتباس میں ”بھیک طلبی، دعا، سفارش و شکرگزاری“ کی جگہ ”منتیں، دعائیں، شفاعتیں اور شکرگزاریاں“ لکھیں۔",
+      "translation_quote": "تو، ہم 1 تیموتھی 2:1-2 کے بارے میں کیا کریں؟ یہ آیت یوں ہے ... بھیک طلبی، دعا، سفارش و شکرگزاری"
+    },
+    {
+      "location": "html, paragraph 9",
+      "severity": "major",
+      "source_quote": "Paul is telling us to do something he never did",
+      "suggested_fix": "پولُس ہمیں کوئی ایسا کام کرنے کو کہہ رہا ہے جو اُس نے خود کبھی نہیں کیا",
+      "translation_quote": "پولُس نے ہم سے کوئی ایسی بات کہنے کو کہا جو اس نے خود کبھی نہیں کی"
+    },
+    {
+      "location": "html, paragraph 9",
+      "severity": "major",
+      "source_quote": "no one in the scriptures who followed God",
+      "suggested_fix": "صحائف میں خدا کی پیروی کرنے والے کسی بھی شخص نے",
+      "translation_quote": "شریعت میں خدا کی پیروی کرنے والے کسی بھی شخص نے"
+    },
+    {
+      "location": "html, paragraph 10, first sentence",
+      "severity": "major",
+      "source_quote": "left behind his dear wife expecting their first child",
+      "suggested_fix": "اپنی پیاری بیوی کو پیچھے چھوڑ گیا، جو اُن کے پہلے بچے کی ماں بننے والی تھی۔",
+      "translation_quote": "اپنی پیاری بیوی کو ایک اولاد کی امید کے ساتھ پیچھے چھوڑ گیا۔"
+    },
+    {
+      "location": "html, paragraph 10, final sentence",
+      "severity": "major",
+      "source_quote": "They burned him at the stake.",
+      "suggested_fix": "انہوں نے اسے کھمبے سے باندھ کر جلا ڈالا۔",
+      "translation_quote": "انہوں نے اسے کوے پر جلا ڈالا۔"
+    },
+    {
+      "location": "html, paragraph 12",
+      "severity": "major",
+      "source_quote": "Today it’s easy to be a Christian when you settle down and live a quiet and peaceable life",
+      "suggested_fix": "آج مسیحی ہونا آسان ہے اگر آپ آرام سے ایک پرسکون اور پُرامن زندگی گزاریں",
+      "translation_quote": "آج کل ایک پرسکون اور پر امن زندگی اپنانا آسان ہے، بس بس ہو جائیں"
+    },
+    {
+      "location": "html, paragraph 14, Scripture quotation",
+      "severity": "major",
+      "source_quote": "on their part he is evil spoken of, but on your part he is glorified",
+      "suggested_fix": "اُن کی طرف سے اُس کی بدگوئی ہوتی ہے، مگر تمہاری طرف سے اُس کی تمجید ہوتی ہے۔",
+      "translation_quote": "ان کی طرف وہ برا کہہ رہے ہیں، مگر تمہاری طرف وہ جلال پاتے ہیں۔"
+    },
+    {
+      "location": "html, paragraph 15",
+      "severity": "major",
+      "source_quote": "Are we too busy with trivial matters while the world goes to hell?",
+      "suggested_fix": "کیا ہم معمولی باتوں میں حد سے زیادہ مصروف ہیں جبکہ دنیا جہنم کی طرف جا رہی ہے؟",
+      "translation_quote": "کیا ہم دنیا کے جانے کے دوران معمولی چیزوں میں بہت مصروف ہو گئے ہیں؟"
+    },
+    {
+      "location": "html, paragraph 15, final sentence",
+      "severity": "major",
+      "source_quote": "deny ourselves, take up the cross, and follow Him!",
+      "suggested_fix": "اپنی خودی کا انکار کریں، صلیب اٹھائیں، اور اُس کی پیروی کریں!",
+      "translation_quote": "اپنے آپ کو منکر ہوں، صلیب اٹھائیں، اور اُس کی پیروی کریں!"
+    },
+    {
+      "location": "html, paragraph 3",
+      "severity": "minor",
+      "source_quote": "I found verses like Matthew 4:23",
+      "suggested_fix": "مجھے متی 4:23 جیسی آیات مل گئیں",
+      "translation_quote": "مجھے ایسے اشعار مل گئے جیسے متی 4:23"
+    },
+    {
+      "location": "html, paragraph 7, final sentence",
+      "severity": "minor",
+      "source_quote": "for this man to know Jesus was far more important than for them to earn some money",
+      "suggested_fix": "اس نے وضاحت کی کہ اس آدمی کا یسوع کو جاننا اُن کے کچھ پیسے کمانے سے کہیں زیادہ اہم تھا۔",
+      "translation_quote": "اس نے جواب دیا کہ اس آدمی کے یسوع کو جاننا ان کے لئے ان کمائی سے کہیں زیادہ اہم تھا۔"
+    },
+    {
+      "location": "html, paragraph 11",
+      "severity": "minor",
+      "source_quote": "Christians should be out spreading the word and pressing into the kingdom.",
+      "suggested_fix": "مسیحیوں کو نکل کر کلام پھیلانا چاہیے اور بادشاہی میں داخل ہونے کے لیے پوری کوشش کرنی چاہیے۔",
+      "translation_quote": "مسیحی کلمہ پھیلاتے پھرے اور بادشاہی میں داخل ہونے کی کوشش کریں۔"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

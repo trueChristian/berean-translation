@@ -1,0 +1,175 @@
+{
+  "findings": [
+    {
+      "location": "html, opening paragraph",
+      "severity": "major",
+      "source_quote": "live for God and others instead of themselves",
+      "suggested_fix": "לתקן ל־\"לחיות למען אלוהים ולמען אחרים במקום למען עצמם\".",
+      "translation_quote": "לחיות עבור אלוהים ולא עבור עצמם"
+    },
+    {
+      "location": "html, paragraph beginning שוחחתי",
+      "severity": "major",
+      "source_quote": "a young man who testified of being converted at a young age",
+      "suggested_fix": "להחליף ב־\"צעיר שהעיד כי חזר בתשובה בגיל צעיר\".",
+      "translation_quote": "צעיר שעידכן שנברר לנצח בגיל צעיר"
+    },
+    {
+      "location": "html, paragraph beginning האם אנחנו מטיפים",
+      "severity": "minor",
+      "source_quote": "Many youth of today ... the all-powerful, life-changing gospel",
+      "suggested_fix": "לכתוב \"רבים מצעירי היום מבולבלים\" ובהמשך \"הבשורה רבת־העוצמה, המשנה חיים\".",
+      "translation_quote": "צעירי היום מבולבלים ... הבשורה החזקה, המשנה־חיים"
+    },
+    {
+      "location": "html, paragraph quoting Ephesians 5:27 and Matthew 16:18",
+      "severity": "major",
+      "source_quote": "Jesus is coming back for “...a glorious church, not having spot, or wrinkle, or any such thing; but that it should be holy and without blemish” ... (Matt. 16:18)",
+      "suggested_fix": "לתקן ל־\"ישוע עתיד לשוב למען כנסייה מפוארת, שאין בה כתם או קמט או דבר דומה, אלא שהיא קדושה וללא מום\". בציטוט הבא לתקן ל־\"ושערי שאול לא יגברו עליה\" ואת ההפניה ל־\"מתי 16:18\". לשמר את גבולות הציטוטים ואת ההפניה לאפסים 5:27.",
+      "translation_quote": "ישוע יחזור על \"...כְּנֵסִיָּה הוֹדִיָּה, בְּלִי צֵאָת אוֹ קַמְטוֹת אוֹ כָּל־כְּדָאִי; כִּי־הִיא תִּהְיֶה קְדוֹשָׁה וּלְבָבִית\" ... \"וּשְׁעָרִים שְׁאוֹל\" ... (משלוח מתי 16:18)"
+    },
+    {
+      "location": "html, personal conversion testimony",
+      "severity": "major",
+      "source_quote": "Before I was converted, I was certainly a slave to sin ... The hand of the almighty God got ahold of me ... I repented of my sins",
+      "suggested_fix": "לתקן את המשפטים ל־\"לפני שחזרתי בתשובה, בהחלט הייתי עבד לחטא\", \"ידו של אלוהים הכול־יכול אחזה בי ופתחה את עיניי\" ו־\"התחרטתי על חטאיי ושבתי לאלוהים\".",
+      "translation_quote": "לפני שנבררתי בניתי למעשה עבד לחטא ... ידו של אלוהים הרם אותי ... התאמנתי על חטאי"
+    },
+    {
+      "location": "html, paragraph beginning כמעט לא יכולתי",
+      "severity": "major",
+      "source_quote": "I could not overcome it by myself ... If we confess our sins ... God and His Word",
+      "suggested_fix": "להבהיר \"לא יכולתי להתגבר על החטא בכוחות עצמי\"; לתקן את תחילת הציטוט ל־\"אם נתוודה על חטאינו\" ואת הסיום ל־\"אלוהים ודברו\".",
+      "translation_quote": "לא יכולתי להתגבר עליו לבד ... אִם־נְהַגֶּה בְּחָטָאתֵינוּ ... אלוהים ומילותיו"
+    },
+    {
+      "location": "html, paragraph beginning עדותי לאדם",
+      "severity": "minor",
+      "source_quote": "I was witnessing to a man when he said in a rather loud voice ... he gasped",
+      "suggested_fix": "לכתוב \"בעת שסיפרתי לאדם על אמונתי, הוא אמר בקול רם למדי\" ובהמשך \"בני בן השש פער את פיו וקרא בתדהמה\". להסיר את \"משהו כמו\", המחליש שלא לצורך את דיוק הציטוט.",
+      "translation_quote": "עדותי לאדם אחד גרמה לו לומר בקול רם משהו כמו ... פה ילדי בן השש נפתח, והוא זעק"
+    },
+    {
+      "location": "html, paragraph beginning בני לא צריך",
+      "severity": "major",
+      "source_quote": "doesn’t need to be convinced ... The world out there does need to be convinced ... something that defies all odds",
+      "suggested_fix": "לתקן ל־\"בני אינו זקוק לכך שישכנעו אותו שאלוהים אמיתי\"; \"העולם שבחוץ דווקא זקוק לשכנוע\"; \"משהו שמתרחש כנגד כל הסיכויים\".",
+      "translation_quote": "לא צריך שיפתו אותו ... העולם שם בחוץ צריך להיאמין ... משהו שמבלה על כל הסיכויים"
+    },
+    {
+      "location": "html, Matthew 11:5 quotation",
+      "severity": "major",
+      "source_quote": "The blind receive their sight, and the lame walk, the lepers are cleansed, and the deaf hear, the dead are raised up, and the poor have the gospel preached to them",
+      "suggested_fix": "להחליף את תוכן הציטוט ב־\"העיוורים שבים לראות, הפיסחים הולכים, המצורעים נטהרים, החירשים שומעים, המתים קמים לתחייה, ולעניים מבשרים את הבשורה\".",
+      "translation_quote": "הַעִוְרִים קוֹבְלִים בְּעֵינֵיהֶם, וְהָלְכִים הַלְפִים; הַצָּרַעַת נִמְקָת, וְהַכָּעוּת שֶׁשְׁמָעוֹת; הַמֵּתִים נִקְרָאוּ לָחַי; וְעַנְיֵי הַבְּשׂוֹרָה נִבְרְכוּ"
+    },
+    {
+      "location": "html, 2 Timothy 3:12 quotation",
+      "severity": "major",
+      "source_quote": "all that will live godly in Christ Jesus shall suffer persecution",
+      "suggested_fix": "לתקן ל־\"כל הרוצים לחיות חיי יראת אלוהים במשיח ישוע יירדפו\".",
+      "translation_quote": "כָל־הַחַיִּים בְּיִרְאַת־אֱלֹהִים בַּמָּשִׁיחַ יִסְבְּלוּ רְדִיפוֹת"
+    },
+    {
+      "location": "html, paragraph about persecution and faith worth dying for",
+      "severity": "major",
+      "source_quote": "a faith that people showed by their life, and their death was something worth dying for",
+      "suggested_fix": "לתקן ל־\"אמונה שאנשים הוכיחו בחייהם ובמותם שהיא ראויה לכך שימותו למענה\".",
+      "translation_quote": "אמונה שאנשים הפגינו בחייהם, ומותם היה משהו ששווה למות עבורו"
+    },
+    {
+      "location": "html, Denial of self heading and recurring self-denial terminology",
+      "severity": "major",
+      "source_quote": "Denial of self; deny ourselves; deny our will; denied themselves",
+      "suggested_fix": "להשתמש ב־\"ויתור על הרצון העצמי\" בכותרת, ובניסוחים כגון \"לוותר על רצוננו העצמי\" ו־\"לוותר על רצוננו ולקבל את רצון אלוהים\" בכל הפסקאות העוסקות בוויתור עצמי: ההסבר שלאחר מתי 16:24, האימונים, המאבק המשותף, שתי פסקאות הכניעה והפסקאות האחרונות על אהבה. \"להכחיש\" מציין הכחשה עובדתית ולא ויתור על רצון.",
+      "translation_quote": "התנכרות לעצמך; שנכחיש את עצמנו; להכחיש את רצוננו; להכחיש את עצמנו; לא הכחיש את עצמו; שהכחישנו את עצמנו; הכחשת עצמנו"
+    },
+    {
+      "location": "html, Matthew 16:24 quotation",
+      "severity": "major",
+      "source_quote": "let him deny himself, and take up his cross, and follow me",
+      "suggested_fix": "לתקן ל־\"שיוותר על רצונו העצמי, יישא את צלבו וילך אחריי\".",
+      "translation_quote": "יְכַחֵשׁ לְעַצְמוֹ, וְיִשָּׂא אֶת־צוּרוֹתָיו, וְיָבֹא אַחֲרַי"
+    },
+    {
+      "location": "html, paragraph beginning האם אי־פעם תהית",
+      "severity": "minor",
+      "source_quote": "desires and passions",
+      "suggested_fix": "לתקן ל־\"רצונות ותשוקות\".",
+      "translation_quote": "תשוקות ותשוקות"
+    },
+    {
+      "location": "html, Marine Corps paragraph",
+      "severity": "minor",
+      "source_quote": "when I joined ... We all had our own desires and thoughts. We had our own identity ... they had a plan",
+      "suggested_fix": "לכתוב \"כשהצטרפתי\", \"לכולנו היו רצונות ומחשבות משלנו. הייתה לנו זהות משלנו\", \"אילו ארצות הברית הייתה שולחת אותנו\" ו־\"הייתה להם תוכנית\".",
+      "translation_quote": "כשגויסתי ... לכולנו היו תשוקות ומחשבות משלהם. היה לנו זהות משלהם ... אם ארצות הברית של אמריקה שלחה ... היה להם תכנית"
+    },
+    {
+      "location": "html, paragraphs on collective action and submission",
+      "severity": "minor",
+      "source_quote": "A body of believers can all have good intentions ... a war raging ... drift away ... wanting what it had",
+      "suggested_fix": "לתקן ל־\"לכל חברי קהילת המאמינים יכולות להיות כוונות טובות\", \"מתחוללת מלחמה\", \"לסטות מן ההוראה הנכונה\", \"כאשר אין זה חשוב לנו שדברים ייעשו כרצוננו\" ו־\"מתוך רצון לקבל את מה שיש לה\".",
+      "translation_quote": "גוף של מאמינים יכול לכולם שיהיו כוונות טובות ... מלחמה רוגשת ... להסטות מדוקטרינה מוצקה ... כאשר להשיג את דרכנו אינו חשוב לנו ... רצוי את מה שיש לה"
+    },
+    {
+      "location": "html, Alexander anecdote, approach and marching",
+      "severity": "minor",
+      "source_quote": "a strongly fortified, walled city ... When the king arrived ... line up single file",
+      "suggested_fix": "לכתוב \"עיר מוקפת חומה ומבוצרת היטב\", \"כשהמלך הגיע\" ו־\"להסתדר בטור עורפי\". אין במקור ציון שחומת העיר עשויה אבן.",
+      "translation_quote": "עיר מבוצרת בחומת אבן ... כשנכנס המלך ... להסתדר בשורה"
+    },
+    {
+      "location": "html, Alexander anecdote, final paragraph",
+      "severity": "major",
+      "source_quote": "marched ... right off the cliff to their deaths! After ten soldiers died ... return to his side ... immediately surrendered",
+      "suggested_fix": "לתקן ל־\"צעדו מעבר לשפת הצוק ונפלו אל מותם. לאחר שעשרה חיילים מתו, אלכסנדר ציווה על שאר האנשים לשוב לצידו. תושבי העיר והמלך נכנעו מיד לאלכסנדר הגדול\".",
+      "translation_quote": "ישר אל הצוק למותם! לאחר עשר שנים מתו ... לחזור ... מייד התכופפו בפני"
+    },
+    {
+      "location": "html, Obedience paragraph",
+      "severity": "major",
+      "source_quote": "If we struggle to submit, we will usually struggle with obedience",
+      "suggested_fix": "לתקן ל־\"אם אנו מתקשים להיכנע, בדרך כלל נתקשה גם לציית\".",
+      "translation_quote": "אם נגמוה לכניעה, נתקשה בדרך כלל בציות"
+    },
+    {
+      "location": "html, John 13:35 quotation",
+      "severity": "minor",
+      "source_quote": "By this shall all men know ... if ye have love one to another",
+      "suggested_fix": "לתקן ל־\"בזאת ידעו כולם שאתם תלמידיי: אם תאהבו זה את זה\".",
+      "translation_quote": "בְּזֹאת יֵדְעוּ כָּל־הָאָדָם ... אִם־תִּהְיוּ אֲהָבָה זֶה לְזֶה"
+    },
+    {
+      "location": "html, paragraph containing 1 Corinthians 13:7",
+      "severity": "major",
+      "source_quote": "believeth all things ... when we face adversity",
+      "suggested_fix": "בציטוט לתקן ל־\"מאמינה בכול\"; בהמשך לתקן ל־\"כשאנו מתמודדים עם קשיים\".",
+      "translation_quote": "מְמַנָּתֶה אֶת־הַכֹּל ... כשאנו ניצבים בפני כפייה"
+    },
+    {
+      "location": "html, paragraph beginning האם אנו אוהבים",
+      "severity": "major",
+      "source_quote": "help when he is in need ... if we get angry with a brother",
+      "suggested_fix": "לתקן ל־\"לעזור לו כשהוא זקוק לעזרה\" ובהמשך \"חלילה לנו מלכעוס על אח שבא להראות לנו את טעותנו\".",
+      "translation_quote": "לעזור כשאינו זקוק ... אם נזדעזע עם אח"
+    },
+    {
+      "location": "html, paragraph beginning סבל יחד",
+      "severity": "major",
+      "source_quote": "Suffering for and with each other, plus denying ourselves for each other, often forms a solid love",
+      "suggested_fix": "לתקן ל־\"סבל זה למען זה וזה עם זה, יחד עם ויתור על רצוננו העצמי למען הזולת, יוצרים לעיתים קרובות אהבה איתנה זה לזה\".",
+      "translation_quote": "סבל יחד ולעיתים הכחשת עצמנו איש לרעהו יוצרת לעיתים אהבה איתנה"
+    },
+    {
+      "location": "html, final paragraph",
+      "severity": "minor",
+      "source_quote": "Godly people throughout the ages ... with God’s help",
+      "suggested_fix": "לכתוב \"אנשים יראי אלוהים לאורך הדורות\" ו־\"בעזרת אלוהים\", בהתאם להנחיה להשתמש בעברית מודרנית.",
+      "translation_quote": "אנשים אלוהיים לאורך הדורות ... בסיעתא דשמיא"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

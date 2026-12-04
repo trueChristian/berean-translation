@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, গ্যাং-নেতার সঙ্গে শেষ কথোপকথনের অনুচ্ছেদ\",\"severity\":\"minor\",\"source_quote\":\"He seemed very sober as I continued\",\"suggested_fix\":\"“আমি কথা বলতে থাকলে তাকে খুব গম্ভীর মনে হচ্ছিল।” লিখুন।\",\"translation_quote\":\"আমি কথা বলতে থাকলে তাকে খুব শান্ত মনে হচ্ছিল।\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 588,
+    "content_evidence_truncated": false,
+    "content_sha256": "92c5f86f31cc3a13d1acf068b1cc5edbd09c70188421d2c2e4b7f05329d5c1d1",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 194,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 81,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9118,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8015,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9312
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:57+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html، چوتھا پیراگراف\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Just before I bit into it\",\n      \"suggested_fix\": \"اس فقرے کو ”ابھی میں اسے دانت سے کاٹنے ہی والا تھا“ کریں۔\",\n      \"translation_quote\": \"ابھی میں نے اسے کاٹنے ہی والا تھا\"\n    },\n    {\n      \"location\": \"translation.html، figure img کا alt\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"A crate of peaches on weathered wood\",\n      \"suggested_fix\": \"alt کا متن ”موسم کے اثرات سے بوسیدہ لکڑی پر آڑوؤں کی ایک پیٹی“ کریں؛ باقی ٹیگ اور صفات برقرار رکھیں۔\",\n      \"translation_quote\": \"دھندلی لکڑی پر آڑوؤں کی ایک پیٹی\"\n    },\n    {\n      \"location\": \"translation.html، دسواں پیراگراف\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"There above the hole hung a yellow jacket nest.\",\n      \"suggested_fix\": \"جملہ ”سوراخ کے اوپر زرد دھاری دار بھڑوں کا چھتہ لٹک رہا تھا۔“ کریں۔ اصل میں بھڑ کی قسم بیان ہوئی ہے، چھتے کا پیلا رنگ نہیں۔\",\n      \"translation_quote\": \"سوراخ کے اوپر بھڑوں کا پیلا چھتہ لٹک رہا تھا۔\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 96\n}",
+    "content_bytes": 1460,
+    "content_evidence_truncated": false,
+    "content_sha256": "acdb9b0576d122715445fb132ab6bacc92b1faf0b834dc58b087a2e00a511fd8",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 470,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 101,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3500,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2397,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3970
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

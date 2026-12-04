@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, paragraf terakhir, kutipan Yoh 16:33\",\"severity\":\"major\",\"source_quote\":\"In the world ye shall have tribulation\",\"suggested_fix\":\"Ganti “Dalam dunia kamu menderita penganiayaan” dengan “Di dunia kamu akan mengalami penderitaan”, dengan mempertahankan tag dan rujukan yang ada.\",\"translation_quote\":\"Dalam dunia kamu menderita penganiayaan\"},{\"location\":\"translation.html, paragraf yang dimulai dengan “Kekuatan”\",\"severity\":\"minor\",\"source_quote\":\"<em><strong>His</strong></em> power, given to us\",\"suggested_fix\":\"Hapus spasi sebelum tag penekanan agar menjadi “Kuasa<em><strong>-Nya</strong></em>, yang diberikan kepada kita”.\",\"translation_quote\":\"Kuasa <em><strong>-Nya</strong></em>, yang diberikan kepada kita\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 830,
+    "content_evidence_truncated": false,
+    "content_sha256": "8725c77a80625cc3589a5611bb21331a2134010377afe7692c4616f79c68b36e",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 292,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 75,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5762,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4659,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6054
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

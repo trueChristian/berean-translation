@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:12+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, avsnitt 3, sitatet fra 1 Pet 3:15\",\n      \"severity\": \"major\",\n      \"source_quote\": \"But sanctify the Lord God in your hearts\",\n      \"suggested_fix\": \"Erstatt «Men hell Herren Gud i hjertene deres» med «Men hold Herren Gud hellig i hjertene deres».\",\n      \"translation_quote\": \"Men hell Herren Gud i hjertene deres\"\n    },\n    {\n      \"location\": \"translation.html, avsnitt 6, første setning\",\n      \"severity\": \"major\",\n      \"source_quote\": \"There are principles given in God’s Word that, if we have not embraced them, we will also ‘reel in a tizzy’ when faced with things like the pandemic that is completely out of our control.\",\n      \"suggested_fix\": \"Endre setningen til: «Guds ord gir oss prinsipper. Hvis vi ikke har tatt dem til oss, vil også vi bli «rystet og satt ut» når vi møter ting som pandemien, som er helt utenfor vår kontroll.»\",\n      \"translation_quote\": \"Guds ord gir prinsipper som vi også vil bli «rystet og satt ut» av når vi møter ting som pandemien, som er helt utenfor vår kontroll, dersom vi ikke har tatt dem til oss.\"\n    },\n    {\n      \"location\": \"translation.html, avsnitt 15, siste setning\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"then we will need to stand and “obey God rather than men.”\",\n      \"suggested_fix\": \"Erstatt «lydigere Gud enn mennesker» med «lyde Gud mer enn mennesker».\",\n      \"translation_quote\": \"Da må vi stå fast og «lydigere Gud enn mennesker».\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 92\n}",
+    "content_bytes": 1591,
+    "content_evidence_truncated": false,
+    "content_sha256": "16867935b4a403d760c0bec38328ad63d7a09409ceb72477604dd3a65c2b3c3e",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 535,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 101,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8631,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7528,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9166
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

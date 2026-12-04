@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:53+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, blockquote.lyrics, 제3연\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Angels to beckon me / Nearer, my God, to Thee\",\n      \"suggested_fix\": \"해당 행을 “천사들이 내게 손짓하여 부르게 하소서”로 고쳐, 천사들이 화자를 하나님께 더 가까이 부른다는 뜻을 보존하십시오.\",\n      \"translation_quote\": \"천사들이 나를 손짓하게 하소서\"\n    },\n    {\n      \"location\": \"translation.html, 존스타운 홍수 문단\",\n      \"severity\": \"major\",\n      \"source_quote\": \"A young woman, prepared to be a missionary, and on her way to the far east\",\n      \"suggested_fix\": \"“선교사가 될 준비를 마치고 극동으로 향하던 한 젊은 여성이”로 수정하십시오.\",\n      \"translation_quote\": \"동방 선교사가 되기 위해 떠나려던 한 젊은 여성이\"\n    },\n    {\n      \"location\": \"translation.html, 존스타운 홍수 문단\",\n      \"severity\": \"major\",\n      \"source_quote\": \"trapped in a railroad car which was turned up on end\",\n      \"suggested_fix\": \"“한쪽 끝이 위로 들려 수직으로 선 철도 차량에 갇혔다”로 수정하십시오. 원문은 차량이 거꾸로 뒤집혔다고 하지 않습니다.\",\n      \"translation_quote\": \"철도 차량에 갇혀 차량이 거꾸로 뒤집힌 채\"\n    },\n    {\n      \"location\": \"translation.html, 사라의 출생 문단, 자매의 협업 문단, 출판 경위 문단\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Sarah and her older sister Eliza; Sarah and her older sister Eliza; The elder sister being an accomplished musician; Sarah’s older sister\",\n      \"suggested_fix\": \"여성인 사라와 언니의 관계이므로 해당 위치의 “누나”를 모두 “언니”로 수정하십시오.\",\n      \"translation_quote\": \"사라와 그녀의 누나 엘리자도; 사라와 누나 엘리자는; 누나는 뛰어난 음악가였고; 사라의 누나 엘리자가\"\n    },\n    {\n      \"location\": \"translation.html, blockquote.lyrics, 제4연 첫 두 행\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Then, with my waking thoughts / Bright with Thy praise\",\n      \"suggested_fix\": \"두 행을 “그때 잠에서 깨어난 내 생각이<br>\\n    주를 찬양하며 빛나는 가운데,”로 수정하여, 잠에서 깨어난 생각이 찬양으로 빛난다는 연결을 명확하게 하십시오.\",\n      \"translation_quote\": \"그때, 깨어 있을 때의 내 생각들로<br>\\n    주의 찬양으로 빛나리니,\"\n    },\n    {\n      \"location\": \"translation.html, 타이타닉 문단\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"the proud and ill-fated ship\",\n      \"suggested_fix\": \"“위풍당당했으나 비운을 맞은 선박”으로 수정하십시오. 여기서 proud는 배의 당당한 위용을 나타내며 자만심을 지녔다는 비난이 아닙니다.\",\n      \"translation_quote\": \"자만심 많고 운명에 불행했던 선박\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 90\n}",
+    "content_bytes": 3071,
+    "content_evidence_truncated": false,
+    "content_sha256": "988c8cdb558caa1cd12dc68acfb937e25d95ffd226b91f3a391adc4638553853",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 855,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 40,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5857,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4754,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6712
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

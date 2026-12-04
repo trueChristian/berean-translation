@@ -1,0 +1,129 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "d7196064-35c2-4d15-b5a2-fc83a5d3f7f9",
+    "response_id": "chatcmpl-ErL4ecCRmpfycRdhQ6ToFcwVJxF78",
+    "usage": {
+      "completion_tokens": 2017,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 90,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3501,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2398,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5518
+    }
+  },
+  "received_at": "2026-12-04T10:52:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, first paragraph, description of God's ordering of the year",
+        "severity": "major",
+        "source_quote": "which only an Almighty Creator God can arrange in such a way that will magnify His worthy power and excellence",
+        "suggested_fix": "Replace this clause with: \"שרק אלוהים הבורא הכול־יכול יכול לסדר באופן שיפאר את גבורתו ואת מעלתו הראויות לשבח\".",
+        "translation_quote": "רק כמסוגל לארגן זאת אלוהים הבורא הכל-יכול כך שימשיל כבוד ועצמה ראויים לו"
+      },
+      {
+        "location": "html, second paragraph, cited article title and following sentence; third paragraph, opening",
+        "severity": "major",
+        "source_quote": "“God’s Faithfulness Manifest Even in the Curse”; “God’s faithfulness to man”; “Despite God’s faithfulness to us”",
+        "suggested_fix": "Use \"נאמנות אלוהים מתגלה גם בקללה\" for the cited title, \"נאמנותו של אלוהים לאדם\" in the following sentence, and \"למרות נאמנותו של אלוהים כלפינו\" at the opening of the third paragraph. These occurrences refer to God's faithfulness, not His faith or His faithful followers.",
+        "translation_quote": "\"אמוני אלוהים מתגלים אף בתוך הקללה\"; \"אמונתו של אלוהים לאדם\"; \"למרות אמונת אלוהים כלפינו\""
+      },
+      {
+        "location": "html, third paragraph, effects of church and relationship struggles",
+        "severity": "major",
+        "source_quote": "church and relationship struggles rob us of sleep",
+        "suggested_fix": "Replace with \"קשיים בקהילה ובמערכות יחסים גוזלים מאיתנו שינה\".",
+        "translation_quote": "מאבקים בכנסייה ובמערכות יחסים הורגים אותנו משינה"
+      },
+      {
+        "location": "html, third paragraph, schedules and introduction to the doctor's column",
+        "severity": "major",
+        "source_quote": "the demands of our schedules have us hopping from one event to the next”; “guides us as we face the maze of life",
+        "suggested_fix": "Replace the first clause with \"ודרישות לוח הזמנים גורמות לנו להתרוצץ מאירוע לאירוע\" and replace \"בעודם משוטטים במבוך החיים\" with \"כשאנו מתמודדים עם מבוך החיים\".",
+        "translation_quote": "דרישות לוח הזמנים משאירות אותנו רוצות מעוד אירוע לאירוע”; “מנחה אותנו בעודם משוטטים במבוך החיים"
+      },
+      {
+        "location": "html, third paragraph, description of the doctor's advice",
+        "severity": "major",
+        "source_quote": "practical and Biblical solutions",
+        "suggested_fix": "Replace \"פתרונות מעשיים ותנכיים\" with \"פתרונות מעשיים המבוססים על כתבי הקודש\" to avoid restricting the Christian reference to the Hebrew Bible alone.",
+        "translation_quote": "פתרונות מעשיים ותנכיים"
+      },
+      {
+        "location": "html, accident paragraph, preparation for new poultry",
+        "severity": "major",
+        "source_quote": "cleaning out our broiler houses in preparation for a new flock",
+        "suggested_fix": "Replace with \"ניקיתי את לולי הפטם שלנו לקראת להקה חדשה\".",
+        "translation_quote": "ניקיתי את בתי הגידול שלנו כהכנה לעדר חדש"
+      },
+      {
+        "location": "html, accident paragraph, tractor movement and loss of balance",
+        "severity": "major",
+        "source_quote": "my foot accidentally hit the hydrostatic pedal, lurching the tractor forward and throwing me off-balance",
+        "suggested_fix": "Replace with \"רגלי פגעה בטעות בדוושה ההידרוסטטית, והטרקטור זינק קדימה וגרם לי לאבד את שיווי המשקל\".",
+        "translation_quote": "רגלי בעידה בטעות על דוושת ההידרוסטט והטרקטור השתחרר קדימה והשליכני מאוזן"
+      },
+      {
+        "location": "html, accident paragraph, escape from the tractor",
+        "severity": "major",
+        "source_quote": "My foot slipped out of my shoe”; “The tractor slowly headed off with my shoe still wedged under the pedal.",
+        "suggested_fix": "Use \"כף רגלי החליקה מתוך הנעל\" and \"הטרקטור נסע לאיטו הלאה כשנעלי עדיין תקועה מתחת לדוושה\". The foot escapes while the single shoe remains trapped.",
+        "translation_quote": "נעלי החלקה מתוך כף רגלי”; “הטרקטור איטית נסע הלאה כשנעלי עוד תקועות מתחת לדוושה"
+      },
+      {
+        "location": "html, accident paragraph, Proverbs quotation",
+        "severity": "major",
+        "source_quote": "and shall keep thy foot from being taken",
+        "suggested_fix": "Replace \"וישמור את רגלך מלהיפגע\" with \"וישמור על רגלך שלא תילכד\". Preserve the existing reference.",
+        "translation_quote": "וישמור את רגלך מלהיפגע"
+      },
+      {
+        "location": "html, div.poem, lines 2–4",
+        "severity": "major",
+        "source_quote": "My rising soul surveys,\nTransported with the view, I’m lost\nIn wonder, love and praise.",
+        "suggested_fix": "Replace these three lines, preserving the <br> tags, with \"נשמתי המתרוממת סוקרת,<br>\n    נפעם מן המראה, אני שוקע<br>\n    בפליאה, באהבה ובהלל.\" This removes the invented recurring shame and restores the speaker's response of wonder.",
+        "translation_quote": "נשקלות על ידי נשמתי העולה,\n    נעתק מרוב המראה, אבוש לעתים קרובות\n    בתמיהה, אהבה ותשבחות."
+      },
+      {
+        "location": "html, first paragraph, opening and description of human minds",
+        "severity": "minor",
+        "source_quote": "Greetings in the worthy name”; “what this new year will bring”; “our finite, negative minds",
+        "suggested_fix": "Use \"ברכות בשמו הנשגב של אדוננו ישוע המשיח\", \"מה תביא עמה השנה החדשה\", and \"מחשבותינו המוגבלות והשליליות\" respectively.",
+        "translation_quote": "ברכות בשם הראוי”; “מה יביא עתה השנה החדשה”; “נשמותינו הסופיות והפסימיות"
+      },
+      {
+        "location": "html, second and third paragraphs, grammatical errors",
+        "severity": "minor",
+        "source_quote": "we have no reason to doubt God will do the same”; “Our bodies and minds are not created to handle this.",
+        "suggested_fix": "Use \"אין לנו סיבה לפקפק בכך שאלוהים יעשה אותו הדבר\" and \"גופנו ומוחנו לא נבראו להתמודד עם זה\".",
+        "translation_quote": "אין לנו סיבה לספק בכך שאלוהים יעשה את אותן הדברים”; “גופנו ומוחנו אינם נבראו כדי להתמודד עם זה."
+      },
+      {
+        "location": "html, bicycle paragraph, concluding sentence",
+        "severity": "minor",
+        "source_quote": "We may end up with more stress than we bargained for.",
+        "suggested_fix": "Replace with \"אנו עלולים למצוא את עצמנו עם יותר לחץ מכפי שציפינו\".",
+        "translation_quote": "עלול להסתיים בכך שנצבור יותר לחץ ממה שחששנו."
+      },
+      {
+        "location": "html, introduction to the hymn and closing thanksgiving",
+        "severity": "minor",
+        "source_quote": "let’s join the hymnwriter in worship”; “to the work of His kingdom in heartfelt thanksgiving",
+        "suggested_fix": "Use \"בואו נצטרף למחבר המזמור בהלל לאל, כפי שהוא כותב:\" and \"ולמען העבודה למען מלכותו, בהודיה מעומק הלב\" respectively.",
+        "translation_quote": "בואו נצטרף למחבר ההמנון שבשבח”; “ולעבודה לממלכתו בהוד תודה"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 65
+  }
+}

@@ -5,11 +5,61 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 752,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 122,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11695,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10592,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12447
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html: абзац «Иисус сказал…» в разделе «Никто не знает времени»",
+      "severity": "major",
+      "source_quote": "Therefore be ye also ready: for in such an hour as ye think not the Son of man cometh –Mat 24:44.",
+      "suggested_fix": "Заменить текст внутри <em> на: «Потому и вы будьте готовы: ибо в час, когда вы не ожидаете, придет Сын Человеческий –Мф 24:44.»",
+      "translation_quote": "Итак, бодрствуйте, потому что не знаете, в который час Господь ваш придет –Мф 24:44."
+    },
+    {
+      "location": "html: абзацы «Как христианин, ты растишь…» и «Дорогой друг, остается простой факт…»",
+      "severity": "major",
+      "source_quote": "As a Christian, what you feed will grow. [...] So, what are you exercising and feeding—your flesh or the Spirit?",
+      "suggested_fix": "Первое предложение заменить на «В твоей христианской жизни будет расти то, что ты питаешь». Вопрос во втором указанном абзаце заменить на «Итак, что ты укрепляешь упражнениями и питаешь — свою плоть или Дух?»",
+      "translation_quote": "Как христианин, ты растишь то, чем питаешься. [...] Итак, что ты укрепляешь упражнениями и чем питаешься — плотью или Духом?"
+    },
+    {
+      "location": "html: предсмертные слова Чарльза Сперджена и Дуайта Л. Муди",
+      "severity": "minor",
+      "source_quote": "This is my coronation day. [В обеих цитатах.]",
+      "suggested_fix": "В обеих цитатах заменить «Сегодня день моего торжества» на «Сегодня день моего увенчания». Это сохранит образ получения венца, а не только общего торжества.",
+      "translation_quote": "Сегодня день моего торжества. [В обеих цитатах.]"
+    },
+    {
+      "location": "html: первый абзац раздела «Никто не знает времени»",
+      "severity": "minor",
+      "source_quote": "It could be that you have only one more week here on this earth.",
+      "suggested_fix": "Заменить «на земле тебе осталось всего одна неделя» на «на земле тебе осталась всего одна неделя».",
+      "translation_quote": "Возможно, на земле тебе осталось всего одна неделя."
+    }
+  ],
   "id": "0889e0611ece8b30cf018c0341ab2f63",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "rus",
@@ -98,11 +148,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/9212878d9903b55c6f8ce131ec4ce1c097dbedd5b5e58506db3fa61a73dd59c7.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +167,7 @@
     "total_reserved_usd": 0.822838,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "f9a03af7f8bdd10cb2787f84e1719152da6649fcbd7e8f5cf7ba8e8ce50c94f2",
   "translation_model_actual": "gpt-6-luna"

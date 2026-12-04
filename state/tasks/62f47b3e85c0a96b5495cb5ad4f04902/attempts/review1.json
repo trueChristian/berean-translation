@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:00+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html، پیراگراف 2\",\n      \"severity\": \"major\",\n      \"source_quote\": \"then the establishment and their rules became the enemy of the group\",\n      \"suggested_fix\": \"متعلقہ عبارت بدلیں: ”تو پھر قائم شدہ مقتدر ادارے اور ان کے قواعد گروپ کے دشمن بن گئے۔“\",\n      \"translation_quote\": \"تو پھر اس قیام اور اس کے قواعد گروپ کے دشمن بن گئے۔\"\n    },\n    {\n      \"location\": \"translation.html، پیراگراف 7\",\n      \"severity\": \"major\",\n      \"source_quote\": \"and in the next verse they stoned him\",\n      \"suggested_fix\": \"عبارت یوں کریں: ”اور اگلی آیت میں انہوں نے اسے سنگسار کیا۔“ ہلاکت کا اضافہ حذف کریں؛ انگریزی متن موت واقع ہونے کا دعویٰ نہیں کرتا۔\",\n      \"translation_quote\": \"اور اگلے آیت میں انہوں نے اسے پتھر مار کر ہلاک کیا۔\"\n    },\n    {\n      \"location\": \"translation.html، پیراگراف 8، رومیوں 2:5-6 کا اقتباس\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Who will render to every man according to his deeds\",\n      \"suggested_fix\": \"”جو ہر آدمی کو اس کے <strong><u>اعمال</u></strong> کے مطابق سزا دے گا“ کی جگہ ”جو ہر آدمی کو اس کے <strong><u>اعمال</u></strong> کے مطابق بدلہ دے گا“ لکھیں۔\",\n      \"translation_quote\": \"جو ہر آدمی کو اس کے <strong><u>اعمال</u></strong> کے مطابق سزا دے گا\"\n    },\n    {\n      \"location\": \"translation.html، پیراگراف 9\",\n      \"severity\": \"major\",\n      \"source_quote\": \"the biblical books of the Kings and the Chronicles\",\n      \"suggested_fix\": \"کتابوں کے نام یوں لکھیں: ”بائبل کی سلاطین اور تواریخ کی کتابوں میں“۔\",\n      \"translation_quote\": \"سلاطین اور رجال التواریخ کی کتابوں میں\"\n    },\n    {\n      \"location\": \"translation.html، پیراگراف 10\",\n      \"severity\": \"major\",\n      \"source_quote\": \"or it can explain away the Bible’s concepts of good and evil\",\n      \"suggested_fix\": \"متعلقہ شق یوں کریں: ”یا یہ تاویلیں پیش کر کے بائبل کے نیکی اور بدی کے تصورات کو بے اثر کر سکتی ہے۔“\",\n      \"translation_quote\": \"یا یہ بائبل کے اچھائی اور برائی کے تصورات کو آسانی سے بیان کر سکتی ہے۔\"\n    },\n    {\n      \"location\": \"translation.html، پیراگراف 11\",\n      \"severity\": \"major\",\n      \"source_quote\": \"to accept unscriptural modern doctrines\",\n      \"suggested_fix\": \"”غیر صحییح جدید عقائد“ کی جگہ ”کلامِ مقدس کے خلاف جدید عقائد“ لکھیں تاکہ عقائد کو پرکھنے کا اصل معیار محفوظ رہے۔\",\n      \"translation_quote\": \"غیر صحییح جدید عقائد قبول کرنے\"\n    },\n    {\n      \"location\": \"translation.html، پیراگراف 1، 4، 7، 8 اور 10\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"negative by-product; his or her personal beliefs; my outlook and opinions; Paul; God’s judgement throne; for the right or the wrong\",\n      \"suggested_fix\": \"بالترتیب ”منفی ضمنی نتیجہ“، ”اپنے ذاتی عقائد“، ”میرا نظریہ اور میری آراء“، ”پولس“، ”خدا کے تختِ عدالت“ اور ”صحیح یا غلط سمت میں“ استعمال کریں۔\",\n      \"translation_quote\": \"منفی ضمنی شاخ؛ اپنی ذاتی عقائد؛ میری نظریہ اور رائے؛ پال؛ خدا کے عدل تختِ فیصل؛ سہی یا غلط سمت میں\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 81\n}",
+    "content_bytes": 3985,
+    "content_evidence_truncated": false,
+    "content_sha256": "6d471b1fc85c86c99093deeda78dbc979d6570023a17d2523517adcae125a1c4",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1079,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 149,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4642,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3539,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5721
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -5,11 +5,54 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 709,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 238,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8588,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7485,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9297
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html، الفقرة 23، السؤال عن الاستعداد لقول الحق",
+      "severity": "major",
+      "source_quote": "But if we are not unwilling to speak the truth if it means someone will be displeased with us, are we not then at fault?",
+      "suggested_fix": "لمطابقة النفي المزدوج المطبوع في المصدر، استبدل السؤال بـ: «لكن إذا كنا مستعدين للتكلم بالحق حين يعني ذلك أن أحدًا سيغضب منا، ألسنا عندئذ مخطئين؟» ولا تُصحَّح مفارقة المصدر المنطقية ضمن الترجمة.",
+      "translation_quote": "لكن إذا لم نكن مستعدين للتكلم بالحق حين يعني ذلك أن أحدًا سيغضب منا، ألسنا عندئذ مخطئين؟"
+    },
+    {
+      "location": "html، الفقرة 17، السؤال عن التأثر بكلام الإخوة",
+      "severity": "major",
+      "source_quote": "Have we become so easily offended that we can no longer hear God speaking through our brothers?",
+      "suggested_fix": "استبدل «سريعي الإساءة» بـ«سريعي الاستياء» للحفاظ على معنى التأثر بالإساءة، لا الإساءة إلى الآخرين.",
+      "translation_quote": "هل أصبحنا سريعي الإساءة إلى حد أننا لم نعد نسمع الله يتكلم من خلال إخوتنا؟"
+    },
+    {
+      "location": "html، الفقرة 15، الجملة الأخيرة",
+      "severity": "minor",
+      "source_quote": "we should pray that God would work in our hearts so that we change",
+      "suggested_fix": "استبدل «لكي يعمل الله في قلوبنا فنحن نتغير» بـ«لكي يعمل الله في قلوبنا فنتغير».",
+      "translation_quote": "علينا أن نصلي لكي يعمل الله في قلوبنا فنحن نتغير"
+    }
+  ],
   "id": "8709f8e8441b7f63e48132480553ace0",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "ara",
@@ -98,11 +141,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/d1ae27abd9f0e6e997b108a904b36e37aa48ab951949c18743476ad899928ca9.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +160,7 @@
     "total_reserved_usd": 0.769502,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "80c0df8f0bcb897cdee2f41c8b2317fe9a0b44a1ee3c6dde5c65ccd2b2bac2e7",
   "translation_model_actual": "gpt-6-luna"

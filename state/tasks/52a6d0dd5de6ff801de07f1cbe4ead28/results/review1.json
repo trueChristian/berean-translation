@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "2997c258-040b-4a45-b8d5-6f118f77c59e",
+    "response_id": "chatcmpl-ErL3K3DL87EGFvm3ttraWdhDCjxOT",
+    "usage": {
+      "completion_tokens": 321,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 113,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5067,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3964,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5388
+    }
+  },
+  "received_at": "2026-12-04T10:52:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, aya ya 3",
+        "severity": "minor",
+        "source_quote": "It starts out with",
+        "suggested_fix": "Badilisha “Unaaanza” kuwa “Unaanza”.",
+        "translation_quote": "Unaaanza kwa kusema"
+      },
+      {
+        "location": "translation.html, aya ya 4",
+        "severity": "minor",
+        "source_quote": "Or are we only doing just enough so that we can get by?",
+        "suggested_fix": "Au tunafanya tu kiwango cha chini kinachohitajika ili tuonekane tumetimiza wajibu wetu?",
+        "translation_quote": "Au tunafanya tu kiasi cha kutosha ili tuendelee kuishi?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:16+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, opening Scripture quotation\",\n      \"severity\": \"major\",\n      \"source_quote\": \"the spirit of wisdom and revelation in the knowledge of him: The eyes of your understanding being enlightened\",\n      \"suggested_fix\": \"החליפו את הקטע ב: ״רוח של חוכמה והתגלות בהכרתו, ושעיני הבנתכם יוארו״.\",\n      \"translation_quote\": \"רוח חכמה ותגליות בידע אותו; ויערת עיני בינתכם\"\n    },\n    {\n      \"location\": \"html, paragraph introducing Luke 19\",\n      \"severity\": \"major\",\n      \"source_quote\": \"the parable of the nobleman giving his servants talents to invest\",\n      \"suggested_fix\": \"החליפו את משפט הפתיחה ב: ״בלוקס פרק 19 מופיע משל על אציל שנתן לעבדיו סכומי כסף להשקעה.״ כאן מדובר בכסף שהופקד בידיהם, ולא בכישורים.\",\n      \"translation_quote\": \"בבשורת לוקס, פרק 19, היא משל האציל שנותן לעבדיו כישורים להשקעה\"\n    },\n    {\n      \"location\": \"html, “Personal responsibility” paragraph, both missionary-context expressions\",\n      \"severity\": \"major\",\n      \"source_quote\": \"in a mission-oriented place ... whether it is at home, on the job, or on the mission field\",\n      \"suggested_fix\": \"החליפו את ״בשדה משימות״ ב״במסגרת העוסקת בשליחות להפצת הבשורה״, ואת ״בשדה המשימות״ ב״בשליחות להפצת הבשורה״.\",\n      \"translation_quote\": \"בשדה משימות ... בין אם בבית, בעבודה או בשדה המשימות\"\n    },\n    {\n      \"location\": \"html, paragraph beginning “We all have opportunities,” Matthew 5:13 quotation\",\n      \"severity\": \"major\",\n      \"source_quote\": \"but if the salt have lost his savour, wherewith shall it be salted?\",\n      \"suggested_fix\": \"החליפו את ״אך אם יאבד המלח את טעמו, באשר ימלחו?״ ב״אך אם יאבד המלח את טעמו, במה יוחזר לו טעמו?״.\",\n      \"translation_quote\": \"אך אם יאבד המלח את טעמו, באשר ימלחו?\"\n    },\n    {\n      \"location\": \"html, paragraph beginning “We all have opportunities,” concluding sentence\",\n      \"severity\": \"major\",\n      \"source_quote\": \"praying and reading the Bible\",\n      \"suggested_fix\": \"החליפו את ״בתפילה ובקריאת התנ״ך״ ב״בתפילה ובקריאת כתבי הקודש״, כדי לכלול גם את הברית החדשה.\",\n      \"translation_quote\": \"בתפילה ובקריאת התנ\\\"ך\"\n    },\n    {\n      \"location\": \"html, Hebrews 12:1–2 quotation\",\n      \"severity\": \"major\",\n      \"source_quote\": \"the sin which doth so easily beset us ... Jesus the author and finisher of our faith\",\n      \"suggested_fix\": \"החליפו את ״החטא המולה בקלות״ ב״החטא הלוכד אותנו בקלות כה רבה״, ואת ״ישוע מחולל האמונה ומושלמתה״ ב״ישוע, מחולל אמונתנו ומשלים אותה״.\",\n      \"translation_quote\": \"החטא המולה בקלות ... ישוע מחולל האמונה ומושלמתה\"\n    },\n    {\n      \"location\": \"html, paragraph beginning “Some time ago”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"come to my office ... personal and relational challenges ... there was probably a deeper reason\",\n      \"suggested_fix\": \"החליפו את ״בא אל משרדתי״ ב״בא למשרדי״, את ״אתגרים אישיים ויחסיים״ ב״קשיים אישיים וקשיים במערכות יחסים״, ואת ״הבנתי שהייתה סיבה עמוקה יותר״ ב״הבנתי שכנראה הייתה סיבה עמוקה יותר״.\",\n      \"translation_quote\": \"בא אל משרדתי ... אתגרים אישיים ויחסיים ... הבנתי שהייתה סיבה עמוקה יותר\"\n    },\n    {\n      \"location\": \"html, paragraph beginning “This parable applies”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"While we do not all own equal responsibilities, we have all been given “talents” to use.\",\n      \"suggested_fix\": \"החליפו את המשפט ב: ״אף שלא מוטלת על כולנו אחריות שווה, לכולנו ניתנו 'כישורים' לשימושנו.״\",\n      \"translation_quote\": \"למרות שאין לכולנו אותן אחריותות, נתנו לנו כולנו \\\"כישורים\\\" להשתמש בהם.\"\n    },\n    {\n      \"location\": \"subtitle\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"LIVING AS YOUTH WITH AN ETERNAL PERSPECTIVE\",\n      \"suggested_fix\": \"החליפו ב״לחיות כצעירים מתוך נקודת מבט של הנצח״. ״מבט נצחי״ עלול להשתמע כמבט שנמשך לנצח, במקום נקודת מבט המכוונת לנצח.\",\n      \"translation_quote\": \"לחיות כנוער עם מבט נצחי\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 83\n}",
+    "content_bytes": 5087,
+    "content_evidence_truncated": false,
+    "content_sha256": "690ef1b4903c4a5a94231bdc065dcc18c674b8f63cc497b6f43b8de39c568a7c",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1354,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 105,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5397,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4294,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6751
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

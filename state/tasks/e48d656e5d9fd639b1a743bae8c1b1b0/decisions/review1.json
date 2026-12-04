@@ -1,0 +1,126 @@
+{
+  "findings": [
+    {
+      "location": "html, opening paragraph",
+      "severity": "major",
+      "source_quote": "After he was several inches off",
+      "suggested_fix": "Vervang “Nadat hy veral duim daarvandaan was” met “Nadat hy etlike duim van die streep afgewyk het”.",
+      "translation_quote": "Nadat hy veral duim daarvandaan was"
+    },
+    {
+      "location": "html, paragraph beginning “Daar is ander”",
+      "severity": "major",
+      "source_quote": "the love of money, covetousness, and a love of pleasure",
+      "suggested_fix": "Vervang “afgunstigheid” met “hebsug”.",
+      "translation_quote": "'n liefde vir geld, afgunstigheid en 'n liefde vir plesier"
+    },
+    {
+      "location": "html, paragraph about short-term missions",
+      "severity": "major",
+      "source_quote": "They haven’t been taught to deny the flesh; they haven’t seen their parents deny the flesh.",
+      "suggested_fix": "Gebruik in albei gevalle “die vlees verloën” eerder as “die vlees ontken”.",
+      "translation_quote": "Hulle is nie geleer om die vlees te ontken nie; hulle het nie gesien hoe hul ouers die vlees ontken nie."
+    },
+    {
+      "location": "html, quotation of 1 John 2:4",
+      "severity": "major",
+      "source_quote": "He that saith, I know him, and keepeth not his commandments, is a liar",
+      "suggested_fix": "Vervang dié gedeelte met “Wie sê: Ek ken Hom, en nie sy gebooie hou nie, is 'n leuenaar”.",
+      "translation_quote": "Wie sê: Ek ken Hom, en hou nie sy gebooie nie, die ség: hy is 'n leuenaar"
+    },
+    {
+      "location": "html, heading “Dress”",
+      "severity": "major",
+      "source_quote": "Dress",
+      "suggested_fix": "Vervang die opskrifteks met “Kleredrag”, met behoud van die h2-etikette.",
+      "translation_quote": "Aantreklike klere"
+    },
+    {
+      "location": "html, first paragraph under “Dress”",
+      "severity": "major",
+      "source_quote": "a woman of the world who is obviously dressed immodestly, or a woman of the church dressed with a cape dress that is form-fitting",
+      "suggested_fix": "Vervang dié gedeelte met “'n wêreldse vrou wat duidelik onbeskeie geklee is, of 'n vrou van die kerk wat 'n styfpassende rok met 'n skouerkapie dra”.",
+      "translation_quote": "'n vrou van die wêreld wat duidelik onkuis gedra is, of 'n vrou van die kerk wat 'n mantelrok dra wat vorm-sowelend is"
+    },
+    {
+      "location": "html, quotation of James 5:5-6",
+      "severity": "major",
+      "source_quote": "Ye have lived in pleasure on the earth, and been wanton; ye have nourished your hearts, as in a day of slaughter.",
+      "suggested_fix": "Vervang die eerste sin met “Julle het op die aarde in weelde en losbandigheid geleef; julle het julle harte gevoed soos op 'n dag van slagting.”",
+      "translation_quote": "Julle het op die aarde geleef in plesier en te na geleef; julle het julle harte gevoed op die dag van slachting."
+    },
+    {
+      "location": "html, quotation of 2 Timothy 3:1-5",
+      "severity": "major",
+      "source_quote": "blasphemers ... trucebreakers ... incontinent ... heady ... but denying the power thereof",
+      "suggested_fix": "Vervang onderskeidelik met “lasteraars”, “verbondsbrekers”, “sonder selfbeheersing”, “roekeloos” en “maar hulle ontken die krag daarvan”. Behou die res van die aanhaling en die verwysing.",
+      "translation_quote": "lastering betig ... verbruikers van ooreenkomste ... onkuis ... waagmoedig ... maar verbaal ontken hulle die krag daarvan"
+    },
+    {
+      "location": "html, final sentence of paragraph beginning “Dit is nie 'n volledige lys nie”",
+      "severity": "major",
+      "source_quote": "Remember a little leaven leavens the lump. (1 Corinthians 5)",
+      "suggested_fix": "Vervang met “Onthou, 'n bietjie suurdeeg deursuur die hele deeg. (1 Korintiërs 5)”",
+      "translation_quote": "Onthou 'n bietjie gis maak die deeg vol—(1 Korintiërs 5)."
+    },
+    {
+      "location": "html, paragraph beginning “Ek moes dink”",
+      "severity": "minor",
+      "source_quote": "let’s not be critical ... considering where we used to be",
+      "suggested_fix": "Vervang “kom ons wees nie kritiek nie” met “laat ons nie krities wees nie” en “waarheen ons vroeër gegaan het” met “waar ons vroeër was”.",
+      "translation_quote": "kom ons wees nie kritiek nie ... waarheen ons vroeër gegaan het"
+    },
+    {
+      "location": "html, opening paragraph",
+      "severity": "minor",
+      "source_quote": "plywood ... he pretended to ignore him",
+      "suggested_fix": "Gebruik “laaghoutplaat” vir albei gevalle van “multiplexplaat”, en vervang “hy het voorgee” met “hy het voorgegee”.",
+      "translation_quote": "multiplexplaat ... multiplexplaat ... hy het voorgee om hom te ignoreer"
+    },
+    {
+      "location": "html, battlefield paragraph",
+      "severity": "minor",
+      "source_quote": "a soldier marching out to battle ... ammunition clip",
+      "suggested_fix": "Vervang “'n soldaat wat sien uitmarseer om te veg” met “'n soldaat wat na die slagveld uitmarsjeer”, en “ammunisieklip” met “magasyn”.",
+      "translation_quote": "'n soldaat wat sien uitmarseer om te veg ... ammunisieklip"
+    },
+    {
+      "location": "html, first paragraph under “Dress”",
+      "severity": "minor",
+      "source_quote": "how we appear on the outside ... Dear ones",
+      "suggested_fix": "Vervang “hoe ons buitendien lyk” met “hoe ons van buite lyk” en “Bestees” met “Geliefdes”.",
+      "translation_quote": "hoe ons buitendien lyk ... Bestees"
+    },
+    {
+      "location": "html, second paragraph under “Dress”",
+      "severity": "minor",
+      "source_quote": "The men untuck the shirt ... grow out the hair a little. Buy a pair of the “cool” name brand shoes",
+      "suggested_fix": "Gebruik “Die mans begin hul hemde buite hul broeke dra” vir die eerste frase, “laat hul hare 'n bietjie langer groei” vir die tweede en “Koop 'n paar van die ‘gewilde’ handelsmerkskoene” vir die derde.",
+      "translation_quote": "Die mans steek die hemp los ... groeël die haar 'n bietjie uit. Koop 'n paar van die “koel” handelsmerk skoene"
+    },
+    {
+      "location": "html, quotation of 2 Timothy 3:1-5",
+      "severity": "minor",
+      "source_quote": "boasters ... disobedient to parents",
+      "suggested_fix": "Vervang “opscheppers” met “grootpraters” en “ouders” met “ouers”.",
+      "translation_quote": "opscheppers ... ongehoorsaam aan ouders"
+    },
+    {
+      "location": "html, paragraph beginning “Onthou, wanneer ons”",
+      "severity": "minor",
+      "source_quote": "Do we enjoy hymn sings anymore? ... they don’t need to follow Jesus",
+      "suggested_fix": "Vervang “Geniet ons nog liedere sing?” met “Geniet ons nog byeenkomste waar ons geestelike liedere sing?” en “dat hulle nie aan Jesus hoef te volg nie” met “dat hulle Jesus nie hoef te volg nie”.",
+      "translation_quote": "Geniet ons nog liedere sing? ... dat hulle nie aan Jesus hoef te volg nie"
+    },
+    {
+      "location": "html, final paragraph",
+      "severity": "minor",
+      "source_quote": "Maybe we can maintain",
+      "suggested_fix": "Vervang “Miskien kan ons handhaaf” met “Miskien kan ons self standhou”.",
+      "translation_quote": "Miskien kan ons handhaaf"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

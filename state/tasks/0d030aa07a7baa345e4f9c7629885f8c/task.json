@@ -5,11 +5,47 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 425,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 73,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7575,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6472,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8000
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html، پہلا p.drop-cap",
+      "severity": "major",
+      "source_quote": "What are plain mothers of today telling their daughters",
+      "suggested_fix": "”آج سادگی پسند مسیحی مائیں اپنی بیٹیوں کو",
+      "translation_quote": "”آج کی عام مائیں اپنی بیٹیوں کو"
+    },
+    {
+      "location": "translation.html، پیراگراف جو «ہم انہیں کیا سکھا رہی ہیں؟» اور «باڈی اسپرے عطر بن جاتا ہے» سے شروع ہوتے ہیں",
+      "severity": "major",
+      "source_quote": "a snug little shrug from the sweater rack; The shrugs get tighter, and the sleeves get shorter",
+      "suggested_fix": "پہلے مقام پر «ایک تنگ سا شال نما کپڑا» کو «ایک چھوٹی سی چست، مختصر جیکٹ» سے بدلیں؛ دوسرے مقام پر «شالیں زیادہ تنگ ہوتی جاتی ہیں اور آستینیں چھوٹی» کو «یہ مختصر جیکٹیں زیادہ چست ہوتی جاتی ہیں اور ان کی آستینیں چھوٹی» سے بدلیں۔ باقی متن اور HTML برقرار رکھیں۔",
+      "translation_quote": "سویٹر کے ریک سے ایک تنگ سا شال نما کپڑا؛ شالیں زیادہ تنگ ہوتی جاتی ہیں اور آستینیں چھوٹی"
+    }
+  ],
   "id": "0d030aa07a7baa345e4f9c7629885f8c",
   "issue_id": "749fd67f-e1cb-556f-b9a4-ab27a8dd2b36",
   "language": "urd",
@@ -98,11 +134,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/384fee6199d82382510c1a656eed9887eca60dc73b74f4938b8388375f83178c.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +153,7 @@
     "total_reserved_usd": 0.754899,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "a26fc0f22b6357e9064d79cc3f4f47df37d40a388abff843b46c8799820b601c",
   "translation_model_actual": "gpt-6-luna"

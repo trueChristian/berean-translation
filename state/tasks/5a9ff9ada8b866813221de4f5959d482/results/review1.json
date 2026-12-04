@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "e02facc6-e574-4924-bb99-1765dd348cc4",
+    "response_id": "chatcmpl-ErL3jjRB6KMS2VXNy1OenNDP6tCIY",
+    "usage": {
+      "completion_tokens": 538,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 148,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3266,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2163,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3804
+    }
+  },
+  "received_at": "2026-12-04T10:52:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, paragraaf wat begin “Ek het die pit deur die gat gedruk”",
+        "severity": "major",
+        "source_quote": "There above the hole hung a yellow jacket nest. ... slamming the door into the yellow jacket’s face.",
+        "suggested_fix": "Vervang “’n geelbaardby-nes” met “’n geelbaadjiewespnes” en “die by se gesig” met “die wesp se gesig”.",
+        "translation_quote": "Daar bo die gat het ’n geelbaardby-nes gehang. ... die deur in die by se gesig toegeklap."
+      },
+      {
+        "location": "translation.html, dieselfde paragraaf",
+        "severity": "minor",
+        "source_quote": "Frantically, I sprang back.",
+        "suggested_fix": "Verander na: “Ek het paniekerig teruggespring.”",
+        "translation_quote": "Ek het paniekerig terugspring."
+      },
+      {
+        "location": "translation.html, paragraaf wat begin “Nadat ek die radyse gepluk”",
+        "severity": "minor",
+        "source_quote": "the old cooler which was inside the red bank barn",
+        "suggested_fix": "Verander “binne-in die rooi skuur” na “binne-in die rooi skuur wat teen ’n helling ingebou was” om die soort skuur te behou.",
+        "translation_quote": "die ou koelkamer ... wat binne-in die rooi skuur was"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

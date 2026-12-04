@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "html: פסקת הפתיחה; הפסקה הפותחת „עצוב שכיום”; הפסקה הפותחת „כשאנחנו מגיבים”",
+      "severity": "major",
+      "source_quote": "“people in the Bible”; “use the Bible to try to justify their wrongdoing”; “if we turn just a few pages in our Bibles we see another response”",
+      "suggested_fix": "להחליף בהתאמה ל„אנשים בכתבי הקודש”, „משתמשים בכתבי הקודש כדי לנסות להצדיק את מעשיהם הרעים”, ו„אם נדפדף רק כמה עמודים בכתבי הקודש שלנו”. התנ״ך אינו כולל את הברית החדשה, ובמקרה האחרון מדובר במפורש בדפדוף בין פרקים במעשי השליחים.",
+      "translation_quote": "„אנשים בתנ״ך”; „משתמשים בתנ״ך כדי לנסות להצדיק את מעשיהם הרעים”; „אם נדפדף רק כמה עמודים בתנ״ך שלנו, נראה תגובה אחרת”"
+    },
+    {
+      "location": "html: הפסקה הפותחת „במעשי השליחים, פרק ה׳”, הציטוט ממעשי השליחים ה׳:32–33",
+      "severity": "major",
+      "source_quote": "<strong>When they heard that, they were cut to the heart</strong>, and took counsel to slay them",
+      "suggested_fix": "להחליף את הטקסט המודגש ב־<strong>כששמעו זאת, חשו דקירה בלבם</strong>. כך יישמר הדימוי שבמקור והקשר לטענת המחבר שגם כאן המצפון התעורר, אך התגובה הייתה רצחנית.",
+      "translation_quote": "<strong>כששמעו זאת, נמלאו זעם</strong> ונטלו עצה להרגם"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

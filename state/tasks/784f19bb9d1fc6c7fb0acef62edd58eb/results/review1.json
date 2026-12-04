@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "1bad771e-b3f8-4158-a5aa-397266225229",
+    "response_id": "chatcmpl-ErL4Hg0t5Uk48u9MBXfCynVD4dm71",
+    "usage": {
+      "completion_tokens": 653,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 126,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11587,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10484,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12240
+    }
+  },
+  "received_at": "2026-12-04T10:53:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, סעיף 4, הפסקה המצטטת את משלי 16:18",
+        "severity": "major",
+        "source_quote": "Pride goeth before destruction, and an haughty spirit before a fall –Proverbs 16:18.",
+        "suggested_fix": "<p>הגאווה קודמת להרס, ורוח יהירה קודמת לנפילה –משלי 16:18.</p>",
+        "translation_quote": "<p>לפני שבר גאון –משלי 16:18.</p>"
+      },
+      {
+        "location": "html, סעיף 9, הפסקה הפותחת „אהבה ואמון הולכים יד ביד”",
+        "severity": "major",
+        "source_quote": "I can safely reach out in sincerity to those who have entered into the realm of influence.",
+        "suggested_fix": "החליפו את „אני יכול לפנות בכנות אל מי שנכנסו לתחום השפעתו” ב„אני יכול לפנות בביטחון ובכנות אל מי שנכנסו לתחום השפעתי”. המקור עוסק באנשים שאליהם הדובר יכול לפנות, ולא מייחס את תחום ההשפעה לאלוהים.",
+        "translation_quote": "אני יכול לפנות בכנות אל מי שנכנסו לתחום השפעתו."
+      },
+      {
+        "location": "html, סעיף 1, לקראת סוף הפסקה",
+        "severity": "major",
+        "source_quote": "That time will be shortened in perspective when a man of faith exemplifies a life of obedience and sacrifice in patience.",
+        "suggested_fix": "החליפו במשפט: „הזמן הזה ייראה קצר יותר כאשר אדם מאמין ישמש בסבלנות דוגמה לחיים של ציות והקרבה.” כך תישמר הזיקה שבמקור בין מתן הדוגמה לבין הזמן, בלי להוסיף שנקודת המבט היא דווקא של האדם המשמש דוגמה.",
+        "translation_quote": "מנקודת מבטו של אדם מאמין המדגים בסבלנות חיים של ציות והקרבה, הזמן הזה ייראה קצר יותר."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

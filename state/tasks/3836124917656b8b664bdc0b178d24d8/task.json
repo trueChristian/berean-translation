@@ -5,11 +5,82 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1082,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 179,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10280,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9177,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11362
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "source.html: paragraph beginning “They had only gone as far as the Brook Besor”",
+      "severity": "major",
+      "source_quote": "They had only gone as far as the Brook Besor when a third of his men gave up. Scripture tells us they were “too faint” to cross the brook.",
+      "suggested_fix": "استبدل الجملتين بـ: «لم يصلوا إلا إلى وادي البسور حتى عجز ثلث رجاله عن المتابعة. يخبرنا الكتاب المقدس أنهم كانوا «أشد إعياءً من أن يعبروا الوادي».» مع إبقاء وسم الفقرة وبقيتها كما هما.",
+      "translation_quote": "لم يقطعوا مسافة طويلة حتى غدر بِصر، إذ استسلم ثلث رجاله. تخبرنا الآيات أنهم «أضعفوا» عن عبور الوادي."
+    },
+    {
+      "location": "translation.html: paragraph beginning “لا حالتا الأمور صحيحتان”",
+      "severity": "minor",
+      "source_quote": "Neither situation is healthy",
+      "suggested_fix": "استبدل «لا حالتا الأمور صحيحتان» بـ«كلتا الحالتين غير صحية».",
+      "translation_quote": "لا حالتا الأمور صحيحتان"
+    },
+    {
+      "location": "translation.html: first figure, img alt",
+      "severity": "minor",
+      "source_quote": "An open Bible, a potted plant, and a cup of coffee on a dark table",
+      "suggested_fix": "اجعل نص alt: «كتاب مقدس مفتوح، ونبتة في إناء، وكوب قهوة على طاولة داكنة»، مع الحفاظ على سائر خصائص الصورة.",
+      "translation_quote": "إنجيل مفتوح، ونبتة في إناء، وكوب قهوة على طاولة مظلمة"
+    },
+    {
+      "location": "translation.html: paragraph beginning “في الواقع، إذا أخذت”",
+      "severity": "minor",
+      "source_quote": "if you take a five-minute break every few hours",
+      "suggested_fix": "استبدل «استراحة قصيرة كل بضع ساعات» بـ«استراحة مدتها خمس دقائق كل بضع ساعات».",
+      "translation_quote": "إذا أخذت استراحة قصيرة كل بضع ساعات"
+    },
+    {
+      "location": "translation.html: paragraph beginning “قم بشيء صحي”",
+      "severity": "minor",
+      "source_quote": "Chowing down a bag of potato chips or eating a couple candy bars",
+      "suggested_fix": "استبدل «أو قضمتين من لوحين شوكولاتة» بـ«أو تناول لوحين من الحلوى».",
+      "translation_quote": "التهام كيس رقائق بطاطس أو قضمتين من لوحين شوكولاتة"
+    },
+    {
+      "location": "translation.html: quotation of Mark 6:31",
+      "severity": "minor",
+      "source_quote": "Come ye yourselves apart into a desert place, and rest a while",
+      "suggested_fix": "استبدل نص الاقتباس بـ«تعالوا أنتم على انفراد إلى موضع خلاء واستريحوا قليلاً»، مع إبقاء المرجع في مكانه.",
+      "translation_quote": "تعالوا أنتم المنفردون إلى موضع خلاء وارتحوا قليلاً"
+    },
+    {
+      "location": "translation.html: paragraph beginning “غالباً ما يكون لدينا وقت بعيد”",
+      "severity": "minor",
+      "source_quote": "So often, we have time away that is simply not restful.",
+      "suggested_fix": "استبدل «كثيراً ما يكون لدينا وقت بعيد لكنه ليس مُرتاحاً» بـ«كثيراً ما نأخذ وقتاً بعيداً عن العمل لكنه لا يمنحنا الراحة».",
+      "translation_quote": "كثيراً ما يكون لدينا وقت بعيد لكنه ليس مُرتاحاً"
+    }
+  ],
   "id": "3836124917656b8b664bdc0b178d24d8",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "ara",
@@ -98,11 +169,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/424016ec077ce60b7ce19dc1c1e702f6403927db5e19e2310bed3e34f10db986.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +188,7 @@
     "total_reserved_usd": 0.794305,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "28073e361d20840e4b86554b9fb0dc665e6272c0d3acf705cd41f2c5576aaa35",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

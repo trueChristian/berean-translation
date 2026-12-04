@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html, paragraph beginning “Exercise must be an everyday occurrence for a Christian”\",\"severity\":\"minor\",\"source_quote\":\"Exercise must be an everyday occurrence for a Christian.\",\"suggested_fix\":\"Ganti kalimat pembuka menjadi “Latihan rohani harus menjadi bagian dari keseharian seorang Kristen.”\",\"translation_quote\":\"Seorang Kristen harus berolahraga setiap hari.\"},{\"location\":\"html, Dwight L. Moody quotation\",\"severity\":\"minor\",\"source_quote\":\"“Can this be death? Why, it is better than living!”\",\"suggested_fix\":\"Ganti “Inikah kematian? Mengapa, ini lebih baik daripada hidup!” menjadi “Inikah kematian? Wah, ini lebih baik daripada hidup!” agar seruan “Why” tidak terbaca sebagai pertanyaan tentang alasan.\",\"translation_quote\":\"“Inikah kematian? Mengapa, ini lebih baik daripada hidup!”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 901,
+    "content_evidence_truncated": false,
+    "content_sha256": "c521acf2f947d6331ef623c0350efbe6ddb80df6de929f9122a85b7fffd54f92",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 254,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 40,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11753,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10650,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12007
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

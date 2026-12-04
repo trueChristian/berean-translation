@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, sezione 6 «Altruismo», seconda frase",
+      "severity": "major",
+      "source_quote": "love will not attempt to snatch that which belongs to me, even by right",
+      "suggested_fix": "Sostituire con: «O potremmo dirlo così: l’amore non cercherà di accaparrarsi ciò che mi appartiene, anche quando mi spetta di diritto».",
+      "translation_quote": "l’amore non cercherà di sottrarmi ciò che mi appartiene, neppure quando ne ha diritto"
+    },
+    {
+      "location": "translation.html, citazione iniziale di 1 Corinzi 13; titolo e conclusione della sezione 8; conclusione della sezione 9",
+      "severity": "major",
+      "source_quote": "thinketh no evil; 8. Quality or ability to “think no evil”; Thinking no evil is a normal attitude of love.; Rejoicing in righteousness and thinking NO EVIL is a normal and final attitude of love.",
+      "suggested_fix": "Rendere coerentemente il pensiero espresso dall’autore, che riguarda il non presumere intenzioni malvagie negli altri, anziché il non contabilizzare il male ricevuto. Nella citazione iniziale usare «non pensa il male»; nel titolo «8. La capacità di “non pensare male degli altri”»; nella conclusione della sezione 8 «Non pensare male degli altri è un atteggiamento normale dell’amore»; nella conclusione della sezione 9 «Rallegrarsi della giustizia e NON PENSARE MALE DEGLI ALTRI è un atteggiamento normale e conclusivo dell’amore». Conservare i tag esistenti.",
+      "translation_quote": "non tiene conto del male; 8. La capacità di «non tenere conto del male»; Non tenere conto del male è un atteggiamento normale dell’amore.; Rallegrarsi della giustizia e NON TENERE CONTO DEL MALE è un atteggiamento normale e conclusivo dell’amore."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

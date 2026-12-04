@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:15+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, абзац о молодом человеке, предложение «Он оправдал его…»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"because it seemed that everyone was saying they had sin also, that they were not living in complete victory\",\n      \"suggested_fix\": \"Заменить придаточную часть на: «потому что, казалось, все говорили, что у них тоже есть грех и что они не живут в полной победе».\",\n      \"translation_quote\": \"потому что многим, казалось, говорили, что у них тоже есть грехи, что они не живут в полной победе\"\n    },\n    {\n      \"location\": \"html, раздел «Готовность страдать», второй абзац\",\n      \"severity\": \"major\",\n      \"source_quote\": \"a faith that people showed by their life, and their death was something worth dying for\",\n      \"suggested_fix\": \"Заменить соответствующую часть предложения на: «вера, которую люди являли своей жизнью и смертью и ради которой стоило умереть».\",\n      \"translation_quote\": \"вера, которую люди показывали своей жизнью, а их смерть была достойна того, чтобы за неё умереть\"\n    },\n    {\n      \"location\": \"html, абзац «Этим „нечто“ является…»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Wretched sinners are forgiven and living a transformed life.\",\n      \"suggested_fix\": \"Заменить предложение на: «Жалкие грешники получают прощение и живут преображённой жизнью».\",\n      \"translation_quote\": \"Непримиримые грешники прощены и живут преобразованной жизнью.\"\n    },\n    {\n      \"location\": \"html, абзац о молодом человеке\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"As he wrestled with God and pled for victory, he began to hear a recurring message from other professing Christians\",\n      \"suggested_fix\": \"Заменить фрагмент на: «Борясь с Богом и умоляя о победе, он начал слышать одни и те же слова от других людей, исповедующих христианство». «Исповедующиеся» означает участвующих в исповеди, а не называющих себя христианами.\",\n      \"translation_quote\": \"Бореясь с Богом и умоляя о победе, он начал слышать повторяющееся послание от других исповедующихся христиан\"\n    },\n    {\n      \"location\": \"html, первый заголовок «Послушание», непосредственно перед списком\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"<h2>Submission</h2>\",\n      \"suggested_fix\": \"Заменить только первый такой заголовок на <h2>Подчинение</h2>, сохранив последующий заголовок «Послушание» для Obedience и различие между двумя темами.\",\n      \"translation_quote\": \"<h2>Послушание</h2>\"\n    },\n    {\n      \"location\": \"html, раздел «Любовь», абзац «Когда мы выбрали…»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"When we have chosen to suffer with the people of God and have denied ourselves, then we appreciate when a brother or sister speaks into our lives.\",\n      \"suggested_fix\": \"Заменить предложение на: «Когда мы решили страдать вместе с народом Божьим и отреклись от себя, мы ценим наставления брата или сестры, касающиеся нашей жизни». Слово «вмешиваются» придаёт положительно описанному наставлению нежелательный отрицательный оттенок.\",\n      \"translation_quote\": \"Когда мы выбрали страдать со народом Божьим и отречься от себя, тогда мы ценим, когда брат или сестра вмешиваются в нашу жизнь.\"\n    },\n    {\n      \"location\": \"html, абзац «Проповедуем ли мы…»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Many youth of today are confused.\",\n      \"suggested_fix\": \"Исправить согласование: «Многие сегодняшние молодые люди находятся в замешательстве».\",\n      \"translation_quote\": \"Многие сегодняшние молодые люди находится в замешательстве.\"\n    },\n    {\n      \"location\": \"html, заключительный абзац\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"The fields are white unto harvest.\",\n      \"suggested_fix\": \"Заменить на: «Поля уже побелели к жатве».\",\n      \"translation_quote\": \"Жатва уже бела к жнивью.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 89\n}",
+    "content_bytes": 5563,
+    "content_evidence_truncated": false,
+    "content_sha256": "4d9e050ac7c13d6270365b712e46bbdcceb99741076011ac8b578cebfcc2c9d8",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1162,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 87,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8124,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7021,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9286
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

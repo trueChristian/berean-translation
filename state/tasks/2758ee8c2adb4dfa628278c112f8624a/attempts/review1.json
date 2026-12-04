@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:52+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, picnic-location paragraph\",\n      \"severity\": \"major\",\n      \"source_quote\": \"a big, flat rock in a clearing in the woods\",\n      \"suggested_fix\": \"Replace “בפתח יער” with “בקרחת יער”.\",\n      \"translation_quote\": \"סלע גדול ושטוח בפתח יער\"\n    },\n    {\n      \"location\": \"html, Adrianna packs up after rejecting the playhouse\",\n      \"severity\": \"major\",\n      \"source_quote\": \"put her sandwich and cookie bags into it\",\n      \"suggested_fix\": \"Replace with “והכניסה לתוכה את שקיות הכריך והעוגיות שלה”. The source refers to the bags, not an uneaten sandwich.\",\n      \"translation_quote\": \"והכניסה לתוכה את הכריך ושקיות העוגיות שלה\"\n    },\n    {\n      \"location\": \"html, kayaking paragraph\",\n      \"severity\": \"major\",\n      \"source_quote\": \"She heard Asher and the girls laughing and shouting as they played.\",\n      \"suggested_fix\": \"Replace “צוחקים וצופרים” with “צוחקים וצועקים”.\",\n      \"translation_quote\": \"היא שמעה את אשר והבנות צוחקים וצופרים בזמן ששיחקו.\"\n    },\n    {\n      \"location\": \"html, end of kayaking paragraph\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Resolutely, she walked out of the pasture to find Asher and the girls.\",\n      \"suggested_fix\": \"Replace with “בנחישות היא יצאה משטח המרעה כדי למצוא את אשר והבנות.”\",\n      \"translation_quote\": \"בהחלטיות היא הלכה מעבר למגרש למצוא את אשר והבנות.\"\n    },\n    {\n      \"location\": \"html, Emily welcomes Adrianna back\",\n      \"severity\": \"major\",\n      \"source_quote\": \"called Emily happily as Adrianna walked up\",\n      \"suggested_fix\": \"Replace “כשהיא חולפת אליה” with “כשאדריאנה התקרבה”.\",\n      \"translation_quote\": \"קראה אמילי בשמחה כשהיא חולפת אליה.\"\n    },\n    {\n      \"location\": \"html, Kianna describes what the playhouse still needs\",\n      \"severity\": \"major\",\n      \"source_quote\": \"said Kianna\",\n      \"suggested_fix\": \"Replace “сказала” with “אמרה”.\",\n      \"translation_quote\": \"сказала קיאנה\"\n    },\n    {\n      \"location\": \"html, final paragraph\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Together they hunted in the woods and the shed for boards and logs to finish the house. When suppertime came and they went in for supper\",\n      \"suggested_fix\": \"Replace with “יחד הם חיפשו ביער ובמחסן קרשים ובולי עץ כדי להשלים את הבית. כשהגיע זמן ארוחת הערב והם נכנסו לאכול”. This preserves the wood materials and includes Asher in the group.\",\n      \"translation_quote\": \"יחד הן חיפשו ביער ובמחסן קרשים ולוגים כדי להשלים את הבית. כשבאה זמן ארוחת הערב והן נכנסו לאכול\"\n    },\n    {\n      \"location\": \"html, opening paragraph\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"doing school\",\n      \"suggested_fix\": \"Replace the unresolved alternatives “ולמדו/עשו שיעורים” with “ולמדו”.\",\n      \"translation_quote\": \"ולמדו/עשו שיעורים\"\n    },\n    {\n      \"location\": \"html, Asher proposes an inclusive activity\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"I think we should play something everyone can help with\",\n      \"suggested_fix\": \"Replace with “אני חושב שכדאי שנשחק במשהו שכולם יכולים להשתתף בו”.\",\n      \"translation_quote\": \"אני חושב שנוח לשחק משהו שכולם יכולים לעזור בו\"\n    },\n    {\n      \"location\": \"html, kayaking references throughout and image alt text\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Let’s go kayak on the pond! / handle the kayaks / I’m going kayaking / A child paddling a blue kayak on a pond\",\n      \"suggested_fix\": \"Use “קיאק” and “קיאקים” consistently. Replace “בואו נלך בקאייק לאגם!” with “בואו נשוט בקיאקים בבריכה!”, “לטפל בקאייקים” with “להשיט קיאקים” in both occurrences, and “אני הולכת בקאייק” / “רציתי ללכת בקאייק” with “אני הולכת לשוט בקיאק” / “רציתי לשוט בקיאק”. Render the recurring pond consistently as “בריכה” rather than a lake, and set the alt text to “ילד חותר בקיאק כחול בבריכה”.\",\n      \"translation_quote\": \"בואו נלך בקאייק לאגם! / לטפל בקאייקים / אני הולכת בקאייק / ילד מחתור בקאייק כחול על אגם\"\n    },\n    {\n      \"location\": \"html, Adrianna's reactions before and during kayaking\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Adrianna sighed. / she grumbled / She sighed with pleasure.\",\n      \"suggested_fix\": \"Replace “אדריאנה נשפה” with “אדריאנה נאנחה”, “היא מלמלה” with “היא רטנה”, and “היא נשפה בהנאה” with “היא נאנחה בהנאה”.\",\n      \"translation_quote\": \"אדריאנה נשפה. / היא מלמלה / היא נשפה בהנאה.\"\n    },\n    {\n      \"location\": \"html, Adrianna stands up angrily\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Adrianna stood with a scowl on her face.\",\n      \"suggested_fix\": \"Replace with “אדריאנה עמדה בפנים זועפות.”\",\n      \"translation_quote\": \"אדריאנה עמדה עם פרצוף מקומט.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 81\n}",
+    "content_bytes": 5781,
+    "content_evidence_truncated": false,
+    "content_sha256": "bfa6346654c3a1f0ea051f4d91573553ad83a563f361e54482ead9ceddab395d",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1443,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 58,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4120,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3017,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5563
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,80 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "b05751c4-de6a-4be8-b0c5-e267815f3744",
+    "response_id": "chatcmpl-ErL487FR2bsvHgNyoKbAfFHPhGuZP",
+    "usage": {
+      "completion_tokens": 906,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 86,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5309,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4206,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6215
+    }
+  },
+  "received_at": "2026-12-04T10:52:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, абзац 9",
+        "severity": "major",
+        "source_quote": "people executed or driven off",
+        "suggested_fix": "Заменить «людей казнили или выжигали» на «людей казнили или изгоняли».",
+        "translation_quote": "людей казнили или выжигали"
+      },
+      {
+        "location": "html, абзац 15",
+        "severity": "major",
+        "source_quote": "Before this retreating army ran those that had looked to it for their deliverance.",
+        "suggested_fix": "Заменить предложение на: «Впереди этого отступающего войска бежали те, кто надеялся найти в нём избавление».",
+        "translation_quote": "За этим отступающим войском бежали те, кто надеялся на его избавление."
+      },
+      {
+        "location": "html, абзац 2",
+        "severity": "minor",
+        "source_quote": "New Russia, as it was then called",
+        "suggested_fix": "Использовать общепринятое русское историческое название: «Новороссии, как тогда называли эти земли».",
+        "translation_quote": "Новой России, как тогда называли эти земли"
+      },
+      {
+        "location": "html, абзац 3",
+        "severity": "minor",
+        "source_quote": "the “Old Colony” was established at Chortitza",
+        "suggested_fix": "Заменить «Старшая колония» на «Старая колония».",
+        "translation_quote": "«Старшая колония» была основана в Хортице"
+      },
+      {
+        "location": "html, абзац 8",
+        "severity": "minor",
+        "source_quote": "This must have been a two-fold insult",
+        "suggested_fix": "Заменить «двойственным оскорблением» на «двойным оскорблением»: речь о двух причинах обиды, а не о неоднозначности.",
+        "translation_quote": "это, должно быть, было двойственным оскорблением"
+      },
+      {
+        "location": "html, абзацы 1, 4, 5 и 12",
+        "severity": "minor",
+        "source_quote": "have both experienced; in their new homeland; chose to stay; With the memory of their easy lives still fresh ... that valued those groups",
+        "suggested_fix": "Исправить соответствующие фрагменты на «обе группы пережили», «на своей новой родине», «решили остаться» и «Пока воспоминания об их прежней лёгкой жизни были ещё свежи, наступление Второй мировой войны принесло…»; согласовать сказуемое с «правительство»: «которое ценило те группы».",
+        "translation_quote": "и оба пережили; в своей новой родине; выбрали остаться; С памятью об их лёгких жизнях ещё свежей ... которое ценила те группы"
+      },
+      {
+        "location": "html, img/@alt",
+        "severity": "minor",
+        "source_quote": "A historical photograph of windmills, people, and livestock",
+        "suggested_fix": "Уточнить тип мельниц: «Историческая фотография ветряных мельниц, людей и скота».",
+        "translation_quote": "Историческая фотография мельниц, людей и скота"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

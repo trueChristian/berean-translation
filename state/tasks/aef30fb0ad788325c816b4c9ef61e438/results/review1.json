@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "e50f5289-a242-45d8-af28-f3916dbd960d",
+    "response_id": "chatcmpl-ErL4CfCYnHGaRhZDCsMgFWnxK5tLL",
+    "usage": {
+      "completion_tokens": 710,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 119,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10595,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9492,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11305
+    }
+  },
+  "received_at": "2026-12-04T10:53:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: لوقا 8:3 کے اقتباس والا پیراگراف",
+        "severity": "major",
+        "source_quote": "Joanna the wife of Chuza Herod’s steward",
+        "suggested_fix": "متعلقہ عبارت کو یوں درست کریں: «ہیرودیس کے مختار خوزہ کی بیوی یوآنا»۔ اقتباس کے باقی متن اور <em> ٹیگ کو برقرار رکھیں۔",
+        "translation_quote": "خوزہ کی بیوی یوآنا، جو ہیرودیس کی مختار تھی"
+      },
+      {
+        "location": "html: «…قوم کے گناہ کے لیے» کے تحت آخری پیراگراف",
+        "severity": "major",
+        "source_quote": "confessing our sin and the sin of our people Israel",
+        "suggested_fix": "«اپنے اور اپنی قوم کے گناہ کا اقرار کرنے» کو «اپنے گناہ اور اپنی قوم اسرائیل کے گناہ کا اقرار کرنے» سے بدلیں۔",
+        "translation_quote": "اپنے اور اپنی قوم کے گناہ کا اقرار کرنے"
+      },
+      {
+        "location": "html: لوقا کی بیان کردہ عورتوں کی فہرست",
+        "severity": "minor",
+        "source_quote": "the Lord’s anointing by the woman who was a sinner",
+        "suggested_fix": "«اُس عورت کے ہاتھوں خداوند کی مسحیّت جو گنہگار تھی» کو «اُس گنہگار عورت کے ہاتھوں خداوند کو مسح کیے جانے» سے بدلیں؛ یہاں مراد مسح کرنے کا واقعہ ہے، مسیح ہونے کی حیثیت نہیں۔",
+        "translation_quote": "اُس عورت کے ہاتھوں خداوند کی مسحیّت جو گنہگار تھی"
+      },
+      {
+        "location": "html: «…اپنے لیے» کی سرخی سے پہلے موٹے حروف والا پیراگراف",
+        "severity": "minor",
+        "source_quote": "Weep not for me, but weep for...",
+        "suggested_fix": "«بلکہ اُن کے لیے روؤ...» کو «بلکہ روؤ...» سے بدلیں تاکہ آگے آنے والی «اپنے لیے» سمیت تمام سرخیوں سے جملہ درست طور پر جڑ سکے۔ <strong> ٹیگ برقرار رکھیں۔",
+        "translation_quote": "میرے لیے مت روؤ، بلکہ اُن کے لیے روؤ..."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "html, último parágrafo",
+      "severity": "major",
+      "source_quote": "a book written by a Russian officer who was accused of treason",
+      "suggested_fix": "Substituir “um livro escrito por um autor russo acusado de traição” por “um livro escrito por um oficial russo acusado de traição”.",
+      "translation_quote": "um livro escrito por um autor russo acusado de traição"
+    },
+    {
+      "location": "html, parágrafo imediatamente anterior à imagem",
+      "severity": "major",
+      "source_quote": "Before this retreating army ran those that had looked to it for their deliverance.",
+      "suggested_fix": "Substituir a frase por “À frente desse exército em retirada, fugiam aqueles que nele haviam confiado para sua libertação.” O original descreve a posição dos fugitivos à frente do exército, não uma fuga anterior à retirada.",
+      "translation_quote": "Antes dessa retirada, fugiram aqueles que nele haviam confiado para sua libertação."
+    },
+    {
+      "location": "html, parágrafo iniciado por “E assim foi”",
+      "severity": "minor",
+      "source_quote": "those helpless believers who gave their bodies at the stake and sword",
+      "suggested_fix": "Substituir “que deram seus corpos na estaca e na espada” por “que entregaram seus corpos à fogueira e à espada”, tornando explícito o sentido idiomático de martírio.",
+      "translation_quote": "daqueles crentes desamparados que deram seus corpos na estaca e na espada"
+    },
+    {
+      "location": "html, último parágrafo",
+      "severity": "minor",
+      "source_quote": "well documented in various works, most famously in the",
+      "suggested_fix": "Substituir “bem documentadas em várias obras, mais famoso em” por “bem documentadas em várias obras, sobretudo em”.",
+      "translation_quote": "bem documentadas em várias obras, mais famoso em"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

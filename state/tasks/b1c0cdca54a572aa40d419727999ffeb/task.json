@@ -5,11 +5,47 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:56+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 484,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 146,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5199,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4096,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5683
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, paragraphs 2 and 3",
+      "severity": "major",
+      "source_quote": "“The Bible mentions several types of spirits”; “the type of spirit that is defined in the Bible.”",
+      "suggested_fix": "בשני המקומות החליפו את ״התנ״ך״ ב״כתבי הקודש״, כך שהמונח יכלול גם את הברית החדשה שממנה מובאים הפסוקים בהמשך.",
+      "translation_quote": "״התנ״ך מזכיר כמה סוגי רוחות״; ״בסוג הרוח המתואר בתנ״ך״"
+    },
+    {
+      "location": "translation.html, final paragraph, Psalms 16:8, 9 quotation",
+      "severity": "major",
+      "source_quote": "my flesh also shall rest in hope",
+      "suggested_fix": "החליפו את ״אַף בְּשָׂרִי יִשְׁכֹּן לָבֶטַח״ ב״גם גופי ינוח בתקווה״, כדי לשמר את משמעות הנוסח האנגלי המצוטט.",
+      "translation_quote": "אַף בְּשָׂרִי יִשְׁכֹּן לָבֶטַח"
+    }
+  ],
   "id": "b1c0cdca54a572aa40d419727999ffeb",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "heb",
@@ -98,11 +134,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/db672b88db7ac1a73fa51050b3b0d2743d20a0fd2adcbe9db5fd9da071a74cc2.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +153,7 @@
     "total_reserved_usd": 0.716592,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "9ea9ca2e6ca2535eb81fffe7e7a9d7a7b70294c3f61cd7aa67870a24643f38b1",
   "translation_model_actual": "gpt-6-luna"

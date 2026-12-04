@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:04+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, avsnittet som begynner «Mannen min er utslitt»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"to “heap on coals of fire” by giving the angry army officer a solar panel and a transformer\",\n      \"suggested_fix\": \"Erstatt «bære kull på hodet» med «sanke glødende kull på hans hode».\",\n      \"translation_quote\": \"for å \\\"bære kull på hodet\\\" ved å gi den sinte offiseren et solcellepanel og en transformator\"\n    },\n    {\n      \"location\": \"html, avsnittet under «Å bruke tid på å verdsette naturens skjønnhet»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"It’s cold (45 degrees or colder in the morning).\",\n      \"suggested_fix\": \"Endre parentesen til «7 °C eller kaldere om morgenen».\",\n      \"translation_quote\": \"Det er kaldt (rundt 7 °C om morgenen).\"\n    },\n    {\n      \"location\": \"html, siste hovedavsnitt\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"It can’t be all about happy things, peace, and serendipity\",\n      \"suggested_fix\": \"Erstatt «lykkelige ting, fred og tilfeldigheter» med «lykkelige ting, fred og gledelige tilfeldigheter».\",\n      \"translation_quote\": \"Det kan ikke bare handle om lykkelige ting, fred og tilfeldigheter\"\n    },\n    {\n      \"location\": \"html, p.source-note, begge span-elementene\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"<span>The Heartbeat of the Remnant</span> ... <span>Earthen Vessels</span>\",\n      \"suggested_fix\": \"Behold de etablerte publikasjonstitlene uten de misvisende norske tilleggene: <span>The Heartbeat of the Remnant</span> og <span>Earthen Vessels</span>.\",\n      \"translation_quote\": \"<span>Hjerteslaget til de Troende (The Heartbeat of the Remnant)</span> ... <span>Jordiske Beholdere (Earthen Vessels)</span>\"\n    },\n    {\n      \"location\": \"html, avsnittet under «Å rydde av alle horisontale flater»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"I function so much better if my house is a restful, orderly place. Even though with five children, restful and orderly are relative terms ... It makes the clean floor all the more amazing and thankworthy\",\n      \"suggested_fix\": \"Bruk «et rolig og ryddig sted», og fortsett med «Selv om ro og orden er relative begreper med fem barn, lærer jeg ...». Endre siste formulering til «Det gjør det rene gulvet enda mer fantastisk og til noe å være takknemlig for».\",\n      \"translation_quote\": \"Jeg fungerer så mye bedre hvis huset mitt er et hvilende, ordnet sted. Selv om med fem barn er hvilende og ordnet relative begreper ... Det gjør det rene gulvet enda mer fantastisk og takknemlig\"\n    },\n    {\n      \"location\": \"html, avsnittene under «Å skrive», «Å bruke tid på å verdsette naturens skjønnhet» og «Å øve takknemlighet», samt de to siste hovedavsnittene\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"My focus is so easily honed in on ... This rests my mind ... he was insulted with hours of irrational anger ... life hasn’t brought a lot of serendipity my way ... in this little crevice of life\",\n      \"suggested_fix\": \"Rett henholdsvis til «Oppmerksomheten min fester seg så lett ved», «Dette gir sinnet mitt hvile», «han ble møtt med timevis med irrasjonelt raseri», «livet har ikke brakt meg mange tilfeldige gledesøyeblikk» og «i denne lille sprekken i livet».\",\n      \"translation_quote\": \"Fokuset mitt fanger seg så lett på ... Dette hviler mitt sinn ... han ble møtt med timer av irrasjonell raseri ... livet har ikke brakt meg mye tilfeldige gledesøyeblikk ... i denne lille sprekk av livet\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 91\n}",
+    "content_bytes": 3662,
+    "content_evidence_truncated": false,
+    "content_sha256": "c75579361d130e56f5e87c497400c2817f1169665614f2dabe84f20f69dfe76e",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1064,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 69,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6447,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5344,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7511
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

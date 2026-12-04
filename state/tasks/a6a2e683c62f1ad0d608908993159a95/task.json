@@ -5,11 +5,145 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:50+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 3828,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 84,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6493,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5390,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10321
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html: section[aria-labelledby=\"bridges-lyrics\"], all six lyric paragraphs",
+      "severity": "major",
+      "source_quote": "“Crown Him with many crowns, the Lamb upon His throne” through “Thy praise shall never, never fail throughout eternity!”",
+      "suggested_fix": "Tafsiri beti zote sita kwa Kiswahili, ukihifadhi kila <p> na <br>. Maandishi yanayopendekezwa kwa beti hizo ni:\n1. Mvike taji nyingi, Mwana-Kondoo aliye kwenye kiti chake cha enzi;<br> Sikiliza! Jinsi nyimbo za mbinguni zinavyozizima sauti zote nyingine za muziki;<br> Amka, nafsi yangu, umwimbie yeye aliyekufa kwa ajili yako,<br> Na ums salimu kama Mfalme wako asiye na kifani milele yote.\n2. Mvike taji, Mwana wa Bikira! Mungu aliyezaliwa katika mwili—<br> Ambaye mkono wake ulijipatia nyara zile nyekundu zinazolipamba sasa paji lake!<br> Tunda la Waridi la fumbo, na pia Shina la Waridi hilo:<br> Mzizi ambao rehema hutiririka kutoka kwake daima—Mtoto wa Bethlehemu!\n3. Mvike taji, Bwana wa amani! Ambaye kwa nguvu zake anatawala kwa fimbo ya enzi,<br> Kutoka ncha moja ya dunia hadi nyingine, ili vita vikome, watu wakijitoa katika sala na sifa:<br> Utawala wake hautakuwa na mwisho, na kuizunguka miguu yake iliyotobolewa<br> Maua mazuri ya paradiso hueneza harufu yake tamu daima.\n4. Mvike taji, Bwana wa upendo! Tazama mikono yake na ubavu wake—<br> Majeraha yenye thamani, ambayo bado yanaonekana huko juu, yametukuzwa kwa uzuri:<br> Hakuna malaika mbinguni anayeweza kustahimili kikamilifu mwonekano huo,<br> Bali huinamisha chini jicho lake linalowaka mbele ya mafumbo yenye uangavu huo!\n5. Mvike taji, Bwana wa miaka! Mtawala mkuu wa wakati—<br> Muumba wa sayari zinazozunguka, mwenye utukufu usioelezeka!<br> Akionekana kama katika kioo katika bahari ya nuru, ambamo mawimbi ya milele<br> Huakisi kiti chake cha enzi—Yeye asiye na mipaka! Anayeishi—anayependa—na kuokoa.\n6. Mvike taji, Bwana wa mbingu! Anayejulikana kuwa mmoja na Baba,<br> Na Roho mbarikiwa, aliyetolewa kupitia kwake kutoka kile kiti cha enzi cha Utatu!<br> Salamu zote! Mkombozi—salamu! Kwa maana umekufa kwa ajili yangu;<br> Sifa zako hazitakoma kamwe, kamwe, milele yote!\nKatika beti ya kwanza tumia “umsalimu” bila nafasi ndani ya neno.",
+      "translation_quote": "All six substantive stanzas remain in English, beginning “Crown Him with many crowns, the Lamb upon His throne;” and ending “Thy praise shall never, never fail throughout eternity!”"
+    },
+    {
+      "location": "translation.html: section[aria-labelledby=\"thring-lyrics\"], all six lyric paragraphs",
+      "severity": "major",
+      "source_quote": "“Crown Him with crowns of gold, all nations great and small” through “for He is King of all.”",
+      "suggested_fix": "Tafsiri beti zote sita kwa Kiswahili, ukihifadhi kila <p> na <br>:\n1. Mvikeni taji za dhahabu, enyi mataifa yote makubwa na madogo,<br> Mvikeni taji, enyi watakatifu mashahidi wa kale, Mwana-Kondoo aliyechinjwa mara moja kwa ajili ya wote;<br> Mwana-Kondoo aliyechinjwa mara moja kwa ajili ya wale wanaoleta sifa zao sasa,<br> Kama vito vya taji linalozunguka paji lake takatifu.\n2. Mvike taji, Mwana wa Mungu kabla ya ulimwengu kuumbwa,<br> Nanyi mnaokanyaga alipokanyaga yeye, mvikeni taji, Mwana wa Adamu;<br> Ambaye ameijua kila huzuni inayouumiza moyo wa mwanadamu,<br> Naye huipokea na kuibeba kama yake mwenyewe, ili wote wapate pumziko ndani yake.\n3. Mvike taji, Bwana wa nuru, ambaye juu ya ulimwengu uliotiwa giza,<br> Akiwa amevaa mavazi ya utukufu usio na mwisho, aliikunjua bendera yake ya moto.<br> Akaibeba ikiwa imeinuliwa juu, mbinguni—duniani—na chini,<br> Kwa wote ikiwa ishara ya ushindi dhidi ya Shetani, dhambi, na mauti.\n4. Mvike taji, Bwana wa uzima aliyelishinda kaburi,<br> Akafufuka akiwa mshindi katika pambano kwa ajili ya wale aliokuja kuwaokoa;<br> Sasa tunaimba utukufu wake yeye aliyekufa na kuinuka juu.<br> Aliyekufa ili kuleta uzima wa milele, naye anaishi ili mauti ife.\n5. Mvike taji, Bwana wa mabwana, anayetawala juu ya wote,<br> Ambaye hapo zamani duniani, akiwa Neno aliyefanyika mwili, aliuawa kwa ajili ya wenye dhambi waliokombolewa,<br> Sasa anaishi katika makao ya nuru, ambako watakatifu pamoja na malaika huimba<br> Nyimbo zao mbele zake usiku na mchana, yeye aliye Mungu wao, Mkombozi, Mfalme.\n6. Mvike taji, Bwana wa mbingu, aliyeketi katika kiti cha enzi katika malimwengu ya juu;<br> Mvike taji, Mfalme aliyepewa jina la ajabu la Upendo,<br> Mvike taji nyingi, huku viti vya enzi vikianguka mbele zake.<br> Mvikeni taji nyingi, enyi wafalme, kwa maana yeye ni Mfalme wa wote.",
+      "translation_quote": "All six substantive stanzas remain in English, beginning “Crown Him with crowns of gold, all nations great and small,” and ending “for He is King of all.”"
+    },
+    {
+      "location": "translation.html: opening blockquote",
+      "severity": "major",
+      "source_quote": "“how unsearchable are His judgments, and his ways past finding out! ... Or who hath first given to him, and it shall be recompensed unto him again? ... to whom be glory for ever. Amen” (Rom. 11:33–36).",
+      "suggested_fix": "Badilisha kifungu kizima ndani ya <p> kuwa: “Ee kina cha utajiri wa hekima na maarifa ya Mungu! Hukumu zake hazichunguziki, na njia zake hazitambulikani! Kwa maana ni nani aliyeijua nia ya Bwana? Au ni nani aliyekuwa mshauri wake? Au ni nani aliyempa yeye kitu kwanza, hata alipwe tena? Kwa maana vitu vyote vyatoka kwake, vipo kwa njia yake, na ni kwa ajili yake: utukufu uwe kwake milele. Amina” (Warumi 11:33–36).",
+      "translation_quote": "“njia zake hazitemewe! ... Ama nani aliye mwanzilia? Na itamlazimu aipewe fidia? ... kweye yeyote atoke utukufu milele. Amina” (Rom. 11:33\u001136)."
+    },
+    {
+      "location": "translation.html: paragraph beginning “Matthew Bridges awali aliandika”",
+      "severity": "major",
+      "source_quote": "“all based upon Rev. 19:12: ‘ ... and on His head were many crowns.’”",
+      "suggested_fix": "Badilisha kuwa: “zote zikitegemea Ufunuo 19:12: ‘ ... na juu ya kichwa chake kulikuwa na taji nyingi.’”",
+      "translation_quote": "“zote zikiungwa mkono na Rev. 19:12: ‘ ... and on His head were many crowns.’”"
+    },
+    {
+      "location": "translation.html: paragraph immediately following the blockquote",
+      "severity": "major",
+      "source_quote": "“What an exuberant and expressive exclamation written by Apostle Paul!”",
+      "suggested_fix": "Badilisha sentensi ya kwanza kuwa: “Ni tamko lililojaa shangwe na hisia lililoandikwa na Mtume Paulo!”",
+      "translation_quote": "“Je! kujisifu kwa msukumo na tamko hili lililoandikwa na Mtume Paulo si la kusisimua!”"
+    },
+    {
+      "location": "translation.html: paragraph beginning “Kama ilivyo huzuni”",
+      "severity": "major",
+      "source_quote": "“As sadly, we find many factions in the Christian church today, so also was the scope of things going on in the mid–1800s.”",
+      "suggested_fix": "Badilisha sentensi kuwa: “Kwa kusikitisha, kama tunavyoona makundi mengi yenye migawanyiko katika kanisa la Kikristo leo, ndivyo hali ilivyokuwa pia katikati ya karne ya kumi na tisa.”",
+      "translation_quote": "“Kama ilivyo huzuni, tunapata magengo mengi katika kanisa la Kikristo leo, vivyo hivyo ilisababisha mambo mengi kutokea katikati ya miaka ya 1800.”"
+    },
+    {
+      "location": "translation.html: paragraph about the 1851 composition and Thring",
+      "severity": "major",
+      "source_quote": "“a devout Anglican clergyman named Godfrey Thring”",
+      "suggested_fix": "Badilisha kuwa: “kasisi Mwanglikana mwenye kumcha Mungu aitwaye Godfrey Thring”.",
+      "translation_quote": "“balozi wa Kianglikana mchapakazi aitwaye Godfrey Thring”"
+    },
+    {
+      "location": "translation.html: paragraph about the 1851 composition and Thring",
+      "severity": "minor",
+      "source_quote": "“where he referenced the Blessed Virgin Mary”",
+      "suggested_fix": "Badilisha “Bikira Maria” kuwa “Bikira Maria Mbarikiwa”.",
+      "translation_quote": "“ambapo alitamka kuhusu Bikira Maria”"
+    },
+    {
+      "location": "translation.html: paragraph beginning “Beti 12”",
+      "severity": "minor",
+      "source_quote": "“The stanzas we sing in that book are highlighted ... Also included as well are the six couplets by Thring.”",
+      "suggested_fix": "Badilisha sentensi hizo kuwa: “Beti tunazoimba katika kitabu hicho zimeangaziwa katika uteuzi wa beti hapa chini. Pia zimejumuishwa tungo sita za Thring, kila moja ikiwa na mistari miwili.”",
+      "translation_quote": "“Baiti tunazoimba ... Pia zimetangazwa pamoja na couplet sita za Thring.”"
+    },
+    {
+      "location": "translation.html: paragraph following the Thring lyrics",
+      "severity": "major",
+      "source_quote": "“Matthew Bridges lived his latter years in the province of Quebec, Canada”",
+      "suggested_fix": "Badilisha kuwa: “Matthew Bridges aliishi miaka yake ya uzeeni katika jimbo la Quebec, Kanada”.",
+      "translation_quote": "“Matthew Bridges alikosa maisha yake ya baadaye katika mkoa wa Quebec, Canada”"
+    },
+    {
+      "location": "translation.html: J. R. Watson quotation",
+      "severity": "major",
+      "source_quote": "“Diademata makes a magnificent setting for the text, march-like and joyful without ever becoming mechanical or strident.”",
+      "suggested_fix": "Hifadhi <em>Diademata</em> na ubadilishe nukuu kuwa: “<em>Diademata</em> huyaambatanisha maneno haya na muziki wenye fahari, wenye mwendo kama wa maandamano na wenye furaha, bila kamwe kuwa wa kurudiarudia bila uhai au wenye sauti kali inayokera.”",
+      "translation_quote": "“Diademata inafanya usanifu wa kushangaza kwa maandishi, kama la mzunguko na la furaha bila kamwe kuwa ya kimakanika au ya kelele.”"
+    },
+    {
+      "location": "translation.title; translation.html: both h2 headings and final exhortation",
+      "severity": "major",
+      "source_quote": "“Crown Him with Many Crowns”; “Crown Him, our Lord Jesus Christ, with many crowns, for he is worthy!”",
+      "suggested_fix": "Tumia “Mvike Taji Nyingi” katika translation.title na katika vichwa vyote viwili vya <h2>, ukihifadhi sifa zake. Badilisha sentensi ya mwisho kuwa: “Mvikeni taji nyingi yeye, Bwana wetu Yesu Kristo, kwa maana anastahili!”",
+      "translation_quote": "Title: “Mtawishe Yeye kwa Taji Nyingi”; both h2 headings: “Crown Him with Many Crowns”; final exhortation: “Mtawishe Yeye, Bwana wetu Yesu Kristo, kwa taji nyingi, kwa kuwa yeye ni mwenye sifa!”"
+    },
+    {
+      "location": "translation.html: paragraph naming Bridges’s hymns",
+      "severity": "minor",
+      "source_quote": "“Rise, Glorious Conqueror”; “Crown Him with Many Crowns”; “The Song of the Seraphs”",
+      "suggested_fix": "Kwa uwiano na kichwa cha makala, tumia “Mvike Taji Nyingi” kwa jina la wimbo unaojadiliwa; majina ya kazi nyingine yanaweza kubaki kama yalivyo.",
+      "translation_quote": "“Hakika, wimbo wake muhimu zaidi ni ‘Crown Him with Many Crowns.’”"
+    },
+    {
+      "location": "translation.html: final paragraph, first sentence",
+      "severity": "minor",
+      "source_quote": "“May our congregations continue our practice of corporate, whole-hearted singing, lifting our voices”",
+      "suggested_fix": "Badilisha mwanzo kuwa: “Makutaniko yetu na yaendeleze desturi yetu ya kuimba pamoja kwa moyo wote, tukiinua sauti zetu”.",
+      "translation_quote": "“Tunaombe kanisa letu liendelee tendo la kuimba kwa moyo wote pamoja, tukoinua sauti zetu”"
+    },
+    {
+      "location": "translation.html: p.source-note and figure img alt",
+      "severity": "minor",
+      "source_quote": "“Sourced from: A Treasury of Hymn Stories, hymnary.org, umc-discipleship.org, FBC”; “Sheet music for Crown Him with Many Crowns”",
+      "suggested_fix": "Katika <em> ya tanbihi badilisha “Sourced from:” kuwa “Vyanzo:”, ukihifadhi majina yaliyobaki. Badilisha thamani ya alt pekee kuwa “Noti za muziki za wimbo Mvike Taji Nyingi”, ukihifadhi sifa nyingine zote za picha.",
+      "translation_quote": "“Sourced from: A Treasury of Hymn Stories, hymnary.org, umc-discipleship.org, FBC”; alt=\"Sheet music for Crown Him with Many Crowns\""
+    },
+    {
+      "location": "translation.html: prose on Bridges’s conversion and the tune",
+      "severity": "minor",
+      "source_quote": "“rich hymnic tradition”; “marked by spirituality”; “Hymnology scholar J. R. Watson”",
+      "suggested_fix": "Tumia “utamaduni tajiri wa nyimbo za ibada” badala ya “urithi wa kihymnik”; “zina sifa ya hali ya kiroho” badala ya “zimejazwa na kiroho”; na “Mtaalamu wa taaluma ya nyimbo za ibada J. R. Watson” badala ya “Mwanahistoria wa hymnology J. R. Watson”.",
+      "translation_quote": "“urithi wa kihymnik”; “zimejazwa na kiroho”; “Mwanahistoria wa hymnology J. R. Watson”"
+    }
+  ],
   "id": "a6a2e683c62f1ad0d608908993159a95",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "swa",
@@ -98,11 +232,13 @@
     }
   },
   "protected": false,
+  "quality_score": 42,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/abeb1f35c1949ea978d144c1eae3a8c74b9cda2edc2ef460b0d918ec0851fa83.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +251,7 @@
     "total_reserved_usd": 0.728751,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "01644cf9abc17411f3b235a99895bb87e8eec445a9ac28e6394d4afb94966251",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

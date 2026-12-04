@@ -1,0 +1,73 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "6c26e7cf-26c2-408a-9fbe-10906d00c741",
+    "response_id": "chatcmpl-ErL4RI3R85cHUrb5Mt8yJpn5YeyWC",
+    "usage": {
+      "completion_tokens": 946,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 137,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9667,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8564,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10613
+    }
+  },
+  "received_at": "2026-12-04T10:52:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: लूका 2:8-14 का उद्धरण और “…एक गीत” के पहले अनुच्छेद में लूका 2:14",
+        "severity": "major",
+        "source_quote": "Glory to God in the highest, and on earth peace, good will toward men",
+        "suggested_fix": "दोनों स्थानों पर उद्धरण को करें: “परमप्रधान में परमेश्वर की महिमा, और पृथ्वी पर शांति, मनुष्यों के प्रति सद्भावना।” पहले स्थान पर मौजूदा उद्धरण-चिह्न और दोनों स्थानों पर संदर्भ तथा HTML संरचना बनाए रखें।",
+        "translation_quote": "आकाश में परमेश्वर की महिमा, और पृथ्वी पर उन मनुष्यों में शांति, जिन पर उसकी प्रसन्नता है।"
+      },
+      {
+        "location": "html: दूसरे div.hymn की तीसरी पंक्ति",
+        "severity": "major",
+        "source_quote": "Good Christians, fear, for sinners here",
+        "suggested_fix": "पंक्ति को करें: “भले मसीहियो, डरो, क्योंकि यहाँ पापियों के लिए” और मौजूदा <br> बनाए रखें।",
+        "translation_quote": "भले मसीहियो, डरो मत, क्योंकि यहाँ पापियों के लिए"
+      },
+      {
+        "location": "html: लूका 2:8-14 के उद्धरण के तुरंत बाद का अनुच्छेद",
+        "severity": "major",
+        "source_quote": "It was a band of lowly shepherds who received the first birth announcement.",
+        "suggested_fix": "“नीच चरवाहों” को “साधारण हैसियत वाले चरवाहों” से बदलें। यहाँ सामाजिक विनम्रता या निम्न हैसियत अभिप्रेत है, नैतिक निकृष्टता नहीं।",
+        "translation_quote": "नीच चरवाहों का एक दल था जिसे जन्म का पहला समाचार मिला।"
+      },
+      {
+        "location": "html: यशायाह 53:1-3 का उद्धरण",
+        "severity": "major",
+        "source_quote": "a man of sorrows, and acquainted with grief",
+        "suggested_fix": "“वह दुःखी पुरुष था, रोग से परिचित था” को “वह दुःखी पुरुष था, शोक से परिचित था” से बदलें।",
+        "translation_quote": "वह दुःखी पुरुष था, रोग से परिचित था"
+      },
+      {
+        "location": "html: चरनी के चिन्ह और बेतलेहेम के शास्त्र-ज्ञान वाला अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "Scripture makes no mention of the comforts of a stable at all.",
+        "suggested_fix": "वाक्य को करें: “शास्त्र पशुशाला की सुख-सुविधाओं का कोई उल्लेख ही नहीं करता।”",
+        "translation_quote": "शास्त्र स्थिरशाला के सुख-सुविधाओं का कोई उल्लेख नहीं करता।"
+      },
+      {
+        "location": "html: अंतिम div.hymn की अंतिम पंक्ति",
+        "severity": "minor",
+        "source_quote": "Let loving hearts enthrone him.",
+        "suggested_fix": "पंक्ति को करें: “प्रेम से भरे हृदय उसे सिंहासन पर विराजमान करें।”",
+        "translation_quote": "प्रेमी हृदय उसे सिंहासन पर विराजें।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

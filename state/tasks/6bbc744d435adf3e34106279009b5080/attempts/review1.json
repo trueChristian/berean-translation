@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:01+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: παράγραφος που αρχίζει «Δεν θα κατακρίνουμε τη φυσική τους συμπόνια»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"our passionate tears are flowing from a heart of flesh\",\n      \"suggested_fix\": \"Αντικαταστήστε το «πηγάζουν από καρδιά σαρκική» με «πηγάζουν από μια ζωντανή, ευαίσθητη καρδιά».\",\n      \"translation_quote\": \"τα θερμά μας δάκρυα πηγάζουν από καρδιά σαρκική\"\n    },\n    {\n      \"location\": \"html: παράγραφος κάτω από τον τίτλο «…Την αμαρτία του έθνους»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"anti-abortion/anti-gay agendas\",\n      \"suggested_fix\": \"Αντικαταστήστε το «πολιτικές ατζέντες κατά των αμβλώσεων και κατά των δικαιωμάτων των ομοφυλοφίλων» με «πολιτικές ατζέντες κατά των αμβλώσεων και της ομοφυλοφιλίας», χωρίς την προσθήκη αναφοράς σε δικαιώματα.\",\n      \"translation_quote\": \"πολιτικές ατζέντες κατά των αμβλώσεων και κατά των δικαιωμάτων των ομοφυλοφίλων\"\n    },\n    {\n      \"location\": \"html: πρώτη παράγραφος κάτω από τον τίτλο «…Τον εαυτό σας»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Eloi, Eloi, lama sabachthani (Mar 15:34)\",\n      \"suggested_fix\": \"Αποδώστε την παρατιθέμενη φράση ως «<em>Ελωΐ, Ελωΐ, λαμά σαβαχθανί</em> (Μάρκ. 15:34)», διατηρώντας τη μορφή του ονόματος που παραθέτει το πρωτότυπο.\",\n      \"translation_quote\": \"<em>Ηλί, Ηλί, λαμά σαβαχθανί</em> (Μάρκ. 15:34)\"\n    },\n    {\n      \"location\": \"html: επικεφαλίδα «…Τους συνανθρώπους πιστούς»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"…Fellow Believers\",\n      \"suggested_fix\": \"Αντικαταστήστε την επικεφαλίδα με «<h3>…Τους αδελφούς μας στην πίστη</h3>».\",\n      \"translation_quote\": \"…Τους συνανθρώπους πιστούς\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 2549,
+    "content_evidence_truncated": false,
+    "content_sha256": "c7bbf5da27ced8bcf8fbe77ee07241e38bd4772822b563588d6811d0d9b6d51a",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 735,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 97,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11800,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10697,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12535
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "2238d551-fab4-4f9d-bbcf-25e0f4710d6a",
+    "response_id": "chatcmpl-ErL3jFnCYvgrtrXGckW6kayW8TtWQ",
+    "usage": {
+      "completion_tokens": 161,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 70,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4954,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3851,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5115
+    }
+  },
+  "received_at": "2026-12-04T10:53:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.section",
+        "severity": "minor",
+        "source_quote": "ENCOURAGEMENT FOR YOUNGER SISTERS",
+        "suggested_fix": "MANENO YA KUTIA MOYO KWA DADA WADOGO",
+        "translation_quote": "WATIA MOYO KWA DADA WADOGO"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

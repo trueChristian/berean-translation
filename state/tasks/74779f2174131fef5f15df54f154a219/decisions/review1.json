@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "html، چوتھا پیراگراف، بیوی کے عہد کا اقتباس",
+      "severity": "major",
+      "source_quote": "her commitment to “whither thou goest, I will go” began a miracle.",
+      "suggested_fix": "اقتباس کو بیوی کی اپنے شوہر سے وابستگی کے مطابق کریں: ”تو جہاں جائے گا، میں بھی وہاں جاؤں گی“۔",
+      "translation_quote": "اس کے عہد ”تو جہاں جائے گی، میں بھی وہاں جاؤں گا“ نے ایک معجزے کا آغاز کیا۔"
+    },
+    {
+      "location": "html، پہلا پیراگراف",
+      "severity": "minor",
+      "source_quote": "Flushed with excitement",
+      "suggested_fix": "”جوش سے تمتماے ہوئے“ کی املا درست کرکے ”جوش سے تمتمائے ہوئے“ کریں۔",
+      "translation_quote": "جوش سے تمتماے ہوئے"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

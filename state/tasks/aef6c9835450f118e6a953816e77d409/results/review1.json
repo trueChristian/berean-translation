@@ -1,0 +1,220 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "44355989-3154-4955-aa7b-a00b958335fa",
+    "response_id": "chatcmpl-ErL4IM3h8Cl93sfGcDOQ6sTbzF5GN",
+    "usage": {
+      "completion_tokens": 3413,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 76,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6900,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5797,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10313
+    }
+  },
+  "received_at": "2026-12-04T10:53:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, aya ya 1; aya ya Tiba",
+        "severity": "major",
+        "source_quote": "in the 1500s; In the early 1600s; this early 1700s house and barn",
+        "suggested_fix": "Tumia “katika miaka ya 1500”, “Mwanzoni mwa miaka ya 1600”, na “nyumba na zizi hili la mwanzoni mwa miaka ya 1700”. Namba hizi ni miaka, si namba za karne.",
+        "translation_quote": "katika karne ya 1500; Mwanzoni mwa karne ya 1600; nyumba na igoda ya karne za mapema ya 1700"
+      },
+      {
+        "location": "html, aya ya 1, sentensi ya mwisho",
+        "severity": "major",
+        "source_quote": "when the authorities could not stop the movement in this manner, they began confiscating",
+        "suggested_fix": "Badilisha sehemu hii iwe “mamlaka ziliposhindwa kukomesha harakati hiyo kwa njia hii, zilianza kutaifisha”. Hifadhi kwamba mamlaka ndizo zilizotaifisha mali.",
+        "translation_quote": "wakiongozwa na mamlaka kutoweza kuzuia harakati kwa njia hiyo, walianza kukamata"
+      },
+      {
+        "location": "html, aya ya 2",
+        "severity": "major",
+        "source_quote": "Hoffs (house/barn fort enclosures) were burned out",
+        "suggested_fix": "Tumia “Hoffs nyingi (maeneo yenye nyumba na mazizi yaliyozungushiwa kinga kama ngome) ziliteketezwa kwa moto”.",
+        "translation_quote": "Hofs nyingi (nyumba/mbuga za kuhifadhia nafaka) zilianguliwa kwa moto"
+      },
+      {
+        "location": "html, aya ya 2",
+        "severity": "minor",
+        "source_quote": "the local Prince, Elector Ludwig, invited the exiled Swiss Brethren",
+        "suggested_fix": "Tumia “Mwanamfalme wa eneo hilo, Ludwig mwenye cheo cha Elector, aliwaalika Wabrethreni wa Uswisi waliokuwa wamehamishwa kwa lazima”.",
+        "translation_quote": "Mchaguzi (Elector) Ludwig alimkaribisha Wabrethreni waliotawanywa"
+      },
+      {
+        "location": "html, aya ya 3 na aya ya 8",
+        "severity": "major",
+        "source_quote": "Reformed; Lutheran, Reformed, and Catholic people",
+        "suggested_fix": "Tumia jina la dhehebu “Kanisa la Kireformed” katika aya ya 3, na “Walutheri, waumini wa Kanisa la Kireformed, na Wakatoliki” katika aya ya 8.",
+        "translation_quote": "Waliobadilishwa (Reformed); Walurheni, Waliobadilishwa, na Wakatoliki"
+      },
+      {
+        "location": "html, aya ya 3, sentensi ya mwisho",
+        "severity": "minor",
+        "source_quote": "because they were considered foreigners",
+        "suggested_fix": "Badilisha “waliitiiwa” kuwa “walionwa kuwa”.",
+        "translation_quote": "kwa sababu waliitiiwa wageni"
+      },
+      {
+        "location": "html, aya ya 4",
+        "severity": "major",
+        "source_quote": "produce milk through the winters; the introduction of the legume, clover",
+        "suggested_fix": "Tumia “kuzalisha maziwa katika misimu yote ya baridi” na “kuanzishwa kwa kilimo cha clover, mmea wa jamii ya mikunde”. Ondoa mahindi na mazao ya mto, ambayo hayapo katika chanzo.",
+        "translation_quote": "kuzalisha maziwa mjini za baridi; utambulisho wa mahindi ya mazao ya mto (legume), kama clover"
+      },
+      {
+        "location": "html, aya ya 5",
+        "severity": "major",
+        "source_quote": "Quakers; As a Quaker; German Baptist",
+        "suggested_fix": "Tumia “Wakweka (Quakers)”, “Kama Mkweka”, na “Wabaptisti wa Kijerumani”.",
+        "translation_quote": "Wakwaya (Quakers); Kama Mkwaya; Waletani wa Kijerumani"
+      },
+      {
+        "location": "html, aya ya 5",
+        "severity": "major",
+        "source_quote": "groups persecuted by the European State Churches",
+        "suggested_fix": "Badilisha kuwa “makundi yaliyoteswa na Makanisa ya Serikali ya Ulaya”.",
+        "translation_quote": "makundi yaliyozukiwa na Makanisa ya Serikali ya Ulaya"
+      },
+      {
+        "location": "html, aya ya 5",
+        "severity": "minor",
+        "source_quote": "in the cold cellars; wherever they were sojourning",
+        "suggested_fix": "Tumia “katika vyumba baridi vya kuhifadhia vilivyokuwa chini ya ardhi” na “popote walipokuwa wakiishi kwa muda”.",
+        "translation_quote": "kwenye pango zao za chini; kutoka mahali walipokuwa wakitembelea"
+      },
+      {
+        "location": "html, aya ya 6",
+        "severity": "major",
+        "source_quote": "the women doing spinning for the many weavers of Germantown",
+        "suggested_fix": "Badilisha kuwa “wanawake wakisokota nyuzi kwa ajili ya wafumaji wengi wa Germantown”.",
+        "translation_quote": "wanawake wakifanya kushona kwa wanauzaji wengi wa Germantown"
+      },
+      {
+        "location": "html, aya ya 6 na aya baada ya kichwa cha Kukosezana kwa Maelewano",
+        "severity": "minor",
+        "source_quote": "have him get settled in over there; was very grieved ... wasn't there to bury her",
+        "suggested_fix": "Tumia “aende kujiimarisha huko kwanza” badala ya “aangalie huko kwanza”, na “Alihuzunika sana ... hakuwa huko kumzika” badala ya “Alikata tamaa ... kumuaga”.",
+        "translation_quote": "Hans aangalie huko kwanza; Alikata tamaa ... hakuwa pale kumuaga"
+      },
+      {
+        "location": "html, aya ya 6 na aya ya pili chini ya Kukosezana kwa Maelewano",
+        "severity": "major",
+        "source_quote": "go to the frontier; The frontier church leaders; back out into the vast frontier",
+        "suggested_fix": "Katika maeneo haya, badilisha “mpaka” kuwa maelezo ya eneo la makazi mapya, kwa mfano “maeneo ya pembezoni yaliyokuwa yakianza kukaliwa”, “viongozi wa kanisa katika maeneo hayo”, na “kurudi katika maeneo hayo mapana”.",
+        "translation_quote": "kwenda mpaka; Viongozi wa kanisa la mpaka; kurudi kwenye mpaka mkubwa"
+      },
+      {
+        "location": "html, aya ya 7",
+        "severity": "major",
+        "source_quote": "Wolves ... whitetail deer",
+        "suggested_fix": "Badilisha “Mbweha” kuwa “Mbwa-mwitu” na “swala wanyama wenye vichwa vya rangi njano” kuwa “kulungu wenye mikia mye白upe” ukitumia tahajia sahihi “myeupe”.",
+        "translation_quote": "Mbweha ... swala wanyama wenye vichwa vya rangi njano"
+      },
+      {
+        "location": "html, aya ya 7",
+        "severity": "major",
+        "source_quote": "except for some open meadows, left by the native Americans and wetlands",
+        "suggested_fix": "Tumia “isipokuwa baadhi ya maeneo ya wazi ya nyasi yaliyoachwa na Wamarekani wa asili, na maeneo oevu”.",
+        "translation_quote": "isipokuwa maeneo machache ya vibanda vilivyokuwa miongoni mwa Wamarekani wa asili na eneo la wetland"
+      },
+      {
+        "location": "html, aya ya 7",
+        "severity": "major",
+        "source_quote": "cut down by hand with axes and two-man saws; apothecary",
+        "suggested_fix": "Tumia “ikatwe kwa mikono kwa kutumia mashoka na misumeno ya watu wawili” na “duka la dawa”.",
+        "translation_quote": "ikate kwa mikono kwa kutumia shoka na uerevu wa wawili; apothecary"
+      },
+      {
+        "location": "html, aya ya 8",
+        "severity": "major",
+        "source_quote": "in the fall of that year; as this wilderness became tamed",
+        "suggested_fix": "Tumia “katika msimu wa kupukutika kwa majani wa mwaka huo” na “kadiri nyika hii ilivyokuwa ikiendelezwa na kukaliwa”.",
+        "translation_quote": "msimu wa kuanguka wa mwaka huo; kadri nyika hii ilivyokuwa inataamuliwa"
+      },
+      {
+        "location": "html, aya ya pili chini ya Kukosezana kwa Maelewano",
+        "severity": "major",
+        "source_quote": "According to her, a person with the same name as herself had died",
+        "suggested_fix": "Tumia “Kulingana naye, mtu mwingine mwenye jina sawa na lake alikuwa amekufa”.",
+        "translation_quote": "Kwa upande wake, mtu mwenye jina kama la mke wake alikuwa amekufa"
+      },
+      {
+        "location": "html, aya ya pili chini ya Kukosezana kwa Maelewano",
+        "severity": "major",
+        "source_quote": "He had no desire to be a polygamist or to commit adultery.",
+        "suggested_fix": "Tumia “Hakuwa na nia ya kuwa na wake wengi au kufanya uzinzi.”",
+        "translation_quote": "Hakuwa na nia ya kuwa mjamzito wa wake mwepesi au kufanya uzinzi."
+      },
+      {
+        "location": "html, aya ya pili chini ya Kukosezana kwa Maelewano",
+        "severity": "major",
+        "source_quote": "the younger, pioneer wife with so many young children needed the husband to provide for them",
+        "suggested_fix": "Tumia “mke mwenye umri mdogo zaidi, aliyekuwa mwanzilishi wa makazi na mwenye watoto wengi wadogo, alihitaji mume awatunze yeye na watoto hao”.",
+        "translation_quote": "mke mdogo, mwanamke wa mwanzo akiwa na watoto wadogo, anahitaji mume kumtunzia"
+      },
+      {
+        "location": "html, aya ya pili chini ya Kukosezana kwa Maelewano",
+        "severity": "major",
+        "source_quote": "Hans didn’t feel clear to stay with either of them",
+        "suggested_fix": "Tumia “Hans hakuhisi kuwa dhamiri yake ilimruhusu kuishi kama mume na yeyote kati yao”.",
+        "translation_quote": "Hans hakuhisi kuwa wazi kubaki na yeyote kati yao"
+      },
+      {
+        "location": "html, aya ya pili chini ya Kukosezana kwa Maelewano",
+        "severity": "major",
+        "source_quote": "riding to Philadelphia ... trade good for the Native Americans",
+        "suggested_fix": "Tumia “akisafiri kwa kupanda farasi kwenda Philadelphia” na “bidhaa nyingine za kufanyia biashara na Wamarekani wa asili”.",
+        "translation_quote": "akikimbia Philadelphia ... bidhaa zingine za biashara kwa Wabainia"
+      },
+      {
+        "location": "html, aya ya Tiba",
+        "severity": "major",
+        "source_quote": "live as a single sister ... a small barn ... growing herbs",
+        "suggested_fix": "Tumia “kuishi kama dada asiye na mume”, “zizi dogo” (pia katika kutaja magofu baadaye), na “kukuza mitishamba”.",
+        "translation_quote": "kuishi kama dada msimtui ... igoda ndogo ... kukua mitishamba"
+      },
+      {
+        "location": "html, mwisho wa aya ya Tiba",
+        "severity": "major",
+        "source_quote": "helped his father’s first wife minister to the many settlers in fast growing Lancaster County",
+        "suggested_fix": "Tumia “akamsaidia mke wa kwanza wa baba yake kuwahudumia walowezi wengi katika Kaunti ya Lancaster iliyokuwa ikikua kwa kasi”.",
+        "translation_quote": "kumsaidia mke wa kwanza wa baba yake kumtumikia wakazi wengi waliokuwa wanakua kwa kasi Kaunti ya Lancaster"
+      },
+      {
+        "location": "html, aya ya mwisho",
+        "severity": "major",
+        "source_quote": "provides a glimpse ... One encouragement ... allow God’s principles",
+        "suggested_fix": "Badilisha “inatoa mdundo” kuwa “inatoa picha fupi”, “Hila moja ya faraja” kuwa “Jambo moja la kutia moyo”, na “kuwaruhusu kanuni” kuwa “kuruhusu kanuni”.",
+        "translation_quote": "inatoa mdundo ... Hila moja ya faraja ... kuwaruhusu kanuni"
+      },
+      {
+        "location": "section; title; html, kichwa cha kwanza",
+        "severity": "minor",
+        "source_quote": "Victorious Christian Living; Misunderstandings; Misunderstanding",
+        "suggested_fix": "Tumia “Maisha ya Kikristo ya Ushindi” kwa section, “Kutoelewana” katika title na kichwa cha kwanza badala ya “Kukosezana kwa Maelewano”.",
+        "translation_quote": "Ushindi wa Maisha ya Kikristo; Kukosezana kwa Maelewano"
+      },
+      {
+        "location": "html, aya ya 1, 2, 4, 5 na aya ya Tiba",
+        "severity": "minor",
+        "source_quote": "were deemed; obeying Christ’s commands; Europe had just gone through; gifted to them; Holy Experiment; This union was blessed; helped ... minister",
+        "suggested_fix": "Sahihisha sarufi husika kuwa “walionwa”, “wakitii amri”, “Ulaya ilikuwa imepitia”, “mbegu walizopewa”, “Jaribio Takatifu”, “Muungano huu ulibarikiwa kwa watoto tisa”, na “kuwahudumia”.",
+        "translation_quote": "waliokadiriwa; wakimtii amri; Ulaya ilikuwa imempitia; mbegu waliotolewa; Jaribio Mtakatifu; Muungano huu uliibarikiwa watoto tisa; kumtumikia wakazi"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 52
+  }
+}

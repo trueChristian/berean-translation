@@ -1,0 +1,133 @@
+{
+  "findings": [
+    {
+      "location": "html, paragraph beginning «Ο Matthew Bridges συνέθεσε αρχικά»",
+      "severity": "major",
+      "source_quote": "allowed catholic theology to be sung by protestant congregations",
+      "suggested_fix": "Αντικαταστήστε το «τη λατρευτική θεολογία» με «τη ρωμαιοκαθολική θεολογία».",
+      "translation_quote": "επέτρεπε τη λατρευτική θεολογία να ψάλλεται από προτεσταντικές συναθροίσεις"
+    },
+    {
+      "location": "html, section #bridges-lyrics, stanza 2, lines 1–2",
+      "severity": "major",
+      "source_quote": "The God Incarnate born— / Whose arm those crimson trophies won which now His brow adorn!",
+      "suggested_fix": "Αποδώστε: «Ο Θεός που γεννήθηκε με ανθρώπινη σάρκα—<br>που με τον βραχίονά Του κέρδισε εκείνα τα πορφυρά τρόπαια που τώρα στολίζουν το μέτωπό Του!»",
+      "translation_quote": "Ὁ Θεὸς σαρκωθεὶς— / Οὺς βραχίονες κατέκτησαν κείνες τὶς κροχίνες που τώρα στολίζουν το μέτωπό Του!"
+    },
+    {
+      "location": "html, section #bridges-lyrics, stanza 5, line 3",
+      "severity": "major",
+      "source_quote": "where everlasting waves",
+      "suggested_fix": "Αντικαταστήστε το «ὅπου αἱ αἰώνιες ἁλμύρες» με «όπου τα αιώνια κύματα».",
+      "translation_quote": "ὅπου αἱ αἰώνιες ἁλμύρες"
+    },
+    {
+      "location": "html, section #bridges-lyrics, stanza 6, line 3",
+      "severity": "major",
+      "source_quote": "For Thou hast died for me",
+      "suggested_fix": "Αντικαταστήστε το «Διότι ἠγάπησας γιὰ μένα» με «Γιατί πέθανες για μένα».",
+      "translation_quote": "Διότι ἠγάπησας γιὰ μένα"
+    },
+    {
+      "location": "html, section #thring-lyrics, stanza 1, line 4",
+      "severity": "major",
+      "source_quote": "As jewels for the diadem that girds His sacred brow.",
+      "suggested_fix": "Αποδώστε: «Σαν πολύτιμα πετράδια για το διάδημα που περιβάλλει το ιερό μέτωπό Του.»",
+      "translation_quote": "Ὡς ὀπᾶδια γιὰ τοῦ διαδήματος που περιβάλλει τὸ ἱερόν μέτωπό Του."
+    },
+    {
+      "location": "html, section #thring-lyrics, stanza 3, lines 2–4",
+      "severity": "major",
+      "source_quote": "In robes of glory infinite His fiery flag unfurled. / And bore it raised on high, in heaven—in earth—beneath, / To all the sign of victory o’er Satan, sin, and death.",
+      "suggested_fix": "Αποδώστε: «Ντυμένος με απέραντη δόξα ξεδίπλωσε την πύρινη σημαία Του.<br>Και την κράτησε ψηλά, στον ουρανό—στη γη—στα βάθη,<br>για όλους σημάδι νίκης πάνω στον Σατανά, την αμαρτία και τον θάνατο.»",
+      "translation_quote": "Ἐν χιτώνες δόξης ἀπείρου ἔφερε τὴν πυρφόρα σημαία Του. / Κι ὑψώθηκε και κρατήθηκε ψηλά, στον ουρανό—στη γῆ—κάτω— / Σημείο νίκης ἐπὶ τοῦ Σατανᾶ, τῆς ἁμαρτίας, καὶ τοῦ θανάτου."
+    },
+    {
+      "location": "html, section #thring-lyrics, stanza 5, line 2",
+      "severity": "major",
+      "source_quote": "Who once on earth, the incarnate Word, for ransomed sinners slain,",
+      "suggested_fix": "Αποδώστε: «που κάποτε στη γη, ο ενσαρκωμένος Λόγος, σφαγιάστηκε για τους αμαρτωλούς που λύτρωσε,»",
+      "translation_quote": "Ὁ ὃς κάποτε ἐπὶ τῆς γῆς, ὁ ενσαρκωμένος Λόγος, διὰ λύτρα ἐν εἰρήνῃ σφαγείων,"
+    },
+    {
+      "location": "html, section #bridges-lyrics, stanza 1, line 4",
+      "severity": "major",
+      "source_quote": "And hail Him as thy matchless King through all eternity.",
+      "suggested_fix": "Αποδώστε: «Και χαιρέτισέ Τον ως τον απαράμιλλο Βασιλιά σου για όλη την αιωνιότητα.»",
+      "translation_quote": "Κι ανάλαβε Αυτόν ὡς τον απαράμιλλο Βασιλιά σου διὰ τὴν αἰωνιότητα."
+    },
+    {
+      "location": "html, section #bridges-lyrics, stanza 3, line 1",
+      "severity": "major",
+      "source_quote": "Whose power a scepter sways",
+      "suggested_fix": "Αντικαταστήστε το «του οποίου η δύναμη κλυδωνίζει σκήπτρο» με «που η δύναμή Του κρατά το σκήπτρο της εξουσίας».",
+      "translation_quote": "του οποίου η δύναμη κλυδωνίζει σκήπτρο"
+    },
+    {
+      "location": "html, paragraph immediately before #bridges-lyrics",
+      "severity": "major",
+      "source_quote": "the six couplets by Thring",
+      "suggested_fix": "Αντικαταστήστε το «τα έξι ζευγάρια στροφών του Thring» με «τα έξι δίστιχα του Thring», διατηρώντας την ορολογία του αγγλικού πρωτοτύπου χωρίς να υπονοούνται δώδεκα στροφές του Thring.",
+      "translation_quote": "τα έξι ζευγάρια στροφών του Thring"
+    },
+    {
+      "location": "html, both h2 elements: #bridges-lyrics and #thring-lyrics",
+      "severity": "major",
+      "source_quote": "Crown Him with Many Crowns",
+      "suggested_fix": "Μεταφράστε και τις δύο επικεφαλίδες ως «Στεφανώστε Τον με Πολλά Στέμματα», διατηρώντας τα υπάρχοντα tags και id.",
+      "translation_quote": "<h2 id=\"bridges-lyrics\">Crown Him with Many Crowns</h2>; <h2 id=\"thring-lyrics\">Crown Him with Many Crowns</h2>"
+    },
+    {
+      "location": "html, opening quotation and both complete lyrics sections",
+      "severity": "minor",
+      "source_quote": "For of Him, and through Him, and to him, are all things; Crown Him with many crowns; No angel in the sky; And ye, who tread where He hath trod",
+      "suggested_fix": "Χρησιμοποιήστε σύγχρονη δημοτική σε ολόκληρο το παράθεμα και στα δύο ποιητικά τμήματα, σύμφωνα με την οδηγία γλώσσας. Ενδεικτικά: «Γιατί από Αυτόν, μέσω Αυτού και για Αυτόν υπάρχουν τα πάντα», «Στεφανώστε Τον με πολλά στέμματα», «Κανένας άγγελος στον ουρανό δεν μπορεί», «Κι εσείς που βαδίζετε εκεί όπου βάδισε». Διορθώστε επίσης τη μεικτή πολυτονική και αρχαΐζουσα μορφολογία χωρίς αλλαγή νοήματος ή δομής.",
+      "translation_quote": "Διότι εξ αυτού, και δια αυτού, και εις αυτόν είναι τα πάντα· αυτώ η δόξα; Eστεφανώστε Τον μὲ πολλά στέμματα; Κανένας ἄγγελος στὸν οὐρανό δε δύναται; Καὶ ὑμεῖς, που βαδίζετε ὅπου ἐπάτησε"
+    },
+    {
+      "location": "html, paragraph beginning «Ο συντάκτης των ύμνων»",
+      "severity": "minor",
+      "source_quote": "we are studying in this article",
+      "suggested_fix": "Αντικαταστήστε το «που μελετάμε σᾶντο άρθρο» με «που μελετάμε σε αυτό το άρθρο».",
+      "translation_quote": "που μελετάμε σᾶντο άρθρο"
+    },
+    {
+      "location": "html, section #bridges-lyrics, stanza 4, line 4",
+      "severity": "minor",
+      "source_quote": "But downward bends his burning eye at mysteries so bright!",
+      "suggested_fix": "Αποδώστε: «Μα χαμηλώνει το φλογισμένο βλέμμα του μπροστά σε τόσο λαμπρά μυστήρια!»",
+      "translation_quote": "ἀλλ’ ὑποκλίνεται κατωκύτια το βλέμμα του ἀναφλεγμένο μπροστὰ σε μυστήρια τόσο λαμπρά!"
+    },
+    {
+      "location": "html, section #bridges-lyrics, stanza 6, lines 1–2",
+      "severity": "minor",
+      "source_quote": "One with the Father known, / And the blest Spirit, through Him given from yonder triune throne!",
+      "suggested_fix": "Αποδώστε: «που Τον γνωρίζουμε ως ένα με τον Πατέρα<br>και με το ευλογημένο Πνεύμα, που δίνεται μέσω Αυτού από εκείνον τον τριαδικό θρόνο!»",
+      "translation_quote": "Ἕνα μὲ τὸν Πατέρα γνωστό, / Κι ὁ εὐλογημένος Πνεῦμα, δι’ αὐτοῦ δοθὲν ἀπὸ ἐκεῖνον τῷ τριαδικῷ θρόνω!"
+    },
+    {
+      "location": "html, section #thring-lyrics, stanza 6, line 4",
+      "severity": "minor",
+      "source_quote": "Crown Him, ye kings, with many crowns",
+      "suggested_fix": "Αντικαταστήστε το «Στεφανώστε Τον, ὅρθιοι βασιλεῖς, μὲ πολλά στέμματα» με «Στεφανώστε Τον, εσείς οι βασιλιάδες, με πολλά στέμματα». Το πρωτότυπο δεν αναφέρει όρθια στάση.",
+      "translation_quote": "Στεφανώστε Τον, ὅρθιοι βασιλεῖς, μὲ πολλά στέμματα"
+    },
+    {
+      "location": "html, final figure, img alt",
+      "severity": "minor",
+      "source_quote": "Sheet music for Crown Him with Many Crowns",
+      "suggested_fix": "Χρησιμοποιήστε alt=\"Παρτιτούρα για τον ύμνο Στεφανώστε Τον με Πολλά Στέμματα\", διατηρώντας όλα τα υπόλοιπα γνωρίσματα της εικόνας.",
+      "translation_quote": "Παραστατικό παρτιτούρας για το Crown Him with Many Crowns"
+    },
+    {
+      "location": "html, paragraph about Diademata, Watson quotation",
+      "severity": "minor",
+      "source_quote": "“<em>Diademata</em> makes a magnificent setting for the text",
+      "suggested_fix": "Επαναφέρετε την υπάρχουσα έμφαση του πρωτοτύπου μέσα στο παράθεμα: «<em>Diademata</em> αποτελεί…».",
+      "translation_quote": "«Diademata αποτελεί μια μεγαλειώδη σύνθεση για το κείμενο"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

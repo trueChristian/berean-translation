@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:02+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html: Scripture references in the paragraphs quoting 1 Corinthians 9:24–25, Philippians 3:13–14, and 1 John 3:2\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"–1Co 9:24; –1Co 9:25; –Php 3:13-14; –1Jn 3:2\",\n      \"suggested_fix\": \"Use conventional Afrikaans book abbreviations at these four locations: “–1 Kor. 9:24”, “–1 Kor. 9:25”, “–Fil. 3:13-14”, and “–1 Joh. 3:2”, retaining the existing HTML and verse numbers.\",\n      \"translation_quote\": \"–1Co 9:24; –1Co 9:25; –Php 3:13-14; –1Jn 3:2\"\n    },\n    {\n      \"location\": \"translation.html: paragraph beginning “Het jy dieselfde dryfkrag”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"your softball glove\",\n      \"suggested_fix\": \"Replace “sagtebalkolfhandskoen” with “sagtebalhandskoen”.\",\n      \"translation_quote\": \"jou sagtebalkolfhandskoen\"\n    },\n    {\n      \"location\": \"translation.html: paragraph beginning “My liewe vriend”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"if you do not persevere in disciplining your spiritual life, <u>you</u> <u>will</u> <u>lose!</u>\",\n      \"suggested_fix\": \"Correct the main-clause word order while retaining the emphasis tags: “as jy nie volhard om jou geestelike lewe te dissiplineer nie, <u>sal</u> <u>jy</u> <u>verloor!</u>”\",\n      \"translation_quote\": \"as jy nie volhard om jou geestelike lewe te dissiplineer nie, <u>jy</u> <u>sal</u> <u>verloor!</u>\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 97\n}",
+    "content_bytes": 1564,
+    "content_evidence_truncated": false,
+    "content_sha256": "faf586324a3947376f4eb198513bc88743f59d4c054f592d5df8533563f89abe",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 635,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 133,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11997,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10894,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12632
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

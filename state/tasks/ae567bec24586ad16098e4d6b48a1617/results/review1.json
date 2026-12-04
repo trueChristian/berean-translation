@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "878ee77b-9cb1-42bf-b4c8-e4798e171fb2",
+    "response_id": "chatcmpl-ErL4BtT0wzQsrHTHoTAev3kwaCgCj",
+    "usage": {
+      "completion_tokens": 319,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 45,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3738,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2635,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4057
+    }
+  },
+  "received_at": "2026-12-04T10:53:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, strofa 7, verso 2",
+        "severity": "minor",
+        "source_quote": "Alone, through rough ways I did roam.",
+        "suggested_fix": "Sostituire «solo vagavo per sentieri impervi» con «sola vagavo per sentieri impervi», in accordo con «da sola» e «portata» nelle strofe successive.",
+        "translation_quote": "solo vagavo per sentieri impervi."
+      },
+      {
+        "location": "translation.html, strofa 10, verso 2",
+        "severity": "minor",
+        "source_quote": "For cool breezes and flowers to start.",
+        "suggested_fix": "Sostituire «per brezze fresche e fiori appena sbocciati» con «per brezze fresche e fiori, per cominciare». «To start» non specifica che i fiori siano appena sbocciati.",
+        "translation_quote": "per brezze fresche e fiori appena sbocciati."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

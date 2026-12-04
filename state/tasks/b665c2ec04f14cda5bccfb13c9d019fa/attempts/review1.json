@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:11+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, styckena om pärmen, barnens förmåga och dagliga vanor\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"I use a paper clip … Don’t assume … It is too valuable to skip.\",\n      \"suggested_fix\": \"Ändra ”en gem” till ”ett gem”, ”göra. anta inte” till ”göra. Anta inte” och ”för att hoppas över” till ”för att hoppa över”.\",\n      \"translation_quote\": \"Jag använder en gem … göra. anta inte … Det är för värdefullt för att hoppas över.\"\n    },\n    {\n      \"location\": \"translation.html, styckena om barnens talförmåga och belöningar\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"verbal Bible memory was hardly possible … Back-to-school sales\",\n      \"suggested_fix\": \"Ersätt ”muntligt bibelminne var knappt möjligt” med ”det var knappast möjligt för dem att lära sig bibeltexter utantill och återge dem muntligt” och ”Tillbaka-till-skolan-reor” med ”Skolstartsreor”.\",\n      \"translation_quote\": \"muntligt bibelminne var knappt möjligt … Tillbaka-till-skolan-reor\"\n    },\n    {\n      \"location\": \"translation.html, citatet ur Femte Moseboken 6:5-7\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"<strong>thou shalt love the LORD thy God</strong> … <strong>these words, which I command thee this day, shall be in thine heart:</strong> … <strong>thou shalt teach them diligently unto thy children,</strong>\",\n      \"suggested_fix\": \"Återställ de tre <strong>-markeringarna kring motsvarande svenska fraser: ”du skall älska HERREN, din Gud”, ”dessa ord, som jag i dag bjuder dig, skola vara i ditt hjärta;” och ”du skall inpränta dem i dina barn,”. Behåll det omgivande <em>-elementet.\",\n      \"translation_quote\": \"du skall älska HERREN, din Gud … dessa ord, som jag i dag bjuder dig, skola vara i ditt hjärta; … du skall inpränta dem i dina barn,\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 95\n}",
+    "content_bytes": 1999,
+    "content_evidence_truncated": false,
+    "content_sha256": "4351a4705d220994d266d5101258a0cb3b35b3b8f4b8bd47eef8a8326fb9aa4f",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 674,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 111,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6022,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4919,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6696
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

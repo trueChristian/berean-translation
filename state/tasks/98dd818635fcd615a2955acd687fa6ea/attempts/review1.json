@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, divine speech after “তোমার প্রয়োজন আর আকাঙ্ক্ষার কথা আমি শুনেছি”\",\"severity\":\"major\",\"source_quote\":\"Your prayers did not fall unheard.\",\"suggested_fix\":\"Replace “তোমার প্রার্থনাগুলো অনুত্তরিত থাকেনি।” with “তোমার প্রার্থনাগুলো অশ্রুত থাকেনি।”\",\"translation_quote\":\"তোমার প্রার্থনাগুলো অনুত্তরিত থাকেনি।\"},{\"location\":\"translation.html, between the stanza ending “আরাম যা চাইত, তার চেয়ে ভিন্ন কিছু।” and the stanza beginning “তুমি যে দুর্গম পথ ধরে চলেছ”\",\"severity\":\"major\",\"source_quote\":\"<p>You prayed for clear skies and sunshine,<br>\\n    For cool breezes and flowers to start.<br>\\n    But I saw that just these would not yield you<br>\\n    The real peace you sought in your heart.</p>\",\"suggested_fix\":\"Insert the omitted stanza: <p>তুমি প্রার্থনা করেছিলে নির্মল আকাশ আর রোদের জন্য,<br>\\n    প্রথমেই চেয়েছিলে শীতল বাতাস আর ফুল।<br>\\n    কিন্তু আমি দেখেছিলাম, শুধু এগুলো তোমাকে দিতে পারবে না<br>\\n    সেই প্রকৃত শান্তি, যা তুমি অন্তরে খুঁজছিলে।</p>\",\"translation_quote\":\"আরাম যা চাইত, তার চেয়ে ভিন্ন কিছু।</p>\\n\\n    <p>তুমি যে দুর্গম পথ ধরে চলেছ, তা আমিই নির্ধারণ করেছি,\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 2009,
+    "content_evidence_truncated": false,
+    "content_sha256": "574ffdcf1a73ccc7b1ba4a935d0a498f86c23b0041a6b249154af44720ac90f3",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 366,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3914,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2811,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4280
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

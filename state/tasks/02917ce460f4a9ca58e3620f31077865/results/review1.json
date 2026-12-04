@@ -1,0 +1,80 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "03a254c7-30af-4bbe-9c17-0d52aab2872a",
+    "response_id": "chatcmpl-ErL5GnM1eMmCcHsVEhcBDlFczH9MB",
+    "usage": {
+      "completion_tokens": 951,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 84,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9024,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7921,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9975
+    }
+  },
+  "received_at": "2026-12-04T10:52:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, citation de 1 Pierre 3:6",
+        "severity": "major",
+        "source_quote": "whose daughters ye are, as long as ye do well, and are not afraid with any amazement",
+        "suggested_fix": "Remplacer ce segment par : « vous êtes ses filles, si vous faites le bien sans vous laisser troubler par aucune crainte ».",
+        "translation_quote": "soyez, comme elles, des filles qui font le bien et ne laissez aucune crainte vous troubler"
+      },
+      {
+        "location": "html, paragraphe présentant Rahab",
+        "severity": "minor",
+        "source_quote": "Bible scholars cannot agree that she was worthy of that title",
+        "suggested_fix": "Remplacer par : « Les spécialistes de la Bible ne s’accordent pas sur le fait que cette appellation lui convenait ».",
+        "translation_quote": "Les érudits bibliques ne s’accordent pas toujours sur la dignité de ce titre"
+      },
+      {
+        "location": "html, paragraphe commençant par « L’appel à être une femme de foi »",
+        "severity": "minor",
+        "source_quote": "to embrace what in the eyes of the world is a futile remedy",
+        "suggested_fix": "Remplacer par : « à embrasser ce qui, aux yeux du monde, est un remède futile ».",
+        "translation_quote": "à embrasser ce que, aux yeux du monde, est un remède futile"
+      },
+      {
+        "location": "html, paragraphe sur la sensibilité émotionnelle",
+        "severity": "minor",
+        "source_quote": "Their emotional sensitivity makes them more attune to the many realities of relational problems than many men are.",
+        "suggested_fix": "Remplacer par : « Leur sensibilité émotionnelle les rend plus attentives que beaucoup d’hommes aux nombreuses réalités des problèmes relationnels. »",
+        "translation_quote": "Leur sensibilité émotionnelle les rend plus attentives à nombreuses réalités des problèmes relationnels que beaucoup d’hommes."
+      },
+      {
+        "location": "html, récit de l’onction dans la maison de Simon",
+        "severity": "minor",
+        "source_quote": "entered, and knelt and anointed Jesus’ feet",
+        "suggested_fix": "Remplacer « oint » par « oignit » pour conserver le passé simple du récit.",
+        "translation_quote": "entra, se mit à genoux et oint les pieds de Jésus"
+      },
+      {
+        "location": "html, paragraphe commençant par « La vie d’une épouse »",
+        "severity": "minor",
+        "source_quote": "Defuse your life of stress and anxiety by spending time listening for the voice of Jesus—that “still small voice” that Elijah finally heard.",
+        "suggested_fix": "Remplacer la phrase par : « Désamorcez le stress et l’anxiété dans votre vie en prenant le temps d’écouter la voix de Jésus — cette “petite voix tranquille” qu’Élie entendit finalement. »",
+        "translation_quote": "Désamorcez votre vie de stress et d’anxiété en passant du temps à écouter la voix de Jésus — cette « petite voix tranquille » que Élie entendit finalement."
+      },
+      {
+        "location": "html, paragraphe sous « Pour le bien-être de tes enfants »",
+        "severity": "minor",
+        "source_quote": "who can project onto their children that walking with God is real and satisfying",
+        "suggested_fix": "Remplacer par : « qui puissent faire comprendre à leurs enfants que marcher avec Dieu est une réalité qui comble le cœur ».",
+        "translation_quote": "qui puissent projeter sur leurs enfants que marcher avec Dieu est réel et satisfaisant"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

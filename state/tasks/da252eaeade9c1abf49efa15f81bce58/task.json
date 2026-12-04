@@ -5,11 +5,47 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 481,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 168,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9875,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8772,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10356
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html，“……你们的儿女”标题下，以西结书 14:13-20 引文",
+      "severity": "major",
+      "source_quote": "when the land sinneth against me by trespassing grievously, then will I stretch out mine hand upon it",
+      "suggested_fix": "将“若我使那地因罪孽大大干犯我”改为“若那地犯下重罪，干犯了我”，保留后文及经文引用。",
+      "translation_quote": "若我使那地因罪孽大大干犯我，我就伸手攻击那地"
+    },
+    {
+      "location": "translation.html，第三段，路加福音 8:3 引文",
+      "severity": "minor",
+      "source_quote": "which ministered unto him of their substance",
+      "suggested_fix": "将“都用自己的财物供给耶稣和门徒”改为“都用自己的财物供给耶稣”，以忠实保留本文所引英文的供给对象。",
+      "translation_quote": "都用自己的财物供给耶稣和门徒"
+    }
+  ],
   "id": "da252eaeade9c1abf49efa15f81bce58",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "cmn",
@@ -98,11 +134,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/0d71cef6e4973b4915f76e0d16675df12a4b50274687d1472c0a6487362f54dd.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +153,7 @@
     "total_reserved_usd": 0.764798,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "7fa09a16a8af66ad09eb74b6c474f6619dc6b91cded4fa3d09504dc621de72bb",
   "translation_model_actual": "gpt-6-luna"

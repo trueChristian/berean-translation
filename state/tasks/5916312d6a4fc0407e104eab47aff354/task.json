@@ -5,11 +5,48 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:56+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 334,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 110,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7607,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6504,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7941
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, paragraphe sur la médecine alternative",
+      "severity": "minor",
+      "source_quote": "even among the plain people",
+      "suggested_fix": "Remplacer « même parmi les gens simples » par « même parmi les communautés anabaptistes au mode de vie simple et traditionnel ».",
+      "translation_quote": "même parmi les gens simples"
+    },
+    {
+      "location": "html, citation d’Apocalypse 22:20-21",
+      "severity": "minor",
+      "source_quote": "The grace of our Lord Jesus Christ be with you all.",
+      "suggested_fix": "Remplacer cette phrase par « Que la grâce de notre Seigneur Jésus-Christ soit avec vous tous ! »",
+      "translation_quote": "Que la grâce du Seigneur Jésus soit avec vous tous !"
+    }
+  ],
+  "finished_at": "2026-12-04T10:52:59+00:00",
   "id": "5916312d6a4fc0407e104eab47aff354",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "fra",
@@ -98,9 +135,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/5711dbbc388f0ac6446891cf92db6beb061e753a286cd63ac62fe35114fea684.json",
   "stage": "review1",
   "stage_budget": {
@@ -115,7 +154,7 @@
     "total_reserved_usd": 0.749839,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 0,
   "translation_key": "c7425675b0884240983d8d4f36cc9eaf5860a12e57f59db43d0dacdcaebe92cb",
   "translation_model_actual": "gpt-6-luna"

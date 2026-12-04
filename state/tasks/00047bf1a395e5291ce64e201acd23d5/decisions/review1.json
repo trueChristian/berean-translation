@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, alinea onder ‘De dreigende gevaren van misleiding’",
+      "severity": "minor",
+      "source_quote": "Then that experience and what ‘God tells me’ begins to displace, and sooner or later, contradicts what the Word of God actually says.",
+      "suggested_fix": "Vervang ‘en spreekt het daar vroeg of laat mee tegen’ door ‘en spreken die vroeg of laat tegen wat dat Woord zegt’.",
+      "translation_quote": "Vervolgens begint die ervaring en wat ‘God mij zegt’ de plaats in te nemen van wat het Woord van God <em>werkelijk zegt</em>, en spreekt het daar vroeg of laat mee tegen."
+    },
+    {
+      "location": "translation.html, alinea over alternatieve geneeskunde",
+      "severity": "minor",
+      "source_quote": "Many home remedies have ‘gone viral’ even among the plain people",
+      "suggested_fix": "Vervang ‘zelfs onder de eenvoudige gelovigen’ door ‘zelfs binnen de traditioneel levende anabaptistische gemeenschappen’. ‘Plain people’ duidt hier een religieus-culturele groep aan, niet eenvoudigweg gelovigen die eenvoudig zijn.",
+      "translation_quote": "Veel huismiddeltjes zijn ‘viraal gegaan’, zelfs onder de eenvoudige gelovigen"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

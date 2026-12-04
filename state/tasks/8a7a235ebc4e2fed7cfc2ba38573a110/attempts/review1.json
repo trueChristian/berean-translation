@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:06+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: paragraph beginning “הלוויות הן סיבה מסורתית לבכי”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"All the vain things that have charmed us most lay mortified within the vault.\",\n      \"suggested_fix\": \"החליפו את המשפט ב־“כל דברי ההבל שקסמו לנו יותר מכול מונחים מתים בתוך חדר הקבורה.”\",\n      \"translation_quote\": \"כל הדברים הבלתי־נשגבים שקסמו לנו יותר מכול מונחים מתים בכספת.\"\n    },\n    {\n      \"location\": \"html: paragraph under “…חוטאים שאינם חוזרים בתשובה”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Lo, the infatuated one scoffs at the voice that warns him\",\n      \"suggested_fix\": \"החליפו ב־“הנה, המסונוור מאשליותיו לועג לקול המזהיר אותו”.\",\n      \"translation_quote\": \"הנה, האובד שובה הלב לועג לקול המזהיר אותו\"\n    },\n    {\n      \"location\": \"html: paragraph beginning “איש לא יגנה”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"the tears of these women were only muddying up the path\",\n      \"suggested_fix\": \"החליפו ב־“אך דמעותיהן של הנשים האלה רק הפכו את הדרך לבוצית”.\",\n      \"translation_quote\": \"אך דמעותיהן של הנשים האלה רק בוציות את הדרך\"\n    },\n    {\n      \"location\": \"html: opening sentence under “…חוטאים שאינם חוזרים בתשובה”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"should indeed reserve them for the souls to whom death is but the beginning of evils\",\n      \"suggested_fix\": \"החליפו את פתיחת המשפט ב־“מי מאיתנו שמוצא דמעות למען המושיע הגוסס, אכן ראוי שישמור אותן לנפשות שעבורן המוות”, והשאירו את המשך המשפט בתוך תגית ההדגשה הקיימת.\",\n      \"translation_quote\": \"ראוי שיישמרו לו הדמעות לנפשות שהמוות <em>אינו אלא תחילת הרעות.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 93\n}",
+    "content_bytes": 2266,
+    "content_evidence_truncated": false,
+    "content_sha256": "a2eeec38dfd3eb093ec9258d8858988078bcf922c2ed001b54d159c25604fd30",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 642,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 90,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9782,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8679,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10424
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

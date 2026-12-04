@@ -5,11 +5,54 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:48+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 673,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 140,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4722,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3619,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5395
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, paragraph beginning “আমি, মার্ক”, final sentence",
+      "severity": "major",
+      "source_quote": "Humility is not difficult when it is heartfelt and Holy Spirit-guided!",
+      "suggested_fix": "শেষ বাক্যটি করুন: “নম্রতা যখন আন্তরিক হয় এবং পবিত্র আত্মার পরিচালনায় আসে, তখন তা কঠিন নয়!”",
+      "translation_quote": "অনুতাপ যখন অন্তর থেকে আসে এবং পবিত্র আত্মার পরিচালনায় হয়, তখন নম্র হওয়া কঠিন নয়!"
+    },
+    {
+      "location": "translation.html, paragraph beginning “তারপর তা ঘটল”, penultimate sentence",
+      "severity": "major",
+      "source_quote": "After many years of broken oneness, her commitment to “whither thou goest, I will go” began a miracle.",
+      "suggested_fix": "বাক্যটি করুন: “বহু বছরের ভাঙা ঐক্যের পর, ‘তুমি যেখানে যাবে, আমিও সেখানে যাব’—এই কথার প্রতি তার অঙ্গীকার এক অলৌকিক ঘটনার সূচনা করল।”",
+      "translation_quote": "বহু বছরের ভাঙা ঐক্যের পর, “তুমি যেখানে যাবে, আমিও সেখানে যাব”—এই অঙ্গীকার তার মধ্যে এক অলৌকিক পরিবর্তনের সূচনা করল।"
+    },
+    {
+      "location": "translation.html, paragraphs beginning “তাদের মনে কখনো” and “তারপর তা ঘটল”",
+      "severity": "minor",
+      "source_quote": "He wanted to quit his job ... She wasn’t so sure. / He allowed his heart and eyes ... Her strong opinions ... He was neither repentant nor asking forgiveness, but she continually forgave",
+      "suggested_fix": "নারী-পুরুষের ভূমিকা স্পষ্ট করতে সংশ্লিষ্ট স্থানে লিখুন: “স্বামী ... শুরু করতে চেয়েছিল—... স্ত্রী তাতে খুব একটা নিশ্চিত ছিল না”; “স্বামী তার হৃদয় ও চোখকে ...”; “স্ত্রীর দৃঢ় মতামত ...”; এবং “স্বামী অনুতপ্তও ছিল না, ক্ষমাও চাইছিল না; কিন্তু স্ত্রী বারবার ক্ষমা করত”। বাকি বাক্য ও HTML অপরিবর্তিত রাখুন।",
+      "translation_quote": "সে ... চাষাবাদ শুরু করতে চেয়েছিল ... সে তাতে খুব একটা নিশ্চিত ছিল না। / সে তার হৃদয় ও চোখকে ... তার দৃঢ় মতামত ... সে অনুতপ্তও ছিল না, ক্ষমাও চাইছিল না; কিন্তু সে বারবার ক্ষমা করত"
+    }
+  ],
   "id": "0b5e72baba145179d9b0fff47c42477a",
   "issue_id": "749fd67f-e1cb-556f-b9a4-ab27a8dd2b36",
   "language": "ben",
@@ -98,11 +141,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/c54fa4226bc3571d72d5ba970bfd4c62db65eb663495f74611d338b1b68642ab.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +160,7 @@
     "total_reserved_usd": 0.728469,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "1bf5c8554764ed4471c47995f49aa02fe7d6bf91d9d43e527de9f8a46981246f",
   "translation_model_actual": "gpt-6-luna"

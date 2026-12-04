@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:51+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, bridges-lyrics, строфа 3, строка 1\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Whose power a scepter sways\",\n      \"suggested_fix\": \"Заменить «Чьей властью скипетр владеет» на «Чья власть простирает скипетр».\",\n      \"translation_quote\": \"Чьей властью скипетр владеет\"\n    },\n    {\n      \"location\": \"translation.html, bridges-lyrics, строфа 4, строка 3\",\n      \"severity\": \"major\",\n      \"source_quote\": \"No angel in the sky can fully bear that sight\",\n      \"suggested_fix\": \"Заменить строку на «Ни один ангел на небе не в силах вполне вынести это зрелище,» — речь о созерцании прославленных ран, а не о чьём-либо взоре.\",\n      \"translation_quote\": \"Ни один ангел на небе не в силах полностью вынести тот взор\"\n    },\n    {\n      \"location\": \"translation.html, bridges-lyrics, строфа 6, строки 1–2\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Crown Him the Lord of heaven! One with the Father known, / And the blest Spirit, through Him given from yonder triune throne!\",\n      \"suggested_fix\": \"Заменить эти строки, сохранив <br>, на «Венчайте Его, Господа небес! Он един с Отцом<br>\\n    И благословенным Духом, через Него дарованным с того троичного престола!»\",\n      \"translation_quote\": \"Венчайте Его, Господа небес! Единого, познанного с Отцом,<br>\\n    И блаженного Духа, через Него дарованного с того троичного престола!\"\n    },\n    {\n      \"location\": \"translation.html, абзац о мелодии Diademata, цитата Уотсона\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Diademata makes a magnificent setting for the text, march-like and joyful without ever becoming mechanical or strident.\",\n      \"suggested_fix\": \"Сохранить <em>Diademata</em> и заменить остальную часть цитаты на «служит великолепным музыкальным обрамлением текста — маршевым и радостным, но никогда не становящимся механическим или резким».\",\n      \"translation_quote\": \"Diademata делает великолепную обстановку для текста, маршеобразную и радостную, не становясь при этом механической или резкой\"\n    },\n    {\n      \"location\": \"translation.html, первый абзац после blockquote\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"What an exuberant and expressive exclamation written by Apostle Paul! As we look at a new hymn and hymn writer again\",\n      \"suggested_fix\": \"Заменить начало абзаца на «Какое восторженное и выразительное восклицание написал апостол Павел! Вновь обращаясь к новому гимну и его автору,»; далее сохранить текст начиная с «будем».\",\n      \"translation_quote\": \"Какой же это восторженный и выразительный восклик Павла апостола! Рассматривая новую гимн и автора гимна,\"\n    },\n    {\n      \"location\": \"translation.html, абзацы о выборе и сочетании строф\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"The selection of verses depends on the hymnal. / most commonly appearing in hymnals today\",\n      \"suggested_fix\": \"Заменить «зависит от гимналья» на «зависит от сборника гимнов», а «в современных гимнальях» — на «в современных сборниках гимнов».\",\n      \"translation_quote\": \"Выбор строф зависит от гимналья. / наиболее часто появляющихся в современных гимнальях\"\n    },\n    {\n      \"location\": \"translation.html, bridges-lyrics, строфа 5, строка 2\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"ineffably sublime\",\n      \"suggested_fix\": \"Заменить «неизримо возвышенного» на «неизреченно возвышенного».\",\n      \"translation_quote\": \"неизримо возвышенного\"\n    },\n    {\n      \"location\": \"translation.html, заключительный абзац\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"for he is worthy!\",\n      \"suggested_fix\": \"Заменить «ибо Он достоиний!» на «ибо Он достоин!»\",\n      \"translation_quote\": \"ибо Он достоиний!\"\n    },\n    {\n      \"location\": \"translation.html, figure/img/@alt\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Sheet music for Crown Him with Many Crowns\",\n      \"suggested_fix\": \"Заменить значение alt на «Ноты гимна „Венчайте Его множеством венцов“», сохранив остальные атрибуты изображения.\",\n      \"translation_quote\": \"Нотная запись для 'Crown Him with Many Crowns'\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 87\n}",
+    "content_bytes": 5707,
+    "content_evidence_truncated": false,
+    "content_sha256": "ff41abd38e88805f4b39708f7cf6fc18f9bb9e24f7ced53f5d4f84b61b4120a2",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1256,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 72,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6760,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5657,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8016
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

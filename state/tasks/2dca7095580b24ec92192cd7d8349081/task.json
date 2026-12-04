@@ -5,11 +5,54 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:56+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 462,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 67,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7213,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6110,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7675
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html：开头第一段及结尾经文第26节",
+      "severity": "major",
+      "source_quote": "for fear, and for looking after those things which are coming on the earth",
+      "suggested_fix": "两处均将“并因盼望那将要临到世界的事”改为“并因忧虑那将要临到世界的事”。",
+      "translation_quote": "因惧怕，并因盼望那将要临到世界的事"
+    },
+    {
+      "location": "translation.html：结尾经文第36节",
+      "severity": "major",
+      "source_quote": "that ye may be accounted worthy to escape all these things that shall come to pass",
+      "suggested_fix": "将“使你们能逃避这一切要来的事”改为“使你们被算为配得逃避这一切要来的事”，保留原文“被算为配得”的含义。",
+      "translation_quote": "使你们能逃避这一切要来的事"
+    },
+    {
+      "location": "translation.html：讨论另类医学的段落",
+      "severity": "minor",
+      "source_quote": "even among the plain people",
+      "suggested_fix": "将“甚至在朴素人群中”改为“甚至在生活简朴的传统再洗礼派群体中”，明确这里指特定宗教群体，而非泛指朴素的人。",
+      "translation_quote": "甚至在朴素人群中"
+    }
+  ],
   "id": "2dca7095580b24ec92192cd7d8349081",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "cmn",
@@ -98,11 +141,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/5711dbbc388f0ac6446891cf92db6beb061e753a286cd63ac62fe35114fea684.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +160,7 @@
     "total_reserved_usd": 0.740828,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "c7425675b0884240983d8d4f36cc9eaf5860a12e57f59db43d0dacdcaebe92cb",
   "translation_model_actual": "gpt-6-luna"

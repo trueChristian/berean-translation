@@ -1,0 +1,150 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "84679a48-f90a-41a0-9945-f397c0fd9888",
+    "response_id": "chatcmpl-ErL4O0u8cBujjgIP4QUiQSKUUcMRJ",
+    "usage": {
+      "completion_tokens": 3793,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 51,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7638,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6535,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11431
+    }
+  },
+  "received_at": "2026-12-04T10:53:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, paragraphe 3",
+        "severity": "major",
+        "source_quote": "“For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind.” (2 Timothy 1:7)",
+        "suggested_fix": "Traduire ainsi : « Car Dieu ne nous a pas donné un esprit de peur, mais de puissance, d’amour et de saine raison. » (2 Timothée 1:7)",
+        "translation_quote": "“For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind.” (2 Timothy 1:7)"
+      },
+      {
+        "location": "html, paragraphe 4",
+        "severity": "major",
+        "source_quote": "“A dreadful sound is in his ears: in prosperity the destroyer shall come upon him. He believeth not that he shall return out of darkness, and he is waited for of the sword.” (Job 15:21, 22)",
+        "suggested_fix": "Remplacer la citation anglaise par : « Un bruit effrayant retentit à ses oreilles ; dans la prospérité, le destructeur fondra sur lui. Il ne croit pas qu’il sortira des ténèbres, et l’épée le guette. » (Job 15:21, 22)",
+        "translation_quote": "“A dreadful sound is in his ears: in prosperity the destroyer shall come upon him. He believeth not that he shall return out of darkness, and he is waited for of the sword.” (Job 15:21, 22)"
+      },
+      {
+        "location": "html, paragraphe 5, devise et citation de Paul",
+        "severity": "major",
+        "source_quote": "<em>\"No fear!\"</em> / “troubled on every side; without were fightings, within were fears.” (2 Corinthians 7:5)",
+        "suggested_fix": "Remplacer la devise par <em>« Aucune peur ! »</em> et la citation par « tourmenté de toutes parts ; au-dehors, des combats ; au-dedans, des craintes. » (2 Corinthiens 7:5).",
+        "translation_quote": "<em>\"No fear!\"</em> / “troubled on every side; without were fightings, within were fears.” (2 Corinthians 7:5)"
+      },
+      {
+        "location": "html, paragraphe 7",
+        "severity": "major",
+        "source_quote": "“Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God. And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus.” (Philippians 4:6 7)",
+        "suggested_fix": "Traduire la citation : « Ne vous inquiétez de rien ; mais en toute chose, par la prière et la supplication, avec des actions de grâces, faites connaître vos demandes à Dieu. Et la paix de Dieu, qui dépasse toute intelligence, gardera vos cœurs et vos pensées par Jésus-Christ. » (Philippiens 4:6 7)",
+        "translation_quote": "“Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God. And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus.” (Philippians 4:6 7)"
+      },
+      {
+        "location": "html, premier paragraphe sous « La prière engendre le pouvoir »",
+        "severity": "major",
+        "source_quote": "<em>maketh intercession for us with groanings which cannot be uttered.</em>",
+        "suggested_fix": "Remplacer le contenu anglais en conservant la balise : <em>intercède pour nous par des gémissements inexprimables.</em>",
+        "translation_quote": "<em>maketh intercession for us with groanings which cannot be uttered.</em>"
+      },
+      {
+        "location": "html, citation de Job sous « La prière engendre le pouvoir »",
+        "severity": "major",
+        "source_quote": "“Then Job answered and said, Even to day is my complaint bitter: my stroke is heavier than my groaning. Oh that I knew where I might find him! That I might come even to his seat! I would order my cause before him, and fill my mouth with arguments. I would know the words which he would answer me, and understand what he would say unto me. Will he plead against me with his great power? No; but he would put strength in me.” (Job 23:1-6)",
+        "suggested_fix": "Traduire le contenu du paragraphe : « Alors Job répondit : Aujourd’hui encore, ma plainte est amère ; le coup qui me frappe est plus lourd que mes gémissements. Oh ! si je savais où le trouver ! Si je pouvais parvenir jusqu’à son trône ! J’exposerais ma cause devant lui et remplirais ma bouche d’arguments. Je connaîtrais les paroles qu’il me répondrait et comprendrais ce qu’il me dirait. Contesterait-il avec moi par sa grande puissance ? Non ; mais il me donnerait de la force. » (Job 23:1-6)",
+        "translation_quote": "“Then Job answered and said, Even to day is my complaint bitter: my stroke is heavier than my groaning. Oh that I knew where I might find him! That I might come even to his seat! I would order my cause before him, and fill my mouth with arguments. I would know the words which he would answer me, and understand what he would say unto me. Will he plead against me with his great power? No; but he would put strength in me.” (Job 23:1-6)"
+      },
+      {
+        "location": "html, les six éléments de la liste",
+        "severity": "major",
+        "source_quote": "David —“I poured out my complaint before him; I shewed before him my trouble.” (Psalm 142:2); Hannah —“For out of the abundance of my complaint and grief have I spoken hitherto.” (1 Samuel 1:16); Jeremiah —“He hath filled me with bitterness, he hath made me drunken with wormwood.” (Lamentations 3:15); Naomi —“Call me Mara: for the Almighty hath dealt very bitterly with me.” (Ruth 1:20); Hezekiah —“He will cut me off with pining sickness: from day even to night wilt thou make an end of me.” (Isaiah 38:12); Jesus — “My God, my God, why hast thou forsaken me?” (Matthew 27:46)",
+        "suggested_fix": "Conserver chaque <li> et le <br>, en remplaçant leur texte respectivement par : David — « J’ai répandu ma plainte devant lui ; je lui ai exposé ma détresse. » (Psaume 142:2) ; Anne — « Car c’est dans l’abondance de ma plainte et de mon chagrin que j’ai parlé jusqu’ici. » (1 Samuel 1:16) ; Jérémie — « Il m’a rempli d’amertume, il m’a enivré d’absinthe. »<br>(Lamentations 3:15) ; Naomi — « Appelez-moi Mara, car le Tout-Puissant m’a traitée avec une grande amertume. » (Ruth 1:20) ; Ézéchias — « Il retranchera ma vie par une maladie qui me consume ; du jour jusqu’à la nuit, tu en finiras avec moi. » (Ésaïe 38:12) ; Jésus — « Mon Dieu, mon Dieu, pourquoi m’as-tu abandonné ? » (Matthieu 27:46).",
+        "translation_quote": "David —“I poured out my complaint before him; I shewed before him my trouble.” (Psalm 142:2); Hannah —“For out of the abundance of my complaint and grief have I spoken hitherto.” (1 Samuel 1:16); Jeremiah —“He hath filled me with bitterness, he hath made me drunken with wormwood.” (Lamentations 3:15); Naomi —“Call me Mara: for the Almighty hath dealt very bitterly with me.” (Ruth 1:20); Hezekiah —“He will cut me off with pining sickness: from day even to night wilt thou make an end of me.” (Isaiah 38:12); Jesus — “My God, my God, why hast thou forsaken me?” (Matthew 27:46)"
+      },
+      {
+        "location": "html, paragraphe suivant la liste",
+        "severity": "major",
+        "source_quote": "“there is no fear in love; but perfect love casteth out fear: because fear hath torment. He that feareth is not made perfect in love.” (1 John 4:18)",
+        "suggested_fix": "Traduire : « Il n’y a pas de peur dans l’amour ; mais l’amour parfait chasse la peur, car la peur porte en elle le tourment. Celui qui a peur n’est pas accompli dans l’amour. » (1 Jean 4:18)",
+        "translation_quote": "“there is no fear in love; but perfect love casteth out fear: because fear hath torment. He that feareth is not made perfect in love.” (1 John 4:18)"
+      },
+      {
+        "location": "html, paragraphe suivant la liste, avant la citation",
+        "severity": "major",
+        "source_quote": "This lack of boldness and abundance of fear is more tempting to God",
+        "suggested_fix": "Remplacer « sont plus tentants pour Dieu » par « mettent davantage Dieu à l’épreuve ».",
+        "translation_quote": "Ce manque d'audace et cet excès de peur sont plus tentants pour Dieu"
+      },
+      {
+        "location": "html, premier paragraphe sous « La paix engendre l'amour »",
+        "severity": "major",
+        "source_quote": "\"Great peace have they which love thy law: and nothing shall offend them.” (Psalm 119:165)",
+        "suggested_fix": "Traduire : « Une grande paix appartient à ceux qui aiment ta loi, et rien ne les fera trébucher. » (Psaume 119:165)",
+        "translation_quote": "\"Great peace have they which love thy law: and nothing shall offend them.” (Psalm 119:165)"
+      },
+      {
+        "location": "html, deuxième paragraphe sous « La paix engendre l'amour »",
+        "severity": "major",
+        "source_quote": "“We love him, because he first loved us. If a man say, I love God, and hateth his brother, he is a liar: for he that loveth not his brother whom he hath seen, how can he love God whom he hath not seen?” (1 John 4:19, 20)",
+        "suggested_fix": "Traduire : « Nous l’aimons parce qu’il nous a aimés le premier. Si quelqu’un dit : J’aime Dieu, et qu’il hait son frère, c’est un menteur ; car celui qui n’aime pas son frère qu’il a vu, comment peut-il aimer Dieu qu’il n’a pas vu ? » (1 Jean 4:19, 20)",
+        "translation_quote": "“We love him, because he first loved us. If a man say, I love God, and hateth his brother, he is a liar: for he that loveth not his brother whom he hath seen, how can he love God whom he hath not seen?” (1 John 4:19, 20)"
+      },
+      {
+        "location": "html, fin du premier paragraphe sous « La reconnaissance engendre un esprit sain »",
+        "severity": "major",
+        "source_quote": "We each may think ourselves into a deep cave, but we must thank ourselves out.",
+        "suggested_fix": "Remplacer la phrase par : « Chacun de nous peut, à force de pensées, s’enfermer dans une grotte profonde, mais c’est par la reconnaissance que nous devons en sortir. »",
+        "translation_quote": "Chacun de nous peut se penser dans une grotte profonde, mais nous devons nous remercier pour en sortir."
+      },
+      {
+        "location": "html, deuxième paragraphe sous « La reconnaissance engendre un esprit sain »",
+        "severity": "major",
+        "source_quote": "\"Are we having fun yet?\" / “... neither fear ye their fear, nor be afraid. Sanctify the LORD of hosts himself; and let him be your fear, and let him be your dread.” (Isaiah 8:12, 13)",
+        "suggested_fix": "Traduire la question par « Est-ce qu’on s’amuse enfin ? » et la citation par « ... ne craignez pas ce qu’ils craignent et ne soyez pas effrayés. Sanctifiez l’ÉTERNEL des armées lui-même ; que ce soit lui que vous craigniez, lui que vous redoutiez. » (Ésaïe 8:12, 13)",
+        "translation_quote": "\"Are we having fun yet?\" / “... neither fear ye their fear, nor be afraid. Sanctify the LORD of hosts himself; and let him be your fear, and let him be your dread.” (Isaiah 8:12, 13)"
+      },
+      {
+        "location": "html, dernier paragraphe avant la deuxième figure",
+        "severity": "major",
+        "source_quote": "“the grace that is to be brought unto you at the revelation of Jesus Christ;” (1 Peter 1:13)",
+        "suggested_fix": "Traduire : « la grâce qui vous sera apportée lors de la révélation de Jésus-Christ ; » (1 Pierre 1:13)",
+        "translation_quote": "“the grace that is to be brought unto you at the revelation of Jesus Christ;” (1 Peter 1:13)"
+      },
+      {
+        "location": "html, blockquote final",
+        "severity": "major",
+        "source_quote": "And the peace of God, / which passeth all understanding, / shall keep your hearts and minds through Christ Jesus. / Finally, brethren, whatsoever things are true, / whatsoever things are honest, whatsoever things are just, / whatsoever things are pure, whatsoever things are lovely, / whatsoever things are of good report; / if there be any virtue, and if there be any praise, / think on these things. — Philippians 4:7, 8",
+        "suggested_fix": "Traduire en conservant les paragraphes, <em> et les huit <br> : « Et la paix de Dieu,<br>qui dépasse toute intelligence,<br>gardera vos cœurs et vos pensées par Jésus-Christ.<br>Enfin, frères, tout ce qui est vrai,<br>tout ce qui est honorable, tout ce qui est juste,<br>tout ce qui est pur, tout ce qui est aimable,<br>tout ce qui mérite une bonne réputation ;<br>s’il y a quelque vertu et quelque chose digne de louange,<br>que ces choses occupent vos pensées. » Remplacer l’attribution par « — Philippiens 4:7, 8 ».",
+        "translation_quote": "And the peace of God, / which passeth all understanding, / shall keep your hearts and minds through Christ Jesus. / Finally, brethren, whatsoever things are true, / whatsoever things are honest, whatsoever things are just, / whatsoever things are pure, whatsoever things are lovely, / whatsoever things are of good report; / if there be any virtue, and if there be any praise, / think on these things. — Philippians 4:7, 8"
+      },
+      {
+        "location": "html, paragraphe 6",
+        "severity": "minor",
+        "source_quote": "The things that supply us with earth's greatest vanguard",
+        "suggested_fix": "Remplacer « Les choses qui nous procurent les plus grandes avant‑gardes de la terre » par « Les choses qui nous offrent la plus grande protection ici-bas ».",
+        "translation_quote": "Les choses qui nous procurent les plus grandes avant‑gardes de la terre"
+      },
+      {
+        "location": "html, paragraphe 8",
+        "severity": "minor",
+        "source_quote": "the fruitful - power, love and sound mind, to the “rootful”- prayer, peace, and thankfulness",
+        "suggested_fix": "Remplacer ce segment par « les fruits — puissance, amour et esprit sain — et les racines — prière, paix et reconnaissance ».",
+        "translation_quote": "le fructueux — pouvoir, amour et esprit sain — et le «radical» — prière, paix et action de grâces"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 60
+  }
+}

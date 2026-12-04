@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html, הפסקה המצטטת את אפסים 5:11-13, סוף הציטוט",
+      "severity": "major",
+      "source_quote": "for whatsoever doth make manifest is light",
+      "suggested_fix": "יש להחליף את ״כי כל דבר שמתגלה הוא אור״ ב״כי כל מה שמגלה את הדברים הוא אור״, תוך שמירת תגיות הציטוט וההפניה.",
+      "translation_quote": "כי כל דבר שמתגלה הוא אור"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

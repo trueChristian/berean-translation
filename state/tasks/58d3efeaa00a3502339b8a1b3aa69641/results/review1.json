@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "c6f0ccb6-8dcc-4683-bb5d-22e57d10c67c",
+    "response_id": "chatcmpl-ErL3SxNjepVP7E29QzQtguOO4Jwae",
+    "usage": {
+      "completion_tokens": 650,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 96,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3819,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2716,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4469
+    }
+  },
+  "received_at": "2026-12-04T10:52:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html، پیراگراف 4",
+        "severity": "major",
+        "source_quote": "I acquired a new job",
+        "suggested_fix": "مجھے ایک نئی ملازمت ملی",
+        "translation_quote": "مجھے نوکری بدلنی پڑی"
+      },
+      {
+        "location": "translation.html، پیراگراف 8",
+        "severity": "major",
+        "source_quote": "there are help wanted signs everywhere",
+        "suggested_fix": "ہر طرف ”کارکن درکار ہیں“ کے اعلانات نظر آتے ہیں",
+        "translation_quote": "ہر طرف \"ہیلپ وانٹڈ\" یعنی ملازمت درکار کے اعلانات نظر آتے ہیں"
+      },
+      {
+        "location": "translation.html، پیراگراف 10، عبرانیوں کا اقتباس",
+        "severity": "major",
+        "source_quote": "For the priesthood being changed, there is made of necessity a change also of the law",
+        "suggested_fix": "کہانت کے بدل جانے کے سبب لازم ہے کہ شریعت میں بھی تبدیلی ہو",
+        "translation_quote": "قربانیوں کے منصب کے بدل جانے کے سبب لازم ہے کہ شریعت میں بھی تبدیلی ہو"
+      },
+      {
+        "location": "translation.html، پیراگراف 1، لی روفینر کے مضمون کا تعارف",
+        "severity": "minor",
+        "source_quote": "some expository teaching",
+        "suggested_fix": "کچھ تشریحی تعلیمات",
+        "translation_quote": "بعض بیانیہ تعلیمات"
+      },
+      {
+        "location": "translation.html، پیراگراف 10 اور 11، صحیفے کے تینوں حوالے",
+        "severity": "minor",
+        "source_quote": "Hebrews 7:12; Ephesians 4:14; Matthew 24:12-13",
+        "suggested_fix": "کتابوں کے نام بالترتیب ”عبرانیوں 7:12“، ”افسیوں 4:14“ اور ”متی 24:12-13“ کریں؛ حوالوں کی موجودہ جگہیں اور اعداد برقرار رکھیں۔",
+        "translation_quote": "Hebrews 7:12؛ Ephesians 4:14؛ Matthew 24:12-13"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

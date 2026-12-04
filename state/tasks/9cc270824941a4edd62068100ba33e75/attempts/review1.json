@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:08+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, paragraph beginning “Daar blyk ’n hoofstroomvertelling”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Then the accepted narrative censors the experts and the science\",\n      \"suggested_fix\": \"Replace “Dan sensor die aanvaarde vertelling” with “Dan sensureer die aanvaarde vertelling”.\",\n      \"translation_quote\": \"Dan sensor die aanvaarde vertelling die kenners en die wetenskap\"\n    },\n    {\n      \"location\": \"translation.html, paragraph beginning “Aan die teenoorgestelde kant”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"even among the plain people\",\n      \"suggested_fix\": \"Replace “selfs onder die eenvoudige mense” with “selfs onder die tradisioneel soberlewende Anabaptiste” to preserve the reference to the religious community rather than suggest ordinary or unsophisticated people.\",\n      \"translation_quote\": \"selfs onder die eenvoudige mense\"\n    },\n    {\n      \"location\": \"translation.html, quotation of Openbaring 13:16-18\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Six hundred threescore and six\",\n      \"suggested_fix\": \"Replace “ses honderd ses en sestig” with “seshonderd ses-en-sestig”.\",\n      \"translation_quote\": \"ses honderd ses en sestig\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 97\n}",
+    "content_bytes": 1357,
+    "content_evidence_truncated": false,
+    "content_sha256": "4f7d8b3c89849e15d91aa054fc63823157c78e3a8f9a283c910b99a01a42177a",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 434,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 89,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7757,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6654,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8191
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

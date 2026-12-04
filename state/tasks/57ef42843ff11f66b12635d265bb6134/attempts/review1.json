@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:58+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, figure/figcaption\",\n      \"severity\": \"major\",\n      \"source_quote\": \"PRIDE GOETH BEFORE DESTRUCTION, AND AN HAUGHTY SPIRIT BEFORE A FALL\",\n      \"suggested_fix\": \"استبدال نص التعليق بـ: «الْكِبْرُ يَسْبِقُ<br>\\n    الْهَلَاكَ، وَالرُّوحُ<br>\\n    الْمُتَكَبِّرَةُ تَسْبِقُ<br>\\n    السُّقُوطَ»<br>\\n    -أمثال 16:18\",\n      \"translation_quote\": \"الْكِبْرُ يَسْبِقُهُ الهَلَاكُ، وَالرُّوحُ الْمُتَكَبِّرَةُ سَبَقَتِ السُّقُوطَ\"\n    },\n    {\n      \"location\": \"translation.html, paragraph 4\",\n      \"severity\": \"major\",\n      \"source_quote\": \"WD40, which really is only for squeaks\",\n      \"suggested_fix\": \"استبدال «الذي هو فعلاً فقط للصرخات» بـ «الذي لا يُستخدم في الحقيقة إلا لإزالة الصرير». المقصود صوت احتكاك أجزاء الدراجة، لا الصرخات.\",\n      \"translation_quote\": \"WD40، الذي هو فعلاً فقط للصرخات\"\n    },\n    {\n      \"location\": \"translation.html, paragraphs 1 and 14\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"one of those Sunday afternoons in late spring / on that long ago Sunday afternoon\",\n      \"suggested_fix\": \"في الفقرة الأولى، استخدام «كان ذلك بعد ظهر أحد أيام الأحد في أواخر الربيع». وفي الفقرة الأخيرة، استخدام «بعد ظهر ذلك الأحد البعيد» بدلاً من «في ذلك اليوم الأحد البعيد».\",\n      \"translation_quote\": \"أحد أمسيات يوم الأحد في أواخر الربيع / في ذلك اليوم الأحد البعيد\"\n    },\n    {\n      \"location\": \"translation.html, paragraph 2\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"a gleaming chestnut brown\",\n      \"suggested_fix\": \"استبدال «بنية صدئية لامعة» بـ «بنية كستنائية لامعة».\",\n      \"translation_quote\": \"بنية صدئية لامعة\"\n    },\n    {\n      \"location\": \"translation.html, paragraphs 2, 4, and 9\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"They were not the ordinary bicycles / there did not seem to be much difference / my shorter legs can pump faster / Yapping loudly\",\n      \"suggested_fix\": \"تصحيح المواضع إلى «لم تكونا الدراجتين العاديتين»، و«لم يبدُ أن هناك فرقاً كبيراً»، و«ساقاي الأقصر تستطيعان تحريك الدواستين بسرعة أكبر»، و«وهي تنبح بصوت عالٍ».\",\n      \"translation_quote\": \"لم تكونا الدراجة العاديتين / لم يبدو أن هناك فرقاً كبيراً / ساقاي الأقصر يمكنها الضخ أسرع / ونباحاً عالياً\"\n    },\n    {\n      \"location\": \"translation.html, paragraph 10\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Thump, the passing bicycle hit the dog!\",\n      \"suggested_fix\": \"استبدال «ثُمّةَ...» بمحاكاة لصوت الارتطام، مثل «طَخ!»؛ فكلمة «ثُمّةَ» تعني «هناك» ولا تنقل صوت الاصطدام.\",\n      \"translation_quote\": \"ثُمّةَ... اصطدمت الدراجة العابرة بالكلب!\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 88\n}",
+    "content_bytes": 3518,
+    "content_evidence_truncated": false,
+    "content_sha256": "91c3258046c153ed0968cf6eb232b8a36bd7522c757a4002e4e491aa4ad35b13",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 971,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 108,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3359,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2256,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4330
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

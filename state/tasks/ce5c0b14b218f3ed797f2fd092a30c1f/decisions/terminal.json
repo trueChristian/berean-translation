@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "html, stycket som börjar ”Nu ställdes David”",
+      "severity": "minor",
+      "source_quote": "David repented with genuine godly sorrow and was forgiven",
+      "suggested_fix": "Ändra ”med äkta, gudomlig sorg” till ”med äkta sorg efter Guds vilja”.",
+      "translation_quote": "David omvände sig med äkta, gudomlig sorg och blev förlåten"
+    },
+    {
+      "location": "html, styckena om sheriffen och dagens brottslighet",
+      "severity": "minor",
+      "source_quote": "back then, men’s consciences still worked; men everywhere comfortably living in sin",
+      "suggested_fix": "Ändra ”männens samveten” till ”människors samveten” och ”män överallt” till ”människor överallt”, eftersom ”men” här används om människor i allmänhet.",
+      "translation_quote": "på den tiden fungerade fortfarande männens samveten; män överallt lever obekymrat i synd"
+    },
+    {
+      "location": "html, citatet ur Apg 5:32-33",
+      "severity": "minor",
+      "source_quote": "When they heard that, they were cut to the heart",
+      "suggested_fix": "Ändra ”När de hörde detta blev de djupt berörda” till ”När de hörde detta skar det dem i hjärtat” för att bevara bildens smärta och kopplingen till artikelns resonemang om samvetets styng.",
+      "translation_quote": "När de hörde detta blev de djupt berörda"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

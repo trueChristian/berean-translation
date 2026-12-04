@@ -1,0 +1,94 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "15e51a72-7e32-4fca-b92c-5115d92123f6",
+    "response_id": "chatcmpl-ErL3Mn0BmZRJwMiH4XNGzkbqB5J1R",
+    "usage": {
+      "completion_tokens": 1407,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 96,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5689,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4586,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7096
+    }
+  },
+  "received_at": "2026-12-04T10:53:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, stycke 3, citatet ur 2 Korinthierbrevet 12:7–9",
+        "severity": "major",
+        "source_quote": "Most gladly therefore will I glory in my infirmities, that the power of Christ may rest upon me",
+        "suggested_fix": "Ersätt citatets sista mening med: ”Därför vill jag allra helst berömma mig av mina svagheter, så att Kristi kraft kan vila över mig.” Behåll hänvisningen till 2 Korinthierbrevet 12:7-9.",
+        "translation_quote": "Därför vill jag allra gärna göra mig berömd i mina svagheter, för Kristi skull; ty när jag är svag, då är jag stark"
+      },
+      {
+        "location": "translation.html, stycke 3 och 7",
+        "severity": "major",
+        "source_quote": "lest I should be exalted above measure",
+        "suggested_fix": "Ersätt samtliga tre förekomster av ”för att jag icke skulle bli upphöjd oförståndigt” med ”för att jag inte skulle förhäva mig”. Engelskan avser överdriven självupphöjelse, inte att bli upphöjd på ett oförståndigt sätt.",
+        "translation_quote": "för att jag icke skulle bli upphöjd oförståndigt"
+      },
+      {
+        "location": "translation.html, stycke 20, första meningen",
+        "severity": "major",
+        "source_quote": "In conclusion, Job of old bore the lashes of unparalleled human calamity and agony and torture of mind, body, and soul.",
+        "suggested_fix": "Ersätt meningen med: ”Avslutningsvis fick Job i forna tider utstå slagen från en mänsklig olycka utan motstycke och ångest och plåga till sinne, kropp och själ.”",
+        "translation_quote": "Avslutningsvis bar Jobs fromma troende i forna tider de obeskrivliga slagen av mänsklig olycka och ångest samt tortyr av sinne, kropp och själ."
+      },
+      {
+        "location": "translation.html, stycke 20, andra meningen",
+        "severity": "major",
+        "source_quote": "thirty centuries of sorrowing humanity",
+        "suggested_fix": "Ersätt ”trettio årtusenden av sörjande mänsklighet” med ”sörjande människor under trettio århundraden”.",
+        "translation_quote": "trettio årtusenden av sörjande mänsklighet"
+      },
+      {
+        "location": "translation.html, stycke 21, inledningen",
+        "severity": "major",
+        "source_quote": "Deliverance came. No, not to Stephen and James, nor to suffering servants such as Job",
+        "suggested_fix": "Ersätt ”Frälsning kom” med ”Befrielsen kom”. Sammanhanget gäller befrielse från lidande och död, inte att Stefanus, Jakob och Job saknade frälsning.",
+        "translation_quote": "Frälsning kom. Nej, inte till Stefanus och Jakob, inte heller till lidande tjänare såsom Job"
+      },
+      {
+        "location": "translation.html, stycke 3, beskrivningen av törntaggen",
+        "severity": "minor",
+        "source_quote": "a thorn in the flesh, the messenger of Satan to buffet me",
+        "suggested_fix": "Ersätt ”en törnbit i köttet, en Satans budbärare, att mej pröva” med ”en törntagg i köttet, en budbärare från Satan som skulle slå mig”. Ersätt även ”törnbiten” i stycke 7 med ”törntaggen”.",
+        "translation_quote": "en törnbit i köttet, en Satans budbärare, att mej pröva; törnbiten i köttet"
+      },
+      {
+        "location": "translation.html, stycke 6",
+        "severity": "minor",
+        "source_quote": "Paul “besought the Lord thrice, that it might depart from me.”",
+        "suggested_fix": "Ändra citatet till ”bad tre gånger till Herren att det skulle lämna mig”.",
+        "translation_quote": "Paulus \"bad tre gånger till Herren, att det måtte borttaga det från mig.\""
+      },
+      {
+        "location": "translation.html, stycke 17–19",
+        "severity": "minor",
+        "source_quote": "Perhaps the supreme purpose of prayer; nor was a hopeless sea voyage; Disease may be contracted",
+        "suggested_fix": "Ändra ”bönen högsta syfte” till ”bönens högsta syfte”, ”ett hopplöst sjöodyssey” till ”en hopplös sjöresa” och ”Sjukdom kan insjuknas” till ”Man kan drabbas av sjukdom”.",
+        "translation_quote": "Kanske är bönen högsta syfte; och inte heller ett hopplöst sjöodyssey; Sjukdom kan insjuknas"
+      },
+      {
+        "location": "translation.html, stycke 21, beskrivningen av hoppet",
+        "severity": "minor",
+        "source_quote": "in unquenchable hope, in the hope that maketh not ashamed",
+        "suggested_fix": "Ersätt ”i obändig hopp, i det hopp som inte vanärar” med ”i ett outsläckligt hopp, i det hopp som inte låter oss stå där med skam”.",
+        "translation_quote": "i obändig hopp, i det hopp som inte vanärar"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 78
+  }
+}

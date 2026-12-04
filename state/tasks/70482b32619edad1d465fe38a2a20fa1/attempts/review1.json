@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:02+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: citaat Jesaja 53:1-3\",\n      \"severity\": \"major\",\n      \"source_quote\": \"He is despised and rejected of men; a man of sorrows, and acquainted with grief\",\n      \"suggested_fix\": \"Vervang deze passage door: ‘Hij was veracht en door mensen verworpen, een Man van smarten, vertrouwd met verdriet’.\",\n      \"translation_quote\": \"Hij was veracht, de onwaardigste onder de mensen, een Man van smarten, bekend met ziekte\"\n    },\n    {\n      \"location\": \"html: eerste alinea, uitleg van de jaartelling\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"the years following are known as A.D. (Anno Domini, Latin for “The year of our Lord”)\",\n      \"suggested_fix\": \"Schrijf: ‘terwijl de jaren erna worden aangeduid als n.Chr., oftewel “na Christus”, of als A.D. (Anno Domini, Latijn voor “het jaar van onze Heer”)’.\",\n      \"translation_quote\": \"de jaren erna worden aangeduid als n.Chr. (Anno Domini, Latijn voor ‘het jaar van onze Heer’)\"\n    },\n    {\n      \"location\": \"html: onder ‘…Een Teken’, alinea met Ezechiël 16:4\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"No mother would choose a cattle lot for a birthing suite\",\n      \"suggested_fix\": \"Vervang ‘een veestal’ door ‘een omheind terrein voor vee’, zodat de vertaling niet vooruitloopt op de stal waarvan de volgende alinea juist zegt dat de Schrift die niet vermeldt.\",\n      \"translation_quote\": \"Geen moeder zou een veestal als kraamkamer kiezen\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1573,
+    "content_evidence_truncated": false,
+    "content_sha256": "f0ea9c65a014d88fbd9b2ed13f5cd2ba5b9b9b3951d9905ff0bb65e7ebf196f9",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 551,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 116,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8981,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7878,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9532
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

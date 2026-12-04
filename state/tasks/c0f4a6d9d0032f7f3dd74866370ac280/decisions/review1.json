@@ -1,0 +1,147 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, paragraph introducing the hymn's original title",
+      "severity": "major",
+      "source_quote": "“The Song of the Seraphs.”",
+      "suggested_fix": "Vervang “Die Lied van die Sefare” met “Die Lied van die Serafs”.",
+      "translation_quote": "“Die Lied van die Sefare”"
+    },
+    {
+      "location": "translation.html, Bridges lyrics, stanza 1, line 4",
+      "severity": "major",
+      "source_quote": "thy matchless King",
+      "suggested_fix": "Vervang “jou suiwer Koning” met “jou onvergelyklike Koning”.",
+      "translation_quote": "jou suiwer Koning"
+    },
+    {
+      "location": "translation.html, Bridges lyrics, stanza 2, line 2",
+      "severity": "major",
+      "source_quote": "Whose arm those crimson trophies won which now His brow adorn!",
+      "suggested_fix": "Vervang die reël met “Wie se arm daardie bloedrooi oorwinningstekens verower het wat nou Sy voorhoof versier!” en behou die <br>-etiket.",
+      "translation_quote": "Wié se arm daardie purperkruise gewen het wat nou Sy voorkop sieraad!"
+    },
+    {
+      "location": "translation.html, Thring lyrics, stanza 1, lines 2–3; stanza 5, line 2",
+      "severity": "major",
+      "source_quote": "ye martyred saints of old, the Lamb once slain for all; / The Lamb once slain for them / for ransomed sinners slain",
+      "suggested_fix": "Gebruik “julle heiliges wat van ouds die marteldood gesterf het” vir “julle gemartelde heiliges van ouds”. Vervang “geslaan” met “geslag” in al drie verwysings na die Lam of die vleesgeworde Woord wat gedood is.",
+      "translation_quote": "julle gemartelde heiliges van ouds, die Lam eens geslaan vir almal; / Die Lam eens geslaan vir hulle / vir losgekoopte sondaars geslaan"
+    },
+    {
+      "location": "translation.html, Thring lyrics, stanza 4, final line",
+      "severity": "major",
+      "source_quote": "Who died, eternal life to bring and lives that death may die.",
+      "suggested_fix": "Vervang die reël met “Wat gesterf het om die ewige lewe te bring en leef sodat die dood mag sterf.”",
+      "translation_quote": "Wie gesterf het om ewige lewe te bring en lewe wat die dood laat sterf."
+    },
+    {
+      "location": "translation.html, final exhortation",
+      "severity": "major",
+      "source_quote": "corporate, whole-hearted singing",
+      "suggested_fix": "Vervang “ons praktyk van korporatiewe, aangesette sang voortgaan” met “ons gebruik van gesamentlike, heelhartige sang voortsit”.",
+      "translation_quote": "ons praktyk van korporatiewe, aangesette sang voortgaan"
+    },
+    {
+      "location": "translation.html, Oxford Movement paragraph",
+      "severity": "minor",
+      "source_quote": "this movement centered on, “Claiming for their Anglican Church lineal descent from the original Apostolic Church.”",
+      "suggested_fix": "Vervang die betrokke sinsdeel met “het hierdie beweging gedraai om ‘die aanspraak dat hul Anglikaanse Kerk regstreeks van die oorspronklike apostoliese kerk afstam.’”",
+      "translation_quote": "het hierdie beweging sentreer op “die eise dat hul Anglikaanse Kerk lynregafkoms van die oorspronklike apostoliese kerk het.”"
+    },
+    {
+      "location": "translation.html, paragraph comparing nineteenth-century and present-day divisions",
+      "severity": "minor",
+      "source_quote": "many factions in the Christian church today",
+      "suggested_fix": "Vervang “baie sektes” met “baie faksies”.",
+      "translation_quote": "baie sektes in die Christelike kerk vandag"
+    },
+    {
+      "location": "translation.html, paragraph comparing nineteenth-century and present-day divisions",
+      "severity": "minor",
+      "source_quote": "yet he also seemed to have a real, living faith",
+      "suggested_fix": "Vervang “tog het hy ook ’n werklike, lewende geloof in ons Here en Verlosser Jesus Christus gehad” met “tog het dit ook gelyk of hy ’n werklike, lewende geloof in ons Here en Verlosser Jesus Christus gehad het”.",
+      "translation_quote": "tog het hy ook ’n werklike, lewende geloof in ons Here en Verlosser Jesus Christus gehad"
+    },
+    {
+      "location": "translation.html, paragraph quoting Revelation 19:12",
+      "severity": "minor",
+      "source_quote": "and on His head were many crowns.",
+      "suggested_fix": "Vervang “krones” met “krone”.",
+      "translation_quote": "en op Sy hoof was baie krones."
+    },
+    {
+      "location": "translation.html, paragraph introducing the lyric selections",
+      "severity": "minor",
+      "source_quote": "the six couplets by Thring",
+      "suggested_fix": "Vervang “die ses koppeltjies deur Thring” met “die ses koeplette deur Thring”.",
+      "translation_quote": "die ses koppeltjies deur Thring"
+    },
+    {
+      "location": "translation.html, h2#bridges-lyrics and h2#thring-lyrics",
+      "severity": "minor",
+      "source_quote": "Crown Him with Many Crowns",
+      "suggested_fix": "Vertaal albei opskrifte as “Kroon Hom met vele krone”, soos in die vertaalde artikeltitel; behou die bestaande h2-etikette en id-attribute.",
+      "translation_quote": "Crown Him with Many Crowns"
+    },
+    {
+      "location": "translation.html, Bridges lyrics, stanza 2, final line; Thring lyrics, stanza 5, line 3",
+      "severity": "minor",
+      "source_quote": "the Babe of Bethlehem! / Now lives in realms of light",
+      "suggested_fix": "Vervang “the Kind van Betlehem” met “die Kind van Betlehem” en “Nou in realms van lig lewe” met “Nou in ryke van lig leef”.",
+      "translation_quote": "the Kind van Betlehem! / Nou in realms van lig lewe"
+    },
+    {
+      "location": "translation.html, Bridges lyrics, stanza 4, lines 2 and 4",
+      "severity": "minor",
+      "source_quote": "in beauty glorified / But downward bends his burning eye",
+      "suggested_fix": "Vervang “in heerlikheid verheerlik” met “in skoonheid verheerlik” en “Maar danig buig hy Sy brandende oog neer” met “Maar hy slaan sy brandende oog neer”.",
+      "translation_quote": "in heerlikheid verheerlik / Maar danig buig hy Sy brandende oog neer"
+    },
+    {
+      "location": "translation.html, Bridges lyrics, stanza 5, final line",
+      "severity": "minor",
+      "source_quote": "Who lives—and loves—and saves.",
+      "suggested_fix": "Vervang “Wie leef—en lief—en red” met “Wat leef—en liefhet—en red”.",
+      "translation_quote": "Wie leef—en lief—en red."
+    },
+    {
+      "location": "translation.html, Bridges lyrics, stanza 6, line 3",
+      "severity": "minor",
+      "source_quote": "All hail! Redeemer—Hail!",
+      "suggested_fix": "Vervang “Alle groete! Verlosser—groet!” met “Heil U! Verlosser—heil U!”",
+      "translation_quote": "Alle groete! Verlosser—groet!"
+    },
+    {
+      "location": "translation.html, Thring lyrics, stanza 4, lines 2–3",
+      "severity": "minor",
+      "source_quote": "And rose victorious in the strife / His glories now we sing Who died, and rose on high.",
+      "suggested_fix": "Vervang “En oorwinnaarsagtig opgestaan” met “En oorwinnend opgestaan het” en die volgende reël met “Ons besing nou die heerlikheid van Hom wat gesterf en tot die hoogte opgestaan het.”",
+      "translation_quote": "En oorwinnaarsagtig opgestaan / Sy heerlikhede sing ons nou Wie gesterf en hoog opgestaan het."
+    },
+    {
+      "location": "translation.html, Thring lyrics, stanza 6, line 3",
+      "severity": "minor",
+      "source_quote": "as thrones before Him fall.",
+      "suggested_fix": "Vervang “soos troon voor Hom val” met “terwyl trone voor Hom val”.",
+      "translation_quote": "soos troon voor Hom val."
+    },
+    {
+      "location": "translation.html, opening commentary paragraph",
+      "severity": "minor",
+      "source_quote": "What an exuberant and expressive exclamation written by Apostle Paul!",
+      "suggested_fix": "Vervang die sin met “Wat ’n uitbundige en veelseggende uitroep het die apostel Paulus geskryf!”",
+      "translation_quote": "Watter ’n uitbundige en uitdruklike uitroep deur apostel Paulus geskryf!"
+    },
+    {
+      "location": "translation.html, paragraph describing Bridges's conversion",
+      "severity": "minor",
+      "source_quote": "Matthew Bridges converted to Roman Catholicism",
+      "suggested_fix": "Vervang “Matthew Bridges het tot die Rooms-Katolisisme bekeer” met “Matthew Bridges het hom tot die Rooms-Katolisisme bekeer”.",
+      "translation_quote": "Matthew Bridges het tot die Rooms-Katolisisme bekeer"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

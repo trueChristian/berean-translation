@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:07+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, paragraph 10\",\n      \"severity\": \"major\",\n      \"source_quote\": \"or it can explain away the Bible’s concepts of good and evil\",\n      \"suggested_fix\": \"החליפו את \\\"או שהיא יכולה להצדיק את רעיונות התנ״ך לגבי טוב ורע\\\" ב\\\"או שהיא יכולה לתרץ את ביטולן של תפיסות כתבי הקודש לגבי טוב ורע\\\".\",\n      \"translation_quote\": \"או שהיא יכולה להצדיק את רעיונות התנ\\\"ך לגבי טוב ורע\"\n    },\n    {\n      \"location\": \"translation.html, paragraph 7\",\n      \"severity\": \"major\",\n      \"source_quote\": \"“Great is Diana of the Ephesians”\",\n      \"suggested_fix\": \"תרגמו את הציטוט: \\\"גדולה דיאנה של האפסים\\\".\",\n      \"translation_quote\": \"\\\"Great is Diana of the Ephesians\\\"\"\n    },\n    {\n      \"location\": \"translation.html, paragraphs 7 and 8\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"The Bible also records; But the Bible tells us\",\n      \"suggested_fix\": \"החליפו בהתאמה ב\\\"כתבי הקודש גם מתעדים\\\" וב\\\"אבל כתבי הקודש אומרים לנו\\\". בשני המקומות ההקשר כולל את הברית החדשה, שאינה חלק מהתנ״ך.\",\n      \"translation_quote\": \"התנ\\\"ך גם מתעד; אבל התנ\\\"ך אומר לנו\"\n    },\n    {\n      \"location\": \"translation.html, paragraph 4\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"An individual will naturally resist change to his or her personal beliefs.\",\n      \"suggested_fix\": \"החליפו ב\\\"אדם יחיד יתנגד באופן טבעי לשינוי באמונותיו האישיות\\\" כדי לבטא התנגדות, ולא רק עמידה בפני שינוי.\",\n      \"translation_quote\": \"אדם יחיד בדרך טבעית יעמוד בפני שינוי באמונותיו האישיות.\"\n    },\n    {\n      \"location\": \"translation.html, paragraphs 1, 2, 4, 7 and 11\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"the “father of psychology”; Being a member of a group ... has the ability; were what stood in the way; are my outlook and opinions; in the next verse they stoned him; There should be a major difference\",\n      \"suggested_fix\": \"תקנו בהתאמה ל\\\"׳אבי הפסיכולוגיה׳\\\", \\\"חברות בקבוצה עם מיקוד או מטרה משותפת יכולה לשנות\\\", \\\"הם שמפריעים\\\", \\\"הן השקפת עולמי ודעותיי\\\", \\\"ובפסוק הבא הם סקלו אותו\\\", ו\\\"צריך להיות הבדל מהותי\\\".\",\n      \"translation_quote\": \"ה\\\"אבי של הפסיכולוגיה\\\"; היותו של אדם חבר בקבוצה עם מיקוד או מטרה משותפת מסוגלת לשנות; הם שמפריעות; הן השקפה ודעותי; ובפסוק הבא הם האבן אותו; צריכה להיות הבדל מהותי\"\n    },\n    {\n      \"location\": \"translation.html, paragraph 6\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"a sense of belonging and a cause to support\",\n      \"suggested_fix\": \"החליפו את \\\"תחושת שייכות וסיבה לתמוך בה\\\" ב\\\"תחושת שייכות ומטרה לתמוך בה\\\".\",\n      \"translation_quote\": \"תחושת שייכות וסיבה לתמוך בה\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 85\n}",
+    "content_bytes": 3427,
+    "content_evidence_truncated": false,
+    "content_sha256": "1e1b6088bc5c48437c0e0a143dd83195e25e926987a3a20fe5a4d212290903b1",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 937,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 117,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4507,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3404,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5444
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "html، المقطع الشعري الأول، السطران الأخيران",
+      "severity": "major",
+      "source_quote": "The true thy chartered freemen are / of every age and clime:",
+      "suggested_fix": "استبدل «مواطنوكَ الأحرار الحقيقيون هم<br>\n  من كل عصر ومناخ:» بـ«أهل الصدق هم مواطنوكِ الأحرار بموجب ميثاقكِ،<br>\n  من كل عصر ومناخ:».",
+      "translation_quote": "مواطنوكَ الأحرار الحقيقيون هم<br>\n  من كل عصر ومناخ:"
+    },
+    {
+      "location": "html، المقطع الشعري الأول، السطر الأول",
+      "severity": "minor",
+      "source_quote": "City of God, how broad and far / outspread thy walls sublime!",
+      "suggested_fix": "استبدل «كم رحبتي وامتدت جدرانكِ السامية!» بـ«ما أرحب جدرانكِ السامية وأبعد امتدادها!» مع الإبقاء على الوسوم.",
+      "translation_quote": "يا مدينة الله، كم رحبتي وامتدت جدرانكِ السامية!"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, paragraph beginning «Σε όλη τη διάρκεια της διακονίας του»",
+      "severity": "minor",
+      "source_quote": "with the assistance of elders from his own fellowship or those of a sister church",
+      "suggested_fix": "Αντικαταστήστε το «από τη δική του συντροφιά» με «από τη δική του εκκλησιαστική κοινότητα».",
+      "translation_quote": "με τη συνδρομή πρεσβυτέρων από τη δική του συντροφιά ή από μια αδελφή εκκλησία"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

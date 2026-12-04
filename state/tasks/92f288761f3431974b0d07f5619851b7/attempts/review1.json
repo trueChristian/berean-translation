@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:07+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: kutipan pembuka, 1 Korintus 13:3\",\n      \"severity\": \"major\",\n      \"source_quote\": \"And though I bestow all my goods to feed the poor\",\n      \"suggested_fix\": \"Ubah menjadi: “Sekalipun aku membagi-bagikan segala sesuatu yang ada padaku untuk memberi makan orang miskin”. Pertahankan tag dan teks lain dalam paragraf.\",\n      \"translation_quote\": \"Sekalipun aku membagi-bagikan segala sesuatu yang ada padaku\"\n    },\n    {\n      \"location\": \"html: kutipan pembuka; judul bagian 8; kalimat terakhir bagian 8; kalimat terakhir bagian 9\",\n      \"severity\": \"major\",\n      \"source_quote\": \"thinketh no evil; / 8. Quality or ability to “think no evil” / Thinking no evil is a normal attitude of love. / Rejoicing in righteousness and thinking NO EVIL is a normal and final attitude of love.\",\n      \"suggested_fix\": \"Selaraskan keempat bagian dengan makna tidak berprasangka buruk yang dijelaskan penulis: gunakan “tidak berprasangka buruk” dalam kutipan pembuka; “8. Sifat atau kemampuan untuk ‘tidak berprasangka buruk’” pada judul; “Tidak berprasangka buruk adalah sikap yang wajar dari kasih.” pada penutup bagian 8; dan “Bersukacita dalam kebenaran dan TIDAK BERPRASANGKA BURUK adalah sikap kasih yang wajar dan terakhir.” pada penutup bagian 9. Pertahankan tag HTML yang ada.\",\n      \"translation_quote\": \"tidak menyimpan kesalahan orang lain. / 8. Sifat atau kemampuan untuk “tidak menyimpan kesalahan” / Tidak menyimpan kesalahan adalah sikap yang wajar dari kasih. / Bersukacita dalam kebenaran dan TIDAK MENYIMPAN KESALAHAN adalah sikap kasih yang wajar dan terakhir.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 93\n}",
+    "content_bytes": 1729,
+    "content_evidence_truncated": false,
+    "content_sha256": "528cb0ec39f90085f408b9e04c8e10d11c4e15bdacbdf6fb820bd148baafbe52",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 570,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 98,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11578,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10475,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12148
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

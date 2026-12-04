@@ -1,0 +1,154 @@
+{
+  "findings": [
+    {
+      "location": "html, paragraph 4, sentence following James 3:2",
+      "severity": "critical",
+      "source_quote": "No one is as sinless in their offending as Christ",
+      "suggested_fix": "다른 사람의 마음을 상하게 하는 일에서 그리스도처럼 죄가 없으신 분은 아무도 없으므로",
+      "translation_quote": "누구도 그리스도만큼 죄를 범하지 않았으므로"
+    },
+    {
+      "location": "html, final paragraph",
+      "severity": "major",
+      "source_quote": "decline to believe all things",
+      "suggested_fix": "모든 것을 믿기를 거부하는 것",
+      "translation_quote": "모든 것을 의심하지 않는 것"
+    },
+    {
+      "location": "html, Walk Circumspectly, opening Scripture quotations",
+      "severity": "major",
+      "source_quote": "“See then that ye walk circumspectly, not as fools, but as wise” (Ephesians 5:15). “Be not children in understanding: howbeit in malice be ye children, but in understanding be men” (1 Corinthians 14:20).",
+      "suggested_fix": "두 인용문을 각각 “그러므로 어떻게 행할지 주의하여 살피고, 어리석은 자처럼 하지 말고 지혜로운 자처럼 행하십시오”(에베소서 5:15). “이해하는 데에는 아이가 되지 마십시오. 악에는 어린아이가 되되 이해하는 데에는 성숙한 사람이 되십시오”(고린도전서 14:20).로 수정하십시오.",
+      "translation_quote": "“그러므로 주의 뜻이 무엇인지 하여 알라 주의 뜻은 무엇인지 살피라”(에베소서 5:15). “어리석은 자 같이 하지 말고 오직 이해하는 자 같이 하라”(고린도전서 14:20)."
+    },
+    {
+      "location": "html, Walk Worthy, Isaiah 57:14-15 quotation",
+      "severity": "major",
+      "source_quote": "prepare the way ... the high and lofty One that inhabiteth eternity ... I dwell in the high and holy place, with him also that is of a contrite and humble spirit",
+      "suggested_fix": "인용문을 “돋우어라, 돋우어라, 길을 준비하고 내 백성의 길에서 걸림돌을 치워라. 지극히 높으시고 영원히 거하시며 이름이 거룩하신 이가 이같이 말씀하신다. 나는 높고 거룩한 곳에 거하며, 또한 통회하고 겸손한 영을 가진 자와 함께 거하여 겸손한 자의 영을 소생시키고 통회하는 자의 마음을 소생시킨다”(이사야 57:14-15).로 수정하십시오.",
+      "translation_quote": "너희는 길을 닦으라 길을 닦으라 ... 높은 데 거하시는 거룩하시며 ... 내가 지극히 높은 곳에 거하며 또한 마음이 상한 자와 겸손한 영을 살리며"
+    },
+    {
+      "location": "html, Walk in Love, Ephesians 5:2-4 quotation",
+      "severity": "major",
+      "source_quote": "hath given himself for us an offering and a sacrifice to God for a sweet smelling savour",
+      "suggested_fix": "우리를 위하여 자신을 하나님께 향기로운 제물과 희생 제사로 드리셨느니라",
+      "translation_quote": "그가 우리를 위하여 자기를 우리를 속한 희생과 제물로 주사 하나님께 기쁜 냄새가 되게 하셨느니라"
+    },
+    {
+      "location": "html, Walk in Love, Ahasuerus and Haman account",
+      "severity": "major",
+      "source_quote": "King Ahasuerus counseled of Haman on how to honor a worthy man. Haman’s narcissistic mind immediately brooded, “To whom would the king delight to do honour more than to myself?”",
+      "suggested_fix": "아하수에로 왕은 존귀하게 할 만한 사람을 어떻게 대우해야 할지 하만에게 물었습니다. 자기애에 사로잡힌 하만은 즉시 “왕께서 나 말고 누구에게 더 존귀를 베풀고 싶어 하시겠는가?”라고 생각했습니다.",
+      "translation_quote": "아하수에로 왕은 하만에게 어떻게 어떤 사람에게 영광을 돌릴 것인가를 권했을 때, 하만의 자기애적 마음은 즉시 곰삭아 “왕이 누구를 더 기쁘게 하기를 내보다 하겠느냐”"
+    },
+    {
+      "location": "html, Phaltiel paragraph, David's marriage payment",
+      "severity": "major",
+      "source_quote": "he risked his life and doubled the dowry with two hundred Philistine foreskins to secure her hand in marriage",
+      "suggested_fix": "그녀와 결혼하기 위해 목숨을 걸고 블레셋 사람 이백 명의 포피를 바쳐 요구된 혼인 예물을 두 배로 지불했습니다.",
+      "translation_quote": "생명을 걸며 장가를 들기 위해 블레셋 사람 두백의 피부를 지불하고 혼수도 배로 늘렸습니다."
+    },
+    {
+      "location": "html, Phaltiel paragraph, assessment of his emotions",
+      "severity": "major",
+      "source_quote": "if we dismiss ourselves from his emotional avalanche, we must declare him faulty",
+      "suggested_fix": "우리가 그의 쏟아지는 감정에 휩쓸리지 않고 판단한다면, 그에게 잘못이 있다고 말해야 합니다.",
+      "translation_quote": "그가 감정의 압도에서 벗어났다고 치더라도 우리는 그가 잘못되었음을 선언해야 합니다."
+    },
+    {
+      "location": "html, Phaltiel paragraph, following sentence",
+      "severity": "major",
+      "source_quote": "We dare not let our compassionate heart turn toward him or toward anyone who is offended when asked to separate from works of darkness.",
+      "suggested_fix": "우리는 그에게나, 어둠의 행위에서 떠나라는 요구에 마음이 상하는 그 누구에게도 연민 때문에 마음이 기울도록 해서는 안 됩니다.",
+      "translation_quote": "어두운 일에서 떠나라고 요청받을 때 상한 사람에게 우리 연민의 마음을 기울일 권리는 없습니다."
+    },
+    {
+      "location": "html, Michal and David paragraph, David's clothing",
+      "severity": "major",
+      "source_quote": "during David's ecstatic dancing in his loin cloth",
+      "suggested_fix": "다윗이 허리에 두르는 천을 걸치고 기쁨에 겨워 춤추는 동안",
+      "translation_quote": "다윗이 배 주머니만 걸치고 광란의 춤을 출 때"
+    },
+    {
+      "location": "html, paragraph 2, dry-eyed prophets metaphor",
+      "severity": "major",
+      "source_quote": "there are real people between the ears that they are chopping off in the process",
+      "suggested_fix": "그 과정에서 자신들이 잘라 내는 귀 사이에는 실제 사람이 있다는 사실을 조금도 헤아리지 않은 채",
+      "translation_quote": "자기 식으로 머리 사이에 실제 사람이 있음을 전혀 생각지 않는"
+    },
+    {
+      "location": "html, Walk Worthy, explanation following Isaiah 57:14-15",
+      "severity": "minor",
+      "source_quote": "The antidote is to be of a contrite and humble spirit.",
+      "suggested_fix": "그 해독제는 통회하고 겸손한 마음을 갖는 것입니다.",
+      "translation_quote": "해독제는 상한 자와 겸손한 영이 되는 것입니다."
+    },
+    {
+      "location": "html, paragraph 4, Matthew 13:20-21 quotation",
+      "severity": "minor",
+      "source_quote": "for when tribulation or persecution ariseth because of the word",
+      "suggested_fix": "말씀으로 인해 환난이나 박해가 일어나면",
+      "translation_quote": "환난이나 박해가 말씀이 인하여 나면"
+    },
+    {
+      "location": "html, paragraph 3, closing sentence",
+      "severity": "minor",
+      "source_quote": "the molehill becomes a mountain",
+      "suggested_fix": "작은 흙두둑 같은 일을 큰 산처럼 만들어 버린다는 것입니다.",
+      "translation_quote": "산봉우리가 되게 만든다는 것입니다."
+    },
+    {
+      "location": "html, Walk Worthy, Proverbs 16:18 quotation",
+      "severity": "minor",
+      "source_quote": "an haughty spirit before a fall",
+      "suggested_fix": "거만한 마음은 넘어짐의 선봉이니라",
+      "translation_quote": "거만한 마음은 넘어짐의 앞목이니라"
+    },
+    {
+      "location": "html, Walk in Love, selfish souls' excuses",
+      "severity": "minor",
+      "source_quote": "can point to a thousand and one reasons ... Somebody wronged them.",
+      "suggested_fix": "‘이유를 천 가지, 만 가지로 대목합니다’를 ‘이유를 천 가지도 넘게 댈 수 있습니다’로, ‘누군가가 그들을 잘못했다’를 ‘누군가가 자신들에게 부당한 일을 했다는 것입니다’로 수정하십시오.",
+      "translation_quote": "이유를 천 가지, 만 가지로 대목합니다. 누군가가 그들을 잘못했다."
+    },
+    {
+      "location": "html, John the Baptist paragraph, Luke 7:20-23 quotation",
+      "severity": "minor",
+      "source_quote": "the lame walk",
+      "suggested_fix": "다리를 저는 사람이 걸으며",
+      "translation_quote": "저는 걸으며"
+    },
+    {
+      "location": "html, Walk Circumspectly, number of Scripture passages",
+      "severity": "minor",
+      "source_quote": "over a dozen solid scriptures",
+      "suggested_fix": "열두 개가 넘는 분명한 성경 구절",
+      "translation_quote": "수십여 구의 확고한 성경 구절들"
+    },
+    {
+      "location": "html, paragraph 4, description of offended people's stories",
+      "severity": "minor",
+      "source_quote": "They carry a tremendous sob story",
+      "suggested_fix": "그들에게는 매우 구구절절한 하소연이 있으며",
+      "translation_quote": "그들은 엄청난 애도 이야기를 지니고 있고"
+    },
+    {
+      "location": "html, image alt attribute",
+      "severity": "minor",
+      "source_quote": "A wooden gate in a stone archway beside a wooden railing",
+      "suggested_fix": "alt=\"나무 난간 옆 돌 아치 안에 있는 나무 대문\"",
+      "translation_quote": "alt=\"돌 아치 옆 나무 난간 옆의 나무 대문\""
+    },
+    {
+      "location": "html, repeated descriptions of the person causing offense",
+      "severity": "minor",
+      "source_quote": "makes no mention of the offender; withdraw from the offender",
+      "suggested_fix": "이사야 인용 뒤의 ‘범법자를’을 ‘마음을 상하게 한 사람을’로, 마지막 문단의 ‘범법자를 떠나고’를 ‘마음을 상하게 한 사람에게서 물러나고’로 수정하십시오.",
+      "translation_quote": "범법자를 언급하지 않습니다; 범법자를 떠나고"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

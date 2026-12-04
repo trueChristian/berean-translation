@@ -1,0 +1,108 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "6774db7f-1b55-4afc-a75b-413a10c75973",
+    "response_id": "chatcmpl-ErL3LmAao8w4BksmNB3N3OKPXlwhF",
+    "usage": {
+      "completion_tokens": 3006,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 43,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6461,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5358,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9467
+    }
+  },
+  "received_at": "2026-12-04T10:52:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html：开头第3至第9段正文",
+        "severity": "critical",
+        "source_quote": "“Matthew Bridges was born at Malden…”至“Also included as well are the six couplets by Thring.”",
+        "suggested_fix": "将这七段英文正文译成中文，保留原有各个<p>、<em>标签及段落结构，分别替换为：\n<p>马修·布里奇斯于1800年7月14日出生于英国埃塞克斯郡的马尔登。他从1825年开始发表诗作，后来陆续出版了两本小型赞美诗集——<em>Hymns of the Heart</em>（1848年）和<em>The Passion of Jesus</em>（1852年）。接下来，我将简述这位赞美诗作者的教会生活，继续讲述他的故事。</p>\n<p>本文所介绍的赞美诗作者原属英国圣公会。19世纪中叶左右，他开始对自己所属的教会团体感到不满，转而跟随约翰·亨利·纽曼，参与了所谓的牛津运动。据赞美诗学者阿尔伯特·贝利所说，这场运动的核心是“宣称他们的圣公会直接承继了最初的使徒教会”。为此，该运动的追随者研究了教会的古代历史、教义，尤其是礼仪。在这一过程中，他们发现了基督教会最初几个世纪丰富的希腊文和拉丁文赞美诗传统。</p>\n<p>令人遗憾的是，正如今天的基督教会存在许多派别一样，19世纪中叶的情形也是如此。牛津运动在某些方面似乎是新旧做法之间的较量。就今天故事中的这位人物而言，他似乎认为，持守母教会的古老传统是一条更稳妥的前路；然而，他对我们的主和救主耶稣基督似乎也有真实而活泼的信心。在此我想插一句：尽管我们今天从再洗礼派的立场来看，会质疑他如此行的理由，但我相信，他是在神面前凭着无亏的良心作出这一决定的。</p>\n<p>现在继续我们的故事。马修·布里奇斯改宗罗马天主教后，希望分享新教教会丰富的赞美诗传统，便开始创作原创赞美诗。布里奇斯先生的赞美诗以属灵内涵和真挚的力量见长。我们喜爱并乐于吟唱的作品之一是《兴起，荣耀的征服者》。毫无疑问，他最伟大的赞美诗是《以众冕冠冕祂》。这首诗最初刊载于他的<em>The Passion of Jesus</em>一书，原题为《撒拉弗之歌》。</p>\n<p>这首赞美诗有一段有趣的背景，其中包括它为何共有12节。可以理解，如今人们只唱其中一部分，具体选用哪些诗节则因诗集而异。</p>\n<p>马修·布里奇斯最初于1851年写下这首诗。他写了六节，全部以启示录19:12为依据：“……祂头上戴着许多冠冕。”布里奇斯的版本一直沿用到19世纪70年代，后来一位名叫戈德弗里·思林的虔诚圣公会牧师出现了。思林担心，这首广受欢迎的赞美诗使新教会众唱出了天主教神学。他所担忧的，或许主要是布里奇斯原作的第二节，其中提到了蒙福的童贞女马利亚。因此，思林另写了六节，并于1874年将其收入自己的<em>Hymns and Sacred Lyrics</em>一书。</p>\n<p>多年来，这12节诗被以不同方式组合选用。有趣的是，如今赞美诗集中最常见的六节，有三节出自布里奇斯，另三节出自思林。<em>Hymns of the Church</em>诗集所收录的版本完全省略了原作第二节，采用了布里奇斯原作六节中的第一、三、四节，以及第五、第六节的部分内容。下列诗节中，我们在那本诗集里所唱的部分已作突出标示。此外，也收录了思林所写的六组诗节。</p>",
+        "translation_quote": "候选文本从“Matthew Bridges was born at Malden…”到“Also included as well are the six couplets by Thring.”的七个完整段落均保留英文，未译。"
+      },
+      {
+        "location": "translation.html：两组歌词之后的四段正文及来源说明",
+        "severity": "critical",
+        "source_quote": "“Matthew Bridges lived his latter years…”；“A great part of this song’s enduring quality…”；“May our congregations continue…”；“Sourced from:”",
+        "suggested_fix": "保留原标签及段落结构，分别改为：\n<p>马修·布里奇斯晚年曾居住在加拿大魁北克省，后来返回英国，于1894年10月6日离世，享年94岁。虽然我们找不到许多关于他生平的细节，但他为今天的我们留下了最伟大的赞美诗之一。</p>\n<p>这首诗之所以经久不衰，很大程度上得益于与它相配的曲调。乔治·乔布·埃尔维爵士于1868年专为这首诗谱写了这一曲调，并将其命名为<em>Diademata</em>。希腊文<em>diademata</em>意为“王冠”，用来命名这首振奋人心的旋律十分贴切。赞美诗学者J. R. 沃森也赞同这一点，他说：“<em>Diademata</em>为歌词提供了宏伟的配乐，既有进行曲般的风格，又充满喜乐，却从不显得机械或刺耳。”</p>\n<p>愿我们的会众继续同心、全心歌唱的惯例，在圣徒的聚会中扬声赞美主！以众冕冠冕祂——我们的主耶稣基督，因为祂是配得的！</p>\n<p class=\"source-note\"><em>资料来源：A Treasury of Hymn Stories、hymnary.org、umc-discipleship.org、FBC</em></p>",
+        "translation_quote": "“Matthew Bridges lived his latter years…”、“A great part of this song’s enduring quality…”、“May our congregations continue…”三个完整段落及“Sourced from:”均未翻译。"
+      },
+      {
+        "location": "translation.title、translation.section、translation.html 两个h2",
+        "severity": "major",
+        "source_quote": "title及两个h2：“Crown Him with Many Crowns”；section：“HYMN HISTORY”",
+        "suggested_fix": "将title和两个h2的文字统一改为“以众冕冠冕祂”；将section改为“赞美诗历史”。保留两个h2原有的id属性。",
+        "translation_quote": "title及两个h2：“Crown Him with Many Crowns”；section：“HYMN HISTORY”"
+      },
+      {
+        "location": "translation.html：布里奇斯歌词第二节第三行",
+        "severity": "major",
+        "source_quote": "Fruit of the mystic Rose as of that Rose the Stem:",
+        "suggested_fix": "将该行改为“祂是那奥秘玫瑰的果实，也是那玫瑰的茎：”，保留<br>。",
+        "translation_quote": "如同那玫瑰之果，乃是玫瑰的茎："
+      },
+      {
+        "location": "translation.html：布里奇斯歌词第四节第二至四行",
+        "severity": "major",
+        "source_quote": "Rich wounds, yet visible above, in beauty glorified: / No angel in the sky can fully bear that sight, / But downward bends his burning eye at mysteries so bright!",
+        "suggested_fix": "将这三行改为“宝贵的伤痕，在天上仍然可见，在荣美中得着荣耀：<br>\n天上没有一位天使能全然承受那景象，<br>\n面对如此辉煌的奥秘，只能垂下炽热的双眼！”。",
+        "translation_quote": "富足的伤痕，至高地显于荣耀之上： / 没有天使在穹苍中能尽览那景象， / 却俯首观看，那般明亮的奥秘令其心炽燃！"
+      },
+      {
+        "location": "translation.html：布里奇斯歌词第五节第二、三行",
+        "severity": "major",
+        "source_quote": "Creator of the rolling spheres, ineffably sublime! / Glassed in a sea of light, where everlasting waves",
+        "suggested_fix": "将第二行改为“运转众星的创造主，崇高得难以言喻！”；将第三行改为“映照于光的海洋，那里永恒的波涛”。保留各行<br>。",
+        "translation_quote": "创造滚动诸天的造物主，何其难以言表的崇高！ / 镶嵌在光海之中，永恒的波涛，"
+      },
+      {
+        "location": "translation.html：布里奇斯歌词第六节第一、二行",
+        "severity": "major",
+        "source_quote": "One with the Father known, / And the blest Spirit, through Him given from yonder triune throne!",
+        "suggested_fix": "将前两行改为“冠祂为诸天之主！祂与父原为一体，<br>\n也与那蒙福的圣灵为一；圣灵从那三一宝座借祂赐下！”。",
+        "translation_quote": "与父同为一体而为人所知， / 又因那三一宝座所赐的圣灵而得蒙福！"
+      },
+      {
+        "location": "translation.html：思林歌词第一节第三、四行",
+        "severity": "major",
+        "source_quote": "The Lamb once slain for them who bring their praises now, / As jewels for the diadem that girds His sacred brow.",
+        "suggested_fix": "将这两行改为“羔羊曾为他们被杀，如今他们献上赞美，<br>\n如同宝石，镶在环绕祂圣洁额头的冠冕上。”。",
+        "translation_quote": "那为他们曾被宰的羔羊，如今为那献上赞美之人—— / 成为冠冕之宝石，环绕祂圣洁的额头。"
+      },
+      {
+        "location": "translation.html：思林歌词第四节第四行",
+        "severity": "major",
+        "source_quote": "Who died, eternal life to bring and lives that death may die.",
+        "suggested_fix": "改为“祂为赐下永生而死，如今活着，要使死亡灭亡。”",
+        "translation_quote": "祂为赐永生而死，因而使死亡本身也得以灭亡。"
+      },
+      {
+        "location": "translation.html：思林歌词第五节第二行",
+        "severity": "major",
+        "source_quote": "Who once on earth, the incarnate Word, for ransomed sinners slain,",
+        "suggested_fix": "改为“祂是道成肉身的圣言，曾在地上为蒙赎的罪人被杀，”，保留<br>。",
+        "translation_quote": "曾在地上为被赎罪人被杀的道成之言；"
+      },
+      {
+        "location": "translation.html：开头经文首句",
+        "severity": "minor",
+        "source_quote": "O the depth of the riches both of the wisdom and knowledge of God! how unsearchable are His judgments",
+        "suggested_fix": "将首句至“判断”部分改为“神的智慧和知识何其丰富深奥！祂的判断何其难测”，并将后接的道路分句相应接为“，祂的道路何其难寻！”",
+        "translation_quote": "神智慧和知识的丰富，祂的判断何其深奥，祂的道路何其难测！"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 40
+  }
+}

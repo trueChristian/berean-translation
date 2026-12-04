@@ -5,11 +5,96 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1467,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 120,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10535,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9432,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12002
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, bibelcitatet under ”Skaffa vishet!”",
+      "severity": "major",
+      "source_quote": "“neither decline from the words of my mouth. Forsake her not, and she shall preserve thee ... Exalt her ... an ornament of grace”",
+      "suggested_fix": "Ändra de berörda delarna av citatet till: ”vik inte av från mina ord. Överge henne inte, så ska hon bevara dig” samt ”Upphöj henne” och ”en ljuvlig prydnad”. Behåll resten av styckets HTML och bibelhänvisningen.",
+      "translation_quote": "“och vika icke ifrån mina ord. Hör icke ifrån det, så skall hon bevara dig ... Upphäv henne ... ett härligt prydnad”"
+    },
+    {
+      "location": "html, sista stycket under ”Ödmjukhet behövs”",
+      "severity": "major",
+      "source_quote": "“your mother’s cousin took milkweed extract ... Whether the milkweed extract helped them”",
+      "suggested_fix": "Ersätt ”utdrag av mjölkört” med ”extrakt av sidenört” och ”mjölkörtsextraktet” med ”sidenörtsextraktet”. Milkweed avser Asclepias, inte mjölkört.",
+      "translation_quote": "“din mammas kusin tog utdrag av mjölkört ... Huruvida mjölkörtsextraktet hjälpte dem”"
+    },
+    {
+      "location": "html, första stycket under ”Verklig vishet”, Psaltaren 103:3",
+      "severity": "major",
+      "source_quote": "“Who forgiveth all thine iniquities”",
+      "suggested_fix": "Ändra till ”Han som förlåter alla dina synder”.",
+      "translation_quote": "“Han som förlåter alla dina misstag”"
+    },
+    {
+      "location": "html, tredje stycket under ”Verklig vishet”",
+      "severity": "major",
+      "source_quote": "“through the effective, fervent prayer of righteous men and women. (James 5:16)”",
+      "suggested_fix": "Ersätt ”genom den rättfärdiges böns verksamma, ivriga förbön” med ”genom rättfärdiga mäns och kvinnors verksamma, innerliga bön”. Behåll hänvisningen till Jakobsbrevet 5:16.",
+      "translation_quote": "“genom den rättfärdiges böns verksamma, ivriga förbön. (Jakobsbrevet 5:16)”"
+    },
+    {
+      "location": "html, stycket om ChatGPT",
+      "severity": "minor",
+      "source_quote": "“the US Medical Licensure Exam ... open an office across the street from mine”",
+      "suggested_fix": "Ändra till ”det amerikanska läkarlegitimationsprovet (USMLE)” och ”öppna en mottagning tvärs över gatan från min”.",
+      "translation_quote": "“den amerikanska läkarlicensieringsprovet (USMLE) ... öppna ett mottagande tvärs över gatan från mitt”"
+    },
+    {
+      "location": "html, stycket om läkaren som säljer kosttillskott",
+      "severity": "minor",
+      "source_quote": "“he stated in a 2017 affidavit”",
+      "suggested_fix": "Ersätt ”i en förklaring 2017” med ”i en skriftlig försäkran under ed från 2017”.",
+      "translation_quote": "“i en förklaring 2017 uppge”"
+    },
+    {
+      "location": "html, styckena om katastroftänkande, bröstsmärta, läkarbetyg och Dunning–Kruger-effekten",
+      "severity": "minor",
+      "source_quote": "“prone to catastrophize”; “in a rib or muscle”; “treat an ailment”; “Fifty percent”",
+      "suggested_fix": "Ändra uttrycken till ”benägna att katastroftänka”, ”i ett revben eller en muskel”, ”behandla en åkomma” respektive ”Femtio procent”.",
+      "translation_quote": "“benägna att catastrophisera”; “i en revben eller muskel”; “behandla ett åkomma”; “Femtioprocent”"
+    },
+    {
+      "location": "html, stycket om vårdgivarens bedömning och stycket om läkares bemötande",
+      "severity": "minor",
+      "source_quote": "“the practitioner can (hopefully) sort out the likely things from the unlikely ones”; “their ‘bedside manner’”",
+      "suggested_fix": "Ändra ”praktikern” till ”vårdpersonalen” och ”sängkantsmanér” till ”bemötande av patienter”.",
+      "translation_quote": "“praktikern kan (förhoppningsvis) sortera ut det troliga från det otroliga”; “deras ‘sängkantsmanér’”"
+    },
+    {
+      "location": "html, stycket om läkarutbildning under ”Ödmjukhet behövs”",
+      "severity": "minor",
+      "source_quote": "“another three years in a residency training program”",
+      "suggested_fix": "Ändra ”ytterligare tre år i ett AT- eller ST-program” till ”ytterligare tre års klinisk specialistutbildning” för att återge den amerikanska utbildningen utan att blanda ihop den med svensk AT.",
+      "translation_quote": "“ytterligare tre år i ett AT- eller ST-program”"
+    }
+  ],
   "id": "93c7793bb81d23ddab3eadd844ff4724",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "swe",
@@ -98,11 +183,13 @@
     }
   },
   "protected": false,
+  "quality_score": 86,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/6a174f90d4349eed5395b954b6464250e64e874608b754c80cbaf37735556faf.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +202,7 @@
     "total_reserved_usd": 0.78663,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "e438e2a5dbbb36ddf11340e0d96ac331f86b42c4c964f5787972c99d3487ba67",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

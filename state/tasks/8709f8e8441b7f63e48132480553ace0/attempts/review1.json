@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:06+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html، الفقرة 23، السؤال عن الاستعداد لقول الحق\",\n      \"severity\": \"major\",\n      \"source_quote\": \"But if we are not unwilling to speak the truth if it means someone will be displeased with us, are we not then at fault?\",\n      \"suggested_fix\": \"لمطابقة النفي المزدوج المطبوع في المصدر، استبدل السؤال بـ: «لكن إذا كنا مستعدين للتكلم بالحق حين يعني ذلك أن أحدًا سيغضب منا، ألسنا عندئذ مخطئين؟» ولا تُصحَّح مفارقة المصدر المنطقية ضمن الترجمة.\",\n      \"translation_quote\": \"لكن إذا لم نكن مستعدين للتكلم بالحق حين يعني ذلك أن أحدًا سيغضب منا، ألسنا عندئذ مخطئين؟\"\n    },\n    {\n      \"location\": \"html، الفقرة 17، السؤال عن التأثر بكلام الإخوة\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Have we become so easily offended that we can no longer hear God speaking through our brothers?\",\n      \"suggested_fix\": \"استبدل «سريعي الإساءة» بـ«سريعي الاستياء» للحفاظ على معنى التأثر بالإساءة، لا الإساءة إلى الآخرين.\",\n      \"translation_quote\": \"هل أصبحنا سريعي الإساءة إلى حد أننا لم نعد نسمع الله يتكلم من خلال إخوتنا؟\"\n    },\n    {\n      \"location\": \"html، الفقرة 15، الجملة الأخيرة\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"we should pray that God would work in our hearts so that we change\",\n      \"suggested_fix\": \"استبدل «لكي يعمل الله في قلوبنا فنحن نتغير» بـ«لكي يعمل الله في قلوبنا فنتغير».\",\n      \"translation_quote\": \"علينا أن نصلي لكي يعمل الله في قلوبنا فنحن نتغير\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 93\n}",
+    "content_bytes": 2073,
+    "content_evidence_truncated": false,
+    "content_sha256": "966c7c1844950515253527962ba2099fc8fc9a49d8656f8051af4a744486f2b0",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 709,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 238,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8588,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7485,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9297
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

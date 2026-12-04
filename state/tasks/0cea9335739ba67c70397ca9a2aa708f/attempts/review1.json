@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:49+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, Absatz über die kirchlichen Spannungen im 19. Jahrhundert\",\n      \"severity\": \"major\",\n      \"source_quote\": \"in the mid–1800s\",\n      \"suggested_fix\": \"Ersetze „Mitte des 1800. Jahrhunderts“ durch „Mitte des 19. Jahrhunderts“.\",\n      \"translation_quote\": \"Mitte des 1800. Jahrhunderts\"\n    },\n    {\n      \"location\": \"html, section#bridges-lyrics, zweite Strophe, dritte Zeile\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Fruit of the mystic Rose as of that Rose the Stem:\",\n      \"suggested_fix\": \"Ersetze die Zeile durch „Frucht der mystischen Rose und zugleich jener Rose Stamm:<br>“. So bleibt die doppelte Aussage erhalten, dass Christus sowohl Frucht als auch Stamm der Rose ist.\",\n      \"translation_quote\": \"Frucht der mystischen Rose, wie des Rosenstammes Teil:\"\n    },\n    {\n      \"location\": \"html, section#thring-lyrics, zweite Strophe, vierte Zeile\",\n      \"severity\": \"major\",\n      \"source_quote\": \"And takes and bears them for His own, that all in Him may rest.\",\n      \"suggested_fix\": \"Ersetze die Zeile durch „Und all dieses Leid für die Seinen auf sich nimmt und trägt, damit alle in Ihm Ruhe finden mögen.“\",\n      \"translation_quote\": \"Und nimmt und trägt sie für sein Eigen, damit alle in Ihm Ruhe finden mögen.\"\n    },\n    {\n      \"location\": \"html, section#bridges-lyrics, erste Strophe, zweite Zeile\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Hark! how the heavenly anthems drowns all music but its own;\",\n      \"suggested_fix\": \"Ersetze die Zeile durch „Hört! Wie die himmlischen Lobgesänge alle andere Musik übertönen;<br>“.\",\n      \"translation_quote\": \"Hört! wie die himmlischen Anthemen jede Musik verschlingen, außer ihrer eigenen;\"\n    },\n    {\n      \"location\": \"html, section#thring-lyrics, erste Strophe, Zeilen 1–2; letzte Strophe, letzte Zeile\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Crown Him with crowns of gold, all nations great and small, / Crown Him, ye martyred saints of old ... Crown Him, ye kings, with many crowns\",\n      \"suggested_fix\": \"Ändere an diesen drei Stellen den Imperativ „Kröne Ihn“ zu „Krönt Ihn“, da jeweils mehrere Angesprochene folgen. Behalte die übrigen Zeilen und HTML-Tags bei.\",\n      \"translation_quote\": \"Kröne Ihn mit goldenen Kronen, alle Völker groß und klein, / Kröne Ihn, ihr gemarterten Heiligen von einst ... Kröne Ihn, ihr Könige, mit vielen Kronen\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 89\n}",
+    "content_bytes": 2539,
+    "content_evidence_truncated": false,
+    "content_sha256": "e4accf10fdb79e6417915b0c98bba87570d0b280e1fb72d83ed0057917b0f5ef",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 928,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 239,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6549,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5446,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7477
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

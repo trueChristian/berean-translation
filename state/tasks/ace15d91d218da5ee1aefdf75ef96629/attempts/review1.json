@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:10+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: “সামনে এগিয়ে যাওয়া ও লক্ষ্যের দিকে ধাবিত হওয়া” শিরোনামের পর দ্বিতীয় অনুচ্ছেদ\",\n      \"severity\": \"major\",\n      \"source_quote\": \"God calls that lukewarmness ... He will vomit a lukewarm person out of His mouth ... There is no room for lukewarmness in the kingdom of God!\",\n      \"suggested_fix\": \"এই অনুচ্ছেদের দুটি “উষ্ণমনা” বদলে “আত্মিকভাবে ঈষদুষ্ণ” এবং শেষের “উষ্ণমনা থাকার” বদলে “আত্মিকভাবে ঈষদুষ্ণ থাকার” লিখুন। এতে উদাসীন, অর্ধহৃদয় বিশ্বাসের বিরুদ্ধে উৎসের সতর্কতা বজায় থাকবে।\",\n      \"translation_quote\": \"ঈশ্বর একে বলেন উষ্ণমনা থাকা ... তিনি উষ্ণমনা ব্যক্তিকে তাঁর মুখ থেকে উদ্গীরণ করবেন ... ঈশ্বরের রাজ্যে উষ্ণমনা থাকার কোনো স্থান নেই!\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1443,
+    "content_evidence_truncated": false,
+    "content_sha256": "85cca712072dfbb03c20881545b70a42cf50df22a5f156d4d390971306f46b69",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 327,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 52,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13078,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11975,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13405
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

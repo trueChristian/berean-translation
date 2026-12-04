@@ -5,11 +5,54 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 488,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 97,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12649,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11546,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13137
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html: चेज़ारे बोर्जिया के अंतिम शब्दों वाला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "Now I must die, and I am totally unprepared and unprovided.",
+      "suggested_fix": "उद्धरण के अंतिम वाक्य को करें: “अब मुझे मरना है, और मैं पूरी तरह से अप्रस्तुत हूँ तथा मैंने कोई प्रबंध नहीं किया है।”",
+      "translation_quote": "अब मुझे मरना है, और मैं पूरी तरह से तैयार और बिना किसी तैयारी के हूँ।"
+    },
+    {
+      "location": "html: खिलाड़ी का उद्धरण, छठा अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "to simply compete in front of a home crowd",
+      "suggested_fix": "“घर पर मौजूद दर्शकों के सामने” के स्थान पर “अपने देश के दर्शकों के सामने” करें। यहाँ आशय घरेलू दर्शकों के समर्थन के बीच प्रतिस्पर्धा करने से है, घर बैठे दर्शकों से नहीं।",
+      "translation_quote": "घर पर मौजूद दर्शकों के सामने मुकाबला करने के लिए"
+    },
+    {
+      "location": "html: दैनिक आत्मिक अभ्यास वाला अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "Read your Bible as though your life depends on it",
+      "suggested_fix": "“अपना बाइबल ऐसे पढ़ो” को “अपनी बाइबल ऐसे पढ़ो” करें।",
+      "translation_quote": "अपना बाइबल ऐसे पढ़ो मानो तुम्हारा जीवन इस पर निर्भर करता हो"
+    }
+  ],
   "id": "69833fc91ee0e980d0b41cfaaf82f861",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "hin",
@@ -98,11 +141,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/9212878d9903b55c6f8ce131ec4ce1c097dbedd5b5e58506db3fa61a73dd59c7.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +160,7 @@
     "total_reserved_usd": 0.86347,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "f9a03af7f8bdd10cb2787f84e1719152da6649fcbd7e8f5cf7ba8e8ce50c94f2",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,119 @@
+{
+  "findings": [
+    {
+      "location": "html, first prose paragraph",
+      "severity": "major",
+      "source_quote": "As we cross the equinox",
+      "suggested_fix": "Αντικαταστήστε το «Καθώς διασχίζουμε τον ισημερινό» με «Καθώς περνάμε την ισημερία».",
+      "translation_quote": "Καθώς διασχίζουμε τον ισημερινό"
+    },
+    {
+      "location": "html, paragraph beginning «Ο χειμώνας είναι η εποχή»",
+      "severity": "major",
+      "source_quote": "forcing their heartless presence into the most private chambers",
+      "suggested_fix": "Αντικαταστήστε τη φράση με «επιβάλλοντας την άσπλαχνη παρουσία τους ακόμη και στα πιο ιδιωτικά δωμάτια».",
+      "translation_quote": "αναγκάζοντας την καρδιαρή παρουσία τους στα πιο ιδιωτικά δωμάτια"
+    },
+    {
+      "location": "html, paragraph beginning «Η άνοιξη μπορεί»",
+      "severity": "major",
+      "source_quote": "the robins must get snowed on three times",
+      "suggested_fix": "Αποδώστε το ως «πρέπει να χιονίσει τρεις φορές πάνω στους αμερικανικούς κοκκινολαίμηδες».",
+      "translation_quote": "τα κοτσύφια πρέπει να χιονίσουν τρεις φορές πάνω τους"
+    },
+    {
+      "location": "html, first paragraph under «Χειμώνας»",
+      "severity": "major",
+      "source_quote": "but the season of apparent fruitlessness",
+      "suggested_fix": "Αντικαταστήστε το «την εποχή της εμφανής καρποφορίας» με «την εποχή της φαινομενικής ακαρπίας».",
+      "translation_quote": "αλλά την εποχή της εμφανής καρποφορίας"
+    },
+    {
+      "location": "html, paragraph beginning «Οι ημέρες του χειμώνα»",
+      "severity": "major",
+      "source_quote": "it is not so easy to see the hand of God there",
+      "suggested_fix": "Αντικαταστήστε το «να διεισδύσει κανείς το χέρι του Θεού εκεί» με «να διακρίνει κανείς εκεί το χέρι του Θεού».",
+      "translation_quote": "δεν είναι τόσο εύκολο να διεισδύσει κανείς το χέρι του Θεού εκεί"
+    },
+    {
+      "location": "html, first paragraph under «Εκτίμηση»",
+      "severity": "minor",
+      "source_quote": "It has been aptly said that our dear ones are only ours when we have lost them.",
+      "suggested_fix": "Αντικαταστήστε το «Είμαστε σωστά λεγόμενοι ότι» με «Έχει εύστοχα ειπωθεί ότι».",
+      "translation_quote": "Είμαστε σωστά λεγόμενοι ότι οι αγαπημένοι μας είναι δικοί μας μόνο όταν τους έχουμε χάσει."
+    },
+    {
+      "location": "html, first paragraph under «Ενδυνάμωση»",
+      "severity": "minor",
+      "source_quote": "In the 1700s",
+      "suggested_fix": "Αντικαταστήστε το «Στις αρχές του 1700» με «Τον 18ο αιώνα», ώστε να μην προστίθεται στενότερος χρονικός προσδιορισμός.",
+      "translation_quote": "Στις αρχές του 1700"
+    },
+    {
+      "location": "html, second paragraph under «Ενδυνάμωση», Scripture quotation and reference",
+      "severity": "major",
+      "source_quote": "“his father had not displeased him at any time in saying, Why hast thou done so?” (1 Kings 1:6)",
+      "suggested_fix": "Αποδώστε το ως «ο πατέρας του δεν τον είχε ποτέ δυσαρεστήσει λέγοντάς του: Γιατί το έκανες αυτό;» (Α΄ Βασιλέων 1:6). Το αγγλικό 1 Kings αντιστοιχεί στο Α΄ Βασιλέων, όχι στο Α΄ Βασιλειών.",
+      "translation_quote": "«ο πατέρας του δεν τον εναντιώθηκε κάθε στιγμή, λέγοντας, Γιατί έπραξες έτσι;» (1 Βασιλεία 1:6)"
+    },
+    {
+      "location": "html, second paragraph under «Συντροφικότητα»",
+      "severity": "major",
+      "source_quote": "Past grievances are forgotten in the solemnity of the moment.",
+      "suggested_fix": "Αντικαταστήστε την πρόταση με «Τα παλιά παράπονα ξεχνιούνται μέσα στη σοβαρότητα της στιγμής».",
+      "translation_quote": "Οι παρελθούσες οικτιρμοί ξεχνούνται στη σεμνότητα της στιγμής."
+    },
+    {
+      "location": "html, final paragraph under «Συντροφικότητα»",
+      "severity": "major",
+      "source_quote": "Such is the ministry of winter that our God has gifted us with.",
+      "suggested_fix": "Αντικαταστήστε την πρόταση με «Τέτοιο είναι το έργο του χειμώνα που μας έχει χαρίσει ο Θεός».",
+      "translation_quote": "Τέτοιο είναι το έργο του χειμώνα που ο Θεός μας χαρίσθηκε."
+    },
+    {
+      "location": "html, first paragraph under «Συμπόνια»",
+      "severity": "major",
+      "source_quote": "Any acquaintances that remotely fail their discrimination are categorized as suspect, and avoided.",
+      "suggested_fix": "Αντικαταστήστε την πρόταση με «Όσοι γνωστοί δεν ανταποκρίνονται έστω και στο ελάχιστο στα κριτήριά τους χαρακτηρίζονται ύποπτοι και αποφεύγονται».",
+      "translation_quote": "Οι γνωστοί που με την παραμικρή αποτυχία πληρούν τα κριτήριά τους κατηγοριοποιούνται ως ύποπτοι και αποφεύγονται."
+    },
+    {
+      "location": "html, final paragraph, Matthew quotation",
+      "severity": "major",
+      "source_quote": "“Because iniquity shall abound, the love of many shall wax cold” (Matthew 24:12).",
+      "suggested_fix": "Αντικαταστήστε το παράθεμα με «Επειδή θα πληθύνει η ανομία, η αγάπη των πολλών θα ψυχρανθεί», διατηρώντας την παραπομπή (Ματθαίος 24:12).",
+      "translation_quote": "«Διότι πολλή θα αφθορά· τότε η αγάπη των πολλών θα ψυχρανθεί» (Ματθαίος 24:12)."
+    },
+    {
+      "location": "html, final sentence",
+      "severity": "major",
+      "source_quote": "allow it to have its perfecting work in our hearts",
+      "suggested_fix": "Αντικαταστήστε το «να επιτελέσει το τελειωτικό του έργο στις καρδιές μας» με «να επιτελέσει στις καρδιές μας το έργο της πνευματικής μας τελείωσης».",
+      "translation_quote": "να επιτελέσει το τελειωτικό του έργο στις καρδιές μας"
+    },
+    {
+      "location": "html, img alt",
+      "severity": "minor",
+      "source_quote": "Snow-covered evergreen trees",
+      "suggested_fix": "Αλλάξτε μόνο την τιμή του alt σε «Χιονισμένα αειθαλή δέντρα».",
+      "translation_quote": "Χιονισμένα δέντρα αειθαλούς"
+    },
+    {
+      "location": "html, Scripture quotations under «Χειμώνας», before «Εκτίμηση», and under «Συντροφικότητα»",
+      "severity": "minor",
+      "source_quote": "He hath a devil, and is mad; why hear ye him? / thou hast made summer and winter / If two lie together, then they have heat",
+      "suggested_fix": "Χρησιμοποιήστε σύγχρονα ελληνικά: «Έχει δαιμόνιο και είναι τρελός· γιατί τον ακούτε;», «εσύ δημιούργησες το καλοκαίρι και τον χειμώνα» και «Αν δύο ξαπλώσουν μαζί, ζεσταίνονται». Αντίστοιχα, αποδώστε τη μεταγενέστερη επανάληψη «συ εποίησας το καλοκαίρι» ως «εσύ δημιούργησες το καλοκαίρι» και τα δύο «περιεπάτει» ως «περπατούσε». Διατηρήστε τις υπάρχουσες παραπομπές.",
+      "translation_quote": "Έχει δαιμόνιον και είναι παράφρων· διατί τον ακούετε; / συ εποίησας το καλοκαίρι και τον χειμώνα / Εάν δύο κοιμηθούν πάντες μαζί, τότε θερμανθούν / συ εποίησας το καλοκαίρι / περιεπάτει"
+    },
+    {
+      "location": "html, first paragraph under «Ενδυνάμωση»",
+      "severity": "minor",
+      "source_quote": "As modern experts puzzled long / arise in a triumphant air / makes a failure out of many good intentions",
+      "suggested_fix": "Διορθώστε αντίστοιχα σε «Καθώς οι σύγχρονοι ειδικοί προβληματίζονταν επί πολύ», «να σηκωθείς με νικηφόρο ύφος» και «οδηγεί πολλές καλές προθέσεις σε αποτυχία».",
+      "translation_quote": "Καθώς οι σύγχρονοι ειδικοί γρίφοιζαν για πολύ / να αναστηθείς με ένα νικηφόρο ύφος / κάνει αποτυχία πολλές καλές προθέσεις"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

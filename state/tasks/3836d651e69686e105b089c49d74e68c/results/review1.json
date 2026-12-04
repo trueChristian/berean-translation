@@ -1,0 +1,73 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "ebf57a49-c6f2-4d31-bc0a-a6e812269db1",
+    "response_id": "chatcmpl-ErL4MWiZ9E6tRQqQYRAqxTjHFFNQK",
+    "usage": {
+      "completion_tokens": 857,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 75,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9259,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8156,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10116
+    }
+  },
+  "received_at": "2026-12-04T10:52:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, kutipan Roma 10:6-10, ayat 10",
+        "severity": "major",
+        "source_quote": "For with the heart man believeth unto righteousness",
+        "suggested_fix": "Ganti klausa tersebut menjadi: “Karena dengan hati orang percaya sehingga dibenarkan”.",
+        "translation_quote": "Karena dengan hati orang percaya kepada kebenaran"
+      },
+      {
+        "location": "translation.html, kutipan Roma 15:9",
+        "severity": "major",
+        "source_quote": "And that the Gentiles might glorify God for his mercy; as it is written, For this cause I will confess to thee among the Gentiles",
+        "suggested_fix": "Ganti bagian tersebut menjadi: “Dan supaya bangsa-bangsa memuliakan Allah karena kemurahan-Nya; seperti ada tertulis: Oleh sebab itu aku akan mengakui Engkau di antara bangsa-bangsa”. Pertahankan kelanjutan kutipan dan referensinya.",
+        "translation_quote": "Dan supaya bangsa-bangsa bukanlah tidak memuliakan Allah karena kemurahan-Nya; seperti ada tertulis: Oleh sebab itu Aku akan menyanyi bagi Engkau di antara bangsa-bangsa"
+      },
+      {
+        "location": "translation.html, kutipan Filipi 2:4, ayat 6",
+        "severity": "major",
+        "source_quote": "Who, being in the form of God, thought it not robbery to be equal with God",
+        "suggested_fix": "Ganti klausa tersebut menjadi: “yang, dalam rupa Allah, tidak menganggap kesetaraan dengan Allah sebagai sesuatu yang dirampas”.",
+        "translation_quote": "yang walaupun dalam rupa Allah, ia tidak menganggap kesamaan dengan Allah itu suatu milik yang harus dipertahankan"
+      },
+      {
+        "location": "translation.html, kutipan Ibrani 12:12-15",
+        "severity": "minor",
+        "source_quote": "the feeble knees ... holiness, without which no man shall see the Lord",
+        "suggested_fix": "Ganti “kaki-kaki yang goyah” dengan “lutut-lutut yang lemah”, dan “kekudusan, tanpa yang tidak seorang pun akan melihat Tuhan” dengan “kekudusan, yang tanpanya tidak seorang pun akan melihat Tuhan”.",
+        "translation_quote": "kaki-kaki yang goyah ... kekudusan, tanpa yang tidak seorang pun akan melihat Tuhan"
+      },
+      {
+        "location": "translation.html, paragraf pembuka",
+        "severity": "minor",
+        "source_quote": "Can I have a fulfilled heart",
+        "suggested_fix": "Ganti “Bolehkah hatiku dipenuhi” dengan “Dapatkah hatiku merasa penuh dan puas” agar pertanyaan menyatakan kemungkinan, bukan permintaan izin.",
+        "translation_quote": "Bolehkah hatiku dipenuhi"
+      },
+      {
+        "location": "translation.html, paragraf kesaksian setelah kutipan Filipi",
+        "severity": "minor",
+        "source_quote": "to study the Bible in a different measure",
+        "suggested_fix": "Ganti “untuk belajar Alkitab dengan ukuran yang berbeda” dengan “untuk mempelajari Alkitab dari sudut pandang yang berbeda”.",
+        "translation_quote": "untuk belajar Alkitab dengan ukuran yang berbeda"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

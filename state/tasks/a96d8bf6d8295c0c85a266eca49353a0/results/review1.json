@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "111fd96a-2e36-4894-96c9-2af850b1c4c8",
+    "response_id": "chatcmpl-ErL3uEeW6q6IEZQAOXBEw05hSpaEz",
+    "usage": {
+      "completion_tokens": 472,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 140,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8910,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7807,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9382
+    }
+  },
+  "received_at": "2026-12-04T10:53:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, 여섯 번째 문단 첫 문장",
+        "severity": "minor",
+        "source_quote": "There are principles given in God’s Word that, if we have not embraced them, we will also ‘reel in a tizzy’",
+        "suggested_fix": "첫 문장을 “하나님의 말씀에는 여러 원칙이 주어져 있습니다. 우리가 그 원칙들을 받아들이지 않았다면, 팬데믹처럼 완전히 통제할 수 없는 일들을 마주할 때 우리도 ‘혼란에 빠져 휘청거릴’ 것입니다.”로 고치십시오. 기존 <p> 구조는 유지하십시오.",
+        "translation_quote": "하나님의 말씀에는 우리가 받아들이지 않았다면 팬데믹처럼 완전히 통제할 수 없는 일들을 마주할 때 우리도 ‘혼란에 빠져 휘청거릴’ 원칙들이 있습니다."
+      },
+      {
+        "location": "translation.html, 마지막 문단의 관계 형성 권면",
+        "severity": "minor",
+        "source_quote": "Spend time building relationships with those you are closest to and have been encouraged to stay home with.",
+        "suggested_fix": "“가장 가까운 이들, 곧 집에서 함께 지내도록 권고받은 이들과 관계를 쌓는 데 시간을 쓰십시오.”로 고치십시오.",
+        "translation_quote": "가장 가까운 이들, 또 집에 머물도록 권고받은 이들과 관계를 쌓는 데 시간을 쓰십시오."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

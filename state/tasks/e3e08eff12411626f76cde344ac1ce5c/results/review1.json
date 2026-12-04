@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "9abad419-a589-42a7-bdfd-73dd423863c0",
+    "response_id": "chatcmpl-ErL3PC7THz4pNCmoBlaUBhqWV2pNc",
+    "usage": {
+      "completion_tokens": 864,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 118,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6975,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5872,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7839
+    }
+  },
+  "received_at": "2026-12-04T10:53:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: الفقرة الافتتاحية والفقرة التي تبدأ «إن لم يكن لدى الأمهات والنساء»",
+        "severity": "major",
+        "source_quote": "“What are plain mothers of today telling their daughters…” / “The plain churches as a whole are on a terrible slide of immodesty”",
+        "suggested_fix": "استبدال «الأمهات العاديات» بـ«الأمهات المنتميات إلى جماعات البساطة في الملبس والحياة»، و«الكنائس البسيطة» بـ«الكنائس الملتزمة بالبساطة في الملبس والحياة»، لإبقاء الدلالة على التقليد الكنسي المقصود لا على الأمهات العاديات أو الكنائس البسيطة عمومًا.",
+        "translation_quote": "«ما الذي تخبر به الأمهات العاديات اليوم بناتهن…» / «وتنحدر الكنائس البسيطة عمومًا انحدارًا مريعًا نحو انعدام الاحتشام»"
+      },
+      {
+        "location": "html: الفقرة التي تقتبس مرقس 9:47، الجملة الأخيرة",
+        "severity": "major",
+        "source_quote": "if something causes you to offend, or be offended, cast it far from you.",
+        "suggested_fix": "استبدال العبارة بـ«إن كان شيء ما يجعلك تُعثرين غيرك أو يجعلك تتعثرين، فأبعديه عنك بعيدًا.»",
+        "translation_quote": "إن كان شيء ما يجعلك تخطئين أو يجعلك سبب عثرة، فأبعديه عنك بعيدًا."
+      },
+      {
+        "location": "html: الفقرة التي تبدأ «يتحول بخاخ الجسم إلى عطر»",
+        "severity": "minor",
+        "source_quote": "titles a married woman should blush to see, let alone a young girl possess",
+        "suggested_fix": "استبدال المقطع بـ«أسماء ينبغي لامرأة متزوجة أن تخجل من رؤيتها، فكيف باقتناء فتاة صغيرة عطرًا يحملها».",
+        "translation_quote": "أسماء ينبغي لامرأة متزوجة أن تخجل من رؤيتها، فضلًا عن فتاة صغيرة"
+      },
+      {
+        "location": "html: الفقرة التي تبدأ «أومأت كريستا من جديد، هذه المرة بيقين»",
+        "severity": "minor",
+        "source_quote": "then she shrugged off a closing comment",
+        "suggested_fix": "استبدال «ثم تخلت عن تعليق ختامي» بـ«ثم هزت كتفيها وألقت تعليقًا ختاميًا».",
+        "translation_quote": "ثم تخلت عن تعليق ختامي"
+      },
+      {
+        "location": "html: الفقرة التي تبدأ «تحتاج فتياتنا إلى إجابات»",
+        "severity": "minor",
+        "source_quote": "The downward spiral of decaying standards is about to spin with a vengeance",
+        "suggested_fix": "تصحيح «أوشك دوامة» إلى «أوشكت دوامة».",
+        "translation_quote": "أوشك دوامة تدهور المعايير على أن تدور بعنف"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, parágrafo que começa com “O quebrantamento é uma escolha difícil”",
+      "severity": "minor",
+      "source_quote": "it’s a painful journey in which we give up, and give up, and give up again",
+      "suggested_fix": "Substituir “na qual desistimos, e desistimos, e desistimos novamente” por “na qual nos rendemos, e nos rendemos, e nos rendemos novamente”.",
+      "translation_quote": "é uma jornada dolorosa na qual desistimos, e desistimos, e desistimos novamente"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

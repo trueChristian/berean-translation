@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, inledningsstycket efter bibelcitatet",
+      "severity": "major",
+      "source_quote": "Several years ago, my nephew was quite busy",
+      "suggested_fix": "Ersätt ”min systerson” med ”min brorson eller systerson” för att inte ange en släktrelation som källan inte specificerar.",
+      "translation_quote": "För flera år sedan hade min systerson fullt upp"
+    },
+    {
+      "location": "translation.html, inledande bibelcitatet samt rubrik och avslutning i avsnitt 8",
+      "severity": "minor",
+      "source_quote": "thinketh no evil; / Quality or ability to “think no evil” / Thinking no evil is a normal attitude of love.",
+      "suggested_fix": "Använd ”tänker inte ont om andra” i bibelcitatet, ”Förmågan att ’inte tänka ont om andra’” i rubriken och ”Att inte tänka ont om andra är kärlekens normala hållning” i avslutningen. Det tydliggör avsnittets innebörd: att inte tillskriva andra onda motiv, snarare än att undvika att tänka på ondskan.",
+      "translation_quote": "tänker inte på det onda. / Förmågan att ”inte tänka på det onda” / Att inte tänka på det onda är kärlekens normala hållning."
+    },
+    {
+      "location": "translation.html, avsnitt 5, första stycket",
+      "severity": "minor",
+      "source_quote": "ungentle, unsympathetic, and rude",
+      "suggested_fix": "Ersätt ”hårdhänt, osympatisk och ohövlig” med ”hårdhänt, utan medkänsla och ohövlig”. Här handlar ”unsympathetic” om brist på medkänsla, inte om att vara otrevlig eller osympatisk.",
+      "translation_quote": "hårdhänt, osympatisk och ohövlig"
+    },
+    {
+      "location": "translation.html, avsnitt 7, andra stycket",
+      "severity": "minor",
+      "source_quote": "the redemptive love of Jesus Christ",
+      "suggested_fix": "Ändra till ”Jesu Kristi återlösande kärlek”.",
+      "translation_quote": "Jesus Kristus återlösande kärlek"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "1a5b34eb-aba3-485a-9c77-261ecf02d3d9",
+    "response_id": "chatcmpl-ErL3JpoeuP3uTqYElO6CjUwkQkaRc",
+    "usage": {
+      "completion_tokens": 366,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 79,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7434,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6331,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7800
+    }
+  },
+  "received_at": "2026-12-04T10:52:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, alinea onder ‘De dreigende gevaren van misleiding’",
+        "severity": "minor",
+        "source_quote": "Then that experience and what ‘God tells me’ begins to displace, and sooner or later, contradicts what the Word of God actually says.",
+        "suggested_fix": "Vervang ‘en spreekt het daar vroeg of laat mee tegen’ door ‘en spreken die vroeg of laat tegen wat dat Woord zegt’.",
+        "translation_quote": "Vervolgens begint die ervaring en wat ‘God mij zegt’ de plaats in te nemen van wat het Woord van God <em>werkelijk zegt</em>, en spreekt het daar vroeg of laat mee tegen."
+      },
+      {
+        "location": "translation.html, alinea over alternatieve geneeskunde",
+        "severity": "minor",
+        "source_quote": "Many home remedies have ‘gone viral’ even among the plain people",
+        "suggested_fix": "Vervang ‘zelfs onder de eenvoudige gelovigen’ door ‘zelfs binnen de traditioneel levende anabaptistische gemeenschappen’. ‘Plain people’ duidt hier een religieus-culturele groep aan, niet eenvoudigweg gelovigen die eenvoudig zijn.",
+        "translation_quote": "Veel huismiddeltjes zijn ‘viraal gegaan’, zelfs onder de eenvoudige gelovigen"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

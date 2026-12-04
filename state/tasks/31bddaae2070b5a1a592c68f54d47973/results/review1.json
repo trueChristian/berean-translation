@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "2822667c-4c13-4a70-8548-a2deec4f3530",
+    "response_id": "chatcmpl-ErL3weHec7nYZxdglrzLi8wfGK32d",
+    "usage": {
+      "completion_tokens": 539,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 112,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8430,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7327,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8969
+    }
+  },
+  "received_at": "2026-12-04T10:52:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, alinea 6, eerste zin",
+        "severity": "minor",
+        "source_quote": "There are principles given in God’s Word that, if we have not embraced them, we will also ‘reel in a tizzy’",
+        "suggested_fix": "Vervang het begin van de zin door: ‘In Gods Woord staan beginselen. Als we die niet hebben omarmd, zullen ook wij ‘in rep en roer raken’ wanneer we te maken krijgen met dingen als de pandemie, waarover we helemaal geen controle hebben.’",
+        "translation_quote": "In Gods Woord staan beginselen die we, als we ze niet hebben omarmd, ons ook ‘in rep en roer zullen brengen’"
+      },
+      {
+        "location": "HTML, Schriftverwijzingen in alinea 3, 4, 9, 10 en 17",
+        "severity": "minor",
+        "source_quote": "1Pe 3:15; Luk 21:26 (tweemaal); Luk 14:26; Php 1:23-24; 1Ti 2:1-3",
+        "suggested_fix": "Gebruik gangbare Nederlandse boekafkortingen: ‘1 Petr. 3:15’, ‘Luc. 21:26’ (op beide plaatsen), ‘Luc. 14:26’, ‘Fil. 1:23-24’ en ‘1 Tim. 2:1-3’. Behoud de plaatsing en alle hoofdstuk- en versnummers.",
+        "translation_quote": "1Pe 3:15; Luk 21:26 (tweemaal); Luk 14:26; Php 1:23-24; 1Ti 2:1-3"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

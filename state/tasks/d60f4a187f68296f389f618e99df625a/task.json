@@ -5,11 +5,48 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 254,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 40,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11753,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10650,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12007
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, paragraph beginning “Exercise must be an everyday occurrence for a Christian”",
+      "severity": "minor",
+      "source_quote": "Exercise must be an everyday occurrence for a Christian.",
+      "suggested_fix": "Ganti kalimat pembuka menjadi “Latihan rohani harus menjadi bagian dari keseharian seorang Kristen.”",
+      "translation_quote": "Seorang Kristen harus berolahraga setiap hari."
+    },
+    {
+      "location": "html, Dwight L. Moody quotation",
+      "severity": "minor",
+      "source_quote": "“Can this be death? Why, it is better than living!”",
+      "suggested_fix": "Ganti “Inikah kematian? Mengapa, ini lebih baik daripada hidup!” menjadi “Inikah kematian? Wah, ini lebih baik daripada hidup!” agar seruan “Why” tidak terbaca sebagai pertanyaan tentang alasan.",
+      "translation_quote": "“Inikah kematian? Mengapa, ini lebih baik daripada hidup!”"
+    }
+  ],
+  "finished_at": "2026-12-04T10:53:16+00:00",
   "id": "d60f4a187f68296f389f618e99df625a",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "ind",
@@ -98,9 +135,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/9212878d9903b55c6f8ce131ec4ce1c097dbedd5b5e58506db3fa61a73dd59c7.json",
   "stage": "review1",
   "stage_budget": {
@@ -115,7 +154,7 @@
     "total_reserved_usd": 0.797647,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 0,
   "translation_key": "f9a03af7f8bdd10cb2787f84e1719152da6649fcbd7e8f5cf7ba8e8ce50c94f2",
   "translation_model_actual": "gpt-6-luna"

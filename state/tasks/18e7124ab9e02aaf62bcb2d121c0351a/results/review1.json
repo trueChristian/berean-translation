@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "71ceab0a-2978-470d-980d-f66bf4c5f6c9",
+    "response_id": "chatcmpl-ErL4GqQZc21kZjLW6pNfSJsOZdlQa",
+    "usage": {
+      "completion_tokens": 626,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 67,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6550,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5447,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7176
+    }
+  },
+  "received_at": "2026-12-04T10:52:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, παράγραφος 4, παράθεμα Εβραίους 1:10-12",
+        "severity": "minor",
+        "source_quote": "Thou, Lord, in the beginning hast laid the foundation of the earth; and the heavens are the works of thine hands: They shall perish; but thou remainest",
+        "suggested_fix": "Αποδώστε ολόκληρο το παράθεμα σε σύγχρονα ελληνικά, διατηρώντας το <em> και την παραπομπή: «Και εσύ, Κύριε, στην αρχή θεμελίωσες τη γη, και οι ουρανοί είναι έργα των χεριών σου. Αυτοί θα χαθούν, αλλά εσύ παραμένεις· και όλοι θα παλιώσουν σαν ρούχο. Σαν ένδυμα θα τους τυλίξεις και θα αλλάξουν· εσύ όμως παραμένεις ο ίδιος, και τα χρόνια σου δεν θα τελειώσουν –Προς Εβραίους 1:10-12.»",
+        "translation_quote": "Συ κατ' αρχάς, Κύριε, την γην εθεμελίωσας ... αυτοί θέλουσιν απολεσθή ... ως περιένδυμα θέλεις τυλίξει αυτούς"
+      },
+      {
+        "location": "translation.html, παράγραφος 8",
+        "severity": "minor",
+        "source_quote": "that which God would have us to rise above",
+        "suggested_fix": "Αντικαταστήστε το «αυτό από το οποίο ο Θεός θέλει να υπερβούμε» με «αυτό που ο Θεός θέλει να ξεπεράσουμε».",
+        "translation_quote": "αυτό από το οποίο ο Θεός θέλει να υπερβούμε"
+      },
+      {
+        "location": "translation.html, αρχή παραγράφου 1",
+        "severity": "minor",
+        "source_quote": "And he [Jesus] spake to them a parable",
+        "suggested_fix": "Προσθέστε τη διευκρίνιση του προσώπου: «Και εκείνος [ο Ιησούς] τους είπε μια παραβολή:».",
+        "translation_quote": "Και τους είπε μια παραβολή:"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 95
+  }
+}

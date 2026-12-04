@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, গ্যাং-নেতার সঙ্গে শেষ কথোপকথনের অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "He seemed very sober as I continued",
+      "suggested_fix": "“আমি কথা বলতে থাকলে তাকে খুব গম্ভীর মনে হচ্ছিল।” লিখুন।",
+      "translation_quote": "আমি কথা বলতে থাকলে তাকে খুব শান্ত মনে হচ্ছিল।"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

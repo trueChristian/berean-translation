@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "html, paragraph beginning “תגובתה של אן”",
+      "severity": "major",
+      "source_quote": "My, Ann’s response to Mark’s repentance was full and free forgiveness.",
+      "suggested_fix": "Replace the opening sentence with: “תגובתי, אני אן, לחרטתו של מארק הייתה סליחה שלמה וחופשית.” This preserves the explicit switch to Ann’s first-person testimony.",
+      "translation_quote": "תגובתה של אן לחרטתו של מארק הייתה סליחה שלמה וחופשית."
+    },
+    {
+      "location": "html, paragraph beginning “ואז זה קרה”",
+      "severity": "minor",
+      "source_quote": "her commitment to “whither thou goest, I will go”",
+      "suggested_fix": "Change the quotation to “באשר תלך אלך” so that the commitment addresses her husband rather than a woman.",
+      "translation_quote": "מחויבותה ל„באשר תלכי אלך”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

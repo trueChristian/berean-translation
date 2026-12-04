@@ -1,0 +1,49 @@
+{
+  "findings": [
+    {
+      "location": "html: div.poem, בית 7, שורה 1",
+      "severity": "major",
+      "source_quote": "We all know the Bible—no work, no eat.",
+      "suggested_fix": "כולנו מכירים את כתבי הקודש—אין עבודה, אין אכילה.",
+      "translation_quote": "כולנו מכירים את התנ\"ך—אין עבודה, אין אכילה."
+    },
+    {
+      "location": "html: div.poem, בית 7, שורה 2",
+      "severity": "major",
+      "source_quote": "But money will bind us until death we meet.",
+      "suggested_fix": "אבל הכסף ישעבד אותנו עד שניפגש עם המוות.",
+      "translation_quote": "אבל הכסף יעבד אותנו עד שניפגש עם המוות."
+    },
+    {
+      "location": "html: div.poem, בית 9, שורה 1",
+      "severity": "major",
+      "source_quote": "Lying to yourself is a foolish thing—",
+      "suggested_fix": "לשקר לעצמך זה דבר מטופש—",
+      "translation_quote": "להשמיד את עצמך בשקר הוא מטופש—"
+    },
+    {
+      "location": "html: div.poem, בית 3, שורה 2",
+      "severity": "minor",
+      "source_quote": "“What about our wives, or children to please?”",
+      "suggested_fix": "\"ומה עם נשותינו, או הילדים שצריך לשמח?\"",
+      "translation_quote": "\"ומה עם נשותינו, או ילדים לשמחה?\""
+    },
+    {
+      "location": "html: div.poem, בית 4, שורה 2",
+      "severity": "minor",
+      "source_quote": "The devil smiles as he tightens our collar.",
+      "suggested_fix": "השטן מחייך כשהוא מהדק את הקולר שלנו.",
+      "translation_quote": "השטן מחייך כשהוא מהדק את העניבה שלנו."
+    },
+    {
+      "location": "html: div.poem, בית 2, שורה 2",
+      "severity": "minor",
+      "source_quote": "They trade their lives, with no reason why.",
+      "suggested_fix": "הם סוחרים בחייהם, בלי שום סיבה.",
+      "translation_quote": "הם סוחרים בחייהם, בלי סיבה למה."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "dee4c514-bf37-444a-9fbb-9c1514c5d03f",
+    "response_id": "chatcmpl-ErL3wnGSDt8ZzE1w5cJFhC0ujbO31",
+    "usage": {
+      "completion_tokens": 298,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 134,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8687,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7584,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8985
+    }
+  },
+  "received_at": "2026-12-04T10:52:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, הפסקה המצטטת את אפסים 5:11-13, סוף הציטוט",
+        "severity": "major",
+        "source_quote": "for whatsoever doth make manifest is light",
+        "suggested_fix": "יש להחליף את ״כי כל דבר שמתגלה הוא אור״ ב״כי כל מה שמגלה את הדברים הוא אור״, תוך שמירת תגיות הציטוט וההפניה.",
+        "translation_quote": "כי כל דבר שמתגלה הוא אור"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

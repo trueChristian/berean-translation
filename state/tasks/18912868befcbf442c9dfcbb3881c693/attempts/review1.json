@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:51+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html，首段\",\n      \"severity\": \"major\",\n      \"source_quote\": \"What are plain mothers of today telling their daughters\",\n      \"suggested_fix\": \"将“如今，普通的母亲”改为“如今，朴素派教会的母亲”。\",\n      \"translation_quote\": \"如今，普通的母亲会怎样告诉女儿\"\n    },\n    {\n      \"location\": \"translation.html，可9:47引文之后的解释\",\n      \"severity\": \"major\",\n      \"source_quote\": \"if something causes you to offend, or be offended, cast it far from you.\",\n      \"suggested_fix\": \"将“如果有什么事使你犯罪，或使人跌倒，就把它远远丢开”改为“如果有什么使你犯罪，或使你跌倒，就把它远远丢开”。\",\n      \"translation_quote\": \"如果有什么事使你犯罪，或使人跌倒，就把它远远丢开。\"\n    },\n    {\n      \"location\": \"translation.html，彼前3:4-5引文\",\n      \"severity\": \"major\",\n      \"source_quote\": \"But let it [the adornment] be the hidden man of the heart, in that which is not corruptible, even the ornament of a meek and quiet spirit\",\n      \"suggested_fix\": \"将引文开头“只要以那不能朽坏的为妆饰，就是以温柔、安静的灵为妆饰”改为“却要以心里隐藏的内在生命为妆饰，就是以不能朽坏的温柔、安静的灵为妆饰”，保留现有的<em>标签及后续引文、经文出处。\",\n      \"translation_quote\": \"只要以那不能朽坏的为妆饰，就是以温柔、安静的灵为妆饰\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 92\n}",
+    "content_bytes": 1610,
+    "content_evidence_truncated": false,
+    "content_sha256": "b8ab9be817e8eeac220805a222b7d4ae78ed395489af527e80fd7d0ee523eb64",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 594,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 132,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6922,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5819,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7516
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,73 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "3381d2aa-668c-43ef-800a-31efa703cd31",
+    "response_id": "chatcmpl-ErL40GLGHBWLC4ICYnLOOo41YXUAm",
+    "usage": {
+      "completion_tokens": 898,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 113,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7630,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6527,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8528
+    }
+  },
+  "received_at": "2026-12-04T10:53:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, paragraph on the timing of the rapture",
+        "severity": "major",
+        "source_quote": "it will occur at or near the end of the tribulation",
+        "suggested_fix": "Replace “בזמן הצרה או סמוך לסופה” with “בסוף הצרה או סמוך לסופה”.",
+        "translation_quote": "היא תתרחש בזמן הצרה או סמוך לסופה"
+      },
+      {
+        "location": "html, paragraph on false teachings and subjective experience",
+        "severity": "major",
+        "source_quote": "This is the danger of subjective experience becoming our guide in the realm of the spirit",
+        "suggested_fix": "Replace “זוהי הסכנה שבמתן הכוונה לחוויה הסובייקטיבית בתחום הרוח” with “זוהי הסכנה בכך שהחוויה הסובייקטיבית נעשית למורת הדרך שלנו בתחום הרוח”.",
+        "translation_quote": "זוהי הסכנה שבמתן הכוונה לחוויה הסובייקטיבית בתחום הרוח"
+      },
+      {
+        "location": "html, final paragraph under “אות החיה”",
+        "severity": "major",
+        "source_quote": "The mark this end-time ruler requires clearly signifies <strong>worship</strong> of the Beast",
+        "suggested_fix": "Replace “האות ששליט אחרית הימים הזה דורש מסמלת בבירור <strong>עבודת אלילים</strong> של החיה” with “האות ששליט אחרית הימים הזה דורש מסמל בבירור <strong>סגידה</strong> לחיה”; subsequently replace “שקבלתה” with “שקבלתו”.",
+        "translation_quote": "האות ששליט אחרית הימים הזה דורש מסמלת בבירור <strong>עבודת אלילים</strong> של החיה"
+      },
+      {
+        "location": "html, paragraph on alternative medicine",
+        "severity": "minor",
+        "source_quote": "even among the plain people",
+        "suggested_fix": "Replace “גם בקרב אנשים פשוטים” with “גם בקרב בני הקהילות האנבפטיסטיות הדוגלות באורח חיים פשוט”. Here “plain people” identifies religious communities rather than ordinary people.",
+        "translation_quote": "גם בקרב אנשים פשוטים"
+      },
+      {
+        "location": "html, paragraph on vaccine approval procedures",
+        "severity": "minor",
+        "source_quote": "As good stewards of our bodies",
+        "suggested_fix": "Replace “כסדרים נאמנים של גופנו” with “כמי שמופקדים בנאמנות על גופנו”.",
+        "translation_quote": "כסדרים נאמנים של גופנו"
+      },
+      {
+        "location": "html, paragraph on false teachings",
+        "severity": "minor",
+        "source_quote": "‘putting it off ’, or ‘turning away from’ as the Scriptures teach",
+        "suggested_fix": "Replace “„פשוטו מעלינו”” with “„פשיטתו מעלינו”” and “כפי שמלמדות הכתובים” with “כפי שמלמדים הכתובים”.",
+        "translation_quote": "„פשוטו מעלינו” או „התרחקות ממנו”, כפי שמלמדות הכתובים"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

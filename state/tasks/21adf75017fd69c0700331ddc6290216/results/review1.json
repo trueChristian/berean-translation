@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "616c7f49-982a-4bd7-9337-cb092840d48f",
+    "response_id": "chatcmpl-ErL3lTszFzBNaxfc0DkOebAjqMyFJ",
+    "usage": {
+      "completion_tokens": 447,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 158,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3383,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2280,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3830
+    }
+  },
+  "received_at": "2026-12-04T10:52:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, paragraphe 5, citation d’Ecclésiaste 12:12",
+        "severity": "major",
+        "source_quote": "“And further, by these, my son, be admonished: of making many books there is no end; and much study is a weariness of the flesh”",
+        "suggested_fix": "Remplacer la citation par : « De plus, mon fils, laisse-toi avertir par ces choses : on ne finit pas de faire des livres, et beaucoup d’étude fatigue le corps. » Conserver la référence Ecclésiaste 12:12.",
+        "translation_quote": "« Et encore, mon fils, sois averti; car il n’y a point de fin à la multiplicité des livres, et la réflexion s’épuise pour la chair. »"
+      },
+      {
+        "location": "translation.html, paragraphe 1, deuxième phrase",
+        "severity": "minor",
+        "source_quote": "Five hundred years ago, a monumental event in the history of the Christian church occurred.",
+        "suggested_fix": "Remplacer « s’est produite un événement monumental » par « s’est produit un événement monumental ».",
+        "translation_quote": "Il y a cinq cents ans s’est produite un événement monumental dans l’histoire de l’Église chrétienne."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

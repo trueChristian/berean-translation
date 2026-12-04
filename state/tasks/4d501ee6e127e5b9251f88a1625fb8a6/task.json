@@ -5,11 +5,138 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1870,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 30,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6410,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5307,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8280
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, paragraph beginning אבי מותש",
+      "severity": "major",
+      "source_quote": "My husband is exhausted",
+      "suggested_fix": "להחליף את „אבי מותש” ב„בעלי מותש”.",
+      "translation_quote": "אבי מותש"
+    },
+    {
+      "location": "html, paragraph beginning אבי מותש",
+      "severity": "major",
+      "source_quote": "to “heap on coals of fire” by giving the angry army officer a solar panel and a transformer on top of the other things he demanded",
+      "suggested_fix": "לתקן ל„כדי ‘לערום גחלי אש’ באמצעות נתינת פאנל סולארי ושנאי לקצין הצבא הכועס, נוסף על שאר הדברים שדרש”.",
+      "translation_quote": "כדי \"להשליך גחלים של אש\" על ידי מתן פאנל סולארי ומשנה־מתח על גבי שאר הדברים שדרש"
+    },
+    {
+      "location": "html, Serving food tastefully paragraph",
+      "severity": "major",
+      "source_quote": "Raid your local market and you will be surprised with what you can find in glassware and other beautiful dishes that brighten your table.",
+      "suggested_fix": "לתקן ל„סיירו בשוק המקומי ותופתעו לגלות אילו כלי זכוכית וכלים יפים אחרים תוכלו למצוא בו כדי להאיר את שולחנכם”.",
+      "translation_quote": "הדליקו את השוק המקומי ותתפסו להפתעתכם מה אפשר למצוא מזכוכית וכלים יפים אחרים שמעניקים שולחן מואר."
+    },
+    {
+      "location": "html, paragraph beginning החיים כאן בעיר",
+      "severity": "major",
+      "source_quote": "many challenges working with the government, which has consumed Tim’s time and energy",
+      "suggested_fix": "להחליף את „שהותירו את טים תופס זמן ואנרגיה” ב„שגזלו את זמנו ואת כוחותיו של טים”.",
+      "translation_quote": "אתגרים רבים בעבודה מול הממשלה, שהותירו את טים תופס זמן ואנרגיה"
+    },
+    {
+      "location": "html, Clearing off all horizontal surfaces paragraph",
+      "severity": "major",
+      "source_quote": "Even though with five children, restful and orderly are relative terms",
+      "suggested_fix": "לתקן ל„אף שבבית עם חמישה ילדים, מנוחה וסדר הם מושגים יחסיים”.",
+      "translation_quote": "למרות שלחמשת ילדיי יש מושגים יחסיים לגבי מנוחה וסדר"
+    },
+    {
+      "location": "html, Keeping a reasonably clean, pleasant house paragraph",
+      "severity": "minor",
+      "source_quote": "replace the dirty, the dingy, and the ugly",
+      "suggested_fix": "לתקן ל„להחליף את הדברים המלוכלכים, הדהויים והמכוערים”.",
+      "translation_quote": "להחליף את הלכלוך, את המעורפל ואת המכוער"
+    },
+    {
+      "location": "html, Speaking cheerfully paragraph, vendor sentence",
+      "severity": "minor",
+      "source_quote": "the produce vendor can't remember NOT to come in the morning while I'm teaching school, and her voice at the door interrupts us again",
+      "suggested_fix": "לתקן ל„מוכרת התוצרת לא זוכרת לא להגיע בבוקר בזמן שאני מלמדת, וקולה בדלת שוב מפריע לנו”.",
+      "translation_quote": "מוכר התוצרת לא זוכר לא להגיע בזמן שבו אני מלמדת, וקולו בדלת שוב משבשת את השיעור"
+    },
+    {
+      "location": "html, Speaking cheerfully paragraph, rhetorical question",
+      "severity": "minor",
+      "source_quote": "How does the noise of life and cantankerous personalities blend with the eternal?",
+      "suggested_fix": "לתקן ל„כיצד רעש החיים ואנשים בעלי אופי רגזני משתלבים עם הנצחי?”",
+      "translation_quote": "כיצד הרעש בחיים ואישיותו הסרבנית משתלבים עם הנצחי?"
+    },
+    {
+      "location": "html, opening paragraph",
+      "severity": "minor",
+      "source_quote": "I was wallowing in emotional and physical burnout, trying to adjust",
+      "suggested_fix": "להחליף את „ניסה להתרגל” ב„וניסיתי להתרגל”.",
+      "translation_quote": "שקעתי בשחיקה רגשית ופיזית, ניסה להתרגל"
+    },
+    {
+      "location": "html, second paragraph",
+      "severity": "minor",
+      "source_quote": "In those intense years of ministry and language learning ... And honestly ... The mud houses",
+      "suggested_fix": "לתקן את הביטויים ל„באותן שנים אינטנסיביות של שירות ולימוד השפה”, „ולמען האמת” ו„בתי הבוץ”, בהתאמה.",
+      "translation_quote": "בשנות השירות והלמידת השפה האינטנסיביות ... וכנה ... הבתים הבוציים"
+    },
+    {
+      "location": "html, Writing paragraph",
+      "severity": "minor",
+      "source_quote": "I’ve actually experienced this reality ... the things that I wish would be different",
+      "suggested_fix": "לתקן את „חוותי” ל„חוויתי” ואת „שהייתי רוצה שיתקנו” ל„שהייתי רוצה שיהיו אחרת”.",
+      "translation_quote": "חוותי את המציאות הזו ... הדברים שהייתי רוצה שיתקנו"
+    },
+    {
+      "location": "html, figure img alt",
+      "severity": "minor",
+      "source_quote": "Winter greenery and a pinecone arranged by a window",
+      "suggested_fix": "לתקן את ערך alt ל„צמחייה חורפית ואצטרובל מסודרים ליד חלון”, בלי לשנות את יתר מאפייני התמונה.",
+      "translation_quote": "צמחייה חורפית וקונוס אורן מסודרים ליד חלון"
+    },
+    {
+      "location": "html, nature appreciation paragraph",
+      "severity": "minor",
+      "source_quote": "its beautiful patchwork ... peace lilies",
+      "suggested_fix": "לתקן את „פסיפס הגינות והשדות היפהפיו” ל„פסיפס הגינות והשדות היפהפה שלו”, ואת „שושני שלום” ל„צמחי ספטיפילום”.",
+      "translation_quote": "פסיפס הגינות והשדות היפהפיו ... שושני שלום"
+    },
+    {
+      "location": "html, Practicing gratefulness paragraph",
+      "severity": "minor",
+      "source_quote": "especially if my heart was full of peevish ungratefulness. Noticing the tiny flashes of joy throughout my day eventually makes my life seem full of joy",
+      "suggested_fix": "לתקן ל„במיוחד אילו ליבי היה מלא קנטרנות וכפיות טובה. תשומת הלב לנצנוצי השמחה הקטנים לאורך היום גורמת בסופו של דבר לחיי להיראות מלאי שמחה”.",
+      "translation_quote": "במיוחד אם ליבי היה מלא בקטרנות ובלתי אסיר תודה. שמים לב לנצנוצי השמחה הקטנים שבמהלך היום הופך בסופו של דבר את חיי למלאי שמחה"
+    },
+    {
+      "location": "html, final substantive paragraph",
+      "severity": "minor",
+      "source_quote": "delight in the surprise of joy ... except for His amazing grace",
+      "suggested_fix": "להחליף את „ומשמחת בהפתעת השמחה” ב„ומתענגת על השמחה המפתיעה”, ואת „חוץ מחסד נפלאו” ב„מלבד חסדו המופלא”.",
+      "translation_quote": "ומשמחת בהפתעת השמחה ... חוץ מחסד נפלאו"
+    }
+  ],
   "id": "4d501ee6e127e5b9251f88a1625fb8a6",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "heb",
@@ -98,11 +225,13 @@
     }
   },
   "protected": false,
+  "quality_score": 77,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/8a0658267fa9eaeafccc26ac6637cde2343d272e4862413edce341f1010a3f2c.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +244,7 @@
     "total_reserved_usd": 0.739042,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "810e77f1e38c86de9278d0fba622dcb0789774ee530b139604475db68ad15426",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

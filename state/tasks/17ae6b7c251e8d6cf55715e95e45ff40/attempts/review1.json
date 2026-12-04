@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:50+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, paragraph beginning “Dhamiri yetu inapochomwa”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"What do we find ourselves doing when God speaks to us through our conscience? Are we broken?\",\n      \"suggested_fix\": \"Replace “Je, tunavunjika moyo?” with “Je, tunanyenyekea kwa moyo wa toba?”\",\n      \"translation_quote\": \"Tunajikuta tukifanya nini Mungu anapozungumza nasi kupitia dhamiri yetu? Je, tunavunjika moyo?\"\n    },\n    {\n      \"location\": \"translation.html, paragraphs beginning “Miaka mia moja iliyopita” and “Leo kuna wahalifu wengi”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"back then, men’s consciences still worked / men everywhere comfortably living in sin\",\n      \"suggested_fix\": \"Replace “dhamiri za wanaume” with “dhamiri za watu” and “wanaume kila mahali” with “watu kila mahali”; these statements concern people generally, not specifically males.\",\n      \"translation_quote\": \"zamani dhamiri za wanaume zilikuwa bado zikifanya kazi / wanaume kila mahali wanaishi katika dhambi kwa raha\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1193,
+    "content_evidence_truncated": false,
+    "content_sha256": "c83b83ec8b21ff70a9920f95379d6e0bb7c3eeba8e605d97022d25a9eefecb3c",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 422,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 110,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9234,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8131,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9656
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

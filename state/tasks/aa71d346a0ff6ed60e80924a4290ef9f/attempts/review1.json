@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:10+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, último parágrafo\",\n      \"severity\": \"major\",\n      \"source_quote\": \"a book written by a Russian officer who was accused of treason\",\n      \"suggested_fix\": \"Substituir “um livro escrito por um autor russo acusado de traição” por “um livro escrito por um oficial russo acusado de traição”.\",\n      \"translation_quote\": \"um livro escrito por um autor russo acusado de traição\"\n    },\n    {\n      \"location\": \"html, parágrafo imediatamente anterior à imagem\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Before this retreating army ran those that had looked to it for their deliverance.\",\n      \"suggested_fix\": \"Substituir a frase por “À frente desse exército em retirada, fugiam aqueles que nele haviam confiado para sua libertação.” O original descreve a posição dos fugitivos à frente do exército, não uma fuga anterior à retirada.\",\n      \"translation_quote\": \"Antes dessa retirada, fugiram aqueles que nele haviam confiado para sua libertação.\"\n    },\n    {\n      \"location\": \"html, parágrafo iniciado por “E assim foi”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"those helpless believers who gave their bodies at the stake and sword\",\n      \"suggested_fix\": \"Substituir “que deram seus corpos na estaca e na espada” por “que entregaram seus corpos à fogueira e à espada”, tornando explícito o sentido idiomático de martírio.\",\n      \"translation_quote\": \"daqueles crentes desamparados que deram seus corpos na estaca e na espada\"\n    },\n    {\n      \"location\": \"html, último parágrafo\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"well documented in various works, most famously in the\",\n      \"suggested_fix\": \"Substituir “bem documentadas em várias obras, mais famoso em” por “bem documentadas em várias obras, sobretudo em”.\",\n      \"translation_quote\": \"bem documentadas em várias obras, mais famoso em\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 93\n}",
+    "content_bytes": 2021,
+    "content_evidence_truncated": false,
+    "content_sha256": "578f04769bc0bb49704cfed2a908e5428c55c2cdbc9c6586b2baa5f1d54240cd",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 585,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 100,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5154,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4051,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5739
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,73 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "226bdb55-1a19-46f9-8362-ae260007e8e8",
+    "response_id": "chatcmpl-ErL3r4eRoIluMEBiK6DGybyDNtiHe",
+    "usage": {
+      "completion_tokens": 749,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 191,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2093,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 990,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2842
+    }
+  },
+  "received_at": "2026-12-04T10:53:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, stanza 5, lines 1–2",
+        "severity": "major",
+        "source_quote": "Creator Spirit, work in me<br>\n    These wonders sweet of Thine;",
+        "suggested_fix": "רוח בוראת, חוללי בי<br>\n    את נפלאותייך המתוקות הללו;",
+        "translation_quote": "רוח היוצר, עבוד בי<br>\n    את הנפלאות המתוקות הללו שלך;"
+      },
+      {
+        "location": "html, stanza 5, line 3",
+        "severity": "minor",
+        "source_quote": "Divine Redeemer, graciously",
+        "suggested_fix": "גואל אלוהי, בחסדך",
+        "translation_quote": "גואל אלוהי, ברחמיך חסד"
+      },
+      {
+        "location": "html, stanza 3, line 3",
+        "severity": "minor",
+        "source_quote": "These marvels sweeter far to trace,",
+        "suggested_fix": "הפלאים הללו, שכה מתוק להתבונן בהם,",
+        "translation_quote": "פלאים שהם מתוקים יותר למעקב,"
+      },
+      {
+        "location": "html, stanza 6, line 4",
+        "severity": "minor",
+        "source_quote": "Through the new earth and Heaven.",
+        "suggested_fix": "ברחבי הארץ החדשה והשמים החדשים.",
+        "translation_quote": "ברחבי הארץ החדשה ובשמים."
+      },
+      {
+        "location": "html, stanza 2, lines 3–4",
+        "severity": "minor",
+        "source_quote": "I love Thee in the loveliness<br>\n    Of Thy renewed earth.",
+        "suggested_fix": "אני אוהב אותך ביופייה<br>\n    של אדמתך המתחדשת.",
+        "translation_quote": "אני אוהב אותך ביופיה של אדמתך המתחדשת.<br>\n    "
+      },
+      {
+        "location": "html, figure/img/@alt",
+        "severity": "minor",
+        "source_quote": "White orchids with purple centers",
+        "suggested_fix": "סחלבים לבנים עם מרכזים סגולים",
+        "translation_quote": "סחלב לבן עם מרכזים סגולים"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -5,11 +5,68 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:50+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 928,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 239,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6549,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5446,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7477
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, Absatz über die kirchlichen Spannungen im 19. Jahrhundert",
+      "severity": "major",
+      "source_quote": "in the mid–1800s",
+      "suggested_fix": "Ersetze „Mitte des 1800. Jahrhunderts“ durch „Mitte des 19. Jahrhunderts“.",
+      "translation_quote": "Mitte des 1800. Jahrhunderts"
+    },
+    {
+      "location": "html, section#bridges-lyrics, zweite Strophe, dritte Zeile",
+      "severity": "major",
+      "source_quote": "Fruit of the mystic Rose as of that Rose the Stem:",
+      "suggested_fix": "Ersetze die Zeile durch „Frucht der mystischen Rose und zugleich jener Rose Stamm:<br>“. So bleibt die doppelte Aussage erhalten, dass Christus sowohl Frucht als auch Stamm der Rose ist.",
+      "translation_quote": "Frucht der mystischen Rose, wie des Rosenstammes Teil:"
+    },
+    {
+      "location": "html, section#thring-lyrics, zweite Strophe, vierte Zeile",
+      "severity": "major",
+      "source_quote": "And takes and bears them for His own, that all in Him may rest.",
+      "suggested_fix": "Ersetze die Zeile durch „Und all dieses Leid für die Seinen auf sich nimmt und trägt, damit alle in Ihm Ruhe finden mögen.“",
+      "translation_quote": "Und nimmt und trägt sie für sein Eigen, damit alle in Ihm Ruhe finden mögen."
+    },
+    {
+      "location": "html, section#bridges-lyrics, erste Strophe, zweite Zeile",
+      "severity": "minor",
+      "source_quote": "Hark! how the heavenly anthems drowns all music but its own;",
+      "suggested_fix": "Ersetze die Zeile durch „Hört! Wie die himmlischen Lobgesänge alle andere Musik übertönen;<br>“.",
+      "translation_quote": "Hört! wie die himmlischen Anthemen jede Musik verschlingen, außer ihrer eigenen;"
+    },
+    {
+      "location": "html, section#thring-lyrics, erste Strophe, Zeilen 1–2; letzte Strophe, letzte Zeile",
+      "severity": "minor",
+      "source_quote": "Crown Him with crowns of gold, all nations great and small, / Crown Him, ye martyred saints of old ... Crown Him, ye kings, with many crowns",
+      "suggested_fix": "Ändere an diesen drei Stellen den Imperativ „Kröne Ihn“ zu „Krönt Ihn“, da jeweils mehrere Angesprochene folgen. Behalte die übrigen Zeilen und HTML-Tags bei.",
+      "translation_quote": "Kröne Ihn mit goldenen Kronen, alle Völker groß und klein, / Kröne Ihn, ihr gemarterten Heiligen von einst ... Kröne Ihn, ihr Könige, mit vielen Kronen"
+    }
+  ],
   "id": "0cea9335739ba67c70397ca9a2aa708f",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "deu",
@@ -98,11 +155,13 @@
     }
   },
   "protected": false,
+  "quality_score": 89,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/abeb1f35c1949ea978d144c1eae3a8c74b9cda2edc2ef460b0d918ec0851fa83.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +174,7 @@
     "total_reserved_usd": 0.73144,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "01644cf9abc17411f3b235a99895bb87e8eec445a9ac28e6394d4afb94966251",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

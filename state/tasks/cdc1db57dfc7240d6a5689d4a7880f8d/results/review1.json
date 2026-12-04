@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "595ba339-179f-47b4-bf5f-503a3b57877a",
+    "response_id": "chatcmpl-ErL4MGcFPSmIuFco49EmFYxAVTqiV",
+    "usage": {
+      "completion_tokens": 295,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 50,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5785,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4682,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6080
+    }
+  },
+  "received_at": "2026-12-04T10:53:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html، پہلی نسل کے مسیحیوں سے متعلق پیراگراف",
+        "severity": "minor",
+        "source_quote": "first generation Christians being “on fire” for their Lord",
+        "suggested_fix": "”اپنے خداوند کے لیے ’آگ میں جل رہے‘ ہوتے ہیں“ کی جگہ ”اپنے خداوند کے لیے نہایت پُرجوش ہوتے ہیں“ لکھیں۔",
+        "translation_quote": "پہلی نسل کے مسیحی اپنے خداوند کے لیے ”آگ میں جل رہے“ ہوتے ہیں۔"
+      },
+      {
+        "location": "translation.html، ذہنی صحت کی سرخی سے پہلے آخری پیراگراف",
+        "severity": "minor",
+        "source_quote": "in favor of following a Jesus who will not let anything bad happen to you",
+        "suggested_fix": "”ایسے یسوع کی پیروی کی جائے گا جو“ کو ”ایسے یسوع کی پیروی کی جائے جو“ کریں۔",
+        "translation_quote": "ایسے یسوع کی پیروی کی جائے گا جو آپ کے ساتھ کبھی کچھ برا نہیں ہونے دے گا۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:04+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: अनाबैपटिस्ट पूर्वजों के प्रवास वाला अनुच्छेद\",\n      \"severity\": \"major\",\n      \"source_quote\": \"During the 1600s and the 1700s, our Anabaptist forefathers emigrated from Europe\",\n      \"suggested_fix\": \"“1600 और 1700 के दशकों में” को “सत्रहवीं और अठारहवीं शताब्दियों में” से बदलें।\",\n      \"translation_quote\": \"1600 और 1700 के दशकों में, हमारे अनाबैपटिस्ट पूर्वज यूरोप से\"\n    },\n    {\n      \"location\": \"html: अंतिम से तीसरा अनुच्छेद, जॉन एस. और मारिया कुर्ट्ज़ का वंश-संबंध\",\n      \"severity\": \"major\",\n      \"source_quote\": \"John S. and Maria (Horning) Kurtz were my great, great grandparents.\",\n      \"suggested_fix\": \"वाक्य को “जॉन एस. और मारिया (हॉर्निंग) कुर्ट्ज़ मेरे परदादा-परदादी के माता-पिता की पीढ़ी के पूर्वज थे।” करें, ताकि मूल में बताए गए चार पीढ़ी पुराने संबंध को बनाए रखा जाए।\",\n      \"translation_quote\": \"जॉन एस. और मारिया (हॉर्निंग) कुर्ट्ज़ मेरे परदादा-परदादी थे।\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1751,
+    "content_evidence_truncated": false,
+    "content_sha256": "8f7ca5df54293c1c5ecec69719f733c23bacb082755f9d275fd1d27ae12e0976",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 402,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 49,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8096,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6993,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8498
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

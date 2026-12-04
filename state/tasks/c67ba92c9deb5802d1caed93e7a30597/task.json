@@ -5,11 +5,54 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 498,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 85,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7011,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5908,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7509
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "Inledningsstycket samt stycket som börjar ”Om de mödrar och kvinnor”",
+      "severity": "major",
+      "source_quote": "“plain mothers”; “The plain churches as a whole”",
+      "suggested_fix": "Återge ”plain” som en religiös livshållning, inte som ”vanlig” eller allmänt ”enkel”: exempelvis ”mödrar i församlingar som betonar enkel livsföring” respektive ”Församlingarna som betonar enkel livsföring befinner sig som helhet”.",
+      "translation_quote": "”vanliga mödrar”; ”De enkla församlingarna som helhet”"
+    },
+    {
+      "location": "Stycket efter den tredje bilden",
+      "severity": "major",
+      "source_quote": "“the serrated dangers of this lustful world”",
+      "suggested_fix": "Ändra ”den här lustfyllda världens vassa faror” till ”den här begärsstyrda världens tandade faror”.",
+      "translation_quote": "”den här lustfyllda världens vassa faror”"
+    },
+    {
+      "location": "Stycket som börjar ”Kroppsspray blir till parfym”",
+      "severity": "minor",
+      "source_quote": "“occasionally glinting with highlights”",
+      "suggested_fix": "Ändra ”får ibland blonda slingor” till ”glimmar ibland av slingor” så att ingen särskild hårfärg läggs till.",
+      "translation_quote": "”får ibland blonda slingor”"
+    }
+  ],
   "id": "c67ba92c9deb5802d1caed93e7a30597",
   "issue_id": "749fd67f-e1cb-556f-b9a4-ab27a8dd2b36",
   "language": "swe",
@@ -98,11 +141,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/384fee6199d82382510c1a656eed9887eca60dc73b74f4938b8388375f83178c.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +160,7 @@
     "total_reserved_usd": 0.737152,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "a26fc0f22b6357e9064d79cc3f4f47df37d40a388abff843b46c8799820b601c",
   "translation_model_actual": "gpt-6-luna"

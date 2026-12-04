@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:12+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, Absatz über die Flutkatastrophe in Johnstown\",\n      \"severity\": \"major\",\n      \"source_quote\": \"A young woman, prepared to be a missionary, and on her way to the far east\",\n      \"suggested_fix\": \"Ersetzen durch: „Eine junge Frau, die auf den Missionsdienst vorbereitet und auf dem Weg in den Fernen Osten war,“.\",\n      \"translation_quote\": \"Eine junge Frau, die auf dem Weg war, Missionarin zu werden und in den Fernen Osten reisen wollte\"\n    },\n    {\n      \"location\": \"translation.html, vierte Liedstrophe, Zeilen 1–2\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Then, with my waking thoughts / Bright with Thy praise,\",\n      \"suggested_fix\": \"Ersetzen durch: „Dann, wenn beim Erwachen meine Gedanken<br>\\n    Vom Lob für Dich erstrahlen,“.\",\n      \"translation_quote\": \"Dann, mit meinen wachen Gedanken<br>\\n    Hell durch Deinen Lobpreis,\"\n    },\n    {\n      \"location\": \"translation.html, vierte Liedstrophe, letzte drei Zeilen\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"So by my woes to be / Nearer, my God, to Thee, / Nearer to Thee!\",\n      \"suggested_fix\": \"Die Zeilen grammatisch verbinden: „So komme ich durch meine Leiden<br>\\n    Näher, mein Gott, zu Dir,<br>\\n    Näher zu Dir!“\",\n      \"translation_quote\": \"So durch meine Leiden sein<br>\\n    Näher, mein Gott, zu Dir,<br>\\n    Näher zu Dir!\"\n    },\n    {\n      \"location\": \"translation.html, Absatz über das Boston Peace Jubilee\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"which commemorated the end of the civil war\",\n      \"suggested_fix\": \"Ersetzen durch: „bei dem des Endes des Bürgerkriegs gedacht wurde“.\",\n      \"translation_quote\": \"das das Ende des Bürgerkriegs gedachte\"\n    },\n    {\n      \"location\": \"translation.html, erster Satz des Titanic-Absatzes\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Last, but not least, in the wee hours of April 15th, 1912, the story of the sinking of the proud and ill-fated ship, the <em>Titanic</em>, brings this song to our memory yet again.\",\n      \"suggested_fix\": \"Ersetzen durch: „Nicht zuletzt erinnert uns die Geschichte vom Untergang des stolzen und unglückseligen Schiffs <em>Titanic</em> in den frühen Morgenstunden des 15. April 1912 erneut an dieses Lied.“ Dabei die Hervorhebung des Schiffsnamens wiederherstellen.\",\n      \"translation_quote\": \"Zuletzt, aber nicht weniger bedeutend, kehrt uns in den frühen Morgenstunden des 15. April 1912 die Geschichte vom Untergang des stolzen und unglückseligen Schiffs Titanic dieses Lied wieder ins Gedächtnis.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 92\n}",
+    "content_bytes": 2687,
+    "content_evidence_truncated": false,
+    "content_sha256": "2b0d7def23f2107259b3822327a68c7c0cf442ec9eee4ccfa8cddc970268c976",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 837,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 133,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5565,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4462,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6402
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

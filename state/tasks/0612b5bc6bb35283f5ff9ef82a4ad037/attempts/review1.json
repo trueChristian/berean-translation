@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:48+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html，第4段，勒温引文\",\n      \"severity\": \"major\",\n      \"source_quote\": \"“it is usually easier to change individuals formed into a group than to change any one of them separately”\",\n      \"suggested_fix\": \"将引文改为：“通常，改变已经组成群体的个体，比单独改变其中任何一个人更容易”。\",\n      \"translation_quote\": \"“通常把个体组织成群体后，比单独改变任何一个人要容易得多”\"\n    },\n    {\n      \"location\": \"translation.html，第7段，使徒行传19章的引文\",\n      \"severity\": \"major\",\n      \"source_quote\": \"“Great is Diana of the Ephesians”\",\n      \"suggested_fix\": \"将英文引文译为：“大哉，以弗所人的亚底米！”\",\n      \"translation_quote\": \"“Great is Diana of the Ephesians”\"\n    },\n    {\n      \"location\": \"translation.html，第8段，罗马书2:5-6引文\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"…the righteous judgment of God; Who will render to every man according to his deeds –Romans 2:5-6.\",\n      \"suggested_fix\": \"保留现有标签及经文编号，将引文改为：<em>…上帝公义的审判；他必<strong>照着各人的<u>行为</u></strong>报应各人 –罗马书 2:5-6。</em>\",\n      \"translation_quote\": \"<em>…上帝公义的审判；他要照各人<strong>照着他<u>行为</u></strong>的报应审判各人 –罗马书 2:5-6。</em>\"\n    },\n    {\n      \"location\": \"translation.html，第11段末，犹大书1:3引文\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"the church will remain sound in <em>…the faith which was once delivered unto the saints –Jude 1:3.</em>\",\n      \"suggested_fix\": \"将段末改为：教会也将在<em>……那曾一次交付给圣徒的信仰中坚固不移 –犹大书 1:3。</em>\",\n      \"translation_quote\": \"教会也将保持在……那信仰中仍然坚固不移，正如曾经被交付给圣徒的──犹大书 1:3。\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 90\n}",
+    "content_bytes": 2066,
+    "content_evidence_truncated": false,
+    "content_sha256": "d1f6fe831e0cfddec8388325ea54b2f834f360d30bb946eed59cf34c083ae188",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 697,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 93,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4262,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3159,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4959
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

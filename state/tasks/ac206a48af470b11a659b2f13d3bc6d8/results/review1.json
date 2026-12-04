@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "b89ab07f-17f3-443b-ac0e-b7f9d655b6c9",
+    "response_id": "chatcmpl-ErL48yBtguHJ6zXjEAfuC5zFpoph9",
+    "usage": {
+      "completion_tokens": 296,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 61,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4233,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3130,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4529
+    }
+  },
+  "received_at": "2026-12-04T10:53:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, Absatz beginnend mit „Die Reaktion meiner Frau Ann“",
+        "severity": "major",
+        "source_quote": "My, Ann’s response to Mark’s repentance was full and free forgiveness. His ongoing expression of repentance and the fact that he took all the blame was powerful in rebuilding trust.",
+        "suggested_fix": "Die ersten beiden Sätze ersetzen durch: „Meine Reaktion als Ann auf Marks Umkehr war von uneingeschränkter und bereitwillig gewährter Vergebung geprägt. Dass er fortwährend Umkehr zeigte und die ganze Schuld auf sich nahm, trug entscheidend dazu bei, das Vertrauen wieder aufzubauen.“ Die übrigen Sätze und die Absatzstruktur beibehalten.",
+        "translation_quote": "Die Reaktion meiner Frau Ann auf meine Umkehr war von uneingeschränkter und bereitwillig gewährter Vergebung geprägt. Dass ich fortwährend Umkehr zeigte und die ganze Schuld auf mich nahm, trug entscheidend dazu bei, das Vertrauen wieder aufzubauen."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

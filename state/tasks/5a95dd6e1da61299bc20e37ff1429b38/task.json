@@ -5,11 +5,41 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:54+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 314,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 120,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6556,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5453,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6870
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html: הפסקה המתחילה „אבל לפתע מה שהיה פעם רגיל נעלם”",
+      "severity": "minor",
+      "source_quote": "take care of themselves and each other at home ... entertaining themselves and each other at home",
+      "suggested_fix": "להחליף את „לדאוג לעצמן זו לזו בבית” ב„לדאוג בבית לצרכים האישיים של כל אחד מבני המשפחה ולצורכי האחרים”, ואת „לבדר את עצמן זו את זו בבית” ב„לבדר את עצמם וזה את זה בבית” (ובהתאם: „ואילצו את בני המשפחות להתחיל לבדר…”).",
+      "translation_quote": "לדאוג לעצמן זו לזו בבית ... לבדר את עצמן זו את זו בבית"
+    }
+  ],
+  "finished_at": "2026-12-04T10:52:59+00:00",
   "id": "5a95dd6e1da61299bc20e37ff1429b38",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "heb",
@@ -98,9 +128,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/b7ff765f8559bfa449bcc3fa96998af8c080e379e2aabf4990c01d10eb68d98c.json",
   "stage": "review1",
   "stage_budget": {
@@ -115,7 +147,7 @@
     "total_reserved_usd": 0.740143,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 0,
   "translation_key": "2278bba221fce4c7f455fbe76f70569dee5c08465296c08eaa606e4d04a36e48",
   "translation_model_actual": "gpt-6-luna"

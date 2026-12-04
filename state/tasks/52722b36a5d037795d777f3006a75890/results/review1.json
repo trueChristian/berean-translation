@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "7e1bf452-fb46-4ebc-9f53-81a66de96e22",
+    "response_id": "chatcmpl-ErL3KfpOKJuKPtZo6jX38pfL53Pg3",
+    "usage": {
+      "completion_tokens": 544,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 66,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8981,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7878,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9525
+    }
+  },
+  "received_at": "2026-12-04T10:52:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: פסקת הפתיחה; הפסקה הפותחת „עצוב שכיום”; הפסקה הפותחת „כשאנחנו מגיבים”",
+        "severity": "major",
+        "source_quote": "“people in the Bible”; “use the Bible to try to justify their wrongdoing”; “if we turn just a few pages in our Bibles we see another response”",
+        "suggested_fix": "להחליף בהתאמה ל„אנשים בכתבי הקודש”, „משתמשים בכתבי הקודש כדי לנסות להצדיק את מעשיהם הרעים”, ו„אם נדפדף רק כמה עמודים בכתבי הקודש שלנו”. התנ״ך אינו כולל את הברית החדשה, ובמקרה האחרון מדובר במפורש בדפדוף בין פרקים במעשי השליחים.",
+        "translation_quote": "„אנשים בתנ״ך”; „משתמשים בתנ״ך כדי לנסות להצדיק את מעשיהם הרעים”; „אם נדפדף רק כמה עמודים בתנ״ך שלנו, נראה תגובה אחרת”"
+      },
+      {
+        "location": "html: הפסקה הפותחת „במעשי השליחים, פרק ה׳”, הציטוט ממעשי השליחים ה׳:32–33",
+        "severity": "major",
+        "source_quote": "<strong>When they heard that, they were cut to the heart</strong>, and took counsel to slay them",
+        "suggested_fix": "להחליף את הטקסט המודגש ב־<strong>כששמעו זאת, חשו דקירה בלבם</strong>. כך יישמר הדימוי שבמקור והקשר לטענת המחבר שגם כאן המצפון התעורר, אך התגובה הייתה רצחנית.",
+        "translation_quote": "<strong>כששמעו זאת, נמלאו זעם</strong> ונטלו עצה להרגם"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

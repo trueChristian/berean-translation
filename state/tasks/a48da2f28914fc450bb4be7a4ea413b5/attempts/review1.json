@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:09+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: Absatz unmittelbar vor der Fragenliste\",\n      \"severity\": \"major\",\n      \"source_quote\": \"ask Him these serious questions.\",\n      \"suggested_fix\": \"Ersetze „bitte ihn, dir diese ernsten Fragen zu stellen“ durch „stelle ihm diese ernsten Fragen“.\",\n      \"translation_quote\": \"bitte ihn, dir diese ernsten Fragen zu stellen.\"\n    },\n    {\n      \"location\": \"html: erster Absatz unter „Ein vorbereiteter Ort“\",\n      \"severity\": \"major\",\n      \"source_quote\": \"There will be no hunger, no thirst, no need of sun, no night\",\n      \"suggested_fix\": \"Ersetze „keine Sonne“ durch „keinen Bedarf an Sonnenlicht“.\",\n      \"translation_quote\": \"Es wird keinen Hunger, keinen Durst, keine Sonne, keine Nacht\"\n    },\n    {\n      \"location\": \"html: Absatz über Disziplin und Selbstverleugnung\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Do you make sure you’re at your job on time?\",\n      \"suggested_fix\": \"Ersetze „Achte darauf, pünktlich bei der Arbeit zu sein?“ durch „Achtest du darauf, pünktlich bei der Arbeit zu sein?“\",\n      \"translation_quote\": \"Achte darauf, pünktlich bei der Arbeit zu sein?\"\n    },\n    {\n      \"location\": \"html: Zitat von Dwight L. Moody\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Why, it is better than living!\",\n      \"suggested_fix\": \"Ersetze „Warum, das ist besser als das Leben!“ durch „Ja, das ist besser als das Leben!“ Hier ist „Why“ ein Ausruf, keine Frage nach einem Grund.\",\n      \"translation_quote\": \"Warum, das ist besser als das Leben!\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1660,
+    "content_evidence_truncated": false,
+    "content_sha256": "08d0324b4c3771775bf9b0ebc99fa0df518ed558c0559347e733a6b3fd6f5f3d",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 524,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 83,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11618,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10515,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12142
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

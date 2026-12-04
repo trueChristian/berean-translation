@@ -19,9 +19,32 @@
       "event": "automatic_requested",
       "previous_task": "b4bf3fae3aa89f298375ead60e5fb893",
       "task": "56b416a14438bbb80a1e4ac847659867"
+    },
+    {
+      "at": "2026-12-04T10:52:58+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "56b416a14438bbb80a1e4ac847659867"
     }
   ],
   "language": "rus",
   "latest_task": "56b416a14438bbb80a1e4ac847659867",
-  "published": null
+  "published": {
+    "html_path": "content/rus/articles/177fb1e6-bf90-48ef-ad9f-aa8508917fbd.html",
+    "html_sha256": "7cd43b688d1aaf791c3417def9967b952da40c39eb65764b4a5a24ec0950ba9b",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
+    "metadata_path": "content/rus/articles/177fb1e6-bf90-48ef-ad9f-aa8508917fbd.json",
+    "metadata_sha256": "1fd2424046e9c7c61188ac9c19dc9fbd390323e19a59c2020d924a80cd462012",
+    "model": "gpt-6-luna",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"ru\" dir=\"ltr\" role=\"note\">\n  <p>Эта статья переведена с помощью искусственного интеллекта OpenAI (модель: gpt-6-luna) и ещё не проверена человеком. Английский оригинал является авторитетной версией. При сомнениях в смысле обращайтесь к английскому оригиналу. <a href=\"/en/articles/177fb1e6-bf90-48ef-ad9f-aa8508917fbd/\" data-source-article-id=\"177fb1e6-bf90-48ef-ad9f-aa8508917fbd\" hreflang=\"en\">Английский оригинал</a></p>\n</aside>",
+    "published_at": "2026-12-04T10:52:58+00:00",
+    "quality_score": 98,
+    "review_model": "gpt-6.1-sol",
+    "source_revision": "58e50fca41cc0b53c8992502bd95166581036945",
+    "source_snapshot": "state/sources/ed6221e4c3f7ed957c68f67fd9e6401b2d9ddea55030972d9c84bb2f4d302be0.json",
+    "task": "56b416a14438bbb80a1e4ac847659867",
+    "translation_key": "f331b029d6394e5c028332262667a2ede25ca334bfe390a7cc3495ee2c6fd03e"
+  }
 }

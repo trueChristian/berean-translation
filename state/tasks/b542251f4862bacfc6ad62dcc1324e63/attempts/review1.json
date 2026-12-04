@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:11+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, 네 번째 문단, 요한복음 6:27 인용\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Labour not for the meat which perisheth ... for him hath God the Father sealed\",\n      \"suggested_fix\": \"인용문을 “썩어 없어질 양식을 위하여 일하지 말고 오직 영생에 이르는 양식을 위하여 일하라. 이는 인자가 너희에게 줄 것이니, 하나님 아버지께서 그에게 인치셨음이라”로 수정하십시오.\",\n      \"translation_quote\": \"멸망하는 것을 위하여 일하지 말고 ... 이는 아버지께서 인봉하신 그것이니라\"\n    },\n    {\n      \"location\": \"translation.html, 열 번째 문단, 고린도후서 5:2 인용\",\n      \"severity\": \"major\",\n      \"source_quote\": \"in this we groan, earnestly desiring to be clothed upon with our house which is from heaven\",\n      \"suggested_fix\": \"인용문을 “...우리가 이 안에서 탄식하며 하늘로부터 오는 우리의 집으로 덧입기를 간절히 바라노라”로 수정하십시오. 원문에 없는 장막을 벗는다는 내용을 삭제하고, 하늘의 집으로 덧입기를 바란다는 의미를 보존하십시오.\",\n      \"translation_quote\": \"우리가 이 일로 탄식하며 육체에 있는 우리의 장막을 벗어입고 하늘로부터 오는 집을 입기를 간절히 바노라\"\n    },\n    {\n      \"location\": \"translation.html, 아홉 번째와 열 번째 문단의 서술자 호칭\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"I trust you are growing up ... I hope you might grow just a little more\",\n      \"suggested_fix\": \"두 문단의 “나는 여러분이”를 각각 “저는 여러분이”로 바꾸어 앞부분의 “제가”, “저는”과 일관된 정중한 문체를 유지하십시오.\",\n      \"translation_quote\": \"나는 여러분이 ... 나는 여러분이 조금 더 자라서\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 91\n}",
+    "content_bytes": 1999,
+    "content_evidence_truncated": false,
+    "content_sha256": "c91120c7bc2f911cbd98064774940897c389aba767a6ddc086ffc50be6419802",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 661,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 143,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3699,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2596,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4360
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

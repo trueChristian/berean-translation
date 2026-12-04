@@ -5,11 +5,145 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 2337,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 58,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6992,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5889,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9329
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, প্রথম অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "trying to adjust to life outside of the African village we had called home for eight years",
+      "suggested_fix": "প্রথম বাক্যটি করুন: “কয়েক বছর আগে আমি মানসিক ও শারীরিক অবসাদে ডুবে ছিলাম; আফ্রিকার যে গ্রামটিকে আমরা আট বছর ধরে নিজেদের ঘর বলে জেনেছিলাম, তার বাইরে জীবনের সঙ্গে মানিয়ে নেওয়ার চেষ্টা করছিলাম।”",
+      "translation_quote": "এমন জীবনকে মানিয়ে নিতে গিয়ে যা ছিল আফ্রিকান গ্রাম যেখানে আমরা আট বছর ধরে বাস করেছিলাম"
+    },
+    {
+      "location": "html, দ্বিতীয় অনুচ্ছেদ এবং ‘সুসন্তুষ্ট কণ্ঠে কথা বলা’ অংশ",
+      "severity": "major",
+      "source_quote": "years of ministry and language learning in the village; I can't spend a lot of time in ministry with people other than my children",
+      "suggested_fix": "প্রথম স্থানে লিখুন “গ্রামে খ্রিষ্টীয় সেবাকাজ ও ভাষা শেখার সেই কঠিন বছরগুলোতে”; দ্বিতীয় স্থানে লিখুন “নিজের সন্তানদের বাইরে অন্য লোকদের সেবাকাজে আমি বেশি সময় দিতে পারি না”।",
+      "translation_quote": "মন্ত্রণালয় করা এবং ভাষা শেখার সময়; আমার শিশুদের ছাড়া অনেকদিন আমি মন্ত্রণালয়ে বেশ সময় কাটাতে পারি না"
+    },
+    {
+      "location": "html, চতুর্থ অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "Being a mother and homemaker, no matter where in the world God has placed us",
+      "suggested_fix": "লিখুন: “পৃথিবীর যেখানেই ঈশ্বর আমাদের রাখুন না কেন, মা ও গৃহিণী হওয়া নিজেই একটি সুন্দর বিষয়, যদি আমরা এর প্রকৃত মূল্য বুঝি।”",
+      "translation_quote": "মায়েরাও গৃহকর্ত্রীও হওয়া—ঐ পরম স্থানে যেখানে ঈশ্বর আমাদের রেখেছেন"
+    },
+    {
+      "location": "html, ‘খাদ্য শৌখিনভাবে পরিবেশন করা’ অংশ",
+      "severity": "major",
+      "source_quote": "instead of the messy pots they were cooked in. Raid your local market",
+      "suggested_fix": "লিখুন: “যে নোংরা হাঁড়িতে রান্না হয়েছে, তাতে না দিয়ে সুন্দর বাটিতে এমনকি ভাত ও ডালও পরিবেশন করা যায়। স্থানীয় বাজারে ভালো করে খুঁজে দেখুন”।",
+      "translation_quote": "রান্নার অনাবৃত পাত্রের বদলে। আপনার স্থানীয় বাজার জিজ্ঞেস করুন"
+    },
+    {
+      "location": "html, ‘সুসন্তুষ্ট কণ্ঠে কথা বলা’ অংশ, বিক্রেতার প্রসঙ্গ",
+      "severity": "major",
+      "source_quote": "the produce vendor can't remember NOT to come in the morning while I'm teaching school",
+      "suggested_fix": "লিখুন: “আমি সকালে বাচ্চাদের পড়ানোর সময় যেন না আসেন, সবজি বিক্রেত্রী সে কথা মনে রাখতে পারেন না, আর দরজায় তাঁর ডাক আবার আমাদের পড়ায় বাধা দেয়—এতে বিরক্ত হওয়া সহজ।”",
+      "translation_quote": "পরিবেশক সকালগুলো মনে রাখতে পারে না যেন সে কখনও না আসে, যখন আমি স্কুল পড়াচ্ছি"
+    },
+    {
+      "location": "html, প্রকৃতির সৌন্দর্য বিষয়ক অনুচ্ছেদ, জল বহন ও সন্তানদের নিয়ে যাওয়ার বাক্য",
+      "severity": "major",
+      "source_quote": "I lug heavy buckets of water to that spot and sometimes take all five of my children on the city buses",
+      "suggested_fix": "লিখুন: “আমি ভারী বালতি ভরে জল বয়ে সেই জায়গায় নিয়ে যাই এবং কখনও কখনও আমার পাঁচ সন্তানকেই শহরের বাসে করে আরেকটি ফুলের বাগানে নিয়ে যাই”।",
+      "translation_quote": "আমি ভারী ডালিয়ার পানি সেই স্থানে নেইয়ে যাই এবং কখনও কখনও আমার পাঁচজন শিশুকে সবাই নেব শহরের বাসে"
+    },
+    {
+      "location": "html, সেনাবাহিনীর দখল বিষয়ক অনুচ্ছেদ, শেষ বাক্য",
+      "severity": "major",
+      "source_quote": "those precious new missionary families who were leaving their homes in town in order to take on the work there",
+      "suggested_fix": "শেষ বাক্যটি করুন: “অবশ্যই, আমাদের হৃদয় ভেঙে গিয়েছিল এই দেখে যে, সেই প্রিয় নতুন মিশনারি পরিবারগুলো—যারা সেখানকার কাজের দায়িত্ব নিতে শহরের নিজেদের বাড়ি ছেড়ে এসেছিল—তাদের থাকার বদলে আমাদের বাড়ি সেনা প্রশিক্ষণের জন্য ব্যবহৃত হচ্ছে।”",
+      "translation_quote": "বরং সেনা প্রশিক্ষণের জন্য ব্যবহৃত হচ্ছিল যারা শহরের তাদের ঘর ছেড়ে সেখানে কাজ গ্রহণ করতে গিয়েছিল"
+    },
+    {
+      "location": "html, স্বামীর পুনরায় গ্রামে যাওয়ার অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "to “heap on coals of fire” by giving the angry army officer a solar panel and a transformer",
+      "suggested_fix": "“এমনভাবে যেন তিনি ‘অগ্নিকোয়লের ওপর খড় ছড়ান’” বদলে লিখুন “এভাবে ‘জ্বলন্ত অঙ্গার স্তূপ করার’ উদ্দেশ্যে”।",
+      "translation_quote": "এমনভাবে যেন তিনি “অগ্নিকোয়লের ওপর খড় ছড়ান”"
+    },
+    {
+      "location": "html, একই অনুচ্ছেদ, আত্মসমর্পণের বাক্য",
+      "severity": "major",
+      "source_quote": "As I surrender things dear to my heart, I’m emptied of my own desires.",
+      "suggested_fix": "লিখুন: “আমার হৃদয়ের প্রিয় বিষয়গুলো সমর্পণ করতে করতে আমি নিজের ইচ্ছাগুলো থেকে শূন্য হই।”",
+      "translation_quote": "যখন আমি আমার অন্তরের প্রিয় জিনিসগুলো ছেড়ে দিই, আমি আমার নিজস্ব ইচ্ছায় খালি হয়ে পড়ি।"
+    },
+    {
+      "location": "html, শেষ মূল অনুচ্ছেদের প্রথম দুই বাক্য",
+      "severity": "major",
+      "source_quote": "life hasn’t brought a lot of serendipity my way. There have been a lot of tears, but that’s not my focus anymore",
+      "suggested_fix": "লিখুন: “হ্যাঁ, জীবনে অপ্রত্যাশিত সৌভাগ্য আমার খুব বেশি জোটেনি। অনেক চোখের জল ঝরেছে, কিন্তু এখন আর সেদিকে মন দিই না”।",
+      "translation_quote": "জীবন অনেকটা আমার পক্ষে আকস্মিক দুঃখের কারণ হয়নি। অনেক কাঁদাও হয়েছে, কিন্তু এখন সেটাই আমার একমাত্র ফোকাস নয়"
+    },
+    {
+      "location": "html, শেষ মূল অনুচ্ছেদ, অন্যদের বিশ্বাসের প্রসঙ্গ",
+      "severity": "major",
+      "source_quote": "to build my faith and the faith of others looking on",
+      "suggested_fix": "লিখুন: “আমার বিশ্বাস এবং যাঁরা তা দেখছেন তাঁদের বিশ্বাস গড়ে তুলতে”।",
+      "translation_quote": "আমার বিশ্বাস ও দেখা-র অপেক্ষাকারীদের বিশ্বাস গড়ছেন"
+    },
+    {
+      "location": "html, শেষ মূল অনুচ্ছেদের শেষ বাক্য",
+      "severity": "major",
+      "source_quote": "in this space, empty of inspiration, except for His amazing grace, which turns trial into joy",
+      "suggested_fix": "বাক্যের শেষাংশ করুন: “এই স্থানে, যেখানে তাঁর সেই আশ্চর্য অনুগ্রহ ছাড়া আর কোনো অনুপ্রেরণা নেই—যে অনুগ্রহ পরীক্ষাকে আনন্দে রূপান্তরিত করে।”",
+      "translation_quote": "এই স্থানে যা অনুপ্রেরণাহীন ছিল, তাঁর আশ্চর্যকর দয়ায় ভর্তি হয়ে পরীক্ষা-নিরীক্ষাকে আনন্দে রূপান্তরিত করে"
+    },
+    {
+      "location": "html, বাড়ি পরিষ্কার রাখার শিরোনাম",
+      "severity": "minor",
+      "source_quote": "Keeping a reasonably clean, pleasant house",
+      "suggested_fix": "শিরোনামটি করুন “ঘর মোটামুটি পরিষ্কার ও মনোরম রাখা”।",
+      "translation_quote": "সামঞ্জস্যপূর্ণভাবে পরিষ্কার, মনোমুগ্ধকর বাড়ি রাখা"
+    },
+    {
+      "location": "html, সন্তানদের নিয়ে ফুলের বাগানে যাওয়ার অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "here in town along the roadside as a showcase",
+      "suggested_fix": "“শহরের পাশে ফুটপাথ ধরে” বদলে লিখুন “এই শহরে রাস্তার ধার বরাবর প্রদর্শনীর মতো করে”।",
+      "translation_quote": "শহরের পাশে ফুটপাথ ধরে চাষ করা হয়"
+    },
+    {
+      "location": "html, কৃতজ্ঞতা চর্চার অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "especially if my heart was full of peevish ungratefulness",
+      "suggested_fix": "লিখুন: “বিশেষ করে যদি আমার হৃদয় খিটখিটে অকৃতজ্ঞতায় পূর্ণ থাকত”।",
+      "translation_quote": "বিশেষ করে যদি আমার হৃদয় কৃপণ কৃতজ্ঞহীনতায় পূর্ণ হতো"
+    },
+    {
+      "location": "html, source-note",
+      "severity": "minor",
+      "source_quote": "The article is reprinted by request.",
+      "suggested_fix": "বিদ্যমান em ট্যাগের ভেতরে লিখুন “অনুরোধক্রমে নিবন্ধটি পুনর্মুদ্রিত হয়েছে।”",
+      "translation_quote": "অনুরোধে নিবিড়ভাবে পুনঃপ্রকাশ করা হয়েছে।"
+    }
+  ],
   "id": "e5c23bd3b6f7a232d9f23be99e4b7cb8",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "ben",
@@ -98,11 +232,13 @@
     }
   },
   "protected": false,
+  "quality_score": 65,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/8a0658267fa9eaeafccc26ac6637cde2343d272e4862413edce341f1010a3f2c.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +251,7 @@
     "total_reserved_usd": 0.769526,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "810e77f1e38c86de9278d0fba622dcb0789774ee530b139604475db68ad15426",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

@@ -5,11 +5,47 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 332,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 71,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7458,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6355,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7790
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, Absatz unter „Das Gewissen in der Krise“",
+      "severity": "major",
+      "source_quote": "while other Christians’ consciences will not allow them peace while ‘forsaking the assembling of themselves together’",
+      "suggested_fix": "während andere Christen keinen Frieden finden, wenn sie „das Zusammenkommen versäumen“.",
+      "translation_quote": "während andere Christen keinen Frieden finden, wenn sie „das Zusammenkommen nicht versäumen“."
+    },
+    {
+      "location": "html, erster Satz unter „Weitere Veränderungen“",
+      "severity": "minor",
+      "source_quote": "Over the last year or two we have pursued various ways of streamlining our production efforts.",
+      "suggested_fix": "In den vergangenen ein bis zwei Jahren haben wir verschiedene Möglichkeiten verfolgt, unsere Produktionsabläufe effizienter zu gestalten.",
+      "translation_quote": "Im vergangenen oder vorvergangenen Jahr haben wir verschiedene Möglichkeiten verfolgt, unsere Produktionsabläufe effizienter zu gestalten."
+    }
+  ],
   "id": "4d66e9d28de5d87abe64865fdad8d5f6",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "deu",
@@ -98,11 +134,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/4af622d98c100e4b0cb81d504c08079e6a93ecb5ce25809290d362e252199796.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +153,7 @@
     "total_reserved_usd": 0.754259,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "494851d24964865b032530a53a090c443379996d0d46c6ed8f6592714ea3a923",
   "translation_model_actual": "gpt-6-luna"

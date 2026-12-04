@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "486dde0e-0087-4e98-8f57-6e0391560b7f",
+    "response_id": "chatcmpl-ErL3OhZRyxD79Bg3qoOpa1EmOoqh4",
+    "usage": {
+      "completion_tokens": 421,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 68,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6662,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5559,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7083
+    }
+  },
+  "received_at": "2026-12-04T10:53:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, Scripture quotation in the second paragraph",
+        "severity": "minor",
+        "source_quote": "–2Pe 3:3-4",
+        "suggested_fix": "Use the conventional Afrikaans reference form: “–2 Pet. 3:3-4”.",
+        "translation_quote": "–2Pe 3:3-4"
+      },
+      {
+        "location": "translation.html, paragraph beginning “Volgens een ouer”",
+        "severity": "minor",
+        "source_quote": "has given them something to bond over",
+        "suggested_fix": "Replace “het dit hulle iets gegee om oor ’n band te vorm” with “het dit hulle iets gegee wat hulle nader aan mekaar bring”, retaining the <em> tags.",
+        "translation_quote": "het dit hulle iets gegee om oor ’n band te vorm"
+      },
+      {
+        "location": "translation.html, paragraph beginning “Volgens die nuusberig”",
+        "severity": "minor",
+        "source_quote": "According to the news article, the sense that they [children] are in control of their own lives and can handle disruptions on their own [is] a crucial element of emotional well-being.",
+        "suggested_fix": "Remove the introductory “is” after “Volgens die nuusberig”, retaining the later “[is]” and all existing emphasis tags.",
+        "translation_quote": "Volgens die nuusberig is <em>die gevoel dat hulle</em> [kinders] <em>beheer oor hul eie lewens het en ontwrigtings op hul eie kan hanteer</em> [is] <em>’n noodsaaklike element van emosionele welstand.</em>"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

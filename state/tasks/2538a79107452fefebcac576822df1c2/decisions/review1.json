@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, parágrafo 10",
+      "severity": "major",
+      "source_quote": "or it can explain away the Bible’s concepts of good and evil.",
+      "suggested_fix": "Substituir “ou pode justificar os conceitos bíblicos de bem e mal” por “ou pode usar argumentos para invalidar os conceitos bíblicos de bem e mal”.",
+      "translation_quote": "ou pode justificar os conceitos bíblicos de bem e mal."
+    },
+    {
+      "location": "translation.html, figure > img, atributo alt",
+      "severity": "minor",
+      "source_quote": "alt=\"\"",
+      "suggested_fix": "Restaurar alt=\"\", mantendo os demais atributos da imagem.",
+      "translation_quote": "alt=\"Imagem do artigo\""
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

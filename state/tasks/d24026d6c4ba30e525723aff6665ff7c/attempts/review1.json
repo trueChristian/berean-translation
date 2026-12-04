@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:15+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, παράγραφος 2\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"With new ball bearings\",\n      \"suggested_fix\": \"Αντικαταστήστε το «Με καινούργιους ρουλεμάν» με «Με καινούργια ρουλεμάν».\",\n      \"translation_quote\": \"Με καινούργιους ρουλεμάν\"\n    },\n    {\n      \"location\": \"translation.html, παράγραφοι 6–7\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"whose bike is really the fastest; where the other boys were sitting\",\n      \"suggested_fix\": \"Αντικαταστήστε το «ποιος ποδήλατο» με «ποιανού το ποδήλατο» και το «όπου καθόταν τα άλλα αγόρια» με «όπου κάθονταν τα άλλα αγόρια».\",\n      \"translation_quote\": \"ποιος ποδήλατο είναι πραγματικά το πιο γρήγορο· όπου καθόταν τα άλλα αγόρια\"\n    },\n    {\n      \"location\": \"translation.html, παράγραφοι 9–10\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"around the silo; the passing bicycle hit the dog\",\n      \"suggested_fix\": \"Αντικαταστήστε το «γύρω από τον σιλό» με «γύρω από το σιλό» και το «το προσπερνώντας ποδήλατο» με «το ποδήλατο που προσπερνούσε».\",\n      \"translation_quote\": \"γύρω από τον σιλό· το προσπερνώντας ποδήλατο χτύπησε το σκυλί\"\n    },\n    {\n      \"location\": \"translation.html, παράγραφος 11\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"They were lying on a heap\",\n      \"suggested_fix\": \"Αντικαταστήστε το «Ξαπλώθηκαν σε μια στοίβα» με «Ήταν πεσμένα το ένα πάνω στο άλλο».\",\n      \"translation_quote\": \"Ξαπλώθηκαν σε μια στοίβα\"\n    },\n    {\n      \"location\": \"translation.html, παράγραφος 14\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"bragging and showing off usually comes to a crashing end\",\n      \"suggested_fix\": \"Αντικαταστήστε το «το καυχημένο και το επιδεικτικό συνήθως καταλήγουν σε συντριπτικό τέλος» με «οι καυχησιές και οι επιδείξεις συνήθως καταλήγουν σε καταστροφή».\",\n      \"translation_quote\": \"το καυχημένο και το επιδεικτικό συνήθως καταλήγουν σε συντριπτικό τέλος\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 95\n}",
+    "content_bytes": 2783,
+    "content_evidence_truncated": false,
+    "content_sha256": "a95cb6d430d7b9394cda24bc890fb1bd4e23d76c3cae95b254be9f16e31d7f30",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 735,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 64,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3748,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2645,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4483
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

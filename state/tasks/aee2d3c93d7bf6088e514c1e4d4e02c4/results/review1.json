@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "9425617a-1d5e-4057-a537-935b06fc0095",
+    "response_id": "chatcmpl-ErL4FdDYvMLvEKuRozoxlpoNpSnPE",
+    "usage": {
+      "completion_tokens": 738,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 311,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9752,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8649,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10490
+    }
+  },
+  "received_at": "2026-12-04T10:53:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: Absatz mit Apg 2:23",
+        "severity": "major",
+        "source_quote": "by the determinate counsel and foreknowledge of God",
+        "suggested_fix": "Ersetze „nach dem festgesetzten Ratschluss und der Vorsehung Gottes“ durch „nach dem festgesetzten Ratschluss und dem Vorherwissen Gottes“.",
+        "translation_quote": "nach dem festgesetzten Ratschluss und der Vorsehung Gottes"
+      },
+      {
+        "location": "html: Absatz beginnend „Obwohl ihre Tränen“",
+        "severity": "minor",
+        "source_quote": "Though their tears would seem rather to be chosen than the rabble cry for crucifixion",
+        "suggested_fix": "Ersetze den einleitenden Nebensatz durch „Obwohl ihre Tränen dem Ruf des Pöbels nach Kreuzigung vorzuziehen schienen“.",
+        "translation_quote": "Obwohl ihre Tränen eher gut gemeint zu sein schienen als der Ruf des Pöbels nach Kreuzigung"
+      },
+      {
+        "location": "html: Absatz unmittelbar nach dem ersten Gedicht",
+        "severity": "minor",
+        "source_quote": "While these shortsighted ancient words call us to weep over our Lord, He himself does not.",
+        "suggested_fix": "Ersetze den Satz durch „Während diese kurzsichtigen Worte aus alter Zeit uns aufrufen, um unseren Herrn zu weinen, ruft er selbst uns nicht dazu auf.“ So bleibt eindeutig, dass Jesus nicht zum Weinen über ihn auffordert, statt dass er selbst nicht weint.",
+        "translation_quote": "Während diese kurzsichtigen Worte aus alter Zeit uns aufrufen, um unseren Herrn zu weinen, tut er selbst es nicht."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

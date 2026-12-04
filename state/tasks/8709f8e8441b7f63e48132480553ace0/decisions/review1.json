@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "html، الفقرة 23، السؤال عن الاستعداد لقول الحق",
+      "severity": "major",
+      "source_quote": "But if we are not unwilling to speak the truth if it means someone will be displeased with us, are we not then at fault?",
+      "suggested_fix": "لمطابقة النفي المزدوج المطبوع في المصدر، استبدل السؤال بـ: «لكن إذا كنا مستعدين للتكلم بالحق حين يعني ذلك أن أحدًا سيغضب منا، ألسنا عندئذ مخطئين؟» ولا تُصحَّح مفارقة المصدر المنطقية ضمن الترجمة.",
+      "translation_quote": "لكن إذا لم نكن مستعدين للتكلم بالحق حين يعني ذلك أن أحدًا سيغضب منا، ألسنا عندئذ مخطئين؟"
+    },
+    {
+      "location": "html، الفقرة 17، السؤال عن التأثر بكلام الإخوة",
+      "severity": "major",
+      "source_quote": "Have we become so easily offended that we can no longer hear God speaking through our brothers?",
+      "suggested_fix": "استبدل «سريعي الإساءة» بـ«سريعي الاستياء» للحفاظ على معنى التأثر بالإساءة، لا الإساءة إلى الآخرين.",
+      "translation_quote": "هل أصبحنا سريعي الإساءة إلى حد أننا لم نعد نسمع الله يتكلم من خلال إخوتنا؟"
+    },
+    {
+      "location": "html، الفقرة 15، الجملة الأخيرة",
+      "severity": "minor",
+      "source_quote": "we should pray that God would work in our hearts so that we change",
+      "suggested_fix": "استبدل «لكي يعمل الله في قلوبنا فنحن نتغير» بـ«لكي يعمل الله في قلوبنا فنتغير».",
+      "translation_quote": "علينا أن نصلي لكي يعمل الله في قلوبنا فنحن نتغير"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

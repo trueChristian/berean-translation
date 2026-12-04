@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "09a87e2e-c7f1-4aaf-8b11-17e196dc39e7",
+    "response_id": "chatcmpl-ErL3Kwmehl42d94QRM2P0Z5dKsOZD",
+    "usage": {
+      "completion_tokens": 270,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 64,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8938,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7835,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9208
+    }
+  },
+  "received_at": "2026-12-04T10:52:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.title",
+        "severity": "minor",
+        "source_quote": "For Conscience’ Sake",
+        "suggested_fix": "Par souci de conscience",
+        "translation_quote": "Pour l’amour de la conscience"
+      },
+      {
+        "location": "translation.html — paragraphe commençant par « Peut-être commençons-nous »",
+        "severity": "minor",
+        "source_quote": "people who love us and desire to speak into our lives",
+        "suggested_fix": "Remplacer « désirent parler dans notre vie » par « désirent nous adresser des paroles qui nous aident à vivre ».",
+        "translation_quote": "gens qui nous aiment et désirent parler dans notre vie"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

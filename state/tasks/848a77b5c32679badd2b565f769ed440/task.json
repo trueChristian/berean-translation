@@ -5,11 +5,48 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:54+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 397,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 53,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6959,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5856,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7356
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html، پیراگراف جو «ایک والدین کے مطابق» سے شروع ہوتا ہے",
+      "severity": "minor",
+      "source_quote": "According to one parent",
+      "suggested_fix": "«ایک والدین کے مطابق» کی جگہ «ایک بچے کے والد یا والدہ کے مطابق» لکھیں۔",
+      "translation_quote": "ایک والدین کے مطابق"
+    },
+    {
+      "location": "translation.html، جذباتی آسودگی کے بارے میں اقتباس",
+      "severity": "minor",
+      "source_quote": "the sense that they [children] are in control of their own lives and can handle disruptions on their own [is] a crucial element of emotional well-being.",
+      "suggested_fix": "اردو جملے کی ترتیب درست کریں: <em>یہ احساس کہ وہ</em> [بچے] <em>اپنی زندگیوں پر اختیار رکھتے ہیں اور خود ہی خلل سے نمٹ سکتے ہیں، جذباتی آسودگی کا ایک نہایت اہم عنصر</em> [ہے]۔",
+      "translation_quote": "<em>یہ احساس کہ وہ</em> [بچے] <em>اپنی زندگیوں پر اختیار رکھتے ہیں اور خود ہی خلل سے نمٹ سکتے ہیں،</em> [ہے] <em>جذباتی آسودگی کا ایک نہایت اہم عنصر۔</em>"
+    }
+  ],
+  "finished_at": "2026-12-04T10:53:05+00:00",
   "id": "848a77b5c32679badd2b565f769ed440",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "urd",
@@ -98,9 +135,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/b7ff765f8559bfa449bcc3fa96998af8c080e379e2aabf4990c01d10eb68d98c.json",
   "stage": "review1",
   "stage_budget": {
@@ -115,7 +154,7 @@
     "total_reserved_usd": 0.74937,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 0,
   "translation_key": "2278bba221fce4c7f455fbe76f70569dee5c08465296c08eaa606e4d04a36e48",
   "translation_model_actual": "gpt-6-luna"

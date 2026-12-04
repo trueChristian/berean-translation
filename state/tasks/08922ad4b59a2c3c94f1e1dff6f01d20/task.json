@@ -5,11 +5,61 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 623,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 138,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3219,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2116,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3842
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, letzter Absatz vor <figure>",
+      "severity": "major",
+      "source_quote": "on that long ago Sunday afternoon",
+      "suggested_fix": "Ersetze „an jenem langen Sonntagnachmittag“ durch „an jenem lange zurückliegenden Sonntagnachmittag“.",
+      "translation_quote": "an jenem langen Sonntagnachmittag"
+    },
+    {
+      "location": "html, Absätze 1, 7 und 12",
+      "severity": "minor",
+      "source_quote": "sitting on the road bank; pointing to the road bank; stood on the bank",
+      "suggested_fix": "Verwende für die Böschung am Straßenrand durchgehend „Straßenböschung“: „auf der Straßenböschung“, „auf die Straßenböschung“ und „auf der Böschung“.",
+      "translation_quote": "auf dem Straßenbord; auf das Straßenbord; standen … am Bord"
+    },
+    {
+      "location": "html, Absatz 2",
+      "severity": "minor",
+      "source_quote": "With new ball bearings, they whizzed along with hardly any effort being applied to the pedals.",
+      "suggested_fix": "Ersetze den Satz durch: „Dank der neuen Kugellager sausten sie dahin, ohne dass man kräftig in die Pedale treten musste.“",
+      "translation_quote": "Mit neuen Kugellagern sausten sie dahin, obwohl kaum Mühe auf die Pedale ausgeübt wurde."
+    },
+    {
+      "location": "html, letzter Absatz vor <figure>",
+      "severity": "minor",
+      "source_quote": "bragging and showing off usually comes to a crashing end",
+      "suggested_fix": "Ersetze „dass Prahlen und Angeberei meist mit einem jähen Ende enden“ durch „dass Prahlen und Angeberei meist ein jähes Ende nehmen“.",
+      "translation_quote": "dass Prahlen und Angeberei meist mit einem jähen Ende enden"
+    }
+  ],
   "id": "08922ad4b59a2c3c94f1e1dff6f01d20",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "deu",
@@ -98,11 +148,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/b3f16398a20747d67e66eb67dbc050ebc81f356a674a0f664b03d16556ad5ae2.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +167,7 @@
     "total_reserved_usd": 0.691901,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "b2d358ce80d345919a9aeec61b0c0a38e5f8adb553e707efe8d7b1d08ee3bf17",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

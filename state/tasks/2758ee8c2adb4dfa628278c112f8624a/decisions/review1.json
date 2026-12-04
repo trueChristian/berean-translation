@@ -1,0 +1,91 @@
+{
+  "findings": [
+    {
+      "location": "html, picnic-location paragraph",
+      "severity": "major",
+      "source_quote": "a big, flat rock in a clearing in the woods",
+      "suggested_fix": "Replace “בפתח יער” with “בקרחת יער”.",
+      "translation_quote": "סלע גדול ושטוח בפתח יער"
+    },
+    {
+      "location": "html, Adrianna packs up after rejecting the playhouse",
+      "severity": "major",
+      "source_quote": "put her sandwich and cookie bags into it",
+      "suggested_fix": "Replace with “והכניסה לתוכה את שקיות הכריך והעוגיות שלה”. The source refers to the bags, not an uneaten sandwich.",
+      "translation_quote": "והכניסה לתוכה את הכריך ושקיות העוגיות שלה"
+    },
+    {
+      "location": "html, kayaking paragraph",
+      "severity": "major",
+      "source_quote": "She heard Asher and the girls laughing and shouting as they played.",
+      "suggested_fix": "Replace “צוחקים וצופרים” with “צוחקים וצועקים”.",
+      "translation_quote": "היא שמעה את אשר והבנות צוחקים וצופרים בזמן ששיחקו."
+    },
+    {
+      "location": "html, end of kayaking paragraph",
+      "severity": "major",
+      "source_quote": "Resolutely, she walked out of the pasture to find Asher and the girls.",
+      "suggested_fix": "Replace with “בנחישות היא יצאה משטח המרעה כדי למצוא את אשר והבנות.”",
+      "translation_quote": "בהחלטיות היא הלכה מעבר למגרש למצוא את אשר והבנות."
+    },
+    {
+      "location": "html, Emily welcomes Adrianna back",
+      "severity": "major",
+      "source_quote": "called Emily happily as Adrianna walked up",
+      "suggested_fix": "Replace “כשהיא חולפת אליה” with “כשאדריאנה התקרבה”.",
+      "translation_quote": "קראה אמילי בשמחה כשהיא חולפת אליה."
+    },
+    {
+      "location": "html, Kianna describes what the playhouse still needs",
+      "severity": "major",
+      "source_quote": "said Kianna",
+      "suggested_fix": "Replace “сказала” with “אמרה”.",
+      "translation_quote": "сказала קיאנה"
+    },
+    {
+      "location": "html, final paragraph",
+      "severity": "major",
+      "source_quote": "Together they hunted in the woods and the shed for boards and logs to finish the house. When suppertime came and they went in for supper",
+      "suggested_fix": "Replace with “יחד הם חיפשו ביער ובמחסן קרשים ובולי עץ כדי להשלים את הבית. כשהגיע זמן ארוחת הערב והם נכנסו לאכול”. This preserves the wood materials and includes Asher in the group.",
+      "translation_quote": "יחד הן חיפשו ביער ובמחסן קרשים ולוגים כדי להשלים את הבית. כשבאה זמן ארוחת הערב והן נכנסו לאכול"
+    },
+    {
+      "location": "html, opening paragraph",
+      "severity": "minor",
+      "source_quote": "doing school",
+      "suggested_fix": "Replace the unresolved alternatives “ולמדו/עשו שיעורים” with “ולמדו”.",
+      "translation_quote": "ולמדו/עשו שיעורים"
+    },
+    {
+      "location": "html, Asher proposes an inclusive activity",
+      "severity": "minor",
+      "source_quote": "I think we should play something everyone can help with",
+      "suggested_fix": "Replace with “אני חושב שכדאי שנשחק במשהו שכולם יכולים להשתתף בו”.",
+      "translation_quote": "אני חושב שנוח לשחק משהו שכולם יכולים לעזור בו"
+    },
+    {
+      "location": "html, kayaking references throughout and image alt text",
+      "severity": "minor",
+      "source_quote": "Let’s go kayak on the pond! / handle the kayaks / I’m going kayaking / A child paddling a blue kayak on a pond",
+      "suggested_fix": "Use “קיאק” and “קיאקים” consistently. Replace “בואו נלך בקאייק לאגם!” with “בואו נשוט בקיאקים בבריכה!”, “לטפל בקאייקים” with “להשיט קיאקים” in both occurrences, and “אני הולכת בקאייק” / “רציתי ללכת בקאייק” with “אני הולכת לשוט בקיאק” / “רציתי לשוט בקיאק”. Render the recurring pond consistently as “בריכה” rather than a lake, and set the alt text to “ילד חותר בקיאק כחול בבריכה”.",
+      "translation_quote": "בואו נלך בקאייק לאגם! / לטפל בקאייקים / אני הולכת בקאייק / ילד מחתור בקאייק כחול על אגם"
+    },
+    {
+      "location": "html, Adrianna's reactions before and during kayaking",
+      "severity": "minor",
+      "source_quote": "Adrianna sighed. / she grumbled / She sighed with pleasure.",
+      "suggested_fix": "Replace “אדריאנה נשפה” with “אדריאנה נאנחה”, “היא מלמלה” with “היא רטנה”, and “היא נשפה בהנאה” with “היא נאנחה בהנאה”.",
+      "translation_quote": "אדריאנה נשפה. / היא מלמלה / היא נשפה בהנאה."
+    },
+    {
+      "location": "html, Adrianna stands up angrily",
+      "severity": "minor",
+      "source_quote": "Adrianna stood with a scowl on her face.",
+      "suggested_fix": "Replace with “אדריאנה עמדה בפנים זועפות.”",
+      "translation_quote": "אדריאנה עמדה עם פרצוף מקומט."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "240f33c1-281d-49e9-8535-f5b13b544fdf",
+    "response_id": "chatcmpl-ErL3NS5GIsDK4dzQGMxkYEx4l99H2",
+    "usage": {
+      "completion_tokens": 354,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 94,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9099,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7996,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9453
+    }
+  },
+  "received_at": "2026-12-04T10:53:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, Abschnitt „…Eine persönliche Beziehung zu Gott“, zweiter Absatz",
+        "severity": "major",
+        "source_quote": "While we do not promote child evangelism",
+        "suggested_fix": "Auch wenn wir Kinderevangelisation nicht befürworten",
+        "translation_quote": "Auch wenn wir Kinder nicht evangelisieren"
+      },
+      {
+        "location": "html, Bibelverweise in den Abschnitten „…Empathie entwickeln“ und „…Gehorsam entwickeln“",
+        "severity": "minor",
+        "source_quote": "–2Ti 3:2. / –Pro 29:15.",
+        "suggested_fix": "Die Buchabkürzungen durch gebräuchliche deutsche Formen ersetzen: „–2Tim 3:2.“ und „–Spr 29:15.“ Zahlen und Positionen unverändert lassen.",
+        "translation_quote": "–2Ti 3:2. / –Pro 29:15."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

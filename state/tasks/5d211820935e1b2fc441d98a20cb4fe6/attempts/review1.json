@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html, paragraph beginning “John S. og Maria (Horning) Kurtz”\",\"severity\":\"major\",\"source_quote\":\"John S. and Maria (Horning) Kurtz were my great, great grandparents.\",\"suggested_fix\":\"Endre «mine tipp-tipp-oldeforeldre» til «mine tippoldeforeldre».\",\"translation_quote\":\"John S. og Maria (Horning) Kurtz var mine tipp-tipp-oldeforeldre.\"},{\"location\":\"html, second paragraph\",\"severity\":\"minor\",\"source_quote\":\"‘Six feet’ has become a well-recognized unit of measurement.\",\"suggested_fix\":\"Erstatt «To meter» med «Seks fot» for å bevare avstanden som er oppgitt i kilden.\",\"translation_quote\":\"«To meter» er blitt en velkjent måleenhet.\"},{\"location\":\"html, first paragraph under “Samvittigheten i krise”\",\"severity\":\"minor\",\"source_quote\":\"while ‘disobeying the civil authorities’\",\"suggested_fix\":\"Endre «når de ‘ulydiger de sivile myndighetene’» til «når de ‘er ulydige mot de sivile myndighetene’», med samme anførselstegn som ellers i teksten.\",\"translation_quote\":\"når de «ulydiger de sivile myndighetene»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 1138,
+    "content_evidence_truncated": false,
+    "content_sha256": "48b41bd02e12998528424c969f1a27b4cce39eedc7194a0f1716fc8be182f067",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 406,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 88,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7662,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6559,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8068
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

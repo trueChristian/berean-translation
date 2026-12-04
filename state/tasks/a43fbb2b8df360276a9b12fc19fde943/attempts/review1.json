@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:09+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html — الاقتباس من عبرانيين 12:1\",\n      \"severity\": \"major\",\n      \"source_quote\": \"let us run with patience the race that is set before us\",\n      \"suggested_fix\": \"استبدل «وَلْنَحْضِرْ بِصَبْرٍ فِي الْجِهَادِ الْمَوْضُوعِ أَمَامَنَا» بـ«وَلْنَرْكُضْ بِصَبْرٍ فِي السِّبَاقِ الْمَوْضُوعِ أَمَامَنَا»، مع إبقاء الوسوم والمرجع.\",\n      \"translation_quote\": \"وَلْنَحْضِرْ بِصَبْرٍ فِي الْجِهَادِ الْمَوْضُوعِ أَمَامَنَا\"\n    },\n    {\n      \"location\": \"translation.html — الفقرة التي تبدأ «ربما تحتاج إلى أن تلحّ»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Maybe you need to get desperate with God.\",\n      \"suggested_fix\": \"استبدل الجملة بـ«ربما تحتاج إلى أن تتضرع إلى الله بإلحاح شديد». فالمقصود شدة الافتقار والإلحاح، لا اليأس.\",\n      \"translation_quote\": \"ربما تحتاج إلى أن تلحّ على الله بيأس.\"\n    },\n    {\n      \"location\": \"translation.html — الفقرتان الثانية والثالثة\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"My boots were parked by the door. / Every second counted.\",\n      \"suggested_fix\": \"استبدل «وكانت حذائيّ عند الباب» بـ«وكان حذاءاي عند الباب»، و«كان كل ثانية لها أهميتها» بـ«كانت لكل ثانية أهميتها».\",\n      \"translation_quote\": \"وكانت حذائيّ عند الباب / كان كل ثانية لها أهميتها\"\n    },\n    {\n      \"location\": \"translation.html — كلمات دوايت ل. مودي الأخيرة\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Why, it is better than living!\",\n      \"suggested_fix\": \"استبدل «لماذا، إنه أفضل من الحياة!» بـ«بل إنه أفضل من الحياة!»؛ فكلمة Why هنا تعجبية وليست سؤالًا عن السبب.\",\n      \"translation_quote\": \"لماذا، إنه أفضل من الحياة!\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 2358,
+    "content_evidence_truncated": false,
+    "content_sha256": "6557c1d2e3df95bdde109eda130177f522bd9d1237a066dea88ff51063b14591",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 711,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 139,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12308,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11205,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13019
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.title; translation.section\",\"severity\":\"minor\",\"source_quote\":\"From the Editor; FROM THE EDITOR\",\"suggested_fix\":\"Usare «Dal direttore» per il titolo e «DAL DIRETTORE» per la sezione: qui “editor” indica un ruolo redazionale, non l’editore della pubblicazione.\",\"translation_quote\":\"Dall’editore; DALL’EDITORE\"},{\"location\":\"translation.html, citazione di Eb 1:10-12\",\"severity\":\"minor\",\"source_quote\":\"They shall perish; but thou remainest; and they all shall wax old as doth a garment; And as a vesture shalt thou fold them up\",\"suggested_fix\":\"Modernizzare la citazione mantenendo il tag <em> e il riferimento invariati: «E tu, Signore, in principio hai fondato la terra, e i cieli sono opera delle tue mani. Essi periranno, ma tu rimani; tutti invecchieranno come un abito. Li ripiegherai come una veste e saranno cambiati; ma tu sei sempre lo stesso e i tuoi anni non avranno mai fine. – Eb 1:10-12.»\",\"translation_quote\":\"Essi periranno, ma tu dimori; ed invecchieranno tutti, a guisa di vestimento. E tu li piegherai come una vesta\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1148,
+    "content_evidence_truncated": false,
+    "content_sha256": "9b43c2fa8aa583048c28b0f1a42087d26cfe468713b3e165fee89aaafedbddd8",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 408,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 87,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5656,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4553,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6064
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

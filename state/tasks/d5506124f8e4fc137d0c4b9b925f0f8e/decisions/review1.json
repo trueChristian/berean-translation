@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "translation.html: paragraph beginning ‘아이들을 가정교사로’",
+      "severity": "major",
+      "source_quote": "When it came time to homeschool the children",
+      "suggested_fix": "‘아이들을 가정교사로 교육하게 되었을 때’를 ‘아이들을 홈스쿨링으로 가르릴 때가 되었을 때’가 아니라 ‘아이들을 집에서 직접 가르칠 때가 되었을 때’로 수정하십시오.",
+      "translation_quote": "아이들을 가정교사로 교육하게 되었을 때"
+    },
+    {
+      "location": "translation.html: final blockquote",
+      "severity": "major",
+      "source_quote": "And let us not be weary in well doing: for in due season we shall reap, if we faint not –Galatians 6:9.",
+      "suggested_fix": "인용문을 ‘우리가 선한 일을 하다가 낙심하지 말지니, 포기하지 않으면 때가 이르러 거두리라 –갈라디아서 6:9.’로 수정하여 조건절을 복원하십시오.",
+      "translation_quote": "선한 일을 하다가 낙심하지 말지니 때가 이르면 거두리라 –Galatians 6:9."
+    },
+    {
+      "location": "translation.html: Scripture citations in the first blockquote, Deuteronomy paragraph, Psalm 1 blockquote, and final blockquote",
+      "severity": "minor",
+      "source_quote": "–Psalm 119:9-11.; –Deuteronomy 6:5-7.; –Psalm 1:1-3.; –Galatians 6:9.",
+      "suggested_fix": "각 위치의 책 이름을 한국어 관용 명칭으로 바꾸어 ‘–시편 119:9-11.’, ‘–신명기 6:5-7.’, ‘–시편 1:1-3.’, ‘–갈라디아서 6:9.’로 표기하십시오. 숫자와 참조 위치는 유지하십시오.",
+      "translation_quote": "–Psalm 119:9-11.; –Deuteronomy 6:5-7.; –Psalm 1:1-3.; –Galatians 6:9."
+    },
+    {
+      "location": "translation.html: paragraph beginning ‘매일 우리는’",
+      "severity": "minor",
+      "source_quote": "one we have previously memorized ... the family having the passage memorized in about three to four weeks",
+      "suggested_fix": "‘이전에 암송한 한 구절’을 ‘이전에 암송한 본문 하나’로, ‘가족이 한 구절을 약 3~4주 만에’를 ‘가족이 그 본문을 약 3~4주 만에’로 수정하십시오.",
+      "translation_quote": "이전에 암송한 한 구절 ... 가족이 한 구절을 약 3~4주 만에"
+    },
+    {
+      "location": "translation.html: paragraph beginning ‘우리는 개인별로가 아니라’",
+      "severity": "minor",
+      "source_quote": "Not all children can memorize 19 verses at age three.",
+      "suggested_fix": "괄호 안을 ‘모든 아이가 세 살에 19절을 모두 암송할 수 있는 것은 아닙니다.’로 수정하십시오. 원문은 가능한 아이가 드물다고 단정하지 않습니다.",
+      "translation_quote": "세 살에 19절을 모두 암송할 수 있는 아이는 많지 않습니다."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

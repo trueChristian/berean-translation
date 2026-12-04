@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, alinea die begint met ‘Het is verdrietig’",
+      "severity": "minor",
+      "source_quote": "Would we rather look ‘right’ and have a guilty conscience?",
+      "suggested_fix": "Vervang ‘Kijken we liever alsof we ‘gelijk’ hebben’ door ‘Lijken we liever ‘gelijk’ te hebben’.",
+      "translation_quote": "Kijken we liever alsof we ‘gelijk’ hebben, terwijl we met een schuldig geweten achterblijven?"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

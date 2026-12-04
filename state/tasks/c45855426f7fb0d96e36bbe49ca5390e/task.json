@@ -5,11 +5,145 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 3313,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 53,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6665,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5562,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9978
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, paragraph 2",
+      "severity": "major",
+      "source_quote": "while many people didn’t like me ... try to convince me to settle down and relax",
+      "suggested_fix": "החליפו את „לשקוע ולנוח” ב„להירגע ולקחת את הדברים בנחת”, ואת „בזמן שרבים לא התחבבו עליי” ב„בעוד שרבים לא חיבבו אותי”.",
+      "translation_quote": "מנסים לשכנע אותי לשקוע ולנוח ... בזמן שרבים לא התחבבו עליי"
+    },
+    {
+      "location": "html, paragraphs 3 and 11",
+      "severity": "major",
+      "source_quote": "I went home to do a Bible study. / the Christians in the Bible and early church",
+      "suggested_fix": "החליפו „ללמוד תנ״ך” ב„ללמוד את כתבי הקודש”, ואת „נוצרים בתנ״ך” ב„הנוצרים המתוארים בכתבי הקודש”. המונח תנ״ך אינו כולל את הברית החדשה שאליה מתייחס המאמר.",
+      "translation_quote": "הלכתי הביתה ללמוד תנ\"ך. / נוצרים בתנ\"ך ובכנסייה הקדומה"
+    },
+    {
+      "location": "html, paragraph 3, Matthew 4:23 quotation",
+      "severity": "major",
+      "source_quote": "teaching in their synagogues, and preaching the gospel of the kingdom",
+      "suggested_fix": "החליפו את נוסח הציטוט בעברית עכשווית: „ישוע עבר בכל הגליל, לימד בבתי הכנסת שלהם, בישר את בשורת המלכות וריפא בקרב העם כל סוג של חולי וכל סוג של מחלה.”",
+      "translation_quote": "לְלַמֵּד בְּבֵית־הַכְּנֶסֶת שֶׁלָּהֶם, וּלְקַדֵּשׁ אֶת בְּשׂוֹרַת הַמַּלְכוּת"
+    },
+    {
+      "location": "html, paragraph 3, Matthew 9 quotation and introductory reference",
+      "severity": "major",
+      "source_quote": "Then in Matthew 9 ... saw the multitudes ... because they fainted ... Pray ye therefore the Lord of the harvest",
+      "suggested_fix": "השאירו בהקדמה „ואז במתי 9”, ואת ההפניה המלאה רק בסוף כפי שבמקור. נסחו את הציטוט: „ראה את ההמונים, התמלא רחמים עליהם, כי היו תשושים ומפוזרים כצאן שאין לו רועה. אז אמר לתלמידיו: הקציר אכן רב, אך הפועלים מעטים; לכן התפללו לאדון הקציר שישלח פועלים לקצירו”.",
+      "translation_quote": "ואז במתי ט:ל״ו–ל״ח ... וַיַּרְא אֶת־הָעַמּוּדִים ... כִּי הָיוּ יְדֵלִים ... שִׁאוּ־נָא אֶל־אֲדוֹן הַקָּצִיר"
+    },
+    {
+      "location": "html, paragraph 5, Matthew 10:22 quotation",
+      "severity": "major",
+      "source_quote": "And ye shall be hated of all men for my name's sake: but he that endureth to the end shall be saved",
+      "suggested_fix": "החליפו את הציטוט ב„כולם ישנאו אתכם בגלל שמי, אבל מי שיחזיק מעמד עד הסוף ייוושע”.",
+      "translation_quote": "וְנִשְּׂאוּכֶם שְׁנֵאִים עַל־יְדֵי כָּל־הָאָדָם בִּשְׁמִי; וּמִי שֶׁיַעֲמֹד עַד־הַסּוֹף הוּא יִנָּצֵל"
+    },
+    {
+      "location": "html, paragraph 5, Romans 8:36 quotation and reference",
+      "severity": "major",
+      "source_quote": "And in Romans 8:36, “As it is written, For thy sake we are killed all the day long; we are accounted as sheep for the slaughter.”",
+      "suggested_fix": "השאירו את ההפניה שלפני הציטוט ונסחו: „ככתוב, למענך הורגים אותנו כל היום; אנו נחשבים כצאן לטבח.” הסירו את ההפניה הנוספת שבסוף, שאינה במקור.",
+      "translation_quote": "וברומיים ח:ל״ו, \"כַּאֲשֶׁר כְּתוּב, בִּשְׁמֶֽךָ מֻהָרְגִים כָּל־הַיּוֹם; נֶחֱשָׁבִים כְּצֹאן לַשְּׁחִטָּה\" (רומיים ח:ל״ו)."
+    },
+    {
+      "location": "html, paragraph 6, Matthew 13:22 quotation",
+      "severity": "major",
+      "source_quote": "He also that received seed among the thorns is he that heareth the word; and the care of this world, and the deceitfulness of riches, choke the word, and he becometh unfruitful",
+      "suggested_fix": "החליפו את הציטוט המשובש ב„מי שקיבל את הזרע בין הקוצים הוא מי ששומע את הדבר, אך דאגות העולם הזה ופיתויי העושר חונקים את הדבר, והוא אינו מניב פרי”.",
+      "translation_quote": "וּגְם הָאֹתוֹ שֶׁנָּתַן בְּתוֹךְ הַקּוּצוּעִים, הוּא הָאֲזִין לַדָּבָר; וְהִזָּהֶם דְּאָגַת הָעוֹלָם וּמְרַמַּת הָעוֹשֶׁר חוֹנְקוֹת אֶת־הַדָּבָר וְהוּא נַעֲשֶׂה לְא־פָּרִי"
+    },
+    {
+      "location": "html, paragraph 6",
+      "severity": "major",
+      "source_quote": "Is it possible we have become deceived by our own wealth and the cares of this world?",
+      "suggested_fix": "החליפו את המשפט ב„האם ייתכן שהעושר שלנו ודאגות העולם הזה התעו אותנו?”",
+      "translation_quote": "האם ייתכן שנָכָּנסנו בְּהִתְנַיֶּשֶׁת על־ידי עוֹשְׁרוֹתֵינוּ וּדְאַגוֹת הָעוֹלָם הַזֶּה?"
+    },
+    {
+      "location": "html, paragraph 7",
+      "severity": "major",
+      "source_quote": "because they were the dreaded Anabaptists. ... a wealthy man walked into the shop",
+      "suggested_fix": "כתבו „מפני שהיו האנבפטיסטים שכולם חששו מהם” במקום „מפני שנודעו כאנבפטיסטים”, ו„יום אחד נכנס איש עשיר לחנות” במקום „יום אחד נכנס חָלָף עשיר לחנות”.",
+      "translation_quote": "מפני שנודעו כאנבפטיסטים. ... יום אחד נכנס חָלָף עשיר לחנות."
+    },
+    {
+      "location": "html, paragraph 7, concluding sentence",
+      "severity": "major",
+      "source_quote": "for this man to know Jesus was far more important than for them to earn some money",
+      "suggested_fix": "כתבו „הוא הסביר שחשוב הרבה יותר שהאיש הזה יכיר את ישוע מאשר שהם ירוויחו מעט כסף”. כך ברור שהאיש העשיר אמור להכיר את ישוע ושהעובדים הם שאמורים להרוויח.",
+      "translation_quote": "הוא הסביר שעבורו לדעת את ישוע חשוב בהרבה יותר מאשר להרוויח קצת כסף."
+    },
+    {
+      "location": "html, paragraph 8",
+      "severity": "major",
+      "source_quote": "And they, too, were “killed all the day long”.",
+      "suggested_fix": "החליפו את המשפט ב„וגם אותם היו ‘הורגים כל היום’.” הסירו את ההסבר הנוסף, שמחליף הריגה בפועל בסבל ובסכנת חיים.",
+      "translation_quote": "וגם הם, \"נועדים להרג כל היום\" — במובן שהם סבלו ורבים מהם הושמו בסכנת חיים."
+    },
+    {
+      "location": "html, paragraph 9, 1 Timothy 2:1–2 quotation",
+      "severity": "major",
+      "source_quote": "I exhort therefore, that, first of all, supplications, prayers, intercessions, and giving of thanks, be made for all men; For kings, and for all that are in authority; that we may lead a quiet and peaceable life in all godliness and honesty.",
+      "suggested_fix": "החליפו את הציטוט ב„לכן אני מפציר בכם, קודם כול, לשאת תחינות, תפילות, בקשות בעד אחרים והודיות למען כל בני האדם; למען מלכים ולמען כל בעלי הסמכות, כדי שנוכל לחיות חיים שקטים ושלווים, במלוא יראת האלוהים והיושר.”",
+      "translation_quote": "מִכֵּן אוֹרִיךְ אָנֹכִי שֶׁתִּוָּדְעוּ תְּחִנוֹת, תְּפִילּוֹת, תְּחִנוֹת וְתוֹדָיוֹת ... וְעַל־כָּל־הַמִּשְׁרָדִים ... חַיִּים שְׁקֵטִים וּמְשׁוּלְמִים"
+    },
+    {
+      "location": "html, paragraph 11",
+      "severity": "major",
+      "source_quote": "pressing into the kingdom",
+      "suggested_fix": "החליפו „ולהתעלות אל־הממלכה” ב„ולהתאמץ להיכנס למלכות”. המקור מדבר על מאמץ להיכנס, לא על התעלות.",
+      "translation_quote": "ולהתעלות אל־הממלכה"
+    },
+    {
+      "location": "html, paragraph 14, 1 Peter 4:14 quotation",
+      "severity": "major",
+      "source_quote": "If ye be reproached for the name of Christ ... on their part he is evil spoken of, but on your part he is glorified.",
+      "suggested_fix": "החליפו את הציטוט ב„אם מחרפים אתכם בגלל שם המשיח, אשריכם, כי רוח הכבוד ורוח אלוהים שורה עליכם; הם מדברים עליו רעות, אך אתם מפארים אותו.”",
+      "translation_quote": "אִם תְּבֹזוּ אִתְּכֶם עַל־שֵׁם הַמָּשִׁיחַ ... עַל־מֵהֶם הוּא נֶאֱמָר דָּבָר־רַע, וְעַל־כֶּם הוּא מְתוֹהָלֵל"
+    },
+    {
+      "location": "html, paragraph 15",
+      "severity": "major",
+      "source_quote": "while the world goes to hell ... deny ourselves",
+      "suggested_fix": "החליפו „בזמן שהעולם הולך לאובדן” ב„בזמן שהעולם הולך לגיהינום”, ואת „נכחיש את עצמנו” ב„נוותר על עצמנו”. יש לשמר את האזכור המפורש של הגיהינום ואת משמעות הוויתור העצמי, ולא הכחשה עצמית.",
+      "translation_quote": "בזמן שהעולם הולך לאובדן ... נכחיש את עצמנו"
+    },
+    {
+      "location": "html, paragraphs 1, 2, 4, 5, 7, 11, 12, 13 and 15",
+      "severity": "minor",
+      "source_quote": "tell many people about Jesus / God filled it / visiting with an older man / we cannot but speak ... heard / I began / Soon / scared away their only chance at a sale / That was their life / settle down / To hear them make a stand / What are we waiting for?",
+      "suggested_fix": "תקנו בהתאמה: „לספר לאנשים רבים על ישוע”; „אלוהים מילא אותו”; „שוחחתי עם איש מבוגר”; „איננו יכולים שלא לדבר על הדברים שראינו ושמענו”; „התחלתי”; „עד מהרה”; „הבריח את הלקוח שהיה הסיכוי היחיד שלהם למכירה”; „אלה היו חייהם”; „נרגע”; „לשמוע אותם עומדים על האמת שימח אותי”; „למה אנחנו מחכים?”.",
+      "translation_quote": "לומר לאנשים רבים על ישו / אלוהים מלא אותו / ביקרתי עם איש מבוגר / לֹא יָכֹלְנוּ לֹא לַדַּבֵּר ... וַנָּשָׁמַעְנוּ / התחילתי / בקרוב / הפחיד את הסיכוי היחיד שלהם למכירה / זה היה חייהם / מתיישב / לשמוע אותם לעמוד בעד האמת עשה אותי שמח / על מה אנחנו מחכים?"
+    }
+  ],
   "id": "c45855426f7fb0d96e36bbe49ca5390e",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "heb",
@@ -98,11 +232,13 @@
     }
   },
   "protected": false,
+  "quality_score": 59,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/49a66e43316337366db2887d07eae4fb7d7398fb2cd2778c9d2eec656ecce583.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +251,7 @@
     "total_reserved_usd": 0.732965,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "22f19fd4059c839acdb0760ae4c1ea7697fd7ad4642cdb6da3779c88fc7b55d4",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

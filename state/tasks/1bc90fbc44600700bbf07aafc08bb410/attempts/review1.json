@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html، پیراگراف 24، شاگردوں کے دکھ اٹھانے کا جملہ\",\"severity\":\"major\",\"source_quote\":\"Consider the disciples, each one of them suffered for their Ultimately, they couldn’t but speak of the things they had seen and heard.\",\"suggested_fix\":\"جملہ یوں کریں: ”شاگردوں پر غور کریں؛ اُن میں سے ہر ایک نے دکھ اٹھایا۔“ اصل انگریزی میں ”for their“ کے بعد عبارت نامکمل ہے؛ اس لیے کسی غیرمذکور شخص یا مقصد کو دکھ اٹھانے کی وجہ نہ بنائیں۔\",\"translation_quote\":\"شاگردوں پر غور کریں؛ اُن میں سے ہر ایک نے اُن کے لیے دکھ اٹھایا۔\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 833,
+    "content_evidence_truncated": false,
+    "content_sha256": "0af9ada14cd9cc3e9947577459d552d71ce443accbdfe99d03c125e2be52a0f6",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 424,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 241,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9134,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8031,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9558
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

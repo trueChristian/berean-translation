@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "25fd01f1-8c5d-462f-9428-02cc5cc2fba5",
+    "response_id": "chatcmpl-ErL3X6kvhHAOop9uLlHRnsyt2iskB",
+    "usage": {
+      "completion_tokens": 258,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 56,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5106,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4003,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5364
+    }
+  },
+  "received_at": "2026-12-04T10:53:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, 오늘날의 설교 방식을 다루는 문단 마지막 문장",
+        "severity": "major",
+        "source_quote": "passionate urgency must fill the preacher’s heart to convince, to convict, and to pierce the darkness of today.",
+        "suggested_fix": "해당 문장을 “그 말 자체가 반드시 잘못된 것은 아니지만, 사람들을 설득하고 죄를 깨닫게 하며 오늘날의 어둠을 꿰뚫기 위해 설교자의 마음은 긴박한 열정으로 가득 차 있어야 합니다.”로 수정하십시오.",
+        "translation_quote": "오늘날의 어둠을 설득하고 죄를 깨닫게 하며 꿰뚫기 위해 설교자의 마음은 긴박한 열정으로 가득 차 있어야 합니다."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

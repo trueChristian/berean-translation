@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:53+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, первый абзац раздела «Теории заговора», заключительная реплика\",\n      \"severity\": \"major\",\n      \"source_quote\": \"“Surely, the ideas that I am passing on are not a conspiracy theory!”\",\n      \"suggested_fix\": \"«Конечно же, идеи, которые я передаю другим, не являются теорией заговора!»\",\n      \"translation_quote\": \"«Неужели идеи, которые я передаю другим, не являются теорией заговора!»\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 704,
+    "content_evidence_truncated": false,
+    "content_sha256": "619232d926d1ee9281c7ee33fb6ef168e01c7a0948bc735f01aa48364a04d70c",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 237,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 73,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7576,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6473,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7813
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

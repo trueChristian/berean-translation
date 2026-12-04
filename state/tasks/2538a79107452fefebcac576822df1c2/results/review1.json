@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "f473d4d4-a167-46c2-b001-1586c73a290f",
+    "response_id": "chatcmpl-ErL3uIPz1OfVsiCE6RrHCMRE3Qfs0",
+    "usage": {
+      "completion_tokens": 257,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 85,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4262,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3159,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4519
+    }
+  },
+  "received_at": "2026-12-04T10:52:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, parágrafo 10",
+        "severity": "major",
+        "source_quote": "or it can explain away the Bible’s concepts of good and evil.",
+        "suggested_fix": "Substituir “ou pode justificar os conceitos bíblicos de bem e mal” por “ou pode usar argumentos para invalidar os conceitos bíblicos de bem e mal”.",
+        "translation_quote": "ou pode justificar os conceitos bíblicos de bem e mal."
+      },
+      {
+        "location": "translation.html, figure > img, atributo alt",
+        "severity": "minor",
+        "source_quote": "alt=\"\"",
+        "suggested_fix": "Restaurar alt=\"\", mantendo os demais atributos da imagem.",
+        "translation_quote": "alt=\"Imagem do artigo\""
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

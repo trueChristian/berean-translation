@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:12+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, p.lead\",\n      \"severity\": \"major\",\n      \"source_quote\": \"As sisters in the Lord and born-again believers\",\n      \"suggested_fix\": \"Заменить начало на: «Я уверена, что, будучи сёстрами в Господе и верующими, рождёнными свыше, мы все согласимся».\",\n      \"translation_quote\": \"Как сестры во Господе и новорожденные во Христе, я уверена, мы все согласимся\"\n    },\n    {\n      \"location\": \"translation.html, p.lead\",\n      \"severity\": \"major\",\n      \"source_quote\": \"during a vacation Bible School which I attended each summer\",\n      \"suggested_fix\": \"Заменить на: «в летней библейской школе, которую я посещала каждое лето». В оригинале не указаны ни приходская принадлежность, ни воскресный формат.\",\n      \"translation_quote\": \"на приходской воскресной школе, которую я посещала каждое лето\"\n    },\n    {\n      \"location\": \"translation.html, first blockquote\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Wherewithal shall a young man cleanse his way? by taking heed thereto according to thy word.\",\n      \"suggested_fix\": \"Заменить первое предложение цитаты на: «Как юноше сохранить свой путь в чистоте? Храня его согласно слову Твоему». Сохранить теги <p><em>.\",\n      \"translation_quote\": \"Как очистится юноша от пут, покуда внимателен он на них по слову Твоему?\"\n    },\n    {\n      \"location\": \"translation.html, first blockquote, Scripture reference\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Psalm 119:9-11\",\n      \"suggested_fix\": \"Заменить ссылку на «Псалом 119:9-11», сохранив напечатанную в источнике нумерацию.\",\n      \"translation_quote\": \"Псалом 118:9-11\"\n    },\n    {\n      \"location\": \"translation.html, paragraph beginning «Мы с мужем»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"my husband suggested that we work with them on memorizing the Christmas story found in Luke 2:1-19\",\n      \"suggested_fix\": \"Заменить соответствующий фрагмент на: «муж предложил помочь им выучить наизусть рождественскую историю из Евангелия от Луки 2:1–19».\",\n      \"translation_quote\": \"муж предложил поработать с ними над записями рождественской истории, найденной в Луки 2:1–19\"\n    },\n    {\n      \"location\": \"translation.html, paragraph beginning «В начале нового отрывка»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"I read the scripture out loud. As the days go by the children start chiming in more and more.\",\n      \"suggested_fix\": \"Заменить на: «Я читаю отрывок Писания вслух. С каждым днём дети всё больше присоединяются к чтению». Здесь речь не об одном стихе и не о пении.\",\n      \"translation_quote\": \"я вслух читаю стих. С каждым днём дети всё больше подпевают\"\n    },\n    {\n      \"location\": \"translation.html, paragraph beginning «В начале нового отрывка», final sentences\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Sometimes I will give the struggling child just a few verses to recite. However, most of them would rather recite the whole thing.\",\n      \"suggested_fix\": \"Заменить на: «Иногда я прошу ребёнка, которому трудно, рассказать наизусть только несколько стихов. Однако большинство детей предпочитает рассказать весь отрывок».\",\n      \"translation_quote\": \"Иногда я даю ребёнку, которому трудно, всего несколько стихов для заучивания. Однако большинство из них предпочитает выучить весь отрывок.\"\n    },\n    {\n      \"location\": \"translation.title\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"I Will Hide God’s Word in My (Child’s) Heart\",\n      \"suggested_fix\": \"Использовать заголовок «Я сохраню Слово Божье в своём сердце (в сердце моего ребёнка)», сохранив игру между собственным сердцем и сердцем ребёнка без добавленного союза «и».\",\n      \"translation_quote\": \"Я сохраню Слово Божье в сердце (моём и ребёнка)\"\n    },\n    {\n      \"location\": \"translation.html, paragraph beginning «Сначала мы любим Бога»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"sitting, walking, lying down, and rising up\",\n      \"suggested_fix\": \"Заменить перечисление на: «когда мы сидим, идём, ложимся и встаём».\",\n      \"translation_quote\": \"сидение, хождение, ложение и вставание\"\n    },\n    {\n      \"location\": \"translation.html, paragraph before final blockquote\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"we will be glad to take time to memorize scripture\",\n      \"suggested_fix\": \"Заменить на: «мы будем охотно уделять время заучиванию Писания».\",\n      \"translation_quote\": \"нам охотно уделять время заучиванию Писания\"\n    },\n    {\n      \"location\": \"translation.html, final blockquote\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"And let us not be weary in well doing\",\n      \"suggested_fix\": \"Заменить начало цитаты на: «И да не устанем делать добро».\",\n      \"translation_quote\": \"И не уставать в добром делании\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 84\n}",
+    "content_bytes": 6511,
+    "content_evidence_truncated": false,
+    "content_sha256": "edf2e290a3d412a167d9b8617294dee71351515f096bb062cba563330762fb69",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1425,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 96,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6025,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4922,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7450
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

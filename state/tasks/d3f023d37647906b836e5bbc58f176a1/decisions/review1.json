@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "html: Absatz über David und Batseba, Satz mit „zur Abendzeit“",
+      "severity": "major",
+      "source_quote": "Maybe he had been tempted before, ‘at even tide’, to look over toward Bathsheba’s home.",
+      "suggested_fix": "Vielleicht war er schon zuvor „zur Abendzeit“ versucht gewesen, zu Batsebas Haus hinüberzuschauen.",
+      "translation_quote": "Vielleicht hatte er schon zuvor, „zur Abendzeit“, versucht, zu Batsebas Haus hinüberzuschauen."
+    },
+    {
+      "location": "html: Absatz über David und Batseba, unmittelbar nach „hindern wir den Geist“",
+      "severity": "minor",
+      "source_quote": "So, David is just hanging around",
+      "suggested_fix": "David hing also einfach herum;",
+      "translation_quote": "David hielt sich also einfach herum;"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

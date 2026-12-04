@@ -5,11 +5,56 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 630,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 122,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11731,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10628,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12361
+      }
+    }
+  ],
+  "failure": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[66]: source /article[1]/p[20]/em[1] ('start', 'em', ()); translation /article[1]/p[20] ('end', 'p')",
+  "failure_kind": "invalid_result",
+  "findings": [
+    {
+      "location": "Citazioni bibliche: Filippesi 3:13-14; Apocalisse 3:16; Ebrei 12:1; 1 Giovanni 3:2",
+      "severity": "minor",
+      "source_quote": "–Php 3:13-14; (see Rev. 3:16); –Heb 12:1; –1Jn 3:2",
+      "suggested_fix": "Usare denominazioni italiane dei libri, mantenendo numeri e collocazione: «–Fil 3:13-14», «(vedi Ap 3:16)», «–Eb 12:1», «–1Gv 3:2».",
+      "translation_quote": "–Php 3:13-14; (vedi Rev. 3:16); –Heb 12:1; –1Jn 3:2"
+    },
+    {
+      "location": "Citazione dell’atleta, sesto paragrafo",
+      "severity": "minor",
+      "source_quote": "All the hard work will be worth it, though, to simply compete in front of a home crowd",
+      "suggested_fix": "Sostituire «Tutto il duro lavoro ne sarà valsa la pena, però» con «Sarà però valsa la pena di affrontare tutto quel duro lavoro».",
+      "translation_quote": "Tutto il duro lavoro ne sarà valsa la pena, però"
+    },
+    {
+      "location": "Titolo «Le richieste del tuo tempo» e prima frase del paragrafo successivo alla poesia",
+      "severity": "minor",
+      "source_quote": "The Demand for Your Time; The demands for our time could not be greater.",
+      "suggested_fix": "Rendere esplicita la richiesta di dedicare tempo: «Le richieste che assorbono il tuo tempo» e «Le richieste che assorbono il nostro tempo non potrebbero essere maggiori». Conservare i tag esistenti.",
+      "translation_quote": "Le richieste del tuo tempo; Le richieste del nostro tempo non potrebbero essere maggiori."
+    }
+  ],
+  "finished_at": "2026-12-04T10:53:05+00:00",
   "id": "8688fb834611b8c43ddbcf8bb0e546a9",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "ita",
@@ -98,9 +143,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/9212878d9903b55c6f8ce131ec4ce1c097dbedd5b5e58506db3fa61a73dd59c7.json",
   "stage": "review1",
   "stage_budget": {
@@ -115,7 +162,7 @@
     "total_reserved_usd": 0.792904,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 0,
   "translation_key": "f9a03af7f8bdd10cb2787f84e1719152da6649fcbd7e8f5cf7ba8e8ce50c94f2",
   "translation_model_actual": "gpt-6-luna"

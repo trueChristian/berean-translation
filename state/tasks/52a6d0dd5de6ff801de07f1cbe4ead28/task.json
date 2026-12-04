@@ -5,11 +5,48 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:56+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 321,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 113,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5067,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3964,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5388
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, aya ya 3",
+      "severity": "minor",
+      "source_quote": "It starts out with",
+      "suggested_fix": "Badilisha “Unaaanza” kuwa “Unaanza”.",
+      "translation_quote": "Unaaanza kwa kusema"
+    },
+    {
+      "location": "translation.html, aya ya 4",
+      "severity": "minor",
+      "source_quote": "Or are we only doing just enough so that we can get by?",
+      "suggested_fix": "Au tunafanya tu kiwango cha chini kinachohitajika ili tuonekane tumetimiza wajibu wetu?",
+      "translation_quote": "Au tunafanya tu kiasi cha kutosha ili tuendelee kuishi?"
+    }
+  ],
+  "finished_at": "2026-12-04T10:52:57+00:00",
   "id": "52a6d0dd5de6ff801de07f1cbe4ead28",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "swa",
@@ -98,9 +135,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/69f858811196da658de21ba4ed172ec8e605eb1fce976ee6b5c4c768c55e7389.json",
   "stage": "review1",
   "stage_budget": {
@@ -115,7 +154,7 @@
     "total_reserved_usd": 0.712853,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 0,
   "translation_key": "2710fcf8577af863adb5f8d3de3a53f43edba21a91630ff996f184e12765cee7",
   "translation_model_actual": "gpt-6-luna"

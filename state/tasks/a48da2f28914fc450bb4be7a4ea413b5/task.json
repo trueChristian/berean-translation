@@ -5,11 +5,61 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 524,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 83,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11618,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10515,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12142
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html: Absatz unmittelbar vor der Fragenliste",
+      "severity": "major",
+      "source_quote": "ask Him these serious questions.",
+      "suggested_fix": "Ersetze „bitte ihn, dir diese ernsten Fragen zu stellen“ durch „stelle ihm diese ernsten Fragen“.",
+      "translation_quote": "bitte ihn, dir diese ernsten Fragen zu stellen."
+    },
+    {
+      "location": "html: erster Absatz unter „Ein vorbereiteter Ort“",
+      "severity": "major",
+      "source_quote": "There will be no hunger, no thirst, no need of sun, no night",
+      "suggested_fix": "Ersetze „keine Sonne“ durch „keinen Bedarf an Sonnenlicht“.",
+      "translation_quote": "Es wird keinen Hunger, keinen Durst, keine Sonne, keine Nacht"
+    },
+    {
+      "location": "html: Absatz über Disziplin und Selbstverleugnung",
+      "severity": "minor",
+      "source_quote": "Do you make sure you’re at your job on time?",
+      "suggested_fix": "Ersetze „Achte darauf, pünktlich bei der Arbeit zu sein?“ durch „Achtest du darauf, pünktlich bei der Arbeit zu sein?“",
+      "translation_quote": "Achte darauf, pünktlich bei der Arbeit zu sein?"
+    },
+    {
+      "location": "html: Zitat von Dwight L. Moody",
+      "severity": "minor",
+      "source_quote": "Why, it is better than living!",
+      "suggested_fix": "Ersetze „Warum, das ist besser als das Leben!“ durch „Ja, das ist besser als das Leben!“ Hier ist „Why“ ein Ausruf, keine Frage nach einem Grund.",
+      "translation_quote": "Warum, das ist besser als das Leben!"
+    }
+  ],
   "id": "a48da2f28914fc450bb4be7a4ea413b5",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "deu",
@@ -98,11 +148,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/9212878d9903b55c6f8ce131ec4ce1c097dbedd5b5e58506db3fa61a73dd59c7.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +167,7 @@
     "total_reserved_usd": 0.796675,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "f9a03af7f8bdd10cb2787f84e1719152da6649fcbd7e8f5cf7ba8e8ce50c94f2",
   "translation_model_actual": "gpt-6-luna"

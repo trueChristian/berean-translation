@@ -1,0 +1,115 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "490ad388-a92a-4633-9920-113f0f0e7d52",
+    "response_id": "chatcmpl-ErL3X98InINqkzF0ndZj2jfferxjC",
+    "usage": {
+      "completion_tokens": 2111,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 108,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9826,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8723,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11937
+    }
+  },
+  "received_at": "2026-12-04T10:52:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, paragraph beginning «Ήταν σχεδόν απίστευτο»",
+        "severity": "major",
+        "source_quote": "The power of God was real. I could not overcome it by myself, as none of us can",
+        "suggested_fix": "Αντικαταστήστε το «Δεν μπορούσα να την υπερνικήσω μόνος μου» με «Δεν μπορούσα να νικήσω την εξάρτηση μόνος μου».",
+        "translation_quote": "Η δύναμη του Θεού ήταν πραγματική. Δεν μπορούσα να την υπερνικήσω μόνος μου"
+      },
+      {
+        "location": "html, Scripture quotations at Matthew 16:18; 1 John 1:9; Matthew 11:5; 2 Timothy 3:12; Matthew 16:24; John 13:35; 1 Corinthians 13:7",
+        "severity": "major",
+        "source_quote": "“That thou art Peter, and upon this rock I will build my church; and the gates of hell shall not prevail against it”; “If we confess our sins…”; “The blind receive their sight…”; “all that will live godly…”; “If any man will come after me…”; “By this shall all men know…”; “charity (love) beareth all things, believeth all things, hopeth all things, endureth all things”",
+        "suggested_fix": "Αποδώστε τα επτά παραθέματα στη σύγχρονη ελληνική, διατηρώντας τις παραπομπές: «...Εσύ είσαι ο Πέτρος, και πάνω σε αυτή την πέτρα θα χτίσω την εκκλησία μου· και οι πύλες του Άδη δεν θα υπερισχύσουν εναντίον της»· «Αν ομολογούμε τις αμαρτίες μας, αυτός είναι πιστός και δίκαιος, ώστε να μας συγχωρήσει τις αμαρτίες μας και να μας καθαρίσει από κάθε αδικία»· «Οι τυφλοί ξαναβρίσκουν την όρασή τους και οι χωλοί περπατούν, οι λεπροί καθαρίζονται και οι κωφοί ακούν, οι νεκροί ανασταίνονται και στους φτωχούς κηρύττεται το ευαγγέλιο»· «Ναι, και όλοι όσοι θέλουν να ζουν με ευσέβεια εν Χριστώ Ιησού θα υποστούν διωγμό»· «Αν κάποιος θέλει να με ακολουθήσει, ας απαρνηθεί τον εαυτό του, ας σηκώσει τον σταυρό του και ας με ακολουθήσει»· «Από αυτό θα καταλάβουν όλοι ότι είστε μαθητές μου: αν έχετε αγάπη ο ένας για τον άλλον»· «η αγάπη όλα τα ανέχεται, όλα τα πιστεύει, όλα τα ελπίζει, όλα τα υπομένει».",
+        "translation_quote": "«Σὺ εἶ Πέτρος, καὶ ἐπὶ ταύτῃ τῇ πέτρᾳ…»; «Εἰ ἐξομολογώμεθα τὰς ἁμαρτίας ἡμῶν…»; «Οἱ τυφλοὶ βλέπουσιν…»; «Καὶ πάντες οἱ θέλοντες εὐσεβῶς ζῆν…»; «Εἴ τις θέλει ὀπίσω μου ἐλθεῖν…»; «Ἐν τούτῳ γνώσονται πάντες…»; «ἡ ἀγάπη πάντα ὑπομένει, πάντα πιστεύει, πάντα ἐλπίζει, πάντα ὑπομένει»"
+      },
+      {
+        "location": "section",
+        "severity": "major",
+        "source_quote": "MUSINGS OF A MISSIONARY",
+        "suggested_fix": "ΣΤΟΧΑΣΜΟΙ ΕΝΟΣ ΙΕΡΑΠΟΣΤΟΛΟΥ",
+        "translation_quote": "MUSINGS OF A MISSIONARY"
+      },
+      {
+        "location": "html, first paragraph under «Αγάπη»",
+        "severity": "major",
+        "source_quote": "People are generally loving people until something doesn’t go their way.",
+        "suggested_fix": "Γενικά οι άνθρωποι δείχνουν αγάπη μέχρι να μην πάνε τα πράγματα όπως θέλουν.",
+        "translation_quote": "Γενικά οι άνθρωποι είναι αγαπητοί μέχρι να μην πάνε τα πράγματα όπως θέλουν."
+      },
+      {
+        "location": "html, paragraph beginning «Αγαπάμε αρκετά»",
+        "severity": "major",
+        "source_quote": "Maybe he is unknowingly straying away from God in a certain area.",
+        "suggested_fix": "Ίσως απομακρύνεται από τον Θεό σε κάποιον τομέα χωρίς να το καταλαβαίνει.",
+        "translation_quote": "Ίσως απερίσκεπτα απομακρύνεται από τον Θεό σε κάποιον τομέα."
+      },
+      {
+        "location": "html, paragraph beginning «Όταν έχουμε επιλέξει»",
+        "severity": "major",
+        "source_quote": "we appreciate when a brother or sister speaks into our lives",
+        "suggested_fix": "τότε εκτιμούμε όταν ένας αδελφός ή μια αδελφή μάς μιλά για τη ζωή μας και μας νουθετεί",
+        "translation_quote": "τότε εκτιμούμε όταν ένας αδελφός ή αδελφή μπαίνει στη ζωή μας"
+      },
+      {
+        "location": "html, penultimate paragraph",
+        "severity": "major",
+        "source_quote": "Suffering for and with each other, plus denying ourselves for each other",
+        "suggested_fix": "Το να υποφέρουμε ο ένας για τον άλλον και μαζί με τον άλλον, καθώς και το να απαρνούμαστε τον εαυτό μας για χάρη του άλλου",
+        "translation_quote": "Η υπομονή στο να υποφέρουμε ο ένας για τον άλλο, συν το να αρνούμαστε τον εαυτό μας για τον άλλον"
+      },
+      {
+        "location": "html, paragraph about the young man",
+        "severity": "minor",
+        "source_quote": "other professing Christians",
+        "suggested_fix": "άλλους που δήλωναν Χριστιανοί",
+        "translation_quote": "άλλους υποτιθέμενους Χριστιανούς"
+      },
+      {
+        "location": "html, opening paragraph",
+        "severity": "minor",
+        "source_quote": "<em>Sola scriptura</em>",
+        "suggested_fix": "Επαναφέρετε την υπάρχουσα δομή μορφοποίησης: <em>Sola scriptura</em>.",
+        "translation_quote": "Sola scriptura"
+      },
+      {
+        "location": "html, paragraphs about conversion, submission, and Alexander",
+        "severity": "minor",
+        "source_quote": "As he wrestled with God; I repented of my sins; we can figure everything out on our own; Alexander insisted that the king surrender; at the command of this dynamic leader",
+        "suggested_fix": "Διορθώστε αντίστοιχα σε «Καθώς πάλευε με τον Θεό», «Μετανόησα για τις αμαρτίες μου», «μπορούμε να τα καταλάβουμε όλα μόνοι μας», «ο Αλέξανδρος επέμεινε να παραδώσει ο βασιλιάς» και «με εντολή αυτού του δυναμικού ηγέτη».",
+        "translation_quote": "Καθώς παλεύε με τον Θεό; Μετανοήσα για τις αμαρτίες μου; μπορούμε να τα τα βγάλουμε πέρα όλα μόνοι μας; ο Αλέξανδρος επέμεινε ότι ο βασιλιάς να παραδώσει; εντολή αυτού του δυναμικού ηγέτη"
+      },
+      {
+        "location": "html, paragraph describing the author's conversion",
+        "severity": "minor",
+        "source_quote": "was given a clean slate and a clean heart",
+        "suggested_fix": "μου δόθηκε μια νέα αρχή και μια καθαρή καρδιά",
+        "translation_quote": "μου δόθηκε ένας καθαρός πίνακας και μια καθαρή καρδιά"
+      },
+      {
+        "location": "html, submission list, third item",
+        "severity": "minor",
+        "source_quote": "for the Lord’s sake",
+        "suggested_fix": "για χάρη του Κυρίου",
+        "translation_quote": "για τον κύριο"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 82
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, strofa 7, verso 2",
+      "severity": "minor",
+      "source_quote": "Alone, through rough ways I did roam.",
+      "suggested_fix": "Sostituire «solo vagavo per sentieri impervi» con «sola vagavo per sentieri impervi», in accordo con «da sola» e «portata» nelle strofe successive.",
+      "translation_quote": "solo vagavo per sentieri impervi."
+    },
+    {
+      "location": "translation.html, strofa 10, verso 2",
+      "severity": "minor",
+      "source_quote": "For cool breezes and flowers to start.",
+      "suggested_fix": "Sostituire «per brezze fresche e fiori appena sbocciati» con «per brezze fresche e fiori, per cominciare». «To start» non specifica che i fiori siano appena sbocciati.",
+      "translation_quote": "per brezze fresche e fiori appena sbocciati."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

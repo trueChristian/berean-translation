@@ -1,0 +1,80 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "89e51202-1d7c-40c0-a6e4-6672cbdffa97",
+    "response_id": "chatcmpl-ErL3smUu3IAU315y0la9VpcHE43KN",
+    "usage": {
+      "completion_tokens": 928,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 77,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5656,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4553,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6584
+    }
+  },
+  "received_at": "2026-12-04T10:53:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, blockquote.lyrics, quarta strofa",
+        "severity": "major",
+        "source_quote": "Out of my stony griefs / Bethel I’ll raise",
+        "suggested_fix": "Sostituire «Dalle mie ferree afflizioni» con «Dalle pietre delle mie afflizioni», mantenendo il tag <br>.",
+        "translation_quote": "Dalle mie ferree afflizioni<br>\n    Betel innalzerò"
+      },
+      {
+        "location": "translation.html, paragrafo sull'alluvione di Johnstown",
+        "severity": "major",
+        "source_quote": "an unfortunate railroad train rushed into the swirling flood waters ... a railroad car which was turned up on end",
+        "suggested_fix": "Rendere i due passaggi con «uno sfortunato treno si precipitò nelle acque vorticose dell'alluvione» e «un vagone ferroviario che si era impennato in posizione verticale», preservando il resto del paragrafo.",
+        "translation_quote": "un sfortunato treno ferroviario fu travolto dalle acque vorticosamente in movimento ... un carro ferroviario che si capovolse"
+      },
+      {
+        "location": "translation.html, primo paragrafo",
+        "severity": "minor",
+        "source_quote": "Although she had a full and productive life, it was short, hastened on by her delicate and frail constitution.",
+        "suggested_fix": "Sostituire la frase con «Sebbene la sua vita fosse piena e produttiva, fu breve, abbreviata dalla sua costituzione delicata e fragile.»",
+        "translation_quote": "Sebbene avesse una vita piena e produttiva, fu breve, accelerata dalla sua costituzione delicata e fragile."
+      },
+      {
+        "location": "translation.html, primo paragrafo; paragrafo sulla compilazione della raccolta; dialogo di Eliza; paragrafo sulla pubblicazione del 1841",
+        "severity": "minor",
+        "source_quote": "hymnal; a new hymnal; our hymnal; the hymn book",
+        "suggested_fix": "Correggere tutte e quattro le occorrenze di «innoario» in «innario».",
+        "translation_quote": "ogni innoario; un nuovo innoario; nostro innoario; nell'innoario"
+      },
+      {
+        "location": "translation.html, blockquote.lyrics, terza strofa",
+        "severity": "minor",
+        "source_quote": "There let the way appear",
+        "suggested_fix": "Sostituire «Là lasci che appaia la via» con «Là fa' che appaia la via».",
+        "translation_quote": "Là lasci che appaia la via"
+      },
+      {
+        "location": "translation.html, paragrafo conclusivo",
+        "severity": "minor",
+        "source_quote": "from praise to peril",
+        "suggested_fix": "Sostituire «dal lode al pericolo» con «dalla lode al pericolo».",
+        "translation_quote": "dal lode al pericolo"
+      },
+      {
+        "location": "translation.html, figure/figcaption",
+        "severity": "minor",
+        "source_quote": "-Jas. 4:8",
+        "suggested_fix": "Sostituire «-Jas. 4:8» con «-Gc 4:8», usando l'abbreviazione italiana di Giacomo e mantenendo invariati capitolo e versetto.",
+        "translation_quote": "-Jas. 4:8"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -5,11 +5,103 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1574,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 91,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3719,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2616,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5293
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, second paragraph",
+      "severity": "major",
+      "source_quote": "we have no reason to doubt God will do the same for us in 2024",
+      "suggested_fix": "২০২৪ সালেও ঈশ্বর আমাদের জন্য একই কাজ করবেন—এ বিষয়ে সন্দেহ করার কোনো কারণ আমাদের নেই।",
+      "translation_quote": "আমাদের কোনো কারণ নেই সন্দেহ করার যে তিনিই ২০২4-এও আমাদের জন্য একই করবেন না।"
+    },
+    {
+      "location": "translation.html, third paragraph, description of the doctor's article",
+      "severity": "major",
+      "source_quote": "practical and Biblical solutions to avoid or recover from burnout",
+      "suggested_fix": "বার্নআউট এড়াতে বা তা থেকে সেরে উঠতে ব্যবহারিক ও বাইবেলভিত্তিক সমাধান দেয়",
+      "translation_quote": "বার্ণআউটে পড়া বা তাতে থেকে পুনরুদ্ধার করার জন্য বাস্তব ও বাইবেলভিত্তিক সমাধান দেয়"
+    },
+    {
+      "location": "translation.html, tractor incident paragraph, sentence before the Scripture quotation",
+      "severity": "major",
+      "source_quote": "It was nothing other than the providence of God that prevented a freak incident from becoming a bad accident.",
+      "suggested_fix": "ঈশ্বরের বিধান ও তত্ত্বাবধানই এই অস্বাভাবিক ঘটনাটিকে গুরুতর দুর্ঘটনায় পরিণত হওয়া থেকে রক্ষা করেছিল।",
+      "translation_quote": "অদ্ভুত একটা ঘটনা খারাপ দুর্ঘটনায় পরিণত হওয়া থেকে রোধ করাটা কিছু ছাড়া ঈশ্বরের প্রার্থনা (providence) ছিল না।"
+    },
+    {
+      "location": "translation.html, tractor incident paragraph, Proverbs 3:26 quotation",
+      "severity": "major",
+      "source_quote": "and shall keep thy foot from being taken",
+      "suggested_fix": "এবং তিনি তোমার পা ফাঁদে আটকে যাওয়া থেকে রক্ষা করবেন",
+      "translation_quote": "এবং তিনি তোমার পা পড়ে যাওয়া থেকে রক্ষা করবেন"
+    },
+    {
+      "location": "translation.html, div.poem",
+      "severity": "major",
+      "source_quote": "When all Thy mercies, O my God, / My rising soul surveys, / Transported with the view, I’m lost / In wonder, love and praise.",
+      "suggested_fix": "<p><em>হে আমার ঈশ্বর, তোমার সমস্ত করুণা যখন<br>\n    আমার ঊর্ধ্বমুখী আত্মা অবলোকন করে,<br>\n    সেই দৃশ্যে অভিভূত হয়ে আমি হারিয়ে যাই<br>\n    বিস্ময়, প্রেম ও প্রশংসায়।</em></p>",
+      "translation_quote": "হে আমার ঈশ্বর, যখন সমস্ত করুণাগুলো তুই— / আমার উদীয়মান আত্মা দেখে, / আমি দৃঢ় বিস্ময়ে হই বিমোহিত, / বিস্ময়, প্রেম ও প্রশংসায় আপ্লুত।"
+    },
+    {
+      "location": "translation.html, figure img alt",
+      "severity": "major",
+      "source_quote": "A misty evergreen forest in a mountainous landscape",
+      "suggested_fix": "Replace only the alt value with: পাহাড়ি ভূদৃশ্যে কুয়াশায় ঢাকা চিরসবুজ বন",
+      "translation_quote": "এক টি প্রান্তরথলে কুয়াশায় মোড়ানো সদা-সবুজ বনের ছবি"
+    },
+    {
+      "location": "translation.html, final substantive paragraph",
+      "severity": "major",
+      "source_quote": "It is only by the mercies of an all-loving God that we have life and breath. May we give our all to Him and to the work of His kingdom in heartfelt thanksgiving for His unspeakable gift.",
+      "suggested_fix": "সকলকে ভালোবাসেন এমন ঈশ্বরের করুণাতেই কেবল আমরা জীবন ও শ্বাস পাই। তাঁর অবর্ণনীয় দানের জন্য আন্তরিক কৃতজ্ঞতায় আমরা যেন আমাদের সর্বস্ব তাঁকে ও তাঁর রাজ্যের কাজে সমর্পণ করি।",
+      "translation_quote": "সবকিছুই একটি সর্বস্বামী প্রেমময় ঈশ্বরের করুণায় আমরা জীবন ও শ্বাস পাই। আমরা হৃদয়ভরা কৃতজ্ঞতায় আমাদের সর্বস্ব তাঁকে ও তাঁর রাজ্যের কাজে দিয়ে থাকি, তাঁর অবর্ণনীয় উপহারের জন্য।"
+    },
+    {
+      "location": "translation.html, first paragraph",
+      "severity": "minor",
+      "source_quote": "and everything else in between",
+      "suggested_fix": "এবং এসবের মাঝামাঝি আর যা কিছু আছে",
+      "translation_quote": "এবং এ দু’পkyn্যর মধ্যকার সবকিছু"
+    },
+    {
+      "location": "translation.html, bicycle paragraph",
+      "severity": "minor",
+      "source_quote": "But we need to be careful and avoid getting into a bike race like the two lads did in this issue’s children’s story.",
+      "suggested_fix": "তবে আমাদের সাবধান থাকতে হবে, যেন এই সংখ্যার শিশুদের গল্পের দুই ছেলের মতো সাইকেল প্রতিযোগিতায় জড়িয়ে না পড়ি।",
+      "translation_quote": "তবে আমাদের সাবধানে থাকতে হবে এবং এই সংখ্যার শিশুদের গল্পে যে দু’টি ছেলেটি বাইক প্রতিযোগিতায় অংশ নিয়েছিল, ঠিক তেমনভাবে আমরা প্রতিযোগিতায় লিপ্ত না হতে হবে।"
+    },
+    {
+      "location": "translation.html, tractor incident paragraph, opening and accident description",
+      "severity": "minor",
+      "source_quote": "Despite our best efforts to live stress-free lives ... our broiler houses ... lurching the tractor forward ... I threw myself away from the tractor ... The tractor slowly headed off",
+      "suggested_fix": "Use ‘চাপমুক্ত জীবনযাপনের সর্বোচ্চ চেষ্টা সত্ত্বেও’ for the opening phrase, ‘আমাদের ব্রয়লার মুরগির ঘরগুলো’ for ‘our broiler houses’, and ‘ট্র্যাকটরটি হঠাৎ সামনে এগিয়ে গিয়ে’ for the lurch. Replace both mixed-script instances of ‘টрактর’ with ‘ট্র্যাকটর’.",
+      "translation_quote": "চেষ্টা করেও আমরা চাপহীন জীবন কাটাতে চাই ... আমাদের ব্রয়লার বাড়িগুলো ... ট্র্যাকটরটি সামনে ঝুঁকি দিয়ে ... আমি টрактর থেকে দূরে ঝাঁপিয়ে পড়লাম ... টрактর ধীরে ধীরে"
+    }
+  ],
   "id": "22e6a95d3acb0ac6a4e309559c701bdb",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "ben",
@@ -98,11 +190,13 @@
     }
   },
   "protected": false,
+  "quality_score": 72,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/16f80cc2fe1f48fad7c825ed0d1e3059568da0b548b0106a43da4f8b4d785466.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +209,7 @@
     "total_reserved_usd": 0.710015,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "7328fe7985535229790c376868603624111ed137e1665aff6a36b03d5b4d90fa",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

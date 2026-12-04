@@ -19,9 +19,32 @@
       "event": "automatic_requested",
       "previous_task": "f8c0cb481ae666da745b14abe7e90c4f",
       "task": "59dd85fd0a1090f58a7c72694ef043ab"
+    },
+    {
+      "at": "2026-12-04T10:52:59+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "59dd85fd0a1090f58a7c72694ef043ab"
     }
   ],
   "language": "spa",
   "latest_task": "59dd85fd0a1090f58a7c72694ef043ab",
-  "published": null
+  "published": {
+    "html_path": "content/spa/articles/a028f656-cd41-4330-9633-2a4b4ce028e3.html",
+    "html_sha256": "00d169d2b032a761f11d7cd8303edf2c405a2c1fb715497cbc61e0c65958914b",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "749fd67f-e1cb-556f-b9a4-ab27a8dd2b36",
+    "metadata_path": "content/spa/articles/a028f656-cd41-4330-9633-2a4b4ce028e3.json",
+    "metadata_sha256": "32de84180721ce05c65038ad200f22e4657967e5717ec5afb9da3f6cc8dc29e4",
+    "model": "gpt-6-luna",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"es\" dir=\"ltr\" role=\"note\">\n  <p>Este artículo ha sido traducido mediante inteligencia artificial por OpenAI (modelo: gpt-6-luna) y aún no ha sido revisado por una persona. El original en inglés es la versión autorizada. Si existen dudas sobre el significado, consulte el original en inglés. <a href=\"/en/articles/a028f656-cd41-4330-9633-2a4b4ce028e3/\" data-source-article-id=\"a028f656-cd41-4330-9633-2a4b4ce028e3\" hreflang=\"en\">Original en inglés</a></p>\n</aside>",
+    "published_at": "2026-12-04T10:52:59+00:00",
+    "quality_score": 99,
+    "review_model": "gpt-6.1-sol",
+    "source_revision": "8e6050f56e822cc6f3d1accab673b1804ef63dca",
+    "source_snapshot": "state/sources/c54fa4226bc3571d72d5ba970bfd4c62db65eb663495f74611d338b1b68642ab.json",
+    "task": "59dd85fd0a1090f58a7c72694ef043ab",
+    "translation_key": "1bf5c8554764ed4471c47995f49aa02fe7d6bf91d9d43e527de9f8a46981246f"
+  }
 }

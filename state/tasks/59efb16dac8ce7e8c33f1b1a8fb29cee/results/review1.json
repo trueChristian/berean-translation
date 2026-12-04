@@ -1,0 +1,220 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "36593b63-a2b1-44db-8917-c01028bf3903",
+    "response_id": "chatcmpl-ErL3aHR3zVLof8KU9bIER2AyEZPeC",
+    "usage": {
+      "completion_tokens": 3663,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 59,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9140,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8037,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12803
+    }
+  },
+  "received_at": "2026-12-04T10:52:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: opening Scripture quotation",
+        "severity": "major",
+        "source_quote": "Wherefore I put thee in remembrance that thou stir up the gift of God",
+        "suggested_fix": "החליפו את המשפט ב״לכן אני מזכיר לך לעורר את מתנת אלוהים שבך באמצעות הנחת ידיי עליך״.",
+        "translation_quote": "על-כן אני זוכרך לעורר את מתנת האלהים"
+      },
+      {
+        "location": "html: opening prayer",
+        "severity": "major",
+        "source_quote": "against the tide of human rationalization ... unwavering in their loyalty to Jesus Christ, to their husbands",
+        "suggested_fix": "החליפו ב״נגד גל ההצדקות האנושיות ההורס את חייהם של אנשים רבים בעלי כוונות טובות״ וב״שאינן מתערערות בנאמנותן לישוע המשיח, לבעליהן״.",
+        "translation_quote": "כנגד גל ההתאזרחות האנושית ההמחקקה ... הנאמנות לישוע המשיח, לנישואיהן"
+      },
+      {
+        "location": "html: paragraph beginning “History has proven”",
+        "severity": "major",
+        "source_quote": "whether or not they dress and conduct themselves according to godly modesty",
+        "suggested_fix": "החליפו את הפסוקית ב״בין שהן מתלבשות ומתנהגות בצניעות הראויה בעיני אלוהים ובין שלא״.",
+        "translation_quote": "ואם הן עוטות או לא מתנהגות לפי צניעות אלוהית"
+      },
+      {
+        "location": "html: Rahab’s scarlet-thread paragraph",
+        "severity": "major",
+        "source_quote": "a scarlet thread ... it is a beautiful type of the blood of Jesus",
+        "suggested_fix": "החליפו את ״חוט ארגמן״ ו״חוט הארגמן״ לאורך שני הפסקאות העוסקות בחוט ב״חוט שני״ ו״חוט השני״, בהתאמה; החליפו את הסיום ב״הוא סמל מקדים יפה לדמו של ישוע״.",
+        "translation_quote": "חוט ארגמן ... הוא סוגה יפה מדם ישוע"
+      },
+      {
+        "location": "html: paragraph beginning “The call to be a woman of faith”",
+        "severity": "major",
+        "source_quote": "a futile remedy ... His plan to judge her people",
+        "suggested_fix": "החליפו ב״פתרון חסר תועלת״ וב״תוכניתו לשפוט את עמה״.",
+        "translation_quote": "תרופה פחות תוחלתית ... תוכניתו לשפוט את עמו"
+      },
+      {
+        "location": "html: Genesis 3:16 quotation and its three subsequent repetitions in the identity section",
+        "severity": "major",
+        "source_quote": "thy desire shall be to thy husband; Thy desire shall be to thy husband; “Thy desire shall be to thy husband”",
+        "suggested_fix": "החליפו בכל ההופעות את ״נשואתך״ ב״תשוקתך״. בציטוט המודגש כתבו ״תשוקתך תהיה <strong>אל בעלך</strong>״, תוך שימור התגים.",
+        "translation_quote": "ונשואתך תהיה לבעלך; נשואתך תהיה <strong>אל בעלך</strong>; \"נשואתך תהיה אל בעלך\""
+      },
+      {
+        "location": "html: paragraph beginning “A woman’s heart will ultimately turn”",
+        "severity": "major",
+        "source_quote": "A woman’s heart will ultimately turn toward a husband. ... This is due to her by divine decree.",
+        "suggested_fix": "תקנו ל״לבה של אישה יפנה בסופו של דבר אל בעל״ ול״אלה מגיעים לה על פי צו אלוהי״.",
+        "translation_quote": "לב של אישה יתחדש לבסוף אל עבר בעל. ... זו חובה לוּנת על-פי צו אלוהי."
+      },
+      {
+        "location": "html: paragraph beginning “Many marriages suffer”",
+        "severity": "major",
+        "source_quote": "Many men are made to feel inadequate and withdraw",
+        "suggested_fix": "החליפו ב״גברים רבים חשים שאינם עומדים בציפיות ונסוגים״.",
+        "translation_quote": "גברים רבים מרגישים חסרי-כוח ונאחזים אחורה"
+      },
+      {
+        "location": "html: first paragraph under Security",
+        "severity": "major",
+        "source_quote": "what the Bible has to say about Eve’s deception ... spiritual deception",
+        "suggested_fix": "החליפו ב״מה שנאמר בכתבי הקודש על כך שחוה הוטעתה״ וב״הטעיה רוחנית״.",
+        "translation_quote": "מה שהתנ\"ך אומר על שימתה של חוה ... להתעה רוחנית"
+      },
+      {
+        "location": "html: Genesis 12:13 quotation",
+        "severity": "major",
+        "source_quote": "Say, I pray thee, thou art my sister: that it may be well with me for thy sake; and my soul shall live because of thee",
+        "suggested_fix": "החליפו את טקסט הציטוט ב״אמרי בבקשה שאת אחותי, כדי שייטב לי בזכותך ושחיי יינצלו בגללך״, ושמרו את ההדגשה ואת ההפניה.",
+        "translation_quote": "נא אמרי אנכי אחותי: למען ייטב לי בעבורך ונחיתה בחיי בגללך"
+      },
+      {
+        "location": "html: paragraph containing 1 Peter 3:6",
+        "severity": "major",
+        "source_quote": "We read nothing of Sarah’s reaction ... Sara obeyed Abraham, calling him lord: whose daughters ye are, as long as ye do well, and are not afraid with any amazement",
+        "suggested_fix": "תקנו ל״איננו קוראים דבר על תגובתה של שרה לתוכניתו של אברהם״. בתוך תגית em כתבו ״…שרה צייתה לאברהם וקראה לו אדון; ואתן בנותיה אם אתן עושות את הטוב ואינכן נכנעות לפחד משום איום – פטרוס א' 3:6.״",
+        "translation_quote": "אין אצלנו כל קריאה לתגובה של שרה ... שרה צייתה לאברהם וקראה לו אדון: שעל-כן אתןכן בנותיהן, כל עוד תעשי טוב וזה לא תיבהלי מכל תימה"
+      },
+      {
+        "location": "html: paragraph beginning “The substance of this story”",
+        "severity": "major",
+        "source_quote": "she was delivered from the hand of Pharaoh ... It was Sarah’s faith, not Abraham’s",
+        "suggested_fix": "החליפו ב״היא ניצלה מידי פרעה״ וב״הייתה זו אמונתה של שרה, ולא אמונתו של אברהם, שהגנה עליה״.",
+        "translation_quote": "היא נמשׂלה מידי פרעה ... זו הייתה אמונת שרה, לא אימונו של אברהם"
+      },
+      {
+        "location": "html: question following “Calling all women ... even as Sarah”",
+        "severity": "major",
+        "source_quote": "trust God to overrule where your husband may be weak",
+        "suggested_fix": "החליפו ב״לבטוח באלוהים שיתערב ויכריע במקום שבו בעלך עשוי להיות חלש״.",
+        "translation_quote": "לבטוח באלהים שיתעל מעלה כאשר בעלך חלש"
+      },
+      {
+        "location": "html: first paragraph under Purpose",
+        "severity": "major",
+        "source_quote": "The futility of a meaningless living ... brings honor to our Creator",
+        "suggested_fix": "תקנו ל״תחושת חוסר התוחלת של חיים חסרי משמעות דוחפת גברים ונשים לדיכאון ולייאוש. חיים בעלי תכלית מברכים אותנו ואת האחרים ומביאים כבוד לבוראנו״.",
+        "translation_quote": "השוואיות של חיים חסרי משמעות ... ומביאה כבוד לברואנו"
+      },
+      {
+        "location": "html: paragraph beginning “Matthew records”",
+        "severity": "major",
+        "source_quote": "entered, and knelt and anointed Jesus’ feet ... she did it for my burial",
+        "suggested_fix": "החליפו ב״נכנסה, כרעה ומשחה את רגלי ישוע בשמן יקר״. בציטוט כתבו ״כששפכה את השמן הזה על גופי, היא עשתה זאת כהכנה לקבורתי״ ושמרו את ההפניה.",
+        "translation_quote": "נכנסה, כרעה וברחה ושחמה את רגלי ישוע ... כי באותה שפכה היא על גופי את השמן הזה למאורע קברי"
+      },
+      {
+        "location": "html: paragraph beginning “Martha on the other hand”",
+        "severity": "major",
+        "source_quote": "was “cumbered about much serving”",
+        "suggested_fix": "החליפו את הציטוט ב״הייתה טרודה בעבודות האירוח הרבות״.",
+        "translation_quote": "הייתה \"שרויה המשרתת בהרבה\""
+      },
+      {
+        "location": "html: paragraph beginning “Stress and anxiety will melt away”",
+        "severity": "major",
+        "source_quote": "with your hands in the dishwater",
+        "suggested_fix": "החליפו ב״בזמן שאת שוטפת כלים״.",
+        "translation_quote": "עם ידייך במדיח הכלים"
+      },
+      {
+        "location": "html: final paragraph",
+        "severity": "major",
+        "source_quote": "Women bring a grace to the church that is desperately needed. ... Your peaceful, joyful countenance of a soul that’s at rest in Jesus is an influence that is rivaled by little else in this world.",
+        "suggested_fix": "תקנו ל״נשים מביאות לקהילה חסד שהיא זקוקה לו נואשות״ ול״לארשת פנייך השלווה והשמחה, המשקפת נפש הנחה בישוע, יש השפעה שכמעט אין דומה לה בעולם הזה״.",
+        "translation_quote": "נשים מביאות לכנסייה חסד שנואש ממנו. ... פנייתך השלווה ושמחת נשמה השוכנת במנוחת ישוע היא השפעה שמעומדת במעט מאוד בעולם הזה."
+      },
+      {
+        "location": "section; subtitle",
+        "severity": "major",
+        "source_quote": "Christian Discipleship; THE DISCIPLESHIP SERIES",
+        "suggested_fix": "תקנו את section ל״תלמידות משיחית״ ואת subtitle ל״סדרת התלמידות״.",
+        "translation_quote": "נצרות ומיקוד תלמידות; סדרת הדיסציפלשיפ"
+      },
+      {
+        "location": "html: references to the Bible in the Rahab paragraph, Security paragraph, and final devotional paragraph",
+        "severity": "major",
+        "source_quote": "The Bible abounds ... what the Bible has to say ... sit down with your Bible",
+        "suggested_fix": "השתמשו ב״כתבי הקודש״ במקום ״התנ״ך״ בשלושת המקומות: המקור מתייחס למקרא הנוצרי כולו, ובמקרה השני מפנה במפורש לטימותאוס א'.",
+        "translation_quote": "התנ\"ך שופע ... מה שהתנ\"ך אומר ... לשבת עם ספר התנ\"ך"
+      },
+      {
+        "location": "html: paragraph before Identity; first Identity paragraph",
+        "severity": "minor",
+        "source_quote": "the primary desires of the feminine heart ... largely at the mercy of the prominent men in their lives to define their identity",
+        "suggested_fix": "תקנו ל״הרצונות המרכזיים של הלב הנשי״ ול״תלויות במידה רבה בגברים המרכזיים בחייהן שיגדירו את זהותן״.",
+        "translation_quote": "תשוקות ליבו של נשי ... למדי נתונות לחסד של הגברים הבולטים בחייהן שיסמכו להן את הזהות"
+      },
+      {
+        "location": "html: opening prayer; Rahab paragraphs; paragraph introducing Mary at Jesus’ feet",
+        "severity": "minor",
+        "source_quote": "mothers like Eunice and grandmothers like Lois; Bible scholars cannot agree; Rahab hung her faith; As He relaxed",
+        "suggested_fix": "תקנו ל״אימהות כמו יוניקה וסבתות כמו לואיס״, ״חוקרי המקרא אינם מסכימים ביניהם״, ״רחב תלתה את אמונתה״ ו״בעת שנח בחדר האירוח שלהן״.",
+        "translation_quote": "אמהות כמוה יוניקה וסבתות כזאת לוֹאיס; מלומדי המקרא אין הסכמה מוחלטת; רחב תלי את אמונתה; בהשבתו בסלונם"
+      },
+      {
+        "location": "html: Mary heading and subsequent paragraph",
+        "severity": "minor",
+        "source_quote": "Mary who loved to linger at Jesus feet; that “still small voice”",
+        "suggested_fix": "תקנו ל״כמרים שאהבה לשהות לרגלי ישוע״ ול״אותו קול שקט ועדין״.",
+        "translation_quote": "כמרים שאהבו להתרפק לרגלי ישוע; אותו \"קול דמום הדק\""
+      },
+      {
+        "location": "html: devotional prayer near the end",
+        "severity": "minor",
+        "source_quote": "bring peace to my soul ... help me to enter into Your rest; give me Your peace",
+        "suggested_fix": "תקנו ל״הבא שלום לנפשי ... עזור לי להיכנס למנוחתך; תן לי את שלומך״.",
+        "translation_quote": "הביא שלום לנפשי ... עזור לי לחדור למנוחתך; תן לי את שלוםך"
+      },
+      {
+        "location": "html: paragraph explaining the consequence of the fall",
+        "severity": "major",
+        "source_quote": "although driven by desire, that desire may go unfulfilled",
+        "suggested_fix": "החליפו ב״אף שהאישה מונעת על ידי תשוקה, ייתכן שתשוקה זו לא תבוא על סיפוקה״.",
+        "translation_quote": "שלמרות שהרצון מונע על-ידי משיכה, ייתכן שרצון זה יישאר ללא מענה"
+      },
+      {
+        "location": "html: paragraph beginning “Women look to men for security”",
+        "severity": "minor",
+        "source_quote": "we do live in a fallen world ... God allows evil to befall even the most pious",
+        "suggested_fix": "תקנו ל״אנו חיים בעולם שנפגע מן החטא״ ול״לעיתים אלוהים מאפשר לרעה לפקוד אפילו את האדוקים ביותר״.",
+        "translation_quote": "אנו חיים בעולם נפל ... אלהים מרשה שרעות תפלוש אפילו אל החסידים ביותר"
+      },
+      {
+        "location": "html: paragraph beginning “It would appear that Sarah”",
+        "severity": "minor",
+        "source_quote": "how wives are to relate to their husbands",
+        "suggested_fix": "החליפו ב״כיצד נשים נשואות צריכות להתייחס לבעליהן״.",
+        "translation_quote": "כיצד נשותיהן צריכות להתייחס לבעליהן"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 48
+  }
+}

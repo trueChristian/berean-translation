@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "html, alinea beginnend met ‘Mijn beste vriend’",
+      "severity": "minor",
+      "source_quote": "if you do not persevere in disciplining your spiritual life, you will lose!",
+      "suggested_fix": "Vervang ‘<u>je</u> <u>zult</u> <u>verliezen!</u>’ door ‘<u>zul</u> <u>je</u> <u>verliezen!</u>’.",
+      "translation_quote": "als je niet volhardt in het disciplineren van je geestelijke leven, <u>je</u> <u>zult</u> <u>verliezen!</u>"
+    },
+    {
+      "location": "html, alinea beginnend met ‘Misschien moet je wanhopig’",
+      "severity": "minor",
+      "source_quote": "Maybe you need to get desperate with God.",
+      "suggested_fix": "Vervang de eerste zin door: ‘Misschien moet je je in diepe ernst tot God wenden.’",
+      "translation_quote": "Misschien moet je wanhopig tot God worden."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — “নম্র মনোভাব” শিরোনামের পরের শাস্ত্র-উদ্ধৃতি",
+      "severity": "minor",
+      "source_quote": "the ornament of a <strong>meek</strong> and quiet spirit",
+      "suggested_fix": "উদ্ধৃতিতে “নম্র” শব্দটির জোর পুনরুদ্ধার করুন: “কিন্তু তা হোক … <strong>নম্র</strong> ও শান্ত মনোভাবের অলংকার…”।",
+      "translation_quote": "নম্র ও শান্ত মনোভাবের অলংকার"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

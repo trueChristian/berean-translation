@@ -1,0 +1,63 @@
+{
+  "findings": [
+    {
+      "location": "html, paragraph 10, sentence beginning «Όσοι επωφελούνταν»",
+      "severity": "major",
+      "source_quote": "The ones who bought into it the most were the ones who received the most from this system of exclusive access to God and His promises.",
+      "suggested_fix": "Replace the sentence with: «Εκείνοι που ασπάζονταν περισσότερο αυτή την αντίληψη ήταν όσοι ωφελούνταν περισσότερο από αυτό το σύστημα αποκλειστικής πρόσβασης στον Θεό και στις υποσχέσεις Του.»",
+      "translation_quote": "Όσοι επωφελούνταν περισσότερο από αυτό το σύστημα αποκλειστικής πρόσβασης στον Θεό και στις υποσχέσεις Του ήταν εκείνοι που το υπέστησαν πιο έντονα."
+    },
+    {
+      "location": "html, paragraph 7, opening sentence",
+      "severity": "major",
+      "source_quote": "chosen by God to be His servants in sanctifying His children",
+      "suggested_fix": "Replace «για να υπηρετούν στην αγιασμένη καθοδήγηση του λαού Του» with «για να είναι υπηρέτες Του στον αγιασμό των παιδιών Του».",
+      "translation_quote": "εκλεκτοί από τον Θεό για να υπηρετούν στην αγιασμένη καθοδήγηση του λαού Του"
+    },
+    {
+      "location": "html, paragraph 17, sentence about baptism",
+      "severity": "major",
+      "source_quote": "he was not baptized nor was he even seeking baptism",
+      "suggested_fix": "Replace «δεν είχε βαπτιστεί ούτε και αναζητούσε απαραίτητα τη Βάπτιση» with «δεν είχε βαπτιστεί ούτε καν επιζητούσε να βαπτιστεί».",
+      "translation_quote": "δεν είχε βαπτιστεί ούτε και αναζητούσε απαραίτητα τη Βάπτιση"
+    },
+    {
+      "location": "html, paragraphs 20 and 21, references to Christian congregations",
+      "severity": "major",
+      "source_quote": "Persecution would deprive a congregation of their leaders; the minority Protestant congregations",
+      "suggested_fix": "Replace «από μια συναγωγή τους ηγέτες της» with «από μια εκκλησιαστική κοινότητα τους ηγέτες της», and «τις μειοψηφικές Προτεσταντικές συναγωγές» with «τις μειοψηφικές προτεσταντικές εκκλησιαστικές κοινότητες». These are Christian communities, not synagogues.",
+      "translation_quote": "Οι διώξεις στερούσαν από μια συναγωγή τους ηγέτες της; τις μειοψηφικές Προτεσταντικές συναγωγές"
+    },
+    {
+      "location": "html, paragraph 30, opening sentence",
+      "severity": "major",
+      "source_quote": "This abomination soon led to its required end",
+      "suggested_fix": "Replace «Αυτή η ανωμορφία» with «Αυτό το βδέλυγμα».",
+      "translation_quote": "Αυτή η ανωμορφία σύντομα οδήγησε στο αναπόφευκτο τέλος της"
+    },
+    {
+      "location": "html, paragraph 4, final sentence",
+      "severity": "minor",
+      "source_quote": "they did not even recognize or acknowledge the true Redeemer",
+      "suggested_fix": "Replace «να μην αναγνωρίσουν ή να μην αναγνωρίσουν τον αληθινό Λυτρωτή» with «να μην αναγνωρίσουν καν τον αληθινό Λυτρωτή ούτε να Τον αποδεχτούν».",
+      "translation_quote": "να μην αναγνωρίσουν ή να μην αναγνωρίσουν τον αληθινό Λυτρωτή"
+    },
+    {
+      "location": "html, paragraphs 11, 16, 18, 24, 25, 30 and 31",
+      "severity": "minor",
+      "source_quote": "fourth century Rome; the rod of iron; ravening wolves; The other faction held; social unrest was brewing; the pride and rashness of the two Jans; In all three of these examples",
+      "suggested_fix": "Make these local grammatical corrections: «της Ρώμης του τέταρτου αιώνα»; «η σιδερένια ράβδος»; «αδηφάγοι λύκοι»; «Η άλλη φατρία υπερασπιζόταν»; «κοινωνική αναταραχή υποβόσκει» adjusted to the past as «κοινωνική αναταραχή υπέβοσκε»; «της υπερηφάνειας και της απερισκεψίας των δύο Jan»; «Και στις τρεις αυτές περιπτώσεις».",
+      "translation_quote": "της τέταρτης αιώνος Ρώμης; το σιδηρούν ράβδος; αδηφάγα λύκοι; Η άλλη φατρία υπερασπίζονταν; κοινωνική αναταραχή βρασμούσε; του υπερηφάνου και του βιαστικού των δύο Jan; Σε και τις τρεις αυτές περιπτώσεις"
+    },
+    {
+      "location": "html, paragraph 33, quotation of Luke 17:22–23",
+      "severity": "minor",
+      "source_quote": "See here; or, see there: go not after them, nor follow them",
+      "suggested_fix": "Use contemporary Greek: «Κοιτάξτε εδώ· ή: κοιτάξτε εκεί· μην πάτε πίσω τους ούτε να τους ακολουθήσετε». Preserve the existing emphasis tag and Scripture reference.",
+      "translation_quote": "Ιδού εδώ; ή: ιδού εκεί; μη υπάγεστε, μη ακολουθείτε."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

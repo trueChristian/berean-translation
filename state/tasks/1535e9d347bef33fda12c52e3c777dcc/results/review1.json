@@ -1,0 +1,178 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "155f7fb6-ceb0-4f62-97af-ea0d80910234",
+    "response_id": "chatcmpl-ErL3whPWBJLE6CdCUvSJOPTuxFzYL",
+    "usage": {
+      "completion_tokens": 2375,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 38,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3388,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2285,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5763
+    }
+  },
+  "received_at": "2026-12-04T10:52:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, paragraph 1",
+        "severity": "major",
+        "source_quote": "Sunday afternoons in late spring",
+        "suggested_fix": "Badili kuwa “alasiri za Jumapili mwishoni mwa majira ya kuchipua”.",
+        "translation_quote": "jioni za Jumapili mwishoni mwa spring"
+      },
+      {
+        "location": "html, paragraphs 2, 3, 6, 9, and 14",
+        "severity": "major",
+        "source_quote": "Big David",
+        "suggested_fix": "Badili “David Mzito” kuwa “David Mkubwa” katika sehemu zote tano; jina hili linamtofautisha na Davy mdogo, wala halisemi kwamba alikuwa mzito.",
+        "translation_quote": "David Mzito"
+      },
+      {
+        "location": "html, paragraph 2",
+        "severity": "major",
+        "source_quote": "These bicycles glided smoothly on the chip-and seal road without a rattle. With new ball bearings",
+        "suggested_fix": "Tumia “Baiskeli hizi ziliteleza vizuri kwenye barabara iliyowekewa changarawe na lami bila kutoa mlio wa kuk rattles” kwa Kiswahili sanifu kama “bila kukwaruza wala kugongagonga”, na badili “Kwa mabeji mapya ya ngoma” kuwa “Zikiwa na fani mpya za mipira”.",
+        "translation_quote": "Baiskeli hizi zilitembea kwa utulivu barabarani bila kutetemeka. Kwa mabeji mapya ya ngoma"
+      },
+      {
+        "location": "html, paragraph 4",
+        "severity": "major",
+        "source_quote": "which really is only for squeaks",
+        "suggested_fix": "Badili kuwa “ambayo kwa kweli ni ya kuondoa milio ya kukwaruzana tu”.",
+        "translation_quote": "ambayo kwa kweli ni kwa midundo tu"
+      },
+      {
+        "location": "html, paragraph 9",
+        "severity": "major",
+        "source_quote": "All the commotion woke up Little Davy’s rat terrier dog, Nellie. Yapping loudly ... barking loudly to try to make it stop.",
+        "suggested_fix": "Tumia “Vurugu hizo zote zilimwamsha Nellie, mbwa wa Davy mdogo wa jamii ya rat terrier.” Badili “Akitikisa kwa mbwa” kuwa “Akibweka kwa sauti kubwa” na “akitukia kwa nguvu” kuwa “akibweka kwa nguvu”.",
+        "translation_quote": "Huo wote msongamano ulimwamsha mbwa wa Davy mdogo, terrier yake Nellie. Akitikisa kwa mbwa ... akitukia kwa nguvu kujaribu kuifanya isimame."
+      },
+      {
+        "location": "html, paragraph 11",
+        "severity": "major",
+        "source_quote": "Two boys flew over the handlebars",
+        "suggested_fix": "Badili kuwa “Wavulana wawili walirushwa juu ya vishikio vya baiskeli”.",
+        "translation_quote": "Wavulana wawili waliruka juu ya bega la baiskeli"
+      },
+      {
+        "location": "html, paragraph 11",
+        "severity": "major",
+        "source_quote": "Those shining bicycles were no longer gleaming. They were lying on a heap, scratched and streaked with tar.",
+        "suggested_fix": "Badili sentensi hizo kuwa “Baiskeli zile zilizokuwa ziking’aa hazikuwa ziking’aa tena. Zilikuwa zimelala zimerundikana, zikiwa zimekwaruzika na kuwa na mistari ya lami.”",
+        "translation_quote": "Hizo baiskeli zilizoang'aa hazkukuwepo tena. Ziliwekwa kwenye rundo, zimechafuka na kukunja madoa ya tar."
+      },
+      {
+        "location": "html, paragraph 11",
+        "severity": "major",
+        "source_quote": "Nellie limped back beside the silo",
+        "suggested_fix": "Badili kuwa “Nellie alirudi akichechemea kando ya silo”.",
+        "translation_quote": "Nellie alirudi akiwekeka karibu na silo"
+      },
+      {
+        "location": "html, paragraph 13",
+        "severity": "major",
+        "source_quote": "I’ll be okay",
+        "suggested_fix": "Badili “Nitagona” kuwa “Nitakuwa sawa”.",
+        "translation_quote": "Nitagona"
+      },
+      {
+        "location": "html, paragraph 14",
+        "severity": "major",
+        "source_quote": "he has not forgotten the bicycle race",
+        "suggested_fix": "Badili “hajatoweka kumbukumbu za mbio za baiskeli” kuwa “hajasahau mbio za baiskeli”.",
+        "translation_quote": "hajatoweka kumbukumbu za mbio za baiskeli"
+      },
+      {
+        "location": "html, figcaption",
+        "severity": "major",
+        "source_quote": "\"PRIDE GOETH BEFORE ... DESTRUCTION, AND AN ... HAUGHTY SPIRIT BEFORE ... A FALL\"",
+        "suggested_fix": "Hifadhi lebo zote za <br> na ubadili maandishi kuwa “KIBURI HUTANGULIA<br> UHARIBIFU, NA<br> ROHO YA MAJIVUNO HUTANGULIA<br> ANGUKO”. Hifadhi rejeo la METHALI 16:18.",
+        "translation_quote": "“KIBURI KINAENDA MBELE<br>\n    KWA Uharibifu, NA ROHO<br>\n    YENYE KIJAMII KABLA<br>\n    YA KUANGUKA”"
+      },
+      {
+        "location": "html, paragraph 1",
+        "severity": "minor",
+        "source_quote": "It was one of those ... the sun was finally shining warmly ... the upcoming race",
+        "suggested_fix": "Rekebisha “moja ya ile” kuwa “mojawapo ya zile”, “likangaza” kuwa “likiangaza”, na “zilizo karibia” kuwa “zilizokuwa zikikaribia”.",
+        "translation_quote": "moja ya ile ... jua hatimaye lilikuwa likangaza ... mbio zilizo karibia"
+      },
+      {
+        "location": "html, paragraph 2",
+        "severity": "minor",
+        "source_quote": "shiny chrome fenders ... hardly any effort being applied to the pedals ... a gleaming chestnut brown",
+        "suggested_fix": "Tumia “vikinga-matope vya kromu vinavyong’aa”, “bila kutumia nguvu nyingi kukanyaga pedali”, na “kahawia ya mberoshi inayong’aa” au maelezo sahihi ya kahawia ya chestnut badala ya kahawia isiyobainishwa.",
+        "translation_quote": "fenderi za chrome zinang'aa ... bila kuhitaji juhudi nyingi kupiga mguu kwenye pedal ... rangi ya kahawia yenye mwanga"
+      },
+      {
+        "location": "html, paragraphs 3–4",
+        "severity": "minor",
+        "source_quote": "freshly sprayed WD40 ... Schwinn’s high-test bicycle oil",
+        "suggested_fix": "Badili “WD40 iliyotiwa tena” kuwa “WD40 iliyonyunyiziwa sasa hivi”, na “mafuta ya baiskeli ya Schwinn” kuwa “mafuta ya baiskeli ya Schwinn yenye ubora wa juu”.",
+        "translation_quote": "WD40 iliyotiwa tena ... mafuta ya baiskeli ya Schwinn"
+      },
+      {
+        "location": "html, paragraph 5",
+        "severity": "minor",
+        "source_quote": "Why not settle it with a race?",
+        "suggested_fix": "Tumia “Kwa nini tusimalize ubishi huu kwa mbio?”",
+        "translation_quote": "Kwanini tusitakie suluhisho kwa mbio?"
+      },
+      {
+        "location": "html, paragraph 7",
+        "severity": "minor",
+        "source_quote": "You bet!",
+        "suggested_fix": "Badili kuwa “Bila shaka!” ili kuonyesha kukubali kwa shauku, si kuweka sharti.",
+        "translation_quote": "Ukipenda!"
+      },
+      {
+        "location": "html, paragraph 8",
+        "severity": "minor",
+        "source_quote": "One, two, three",
+        "suggested_fix": "Tumia “Moja, mbili, tatu”.",
+        "translation_quote": "Mmoja, mbili, tatu"
+      },
+      {
+        "location": "html, paragraph 10 and beginning of paragraph 11",
+        "severity": "minor",
+        "source_quote": "Thump ... Crash, bang ... “Hey – aye!” Oooff!",
+        "suggested_fix": "Badili milio iliyobaki katika Kiingereza kwa milio ya kawaida ya Kiswahili, kwa mfano “Pwaa!” kwa kugongwa, “Gwaa! Pwaa!” kwa mgongano, na “Aah! Uu!” kwa vilio vya maumivu.",
+        "translation_quote": "Thump ... Crash, bang ... “Hey – aye!” Oooff!"
+      },
+      {
+        "location": "html, paragraph 10",
+        "severity": "minor",
+        "source_quote": "the passing bicycle",
+        "suggested_fix": "Badili “baiskeli iliyompita” kuwa “baiskeli iliyokuwa ikijaribu kuipita nyingine”.",
+        "translation_quote": "baiskeli iliyompita"
+      },
+      {
+        "location": "html, paragraph 12",
+        "severity": "minor",
+        "source_quote": "stood on the bank with their mouths open",
+        "suggested_fix": "Tumia “walisimama kwenye kingo ya barabara huku vinywa vyao vikiwa wazi”.",
+        "translation_quote": "walisimama kando na kinywa wazi"
+      },
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "THE BICYCLE RACE",
+        "suggested_fix": "Sahihisha kuwa “MBIO ZA BAISKELI”.",
+        "translation_quote": "MBIO ZA BAIKELI"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 60
+  }
+}

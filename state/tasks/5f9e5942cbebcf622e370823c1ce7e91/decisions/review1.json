@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — בין הבית המתחיל „שמעתי את צרכיך” לבית המתחיל „הובלתי אותך”",
+      "severity": "major",
+      "source_quote": "You prayed for clear skies and sunshine,<br>\n    For cool breezes and flowers to start.<br>\n    But I saw that just these would not yield you<br>\n    The real peace you sought in your heart.",
+      "suggested_fix": "להוסיף בין שני הבתים את הבית החסר: <p>התפללת לשמים בהירים ולאור שמש,<br>\n    לבריזות קרירות ולפרחים בתחילה.<br>\n    אבל ראיתי שאלה לבדם לא יעניקו לך<br>\n    את השלום האמיתי שחיפשת בלבך.</p>",
+      "translation_quote": "ממה שהנוחות הייתה מעדיפה.</p>\n\n    <p>הובלתי אותך בדרכים הקשות שבהן הלכת,"
+    },
+    {
+      "location": "translation.html — הבית הראשון, השורה הראשונה",
+      "severity": "minor",
+      "source_quote": "I used to pray for sunshine,",
+      "suggested_fix": "להחליף את „פעם התפללתי לשמש,” ב„פעם התפללתי לאור שמש,” כדי לדייק את הבקשה לאור שמש ולהימנע מהשתמעות של תפילה אל השמש.",
+      "translation_quote": "פעם התפללתי לשמש,"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

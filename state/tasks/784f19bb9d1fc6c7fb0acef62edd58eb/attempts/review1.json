@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:04+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, סעיף 4, הפסקה המצטטת את משלי 16:18\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Pride goeth before destruction, and an haughty spirit before a fall –Proverbs 16:18.\",\n      \"suggested_fix\": \"<p>הגאווה קודמת להרס, ורוח יהירה קודמת לנפילה –משלי 16:18.</p>\",\n      \"translation_quote\": \"<p>לפני שבר גאון –משלי 16:18.</p>\"\n    },\n    {\n      \"location\": \"html, סעיף 9, הפסקה הפותחת „אהבה ואמון הולכים יד ביד”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"I can safely reach out in sincerity to those who have entered into the realm of influence.\",\n      \"suggested_fix\": \"החליפו את „אני יכול לפנות בכנות אל מי שנכנסו לתחום השפעתו” ב„אני יכול לפנות בביטחון ובכנות אל מי שנכנסו לתחום השפעתי”. המקור עוסק באנשים שאליהם הדובר יכול לפנות, ולא מייחס את תחום ההשפעה לאלוהים.\",\n      \"translation_quote\": \"אני יכול לפנות בכנות אל מי שנכנסו לתחום השפעתו.\"\n    },\n    {\n      \"location\": \"html, סעיף 1, לקראת סוף הפסקה\",\n      \"severity\": \"major\",\n      \"source_quote\": \"That time will be shortened in perspective when a man of faith exemplifies a life of obedience and sacrifice in patience.\",\n      \"suggested_fix\": \"החליפו במשפט: „הזמן הזה ייראה קצר יותר כאשר אדם מאמין ישמש בסבלנות דוגמה לחיים של ציות והקרבה.” כך תישמר הזיקה שבמקור בין מתן הדוגמה לבין הזמן, בלי להוסיף שנקודת המבט היא דווקא של האדם המשמש דוגמה.\",\n      \"translation_quote\": \"מנקודת מבטו של אדם מאמין המדגים בסבלנות חיים של ציות והקרבה, הזמן הזה ייראה קצר יותר.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 92\n}",
+    "content_bytes": 2122,
+    "content_evidence_truncated": false,
+    "content_sha256": "22d964692d3151d536008b2bc643859b62fb33879b4cc7c8b4e86e3294acf1c3",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 653,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 126,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11587,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10484,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12240
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

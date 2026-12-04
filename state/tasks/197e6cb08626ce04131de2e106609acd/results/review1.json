@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "506a16ac-83c2-4a41-bdc7-3fad66eab8d4",
+    "response_id": "chatcmpl-ErL4RzLTZ7CiSpA7atPav5x1n6n1W",
+    "usage": {
+      "completion_tokens": 650,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 66,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9849,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8746,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10499
+    }
+  },
+  "received_at": "2026-12-04T10:52:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html — seção “Humildade é necessária”, parágrafo sobre extrato vegetal",
+        "severity": "major",
+        "source_quote": "your mother’s cousin took milkweed extract",
+        "suggested_fix": "Substituir “extrato de planta-podre” por “extrato de asclépia”.",
+        "translation_quote": "o primo da sua mãe ter tomado extrato de planta-podre"
+      },
+      {
+        "location": "html — seção “Os médicos podem identificar situações perigosas”, telefonema do laboratório",
+        "severity": "major",
+        "source_quote": "“Dr. Waldron,” the voice on the other end said.",
+        "suggested_fix": "Substituir “Dra. Waldron” por “Dr. Waldron”, preservando a identificação do médico narrador.",
+        "translation_quote": "“Dra. Waldron,” disse a voz do outro lado."
+      },
+      {
+        "location": "html — citação de Provérbios 4:5-9",
+        "severity": "minor",
+        "source_quote": "She shall give to thine head an ornament of grace",
+        "suggested_fix": "Substituir “Ela dará à tua cabeça uma graciosidade” por “Ela dará à tua cabeça um ornamento de graça”.",
+        "translation_quote": "Ela dará à tua cabeça uma graciosidade"
+      },
+      {
+        "location": "html — parágrafo sobre o acrônimo CARS",
+        "severity": "minor",
+        "source_quote": "helps sort out whether information on a website is valid. Credibility, past Accuracy, Reasonableness, and Supporting information are all important",
+        "suggested_fix": "Usar “ajuda a determinar se a informação em um site é válida” e “Credibilidade, precisão passada, razoabilidade e informações de suporte são aspectos importantes”.",
+        "translation_quote": "ajuda a separar se a informação em um site é válida. Credibilidade, Precisão passada, Razoabilidade e Informações de suporte são tudo importante"
+      },
+      {
+        "location": "html — seção “Os médicos podem identificar situações perigosas”, resultado de Jenny",
+        "severity": "minor",
+        "source_quote": "Jenny’s hemoglobin was 4.6",
+        "suggested_fix": "Substituir “O hemoglobina de Jenny” por “A hemoglobina de Jenny”.",
+        "translation_quote": "O hemoglobina de Jenny era 4,6"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

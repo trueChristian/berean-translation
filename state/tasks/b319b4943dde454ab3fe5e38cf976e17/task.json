@@ -5,11 +5,187 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:50+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 2991,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 42,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9860,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8757,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12851
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, paragraph 4",
+      "severity": "major",
+      "source_quote": "His birth would be unnoticed in a society that was not only in desperate need of, but also expecting, a Savior to arrive.",
+      "suggested_fix": "Replace the sentence with: “যে সমাজে একজন ত্রাণকর্তার আগমন অত্যন্ত প্রয়োজন ছিল এবং প্রত্যাশিতও ছিল, সেই সমাজেই তাঁর জন্ম অলক্ষিত থেকে গেল।”",
+      "translation_quote": "একজন রক্ষা কর্তার আগমন সম্পর্কে অত্যন্ত প্রয়োজনীয় এবং প্রত্যাশিত এমন একটি সমাজে তাঁর জন্ম অচেনা অবধি অনুচিত ছিল।"
+    },
+    {
+      "location": "html, paragraph 4",
+      "severity": "major",
+      "source_quote": "the Jews seethed under Roman rule",
+      "suggested_fix": "Replace “ইহুদিরা রোমান শাসনের নিচে গুরুত্বহীন হয়ে উঠেছিল” with “ইহুদিরা রোমান শাসনের অধীনে ক্ষোভে ফুঁসছিল”.",
+      "translation_quote": "ইহুদিরা রোমান শাসনের নিচে গুরুত্বহীন হয়ে উঠেছিল"
+    },
+    {
+      "location": "html, paragraph 5",
+      "severity": "major",
+      "source_quote": "Jewish historians give an intriguing, but scarcely surprising, answer to the failure of the majority of their people to recognize Christ for who He was.",
+      "suggested_fix": "Replace the final sentence with: “তাঁদের জনগণের অধিকাংশ কেন খ্রীষ্টের প্রকৃত পরিচয় চিনতে ব্যর্থ হয়েছিল, সে বিষয়ে ইহুদি ইতিহাসবিদেরা একটি কৌতূহলোদ্দীপক, তবে তেমন বিস্ময়কর নয় এমন উত্তর দেন।”",
+      "translation_quote": "তাঁদের জনগণের বড় অংশের খ্রীষ্টকে সঠিকভাবে চিনতে অক্ষমতার ব্যর্থতার কারণ ছিল তাদের নিজস্ব জীবনধারা ও রাজনৈতিক-ধারিতি।"
+    },
+    {
+      "location": "html, paragraphs 7–9",
+      "severity": "major",
+      "source_quote": "The priests ... the high priest’s office ... their priestly positions",
+      "suggested_fix": "In these paragraphs, replace “পাদ্রীগণ” with “যাজকেরা”, forms of “মহাপাদ্রী” with corresponding forms of “মহাযাজক”, and “পাদ্রীপদ” with “যাজকপদ”, preserving the references to the Jewish priesthood.",
+      "translation_quote": "পাদ্রীগণ ... মহাপাদ্রীর পদে ... মহাপাদ্রীর অফিসই ... পাদ্রীপদ"
+    },
+    {
+      "location": "html, paragraph 9",
+      "severity": "major",
+      "source_quote": "These imposters did not hold their priestly positions to serve His Father",
+      "suggested_fix": "Replace “নিজেদের পিতার সেবায়” with “যীশুর পিতার সেবার জন্য”.",
+      "translation_quote": "এই ছদ্মবেশী লোকেরা তাদের পাদ্রীপদ নিজেদের পিতার সেবায় রাখতেন না"
+    },
+    {
+      "location": "html, paragraph 10",
+      "severity": "major",
+      "source_quote": "a God of peace and love who would draw the needy of the world to Him ... oppress the widows",
+      "suggested_fix": "Render these clauses as “শান্তি ও প্রেমের ঈশ্বর, যিনি জগতের অভাবীদের নিজের কাছে টেনে আনবেন” and “বিধবাদের নিপীড়ন করবেন”, respectively.",
+      "translation_quote": "শান্তি ও প্রেমের ঈশ্বর, যে বিশ্বের দরিদ্রদের কাছে নিজের দিকে আকর্ষিত করবেন ... বিধবারা নিপীড়ন করবে"
+    },
+    {
+      "location": "html, paragraph 11",
+      "severity": "major",
+      "source_quote": "another major misstep in the collective interpretations of God’s people ... had abdicated from his position as Caesar",
+      "suggested_fix": "Replace the affected clauses with “ঈশ্বরের লোকদের সম্মিলিত ব্যাখ্যায় আরও একটি বড় ভুল ঘটেছিল” and “সিজারের পদ থেকে সরে দাঁড়িয়েছিলেন”.",
+      "translation_quote": "আরও একটি বড় ভুল বৈচিত্র্যের ব্যাখ্যায় ঈশ্বরের লোকেরা পড়েছিল ... তাঁর কিষান থেকে সিজারের পদত্যাগ করেছিলেন"
+    },
+    {
+      "location": "html, paragraph 14",
+      "severity": "major",
+      "source_quote": "The stage was set. ... hunted down bishops and other church leadership ... these hounded believers",
+      "suggested_fix": "Replace the affected expressions with “পরিস্থিতি প্রস্তুত ছিল।”, “বিশপ ও গির্জার অন্যান্য নেতাদের খুঁজে খুঁজে নিপীড়ন করেছিল”, and “এই নির্যাতিত বিশ্বাসীদের”, respectively.",
+      "translation_quote": "পর্যটনের মঞ্চ সাজানো হয়। ... বিশপ ও অন্যান্য গির্জা নেতৃত্বকে শিকেয়া করেছিল ... এই নির্যাসিত বিশ্বাসীদের"
+    },
+    {
+      "location": "html, paragraph 16",
+      "severity": "major",
+      "source_quote": "The favor seems to have affected the clarity with which they viewed the apparent reconciliation of the world to the church.",
+      "suggested_fix": "Replace the sentence with: “এই অনুগ্রহ সম্ভবত তাদের বিচারবোধকে আচ্ছন্ন করেছিল, ফলে জগৎ ও গির্জার আপাত মিলনকে তারা স্পষ্টভাবে মূল্যায়ন করতে পারেনি।”",
+      "translation_quote": "এই অনুকম্পা এমনভাবে তাদের দর্শনে প্রভাব ফেলেছিল যে তারা বিশ্বের এবং গির্জার বঙ্গসংহার মনে করেছিল যে এক চিরস্থায়ী সমঝোতা বাস্তবায়িত হয়েছে।"
+    },
+    {
+      "location": "html, paragraph 17",
+      "severity": "major",
+      "source_quote": "at the time he was not baptized nor was he even seeking baptism",
+      "suggested_fix": "Replace the clause with “যদিও তখন তিনি বাপ্তিস্ম নেননি, এমনকি বাপ্তিস্ম নেওয়ার চেষ্টাও করছিলেন না”.",
+      "translation_quote": "যদিও তখন তিনি সিদ্ধপাপ নেওয়া বা তা চাইছিলেনও না"
+    },
+    {
+      "location": "html, paragraph 18",
+      "severity": "major",
+      "source_quote": "a straying church ... become ravening wolves, destroying, killing, and corrupting",
+      "suggested_fix": "Replace “বিচলিত গির্জার” with “পথভ্রষ্ট গির্জার” and the concluding description with “হিংস্র নেকড়েতে পরিণত হতে লাগল—ধ্বংস, হত্যা ও নৈতিক অধঃপতন ঘটাতে লাগল”. Do not introduce cannibalism.",
+      "translation_quote": "বিচলিত গির্জার ... ঝমঝম করে নরভোজী নরপশুতে পরিণত হতে লাগল, তারা বিনাশ করল, হত্যা করল এবং করূপ করল"
+    },
+    {
+      "location": "html, paragraph 20",
+      "severity": "major",
+      "source_quote": "errors developed because of the lack of leadership to bring Biblical clarity and balance the brotherhood",
+      "suggested_fix": "Replace the final sentence with: “এমনকি সবচেয়ে আন্তরিক ও পরস্পরের সঙ্গে ঘনিষ্ঠভাবে যুক্ত দলগুলিও ভুলে পড়তে পারত, কারণ বাইবেলসম্মত স্পষ্টতা এনে বিশ্বাসীসমাজে ভারসাম্য রক্ষার মতো নেতৃত্বের অভাব ছিল।”",
+      "translation_quote": "এমন ত্রুটিতে পড়তে পারত যেগুলো বাইবেলিক স্পষ্টতা এবং ভাইষব্ল্যাগ সমতা ফিরিয়ে আনার জন্য প্রয়োজনীয় ছিল"
+    },
+    {
+      "location": "html, paragraph 21",
+      "severity": "major",
+      "source_quote": "the minority Protestant congregations",
+      "suggested_fix": "Replace “اقلیت প্রোটেস্ট্যান্ট সম্প্রদায়গুলোর” with “সংখ্যালঘু প্রোটেস্ট্যান্ট মণ্ডলীগুলোর”.",
+      "translation_quote": "اقلیت প্রোটেস্ট্যান্ট সম্প্রদায়গুলোর"
+    },
+    {
+      "location": "html, paragraph 22",
+      "severity": "major",
+      "source_quote": "without a doubt was fervent, but quite prone to chaos and upheaval",
+      "suggested_fix": "Replace “সন্দেহহীনভাবে উগ্র ছিল” with “নিঃসন্দেহে গভীর ধর্মীয় উদ্দীপনায় পূর্ণ ছিল”. The source contrasts devotion with instability, not extremism with instability.",
+      "translation_quote": "এটি সন্দেহহীনভাবে উগ্র ছিল, তবে বিশৃঙ্খলা ও অস্থিরতার প্রতি ঝুঁকিপূর্ণ"
+    },
+    {
+      "location": "html, paragraph 27",
+      "severity": "major",
+      "source_quote": "His army would stay there for eighteen months.",
+      "suggested_fix": "Replace “আড়াই বছরের জন্য” with “আঠারো মাস”.",
+      "translation_quote": "তাঁর সৈন্যরা সেখানে আড়াই বছরের জন্য থাকল।"
+    },
+    {
+      "location": "html, paragraph 28",
+      "severity": "major",
+      "source_quote": "left its walls to parade outside ... his head set on a pike in front Munster’s gates",
+      "suggested_fix": "Replace the affected phrases with “প্রাচীরের বাইরে গিয়ে সাড়ম্বরে ঘুরে বেড়াতে লাগলেন” and “তাঁর মাথা মুনস্টারের ফটকের সামনে একটি বর্শার ডগায় গেঁথে রাখা হয়”.",
+      "translation_quote": "শহরের প্রাচীর ত্যাগ করে বাইরের দিকে সেজেয়ারীভাবে নামলেন ... মুনস্টারের গেটে তাঁর মাথা পাল্লায় লাগানো হয়"
+    },
+    {
+      "location": "html, paragraph 29",
+      "severity": "major",
+      "source_quote": "ignoring the famine, death, and chaos",
+      "suggested_fix": "Replace “অপভাব” with “দুর্ভিক্ষ”.",
+      "translation_quote": "অপভাব, মৃত্যু এবং বিশৃঙ্খলতা উপেক্ষা করে"
+    },
+    {
+      "location": "html, paragraph 30",
+      "severity": "major",
+      "source_quote": "This abomination ... the pride and rashness of the two Jans",
+      "suggested_fix": "Replace “এই প্রতিকূলতা” with “এই জঘন্যতা” and “অহংকার ও অপ্রাপ্তিবোধের” with “অহংকার ও হঠকারিতার”.",
+      "translation_quote": "এই প্রতিকূলতা ... দুইজন জানের অহংকার ও অপ্রাপ্তিবোধের"
+    },
+    {
+      "location": "html, paragraph 31",
+      "severity": "major",
+      "source_quote": "worse than the pagans around them ... their pagan society ... the troubled visions ... an awful fate",
+      "suggested_fix": "Replace the affected expressions with “তাদের চারপাশের পৌত্তলিকদের চেয়েও অধার্মিক”, “তাদের পৌত্তলিক সমাজ”, “বিভ্রান্ত দর্শন”, and “এক ভয়াবহ পরিণতি”, respectively.",
+      "translation_quote": "তাদের আশেপাশের গোম্পদের থেকেও অপবিত্র ... তাদের পগান সামাজিকতাকে ... দুষ্প্রসারিত দর্শন ... একটি ভূয়ো পরিণতি"
+    },
+    {
+      "location": "html, paragraph 33, Luke quotation",
+      "severity": "major",
+      "source_quote": "ye shall desire to see one of the days of the Son of man",
+      "suggested_fix": "Replace “তোমরা মানুষের পুত্রের এক দিনের গমন দেখতে চাও” with “তোমরা মনুষ্যপুত্রের দিনগুলির একটি দিন দেখতে চাইবে”. Preserve the existing reference and emphasis tags.",
+      "translation_quote": "তোমরা মানুষের পুত্রের এক দিনের গমন দেখতে চাও"
+    },
+    {
+      "location": "html, paragraph 1",
+      "severity": "minor",
+      "source_quote": "a harbinger of these end times ... till I come",
+      "suggested_fix": "Replace “এই শেষকালের দিকবক্তা” with “এই শেষকালের অগ্রদূত” and “আমার আগমনে পর্যন্ত” with “আমি না আসা পর্যন্ত”.",
+      "translation_quote": "এই শেষকালের দিকবক্তা ... আমার আগমনে পর্যন্ত"
+    },
+    {
+      "location": "html, paragraph 7",
+      "severity": "minor",
+      "source_quote": "His children ... the children of Israel",
+      "suggested_fix": "Use “তাঁর সন্তানদের” and “ইস্রায়েলীয়দের” in place of “তাঁর শিশুদের” and “ইস্রায়েলীয় শিশুদের”; these expressions refer to God's people, not specifically young children.",
+      "translation_quote": "তাঁর শিশুদের ... ইস্রায়েলীয় শিশুদের"
+    }
+  ],
   "id": "b319b4943dde454ab3fe5e38cf976e17",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "ben",
@@ -98,11 +274,13 @@
     }
   },
   "protected": false,
+  "quality_score": 54,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/1b89de23229eb76f45635f4ff8dcdc61cf2a0af8d7f5b597cc9c5c560ef20e62.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +293,7 @@
     "total_reserved_usd": 0.82341,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "d586dd43ac554896b8fef04467efcb67fca005c8dae5313bc95967b13d0bd0fc",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "3344a246-35bc-42f2-ae44-ec5d1551c998",
+    "response_id": "chatcmpl-ErL4Sv7PSz2OhyytovwbcPR045tUR",
+    "usage": {
+      "completion_tokens": 615,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 107,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1963,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 860,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2578
+    }
+  },
+  "received_at": "2026-12-04T10:53:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, div.poem, ubeti wa 2, mstari wa 2",
+        "severity": "major",
+        "source_quote": "his life within the keen air breathes;",
+        "suggested_fix": "uhai wake unapumua katika hewa yenye baridi kali;",
+        "translation_quote": "uhai wake unakopevuka katika hewa yenye ukali;"
+      },
+      {
+        "location": "translation.html, div.poem, ubeti wa 3, mstari wa 3",
+        "severity": "major",
+        "source_quote": "home closer draws her circle now,",
+        "suggested_fix": "nyumba sasa huwaleta watu wake karibu zaidi,",
+        "translation_quote": "nyumbani sasa unazidisha ukanda wake wa karibu,"
+      },
+      {
+        "location": "translation.html, div.poem, ubeti wa 2, mstari wa 3",
+        "severity": "minor",
+        "source_quote": "his beauty paints the crimson dawn,",
+        "suggested_fix": "uzuri wake unaipaka alfajiri rangi nyekundu iliyokolea,",
+        "translation_quote": "uzuri wake unapaka alfajiri ya rangi ya waridi,"
+      },
+      {
+        "location": "translation.html, div.poem, ubeti wa 2, mstari wa 4",
+        "severity": "minor",
+        "source_quote": "and clothes each branch with glittering wreaths.",
+        "suggested_fix": "na kulivika kila tawi mashada yanayometameta.",
+        "translation_quote": "na kuifunika kila tawi kwa pete zenye kung'aa."
+      },
+      {
+        "location": "translation.html, figure/img/@alt",
+        "severity": "minor",
+        "source_quote": "A lone bare tree in a snowy field",
+        "suggested_fix": "Mti mmoja usio na majani katika uwanja uliofunikwa na theluji",
+        "translation_quote": "Mti mwekavu mpweke kwenye uwanja uliofunikwa na theluji"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

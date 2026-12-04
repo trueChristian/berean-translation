@@ -5,11 +5,103 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1376,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 95,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6439,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5336,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7815
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, παράγραφος 15",
+      "severity": "major",
+      "source_quote": "Before this retreating army ran those that had looked to it for their deliverance.",
+      "suggested_fix": "Μπροστά από αυτόν τον στρατό που υποχωρούσε έτρεχαν εκείνοι που είχαν προσβλέψει σ’ αυτόν για τη σωτηρία τους.",
+      "translation_quote": "Πριν αυτή η οπισθοχωρούσα στρατιά έτρεχε, έτρεξαν κι εκείνοι που είχαν προσβλέψει σ' αυτήν για τη λύτρωσή τους."
+    },
+    {
+      "location": "html, παράγραφος 14",
+      "severity": "major",
+      "source_quote": "gave their bodies at the stake and sword",
+      "suggested_fix": "είχαν παραδώσει τα σώματά τους στη φωτιά της πυράς και στο σπαθί",
+      "translation_quote": "είχαν προσφέρει τα σώματά τους στο μαρτύριο — στο παλούκι και στο σπαθί"
+    },
+    {
+      "location": "html, παράγραφος 1",
+      "severity": "minor",
+      "source_quote": "many of the same temptations and pitfalls",
+      "suggested_fix": "πολλούς από τους ίδιους πειρασμούς και πολλές από τις ίδιες παγίδες",
+      "translation_quote": "πολλές από τις ίδιες πειρασμούς και παγίδες"
+    },
+    {
+      "location": "html, παράγραφος 5",
+      "severity": "minor",
+      "source_quote": "in the 1870s; their Russian peasant neighbors",
+      "suggested_fix": "Αντικαταστήστε το «τις δεκαετίες του 1870» με «τη δεκαετία του 1870» και το «τους ρωσικούς αγροτικούς τους γείτονες» με «τους Ρώσους αγρότες γείτονές τους».",
+      "translation_quote": "τις δεκαετίες του 1870; τους ρωσικούς αγροτικούς τους γείτονες"
+    },
+    {
+      "location": "html, παράγραφος 6",
+      "severity": "minor",
+      "source_quote": "Unbeknownst to them, a full-scale revolution that would reshape Russia as a country was just around the corner.",
+      "suggested_fix": "Χωρίς να το γνωρίζουν, μια επανάσταση μεγάλης κλίμακας που θα αναμόρφωνε τη Ρωσία ως χώρα ήταν προ των πυλών.",
+      "translation_quote": "Αγνοώντας το, μια ολοκληρωτική επανάσταση που θα αναμορφωνόταν τη Ρωσία ως χώρα ήταν προ των πυλών."
+    },
+    {
+      "location": "html, παράγραφος 9",
+      "severity": "minor",
+      "source_quote": "As the civil war raged over Mennonite lands; livestock and grain plundered; survived the destruction",
+      "suggested_fix": "Χρησιμοποιήστε αντίστοιχα «Καθώς ο εμφύλιος πόλεμος μαινόταν στις γαίες των Μεννονιτών», «τα ζώα και τα σιτηρά λεηλατήθηκαν» και «επέζησαν από την καταστροφή». Το livestock περιλαμβάνει γενικά τα εκτρεφόμενα ζώα, όχι μόνο τα βοοειδή.",
+      "translation_quote": "Καθώς ο εμφύλιος πόλεμος μάχονταν πάνω στις μεννονιτικές γαίες; τα βοοειδή και τα σιτηρά λεηλατήθηκαν; επιβίωσαν την καταστροφή"
+    },
+    {
+      "location": "html, παράγραφος 10",
+      "severity": "minor",
+      "source_quote": "With the label of kulak; Religious services",
+      "suggested_fix": "Αντικαταστήστε το «Με την επιγραφή του κουλάκ» με «Με τη ρετσινιά του κουλάκου» και το «Οι θρησκευτικές λατρείες» με «Οι θρησκευτικές ακολουθίες».",
+      "translation_quote": "Με την επιγραφή του κουλάκ; Οι θρησκευτικές λατρείες"
+    },
+    {
+      "location": "html, παράγραφος 11",
+      "severity": "minor",
+      "source_quote": "In a historical eye blink",
+      "suggested_fix": "Σε μια ιστορική στιγμή",
+      "translation_quote": "Σε ιστορικό νεύμα"
+    },
+    {
+      "location": "html, παράγραφος 12",
+      "severity": "minor",
+      "source_quote": "But further tests were yet ahead for those who endured the first 25 years of the Soviet persecution.",
+      "suggested_fix": "Αλλά περίμεναν κι άλλες δοκιμασίες όσους είχαν αντέξει τα πρώτα 25 χρόνια των σοβιετικών διώξεων.",
+      "translation_quote": "Αλλά περαιτέρω δοκιμασίες επεφύλασσαν για όσους άντεξαν τα πρώτα 25 χρόνια της σοβιετικής διωγής."
+    },
+    {
+      "location": "html, τελευταία παράγραφος",
+      "severity": "minor",
+      "source_quote": "described in his tomes",
+      "suggested_fix": "που περιγράφει στους τόμους του",
+      "translation_quote": "που περιγράφει στα τομείς του"
+    }
+  ],
   "id": "282f8a8b1b4a1d3782e04907c7e316ca",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "ell",
@@ -98,11 +190,13 @@
     }
   },
   "protected": false,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/e6d5dd4085cebb3593cea88c0c7b399e589533f4996bbdc3712184dc25845fc4.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +209,7 @@
     "total_reserved_usd": 0.742275,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "eb6b57cc0ff9251672705de37bad2d751542487f4ae521b68aaf1b67b286861e",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

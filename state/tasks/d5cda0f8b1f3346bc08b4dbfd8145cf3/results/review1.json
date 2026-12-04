@@ -1,0 +1,94 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "6aa1ff01-e77c-4a60-bd6c-e5b939410a55",
+    "response_id": "chatcmpl-ErL41Lqht6dCVAum5a0OZvJO8g29I",
+    "usage": {
+      "completion_tokens": 1354,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 105,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5397,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4294,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6751
+    }
+  },
+  "received_at": "2026-12-04T10:53:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, opening Scripture quotation",
+        "severity": "major",
+        "source_quote": "the spirit of wisdom and revelation in the knowledge of him: The eyes of your understanding being enlightened",
+        "suggested_fix": "החליפו את הקטע ב: ״רוח של חוכמה והתגלות בהכרתו, ושעיני הבנתכם יוארו״.",
+        "translation_quote": "רוח חכמה ותגליות בידע אותו; ויערת עיני בינתכם"
+      },
+      {
+        "location": "html, paragraph introducing Luke 19",
+        "severity": "major",
+        "source_quote": "the parable of the nobleman giving his servants talents to invest",
+        "suggested_fix": "החליפו את משפט הפתיחה ב: ״בלוקס פרק 19 מופיע משל על אציל שנתן לעבדיו סכומי כסף להשקעה.״ כאן מדובר בכסף שהופקד בידיהם, ולא בכישורים.",
+        "translation_quote": "בבשורת לוקס, פרק 19, היא משל האציל שנותן לעבדיו כישורים להשקעה"
+      },
+      {
+        "location": "html, “Personal responsibility” paragraph, both missionary-context expressions",
+        "severity": "major",
+        "source_quote": "in a mission-oriented place ... whether it is at home, on the job, or on the mission field",
+        "suggested_fix": "החליפו את ״בשדה משימות״ ב״במסגרת העוסקת בשליחות להפצת הבשורה״, ואת ״בשדה המשימות״ ב״בשליחות להפצת הבשורה״.",
+        "translation_quote": "בשדה משימות ... בין אם בבית, בעבודה או בשדה המשימות"
+      },
+      {
+        "location": "html, paragraph beginning “We all have opportunities,” Matthew 5:13 quotation",
+        "severity": "major",
+        "source_quote": "but if the salt have lost his savour, wherewith shall it be salted?",
+        "suggested_fix": "החליפו את ״אך אם יאבד המלח את טעמו, באשר ימלחו?״ ב״אך אם יאבד המלח את טעמו, במה יוחזר לו טעמו?״.",
+        "translation_quote": "אך אם יאבד המלח את טעמו, באשר ימלחו?"
+      },
+      {
+        "location": "html, paragraph beginning “We all have opportunities,” concluding sentence",
+        "severity": "major",
+        "source_quote": "praying and reading the Bible",
+        "suggested_fix": "החליפו את ״בתפילה ובקריאת התנ״ך״ ב״בתפילה ובקריאת כתבי הקודש״, כדי לכלול גם את הברית החדשה.",
+        "translation_quote": "בתפילה ובקריאת התנ\"ך"
+      },
+      {
+        "location": "html, Hebrews 12:1–2 quotation",
+        "severity": "major",
+        "source_quote": "the sin which doth so easily beset us ... Jesus the author and finisher of our faith",
+        "suggested_fix": "החליפו את ״החטא המולה בקלות״ ב״החטא הלוכד אותנו בקלות כה רבה״, ואת ״ישוע מחולל האמונה ומושלמתה״ ב״ישוע, מחולל אמונתנו ומשלים אותה״.",
+        "translation_quote": "החטא המולה בקלות ... ישוע מחולל האמונה ומושלמתה"
+      },
+      {
+        "location": "html, paragraph beginning “Some time ago”",
+        "severity": "minor",
+        "source_quote": "come to my office ... personal and relational challenges ... there was probably a deeper reason",
+        "suggested_fix": "החליפו את ״בא אל משרדתי״ ב״בא למשרדי״, את ״אתגרים אישיים ויחסיים״ ב״קשיים אישיים וקשיים במערכות יחסים״, ואת ״הבנתי שהייתה סיבה עמוקה יותר״ ב״הבנתי שכנראה הייתה סיבה עמוקה יותר״.",
+        "translation_quote": "בא אל משרדתי ... אתגרים אישיים ויחסיים ... הבנתי שהייתה סיבה עמוקה יותר"
+      },
+      {
+        "location": "html, paragraph beginning “This parable applies”",
+        "severity": "minor",
+        "source_quote": "While we do not all own equal responsibilities, we have all been given “talents” to use.",
+        "suggested_fix": "החליפו את המשפט ב: ״אף שלא מוטלת על כולנו אחריות שווה, לכולנו ניתנו 'כישורים' לשימושנו.״",
+        "translation_quote": "למרות שאין לכולנו אותן אחריותות, נתנו לנו כולנו \"כישורים\" להשתמש בהם."
+      },
+      {
+        "location": "subtitle",
+        "severity": "minor",
+        "source_quote": "LIVING AS YOUTH WITH AN ETERNAL PERSPECTIVE",
+        "suggested_fix": "החליפו ב״לחיות כצעירים מתוך נקודת מבט של הנצח״. ״מבט נצחי״ עלול להשתמע כמבט שנמשך לנצח, במקום נקודת מבט המכוונת לנצח.",
+        "translation_quote": "לחיות כנוער עם מבט נצחי"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 83
+  }
+}

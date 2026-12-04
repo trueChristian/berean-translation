@@ -1,0 +1,122 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "d66b40de-9dde-4fa7-ac68-d34c82694638",
+    "response_id": "chatcmpl-ErL4XlzO3rx44bmBBelzHe2zVoXzd",
+    "usage": {
+      "completion_tokens": 1811,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 101,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6410,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5307,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8221
+    }
+  },
+  "received_at": "2026-12-04T10:52:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: introductory paragraph",
+        "severity": "major",
+        "source_quote": "As sisters in the Lord and born-again believers",
+        "suggested_fix": "خداوند میں بہنوں اور نئے سرے سے پیدا ہونے والی ایمانداروں کے طور پر",
+        "translation_quote": "خدا کے حضور بہنیں اور نوزائیدہ ایمان والوں کے طور پر"
+      },
+      {
+        "location": "html: introductory paragraph, Bible school description",
+        "severity": "major",
+        "source_quote": "a vacation Bible School which I attended each summer",
+        "suggested_fix": "تعطیلات کے بائبل اسکول میں، جس میں میں ہر موسمِ گرما شرکت کرتی تھی",
+        "translation_quote": "ہر موسم گرما میں شرکت کرنے والی تعطیلاتی باپٹسٹ اسکول (Vacation Bible School)"
+      },
+      {
+        "location": "html: paragraphs beginning “Every day,” “At the beginning,” “We memorize,” “As time went by,” “One day,” and “First, we love God”",
+        "severity": "major",
+        "source_quote": "the current passage ... one we have previously memorized ... the passage memorized; a new passage ... know the passage; a new passage ... the same passage; recite the passage; our new passage; This passage encompasses it all",
+        "suggested_fix": "ان مقامات پر کئی آیات پر مشتمل passage کے لیے «آیت» کے بجائے «حصہ» استعمال کریں: «موجودہ حصہ»، «پہلے سے حفظ کیا ہوا حصہ»، «ایک حصہ»، «نئے حصے»، «وہ حصہ»، «نئے حصے»، «اسی حصے»، «وہ حصہ نہیں سنا پاتے»، «نئے حصے کے علاوہ» اور «یہ حصہ اس سب کو محیط کرتا ہے»۔",
+        "translation_quote": "موجودہ آیت ... پہلے سے حفظ کی ہوئی آیت ... ایک آیت کو ...; نئی آیت کے آغاز میں ... وہ آیت جانتے ہیں; نئی آیت پر ... اسی آیت کو; وہ آیت نہیں سنا پاتے; نئی آیت کے علاوہ; یہ آیت اس سب کو محیط کرتی ہے"
+      },
+      {
+        "location": "html: paragraph about yearly themes",
+        "severity": "major",
+        "source_quote": "“The Sermon on the Mount.”",
+        "suggested_fix": "«پہاڑی وعظ»",
+        "translation_quote": "\"عظمتِ پہاڑی\" (The Sermon on the Mount)"
+      },
+      {
+        "location": "html: Deuteronomy quotation",
+        "severity": "major",
+        "source_quote": "thou shalt teach them diligently unto thy children",
+        "suggested_fix": "انہیں اپنے بچوں کو مستعدی سے سکھانا",
+        "translation_quote": "انہیں اپنے بچوں کو سختی سے سکھائے گا"
+      },
+      {
+        "location": "html: paragraph about daily habits, final sentence",
+        "severity": "major",
+        "source_quote": "It is too valuable to skip.",
+        "suggested_fix": "یہ اتنا قیمتی ہے کہ اسے نظرانداز نہیں کرنا چاہیے۔",
+        "translation_quote": "اسے چھوڑ دینا بہت قیمتی ہوگا۔"
+      },
+      {
+        "location": "html: Scripture references in all four quotations and the introduction to Deuteronomy",
+        "severity": "minor",
+        "source_quote": "Psalm 119:9-11; The writer of Deuteronomy; Deuteronomy 6:5-7; Psalm 1:1-3; Galatians 6:9",
+        "suggested_fix": "کتابوں کے نام بالترتیب «زبور 119:9-11»، «استثنا کے مصنف»، «استثنا 6:5-7»، «زبور 1:1-3» اور «گلتیوں 6:9» کریں؛ حوالوں کی موجودہ جگہیں اور اعداد برقرار رکھیں۔",
+        "translation_quote": "Psalm 119:9-11; ڈیوٹرونومی کے مصنف; Deuteronomy 6:5-7; Psalm 1:1-3; Galatians 6:9"
+      },
+      {
+        "location": "html: Psalm 119 quotation",
+        "severity": "minor",
+        "source_quote": "by taking heed thereto according to thy word. With my whole heart have I sought thee ... Thy word have I hid in mine heart, that I might not sin against thee",
+        "suggested_fix": "تیرے کلام کے مطابق اس پر دھیان دینے سے۔ میں نے پورے دل سے تجھے تلاش کیا ہے: اے مجھے اپنے حکموں سے بھٹکنے نہ دے۔ میں نے تیرا کلام اپنے دل میں چھپا رکھا ہے تاکہ میں تیرے خلاف گناہ نہ کروں",
+        "translation_quote": "تیری کلام پر دھیان دے کر۔ نے پوری دل سے تیری تلاش کی: اے مجھے تیری حکموں سے بھٹکنے نہ دے۔ تیری کلام میں نے اپنے دل میں چھپا رکھی ہے تاکہ میں تجھ سے گناہ نہ کروں"
+      },
+      {
+        "location": "html: paragraph introducing the Christmas account",
+        "severity": "minor",
+        "source_quote": "work with them on memorizing the Christmas story ... they memorized this passage quickly and easily",
+        "suggested_fix": "«کرسمس کی کہانی محفوظ کریں» کو «کرسمس کا واقعہ حفظ کریں» اور «یہ passage» کو «یہ حصہ» کریں۔",
+        "translation_quote": "کرسمس کی کہانی محفوظ کریں ... انہوں نے یہ passage جلدی اور آسانی سے حفظ کر لیا"
+      },
+      {
+        "location": "html: paragraph about beginning homeschooling",
+        "severity": "minor",
+        "source_quote": "inserted the printed passages we had memorized",
+        "suggested_fix": "وہ چھپے ہوئے حصے اس میں رکھے جو ہم نے حفظ کیے تھے",
+        "translation_quote": "ان مسودات کو اس میں داخل کیا جو ہم نے حفظ کیے تھے"
+      },
+      {
+        "location": "html: paragraph describing individual recitation",
+        "severity": "minor",
+        "source_quote": "I have them recite it to me one by one ... the struggling child",
+        "suggested_fix": "«انہیں ایک ایک کر کے مجھ سے سنانے کو کہتی ہوں» کو «انہیں ایک ایک کر کے مجھے سنانے کو کہتی ہوں» اور «مشکل بچہ کو» کو «اس بچے کو جسے یاد کرنے میں مشکل ہو رہی ہو» کریں۔",
+        "translation_quote": "انہیں ایک ایک کر کے مجھ سے سنانے کو کہتی ہوں ... مشکل بچہ کو"
+      },
+      {
+        "location": "html: paragraph about yearly themes",
+        "severity": "minor",
+        "source_quote": "The children enjoyed watching the number rise as the year progressed.",
+        "suggested_fix": "سال گزرتے جانے کے ساتھ بچوں کو حفظ کی ہوئی آیات کی تعداد بڑھتے دیکھ کر خوشی ہوتی تھی۔",
+        "translation_quote": "بچوں کو سال کے بڑھتے ہوئے نمبر کو دیکھنا پسند آیا۔"
+      },
+      {
+        "location": "html: Deuteronomy quotation, opening clause",
+        "severity": "minor",
+        "source_quote": "<strong>thou shalt love the LORD thy God</strong> with all thine heart",
+        "suggested_fix": "<strong>تُو اپنے خدا یہوواہ سے محبت رکھ</strong> اپنے پورے دل سے",
+        "translation_quote": "تُو اپنے خدا یہوواہ سے پوری دل سے"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 78
+  }
+}

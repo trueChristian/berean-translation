@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "html, paragraph 4, Hebrews 1:10–12 quotation",
+      "severity": "major",
+      "source_quote": "And as a vesture shalt thou fold them up, and they shall be changed",
+      "suggested_fix": "החליפו את ״כלבוש תחליפם ויחלפו״ ב״וכמו בגד תקפל אותם, והם ישתנו״, תוך שמירת תגיות ההדגשה וההפניה.",
+      "translation_quote": "כלבוש תחליפם ויחלפו"
+    },
+    {
+      "location": "html, paragraph beginning ״נוסף על כך״",
+      "severity": "major",
+      "source_quote": "yet the Bible tells us to be anxious for nothing and to cast all our cares upon our Lord",
+      "suggested_fix": "החליפו את ״אך התנ״ך אומר לנו״ ב״אך כתבי הקודש אומרים לנו״. ההוראות המצוטטות כאן הן מן הברית החדשה, ולא מן התנ״ך.",
+      "translation_quote": "אך התנ״ך אומר לנו"
+    },
+    {
+      "location": "html, paragraph 4, opening sentence",
+      "severity": "minor",
+      "source_quote": "was designed, created, and expected by Him to be only a temporary reality",
+      "suggested_fix": "החליפו את ״תוכנן, נברא, וציפה שהוא יהיה מציאות זמנית בלבד״ ב״תוכנן ונברא על ידיו מתוך כוונה שיהיה מציאות זמנית בלבד״.",
+      "translation_quote": "תוכנן, נברא, וציפה שהוא יהיה מציאות זמנית בלבד"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

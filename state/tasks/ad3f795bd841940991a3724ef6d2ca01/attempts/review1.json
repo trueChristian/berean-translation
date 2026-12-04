@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:10+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html: 성경 읽기와 기도에 시간을 내라고 권하는 문단\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Take time to read your Bible—your life depends on it for survival!\",\n      \"suggested_fix\": \"성경을 읽을 <strong>시간</strong>을 내십시오. 여러분의 생존이 성경 읽기에 달려 있습니다!\",\n      \"translation_quote\": \"성경을 읽을 <strong>시간</strong>을 내십시오. 살아남으려면 여러분의 생명이 달려 있습니다!\"\n    },\n    {\n      \"location\": \"translation.html: WhatsApp을 소개하는 문단\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"It’s an app that lets you tell others “what’s up”.\",\n      \"suggested_fix\": \"다른 사람들에게 “어떻게 지내는지” 알려 줄 수 있게 해 주는 앱입니다.\",\n      \"translation_quote\": \"다른 사람들에게 “무슨 일이야?”라고 알릴 수 있게 해 주는 앱입니다.\"\n    },\n    {\n      \"location\": \"translation.html: 드와이트 L. 무디의 마지막 말\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Can this be death? Why, it is better than living!\",\n      \"suggested_fix\": \"이것이 죽음인가? 아, 사는 것보다 더 낫구나!\",\n      \"translation_quote\": \"이것이 죽음인가? 왜, 사는 것보다 더 낫구나!\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 96\n}",
+    "content_bytes": 1432,
+    "content_evidence_truncated": false,
+    "content_sha256": "278659952d7fa8d159637dc7d76a709fed7e71c74f3a09725a205cc5ddc5d363",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 443,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 67,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12374,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11271,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12817
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

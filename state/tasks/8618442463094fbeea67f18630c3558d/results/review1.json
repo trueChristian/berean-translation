@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "3d9e9bbf-1172-4be2-b40f-c585c268de33",
+    "response_id": "chatcmpl-ErL3gE2BPTGxHOkiDtgrcB1MlYMnW",
+    "usage": {
+      "completion_tokens": 191,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 82,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2388,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1285,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2579
+    }
+  },
+  "received_at": "2026-12-04T10:53:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: first figure, img alt",
+        "severity": "minor",
+        "source_quote": "Golden sunlight over a dark grassy horizon",
+        "suggested_fix": "Mwangaza wa jua wa dhahabu juu ya upeo wenye nyasi ulio gizani",
+        "translation_quote": "Mwangaza wa jua la dhahabu juu ya upeo wa macho wenye nyasi nyeusi"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "html: मिन्नी की संकोचभरी स्वीकारोक्ति वाले अनुच्छेद का आरंभ",
+      "severity": "major",
+      "source_quote": "Minnie chuckled with Krista over her sheepish confession before explaining herself.",
+      "suggested_fix": "मिन्नी ने क्रिस्टा की संकोचभरी स्वीकारोक्ति पर उसके साथ हँसने के बाद अपनी बात समझाई।",
+      "translation_quote": "मिन्नी ने अपनी संकोचभरी स्वीकारोक्ति पर क्रिस्टा के साथ हँसते हुए फिर अपनी बात समझाई।"
+    },
+    {
+      "location": "html: दूसरे चित्र के बाद पहला अनुच्छेद, आरंभिक वाक्य",
+      "severity": "major",
+      "source_quote": "This incident was occupying my mind the morning after I heard about it",
+      "suggested_fix": "इस घटना के बारे में सुनने के अगले दिन सुबह भी यह बात मेरे मन में घूम रही थी।",
+      "translation_quote": "अगली सुबह, जब मैंने इस घटना के बारे में सुना, तब भी यह बात मेरे मन में घूम रही थी।"
+    },
+    {
+      "location": "html: मरकुस 9:47 वाले अनुच्छेद का अंतिम वाक्य",
+      "severity": "major",
+      "source_quote": "if something causes you to offend, or be offended, cast it far from you.",
+      "suggested_fix": "अगर कोई चीज़ तुम्हारे द्वारा दूसरों को ठोकर खिलाने या तुम्हारे स्वयं ठोकर खाने का कारण बने, तो उसे अपने से दूर फेंक दो।",
+      "translation_quote": "अगर कोई चीज़ तुम्हें ठोकर खिलाए, या तुम्हारे ठोकर खाने का कारण बने, तो उसे अपने से दूर फेंक दो।"
+    },
+    {
+      "location": "html: बच्चे के खुश होने पर माँ की प्रतिक्रिया वाला कोष्ठक",
+      "severity": "minor",
+      "source_quote": "irresistibly, sometimes unreasonably, responds to seeing our children happy",
+      "suggested_fix": "अपने बच्चों को खुश देखकर हम पिघले बिना रह नहीं पाते, कभी-कभी तो विवेक की सीमा से भी परे चले जाते हैं",
+      "translation_quote": "अपने बच्चों को खुश देखकर हम अनूठे ढंग से, कभी-कभी बेतुकेपन की हद तक, पिघल जाते हैं"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

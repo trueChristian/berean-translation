@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:09+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: openingsalinea en alinea beginnend met ‘Als de moeders en vrouwen’\",\n      \"severity\": \"major\",\n      \"source_quote\": \"“What are plain mothers of today telling their daughters ...?”; “The plain churches as a whole are on a terrible slide of immodesty”\",\n      \"suggested_fix\": \"Vertaal ‘plain mothers’ als ‘moeders uit geloofsgemeenschappen die een sobere levensstijl voorstaan’ en ‘The plain churches’ als ‘De kerken die een sobere levensstijl voorstaan’. Zo blijft duidelijk dat het om een specifieke godsdienstige traditie gaat, niet om gewone moeders of eenvoudige kerken.\",\n      \"translation_quote\": \"‘Wat vertellen gewone moeders van vandaag hun dochters ...?’; ‘De eenvoudige kerken als geheel glijden op verschrikkelijke wijze af naar onbescheidenheid’\"\n    },\n    {\n      \"location\": \"html: voorlaatste alinea\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"“the clear difference that God says should exist”\",\n      \"suggested_fix\": \"Vervang ‘welk duidelijke verschil’ door ‘welk duidelijk verschil’.\",\n      \"translation_quote\": \"‘welk duidelijke verschil God zegt dat er moet bestaan’\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1277,
+    "content_evidence_truncated": false,
+    "content_sha256": "6332ef73035ad14de986e51717c47e06162b15aa1e777abc353c2bc18e640db6",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 407,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 85,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6831,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5728,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7238
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

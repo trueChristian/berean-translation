@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:19+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, абзац о наводнении в Джонстауне\",\n      \"severity\": \"major\",\n      \"source_quote\": \"a railroad car which was turned up on end\",\n      \"suggested_fix\": \"Заменить «в железнодорожном вагоне, перевёрнутом на бок» на «в железнодорожном вагоне, вставшем дыбом».\",\n      \"translation_quote\": \"в железнодорожном вагоне, перевёрнутом на бок\"\n    },\n    {\n      \"location\": \"translation.html, blockquote.lyrics, вторая строфа\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Yet in my dreams I’d be\",\n      \"suggested_fix\": \"Заменить строку на «И всё же во сне я был бы», сохранив последующий <br>. Здесь речь о сне Иакова, а не о мечтах.\",\n      \"translation_quote\": \"Тем не менее в мечтах я был бы\"\n    },\n    {\n      \"location\": \"translation.html, первый абзац\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"a person full of life, vivacious, beautiful, talented\",\n      \"suggested_fix\": \"Заменить «человеком, полной жизни, живой, красивой, талантливой» на «полной жизни, живой, красивой и талантливой женщиной».\",\n      \"translation_quote\": \"человеком, полной жизни, живой, красивой, талантливой\"\n    },\n    {\n      \"location\": \"translation.html, первый абзац\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Although she had a full and productive life, it was short, hastened on by her delicate and frail constitution.\",\n      \"suggested_fix\": \"Заменить предложение на «Хотя её жизнь была насыщенной и плодотворной, она оказалась короткой: её конец приблизило хрупкое и слабое здоровье».\",\n      \"translation_quote\": \"Хотя у неё была насыщенная и плодотворная жизнь, она была недолгой, ускоренной её хрупким и слабым здоровьем.\"\n    },\n    {\n      \"location\": \"translation.html, второй абзац, цитата из 101 Hymn Stories\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"her delicate health\",\n      \"suggested_fix\": \"Заменить «её деликатное здоровье» на «её слабое здоровье».\",\n      \"translation_quote\": \"её деликатное здоровье\"\n    },\n    {\n      \"location\": \"translation.html, абзац о наводнении в Джонстауне\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"gazed helplessly\",\n      \"suggested_fix\": \"Удалить посторонний символ внутри слова: «беспомощно наблюдавшей».\",\n      \"translation_quote\": \"бес¬помощно наблюдавшей\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 92\n}",
+    "content_bytes": 3218,
+    "content_evidence_truncated": false,
+    "content_sha256": "499c697eaa291a3c2c66177021b8a708c7dd1ea05bf19d32f7f9047683f81b68",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 782,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 99,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5818,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4715,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6600
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "html, paragraph beginning “John S. og Maria (Horning) Kurtz”",
+      "severity": "major",
+      "source_quote": "John S. and Maria (Horning) Kurtz were my great, great grandparents.",
+      "suggested_fix": "Endre «mine tipp-tipp-oldeforeldre» til «mine tippoldeforeldre».",
+      "translation_quote": "John S. og Maria (Horning) Kurtz var mine tipp-tipp-oldeforeldre."
+    },
+    {
+      "location": "html, second paragraph",
+      "severity": "minor",
+      "source_quote": "‘Six feet’ has become a well-recognized unit of measurement.",
+      "suggested_fix": "Erstatt «To meter» med «Seks fot» for å bevare avstanden som er oppgitt i kilden.",
+      "translation_quote": "«To meter» er blitt en velkjent måleenhet."
+    },
+    {
+      "location": "html, first paragraph under “Samvittigheten i krise”",
+      "severity": "minor",
+      "source_quote": "while ‘disobeying the civil authorities’",
+      "suggested_fix": "Endre «når de ‘ulydiger de sivile myndighetene’» til «når de ‘er ulydige mot de sivile myndighetene’», med samme anførselstegn som ellers i teksten.",
+      "translation_quote": "når de «ulydiger de sivile myndighetene»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

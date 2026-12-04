@@ -5,11 +5,131 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "975f36cd97504185a6fad1bf6ebc5819",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1696,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 77,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10729,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9626,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12425
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, paragraph beginning “Dawid en sy manne”",
+      "severity": "major",
+      "source_quote": "decided to pursue to the Amalekites out into the desert",
+      "suggested_fix": "Vervang “die Amalekiete uit die woestyn agterna te jaag” met “die Amalekiete die woestyn in agterna te jaag”.",
+      "translation_quote": "besluit om die Amalekiete uit die woestyn agterna te jaag"
+    },
+    {
+      "location": "html, first paragraph under “Maak die belangrikste dinge eerste”",
+      "severity": "major",
+      "source_quote": "stop spending time in prayer and devotions",
+      "suggested_fix": "Vervang “stop om tyd in gebed en devosies deur te bring” met “hou op om tyd aan gebed en stiltetyd te bestee”.",
+      "translation_quote": "stop om tyd in gebed en devosies deur te bring"
+    },
+    {
+      "location": "html, paragraph beginning “So dikwels is die swaar las”",
+      "severity": "major",
+      "source_quote": "rather than claiming a mythical promise",
+      "suggested_fix": "Vervang “eerder as om ’n mitiese belofte te maak” met “eerder as om my op ’n denkbeeldige belofte te beroep”.",
+      "translation_quote": "eerder as om ’n mitiese belofte te maak"
+    },
+    {
+      "location": "html, second paragraph",
+      "severity": "minor",
+      "source_quote": "she was seeing a specialist",
+      "suggested_fix": "Vervang “het sy by ’n spesialis gesien” met “was sy onder behandeling by ’n spesialis”.",
+      "translation_quote": "het sy by ’n spesialis gesien"
+    },
+    {
+      "location": "html, paragraphs describing kidney function and kidney burnout",
+      "severity": "minor",
+      "source_quote": "my eye went to my patient’s kidney function and stopped; her kidneys would shut down completely; putting out more than they were taking in",
+      "suggested_fix": "Gebruik onderskeidelik “My oog het dadelik op my pasiënt se nierfunksie geval en daar vasgesteek”, “haar niere heeltemal ophou funksioneer” en “hulle meer afgee as wat hulle inneem”.",
+      "translation_quote": "My oog het vinnig na my pasiënt se nierfunksie gegaan en opgehou; haar niere heeltemal volstaan en stop; meer uitset as inset kry"
+    },
+    {
+      "location": "html, paragraph beginning “Oor die duisende jare”",
+      "severity": "minor",
+      "source_quote": "this inland body of water; It is a body of water",
+      "suggested_fix": "Vervang “hierdie binnelandse watersentrum” met “hierdie binnelandse watermassa” en “’n watersentrum” met “’n watermassa”.",
+      "translation_quote": "hierdie binnelandse watersentrum; Dit is ’n watersentrum"
+    },
+    {
+      "location": "html, paragraph beginning “Nóg situasie”",
+      "severity": "minor",
+      "source_quote": "Neither situation is healthy; invest their time and talents",
+      "suggested_fix": "Gebruik “Nie een van die twee situasies is gesond nie” en vervang “hulle te laat belê in hul tyd en talente” met “hulle sover te kry om hul tyd en talente in te span”.",
+      "translation_quote": "Nóg situasie is gesond; hulle te laat belê in hul tyd en talente"
+    },
+    {
+      "location": "html, paragraph beginning “So het Dawid”",
+      "severity": "minor",
+      "source_quote": "looked down on the men; those faint-hearted men",
+      "suggested_fix": "Vervang “het neergebly op die manne” met “het neergesien op die manne” en “vreeshartige” met “vreesagtige”.",
+      "translation_quote": "het neergebly op die manne; daardie vreeshartige manne"
+    },
+    {
+      "location": "html, first figure, img alt",
+      "severity": "minor",
+      "source_quote": "a potted plant",
+      "suggested_fix": "Vervang “’n potplante” met “’n potplant”, met behoud van die res van die alt-teks en alle beeldkenmerke.",
+      "translation_quote": "’n potplante"
+    },
+    {
+      "location": "html, paragraph beginning “Jy mag vind”",
+      "severity": "minor",
+      "source_quote": "Little things bother or aggravate you, and you find yourself smothering angry retorts.",
+      "suggested_fix": "Vervang die sin met “Klein dinge pla of irriteer jou, en jy betrap jouself dat jy kwaai antwoorde moet onderdruk.”",
+      "translation_quote": "Klein dinge pla of erger jou, en jy vind jouself terughou van woedende terugslae."
+    },
+    {
+      "location": "html, paragraph beginning “Dit is belangrik om te besef”",
+      "severity": "minor",
+      "source_quote": "Your family must deal with you and your “grumpiness.”",
+      "suggested_fix": "Vervang die sin met “Jou gesin moet jou en jou ‘brommerigheid’ hanteer.”",
+      "translation_quote": "Jou gesin moet met jou en jou “mierigheid” besig wees."
+    },
+    {
+      "location": "html, first paragraph under “Maak ’n prioriteitslys”",
+      "severity": "minor",
+      "source_quote": "end up feeling scattered",
+      "suggested_fix": "Vervang “eindig gevoel gekruimel” met “voel uiteindelik versplinterd”.",
+      "translation_quote": "eindig gevoel gekruimel"
+    },
+    {
+      "location": "html, first and fourth paragraphs under “Sit tegnologie neer”",
+      "severity": "minor",
+      "source_quote": "Part of making rest time truly restful; we have time away that is simply not restful",
+      "suggested_fix": "Gebruik “Om rustyd werklik rusgewend te maak” in die eerste sin en vervang “het ons afwesighede wat eenvoudig nie rusgewend is nie” met “is ons tyd weg van die werk eenvoudig nie rusgewend nie”.",
+      "translation_quote": "’n Deel van om rusregtig ontspannend te maak; het ons afwesighede wat eenvoudig nie rusgewend is nie"
+    },
+    {
+      "location": "html, paragraph beginning “Wanneer ek lees”",
+      "severity": "minor",
+      "source_quote": "They would take some time off",
+      "suggested_fix": "Vervang “Hulle sou tyd neem” met “Hulle sou ’n tyd lank verlof neem”.",
+      "translation_quote": "Hulle sou tyd neem"
+    }
+  ],
   "id": "799880c26e65c19ffcca306be662ff35",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "afr",
@@ -98,11 +218,13 @@
     }
   },
   "protected": false,
+  "quality_score": 86,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/424016ec077ce60b7ce19dc1c1e702f6403927db5e19e2310bed3e34f10db986.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +237,7 @@
     "total_reserved_usd": 0.781432,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "28073e361d20840e4b86554b9fb0dc665e6272c0d3acf705cd41f2c5576aaa35",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, ‘바이러스가 우리 가족에게 닥치다’ 아래 두 번째 문단 첫 문장",
+      "severity": "minor",
+      "source_quote": "For myself, I was so sick from the virus that I wasn’t able to work for over two months.",
+      "suggested_fix": "첫 문장을 “저는 바이러스로 너무 심하게 앓아 두 달 넘게 일을 할 수 없었습니다.”로 수정하십시오.",
+      "translation_quote": "저는 바이러스에 너무 심하게 앓아 두 달 넘게 일을 할 수 없었습니다."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

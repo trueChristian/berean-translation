@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html — “…একটি গান” অংশের দ্বিতীয় অনুচ্ছেদ\",\"severity\":\"major\",\"source_quote\":\"but does not coincide with that of the babe in the meager manger.\",\"suggested_fix\":\"“কিন্তু স্বল্পসম্বল গোয়ালঘরের শিশুটির শান্তির সঙ্গে মেলে না” বদলে লিখুন “কিন্তু অনাড়ম্বর পশুখাদ্যের পাত্রে শোয়ানো শিশুটির শান্তির সঙ্গে মেলে না”। বিদ্যমান HTML অপরিবর্তিত রাখুন।\",\"translation_quote\":\"কিন্তু স্বল্পসম্বল গোয়ালঘরের শিশুটির শান্তির সঙ্গে মেলে না।\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 995,
+    "content_evidence_truncated": false,
+    "content_sha256": "46b1555a010de4f94b8c712880bdb1953b8b62312628cc44ba1c76357fc2b160",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 322,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 149,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9976,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8873,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10298
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "html, Absatz über die kirchlichen Spannungen im 19. Jahrhundert",
+      "severity": "major",
+      "source_quote": "in the mid–1800s",
+      "suggested_fix": "Ersetze „Mitte des 1800. Jahrhunderts“ durch „Mitte des 19. Jahrhunderts“.",
+      "translation_quote": "Mitte des 1800. Jahrhunderts"
+    },
+    {
+      "location": "html, section#bridges-lyrics, zweite Strophe, dritte Zeile",
+      "severity": "major",
+      "source_quote": "Fruit of the mystic Rose as of that Rose the Stem:",
+      "suggested_fix": "Ersetze die Zeile durch „Frucht der mystischen Rose und zugleich jener Rose Stamm:<br>“. So bleibt die doppelte Aussage erhalten, dass Christus sowohl Frucht als auch Stamm der Rose ist.",
+      "translation_quote": "Frucht der mystischen Rose, wie des Rosenstammes Teil:"
+    },
+    {
+      "location": "html, section#thring-lyrics, zweite Strophe, vierte Zeile",
+      "severity": "major",
+      "source_quote": "And takes and bears them for His own, that all in Him may rest.",
+      "suggested_fix": "Ersetze die Zeile durch „Und all dieses Leid für die Seinen auf sich nimmt und trägt, damit alle in Ihm Ruhe finden mögen.“",
+      "translation_quote": "Und nimmt und trägt sie für sein Eigen, damit alle in Ihm Ruhe finden mögen."
+    },
+    {
+      "location": "html, section#bridges-lyrics, erste Strophe, zweite Zeile",
+      "severity": "minor",
+      "source_quote": "Hark! how the heavenly anthems drowns all music but its own;",
+      "suggested_fix": "Ersetze die Zeile durch „Hört! Wie die himmlischen Lobgesänge alle andere Musik übertönen;<br>“.",
+      "translation_quote": "Hört! wie die himmlischen Anthemen jede Musik verschlingen, außer ihrer eigenen;"
+    },
+    {
+      "location": "html, section#thring-lyrics, erste Strophe, Zeilen 1–2; letzte Strophe, letzte Zeile",
+      "severity": "minor",
+      "source_quote": "Crown Him with crowns of gold, all nations great and small, / Crown Him, ye martyred saints of old ... Crown Him, ye kings, with many crowns",
+      "suggested_fix": "Ändere an diesen drei Stellen den Imperativ „Kröne Ihn“ zu „Krönt Ihn“, da jeweils mehrere Angesprochene folgen. Behalte die übrigen Zeilen und HTML-Tags bei.",
+      "translation_quote": "Kröne Ihn mit goldenen Kronen, alle Völker groß und klein, / Kröne Ihn, ihr gemarterten Heiligen von einst ... Kröne Ihn, ihr Könige, mit vielen Kronen"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

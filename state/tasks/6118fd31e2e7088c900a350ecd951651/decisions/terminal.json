@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html, Absatz 5, Predigerzitat",
+      "severity": "minor",
+      "source_quote": "of making many books there is no end",
+      "suggested_fix": "Ersetzen Sie „Bei der Herstellung vieler Bücher ist kein Ende“ durch „Das Verfassen vieler Bücher nimmt kein Ende“.",
+      "translation_quote": "Bei der Herstellung vieler Bücher ist kein Ende"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}
