@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "f69f0d72-4ed7-47b5-b5ae-34f11a89564d",
+    "response_id": "chatcmpl-ErK8vh3GNNJj1BjDKJr6NQMjUvi7a",
+    "usage": {
+      "completion_tokens": 337,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 122,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6773,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5670,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7110
+    }
+  },
+  "received_at": "2026-12-04T09:52:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html: p.lead > span.drop-cap",
+        "severity": "minor",
+        "source_quote": "<span class=\"drop-cap\">M</span>any people ask",
+        "suggested_fix": "ابتدائی عبارت کو <span class=\"drop-cap\">ب</span>ہت سے لوگ پوچھتے ہیں میں تبدیل کریں تاکہ انگریزی حرف باقی نہ رہے۔",
+        "translation_quote": "<span class=\"drop-cap\">M</span>بہت سے لوگ پوچھتے ہیں"
+      },
+      {
+        "location": "translation.html: Acts 16:25 quotation",
+        "severity": "minor",
+        "source_quote": "And at midnight Paul and Silas prayed",
+        "suggested_fix": "”اور آدھی رات کے قریب پولس اور سیلاس“ کو ”اور آدھی رات کو پولس اور سیلاس“ سے بدلیں۔",
+        "translation_quote": "اور آدھی رات کے قریب پولس اور سیلاس دعا کر رہے"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

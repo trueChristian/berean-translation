@@ -5,11 +5,48 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "d121118b18d44529a0f104678db9ce54",
   "campaign": "auto-fc9945f01eaa2b633f9768a278e7dfd1bf56ec3bb8987e2a9ac069b6e21e5d54",
   "created_at": "2026-11-14T21:44:27+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 337,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 122,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6773,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5670,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7110
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html: p.lead > span.drop-cap",
+      "severity": "minor",
+      "source_quote": "<span class=\"drop-cap\">M</span>any people ask",
+      "suggested_fix": "ابتدائی عبارت کو <span class=\"drop-cap\">ب</span>ہت سے لوگ پوچھتے ہیں میں تبدیل کریں تاکہ انگریزی حرف باقی نہ رہے۔",
+      "translation_quote": "<span class=\"drop-cap\">M</span>بہت سے لوگ پوچھتے ہیں"
+    },
+    {
+      "location": "translation.html: Acts 16:25 quotation",
+      "severity": "minor",
+      "source_quote": "And at midnight Paul and Silas prayed",
+      "suggested_fix": "”اور آدھی رات کے قریب پولس اور سیلاس“ کو ”اور آدھی رات کو پولس اور سیلاس“ سے بدلیں۔",
+      "translation_quote": "اور آدھی رات کے قریب پولس اور سیلاس دعا کر رہے"
+    }
+  ],
+  "finished_at": "2026-12-04T09:52:12+00:00",
   "id": "e41076f424ed643184659ed5f820355d",
   "issue_id": "6e9cf4e6-6ef1-561b-bb76-7115af85e763",
   "language": "urd",
@@ -98,9 +135,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/260c1bc0a2e60abb03e2696891df670db54b5adc252d489f975c9c12eb5a6e38.json",
   "stage": "review1",
   "stage_budget": {
@@ -115,7 +154,7 @@
     "total_reserved_usd": 0.746319,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 0,
   "translation_key": "65790b7f3f0557bbd4601849b5efe70a6391326d0f3933cef69b6e6d8bb48d72",
   "translation_model_actual": "gpt-6-luna"

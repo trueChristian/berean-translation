@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T09:52:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html: p.lead > span.drop-cap\",\"severity\":\"minor\",\"source_quote\":\"<span class=\\\"drop-cap\\\">M</span>any people ask\",\"suggested_fix\":\"ابتدائی عبارت کو <span class=\\\"drop-cap\\\">ب</span>ہت سے لوگ پوچھتے ہیں میں تبدیل کریں تاکہ انگریزی حرف باقی نہ رہے۔\",\"translation_quote\":\"<span class=\\\"drop-cap\\\">M</span>بہت سے لوگ پوچھتے ہیں\"},{\"location\":\"translation.html: Acts 16:25 quotation\",\"severity\":\"minor\",\"source_quote\":\"And at midnight Paul and Silas prayed\",\"suggested_fix\":\"”اور آدھی رات کے قریب پولس اور سیلاس“ کو ”اور آدھی رات کو پولس اور سیلاس“ سے بدلیں۔\",\"translation_quote\":\"اور آدھی رات کے قریب پولس اور سیلاس دعا کر رہے\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 904,
+    "content_evidence_truncated": false,
+    "content_sha256": "9c83262582165a97ea907e5548f8615017c5cd33e15df949a488eb5db5900bcf",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 337,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 122,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6773,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5670,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7110
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}
