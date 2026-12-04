@@ -1,0 +1,276 @@
+{
+  "article_id": "6485a6ed-e76f-4142-9e27-e649823cb1a3",
+  "automatic_previous_task": "500821e9e9ee7b80801fa4aa797b4327",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "batch": "3910cc0e4d7b4a8aadd521208e15be12",
+  "campaign": "auto-1944afb2238ed65f3f007144e0d5872166cc5be98efa00f3e21d0232f58aa5b8",
+  "created_at": "2026-12-04T09:41:49+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "html, paragraph 2",
+      "severity": "major",
+      "source_quote": "God would have our hearts stirred ... to work for Him and His Kingdom",
+      "suggested_fix": "החליפו את המשפט ב: ״אך אלוהים רוצה לעורר את לבנו שלא להסתבך בהסחות הדעת האלה, אלא לפעול למענו ולמען מלכותו.״",
+      "translation_quote": "אלוהים רוצה שבלבנו ייגרש התשוקה ... לעבוד בעד־וּבשׁלטון שלו"
+    },
+    {
+      "location": "html, paragraphs beginning הדבר האחד and שוב",
+      "severity": "major",
+      "source_quote": "foolishness or looseness; concerning foolishness and looseness",
+      "suggested_fix": "החליפו את ״רַשׁוּת״ ואת ״רשות״ ב״פריקת עול״ בשני המקומות.",
+      "translation_quote": "טיפשות או רַשׁוּת; לגבי טיפשות ורשות"
+    },
+    {
+      "location": "html, quotation of 1 Peter 3:3-6",
+      "severity": "major",
+      "source_quote": "Whose adorning let it not be that outward adorning ... whose daughters ye are, as long as ye do well, and are not afraid with any amazement",
+      "suggested_fix": "החליפו את תוכן תגית em בתרגום מובן: ״אל תתעטרו בקישוט חיצוני של קליעת שיער, ענידת זהב או לבישת בגדים; אלא באדם הנסתר שבלב, בקישוט שאינו מתכלה של רוח ענווה ושקטה, היקרה מאוד בעיני אלוהים. כך התעטרו בעבר גם הנשים הקדושות שבטחו באלוהים והיו כפופות לבעליהן. כך צייתה שרה לאברהם וקראה לו אדוני. אתן בנותיה כל עוד אתן עושות טוב ואינכן נבהלות משום פחד – איגרת פטרוס הראשונה 3:3-6.״",
+      "translation_quote": "בְּעִישַׁת הַשֵּׂעָר וּשְׁאַת־תְּכֵלֶת ... בַּנֶּשֶׁךְ הַבְּלִי־הִתְפָּרֵק ... הַמַּשְׁתַּחֲוֹת לְאֱלֹהִים, וְהִתְיַחֲסוּ לְבַעֲלֵיהֶן"
+    },
+    {
+      "location": "html, all Scripture references",
+      "severity": "minor",
+      "source_quote": "Matthew 5:8; 1 Peter 3:3-6; Psalm 19:7; Proverbs 9:10; 2 Timothy 2:4-22; Hebrews 11:17; Genesis 22:13; 1 Timothy 2:9-10; Titus 2:11-12; Isaiah 61:10; Revelation 21:2-3; Galatians 6:7; Matthew 10:28; John 14:6-7",
+      "suggested_fix": "השתמשו בשמות הספרים בעברית בכל ההפניות: מתי; איגרת פטרוס הראשונה; תהילים; משלי; האיגרת השנייה אל טימותיאוס; האיגרת אל העברים; בראשית; האיגרת הראשונה אל טימותיאוס; האיגרת אל טיטוס; ישעיהו; ההתגלות; האיגרת אל הגלטים; מתי; יוחנן. שמרו על כל המספרים והמיקומים.",
+      "translation_quote": "Matthew 5:8; 1 Peter 3:3-6; Psalm 19:7; Proverbs 9:10; 2 Timothy 2:4-22; Hebrews 11:17; Genesis 22:13; 1 Timothy 2:9-10; Titus 2:11-12; Isaiah 61:10; Revelation 21:2-3; Galatians 6:7; Matthew 10:28; John 14:6-7"
+    },
+    {
+      "location": "html, paragraph beginning כמה יפה",
+      "severity": "major",
+      "source_quote": "when we become born again ... Let us not make Him ashamed to call us His sons and daughters",
+      "suggested_fix": "החליפו את ״כשאנו נאספים מחדש מלידה רוחנית״ ב״כשאנו נולדים מחדש״ ואת המשפט האחרון ב״אל נגרום לו להתבייש לקרוא לנו בניו ובנותיו.״",
+      "translation_quote": "כשאנו נאספים מחדש מלידה רוחנית ... אל נבישו אותו בקריאתנו לבנו בנים ובנותיו"
+    },
+    {
+      "location": "html, definition of Meek",
+      "severity": "major",
+      "source_quote": "Meek: mild of temper ... yielding, given to forbearance under injuries",
+      "suggested_fix": "החליפו את ההגדרה ב״עניו: בעל מזג נוח; רך; עדין; אינו מתרגז או כועס בקלות; נכון לוותר ולנהוג באורך רוח כשפוגעים בו.״",
+      "translation_quote": "ענוּת: שְׁלֵמוּת מזג ... פְּנִיָּה, מתאיירת לסבול תחת פגיעות"
+    },
+    {
+      "location": "html, definitions of Afraid and Amazement",
+      "severity": "major",
+      "source_quote": "Afraid: impressed with fear or apprehension. Amazement: astonishment; confusion or perplexity from a sudden impression of fear, surprise, or wonder.",
+      "suggested_fix": "החליפו את שני תכני הפסקאות, תוך שמירת תגיות p: ״מפוחד: אחוז פחד או חשש.״ ו״תדהמה: השתאות; בלבול או מבוכה הנובעים מתחושה פתאומית של פחד, הפתעה או פליאה.״",
+      "translation_quote": "מפוחד: מרוקן פחד או חשש. תּוּמָה: תדהמה; בלבול או שלמות מהתלחששות פתאומית"
+    },
+    {
+      "location": "html, paragraph beginning אנו בנות שרה",
+      "severity": "major",
+      "source_quote": "The law of the LORD is perfect, converting the soul ... The fear of the LORD is the beginning of wisdom",
+      "suggested_fix": "בתוך תגיות em החליפו את הציטוט הראשון ב״תורת יהוה <strong>שלמה,</strong> משיבה את הנפש… – תהילים 19:7.״ ואת השני ב״יראת יהוה היא ראשית החוכמה״.",
+      "translation_quote": "תּוֹרַת יְהוָה תָּמָה מְשַׁבֶּת־נָפֶשׁ ... יִרְאַת יְהוָה רֵאשִׁית דַּעַת"
+    },
+    {
+      "location": "html, quotation of 2 Timothy 2:4-22",
+      "severity": "major",
+      "source_quote": "that he may please him who hath chosen him to be a soldier. But shun profane and vain babblings ... Flee also youthful lusts: but follow righteousness, faith, charity, peace",
+      "suggested_fix": "החליפו את תוכן em ב״איש הנלחם אינו מסתבך בענייני החיים האלה, כדי למצוא חן בעיני מי שבחר בו להיות חייל. הימנע מדברי הבל ריקים המחללים את הקודש, כי הם יובילו לעוד רשעות. ברח גם מתאוות הנעורים, ורדוף צדק, אמונה, אהבה ושלום, יחד עם הקוראים אל האדון בלב טהור – האיגרת השנייה אל טימותיאוס 2:4-22.״",
+      "translation_quote": "לְמַעַן יַעֲשֶׂה אֶת־אֲשֶׁר בָּחַר־בוֹ ... וּמְהֵרֲצוּ פִּלֵּלוֹת בּוּזִים ... וּבְרַחוֹק תַּחְמֹדְנוּת ... וּבַעֲקֵב שָׁמְעוּ צֶדֶק"
+    },
+    {
+      "location": "html, definitions of Shun, Profane, Pure",
+      "severity": "major",
+      "source_quote": "Shun: to avoid; Profane: irreverent to anything sacred; Pure: ... incorrupt",
+      "suggested_fix": "החליפו את כותרת ההגדרה ״הָמִּר״ ב״להימנע״, את ״חֲלָל״ ב״מחלל קודש״, ואת ״בלתי־נבלע״ ב״שאינו מושחת״.",
+      "translation_quote": "הָמִּר: להמנע; חֲלָל: חוסר יראת כבוד; טָהוֹר: ... בלתי־נבלע"
+    },
+    {
+      "location": "html, paragraph beginning האם שיחתנו",
+      "severity": "major",
+      "source_quote": "Is our talk centered on the Bible",
+      "suggested_fix": "החליפו את ״בתנ״ך״ ב״בכתבי הקודש״ כדי לכלול גם את הברית החדשה.",
+      "translation_quote": "האם שיחתנו מתמקדת בתנ\"ך"
+    },
+    {
+      "location": "html, definition of Righteousness",
+      "severity": "major",
+      "source_quote": "Righteousness: the active and passive obedience of Christ, by which the law of God is fulfilled.",
+      "suggested_fix": "החליפו את תוכן הפסקה ב״צדקה: הציות הפעיל והסביל של המשיח, שבאמצעותו מתקיימת תורת אלוהים.״",
+      "translation_quote": "צֶדֶק: הישר והצייתנות הפעילה והסבילה של המשיח, שעל־ידי הם מקיימים את תורת אלוהים"
+    },
+    {
+      "location": "html, paragraph beginning מהי מציאות אמונתנו",
+      "severity": "major",
+      "source_quote": "shun ungodliness because it will lead to more ungodliness",
+      "suggested_fix": "החליפו את ״להמנע מאי־הלכות כי הדבר יוליך לעוד אי־הלכות״ ב״להימנע מרשעות כי היא תוביל לעוד רשעות״.",
+      "translation_quote": "להמנע מאי־הלכות כי הדבר יוליך לעוד אי־הלכות"
+    },
+    {
+      "location": "html, quotation of 1 Timothy 2:9-10",
+      "severity": "major",
+      "source_quote": "with shamefacedness and sobriety ... women professing godliness",
+      "suggested_fix": "החליפו את תוכן em ב״בדומה לכך, על הנשים להתעטר בלבוש צנוע, בביישנות ובשיקול דעת; לא בשיער קלוע, בזהב, בפנינים או בבגדים יקרים, אלא במעשים טובים, כראוי לנשים המצהירות על יראת אלוהים – האיגרת הראשונה אל טימותיאוס 2:9-10.״",
+      "translation_quote": "בְּחֶשְׁפּוּת וּבְשִׁקְרוּת ... בְּהִזְרְקוּת יְקָרָה ... נָשִׁים הַמַּגִּידוֹת צְדָקָה"
+    },
+    {
+      "location": "html, definitions of Shamefacedness and Sobriety",
+      "severity": "major",
+      "source_quote": "Shamefacedness: bashfulness; excess of modesty. Sobriety: habitual soberness",
+      "suggested_fix": "החליפו את ״חֶסְרוֹן בְּבַשָּׁה״ ב״ביישנות״ ואת ״שִׁכּוּרִיוּת מְשׁוּנֶה״ ב״פכחות״.",
+      "translation_quote": "חֶסְרוֹן בְּבַשָּׁה: ביישנות; שִׁכּוּרִיוּת מְשׁוּנֶה: פכחות מתמשכת"
+    },
+    {
+      "location": "html, quotation of Titus 2:11-12",
+      "severity": "major",
+      "source_quote": "denying ungodliness and worldly lusts ... soberly, righteously, and godly, in this present world",
+      "suggested_fix": "החליפו את תוכן em ב״כי חסד אלוהים המביא ישועה נגלה לכל בני האדם, והוא מלמד אותנו להתנער מרשעות ומתאוות העולם ולחיות בפכחות, בצדקה וביראת אלוהים בעולם הנוכחי – האיגרת אל טיטוס 2:11-12.״",
+      "translation_quote": "לְהִכָּחֵשׁ לְאֵימוּת ... וּבְיְרוּשָׁת אֱלֹהִים בַּעֲתָה הִוא"
+    },
+    {
+      "location": "html, quotation of Isaiah 61:10",
+      "severity": "major",
+      "source_quote": "as a bride adorneth herself with her jewels",
+      "suggested_fix": "החליפו את ״וּכְכַלָּה מְקַשֶּׁטֶת עַצְמָהּ בְּתְכֵלֶתָהּ״ ב״וככלה המתקשטת בתכשיטיה״.",
+      "translation_quote": "וּכְכַלָּה מְקַשֶּׁטֶת עַצְמָהּ בְּתְכֵלֶתָהּ"
+    },
+    {
+      "location": "html, quotation of Revelation 21:2-3",
+      "severity": "major",
+      "source_quote": "a bride adorned for her husband ... they shall be his people, and God himself shall be with them, and be their God",
+      "suggested_fix": "החליפו את ״מְחֻנָּקֶת״ ב״מקושטת״ ואת הסיום מ״וְיֵשְׁבֶה בָּהֶם״ ואילך ב״והוא ישכון עמם, והם יהיו עמו, ואלוהים עצמו יהיה עמם ויהיה אלוהיהם – ההתגלות 21:2-3.״",
+      "translation_quote": "כְּכַלָּה מְחֻנָּקֶת ... וְיֵשְׁבֶה בָּהֶם, וְהִנֵּה עַמּוֹ וְהָאֱלֹהִים יִהְיוּ עִמָּם"
+    },
+    {
+      "location": "html, paragraph beginning זכרו הזמן",
+      "severity": "major",
+      "source_quote": "will affect where we spend eternity",
+      "suggested_fix": "החליפו את ״ישפיעו על מקום שהראנו לנצחיות״ ב״ישפיעו על המקום שבו נבלה את הנצח״.",
+      "translation_quote": "ישפיעו על מקום שהראנו לנצחיות"
+    },
+    {
+      "location": "html, quotation of Galatians 6:7 and following sentence",
+      "severity": "major",
+      "source_quote": "God is not mocked ... not just for the unconverted",
+      "suggested_fix": "החליפו את ״אֵין אֱלֹהִים מְתַלֵּחַ״ ב״אי אפשר להתל באלוהים״ ואת ״ללא־נוצרי״ ב״למי שטרם שב אל אלוהים״.",
+      "translation_quote": "אֵין אֱלֹהִים מְתַלֵּחַ ... לא רק ללא־נוצרי"
+    },
+    {
+      "location": "html, final paragraph, Matthew 10:28",
+      "severity": "major",
+      "source_quote": "destroy both soul and body in hell",
+      "suggested_fix": "החליפו את ״בַּשְּׁאוֹל״ ב״בגיהינום״.",
+      "translation_quote": "לְאַבְדֵהוּ גַּם־נֶפֶשׁ וְגַם־בָּשָׂר בַּשְּׁאוֹל"
+    },
+    {
+      "location": "html, final paragraph, John 14:6-7",
+      "severity": "major",
+      "source_quote": "from henceforth ye know him, and have seen him",
+      "suggested_fix": "החליפו את ״וּמֵעַתָּה תֵּדְעוּ אוֹתִי וְרָאִיתֶם אוֹתוֹ״ ב״ומעתה אתם מכירים אותו וראיתם אותו״.",
+      "translation_quote": "וּמֵעַתָּה תֵּדְעוּ אוֹתִי וְרָאִיתֶם אוֹתוֹ"
+    }
+  ],
+  "id": "3f94bd2a666da28a41bdadb413d0eaac",
+  "issue_id": "377baa09-4d0f-5fa0-a5b2-d1e98807db01",
+  "language": "heb",
+  "model": "gpt-6-astra",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6-astra",
+  "source_snapshot": "state/sources/8318b57a6ada492a7c60f08b638ec3749b04818458e4f26c4da97c0bb96e2624.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 1.181394,
+      "review2": 2.067163
+    },
+    "total_reserved_usd": 3.248557,
+    "version": 1
+  },
+  "status": "in_batch",
+  "translation_attempts": 1,
+  "translation_key": "645f3b0dd9dba2fa145399753da1e466b9d79164115d769d8a631979fc803973",
+  "translation_model_actual": "gpt-5-mini-2025-08-07"
+}
