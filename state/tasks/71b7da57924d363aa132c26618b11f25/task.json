@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "54b3d2dbd9114b1cab4fe825af854ed8",
   "campaign": "auto-e94260d02f631c53c377e8e437d615a0fafd9bfdd882e5c7f8305a34ba04da96",
   "created_at": "2026-11-21T01:44:22+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 12179
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 67,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 35,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7917,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7914,
+          "cached_tokens": 0
+        },
+        "total_tokens": 7984
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html، عنوان «بیداری یا موت» کے بعد پہلا پیراگراف، مائیکل براؤن کا اقتباس",
-      "severity": "major",
-      "source_quote": "He answers dependent prayers.",
-      "suggested_fix": "وہ اُن دعاؤں کا جواب دیتا ہے جو اُس پر انحصار کرتے ہوئے کی جاتی ہیں۔",
-      "translation_quote": "وہ اپنے اوپر انحصار کرتے ہوئے کی گئی دعاؤں کا جواب دیتا ہے۔"
-    },
-    {
-      "location": "html، پہلا پیراگراف، چک اسمتھ کے ذکر سے پہلے",
-      "severity": "minor",
-      "source_quote": "fervent praying",
-      "suggested_fix": "«پُر fervor دعاؤں» کو «پُرسوز دعاؤں» سے بدلیں۔",
-      "translation_quote": "پُر fervor دعاؤں"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T09:03:09+00:00",
   "id": "71b7da57924d363aa132c26618b11f25",
   "issue_id": "14962b7b-2d94-5b43-a4c6-bbb78f074d1a",
   "language": "urd",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/b8e84c6ac2371f97ffbabe7b6084751e2c3708d2cb234f7339f556b830577afa.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 0.588495,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "59c6af529e48a18151a99afd7610829371425facdfe6a9b50a5c2c302acba8b6",
   "translation_model_actual": "gpt-6.1-sol"
