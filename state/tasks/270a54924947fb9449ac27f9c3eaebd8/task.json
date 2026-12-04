@@ -5,10 +5,31 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8a07aced0c28403f80b1f9a8ea382ec8",
   "campaign": "auto-bc9bc7091ca54778fb4f19b580ea0194ec0f08980fa71e31ee29c288afb4211f",
   "created_at": "2026-12-04T12:21:45+00:00",
-  "events": [],
+  "events": [
+    {
+      "model": "gpt-6-astra",
+      "stage": "correct",
+      "usage": {
+        "completion_tokens": 8096,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 74,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15591,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14556,
+          "cached_tokens": 1032
+        },
+        "total_tokens": 23687
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
   "findings": [
     {
       "location": "html: aya ya kwanza chini ya “Tohara ya kiroho”, sentensi ya kwanza",
@@ -110,7 +131,7 @@
   "review_attempts": 0,
   "review_model": "gpt-6-astra",
   "source_snapshot": "state/sources/94cb7a658277159ce6f1cd92090a80152f7fd02c7630fd3f9c991cc9b9895a09.json",
-  "stage": "correct",
+  "stage": "review2",
   "stage_budget": {
     "initial_stage": "correct",
     "max_candidate_bytes": 120000,
@@ -122,8 +143,8 @@
     "total_reserved_usd": 4.9679,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "27fc7b3dd5b2b4c4866c5df64ea5b35ece67a72843cf23b1513a205e74e751eb",
-  "translation_model_actual": "gpt-6.1-sol"
+  "translation_model_actual": "gpt-6-astra"
 }
