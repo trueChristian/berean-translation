@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ec6d1312-4f16-4699-adc3-87aba247d10d",
+    "response_id": "chatcmpl-Er3lTYmGF0KMU6q3xxP7iZFjXIQgc",
+    "usage": {
+      "completion_tokens": 954,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 787,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9452,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9449,
+        "cached_tokens": 0
+      },
+      "total_tokens": 10406
+    }
+  },
+  "received_at": "2026-12-04T07:52:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "অনুচ্ছেদ ৭",
+        "severity": "major",
+        "source_quote": "“I was working with God for His desire to seek a godly seed in me!”",
+        "suggested_fix": "“আমি ঈশ্বরের সঙ্গে কাজ করছিলাম, যাতে আমার মাধ্যমে ঈশ্বরভক্ত সন্তানদের এক বংশধারা গড়ে তোলার তাঁর আকাঙ্ক্ষা পূর্ণ হয়!”",
+        "translation_quote": "“আমার মধ্যে ঈশ্বরভক্ত সন্তানসম্ভবা এক বংশধারা গড়ে তোলার তাঁর আকাঙ্ক্ষা পূরণে আমি ঈশ্বরের সঙ্গে কাজ করছি!”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}
