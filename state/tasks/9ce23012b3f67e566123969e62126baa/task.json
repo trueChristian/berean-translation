@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e422ea1b2c41471e9bfcc82de63f13a2",
   "campaign": "auto-1d3988c34895954da01f87e94b4989f8f51d5f5499048ebeba60a40331caacf3",
   "created_at": "2026-12-01T10:50:10+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 11507
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 421,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 389,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8131,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8128,
+          "cached_tokens": 0
+        },
+        "total_tokens": 8552
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Article, paragraph 6",
-      "severity": "major",
-      "source_quote": "a clear conversion",
-      "suggested_fix": "uma conversão clara",
-      "translation_quote": "uma conversão genuína"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T19:28:31+00:00",
   "id": "9ce23012b3f67e566123969e62126baa",
   "issue_id": "14962b7b-2d94-5b43-a4c6-bbb78f074d1a",
   "language": "por",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.090189,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "6920c856fa2a513b12f21cd4dcd109e9324f88124aabd26e3d963bd6ad2bdda8",
   "translation_model_actual": "gpt-6-luna"
