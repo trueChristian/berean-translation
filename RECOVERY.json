@@ -3,13 +3,13 @@
   "automatic_enabled": true,
   "automatic_policy_version": 3,
   "budget_enforcement": "none",
-  "committed_usd": 1274.578978,
+  "committed_usd": 1258.527565,
   "counts": {
-    "active": 8859,
+    "active": 8853,
     "already_translated": 106,
     "automatic_capacity_wait": 238,
     "human_reviewed_or_edited_protected": 2,
-    "pending_automatic_admission": 10183
+    "pending_automatic_admission": 10184
   },
   "derived": true,
   "format_version": "2",
@@ -1763,14 +1763,6 @@
       "processing_status": "queued",
       "reason": "pending_automatic_admission",
       "request_id": "auto-8c11a2c0f1a096525d9f2d814f83cae9df83ee06226c28e4233c80aa00bc129d"
-    },
-    {
-      "accepted_cycles": 3,
-      "article_id": "3be24d0c-4c97-452e-b3c3-177e16d990ff",
-      "language": "afr",
-      "latest_task": "0b82e8fde90231b420f150ff8bfb4ad1",
-      "processing_status": "in_batch",
-      "reason": "active"
     },
     {
       "admission_status": "pending",
@@ -7967,14 +7959,6 @@
       "reason": "active"
     },
     {
-      "accepted_cycles": 2,
-      "article_id": "fbfb182b-bb05-434f-a664-b74c68153e61",
-      "language": "afr",
-      "latest_task": "69fd263afb68437291d1275c2292bc88",
-      "processing_status": "in_batch",
-      "reason": "active"
-    },
-    {
       "accepted_cycles": 0,
       "article_id": "fc478caf-f09f-4596-a037-fcad3689be04",
       "language": "afr",
@@ -12641,14 +12625,6 @@
       "article_id": "88676814-72c8-40fd-a02c-463f3fe8a77a",
       "language": "ara",
       "latest_task": "11480c7dbe33edb14286c0437d353160",
-      "processing_status": "in_batch",
-      "reason": "active"
-    },
-    {
-      "accepted_cycles": 1,
-      "article_id": "8887e7f5-1047-4baf-a9d7-db2644e0fd7a",
-      "language": "ara",
-      "latest_task": "2ae238dcab0876e9a4ea66a8def2925f",
       "processing_status": "in_batch",
       "reason": "active"
     },
@@ -31698,11 +31674,13 @@
     },
     {
       "accepted_cycles": 1,
+      "admission_status": "pending",
       "article_id": "d4b99555-fb37-4893-b173-d417f9bc0258",
       "language": "cmn",
       "latest_task": "73f8e5c139bbe12ffeb69d65d911057e",
-      "processing_status": "in_batch",
-      "reason": "active"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-bff78a21f1876d2fcf44dc5dcc78cd5088938aed8c55c942a80788a0d2d7b143"
     },
     {
       "admission_status": "pending",
@@ -66370,14 +66348,6 @@
       "article_id": "fbb7faf4-04de-4858-b608-09cb6aedaacf",
       "language": "heb",
       "latest_task": "0e5fd2982b3d573d05e99a80a6f62177",
-      "processing_status": "in_batch",
-      "reason": "active"
-    },
-    {
-      "accepted_cycles": 2,
-      "article_id": "fbfb182b-bb05-434f-a664-b74c68153e61",
-      "language": "heb",
-      "latest_task": "3e121253b912afd6328c815462db63e7",
       "processing_status": "in_batch",
       "reason": "active"
     },
@@ -134721,14 +134691,6 @@
       "reason": "active"
     },
     {
-      "accepted_cycles": 1,
-      "article_id": "47fbbdc9-6663-49d8-96d7-b5a6ecb8d689",
-      "language": "spa",
-      "latest_task": "93ef90e782ada754c8164b390ef1d079",
-      "processing_status": "in_batch",
-      "reason": "active"
-    },
-    {
       "accepted_cycles": 0,
       "article_id": "47fc224f-59d6-491f-83f9-bfd6a435bfe1",
       "language": "spa",
@@ -144005,7 +143967,7 @@
       "article_id": "6485a6ed-e76f-4142-9e27-e649823cb1a3",
       "language": "swa",
       "latest_task": "381af47a1027c4e77d871c42642e6b97",
-      "processing_status": "queued",
+      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -158830,7 +158792,7 @@
       "article_id": "304e1120-f241-4d9e-972b-c72dec82b134",
       "language": "urd",
       "latest_task": "4a0dda71f92792fbffd6ca9f87173277",
-      "processing_status": "queued",
+      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -165771,7 +165733,7 @@
       "reason": "active"
     }
   ],
-  "settled_unused_usd": 1053.778859,
+  "settled_unused_usd": 1069.830272,
   "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
   "spending_policy": "owner-2026-10-29-provider-managed-spending",
   "usage_description": "Provider-reported usage priced at frozen rates; not invoice reconciliation"
