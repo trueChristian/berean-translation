@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:39:12+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c88e3f3c-2294-4058-b853-a4d8e98944f2\\\">\\n  <figure><img src=\\\"/images/articles/c88e3f3c-2294-4058-b853-a4d8e98944f2-1.jpg\\\" alt=\\\"গোধূলিতে অর্ধচন্দ্রের নিচে ছায়ামূর্তির মতো একটি গাছ\\\"></figure>\\n  <p class=\\\"poem\\\">রাত অন্ধকার, তবু তারায় তারায় খচিত<br>\\n  মধ্যরাতের আকাশ, রত্নের মতো,<br>\\n  পাতলা মেঘের ফুঁয়ো ফুঁয়ো দল ছুটে চলে গেছে<br>\\n  সন্ধ্যার বাতাসের দীর্ঘশ্বাসে;<br>\\n  বাতাসে ভেসে আসে মৃদু ডাক<br>\\n  প্রণয়ী নিশাচর পাখির;<br>\\n  শিশির এখনো ঝরে, মিষ্টি করে ঝরে,<br>\\n  চাঁদকে রুপোর মতো ঝাপসা করে প্রতিফলিত করে।</p>\\n  <p class=\\\"poem\\\">আহা, রাত অন্ধকার! তবু তার মহিমা<br>\\n  কোমল ও মৃদু, মধুর, মহিমান্বিত,<br>\\n  নীরব জাঁকজমকে জোছনা ঝলমল করে,<br>\\n  ধীরে ধীরে বয়ে যায় সময়ের বালুকণা;<br>\\n  প্রভু মধ্যরাতের রুক্ষতা কোমল করতে পারেন—<br>\\n  যতক্ষণ না ভোর হয়, সূর্যোদয় স্পষ্ট হয়ে ওঠে,<br>\\n  অন্ধকারে তিনি আমাদের সঙ্গে আছেন,<br>\\n  আর আমাদের পরীক্ষার মধ্য দিয়েও...ঈশ্বর নিকটে।</p>\\n  <p>ক্লডিয়া এশ<br>\\n  ২৩ জুন, ২০০৭</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"ভোর হওয়া পর্যন্ত\"}",
+    "content_bytes": 2096,
+    "content_evidence_truncated": false,
+    "content_sha256": "15bd336ea3760b7ea841622b304fb7eb8d63fede68481d0e3db0498219812b72",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 635,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 155,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1173,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1170,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1808
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

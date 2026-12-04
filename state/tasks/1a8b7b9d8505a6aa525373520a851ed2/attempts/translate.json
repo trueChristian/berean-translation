@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:38:51+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"7b9b3fa0-a09b-4c5b-9389-0c0bb47500e2\\\">\\n  <figure><img src=\\\"/images/articles/7b9b3fa0-a09b-4c5b-9389-0c0bb47500e2-1.jpg\\\" alt=\\\"Sei scene incise raffiguranti persone impegnate in attività quotidiane\\\"></figure>\\n  <p>O il cristianesimo è il più grossolano inganno mai rifilato all’umanità, oppure merita tutta la vita, tutta la volontà e tutta la forza di ogni uomo che ne sia stato benedetto!</p>\\n  <p>Alcuni cristiani vivono come se la verità fosse una menzogna e come se le dottrine rivelate da Dio fossero soltanto un’illusione e una finzione!</p>\\n  <p>Alla luce dell’eternità, tutte le cose, tranne il servire Dio, sono un semplice gioco da bambini, una semplice recita, un semplice mascheramento. Non sono che lo spettacolo di un carnevale, le facezie di una commedia, le risate di una pantomima. Solo «servire Dio» significa compiere un’opera immortale; solo vivere per Cristo significa vivere davvero!</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Una vita vissuta con serietà\"}",
+    "content_bytes": 1057,
+    "content_evidence_truncated": false,
+    "content_sha256": "72e024a629206aed42de943bc031404e4bdc350da749b6f10196442260d65d0c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 333,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1091,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1088,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1424
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

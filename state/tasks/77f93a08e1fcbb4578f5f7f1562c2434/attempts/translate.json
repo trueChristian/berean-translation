@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:39:01+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c88e3f3c-2294-4058-b853-a4d8e98944f2\\\">\\n  <figure><img src=\\\"/images/articles/c88e3f3c-2294-4058-b853-a4d8e98944f2-1.jpg\\\" alt=\\\"Et silhuett av et tre under en nymåne i skumringen\\\"></figure>\\n  <p class=\\\"poem\\\">Natten er mørk, men stjerner er strødd<br>\\n  som juveler på midnatthimmelen,<br>\\n  florlette skyer har hastet av sted<br>\\n  for kveldsvindenes sukk;<br>\\n  På vinden høres et mildt lokkekall<br>\\n  fra en nattfugl som kurtiserer;<br>\\n  Dugg, som fortsatt faller, faller søtt,<br>\\n  speiler månen som sløret sølv.</p>\\n  <p class=\\\"poem\\\">Å, natten er mørk! Og likevel er dens storhet<br>\\n  mild og myk, søt og sublim,<br>\\n  måneskinnet skinner i stille prakt,<br>\\n  tidens sand renner langsomt;<br>\\n  Herren kan mildne midnattens barske mørke–<br>\\n  helt til daggryet, den klare soloppgangen,<br>\\n  er han med oss i mørket,<br>\\n  og gjennom prøvelsene våre ... er Gud nær.</p>\\n  <p>Claudia Esh<br>\\n  23. juni 2007</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Inntil daggryet\"}",
+    "content_bytes": 1075,
+    "content_evidence_truncated": false,
+    "content_sha256": "6055749871d7875d7c4563507b39cb3dc4db2b70f6c6869e581b139f9c3479fd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 635,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 227,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1180,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1177,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1815
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

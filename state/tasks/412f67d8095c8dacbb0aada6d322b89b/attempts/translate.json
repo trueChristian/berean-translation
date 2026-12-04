@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:38:55+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a796463b-e5b4-45fe-bf64-af91daa42aed\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/a796463b-e5b4-45fe-bf64-af91daa42aed-1.jpg\\\" alt=\\\"Steintrapper som fører gjennom et skogkledd landskap.\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">Jeg ba Herren om at jeg måtte vokse<br>\\ni tro og kjærlighet og all nåde,<br>\\nfå kjenne mer til hans frelse<br>\\nog søke hans ansikt mer inderlig.</p>\\n  <p class=\\\"poem\\\">Jeg håpet at han i en gunstig stund<br>\\nstraks ville svare på min bønn,<br>\\nog med sin kjærlighets tvingende kraft<br>\\ndempe mine synder og gi meg ro.</p>\\n  <p class=\\\"poem\\\">I stedet lot han meg kjenne<br>\\nhjertets skjulte ondskap,<br>\\nog lot helvetes vrede krefter<br>\\nangripe sjelen min fra alle kanter.</p>\\n  <p class=\\\"poem\\\">Ja, mer: Med sin egen hånd syntes han<br>\\nå være fast bestemt på å øke min nød;<br>\\nhan krysset alle de vakre planene jeg la,<br>\\nknuste mine håp og slo meg til jorden.</p>\\n  <p class=\\\"poem\\\">«Herre, hvorfor er det slik?» ropte jeg skjelvende,<br>\\n«Vil du forfølge din orm til døden?»<br>\\n«Det er på denne måten», svarte Herren,<br>\\n«jeg besvarer bønn om nåde og tro;</p>\\n  <p class=\\\"poem\\\">«Disse indre prøvelsene bruker jeg<br>\\nfor å frigjøre deg fra selvet og stoltheten,<br>\\nog bryte dine planer om jordisk glede,<br>\\nslik at du må søke alt ditt i meg.»</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Bønn besvart gjennom kors\"}",
+    "content_bytes": 1471,
+    "content_evidence_truncated": false,
+    "content_sha256": "37f885aa50a16ae7e036b4fe66d98b0e8dd1a5307d1a3164b10523d4fe4673e2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 758,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 257,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1256,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1253,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2014
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

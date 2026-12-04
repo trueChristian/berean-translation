@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:39:11+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c88e3f3c-2294-4058-b853-a4d8e98944f2\\\">\\n  <figure><img src=\\\"/images/articles/c88e3f3c-2294-4058-b853-a4d8e98944f2-1.jpg\\\" alt=\\\"شفق کے وقت ہلالِ ماہ کے نیچے ایک درخت کا سایہ نما منظر\\\"></figure>\\n  <p class=\\\"poem\\\">رات تاریک ہے، پھر بھی ستارے جڑے ہیں<br>\\n  آدھی رات کے آسمان پر جواہرات کی مانند،<br>\\n  باریک بادلوں کے گالے تیزی سے گزر گئے<br>\\n  شام کی ہوا کے ایک آہ بھرنے کے ساتھ؛<br>\\n  ہوا پر ایک نرم سی پکار<br>\\n  محبت جتاتے رات کے پرندے کی؛<br>\\n  شبنم اب بھی گرتی ہے، شیریں انداز میں گرتی ہے،<br>\\n  چاند کو دھندلی چاندی کی طرح منعکس کرتی ہے۔</p>\\n  <p class=\\\"poem\\\">آہ، رات تاریک ہے! پھر بھی اس کی شان<br>\\n  نرم و ملائم، شیریں، عظیم ہے،<br>\\n  چاندنی خاموش جلال سے چمکتی ہے،<br>\\n  وقت کی ریت آہستہ آہستہ گرتی ہے؛<br>\\n  خدا آدھی رات کی سختی کو نرم کر سکتا ہے—<br>\\n  یہاں تک کہ صبح کی روشنی، سورج کا طلوع ہو،<br>\\n  وہ تاریکی میں ہمارے ساتھ ہے،<br>\\n  اور ہماری آزمائشوں میں... خدا قریب ہے۔</p>\\n  <p>Claudia Esh<br>\\n  23 جون 2007</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"صبحِ روشن ہونے تک\"}",
+    "content_bytes": 1559,
+    "content_evidence_truncated": false,
+    "content_sha256": "9db425c55e397b59a84af10f4add311b98dc1cc68114c03854a694dccd9f7ee2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 518,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 59,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1176,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1173,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1694
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

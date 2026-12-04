@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:39:14+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c88e3f3c-2294-4058-b853-a4d8e98944f2\\\">\\n  <figure><img src=\\\"/images/articles/c88e3f3c-2294-4058-b853-a4d8e98944f2-1.jpg\\\" alt=\\\"עץ בצללית מתחת לירח חרמש בשעת הדמדומים\\\"></figure>\\n  <p class=\\\"poem\\\">הלילה חשוך, ובכל זאת הכוכבים משובצים<br>\\n  כתכשיטים בשמי חצות,<br>\\n  פיסות עננים דקיקות חלפו<br>\\n  עם אנחת ערב של הרוח;<br>\\n  על כנפי הרוח קריאה עדינה<br>\\n  של ציפור לילה המחזרת;<br>\\n  הטל ממשיך לרדת, יורד במתיקות,<br>\\n  ומשקף את הירח ככסף מטושטש.</p>\\n  <p class=\\\"poem\\\">הו, הלילה חשוך! ובכל זאת הודו<br>\\n  רך ועדין, מתוק ונשגב,<br>\\n  אור הירח זוהר בהדר דומם,<br>\\n  גרגרי הזמן נושרים לאט;<br>\\n  האדון יכול לרכך את קשיחות חצות הלילה–<br>\\n  עד שיפציע השחר ויזרח היום,<br>\\n  הוא איתנו בחשכה,<br>\\n  וגם כשאנו עוברים ניסיונות... אלוהים קרוב.</p>\\n  <p>קלאודיה אש<br>\\n  23 ביוני 2007</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"עד שיפציע השחר\"}",
+    "content_bytes": 1301,
+    "content_evidence_truncated": false,
+    "content_sha256": "a8700f03cdf048be9f23ca7eedc59d3840f189a3b7876c2f5b01fb2deafe5213",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 499,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 88,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1174,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1171,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1673
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

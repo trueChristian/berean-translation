@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:38:49+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b8d1f881-2f87-4891-afb9-b9dc18852c3a\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/b8d1f881-2f87-4891-afb9-b9dc18852c3a-1.jpg\\\" alt=\\\"Una montaña cubierta de nieve sobre laderas boscosas y lagos.\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">Me encontré con Dios por la mañana,<br>\\ncuando todo estaba oscuro y en calma,<br>\\ny le pedí fuerza y valor,<br>\\npara que su amor llenara mi corazón.</p>\\n  <p class=\\\"poem\\\">Pasé un tiempo ante Él,<br>\\ninclinado hasta el suelo de rodillas,<br>\\npara darle gracias por su misericordia<br>\\ny porque cuida de mí.</p>\\n  <p class=\\\"poem\\\">Parecía calmar mi espíritu<br>\\nestar a solas con Él.<br>\\n¡Oh, qué lugar de bendición<br>\\nante su imponente trono!</p>\\n  <p class=\\\"poem\\\">Me levanté para afrontar mis deberes,<br>\\ncon el corazón libre de preocupaciones,<br>\\npues había dejado atrás mis inquietudes<br>\\n¡mientras me arrodillaba para orar!</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"A solas con Dios\"}",
+    "content_bytes": 1018,
+    "content_evidence_truncated": false,
+    "content_sha256": "60eef63aa1c9137baf093af7e09b73779afe6bb58ceca4c7f8b41b3e9a7a3263",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 335,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1106,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1103,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1441
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

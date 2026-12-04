@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:39:00+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"7b9b3fa0-a09b-4c5b-9389-0c0bb47500e2\\\">\\n  <figure><img src=\\\"/images/articles/7b9b3fa0-a09b-4c5b-9389-0c0bb47500e2-1.jpg\\\" alt=\\\"일상적인 활동에 참여하는 사람들을 새긴 여섯 장면\\\"></figure>\\n  <p>기독교가 인류에게 강제로 떠넘겨진 가장 터무니없는 기만이거나, 아니면 기독교의 은혜를 입은 모든 사람이 자신의 생애와 모든 열정과 힘을 다 바칠 만한 것임이 틀림없습니다!</p>\\n  <p>어떤 그리스도인들은 진리가 거짓인 양, 하나님께서 계시하신 교리들이 망상과 허식에 불과한 양 살아갑니다!</p>\\n  <p>영원의 빛에서 보면 하나님을 섬기는 일 외에는 모든 것이 그저 어린아이의 장난이요, 연극이요, 가장에 불과합니다. 그것들은 축제의 공연이요, 희극의 익살이요, 무언극의 웃음거리일 뿐입니다. ‘하나님을 섬기는 일’만이 불멸의 일을 하는 것이며, 그리스도를 위해 사는 것만이 참으로 사는 것입니다!</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"진지한 삶\"}",
+    "content_bytes": 1138,
+    "content_evidence_truncated": false,
+    "content_sha256": "c7db8ef70fb8a75bbe89f35be8846d6b6457216f7c053a17fe54abfa19904ed5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 438,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 81,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1097,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1094,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1535
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:38:50+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c88e3f3c-2294-4058-b853-a4d8e98944f2\\\">\\n  <figure><img src=\\\"/images/articles/c88e3f3c-2294-4058-b853-a4d8e98944f2-1.jpg\\\" alt=\\\"Uma árvore em silhueta sob uma lua crescente ao anoitecer\\\"></figure>\\n  <p class=\\\"poem\\\">A noite é escura, mas estrelas cintilam<br>\\n  Como joias no céu da meia-noite,<br>\\n  Nuvens diáfanas, em tufos, cruzaram<br>\\n  Impelidas pelo suspiro da brisa ao anoitecer;<br>\\n  No vento, um suave chamado<br>\\n  De uma ave noturna cortejadora;<br>\\n  O orvalho, ainda caindo, caindo docemente,<br>\\n  Reflete a lua como prata difusa.</p>\\n  <p class=\\\"poem\\\">Ah, a noite é escura! E, no entanto, sua grandiosidade,<br>\\n  Suave e gentil, doce e sublime,<br>\\n  O luar brilha em silencioso esplendor,<br>\\n  Lentamente caem as areias do tempo;<br>\\n  O Senhor pode suavizar a dureza da meia-noite–<br>\\n  Até despontar o dia, com o nascer claro do sol,<br>\\n  Ele está conosco na escuridão,<br>\\n  E, em meio às nossas provações... Deus está perto.</p>\\n  <p>Claudia Esh<br>\\n  23 de junho de 2007</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Até o amanhecer\"}",
+    "content_bytes": 1150,
+    "content_evidence_truncated": false,
+    "content_sha256": "9b7e3143f4bf353782b653507967123cb7ac543fffcddc6f776a7e34687b2268",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 542,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 130,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1177,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1174,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1719
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

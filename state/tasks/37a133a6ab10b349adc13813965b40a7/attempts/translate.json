@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:38:54+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"7b9b3fa0-a09b-4c5b-9389-0c0bb47500e2\\\">\\n  <figure><img src=\\\"/images/articles/7b9b3fa0-a09b-4c5b-9389-0c0bb47500e2-1.jpg\\\" alt=\\\"Sex graverade scener med människor som ägnar sig åt vardagliga aktiviteter\\\"></figure>\\n  <p>Antingen är kristendomen det grövsta bedrägeri som någonsin har pådyvlats mänskligheten, eller också är den något som förtjänar hela livet, all kraft och all styrka hos varje människa som har välsignats av den!</p>\\n  <p>Vissa kristna lever som om sanningen vore en lögn och som om de läror som Gud har uppenbarat bara vore villfarelser och sken!</p>\\n  <p>I evighetens ljus är allt utom att tjäna Gud bara barnslig lek, bara teater, bara maskerad. Det är bara en karnevals föreställning, en komedis skämt, en pantomims skratt. Det är endast att ”tjäna Gud” som är ett odödligt verk; det är endast att leva för Kristus som verkligen är att leva!</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Livet på allvar\"}",
+    "content_bytes": 1017,
+    "content_evidence_truncated": false,
+    "content_sha256": "5697c046a5888c94cbc6a432101e949d0f07e1e9f5b2f85085446f969a25c4d1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 337,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1092,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1089,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1429
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

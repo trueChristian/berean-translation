@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:38:55+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b8d1f881-2f87-4891-afb9-b9dc18852c3a\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/b8d1f881-2f87-4891-afb9-b9dc18852c3a-1.jpg\\\" alt=\\\"’n Sneeubedekte berg bo beboste hange en mere.\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">Ek het God in die oggend ontmoet,<br>\\nToe alles donker en stil was,<br>\\nEn om krag en moed gevra,<br>\\nSodat sy liefde my hart kon vul.</p>\\n  <p class=\\\"poem\\\">Ek het ’n rukkie voor Hom deurgebring,<br>\\nDiep op my knieë gebuig,<br>\\nOm Hom vir sy genade te dank,<br>\\nEn dat Hy vir my omgee.</p>\\n  <p class=\\\"poem\\\">Dit het gelyk asof dit my gees tot bedaring bring<br>\\nOm alleen by Hom te wees.<br>\\nO, wat ’n plek van seën<br>\\nVoor sy ontsagwekkende troon!</p>\\n  <p class=\\\"poem\\\">Ek het opgestaan om my pligte aan te pak,<br>\\nMet ’n hart vry van kommer,<br>\\nWant ek het my bekommernisse laat vaar<br>\\nTerwyl ek in gebed gekniel het!</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Alleen saam met God\"}",
+    "content_bytes": 993,
+    "content_evidence_truncated": false,
+    "content_sha256": "569b4ea2e8552561bd3ea03ddfe21acfdfa2d94e3ef95deadc08a73be4603d50",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 365,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1104,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1101,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1469
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

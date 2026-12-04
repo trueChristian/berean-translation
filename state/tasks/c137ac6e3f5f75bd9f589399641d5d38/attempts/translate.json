@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:39:09+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a796463b-e5b4-45fe-bf64-af91daa42aed\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/a796463b-e5b4-45fe-bf64-af91daa42aed-1.jpg\\\" alt=\\\"מדרגות אבן העולות בנוף מיוער.\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">ביקשתי מן האדון שאגדל<br>\\nבאמונה, באהבה ובכל חסד,<br>\\nשאדע יותר על ישועתו,<br>\\nושאבקש ביתר להט את פניו.</p>\\n  <p class=\\\"poem\\\">קיוויתי שבשעה רצויה כלשהי<br>\\nייענה מיד לבקשתי,<br>\\nובכוח אהבתו הכובשת<br>\\nיכניע את חטאיי וייתן לי מנוחה.</p>\\n  <p class=\\\"poem\\\">אך במקום זאת, הוא גרם לי לחוש<br>\\nאת הרעות הנסתרות שבלבי,<br>\\nוהניח לכוחות הזועמים של הגיהינום<br>\\nלתקוף את נפשי מכל עבר.</p>\\n  <p class=\\\"poem\\\">ולא זו בלבד, בידו שלו נדמה היה<br>\\nשהוא מבקש להחריף את יגוני;<br>\\nהוא שיבש את כל התוכניות היפות שרקמתי,<br>\\nניפץ את תקוותיי והפיל אותי ארצה.</p>\\n  <p class=\\\"poem\\\">״אדון, מדוע כך?״ קראתי ברעד,<br>\\n״האם תרדוף את תולעתך עד מוות?״<br>\\n״בדרך זו,״ השיב האדון,<br>\\n״אני נענה לתפילה לחסד ולאמונה;</p>\\n  <p class=\\\"poem\\\">״את הניסיונות הפנימיים האלה אני מזמן,<br>\\nכדי לשחרר אותך מעצמך ומגאווה,<br>\\nולשבור את תוכניותיך לאושר ארצי,<br>\\nכדי שתבקש את כל כולך בי.״</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"תפילה שנענתה באמצעות צלבים\"}",
+    "content_bytes": 1773,
+    "content_evidence_truncated": false,
+    "content_sha256": "b4d55cd944bf8169a12b31140c4f1588c19e5b290fce66e9e5c1b32af027c116",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 692,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 153,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1250,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1247,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1942
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

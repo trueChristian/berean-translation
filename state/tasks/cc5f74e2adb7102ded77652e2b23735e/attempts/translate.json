@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:39:10+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"7b9b3fa0-a09b-4c5b-9389-0c0bb47500e2\\\">\\n  <figure><img src=\\\"/images/articles/7b9b3fa0-a09b-4c5b-9389-0c0bb47500e2-1.jpg\\\" alt=\\\"שש סצנות חרוטות המתארות אנשים העוסקים בפעילויות יומיומיות\\\"></figure>\\n  <p>או שהנצרות היא התרמית הגסה ביותר שהונחתה אי פעם על האנושות, או שהיא ראויה לכל חייו, מרצו וכוחו של כל אדם שהתברך בה!</p>\\n  <p>יש נוצרים שחיים כאילו האמת הייתה שקר, וכאילו הדוקטרינות שנגלו מאת אלוהים אינן אלא אשליה והעמדת פנים!</p>\\n  <p>לאור הנצח, כל הדברים מלבד עבודת אלוהים הם משחק ילדים בלבד, תיאטרליות בלבד, התחזות בלבד. הם אינם אלא מופע קרנבל, הלצות של קומדיה, צחוק של פנטומימה. רק «עבודת אלוהים» היא עשייה בעלת ערך נצחי; רק חיים למען המשיח הם חיים של ממש!</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"חיים ברצינות\"}",
+    "content_bytes": 1184,
+    "content_evidence_truncated": false,
+    "content_sha256": "5098ad5d1292e9e6bd26e1be870877d132ccb7d4140a6d4b1f8105ff3b0deb3c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 326,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1097,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1094,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1423
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

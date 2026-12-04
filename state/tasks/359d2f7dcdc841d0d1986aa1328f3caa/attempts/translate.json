@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:38:54+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a796463b-e5b4-45fe-bf64-af91daa42aed\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/a796463b-e5b4-45fe-bf64-af91daa42aed-1.jpg\\\" alt=\\\"Steinstufen führen durch eine bewaldete Landschaft.\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">Ich bat den Herrn, dass ich wachsen möge<br>\\nIm Glauben, in der Liebe und in jeder Gnade,<br>\\nMehr von seiner Rettung erkennen möge<br>\\nUnd ernstlicher sein Angesicht suche.</p>\\n  <p class=\\\"poem\\\">Ich hoffte, dass er in einer begünstigten Stunde<br>\\nSogleich meine Bitte erhören würde<br>\\nUnd durch die bezwingende Kraft seiner Liebe<br>\\nMeine Sünden bezwingen und mir Ruhe schenken würde.</p>\\n  <p class=\\\"poem\\\">Doch statt dessen ließ er mich fühlen<br>\\nDie verborgenen Übel meines Herzens<br>\\nUnd ließ die zornigen Mächte der Hölle<br>\\nMeine Seele von allen Seiten bedrängen.</p>\\n  <p class=\\\"poem\\\">Ja, mehr noch: Mit seiner eigenen Hand schien er<br>\\nMein Leid noch vergrößern zu wollen;<br>\\nEr durchkreuzte all die schönen Pläne, die ich schmiedete,<br>\\nVernichtete meine Hoffnungen und warf mich nieder.</p>\\n  <p class=\\\"poem\\\">„Herr, warum ist das so?“, rief ich zitternd,<br>\\n„Willst du deinen Wurm zu Tode verfolgen?“<br>\\n„Auf diesem Weg“, erwiderte der Herr,<br>\\n„erhöre ich Gebete um Gnade und Glauben;</p>\\n  <p class=\\\"poem\\\">„Diese inneren Prüfungen gebrauche ich,<br>\\nUm dich von dir selbst und vom Stolz zu befreien,<br>\\nUnd deine Pläne irdischer Freude zunichtezumachen,<br>\\nDamit du dein Alles in mir suchst.“</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Gebet, beantwortet durch Kreuze\"}",
+    "content_bytes": 1645,
+    "content_evidence_truncated": false,
+    "content_sha256": "e0d79ca28d7e9600e6d02d703cb880bff6d7d79db8e5cfd3d692c0ffa2e64cad",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 840,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 329,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1244,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1241,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2084
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

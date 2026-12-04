@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:38:52+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"7b9b3fa0-a09b-4c5b-9389-0c0bb47500e2\\\">\\n  <figure><img src=\\\"/images/articles/7b9b3fa0-a09b-4c5b-9389-0c0bb47500e2-1.jpg\\\" alt=\\\"Seks graverte scener av mennesker som utfører dagligdagse aktiviteter\\\"></figure>\\n  <p>Enten er kristendommen det groveste bedraget som noen gang er blitt praket på menneskeheten, eller så er den noe som fortjener hele livet, all kraften og styrken til hvert menneske som er blitt velsignet av den!</p>\\n  <p>Noen kristne lever som om sannheten var en løgn, og som om læresetningene som er åpenbart av Gud, bare var en villfarelse og et påskudd!</p>\\n  <p>I evighetens lys er alt, bortsett fra tjenesten for Gud, bare barnelek, bare teater, bare maskerade. Det er kun karnevalets opptog, komediens spøk og pantomimens latter. Det er bare det å «tjene Gud» som er udødelig arbeid; det er bare det å leve for Kristus som er å leve i det hele tatt!</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Et liv i alvor\"}",
+    "content_bytes": 1002,
+    "content_evidence_truncated": false,
+    "content_sha256": "f6fc1c44cf73cb780d1502231cdc2af9e1b456e35039c378c685754faa636b12",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 332,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1103,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1100,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1435
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

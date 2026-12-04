@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:38:51+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b8d1f881-2f87-4891-afb9-b9dc18852c3a\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/b8d1f881-2f87-4891-afb9-b9dc18852c3a-1.jpg\\\" alt=\\\"Et snødekt fjell over skogkledde åssider og innsjøer.\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">Jeg møtte Gud om morgenen,<br>\\nDa alt var mørkt og stille,<br>\\nOg ba om styrke og mot,<br>\\nAt hans kjærlighet skulle fylle mitt hjerte.</p>\\n  <p class=\\\"poem\\\">Jeg tilbrakte en stund hos ham,<br>\\nBøyd dypt på kne,<br>\\nFor å takke ham for hans nåde,<br>\\nOg for at han har omsorg for meg.</p>\\n  <p class=\\\"poem\\\">Det syntes å roe min sjel<br>\\nÅ være alene med ham.<br>\\nÅ, for et velsignet sted<br>\\nForan hans ærefryktinngytende trone!</p>\\n  <p class=\\\"poem\\\">Jeg reiste meg for å møte mine plikter,<br>\\nMed hjertet helt fritt for bekymringer,<br>\\nFor jeg hadde lagt bekymringene mine fra meg<br>\\nMens jeg knelte i bønn!</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Alene med Gud\"}",
+    "content_bytes": 988,
+    "content_evidence_truncated": false,
+    "content_sha256": "f01fcf4fbd2c3e8884762f89e88c1c20f583a1c8fea16ecabcad70ccada26921",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 586,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 217,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1113,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1110,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1699
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

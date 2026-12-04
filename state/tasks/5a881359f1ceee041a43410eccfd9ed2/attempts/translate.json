@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:38:57+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"7b9b3fa0-a09b-4c5b-9389-0c0bb47500e2\\\">\\n  <figure><img src=\\\"/images/articles/7b9b3fa0-a09b-4c5b-9389-0c0bb47500e2-1.jpg\\\" alt=\\\"Seis escenas grabadas de personas realizando actividades cotidianas\\\"></figure>\\n  <p>O el cristianismo es el engaño más burdo que jamás se haya hecho pasar a la humanidad, o bien merece toda la vida, todo el ímpetu y todas las fuerzas de cada persona que ha recibido sus bendiciones.</p>\\n  <p>Algunos cristianos viven como si la verdad fuera una mentira y como si las doctrinas reveladas por Dios no fueran más que una ilusión y un fingimiento.</p>\\n  <p>A la luz de la eternidad, todas las cosas, salvo servir a Dios, son mero juego de niños, mero teatro, mero disfraz. No son más que la representación de un carnaval, las bromas de una comedia, la risa de una pantomima. Solo «servir a Dios» es realizar una obra inmortal; solo vivir para Cristo es vivir de verdad.</p>\\n</article>\",\"section\":null,\"subtitle\":null,\"title\":\"Una vida con propósito\"}",
+    "content_bytes": 1029,
+    "content_evidence_truncated": false,
+    "content_sha256": "8a813f53dcddc6afecbb8040e57ef743d47bbb33c79673a4b98b77eb2322d110",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 306,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1096,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 1093
+      },
+      "total_tokens": 1402
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

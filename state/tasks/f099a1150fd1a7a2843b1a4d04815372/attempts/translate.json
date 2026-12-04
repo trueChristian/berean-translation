@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:39:14+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b8d1f881-2f87-4891-afb9-b9dc18852c3a\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/b8d1f881-2f87-4891-afb9-b9dc18852c3a-1.jpg\\\" alt=\\\"Ett snötäckt berg ovanför skogklädda sluttningar och sjöar.\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">Jag mötte Gud på morgonen,<br>\\nNär allt var mörkt och stilla,<br>\\nOch bad om styrka och mod,<br>\\nAtt hans kärlek skulle fylla mitt hjärta.</p>\\n  <p class=\\\"poem\\\">Jag tillbringade en stund inför honom,<br>\\nDjupt böjd på knä,<br>\\nFör att tacka honom för hans barmhärtighet,<br>\\nOch för att han bryr sig om mig.</p>\\n  <p class=\\\"poem\\\">Det tycktes lugna min själ<br>\\nAtt vara ensam med honom.<br>\\nÅh, vilken välsignad plats<br>\\nInför hans vördnadsbjudande tron!</p>\\n  <p class=\\\"poem\\\">Jag reste mig för att möta mina plikter,<br>\\nMed hjärtat fritt från bekymmer,<br>\\nFör jag hade lagt mina bekymmer åt sidan<br>\\nMedan jag knäböjde i bön!</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Ensam med Gud\"}",
+    "content_bytes": 1028,
+    "content_evidence_truncated": false,
+    "content_sha256": "657013e105fba77fd379628fd4cf838c7ee236dce06878f2195c6839d25c2ca0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 370,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1102,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1099,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1472
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

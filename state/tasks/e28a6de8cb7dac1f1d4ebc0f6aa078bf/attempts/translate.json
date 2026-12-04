@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:39:13+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b8d1f881-2f87-4891-afb9-b9dc18852c3a\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/b8d1f881-2f87-4891-afb9-b9dc18852c3a-1.jpg\\\" alt=\\\"جنگلوں سے ڈھکی ڈھلوانوں اور جھیلوں کے اوپر برف سے ڈھکا ایک پہاڑ۔\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">صبح سویرے خدا سے ملاقات ہوئی،<br>\\nجب ہر سو تاریکی اور سکوت تھا،<br>\\nمیں نے قوت اور حوصلہ مانگا،<br>\\nکہ اُس کی محبت میرا دل بھر دے۔</p>\\n  <p class=\\\"poem\\\">کچھ وقت اُس کے حضور گزارا،<br>\\nگھٹنے ٹیک کر سر جھکایا،<br>\\nاُس کی رحمت کا شکر ادا کیا،<br>\\nاور اس بات کا کہ وہ میرا خیال رکھتا ہے۔</p>\\n  <p class=\\\"poem\\\">اُس کے ساتھ تنہا رہ کر<br>\\nمیری روح کو سکون سا ملا۔<br>\\nاُس کے ہیبت ناک تخت کے حضور<br>\\nکیا ہی بابرکت مقام تھا!</p>\\n  <p class=\\\"poem\\\">میں اپنے فرائض ادا کرنے اٹھا،<br>\\nمیرا دل ہر فکر سے آزاد تھا،<br>\\nکیونکہ اپنی پریشانیاں وہیں چھوڑ آیا تھا،<br>\\nجہاں گھٹنے ٹیک کر دعا کی تھی!</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"خدا کے ساتھ تنہا\"}",
+    "content_bytes": 1377,
+    "content_evidence_truncated": false,
+    "content_sha256": "86ebc0963e5b690296afec55e32f8827b4d7c623a1c0b838d640cc2e4fbc8eb4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 501,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 93,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1109,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1106,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1610
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

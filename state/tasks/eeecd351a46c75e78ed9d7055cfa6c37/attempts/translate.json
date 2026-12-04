@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:39:14+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c88e3f3c-2294-4058-b853-a4d8e98944f2\\\">\\n  <figure><img src=\\\"/images/articles/c88e3f3c-2294-4058-b853-a4d8e98944f2-1.jpg\\\" alt=\\\"شجرة ظليلة تحت هلال عند الغسق\\\"></figure>\\n  <p class=\\\"poem\\\">الليلُ داكن، ومع ذلك تتناثر النجوم<br>\\n  كالجواهر في سماء منتصف الليل،<br>\\n  وقد اندفعت خصلاتٌ من الغيوم الرقيقة<br>\\n  بفعل زفرات نسائم المساء؛<br>\\n  وعلى الريح نداءٌ رقيق<br>\\n  لطائرٍ ليليٍّ يتودد؛<br>\\n  والندى، ما يزال يهطل، يهطل عذبًا،<br>\\n  يعكس القمر كالفضة المشوشة.</p>\\n  <p class=\\\"poem\\\">آه، الليل داكن! ومع ذلك فإن جلاله<br>\\n  رقيق وهادئ، عذب وسامٍ،<br>\\n  يتلألأ ضوء القمر في بهاء صامت،<br>\\n  ورمال الزمن تهبط ببطء؛<br>\\n  يستطيع الرب أن يلطّف قسوة عتمة منتصف الليل–<br>\\n  إلى أن يطلع الفجر وتشرق الشمس بوضوح،<br>\\n  هو معنا في الظلام،<br>\\n  وفي محننا... الله قريب.</p>\\n  <p>كلوديا إيش<br>\\n  ٢٣ يونيو ٢٠٠٧</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"حتى بزوغ الفجر\"}",
+    "content_bytes": 1368,
+    "content_evidence_truncated": false,
+    "content_sha256": "00d32e2be8b77e6572cd38020931a2cbf5dc03d5a95e00643b8c8a9f3cd36bca",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 511,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 89,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1173,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1170,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1684
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

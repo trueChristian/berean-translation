@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:39:14+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b8d1f881-2f87-4891-afb9-b9dc18852c3a\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/b8d1f881-2f87-4891-afb9-b9dc18852c3a-1.jpg\\\" alt=\\\"Une montagne enneigée au-dessus de pentes boisées et de lacs.\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">J’ai rencontré Dieu au matin,<br>\\nQuand tout était sombre et calme,<br>\\nEt lui ai demandé force et courage,<br>\\nPour que son amour remplisse mon cœur.</p>\\n  <p class=\\\"poem\\\">J’ai passé un moment devant lui,<br>\\nAgenouillé, la tête basse,<br>\\nPour le remercier de sa miséricorde,<br>\\nEt du fait qu’il prend soin de moi.</p>\\n  <p class=\\\"poem\\\">Il m’a semblé que mon esprit s’apaisait<br>\\nÀ être seul avec lui.<br>\\nOh, quel lieu de bénédiction<br>\\nDevant son trône majestueux !</p>\\n  <p class=\\\"poem\\\">Je me suis levé pour affronter mes devoirs,<br>\\nLe cœur libéré de tout souci,<br>\\nCar j’avais abandonné mes inquiétudes<br>\\nEn m’agenouillant pour prier !</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Seul avec Dieu\"}",
+    "content_bytes": 1053,
+    "content_evidence_truncated": false,
+    "content_sha256": "6828ec6ddbe15deb3adcabe7fa4009a0c8617c6d0b5ab7f98f10f70bcc53cf1c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 352,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1103,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1100,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1455
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

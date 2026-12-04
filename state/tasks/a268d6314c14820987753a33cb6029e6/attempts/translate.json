@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:39:05+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a796463b-e5b4-45fe-bf64-af91daa42aed\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/a796463b-e5b4-45fe-bf64-af91daa42aed-1.jpg\\\" alt=\\\"Stentrappor som leder genom ett skogslandskap.\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">Jag bad Herren att jag skulle växa<br>\\nI tro och kärlek och all nåd,<br>\\nAtt jag skulle lära känna mer av hans frälsning,<br>\\nOch ivrigare söka hans ansikte.</p>\\n  <p class=\\\"poem\\\">Jag hoppades att han i en gynnad stund<br>\\nGenast skulle besvara min bön,<br>\\nOch med sin kärleks tvingande kraft<br>\\nKuva mina synder och ge mig ro.</p>\\n  <p class=\\\"poem\\\">I stället lät han mig känna<br>\\nMitt hjärtas dolda ondska,<br>\\nOch lät helvetets vredgade makter<br>\\nAngripa min själ på alla håll.</p>\\n  <p class=\\\"poem\\\">Ja, mer än så: med sin egen hand tycktes han<br>\\nVilja förvärra min nöd;<br>\\nHan korsade alla de vackra planer jag smidde,<br>\\nKrossade mina förhoppningar och slog mig till marken.</p>\\n  <p class=\\\"poem\\\">”Herre, varför är det så?” ropade jag darrande,<br>\\n”Ska du förfölja din mask till döds?”<br>\\n”Det är på detta sätt”, svarade Herren,<br>\\n”som jag besvarar böner om nåd och tro;</p>\\n  <p class=\\\"poem\\\">”Dessa inre prövningar använder jag<br>\\nFör att befria dig från självet och stoltheten,<br>\\nOch bryta dina planer på jordisk glädje,<br>\\nSå att du söker allt i mig.”</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Bön besvarad genom kors\"}",
+    "content_bytes": 1510,
+    "content_evidence_truncated": false,
+    "content_sha256": "5c27fe743dd93b565f366f576532b6eeba5e668c45dd8137b1f9c0923f5aaceb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 841,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 324,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1245,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1242,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2086
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

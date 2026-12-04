@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:39:00+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c88e3f3c-2294-4058-b853-a4d8e98944f2\\\">\\n  <figure><img src=\\\"/images/articles/c88e3f3c-2294-4058-b853-a4d8e98944f2-1.jpg\\\" alt=\\\"साँझ के धुँधलके में अर्धचंद्र के नीचे एक पेड़ की छायाकृति\\\"></figure>\\n  <p class=\\\"poem\\\">रात अँधेरी है, फिर भी तारे जड़े हैं<br>\\n  आधी रात के आकाश में रत्नों-से,<br>\\n  झीने बादलों के गुच्छे बह चले हैं<br>\\n  संध्या की मंद बयार की आह के साथ;<br>\\n  हवा में एक कोमल पुकार,<br>\\n  रात के प्रणय-गीत गाते पंछी की;<br>\\n  ओस अब भी गिरती, मीठी-सी गिरती,<br>\\n  धुँधली चाँदी-सी चाँदनी को प्रतिबिंबित करती।</p>\\n  <p class=\\\"poem\\\">आह, रात अँधेरी है! फिर भी उसका वैभव<br>\\n  कोमल और मधुर, शांत, उदात्त,<br>\\n  चाँदनी निःशब्द आभा में दमकती है,<br>\\n  समय की रेत धीरे-धीरे झरती है;<br>\\n  प्रभु आधी रात की कठोरता को नरम कर सकते हैं—<br>\\n  भोर होने तक, सूर्योदय के उजाले तक,<br>\\n  अँधेरे में वे हमारे साथ हैं,<br>\\n  और हमारी परीक्षाओं में... परमेश्वर निकट हैं।</p>\\n  <p>क्लॉडिया एश<br>\\n  23 जून, 2007</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"भोर होने तक\"}",
+    "content_bytes": 1994,
+    "content_evidence_truncated": false,
+    "content_sha256": "c21bb994168a21b16201c4e1b82d1010730a2def2bc420fe2f13bfdd64888316",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 607,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 138,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1173,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1170,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1780
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

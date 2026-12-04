@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:38:58+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"7b9b3fa0-a09b-4c5b-9389-0c0bb47500e2\\\">\\n  <figure><img src=\\\"/images/articles/7b9b3fa0-a09b-4c5b-9389-0c0bb47500e2-1.jpg\\\" alt=\\\"Έξι χαραγμένες σκηνές ανθρώπων που ασχολούνται με καθημερινές δραστηριότητες\\\"></figure>\\n  <p>Ή ο Χριστιανισμός είναι η μεγαλύτερη απάτη που επιβλήθηκε ποτέ στην ανθρωπότητα ή είναι κάτι που αξίζει ολόκληρη τη ζωή, όλη τη θέληση και όλη τη δύναμη κάθε ανθρώπου που έχει ευλογηθεί από αυτόν!</p>\\n  <p>Μερικοί Χριστιανοί ζουν σαν να ήταν ψέμα η αλήθεια και σαν τα δόγματα που αποκαλύφθηκαν από τον Θεό να ήταν απλώς πλάνη και προσποίηση!</p>\\n  <p>Υπό το φως της αιωνιότητας, όλα τα πράγματα, εκτός από την υπηρεσία προς τον Θεό, είναι απλώς παιδικά παιχνίδια, απλώς θεατρικές παραστάσεις, απλώς μεταμφιέσεις. Δεν είναι παρά η παράσταση ενός καρναβαλιού, τα αστεία μιας κωμωδίας, το γέλιο μιας παντομίμας. Μόνο η «υπηρεσία προς τον Θεό» είναι έργο αθάνατο· μόνο το να ζει κανείς για τον Χριστό σημαίνει ότι ζει πραγματικά!</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Η ζωή με σοβαρότητα\"}",
+    "content_bytes": 1730,
+    "content_evidence_truncated": false,
+    "content_sha256": "04a0ad3b076e4c0802849b8dcd1be05ea3f3ebd4457b1e3d50618f945bd9ca96",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 413,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1098,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1095,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1511
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

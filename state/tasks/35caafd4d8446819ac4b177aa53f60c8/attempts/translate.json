@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:38:54+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c88e3f3c-2294-4058-b853-a4d8e98944f2\\\">\\n  <figure><img src=\\\"/images/articles/c88e3f3c-2294-4058-b853-a4d8e98944f2-1.jpg\\\" alt=\\\"Un arbre en silhouette sous un croissant de lune au crépuscule\\\"></figure>\\n  <p class=\\\"poem\\\">La nuit est sombre, mais des étoiles sont semées<br>\\n  Comme des joyaux dans le ciel de minuit,<br>\\n  Des bouffées de nuages diaphanes ont filé<br>\\n  Sous le soupir du soir porté par la brise ;<br>\\n  Dans le vent, un doux appel<br>\\n  D’un oiseau nocturne en quête d’amour ;<br>\\n  La rosée, qui tombe encore, tombe doucement,<br>\\n  Reflète la lune, floue comme de l’argent.</p>\\n  <p class=\\\"poem\\\">Ah, la nuit est sombre ! Et pourtant sa grandeur,<br>\\n  Douce et tendre, suave et sublime,<br>\\n  La lune brille dans un silencieux éclat,<br>\\n  Les grains du temps s’écoulent lentement ;<br>\\n  Le Seigneur peut adoucir la rudesse de minuit–<br>\\n  Jusqu’à l’aube, au lever du soleil limpide,<br>\\n  Il est avec nous dans les ténèbres,<br>\\n  Et au milieu de nos épreuves... Dieu est proche.</p>\\n  <p>Claudia Esh<br>\\n  23 juin 2007</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Jusqu’à l’aube\"}",
+    "content_bytes": 1212,
+    "content_evidence_truncated": false,
+    "content_sha256": "1fb5a3c7d9bfa5b97e4bf91e65268ff7af432b1e233a561d5fa18b1777e3d93a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 557,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 142,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1170,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1167,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1727
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

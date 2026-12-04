@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:39:04+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b8d1f881-2f87-4891-afb9-b9dc18852c3a\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/b8d1f881-2f87-4891-afb9-b9dc18852c3a-1.jpg\\\" alt=\\\"森林覆盖的山坡与湖泊上方，一座白雪皑皑的山峰。\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">清晨我与神相会，<br>\\n四周仍一片昏暗寂静，<br>\\n我求祂赐我力量和勇气，<br>\\n让祂的爱充满我心。</p>\\n  <p class=\\\"poem\\\">我在祂面前停留片刻，<br>\\n屈膝深深俯伏，<br>\\n感谢祂的怜悯，<br>\\n也感谢祂眷顾我。</p>\\n  <p class=\\\"poem\\\">独自与祂同在，<br>\\n仿佛使我的心灵平静。<br>\\n啊，在祂威严的宝座前，<br>\\n这是何等蒙福之地！</p>\\n  <p class=\\\"poem\\\">我起身面对自己的职责，<br>\\n心中再无忧虑，<br>\\n因为我已卸下烦恼，<br>\\n就在跪下祷告之时！</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"独自与神同在\"}",
+    "content_bytes": 938,
+    "content_evidence_truncated": false,
+    "content_sha256": "635fea869a9d01b1c0bcd9e0fb816667f245590b9aaf39a29eecd469794c3eb2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 456,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 68,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1113,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1110,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1569
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

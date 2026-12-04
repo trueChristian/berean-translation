@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:38:55+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b8d1f881-2f87-4891-afb9-b9dc18852c3a\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/b8d1f881-2f87-4891-afb9-b9dc18852c3a-1.jpg\\\" alt=\\\"जंगलों से ढकी ढलानों और झीलों के ऊपर बर्फ़ से ढका एक पहाड़।\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">सुबह मेरी भेंट परमेश्वर से हुई,<br>\\nजब चारों ओर अँधेरा और सन्नाटा था,<br>\\nऔर मैंने सामर्थ्य और साहस माँगा,<br>\\nकि उनका प्रेम मेरा हृदय भर दे।</p>\\n  <p class=\\\"poem\\\">मैंने उनके सामने कुछ समय बिताया,<br>\\nघुटनों के बल सिर झुकाए,<br>\\nउनकी दया के लिए उन्हें धन्यवाद देने,<br>\\nऔर इस बात के लिए कि वे मेरी चिंता करते हैं।</p>\\n  <p class=\\\"poem\\\">उनके साथ अकेले रहकर<br>\\nमेरी आत्मा को शांति मिली-सी लगी।<br>\\nआह, उनके प्रतापी सिंहासन के सामने<br>\\nक्या ही आशीषमय स्थान है!</p>\\n  <p class=\\\"poem\\\">मैं अपने कर्तव्यों का सामना करने उठी,<br>\\nमेरा हृदय सारी चिंता से मुक्त था,<br>\\nक्योंकि मैंने अपनी चिंताएँ छोड़ दी थीं,<br>\\nप्रार्थना में घुटने टेकते हुए!</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"परमेश्वर के साथ अकेले\"}",
+    "content_bytes": 1955,
+    "content_evidence_truncated": false,
+    "content_sha256": "62498ed6bcc71f04118f50f67244cb0872ce586e5afab8cd560a38c69a3b4a7f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 398,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1106,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1103,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1504
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:39:06+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"7b9b3fa0-a09b-4c5b-9389-0c0bb47500e2\\\">\\n  <figure><img src=\\\"/images/articles/7b9b3fa0-a09b-4c5b-9389-0c0bb47500e2-1.jpg\\\" alt=\\\"Sechs gravierte Szenen von Menschen bei alltäglichen Tätigkeiten\\\"></figure>\\n  <p>Entweder ist das Christentum die gröbste Täuschung, die der Menschheit je untergeschoben wurde, oder es ist etwas, das das ganze Leben, die ganze Tatkraft und Stärke jedes Menschen verdient, der durch es gesegnet worden ist!</p>\\n  <p>Manche Christen leben, als wäre die Wahrheit eine Lüge und als wären die von Gott offenbarten Lehren nichts als Wahn und Vorspiegelung!</p>\\n  <p>Im Licht der Ewigkeit ist alles außer dem Dienst an Gott bloß Kinderspiel, bloß Theater, bloße Maskerade. Es ist nichts als das Treiben eines Karnevals, die Späße einer Komödie, das Gelächter einer Pantomime. Nur „Gott zu dienen“ ist unvergängliches Wirken; nur für Christus zu leben heißt überhaupt zu leben!</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Ein Leben mit Ernst\"}",
+    "content_bytes": 1044,
+    "content_evidence_truncated": false,
+    "content_sha256": "83f410b11617f8d14c976635938d598d90079f965fffa19a5ecbaf9689115730",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 318,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1091,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 1088
+      },
+      "total_tokens": 1409
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

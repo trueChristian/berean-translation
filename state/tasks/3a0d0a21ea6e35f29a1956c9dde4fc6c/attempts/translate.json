@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:38:54+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c88e3f3c-2294-4058-b853-a4d8e98944f2\\\">\\n  <figure><img src=\\\"/images/articles/c88e3f3c-2294-4058-b853-a4d8e98944f2-1.jpg\\\" alt=\\\"暮色中，新月之下的一棵树的剪影\\\"></figure>\\n  <p class=\\\"poem\\\">夜色深沉，繁星点点<br>\\n  如宝石般镶嵌在午夜的天幕，<br>\\n  薄纱般的云朵已随风掠过，<br>\\n  伴着晚风轻轻的叹息；<br>\\n  风中传来温柔的呼唤，<br>\\n  一只夜鸟正婉转求偶；<br>\\n  露珠仍在滴落，甜甜地落下，<br>\\n  映着月光，银辉朦胧。</p>\\n  <p class=\\\"poem\\\">啊，夜色深沉！然而它的壮美<br>\\n  柔和温婉，甜美而崇高，<br>\\n  月光在静谧中熠熠生辉，<br>\\n  时光的沙粒缓缓落下；<br>\\n  主能柔化午夜的凛冽——<br>\\n  直到黎明破晓，旭日明朗，<br>\\n  黑暗中，祂与我们同在，<br>\\n  经历试炼时……神就在我们身旁。</p>\\n  <p>克劳迪娅·埃什<br>\\n  2007年6月23日</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"直到黎明破晓\"}",
+    "content_bytes": 1061,
+    "content_evidence_truncated": false,
+    "content_sha256": "175117a2a336eea20f424c56d57e7d6fb6871208f2fe8f8e2b9e3ffff30c3e6f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 438,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1180,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1177,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1618
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

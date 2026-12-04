@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:38:52+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b8d1f881-2f87-4891-afb9-b9dc18852c3a\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/b8d1f881-2f87-4891-afb9-b9dc18852c3a-1.jpg\\\" alt=\\\"הר מושלג מעל מדרונות מיוערים ואגמים.\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">נפגשתי עם אלוהים בבוקר,<br>\\nכשעוד היה חשוך ודומם,<br>\\nוביקשתי כוח ואומץ,<br>\\nשאהבתו תמלא את לבי.</p>\\n  <p class=\\\"poem\\\">שהיתי במחיצתו זמן מה,<br>\\nכרעתי ברך והשפלתי מבט,<br>\\nכדי להודות לו על רחמיו,<br>\\nועל שהוא דואג לי.</p>\\n  <p class=\\\"poem\\\">נדמה היה שרוחי נרגעה<br>\\nכששהיתי לבדי במחיצתו.<br>\\nהו, איזה מקום מבורך<br>\\nלפני כס מלכותו הנשגב!</p>\\n  <p class=\\\"poem\\\">קמתי לפגוש את חובותיי,<br>\\nלבי חופשי מכל דאגה,<br>\\nכי הנחתי את דאגותיי<br>\\nכשכרעתי בתפילה!</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"לבד עם אלוהים\"}",
+    "content_bytes": 1093,
+    "content_evidence_truncated": false,
+    "content_sha256": "8d212464f010e63abcacbf934a3b1e281fddc952117d0611acf6fdab2855a3d3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 354,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1107,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1104,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1461
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

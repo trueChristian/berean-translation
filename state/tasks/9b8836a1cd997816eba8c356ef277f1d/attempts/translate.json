@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:39:04+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"7b9b3fa0-a09b-4c5b-9389-0c0bb47500e2\\\">\\n  <figure><img src=\\\"/images/articles/7b9b3fa0-a09b-4c5b-9389-0c0bb47500e2-1.jpg\\\" alt=\\\"Seis cenas gravadas de pessoas envolvidas em atividades cotidianas\\\"></figure>\\n  <p>Ou o cristianismo é o mais grosseiro engano jamais impingido à humanidade, ou então merece toda a vida, todo o vigor e toda a força de cada pessoa que por ele foi abençoada!</p>\\n  <p>Alguns cristãos vivem como se a verdade fosse uma mentira e como se as doutrinas reveladas por Deus não passassem de ilusão e fingimento!</p>\\n  <p>À luz da eternidade, todas as coisas, exceto servir a Deus, são mera brincadeira de criança, mero teatro, mero fingimento. Não passam de um espetáculo de carnaval, das piadas de uma comédia, das risadas de uma pantomima. Só «servir a Deus» é realizar uma obra imortal; só viver para Cristo é viver de verdade!</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"A vida levada a sério\"}",
+    "content_bytes": 996,
+    "content_evidence_truncated": false,
+    "content_sha256": "c8afa6799dd796ee51bde7775b066e0101e83940d7ab9b5d5698a2acc0e47f71",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 447,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 134,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1100,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1097,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1547
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

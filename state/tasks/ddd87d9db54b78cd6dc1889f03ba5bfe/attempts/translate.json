@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:39:12+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a796463b-e5b4-45fe-bf64-af91daa42aed\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/a796463b-e5b4-45fe-bf64-af91daa42aed-1.jpg\\\" alt=\\\"Πέτρινα σκαλοπάτια που διασχίζουν ένα δασωμένο τοπίο.\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">Ζήτησα από τον Κύριο να αυξηθώ<br>\\nΣτην πίστη, στην αγάπη και σε κάθε χάρη,<br>\\nΝα γνωρίσω περισσότερο τη σωτηρία Του,<br>\\nΚαι να αναζητώ με μεγαλύτερη θέρμη το πρόσωπό Του.</p>\\n  <p class=\\\"poem\\\">Ήλπιζα πως κάποια ευλογημένη ώρα<br>\\nΘα απαντούσε αμέσως στο αίτημά μου,<br>\\nΚαι με την εξουσιαστική δύναμη της αγάπης Του<br>\\nΘα υπέτασσε τις αμαρτίες μου και θα μου χάριζε ανάπαυση.</p>\\n  <p class=\\\"poem\\\">Αντί γι’ αυτό, με έκανε να νιώσω<br>\\nΤα κρυμμένα κακά της καρδιάς μου,<br>\\nΚαι άφησε τις οργισμένες δυνάμεις της κόλασης<br>\\nΝα επιτεθούν στην ψυχή μου από παντού.</p>\\n  <p class=\\\"poem\\\">Κι ακόμη περισσότερο, φάνηκε πως με το ίδιο Του το χέρι<br>\\nΣκόπευε να επιτείνει τη θλίψη μου·<br>\\nΜαταίωσε όλα τα ωραία σχέδια που έκανα,<br>\\nΚατέστρεψε τις ελπίδες μου και με καταρράκωσε.</p>\\n  <p class=\\\"poem\\\">«Κύριε, γιατί συμβαίνει αυτό;» φώναξα τρέμοντας,<br>\\n«Θα καταδιώξεις το σκουλήκι Σου ως τον θάνατο;»<br>\\n«Έτσι», απάντησε ο Κύριος,<br>\\n«Απαντώ στην προσευχή για χάρη και πίστη·</p>\\n  <p class=\\\"poem\\\">«Αυτές τις εσωτερικές δοκιμασίες χρησιμοποιώ,<br>\\nΓια να σε ελευθερώσω από τον εαυτό σου και την υπερηφάνεια,<br>\\nΚαι να συντρίψω τα σχέδιά σου για επίγειες χαρές,<br>\\nΏστε να αναζητήσεις τα πάντα σε Μένα.»</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Η προσευχή απαντήθηκε με σταυρούς\"}",
+    "content_bytes": 2503,
+    "content_evidence_truncated": false,
+    "content_sha256": "53ecec55489e4a976ca9aea7119940f3e55b8a39613e9fd1601f67f81c54e70b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 872,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 200,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1251,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1248,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2123
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

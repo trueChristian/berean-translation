@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:39:15+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b8d1f881-2f87-4891-afb9-b9dc18852c3a\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/b8d1f881-2f87-4891-afb9-b9dc18852c3a-1.jpg\\\" alt=\\\"Uma montanha coberta de neve acima de encostas arborizadas e lagos.\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">Encontrei-me com Deus pela manhã,<br>\\nQuando tudo estava escuro e em silêncio,<br>\\nE pedi força e coragem,<br>\\nPara que Seu amor enchesse meu coração.</p>\\n  <p class=\\\"poem\\\">Passei algum tempo diante Dele,<br>\\nAjoelhado em humilde reverência,<br>\\nPara agradecer-Lhe por Sua misericórdia<br>\\nE por cuidar de mim.</p>\\n  <p class=\\\"poem\\\">Senti meu espírito acalmar-se<br>\\nPor estar a sós com Ele.<br>\\nOh, que lugar de bênçãos,<br>\\nDiante de Seu majestoso trono!</p>\\n  <p class=\\\"poem\\\">Levantei-me para cumprir meus deveres,<br>\\nCom o coração livre de preocupações,<br>\\nPois havia deixado minhas inquietações<br>\\nEnquanto me ajoelhava em oração!</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"A sós com Deus\"}",
+    "content_bytes": 1033,
+    "content_evidence_truncated": false,
+    "content_sha256": "876ab33e76aceeca03fe73c99a4591d97107f8665f22fbfc65e4c517f1322508",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 503,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 153,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1110,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1107,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1613
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}
