@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-astra",
+    "request_id": "8d5b9f5a-47ea-440b-8bf7-863bad5c0e27",
+    "response_id": "chatcmpl-ErKJqY4cuLLYTWlcZn3vieQvrWFlQ",
+    "usage": {
+      "completion_tokens": 171,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 50,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11878,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10775,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12049
+    }
+  },
+  "received_at": "2026-12-04T10:17:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html — “…অন্যদের অজ্ঞতা” অংশের দ্বিতীয় অনুচ্ছেদ",
+        "severity": "minor",
+        "source_quote": "Why did Moses not see this earlier in life?",
+        "suggested_fix": "বাক্যটি করুন: “মোশি কেন জীবনের আরও আগের পর্যায়ে এটি দেখতে পাননি?”",
+        "translation_quote": "মোশি কেন জীবনের আগেই এটি দেখতে পাননি?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

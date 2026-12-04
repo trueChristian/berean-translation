@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — הגדרת „מחלל קודש”",
+      "severity": "minor",
+      "source_quote": "Profane: irreverent to anything sacred; polluted; not pure.",
+      "suggested_fix": "להחליף את „מטמא” ב„טמא”, כך שההגדרה תהיה: „מחלל קודש: חסר יראת כבוד כלפי כל דבר קדוש; טמא; לא טהור.”",
+      "translation_quote": "מחלל קודש: חסר יראת כבוד כלפי כל דבר קדוש; מטמא; לא טהור."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

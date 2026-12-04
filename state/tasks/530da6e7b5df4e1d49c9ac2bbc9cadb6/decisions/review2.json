@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html: paragraph beginning “জাহাজের অধ্যক্ষের তিরস্কারে”",
+      "severity": "minor",
+      "source_quote": "Paul suffered the same despair being …pressed out of measure, above strength, insomuch that we despaired even of life",
+      "suggested_fix": "উদ্ধৃতির আগের “পৌলও একই হতাশা ভোগ করেছিলেন, যখন তিনি” বদলে লিখুন “পৌলও একই হতাশা ভোগ করেছিলেন। তাঁর কথায়,”। <em> ট্যাগের ভেতরের উদ্ধৃতি ও শাস্ত্রসূত্র অপরিবর্তিত রাখুন।",
+      "translation_quote": "পৌলও একই হতাশা ভোগ করেছিলেন, যখন তিনি …অপরিমেয় চাপে, আমাদের শক্তির অতিরিক্ত ভারে জর্জরিত হয়েছিলাম"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

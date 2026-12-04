@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-astra",
+    "request_id": "d5c4abdb-7888-4b7e-bf0e-ee7c0aef45d1",
+    "response_id": "chatcmpl-ErKJqMBmHmtOjVmwytvv624suVldt",
+    "usage": {
+      "completion_tokens": 180,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 39,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9257,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8154,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9437
+    }
+  },
+  "received_at": "2026-12-04T10:17:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, paragraph beginning שקדו על עבודתכן",
+        "severity": "major",
+        "source_quote": "Don’t be quarrelsome, talkative, light-minded, proud, or surly of speech.",
+        "suggested_fix": "החליפו את ״ריבוניות״ ב״ריבניות״, תוך שמירה על יתר המשפט ועל תגיות הפסקה.",
+        "translation_quote": "אל תהיו ריבוניות, פטפטניות, קלות דעת, גאות או גסות בדיבורכן."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 97
+  }
+}

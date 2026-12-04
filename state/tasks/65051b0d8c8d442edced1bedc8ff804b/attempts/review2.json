@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:17:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html — “…অন্যদের অজ্ঞতা” অংশের দ্বিতীয় অনুচ্ছেদ\",\"severity\":\"minor\",\"source_quote\":\"Why did Moses not see this earlier in life?\",\"suggested_fix\":\"বাক্যটি করুন: “মোশি কেন জীবনের আরও আগের পর্যায়ে এটি দেখতে পাননি?”\",\"translation_quote\":\"মোশি কেন জীবনের আগেই এটি দেখতে পাননি?\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 609,
+    "content_evidence_truncated": false,
+    "content_sha256": "562bdf4eb11e5d5f05489eefc409526915756d961176fc96f56237d677aefb15",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 171,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 50,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11878,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10775,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12049
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

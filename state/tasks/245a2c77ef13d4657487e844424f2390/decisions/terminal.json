@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, paragraph beginning שקדו על עבודתכן",
+      "severity": "major",
+      "source_quote": "Don’t be quarrelsome, talkative, light-minded, proud, or surly of speech.",
+      "suggested_fix": "החליפו את ״ריבוניות״ ב״ריבניות״, תוך שמירה על יתר המשפט ועל תגיות הפסקה.",
+      "translation_quote": "אל תהיו ריבוניות, פטפטניות, קלות דעת, גאות או גסות בדיבורכן."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

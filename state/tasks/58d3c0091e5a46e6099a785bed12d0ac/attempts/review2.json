@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:17:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, aya inayoanza “Niligunduliwa kuwa na saratani”\",\"severity\":\"minor\",\"source_quote\":\"brought me face to face with my mortality like never before\",\"suggested_fix\":\"Badilisha “kulinikabili na ukweli kwamba mimi hufa kwa namna ambayo sikuwahi kuikabili hapo awali” kuwa “kulinifanya nikabiliane na ukweli kwamba siku moja nitakufa kwa namna ambayo sikuwahi kuikabili hapo awali”.\",\"translation_quote\":\"kulinikabili na ukweli kwamba mimi hufa kwa namna ambayo sikuwahi kuikabili hapo awali\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 593,
+    "content_evidence_truncated": false,
+    "content_sha256": "78c4d1190a2d616807e8af4e64435ada7a947f46c07eca5e31f02a5ad24490de",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 211,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 47,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9839,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9836,
+        "cached_tokens": 0
+      },
+      "total_tokens": 10050
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

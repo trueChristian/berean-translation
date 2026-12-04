@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:17:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html — הגדרת „מחלל קודש”\",\"severity\":\"minor\",\"source_quote\":\"Profane: irreverent to anything sacred; polluted; not pure.\",\"suggested_fix\":\"להחליף את „מטמא” ב„טמא”, כך שההגדרה תהיה: „מחלל קודש: חסר יראת כבוד כלפי כל דבר קדוש; טמא; לא טהור.”\",\"translation_quote\":\"מחלל קודש: חסר יראת כבוד כלפי כל דבר קדוש; מטמא; לא טהור.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 554,
+    "content_evidence_truncated": false,
+    "content_sha256": "3f1bdd69c3d5cfb95f1525b6383c9c2875beceecbcf16bba32c3ce948ace7e14",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 196,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 42,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9129,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8026,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9325
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

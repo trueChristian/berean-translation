@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-astra",
+    "request_id": "d2600c10-e630-4412-b69b-9ad805d54cb3",
+    "response_id": "chatcmpl-ErKJqelNaydMB1zItCrQi2212o2rB",
+    "usage": {
+      "completion_tokens": 196,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 29,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9115,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8012,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9311
+    }
+  },
+  "received_at": "2026-12-04T10:17:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html: blockquote.poem, ubeti wa kwanza, mstari wa pili",
+        "severity": "minor",
+        "source_quote": "Rise up, O saints of God! ... Have done with lesser things.",
+        "suggested_fix": "Badilisha “Achana kabisa” kuwa “Achaneni kabisa” ili amri ilingane na wingi wa wanaoambiwa.",
+        "translation_quote": "Inukeni, enyi watakatifu wa Mungu! ... Achana kabisa na mambo yenye umuhimu mdogo."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

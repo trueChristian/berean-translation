@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:17:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, aya inayoanza “Uchungu huu haukuwa”\",\"severity\":\"minor\",\"source_quote\":\"the sun of God's blessedness has been eclipsed\",\"suggested_fix\":\"Badilisha “jua la baraka za Mungu limepatwa na kupatwa” kuwa “jua la baraka za Mungu limefunikwa na giza”.\",\"translation_quote\":\"jua la baraka za Mungu limepatwa na kupatwa\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 419,
+    "content_evidence_truncated": false,
+    "content_sha256": "1f00827a400f123d34fdd89b79b136fa035bda31f242a67074d2e8250f896fae",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 212,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 87,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11293,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10190,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11505
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

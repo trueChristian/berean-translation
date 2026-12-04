@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:17:33+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html: blockquote.poem, ubeti wa kwanza, mstari wa pili\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Rise up, O saints of God! ... Have done with lesser things.\",\n      \"suggested_fix\": \"Badilisha “Achana kabisa” kuwa “Achaneni kabisa” ili amri ilingane na wingi wa wanaoambiwa.\",\n      \"translation_quote\": \"Inukeni, enyi watakatifu wa Mungu! ... Achana kabisa na mambo yenye umuhimu mdogo.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 98\n}",
+    "content_bytes": 535,
+    "content_evidence_truncated": false,
+    "content_sha256": "21d72dca67e59a6388c1990433c7126fd8f86a0d9a45f7d009472e2d16cca1b9",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 196,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 29,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9115,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8012,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9311
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}
