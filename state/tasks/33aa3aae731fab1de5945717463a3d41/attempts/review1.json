@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T11:33:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Dies ist meine Arbeit …”, quoted poem\",\"severity\":\"major\",\"source_quote\":\"“I was not ever thus, nor prayed that Thou should’st lead me on.”\",\"suggested_fix\":\"„Ich war nicht immer so und bat dich auch nicht, mich weiterzuführen.“\",\"translation_quote\":\"„So war ich einst nicht, noch bat ich dich, mich zu führen.“\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 441,
+    "content_evidence_truncated": false,
+    "content_sha256": "22644168e711f3c6b94e3fb571044dd1a070c08085f103f717dfa3e47d92a4a6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 741,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 619,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3447,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3444,
+        "cached_tokens": 0
+      },
+      "total_tokens": 4188
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Dies ist meine Arbeit …”, quoted poem",
+      "severity": "major",
+      "source_quote": "“I was not ever thus, nor prayed that Thou should’st lead me on.”",
+      "suggested_fix": "„Ich war nicht immer so und bat dich auch nicht, mich weiterzuführen.“",
+      "translation_quote": "„So war ich einst nicht, noch bat ich dich, mich zu führen.“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}
