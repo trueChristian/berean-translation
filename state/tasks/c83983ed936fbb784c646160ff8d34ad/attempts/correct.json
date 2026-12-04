@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T11:52:49+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"cdb88be0-93b0-4362-bc3b-1488aff1a76f\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/cdb88be0-93b0-4362-bc3b-1488aff1a76f-1.jpg\\\" alt=\\\"Orchidi nyeupe zenye sehemu za katikati za zambarau\\\">\\n  </figure>\\n  <div class=\\\"poem\\\">\\n    <p>Utukufu wa majira ya kuchipua, ni mtamu mno!<br>\\n    Uzima uliozaliwa upya, una shangwe iliyoje!<br>\\n    Ni furaha iliyoje kuisalimu dunia yenye shangwe<br>\\n    Iliyovaa mavazi mapya, yenye kung'aa!</p>\\n\\n    <p>Mkombozi wa kimungu, nakubariki;<br>\\n    Naisalimu kutoka Kwako;<br>\\n    Nakupenda katika uzuri<br>\\n    Wa dunia Yako iliyofanywa upya.</p>\\n\\n    <p>Lakini ee maajabu haya ya neema Yako,<br>\\n    Matendo haya Yako yaliyo bora zaidi,<br>\\n    Maajabu haya matamu zaidi sana kuyafuatilia,<br>\\n    Kuzaliwa huku kupya kwa kimungu zaidi:</p>\\n\\n    <p>Mng'ao huu uliozaliwa upya wa imani yenye nguvu sana,<br>\\n    Ua hili la upendo lenye kupendeza sana,<br>\\n    Msisimko huu mkuu uliozaliwa upya wa wimbo,<br>\\n    Na harufu tamu ya sala!</p>\\n\\n    <p>Roho Muumba, tenda ndani yangu<br>\\n    Maajabu haya Yako matamu;<br>\\n    Mkombozi wa kimungu, kwa neema<br>\\n    Fanya upya moyo huu wangu.</p>\\n\\n    <p>Daima, acha uzima mpya na nguvu vichipuke,<br>\\n    Daima, acha furaha mpya itolewe;<br>\\n    Na ujalie wimbo mpya wa shangwe uvume<br>\\n    Kote katika dunia mpya na Mbingu.</p>\\n  </div>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Utukufu wa Machipuo\"}",
+    "content_bytes": 1465,
+    "content_evidence_truncated": false,
+    "content_sha256": "6cde68f48fec0a6f88d0268e9c504cbe3ac89ffbb732eb521d00f9ccb4eae773",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 656,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 105,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3003,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1968,
+        "cached_tokens": 1032
+      },
+      "total_tokens": 3659
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 1
+}

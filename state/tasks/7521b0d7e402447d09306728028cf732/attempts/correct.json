@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T11:52:39+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"cdb88be0-93b0-4362-bc3b-1488aff1a76f\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/cdb88be0-93b0-4362-bc3b-1488aff1a76f-1.jpg\\\" alt=\\\"سفید آرکِڈ جن کے وسطی حصے بنفشی ہیں\\\">\\n  </figure>\\n  <div class=\\\"poem\\\">\\n    <p>بہار کی شان، کتنی شیریں!<br>\\n    نوخیز حیات، کتنی شادمان!<br>\\n    کیا خوشی ہے اس شادمان زمین کا استقبال کرنا،<br>\\n    جو نئے، روشن لباس میں ملبوس ہے!</p>\\n\\n    <p>اے الٰہی فدائندہ، میں تیری ستائش کرتا ہوں؛<br>\\n    میں تیرے نکلنے کا خیرمقدم کرتا ہوں؛<br>\\n    تیری تجدید شدہ زمین کی دلکشی میں<br>\\n    میں تجھ سے محبت کرتا ہوں۔</p>\\n\\n    <p>لیکن آہ، تیرے فضل کے یہ عجائبات،<br>\\n    تیرے یہ اعلیٰ تر کام،<br>\\n    یہ عجائب جن کا کھوج لگانا کہیں زیادہ شیریں ہے،<br>\\n    یہ نئی پیدائشیں جو اور بھی الٰہی ہیں:</p>\\n\\n    <p>ایمان کی یہ نوخیز تابانی، اتنی قوی،<br>\\n    محبت کا یہ پھول، اتنا خوشنما،<br>\\n    گیت کی یہ نوخیز بے خودی،<br>\\n    اور دعا کی خوشبو!</p>\\n\\n    <p>اے خالق روح، میرے اندر برپا کر<br>\\n    اپنے یہ شیریں عجائبات؛<br>\\n    اے الٰہی فدائندہ، ازراہِ کرم<br>\\n    میرے اس دل کی تجدید فرما۔</p>\\n\\n    <p>نئی زندگی اور قوت سدا ابھرتی رہیں،<br>\\n    نئی خوشی سدا عطا ہوتی رہے؛<br>\\n    اور ایسا کر کہ شادمانی بھرا نیا گیت گونجے<br>\\n    نئی زمین اور نئے آسمان میں۔</p>\\n  </div>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"بہار کی شان\"}",
+    "content_bytes": 1954,
+    "content_evidence_truncated": false,
+    "content_sha256": "bf8d182d1d2af8337e3d7ab2e8dd36352ac3b93795ef40ad7901bdbda6ea5ff6",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 710,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 139,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2806,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1771,
+        "cached_tokens": 1032
+      },
+      "total_tokens": 3516
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 1
+}

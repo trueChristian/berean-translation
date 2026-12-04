@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html，“排除干扰”下以“也许你的重担或干扰”开头的段落",
+      "severity": "major",
+      "source_quote": "The Bible says that where there is no vision, the people perish.",
+      "suggested_fix": "将“圣经说，没有异象，民就放肆。”改为“圣经说，没有异象，人民就灭亡。”以忠实传达本文所引英文的意思，并与随后关于灭亡的论述衔接。",
+      "translation_quote": "圣经说，没有异象，民就放肆。"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[220]: source /article[1]/p[54]/em[1] ('start', 'em', ()); translation /article[1]/p[54] ('end', 'p')",
+  "stage": "terminal"
+}

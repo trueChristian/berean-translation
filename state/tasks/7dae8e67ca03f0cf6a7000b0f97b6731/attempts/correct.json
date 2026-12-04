@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T11:52:40+00:00",
+  "response": {
+    "content": "{\n  \"html\": \"<article data-article-id=\\\"ee9ff8a9-5b59-4b3e-9585-ab891c945bb5\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/ee9ff8a9-5b59-4b3e-9585-ab891c945bb5-1.jpg\\\" alt=\\\"Barabara iliyofunikwa na theluji ikipinda kupitia msitu wa miti inayobaki ya kijani mwaka mzima\\\">\\n  </figure>\\n\\n  <div class=\\\"poem\\\">\\n    <p>Maisha ni kama njia inayopinda<br>\\n    Kwa umati wa roho,<br>\\n    Wanaoendelea kwa kasi mbele,<br>\\n    Bila kujali lengo lao la mwisho.</p>\\n\\n    <p>Maisha kwa kiasi kikubwa huwa vile tunavyoyafanya yawe,<br>\\n    Yawe manyoofu au yaliyopotoka, moja kati ya mawili;<br>\\n    Tutapokea kile tu tunachostahili—<br>\\n    Hasara au faida yetu ya milele.</p>\\n\\n    <p>Enyi roho wapendwa! kwenye njia ya maisha,<br>\\n    Egemeeni kifua cha Mwokozi wenu;<br>\\n    Huko hakuna adui awezaye kuwasumbua kamwe,<br>\\n    Hadi mfikie mapumziko ya milele.</p>\\n  </div>\\n</article>\\n\",\n  \"section\": null,\n  \"subtitle\": null,\n  \"title\": \"Njia ya Maisha\"\n}",
+    "content_bytes": 969,
+    "content_evidence_truncated": false,
+    "content_sha256": "68d9f8b41d26f59c5316995b854bf164721cb89a0a7b486f2e67528d24413162",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 449,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 81,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2127,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1092,
+        "cached_tokens": 1032
+      },
+      "total_tokens": 2576
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 1
+}

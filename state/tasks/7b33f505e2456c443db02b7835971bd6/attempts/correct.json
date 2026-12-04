@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T11:52:40+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"f31b1f66-9cee-419c-b2b0-87d9b9b2e3a9\\\">\\n<figure>\\n  <img src=\\\"/images/articles/f31b1f66-9cee-419c-b2b0-87d9b9b2e3a9-1.jpg\\\" alt=\\\"Mti mmoja usio na majani katika uwanja uliofunikwa na theluji\\\">\\n</figure>\\n\\n<div class=\\\"poem\\\">\\n  <p>Sasa ni msimu wa baridi; theluji iliyoanguka<br>\\n  imeziacha mbingu zikiwa angavu kabisa na zenye baridi;<br>\\n  kupitia matawi yasiyo na majani, pepo kali zinavuma,<br>\\n  na dunia yote imelala ikiwa mfu na yenye ukiwa.</p>\\n\\n  <p>Na bado upendo wa Mungu haujaondolewa;<br>\\n  uhai wake unapumua katika hewa yenye baridi kali;<br>\\n  uzuri wake unaipaka alfajiri rangi nyekundu iliyokolea,<br>\\n  na kulivika kila tawi mashada yanayometameta.</p>\\n\\n  <p>Na ingawa pepo kali zinavuma nje,<br>\\n  na anga ni baridi, na baridi ya kugandisha ni kali,<br>\\n  nyumba sasa huwaleta watu wake karibu zaidi,<br>\\n  na mwanga wake ndani unawaka kwa joto zaidi.</p>\\n\\n  <p>Ee Mungu, wewe hutupa baridi ya msimu wa baridi,<br>\\n  pamoja na miale ya furaha ya msimu wa joto,<br>\\n  kwa upendo wako unatukumbatia kwa joto,<br>\\n  na kutulinda katika siku za baridi za maisha.</p>\\n</div>\\n</article>\\n\",\"section\":\"Shairi\",\"subtitle\":null,\"title\":\"Wimbo wa Majira ya Baridi\"}",
+    "content_bytes": 1239,
+    "content_evidence_truncated": false,
+    "content_sha256": "63427f09b48693b3b58249afda843e82523770e351400e3e51c40a644c39fc6a",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 610,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 147,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2295,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1260,
+        "cached_tokens": 1032
+      },
+      "total_tokens": 2905
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 1
+}
