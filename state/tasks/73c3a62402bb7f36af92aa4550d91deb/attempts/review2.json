@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T09:05:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, aya ya 2, nukuu ya mstari wa 6\",\"severity\":\"minor\",\"source_quote\":\"all the kingdoms of the heathen\",\"suggested_fix\":\"Badilisha “falme zote za mataifa wasiomjua Mungu” kuwa “falme zote za mataifa yasiyomjua Mungu”.\",\"translation_quote\":\"falme zote za mataifa wasiomjua Mungu\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 379,
+    "content_evidence_truncated": false,
+    "content_sha256": "d005270391c92b148c670238607c27bdccac5773a61e00fcb4ec1a864fad2ba2",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 171,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 53,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5946,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4843,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6117
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}
