@@ -10,7 +10,15 @@ def effective_campaign(state, task, campaign, config):
     Already-paid responses are parsed against their original recorded schema;
     this view is for current processing and new request construction.
     """
-    result = copy.deepcopy(campaign)
+    # Operational processing never uses the frozen admission envelope, original
+    # task templates, or per-response ledger. A bulk campaign can contain 1,000
+    # of those templates; copying them for every request makes preparation
+    # quadratic. Retain an independent copy of the small processing view.
+    history_fields = {'automatic_request', 'downstream_request', 'initial_task',
+                      'initial_tasks', 'selection', 'skipped', 'execution',
+                      'tasks', 'accounted_responses'}
+    result = copy.deepcopy({key: value for key, value in campaign.items()
+                            if key not in history_fields})
     result.update({'prompt_version': config.runtime['prompt_version'],
                    'prompts': {name: config.prompt(name) for name in ('translation', 'review', 'repair')},
                    'quality_threshold': config.runtime['quality_threshold'],

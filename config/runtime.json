@@ -15,8 +15,8 @@
   "reasoning_review_output_tokens": 8192,
   "max_source_html_bytes": 120000,
   "max_result_bytes": 1000000,
-  "max_batches_per_tick": 20,
-  "max_pending_campaigns_per_tick": 25,
+  "max_batches_per_tick": null,
+  "max_pending_campaigns_per_tick": null,
   "english_route": "/en/articles/{article_id}/",
   "prompt_version": "2.0.0",
   "review_contract_version": 2,
@@ -33,8 +33,12 @@
   "structural_feedback_version": "1",
   "autonomous_translation": {
     "enabled": true,
-    "max_active_tasks": 50,
-    "page_size": 20
+    "max_active_tasks": null,
+    "page_size": null
   },
-  "automatic_collection_continuation": true
+  "automatic_collection_continuation": true,
+  "automatic_recovery": {
+    "model": "gpt-6-astra",
+    "review_model": "gpt-6-astra"
+  }
 }

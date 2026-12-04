@@ -180,8 +180,8 @@ class CollectorDeadlineTests(unittest.TestCase):
         clock = FakeClock()
         original = self.engine.accept_request
 
-        def accept_and_expire(request):
-            campaign = original(request)
+        def accept_and_expire(request, **kwargs):
+            campaign = original(request, **kwargs)
             clock.expire()
             return campaign
 

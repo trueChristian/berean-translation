@@ -18,6 +18,7 @@ from .state import TERMINAL
 WORKER = 'ai-worker.yml'
 DISCOVERY = 'ai-discover.yml'
 WRITERS = (WORKER, DISCOVERY)
+WRITER_JOBS = {WORKER: 'worker', DISCOVERY: 'discover'}
 
 
 def _submittable(config, campaign):
@@ -31,7 +32,7 @@ def _submittable(config, campaign):
     return True
 
 
-def work_reason(engine):
+def work_reason(engine, *, at=None):
     """Find work the normal collector can advance; counters alone are insufficient."""
     config, state = engine.config, engine.state
     campaigns = {c['id']: c for c in state.campaigns()}
@@ -43,6 +44,20 @@ def work_reason(engine):
         # creation alone never authorizes another create or a perpetual loop.
         if batch['status'] in ('submitted', 'cancelling') and batch.get('remote_id'):
             return 'submitted_batches'
+    # A received provider rejection temporarily prevents every new creation.
+    # Keep collecting existing remote work above, but let the scheduled fallback
+    # revisit a backoff-only queue instead of dispatching idle workers repeatedly.
+    retry_not_before = state.read('state/provider-backoff.json', {}).get('retry_not_before')
+    if retry_not_before is not None:
+        try:
+            deadline = datetime.fromisoformat(retry_not_before)
+            if deadline.tzinfo is None:
+                raise ValueError('missing timezone')
+        except (TypeError, ValueError) as exc:
+            raise ContractError('Provider retry deadline is invalid; do not guess permission to continue') from exc
+        if deadline > (at or datetime.now(timezone.utc)):
+            return None
+    for batch in batches:
         campaign = campaigns.get(batch['campaign'], {})
         if batch['status'] == 'prepared' and _submittable(config, campaign):
             if any(not engine.human_protected(by_id[i]['language'], by_id[i]['article_id'])
@@ -72,8 +87,8 @@ def work_reason(engine):
                     return 'manual_admission'
         elif manual_admission.legacy_targets(campaign):
             return 'manual_admission'
-    automatic_room = autonomous.enabled(config) and sum(
-        t['status'] not in TERMINAL for t in tasks if t.get('autonomous')) < autonomous.policy(config).get('max_active_tasks', 0)
+    automatic_room = autonomous.enabled(config) and autonomous.has_capacity(config, sum(
+        t['status'] not in TERMINAL for t in tasks if t.get('autonomous')))
     articles = state.read('state/source.json', {}).get('articles', {})
     claims = manual_admission.claims(state, include_attention=True)
     for path in sorted((state.root / 'state/queue').glob('*.json')):
@@ -88,13 +103,13 @@ def work_reason(engine):
             return 'manual_request'
         if not automatic_room:
             continue
-        selection = request['selection']
-        article = articles.get(selection['article_id'])
-        if article:
-            spec, reason = autonomous.selection(engine, selection['language'], article,
-                by_id.get(selection['previous_task_id']), manual_claims=claims)
-            if spec is not None and reason is None:
-                return 'pending_automatic_admission'
+        for selection in autonomous.request_selections(request):
+            article = articles.get(selection['article_id'])
+            if article:
+                spec, reason = autonomous.selection(engine, selection['language'], article,
+                    by_id.get(selection['previous_task_id']), manual_claims=claims)
+                if spec is not None and reason is None:
+                    return 'pending_automatic_admission'
     if automatic_room:
         records = {(r['language'], r['article_id']): r for r in state.records()}
         for article in articles.values():
@@ -119,31 +134,42 @@ def _stamp(value):
 
 
 def continue_collection(config, environment, transport=github_request, *, now=None):
-    """Dispatch at most one successor after a successful, serialized worker job."""
+    """Continue after a validated collector or discovery releases its writer lock.
+
+    A discovery dispatched with GITHUB_TOKEN cannot rely on a subsequent
+    workflow_run event to restart collection. Both writers therefore hand off
+    explicitly; discovery always returns to collection, never to itself.
+    """
     result = {'dispatched': False}
     if not config.runtime.get('automatic_collection_continuation', True):
         return {**result, 'reason': 'continuation_disabled'}
     repository = environment.get('GITHUB_REPOSITORY', '')
     run_id = environment.get('GITHUB_RUN_ID', '')
+    workflow_ref = environment.get('GITHUB_WORKFLOW_REF')
+    current_workflow = next((workflow for workflow in WRITERS
+        if workflow_ref == f'{repository}/.github/workflows/{workflow}@refs/heads/main'), None)
     if (not re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+', repository)
             or not re.fullmatch(r'[1-9][0-9]*', run_id)
             or environment.get('GITHUB_REF') != 'refs/heads/main'
-            or environment.get('GITHUB_WORKFLOW_REF') != f'{repository}/.github/workflows/{WORKER}@refs/heads/main'
+            or current_workflow is None
             or environment.get('GITHUB_EVENT_NAME') not in ('push', 'schedule', 'workflow_run', 'workflow_dispatch')
+            or (current_workflow == DISCOVERY
+                and environment.get('GITHUB_EVENT_NAME') not in ('schedule', 'workflow_dispatch'))
             or environment.get('OPERATION', 'collect') != 'collect'):
-        raise ContractError('Collection continuation requires the trusted main collector run')
+        raise ContractError('Collection continuation requires a trusted main collector or discovery run')
     token = environment.get('GH_TOKEN', '')
     if not token:
         raise ContractError('GITHUB_TOKEN is required for collection continuation')
     engine = Engine(config, None, None, None)
-    last = engine.state.read('state/last-collection.json', {})
-    if (last.get('operation') != 'collect' or not last.get('completed_at')
-            or last.get('collection', {}).get('stop_reason') == 'provider_unavailable'):
-        return {**result, 'reason': 'no_provider_collection'}
-    reason = work_reason(engine)
+    if current_workflow == WORKER:
+        last = engine.state.read('state/last-collection.json', {})
+        if (last.get('operation') != 'collect' or not last.get('completed_at')
+                or last.get('collection', {}).get('stop_reason') == 'provider_unavailable'):
+            return {**result, 'reason': 'no_provider_collection'}
+    current_time = now or datetime.now(timezone.utc)
+    reason = work_reason(engine, at=current_time)
     if reason is None:
         return {**result, 'reason': 'no_actionable_work'}
-    current_time = now or datetime.now(timezone.utc)
     base = f'https://api.github.com/repos/{repository}'
 
     def request(method, path, data=None):
@@ -156,11 +182,11 @@ def continue_collection(config, environment, transport=github_request, *, now=No
 
     def current_run_ready():
         run = request('GET', f'/actions/runs/{run_id}')
-        if (run.get('head_branch') != 'main' or run.get('path') != f'.github/workflows/{WORKER}'
+        if (run.get('head_branch') != 'main' or run.get('path') != f'.github/workflows/{current_workflow}'
                 or run.get('status') != 'in_progress'):
             return False
         jobs = request('GET', f'/actions/runs/{run_id}/jobs?per_page=100')['jobs']
-        return any(j['name'] == 'worker' and j['status'] == 'completed'
+        return any(j['name'] == WRITER_JOBS[current_workflow] and j['status'] == 'completed'
                    and j.get('conclusion') == 'success' for j in jobs)
 
     if request('GET', '')['default_branch'] != 'main' or not current_run_ready():
@@ -171,23 +197,27 @@ def continue_collection(config, environment, transport=github_request, *, now=No
         if definition['state'] != 'active':
             if workflow == WORKER:
                 return {**result, 'reason': 'collector_disabled'}
+            if workflow == current_workflow:
+                return {**result, 'reason': 'discovery_disabled'}
             continue
         runs = request('GET', f'/actions/workflows/{workflow}/runs?branch=main&per_page=100')['workflow_runs']
         histories[workflow] = runs
         for run in runs:
             if str(run['id']) == run_id or run['status'] == 'completed':
                 continue
-            if workflow == DISCOVERY:
-                return {**result, 'reason': 'discovery_already_pending'}
+            pending_reason = ('discovery_already_pending' if workflow == DISCOVERY
+                              else 'collector_already_pending')
             if run['status'] in ('queued', 'pending', 'requested', 'waiting'):
-                return {**result, 'reason': 'collector_already_pending'}
+                return {**result, 'reason': pending_reason}
             # Another run may only be finishing its handoff. It no longer owns
-            # the writer lock, so inspect the worker job rather than run totals.
+            # the writer lock, so inspect its writer job rather than run totals.
             jobs = request('GET', f'/actions/runs/{run["id"]}/jobs?per_page=100')['jobs']
-            if any(j['name'] == 'worker' and j['status'] != 'completed' for j in jobs):
-                return {**result, 'reason': 'collector_already_pending'}
+            writers = [j for j in jobs if j['name'] == WRITER_JOBS[workflow]]
+            if not writers or any(j['status'] != 'completed' for j in writers):
+                return {**result, 'reason': pending_reason}
     target = WORKER
-    if config.runtime.get('automatic_discovery') and DISCOVERY in histories:
+    if (current_workflow == WORKER and config.runtime.get('automatic_discovery')
+            and DISCOVERY in histories):
         # Retry discovery no more than hourly, including failures. Continuous
         # collection must not depend on a separate cron to notice new English.
         attempts = histories[DISCOVERY]

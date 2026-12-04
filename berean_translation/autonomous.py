@@ -6,11 +6,11 @@ and refresh envelopes retain their own authority and are never repurposed.
 """
 from __future__ import annotations
 import copy
-from collections import deque
-from datetime import datetime, timezone
+from collections import defaultdict, deque
+from contextlib import contextmanager
 from .common import ContractError, csv_values, digest, json_hash, money, now, read_json
 from .state import TERMINAL
-from . import continuation, downstream, stage_budget, spending
+from . import automatic_recovery, downstream, stage_budget, spending
 
 POLICY = 'autonomous_translation'
 AUTHORITY_PATH = 'state/automatic-budget.json'
@@ -30,9 +30,9 @@ def policy(config):
     if (not isinstance(value, dict) or set(value) - retired != fields
             or type(value['enabled']) is not bool):
         raise ContractError('Invalid autonomous translation policy')
-    if any(type(value[k]) is not int or not 1 <= value[k] <= 1000
+    if any(value[k] is not None and (type(value[k]) is not int or not 1 <= value[k] <= 1000)
            for k in ('max_active_tasks', 'page_size')):
-        raise ContractError('Automatic concurrency and page size must be positive bounded integers')
+        raise ContractError('Automatic concurrency and page size must be null or positive bounded integers')
     return value
 
 
@@ -40,10 +40,65 @@ def enabled(config):
     return policy(config)['enabled']
 
 
-def legacy_allocations(state):
-    downstream.funding_ledger(state)
+def has_capacity(config, active, pending=0):
+    """Null removes the repository concurrency ceiling; provider limits remain."""
+    maximum = policy(config).get('max_active_tasks')
+    return maximum is None or active + pending < maximum
+
+
+def request_selections(request):
+    """Normalize immutable legacy singleton and current explicit-pair requests."""
+    single = request.get('selection')
+    if isinstance(single, dict) and 'selections' not in request:
+        return [single]
+    grouped = request.get('selections')
+    if isinstance(grouped, list) and 'selection' not in request and all(isinstance(s, dict) for s in grouped):
+        return grouped
+    return []
+
+
+def request_identity(request):
+    return 'auto-' + json_hash(request.get('selections', request.get('selection')))
+
+
+def initial_tasks(campaign):
+    if 'initial_tasks' in campaign:
+        # Bulk campaigns freeze their shared model registry once in execution.
+        # Materialized tasks still carry the complete original pricing snapshot.
+        return [task if 'models' in task else {**task, 'models': campaign['models']}
+                for task in campaign['initial_tasks']]
+    return [campaign['initial_task']] if 'initial_task' in campaign else []
+
+
+def _execution_key(config, state, spec, previous):
+    overrides = automatic_recovery.execution_overrides(config, state, previous) if spec['recovery'] else {}
+    return (spec['recovery'], spec['stage'], json_hash(overrides))
+
+
+class _CampaignView:
+    """Reuse one pass's read-only campaign and queue inventory during validation."""
+    def __init__(self, state, campaigns, requests):
+        self.state, self.inventory, self.requests = state, campaigns, requests
+
+    def campaigns(self):
+        return self.inventory
+
+    def read(self, path, default=None):
+        if path in self.requests:
+            return self.requests[path] if self.requests[path] is not None else default
+        return self.state.read(path, default)
+
+    def __getattr__(self, name):
+        return getattr(self.state, name)
+
+
+def legacy_allocations(state, campaigns=None, requests=None):
+    campaigns = state.campaigns() if campaigns is None else campaigns
+    requests = ({f'state/queue/{c["id"]}.json': state.read(f'state/queue/{c["id"]}.json')
+                 for c in campaigns} if requests is None else requests)
+    downstream.funding_ledger(_CampaignView(state, campaigns, requests))
     return [{'campaign': c['id'], 'allocation_usd': c['downstream_allocation_usd']}
-            for c in sorted(state.campaigns(), key=lambda c: c['id'])
+            for c in sorted(campaigns, key=lambda c: c['id'])
             if c.get('downstream_recovery') and not c.get('dry_run') and not c.get('empty_selection')
             and downstream.campaign_funding_scope(c) == downstream.SHARED_SCOPE
             and not spending.external(c)]
@@ -53,8 +108,7 @@ def initialize(engine):
     state = engine.state
     spending.record(engine)
     if state.read(AUTHORITY_PATH) is not None:
-        ledger(state)
-        return
+        return ledger(state)
     baseline = legacy_allocations(state)
     authority = {'version': 2, 'authorization': spending.POLICY_ID,
         'approved_total_usd': None,
@@ -66,23 +120,74 @@ def initialize(engine):
     authority['sha256'] = json_hash(authority)
     state.write(AUTHORITY_PATH, authority)
     engine.checkpoint('runtime: record automatic cost history without a spending limit')
+    return ledger(state)
 
 
 def frozen(campaign):
-    result = {key: campaign[key] for key in ('automatic_request', 'execution', 'initial_task',
+    task_field = 'initial_tasks' if 'initial_tasks' in campaign else 'initial_task'
+    result = {key: campaign[key] for key in ('automatic_request', 'execution', task_field,
         'stage_budget', 'budget_usd', 'automatic_allocation_usd', 'automatic_allocation_index',
         'automatic_allocation_before_usd', 'automatic_approved_total_usd', 'automatic_authority_sha256',
         'automatic_settlement_credits')}
+    if task_field == 'initial_tasks':
+        result.update(selection=campaign['selection'], skipped=campaign['skipped'],
+                      source_revisions=campaign['source_revisions'])
     if 'spending_policy' in campaign:
         result['spending_policy'] = campaign['spending_policy']
     return result
 
 
+class AdmissionSession:
+    """One validated funding snapshot for a serialized queue-admission pass.
+
+    Allocations are appended only after their durable checkpoint. The object is
+    discarded at the end of the pass; it never survives a collector tick or an
+    exception and does not replace pre-submission history validation.
+    """
+    def __init__(self, engine):
+        self.engine = engine
+        self.funding = None
+        self.active = None
+
+    def load(self):
+        if self.funding is None:
+            self.funding = initialize(self.engine)
+            self.active = sum(t['status'] not in TERMINAL for t in self.engine.state.tasks()
+                              if t.get('autonomous'))
+        return self.funding
+
+    def append(self, campaign):
+        allocation = money(campaign['automatic_allocation_usd'])
+        self.funding = {**self.funding,
+            'count': self.funding['count'] + 1,
+            'allocated_usd': self.funding['allocated_usd'] + allocation,
+            'gross_allocated_usd': self.funding.get('gross_allocated_usd', money(0)) + allocation}
+        self.active += len(initial_tasks(campaign))
+
+
+@contextmanager
+def admission_session(engine):
+    previous = getattr(engine, '_automatic_admission_session', None)
+    session = previous or AdmissionSession(engine)
+    engine._automatic_admission_session = session
+    try:
+        yield session
+    finally:
+        if previous is None:
+            del engine._automatic_admission_session
+        else:
+            engine._automatic_admission_session = previous
+
+
 def ledger(state):
     authority = state.read(AUTHORITY_PATH)
     campaigns = []
-    for campaign in state.campaigns():
-        request = state.read(f'state/queue/{campaign["id"]}.json', {})
+    inventory = state.campaigns()
+    requests = {}
+    for campaign in inventory:
+        path = f'state/queue/{campaign["id"]}.json'
+        request = state.read(path, {})
+        requests[path] = request
         if campaign.get('autonomous') or 'automatic_request' in campaign or request.get('autonomous'):
             if campaign.get('autonomous') is not True:
                 raise ContractError('Automatic campaign funding marker cannot be removed')
@@ -93,7 +198,7 @@ def ledger(state):
         return {'allocated_usd': money(0), 'count': 0, 'authority': None}
     if (authority.get('version') not in (1, 2) or authority.get('sha256') != json_hash(
             {k: v for k, v in authority.items() if k != 'sha256'})
-            or authority['legacy_recovery_allocations'] != legacy_allocations(state)):
+            or authority['legacy_recovery_allocations'] != legacy_allocations(state, inventory, requests)):
         raise ContractError('Automatic authority or historical allocation baseline changed')
     settlements = validated_settlements(state, campaigns)
     total = sum((money(c['allocation_usd']) for c in authority['legacy_recovery_allocations']), money(0))
@@ -149,95 +254,26 @@ def uses_current_review(state, task, prompt_version=CURRENT_PROMPT_VERSION):
 
 
 def resume_stage(state, previous, *, prompt_version=CURRENT_PROMPT_VERSION):
-    """Reuse saved generation/review work without rewriting old terminal records."""
-    if downstream.refusal(previous):
-        return None, 'provider_refusal_requires_owner_attention'
-    if previous['status'] not in ('not_ready', 'budget_blocked') or previous.get('batch'):
-        return None, 'terminal_outcome_requires_attention'
-    kind = previous.get('failure_kind')
-    if not kind and ('Missing, ambiguous, or truncated model response' in previous.get('failure', '')
-                    or previous.get('provider_failure', {}).get('code') == 'provider_error'):
-        return None, 'legacy_response_outcome_unknown_requires_owner_attention'
-    candidate = state.candidate(previous)
-    if not uses_current_review(state, previous, prompt_version):
-        # The new review contract is a separately recorded child of the exact
-        # saved predecessor, never a rewrite of its attempts or rejection.
-        # First assess the whole saved translation under the ordinary rules;
-        # old quotation/structure findings are not instructions to repair it.
-        if downstream.usable_candidate(candidate) and previous.get('translation_model_actual'):
-            return 'review1', None
-        if previous.get('failure_kind') == 'policy_retired':
-            return 'translate', None
-    if kind == 'invalid_result' and previous.get('stage') in ('review1', 'review2'):
-        from .review_contract import MAX_FINDINGS
-        archived = state.read(f'state/tasks/{previous["id"]}/results/{previous["stage"]}.json', {})
-        value = archived.get('result') if isinstance(archived, dict) else None
-        findings = value.get('findings') if isinstance(value, dict) else None
-        if isinstance(findings, list) and len(findings) > MAX_FINDINGS:
-            return None, 'preserved_review_overflow_requires_attention'
-    history = prior_chain(state, previous)
-    paid_recoveries = [t for t in history if t.get('autonomous_recovery') or t.get('downstream_recovery')]
-    if paid_recoveries:
-        try:
-            finished = datetime.fromisoformat(previous['finished_at'])
-            if finished.tzinfo is None:
-                raise ValueError('missing timezone')
-        except (KeyError, TypeError, ValueError):
-            return None, 'missing_completion_time_requires_attention'
-        if (datetime.now(timezone.utc) - finished).total_seconds() < 3600:
-            return None, 'continuation_cooldown'
-    technical = ('truncated', 'invalid_response', 'invalid_result')
-    current_history = [t for t in history if uses_current_review(state, t, prompt_version)]
-    if kind in technical and sum(t.get('failure_kind') in technical for t in current_history) >= 2:
-        return None, 'repeated_technical_failure_requires_attention'
-    if not downstream.usable_candidate(candidate) or not previous.get('translation_model_actual'):
-        if (kind in ('truncated', 'invalid_response', 'invalid_result')
-                or spending.budget_only(previous) and previous['stage'] == 'translate'):
-            return 'translate', None
-        return None, 'no_usable_candidate_requires_owner_attention'
-    quality = kind == 'quality_rejection' or 'Final review failed' in previous.get('failure', '')
-    if quality:
-        if paid_recoveries:
-            current_anchors = continuation.anchors(previous, state.source(previous))
-            for older in current_history[1:]:
-                if older['translation_key'] != previous['translation_key']:
-                    continue
-                if json_hash(candidate) == json_hash(state.candidate(older)):
-                    return None, 'continuation_no_candidate_progress_requires_attention'
-                older_anchors = continuation.anchors(older, state.source(previous))
-                if current_anchors is None or older_anchors is None:
-                    return None, 'continuation_progress_uncertain_requires_attention'
-                if any(a in b or b in a for a in current_anchors for b in older_anchors):
-                    return None, 'continuation_repeated_findings_requires_attention'
-        return 'correct', None
-    if spending.budget_only(previous):
-        return previous['stage'], None
-    if previous['stage'] in ('review1', 'review2') and kind in ('truncated', 'invalid_response', 'invalid_result'):
-        if sum(t['stage'].startswith('review') and t.get('failure_kind') in
-               ('truncated', 'invalid_response', 'invalid_result') for t in current_history) >= 2:
-            return None, 'repeated_review_failure_requires_attention'
-        return previous['stage'], None
-    if kind == 'invalid_result' and previous['stage'] in ('translate', 'correct'):
-        return 'correct', None
-    return None, 'technical_failure_requires_attention'
+    """Select a new auditable recovery without rewriting the previous task."""
+    return automatic_recovery.select_stage(state, previous, prompt_version=prompt_version)
 
 
-def selection(engine, language, article, previous=None, *, manual_claims=None):
+def selection(engine, language, article, previous=None, *, manual_claims=None, record=None):
     from .manual_admission import covered
     if article.get('source_error'):
         return None, 'source_error_requires_attention'
     if covered(engine.state, language, article['id'], article['translation_key'], claim_index=manual_claims, include_attention=True):
         return None, 'manual_admission_pending'
-    if engine.human_protected(language, article['id']):
-        return None, 'human_reviewed_or_edited_protected'
-    record = engine.state.record(language, article['id'])
+    record = engine.state.record(language, article['id']) if record is None else record
     if previous and previous['status'] not in TERMINAL:
         return None, 'active'
     pub = record.get('published')
     if pub and pub['translation_key'] == article['translation_key']:
         return None, 'already_translated'
-    if previous and downstream.refusal(previous):
-        return None, 'provider_refusal_requires_owner_attention'
+    if engine.human_protected(language, article['id']):
+        return None, 'human_reviewed_or_edited_protected'
+    if previous and automatic_recovery.cancelled(engine.state, previous):
+        return None, 'cancelled_by_owner'
     stage, reason = ('translate', None)
     if previous and previous['translation_key'] == article['translation_key']:
         stage, reason = resume_stage(engine.state, previous,
@@ -270,7 +306,8 @@ def fair_admission_paths(state, paths):
         if not request.get('autonomous'):
             manual.append(path)
         else:
-            (recovery if request.get('selection', {}).get('recovery') else fresh).append(path)
+            specs = request_selections(request)
+            (recovery if specs and specs[0].get('recovery') else fresh).append(path)
     def age(path):
         return (state.read(f'state/automatic-holds/{path.stem}.json', {}).get('last_checked_at', ''), path.name)
     fresh = deque(sorted(fresh, key=age)); recovery = deque(sorted(recovery, key=age))
@@ -320,71 +357,93 @@ def enqueue(engine):
     source = state.read('state/source.json', {})
     from .manual_admission import claims
     manual_claims = claims(state, include_attention=True)
-    pending, pending_manual, pending_slots = [], [], 0
+    pending, pending_manual, pending_slots = set(), [], 0
     for path in sorted((config.root / 'state/queue').glob('*.json')):
         request = read_json(path)
-        if (request.get('autonomous')
-                and not state.read(f'state/campaigns/{path.stem}.json')
-                and not state.read(f'state/queue-errors/{path.stem}.json')):
-            spec = request['selection']
-            article = source.get('articles', {}).get(spec['article_id'])
-            previous = by_id.get(spec['previous_task_id'])
-            expected, _ = selection(engine, spec['language'], article, previous,
-                                    manual_claims=manual_claims) if article else (None, None)
-            if expected is not None and not selection_matches(expected, spec):
+        if state.read(f'state/campaigns/{path.stem}.json') or state.read(f'state/queue-errors/{path.stem}.json'):
+            continue
+        if request.get('autonomous'):
+            specs = request_selections(request)
+            maximum = settings['max_active_tasks']
+            superseded = maximum is not None and len(specs) > maximum
+            for spec in specs:
+                article = source.get('articles', {}).get(spec['article_id'])
+                previous = by_id.get(spec['previous_task_id'])
+                expected, _ = selection(engine, spec['language'], article, previous,
+                    manual_claims=manual_claims) if article else (None, None)
+                if expected is not None and not selection_matches(expected, spec):
+                    superseded = True
+                    break
+            if superseded:
                 state.write(f'state/queue-errors/{path.stem}.json', {
                     'error': 'Never-accepted request superseded by current translation selection',
                     'request': path.stem})
-        if request.get('autonomous') and not state.read(f'state/campaigns/{path.stem}.json') and not state.read(f'state/queue-errors/{path.stem}.json'):
-            pending.append((request['selection']['language'], request['selection']['article_id']))
+                continue
+            pending.update((spec['language'], spec['article_id']) for spec in specs)
             if state.read(f'state/automatic-holds/{path.stem}.json') is None:
-                pending_slots += 1
-        elif (not request.get('autonomous') and not request.get('source_refresh')
-              and not state.read(f'state/campaigns/{path.stem}.json')
-              and not state.read(f'state/queue-errors/{path.stem}.json')):
+                pending_slots += len(specs)
+        elif not request.get('source_refresh'):
             pending_manual.append(request)
-    room = settings['max_active_tasks'] - sum(
-        t['status'] not in TERMINAL for t in tasks if t.get('autonomous')) - pending_slots
-    queued = []
-    pairs = []
+    active = sum(t['status'] not in TERMINAL for t in tasks if t.get('autonomous'))
+    maximum = settings['max_active_tasks']
+    room = None if maximum is None else max(0, maximum - active - pending_slots)
+    page = settings['page_size']
+    capacity = page if room is None else room if page is None else min(room, page)
+    if capacity == 0:
+        return []
+    records = {(r['language'], r['article_id']): r for r in state.records()}
+    fresh, recoveries = deque(), deque()
     for article in sorted(source.get('articles', {}).values(), key=lambda a: (a['issue_id'], a['sequence'], a['id'])):
         for language in config.languages:
-            record = state.record(language, article['id'])
+            if (language, article['id']) in pending:
+                continue
+            if any(pending_covers(config, source, request, language, article) for request in pending_manual):
+                continue
+            record = records.get((language, article['id']), {})
             previous = by_id.get(record.get('latest_task'))
-            pairs.append((article, language, previous))
-    fresh, recoveries = deque(), deque()
-    for article, language, previous in pairs:
-        if (language, article['id']) in pending:
-            continue
-        if any(pending_covers(config, source, request, language, article)
-               for request in pending_manual):
-            continue
-        spec, reason = selection(engine, language, article, previous, manual_claims=manual_claims)
-        if reason:
-            continue
-        if state.read(f'state/queue-errors/auto-{json_hash(spec)}.json') is not None:
-            continue  # A permanently rejected request cannot consume every page.
-        (recoveries if spec['recovery'] else fresh).append(spec)
-    # Only eligible pairs count toward each lane's quota. Published items and
-    # held sources must not use up the repair share of a translation page.
+            spec, reason = selection(engine, language, article, previous,
+                                    manual_claims=manual_claims, record=record)
+            if reason:
+                continue
+            if state.read(f'state/queue-errors/auto-{json_hash(spec)}.json') is not None:
+                continue
+            (recoveries if spec['recovery'] else fresh).append(spec)
     selected = []
-    capacity = max(0, min(room, settings['page_size']))
-    while len(selected) < capacity and (fresh or recoveries):
+    while (capacity is None or len(selected) < capacity) and (fresh or recoveries):
         if fresh:
             selected.append(fresh.popleft())
-        if recoveries and len(selected) < capacity:
+        if recoveries and (capacity is None or len(selected) < capacity):
             selected.append(recoveries.popleft())
-    for spec in selected:
-        identity = 'auto-' + json_hash(spec)
-        request = {'id': identity, 'operation': 'automatic', 'autonomous': True,
-                   'requested_by': 'owner-authorized-autonomous-archive', 'selection': spec}
+    if page is None:
+        # Full-throughput requests freeze explicit pairs, never a language/article
+        # Cartesian product. Homogeneous campaigns let normal stage batching use
+        # the existing provider request and byte limits.
+        groups = defaultdict(list)
+        for spec in selected:
+            previous = by_id.get(spec['previous_task_id'])
+            groups[_execution_key(config, state, spec, previous)].append(spec)
+        payloads = []
+        width = config.runtime['max_tasks_per_request']
+        for specs in groups.values():
+            payloads.extend({'selections': specs[start:start + width]}
+                            for start in range(0, len(specs), width))
+    else:
+        # Existing bounded policies retain their historical single-pair shape.
+        payloads = [{'selection': spec} for spec in selected]
+    queued = []
+    for payload in payloads:
+        request = {'operation': 'automatic', 'autonomous': True,
+                   'requested_by': 'owner-authorized-autonomous-archive', **payload}
+        identity = request_identity(request)
+        request['id'] = identity
         path = f'state/queue/{identity}.json'
         existing = state.read(path)
         if existing is not None:
             if existing != request:
                 raise ContractError('Automatic queue identity changed')
             continue
-        state.write(path, request); queued.append(identity)
+        state.write(path, request)
+        queued.append(identity)
     if queued:
         engine.checkpoint('runtime: enqueue exact archive work before admission and paid requests')
     return queued
@@ -404,46 +463,18 @@ def template(config, identity, recovery):
         'max_output_tokens': config.runtime['automatic_downstream_recovery']['max_output_tokens'] if recovery else config.runtime['max_output_tokens'],
         'review_output_tokens': config.runtime['automatic_downstream_recovery']['review_output_tokens'] if recovery else config.review_output_limit(review_model),
         'quality_threshold': config.runtime['quality_threshold'], **frozen_fields(config),
-        'automatic_continuation_policy': {'version': 3, 'cooldown_seconds': 3600, 'progress_required': True, 'funding': 'provider_managed'}}
+        'automatic_continuation_policy': {'version': 4, 'cooldown_seconds': 0, 'progress_required': False, 'funding': 'provider_managed'}}
 
 
-def accept(engine, request):
+def _plan_task(engine, identity, spec, execution, article, previous, record):
     state, config = engine.state, engine.config
-    identity = request.get('id', '')
-    if (set(request) != {'id', 'operation', 'autonomous', 'requested_by', 'selection'}
-            or request['autonomous'] is not True or request['operation'] != 'automatic'
-            or identity != 'auto-' + json_hash(request['selection'])):
-        raise ContractError('Invalid immutable automatic request')
-    existing = state.read(f'state/campaigns/{identity}.json')
-    if existing:
-        if existing.get('automatic_request') != request:
-            raise ContractError('Automatic request changed after acceptance')
-        ledger(state)
-        return existing
-    if not enabled(config):
-        raise AdmissionPaused('Automatic work is paused')
-    initialize(engine)
-    active = sum(task['status'] not in TERMINAL for task in state.tasks() if task.get('autonomous'))
-    if active >= policy(config)['max_active_tasks']:
-        state.write(f'state/automatic-holds/{identity}.json', {
-            'reason': 'automatic_capacity_wait', 'active_tasks': active,
-            'maximum_active_tasks': policy(config)['max_active_tasks'], 'last_checked_at': now()})
-        raise AdmissionPaused('Automatic work awaits a free active-task slot')
-    spec = request['selection']
-    article = state.read('state/source.json')['articles'].get(spec['article_id'])
-    previous = state.read(f'state/tasks/{spec["previous_task_id"]}/task.json') if spec['previous_task_id'] else None
-    record = state.record(spec['language'], spec['article_id'])
-    current, reason = selection(engine, spec['language'], article, previous) if article else (None, 'source_removed')
-    if not selection_matches(current, spec) or record.get('latest_task') != spec['previous_task_id']:
-        raise ContractError('Automatic exact selection is no longer eligible: ' + str(reason))
     source = state.source(previous) if spec['recovery'] else engine.source_client.snapshot(article['id'])
     if source['translation_key'] != spec['translation_key']:
         raise ContractError('English source changed before automatic admission')
     snapshot_path = f'state/sources/{json_hash(source)}.json'
-    state.write(snapshot_path, source)
-    candidate = state.candidate(previous) if spec['recovery'] else None
-    execution = template(config, identity, spec['recovery'])
-    execution['language_settings'] = {spec['language']: execution['language_settings'][spec['language']]}
+    if state.read(snapshot_path) != source:
+        state.write(snapshot_path, source)
+    candidate = state.candidate(previous) if spec['recovery'] and spec['stage'] != 'translate' else None
     pub = record.get('published')
     task = {'id': digest(identity + ':' + spec['language'] + ':' + spec['article_id'])[:32],
         'campaign': identity, 'article_id': spec['article_id'], 'issue_id': spec['issue_id'],
@@ -455,56 +486,151 @@ def accept(engine, request):
         'base_metadata_sha256': pub['metadata_sha256'] if pub else None,
         'translation_model_actual': previous.get('translation_model_actual') if candidate is not None else None,
         'translation_attempts': 0, 'review_attempts': 0, 'events': [],
-        'findings': copy.deepcopy(previous.get('findings', [])) if spec['recovery'] else [],
+        'findings': copy.deepcopy(previous.get('findings', [])) if spec['recovery'] and spec['stage'] != 'translate' else [],
         'rejection_reason': 'Audit the full candidate against the authoritative English and substantiate each finding'}
     if previous and not uses_current_review(state, previous, config.runtime['prompt_version']):
         task['findings'] = []
-    budget = stage_budget.plan(config, state, task, execution, source, candidate)
-    task['stage_budget'] = budget
+    task['stage_budget'] = stage_budget.plan(config, state, task, execution, source, candidate)
     stage_budget.enforce(task, candidate)
-    funding = ledger(state)
+    return task, source['revision']
+
+
+def _combined_budget(tasks):
+    totals = {}
+    for task in tasks:
+        for stage, estimate in task['stage_budget']['stages_usd'].items():
+            totals[stage] = totals.get(stage, money(0)) + money(estimate)
+    return {'version': 2, 'stages_usd': {stage: float(value) for stage, value in totals.items()},
+            'total_reserved_usd': float(sum(totals.values(), money(0)))}
+
+
+def accept(engine, request):
+    state, config = engine.state, engine.config
+    identity = request.get('id', '')
+    grouped = 'selections' in request
+    fields = {'id', 'operation', 'autonomous', 'requested_by', 'selections' if grouped else 'selection'}
+    specs = request_selections(request)
+    if (set(request) != fields or request['autonomous'] is not True
+            or request['operation'] != 'automatic' or not specs
+            or identity != request_identity(request)
+            or len(specs) > config.runtime['max_tasks_per_request']
+            or len({(s.get('language'), s.get('article_id')) for s in specs}) != len(specs)):
+        raise ContractError('Invalid immutable automatic request')
+    existing = state.read(f'state/campaigns/{identity}.json')
+    if existing:
+        if existing.get('automatic_request') != request:
+            raise ContractError('Automatic request changed after acceptance')
+        ledger(state)
+        return existing
+    if not enabled(config):
+        raise AdmissionPaused('Automatic work is paused')
+    session = getattr(engine, '_automatic_admission_session', None) or AdmissionSession(engine)
+    funding = session.load()
+    maximum = policy(config)['max_active_tasks']
+    if maximum is not None and session.active + len(specs) > maximum:
+        state.write(f'state/automatic-holds/{identity}.json', {
+            'reason': 'automatic_capacity_wait', 'active_tasks': session.active,
+            'maximum_active_tasks': maximum, 'last_checked_at': now()})
+        raise AdmissionPaused('Automatic work awaits a free active-task slot')
+    from .manual_admission import claims
+    manual_claims = claims(state, include_attention=True)
+    articles = state.read('state/source.json')['articles']
+    tasks, selected, skipped, source_revisions = [], [], [], set()
+    execution = None
+    execution_key = None
+    for spec in specs:
+        previous = state.read(f'state/tasks/{spec["previous_task_id"]}/task.json') if spec['previous_task_id'] else None
+        article = articles.get(spec['article_id'])
+        record = state.record(spec['language'], spec['article_id'])
+        current, reason = selection(engine, spec['language'], article, previous,
+            manual_claims=manual_claims, record=record) if article else (None, 'source_removed')
+        if not selection_matches(current, spec) or record.get('latest_task') != spec['previous_task_id']:
+            if not grouped:
+                raise ContractError('Automatic exact selection is no longer eligible: ' + str(reason))
+            skipped.append({'selection': copy.deepcopy(spec), 'reason': reason or 'selection_changed'})
+            continue
+        key = _execution_key(config, state, spec, previous)
+        if execution_key is not None and key != execution_key:
+            raise ContractError('Grouped automatic requests must share one execution contract and stage')
+        if execution is None:
+            execution_key = key
+            execution = template(config, identity, spec['recovery'])
+            if spec['recovery']:
+                execution.update(automatic_recovery.execution_overrides(config, state, previous))
+        try:
+            task, revision = _plan_task(engine, identity, spec, execution, article, previous, record)
+        except ContractError as exc:
+            if not grouped:
+                raise
+            # A technical problem with one exact pair cannot discard the rest
+            # of a provider-sized campaign or repeatedly occupy the work queue.
+            error_id = 'auto-' + json_hash(spec)
+            state.write(f'state/queue-errors/{error_id}.json', {
+                'error': str(exc), 'request': error_id, 'grouped_request': identity})
+            skipped.append({'selection': copy.deepcopy(spec), 'reason': str(exc)})
+            continue
+        tasks.append(task)
+        selected.append(copy.deepcopy(spec))
+        source_revisions.add(revision)
+    if execution is None:
+        execution = template(config, identity, specs[0]['recovery'])
+    languages = sorted({spec['language'] for spec in selected})
+    execution['language_settings'] = {language: execution['language_settings'][language] for language in languages}
+    budget = _combined_budget(tasks) if grouped else tasks[0]['stage_budget']
     allocation = money(budget['total_reserved_usd'])
-    campaign = {**execution, 'autonomous': True, 'operation': 'automatic', 'created_at': task['created_at'],
+    campaign = {**execution, 'autonomous': True, 'operation': 'automatic',
+        'created_at': tasks[0]['created_at'] if tasks else now(),
         'requested_by': request['requested_by'], 'automatic_request': copy.deepcopy(request),
-        'request_sha256': json_hash(request), 'source_revision': source['revision'],
+        'request_sha256': json_hash(request),
+        'source_revision': next(iter(source_revisions)) if len(source_revisions) == 1 else None,
         'budget_usd': None, 'spending_policy': spending.POLICY_ID,
         'reserved_usd': 0.0, 'reported_usage_usd': 0.0,
         'automatic_allocation_usd': float(allocation), 'automatic_allocation_index': funding['count'] + 1,
         'automatic_allocation_before_usd': float(funding['allocated_usd']),
         'automatic_approved_total_usd': None,
         'automatic_authority_sha256': spending.POLICY_SHA256, 'stage_budget': budget,
-        'automatic_settlement_credits': {identity: event['sha256'] for identity, event in funding['settlements'].items()},
-        'execution': copy.deepcopy(execution), 'initial_task': copy.deepcopy(task),
-        'tasks': [], 'selection': [spec], 'skipped': [], 'dry_run': False,
+        'automatic_settlement_credits': {key: event['sha256'] for key, event in funding['settlements'].items()},
+        'execution': copy.deepcopy(execution),
+        'tasks': [], 'selection': selected, 'skipped': skipped, 'dry_run': False,
         'status': 'acceptance_incomplete', 'automatic_acceptance_complete': False,
-        'languages': [spec['language']], 'issues': [spec['issue_id']]}
+        'languages': languages, 'issues': sorted({spec['issue_id'] for spec in selected})}
+    if grouped:
+        campaign.update(initial_tasks=[{key: copy.deepcopy(value) for key, value in task.items()
+                                       if key != 'models'} for task in tasks],
+                        source_revisions=sorted(source_revisions))
+    else:
+        campaign['initial_task'] = copy.deepcopy(tasks[0])
     campaign['automatic_frozen_sha256'] = json_hash(frozen(campaign))
     state.save_campaign(campaign)
     engine.checkpoint('runtime: record full automatic stage estimates before materializing work')
-    return stage_accepted(engine, campaign, candidate)
+    session.append(campaign)
+    return stage_accepted(engine, campaign)
 
 
 def stage_accepted(engine, campaign, candidate=None):
     """Resume a proven unsubmitted acceptance checkpoint without reallocating."""
     state = engine.state
-    task = copy.deepcopy(campaign['initial_task'])
-    record = state.record(task['language'], task['article_id'])
-    previous_id = task['automatic_previous_task']
-    if record.get('latest_task') not in (previous_id, task['id']):
-        raise ContractError('Automatic acceptance predecessor changed')
-    if not state.read(f'state/tasks/{task["id"]}/task.json'):
-        if task['autonomous_recovery']:
-            previous = state.read(f'state/tasks/{previous_id}/task.json')
-            candidate = state.candidate(previous)
-            if candidate is not None:
-                state.save_candidate(task, candidate)
-        state.save_task(task)
-    if record.get('latest_task') != task['id']:
-        record['latest_task'] = task['id']
-        record['history'].append({'event': 'automatic_requested', 'task': task['id'],
-                                 'previous_task': previous_id, 'campaign': campaign['id'], 'at': task['created_at']})
-        state.save_record(record)
-    campaign.update(tasks=[task['id']], automatic_acceptance_complete=True, status='active')
+    originals = initial_tasks(campaign)
+    for original in originals:
+        task = copy.deepcopy(original)
+        record = state.record(task['language'], task['article_id'])
+        previous_id = task['automatic_previous_task']
+        if record.get('latest_task') not in (previous_id, task['id']):
+            raise ContractError('Automatic acceptance predecessor changed')
+        if not state.read(f'state/tasks/{task["id"]}/task.json'):
+            if task['autonomous_recovery'] and task['stage'] != 'translate':
+                previous = state.read(f'state/tasks/{previous_id}/task.json')
+                saved = state.candidate(previous)
+                if saved is not None:
+                    state.save_candidate(task, saved)
+            state.save_task(task)
+        if record.get('latest_task') != task['id']:
+            record['latest_task'] = task['id']
+            record['history'].append({'event': 'automatic_requested', 'task': task['id'],
+                                     'previous_task': previous_id, 'campaign': campaign['id'], 'at': task['created_at']})
+            state.save_record(record)
+    campaign.update(tasks=[task['id'] for task in originals], automatic_acceptance_complete=True,
+                    status='active' if originals else 'finished')
     state.save_campaign(campaign)
     return campaign
 
@@ -518,26 +644,93 @@ def validate_history(config, state):
             raise ContractError('Automatic immutable queue authorization changed')
         if any(campaign.get(k) != v for k, v in campaign['execution'].items()):
             raise ContractError('Automatic frozen execution contract changed')
-        original = campaign['initial_task']
-        spec = campaign['automatic_request']['selection']
-        previous = state.read(f'state/tasks/{spec["previous_task_id"]}/task.json') if spec['previous_task_id'] else None
-        if previous and (json_hash(previous) != spec['previous_task_sha256']
-                         or json_hash(state.candidate(previous)) != spec['candidate_sha256']):
-            raise ContractError('Automatic recovery predecessor evidence changed')
-        task = state.read(f'state/tasks/{original["id"]}/task.json')
-        if campaign.get('automatic_acceptance_complete') and (task is None or campaign['tasks'] != [original['id']]):
+        originals = initial_tasks(campaign)
+        specs = request_selections(campaign['automatic_request'])
+        if 'initial_tasks' in campaign:
+            selected = campaign['selection']
+            skipped = [item.get('selection') for item in campaign['skipped']]
+            disposition = selected + skipped
+            if (campaign['stage_budget'] != _combined_budget(originals)
+                    or len(selected) != len(originals)
+                    or len(disposition) != len(specs)
+                    or {json_hash(spec) for spec in disposition} != {json_hash(spec) for spec in specs}
+                    or len({task['id'] for task in originals}) != len(originals)
+                    or campaign['id'] != request_identity(campaign['automatic_request'])):
+                raise ContractError('Grouped automatic selection or stage estimates changed')
+            specs = campaign['selection']
+        if len(originals) != len(specs):
+            raise ContractError('Automatic initial task inventory changed')
+        if campaign.get('automatic_acceptance_complete') and campaign['tasks'] != [t['id'] for t in originals]:
             raise ContractError('Automatic accepted task inventory changed')
-        if task:
-            for key in ('id', 'campaign', 'article_id', 'issue_id', 'language', 'translation_key', 'source_snapshot',
-                        'model', 'review_model', 'models', 'stage_budget', 'autonomous', 'autonomous_recovery',
-                        'automatic_previous_task', 'base_html_sha256', 'base_metadata_sha256'):
-                if task.get(key) != original.get(key):
-                    raise ContractError('Automatic task provenance changed')
-            if task['stage'] not in campaign['stage_budget']['stages_usd']:
-                raise ContractError('Automatic task stage is outside its funded chain')
+        for original, spec in zip(originals, specs):
+            previous = state.read(f'state/tasks/{spec["previous_task_id"]}/task.json') if spec['previous_task_id'] else None
+            if previous and (json_hash(previous) != spec['previous_task_sha256']
+                             or json_hash(state.candidate(previous)) != spec['candidate_sha256']):
+                raise ContractError('Automatic recovery predecessor evidence changed')
+            if (original['article_id'] != spec['article_id'] or original['language'] != spec['language']
+                    or original['automatic_previous_task'] != spec['previous_task_id']):
+                raise ContractError('Automatic task selection changed')
+            task = state.read(f'state/tasks/{original["id"]}/task.json')
+            if campaign.get('automatic_acceptance_complete') and task is None:
+                raise ContractError('Automatic accepted task inventory changed')
+            if task:
+                for key in ('id', 'campaign', 'article_id', 'issue_id', 'language', 'translation_key', 'source_snapshot',
+                            'model', 'review_model', 'models', 'stage_budget', 'autonomous', 'autonomous_recovery',
+                            'automatic_previous_task', 'base_html_sha256', 'base_metadata_sha256'):
+                    if task.get(key) != original.get(key):
+                        raise ContractError('Automatic task provenance changed')
+                if task['stage'] not in original['stage_budget']['stages_usd']:
+                    raise ContractError('Automatic task stage is outside its funded chain')
+
+
+def _evidence_signature(state, campaign, batches):
+    fields = ('id', 'automatic_acceptance_complete', 'tasks', 'reserved_usd', 'models',
+              'automatic_allocation_usd', 'automatic_authority_sha256')
+    value = {'campaign': {key: campaign.get(key) for key in fields}, 'batches': batches}
+    paths = {f'state/tasks/{identity}/task.json' for identity in campaign['tasks']}
+    paths.update(f'state/tasks/{identity}/attempts/{batch["stage"]}.json'
+                 for batch in batches for identity in batch['tasks'])
+    evidence = []
+    for path in sorted(paths):
+        try:
+            stat = state.path(path).stat()
+        except FileNotFoundError:
+            evidence.append((path, None))
+        else:
+            evidence.append((path, stat.st_dev, stat.st_ino, stat.st_mode, stat.st_size,
+                             stat.st_mtime_ns, stat.st_ctime_ns))
+    value['evidence'] = evidence
+    return json_hash(value)
 
 
 def settlement_proof(state, campaign, batches=None):
+    """Reuse unchanged terminal evidence; every input change rebuilds the proof.
+
+    Cached proofs are local to this State object. Metadata includes inode and
+    change time, so atomic writes, same-size edits, rebases and removals invalidate
+    evidence even when a caller restores its modification timestamp.
+    """
+    batches = ([batch for batch in state.batches() if batch['campaign'] == campaign['id']]
+               if batches is None else batches)
+    if not campaign.get('automatic_acceptance_complete') or not campaign['tasks']:
+        return None
+    signature = _evidence_signature(state, campaign, batches)
+    cache = getattr(state, '_automatic_settlement_proofs', None)
+    if cache is None:
+        cache = {}
+        state._automatic_settlement_proofs = cache
+    cached = cache.get(campaign['id'])
+    if cached is not None and cached[0] == signature:
+        return copy.deepcopy(cached[1])
+    proof = _settlement_proof(state, campaign, batches)
+    if proof is None:
+        cache.pop(campaign['id'], None)
+    else:
+        cache[campaign['id']] = (signature, copy.deepcopy(proof))
+    return proof
+
+
+def _settlement_proof(state, campaign, batches=None):
     """Prove every potentially billable request ended with complete usage.
 
     Missing rows, missing usage, uncertain submissions and collection failures
@@ -664,8 +857,8 @@ def frontier(config, state, tasks, *, work_summary=None):
             reason = 'source_removed_requires_attention'
         elif pub and pub['translation_key'] == article['translation_key']:
             reason = 'already_translated'
-        elif downstream.refusal(task):
-            reason = 'provider_refusal_requires_owner_attention'
+        elif automatic_recovery.cancelled(state, task):
+            reason = 'cancelled_by_owner'
         elif task['translation_key'] != article['translation_key']:
             reason = 'eligible_source_refresh' if enabled(config) else 'automatic_paused'
         else:
@@ -681,13 +874,13 @@ def frontier(config, state, tasks, *, work_summary=None):
         if state.read(f'state/campaigns/{path.stem}.json') or state.read(f'state/queue-errors/{path.stem}.json'):
             continue
         request = read_json(path)
-        spec = request['selection']
         hold = spending.current_hold(state.read(f'state/automatic-holds/{path.stem}.json', {}))
-        key = (spec['language'], spec['article_id'])
-        by_pair[key] = {**by_pair.get(key, {}), 'language':key[0], 'article_id':key[1],
-            'latest_task':spec['previous_task_id'], 'processing_status':'pending', 'request_id':path.stem,
-            'reason':hold.get('reason', 'pending_automatic_admission'),
-            **{k:hold[k] for k in ('detail','required_usd','remaining_usd') if k in hold}}
+        for spec in request_selections(request):
+            key = (spec['language'], spec['article_id'])
+            by_pair[key] = {**by_pair.get(key, {}), 'language': key[0], 'article_id': key[1],
+                'latest_task': spec['previous_task_id'], 'processing_status': 'pending', 'request_id': path.stem,
+                'reason': hold.get('reason', 'pending_automatic_admission'),
+                **{k: hold[k] for k in ('detail', 'required_usd', 'remaining_usd') if k in hold}}
     if hasattr(state, 'work_summary'):
         # Include admission/source holds without duplicating every untouched
         # pair. STATUS and automatic-status retain the full target counts.

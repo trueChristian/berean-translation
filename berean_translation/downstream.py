@@ -414,8 +414,10 @@ def accept(engine, request):
     return campaign
 
 
-def current(engine, task):
-    article = engine.state.read('state/source.json', {}).get('articles', {}).get(task['article_id'])
+def current(engine, task, *, inventory=None):
+    if inventory is None:
+        inventory = engine.state.read('state/source.json', {})
+    article = inventory.get('articles', {}).get(task['article_id'])
     return bool(article and article['translation_key'] == task['translation_key']
                 and article['issue_id'] == task['issue_id'])
 
