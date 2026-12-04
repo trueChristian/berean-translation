@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, p.lead, opening word",
+      "severity": "minor",
+      "source_quote": "Many people ask",
+      "suggested_fix": "להחליף את הפתיחה ב־<span class=\"drop-cap\">ר</span>בים שואלים:",
+      "translation_quote": "<span class=\"drop-cap\">מ</span>רבים שואלים:"
+    },
+    {
+      "location": "translation.html, paragraph quoting Colossians 3:16",
+      "severity": "minor",
+      "source_quote": "Colossians also tells us that we should ... singing with grace in your hearts to the Lord –Colossians 3:16.",
+      "suggested_fix": "להחליף את „גם באיגרת אל הקולוסים נאמר שעלינו” ב־„גם באיגרת אל הקולוסים נאמר:”, כדי לחבר כראוי לציווי המצוטט. בתוך הציטוט להחליף את „שירו לאלוהים” ב־„שירו לאדון”, בהתאם לנוסח האנגלי המודפס. לשמור על תגית ההדגשה ועל ההפניה.",
+      "translation_quote": "גם באיגרת אל הקולוסים נאמר שעלינו <em>תנו לדבר המשיח לשכון בקרבכם בשפע, בכל חוכמה, ולמדו והוכיחו זה את זה במזמורים, בתהילות ובשירים רוחניים; שירו לאלוהים בחסד בלבבכם – קולוסים 3:16.</em>"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}
