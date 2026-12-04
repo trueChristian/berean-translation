@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "5b1c06f1fd844b818692538e224fbaed",
   "campaign": "auto-fdd9ed011b4f06e2879eeffae7c1b681158bafe2623e4e738b66fb3d671bc572",
   "created_at": "2026-11-01T19:52:20+00:00",
   "events": [
@@ -28,18 +27,39 @@
         },
         "total_tokens": 17000
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 263,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 109,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11232,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10129,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11495
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph 12, sentence beginning “Thus when we ascribe”",
-      "severity": "major",
-      "source_quote": "our deliverances to friends, means, instruments",
-      "suggested_fix": "Change “kuokolewa kwetu” to “kuokolewa kwetu kutokana na hatari” or “kuponywa kwetu,” to convey deliverances/rescues rather than salvation.",
-      "translation_quote": "kuokolewa kwetu kumetokana na marafiki, njia na vyombo mbalimbali"
+      "location": "translation.html, aya ya KUWEKA AKILINI inayoanza “Ikiwa hamfikirii Mungu”",
+      "severity": "minor",
+      "source_quote": "think Him all pity and compassion, disregarding His purity and holiness",
+      "suggested_fix": "Badilisha “mwenye huruma na moyo wa kuonea watu shauku tu” kuwa “mwenye huruma na rehema tu”.",
+      "translation_quote": "mkidhani kwamba Yeye ni mwenye huruma na moyo wa kuonea watu shauku tu na kupuuza usafi na utakatifu Wake"
     }
   ],
+  "finished_at": "2026-12-04T09:53:35+00:00",
   "id": "f82507a93e2a19c02d4bd66d2fa8d6cc",
   "issue_id": "0d097077-9f48-4ce1-8074-252258d59d01",
   "language": "swa",
@@ -128,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/51d606d75d530fd499bf35ec2974d90fa7a2324da5e2effd7bbf91caa4c13cfd.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +166,7 @@
     "total_reserved_usd": 0.598825,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1592d5c49f7d9edd93bb2728e23ed568f883fb2f709d5fb8a672cfe5a474b053",
   "translation_model_actual": "gpt-6.1-sol"

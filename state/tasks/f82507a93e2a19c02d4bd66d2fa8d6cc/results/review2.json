@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "409634ee-079e-4096-8405-582423ff840b",
+    "response_id": "chatcmpl-ErK3Zp0Gw1uPOnM8FaQlSLXBw0VlN",
+    "usage": {
+      "completion_tokens": 263,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 109,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11232,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10129,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11495
+    }
+  },
+  "received_at": "2026-12-04T09:53:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, aya ya KUWEKA AKILINI inayoanza “Ikiwa hamfikirii Mungu”",
+        "severity": "minor",
+        "source_quote": "think Him all pity and compassion, disregarding His purity and holiness",
+        "suggested_fix": "Badilisha “mwenye huruma na moyo wa kuonea watu shauku tu” kuwa “mwenye huruma na rehema tu”.",
+        "translation_quote": "mkidhani kwamba Yeye ni mwenye huruma na moyo wa kuonea watu shauku tu na kupuuza usafi na utakatifu Wake"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}
