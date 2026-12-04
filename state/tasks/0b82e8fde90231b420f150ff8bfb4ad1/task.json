@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "a0bde39f8fa244a5a94d57773b74090e",
   "campaign": "auto-55fc83655ba5229d8acdaa9b1702359a94ad3aa30dac99b737bd8872e1cfebc3",
   "created_at": "2026-12-04T11:19:42+00:00",
   "events": [
@@ -28,186 +27,31 @@
         },
         "total_tokens": 13205
       }
+    },
+    {
+      "model": "gpt-6-astra",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 58,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 26,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7428,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6325,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7486
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, opening quotation, 1 Korintiërs 7:14-16",
-      "severity": "major",
-      "source_quote": "whether thou shalt save thy husband? ... whether thou shalt save thy wife?",
-      "suggested_fix": "Vervang die twee voorkomste van “sal bekeer” met “sal red”.",
-      "translation_quote": "of jy jou man sal bekeer? ... of jy jou vrou sal bekeer?"
-    },
-    {
-      "location": "html, p.lead",
-      "severity": "major",
-      "source_quote": "some near kin",
-      "suggested_fix": "Vervang “familie in die omgewing” met “nabye familielede”. Die bron verwys na verwantskap, nie geografiese nabyheid nie.",
-      "translation_quote": "familie in die omgewing"
-    },
-    {
-      "location": "html, paragraph beginning “Wat dan”",
-      "severity": "major",
-      "source_quote": "Still, they were critically unsuccessful.",
-      "suggested_fix": "Vervang die sin met “Tog het hulle op deurslaggewende wyse misluk.”",
-      "translation_quote": "Tog was hulle kritiekloos onsuksesvol."
-    },
-    {
-      "location": "html, Matteus 23:25-26 quotation",
-      "severity": "major",
-      "source_quote": "full of extortion and excess. Thou blind Pharisee, cleanse first",
-      "suggested_fix": "Vervang die betrokke frase met “vol afpersing en onmatigheid. Blinde Fariseër, maak eers skoon”.",
-      "translation_quote": "vol roof en misdade. Gyselingewese Fariseër, eerste maak skoon"
-    },
-    {
-      "location": "html, Spreuke 4:23 quotation",
-      "severity": "major",
-      "source_quote": "for out of it are the issues of life",
-      "suggested_fix": "Vervang “want daaruit vloei die sorgsame dinge van die lewe” met “want daaruit vloei die lewe voort”.",
-      "translation_quote": "want daaruit vloei die sorgsame dinge van die lewe"
-    },
-    {
-      "location": "html, 1 Petrus 3:1-7 quotation",
-      "severity": "major",
-      "source_quote": "the holy women also, who trusted in God",
-      "suggested_fix": "Vervang “wat in God geskou het” met “wat op God vertrou het”.",
-      "translation_quote": "die heilige vroue wat in God geskou het"
-    },
-    {
-      "location": "html, 1 Petrus 3:1-7 quotation",
-      "severity": "major",
-      "source_quote": "whose daughters ye are",
-      "suggested_fix": "Vervang “aan wie julle kinders is” met “wie se dogters julle is”.",
-      "translation_quote": "aan wie julle kinders is"
-    },
-    {
-      "location": "html, 2 Timoteüs 3:15-16 quotation",
-      "severity": "major",
-      "source_quote": "profitable for doctrine, for reproof, for correction, for instruction in righteousness",
-      "suggested_fix": "Vervang die lys met “nuttig vir lering, vir teregwysing, vir regstelling en vir onderrig in geregtigheid”.",
-      "translation_quote": "nuttig tot leer, deur, aanbering, regstelling en onderrig in geregtigheid"
-    },
-    {
-      "location": "html, paragraph beginning “Wanneer God se Woord volle gesag”",
-      "severity": "major",
-      "source_quote": "the influences of all evil communications",
-      "suggested_fix": "Vervang “alle kwaadsprekende kommunikasie” met “alle verderflike kommunikasie”. Die bron beperk die invloed nie tot kwaadpratery nie.",
-      "translation_quote": "die invloede van alle kwaadsprekende kommunikasie"
-    },
-    {
-      "location": "html, paragraph beginning “Individue binne die huis”",
-      "severity": "major",
-      "source_quote": "will leave the home unsanctified and its members disconnected",
-      "suggested_fix": "Vervang “sal die huis ongesanifiseer en sy lede loskoppel” met “sal die huis ongeheilig laat en sy lede van mekaar vervreem”.",
-      "translation_quote": "sal die huis ongesanifiseer en sy lede loskoppel"
-    },
-    {
-      "location": "html, paragraph beginning “Individue binne die huis”",
-      "severity": "major",
-      "source_quote": "Daily family devotions",
-      "suggested_fix": "Vervang “Daaglikse gesinsbyeenkomste” met “Daaglikse huisgodsdiens”.",
-      "translation_quote": "Daaglikse gesinsbyeenkomste"
-    },
-    {
-      "location": "html, Johannes 17:6-17 quotation, opening",
-      "severity": "major",
-      "source_quote": "thine they were",
-      "suggested_fix": "Vervang “U was van hulle” met “Hulle het aan U behoort”.",
-      "translation_quote": "U was van hulle"
-    },
-    {
-      "location": "translation.section",
-      "severity": "major",
-      "source_quote": "The Godly Home",
-      "suggested_fix": "Vervang met “Die Godvresende Huisgesin”. “Goddelike” beteken hier nie dat die huisgesin godvresend leef nie.",
-      "translation_quote": "Die Goddelike Huis"
-    },
-    {
-      "location": "html, p.lead, final clause",
-      "severity": "minor",
-      "source_quote": "an avenue of grace is poured into the pathway of all who dwell therein",
-      "suggested_fix": "Vervang die slotfrase met “en sal genade in die lewenspad van almal wat daar woon, invloei”.",
-      "translation_quote": "’n pad van genade oor al die inwoners se pad uitgooi"
-    },
-    {
-      "location": "html, paragraph beginning “Ons magteloosheid”",
-      "severity": "minor",
-      "source_quote": "is inevitably a powerful force, while faith injected by human reasoning and impatience",
-      "suggested_fix": "Gebruik “is onvermydelik ’n magtige krag, terwyl geloof wat met menslike redenasie en ongeduld vermeng is”.",
-      "translation_quote": "is onherroeplik ’n kragtige krag, terwyl geloof ingeënt deur menslike redenasie en ongeduld"
-    },
-    {
-      "location": "html, paragraph beginning “Wat dan”",
-      "severity": "minor",
-      "source_quote": "What then sanctifies the home? ... To sanctify",
-      "suggested_fix": "Gebruik “Wat heilig dan die huis?” en vervang “<em>Heiligen</em>” met “<em>Om te heilig</em>”.",
-      "translation_quote": "Wat dan heiligt die huis? ... <em>Heiligen</em>"
-    },
-    {
-      "location": "html, first h2 and paragraph beginning “Hoe skerp”",
-      "severity": "minor",
-      "source_quote": "The Inside Sanctified by Faith and Prayer; the inside remains filthy; renewed sanctifying grace makes the inside clean",
-      "suggested_fix": "Gebruik “Die binnekant geheilig deur geloof en gebed”; vervang “die binne vuil bly” met “die binnekant vuil bly” en “die vernuwe heiligende genade die binne skoon maak” met “hernude heiligende genade die binnekant skoon maak”.",
-      "translation_quote": "Die Binne geheilig deur Geloof en Gebed; die binne vuil bly; die vernuwe heiligende genade die binne skoon maak"
-    },
-    {
-      "location": "html, paragraph beginning “Hoe dwaas”",
-      "severity": "minor",
-      "source_quote": "which is to be looked at; the scandalous sins",
-      "suggested_fix": "Vervang “wat aangesien moet word” met “waarna gekyk word” en “die skaadsonde” met “die skandalige sondes”.",
-      "translation_quote": "wat aangesien moet word; die skaadsonde"
-    },
-    {
-      "location": "html, paragraph beginning “Hoe skerp”",
-      "severity": "minor",
-      "source_quote": "Corrupt affections and inclinations ... unseen and unobserved",
-      "suggested_fix": "Gebruik “Verdorwe gevoelens en neigings” en vervang “onverwaarneem” met “onopgemerk”.",
-      "translation_quote": "Korrupte affeksies en geneigdhede ... onverwaarneem en ongesien"
-    },
-    {
-      "location": "html, 1 Petrus 3:1-7 quotation",
-      "severity": "minor",
-      "source_quote": "be won; plaiting the hair, and of wearing of gold; calling him lord; are not afraid with any amazement",
-      "suggested_fix": "Vervang onderskeidelik met “gewen mag word”, “hare te vleg en goud te dra”, “hom ‘heer’ genoem het” en “julle nie deur enige verskrikking laat bang maak nie”.",
-      "translation_quote": "gewonnen mag word; hare vleitel en goue dra; hom ‘here’ genoem het; nie bang is vir enigsins nie"
-    },
-    {
-      "location": "html, paragraph about Eunice",
-      "severity": "minor",
-      "source_quote": "one can only imagine; Here brings us to the other vital dimension",
-      "suggested_fix": "Vervang “mens kan net sy verbeel” met “’n mens kan jou net verbeel” en “Hier bring dit ons” met “Dit bring ons”.",
-      "translation_quote": "mens kan net sy verbeel; Hier bring dit ons"
-    },
-    {
-      "location": "html, paragraph following second h2 and Psalm 1:1 quotation",
-      "severity": "minor",
-      "source_quote": "Worldly influences; sinners",
-      "suggested_fix": "Korrigeer “Wereldse” na “Wêreldse” en “zondaars” na “sondaars”.",
-      "translation_quote": "Wereldse invloede; zondaars"
-    },
-    {
-      "location": "html, paragraph beginning “Individue binne die huis”",
-      "severity": "minor",
-      "source_quote": "submit to it they must; ask children to do without what others are partaking in; nor slack from its use",
-      "suggested_fix": "Gebruik “hulle moet hulle daaraan onderwerp”, “om kinders te vra om klaar te kom sonder dit wat ander geniet” en “of in die gebruik daarvan verslap nie”.",
-      "translation_quote": "hulle moet daaraan onderwerp; om kinders te vra om dit sonder te doen wat ander geniet; noch van die gebruik daarvan verslap"
-    },
-    {
-      "location": "html, Johannes 17:6-17 quotation",
-      "severity": "minor",
-      "source_quote": "they are thine. And all mine are thine, and thine are mine; none of them is lost; take them out of the world",
-      "suggested_fix": "Gebruik “hulle behoort aan U. En almal wat aan My behoort, behoort aan U, en almal wat aan U behoort, behoort aan My”; vervang “geenenigde” met “niemand” en “wegneming” met “wegneem”.",
-      "translation_quote": "hulle is Une. En al Myne is Une en Une is Myne; geenenigde van hulle is verlore; hulle uit die wêreld wegneming"
-    },
-    {
-      "location": "html, penultimate paragraph",
-      "severity": "minor",
-      "source_quote": "His life manifested a constant keeping Himself in the love of God ... At times",
-      "suggested_fix": "Gebruik “Sy lewe het getoon hoe Hy Homself voortdurend deur geloof en gebed in die liefde van God bewaar en God se Woord aan diegene om Hom bedien het.” Vervang “Tydens tye” met “Soms”.",
-      "translation_quote": "Sy lewe het ’n konstante bewaar van Homself in die liefde van God ... geopenbaar. Tydens tye"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T11:53:04+00:00",
   "id": "0b82e8fde90231b420f150ff8bfb4ad1",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "afr",
@@ -296,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-astra",
+  "review_model_actual": "gpt-6-astra",
   "source_snapshot": "state/sources/54ee0eee893e8f116003f464d27484aec73d193d6d0149063d036fb9fd416e93.json",
   "stage": "review2",
   "stage_budget": {
@@ -312,7 +158,7 @@
     "total_reserved_usd": 3.76557,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "70ee1b1d710de512ea89ec934930eb1c2b6800a8dcbc40df2712b76ac2d1b4e0",
   "translation_model_actual": "gpt-6-astra"
