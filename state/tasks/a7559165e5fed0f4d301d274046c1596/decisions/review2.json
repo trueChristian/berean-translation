@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "translation.html: Absatz „Ich öffnete ein Auge …“",
+      "severity": "major",
+      "source_quote": "I opened one eye to peek at the clock—2:47.",
+      "suggested_fix": "Ich öffnete ein Auge und spähte auf die Uhr—2:47.",
+      "translation_quote": "Ich öffnete ein Auge und spähte auf die Uhr—14:47."
+    },
+    {
+      "location": "translation.html: Absatz über das Gespräch mit Zinnia auf dem Bett",
+      "severity": "minor",
+      "source_quote": "My heart yearned for the dear girl.",
+      "suggested_fix": "Mein Herz war voller Mitgefühl für das liebe Mädchen.",
+      "translation_quote": "Mein Herz sehnte sich nach dem lieben Mädchen."
+    },
+    {
+      "location": "translation.html: letzter Absatz",
+      "severity": "minor",
+      "source_quote": "He cares about their purity and protection even more than we as parents do",
+      "suggested_fix": "ihre Reinheit und ihr Schutz liegen ihm noch mehr am Herzen als uns Eltern",
+      "translation_quote": "ihre Reinheit und ihren Schutz liegen ihm noch mehr am Herzen als uns Eltern"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

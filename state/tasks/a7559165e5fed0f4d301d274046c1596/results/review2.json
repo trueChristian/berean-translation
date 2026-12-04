@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "ae69aa01-6fbf-4360-bd0c-0b213a200c9d",
+    "response_id": "chatcmpl-ErKOUVPtzo4gGJ8ZGoRi8VrXX8CNe",
+    "usage": {
+      "completion_tokens": 419,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 109,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7443,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6340,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7862
+    }
+  },
+  "received_at": "2026-12-04T10:18:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html: Absatz „Ich öffnete ein Auge …“",
+        "severity": "major",
+        "source_quote": "I opened one eye to peek at the clock—2:47.",
+        "suggested_fix": "Ich öffnete ein Auge und spähte auf die Uhr—2:47.",
+        "translation_quote": "Ich öffnete ein Auge und spähte auf die Uhr—14:47."
+      },
+      {
+        "location": "translation.html: Absatz über das Gespräch mit Zinnia auf dem Bett",
+        "severity": "minor",
+        "source_quote": "My heart yearned for the dear girl.",
+        "suggested_fix": "Mein Herz war voller Mitgefühl für das liebe Mädchen.",
+        "translation_quote": "Mein Herz sehnte sich nach dem lieben Mädchen."
+      },
+      {
+        "location": "translation.html: letzter Absatz",
+        "severity": "minor",
+        "source_quote": "He cares about their purity and protection even more than we as parents do",
+        "suggested_fix": "ihre Reinheit und ihr Schutz liegen ihm noch mehr am Herzen als uns Eltern",
+        "translation_quote": "ihre Reinheit und ihren Schutz liegen ihm noch mehr am Herzen als uns Eltern"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

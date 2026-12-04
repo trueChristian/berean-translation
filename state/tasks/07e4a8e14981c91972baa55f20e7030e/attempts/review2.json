@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:18:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, stycke 6, bibelhänvisningarna\",\"severity\":\"minor\",\"source_quote\":\"–1Sa 17:26. … –1Sa 17:32.\",\"suggested_fix\":\"Ändra hänvisningarna till ”–1 Sam 17:26.” respektive ”–1 Sam 17:32.” så att bokförkortningen följer svenskt bruk.\",\"translation_quote\":\"–1Sa 17:26. … –1Sa 17:32.\"},{\"location\":\"translation.html, stycke 11, meningen om Daniel\",\"severity\":\"minor\",\"source_quote\":\"even though he knew a lion’s den awaited him\",\"suggested_fix\":\"Ändra ”trots att han visste att han väntades av en lejongrop” till ”trots att han visste att en lejongrop väntade honom”.\",\"translation_quote\":\"trots att han visste att han väntades av en lejongrop\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 773,
+    "content_evidence_truncated": false,
+    "content_sha256": "a614ce116f67839f2b8a6cffec6ba04a31d81cee20d3b26aaffbb616a78fbe44",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 280,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 46,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8036,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6933,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8316
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 0
+}

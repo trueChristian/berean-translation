@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:18:37+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html: Absatz „Ich öffnete ein Auge …“\",\n      \"severity\": \"major\",\n      \"source_quote\": \"I opened one eye to peek at the clock—2:47.\",\n      \"suggested_fix\": \"Ich öffnete ein Auge und spähte auf die Uhr—2:47.\",\n      \"translation_quote\": \"Ich öffnete ein Auge und spähte auf die Uhr—14:47.\"\n    },\n    {\n      \"location\": \"translation.html: Absatz über das Gespräch mit Zinnia auf dem Bett\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"My heart yearned for the dear girl.\",\n      \"suggested_fix\": \"Mein Herz war voller Mitgefühl für das liebe Mädchen.\",\n      \"translation_quote\": \"Mein Herz sehnte sich nach dem lieben Mädchen.\"\n    },\n    {\n      \"location\": \"translation.html: letzter Absatz\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"He cares about their purity and protection even more than we as parents do\",\n      \"suggested_fix\": \"ihre Reinheit und ihr Schutz liegen ihm noch mehr am Herzen als uns Eltern\",\n      \"translation_quote\": \"ihre Reinheit und ihren Schutz liegen ihm noch mehr am Herzen als uns Eltern\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1190,
+    "content_evidence_truncated": false,
+    "content_sha256": "a88f8883b86ed48064db2372de20a276f547ddd60a7018425e0dd8bc87d2dbd0",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 419,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 109,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7443,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6340,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7862
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 0
+}
