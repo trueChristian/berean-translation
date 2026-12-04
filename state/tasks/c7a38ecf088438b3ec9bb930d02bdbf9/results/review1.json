@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "34079b4d-4f9c-4b33-a89d-90d4fed4e34f",
+    "response_id": "chatcmpl-ErS5HO2OOPbOreNLTlEPqAoC6KQwK",
+    "usage": {
+      "completion_tokens": 624,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 509,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8448,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8445,
+        "cached_tokens": 0
+      },
+      "total_tokens": 9072
+    }
+  },
+  "received_at": "2026-12-04T18:23:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, Absatz 5",
+        "severity": "minor",
+        "source_quote": "In some ways this book is like having several personal counseling sessions with Brother Denny",
+        "suggested_fix": "In mancher Hinsicht ist es, als hätte man mehrere persönliche Beratungsgespräche mit Bruder Denny",
+        "translation_quote": "In mancher Hinsicht ist dieses Buch, als hätte man mehrere persönliche Beratungsgespräche mit Bruder Denny"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}
