@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T14:43:54+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a95a8fdd-8aa8-44b6-a9f9-fd83772d1706\\\">\\n<figure>\\n<img src=\\\"/images/articles/a95a8fdd-8aa8-44b6-a9f9-fd83772d1706-1.jpeg\\\" alt=\\\"\\\">\\n</figure>\\n<figure>\\n<img src=\\\"/images/articles/a95a8fdd-8aa8-44b6-a9f9-fd83772d1706-2.jpeg\\\" alt=\\\"एक दंपति शिशु के साथ खुली किताब पढ़ते हुए\\\">\\n</figure>\\n<p class=\\\"poem\\\"><strong>ठहर, ठहर घर पर, मेरे हृदय, और विश्राम कर;<br>घर में रहने वाले हृदय सबसे सुखी होते हैं;<br>जो भटकते हैं, न जानते हैं कहाँ,<br>वे चिंता और व्याकुलता से भरे रहते हैं;<br>घर पर रहना ही सर्वोत्तम है।</strong></p>\\n<p class=\\\"poem\\\"><strong>थके हुए, घर की याद में व्याकुल और दुखी,<br>वे पूरब भटकते हैं, पश्चिम भटकते हैं,<br>और संदेह के निर्जन प्रदेश की हवाओं से<br>चकित, परास्त और इधर-उधर उड़ाए जाते हैं;<br>घर पर रहना ही सर्वोत्तम है।</strong></p>\\n<p class=\\\"poem\\\"><strong>तो घर पर ठहर, मेरे हृदय, और विश्राम कर;<br>पक्षी अपने घोंसले में सबसे सुरक्षित है;<br>जो पंख फड़फड़ाकर उड़ते हैं, उन सबके ऊपर<br>आकाश में एक बाज़ मंडरा रहा है;<br>घर पर रहना ही सर्वोत्तम है।</strong></p>\\n<p><em>-हेनरी वड्सवर्थ लॉन्गफेलो</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"घर का गीत\"}",
+    "content_bytes": 2085,
+    "content_evidence_truncated": false,
+    "content_sha256": "af3f3fe9488355781182321b6f3835f8040c0b23296a5a484991637f63f0ac71",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 462,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1187,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1184,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1649
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

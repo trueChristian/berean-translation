@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T14:44:02+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"afc5e691-313e-46f5-9646-1d685351d3cb\\\">\\n<p class=\\\"poem\\\"><strong>너 지치고 무거운 짐을 졌느냐?<br>이제 평화의 달콤한 말씀을 들으라.<br>“내게 와서 쉬어라.”</strong></p>\\n<p class=\\\"poem\\\"><strong>시련을 이겨 내려고 애쓰고 있느냐?<br>삶의 염려가 네게 닥쳐왔느냐?<br>“두려워하지 말라. 내가 너와 함께하느니라.”</strong></p>\\n<p class=\\\"poem\\\"><strong>삶과 집과 마음에서<br>모든 안전이 뿌리째 뽑혀 나갔느냐?<br>“나는 변함없으니, 내 안에서 쉬어라.”</strong></p>\\n<p class=\\\"poem\\\"><strong>주변의 유혹을 이겨 내는 일에<br>계속 실패하는 것 같으냐?<br>“용기를 내라. 내가 너를 도우리라.”</strong></p>\\n<p class=\\\"poem\\\"><strong>친구들에게, 어쩌면 사랑하는 이들에게<br>버림받고 배신당했느냐?<br>“아이야, 나는 결코 너를 떠나지도 버리지도 않으리라.”</strong></p>\\n<p class=\\\"poem\\\"><strong>절망의 깊은 곳에 있느냐?<br>앞길이 암담해 보이느냐?<br>“결코 두려워 말라. 내가 네 손을 잡아 주리라.”</strong></p>\\n<p class=\\\"poem\\\"><strong>삶의 시련에 상처받고 아파하며 낙심했느냐?<br>“나는 결코 너를 실망시키지 않으리라.”</strong></p>\\n<p class=\\\"poem\\\"><strong>슬픔에 짓눌려 있느냐?<br>어쩌면 사랑하는 이를 떠나보냈느냐?<br>“그렇게 슬퍼하지 말라. 그들은 내 안에서 쉬고 있느니라.”</strong></p>\\n<p class=\\\"poem\\\"><strong>죄의 짐을 지고 있다고 느끼느냐?<br>네 영혼이 병들고 지치고 낙심했느냐?<br>“바로 너와 같은 이를 위해 내가 죽으러 왔노라.”</strong></p>\\n<p class=\\\"poem\\\"><strong>“이제 들으라, 내 아이야.<br>내가 갈보리에서 몸값을 치렀노라.<br>나는 너를 사랑한다. 내 안에서 쉼을 찾으리라.</strong></p>\\n<p class=\\\"poem\\\"><strong>“내가 네 이름을 불렀고,<br>다른 누구도 아닌 너를 택했노라.<br>나는 네가 내 아이가 되기를 원하노라.</strong></p>\\n<p class=\\\"poem\\\"><strong>“네 근심을 내게 와서 말하라.<br>나는 네게서 귀를 돌리지 않았노라.<br>나는 졸지도 잠들지도 않느니라.</strong></p>\\n<p class=\\\"poem\\\"><strong>“간절히 나를 찾으면 나를 만나리라.<br>두드리라. 문이 열릴 것이니라.<br>구하라. 내가 네게 주리라.</strong></p>\\n<p class=\\\"poem\\\"><strong>“용기를 내라. 내가 네 영혼을 소생시키리라.<br>네 마음이 굶주리도록 내버려 두겠느냐?<br>나는 결코 그렇게 하지 않으리라.</strong></p>\\n<p class=\\\"poem\\\"><strong>“나를 신뢰하면 네게 필요한 것이 채워지고<br>네 소망이 이루어지는 것을 알리라.<br>그러므로 너는 안심해도 좋으니라.</strong></p>\\n<p class=\\\"poem\\\"><strong>“네 여정을 마칠 때까지<br>내가 너를 인도하고 사랑하며 붙들어 주리라.<br>모세와 함께했듯이 나도 너와 함께하느니라.</strong></p>\\n<p class=\\\"poem\\\"><strong>“내 품에서 너는 찾으리라,<br>온 세상 어디에서도 찾을 수 없는 평화를.<br>폭풍우 치는 때에 나는 너의 피난처이니라.</strong></p>\\n<p class=\\\"poem\\\"><strong>“네 삶이 슬픔으로 가득하고,<br>모두에게서 미움과 배신을 당할지라도,<br>평화가 네게 있으리라. 내 평화를 네게 주노라.</strong></p>\\n<p class=\\\"poem\\\"><strong>“삶의 모든 폭풍 속에서,<br>네 눈물과 한숨 속에서도,<br>나는 네 모든 것이니라.”</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"네 모든 것\"}",
+    "content_bytes": 3721,
+    "content_evidence_truncated": false,
+    "content_sha256": "f0918f483236cc8d6244e8ba16dc090631a1c594c7eda27ea45271761f54e8fd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1347,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 186,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1726,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1723,
+        "cached_tokens": 0
+      },
+      "total_tokens": 3073
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

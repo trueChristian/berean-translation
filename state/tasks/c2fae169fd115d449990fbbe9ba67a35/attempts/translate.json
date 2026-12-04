@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T14:44:07+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"afc5e691-313e-46f5-9646-1d685351d3cb\\\">\\n<p class=\\\"poem\\\"><strong>Je, umechoka, umelemewa na mizigo?<br>Sikiliza sasa maneno matamu ya amani;<br>“Njoo Kwangu upumzike.”</strong></p>\\n<p class=\\\"poem\\\"><strong>Je, unahangaika kuinuka juu ya majaribu yako?<br>Je, mahangaiko ya maisha yamekulemea?<br>“Usiogope, kwa maana niko pamoja nawe.”</strong></p>\\n<p class=\\\"poem\\\"><strong>Je, usalama wote umetoweka,<br>Katika maisha yako, nyumbani kwako, moyoni mwako?<br>“Mimi sibadiliki, pumzika ndani Yangu.”</strong></p>\\n<p class=\\\"poem\\\"><strong>Je, unaonekana kushindwa daima,<br>Kushinda vishawishi vinavyokuzunguka?<br>“Jipe moyo, maana nitakusaidia.”</strong></p>\\n<p class=\\\"poem\\\"><strong>Je, umeachwa, umesalitiwa,<br>Na marafiki zako, labda hata wapendwa wako?<br>“Sitakuacha kamwe, wala kukutupa, mtoto wangu.”</strong></p>\\n<p class=\\\"poem\\\"><strong>Je, uko katika kina cha kukata tamaa?<br>Je, njia iliyo mbele yako inaonekana kuwa na giza?<br>“Usiogope kamwe; nitakushika mkono.”</strong></p>\\n<p class=\\\"poem\\\"><strong>Je, umejeruhiwa, umeumizwa, umekata tamaa,<br>Kwa sababu ya majaribu ya maisha?<br>“Sitakukatisha tamaa kamwe.”</strong></p>\\n<p class=\\\"poem\\\"><strong>Je, umepondwa na huzuni,<br>Labda kwa kufiwa na mpendwa?<br>“Usihuzunike hivyo; ndani Yangu wamepumzika.”</strong></p>\\n<p class=\\\"poem\\\"><strong>Je, unahisi kulemewa na dhambi?<br>Je, nafsi yako ni mgonjwa, umechoka, umekata tamaa?<br>“Nilikuja kufa kwa ajili ya watu kama wewe.</strong></p>\\n<p class=\\\"poem\\\"><strong>“Sikiliza sasa, mtoto wangu,<br>Nililipa fidia Kalvari.<br>Nakupenda. Utapata pumziko ndani Yangu.</strong></p>\\n<p class=\\\"poem\\\"><strong>“Nimekuita kwa jina lako,<br>Nimekuchagua wewe; si mwingine,<br>Nataka uwe mtoto wangu.</strong></p>\\n<p class=\\\"poem\\\"><strong>“Njoo uniambie taabu zako,<br>Sijakuepuka kukusikiliza.<br>Sisinzii kamwe, silali kamwe.</strong></p>\\n<p class=\\\"poem\\\"><strong>“Nitafute kwa bidii, nawe utanipata,<br>Bisha, nawe utafunguliwa mlango,<br>Omba, nami nitakupa.</strong></p>\\n<p class=\\\"poem\\\"><strong>“Jipe moyo, nitahuisha nafsi yako.<br>Je, ningeruhusu moyo wako ufe njaa?<br>Sitafanya hivyo kamwe.</strong></p>\\n<p class=\\\"poem\\\"><strong>“Nitumaini, nawe utapata,<br>Mahitaji yako yakitimizwa, matumaini yako yakikamilika.<br>Kwa hiyo unaweza kuwa na uhakika.</strong></p>\\n<p class=\\\"poem\\\"><strong>“Nitakuongoza, nitakupenda, nitakuimarisha,<br>Mpaka safari yako itakapokamilika.<br>Kama nilivyokuwa pamoja na Musa, ndivyo nilivyo pamoja nawe.</strong></p>\\n<p class=\\\"poem\\\"><strong>“Kifuani Mwangu utapata,<br>Amani ambayo haipatikani popote duniani.<br>Mimi ni Kimbilio lako wakati wa dhoruba.</strong></p>\\n<p class=\\\"poem\\\"><strong>“Ingawa maisha yako yamejaa huzuni,<br>Chuki, usaliti kutoka kwa wote,<br>Amani iwe yako, amani Yangu nakupa.</strong></p>\\n<p class=\\\"poem\\\"><strong>“Katika dhoruba zote za maisha,<br>Kupitia machozi na majonzi yako yote,<br>Mimi ni Wako, Kila Kitu.”</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Mimi ni Kila Kitu Chako\"}",
+    "content_bytes": 3113,
+    "content_evidence_truncated": false,
+    "content_sha256": "a7baf62ba4a949328c64dae8d33d98523c85e46f3ac7f01f5024d1640f22fc33",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1103,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 46,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1723,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1720,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2826
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

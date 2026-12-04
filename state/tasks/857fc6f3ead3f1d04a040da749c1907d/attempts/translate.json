@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T14:43:46+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"4d346a56-cc11-4d40-99b8-6983743bef15\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/4d346a56-cc11-4d40-99b8-6983743bef15-1.jpg\\\" alt=\\\"En man och hans spegelbild i en spegel, med en annan person sittande i närheten\\\">\\n  </figure>\\n  <figure>\\n    <img src=\\\"/images/articles/4d346a56-cc11-4d40-99b8-6983743bef15-2.jpg\\\" alt=\\\"\\\">\\n  </figure>\\n<p>En mycket rik ung man gick till en rabbin för att be om råd om vad han skulle göra med sitt liv. Rabbinen ledde honom fram till fönstret och frågade:</p>\\n<p>”Vad kan du se genom glaset?”</p>\\n<p>”Jag kan se människor komma och gå och en blind man som tigger om allmosor på gatan.”</p>\\n<p>Sedan visade rabbinen honom en stor spegel och sade:</p>\\n<p>”Titta i den här spegeln och berätta vad du ser.”</p>\\n<p>”Jag kan se mig själv.”</p>\\n<p>”Och du kan inte se de andra. Lägg märke till att fönstret och spegeln båda är gjorda av samma grundmaterial, glas; men i spegeln, eftersom glaset är täckt med ett tunt lager silver, kan du bara se dig själv. Du bör jämföra dig själv med dessa två sorters glas. Fattig såg du andra människor och kände medkänsla med dem. Rik – täckt av silver – ser du dig själv. Du kommer inte att vara värd någonting förrän du har modet att riva bort silverbeläggningen som täcker dina ögon, så att du åter kan se och älska dina medmänniskor.”</p>\\n</article>\",\"section\":null,\"subtitle\":null,\"title\":\"Fönstret och spegeln\"}",
+    "content_bytes": 1501,
+    "content_evidence_truncated": false,
+    "content_sha256": "106e23ee76c71a13d082abb1d9f4294e864265e1ec5d1fa6d368b03031c19c5e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 485,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1231,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1228,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1716
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

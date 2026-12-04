@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T14:43:57+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a95a8fdd-8aa8-44b6-a9f9-fd83772d1706\\\">\\n<figure>\\n<img src=\\\"/images/articles/a95a8fdd-8aa8-44b6-a9f9-fd83772d1706-1.jpeg\\\" alt=\\\"\\\">\\n</figure>\\n<figure>\\n<img src=\\\"/images/articles/a95a8fdd-8aa8-44b6-a9f9-fd83772d1706-2.jpeg\\\" alt=\\\"Ένα ζευγάρι διαβάζει ένα ανοιχτό βιβλίο μαζί με το βρέφος του\\\">\\n</figure>\\n<p class=\\\"poem\\\"><strong>Μείνε, μείνε στο σπίτι, καρδιά μου, και αναπαύσου·<br>Οι καρδιές που μένουν στο σπίτι είναι οι πιο ευτυχισμένες·<br>Όσοι περιπλανιούνται χωρίς να ξέρουν πού<br>Είναι γεμάτοι ταραχή και έγνοιες·<br>Το καλύτερο είναι να μένεις στο σπίτι.</strong></p>\\n<p class=\\\"poem\\\"><strong>Κουρασμένοι, νοσταλγώντας το σπίτι και ταλαιπωρημένοι,<br>Περιπλανιούνται ανατολικά, περιπλανιούνται δυτικά,<br>Και ματαιώνονται, νικιούνται και παρασύρονται εδώ κι εκεί<br>Από τους ανέμους της ερημιάς της αμφιβολίας·<br>Το καλύτερο είναι να μένεις στο σπίτι.</strong></p>\\n<p class=\\\"poem\\\"><strong>Λοιπόν, μείνε στο σπίτι, καρδιά μου, και αναπαύσου·<br>Το πουλί είναι πιο ασφαλές στη φωλιά του·<br>Πάνω από όλα όσα φτερουγίζουν και πετούν<br>Πλανιέται στον ουρανό ένα γεράκι·<br>Το καλύτερο είναι να μένεις στο σπίτι.</strong></p>\\n<p><em>-Χένρι Γουάντσγουορθ Λονγκφέλοου</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Τραγούδι του σπιτιού\"}",
+    "content_bytes": 1973,
+    "content_evidence_truncated": false,
+    "content_sha256": "66cb558854570c0c50bc4ae6609b75f2423a57b5e241402e46cc098e63edb937",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 523,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1189,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1186,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1712
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

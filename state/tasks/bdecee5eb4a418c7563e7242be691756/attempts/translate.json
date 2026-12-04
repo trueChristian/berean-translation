@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T14:44:05+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a95a8fdd-8aa8-44b6-a9f9-fd83772d1706\\\">\\n<figure>\\n<img src=\\\"/images/articles/a95a8fdd-8aa8-44b6-a9f9-fd83772d1706-1.jpeg\\\" alt=\\\"\\\">\\n</figure>\\n<figure>\\n<img src=\\\"/images/articles/a95a8fdd-8aa8-44b6-a9f9-fd83772d1706-2.jpeg\\\" alt=\\\"Una coppia con un neonato legge un libro aperto\\\">\\n</figure>\\n<p class=\\\"poem\\\"><strong>Resta, resta a casa, cuore mio, e riposa;<br>I cuori che restano a casa sono i più felici;<br>Perché chi vaga senza sapere dove andare<br>È pieno di affanni e di preoccupazioni;<br>Restare a casa è la cosa migliore.</strong></p>\\n<p class=\\\"poem\\\"><strong>Stanchi, nostalgici e afflitti,<br>Vagano a est, vagano a ovest,<br>E sono sconcertati, sconfitti e sballottati<br>Dai venti della landa selvaggia del dubbio;<br>Restare a casa è la cosa migliore.</strong></p>\\n<p class=\\\"poem\\\"><strong>Allora resta a casa, cuore mio, e riposa;<br>L'uccello è più al sicuro nel suo nido;<br>Sopra tutti quelli che sbattono le ali e volano<br>Un falco plana nel cielo;<br>Restare a casa è la cosa migliore.</strong></p>\\n<p><em>-Henry Wadsworth Longfellow</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Canto della casa\"}",
+    "content_bytes": 1197,
+    "content_evidence_truncated": false,
+    "content_sha256": "d18e94595f4a4b7c61d67e7b8dcafbcd4a6fa131b75f92860189ed584e652c2f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 418,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1182,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1179,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1600
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

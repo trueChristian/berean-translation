@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "73ae032a-1f98-4185-a1b5-ec92860225b4",
+    "response_id": "chatcmpl-ErLbSAZRoDWQUCrNcrefH7oebLjUD",
+    "usage": {
+      "completion_tokens": 460,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1239,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1236,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1699
+    }
+  },
+  "received_at": "2026-12-04T14:43:50+00:00",
+  "result": {
+    "html": "<article data-article-id=\"4d346a56-cc11-4d40-99b8-6983743bef15\">\n  <figure>\n    <img src=\"/images/articles/4d346a56-cc11-4d40-99b8-6983743bef15-1.jpg\" alt=\"Um homem e seu reflexo em um espelho, com outra figura sentada por perto\">\n  </figure>\n  <figure>\n    <img src=\"/images/articles/4d346a56-cc11-4d40-99b8-6983743bef15-2.jpg\" alt=\"\">\n  </figure>\n<p>Um jovem muito rico foi consultar um rabino para pedir-lhe conselho\nsobre o que deveria fazer da vida. O rabino conduziu-o até à janela e perguntou-lhe:</p>\n<p>“O que consegue ver através do vidro?”</p>\n<p>“Consigo ver pessoas indo e vindo e um homem cego pedindo esmolas na rua.”</p>\n<p>Então, o rabino mostrou-lhe um grande espelho e disse-lhe:</p>\n<p>“Olhe-se neste espelho e diga-me o que vê.”</p>\n<p>“Consigo ver a mim mesmo.”</p>\n<p>“E não consegue ver os outros. Observe que a janela e o espelho são ambos\nfeitos do mesmo material básico, o vidro; mas, no espelho, como o vidro está\nrevestido por uma fina camada de prata, tudo o que consegue ver é a si mesmo. Você deveria comparar-se\na esses dois tipos de vidro. Pobre, você via as outras pessoas e sentia compaixão\npor elas. Rico — revestido de prata —, você vê a si mesmo. Você só terá algum valor\nquando tiver coragem de arrancar o revestimento de prata que cobre\nseus olhos, para poder voltar a ver e amar o próximo.”</p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": "A Janela e o Espelho"
+  }
+}

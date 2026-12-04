@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T14:44:20+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"4d346a56-cc11-4d40-99b8-6983743bef15\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/4d346a56-cc11-4d40-99b8-6983743bef15-1.jpg\\\" alt=\\\"Een man en zijn spiegelbeeld in een spiegel, met vlakbij een andere figuur die zit\\\">\\n  </figure>\\n  <figure>\\n    <img src=\\\"/images/articles/4d346a56-cc11-4d40-99b8-6983743bef15-2.jpg\\\" alt=\\\"\\\">\\n  </figure>\\n<p>Een zeer rijke jongeman ging naar een rabbijn om hem om advies te vragen over wat hij met zijn leven moest doen. De rabbijn bracht hem naar het raam en vroeg hem:</p>\\n<p>‘Wat kun je door het glas zien?’</p>\\n<p>‘Ik kan mensen zien komen en gaan en een blinde man op straat om aalmoezen zien bedelen.’</p>\\n<p>Toen liet de rabbijn hem een grote spiegel zien en zei tegen hem:</p>\\n<p>‘Kijk in deze spiegel en vertel me wat je ziet.’</p>\\n<p>‘Ik zie mezelf.’</p>\\n<p>‘En de anderen kun je niet zien. Bedenk dat het raam en de spiegel allebei van hetzelfde basismateriaal zijn gemaakt: glas. Maar in de spiegel, doordat het glas met een dun laagje zilver is bedekt, zie je alleen jezelf. Je moet jezelf met deze twee soorten glas vergelijken. Toen je arm was, zag je andere mensen en voelde je medelijden met hen. Rijk — bedekt met zilver — zie je jezelf. Je zult pas iets waard zijn als je de moed hebt om de zilveren laag die je ogen bedekt weg te scheuren, zodat je weer kunt zien en je medemens kunt liefhebben.’</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Het raam en de spiegel\"}",
+    "content_bytes": 1510,
+    "content_evidence_truncated": false,
+    "content_sha256": "91b603db5616d695c6e7ba8517f6ea82767296e02575811ab440ea9b2eb891d7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 458,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1230,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1227,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1688
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

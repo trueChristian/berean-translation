@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T14:43:45+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"fee24365-2464-4f49-977e-ef36ac95c530\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/fee24365-2464-4f49-977e-ef36ac95c530-1.jpg\\\" alt=\\\"La main d’un potier façonne un vase en argile sur un tour\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">Seigneur, fais selon ta volonté ! Fais selon ta volonté ! Tu es le potier, et je suis l’argile.<br>\\n  Façonne-moi et forme-moi selon ta volonté, tandis que j’attends, soumis et tranquille.</p>\\n  <p class=\\\"poem\\\">Seigneur, fais selon ta volonté ! Fais selon ta volonté ! Sonde-moi et éprouve-moi, Maître, aujourd’hui !<br>\\n  Plus blanc que la neige, Seigneur, lave-moi dès maintenant, tandis qu’humblement je m’incline en ta présence.</p>\\n  <p class=\\\"poem\\\">Seigneur, fais selon ta volonté ! Fais selon ta volonté ! Blessé et épuisé, aide-moi, je t’en prie !<br>\\n  Toute puissance, oui, toute puissance t’appartient ! Touche-moi et guéris-moi, divin Sauveur.</p>\\n  <p class=\\\"poem\\\">Seigneur, fais selon ta volonté ! Fais selon ta volonté ! Règne en maître absolu sur tout mon être !<br>\\n  Remplis-moi de ton Esprit jusqu’à ce que tous voient le Christ seul, toujours, vivant en moi.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 1263,
+    "content_evidence_truncated": false,
+    "content_sha256": "b0a0e1ece9e3b1aaac76c21a9572f7703ab459f80320221d360472b879f3538b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 603,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 211,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1140,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 1137
+      },
+      "total_tokens": 1743
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

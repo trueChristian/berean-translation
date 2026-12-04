@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0699e77f-90b7-4a01-aed0-ef09983fb212",
+    "response_id": "chatcmpl-ErLdN0CrwSLOIcLtWSxgAroDKeDgC",
+    "usage": {
+      "completion_tokens": 423,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1183,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1180,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1606
+    }
+  },
+  "received_at": "2026-12-04T14:43:57+00:00",
+  "result": {
+    "html": "<article data-article-id=\"a95a8fdd-8aa8-44b6-a9f9-fd83772d1706\">\n<figure>\n<img src=\"/images/articles/a95a8fdd-8aa8-44b6-a9f9-fd83772d1706-1.jpeg\" alt=\"\">\n</figure>\n<figure>\n<img src=\"/images/articles/a95a8fdd-8aa8-44b6-a9f9-fd83772d1706-2.jpeg\" alt=\"Ett par med ett spädbarn läser en uppslagen bok\">\n</figure>\n<p class=\"poem\"><strong>Stanna, stanna hemma, mitt hjärta, och vila;<br>Hjärtan som stannar hemma är lyckligast;<br>Ty de som irrar omkring utan att veta vart<br>är fulla av bekymmer och fulla av omsorg;<br>Att stanna hemma är bäst.</strong></p>\n<p class=\"poem\"><strong>Trötta och hemlängtande och förtvivlade,<br>irrar de österut, irrar de västerut,<br>och blir rådvilla, besegrade och kringblåsta<br>av vindarna i tvivlets vildmark;<br>Att stanna hemma är bäst.</strong></p>\n<p class=\"poem\"><strong>Så stanna hemma, mitt hjärta, och vila;<br>Fågeln är tryggast i sitt bo;<br>Över alla som flaxar med vingarna och flyger<br>svävar en hök på himlen;<br>Att stanna hemma är bäst.</strong></p>\n<p><em>-Henry Wadsworth Longfellow</em></p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": "Hemmasång"
+  }
+}

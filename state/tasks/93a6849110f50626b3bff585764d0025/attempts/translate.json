@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T14:43:52+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a95a8fdd-8aa8-44b6-a9f9-fd83772d1706\\\">\\n<figure>\\n<img src=\\\"/images/articles/a95a8fdd-8aa8-44b6-a9f9-fd83772d1706-1.jpeg\\\" alt=\\\"\\\">\\n</figure>\\n<figure>\\n<img src=\\\"/images/articles/a95a8fdd-8aa8-44b6-a9f9-fd83772d1706-2.jpeg\\\" alt=\\\"Et par med et spedbarn leser en åpen bok\\\">\\n</figure>\\n<p class=\\\"poem\\\"><strong>Bli, bli hjemme, mitt hjerte, og hvil;<br>Hjerter som holder seg hjemme, er lykkeligst;<br>For de som vandrer uten å vite hvor,<br>er fulle av uro og fulle av bekymring;<br>Å bli hjemme er best.</strong></p>\\n<p class=\\\"poem\\\"><strong>Slitne, hjemlengselsfulle og fortvilte,<br>vandrer de østover, vandrer de vestover,<br>og blir forvirret, slått og kastet hit og dit<br>av vindene i tvilens villmark;<br>Å bli hjemme er best.</strong></p>\\n<p class=\\\"poem\\\"><strong>Bli da hjemme, mitt hjerte, og hvil;<br>Fuglen er tryggest i redet sitt;<br>Over alle som flakser med vingene og flyr,<br>svever en hauk på himmelen;<br>Å bli hjemme er best.</strong></p>\\n<p><em>-Henry Wadsworth Longfellow</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Hjemmesang\"}",
+    "content_bytes": 1130,
+    "content_evidence_truncated": false,
+    "content_sha256": "90430c7071309256bbf8d253b7315d77f0249df160b2490a54e1eb546c4a51a0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 639,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 220,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1194,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1191,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1833
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

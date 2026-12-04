@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T14:44:17+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"ecfb477d-6699-41f3-a6d9-bc1442a3bcf9\\\">\\n<p class=\\\"drop-cap\\\">Det fortelles om Napoleon at mens han en dag inspiserte hæren sin, ble hesten hans skremt av noe, og keiseren mistet tømmene. Hesten kom ut av kontroll og satte av gårde i full fart, slik at keiserens liv var i stor fare. Hvor hardt han enn prøvde, klarte han ikke å få tak i tøylene. Plutselig fikk en menig i rekkene øye på det, sprang ut av rekkene mot hesten og klarte, med fare for sitt eget liv, å få tak i hestens hode. Keiseren ble svært fornøyd. Han løftet hånden til hatten og sa til ham: «Jeg utnevner deg til kaptein for garden min.»</p>\\n<p>Soldaten gikk ikke engang tilbake til sin plass, men gikk rett fram til fronten av formasjonen. Han trådte ut dit hvor vanlige fotsoldater ikke går, og gikk bort til stedet der sjefen for livgarden sto. Kapteinen for livgarden beordret ham tilbake til rekkene, men han sa: «Nei! Jeg går ikke!» «Hvorfor ikke?» «Fordi jeg er kaptein for garden.» «<em>Du</em> kaptein for garden?» «Ja», svarte soldaten. «Hvem sa det?» Da pekte den tidligere menige på keiseren og sa: «Han sa det.» Det var nok.</p>\\n<p>Det var ikke mer å si. Han tok keiseren på ordet. Mine venner, hvis Gud sier noe, så la oss ta ham på ordet. «Den som tror på Herren Jesus Kristus, skal ikke gå fortapt, men ha evig liv.» Tror dere ikke på det? Tror dere ikke at dere har fått evig liv? Det kan være et privilegium for hvert Guds barn å tro og så vite at dere har fått det.</p>\\n<figure>\\n<img src=\\\"/images/articles/ecfb477d-6699-41f3-a6d9-bc1442a3bcf9-1.jpeg\\\" alt=\\\"Ryttere og soldater passerer et hus\\\">\\n</figure>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"«Jeg utnevner deg til kaptein for garden min!»\"}",
+    "content_bytes": 1793,
+    "content_evidence_truncated": false,
+    "content_sha256": "631c03433282580f937f2e1b090cef961a87e7451527dcbb138c852bb170bb91",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 658,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 104,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1283,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1280,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1941
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T14:44:24+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"4d346a56-cc11-4d40-99b8-6983743bef15\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/4d346a56-cc11-4d40-99b8-6983743bef15-1.jpg\\\" alt=\\\"رجل وانعكاس صورته في مرآة، وبالقرب منه شخص آخر جالس\\\">\\n  </figure>\\n  <figure>\\n    <img src=\\\"/images/articles/4d346a56-cc11-4d40-99b8-6983743bef15-2.jpg\\\" alt=\\\"\\\">\\n  </figure>\\n<p>ذهب شاب ثري جدًا إلى أحد الحاخامات ليطلب نصيحته بشأن ما ينبغي له أن يفعله بحياته. فأخذه الحاخام إلى النافذة وسأله:</p>\\n<p>«ماذا ترى من خلال الزجاج؟»</p>\\n<p>«أرى أناسًا يأتون ويذهبون، وأعمى يتسوّل الصدقات في الشارع.»</p>\\n<p>ثم أراه الحاخام مرآة كبيرة وقال له:</p>\\n<p>«انظر في هذه المرآة وأخبرني ماذا ترى.»</p>\\n<p>«أرى نفسي.»</p>\\n<p>«ولا تستطيع أن ترى الآخرين. لاحظ أن النافذة والمرآة مصنوعتان كلتاهما من المادة الأساسية نفسها، وهي الزجاج؛ لكن في المرآة، لأن الزجاج مغطى بطبقة رقيقة من الفضة، لا ترى سوى نفسك. ينبغي أن تقارن نفسك بهذين النوعين من الزجاج. حين كنت فقيرًا، رأيت الآخرين وشعرت بالتعاطف معهم. أما حين أصبحت غنيًا، وقد غطتك الفضة، فأنت ترى نفسك. لن تكون ذا قيمة إلا حين تتحلى بالشجاعة لتمزق طبقة الفضة التي تغطي عينيك، كي تتمكن من الرؤية مجددًا ومحبة بني جنسك.»</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"النافذة والمرآة\"}",
+    "content_bytes": 1853,
+    "content_evidence_truncated": false,
+    "content_sha256": "cbf8a2ffa045b64e2fa709f60439fab1a81089056c3610031da15e1856bb909c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 481,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1235,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1232,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1716
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

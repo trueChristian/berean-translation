@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T14:43:59+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"4d346a56-cc11-4d40-99b8-6983743bef15\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/4d346a56-cc11-4d40-99b8-6983743bef15-1.jpg\\\" alt=\\\"一名男子和他在镜中的倒影，旁边还坐着另一个人\\\">\\n  </figure>\\n  <figure>\\n    <img src=\\\"/images/articles/4d346a56-cc11-4d40-99b8-6983743bef15-2.jpg\\\" alt=\\\"\\\">\\n  </figure>\\n<p>一位非常富有的年轻人去拜访一位拉比，想请教他自己的人生该怎么走。拉比把他带到窗前，问他：</p>\\n<p>“透过玻璃，你能看见什么？”</p>\\n<p>“我能看见人们来来往往，还有一个盲人在街上乞讨。”</p>\\n<p>随后，拉比给他看了一面大镜子，对他说：</p>\\n<p>“看看这面镜子，告诉我你看见了什么。”</p>\\n<p>“我看见了自己。”</p>\\n<p>“而你看不见别人。注意，窗户和镜子都是由同一种基本材料——玻璃制成的；但镜子里的玻璃镀了一层薄薄的银，所以你能看见的只有自己。你应该把自己比作这两种玻璃。贫穷时，你看见别人，并对他们心生怜悯。富有时——被白银覆盖——你看见的只有自己。只有当你有勇气撕去蒙住双眼的银层，重新看见他人并爱你的同胞时，你才真正有价值。”</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"窗户与镜子\"}",
+    "content_bytes": 1364,
+    "content_evidence_truncated": false,
+    "content_sha256": "d2236288afdf3f02d45af02964e888f32ac9918dcfb18de22c93a84808e9fe3f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 459,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1242,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1239,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1701
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T14:43:45+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"4d346a56-cc11-4d40-99b8-6983743bef15\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/4d346a56-cc11-4d40-99b8-6983743bef15-1.jpg\\\" alt=\\\"Mwanaume na taswira yake kwenye kioo, huku mtu mwingine akiwa ameketi karibu\\\">\\n  </figure>\\n  <figure>\\n    <img src=\\\"/images/articles/4d346a56-cc11-4d40-99b8-6983743bef15-2.jpg\\\" alt=\\\"\\\">\\n  </figure>\\n<p>Kijana mmoja tajiri sana alimwendea rabi ili amuulize ushauri kuhusu jambo alilopaswa kufanya maishani mwake. Rabi alimwongoza hadi dirishani na kumuuliza:</p>\\n<p>“Unaweza kuona nini kupitia kioo cha dirisha?”</p>\\n<p>“Ninaweza kuona watu wakija na kuondoka, na kipofu akiomba msaada wa fedha barabarani.”</p>\\n<p>Kisha Rabi akamwonyesha kioo kikubwa na kumwambia:</p>\\n<p>“Tazama kwenye kioo hiki na uniambie unaona nini.”</p>\\n<p>“Ninajiona.”</p>\\n<p>“Na huwezi kuwaona wengine. Ona kwamba dirisha na kioo vyote vimetengenezwa kwa nyenzo ileile ya msingi, yaani kioo; lakini kwenye kioo cha kujitazama, kwa sababu kioo hicho kimepakwa tabaka jembamba la fedha, unachoweza kuona ni wewe mwenyewe tu. Unapaswa kujilinganisha na aina hizi mbili za vioo. Ukiwa maskini, uliwaona watu wengine na ukawahurumia. Ukiwa tajiri—umefunikwa kwa fedha—unajiona mwenyewe. Hutakuwa na thamani yoyote hadi uwe na ujasiri wa kung'oa tabaka la fedha linalofunika macho yako, ili uweze kuona tena na kuwapenda wanadamu wenzako.”</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Dirisha na Kioo\"}",
+    "content_bytes": 1495,
+    "content_evidence_truncated": false,
+    "content_sha256": "349622fadb0157bed13eeba230c066b694cbc0cf7669e17fd13f8a4ececc0ea2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 516,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1233,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1230,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1749
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

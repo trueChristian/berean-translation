@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T14:44:20+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a95a8fdd-8aa8-44b6-a9f9-fd83772d1706\\\">\\n<figure>\\n<img src=\\\"/images/articles/a95a8fdd-8aa8-44b6-a9f9-fd83772d1706-1.jpeg\\\" alt=\\\"\\\">\\n</figure>\\n<figure>\\n<img src=\\\"/images/articles/a95a8fdd-8aa8-44b6-a9f9-fd83772d1706-2.jpeg\\\" alt=\\\"Пара с младенцем читает раскрытую книгу\\\">\\n</figure>\\n<p class=\\\"poem\\\"><strong>Останься дома, сердце, отдохни;<br>Дома сердца счастливей всех;<br>Ведь те, кто бродит неведомо где,<br>Полны тревог и забот;<br>Лучше всего — остаться дома.</strong></p>\\n<p class=\\\"poem\\\"><strong>Усталые, тоскующие и измученные,<br>Они бредут на восток, бредут на запад,<br>И сбиты с пути, побеждены и носимы ветрами<br>Пустыни сомнений;<br>Лучше всего — остаться дома.</strong></p>\\n<p class=\\\"poem\\\"><strong>Так останься дома, сердце, отдохни;<br>В гнезде птица в большей безопасности;<br>Над всеми, кто машет крыльями и летит,<br>В небе кружит ястреб;<br>Лучше всего — остаться дома.</strong></p>\\n<p><em>-Генри Уодсворт Лонгфелло</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Песня о доме\"}",
+    "content_bytes": 1511,
+    "content_evidence_truncated": false,
+    "content_sha256": "b1528a1ed6a4a0d10f5abbb02c1ff15ab03ae354872c1d635d9ae4d49287fcd8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 416,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1182,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1179,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1598
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}
