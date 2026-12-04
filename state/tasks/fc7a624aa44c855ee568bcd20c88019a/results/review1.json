@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "42e9dd1e-ce1a-48cf-866c-68a837eed5c8",
+    "response_id": "chatcmpl-ErL4GdhPZZclS7v1eEwa7NfV6kW7v",
+    "usage": {
+      "completion_tokens": 874,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 158,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10878,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9775,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11752
+    }
+  },
+  "received_at": "2026-12-04T10:53:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, ενότητα «…Ένα Σημείο», παράγραφος για τη σύλληψη και τη φάτνη",
+        "severity": "major",
+        "source_quote": "No mother would choose a cattle lot for a birthing suite",
+        "suggested_fix": "Αντικαταστήστε το «έναν στάβλο για γέννα» με «έναν υπαίθριο χώρο για βοοειδή ως τόπο τοκετού». Διατηρήστε τη διάκριση από τον στάβλο που τονίζει η επόμενη παράγραφος.",
+        "translation_quote": "Καμία μητέρα δεν θα διάλεγε έναν στάβλο για γέννα"
+      },
+      {
+        "location": "html, τελευταία πεζή παράγραφος της ενότητας «…Ένα Σημείο»",
+        "severity": "major",
+        "source_quote": "including most of its ever-popular celebration of Christ’s birth",
+        "suggested_fix": "Αντικαταστήστε τη φράση με «περιλαμβανομένου του μεγαλύτερου μέρους του διαχρονικά δημοφιλούς εορτασμού της γέννησης του Χριστού». Το «most of» αφορά το μεγαλύτερο μέρος του εορτασμού, όχι το ποια γιορτή είναι δημοφιλέστερη.",
+        "translation_quote": "περιλαμβανομένης της δημοφιλέστερης γιορτής του για τη γέννηση του Χριστού"
+      },
+      {
+        "location": "html, δεύτερη στροφή ύμνου, έκτος στίχος",
+        "severity": "minor",
+        "source_quote": "The cross he bore for me, for you.",
+        "suggested_fix": "Αντικαταστήστε το «τον σταυρό που βάσταξε για μένα και για σένα.» με «Τον σταυρό βάσταξε για μένα και για σένα.» ώστε να αποκατασταθεί η αυτοτελής πρόταση.",
+        "translation_quote": "τον σταυρό που βάσταξε για μένα και για σένα."
+      },
+      {
+        "location": "html, ενότητα «…Ένα Άσμα», παράθεμα Φιλιππησίους 3:10",
+        "severity": "minor",
+        "source_quote": "partake in …the fellowship of his sufferings, being made conformable unto his death",
+        "suggested_fix": "Αντικαταστήστε το «καθώς γίνομαι σύμμορφος με τον θάνατό του» με «καθώς γίνονται σύμμορφοι με τον θάνατό του», ώστε να διατηρηθεί η σύνδεση με το υποκείμενο «Όσοι» χωρίς αυθαίρετη μετάβαση στο πρώτο πρόσωπο.",
+        "translation_quote": "να συμμετάσχουν …στην κοινωνία των παθημάτων του, καθώς γίνομαι σύμμορφος με τον θάνατό του"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

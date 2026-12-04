@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:36+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, quotation of 1 Corinthians 9:25\",\n      \"severity\": \"major\",\n      \"source_quote\": \"And every man that striveth for the mastery is temperate in all things.\",\n      \"suggested_fix\": \"Replace the opening sentence within the existing <em> tag with: וכל המתחרה במשחקים נוהג בריסון עצמי בכל דבר.\",\n      \"translation_quote\": \"וכל המתחרה במשחקים מתנזר מכל דבר.\"\n    },\n    {\n      \"location\": \"html, paragraph beginning “Maybe your weight or distraction”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"The Bible says that where there is no vision, the people perish.\",\n      \"suggested_fix\": \"Replace this sentence with: כתבי הקודש אומרים שבאין חזון העם אובד.\",\n      \"translation_quote\": \"כתבי הקודש אומרים שבאין חזון ייפרע עם.\"\n    },\n    {\n      \"location\": \"html, paragraph beginning “Maybe you need to get desperate with God”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Maybe you need to get desperate with God.\",\n      \"suggested_fix\": \"Replace the sentence with: אולי עליך לפנות לאלוהים בתחינה נואשת.\",\n      \"translation_quote\": \"אולי עליך להגיע לייאוש לפני אלוהים.\"\n    },\n    {\n      \"location\": \"html, paragraph beginning “Just as the physical sun sustains life on earth”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"He will be the source and sustainer of life and hope for all eternity.\",\n      \"suggested_fix\": \"Replace the clause after the dash with: הוא יהיה המקור והמקיים של החיים והתקווה לנצח נצחים.\",\n      \"translation_quote\": \"הוא יהיה מקור החיים ותקוותם של כל בני האדם ומקיימם לנצח.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 91\n}",
+    "content_bytes": 1926,
+    "content_evidence_truncated": false,
+    "content_sha256": "2f12a7b6b4f68aadf7005115ec33142d2efa0b74f5a4615fb47df9e6a2f17e8f",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 512,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 57,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12098,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10995,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12610
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

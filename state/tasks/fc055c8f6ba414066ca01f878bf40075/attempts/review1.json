@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:37+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: div.poem\",\n      \"severity\": \"major\",\n      \"source_quote\": \"When all Thy mercies, O my God, / My rising soul surveys, / Transported with the view, I’m lost / In wonder, love and praise.\",\n      \"suggested_fix\": \"<p><em>Όταν, Θεέ μου, η ψυχή μου υψώνεται<br>\\n    και αναλογίζεται όλα τα ελέη Σου,<br>\\n    συνεπαρμένος από όσα αντικρίζω, χάνομαι<br>\\n    στον θαυμασμό, στην αγάπη και στον έπαινο.</em></p>\",\n      \"translation_quote\": \"<p><em>When all Thy mercies, O my God,<br>\\n    My rising soul surveys,<br>\\n    Transported with the view, I’m lost<br>\\n    In wonder, love and praise.</em></p>\"\n    },\n    {\n      \"location\": \"html: paragraph beginning «Παρά τις καλύτερες προσπάθειές μας»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Last week I was cleaning out our broiler houses in preparation for a new flock.\",\n      \"suggested_fix\": \"Την περασμένη εβδομάδα καθάριζα τα πτηνοτροφεία μας για κοτόπουλα κρεατοπαραγωγής, προετοιμάζοντάς τα για ένα νέο σμήνος.\",\n      \"translation_quote\": \"Την περασμένη εβδομάδα καθάριζα τα θερμοκήπια ανατροφής μας προετοιμάζοντας μια νέα κοπάδι.\"\n    },\n    {\n      \"location\": \"html: first paragraph\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"in the worthy name ... which only an Almighty Creator God can arrange in such a way that will magnify His worthy power and excellence\",\n      \"suggested_fix\": \"Αντικαταστήστε το «στο αξιότιμο όνομα» με «στο άξιο όνομα» και το «που μόνο ένας Παντοδύναμος Δημιουργός Θεός μπορεί να τα τακτοποιήσει με τρόπο που να δοξάζει τη δική Του άξια δύναμη και υπεροχή» με «που μόνο ένας Παντοδύναμος Δημιουργός Θεός μπορεί να συνδυάσει έτσι ώστε να αναδεικνύονται η αξιοθαύμαστη δύναμη και η υπεροχή Του».\",\n      \"translation_quote\": \"στο αξιότιμο όνομα ... που μόνο ένας Παντοδύναμος Δημιουργός Θεός μπορεί να τα τακτοποιήσει με τρόπο που να δοξάζει τη δική Του άξια δύναμη και υπεροχή\"\n    },\n    {\n      \"location\": \"html: second paragraph\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"these fear-driven thoughts have roamed through the minds of humanity\",\n      \"suggested_fix\": \"αυτές οι σκέψεις που γεννά ο φόβος περιφέρονται στο μυαλό των ανθρώπων\",\n      \"translation_quote\": \"αυτές οι φοβικές σκέψεις περιηθούν στο μυαλό της ανθρωπότητας\"\n    },\n    {\n      \"location\": \"html: third paragraph\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"We become weary. Bone tired. Exhausted to the point when even thinking hurts.\",\n      \"suggested_fix\": \"Κουραζόμαστε. Νιώθουμε κούραση μέχρι το κόκαλο. Εξαντλούμαστε τόσο, που ακόμα και η σκέψη πονάει.\",\n      \"translation_quote\": \"Γινόμαστε κουρασμένοι. Νυσταγμένοι μέχρι τα κόκκαλα. Εξαντλημένοι σε σημείο που ακόμα και το σκέφτεσθαι πονάει.\"\n    },\n    {\n      \"location\": \"html: tractor-incident paragraph\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"I leaned across the tractor fender ... lurching the tractor forward and throwing me off-balance. My foot somehow got caught under the pedal\",\n      \"suggested_fix\": \"Αντικαταστήστε το «Σκύβω» με «Έσκυψα», το «και το τρακτέρ τράβηξε εμπρός, με πετώντας εκτός ισορροπίας» με «κάνοντας το τρακτέρ να τιναχτεί μπροστά και εμένα να χάσω την ισορροπία μου», και το «Κάποιος τρόπος το πόδι μου πιάστηκε» με «Με κάποιον τρόπο το πόδι μου πιάστηκε».\",\n      \"translation_quote\": \"Σκύβω πάνω από το φτερό του τρακτέρ ... και το τρακτέρ τράβηξε εμπρός, με πετώντας εκτός ισορροπίας. Κάποιος τρόπος το πόδι μου πιάστηκε κάτω από το πεντάλ\"\n    },\n    {\n      \"location\": \"html: final substantive paragraph\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"It is only by the mercies of an all-loving God that we have life and breath.\",\n      \"suggested_fix\": \"Μόνο χάρη στο έλεος ενός Θεού που μας αγαπά απέραντα έχουμε ζωή και ανάσα.\",\n      \"translation_quote\": \"Είναι μόνον χάρις ενός παν-αγαπώντος Θεού που έχουμε ζωή και ανάσα.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 84\n}",
+    "content_bytes": 5456,
+    "content_evidence_truncated": false,
+    "content_sha256": "253b7cc51e7d51ef89b6ad0fbc066020318e32583c2951f2317221b85e5bf509",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1306,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 60,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3970,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2867,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5276
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

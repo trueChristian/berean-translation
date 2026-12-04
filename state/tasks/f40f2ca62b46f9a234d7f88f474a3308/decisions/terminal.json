@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, Einleitungsabsatz zum Hausbau",
+      "severity": "minor",
+      "source_quote": "For all of you who are married, I trust you have been, and will continue building your marriage on the foundation of Jesus Christ.",
+      "suggested_fix": "Was euch Verheiratete betrifft, so vertraue ich darauf, dass ihr eure Ehe auf dem Fundament Jesus Christus aufgebaut habt und sie weiter darauf aufbauen werdet.",
+      "translation_quote": "Allen, die verheiratet sind, vertraue ich darauf, dass ihr eure Ehe auf dem Fundament Jesus Christus aufgebaut habt und sie weiter darauf aufbauen werdet."
+    },
+    {
+      "location": "translation.html, Abschnitt 8, erster Absatz",
+      "severity": "minor",
+      "source_quote": "The quickest way to destroy love in marriage is to assume something negative about the motives of your spouse when only the Lord knows the heart.",
+      "suggested_fix": "Ersetze „deiner Ehefrau negative Beweggründe zu unterstellen“ durch „deinem Ehepartner negative Beweggründe zu unterstellen“, damit die Aussage wie im Ausgangstext beide Ehepartner anspricht.",
+      "translation_quote": "Der schnellste Weg, die Liebe in einer Ehe zu zerstören, besteht darin, deiner Ehefrau negative Beweggründe zu unterstellen, obwohl nur der Herr das Herz kennt."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

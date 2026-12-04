@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:35+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, paragraph 2, opening sentence\",\n      \"severity\": \"major\",\n      \"source_quote\": \"people who do not confess to be born again\",\n      \"suggested_fix\": \"Badili kuwa “watu ambao hawakiri kwamba wamezaliwa upya”.\",\n      \"translation_quote\": \"watu ambao hawaambiwi kuwa wamezaliwa upya\"\n    },\n    {\n      \"location\": \"html, paragraph 2, second sentence\",\n      \"severity\": \"major\",\n      \"source_quote\": \"These people dare not leave off hoping.\",\n      \"suggested_fix\": \"Badili sentensi kuwa “Watu hawa hawathubutu kuacha kutumaini.”\",\n      \"translation_quote\": \"Watu hawa hawatamtoa matumaini yao.\"\n    },\n    {\n      \"location\": \"html, paragraph 2, introduction to John 10:1-2\",\n      \"severity\": \"major\",\n      \"source_quote\": \"about entering the sheepfold\",\n      \"suggested_fix\": \"Badili kuwa “kuhusu kuingia katika zizi la kondoo”.\",\n      \"translation_quote\": \"kuhusu kuingia chini ya uzio wa kondoo\"\n    },\n    {\n      \"location\": \"html, paragraph 4, quotation of John 6:27\",\n      \"severity\": \"major\",\n      \"source_quote\": \"for him hath God the Father sealed\",\n      \"suggested_fix\": \"Badili kishazi kuwa “kwa maana Mungu Baba amemtia muhuri”.\",\n      \"translation_quote\": \"kwa maana Baba amemweka alama kwake\"\n    },\n    {\n      \"location\": \"html, paragraph 5, quotation of John 6:28-29 and explanation of the condition of grace\",\n      \"severity\": \"major\",\n      \"source_quote\": \"this is the work of God, that ye believe on him whom he hath sent ... The condition of grace is that we believe on Him.\",\n      \"suggested_fix\": \"Katika nukuu tumia “Hii ndiyo kazi ya Mungu, kwamba mmwamini yeye ambaye Mungu amemtuma”. Katika maelezo yanayofuata tumia “Sharti la neema ni kwamba tumwamini Yeye.” Hii inahifadhi sharti la kuamini na utambulisho wa aliyetumwa, badala ya kusema kwamba tayari tumemwamini aliyemtuma.\",\n      \"translation_quote\": \"Hii ndiyo kazi ya Mungu, tumemwamini Yeye aliyemtuma ... Sharti la neema ni kwamba tumemwamini Yeye.\"\n    },\n    {\n      \"location\": \"html, paragraph 6, quotation of Romans 5:5\",\n      \"severity\": \"major\",\n      \"source_quote\": \"hope maketh not ashamed\",\n      \"suggested_fix\": \"Badili nukuu kuwa “tumaini halituaibishi”.\",\n      \"translation_quote\": \"tumaini halitutishi\"\n    },\n    {\n      \"location\": \"html, paragraph 10, quotation of 2 Corinthians 5:2\",\n      \"severity\": \"major\",\n      \"source_quote\": \"in this we groan\",\n      \"suggested_fix\": \"Badili “kwa hayo tunateseka” kuwa “katika hili tunaugua”.\",\n      \"translation_quote\": \"kwa hayo tunateseka\"\n    },\n    {\n      \"location\": \"html, paragraph 1, opening quotation\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"When hope is alive, the night is less dark, the solitude less deep, and fear less acute.\",\n      \"suggested_fix\": \"Tumia wakati uliopo na upatanisho sahihi: “Tumaini linapokuwa hai, usiku hauna giza sana, upweke si mzito sana, na hofu si kali sana.”\",\n      \"translation_quote\": \"Wakati tumaini upo hai, usiku haukuwa giza sana, upweke haukuwa mzito mno, na hofu haikuwa kali.\"\n    },\n    {\n      \"location\": \"html, paragraphs 2, 4, 5, and 6\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"This reasoning ... hope that is seen ... Another condition ... Whosoever ... Whatever we have, or do, is because of Him. ... Christ Himself said ... meet the conditions\",\n      \"suggested_fix\": \"Sahihisha maumbo haya kwa mtiririko huohuo kuwa “Mawazo haya”, “tumaini linaloonekana”, “Sharti jingine”, “Yeyote”, “Chochote tulicho nacho, au tunachofanya, ni kwa sababu yake”, “Kristo mwenyewe alisema”, na “kutimiza masharti”.\",\n      \"translation_quote\": \"Ufikra huu ... tumaini uliyoonekana ... Sharti mwingine ... Yeyeye ... Cho yote tunachokuwa nacho, au tunachofanya, ni kwa sababu Yeye. ... Kristo mwenyewe alikiambia ... kukutana na masharti\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 75\n}",
+    "content_bytes": 3965,
+    "content_evidence_truncated": false,
+    "content_sha256": "1c116e86da50d8ab39a2183a75204deedd32008ee2b1dd885ab2d52326d1eac5",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1155,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 60,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3591,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2488,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4746
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

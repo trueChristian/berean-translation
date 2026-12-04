@@ -5,11 +5,54 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "327e70175dbc4df384e65f8fdbb6c9d8",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:55+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 288,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 63,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5783,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4680,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6071
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, paragraph 5",
+      "severity": "major",
+      "source_quote": "Tribulation is a theme throughout the Bible",
+      "suggested_fix": "צרה היא נושא החוזר לאורך כתבי הקודש",
+      "translation_quote": "צרה היא נושא החוזר לאורך התנ״ך"
+    },
+    {
+      "location": "html, paragraph 1",
+      "severity": "minor",
+      "source_quote": "The cold hand of fear grips my heart.",
+      "suggested_fix": "ידו הקרה של הפחד אוחזת בלבי.",
+      "translation_quote": "ידה הקרה של הפחד אוחזת בלבי."
+    },
+    {
+      "location": "html, paragraph 6",
+      "severity": "minor",
+      "source_quote": "This is the agony of a human heart trying to understand God’s ways.",
+      "suggested_fix": "אלה ייסוריו של לב אנושי המנסה להבין את דרכי אלוהים.",
+      "translation_quote": "זהו ייסוריו של לב אנושי המנסה להבין את דרכי אלוהים."
+    }
+  ],
   "id": "ef9484ef85cc69a533aadf75d454393a",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "heb",
@@ -98,11 +141,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/66f7fdcc5b56c4fdf7e61fc75ffa7c8ca76a36923f6f0b8dc853c1ad691641d2.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +160,7 @@
     "total_reserved_usd": 0.728889,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "a593f92f896d3fb94fb2b71d6bb389c91feed59aa90c7c3abb18ea827f0f0d09",
   "translation_model_actual": "gpt-6-luna"

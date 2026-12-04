@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, citations de Luc 10:27 et de Jean 16:33 (deux derniers paragraphes)",
+      "severity": "minor",
+      "source_quote": "–Luk 10:27. / –Joh 16:33.",
+      "suggested_fix": "Remplacer « –Luk 10:27. » par « –Luc 10:27. » et « –Joh 16:33. » par « –Jean 16:33. », sans modifier les balises ni les numéros.",
+      "translation_quote": "–Luk 10:27. / –Joh 16:33."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

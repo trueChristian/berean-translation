@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:36+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: div.poem, בית שני, שורה 1\",\n      \"severity\": \"major\",\n      \"source_quote\": \"And yet God's love is not withdrawn;\",\n      \"suggested_fix\": \"ובכל זאת אהבת האל לא הסתלקה;\",\n      \"translation_quote\": \"ועדיין אהבת האל לא נמשכה;\"\n    },\n    {\n      \"location\": \"html: div.poem, בית ראשון, שורה 1\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"'Tis winter now; the fallen snow\",\n      \"suggested_fix\": \"עכשיו חורף; השלג שירד\",\n      \"translation_quote\": \"'עכשיו חורף; השלג הנופל\"\n    },\n    {\n      \"location\": \"html: div.poem, בית שני, שורה 2\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"his life within the keen air breathes;\",\n      \"suggested_fix\": \"חייו נושמים באוויר הקר והצורב;\",\n      \"translation_quote\": \"חייו בתווך הקר נושמים;\"\n    },\n    {\n      \"location\": \"html: div.poem, בית שני, שורה 4\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"and clothes each branch with glittering wreaths.\",\n      \"suggested_fix\": \"ומלביש כל ענף בזרים נוצצים.\",\n      \"translation_quote\": \"ומכסה כל ענף בזרי נוצצים.\"\n    },\n    {\n      \"location\": \"html: div.poem, בית שלישי, שורה 1\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"And though abroad the sharp winds blow,\",\n      \"suggested_fix\": \"ואף שבחוץ הרוחות החדות נושבות,\",\n      \"translation_quote\": \"ואף שעל חוץ הרוחות החדות נושבות,\"\n    },\n    {\n      \"location\": \"html: div.poem, בית רביעי, שורה 1\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"O God, you give the winter's cold,\",\n      \"suggested_fix\": \"אלוהים, אתה מעניק את קור החורף,\",\n      \"translation_quote\": \"אוי אלוהים, אתה נותן את קירור החורף,\"\n    },\n    {\n      \"location\": \"html: div.poem, בית רביעי, שורה 3\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"you warmly in your love enfold,\",\n      \"suggested_fix\": \"אתה עוטף אותנו בחום באהבתך,\",\n      \"translation_quote\": \"אתה בחום בחסדך עוטף אותנו,\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 88\n}",
+    "content_bytes": 2352,
+    "content_evidence_truncated": false,
+    "content_sha256": "8171ea18b7753c3f9714ca8a18887fe5a52fa462cc70bfb6b1c73e3a6aedb47f",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 794,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 163,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1942,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 839,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2736
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

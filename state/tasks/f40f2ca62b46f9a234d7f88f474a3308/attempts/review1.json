@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:35+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, Einleitungsabsatz zum Hausbau\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"For all of you who are married, I trust you have been, and will continue building your marriage on the foundation of Jesus Christ.\",\n      \"suggested_fix\": \"Was euch Verheiratete betrifft, so vertraue ich darauf, dass ihr eure Ehe auf dem Fundament Jesus Christus aufgebaut habt und sie weiter darauf aufbauen werdet.\",\n      \"translation_quote\": \"Allen, die verheiratet sind, vertraue ich darauf, dass ihr eure Ehe auf dem Fundament Jesus Christus aufgebaut habt und sie weiter darauf aufbauen werdet.\"\n    },\n    {\n      \"location\": \"translation.html, Abschnitt 8, erster Absatz\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"The quickest way to destroy love in marriage is to assume something negative about the motives of your spouse when only the Lord knows the heart.\",\n      \"suggested_fix\": \"Ersetze „deiner Ehefrau negative Beweggründe zu unterstellen“ durch „deinem Ehepartner negative Beweggründe zu unterstellen“, damit die Aussage wie im Ausgangstext beide Ehepartner anspricht.\",\n      \"translation_quote\": \"Der schnellste Weg, die Liebe in einer Ehe zu zerstören, besteht darin, deiner Ehefrau negative Beweggründe zu unterstellen, obwohl nur der Herr das Herz kennt.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 97\n}",
+    "content_bytes": 1417,
+    "content_evidence_truncated": false,
+    "content_sha256": "8c640db928d4f947c20da7fcd93277fbd5c31221e9d203f00b1a90a84d0c5e3e",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 478,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 141,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11385,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10282,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11863
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

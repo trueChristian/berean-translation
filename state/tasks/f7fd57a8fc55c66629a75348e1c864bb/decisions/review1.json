@@ -1,0 +1,98 @@
+{
+  "findings": [
+    {
+      "location": "시편 1:1 인용문",
+      "severity": "critical",
+      "source_quote": "Blessed is the man that walketh not in the counsel of the ungodly",
+      "suggested_fix": "인용문 첫 부분을 “복 있는 사람은 악인의 꾀를 따르지 아니하고”로 고쳐, 원문에 없는 ‘여호와를 경외하지 않는다’는 진술을 삭제하십시오.",
+      "translation_quote": "복이 있을진저 여호와를 경외하지 아니하며 악인의 꾀를 따르지 아니하고"
+    },
+    {
+      "location": "요한복음 17:6-17 인용문 첫 문장",
+      "severity": "major",
+      "source_quote": "the men which thou gavest me out of the world",
+      "suggested_fix": "“세상에서 아버지께 주신 사람들에게”를 “세상에서 아버지께서 내게 주신 사람들에게”로 수정하십시오.",
+      "translation_quote": "세상에서 아버지께 주신 사람들에게"
+    },
+    {
+      "location": "요한복음 17:6-17 인용문, 영광에 관한 문장",
+      "severity": "major",
+      "source_quote": "and I am glorified in them",
+      "suggested_fix": "“내 안에서 영화롭게 되셨나이다”를 “내가 그들 안에서 영광을 받았나이다”로 수정하십시오.",
+      "translation_quote": "내 안에서 영화롭게 되셨나이다"
+    },
+    {
+      "location": "요한복음 17:6-17 인용문, 멸망의 아들에 관한 문장",
+      "severity": "major",
+      "source_quote": "none of them is lost, but the son of perdition; that the scripture might be fulfilled",
+      "suggested_fix": "해당 부분을 “멸망의 아들 외에는 그들 중 하나도 잃지 아니하였으니 이는 성경이 이루어지게 하려 함이니이다”로 수정하십시오.",
+      "translation_quote": "하나도 잃지 아니하였고 멸망의 아들 곧 율법대로 되리한 사람은 이를 이루게 하려 함이라"
+    },
+    {
+      "location": "베드로전서 3:1-7 인용문, 사라에 관한 문장",
+      "severity": "major",
+      "source_quote": "Sara obeyed Abraham, calling him lord",
+      "suggested_fix": "“자기를 주인이라 일컬었으니”를 “그를 주인이라 불렀으니”로 수정하십시오.",
+      "translation_quote": "사라도 아브라함에게 순종하며 자기를 주인이라 일컬었으니"
+    },
+    {
+      "location": "베드로전서 3:1-7 인용문, 외적 단장",
+      "severity": "major",
+      "source_quote": "Whose adorning let it not be that outward adorning of plaiting the hair",
+      "suggested_fix": "“머리 아푸는 꾸밈이나”를 “너희의 단장은 머리를 땋는 외적인 꾸밈이나”로 수정하십시오.",
+      "translation_quote": "머리 아푸는 꾸밈이나"
+    },
+    {
+      "location": "베드로전서 3:1-7 인용문, 말 없이 남편을 얻는다는 부분",
+      "severity": "major",
+      "source_quote": "they also may without the word be won by the conversation of the wives",
+      "suggested_fix": "해당 부분을 “그들도 아내의 행실로 말없이 얻어지게 하려 함이라”로 수정하십시오.",
+      "translation_quote": "아내의 행실을 보고 말로 당하지 아니하고 얻을 자가 있게 하려 함이라"
+    },
+    {
+      "location": "유니게에 관한 본문 문단",
+      "severity": "major",
+      "source_quote": "Eunice was a Jewess, who, upon embracing faith in Christ, found herself in an unequal yoke with a Greek.",
+      "suggested_fix": "해당 문장을 “유니게는 유대 여성이었는데, 그리스도를 믿게 된 뒤 자신이 그리스인 남편과 서로 맞지 않는 멍에를 메고 있음을 알게 되었습니다.”로 수정하십시오.",
+      "translation_quote": "율니게는 유대 여성이었는데 그리스도를 믿을 때 불균형한 멍에를 지는 이와 동거하게 되었습니다."
+    },
+    {
+      "location": "유니게에 관한 본문 문단, 남편에 대한 존중",
+      "severity": "major",
+      "source_quote": "as she reverently honored her head",
+      "suggested_fix": "“그녀는 경외심으로 그 위에 존경을 표하며”를 “그녀는 자신의 머리인 남편을 경외하는 마음으로 존중하며”로 수정하십시오.",
+      "translation_quote": "그녀는 경외심으로 그 위에 존경을 표하며"
+    },
+    {
+      "location": "말씀의 권위와 부모의 지도에 관한 문단",
+      "severity": "minor",
+      "source_quote": "will leave the home unsanctified and its members disconnected",
+      "suggested_fix": "“그 구성원들을 유기시킬 것입니다”를 “그 구성원들이 서로 단절되게 할 것입니다”로 수정하십시오.",
+      "translation_quote": "그 구성원들을 유기시킬 것입니다"
+    },
+    {
+      "location": "잠언 4:23 인용문",
+      "severity": "minor",
+      "source_quote": "…for out of it are the issues of life",
+      "suggested_fix": "인용문에서 원문에 없는 “무릇 지킬 만한 것보다 더욱 네 마음을 지키라”를 삭제하여 “...이는 생명의 근원이 됨이니라”로 맞추십시오.",
+      "translation_quote": "…무릇 지킬 만한 것보다 더욱 네 마음을 지키라 이는 생명의 근원이 됨이니라"
+    },
+    {
+      "location": "도입 문단 첫 문장",
+      "severity": "minor",
+      "source_quote": "As we gaze across the thoroughfare of homes surrounding us",
+      "suggested_fix": "“우리가 우리를 둘러싼 가로수길 같은 수많은 가정들을 바라볼 때”를 “우리가 주위에 늘어선 가정들을 바라볼 때”로 수정하여 원문에 없는 가로수 이미지를 제거하십시오.",
+      "translation_quote": "우리가 우리를 둘러싼 가로수길 같은 수많은 가정들을 바라볼 때"
+    },
+    {
+      "location": "‘믿음과 기도로 거룩하게 되는 내면’ 아래 첫 문단",
+      "severity": "minor",
+      "source_quote": "Such it is when a man or woman seeks to purify their home by superficial cleansing.",
+      "suggested_fix": "“사람이거나 여인이 겉만으로 가정을 정결케 하려는 경우가 그러합니다”를 “남자든 여자든 겉만 씻어 가정을 정결하게 하려는 경우가 그러합니다”로 수정하십시오.",
+      "translation_quote": "사람이거나 여인이 겉만으로 가정을 정결케 하려는 경우가 그러합니다."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

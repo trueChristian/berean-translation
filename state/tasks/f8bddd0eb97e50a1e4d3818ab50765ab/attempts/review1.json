@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:36+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, Absatz 3, Zitat aus 1. Petrus 3:15\",\n      \"severity\": \"major\",\n      \"source_quote\": \"But sanctify the Lord God in your hearts\",\n      \"suggested_fix\": \"Ersetzt „Heiligt aber den Herrn Christus in euren Herzen“ durch „Heiligt aber Gott, den Herrn, in euren Herzen“.\",\n      \"translation_quote\": \"Heiligt aber den Herrn Christus in euren Herzen.\"\n    },\n    {\n      \"location\": \"html, Absatz 6, erster Satz\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"There are principles given in God’s Word that, if we have not embraced them, we will also ‘reel in a tizzy’ when faced with things like the pandemic\",\n      \"suggested_fix\": \"Formuliert den Satz grammatisch eindeutig: „In Gottes Wort finden sich Grundsätze. Wenn wir sie nicht angenommen haben, werden auch wir ‚in Aufruhr geraten‘, wenn wir mit etwas wie der Pandemie konfrontiert sind, die völlig außerhalb unserer Kontrolle liegt.“\",\n      \"translation_quote\": \"In Gottes Wort finden sich Grundsätze, die wir, wenn wir sie nicht angenommen haben, ebenfalls „in Aufruhr geraten“ lassen, wenn wir mit etwas wie der Pandemie konfrontiert sind, die völlig außerhalb unserer Kontrolle liegt.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1305,
+    "content_evidence_truncated": false,
+    "content_sha256": "765529e4e7b885428a0f37449ef5c75767807d34a4cb822d7fa95a49758ac2a9",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 514,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 180,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8471,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7368,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8985
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

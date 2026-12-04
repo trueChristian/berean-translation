@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "html, Absatz 3, Zitat aus 1. Petrus 3:15",
+      "severity": "major",
+      "source_quote": "But sanctify the Lord God in your hearts",
+      "suggested_fix": "Ersetzt „Heiligt aber den Herrn Christus in euren Herzen“ durch „Heiligt aber Gott, den Herrn, in euren Herzen“.",
+      "translation_quote": "Heiligt aber den Herrn Christus in euren Herzen."
+    },
+    {
+      "location": "html, Absatz 6, erster Satz",
+      "severity": "minor",
+      "source_quote": "There are principles given in God’s Word that, if we have not embraced them, we will also ‘reel in a tizzy’ when faced with things like the pandemic",
+      "suggested_fix": "Formuliert den Satz grammatisch eindeutig: „In Gottes Wort finden sich Grundsätze. Wenn wir sie nicht angenommen haben, werden auch wir ‚in Aufruhr geraten‘, wenn wir mit etwas wie der Pandemie konfrontiert sind, die völlig außerhalb unserer Kontrolle liegt.“",
+      "translation_quote": "In Gottes Wort finden sich Grundsätze, die wir, wenn wir sie nicht angenommen haben, ebenfalls „in Aufruhr geraten“ lassen, wenn wir mit etwas wie der Pandemie konfrontiert sind, die völlig außerhalb unserer Kontrolle liegt."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

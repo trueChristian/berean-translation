@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "57d1512f-267e-4500-9b2c-199fced0c18f",
+    "response_id": "chatcmpl-ErL3x8OeidyNmYR06Mv6KZk4yWayn",
+    "usage": {
+      "completion_tokens": 398,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 192,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4469,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3366,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4867
+    }
+  },
+  "received_at": "2026-12-04T10:53:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, paragraph beginning “Ann se reaksie”",
+        "severity": "minor",
+        "source_quote": "My, Ann’s response to Mark’s repentance was full and free forgiveness.",
+        "suggested_fix": "Replace the opening sentence with “My reaksie, as Ann, op Mark se bekering was om hom ten volle en vryelik te vergewe.” to preserve Ann’s explicit first-person introduction.",
+        "translation_quote": "Ann se reaksie op Mark se bekering was om hom ten volle en vryelik te vergewe."
+      },
+      {
+        "location": "translation.html, paragraph beginning “Toe ek, Mark”",
+        "severity": "minor",
+        "source_quote": "I never blamed her for my sin.",
+        "suggested_fix": "Change to “Ek het haar nooit vir my sonde geblameer nie.”",
+        "translation_quote": "Ek het haar nooit vir my sonde blameer nie."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -5,11 +5,48 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "327e70175dbc4df384e65f8fdbb6c9d8",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:54+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 478,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 141,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11385,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10282,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11863
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, Einleitungsabsatz zum Hausbau",
+      "severity": "minor",
+      "source_quote": "For all of you who are married, I trust you have been, and will continue building your marriage on the foundation of Jesus Christ.",
+      "suggested_fix": "Was euch Verheiratete betrifft, so vertraue ich darauf, dass ihr eure Ehe auf dem Fundament Jesus Christus aufgebaut habt und sie weiter darauf aufbauen werdet.",
+      "translation_quote": "Allen, die verheiratet sind, vertraue ich darauf, dass ihr eure Ehe auf dem Fundament Jesus Christus aufgebaut habt und sie weiter darauf aufbauen werdet."
+    },
+    {
+      "location": "translation.html, Abschnitt 8, erster Absatz",
+      "severity": "minor",
+      "source_quote": "The quickest way to destroy love in marriage is to assume something negative about the motives of your spouse when only the Lord knows the heart.",
+      "suggested_fix": "Ersetze „deiner Ehefrau negative Beweggründe zu unterstellen“ durch „deinem Ehepartner negative Beweggründe zu unterstellen“, damit die Aussage wie im Ausgangstext beide Ehepartner anspricht.",
+      "translation_quote": "Der schnellste Weg, die Liebe in einer Ehe zu zerstören, besteht darin, deiner Ehefrau negative Beweggründe zu unterstellen, obwohl nur der Herr das Herz kennt."
+    }
+  ],
+  "finished_at": "2026-12-04T10:53:36+00:00",
   "id": "f40f2ca62b46f9a234d7f88f474a3308",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "deu",
@@ -98,9 +135,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/af027480c7b71054d338f25d25296be09c7631d627bdbffae73d98ad31b2fd8b.json",
   "stage": "review1",
   "stage_budget": {
@@ -115,7 +154,7 @@
     "total_reserved_usd": 0.798283,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 0,
   "translation_key": "b6753c0a7c0285c286612c24163adab64a3049e5d41df3e6eb7bb6623ab4df4b",
   "translation_model_actual": "gpt-6-luna"

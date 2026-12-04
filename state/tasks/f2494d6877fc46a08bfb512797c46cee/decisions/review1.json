@@ -1,0 +1,175 @@
+{
+  "findings": [
+    {
+      "location": "html, paragraph beginning “בבוקר שבו”",
+      "severity": "major",
+      "source_quote": "One morning when Judy was about 18 months old",
+      "suggested_fix": "Replace “בבוקר שבו ג'ודי הייתה בת כשנה ושמונה חודשים” with “בוקר אחד, כשג'ודי הייתה בת כשנה וחצי”.",
+      "translation_quote": "בבוקר שבו ג'ודי הייתה בת כשנה ושמונה חודשים"
+    },
+    {
+      "location": "html, paragraph beginning “בבוקר שבו”",
+      "severity": "major",
+      "source_quote": "having my personal devotions",
+      "suggested_fix": "Replace “בעבודת הזמירה האישית שלי” with “בזמן ההתייחדות האישית שלי עם אלוהים”.",
+      "translation_quote": "בעבודת הזמירה האישית שלי"
+    },
+    {
+      "location": "html, paragraph beginning “בבוקר שבו”",
+      "severity": "major",
+      "source_quote": "Judy lay on the floor, jerking rhythmically. I had never seen anyone in a seizure before",
+      "suggested_fix": "Replace these clauses with “ג'ודי שכבה על הרצפה ופרכסה בקצביות. מעולם לא ראיתי מישהו בזמן התקף פרכוסים”.",
+      "translation_quote": "ג'ודי שוכבה על הרצפה ונדנדה בתנועות קצביות. מעולם לא ראיתי מישהו בסיבוך קודם"
+    },
+    {
+      "location": "html, paragraph beginning “זו הייתה ההיכרות”",
+      "severity": "major",
+      "source_quote": "An appointment with a neurosurgeon had been made for two days later.",
+      "suggested_fix": "Replace “לשבועיים לאחר מכן” with “ליומיים לאחר מכן”.",
+      "translation_quote": "נקבע תור לנוירוכירורג לשבועיים לאחר מכן."
+    },
+    {
+      "location": "html, paragraph beginning “ג'ודי עדיין רעדה”",
+      "severity": "major",
+      "source_quote": "as I hurried stocking-footed down the porch steps",
+      "suggested_fix": "Replace “בעוד אני ממהרת יחפה במדרגות המרפסת” with “בעוד אני ממהרת בגרביים במורד מדרגות המרפסת”.",
+      "translation_quote": "בעוד אני ממהרת יחפה במדרגות המרפסת"
+    },
+    {
+      "location": "html, paragraph beginning “ג'ודי עדיין רעדה”",
+      "severity": "major",
+      "source_quote": "With my whole body and mind, I willed us to be at the hospital.",
+      "suggested_fix": "Replace the sentence with “בכל גופי ונפשי השתוקקתי שכבר נהיה בבית החולים.” The source describes intense wishing, not an explicit prayer.",
+      "translation_quote": "בכל גופי ומוחי התפללתי שנגיע לבית החולים."
+    },
+    {
+      "location": "html, paragraph beginning “כשלקחנו את ג'ודי”",
+      "severity": "major",
+      "source_quote": "bleeding on the brain is very serious and not to be ignored",
+      "suggested_fix": "Replace “שדימום במוח הוא דבר חמור שלא נעלם בקלות” with “שדימום במוח הוא דבר חמור מאוד שאסור להתעלם ממנו”.",
+      "translation_quote": "שדימום במוח הוא דבר חמור שלא נעלם בקלות"
+    },
+    {
+      "location": "html, paragraph beginning “אותו קיץ”",
+      "severity": "major",
+      "source_quote": "we weaned her off her seizure medications",
+      "suggested_fix": "Replace “הפסקנו את התרופות למניעת התקפים” with “הפסקנו בהדרגה את מתן התרופות שלה למניעת התקפים”.",
+      "translation_quote": "הפסקנו את התרופות למניעת התקפים"
+    },
+    {
+      "location": "html, paragraph beginning “לבנו היקר”",
+      "severity": "major",
+      "source_quote": "Our precious little girl ended up having brain surgery",
+      "suggested_fix": "Replace “לבנו היקר עברה בסופו של דבר ניתוח מוח” with “בתנו הקטנה והיקרה עברה בסופו של דבר ניתוח מוח”.",
+      "translation_quote": "לבנו היקר עברה בסופו של דבר ניתוח מוח"
+    },
+    {
+      "location": "html, paragraph beginning “ב־24 השעות”",
+      "severity": "minor",
+      "source_quote": "“She is disgruntled about being born,” I joked.",
+      "suggested_fix": "Replace “היא מורתרת על שנולדה” with “היא ממורמרת על כך שנולדה”. “מורתרת” is not a meaningful word here.",
+      "translation_quote": "“היא מורתרת על שנולדה,” אמרתי בבדיחות."
+    },
+    {
+      "location": "html, paragraph beginning “במאי 2001”",
+      "severity": "minor",
+      "source_quote": "the last five babies had been boys. Such a special baby deserved a special name.",
+      "suggested_fix": "Replace with “וחמשת התינוקות האחרונים היו בנים. לתינוקת מיוחדת כזו הגיע שם מיוחד.”",
+      "translation_quote": "והחמישה תינוקות הקודמים היו בנים. תינוקת מיוחדת כזו מגיע לה שם מיוחד."
+    },
+    {
+      "location": "html, paragraph beginning “בבוקר שבו”",
+      "severity": "minor",
+      "source_quote": "With raised eyebrows, he shrugged his shoulders.",
+      "suggested_fix": "Replace “הוא הרים גבה והנהן בכתפיו” with “הוא הרים את גבותיו ומשך בכתפיו”.",
+      "translation_quote": "הוא הרים גבה והנהן בכתפיו."
+    },
+    {
+      "location": "html, paragraph beginning “נקרא ל־911”",
+      "severity": "minor",
+      "source_quote": "Ivan headed toward the phone.",
+      "suggested_fix": "Replace “איוון התכנס אל הטלפון” with “איוון פנה אל הטלפון”.",
+      "translation_quote": "איוון התכנס אל הטלפון."
+    },
+    {
+      "location": "html, paragraph beginning “ג'ודי עדיין רעדה”",
+      "severity": "minor",
+      "source_quote": "the pickup truck parked in the lower driveway",
+      "suggested_fix": "Replace “המשאית החונה במגרש הנמוך” with “הטנדר שחנה בחלק התחתון של שביל הגישה”, and use “טנדר” consistently for the same vehicle in this and the following paragraph.",
+      "translation_quote": "המשאית החונה במגרש הנמוך; למשאית; מתוך המשאית"
+    },
+    {
+      "location": "html, paragraph beginning “ג'ודי עדיין רעדה”",
+      "severity": "minor",
+      "source_quote": "Coming down the short, steep hill ... gathered my precious burden, and struggled into the pickup ... Oh my baby! ... I glanced over at the speedometer.",
+      "suggested_fix": "Use “בירידה הקצרה והתלולה”, “אספתי את המשא היקר שלי וטיפסתי בקושי אל הטנדר”, “הו, תינוקת שלי!” and “העפתי מבט במד המהירות”, respectively.",
+      "translation_quote": "בדרך בירידה הקצרה והחמורה ... אספתי את נטל היקר שלי והתגנבתי פנימה למשאית ... הו, ילדי! ... שמשתי מבט על מד המהירות."
+    },
+    {
+      "location": "html, paragraph beginning “היה לנו”",
+      "severity": "minor",
+      "source_quote": "We had a straight drive to the hospital ... As she lay on the stretcher",
+      "suggested_fix": "Replace “היה לנו נסיעת קרקע ישרה לבית החולים” with “הדרך לבית החולים הייתה ישרה”, and “כשהיא שוכבה על האלונקה” with “כששכבה על האלונקה”.",
+      "translation_quote": "היה לנו נסיעת קרקע ישרה לבית החולים ... כשהיא שוכבה על האלונקה"
+    },
+    {
+      "location": "html, paragraph beginning “זו הייתה ההיכרות”",
+      "severity": "minor",
+      "source_quote": "were added to my spinning brain",
+      "suggested_fix": "Replace “נוספו לראש הסחרחורת שלי” with “נוספו לכל מה שכבר הסתחרר בראשי”.",
+      "translation_quote": "נוספו לראש הסחרחורת שלי"
+    },
+    {
+      "location": "html, paragraph beginning “תפילותינו”",
+      "severity": "minor",
+      "source_quote": "as we tried to resign ourselves to His will",
+      "suggested_fix": "Replace “כאשר ניסינו להשאיר את עצמנו ברצונו” with “כשניסינו להשלים עם רצונו”.",
+      "translation_quote": "כאשר ניסינו להשאיר את עצמנו ברצונו"
+    },
+    {
+      "location": "html, paragraph beginning “בערב שבו”",
+      "severity": "minor",
+      "source_quote": "We prayed for God’s will and voiced our acceptance of whatever He chose.",
+      "suggested_fix": "Replace the sentence with “התפללנו שרצון אלוהים ייעשה והבענו נכונות לקבל כל מה שיבחר.”",
+      "translation_quote": "התפללנו לרצון האל וביטאנו את קבלתנו לכל מה שבחר."
+    },
+    {
+      "location": "html, paragraph beginning “שני ימים”",
+      "severity": "minor",
+      "source_quote": "It seemed to puzzle them.",
+      "suggested_fix": "Replace “זה נראה שהם היו מבולבלים” with “נראה שהדבר הפליא אותם”.",
+      "translation_quote": "זה נראה שהם היו מבולבלים."
+    },
+    {
+      "location": "html, paragraph beginning “כשלקחנו את ג'ודי”",
+      "severity": "minor",
+      "source_quote": "since the angiogram found nothing unusual ... one of the strangest statements I ever heard",
+      "suggested_fix": "Replace “מאז שהאנגיוגרמה לא מצאה דבר חריג” with “לאור העובדה שבאנגיוגרמה לא נמצא דבר חריג”, and “אחד ההצהרות המוזרות ששמעתי” with “אחת האמירות המוזרות ביותר ששמעתי”.",
+      "translation_quote": "מאז שהאנגיוגרמה לא מצאה דבר חריג ... אחד ההצהרות המוזרות ששמעתי"
+    },
+    {
+      "location": "html, paragraph beginning “איזו סערה”",
+      "severity": "minor",
+      "source_quote": "that was finally where I ended up every time when I struggled ... His ways are far above my understanding ... in my limited earth-view",
+      "suggested_fix": "Replace the corresponding phrases with “ולכך חזרתי בסופו של דבר בכל פעם שנאבקתי”, “דרכיו נשגבות מבינתי”, and “מנקודת המבט הארצית המוגבלת שלי”.",
+      "translation_quote": "וזה לבסוף המקום אליו תמיד חזרתי בקרבי כאשר נאבקתי ... ודרכיו רחוקות ממני בהבנה ... במבט מוגבל שלי על העולם"
+    },
+    {
+      "location": "html, paragraph beginning “מה אם”",
+      "severity": "minor",
+      "source_quote": "Were we willing to be His witness",
+      "suggested_fix": "Replace “האם נשקיע להיות עדיו” with “האם היינו מוכנים להיות עדיו”.",
+      "translation_quote": "האם נשקיע להיות עדיו"
+    },
+    {
+      "location": "html, first image alt",
+      "severity": "minor",
+      "source_quote": "A sleeping newborn baby wearing a thin headband",
+      "suggested_fix": "Replace the alt value with “תינוקת שזה עתה נולדה ישנה עם סרט ראש דק”.",
+      "translation_quote": "תינוקת ישנה עם סרט ראש דק"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

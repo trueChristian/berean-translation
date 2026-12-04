@@ -5,11 +5,62 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "327e70175dbc4df384e65f8fdbb6c9d8",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:54+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 674,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 137,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3479,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2376,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4153
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html，第2段，诗篇引文",
+      "severity": "minor",
+      "source_quote": "with righteousness shall he judge the world, and the people with equity",
+      "suggested_fix": "改为“他要以公义审判世界，以公平审判众民”，保留原文两句各自的审判对象。",
+      "translation_quote": "他要以公义审判万民，以公平判断万国"
+    },
+    {
+      "location": "html，第3段，约翰福音引文及经文出处",
+      "severity": "minor",
+      "source_quote": "the “well of water springing up into everlasting life” (John 4:14)",
+      "suggested_fix": "改为“‘涌流直至永生的水泉’（约翰福音4:14）”，传达泉水涌流的意象，并使用中文书卷名称。",
+      "translation_quote": "“能使人得永生的活水之井”（John 4:14）"
+    },
+    {
+      "location": "html，figure/img 的 alt 属性",
+      "severity": "minor",
+      "source_quote": "White blossoms beside a small bird nesting in a bowl",
+      "suggested_fix": "将 alt 文本改为“白色花朵旁，一只小鸟在碗中筑巢”，保留其余标签和属性。",
+      "translation_quote": "白色花朵在碗状巢旁盛开，有一只小鸟在巢中筑巢"
+    },
+    {
+      "location": "html，第6段，斋月禁食描述",
+      "severity": "minor",
+      "source_quote": "They fast from food and water every day from dawn to dusk, even though daytime temperatures exceed 110 degrees.",
+      "suggested_fix": "改为“他们每日从黎明到黄昏不吃不喝，即使白天气温超过华氏110度（约摄氏43度）也是如此。”",
+      "translation_quote": "他们每日从黎明到黄昏禁食饮食和水分，即使白天地温超过华氏110度（约摄氏43度）。"
+    }
+  ],
+  "finished_at": "2026-12-04T10:53:37+00:00",
   "id": "fd9a00cee6c8ea71758105eb24c06762",
   "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
   "language": "cmn",
@@ -98,9 +149,11 @@
     }
   },
   "protected": false,
+  "quality_score": 95,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/5455d2cd09d57a9e870ea92c4b7c08c9a0c8a2c68c077d639797bdc8f61c6072.json",
   "stage": "review1",
   "stage_budget": {
@@ -115,7 +168,7 @@
     "total_reserved_usd": 0.694774,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 0,
   "translation_key": "4d9dfcb569c766d66f27a0b849e928a00092f623d094123ff8457715b95737af",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

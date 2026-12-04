@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html: CNN 연구 결과를 소개하는 문단 및 ‘아이들이 더 이상 삶의 쳇바퀴’로 시작하는 문단\",\"severity\":\"minor\",\"source_quote\":\"what we [they] know about the causes of childhood anxiety and depression today; small acts can give them [children] a much-needed confidence boost\",\"suggested_fix\":\"이미 본문에 반영된 대괄호 속 지시 대상이 중복되지 않도록 각각 '<em>오늘날 아동 불안과 우울증의 원인에 대해 그들이 알고 있는 것과 일치합니다.</em>', '<em>작은 행동이 아이들에게 꼭 필요한 자신감의 향상을 가져다줄 수 있습니다.</em>'로 정리하십시오.\",\"translation_quote\":\"<em>오늘날 아동 불안과 우울증의 원인에 대해 그들이</em> [그들이] <em>알고 있는 것과 일치합니다.</em>; <em>작은 행동이 아이들에게</em> [아이들에게] <em>꼭 필요한 자신감의 향상을 가져다줄 수 있습니다.</em>\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1036,
+    "content_evidence_truncated": false,
+    "content_sha256": "143dc25c91299dea911a1e92941e4257693f1d6501d2761d5d48ab259d45b6b3",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 398,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 130,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6671,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5568,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7069
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

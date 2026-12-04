@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "febb31f6-0bee-436d-9f92-a8328a3651de",
+    "response_id": "chatcmpl-ErL3jjQhJf8hLHpo2sLMVLdVZSm24",
+    "usage": {
+      "completion_tokens": 562,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 77,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7865,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6762,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8427
+    }
+  },
+  "received_at": "2026-12-04T10:53:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, 마지막 문단, 누가복음 21:36",
+        "severity": "major",
+        "source_quote": "that ye may be accounted worthy to escape all these things that shall come to pass, and to stand before the Son of man",
+        "suggested_fix": "36 그러므로 너희는 장차 일어날 이 모든 일을 피하고 인자 앞에 서기에 합당한 자로 여겨지도록 항상 깨어 기도하라.",
+        "translation_quote": "36 그러므로 너희는 장차 일어날 이 모든 일을 능히 피하고 인자 앞에 설 수 있도록 항상 깨어 기도하라."
+      },
+      {
+        "location": "translation.html, ‘짐승의 표’ 아래 요한계시록 13:16-18 인용",
+        "severity": "major",
+        "source_quote": "save he that had the mark, or the name of the beast, or the number of his name",
+        "suggested_fix": "‘그 표 곧 짐승의 이름이나 그 이름의 수를 가진 자 외에는’을 ‘그 표나 짐승의 이름이나 그 이름의 수를 가진 자 외에는’으로 수정하십시오.",
+        "translation_quote": "그 표 곧 짐승의 이름이나 그 이름의 수를 가진 자 외에는"
+      },
+      {
+        "location": "translation.html, 대체의학과 민간요법에 관한 문단",
+        "severity": "minor",
+        "source_quote": "Many home remedies have ‘gone viral’ even among the plain people",
+        "suggested_fix": "‘평범한 사람들 사이에서도’를 ‘소박한 생활양식을 지키는 아나뱁티스트 공동체 안에서도’로 수정하십시오. 여기서 ‘plain people’은 일반인이 아니라 해당 종교 공동체를 가리킵니다.",
+        "translation_quote": "많은 민간요법이 평범한 사람들 사이에서도 ‘바이럴’처럼 퍼졌는데"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

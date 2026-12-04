@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "4128af7c-628d-4385-b1b7-b8471317f1bd",
+    "response_id": "chatcmpl-ErL3xVaBHZtWjVCOpLhpFrYJa3Yfa",
+    "usage": {
+      "completion_tokens": 424,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 189,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9395,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8292,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9819
+    }
+  },
+  "received_at": "2026-12-04T10:53:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, parágrafo sob «…Vossos filhos»",
+        "severity": "major",
+        "source_quote": "the Jews who spoke on our behalf that notable day",
+        "suggested_fix": "Substituir «que falaram em nosso favor» por «que falaram em nosso nome».",
+        "translation_quote": "os judeus que falaram em nosso favor naquele dia memorável"
+      },
+      {
+        "location": "html, parágrafo iniciado por «Não choreis pela crucificação»",
+        "severity": "minor",
+        "source_quote": "Cherish not the old rugged cross",
+        "suggested_fix": "Substituir «Não valorizai a velha cruz rude» por «Não valorizeis a velha cruz rude», usando a forma correta do imperativo negativo.",
+        "translation_quote": "Não valorizai a velha cruz rude"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

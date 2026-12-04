@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "9c120b88-0b4e-4221-a94e-07f138670177",
+    "response_id": "chatcmpl-ErL3SDqnwHjIBEF5thZrodxwls4Iy",
+    "usage": {
+      "completion_tokens": 681,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 67,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8293,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7190,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8974
+    }
+  },
+  "received_at": "2026-12-04T10:53:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: παράγραφος που αρχίζει «Το σπρέι σώματος γίνεται άρωμα»",
+        "severity": "minor",
+        "source_quote": "until it brazenly wears titles a married woman should blush to see, let alone a young girl possess",
+        "suggested_fix": "Αντικαταστήστε το «ώσπου φορώντας το προκλητικά φέρει ονόματα που μια παντρεμένη γυναίκα θα έπρεπε να κοκκινίζει και μόνο που τα βλέπει, πόσο μάλλον μια νεαρή κοπέλα» με «ώσπου να φέρει ξεδιάντροπα ονομασίες που μια παντρεμένη γυναίκα θα έπρεπε να κοκκινίζει και μόνο που τις βλέπει, πόσο μάλλον να έχει μια νεαρή κοπέλα ένα τέτοιο άρωμα».",
+        "translation_quote": "ώσπου φορώντας το προκλητικά φέρει ονόματα που μια παντρεμένη γυναίκα θα έπρεπε να κοκκινίζει και μόνο που τα βλέπει, πόσο μάλλον μια νεαρή κοπέλα"
+      },
+      {
+        "location": "html: πρώτη παράγραφος και παράγραφος που αρχίζει «Αν οι μητέρες και οι γυναίκες»",
+        "severity": "minor",
+        "source_quote": "plain mothers of today; The plain churches as a whole",
+        "suggested_fix": "Αποδώστε το θρησκευτικό νόημα του «plain» σαφέστερα: «οι μητέρες του σήμερα που ακολουθούν την παράδοση της απλής ενδυμασίας» και «Οι εκκλησίες που ακολουθούν την παράδοση της απλής ενδυμασίας, στο σύνολό τους».",
+        "translation_quote": "οι απλές μητέρες του σήμερα· Οι απλές εκκλησίες, στο σύνολό τους"
+      },
+      {
+        "location": "html: παράγραφος που αρχίζει «Το περιστατικό αυτό απασχολούσε»",
+        "severity": "minor",
+        "source_quote": "My dismay tried to stir me from my chair",
+        "suggested_fix": "Αντικαταστήστε το «Η απογοήτευσή μου προσπάθησε να με σηκώσει από την καρέκλα» με «Η τρομάρα μου πήγε να με σηκώσει από την καρέκλα».",
+        "translation_quote": "Η απογοήτευσή μου προσπάθησε να με σηκώσει από την καρέκλα"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 95
+  }
+}

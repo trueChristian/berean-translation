@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraphe 7, citation d’Éphésiens 5:11-13",
+      "severity": "major",
+      "source_quote": "for whatsoever doth make manifest is light",
+      "suggested_fix": "Remplacer « car tout ce qui est manifesté est lumière » par « car tout ce qui rend manifeste est lumière ».",
+      "translation_quote": "car tout ce qui est manifesté est lumière"
+    },
+    {
+      "location": "HTML, paragraphes 8, 15, 17 et 22",
+      "severity": "major",
+      "source_quote": "it’s judging to speak into someone else’s life; we fear speaking into each other’s lives; our fellow laborers do not have the liberty to speak into our lives; they will speak into each other’s lives",
+      "suggested_fix": "Rendre l’idée d’une intervention adressée directement à la personne pour la conseiller ou la reprendre, plutôt que celle de parler de sa vie : au paragraphe 8, « pensent-ils que conseiller ou reprendre quelqu’un au sujet de sa conduite, c’est le juger » ; au paragraphe 15, « nous craignons de nous conseiller ou de nous reprendre mutuellement » ; au paragraphe 17, « nos compagnons d’œuvre n’ont plus la liberté de nous conseiller ou de nous reprendre » ; au paragraphe 22, « ils se conseilleront et se reprendront mutuellement ».",
+      "translation_quote": "parler de la vie de quelqu’un d’autre, c’est le juger; nous craignons de parler de la vie les uns des autres; nos compagnons d’œuvre n’ont plus la liberté de parler de notre vie; ils parleront de la vie les uns des autres"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:37+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, दूसरा अनुच्छेद\",\n      \"severity\": \"major\",\n      \"source_quote\": \"The real catalyst for flaming the fires of revival was kindled 88 years earlier.\",\n      \"suggested_fix\": \"पुनरुद्धार की आग को भड़काने वाली असली चिंगारी 88 साल पहले ही सुलग चुकी थी।\",\n      \"translation_quote\": \"पुनरुद्धार की अग्नि को वास्तव में भड़काने वाला शंकु 88 साल पहले जला था।\"\n    },\n    {\n      \"location\": \"html, पाँचवाँ अनुच्छेद, पवित्रशास्त्र का उद्धरण\",\n      \"severity\": \"major\",\n      \"source_quote\": \"And further, by these, my son, be admonished\",\n      \"suggested_fix\": \"और आगे, हे मेरे पुत्र, इन बातों से चेतावनी ग्रहण कर\",\n      \"translation_quote\": \"और आगे, मेरे पुत्र, इनसे भी सहमनित हो\"\n    },\n    {\n      \"location\": \"html, पाँचवाँ अनुच्छेद, पवित्रशास्त्र संदर्भ\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"(Ecclesiastes 12:12)\",\n      \"suggested_fix\": \"(सभोपदेशक 12:12)\",\n      \"translation_quote\": \"(Ecclesiastes 12:12)\"\n    },\n    {\n      \"location\": \"html, सातवाँ अनुच्छेद, अंतिम वाक्य\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"May our churches demonstrate the virtues and our homes radiate the beauty that is portrayed in these timeless articles.\",\n      \"suggested_fix\": \"हमारी कलीसियाएँ उन सद्गुणों को प्रदर्शित करें और हमारे घर उस सुंदरता को बिखेरें जिनका चित्रण इन कालातीत लेखों में किया गया है।\",\n      \"translation_quote\": \"हमारी आशा है कि हमारी चर्चें उन गुणों का प्रदर्शन करें और हमारे घर उन अति सुंदर छवियों की किरणें प्रसारित करें जो इन कालातीत लेखों में चित्रित हैं।\"\n    },\n    {\n      \"location\": \"html, पहला, दूसरा, पाँचवाँ और छठा अनुच्छेद\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"was the 500th anniversary; took their obedience one step further; the Reformation did not begin with them; The first books to be printed; since their initial publication; value their Christian literature\",\n      \"suggested_fix\": \"क्रमशः बदलें: “की 500वीं वर्षगाँठ थी”; “अपने आज्ञापालन को एक कदम आगे बढ़ाया”; “सुधार आंदोलन उनसे शुरू नहीं हुआ था”; “गुटेनबर्ग प्रेस पर छपी पहली किताबें बाइबिल थीं”; “अपने प्रारम्भिक प्रकाशन के बाद से”; “अपने ईसाई साहित्य को”।\",\n      \"translation_quote\": \"का 500वां वर्षगांठ था; अपनी आज्ञापालन को एक कदम आगे बढ़ाया; सुधार आंदोलन उनकी शुरुआत से नहीं शुरू हुआ; गुटेनबर्ग प्रेस पर छपे पहले किताबें बाइबिल थीं; उनकी प्रारम्भिक प्रकाशन के बाद से; अपनी ईसाई साहित्य को\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 92\n}",
+    "content_bytes": 4217,
+    "content_evidence_truncated": false,
+    "content_sha256": "1e8f18da9e9fae705b919eb894ef87685e468d4397e229e2e1198e40a5806a22",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 845,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 107,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3634,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2531,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4479
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

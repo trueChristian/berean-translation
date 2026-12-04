@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "6fe64c27-3680-4ba5-b2b9-f84d51bd93a5",
+    "response_id": "chatcmpl-ErL3r6l3Wid7UBmoTweMp9be68rrx",
+    "usage": {
+      "completion_tokens": 724,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 101,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7552,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6449,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8276
+    }
+  },
+  "received_at": "2026-12-04T10:53:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, avsnittet med Romerne 10:17",
+        "severity": "major",
+        "source_quote": "faith cometh by hearing, and hearing by the word of God",
+        "suggested_fix": "Erstatt «ved Kristi ord» med «ved Guds ord».",
+        "translation_quote": "troen av det en hører, og det en hører, kommer ved Kristi ord"
+      },
+      {
+        "location": "html, sitatet fra Johannes' åpenbaring 13:16-18",
+        "severity": "major",
+        "source_quote": "save he that had the mark, or the name of the beast, or the number of his name",
+        "suggested_fix": "Erstatt «uten å ha merket: dyrets navn eller tallet for navnet» med «uten å ha merket eller dyrets navn eller tallet for navnet».",
+        "translation_quote": "uten å ha merket: dyrets navn eller tallet for navnet"
+      },
+      {
+        "location": "html, siste avsnitt, Lukas 21:34",
+        "severity": "major",
+        "source_quote": "lest at any time your hearts be overcharged with surfeiting, and drunkenness, and cares of this life",
+        "suggested_fix": "Erstatt «sløvet av rus og fyll og bekymringer for livet» med «sløvet av fråtsing og fyll og bekymringer for livet».",
+        "translation_quote": "så ikke hjertet deres blir sløvet av rus og fyll og bekymringer for livet"
+      },
+      {
+        "location": "html, sitatet fra Johannes' åpenbaring 22:20-21",
+        "severity": "minor",
+        "source_quote": "The grace of our Lord Jesus Christ be with you all.",
+        "suggested_fix": "Erstatt «Herren Jesu nåde være med alle!» med «Vår Herre Jesu Kristi nåde være med dere alle!»",
+        "translation_quote": "Herren Jesu nåde være med alle!"
+      },
+      {
+        "location": "html, avsnittet om alternativ medisin",
+        "severity": "minor",
+        "source_quote": "even among the plain people",
+        "suggested_fix": "Erstatt «selv blant de enkle folkene» med «selv blant de tradisjonelle anabaptistiske gruppene». Uttrykket betegner her religiøse grupper med enkel livsførsel og klesdrakt, ikke enkle mennesker generelt.",
+        "translation_quote": "selv blant de enkle folkene"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

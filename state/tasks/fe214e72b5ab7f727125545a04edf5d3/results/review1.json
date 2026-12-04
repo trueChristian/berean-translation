@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "521ec436-850f-4f28-ad4a-d99b7bdc335e",
+    "response_id": "chatcmpl-ErL4UZcnko2dMCP6vZ0tMwmbIdKub",
+    "usage": {
+      "completion_tokens": 232,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 71,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2370,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1267,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2602
+    }
+  },
+  "received_at": "2026-12-04T10:53:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, בית השיר החמישי, שתי השורות הראשונות",
+        "severity": "minor",
+        "source_quote": "“Boast not thyself,” I’m warned,<br>\n    “Of what tomorrow brings;",
+        "suggested_fix": "יש להסיר את הכפילות ולנסח את שתי השורות כך: ״אל תתפאר״, מזהירים אותי,<br>\n    ״במה שיביא המחר;",
+        "translation_quote": "״אל תתפאר במה שיביא המחר״, מזהירים אותי,<br>\n    ״על מה שיביא המחר;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

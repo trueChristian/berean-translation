@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:35+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, eerste alinea\",\n      \"severity\": \"major\",\n      \"source_quote\": \"I had never heard much about witnessing to others.\",\n      \"suggested_fix\": \"Vervang door: “Ik had nog niet veel gehoord over het getuigen tegenover anderen.”\",\n      \"translation_quote\": \"Ik had nog niet veel gehoord over getuigen van anderen.\"\n    },\n    {\n      \"location\": \"html, eerste alinea\",\n      \"severity\": \"major\",\n      \"source_quote\": \"My girlfriend of seven years didn’t understand.\",\n      \"suggested_fix\": \"Vervang door: “Mijn vriendin, met wie ik al zeven jaar een relatie had, begreep het niet.”\",\n      \"translation_quote\": \"Mijn vriendin van zeven jaar begreep het niet.\"\n    },\n    {\n      \"location\": \"html, zesde alinea, citaat Mattheüs 13:22\",\n      \"severity\": \"major\",\n      \"source_quote\": \"He also that received seed among the thorns ... choke the word, and he becometh unfruitful\",\n      \"suggested_fix\": \"Vervang het citaat door: “Hij die het zaad tussen de dorens ontvangt, is degene die het Woord hoort; maar de zorgen van deze wereld en de verleiding van rijkdom verstikken het Woord, en hij wordt onvruchtbaar”.\",\n      \"translation_quote\": \"En ook hij die onder de dorens ontvangen heeft ... verstikken het Woord, zodat het geen vrucht brengt\"\n    },\n    {\n      \"location\": \"html, negende alinea\",\n      \"severity\": \"major\",\n      \"source_quote\": \"the authorities would plead with them to just be quiet!\",\n      \"suggested_fix\": \"Vervang “smeekten de autoriteiten hen vaak slechts even stil te zijn!” door “smeekten de autoriteiten hen om eenvoudigweg te zwijgen!” De bron stelt geen tijdelijke stilte voor.\",\n      \"translation_quote\": \"smeekten de autoriteiten hen vaak slechts even stil te zijn!\"\n    },\n    {\n      \"location\": \"html, elfde alinea\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Christians should be out spreading the word and pressing into the kingdom.\",\n      \"suggested_fix\": \"Vervang door: “Christenen zouden eropuit moeten gaan om het woord te verspreiden en zich met kracht moeten inspannen om het Koninkrijk binnen te gaan.”\",\n      \"translation_quote\": \"Christenen zouden het woord moeten uitdragen en zich in het Koninkrijk moeten verdiepen.\"\n    },\n    {\n      \"location\": \"html, derde alinea, citaat Mattheüs 4:23\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"And Jesus went about all Galilee, teaching in their synagogues\",\n      \"suggested_fix\": \"Vervang “En Jezus rondtrok in heel Galilea, lerende in hun synagogogen” door “En Jezus trok door heel Galilea en onderwees in hun synagogen”.\",\n      \"translation_quote\": \"En Jezus rondtrok in heel Galilea, lerende in hun synagogogen\"\n    },\n    {\n      \"location\": \"html, vijfde alinea, citaat Romeinen 8:36\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"For thy sake we are killed all the day long\",\n      \"suggested_fix\": \"Vervang “Om u wordt ons de ganse dag gedood” door “Om U worden wij de hele dag gedood”.\",\n      \"translation_quote\": \"Om u wordt ons de ganse dag gedood\"\n    },\n    {\n      \"location\": \"html, tiende alinea\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"They burned him at the stake.\",\n      \"suggested_fix\": \"Vervang door: “Ze verbrandden hem op de brandstapel.”\",\n      \"translation_quote\": \"Ze staken hem op de brandstapel.\"\n    },\n    {\n      \"location\": \"html, dertiende alinea\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"To hear them make a stand for following truth made me happy.\",\n      \"suggested_fix\": \"Vervang door: “Het maakte mij blij hen te horen opkomen voor het volgen van de waarheid.”\",\n      \"translation_quote\": \"Het hoorde hen opkomen voor de waarheid deed mij blij zijn.\"\n    },\n    {\n      \"location\": \"html, veertiende alinea, citaat 1 Petrus 4:14\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"on their part he is evil spoken of, but on your part he is glorified\",\n      \"suggested_fix\": \"Vervang door: “door hen wordt Hij gelasterd, maar door u wordt Hij verheerlijkt”.\",\n      \"translation_quote\": \"op hun deel wordt Hij gelasterd, maar op uw deel wordt Hij verheerlijkt\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 87\n}",
+    "content_bytes": 4220,
+    "content_evidence_truncated": false,
+    "content_sha256": "2c5c216804240a136b4b4063159b74bed335bdf3fb11089569b4f46cf3e91469",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1165,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 68,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5768,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4665,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6933
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "html, sehemu ya 5, aya ya kwanza",
+      "severity": "major",
+      "source_quote": "The word ‘gentleman’ is a compound word, and it literally means “gentle man”.",
+      "suggested_fix": "Badilisha maelezo hayo kuwa: “Ni neno la Kiingereza ‘gentleman’, lenye maana ya ‘muungwana’. Neno ‘gentleman’ limeundwa na ‘gentle’ (mpole) na ‘man’ (mwanamume), hivyo maana yake ya moja kwa moja ni ‘mwanamume mpole’.”",
+      "translation_quote": "Ni neno “muungwana.” Neno ‘muungwana’ limeundwa na maneno mawili, na maana yake halisi ni “mwanaume mpole”."
+    },
+    {
+      "location": "html, sehemu ya 7, aya ya kwanza",
+      "severity": "major",
+      "source_quote": "they have a short fuse",
+      "suggested_fix": "Badilisha “hukata tamaa upesi” kuwa “hupandwa na hasira upesi”.",
+      "translation_quote": "hukata tamaa upesi"
+    },
+    {
+      "location": "html, sehemu ya 8, aya ya pili",
+      "severity": "major",
+      "source_quote": "the first step to restoring the self-respect a man has lost",
+      "suggested_fix": "Badilisha “kumrudishia mtu heshima aliyoipoteza” kuwa “kumrudishia mtu hali ya kujiheshimu aliyoipoteza”.",
+      "translation_quote": "hatua ya kwanza ya kumrudishia mtu heshima aliyoipoteza"
+    },
+    {
+      "location": "html, chini ya kichwa d.), aya inayoanza “Upendo wa kweli”",
+      "severity": "major",
+      "source_quote": "True biblical love never gives up.",
+      "suggested_fix": "Badilisha sentensi hiyo kuwa “Upendo wa kweli wa kibiblia haukati tamaa kamwe.”",
+      "translation_quote": "Upendo wa kweli wa kibiblia haukatai kamwe."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

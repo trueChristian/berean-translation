@@ -1,0 +1,77 @@
+{
+  "findings": [
+    {
+      "location": "html, eerste alinea",
+      "severity": "major",
+      "source_quote": "I had never heard much about witnessing to others.",
+      "suggested_fix": "Vervang door: “Ik had nog niet veel gehoord over het getuigen tegenover anderen.”",
+      "translation_quote": "Ik had nog niet veel gehoord over getuigen van anderen."
+    },
+    {
+      "location": "html, eerste alinea",
+      "severity": "major",
+      "source_quote": "My girlfriend of seven years didn’t understand.",
+      "suggested_fix": "Vervang door: “Mijn vriendin, met wie ik al zeven jaar een relatie had, begreep het niet.”",
+      "translation_quote": "Mijn vriendin van zeven jaar begreep het niet."
+    },
+    {
+      "location": "html, zesde alinea, citaat Mattheüs 13:22",
+      "severity": "major",
+      "source_quote": "He also that received seed among the thorns ... choke the word, and he becometh unfruitful",
+      "suggested_fix": "Vervang het citaat door: “Hij die het zaad tussen de dorens ontvangt, is degene die het Woord hoort; maar de zorgen van deze wereld en de verleiding van rijkdom verstikken het Woord, en hij wordt onvruchtbaar”.",
+      "translation_quote": "En ook hij die onder de dorens ontvangen heeft ... verstikken het Woord, zodat het geen vrucht brengt"
+    },
+    {
+      "location": "html, negende alinea",
+      "severity": "major",
+      "source_quote": "the authorities would plead with them to just be quiet!",
+      "suggested_fix": "Vervang “smeekten de autoriteiten hen vaak slechts even stil te zijn!” door “smeekten de autoriteiten hen om eenvoudigweg te zwijgen!” De bron stelt geen tijdelijke stilte voor.",
+      "translation_quote": "smeekten de autoriteiten hen vaak slechts even stil te zijn!"
+    },
+    {
+      "location": "html, elfde alinea",
+      "severity": "major",
+      "source_quote": "Christians should be out spreading the word and pressing into the kingdom.",
+      "suggested_fix": "Vervang door: “Christenen zouden eropuit moeten gaan om het woord te verspreiden en zich met kracht moeten inspannen om het Koninkrijk binnen te gaan.”",
+      "translation_quote": "Christenen zouden het woord moeten uitdragen en zich in het Koninkrijk moeten verdiepen."
+    },
+    {
+      "location": "html, derde alinea, citaat Mattheüs 4:23",
+      "severity": "minor",
+      "source_quote": "And Jesus went about all Galilee, teaching in their synagogues",
+      "suggested_fix": "Vervang “En Jezus rondtrok in heel Galilea, lerende in hun synagogogen” door “En Jezus trok door heel Galilea en onderwees in hun synagogen”.",
+      "translation_quote": "En Jezus rondtrok in heel Galilea, lerende in hun synagogogen"
+    },
+    {
+      "location": "html, vijfde alinea, citaat Romeinen 8:36",
+      "severity": "minor",
+      "source_quote": "For thy sake we are killed all the day long",
+      "suggested_fix": "Vervang “Om u wordt ons de ganse dag gedood” door “Om U worden wij de hele dag gedood”.",
+      "translation_quote": "Om u wordt ons de ganse dag gedood"
+    },
+    {
+      "location": "html, tiende alinea",
+      "severity": "minor",
+      "source_quote": "They burned him at the stake.",
+      "suggested_fix": "Vervang door: “Ze verbrandden hem op de brandstapel.”",
+      "translation_quote": "Ze staken hem op de brandstapel."
+    },
+    {
+      "location": "html, dertiende alinea",
+      "severity": "minor",
+      "source_quote": "To hear them make a stand for following truth made me happy.",
+      "suggested_fix": "Vervang door: “Het maakte mij blij hen te horen opkomen voor het volgen van de waarheid.”",
+      "translation_quote": "Het hoorde hen opkomen voor de waarheid deed mij blij zijn."
+    },
+    {
+      "location": "html, veertiende alinea, citaat 1 Petrus 4:14",
+      "severity": "minor",
+      "source_quote": "on their part he is evil spoken of, but on your part he is glorified",
+      "suggested_fix": "Vervang door: “door hen wordt Hij gelasterd, maar door u wordt Hij verheerlijkt”.",
+      "translation_quote": "op hun deel wordt Hij gelasterd, maar op uw deel wordt Hij verheerlijkt"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

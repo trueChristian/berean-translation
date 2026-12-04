@@ -5,11 +5,124 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "327e70175dbc4df384e65f8fdbb6c9d8",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:49+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1808,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 134,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3584,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2481,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5392
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, paragraph 1, opening sentence",
+      "severity": "major",
+      "source_quote": "January 21, 1525, was the 500th anniversary of Anabaptism.",
+      "suggested_fix": "Replace the sentence with: \"21 בינואר 1525 היה יום השנה ה-500 לאנאבפטיזם.\" Preserve the source's printed date rather than silently correcting it.",
+      "translation_quote": "21 בינואר 1525 הייתה המאה ה-500 לאנאבפטיזם."
+    },
+    {
+      "location": "translation.html, paragraph 2, second sentence",
+      "severity": "major",
+      "source_quote": "The real catalyst for flaming the fires of revival was kindled 88 years earlier.",
+      "suggested_fix": "Replace with: \"הניצוץ האמיתי שהצית את אש ההתעוררות נדלק 88 שנים קודם לכן.\"",
+      "translation_quote": "הזרז האמיתי שגרם לשריפת כלכלת ההתעוררות הוצת 88 שנים קודם לכן."
+    },
+    {
+      "location": "translation.html, paragraph 2, Gutenberg's occupation",
+      "severity": "major",
+      "source_quote": "a German goldsmith named Johannes Gutenberg",
+      "suggested_fix": "Replace \"צורב זהב גרמני\" with \"צורף זהב גרמני\".",
+      "translation_quote": "צורב זהב גרמני בשם יוהנס גוטנברג"
+    },
+    {
+      "location": "translation.html, paragraph 3, magazine title",
+      "severity": "major",
+      "source_quote": "The Heartbeat of the Remnant",
+      "suggested_fix": "Replace the invented Hebrew title with \"פעימות הלב של השארית\", retaining the English title in parentheses.",
+      "translation_quote": "\"מַקְצֵת הַשְּׁאֵגָה שֶׁל הַשְּׁאָרִית\" (The Heartbeat of the Remnant)"
+    },
+    {
+      "location": "translation.html, paragraph 3, document production",
+      "severity": "major",
+      "source_quote": "Our document is then digitally edited and electronically sent to the printer.",
+      "suggested_fix": "Replace with: \"לאחר מכן המסמך נערך באופן דיגיטלי ונשלח באופן אלקטרוני לבית הדפוס.\"",
+      "translation_quote": "לאחר מכן המסמך נערך דיגיטלית ונשלח אל המטבע."
+    },
+    {
+      "location": "translation.html, paragraph 4, UNESCO estimate",
+      "severity": "major",
+      "source_quote": "approximately 2.2 million new titles are published each year",
+      "suggested_fix": "Replace \"שכשני מיליון כותרות חדשות\" with \"שכ-2.2 מיליון כותרים חדשים\".",
+      "translation_quote": "שכשני מיליון כותרות חדשות מתפרסמות מדי שנה"
+    },
+    {
+      "location": "translation.html, paragraph 4, introduction to and quotation of Ecclesiastes 12:12",
+      "severity": "major",
+      "source_quote": "The wise preacher was right when he wrote, “And further, by these, my son, be admonished: of making many books there is no end; and much study is a weariness of the flesh” (Ecclesiastes 12:12).",
+      "suggested_fix": "Replace with: \"קהלת החכם צדק כשכתב: ׳ועוד, בני, היזהר בדברים האלה: אין סוף לכתיבת ספרים רבים, ולימוד רב מייגע את הגוף׳ (קהלת 12:12).\"",
+      "translation_quote": "השבט החכם צדק כשהוא כתב: \"וְעוֹדְךָ בֶן־אִם־יַעֲרַב בְּדִבְרֵי־סִפְרִים הָרֹב, וּמַחֲקָרָה רַבָּה עַצְבוּת בָּשָׂר\" (קהלת 12:12)."
+    },
+    {
+      "location": "translation.html, paragraph 5, recipients of Christian literature",
+      "severity": "major",
+      "source_quote": "who are extremely blessed to receive Christian literature",
+      "suggested_fix": "Replace \"שמיותרים\" if present nowhere; specifically replace the actual phrase \"שמְיושרים\" as printed without added vocalization, \"שמיושרים מאוד לקבל ספרות נוצרית\", with \"שקבלת ספרות נוצרית היא ברכה גדולה מאוד עבורם\".",
+      "translation_quote": "שמיושרים מאוד לקבל ספרות נוצרית"
+    },
+    {
+      "location": "translation.html, figure img alt and figcaption",
+      "severity": "major",
+      "source_quote": "Gutenberg Bible on display at the U.S. Library of Congress",
+      "suggested_fix": "Use \"כתבי הקודש במהדורת גוטנברג בתצוגה בספריית הקונגרס של ארצות הברית\" in both the alt attribute and caption. Keep the existing image src and structure, and ensure the alt value remains inside one valid pair of quotation marks.",
+      "translation_quote": "alt=\"תנ\"\"ך גוטנברג בתצוגה בספריית הקונגרס של ארה\"\"ב\"; תנ\"ך גוטנברג בתצוגה בספריית הקונגרס של ארצות הברית."
+    },
+    {
+      "location": "translation.html, paragraph 1, subsequent baptisms",
+      "severity": "minor",
+      "source_quote": "George, in turn, also baptized them",
+      "suggested_fix": "Replace \"טבל גם אותם\" with \"הטביל גם אותם\".",
+      "translation_quote": "וג'ורג', בתורו, טבל גם אותם"
+    },
+    {
+      "location": "translation.html, paragraph 4, books no longer in print",
+      "severity": "minor",
+      "source_quote": "books that may have gone out of print or been discontinued since their initial publication",
+      "suggested_fix": "Replace with \"ספרים שאולי אזלו מן הדפוס או שהוצאתם לאור הופסקה מאז פרסומם הראשון\".",
+      "translation_quote": "ספרים שעשויים לצאת מהדפסה או להיפסק מאז פרסומם הראשוני"
+    },
+    {
+      "location": "translation.html, paragraph 5, reader testimony",
+      "severity": "minor",
+      "source_quote": "we all take turns reading the magazine in church. A very edifying magazine.",
+      "suggested_fix": "Replace with \"כולנו קוראים בתורנו את כתב העת בכנסייה. זהו כתב עת מחזק מאוד מבחינה רוחנית.\"",
+      "translation_quote": "כולנו מבצעים תורות בקריאת המגזין בכנסייה. מגזין מחנך מאוד."
+    },
+    {
+      "location": "translation.html, paragraph 5, final sentence",
+      "severity": "minor",
+      "source_quote": "people in persecuted countries",
+      "suggested_fix": "Replace \"אנשים במדינות נרדפות\" with \"אנשים במדינות שבהן הם נרדפים\".",
+      "translation_quote": "אנשים במדינות נרדפות"
+    }
+  ],
   "id": "fb8edf117e51c8b3c144c163664fd40b",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "heb",
@@ -98,11 +211,13 @@
     }
   },
   "protected": false,
+  "quality_score": 65,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/901933390bbab68b30ba65d224e53d69f0af822b49f3cdb694876c259f4bd250.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +230,7 @@
     "total_reserved_usd": 0.69936,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "a8b13667ad0bdee6e94fb75c94d958fc5f824dbcd185202cd5cc7be6e9274a4c",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

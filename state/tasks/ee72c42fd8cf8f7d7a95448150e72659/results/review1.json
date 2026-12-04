@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "b8afcdf3-3848-40c7-be6d-b59ca115ae4e",
+    "response_id": "chatcmpl-ErL3RrMr58i2ajCf5gv8cGubcl35h",
+    "usage": {
+      "completion_tokens": 339,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 126,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8993,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7890,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9332
+    }
+  },
+  "received_at": "2026-12-04T10:53:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, paragraph beginning ״אילו הכנסיות שלנו כיום״",
+        "severity": "minor",
+        "source_quote": "the infilling, empowering, and leading of the Holy Spirit",
+        "suggested_fix": "Replace ״ממילוי רוח הקודש, בהעצמה שהוא מעניק ובהדרכתו״ with ״מהתמלאות ברוח הקודש, מקבלת כוח ממנה ומהדרכתה״.",
+        "translation_quote": "ממילוי רוח הקודש, בהעצמה שהוא מעניק ובהדרכתו"
+      },
+      {
+        "location": "translation.html, paragraph beginning ״עבדתי בשיתוף פעולה הדוק״",
+        "severity": "minor",
+        "source_quote": "You can’t control that",
+        "suggested_fix": "Replace ״את זה אינך יכול לשלוט״ with ״בזה אינך יכול לשלוט״.",
+        "translation_quote": "את זה אינך יכול לשלוט"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html: tutti gli elementi p e h2 dell’articolo; section.references[aria-label]",
+      "severity": "critical",
+      "source_quote": "“So, what brings you in today?” I asked Ben, a 40-year-old man who was sitting across from me. […] Get Wisdom! […] Proverbs 4:5-9 says, “Get wisdom, get understanding […]” […] True Wisdom […] Only then, can we humbly listen and learn and receive healing. […] aria-label=\"References\"",
+      "suggested_fix": "Tradurre integralmente in italiano tutti i paragrafi e i sette titoli h2, comprese le battute di dialogo e le citazioni bibliche, mantenendo invariati struttura HTML, attributi tecnici, immagini e richiami numerici alle note. Per esempio, rendere l’apertura come <p class=\"lead\"><span class=\"drop-cap\">«A</span>llora, che cosa la porta qui oggi?» chiesi a Ben, un uomo di quarant’anni seduto di fronte a me.</p>, «Get Wisdom!» come «Acquista sapienza!» e «True Wisdom» come «La vera sapienza». Usare i nomi biblici italiani Proverbi, 1 Re, Salmi e Giacomo, conservando esattamente capitoli e versetti. Tradurre anche aria-label=\"References\" in aria-label=\"Riferimenti\". Conservare i titoli bibliografici delle opere citate e le descrizioni italiane delle immagini già presenti.",
+      "translation_quote": "“So, what brings you in today?” I asked Ben, a 40-year-old man who was sitting across from me. […] Get Wisdom! […] Proverbs 4:5-9 says, “Get wisdom, get understanding […]” […] True Wisdom […] Only then, can we humbly listen and learn and receive healing. […] aria-label=\"References\""
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

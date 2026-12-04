@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:37+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, sehemu ya 5, aya ya kwanza\",\n      \"severity\": \"major\",\n      \"source_quote\": \"The word ‘gentleman’ is a compound word, and it literally means “gentle man”.\",\n      \"suggested_fix\": \"Badilisha maelezo hayo kuwa: “Ni neno la Kiingereza ‘gentleman’, lenye maana ya ‘muungwana’. Neno ‘gentleman’ limeundwa na ‘gentle’ (mpole) na ‘man’ (mwanamume), hivyo maana yake ya moja kwa moja ni ‘mwanamume mpole’.”\",\n      \"translation_quote\": \"Ni neno “muungwana.” Neno ‘muungwana’ limeundwa na maneno mawili, na maana yake halisi ni “mwanaume mpole”.\"\n    },\n    {\n      \"location\": \"html, sehemu ya 7, aya ya kwanza\",\n      \"severity\": \"major\",\n      \"source_quote\": \"they have a short fuse\",\n      \"suggested_fix\": \"Badilisha “hukata tamaa upesi” kuwa “hupandwa na hasira upesi”.\",\n      \"translation_quote\": \"hukata tamaa upesi\"\n    },\n    {\n      \"location\": \"html, sehemu ya 8, aya ya pili\",\n      \"severity\": \"major\",\n      \"source_quote\": \"the first step to restoring the self-respect a man has lost\",\n      \"suggested_fix\": \"Badilisha “kumrudishia mtu heshima aliyoipoteza” kuwa “kumrudishia mtu hali ya kujiheshimu aliyoipoteza”.\",\n      \"translation_quote\": \"hatua ya kwanza ya kumrudishia mtu heshima aliyoipoteza\"\n    },\n    {\n      \"location\": \"html, chini ya kichwa d.), aya inayoanza “Upendo wa kweli”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"True biblical love never gives up.\",\n      \"suggested_fix\": \"Badilisha sentensi hiyo kuwa “Upendo wa kweli wa kibiblia haukati tamaa kamwe.”\",\n      \"translation_quote\": \"Upendo wa kweli wa kibiblia haukatai kamwe.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 92\n}",
+    "content_bytes": 1769,
+    "content_evidence_truncated": false,
+    "content_sha256": "fed50aae662ee13883f45bd43a235f38406224d6a1cb09877648f56b1aec9f98",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 584,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 56,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11817,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10714,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12401
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, paragraf 4\",\"severity\":\"major\",\"source_quote\":\"He allowed his heart and eyes to look at the allurements of the world and the deception of Satan. Her strong opinions and domineering attitude only added to the problem.\",\"suggested_fix\":\"Ganti kedua kalimat tersebut dengan: “Sang suami membiarkan hati dan matanya terpikat oleh daya tarik dunia dan tipu daya Iblis. Pendapat sang istri yang keras dan sikapnya yang suka menguasai hanya memperburuk masalah.”\",\"translation_quote\":\"Ia membiarkan hati dan matanya terpikat oleh daya tarik dunia dan tipu daya Iblis. Pendapatnya yang keras dan sikapnya yang suka menguasai hanya memperburuk masalah.\"},{\"location\":\"translation.html, paragraf yang dimulai dengan “Tanggapan Ann”\",\"severity\":\"minor\",\"source_quote\":\"My, Ann’s response to Mark’s repentance was full and free forgiveness.\",\"suggested_fix\":\"Ubah awal paragraf menjadi: “Tanggapanku, sebagai Ann, terhadap pertobatan Mark adalah pengampunan yang sepenuhnya dan tulus.” Dengan demikian, peralihan penutur dari Mark kepada Ann tetap jelas.\",\"translation_quote\":\"Tanggapan Ann terhadap pertobatan Mark adalah pengampunan yang sepenuhnya dan tulus.\"},{\"location\":\"translation.html, paragraf terakhir\",\"severity\":\"minor\",\"source_quote\":\"Ongoing repentance and ready forgiveness\",\"suggested_fix\":\"Ganti “Pertobatan yang terus-menerus dan pengampunan yang diberikan dengan tulus” dengan “Pertobatan yang terus-menerus dan kesediaan untuk mengampuni”.\",\"translation_quote\":\"Pertobatan yang terus-menerus dan pengampunan yang diberikan dengan tulus\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 1667,
+    "content_evidence_truncated": false,
+    "content_sha256": "8db8d97883e4bd8595ccb5ab0fd062935449814337c156e5653d080ed395ab39",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 520,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 126,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4330,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3227,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4850
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

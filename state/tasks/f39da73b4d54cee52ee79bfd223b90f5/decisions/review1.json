@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, laatste alinea, citaat uit Psalmen 16:8, 9",
+      "severity": "major",
+      "source_quote": "my flesh also shall rest in hope",
+      "suggested_fix": "Vervang „ook zal mijn lichaam veilig wonen” door „ook zal mijn lichaam rusten in hoop”.",
+      "translation_quote": "ook zal mijn lichaam veilig wonen"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

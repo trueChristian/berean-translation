@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html，第5节“礼貌”第一段",
+      "severity": "major",
+      "source_quote": "It is the word “gentleman.” The word ‘gentleman’ is a compound word, and it literally means “gentle man”.",
+      "suggested_fix": "将相关三句改为：“我想请大家想一个特定的英语词：gentleman（绅士）。Gentleman 是一个复合词，字面上可以拆作 gentle man，即‘温和的男人’。按照定义，它简单地指举止温和的男人。”保留现有段落标签及其余内容。",
+      "translation_quote": "我想请大家想一个特定的词：“绅士”。“绅士”是一个复合词，字面意思就是“温和的男人”。按照定义，它简单地指举止温和的男人。"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

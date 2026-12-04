@@ -5,11 +5,48 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "327e70175dbc4df384e65f8fdbb6c9d8",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:54+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 339,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 126,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8993,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7890,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9332
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, paragraph beginning ״אילו הכנסיות שלנו כיום״",
+      "severity": "minor",
+      "source_quote": "the infilling, empowering, and leading of the Holy Spirit",
+      "suggested_fix": "Replace ״ממילוי רוח הקודש, בהעצמה שהוא מעניק ובהדרכתו״ with ״מהתמלאות ברוח הקודש, מקבלת כוח ממנה ומהדרכתה״.",
+      "translation_quote": "ממילוי רוח הקודש, בהעצמה שהוא מעניק ובהדרכתו"
+    },
+    {
+      "location": "translation.html, paragraph beginning ״עבדתי בשיתוף פעולה הדוק״",
+      "severity": "minor",
+      "source_quote": "You can’t control that",
+      "suggested_fix": "Replace ״את זה אינך יכול לשלוט״ with ״בזה אינך יכול לשלוט״.",
+      "translation_quote": "את זה אינך יכול לשלוט"
+    }
+  ],
+  "finished_at": "2026-12-04T10:53:35+00:00",
   "id": "ee72c42fd8cf8f7d7a95448150e72659",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "heb",
@@ -98,9 +135,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/1cca04d7d9d4842d2197047b762659e21eed5963a5a240df548800e1da9dee65.json",
   "stage": "review1",
   "stage_budget": {
@@ -115,7 +154,7 @@
     "total_reserved_usd": 0.765569,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 0,
   "translation_key": "bd2df2f3a37de68d5795630fbe8c600769061463d40b2ba21d34cee729e3dbe8",
   "translation_model_actual": "gpt-6-luna"

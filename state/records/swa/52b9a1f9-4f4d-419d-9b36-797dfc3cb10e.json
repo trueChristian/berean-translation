@@ -19,6 +19,12 @@
       "event": "automatic_requested",
       "previous_task": "386ca23becba1bc7c4ec9be448ee9e13",
       "task": "f85b9ace87c15bcf167cb2732ddcdabb"
+    },
+    {
+      "at": "2026-12-04T10:53:36+00:00",
+      "event": "not_ready",
+      "reason": "Review report is incomplete; all returned findings are retained for owner attention",
+      "task": "f85b9ace87c15bcf167cb2732ddcdabb"
     }
   ],
   "language": "swa",

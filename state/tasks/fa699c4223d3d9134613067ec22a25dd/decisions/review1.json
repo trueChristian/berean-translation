@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, paragraf 4",
+      "severity": "major",
+      "source_quote": "He allowed his heart and eyes to look at the allurements of the world and the deception of Satan. Her strong opinions and domineering attitude only added to the problem.",
+      "suggested_fix": "Ganti kedua kalimat tersebut dengan: “Sang suami membiarkan hati dan matanya terpikat oleh daya tarik dunia dan tipu daya Iblis. Pendapat sang istri yang keras dan sikapnya yang suka menguasai hanya memperburuk masalah.”",
+      "translation_quote": "Ia membiarkan hati dan matanya terpikat oleh daya tarik dunia dan tipu daya Iblis. Pendapatnya yang keras dan sikapnya yang suka menguasai hanya memperburuk masalah."
+    },
+    {
+      "location": "translation.html, paragraf yang dimulai dengan “Tanggapan Ann”",
+      "severity": "minor",
+      "source_quote": "My, Ann’s response to Mark’s repentance was full and free forgiveness.",
+      "suggested_fix": "Ubah awal paragraf menjadi: “Tanggapanku, sebagai Ann, terhadap pertobatan Mark adalah pengampunan yang sepenuhnya dan tulus.” Dengan demikian, peralihan penutur dari Mark kepada Ann tetap jelas.",
+      "translation_quote": "Tanggapan Ann terhadap pertobatan Mark adalah pengampunan yang sepenuhnya dan tulus."
+    },
+    {
+      "location": "translation.html, paragraf terakhir",
+      "severity": "minor",
+      "source_quote": "Ongoing repentance and ready forgiveness",
+      "suggested_fix": "Ganti “Pertobatan yang terus-menerus dan pengampunan yang diberikan dengan tulus” dengan “Pertobatan yang terus-menerus dan kesediaan untuk mengampuni”.",
+      "translation_quote": "Pertobatan yang terus-menerus dan pengampunan yang diberikan dengan tulus"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

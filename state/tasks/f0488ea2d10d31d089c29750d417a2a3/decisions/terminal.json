@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "html: فقرة زعيم العصابة، «One afternoon»",
+      "severity": "minor",
+      "source_quote": "One afternoon I drove to his house",
+      "suggested_fix": "استبدال «وفي إحدى الأمسيات» بـ«وذات يوم بعد الظهر».",
+      "translation_quote": "وفي إحدى الأمسيات قدت السيارة إلى منزله"
+    },
+    {
+      "location": "html: وصف الصورة الأولى، alt",
+      "severity": "minor",
+      "source_quote": "Mountain ridges and a valley beneath a cloudy sky",
+      "suggested_fix": "تصحيح الوصف إلى «سلاسل جبلية ووادٍ تحت سماء غائمة».",
+      "translation_quote": "سلاسل جبلية وواديًا تحت سماء غائمة"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

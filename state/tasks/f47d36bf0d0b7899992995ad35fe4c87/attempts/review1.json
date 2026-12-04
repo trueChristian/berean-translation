@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:36+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: παράγραφος που αρχίζει «Το σπρέι σώματος γίνεται άρωμα»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"until it brazenly wears titles a married woman should blush to see, let alone a young girl possess\",\n      \"suggested_fix\": \"Αντικαταστήστε το «ώσπου φορώντας το προκλητικά φέρει ονόματα που μια παντρεμένη γυναίκα θα έπρεπε να κοκκινίζει και μόνο που τα βλέπει, πόσο μάλλον μια νεαρή κοπέλα» με «ώσπου να φέρει ξεδιάντροπα ονομασίες που μια παντρεμένη γυναίκα θα έπρεπε να κοκκινίζει και μόνο που τις βλέπει, πόσο μάλλον να έχει μια νεαρή κοπέλα ένα τέτοιο άρωμα».\",\n      \"translation_quote\": \"ώσπου φορώντας το προκλητικά φέρει ονόματα που μια παντρεμένη γυναίκα θα έπρεπε να κοκκινίζει και μόνο που τα βλέπει, πόσο μάλλον μια νεαρή κοπέλα\"\n    },\n    {\n      \"location\": \"html: πρώτη παράγραφος και παράγραφος που αρχίζει «Αν οι μητέρες και οι γυναίκες»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"plain mothers of today; The plain churches as a whole\",\n      \"suggested_fix\": \"Αποδώστε το θρησκευτικό νόημα του «plain» σαφέστερα: «οι μητέρες του σήμερα που ακολουθούν την παράδοση της απλής ενδυμασίας» και «Οι εκκλησίες που ακολουθούν την παράδοση της απλής ενδυμασίας, στο σύνολό τους».\",\n      \"translation_quote\": \"οι απλές μητέρες του σήμερα· Οι απλές εκκλησίες, στο σύνολό τους\"\n    },\n    {\n      \"location\": \"html: παράγραφος που αρχίζει «Το περιστατικό αυτό απασχολούσε»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"My dismay tried to stir me from my chair\",\n      \"suggested_fix\": \"Αντικαταστήστε το «Η απογοήτευσή μου προσπάθησε να με σηκώσει από την καρέκλα» με «Η τρομάρα μου πήγε να με σηκώσει από την καρέκλα».\",\n      \"translation_quote\": \"Η απογοήτευσή μου προσπάθησε να με σηκώσει από την καρέκλα\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 95\n}",
+    "content_bytes": 2816,
+    "content_evidence_truncated": false,
+    "content_sha256": "1107b1b6bf5a1c0d710ce9ed0b76bb04cfc7f8ce122e636e7a40d03b9d8fb298",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 681,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 67,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8293,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7190,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8974
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

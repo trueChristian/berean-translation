@@ -1,0 +1,80 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "35a47e42-bf35-4302-b8aa-0b62043cd68d",
+    "response_id": "chatcmpl-ErL3v68wc1JOaXoWVreFHZc74LRYY",
+    "usage": {
+      "completion_tokens": 794,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 163,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1942,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 839,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2736
+    }
+  },
+  "received_at": "2026-12-04T10:53:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: div.poem, בית שני, שורה 1",
+        "severity": "major",
+        "source_quote": "And yet God's love is not withdrawn;",
+        "suggested_fix": "ובכל זאת אהבת האל לא הסתלקה;",
+        "translation_quote": "ועדיין אהבת האל לא נמשכה;"
+      },
+      {
+        "location": "html: div.poem, בית ראשון, שורה 1",
+        "severity": "minor",
+        "source_quote": "'Tis winter now; the fallen snow",
+        "suggested_fix": "עכשיו חורף; השלג שירד",
+        "translation_quote": "'עכשיו חורף; השלג הנופל"
+      },
+      {
+        "location": "html: div.poem, בית שני, שורה 2",
+        "severity": "minor",
+        "source_quote": "his life within the keen air breathes;",
+        "suggested_fix": "חייו נושמים באוויר הקר והצורב;",
+        "translation_quote": "חייו בתווך הקר נושמים;"
+      },
+      {
+        "location": "html: div.poem, בית שני, שורה 4",
+        "severity": "minor",
+        "source_quote": "and clothes each branch with glittering wreaths.",
+        "suggested_fix": "ומלביש כל ענף בזרים נוצצים.",
+        "translation_quote": "ומכסה כל ענף בזרי נוצצים."
+      },
+      {
+        "location": "html: div.poem, בית שלישי, שורה 1",
+        "severity": "minor",
+        "source_quote": "And though abroad the sharp winds blow,",
+        "suggested_fix": "ואף שבחוץ הרוחות החדות נושבות,",
+        "translation_quote": "ואף שעל חוץ הרוחות החדות נושבות,"
+      },
+      {
+        "location": "html: div.poem, בית רביעי, שורה 1",
+        "severity": "minor",
+        "source_quote": "O God, you give the winter's cold,",
+        "suggested_fix": "אלוהים, אתה מעניק את קור החורף,",
+        "translation_quote": "אוי אלוהים, אתה נותן את קירור החורף,"
+      },
+      {
+        "location": "html: div.poem, בית רביעי, שורה 3",
+        "severity": "minor",
+        "source_quote": "you warmly in your love enfold,",
+        "suggested_fix": "אתה עוטף אותנו בחום באהבתך,",
+        "translation_quote": "אתה בחום בחסדך עוטף אותנו,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

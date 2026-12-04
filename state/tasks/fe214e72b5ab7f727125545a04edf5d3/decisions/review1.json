@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html, בית השיר החמישי, שתי השורות הראשונות",
+      "severity": "minor",
+      "source_quote": "“Boast not thyself,” I’m warned,<br>\n    “Of what tomorrow brings;",
+      "suggested_fix": "יש להסיר את הכפילות ולנסח את שתי השורות כך: ״אל תתפאר״, מזהירים אותי,<br>\n    ״במה שיביא המחר;",
+      "translation_quote": "״אל תתפאר במה שיביא המחר״, מזהירים אותי,<br>\n    ״על מה שיביא המחר;"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

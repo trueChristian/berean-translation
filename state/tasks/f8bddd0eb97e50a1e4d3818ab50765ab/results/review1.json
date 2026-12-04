@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "3cce01e8-bd41-4547-9907-852b170952b1",
+    "response_id": "chatcmpl-ErL3pOBtxo7lsqszYdftXQXv4rzu6",
+    "usage": {
+      "completion_tokens": 514,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 180,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8471,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7368,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8985
+    }
+  },
+  "received_at": "2026-12-04T10:53:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, Absatz 3, Zitat aus 1. Petrus 3:15",
+        "severity": "major",
+        "source_quote": "But sanctify the Lord God in your hearts",
+        "suggested_fix": "Ersetzt „Heiligt aber den Herrn Christus in euren Herzen“ durch „Heiligt aber Gott, den Herrn, in euren Herzen“.",
+        "translation_quote": "Heiligt aber den Herrn Christus in euren Herzen."
+      },
+      {
+        "location": "html, Absatz 6, erster Satz",
+        "severity": "minor",
+        "source_quote": "There are principles given in God’s Word that, if we have not embraced them, we will also ‘reel in a tizzy’ when faced with things like the pandemic",
+        "suggested_fix": "Formuliert den Satz grammatisch eindeutig: „In Gottes Wort finden sich Grundsätze. Wenn wir sie nicht angenommen haben, werden auch wir ‚in Aufruhr geraten‘, wenn wir mit etwas wie der Pandemie konfrontiert sind, die völlig außerhalb unserer Kontrolle liegt.“",
+        "translation_quote": "In Gottes Wort finden sich Grundsätze, die wir, wenn wir sie nicht angenommen haben, ebenfalls „in Aufruhr geraten“ lassen, wenn wir mit etwas wie der Pandemie konfrontiert sind, die völlig außerhalb unserer Kontrolle liegt."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

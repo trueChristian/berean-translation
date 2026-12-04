@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:37+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html，第5节“礼貌”第一段\",\n      \"severity\": \"major\",\n      \"source_quote\": \"It is the word “gentleman.” The word ‘gentleman’ is a compound word, and it literally means “gentle man”.\",\n      \"suggested_fix\": \"将相关三句改为：“我想请大家想一个特定的英语词：gentleman（绅士）。Gentleman 是一个复合词，字面上可以拆作 gentle man，即‘温和的男人’。按照定义，它简单地指举止温和的男人。”保留现有段落标签及其余内容。\",\n      \"translation_quote\": \"我想请大家想一个特定的词：“绅士”。“绅士”是一个复合词，字面意思就是“温和的男人”。按照定义，它简单地指举止温和的男人。\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 865,
+    "content_evidence_truncated": false,
+    "content_sha256": "8deb8dfb43bca08a9dc4d02006c08767a31de7cf9ec7155d8a1543ee45e0a8f0",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 350,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 101,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11117,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10014,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11467
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

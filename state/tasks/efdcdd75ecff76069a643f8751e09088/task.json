@@ -5,11 +5,96 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "327e70175dbc4df384e65f8fdbb6c9d8",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:53+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1155,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 60,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3591,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2488,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4746
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, paragraph 2, opening sentence",
+      "severity": "major",
+      "source_quote": "people who do not confess to be born again",
+      "suggested_fix": "Badili kuwa “watu ambao hawakiri kwamba wamezaliwa upya”.",
+      "translation_quote": "watu ambao hawaambiwi kuwa wamezaliwa upya"
+    },
+    {
+      "location": "html, paragraph 2, second sentence",
+      "severity": "major",
+      "source_quote": "These people dare not leave off hoping.",
+      "suggested_fix": "Badili sentensi kuwa “Watu hawa hawathubutu kuacha kutumaini.”",
+      "translation_quote": "Watu hawa hawatamtoa matumaini yao."
+    },
+    {
+      "location": "html, paragraph 2, introduction to John 10:1-2",
+      "severity": "major",
+      "source_quote": "about entering the sheepfold",
+      "suggested_fix": "Badili kuwa “kuhusu kuingia katika zizi la kondoo”.",
+      "translation_quote": "kuhusu kuingia chini ya uzio wa kondoo"
+    },
+    {
+      "location": "html, paragraph 4, quotation of John 6:27",
+      "severity": "major",
+      "source_quote": "for him hath God the Father sealed",
+      "suggested_fix": "Badili kishazi kuwa “kwa maana Mungu Baba amemtia muhuri”.",
+      "translation_quote": "kwa maana Baba amemweka alama kwake"
+    },
+    {
+      "location": "html, paragraph 5, quotation of John 6:28-29 and explanation of the condition of grace",
+      "severity": "major",
+      "source_quote": "this is the work of God, that ye believe on him whom he hath sent ... The condition of grace is that we believe on Him.",
+      "suggested_fix": "Katika nukuu tumia “Hii ndiyo kazi ya Mungu, kwamba mmwamini yeye ambaye Mungu amemtuma”. Katika maelezo yanayofuata tumia “Sharti la neema ni kwamba tumwamini Yeye.” Hii inahifadhi sharti la kuamini na utambulisho wa aliyetumwa, badala ya kusema kwamba tayari tumemwamini aliyemtuma.",
+      "translation_quote": "Hii ndiyo kazi ya Mungu, tumemwamini Yeye aliyemtuma ... Sharti la neema ni kwamba tumemwamini Yeye."
+    },
+    {
+      "location": "html, paragraph 6, quotation of Romans 5:5",
+      "severity": "major",
+      "source_quote": "hope maketh not ashamed",
+      "suggested_fix": "Badili nukuu kuwa “tumaini halituaibishi”.",
+      "translation_quote": "tumaini halitutishi"
+    },
+    {
+      "location": "html, paragraph 10, quotation of 2 Corinthians 5:2",
+      "severity": "major",
+      "source_quote": "in this we groan",
+      "suggested_fix": "Badili “kwa hayo tunateseka” kuwa “katika hili tunaugua”.",
+      "translation_quote": "kwa hayo tunateseka"
+    },
+    {
+      "location": "html, paragraph 1, opening quotation",
+      "severity": "minor",
+      "source_quote": "When hope is alive, the night is less dark, the solitude less deep, and fear less acute.",
+      "suggested_fix": "Tumia wakati uliopo na upatanisho sahihi: “Tumaini linapokuwa hai, usiku hauna giza sana, upweke si mzito sana, na hofu si kali sana.”",
+      "translation_quote": "Wakati tumaini upo hai, usiku haukuwa giza sana, upweke haukuwa mzito mno, na hofu haikuwa kali."
+    },
+    {
+      "location": "html, paragraphs 2, 4, 5, and 6",
+      "severity": "minor",
+      "source_quote": "This reasoning ... hope that is seen ... Another condition ... Whosoever ... Whatever we have, or do, is because of Him. ... Christ Himself said ... meet the conditions",
+      "suggested_fix": "Sahihisha maumbo haya kwa mtiririko huohuo kuwa “Mawazo haya”, “tumaini linaloonekana”, “Sharti jingine”, “Yeyote”, “Chochote tulicho nacho, au tunachofanya, ni kwa sababu yake”, “Kristo mwenyewe alisema”, na “kutimiza masharti”.",
+      "translation_quote": "Ufikra huu ... tumaini uliyoonekana ... Sharti mwingine ... Yeyeye ... Cho yote tunachokuwa nacho, au tunachofanya, ni kwa sababu Yeye. ... Kristo mwenyewe alikiambia ... kukutana na masharti"
+    }
+  ],
   "id": "efdcdd75ecff76069a643f8751e09088",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "swa",
@@ -98,11 +183,13 @@
     }
   },
   "protected": false,
+  "quality_score": 75,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/8a99b566d1f7a4b71f671efc977b9e895b89fc48e4520caf1214f243e2083ab5.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +202,7 @@
     "total_reserved_usd": 0.694896,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "d21eb9a2e384c54d8451d42bc7b07528a6bfe6b701385ff6d901ec268b981022",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

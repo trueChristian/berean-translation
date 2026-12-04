@@ -1,0 +1,49 @@
+{
+  "findings": [
+    {
+      "location": "html, alinea's 5, 7, 8 en 9",
+      "severity": "major",
+      "source_quote": "“their Russian peasant neighbors”; “Russian peasants and farmers ... the lower class of peasants”; “the still impoverished peasants of Russia”; “most peasants’ dreams”; “the kulaks, the wealthy class of peasants”",
+      "suggested_fix": "Vervang respectievelijk door “hun Russische boerenburen”; “Russische plattelandsbewoners en boeren ... de lagere klasse van boeren”; “de nog steeds verarmde boeren van Rusland”; “de meeste boeren zich konden voorstellen”; en “de koelakken, de rijke boerenklasse”. Gebruik niet ‘pachters’: de bron specificeert geen pachtverhouding.",
+      "translation_quote": "“hun Russische pachters”; “Russische pachters en boeren ... de lagere klasse pachters”; “de nog steeds verarmde pachters van Rusland”; “de meeste pachters zich konden voorstellen”; “de kulakken, de rijke klasse van pachters”"
+    },
+    {
+      "location": "html, alinea 8",
+      "severity": "major",
+      "source_quote": "“that taught, spoke, and did their dealings in a language not of the Motherland”",
+      "suggested_fix": "Vervang “die in een taal leefde, sprak en handelde” door “die onderwees, sprak en handelde in een taal”.",
+      "translation_quote": "“die in een taal leefde, sprak en handelde die niet van het moederland was”"
+    },
+    {
+      "location": "html, alinea 15, laatste zin",
+      "severity": "major",
+      "source_quote": "“Before this retreating army ran those that had looked to it for their deliverance.”",
+      "suggested_fix": "Vervang de zin door: “Voor dit terugtrekkende leger uit vluchtten degenen die hun hoop op bevrijding op dat leger hadden gevestigd.”",
+      "translation_quote": "“Voor dit terugtrekkende leger vluchtten degenen die in het hunnen voor hun bevrijding hadden gekeken.”"
+    },
+    {
+      "location": "html, laatste alinea, Schriftcitaat",
+      "severity": "major",
+      "source_quote": "“Ponder the path of thy feet, and let all thy ways be established” (Proverbs 4:26).",
+      "suggested_fix": "Vervang het citaat door: “Overdenk het pad van uw voeten, en laten al uw wegen vast gegrond zijn”. Behoud de verwijzing (Spreuken 4:26).",
+      "translation_quote": "“Overweeg het pad van uw voeten, en laat al uw wegen wel behouwd zijn” (Spreuken 4:26)."
+    },
+    {
+      "location": "html, alinea 2",
+      "severity": "minor",
+      "source_quote": "“the Viceroy Potemkin”",
+      "suggested_fix": "Vervang “de viceroy Potemkin” door “onderkoning Potemkin”.",
+      "translation_quote": "“de viceroy Potemkin”"
+    },
+    {
+      "location": "html, laatste alinea",
+      "severity": "minor",
+      "source_quote": "“the treatment and exile of those who had opposed the USSR”",
+      "suggested_fix": "Vervang “de behandeling en uitzetting” door “de behandeling en verbanning”.",
+      "translation_quote": "“de behandeling en uitzetting van degenen die zich tegen de USSR verzetten”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

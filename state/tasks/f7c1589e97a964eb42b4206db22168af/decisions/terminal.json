@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, secondo paragrafo",
+      "severity": "minor",
+      "source_quote": "a sparkling metal flake blue",
+      "suggested_fix": "Sostituire «di un brillante azzurro con fiocchi metallici» con «di un brillante blu metallizzato».",
+      "translation_quote": "di un brillante azzurro con fiocchi metallici"
+    },
+    {
+      "location": "translation.html, nono paragrafo",
+      "severity": "minor",
+      "source_quote": "Yapping loudly, Nellie zoomed around the silo as fast as her four little legs could carry her.",
+      "suggested_fix": "Sostituire la frase con «Abbaiando forte, Nellie sfrecciò intorno al silo più in fretta che poteva sulle sue quattro zampette.»",
+      "translation_quote": "Abbaiante forte, Nellie sfrecciò intorno al silo più veloce che le sue quattro zampette potevano portarla."
+    },
+    {
+      "location": "translation.html, tredicesimo paragrafo",
+      "severity": "minor",
+      "source_quote": "“I’ll be okay,” Paul said slowly",
+      "suggested_fix": "Sostituire «Sto bene» con «Starò bene», conservando il riferimento al futuro rassicurante dell'originale.",
+      "translation_quote": "“Sto bene,” disse Paul lentamente"
+    },
+    {
+      "location": "translation.html, figure/figcaption",
+      "severity": "minor",
+      "source_quote": "PRIDE GOETH BEFORE",
+      "suggested_fix": "Correggere «L'ORGOGLIO VENE PRIMA» in «L'ORGOGLIO VIENE PRIMA», mantenendo il tag <br> successivo.",
+      "translation_quote": "L'ORGOGLIO VENE PRIMA"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

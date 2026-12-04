@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "ff706934-86f8-42b3-bf0f-daf1f97edaae",
+    "response_id": "chatcmpl-ErL3uP1vkw8LMyX9vl568djJUixAZ",
+    "usage": {
+      "completion_tokens": 512,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 57,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12098,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10995,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12610
+    }
+  },
+  "received_at": "2026-12-04T10:53:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, quotation of 1 Corinthians 9:25",
+        "severity": "major",
+        "source_quote": "And every man that striveth for the mastery is temperate in all things.",
+        "suggested_fix": "Replace the opening sentence within the existing <em> tag with: וכל המתחרה במשחקים נוהג בריסון עצמי בכל דבר.",
+        "translation_quote": "וכל המתחרה במשחקים מתנזר מכל דבר."
+      },
+      {
+        "location": "html, paragraph beginning “Maybe your weight or distraction”",
+        "severity": "major",
+        "source_quote": "The Bible says that where there is no vision, the people perish.",
+        "suggested_fix": "Replace this sentence with: כתבי הקודש אומרים שבאין חזון העם אובד.",
+        "translation_quote": "כתבי הקודש אומרים שבאין חזון ייפרע עם."
+      },
+      {
+        "location": "html, paragraph beginning “Maybe you need to get desperate with God”",
+        "severity": "major",
+        "source_quote": "Maybe you need to get desperate with God.",
+        "suggested_fix": "Replace the sentence with: אולי עליך לפנות לאלוהים בתחינה נואשת.",
+        "translation_quote": "אולי עליך להגיע לייאוש לפני אלוהים."
+      },
+      {
+        "location": "html, paragraph beginning “Just as the physical sun sustains life on earth”",
+        "severity": "major",
+        "source_quote": "He will be the source and sustainer of life and hope for all eternity.",
+        "suggested_fix": "Replace the clause after the dash with: הוא יהיה המקור והמקיים של החיים והתקווה לנצח נצחים.",
+        "translation_quote": "הוא יהיה מקור החיים ותקוותם של כל בני האדם ומקיימם לנצח."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

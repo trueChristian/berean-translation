@@ -5,11 +5,61 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "327e70175dbc4df384e65f8fdbb6c9d8",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:56+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 874,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 158,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10878,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9775,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11752
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, ενότητα «…Ένα Σημείο», παράγραφος για τη σύλληψη και τη φάτνη",
+      "severity": "major",
+      "source_quote": "No mother would choose a cattle lot for a birthing suite",
+      "suggested_fix": "Αντικαταστήστε το «έναν στάβλο για γέννα» με «έναν υπαίθριο χώρο για βοοειδή ως τόπο τοκετού». Διατηρήστε τη διάκριση από τον στάβλο που τονίζει η επόμενη παράγραφος.",
+      "translation_quote": "Καμία μητέρα δεν θα διάλεγε έναν στάβλο για γέννα"
+    },
+    {
+      "location": "html, τελευταία πεζή παράγραφος της ενότητας «…Ένα Σημείο»",
+      "severity": "major",
+      "source_quote": "including most of its ever-popular celebration of Christ’s birth",
+      "suggested_fix": "Αντικαταστήστε τη φράση με «περιλαμβανομένου του μεγαλύτερου μέρους του διαχρονικά δημοφιλούς εορτασμού της γέννησης του Χριστού». Το «most of» αφορά το μεγαλύτερο μέρος του εορτασμού, όχι το ποια γιορτή είναι δημοφιλέστερη.",
+      "translation_quote": "περιλαμβανομένης της δημοφιλέστερης γιορτής του για τη γέννηση του Χριστού"
+    },
+    {
+      "location": "html, δεύτερη στροφή ύμνου, έκτος στίχος",
+      "severity": "minor",
+      "source_quote": "The cross he bore for me, for you.",
+      "suggested_fix": "Αντικαταστήστε το «τον σταυρό που βάσταξε για μένα και για σένα.» με «Τον σταυρό βάσταξε για μένα και για σένα.» ώστε να αποκατασταθεί η αυτοτελής πρόταση.",
+      "translation_quote": "τον σταυρό που βάσταξε για μένα και για σένα."
+    },
+    {
+      "location": "html, ενότητα «…Ένα Άσμα», παράθεμα Φιλιππησίους 3:10",
+      "severity": "minor",
+      "source_quote": "partake in …the fellowship of his sufferings, being made conformable unto his death",
+      "suggested_fix": "Αντικαταστήστε το «καθώς γίνομαι σύμμορφος με τον θάνατό του» με «καθώς γίνονται σύμμορφοι με τον θάνατό του», ώστε να διατηρηθεί η σύνδεση με το υποκείμενο «Όσοι» χωρίς αυθαίρετη μετάβαση στο πρώτο πρόσωπο.",
+      "translation_quote": "να συμμετάσχουν …στην κοινωνία των παθημάτων του, καθώς γίνομαι σύμμορφος με τον θάνατό του"
+    }
+  ],
   "id": "fc7a624aa44c855ee568bcd20c88019a",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "ell",
@@ -98,11 +148,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/987c22546d249eaa171b80baeb34775131d66283ed71347046719ccf80748e39.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +167,7 @@
     "total_reserved_usd": 0.79458,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "dd3d93febfdf8a1c6f472dac36953108ff27886b83894e7e9e2a9e984b4511c4",
   "translation_model_actual": "gpt-6-luna"

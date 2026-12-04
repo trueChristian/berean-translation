@@ -1,0 +1,73 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "b5a30fda-df88-481f-b90b-535d10d05295",
+    "response_id": "chatcmpl-ErL47Q6zqDc8cxDBylsZJ8ESgRHJW",
+    "usage": {
+      "completion_tokens": 870,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 73,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6794,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5691,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7664
+    }
+  },
+  "received_at": "2026-12-04T10:53:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf yang dimulai “Ken segera menyesuaikan diri”, “Ken mengira”, dan “Ken berusia 13 tahun”",
+        "severity": "major",
+        "source_quote": "“placed in different foster homes”; “the second foster home”; “first put into the foster system”",
+        "suggested_fix": "Ganti “ditempatkan di panti asuhan yang berbeda” dengan “ditempatkan dalam keluarga-keluarga asuh yang berbeda”; “panti asuhan kedua tempat dia ditempatkan” dengan “keluarga asuh kedua tempat dia ditempatkan”; dan “masuk ke dalam sistem panti asuhan” dengan “masuk ke dalam sistem pengasuhan keluarga asuh”.",
+        "translation_quote": "“ditempatkan di panti asuhan yang berbeda”; “panti asuhan kedua tempat dia ditempatkan”; “masuk ke dalam sistem panti asuhan”"
+      },
+      {
+        "location": "Paragraf yang dimulai “Ken tinggal di pantai”",
+        "severity": "major",
+        "source_quote": "“then hitchhiked to Arizona”; “his wife was seeing other men”",
+        "suggested_fix": "Ganti “lalu berjalan-jalan ke Arizona” dengan “lalu pergi ke Arizona dengan menumpang kendaraan orang lain”; ganti “istrinya melihat pria lain” dengan “istrinya menjalin hubungan dengan pria-pria lain”.",
+        "translation_quote": "“lalu berjalan-jalan ke Arizona”; “istrinya melihat pria lain”"
+      },
+      {
+        "location": "Paragraf pembuka",
+        "severity": "minor",
+        "source_quote": "“but once more, I was rudely cut off”",
+        "suggested_fix": "Ganti “tetapi sekali lagi, aku diputuskan secara kasar” dengan “tetapi sekali lagi, ucapanku dipotong dengan kasar”.",
+        "translation_quote": "“tetapi sekali lagi, aku diputuskan secara kasar”"
+      },
+      {
+        "location": "Paragraf yang dimulai “Kegelapan telah lama turun”",
+        "severity": "minor",
+        "source_quote": "“the man I longed to see at peace with God”",
+        "suggested_fix": "Ganti “pria yang ingin kucapai damai dengan Tuhan” dengan “pria yang sangat ingin kulihat hidup dalam damai dengan Tuhan”.",
+        "translation_quote": "“pria yang ingin kucapai damai dengan Tuhan”"
+      },
+      {
+        "location": "Paragraf yang dimulai “Aku sangat bersyukur”",
+        "severity": "minor",
+        "source_quote": "“He wanted to give me a burden too big for me to carry”",
+        "suggested_fix": "Ganti “Dia ingin memberi bebanku terlalu besar untuk kubawa” dengan “Dia ingin memberiku beban yang terlalu besar untuk kupikul”.",
+        "translation_quote": "“Dia ingin memberi bebanku terlalu besar untuk kubawa”"
+      },
+      {
+        "location": "Paragraf yang dimulai “Sekarang Ken duduk”",
+        "severity": "minor",
+        "source_quote": "“and last of all, he lost hope in love itself”",
+        "suggested_fix": "Ganti “dan terakhir-tama” dengan “dan akhirnya”.",
+        "translation_quote": "“dan terakhir-tama, ia kehilangan harapan pada kasih itu sendiri”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

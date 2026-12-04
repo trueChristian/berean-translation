@@ -5,11 +5,54 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "327e70175dbc4df384e65f8fdbb6c9d8",
   "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
   "created_at": "2026-12-04T10:41:48+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 520,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 126,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4330,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3227,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4850
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, paragraf 4",
+      "severity": "major",
+      "source_quote": "He allowed his heart and eyes to look at the allurements of the world and the deception of Satan. Her strong opinions and domineering attitude only added to the problem.",
+      "suggested_fix": "Ganti kedua kalimat tersebut dengan: “Sang suami membiarkan hati dan matanya terpikat oleh daya tarik dunia dan tipu daya Iblis. Pendapat sang istri yang keras dan sikapnya yang suka menguasai hanya memperburuk masalah.”",
+      "translation_quote": "Ia membiarkan hati dan matanya terpikat oleh daya tarik dunia dan tipu daya Iblis. Pendapatnya yang keras dan sikapnya yang suka menguasai hanya memperburuk masalah."
+    },
+    {
+      "location": "translation.html, paragraf yang dimulai dengan “Tanggapan Ann”",
+      "severity": "minor",
+      "source_quote": "My, Ann’s response to Mark’s repentance was full and free forgiveness.",
+      "suggested_fix": "Ubah awal paragraf menjadi: “Tanggapanku, sebagai Ann, terhadap pertobatan Mark adalah pengampunan yang sepenuhnya dan tulus.” Dengan demikian, peralihan penutur dari Mark kepada Ann tetap jelas.",
+      "translation_quote": "Tanggapan Ann terhadap pertobatan Mark adalah pengampunan yang sepenuhnya dan tulus."
+    },
+    {
+      "location": "translation.html, paragraf terakhir",
+      "severity": "minor",
+      "source_quote": "Ongoing repentance and ready forgiveness",
+      "suggested_fix": "Ganti “Pertobatan yang terus-menerus dan pengampunan yang diberikan dengan tulus” dengan “Pertobatan yang terus-menerus dan kesediaan untuk mengampuni”.",
+      "translation_quote": "Pertobatan yang terus-menerus dan pengampunan yang diberikan dengan tulus"
+    }
+  ],
   "id": "fa699c4223d3d9134613067ec22a25dd",
   "issue_id": "749fd67f-e1cb-556f-b9a4-ab27a8dd2b36",
   "language": "ind",
@@ -98,11 +141,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/c54fa4226bc3571d72d5ba970bfd4c62db65eb663495f74611d338b1b68642ab.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +160,7 @@
     "total_reserved_usd": 0.708673,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "1bf5c8554764ed4471c47995f49aa02fe7d6bf91d9d43e527de9f8a46981246f",
   "translation_model_actual": "gpt-6-luna"

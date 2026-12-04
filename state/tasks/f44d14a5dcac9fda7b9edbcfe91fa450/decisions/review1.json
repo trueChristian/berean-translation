@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "html, quotation of 1 Corinthians 9:25",
+      "severity": "major",
+      "source_quote": "And every man that striveth for the mastery is temperate in all things.",
+      "suggested_fix": "Replace the opening sentence within the existing <em> tag with: וכל המתחרה במשחקים נוהג בריסון עצמי בכל דבר.",
+      "translation_quote": "וכל המתחרה במשחקים מתנזר מכל דבר."
+    },
+    {
+      "location": "html, paragraph beginning “Maybe your weight or distraction”",
+      "severity": "major",
+      "source_quote": "The Bible says that where there is no vision, the people perish.",
+      "suggested_fix": "Replace this sentence with: כתבי הקודש אומרים שבאין חזון העם אובד.",
+      "translation_quote": "כתבי הקודש אומרים שבאין חזון ייפרע עם."
+    },
+    {
+      "location": "html, paragraph beginning “Maybe you need to get desperate with God”",
+      "severity": "major",
+      "source_quote": "Maybe you need to get desperate with God.",
+      "suggested_fix": "Replace the sentence with: אולי עליך לפנות לאלוהים בתחינה נואשת.",
+      "translation_quote": "אולי עליך להגיע לייאוש לפני אלוהים."
+    },
+    {
+      "location": "html, paragraph beginning “Just as the physical sun sustains life on earth”",
+      "severity": "major",
+      "source_quote": "He will be the source and sustainer of life and hope for all eternity.",
+      "suggested_fix": "Replace the clause after the dash with: הוא יהיה המקור והמקיים של החיים והתקווה לנצח נצחים.",
+      "translation_quote": "הוא יהיה מקור החיים ותקוותם של כל בני האדם ומקיימם לנצח."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

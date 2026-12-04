@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html, paragraph 5\",\"severity\":\"major\",\"source_quote\":\"Tribulation is a theme throughout the Bible\",\"suggested_fix\":\"צרה היא נושא החוזר לאורך כתבי הקודש\",\"translation_quote\":\"צרה היא נושא החוזר לאורך התנ״ך\"},{\"location\":\"html, paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"The cold hand of fear grips my heart.\",\"suggested_fix\":\"ידו הקרה של הפחד אוחזת בלבי.\",\"translation_quote\":\"ידה הקרה של הפחד אוחזת בלבי.\"},{\"location\":\"html, paragraph 6\",\"severity\":\"minor\",\"source_quote\":\"This is the agony of a human heart trying to understand God’s ways.\",\"suggested_fix\":\"אלה ייסוריו של לב אנושי המנסה להבין את דרכי אלוהים.\",\"translation_quote\":\"זהו ייסוריו של לב אנושי המנסה להבין את דרכי אלוהים.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 953,
+    "content_evidence_truncated": false,
+    "content_sha256": "02b7d9989a2e74518af93a07803ce927c1a2d5dd0b77f3557ea38221374416b8",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 288,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 63,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5783,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4680,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6071
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

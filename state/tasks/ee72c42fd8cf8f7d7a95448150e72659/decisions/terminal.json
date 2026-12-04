@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, paragraph beginning ״אילו הכנסיות שלנו כיום״",
+      "severity": "minor",
+      "source_quote": "the infilling, empowering, and leading of the Holy Spirit",
+      "suggested_fix": "Replace ״ממילוי רוח הקודש, בהעצמה שהוא מעניק ובהדרכתו״ with ״מהתמלאות ברוח הקודש, מקבלת כוח ממנה ומהדרכתה״.",
+      "translation_quote": "ממילוי רוח הקודש, בהעצמה שהוא מעניק ובהדרכתו"
+    },
+    {
+      "location": "translation.html, paragraph beginning ״עבדתי בשיתוף פעולה הדוק״",
+      "severity": "minor",
+      "source_quote": "You can’t control that",
+      "suggested_fix": "Replace ״את זה אינך יכול לשלוט״ with ״בזה אינך יכול לשלוט״.",
+      "translation_quote": "את זה אינך יכול לשלוט"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

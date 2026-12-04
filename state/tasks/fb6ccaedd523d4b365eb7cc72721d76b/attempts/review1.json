@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:37+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"Paragraf yang dimulai “Ken segera menyesuaikan diri”, “Ken mengira”, dan “Ken berusia 13 tahun”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"“placed in different foster homes”; “the second foster home”; “first put into the foster system”\",\n      \"suggested_fix\": \"Ganti “ditempatkan di panti asuhan yang berbeda” dengan “ditempatkan dalam keluarga-keluarga asuh yang berbeda”; “panti asuhan kedua tempat dia ditempatkan” dengan “keluarga asuh kedua tempat dia ditempatkan”; dan “masuk ke dalam sistem panti asuhan” dengan “masuk ke dalam sistem pengasuhan keluarga asuh”.\",\n      \"translation_quote\": \"“ditempatkan di panti asuhan yang berbeda”; “panti asuhan kedua tempat dia ditempatkan”; “masuk ke dalam sistem panti asuhan”\"\n    },\n    {\n      \"location\": \"Paragraf yang dimulai “Ken tinggal di pantai”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"“then hitchhiked to Arizona”; “his wife was seeing other men”\",\n      \"suggested_fix\": \"Ganti “lalu berjalan-jalan ke Arizona” dengan “lalu pergi ke Arizona dengan menumpang kendaraan orang lain”; ganti “istrinya melihat pria lain” dengan “istrinya menjalin hubungan dengan pria-pria lain”.\",\n      \"translation_quote\": \"“lalu berjalan-jalan ke Arizona”; “istrinya melihat pria lain”\"\n    },\n    {\n      \"location\": \"Paragraf pembuka\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"“but once more, I was rudely cut off”\",\n      \"suggested_fix\": \"Ganti “tetapi sekali lagi, aku diputuskan secara kasar” dengan “tetapi sekali lagi, ucapanku dipotong dengan kasar”.\",\n      \"translation_quote\": \"“tetapi sekali lagi, aku diputuskan secara kasar”\"\n    },\n    {\n      \"location\": \"Paragraf yang dimulai “Kegelapan telah lama turun”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"“the man I longed to see at peace with God”\",\n      \"suggested_fix\": \"Ganti “pria yang ingin kucapai damai dengan Tuhan” dengan “pria yang sangat ingin kulihat hidup dalam damai dengan Tuhan”.\",\n      \"translation_quote\": \"“pria yang ingin kucapai damai dengan Tuhan”\"\n    },\n    {\n      \"location\": \"Paragraf yang dimulai “Aku sangat bersyukur”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"“He wanted to give me a burden too big for me to carry”\",\n      \"suggested_fix\": \"Ganti “Dia ingin memberi bebanku terlalu besar untuk kubawa” dengan “Dia ingin memberiku beban yang terlalu besar untuk kupikul”.\",\n      \"translation_quote\": \"“Dia ingin memberi bebanku terlalu besar untuk kubawa”\"\n    },\n    {\n      \"location\": \"Paragraf yang dimulai “Sekarang Ken duduk”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"“and last of all, he lost hope in love itself”\",\n      \"suggested_fix\": \"Ganti “dan terakhir-tama” dengan “dan akhirnya”.\",\n      \"translation_quote\": \"“dan terakhir-tama, ia kehilangan harapan pada kasih itu sendiri”\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 89\n}",
+    "content_bytes": 3080,
+    "content_evidence_truncated": false,
+    "content_sha256": "28d6f10c9a6b2386f9f9755d7512050b7312068efc2dddfb0071dde18c97b0ab",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 870,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 73,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6794,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5691,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7664
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

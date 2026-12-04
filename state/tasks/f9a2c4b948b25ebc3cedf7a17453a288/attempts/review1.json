@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:53:36+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, parágrafo sob «…Vossos filhos»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"the Jews who spoke on our behalf that notable day\",\n      \"suggested_fix\": \"Substituir «que falaram em nosso favor» por «que falaram em nosso nome».\",\n      \"translation_quote\": \"os judeus que falaram em nosso favor naquele dia memorável\"\n    },\n    {\n      \"location\": \"html, parágrafo iniciado por «Não choreis pela crucificação»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Cherish not the old rugged cross\",\n      \"suggested_fix\": \"Substituir «Não valorizai a velha cruz rude» por «Não valorizeis a velha cruz rude», usando a forma correta do imperativo negativo.\",\n      \"translation_quote\": \"Não valorizai a velha cruz rude\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 96\n}",
+    "content_bytes": 867,
+    "content_evidence_truncated": false,
+    "content_sha256": "f2bb3fe664c9da39035bb6bfb71ae6326ff87ed78c98ea0bda53df0a5cd591f5",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 424,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 189,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9395,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8292,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9819
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

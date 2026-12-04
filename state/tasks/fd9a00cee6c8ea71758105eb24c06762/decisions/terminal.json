@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "html，第2段，诗篇引文",
+      "severity": "minor",
+      "source_quote": "with righteousness shall he judge the world, and the people with equity",
+      "suggested_fix": "改为“他要以公义审判世界，以公平审判众民”，保留原文两句各自的审判对象。",
+      "translation_quote": "他要以公义审判万民，以公平判断万国"
+    },
+    {
+      "location": "html，第3段，约翰福音引文及经文出处",
+      "severity": "minor",
+      "source_quote": "the “well of water springing up into everlasting life” (John 4:14)",
+      "suggested_fix": "改为“‘涌流直至永生的水泉’（约翰福音4:14）”，传达泉水涌流的意象，并使用中文书卷名称。",
+      "translation_quote": "“能使人得永生的活水之井”（John 4:14）"
+    },
+    {
+      "location": "html，figure/img 的 alt 属性",
+      "severity": "minor",
+      "source_quote": "White blossoms beside a small bird nesting in a bowl",
+      "suggested_fix": "将 alt 文本改为“白色花朵旁，一只小鸟在碗中筑巢”，保留其余标签和属性。",
+      "translation_quote": "白色花朵在碗状巢旁盛开，有一只小鸟在巢中筑巢"
+    },
+    {
+      "location": "html，第6段，斋月禁食描述",
+      "severity": "minor",
+      "source_quote": "They fast from food and water every day from dawn to dusk, even though daytime temperatures exceed 110 degrees.",
+      "suggested_fix": "改为“他们每日从黎明到黄昏不吃不喝，即使白天气温超过华氏110度（约摄氏43度）也是如此。”",
+      "translation_quote": "他们每日从黎明到黄昏禁食饮食和水分，即使白天地温超过华氏110度（约摄氏43度）。"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

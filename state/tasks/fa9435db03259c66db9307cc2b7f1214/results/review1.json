@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "8d34a29a-8e32-4f9a-b38e-d4adf2cbd3d9",
+    "response_id": "chatcmpl-ErL41Uyzu0z1t0TKaCByRhkWAGrJm",
+    "usage": {
+      "completion_tokens": 1049,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 151,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5560,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4457,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6609
+    }
+  },
+  "received_at": "2026-12-04T10:53:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: 누가복음 19:12-13 인용문",
+        "severity": "major",
+        "source_quote": "A certain nobleman went into a far country to receive for himself a kingdom, and to return. And he called his ten servants, and delivered them ten pounds, and said unto them, Occupy till I come",
+        "suggested_fix": "인용문의 <em> 태그와 성경 표기를 유지하면서 본문을 다음과 같이 수정하십시오: “이에 말씀하시되 어떤 귀족이 왕위를 받아 돌아오려고 먼 나라로 갔는데, 자기 종 열 명을 불러 열 므나를 주며 이르되 내가 돌아올 때까지 장사하라 하니라”.",
+        "translation_quote": "이에 가로되 한 사람 귀국할 새 자기 나라를 얻고자 먼 나라로 가니 내 일이 끝날 때까지 그들에게 맡겨 두라 하고 열 사람을 불러 열 달란트를 주고 가라 명하여 이르되 내게 올 때까지 장사하라 하니라"
+      },
+      {
+        "location": "html: 마지막 문단, 로마서 인용문 다음 문장",
+        "severity": "major",
+        "source_quote": "There are people around us that do not have the hope of a better, future life to strive for that we do.",
+        "suggested_fix": "“우리 주변에는 우리와 달리 더 나은 미래의 삶을 바라보며 나아갈 소망이 없는 사람들이 있습니다.”로 수정하십시오.",
+        "translation_quote": "우리 주변에는 우리처럼 더 나은 미래의 삶에 대한 소망이 없어 애쓰지 못하는 사람들이 있습니다."
+      },
+      {
+        "location": "html: 히브리서 12:1-2 인용문",
+        "severity": "minor",
+        "source_quote": "Looking unto Jesus the author and finisher of our faith",
+        "suggested_fix": "해당 구절을 “우리 믿음을 시작하시고 온전하게 하시는 예수를 바라보자”로 수정하여 문법과 의미를 명확히 하십시오.",
+        "translation_quote": "우리의 믿음의 주되 온전케 하시는 이인 예수를 바라보자"
+      },
+      {
+        "location": "html: ‘기회를 인식하기’ 아래 문단",
+        "severity": "minor",
+        "source_quote": "I realized that there was probably a deeper reason he went out of his way to find an answer to his question.",
+        "suggested_fix": "“나는 그가 자기 질문의 답을 얻으려고 일부러 내게 찾아온 데에는 아마 더 깊은 이유가 있었을 것임을 깨달았습니다.”로 수정하십시오.",
+        "translation_quote": "내가 그가 일부러 내게로 와서 질문을 찾으러 온데에는 더 깊은 이유가 있었을 것이라고 깨달았습니다."
+      },
+      {
+        "location": "html: 마지막 문단의 마지막 세 문장",
+        "severity": "minor",
+        "source_quote": "Ask God for His Spirit to guide you and show you your opportunities. You cannot sit back and wait for the opportunities to come to you; you need to go find them. Go light your world!",
+        "suggested_fix": "서술자의 권면에서는 존중하는 문체를 일관되게 유지하도록 “그분의 영으로 너희를”을 “그분의 영으로 여러분을”로, “너희의 세상에”를 “여러분의 세상에”로 수정하십시오.",
+        "translation_quote": "하나님께 그분의 영으로 너희를 인도하여 기회를 보이시도록 구하십시오. 기회가 저절로 여러분에게 오기를 가만히 앉아 기다릴 수는 없습니다; 여러분이 나가서 그것들을 찾아야 합니다. 나가서 너희의 세상에 빛을 비치십시오!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

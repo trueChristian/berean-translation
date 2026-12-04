@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "html, parágrafo sob «…Vossos filhos»",
+      "severity": "major",
+      "source_quote": "the Jews who spoke on our behalf that notable day",
+      "suggested_fix": "Substituir «que falaram em nosso favor» por «que falaram em nosso nome».",
+      "translation_quote": "os judeus que falaram em nosso favor naquele dia memorável"
+    },
+    {
+      "location": "html, parágrafo iniciado por «Não choreis pela crucificação»",
+      "severity": "minor",
+      "source_quote": "Cherish not the old rugged cross",
+      "suggested_fix": "Substituir «Não valorizai a velha cruz rude» por «Não valorizeis a velha cruz rude», usando a forma correta do imperativo negativo.",
+      "translation_quote": "Não valorizai a velha cruz rude"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,241 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "7f138cad-6418-456d-a1c6-1a9fe4ff9ab3",
+    "response_id": "chatcmpl-ErL3bg3XYnuloAwMo3S35QrOlRAOS",
+    "usage": {
+      "completion_tokens": 4214,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 87,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8334,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7231,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12548
+    }
+  },
+  "received_at": "2026-12-04T10:53:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Aya ya 1",
+        "severity": "major",
+        "source_quote": "Traditionally, the conservative Anabaptist churches in America",
+        "suggested_fix": "Badili kuwa “Kwa desturi, makanisa ya Kianabaptisti yenye kushikilia mafundisho ya jadi huko Amerika”.",
+        "translation_quote": "Kiafisi, makanisa ya Anabaptist yenye msimamo mkali huko Amerika"
+      },
+      {
+        "location": "Aya ya 3",
+        "severity": "major",
+        "source_quote": "he had a sin that he still could not control ... He justified it",
+        "suggested_fix": "Badili vifungu hivyo kuwa “alikuwa na dhambi ambayo bado hakuweza kuidhibiti” na “Aliihalalisha”.",
+        "translation_quote": "aliacha kuchezea dhambi ambayo hakuweza kudhibiti ... Aliiutarifu"
+      },
+      {
+        "location": "Aya inayoanza “Je, tunahubiri”",
+        "severity": "major",
+        "source_quote": "Many youth of today are confused ... the all-powerful, life-changing gospel of Jesus Christ",
+        "suggested_fix": "Tumia “Vijana wengi wa leo wamechanganyikiwa” na “injili ya Yesu Kristo yenye nguvu zote na inayobadilisha maisha”.",
+        "translation_quote": "Vijana wengi wa leo wameshangazwa ... injili yenye nguvu zote, inayobadilisha maisha ya Yesu Kristo"
+      },
+      {
+        "location": "Aya ya nukuu za Efe. 5:27 na Math. 16:18",
+        "severity": "major",
+        "source_quote": "The apostle Paul ... not having spot, or wrinkle",
+        "suggested_fix": "Badili “Mwafaka Paulo” kuwa “Mtume Paulo” na “lisilo na doa, wala ubanikaji” kuwa “lisilo na doa wala kunyanzi”.",
+        "translation_quote": "Mwafaka Paulo ... lisilo na doa, wala ubanikaji"
+      },
+      {
+        "location": "Aya inayoanza “Kabla sijageuzwa”",
+        "severity": "major",
+        "source_quote": "then anger and depression would set in ... I repented of my sins and was given a clean slate and a clean heart",
+        "suggested_fix": "Tumia “kisha hasira na huzuni nzito vingenijia” na “Nilitubu dhambi zangu, nikapewa mwanzo mpya na moyo safi”. “Nilinyamaza” haimaanishi kutubu, na “karatasi safi” haifikishi maana ya kusamehewa yaliyopita.",
+        "translation_quote": "kisha hasira na msongo wa mawazo ulinuka ... Nilinyamaza dhambi zangu na nilipewa karatasi safi na moyo safi"
+      },
+      {
+        "location": "Aya inayoanza “Sikuwa na imani kabisa”",
+        "severity": "major",
+        "source_quote": "I could hardly believe what God was doing ... freedom from bondage ... if we submit our lives to him ... living in defeat",
+        "suggested_fix": "Tumia “Nilistaajabishwa sana na yale Mungu aliyokuwa akifanya”, “uhuru kutoka utumwani”, “ikiwa tutayakabidhi maisha yetu kwake”, na “wanaoishi katika kushindwa”.",
+        "translation_quote": "Sikuwa na imani kabisa na yale Mungu alikuwa anafanya ... uhuru kutoka kwa ufalme wa dhambi ... ikiwa tutamwajibisha uhai wetu ... wanaoishi kwa kushangazwa"
+      },
+      {
+        "location": "Nukuu ya 1 Yohana 1:9",
+        "severity": "critical",
+        "source_quote": "If we confess our sins",
+        "suggested_fix": "Badili kuwa “Ikiwa tunaziungama dhambi zetu”. Sharti ni kuungama dhambi, si kuzitenda.",
+        "translation_quote": "Ikiwa tunatenda dhambi zetu"
+      },
+      {
+        "location": "Aya inayoanza “Je, tuko tayari kushuhudia”",
+        "severity": "major",
+        "source_quote": "a gospel that completely saves people from the bondage of sin",
+        "suggested_fix": "Badili kuwa “injili inayowaokoa watu kabisa kutoka katika utumwa wa dhambi”.",
+        "translation_quote": "injili ambayo inawatafuta watu kabisa kutoka kwa utumwa wa dhambi"
+      },
+      {
+        "location": "Aya ya mwana wa miaka sita",
+        "severity": "major",
+        "source_quote": "My six-year-old son’s mouth fell open ... Daddy, he just told a lie!",
+        "suggested_fix": "Tumia “Mwana wangu wa miaka sita aliachama kwa mshangao” na “Baba, amesema uwongo sasa hivi!”",
+        "translation_quote": "Mwana wangu wa miaka sita alifunga mdomo ... Baba, amenidai uwongo!"
+      },
+      {
+        "location": "Aya inayoanza “Kitu hicho ni moyo”",
+        "severity": "major",
+        "source_quote": "Wretched sinners are forgiven and living a transformed life ... who seemingly have no hope",
+        "suggested_fix": "Badili kuwa “Wenye dhambi walio katika hali mbaya wanasamehewa na wanaishi maisha yaliyobadilishwa” na “ambao wanaonekana kutokuwa na tumaini”.",
+        "translation_quote": "Wawaovu waliohuruwa wanacheswa na wanaishi maisha yaliyobadilika ... ambao wanadhani hawana matumaini"
+      },
+      {
+        "location": "Nukuu ya Math. 11:5",
+        "severity": "major",
+        "source_quote": "The blind receive their sight, and the lame walk, the lepers are cleansed ... and the poor have the gospel preached to them",
+        "suggested_fix": "Rekebisha nukuu kuwa “Vipofu wanapata kuona, viwete wanatembea, wenye ukoma wanatakaswa, viziwi wanasikia, wafu wanafufuliwa, na maskini wanahubiriwa injili”, ukihifadhi rejeo.",
+        "translation_quote": "Macho wazee wanaona, wanalemavu wanatembea, walefuo wasafishwa ... na maskini wanatawaliwa injili"
+      },
+      {
+        "location": "Kichwa “Utayari wa kutokea mateso” na nukuu ya 2 Tim. 3:12",
+        "severity": "major",
+        "source_quote": "A willingness to suffer ... all that will live godly in Christ Jesus",
+        "suggested_fix": "Tumia kichwa “Utayari wa kuteseka” na ndani ya nukuu “wote wanaotaka kuishi maisha ya kumcha Mungu katika Kristo Yesu”.",
+        "translation_quote": "Utayari wa kutokea mateso ... wote watakaotaka kuishi kwa unyenyekevu ndani ya Kristo Yesu"
+      },
+      {
+        "location": "Aya inayoanza “Leo, watu wengi wanataka ndoto”",
+        "severity": "major",
+        "source_quote": "a faith that people showed by their life, and their death was something worth dying for. Let’s not be afraid to suffer for Christ today.",
+        "suggested_fix": "Rekebisha mwisho kuwa “imani ambayo watu walionyesha kwa maisha yao na vifo vyao kuwa ilistahili kuifiwa. Tusiogope kuteseka kwa ajili ya Kristo leo.”",
+        "translation_quote": "imani watu waliionyesha kwa maisha yao, na kifo chao kilikuwa kitu cha kumtumikia kwake kuwafa kwa ajili yake. Tusifurahi kutapata mateso kwa ajili ya Kristo leo."
+      },
+      {
+        "location": "Kichwa cha Denial of self; Math. 16:24; aya za kujikana na kujiweka chini",
+        "severity": "major",
+        "source_quote": "Denial of self; let him deny himself; deny our will; deny ourselves",
+        "suggested_fix": "Tumia “Kujikana nafsi” kama kichwa bila nyongeza. Badili “amkanuse nafsi yake” kuwa “ajikane mwenyewe”; “jinyike” kuwa “jikane”; “kukanusha mapenzi yetu” kuwa “kuyakana mapenzi yetu”; na miundo yote ya “kukanusha nafsi” katika aya za mafunzo, ufalme, kujiweka chini, na kuthamini maonyo kuwa miundo sahihi ya “kujikana nafsi”.",
+        "translation_quote": "Kukanusha nafsi (kwenye kujinyenyekeza); amkanuse nafsi yake; tujinyike; kukanusha mapenzi yetu; kukanusha nafsi zetu; hajakanusha nafsi yake; tunapokanusha nafsi zetu; tumekanusha nafsi zetu; tukanusha nafsi zetu"
+      },
+      {
+        "location": "Aya ya mafunzo ya kijeshi",
+        "severity": "major",
+        "source_quote": "the Marine Corps ... they broke us ... submit to our commanders and each other",
+        "suggested_fix": "Tumia “Kikosi cha Wanamaji wa Marekani” ili kutofautisha Marine Corps na jeshi la majini; badili “walitutengeneza tena” kuwa “walivunja ukaidi wetu” na mwisho kuwa “kujiweka chini ya makamanda wetu na chini ya kila mmoja wetu”.",
+        "translation_quote": "Jeshi la Wanamaji ... walitutengeneza tena ... kukubali amri za wakuu wetu na mmoja kwa mwingine"
+      },
+      {
+        "location": "Orodha chini ya kichwa cha Submission, kipengele cha pili",
+        "severity": "major",
+        "source_quote": "[to those] that have the [spiritual] rule over you [us] (Heb. 13:17)",
+        "suggested_fix": "Badili maandishi ndani ya li kuwa “[kwa wale] wenye mamlaka [ya kiroho] juu yenu [yetu] (Ebr. 13:17).”",
+        "translation_quote": "[kwa wale] wanaokuwa na [roho] utawala juu yenu [sisi] (Wal. 13:17)"
+      },
+      {
+        "location": "Orodha chini ya kichwa cha Submission, kipengele cha tatu",
+        "severity": "major",
+        "source_quote": "to every ordinance of man for the Lord’s sake",
+        "suggested_fix": "Badili kuwa “kwa kila amri ya wanadamu kwa ajili ya Bwana”, ukihifadhi rejeo.",
+        "translation_quote": "kwa kila mwamvuli wa mwanadamu kwa ajili ya Bwana"
+      },
+      {
+        "location": "Aya inayoanza “Tunapokuwa tumekanusha”",
+        "severity": "major",
+        "source_quote": "When getting our own way isn’t important to us, then when we don’t get our way, we are fine with it. As we lay down our lives for each other",
+        "suggested_fix": "Badili kuwa “Tusiposisitiza mambo yaende tunavyotaka, tunaridhika hata yasipoenda tunavyotaka. Tunapoyatoa maisha yetu kwa ajili ya kila mmoja”.",
+        "translation_quote": "Wakati kupata njia yako sio muhimu kwetu, basi tunaposikosea njia yetu, tuko sawa nayo. Tunapokuwa tayari kuwapotezea maisha kwa kila mmoja"
+      },
+      {
+        "location": "Aya inayoanza “Hadithi inasimulia”",
+        "severity": "major",
+        "source_quote": "a strongly fortified, walled city ... raised his voice ... surrender the city and its inhabitants",
+        "suggested_fix": "Tumia “mji wenye ngome imara na uliozungukwa na ukuta”, “alipaza sauti yake”, na “aukabidhi mji pamoja na wakazi wake”.",
+        "translation_quote": "mji uliokuwa na uzio mkubwa ... alinukia sauti yake ... atawasilisha mji na wakaazi wake"
+      },
+      {
+        "location": "Aya inayoanza “Mfalme alicheka”",
+        "severity": "major",
+        "source_quote": "Why should I surrender to you? You can’t do us any harm! ... Alexander offered to give the king a demonstration ... a sheer cliff",
+        "suggested_fix": "Tumia “Kwa nini nijisalimishe kwako? Huwezi kutudhuru!”; “Alexander alijitolea kumwonyesha mfalme mfano wa uwezo wake”; na “ukingo wa jabali lenye mteremko mkali wa wima”.",
+        "translation_quote": "Kwanini nitanikubali? Huwezi kuitukanga! ... Alexander alitoa onyesho ... mwamba mwerevu"
+      },
+      {
+        "location": "Aya ya vifo vya wanajeshi",
+        "severity": "major",
+        "source_quote": "marched ... right off the cliff to their deaths ... immediately surrendered to Alexander the Great",
+        "suggested_fix": "Tumia “waliendelea kutembea hadi wakavuka ukingo wa jabali na kuanguka wakafa” na “walijisalimisha mara moja kwa Alexander Mkuu”.",
+        "translation_quote": "wakitembea ... wakiruka juu ya mwamba hadi vifo vyao ... walikubali mara moja kumkia Alexander Mkuu"
+      },
+      {
+        "location": "Aya chini ya “Utii wa Amri”",
+        "severity": "major",
+        "source_quote": "we will want to obey it ... submit to those who are over us",
+        "suggested_fix": "Badili kuwa “tutataka kutii” na “kujiweka chini ya wale wenye mamlaka juu yetu”.",
+        "translation_quote": "utataka kumnyang’anywa ... kukubali wale waliotushika juu yetu"
+      },
+      {
+        "location": "Mwisho wa aya ya utii na mwisho wa aya inayoanza “Je, tunampenda ndugu”",
+        "severity": "major",
+        "source_quote": "God forbid if we begin to believe ... God forbid if we get angry with a brother",
+        "suggested_fix": "Badili kauli hizo kuwa “Mungu apishe mbali tusije tukaanza kuamini...” na “Mungu apishe mbali tusije tukamkasirikia ndugu...”.",
+        "translation_quote": "Mungu ailaze kama tukiwa tunaamini ... Mungu ailaze tu tukasirika kwa ndugu"
+      },
+      {
+        "location": "Nukuu ya Yohana 13:35",
+        "severity": "major",
+        "source_quote": "By this shall all men know that ye are my disciples, if ye have love one to another",
+        "suggested_fix": "Badili nukuu kuwa “Kwa hili watu wote watajua kwamba ninyi ni wanafunzi wangu, ikiwa mnapendana ninyi kwa ninyi”, ukihifadhi rejeo.",
+        "translation_quote": "Kwa hili wote watu watamfahamu kuwa ninyi ni wanafunzi wangu, ikiwa mnapendana kwao"
+      },
+      {
+        "location": "Aya inayoanza “Watu hupiga mikono”",
+        "severity": "major",
+        "source_quote": "People wave to each other at an intersection ... we all get along and we love each other ... boxing gloves",
+        "suggested_fix": "Tumia “Watu hupungiana mikono katika makutano ya barabara”; rudisha “sote tunaelewana na tunapendana”; na badili “mikoba ya ngumi” kuwa “glavu za ndondi”.",
+        "translation_quote": "Watu hupiga mikono na kuwapigia watu pembezoni mwa barabara ... sote tunapendana ... mikoba ya ngumi"
+      },
+      {
+        "location": "Aya inayoanza “Tunapochagua kushiriki mateso”",
+        "severity": "major",
+        "source_quote": "we appreciate when a brother or sister speaks into our lives",
+        "suggested_fix": "Badili kuwa “tunathamini ndugu au dada anapotupa ushauri kuhusu maisha yetu”.",
+        "translation_quote": "tunathamini wakati ndugu au dada anatufunulia katika maisha yetu"
+      },
+      {
+        "location": "Aya ya mwisho",
+        "severity": "major",
+        "source_quote": "but they have moved on to eternity",
+        "suggested_fix": "Badili kuwa “lakini wamekwenda katika umilele”. Usiongeze kwamba wametimiza kazi yao au wameenda peponi.",
+        "translation_quote": "lakini wametimiza kazi yao na wameenda peponi"
+      },
+      {
+        "location": "Maelezo ya picha, img alt",
+        "severity": "minor",
+        "source_quote": "A three-panel collage of a wooden church door, a church in snow, and snow-covered evergreen branches",
+        "suggested_fix": "Badili alt kuwa “Picha mseto yenye sehemu tatu: mlango wa kanisa wa mbao, kanisa katika theluji, na matawi ya mti wa kijani kibichi mwaka mzima yaliyofunikwa na theluji”. Hifadhi src na muundo wa img.",
+        "translation_quote": "Collage ya paneli tatu: mlango wa kanisa wa mbao, kanisa kilicho katika theluji, na matawi ya mti wa milele yamefunikwa na theluji"
+      },
+      {
+        "location": "Aya ya 1–2 na aya inayoanza “Mwana wangu hahitaji”",
+        "severity": "minor",
+        "source_quote": "doesn’t suit you; scripture alone; lines are being crossed, blurred, and confused; he believes it with all his heart",
+        "suggested_fix": "Tumia “halikufai”, “Maandiko pekee”, “mipaka inavukwa, inafifishwa na kuchanganywa”, na “anaamini hivyo kwa moyo wake wote”.",
+        "translation_quote": "hakufaa; maandiko peke yao; mipaka inavuka, kuharibika, na kuchanganywa; anaamini moyo wake mzima"
+      },
+      {
+        "location": "translation.section na kichwa cha Submission",
+        "severity": "minor",
+        "source_quote": "MUSINGS OF A MISSIONARY; Submission",
+        "suggested_fix": "Tumia “TAFAKARI ZA MMISIONARI” kwa section na “Kujiweka chini” kwa kichwa cha Submission, ili kitofautiane wazi na kichwa cha Obedience.",
+        "translation_quote": "MAWAZO YA MISSIONARI; Utii"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 40
+  }
+}
