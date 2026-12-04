@@ -25,9 +25,16 @@
       "event": "not_ready",
       "reason": "Scripture attention: quote_scope_changed: Selection must cover the complete delimited output quotation",
       "task": "28efa5c074274d178f2b3aa4bb8ada6b"
+    },
+    {
+      "at": "2026-12-04T10:00:14+00:00",
+      "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
+      "event": "automatic_requested",
+      "previous_task": "28efa5c074274d178f2b3aa4bb8ada6b",
+      "task": "3acebe3d9ca13e12428eafe6e0ef0494"
     }
   ],
   "language": "fra",
-  "latest_task": "28efa5c074274d178f2b3aa4bb8ada6b",
+  "latest_task": "3acebe3d9ca13e12428eafe6e0ef0494",
   "published": null
 }

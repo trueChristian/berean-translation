@@ -25,9 +25,16 @@
       "event": "not_ready",
       "reason": "Scripture attention: selection_location: Invalid candidate character offsets",
       "task": "25208c78b2f979028095f9fb719c88dd"
+    },
+    {
+      "at": "2026-12-04T10:00:14+00:00",
+      "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
+      "event": "automatic_requested",
+      "previous_task": "25208c78b2f979028095f9fb719c88dd",
+      "task": "0810eb87deee2fa9b1c2bd50af370d8a"
     }
   ],
   "language": "heb",
-  "latest_task": "25208c78b2f979028095f9fb719c88dd",
+  "latest_task": "0810eb87deee2fa9b1c2bd50af370d8a",
   "published": null
 }
