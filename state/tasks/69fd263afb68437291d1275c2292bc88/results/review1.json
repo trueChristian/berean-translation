@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-astra",
+    "request_id": "217a337b-e552-4456-a38f-1d38e8d9d03a",
+    "response_id": "chatcmpl-ErL5SMum4iEeS0BWdBpUv2rc74vb3",
+    "usage": {
+      "completion_tokens": 224,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 84,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5438,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4335,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5662
+    }
+  },
+  "received_at": "2026-12-04T10:52:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: Deel 1, paragraaf onder “Evalueer wat frustrasies veroorsaak”",
+        "severity": "major",
+        "source_quote": "All my family members know that we eat dinner at 5:30.",
+        "suggested_fix": "Vervang “om 17:30 aandete eet” met “om 5:30 aandete eet”; die bron spesifiseer nie AM of PM nie.",
+        "translation_quote": "Al my gesinslede weet dat ons om 17:30 aandete eet."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-astra",
+    "request_id": "7c8d0652-c7cd-4e52-b5a3-aac972f900f9",
+    "response_id": "chatcmpl-ErKyXabClFk0yM4jgGeUUmGNXEdhb",
+    "usage": {
+      "completion_tokens": 330,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 29,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5413,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4310,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5743
+    }
+  },
+  "received_at": "2026-12-04T10:52:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html — חלק 1, הפסקה תחת הכותרת „בחני מה גורם לתסכולים”",
+        "severity": "major",
+        "source_quote": "we eat dinner at 5:30",
+        "suggested_fix": "החליפו את „בשעה 17:30” ב„בשעה 5:30”, ללא הסקת ציון זמן שאינו מופיע במקור.",
+        "translation_quote": "אנו אוכלים ארוחת ערב בשעה 17:30"
+      },
+      {
+        "location": "html — חלק 2, הפסקה תחת הכותרת „בחני את לוח הזמנים שלך באופן קבוע”",
+        "severity": "major",
+        "source_quote": "you plan to take an out-of-state trip next week",
+        "suggested_fix": "החליפו את „נסיעה מחוץ למדינה” ב„נסיעה למדינה אחרת בארצות הברית”, כדי לשמר את משמעות הנסיעה מעבר לגבולות המדינה הפדרלית ולא נסיעה לחו״ל.",
+        "translation_quote": "את מתכננת נסיעה מחוץ למדינה בשבוע הבא"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

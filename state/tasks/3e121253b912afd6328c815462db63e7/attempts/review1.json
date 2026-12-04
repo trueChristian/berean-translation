@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:52:37+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html — חלק 1, הפסקה תחת הכותרת „בחני מה גורם לתסכולים”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"we eat dinner at 5:30\",\n      \"suggested_fix\": \"החליפו את „בשעה 17:30” ב„בשעה 5:30”, ללא הסקת ציון זמן שאינו מופיע במקור.\",\n      \"translation_quote\": \"אנו אוכלים ארוחת ערב בשעה 17:30\"\n    },\n    {\n      \"location\": \"html — חלק 2, הפסקה תחת הכותרת „בחני את לוח הזמנים שלך באופן קבוע”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"you plan to take an out-of-state trip next week\",\n      \"suggested_fix\": \"החליפו את „נסיעה מחוץ למדינה” ב„נסיעה למדינה אחרת בארצות הברית”, כדי לשמר את משמעות הנסיעה מעבר לגבולות המדינה הפדרלית ולא נסיעה לחו״ל.\",\n      \"translation_quote\": \"את מתכננת נסיעה מחוץ למדינה בשבוע הבא\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1152,
+    "content_evidence_truncated": false,
+    "content_sha256": "5514d6f21a9716d672bb3dc340007500d2aaf7dff27b0d3068f34f952e690f30",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 330,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 29,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5413,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4310,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5743
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

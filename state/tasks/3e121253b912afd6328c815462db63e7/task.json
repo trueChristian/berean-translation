@@ -5,11 +5,47 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "a2cee8b941294496b488dada3dc93391",
   "campaign": "auto-617ab635968c4f6af256c7b3e9e90474e59012779f737703eec8b407dc3cc8f4",
   "created_at": "2026-12-04T10:25:49+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6-astra",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 330,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 29,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5413,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4310,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5743
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html — חלק 1, הפסקה תחת הכותרת „בחני מה גורם לתסכולים”",
+      "severity": "major",
+      "source_quote": "we eat dinner at 5:30",
+      "suggested_fix": "החליפו את „בשעה 17:30” ב„בשעה 5:30”, ללא הסקת ציון זמן שאינו מופיע במקור.",
+      "translation_quote": "אנו אוכלים ארוחת ערב בשעה 17:30"
+    },
+    {
+      "location": "html — חלק 2, הפסקה תחת הכותרת „בחני את לוח הזמנים שלך באופן קבוע”",
+      "severity": "major",
+      "source_quote": "you plan to take an out-of-state trip next week",
+      "suggested_fix": "החליפו את „נסיעה מחוץ למדינה” ב„נסיעה למדינה אחרת בארצות הברית”, כדי לשמר את משמעות הנסיעה מעבר לגבולות המדינה הפדרלית ולא נסיעה לחו״ל.",
+      "translation_quote": "את מתכננת נסיעה מחוץ למדינה בשבוע הבא"
+    }
+  ],
   "id": "3e121253b912afd6328c815462db63e7",
   "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
   "language": "heb",
@@ -98,11 +134,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-astra",
+  "review_model_actual": "gpt-6-astra",
   "source_snapshot": "state/sources/57473773ac5b1974a223c6159a928ec4b7d4781abd867e42854e5f7e38041953.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +153,7 @@
     "total_reserved_usd": 4.439313,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "3ad21ca2ae65e6a4ddb873b598e502b898989a046001ba9ff166000764c01b7c",
   "translation_model_actual": "gpt-6.1-sol"

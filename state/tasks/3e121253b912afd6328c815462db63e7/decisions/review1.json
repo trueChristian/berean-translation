@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "html — חלק 1, הפסקה תחת הכותרת „בחני מה גורם לתסכולים”",
+      "severity": "major",
+      "source_quote": "we eat dinner at 5:30",
+      "suggested_fix": "החליפו את „בשעה 17:30” ב„בשעה 5:30”, ללא הסקת ציון זמן שאינו מופיע במקור.",
+      "translation_quote": "אנו אוכלים ארוחת ערב בשעה 17:30"
+    },
+    {
+      "location": "html — חלק 2, הפסקה תחת הכותרת „בחני את לוח הזמנים שלך באופן קבוע”",
+      "severity": "major",
+      "source_quote": "you plan to take an out-of-state trip next week",
+      "suggested_fix": "החליפו את „נסיעה מחוץ למדינה” ב„נסיעה למדינה אחרת בארצות הברית”, כדי לשמר את משמעות הנסיעה מעבר לגבולות המדינה הפדרלית ולא נסיעה לחו״ל.",
+      "translation_quote": "את מתכננת נסיעה מחוץ למדינה בשבוע הבא"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

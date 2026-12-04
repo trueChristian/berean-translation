@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html: Deel 1, paragraaf onder “Evalueer wat frustrasies veroorsaak”",
+      "severity": "major",
+      "source_quote": "All my family members know that we eat dinner at 5:30.",
+      "suggested_fix": "Vervang “om 17:30 aandete eet” met “om 5:30 aandete eet”; die bron spesifiseer nie AM of PM nie.",
+      "translation_quote": "Al my gesinslede weet dat ons om 17:30 aandete eet."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}
