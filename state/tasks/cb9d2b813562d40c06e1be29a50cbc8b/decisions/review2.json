@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, mannens svar etter Carols takk",
+      "severity": "minor",
+      "source_quote": "You’re pretty lucky we came along.",
+      "suggested_fix": "Erstatt «Dere er ganske heldige som fikk oss forbi her» med «Dere er ganske heldige som fikk oss forbi akkurat her»? Nei: bruk «Dere er ganske heldige som traff på oss her».",
+      "translation_quote": "Dere er ganske heldige som fikk oss forbi her."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

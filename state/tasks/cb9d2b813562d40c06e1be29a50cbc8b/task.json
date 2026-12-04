@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "72aaec7f292d47d1b4511f1982cdbde3",
   "campaign": "auto-f850b48642002d143d8781b59220cfb1664ece5673391c227a6a3ed621d962a3",
   "created_at": "2026-11-21T09:47:47+00:00",
   "events": [
@@ -28,18 +27,39 @@
         },
         "total_tokens": 6881
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 176,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 48,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4729,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3626,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4905
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraphs beginning «Hva i all verden skal vi gjøre nå?» and «Mens jentene sang den ene sangen etter den andre»; dialogue «Omtrent tretten miles.»",
-      "severity": "major",
-      "source_quote": "“seven more miles to our exit”; “thirteen miles from home”; “About thirteen miles.”",
-      "suggested_fix": "Replace the distances with Norwegian kilometres, for example «omtrent 11 kilometer igjen til avkjørselen», «omtrent 21 kilometer hjemmefra» and «Omtrent 21 kilometer».",
-      "translation_quote": "«sju miles igjen til avkjørselen vår»; «tretten miles hjemmefra»; «Omtrent tretten miles.»"
+      "location": "translation.html, mannens svar etter Carols takk",
+      "severity": "minor",
+      "source_quote": "You’re pretty lucky we came along.",
+      "suggested_fix": "Erstatt «Dere er ganske heldige som fikk oss forbi her» med «Dere er ganske heldige som fikk oss forbi akkurat her»? Nei: bruk «Dere er ganske heldige som traff på oss her».",
+      "translation_quote": "Dere er ganske heldige som fikk oss forbi her."
     }
   ],
+  "finished_at": "2026-12-04T09:51:55+00:00",
   "id": "cb9d2b813562d40c06e1be29a50cbc8b",
   "issue_id": "7024063a-5783-5744-8055-7b12fee04019",
   "language": "nob",
@@ -128,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/9a52a3f9b11a0465c063adcc30e18224f3688a490d438d0dc3724ec6cb6f38b2.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +166,7 @@
     "total_reserved_usd": 0.556145,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "01042231a8ba556ff0bc5103f0ee2208f6612748cf2b55dd883f13c327b80d48",
   "translation_model_actual": "gpt-6.1-sol"

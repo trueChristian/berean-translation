@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "de9732ec-d86f-453d-88e2-d7a58e22ee0c",
+    "response_id": "chatcmpl-ErK5pdHvffjqFDjiecOd4RKI35fxg",
+    "usage": {
+      "completion_tokens": 176,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 48,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4729,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3626,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4905
+    }
+  },
+  "received_at": "2026-12-04T09:51:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, mannens svar etter Carols takk",
+        "severity": "minor",
+        "source_quote": "You’re pretty lucky we came along.",
+        "suggested_fix": "Erstatt «Dere er ganske heldige som fikk oss forbi her» med «Dere er ganske heldige som fikk oss forbi akkurat her»? Nei: bruk «Dere er ganske heldige som traff på oss her».",
+        "translation_quote": "Dere er ganske heldige som fikk oss forbi her."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}
