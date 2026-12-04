@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "86db8c6500934eee9f3f626ba90a1a5b",
   "campaign": "auto-e4187d762229402ec1638c14f33f41cf4ea58395780bbc0370ca3095fb61b464",
   "created_at": "2026-11-21T10:15:12+00:00",
   "events": [
@@ -48,102 +47,39 @@
         },
         "total_tokens": 15706
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 289,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 149,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9405,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8302,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9694
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "source.html / translation.html: paragraphs beginning “We live”, “The one thing”, “Be not deceived”, “Again, when”, and “And fear not”",
-      "severity": "major",
-      "source_quote": "“We live in a time where there are many distractions.”; “The one thing we should be aware of is called adornment”; “Don’t be misled. That verse is also for the believer”; “Again, when people look at us”; “As we live in these last times”",
-      "suggested_fix": "Tafsiri kwa Kiswahili aya zote tano zilizobaki kwa Kiingereza, pamoja na maswali, maelezo, na hitimisho lake. Hifadhi lebo zote za HTML na msisitizo wake. Mwanzo wa aya hizo uwe, kwa mfano: “Tunaishi katika wakati wenye mambo mengi yanayokengeusha fikira”; “Jambo moja tunalopaswa kulitambua ni kujipamba”; “Msipotoshwe. Mstari huo pia unamhusu mwamini”; “Tena, watu wanapotutazama”; na “Tunapoishi katika nyakati hizi za mwisho”.",
-      "translation_quote": "“We live in a time where there are many distractions.”; “The one thing we should be aware of is called adornment”; “Don’t be misled. That verse is also for the believer”; “Again, when people look at us”; “As we live in these last times”"
-    },
-    {
-      "location": "translation.html: all 25 English definition paragraphs, from “Adorn:” to “Sobriety:”",
-      "severity": "major",
-      "source_quote": "“Adorn: to deck or beautify”; “Plaiting: folding, doubling, braiding”; “Apparel: clothing”; “Ornament: That which embellishes”; “Meek: mild of temper”; “Quiet: still”; “Subjection: the act of subduing”; “Afraid: impressed with fear”; “Amazement: astonishment”; “Entangleth: to twist or interweave”; “Shun: to avoid”; “Profane: irreverent”; “Vain: empty”; “Babblings: foolish talk”; “Flee: to run with rapidity”; “Lusts: longing desire”; “Righteousness: the active and passive obedience of Christ”; “Faith: the object of belief”; “Charity: love”; “Peace: heavenly rest”; “Pure: clear”; “Shamefacedness: bashfulness”; “Sobriety: habitual soberness”",
-      "suggested_fix": "Tafsiri kila aya ya ufafanuzi kwa ukamilifu, si neno linalofafanuliwa pekee. Tumia vichwa vya Kiswahili vinavyolingana na maneno ya makala: Kujipamba, Kusuka, Mavazi, Pambo, Mpole, Mtulivu, Utii, Kuogopa, Mshtuko, Kujitia katika mtego, Kuepuka, Yasiyo matakatifu, Batili, Upuuzi wa maneno, Kukimbia, Tamaa, Haki, Imani, Upendo, Amani, Safi, Haya, na Kiasi. Hifadhi kila aya katika nafasi yake na maana zote za ufafanuzi wa chanzo.",
-      "translation_quote": "The definition paragraphs remain in English, including “Adorn: to deck or beautify”, “Righteousness: the active and passive obedience of Christ”, and “Sobriety: habitual soberness; seriousness; gravity without sadness or melancholy.”"
-    },
-    {
-      "location": "translation.html: English Scripture quotations in paragraphs 3, 4, 23, 45, 51, 52, 54, 57, and 59",
-      "severity": "major",
-      "source_quote": "“Blessed are the pure in heart … –Matthew 5:8”; “Whose adorning … –1 Peter 3:3-6”; “No man that warreth … –2 Timothy 2:4-22”; “In like manner also … –1 Timothy 2:9-10”; “For the grace of God … –Titus 2:11-12”; “I will greatly rejoice … –Isaiah 61:10”; “And I John saw … –Revelation 21:2-3”; “Be not deceived … –Galatians 6:7”; “And fear not … –Matthew 10:28”; “Jesus saith unto him … –John 14:6-7”",
-      "suggested_fix": "Tafsiri manukuu haya yote kwa Kiswahili kulingana na maana iliyochapishwa katika chanzo. Hifadhi lebo za em, mahali pa kila rejeo, na namba zote. Tumia majina ya vitabu: Mathayo 5:8; 1 Petro 3:3-6; 2 Timotheo 2:4-22; 1 Timotheo 2:9-10; Tito 2:11-12; Isaya 61:10; Ufunuo 21:2-3; Wagalatia 6:7; Mathayo 10:28; Yohana 14:6-7.",
-      "translation_quote": "“Blessed are the pure in heart … –Matthew 5:8”; “Whose adorning … –1 Peter 3:3-6”; “No man that warreth … –2 Timothy 2:4-22”; “In like manner also … –1 Timothy 2:9-10”; “For the grace of God … –Titus 2:11-12”; “I will greatly rejoice … –Isaiah 61:10”; “And I John saw … –Revelation 21:2-3”; “Be not deceived … –Galatians 6:7”; “And fear not … –Matthew 10:28”; “Jesus saith unto him … –John 14:6-7”"
-    },
-    {
-      "location": "translation.html: paragraph 6",
-      "severity": "major",
-      "source_quote": "“if somebody sees me and they can see the clear countenance on my face and they can tell that I’ve been with Jesus”",
-      "suggested_fix": "Badili sehemu hii kuwa: “Lakini mtu akiniona na kuona uso wangu wenye nuru, na akatambua kwamba nimekuwa pamoja na Yesu”.",
-      "translation_quote": "“kama mtu aninionyesha na wanaona sura mwenye utulivu usiofununika na wanaweza kusikia kwamba nimekuwa na Yesu”"
-    },
-    {
-      "location": "translation.html: paragraph 15",
-      "severity": "major",
-      "source_quote": "“Are we content with the biblical standard of God for our lives? Are we firm and grounded in what we believe?”",
-      "suggested_fix": "“Je, tunaridhika na kiwango cha Mungu kilicho katika Biblia kwa maisha yetu? Je, tuko imara na tumekita mizizi katika yale tunayoamini?”",
-      "translation_quote": "“Je, tumekubali kiwango cha kitakatifu cha Mungu kwa maisha yetu? Je, tuko imara na tulioteuliwa katika imani zetu?”"
-    },
-    {
-      "location": "translation.html: paragraph 20, Psalm 19:7 quotation",
-      "severity": "major",
-      "source_quote": "“The law of the LORD is <strong>perfect,</strong> converting the soul”",
-      "suggested_fix": "“Sheria ya BWANA ni <strong>kamilifu,</strong> huiongoa nafsi”",
-      "translation_quote": "“Sheria ya BWANA ni <strong>nyafuu,</strong> hubadilisha roho”"
-    },
-    {
-      "location": "translation.html: paragraph 28",
-      "severity": "major",
-      "source_quote": "“then that will be flowing out of our lives. However, if we are filling ourselves with vain things then that shall come out as well.”",
-      "suggested_fix": "“basi hilo litatiririka kutoka katika maisha yetu. Hata hivyo, tukijijaza mambo ya ubatili, hayo pia yatatoka katika maisha yetu.”",
-      "translation_quote": "“basi hilo litaingia kupitia maisha yetu. Hata hivyo, ikiwa tunajaza nafsi kwa vitu vya ubinafsi basi vivitokeavyo pia.”"
-    },
-    {
-      "location": "translation.html: paragraph 34",
-      "severity": "major",
-      "source_quote": "“Our lives consist not only in what we say, but more importantly what we live.”",
-      "suggested_fix": "“Maisha yetu hayahusu tu yale tunayosema, bali, muhimu zaidi, jinsi tunavyoishi.”",
-      "translation_quote": "“Maisha yetu hayatii tu yale tunayosema, bali muhimu zaidi ni tunavyoishi.”"
-    },
-    {
-      "location": "translation.html: paragraph 38",
-      "severity": "major",
-      "source_quote": "“he was able to ‘offer up’ his only son Isaac”",
-      "suggested_fix": "“aliweza ‘kumtoa kama dhabihu’ mwanawe wa pekee Isaki”",
-      "translation_quote": "“aliweza ‘kumpa’ mwanawe wa pekee Isaki”"
-    },
-    {
-      "location": "translation.html: paragraph 44",
-      "severity": "major",
-      "source_quote": "“A little leaven leaveneth the whole lump.”",
-      "suggested_fix": "“Chachu kidogo huchachusha donge lote.”",
-      "translation_quote": "“Ukungu mdogo huvunja umbo lote.”"
-    },
-    {
-      "location": "translation.html: paragraph 47",
-      "severity": "major",
-      "source_quote": "“not giddiness or sensuality”",
-      "suggested_fix": "“si kwa mwenendo wa kipuuzi wala kwa tamaa za mwili”",
-      "translation_quote": "“si kwa ulevi wa kichwa au michoro ya kisiweki”"
-    },
-    {
-      "location": "translation.html: paragraph 49",
-      "severity": "major",
-      "source_quote": "“Even if we are sober we don’t need to be sad”",
-      "suggested_fix": "“Hata tukiwa wenye kiasi, hatuhitaji kuwa na huzuni”",
-      "translation_quote": "“Hata kama tuko wavumilivu hatuhitaji kuwa huzuni”"
-    },
-    {
-      "location": "translation.html: paragraphs 11, 13, 25, 28, 40, 49, 53, and 55",
+      "location": "translation.html, paragraph beginning “Sisi ni binti za Sara”",
       "severity": "minor",
-      "source_quote": "“Truly that is an ornament”; “somebody has something”; “More specifically”; “What we fill ourselves with will come out”; “Do we have”; “There should be a light”; “surrendering our whole lives”; “are we His people?”",
-      "suggested_fix": "Sahihisha sarufi katika maeneo haya: “Kweli hilo ni pambo”; “mtu ana kitu”; “Hasa zaidi”; “Tunachojijaza ndicho kitakachotoka”; “Je, tuna Upendo wa Mungu”; “Kunapaswa kuwa na mwanga”; “kuyakabidhi maisha yetu yote” na “tutakuwa na mapambo”; “na sisi ni watu Wake?”.",
-      "translation_quote": "“Kweli hilo ni mapambo”; “mtu anayo kitu”; “Zaidi mahususi”; “Tunajaza nini ndani yetu kitatoka”; “Je, tuko na Upendo”; “Kuwapo kwa mwanga”; “kuikabidhi maisha yetu yote” and “tutakuwa navyo mapambo”; “na sisi tuko watu Wake?”"
+      "source_quote": "are not impressed with fear or any confusion or perplexity",
+      "suggested_fix": "Replace “wala hatujawi na hofu au mkanganyiko au mtatizo wowote” with “wala hatujajawa na hofu, mkanganyiko au hali yoyote ya kutatanika”.",
+      "translation_quote": "wala hatujawi na hofu au mkanganyiko au mtatizo wowote"
     }
   ],
+  "finished_at": "2026-12-04T12:35:01+00:00",
   "id": "381af47a1027c4e77d871c42642e6b97",
   "issue_id": "377baa09-4d0f-5fa0-a5b2-d1e98807db01",
   "language": "swa",
@@ -232,7 +168,7 @@
     }
   },
   "protected": false,
-  "quality_score": 35,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -251,7 +187,7 @@
     "total_reserved_usd": 0.757589,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "645f3b0dd9dba2fa145399753da1e466b9d79164115d769d8a631979fc803973",
   "translation_model_actual": "gpt-6.1-sol"

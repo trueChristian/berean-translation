@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:35:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, paragraph beginning “Sisi ni binti za Sara”\",\"severity\":\"minor\",\"source_quote\":\"are not impressed with fear or any confusion or perplexity\",\"suggested_fix\":\"Replace “wala hatujawi na hofu au mkanganyiko au mtatizo wowote” with “wala hatujajawa na hofu, mkanganyiko au hali yoyote ya kutatanika”.\",\"translation_quote\":\"wala hatujawi na hofu au mkanganyiko au mtatizo wowote\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 482,
+    "content_evidence_truncated": false,
+    "content_sha256": "57328a72c12b6e692c172b8ec7d02ca0da54f94d5af0805bbb71f908d4448681",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 289,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 149,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9405,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8302,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9694
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}
