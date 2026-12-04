@@ -1,0 +1,189 @@
+{
+  "findings": [
+    {
+      "location": "html, paragraph beginning “मैं कल्पना कर सकता हूँ”",
+      "severity": "major",
+      "source_quote": "I would suspect that every living person has at one time or another experienced moments of intense sadness",
+      "suggested_fix": "“मुझे लगता है कि हर जीवित व्यक्ति ने कभी न कभी गहरी उदासी के क्षण अनुभव किए हैं” लिखें।",
+      "translation_quote": "मुझे संदेह है कि हर जीवित व्यक्ति ने कभी न कभी गहरी उदासी के क्षण अनुभव किए हैं"
+    },
+    {
+      "location": "html, paragraph beginning “येरूशलेम से”",
+      "severity": "major",
+      "source_quote": "about threescore furlongs",
+      "suggested_fix": "“लगभग साठ फ़र्लांग” लिखें; मौजूदा <em> टैग बनाए रखें।",
+      "translation_quote": "छः हजार फुरलों के लगभग"
+    },
+    {
+      "location": "html, paragraph under “…दूसरों की अज्ञानता”",
+      "severity": "major",
+      "source_quote": "three days after the towers fell on September 11 ... the same incredulous answer ascribed to these two",
+      "suggested_fix": "“11 सितंबर को टावरों के गिरने के तीन दिन बाद” लिखकर तारीख बहाल करें और अंतिम अंश को “आपको वैसा ही अविश्वास-भरा उत्तर मिलेगा जैसा इन दोनों ने दिया था” करें।",
+      "translation_quote": "टावरों के गिरने के तीन दिन बाद ... वही आश्चर्य भरा उत्तर मिलेगा जो इन दोनों को दिया गया"
+    },
+    {
+      "location": "html, paragraph beginning “यह कुछ नया नहीं है”",
+      "severity": "major",
+      "source_quote": "While he firmly understood that he owned the plan of God, he was badly mistaken in the percentage that he possessed.",
+      "suggested_fix": "“उसे दृढ़ विश्वास था कि वह परमेश्वर की योजना जानता है, पर वह इस बात को लेकर बहुत गलत था कि उस योजना का कितना भाग वास्तव में समझता था।” लिखें।",
+      "translation_quote": "जबकि उन्होंने दृढ़ता से समझ लिया था कि योजना ईश्वर की थी, वे इस बात में भयानक रूप से गलत थे कि वह कितना हिस्सा उनके पास है।"
+    },
+    {
+      "location": "html, Numbers 11:14-15 quotation",
+      "severity": "major",
+      "source_quote": "kill me, I pray thee, out of hand ... and let me not see my wretchedness",
+      "suggested_fix": "इस अंश को “तो मैं प्रार्थना करता हूँ, मुझे तुरंत मार डाल ... और मुझे अपनी दुर्दशा न देखनी पड़े” करें।",
+      "translation_quote": "मुझे मारा दे, मैं तुझसे प्रार्थना करता हूँ ... और मेरे दुरित को मुझसे न दिखा"
+    },
+    {
+      "location": "html, first paragraph under “…तर्क”",
+      "severity": "major",
+      "source_quote": "His purpose is to free us from our presumption and sin",
+      "suggested_fix": "“उनका उद्देश्य हमें हमारी धृष्ट मान्यताओं और पाप से मुक्त करना है” लिखें।",
+      "translation_quote": "उनका उद्देश्य हमें हमारी कल्पनाओं और पाप से मुक्ति दिलाना है"
+    },
+    {
+      "location": "html, paragraph beginning “याकूब के पास हर”",
+      "severity": "major",
+      "source_quote": "the birthright and blessing ... At Bethel",
+      "suggested_fix": "“बढ़ईपाव” को “पहलौठे का अधिकार” और “बसेल” को “बेतेल” करें।",
+      "translation_quote": "बढ़ईपाव और आशीष ... बसेल में"
+    },
+    {
+      "location": "html, Genesis 32:24-28 quotation",
+      "severity": "major",
+      "source_quote": "there wrestled a man with him until the breaking of the day ... he touched the hollow of his thigh; and the hollow of Jacob's thigh was out of joint ... hast thou power ... and hast prevailed",
+      "suggested_fix": "संबंधित अंशों को “एक पुरुष भोर होने तक उससे मल्लयुद्ध करता रहा”, “उसने उसकी जाँघ के जोड़ को छुआ; और मल्लयुद्ध करते समय याकूब की जाँघ का जोड़ उखड़ गया” तथा “तू परमेश्वर और मनुष्यों के साथ राजकुमार के समान सामर्थ्य रखता है और विजयी हुआ है” करें।",
+      "translation_quote": "एक पुरुष ने सुबह के टूटने तक उसे पकड़ लिया ... उसके जांघ की जकड़न को छूआ ... जांघ की जकड़न ... बाहर निकल गई ... शक्ति रखेगा"
+    },
+    {
+      "location": "html, paragraph beginning “याकूब के पास पहले ही”",
+      "severity": "major",
+      "source_quote": "he’d spent his life pursuing possessions and resisting God",
+      "suggested_fix": "“उसने अपना जीवन संपत्ति पाने के पीछे भागते और परमेश्वर का विरोध करते हुए बिताया था” लिखें।",
+      "translation_quote": "उसने अपना जीवन भोगों का पीछा करके और परमेश्वर का विरोध करके व्यतीत कर दिया था"
+    },
+    {
+      "location": "html, Luke 24:20 quotation",
+      "severity": "major",
+      "source_quote": "the chief priests and our rulers delivered him to be condemned to death, and have crucified him",
+      "suggested_fix": "“और कैसे प्रधान याजकों और हमारे शासकों ने उसे मृत्युदंड दिलाने के लिए सौंप दिया और उसे क्रूस पर चढ़ाया” लिखें।",
+      "translation_quote": "और कैसों ने तथा हमारे प्रधानपुरोहितों ने उसे मृत्यु के लिए सौंप दिया, और उसने उसे क्रूस पर चढ़ाया"
+    },
+    {
+      "location": "html, Job quotations and surrounding paragraph under “…दुर्भाग्य”",
+      "severity": "minor",
+      "source_quote": "Job ... Job 24:17 ... Job 3:1-6",
+      "suggested_fix": "इस पूरे अनुच्छेद में व्यक्ति और पुस्तक के लिए प्रचलित हिंदी नाम “अय्यूब” प्रयोग करें; संदर्भ-संख्याएँ न बदलें।",
+      "translation_quote": "यॉब ... यॉब 24:17 ... यॉब 3:1-6"
+    },
+    {
+      "location": "html, paragraph under “…व्यक्तिगत हित”",
+      "severity": "major",
+      "source_quote": "Naaman thought",
+      "suggested_fix": "“नामान ने सोचा” लिखें।",
+      "translation_quote": "नाओं ने सोचा"
+    },
+    {
+      "location": "html, paragraph beginning “जब अब्राहम”",
+      "severity": "major",
+      "source_quote": "As Abraham waited on God to receive his offering, he continued to beat back the birds of prey.",
+      "suggested_fix": "“जब अब्राहम परमेश्वर द्वारा अपनी भेंट स्वीकार किए जाने की प्रतीक्षा कर रहा था, तब वह शिकारी पक्षियों को लगातार भगाता रहा।” लिखें।",
+      "translation_quote": "जब अब्राहम ने प्रभु से अपनी offering प्राप्त करने की प्रतीक्षा की, वह शिकार करने वाले पक्षियों को दौड़ता रहा।"
+    },
+    {
+      "location": "html, paragraph beginning “जब अब्राहम”",
+      "severity": "major",
+      "source_quote": "dark enough for us to see the stars and quiet enough to hear His voice",
+      "suggested_fix": "“इतना अँधेरा कि हम तारे देख सकें और इतनी शांति कि हम उसकी आवाज़ सुन सकें” लिखकर शांति वाला अर्थ बहाल करें।",
+      "translation_quote": "हमें सितारों को देखने और उसकी आवाज सुनने के लिए चीजों के अँधेरे होने तक"
+    },
+    {
+      "location": "html, 2 Corinthians 1:8-9 and 1:9 quotations",
+      "severity": "major",
+      "source_quote": "we had the sentence of death in ourselves",
+      "suggested_fix": "दोनों स्थानों पर “हमें अपने भीतर ऐसा लगा कि हमें मृत्यु का दंड मिल चुका है” लिखें, न कि मरने का अपना निर्णय।",
+      "translation_quote": "हममें ही मरने का निर्णय था"
+    },
+    {
+      "location": "html, paragraph beginning “यूसुफ ने”",
+      "severity": "major",
+      "source_quote": "he entreated the butler to send for him when he was restored his position",
+      "suggested_fix": "“उसने साकी से विनती की कि जब वह अपने पद पर बहाल हो जाए तो यूसुफ को बुलवाए” लिखें।",
+      "translation_quote": "उसने शराबकर्मी से प्रार्थना की कि जब वह फिर से प्रतिष्ठित होगा तब उसे याद दिला दे"
+    },
+    {
+      "location": "html, Luke 24:22-23 quotation",
+      "severity": "major",
+      "source_quote": "certain women also of our company made us astonished ... a vision of angels",
+      "suggested_fix": "“हमारे साथ की कुछ स्त्रियों ने भी हमें चकित कर दिया; वे सुबह-सुबह कब्र पर गई थीं” और “स्वर्गदूतों का दर्शन” लिखें।",
+      "translation_quote": "हमारे साथ की कुछ औरतें भी थी जो सुबह-सुबह कब्र पर आईं ... स्वर्गदूत का दर्शन"
+    },
+    {
+      "location": "html, paragraph under “…स्वयं-दयालुता”",
+      "severity": "major",
+      "source_quote": "the prophets of Baal ... I am not better than my fathers",
+      "suggested_fix": "“बाल के नबियों” तथा “मैं अपने पूर्वजों से अच्छा नहीं हूँ” लिखें।",
+      "translation_quote": "बैल के नबियों ... मैं अपने पिता से भी अच्छा नहीं हूँ"
+    },
+    {
+      "location": "html, paragraph under “…विफलता के भाव”",
+      "severity": "major",
+      "source_quote": "pointed his disciples to ... the Lamb of God",
+      "suggested_fix": "“अपने चेलों को ... परमेश्वर के मेमने की ओर संकेत किया” लिखें, उद्धरण का मौजूदा <em> ढाँचा बनाए रखते हुए।",
+      "translation_quote": "अपने चेलों की ओर संकेत किया ... परमेश्वर का मेमना"
+    },
+    {
+      "location": "html, first paragraph under “निष्कर्ष”",
+      "severity": "major",
+      "source_quote": "There are times of persecution and testing",
+      "suggested_fix": "“वे समय आते हैं जब उत्पीड़न और परीक्षाएँ” लिखें।",
+      "translation_quote": "वे समय आते हैं जब सत्कार और परिक्षाएँ"
+    },
+    {
+      "location": "html, Matthew 27:46 quotation",
+      "severity": "minor",
+      "source_quote": "Eli, Eli, lama sabachthani?",
+      "suggested_fix": "लिप्यंतरण को “एली, एली, लमा सबक्तानी?” करें।",
+      "translation_quote": "एली, एली, लम माय सबक्तानि?"
+    },
+    {
+      "location": "html, paragraph beginning “एम्माुस का मार्ग”",
+      "severity": "major",
+      "source_quote": "such self-deception dies ... from loving God for the blessings He gives us, to loving God for our relationship with Him",
+      "suggested_fix": "“आत्म-प्रमोचन” को “ऐसा आत्म-छल” करें। अगला वाक्य करें: “यह हमें परमेश्वर से उसकी दी हुई आशीषों के कारण प्रेम करने से आगे बढ़ाकर, उसके साथ हमारे संबंध और उससे मिलने वाली संगति के कारण उससे प्रेम करना सिखाता है।”",
+      "translation_quote": "आत्म-प्रमोचन मरता है ... उन आशीषों के प्रेम से स्थानान्तरण कर देता है जो वह देता है"
+    },
+    {
+      "location": "html, poem, fifth line",
+      "severity": "major",
+      "source_quote": "My chains fell off.",
+      "suggested_fix": "“मेरी बेड़ियाँ गिर गईं।” लिखें।",
+      "translation_quote": "मेरी जलियाँ ढीली पड़ गईं।"
+    },
+    {
+      "location": "html, opening historical paragraph",
+      "severity": "minor",
+      "source_quote": "Disappointment, Doubt, Doleful, Doom, Disillusionment, Discouragement, Dreary, Defeat, Despondency, Depression, Despair, Devastation, Deception, and Death",
+      "suggested_fix": "सूची में सभी 14 अर्थ रखें: “निराशा, संदेह, शोकाकुलता, सर्वनाश, मोहभंग, हतोत्साह, नीरसता, पराजय, हताशा, अवसाद, आशाहीनता, तबाही, छल और मृत्यु”; स्पष्ट करें कि इनके अंग्रेज़ी शब्द D से शुरू होते हैं।",
+      "translation_quote": "निराशा, सन्देह, उदासी, विनाश, मोहभंग, हतोत्साह, उबासी, पराजय, अवसाद, निराशा, तबाही, छल, और मृत्यु"
+    },
+    {
+      "location": "html, paragraph beginning “यह वेदना”",
+      "severity": "minor",
+      "source_quote": "the struggling, despairing believer ... the sun of God's blessedness",
+      "suggested_fix": "“संघर्षरत, निराश विश्वासी महसूस करता है” और “परमेश्वर की आशीष का सूर्य ढक गया है” लिखें।",
+      "translation_quote": "संघर्षरत, निराश विश्वास करता महसूस करता है ... परमेश्वर की अनुग्रह-सूर्यिमा ग्रहण हो गई है"
+    },
+    {
+      "location": "title and all occurrences in html",
+      "severity": "minor",
+      "source_quote": "Emmaus",
+      "suggested_fix": "शीर्षक और लेख में “एम्माुस” को सुसंगत रूप से प्रचलित “इम्माऊस” करें।",
+      "translation_quote": "एम्माुस"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}
