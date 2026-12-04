@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T09:02:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph beginning « Ce pasteur répondit »\",\"severity\":\"minor\",\"source_quote\":\"“At that time I was in a college in Edinburgh.”\",\"suggested_fix\":\"Replace « dans un collège à Édimbourg » with « dans un établissement d’enseignement supérieur à Édimbourg » to avoid suggesting secondary school.\",\"translation_quote\":\"« À ce moment-là, j’étudiais dans un collège à Édimbourg. »\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 492,
+    "content_evidence_truncated": false,
+    "content_sha256": "705b1e9fd97420a6c1cd1ee055968ea31bbcd2d8e9a1dfb792e364c825144c15",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 984,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 852,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11015,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9912,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11999
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}
