@@ -38,9 +38,16 @@
       "event": "not_ready",
       "reason": "Malformed HTML closing tag: blockquote",
       "task": "66ec6cfbc2fedd3eefcd5f04b04f0299"
+    },
+    {
+      "at": "2026-12-04T11:19:42+00:00",
+      "campaign": "auto-55fc83655ba5229d8acdaa9b1702359a94ad3aa30dac99b737bd8872e1cfebc3",
+      "event": "automatic_requested",
+      "previous_task": "66ec6cfbc2fedd3eefcd5f04b04f0299",
+      "task": "0b82e8fde90231b420f150ff8bfb4ad1"
     }
   ],
   "language": "afr",
-  "latest_task": "66ec6cfbc2fedd3eefcd5f04b04f0299",
+  "latest_task": "0b82e8fde90231b420f150ff8bfb4ad1",
   "published": null
 }
