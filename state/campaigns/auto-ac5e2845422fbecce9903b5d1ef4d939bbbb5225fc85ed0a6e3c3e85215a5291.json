@@ -1,5 +1,5 @@
 {
-  "automatic_acceptance_complete": false,
+  "automatic_acceptance_complete": true,
   "automatic_allocation_before_usd": 899.34165,
   "automatic_allocation_index": 2230,
   "automatic_allocation_usd": 3.147713,
@@ -2523,7 +2523,7 @@
   "reported_usage_usd": 0.0,
   "request_sha256": "8fc10566b392351e4c4aa90be4da6638a1b0bfbc41e8021567f51f622c801b21",
   "requested_by": "owner-authorized-autonomous-archive",
-  "reserved_usd": 0.0,
+  "reserved_usd": 1.080588,
   "review_contract_version": 2,
   "review_model": "gpt-6-astra",
   "review_output_tokens": 16384,
@@ -2554,6 +2554,8 @@
     "total_reserved_usd": 3.147713,
     "version": 2
   },
-  "status": "acceptance_incomplete",
-  "tasks": []
+  "status": "active",
+  "tasks": [
+    "fff7284b47cfe44422f9f31897b7e776"
+  ]
 }
