@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6adb793e-80ea-4a82-bba5-9446068a674d",
+    "response_id": "chatcmpl-ErQq8qeOPIGm8fvNmj7RjhgWVqzKY",
+    "usage": {
+      "completion_tokens": 704,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 613,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5385,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4282,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6089
+    }
+  },
+  "received_at": "2026-12-04T17:18:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 4",
+        "severity": "minor",
+        "source_quote": "The sorrow and humiliation of sin",
+        "suggested_fix": "گناہ پر غم اور فروتنی",
+        "translation_quote": "گناہ پر غم اور پشیمانی"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

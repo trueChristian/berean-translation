@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T17:18:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"The sorrow and humiliation of sin\",\"suggested_fix\":\"گناہ پر غم اور فروتنی\",\"translation_quote\":\"گناہ پر غم اور پشیمانی\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 286,
+    "content_evidence_truncated": false,
+    "content_sha256": "0669a0c0c8133b41214fdd969f8573283fbba06043fdf1607bdce3526452b6ac",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 704,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 613,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5385,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4282,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6089
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}
