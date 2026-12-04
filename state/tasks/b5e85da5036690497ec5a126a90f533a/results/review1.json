@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-astra",
+    "request_id": "56bee212-f338-4812-9af9-8cdcd4bc143b",
+    "response_id": "chatcmpl-ErKNmSj0LdqOa3WUozMlO8LgbbhHE",
+    "usage": {
+      "completion_tokens": 360,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 65,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9081,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7978,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9441
+    }
+  },
+  "received_at": "2026-12-04T10:18:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, tweede paragraaf",
+        "severity": "minor",
+        "source_quote": "have risen to an all-time high",
+        "suggested_fix": "Vervang “’n allemintige hoogtepunt bereik” met “’n ongekende hoogtepunt bereik”.",
+        "translation_quote": "het ’n allemintige hoogtepunt bereik"
+      },
+      {
+        "location": "translation.html, paragraaf oor Mikal onder “Wandel versigtig”",
+        "severity": "minor",
+        "source_quote": "during David's ecstatic dancing",
+        "suggested_fix": "Vervang “ekstatische” met “ekstatiese”.",
+        "translation_quote": "tydens sy ekstatische dans"
+      },
+      {
+        "location": "translation.html, section.references, aria-label",
+        "severity": "minor",
+        "source_quote": "aria-label=\"Reference\"",
+        "suggested_fix": "Vertaal die toeganklikheidsetiket as aria-label=\"Verwysing\" en behou die bestaande element en ander attribute.",
+        "translation_quote": "aria-label=\"Reference\""
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

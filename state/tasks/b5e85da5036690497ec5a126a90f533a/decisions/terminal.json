@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, tweede paragraaf",
+      "severity": "minor",
+      "source_quote": "have risen to an all-time high",
+      "suggested_fix": "Vervang “’n allemintige hoogtepunt bereik” met “’n ongekende hoogtepunt bereik”.",
+      "translation_quote": "het ’n allemintige hoogtepunt bereik"
+    },
+    {
+      "location": "translation.html, paragraaf oor Mikal onder “Wandel versigtig”",
+      "severity": "minor",
+      "source_quote": "during David's ecstatic dancing",
+      "suggested_fix": "Vervang “ekstatische” met “ekstatiese”.",
+      "translation_quote": "tydens sy ekstatische dans"
+    },
+    {
+      "location": "translation.html, section.references, aria-label",
+      "severity": "minor",
+      "source_quote": "aria-label=\"Reference\"",
+      "suggested_fix": "Vertaal die toeganklikheidsetiket as aria-label=\"Verwysing\" en behou die bestaande element en ander attribute.",
+      "translation_quote": "aria-label=\"Reference\""
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

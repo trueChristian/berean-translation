@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:18:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html: paragraaf onder “Die oorheersing van dorings en distels”, beginnende “Ons kweek artisjokke”\",\"severity\":\"major\",\"source_quote\":\"Blessed Thistle, Milk Thistle, Teasel, Raspberry Leaf, and Blackberry roots\",\"suggested_fix\":\"Vervang “Blessed Thistle, Milk Thistle, Teasel” met “geseënde distel, melkdistel, kaardebol”, met behoud van die res van die paragraaf en die HTML.\",\"translation_quote\":\"Blessed Thistle, Milk Thistle, Teasel, framboosblare en braamwortels\"},{\"location\":\"translation.html: tweede paragraaf onder “Siekte”\",\"severity\":\"minor\",\"source_quote\":\"a regenerative microbiome\",\"suggested_fix\":\"Vervang “’n regeneratiewe mikrobiome” met “’n regeneratiewe mikrobioom”.\",\"translation_quote\":\"’n regeneratiewe mikrobiome\"},{\"location\":\"translation.html: tweede paragraaf onder “Nood en pyn”\",\"severity\":\"minor\",\"source_quote\":\"He didn’t have to do that for us.\",\"suggested_fix\":\"Vervang die sin met “Hy het dit nie vir ons hoef te doen nie.”\",\"translation_quote\":\"Hy hoef dit nie vir ons te gedoen het nie.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 1158,
+    "content_evidence_truncated": false,
+    "content_sha256": "c174162bd09cd1158d3ed5a4fc400098bc2010da5178d99cfe6e154e71dcf83f",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 456,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 143,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7445,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6342,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7901
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:18:14+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, tweede paragraaf\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"have risen to an all-time high\",\n      \"suggested_fix\": \"Vervang “’n allemintige hoogtepunt bereik” met “’n ongekende hoogtepunt bereik”.\",\n      \"translation_quote\": \"het ’n allemintige hoogtepunt bereik\"\n    },\n    {\n      \"location\": \"translation.html, paragraaf oor Mikal onder “Wandel versigtig”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"during David's ecstatic dancing\",\n      \"suggested_fix\": \"Vervang “ekstatische” met “ekstatiese”.\",\n      \"translation_quote\": \"tydens sy ekstatische dans\"\n    },\n    {\n      \"location\": \"translation.html, section.references, aria-label\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"aria-label=\\\"Reference\\\"\",\n      \"suggested_fix\": \"Vertaal die toeganklikheidsetiket as aria-label=\\\"Verwysing\\\" en behou die bestaande element en ander attribute.\",\n      \"translation_quote\": \"aria-label=\\\"Reference\\\"\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 96\n}",
+    "content_bytes": 1091,
+    "content_evidence_truncated": false,
+    "content_sha256": "43b00c13c3c46b5a39100fd6f35a2e8d941bd9e87125e247ce72a0379c6ad2b6",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 360,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 65,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9081,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7978,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9441
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

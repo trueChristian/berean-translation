@@ -5,11 +5,187 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "89b2e58b26f6486a8d6b35945a974d3c",
   "campaign": "auto-44488194b068fce3387f877b2c777287d72d499a3307eaf7c4cfd61989de64b2",
   "created_at": "2026-12-04T09:57:58+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6-astra",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 2676,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 67,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6722,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5619,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9398
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, p.lead",
+      "severity": "major",
+      "source_quote": "finally, many were martyred for not recanting their faith",
+      "suggested_fix": "Vervang met: “uiteindelik het baie ’n marteldood gesterf omdat hulle nie hulle geloof wou herroep nie”.",
+      "translation_quote": "uiteindelik is baie gemartel omdat hulle nie hulle geloof wou herroep nie"
+    },
+    {
+      "location": "translation.html, paragraph 7",
+      "severity": "major",
+      "source_quote": "very rich and well-watered lands",
+      "suggested_fix": "Vervang “baie ryk en goed-geoogde lande” met “baie vrugbare grond met volop water”.",
+      "translation_quote": "baie ryk en goed-geoogde lande"
+    },
+    {
+      "location": "translation.html, paragraph 7",
+      "severity": "major",
+      "source_quote": "Wolves, bears, panthers, bobcats ... elk, timber bison",
+      "suggested_fix": "Vervang “luiperdkatte” met “poemas”, “elande” met “wapiti’s” en “houtbisons” met “bosbisons” om die Noord-Amerikaanse diere korrek te identifiseer.",
+      "translation_quote": "Wolwe, bere, luiperdkatte, bobkatte ... elande, houtbisons"
+    },
+    {
+      "location": "translation.html, paragraph 7",
+      "severity": "major",
+      "source_quote": "They received a land patent for 10,000 acres",
+      "suggested_fix": "Vervang “’n boupermit vir 10,000 akkers” met “’n grondbrief vir 10 000 akker”. Dit gaan oor grondbesit, nie toestemming om te bou nie.",
+      "translation_quote": "Hulle het ’n boupermit vir 10,000 akkers"
+    },
+    {
+      "location": "translation.html, paragraph 11",
+      "severity": "major",
+      "source_quote": "brass kettles",
+      "suggested_fix": "Vervang “bronsketels” met “geelkoperketels”.",
+      "translation_quote": "bronsketels"
+    },
+    {
+      "location": "translation.title",
+      "severity": "major",
+      "source_quote": "Mennonites, Misunderstandings, and Herbal Medicines",
+      "suggested_fix": "Vervang “Kruiedokters” met “Kruiemedisyne”.",
+      "translation_quote": "Mennoniete, Misverstande, en Kruiedokters"
+    },
+    {
+      "location": "translation.html, p.lead",
+      "severity": "minor",
+      "source_quote": "They were referred to as ... “bless them that persecute you” and “love your enemies”. Many were arrested",
+      "suggested_fix": "Gebruik “Hulle het as die Switserse Broeders bekend gestaan”; formuleer die gebooie as “dié wat julle vervolg te seën en julle vyande lief te hê”; vervang “gevangene geneem” met “gevange geneem”.",
+      "translation_quote": "Hulle is verwys as ... om \"seën hul wat julle vervolg\" en \"het julle vyande lief\". Baie is gevangene geneem"
+    },
+    {
+      "location": "translation.html, paragraph 2",
+      "severity": "minor",
+      "source_quote": "Hoffs (house/barn fort enclosures)",
+      "suggested_fix": "Vervang die verduideliking met “versterkte omheinings met huise en skure” om die verdedigingsaspek te behou.",
+      "translation_quote": "Hoffs (huis/skuur-omheinings)"
+    },
+    {
+      "location": "translation.html, paragraph 2",
+      "severity": "minor",
+      "source_quote": "the exiled Swiss Brethren ... to help rebuild the farms ... excellent husbandmen and tillers of the soil",
+      "suggested_fix": "Vervang “verbande” met “verbanne”, “om te help om die plase herbou” met “om te help om die plase te herbou”, en “grondbewerker” met “grondbewerkers”.",
+      "translation_quote": "die verbande Switserse Broeders ... om te help om die plase herbou ... uitstekende boere en grondbewerker"
+    },
+    {
+      "location": "translation.html, paragraph 3",
+      "severity": "minor",
+      "source_quote": "Catholic, Lutheran, and Reformed",
+      "suggested_fix": "Vervang “Luterus” met “Luthers” om die kerkdenominasie te benoem.",
+      "translation_quote": "Katoliek, Luterus en Gereformeerd"
+    },
+    {
+      "location": "translation.html, paragraph 4",
+      "severity": "minor",
+      "source_quote": "The Swiss-operated farms ... the introduction of the legume, clover ... the Dutch Mennonites",
+      "suggested_fix": "Gebruik “Die plase wat deur die Switsers bedryf is”, “die invoering van klawer, ’n peulgewas” en “die Nederlandse Mennoniete”.",
+      "translation_quote": "Die Switserse bedryfplase ... die invoering van peule, klawer ... die Nederlandse Mennonite"
+    },
+    {
+      "location": "translation.html, paragraph 5",
+      "severity": "minor",
+      "source_quote": "a bitterly cold, long winter ... their stored root crops",
+      "suggested_fix": "Gebruik “’n bitter koue, lang winter” en “hulle opgebergde wortelgewasse”.",
+      "translation_quote": "’n bitter koud, lang winter ... hulle gestoor wortelgewasse"
+    },
+    {
+      "location": "translation.html, paragraph 5",
+      "severity": "minor",
+      "source_quote": "wanted to conduct what he called the “Holy Experiment”",
+      "suggested_fix": "Vervang met “hy wou uitvoer wat hy die ‘Heilige Eksperiment’ genoem het” om die uitgesproke voorneme te behou.",
+      "translation_quote": "hy het probeer wat hy die “Heilige Eksperiment” genoem het"
+    },
+    {
+      "location": "translation.html, paragraph 6",
+      "severity": "minor",
+      "source_quote": "have him get settled in over there ... Hans first came ... go to the frontier",
+      "suggested_fix": "Vervang “dat hy eers daar gaan woon raak” met “dat hy hom eers daar sou vestig”, “eerstens” met “die eerste keer”, en “grensoord” met “grensgebied”.",
+      "translation_quote": "dat hy eers daar gaan woon raak ... Hans het eerstens ... na die grensoord te gaan"
+    },
+    {
+      "location": "translation.html, paragraph 7",
+      "severity": "minor",
+      "source_quote": "which were glad to eat ... walnut, hickory, chestnuts, maples, white pines, and oaks ... two-man saws ... love and witness to their neighbors",
+      "suggested_fix": "Gebruik “wat graag geëet het van wat die setlaars geplant het”, “okkerneut-, hikkorie-, kastaiing-, esdoorn-, witden- en eikebome”, “tweemansae” en “hulle naaste lief te hê en teenoor hulle te getuig”.",
+      "translation_quote": "wat gretig eet ... walnut-, hickory-, kastaiing-, esdoorn-, witpyn-en eikebome ... tweeman-saag ... te liefhê en getuig aan hulle naaste"
+    },
+    {
+      "location": "translation.html, paragraphs 8 and 11",
+      "severity": "minor",
+      "source_quote": "made the trip across the Atlantic ... made the perilous trip across the Atlantic",
+      "suggested_fix": "Gebruik onderskeidelik “die Atlantiese Oseaan oorgesteek” en “die gevaarlike reis oor die Atlantiese Oseaan onderneem”.",
+      "translation_quote": "die Oseaan oorgemaak ... die gevaarlike Oseaanreis onderneem"
+    },
+    {
+      "location": "translation.html, paragraph 8",
+      "severity": "minor",
+      "source_quote": "the floodgates opened ... many German-dialect speakers",
+      "suggested_fix": "Vervang “die slusemure oopgegaan het” met “die sluise oopgegaan het” en “baie Duitssprekendes” met “baie sprekers van Duitse dialekte”.",
+      "translation_quote": "die slusemure oopgegaan het ... baie Duitssprekendes"
+    },
+    {
+      "location": "translation.html, paragraph 10",
+      "severity": "minor",
+      "source_quote": "Sometime ... a substantial homestead ... This union",
+      "suggested_fix": "Vervang “Irgendwannet” met “Op ’n dag”, “’n aansienlike boerderij” met “’n aansienlike opstal”, en “Hierdie vereniging” met “Hierdie huwelik”.",
+      "translation_quote": "Irgendwannet ... ’n aansienlike boerderij ... Hierdie vereniging"
+    },
+    {
+      "location": "translation.html, paragraph 11",
+      "severity": "minor",
+      "source_quote": "to be a polygamist ... riding to Philadelphia with furs",
+      "suggested_fix": "Gebruik “om ’n poligamis te wees” en vervang “ry roerend na Philadelphia met velle” met “wat met pelse na Philadelphia gery het”.",
+      "translation_quote": "om poligamist te wees ... ry roerend na Philadelphia met velle"
+    },
+    {
+      "location": "translation.html, paragraph 12",
+      "severity": "minor",
+      "source_quote": "live as a single sister",
+      "suggested_fix": "Vervang “as ’n enkele suster” met “as ’n alleenstaande suster”. “Enkele” beteken hier nie iemand wat sonder ’n huweliksmaat leef nie.",
+      "translation_quote": "as ’n enkele suster"
+    },
+    {
+      "location": "translation.html, paragraph 12",
+      "severity": "minor",
+      "source_quote": "being a blessing to the local community ... homemade herbal medicines ... this dear Sister’s servanthood ... helped ... minister to the many settlers",
+      "suggested_fix": "Gebruik “om met haar mediese kennis en wysheid ’n seën vir die plaaslike gemeenskap te wees”, “tuisgemaakte kruiemedisyne”, “hierdie liewe suster se diensbaarheid”, en “gehelp om die baie setlaars ... te bedien” sonder “aan”.",
+      "translation_quote": "aan die plaaslike gemeenskap se seën ... tuisgemaakte kruietowwe ... hierdie liewe Suster se dienstigheid ... gehelp om aan die baie setlaars ... te bedien"
+    },
+    {
+      "location": "translation.html, final paragraph",
+      "severity": "minor",
+      "source_quote": "allow God’s principles to guide them each step of the way",
+      "suggested_fix": "Voeg die ontbrekende voorwerp by: “om God se beginsels hulle elke tree van die pad te laat lei”.",
+      "translation_quote": "om God se beginsels elke tree van die pad te laat lei"
+    }
+  ],
   "id": "9baa8359a8efbdfabcdbf8c180c8dea4",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "afr",
@@ -98,11 +274,13 @@
     }
   },
   "protected": false,
+  "quality_score": 76,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-astra",
+  "review_model_actual": "gpt-6-astra",
   "source_snapshot": "state/sources/589bbbf06d53e840c1b02c16b5a0e9d55ee78fbc01185cea481271c35d6c3b97.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +293,7 @@
     "total_reserved_usd": 3.685263,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "b3e43e634638cbb2acbfd582a6dcb7a3f9f4e2dc77e578bc59a693261f0aa67b",
   "translation_model_actual": "gpt-6.1-sol"

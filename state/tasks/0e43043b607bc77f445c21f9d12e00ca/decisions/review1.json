@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "translation.html: paragraaf onder “Die oorheersing van dorings en distels”, beginnende “Ons kweek artisjokke”",
+      "severity": "major",
+      "source_quote": "Blessed Thistle, Milk Thistle, Teasel, Raspberry Leaf, and Blackberry roots",
+      "suggested_fix": "Vervang “Blessed Thistle, Milk Thistle, Teasel” met “geseënde distel, melkdistel, kaardebol”, met behoud van die res van die paragraaf en die HTML.",
+      "translation_quote": "Blessed Thistle, Milk Thistle, Teasel, framboosblare en braamwortels"
+    },
+    {
+      "location": "translation.html: tweede paragraaf onder “Siekte”",
+      "severity": "minor",
+      "source_quote": "a regenerative microbiome",
+      "suggested_fix": "Vervang “’n regeneratiewe mikrobiome” met “’n regeneratiewe mikrobioom”.",
+      "translation_quote": "’n regeneratiewe mikrobiome"
+    },
+    {
+      "location": "translation.html: tweede paragraaf onder “Nood en pyn”",
+      "severity": "minor",
+      "source_quote": "He didn’t have to do that for us.",
+      "suggested_fix": "Vervang die sin met “Hy het dit nie vir ons hoef te doen nie.”",
+      "translation_quote": "Hy hoef dit nie vir ons te gedoen het nie."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}
