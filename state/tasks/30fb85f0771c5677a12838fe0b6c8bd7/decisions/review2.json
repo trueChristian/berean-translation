@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html: blockquote quoting the early reformer, first sentence",
+      "severity": "minor",
+      "source_quote": "If you are a preacher of grace, then preach a true and not a fictitious grace",
+      "suggested_fix": "استبدل «فاعظ بنعمة حقيقية لا وهمية» بـ«فعِظْ بنعمة حقيقية لا وهمية».",
+      "translation_quote": "إن كنت واعظًا بالنعمة، فاعظ بنعمة حقيقية لا وهمية"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

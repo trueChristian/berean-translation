@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "53feb9a1-ea13-44b7-8a6b-63473076488a",
+    "response_id": "chatcmpl-ErJY3DIOYlirPF6PtFPqXoFWZtscH",
+    "usage": {
+      "completion_tokens": 213,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 80,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10126,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9023,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10339
+    }
+  },
+  "received_at": "2026-12-04T09:18:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: blockquote quoting the early reformer, first sentence",
+        "severity": "minor",
+        "source_quote": "If you are a preacher of grace, then preach a true and not a fictitious grace",
+        "suggested_fix": "استبدل «فاعظ بنعمة حقيقية لا وهمية» بـ«فعِظْ بنعمة حقيقية لا وهمية».",
+        "translation_quote": "إن كنت واعظًا بالنعمة، فاعظ بنعمة حقيقية لا وهمية"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

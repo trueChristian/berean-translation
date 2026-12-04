@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T09:18:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html: blockquote quoting the early reformer, first sentence\",\"severity\":\"minor\",\"source_quote\":\"If you are a preacher of grace, then preach a true and not a fictitious grace\",\"suggested_fix\":\"استبدل «فاعظ بنعمة حقيقية لا وهمية» بـ«فعِظْ بنعمة حقيقية لا وهمية».\",\"translation_quote\":\"إن كنت واعظًا بالنعمة، فاعظ بنعمة حقيقية لا وهمية\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 510,
+    "content_evidence_truncated": false,
+    "content_sha256": "0ca1afd4ca005385bc917be882c3561d22d8b7209a025fdd123c507425cd99bf",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 213,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 80,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10126,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9023,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10339
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}
