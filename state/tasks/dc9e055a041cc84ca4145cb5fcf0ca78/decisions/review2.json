@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, aya ya kifo cha Rutherford, nukuu na sentensi ya mwisho",
+      "severity": "major",
+      "source_quote": "“by five of the clock in the morning” ... “by five in the morning.”",
+      "suggested_fix": "Badilisha “kufikia saa tano asubuhi” katika sehemu zote mbili kuwa “kufikia saa kumi na moja alfajiri (5:00 asubuhi)”.",
+      "translation_quote": "“kufikia saa tano asubuhi” ... “kufikia saa tano asubuhi.”"
+    },
+    {
+      "location": "translation.html, aya inayoanza “Rutherford aliendelea”",
+      "severity": "major",
+      "source_quote": "With the death of Cromwell, the rule of the commonwealth came to an end",
+      "suggested_fix": "Badilisha “utawala wa jumuiya ya madola” kuwa “utawala wa jamhuri”. Hapa commonwealth ni serikali ya jamhuri iliyotawala kabla ya kurejeshwa kwa ufalme, si Jumuiya ya Madola.",
+      "translation_quote": "Cromwell alipofariki, utawala wa jumuiya ya madola ulifikia mwisho"
+    },
+    {
+      "location": "translation.html, mwisho wa aya kuhusu uteuzi katika St Mary's College",
+      "severity": "minor",
+      "source_quote": "The Lord help and hold up this sad clay.",
+      "suggested_fix": "Rekebisha upatanisho wa kisarufi kuwa “Bwana ausaidie na kuutegemeza udongo huu wenye huzuni.”",
+      "translation_quote": "Bwana aisaidie na kuitegemeza hii udongo yenye huzuni."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

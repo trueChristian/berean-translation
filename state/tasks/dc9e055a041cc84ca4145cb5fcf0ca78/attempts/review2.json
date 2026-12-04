@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T11:33:47+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, aya ya kifo cha Rutherford, nukuu na sentensi ya mwisho\",\n      \"severity\": \"major\",\n      \"source_quote\": \"“by five of the clock in the morning” ... “by five in the morning.”\",\n      \"suggested_fix\": \"Badilisha “kufikia saa tano asubuhi” katika sehemu zote mbili kuwa “kufikia saa kumi na moja alfajiri (5:00 asubuhi)”.\",\n      \"translation_quote\": \"“kufikia saa tano asubuhi” ... “kufikia saa tano asubuhi.”\"\n    },\n    {\n      \"location\": \"translation.html, aya inayoanza “Rutherford aliendelea”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"With the death of Cromwell, the rule of the commonwealth came to an end\",\n      \"suggested_fix\": \"Badilisha “utawala wa jumuiya ya madola” kuwa “utawala wa jamhuri”. Hapa commonwealth ni serikali ya jamhuri iliyotawala kabla ya kurejeshwa kwa ufalme, si Jumuiya ya Madola.\",\n      \"translation_quote\": \"Cromwell alipofariki, utawala wa jumuiya ya madola ulifikia mwisho\"\n    },\n    {\n      \"location\": \"translation.html, mwisho wa aya kuhusu uteuzi katika St Mary's College\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"The Lord help and hold up this sad clay.\",\n      \"suggested_fix\": \"Rekebisha upatanisho wa kisarufi kuwa “Bwana ausaidie na kuutegemeza udongo huu wenye huzuni.”\",\n      \"translation_quote\": \"Bwana aisaidie na kuitegemeza hii udongo yenye huzuni.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 93\n}",
+    "content_bytes": 1500,
+    "content_evidence_truncated": false,
+    "content_sha256": "61729142c82f597a010733d97050cfcfcacb0586473ebafda22b26b37b2e2498",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 479,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 50,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9897,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8794,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10376
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

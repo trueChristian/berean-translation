@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-astra",
+    "request_id": "6dbadf8a-8e3c-4f3b-86c1-4040aa65ac98",
+    "response_id": "chatcmpl-ErLjjYzFP0oDQ9E9IYLLa5mndEeyE",
+    "usage": {
+      "completion_tokens": 479,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 50,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9897,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8794,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10376
+    }
+  },
+  "received_at": "2026-12-04T11:33:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, aya ya kifo cha Rutherford, nukuu na sentensi ya mwisho",
+        "severity": "major",
+        "source_quote": "“by five of the clock in the morning” ... “by five in the morning.”",
+        "suggested_fix": "Badilisha “kufikia saa tano asubuhi” katika sehemu zote mbili kuwa “kufikia saa kumi na moja alfajiri (5:00 asubuhi)”.",
+        "translation_quote": "“kufikia saa tano asubuhi” ... “kufikia saa tano asubuhi.”"
+      },
+      {
+        "location": "translation.html, aya inayoanza “Rutherford aliendelea”",
+        "severity": "major",
+        "source_quote": "With the death of Cromwell, the rule of the commonwealth came to an end",
+        "suggested_fix": "Badilisha “utawala wa jumuiya ya madola” kuwa “utawala wa jamhuri”. Hapa commonwealth ni serikali ya jamhuri iliyotawala kabla ya kurejeshwa kwa ufalme, si Jumuiya ya Madola.",
+        "translation_quote": "Cromwell alipofariki, utawala wa jumuiya ya madola ulifikia mwisho"
+      },
+      {
+        "location": "translation.html, mwisho wa aya kuhusu uteuzi katika St Mary's College",
+        "severity": "minor",
+        "source_quote": "The Lord help and hold up this sad clay.",
+        "suggested_fix": "Rekebisha upatanisho wa kisarufi kuwa “Bwana ausaidie na kuutegemeza udongo huu wenye huzuni.”",
+        "translation_quote": "Bwana aisaidie na kuitegemeza hii udongo yenye huzuni."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}
