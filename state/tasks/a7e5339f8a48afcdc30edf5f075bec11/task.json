@@ -1,0 +1,198 @@
+{
+  "article_id": "34125090-b480-4d63-b13a-33d47470f335",
+  "automatic_previous_task": "c65715dbce9fb3656f3284045b93c0b7",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-5583049e13101ce32dc22cf2b05d7ea2174e7cac76355ba8eca0e9506c5a3c37",
+  "created_at": "2026-12-04T15:27:00+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "html，第4段，马太福音3:11引文",
+      "severity": "major",
+      "source_quote": "whose shoes I am not worthy to bear",
+      "suggested_fix": "将“我就是给他解鞋带也不足”改为“我就是给他提鞋也不配”。",
+      "translation_quote": "我就是给他解鞋带也不足"
+    },
+    {
+      "location": "html，路加福音8:1-3引文及其后关于马利亚得释放的段落",
+      "severity": "major",
+      "source_quote": "Mary called Magdalene, out of whom went seven devils; Mary’s love for Jesus was the result of having been delivered from seven devils.",
+      "suggested_fix": "分别改为“称为抹大拉的马利亚，曾有七个鬼从她身上被赶出去”和“马利亚对耶稣的爱，是她从七个鬼的辖制下得释放的结果”。原译把马利亚写成被鬼赶出、被鬼释放的人，颠倒了动作关系。",
+      "translation_quote": "抹大拉的马利亚，她曾被七个魔鬼赶出；马利亚对耶稣的爱，是从被七个魔鬼所释放而来的结果。"
+    },
+    {
+      "location": "html，路加福音8:1-3引文",
+      "severity": "major",
+      "source_quote": "Joanna the wife of Chuza Herod's steward",
+      "suggested_fix": "改为“希律的家宰苦撒的妻子约亚拿”。",
+      "translation_quote": "希律家宰户古撒的妻子喇合娜"
+    },
+    {
+      "location": "html，以“耶稣来世”开头的段落",
+      "severity": "major",
+      "source_quote": "Jesus’ primary mission in coming to earth",
+      "suggested_fix": "将“耶稣来世的主要任务”改为“耶稣来到世上的主要使命”，避免“来世”所指的死后世界或下一世之义。",
+      "translation_quote": "耶稣来世的主要任务"
+    },
+    {
+      "location": "html，王查看婚筵宾客的段落",
+      "severity": "major",
+      "source_quote": "a man who was not wearing a wedding garment",
+      "suggested_fix": "将“一个没有穿婚筵的人”改为“一个没有穿婚服的人”。",
+      "translation_quote": "一个没有穿婚筵的人"
+    },
+    {
+      "location": "html，亚当·克拉克引文",
+      "severity": "major",
+      "source_quote": "It was this which made the conduct of the person mentioned in the text inexcusable; he might have had a proper marriage garment, if he had applied for it",
+      "suggested_fix": "将引文末句改为“正因如此，经文中所提之人的行为才无可推诿；他若提出请求，本来就能得到合适的婚服。”",
+      "translation_quote": "作文本中所述之人的行为不可原谅；他若申请，就可能有合适的婚服。"
+    },
+    {
+      "location": "html，路加福音7:37-39引文",
+      "severity": "major",
+      "source_quote": "a woman in the city, which was a sinner ... and kissed his feet",
+      "suggested_fix": "将“有一个城里甚是有名的妇人是个罪人”改为“城里有一个妇人，是个罪人”；将“把嘴接住他的脚”改为“亲吻他的脚”。原文没有称她为“甚是有名”，且亲吻的动作须明确译出。",
+      "translation_quote": "有一个城里甚是有名的妇人是个罪人……把嘴接住他的脚"
+    },
+    {
+      "location": "html，以“我们不知道她的名字”开头的段落",
+      "severity": "major",
+      "source_quote": "But she apparently had had a previous encounter with Jesus. ... She anointed Jesus’ feet and washed them with her tears",
+      "suggested_fix": "将“但显然她曾与耶稣有过不寻常的接触”改为“但看来她先前曾与耶稣相遇”；将末句开头改为“她用膏油抹耶稣的脚，又用眼泪洗他的脚”，保留其后的眼泪描述。",
+      "translation_quote": "但显然她曾与耶稣有过不寻常的接触。……她用眼泪洗耶稣的脚"
+    },
+    {
+      "location": "html，末尾圣诗引文",
+      "severity": "major",
+      "source_quote": "save me from its guilt (through forgiveness) and power (through sanctification)",
+      "suggested_fix": "改为“救我脱离罪责（借着赦免）与罪的权势（借着成圣）”。",
+      "translation_quote": "救我脱离其有罪（藉着赦免）与其权势（藉着成圣）"
+    },
+    {
+      "location": "html，以“其中一位门徒”开头的段落",
+      "severity": "minor",
+      "source_quote": "Jesus healed her of evil spirits and infirmities",
+      "suggested_fix": "将“耶稣医治了她的邪灵和疾病”改为“耶稣使她脱离邪灵，并医治了她的疾病”，避免把邪灵本身写成医治对象。",
+      "translation_quote": "耶稣医治了她的邪灵和疾病"
+    },
+    {
+      "location": "html，以“不穿婚服”开头的段落",
+      "severity": "minor",
+      "source_quote": "No one needs to be excluded for lack of proper clothing or any other amenity.",
+      "suggested_fix": "改为“没有人需要因缺少合适的衣服或其他所需之物而被拒之门外”；下一句的“一切所需的设施”相应改为“一切所需之物”。",
+      "translation_quote": "无需因衣着或任何设施而有人被排除。王赐下邀请与一切所需的设施"
+    }
+  ],
+  "id": "a7e5339f8a48afcdc30edf5f075bec11",
+  "issue_id": "377baa09-4d0f-5fa0-a5b2-d1e98807db01",
+  "language": "cmn",
+  "model": "gpt-6-astra",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6-astra",
+  "source_snapshot": "state/sources/21c8641ce0ae285627965ca28d18397c39ccff0fa09ba301857fc1d0049b6b9d.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 1.901263,
+      "review2": 1.861257
+    },
+    "total_reserved_usd": 3.76252,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "b3a0b32450038629cf20919c69af275c4549e0b458e25e2b5d03da547dfb97f7",
+  "translation_model_actual": "gpt-6.1-sol"
+}
