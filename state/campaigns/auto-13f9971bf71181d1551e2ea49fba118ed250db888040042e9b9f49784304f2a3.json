@@ -63916,6 +63916,10 @@
     "version": 2
   },
   "status": "active",
+  "task_counts": {
+    "in_batch": 500,
+    "queued": 500
+  },
   "tasks": [
     "cd2292ca84066d9493990f141923e318",
     "491ede12e51ac4d8f7672dfb37dd46f2",
