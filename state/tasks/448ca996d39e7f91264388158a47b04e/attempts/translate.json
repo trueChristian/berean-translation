@@ -1,0 +1,31 @@
+{
+  "received_at": "2026-12-04T16:24:19+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"45998e60-55d7-45df-b2d8-d42558132407\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/45998e60-55d7-45df-b2d8-d42558132407-1.jpg\\\" alt=\\\"Uma caixa de correio à beira da estrada com o endereço postal da revista\\\">\\n  </figure>\\n  <p><strong>Agradecemos a Deus pelas cartas de conselho e encorajamento que temos recebido. É a única maneira de avaliarmos o nosso progresso. Continuem a enviá-las. O nosso desejo é promover um livre intercâmbio de edificação, inspiração e preocupações espirituais entre nós e vocês, em ambos os sentidos. Assim, podemos transmitir algumas das bênçãos aos outros leitores. Enviem-nos um testemunho para “O Cantinho da Bênção” sobre a bênção de Deus em alguma área de obediência, ou uma pergunta cuja resposta possa edificar a todos, ou algo sobre uma área de crescimento espiritual, ou uma palavra de encorajamento ou conselho acerca de <em>The Remnant</em> ou de qualquer uma das suas seções.</strong></p>\\n  <p><strong>Nota dos editores:</strong> Com relação à última edição, algumas pessoas da congregação local manifestaram preocupação acerca do artigo “Mas Vós Sois a Geração Eleita”, de A. B. Simpson. Nesse artigo, Simpson disse: “A palavra ‘ecclesia’, ou ‘igreja’, significa ‘chamados para fora’, mas Deus está chamando para fora da igreja um corpo ainda mais seleto para ser a Sua noiva”. A objeção era que essas pessoas consideravam que esse ensino diminuía a doutrina da Igreja. Disseram que entendiam que, se uma pessoa era salva, então fazia parte da noiva. Não viam lugar nas Escrituras para dois níveis de cristianismo.</p>\\n  <p><strong>Resposta do editor:</strong> Não tenho certeza de que isso represente inteiramente aquilo em que Simpson acreditava, mas ainda assim considero válida a observação dessas pessoas. É difícil para a cristandade de hoje conciliar a ideia de que “basta crer”, oferecida nas igrejas em geral, com as declarações das Escrituras sobre a salvação, que apresentam contrastes tão marcados, sem meio-termo. Como Jesus disse: <em>“Entrai pela porta estreita, porque larga é a porta e espaçoso é o caminho que conduz à perdição, e muitos são os que entram por ela. Porque estreita é a",
+    "content_bytes": 2285,
+    "content_evidence_truncated": false,
+    "content_sha256": "4cc8b848a723eab53ccbecf9006a43328ae185fd4d4ec7e4a511a8ece1806a46",
+    "finish_reason": "content_filter",
+    "model": "gpt-6-astra",
+    "outcome": "content_filter",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 568,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2605,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 3173
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}
