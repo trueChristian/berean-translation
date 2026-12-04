@@ -2,7 +2,7 @@
 
 Generated from the pinned source catalogue and durable work records. No API call is made by this report.
 
-Generated: 2026-12-04T13:00:58+00:00.
+Generated: 2026-12-04T13:01:44+00:00.
 Published means an accepted translation is exportable here; live deployment is verified separately.
 Target categories are disjoint. Accepted publications remain published during replacement work. Source-stale versions and replacement outcomes are reported separately.
 Ready means source-compatible and exportable here; live deployment is verified separately.
@@ -12,7 +12,7 @@ Observed English revision: `ccefc5a5c3d79409cc78319f94b5490718d30670`
 
 Total target: 23360 article/language pairs. published: 4723 | unstarted: 0 | queued: 9474 | active: 8944 | held without publication: 219.
 
-Last collection: 2026-12-04T12:44:30+00:00; newly published: 1; stop reason: wait_budget_exhausted; submitted batches remaining: 35.
+Last collection: 2026-12-04T13:01:44+00:00; newly published: 0; stop reason: wait_budget_exhausted; submitted batches remaining: 36.
 
 New API batch submissions are spaced by 180 seconds. The next interval opens at 2026-12-04T13:01:21+00:00. Collection, reconciliation and publication continue during this interval.
 
