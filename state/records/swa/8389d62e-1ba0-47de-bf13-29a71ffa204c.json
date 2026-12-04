@@ -20,9 +20,32 @@
       "event": "automatic_requested",
       "previous_task": "ba159ecda184888c821e560dc7683a56",
       "task": "609a26974735929a5f27385e75cbbc57"
+    },
+    {
+      "at": "2026-12-04T09:53:23+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "609a26974735929a5f27385e75cbbc57"
     }
   ],
   "language": "swa",
   "latest_task": "609a26974735929a5f27385e75cbbc57",
-  "published": null
+  "published": {
+    "html_path": "content/swa/articles/8389d62e-1ba0-47de-bf13-29a71ffa204c.html",
+    "html_sha256": "9f032efa3b5f25c854ab0a8e05c4e8740bcb2ffa3947b661a27fd0137358e093",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "14962b7b-2d94-5b43-a4c6-bbb78f074d1a",
+    "metadata_path": "content/swa/articles/8389d62e-1ba0-47de-bf13-29a71ffa204c.json",
+    "metadata_sha256": "b0ce8999808cbd8a33612d42094ccfced72c0d2aac7de00d90bdc4ff9c3ef7a8",
+    "model": "gpt-6.1-sol",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"sw\" dir=\"ltr\" role=\"note\">\n  <p>Makala hii imetafsiriwa kwa akili bandia ya OpenAI (modeli: gpt-6.1-sol) na bado haijahakikiwa na binadamu. Maandishi asilia ya Kiingereza ndiyo toleo lenye mamlaka. Ikiwa kuna shaka kuhusu maana, tafadhali rejelea maandishi asilia ya Kiingereza. <a href=\"/en/articles/8389d62e-1ba0-47de-bf13-29a71ffa204c/\" data-source-article-id=\"8389d62e-1ba0-47de-bf13-29a71ffa204c\" hreflang=\"en\">Maandishi asilia ya Kiingereza</a></p>\n</aside>",
+    "published_at": "2026-12-04T09:53:23+00:00",
+    "quality_score": 98,
+    "review_model": "gpt-6.1-sol",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/cbf793416556696ee72b11d283016eab5bddf2775337c6138a1c2fd40203c25b.json",
+    "task": "609a26974735929a5f27385e75cbbc57",
+    "translation_key": "185b97cda696ff5f8dd7eedb4b0e07b692951558ceb527409cc25fd72f4c7bf1"
+  }
 }
