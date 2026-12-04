@@ -14,7 +14,7 @@ All twenty configured languages participate. **Spending is managed by the owner 
 
 Discovery and collection share one serialized state writer. Manual requests persist unique immutable queue files, so concurrent requests are not lost to GitHub's limited pending-run concurrency queue. Submitted batches can run concurrently. Unknown submissions are reconciled by their stored submission identity and are never blindly resubmitted.
 
-The owner's December 4, 2026 instruction enables continuous processing toward publication. Automatic active-task, admission-page, per-tick campaign, and per-tick batch limits are `null` by default: there is no repository throughput ceiling. Exact article/language selections are grouped into campaigns of up to 1,000 tasks and provider batches of up to 500 requests, subject to payload size, model context, provider limits, and the runner deadline. Admission and submission are interleaved so the provider can start work before the archive is fully admitted. Pair claims still prevent overlap with manual or existing work.
+The owner's instruction enables continuous processing toward publication, with a configurable interval between new paid batch creations. Automatic active-task, admission-page, per-tick campaign, and per-tick batch limits remain `null` by default. Exact article/language selections are grouped into campaigns of up to 1,000 tasks and provider batches of up to 500 requests, subject to payload size, model context, provider limits, and the runner deadline. Admission and submission are interleaved so the provider can start work before the archive is fully admitted. Pair claims still prevent overlap with manual or existing work.
 
 ## Workflows
 
@@ -40,6 +40,12 @@ These are configured schedules, not guaranteed start times. GitHub delivers sche
 4. Read [STATUS.md](STATUS.md) and [RECOVERY.json](RECOVERY.json) for publications, primary progress counters, batches, reported usage, and specific holds.
 
 New manual requests default to **dry_run=true** and have no budget input. A preview makes no paid requests for that selection; it does not suspend other previously requested work. Select **dry_run=false** to process the selected bundle. The owner manages spending with the AI provider and can disable repository Actions or cancel individual campaigns when needed. Stopping a workflow does not cancel batches already accepted by the provider.
+
+### Adjust submission pace
+
+`config/runtime.json` sets `batch_submission_interval_seconds` to **180 seconds**. This is the minimum spacing between new paid batch creation attempts. Set the repository Actions variable **`BEREAN_BATCH_SUBMISSION_INTERVAL_SECONDS`** to a nonnegative whole number of seconds to adjust it without a code change or PR. An unset or blank variable uses the runtime configuration; **`0` disables submission spacing**. Both discovery and collection expose the same variable to their writer and handoff jobs.
+
+The interval applies to all new batches, including queued translations, reviews, corrections, recovery, and manual work. Durable attempt timing survives collector ticks and workflow restarts. Collection and reconciliation continue during the wait, and accepted translations publish immediately. Models, independent review, correction stages, escalation, and acceptance thresholds remain unchanged. Existing provider batches can still finish and incur charges; batch sizes and model prices vary, so spacing does not establish a monetary ceiling. When only submissions waiting for their next interval remain, automatic continuation yields to the scheduled fallback.
 
 ### Choose articles and languages
 

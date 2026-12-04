@@ -10,6 +10,9 @@ on:
 permissions:
   contents: write
 
+env:
+  BEREAN_BATCH_SUBMISSION_INTERVAL_SECONDS: ${{ vars.BEREAN_BATCH_SUBMISSION_INTERVAL_SECONDS }}
+
 jobs:
   discover:
     # Release the shared writer before dispatching the next collector.

@@ -16,6 +16,7 @@
   "max_source_html_bytes": 120000,
   "max_result_bytes": 1000000,
   "max_batches_per_tick": null,
+  "batch_submission_interval_seconds": 180,
   "max_pending_campaigns_per_tick": null,
   "english_route": "/en/articles/{article_id}/",
   "prompt_version": "2.0.0",
