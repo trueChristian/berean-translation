@@ -38,8 +38,8 @@ class WorkflowPublicationTests(unittest.TestCase):
             'group': 'berean-translation-state-writer', 'cancel-in-progress': 'false'})
         self.assertEqual(self.document['on']['schedule'], [{'cron': '7,22,37,52 * * * *'}])
         self.assertEqual(self.document['on']['workflow_run'], {
-            'workflows': ['AI — Translate articles', 'AI — Improve translations',
-                          'AI — Discover English changes'], 'types': ['completed']})
+            'workflows': ['AI — Translate articles', 'AI — Improve translations'],
+            'types': ['completed']})
         self.assertEqual(self.document['on']['push'], {
             'branches': ['main'],
             'paths': ['content/**', 'berean_translation/**', 'config/**', 'prompts/**',

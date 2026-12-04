@@ -71,7 +71,9 @@ class AutonomousWorkflowShellTests(unittest.TestCase):
                                   Loader=yaml.BaseLoader)
             discover_step = next(item for item in discovery['jobs']['discover']['steps']
                                  if item.get('name') == 'Discover and queue authorized translation work')
-            self.assertEqual(discovery['concurrency'], document['jobs']['worker']['concurrency'])
+            self.assertNotIn('concurrency', discovery)
+            self.assertEqual(discovery['jobs']['discover']['concurrency'],
+                             document['jobs']['worker']['concurrency'])
             self.assertNotIn('OPENAI_API_KEY', discover_step['env'])
             self.assertIn('tick --discover-only --publish', discover_step['run'])
             discovery_environment = {key: value for key, value in environment.items()

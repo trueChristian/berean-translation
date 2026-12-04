@@ -24,8 +24,10 @@ class PlainWorkflowTests(unittest.TestCase):
     def test_discovery_and_collection_share_the_serialized_state_writer(self):
         discovery = workflow('ai-discover.yml')
         collection = workflow('ai-worker.yml')
-        self.assertEqual(discovery['concurrency'], collection['jobs']['worker']['concurrency'])
-        self.assertEqual(discovery['concurrency'], {
+        self.assertNotIn('concurrency', discovery)
+        self.assertEqual(discovery['jobs']['discover']['concurrency'],
+                         collection['jobs']['worker']['concurrency'])
+        self.assertEqual(discovery['jobs']['discover']['concurrency'], {
             'group': 'berean-translation-state-writer', 'cancel-in-progress': 'false'})
         self.assertEqual(discovery['permissions'], {'contents': 'write'})
         self.assertEqual(discovery['jobs']['discover']['if'], "github.ref == 'refs/heads/main'")
@@ -43,6 +45,25 @@ class PlainWorkflowTests(unittest.TestCase):
                              for step in discovery['jobs']['discover']['steps'])
         self.assertIn('tick --discover-only --publish', commands)
         self.assertIn('berean_translation validate', commands)
+
+    def test_discovery_explicitly_hands_off_after_validation_and_releasing_writer(self):
+        discovery = workflow('ai-discover.yml')
+        collection = workflow('ai-worker.yml')
+        handoff = discovery['jobs']['continue']
+        self.assertEqual(handoff['needs'], 'discover')
+        for guard in ('success()', "needs.discover.result == 'success'",
+                      "github.ref == 'refs/heads/main'"):
+            self.assertIn(guard, handoff['if'])
+        self.assertEqual(handoff['permissions'], {'contents':'read', 'actions':'write'})
+        self.assertEqual(handoff['concurrency'], collection['jobs']['continue']['concurrency'])
+        self.assertNotEqual(handoff['concurrency'], discovery['jobs']['discover']['concurrency'])
+        checkout, dispatch = handoff['steps']
+        self.assertEqual(checkout['with'], {
+            'ref':'main', 'fetch-depth':'0', 'persist-credentials':'false'})
+        self.assertEqual(dispatch['run'], 'python3 -m berean_translation continue-collection')
+        self.assertEqual(dispatch['env'], {'GH_TOKEN':'${{ github.token }}'})
+        self.assertNotIn(discovery['name'], collection['on']['workflow_run']['workflows'])
+        self.assertNotIn('continue-on-error', str(discovery))
 
     def test_collection_has_no_active_scripture_dependencies(self):
         collection = workflow('ai-worker.yml')
