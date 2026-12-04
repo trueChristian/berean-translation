@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "97d86439066a4383b8f45e40c9dc426e",
   "campaign": "auto-fb960273c1c76935d0ed0c68505440cd4b1f1c0daec7197dc976b5813923baa1",
   "created_at": "2026-11-01T01:46:33+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 7112
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 628,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 490,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5074,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3971,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5702
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "پیراگراف 7، جملہ 1",
+      "location": "Paragraph beginning “یہ دوستی کا کمال ہے”",
       "severity": "major",
       "source_quote": "I give to God, but I can only give to Him only Himself as He has given Himself to me.",
-      "suggested_fix": "میں خدا کو کچھ دیتا ہوں، لیکن اُسے صرف خود اُسی کو دے سکتا ہوں، جس طرح اُس نے اپنے آپ کو مجھے دیا ہے۔",
+      "suggested_fix": "میں خدا کو کچھ دیتا ہوں، لیکن میں اُسے صرف اپنی ذات ہی دے سکتا ہوں، کیونکہ اُس نے اپنی ذات مجھے دی ہے۔",
       "translation_quote": "میں خدا کو کچھ دیتا ہوں، لیکن میں اُسے صرف وہی دے سکتا ہوں جو اُس نے خود مجھے دیا ہے۔"
     }
   ],
+  "finished_at": "2026-12-04T10:35:15+00:00",
   "id": "1c11b9b540d617b6b91db992a300c2e2",
   "issue_id": "0d097077-9f48-4ce1-8074-252258d59d01",
   "language": "urd",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.08777,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "45c04759c5b0f7d8a9038af8cc76e1ff17a52e5b989557b235da9ebe057bb77d",
   "translation_model_actual": "gpt-6-luna"

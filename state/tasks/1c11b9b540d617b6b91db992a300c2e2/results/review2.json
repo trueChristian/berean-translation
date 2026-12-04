@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2931d680-cf6a-4e51-a969-e41e14a1eaef",
+    "response_id": "chatcmpl-ErKqqQYX7UIP0ZcTgQxgqBJ7dg784",
+    "usage": {
+      "completion_tokens": 628,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 490,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5074,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3971,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5702
+    }
+  },
+  "received_at": "2026-12-04T10:35:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “یہ دوستی کا کمال ہے”",
+        "severity": "major",
+        "source_quote": "I give to God, but I can only give to Him only Himself as He has given Himself to me.",
+        "suggested_fix": "میں خدا کو کچھ دیتا ہوں، لیکن میں اُسے صرف اپنی ذات ہی دے سکتا ہوں، کیونکہ اُس نے اپنی ذات مجھے دی ہے۔",
+        "translation_quote": "میں خدا کو کچھ دیتا ہوں، لیکن میں اُسے صرف وہی دے سکتا ہوں جو اُس نے خود مجھے دیا ہے۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}
