@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "3f1793e170714b4cafe4a8806cd97ffb",
   "campaign": "auto-0e67ed810ed687324cba242b6ea716d931439730d50bfd69ac0a2b883681636a",
   "created_at": "2026-12-04T10:23:27+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 13777
       }
+    },
+    {
+      "model": "gpt-6-astra",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 77,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 45,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9257,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8154,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9334
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "translation.html, paragraph beginning שקדו על עבודתכן",
-      "severity": "major",
-      "source_quote": "Don’t be quarrelsome, talkative, light-minded, proud, or surly of speech.",
-      "suggested_fix": "החליפו את ״ריבוניות״ ב״ריבניות״, תוך שמירה על יתר המשפט ועל תגיות הפסקה.",
-      "translation_quote": "אל תהיו ריבוניות, פטפטניות, קלות דעת, גאות או גסות בדיבורכן."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T10:52:23+00:00",
   "id": "cf8f5d2a4db3b4300ebb71afe0e1b704",
   "issue_id": "377baa09-4d0f-5fa0-a5b2-d1e98807db01",
   "language": "heb",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-astra",
+  "review_model_actual": "gpt-6-astra",
   "source_snapshot": "state/sources/eccdba3e3a9e4ccc5d82f838542b8fe66f04a1399c4d03991b86efac69021bc9.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 3.156882,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "9fe63733192a6c2b1a16992f2a220dd14dbfe93f8ff3f2c18b549b1da7db5b88",
   "translation_model_actual": "gpt-6-astra"
