@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T14:45:17+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c5c62fa7-3024-4d4c-9aa9-de190736188c\\\">\\n  <p class=\\\"poem\\\"><strong><em>Rodeado de nubes de aflicción,<br>\\nY tentado a renunciar a toda esperanza,<br>\\nAnhelo con ansias la luz de tu rostro,<br>\\nPara resplandecer en tu belleza.<br>\\nDesalentado por esperar tanto,<br>\\nMe postro a tus pies con mi carga;<br>\\nCon voz quejumbrosa derramo mi canto,<br>\\nY extiendo mis manos hacia Dios.</em></strong></p>\\n  <p class=\\\"poem\\\"><strong><em>Resplandece, Señor, y cesará mi terror;<br>\\nAplica la sangre de la expiación;<br>\\nY condúceme a Jesús para hallar paz,<br>\\nLa Roca más alta que yo.<br>\\nHabla, Salvador, pues dulce es tu voz;<br>\\nEs hermoso contemplar tu presencia;<br>\\nTengo sed de tu Espíritu, con clamores<br>\\nY gemidos que no pueden expresarse.</em></strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Rodeado\"}",
+    "content_bytes": 886,
+    "content_evidence_truncated": false,
+    "content_sha256": "4851d362956a01dc2ce5c1b8f80c522d28684c2b35279ceee1bee9e889d6758b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 440,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 140,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1092,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1089,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1532
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

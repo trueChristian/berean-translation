@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T14:45:26+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b820707c-fd83-47f5-b3da-d1e0aac6db2e\\\">\\n  <p><strong>以下是200多年前，约翰·卫斯理“圣社”的成员在每日个人灵修中自问的22个问题：</strong></p>\\n  <p>我有意或无意地给人留下自己比实际更好的印象吗？换句话说，我是个伪君子吗？</p>\\n  <p>我言行诚实吗？还是会夸大其词？</p>\\n  <p>我会把别人私下告诉我的事，私下转告给另一个人吗？</p>\\n  <p>我是个值得信赖的人吗？</p>\\n  <p>我是否被衣着、朋友、工作或习惯所奴役？</p>\\n  <p>我是否过于在意自己、顾影自怜，或为自己辩解？</p>\\n  <p>今天圣经的话语是否活在我里面？</p>\\n  <p>我每天都留出时间让圣经对我说话吗？</p>\\n  <p>我享受祷告吗？</p>\\n  <p>我最近一次向别人谈起自己的信仰是什么时候？</p>\\n  <p>我会为自己花的钱祷告吗？</p>\\n  <p>我是否按时上床、按时起床？</p>\\n  <p>我有没有在哪件事上违背上帝？</p>\\n  <p>我是否坚持做某件让自己良心不安的事？</p>\\n  <p>我是否在生活的某个方面一败涂地？</p>\\n  <p>我是否嫉妒、不洁、爱批评人、易怒、敏感多疑或不信任人？</p>\\n  <p>我如何打发闲暇时间？</p>\\n  <p>我骄傲吗？</p>\\n  <p>我是否感谢上帝，因为我不像其他人，尤其不像那个轻视税吏的法利赛人？</p>\\n  <p>有没有什么人是我害怕、讨厌、断绝关系、批评、心怀怨恨或不予理会的？如果有，我正在为此做些什么？</p>\\n  <p>我是否总是发牢骚或抱怨？</p>\\n  <p>基督对我来说是真实的吗？</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"自我省察测验\"}",
+    "content_bytes": 1748,
+    "content_evidence_truncated": false,
+    "content_sha256": "783378289fbe689000738f4ea958f55d9d359ad34beb9a40cbe83ada15f5e0db",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 708,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 69,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1343,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1340,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2051
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

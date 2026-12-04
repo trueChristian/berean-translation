@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T14:44:47+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7-1.png\\\" alt=\\\"Noter til Hail to the Lord's Anointed med åtte vers\\\">\\n  </figure>\\n</article>\\n\",\"section\":null,\"subtitle\":\"SALME 72\",\"title\":\"Hill Herrens salvede\"}",
+    "content_bytes": 324,
+    "content_evidence_truncated": false,
+    "content_sha256": "5ab3035a2e7f63959d0a044ba83e3c0441443cf396032f38308d2d4d27e22ce1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 136,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 960,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1096
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T14:45:00+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c802cb5c-a80a-4f32-bd6b-5ec2d5be3670\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/c802cb5c-a80a-4f32-bd6b-5ec2d5be3670-1.png\\\" alt=\\\"Alama za muziki na maneno ya wimbo wa Maji ya Uzima\\\">\\n  </figure>\\n\\n  <p>Haitalindwa na hakimiliki.</p>\\n\\n  <h2>Kuhusu wimbo ulio kwenye ukurasa wa pili ...</h2>\\n  <figure>\\n    <img src=\\\"/images/articles/c802cb5c-a80a-4f32-bd6b-5ec2d5be3670-2.jpg\\\" alt=\\\"Familia ya Hoover ikiwa imekusanyika nje\\\">\\n  </figure>\\n  <p>Timothy na Joan Hoover wanaishi karibu na Myerstown, Pennsylvania, ambako hulima na kuuza mazao ya kilimo-hai. Wao pamoja na watoto wao kumi huhudhuria Harmony Christian Fellowship iliyo karibu.</p>\\n  <p>Wimbo huu ulitungwa asubuhi moja ya Jumapili wakati Timothy alipokwenda kufanya kazi zake ghalani, akiomba, kutafakari na kutafuta mwongozo wa maisha yake. Aliporudi nyumbani akiimba wimbo huu, mke wake akamuuliza, “Nani aliyekufundisha wimbo huo?” Akajibu, “Ni Bwana.”</p>\\n  <p>Kaka yake Timothy, John David, na dada yake, Edna, walisaidia kuandika noti na kupanga sauti za upatanisho.</p>\\n</article>\\n\",\"section\":\"Watu wa Mungu Wanaendelea Kuimba\",\"subtitle\":null,\"title\":\"Maji ya Uzima\"}",
+    "content_bytes": 1202,
+    "content_evidence_truncated": false,
+    "content_sha256": "581231f369a7acae1604c8dd5b8fb73bbaa4462698cbb35bada50137bc96f790",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 426,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1153,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1150,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1579
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T14:45:11+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c802cb5c-a80a-4f32-bd6b-5ec2d5be3670\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/c802cb5c-a80a-4f32-bd6b-5ec2d5be3670-1.png\\\" alt=\\\"Partitura e testo di Living Water\\\">\\n  </figure>\\n\\n  <p>Non soggetto a copyright.</p>\\n\\n  <h2>Informazioni sul canto nella pagina di fronte ...</h2>\\n  <figure>\\n    <img src=\\\"/images/articles/c802cb5c-a80a-4f32-bd6b-5ec2d5be3670-2.jpg\\\" alt=\\\"La famiglia Hoover riunita all’aperto\\\">\\n  </figure>\\n  <p>Timothy e Joan Hoover vivono vicino a Myerstown, in Pennsylvania, dove coltivano e vendono prodotti biologici. Loro e i loro dieci figli frequentano la vicina Harmony Christian Fellowship.</p>\\n  <p>Questo canto nacque una domenica mattina, quando Timothy andò a sbrigare le sue faccende nella stalla, pregando, meditando e cercando una guida per la sua vita. Quando tornò a casa cantando quel canto, sua moglie gli chiese: «Chi ti ha insegnato quel canto?». «È stato il Signore», rispose lui.</p>\\n  <p>Il fratello di Timothy, John David, e sua sorella Edna lo aiutarono con la notazione e l’armonia.</p>\\n</article>\\n\",\"section\":\"Il popolo di Dio continua a cantare\",\"subtitle\":null,\"title\":\"Acqua viva\"}",
+    "content_bytes": 1197,
+    "content_evidence_truncated": false,
+    "content_sha256": "073f6609649b51b3211f4b647c5a06c48645ca8f6154202cd9bbbb7bc6d671e2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 467,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 63,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1150,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1147,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1617
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

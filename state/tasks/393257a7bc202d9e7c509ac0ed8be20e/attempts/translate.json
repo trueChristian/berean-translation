@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T14:45:04+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c5c62fa7-3024-4d4c-9aa9-de190736188c\\\">\\n  <p class=\\\"poem\\\"><strong><em>غم کے بادلوں میں گھرا ہوا،<br>\\nاور ہر امید چھوڑ دینے کے وسوسے میں،<br>\\nمیں تیرے چہرے کی روشنی کے لیے بے تاب ہوں،<br>\\nتاکہ تیرے حسن میں چمک سکوں۔<br>\\nاتنا طویل انتظار کرتے کرتے دل شکستہ،<br>\\nاپنے بوجھ سمیت تیرے قدموں میں گر پڑتا ہوں؛<br>\\nاپنا سارا دکھڑا میں گیت میں بیان کرتا ہوں،<br>\\nاور خدا کی طرف ہاتھ بڑھاتا ہوں۔</em></strong></p>\\n  <p class=\\\"poem\\\"><strong><em>اے خداوند، چمک، تو میرا خوف مٹا دے گا؛<br>\\nکفارہ دینے والا خون مجھ پر لاگو کر؛<br>\\nاور مجھے سکون کے لیے یسوع کے پاس لے چل،<br>\\nوہ چٹان جو مجھ سے بلند ہے۔<br>\\nاے نجات دہندہ، بول، کیونکہ تیری آواز شیریں ہے؛<br>\\nتیری حضوری دیکھنے میں دلکش ہے؛<br>\\nمیں آہوں اور فریادوں کے ساتھ تیرے روح کے لیے پیاسا ہوں،<br>\\nجنہیں لفظوں میں بیان نہیں کیا جا سکتا۔</em></strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"گھرا ہوا\"}",
+    "content_bytes": 1395,
+    "content_evidence_truncated": false,
+    "content_sha256": "60a91405fe2bdffa97681f7eb4ba81c6125aae362fb3b619224e931d8cd25efe",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 373,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1095,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1092,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1468
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T14:44:47+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c802cb5c-a80a-4f32-bd6b-5ec2d5be3670\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/c802cb5c-a80a-4f32-bd6b-5ec2d5be3670-1.png\\\" alt=\\\"‘জীবন্ত জল’ গানের স্বরলিপি ও কথা\\\">\\n  </figure>\\n\\n  <p>কপিরাইটের আওতাভুক্ত নয়।</p>\\n\\n  <h2>পাশের পাতার গানটি সম্পর্কে ...</h2>\\n  <figure>\\n    <img src=\\\"/images/articles/c802cb5c-a80a-4f32-bd6b-5ec2d5be3670-2.jpg\\\" alt=\\\"হুভার পরিবার বাইরে একত্রিত হয়েছে\\\">\\n  </figure>\\n  <p>টিমোথি ও জোয়ান হুভার পেনসিলভানিয়ার মায়ারস্টাউনের কাছে থাকেন, যেখানে তাঁরা জৈব পণ্য চাষ করে বিক্রি করেন। তাঁরা এবং তাঁদের দশ সন্তান কাছাকাছি হারমনি খ্রিস্টীয় ফেলোশিপে যোগ দেন।</p>\\n  <p>এক রবিবার সকালে এই গানটির জন্ম হয়, যখন টিমোথি গোয়ালঘরে তাঁর কাজকর্ম করতে যান এবং নিজের জীবনের জন্য দিকনির্দেশনা চেয়ে প্রার্থনা ও ধ্যান করছিলেন। গানটি গাইতে গাইতে তিনি যখন বাড়ি ফিরলেন, তাঁর স্ত্রী তাঁকে জিজ্ঞেস করলেন, “এই গানটি তোমাকে কে শিখিয়েছে?” “প্রভু,” তিনি উত্তর দিলেন।</p>\\n  <p>টিমোথির ভাই জন ডেভিড ও বোন এডনা স্বরলিপি ও সুরের কাজে সাহায্য করেছিলেন।</p>\\n</article>\\n\",\"section\":\"ঈশ্বরের লোকেরা গান গেয়ে যায়\",\"subtitle\":null,\"title\":\"জীবন্ত জল\"}",
+    "content_bytes": 2251,
+    "content_evidence_truncated": false,
+    "content_sha256": "3ecf8896b65dbf828c6717e15f319cc99f38f71424c4906c5d67c7b1fb9924ba",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 609,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 141,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1155,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1152,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1764
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

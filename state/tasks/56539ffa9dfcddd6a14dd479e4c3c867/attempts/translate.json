@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T14:45:13+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c802cb5c-a80a-4f32-bd6b-5ec2d5be3670\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/c802cb5c-a80a-4f32-bd6b-5ec2d5be3670-1.png\\\" alt=\\\"النوتة الموسيقية وكلمات ترنيمة ماء الحياة\\\">\\n  </figure>\\n\\n  <p>غير خاضع لحقوق النشر.</p>\\n\\n  <h2>عن الترنيمة في الصفحة المقابلة ...</h2>\\n  <figure>\\n    <img src=\\\"/images/articles/c802cb5c-a80a-4f32-bd6b-5ec2d5be3670-2.jpg\\\" alt=\\\"عائلة هوفر مجتمعة في الهواء الطلق\\\">\\n  </figure>\\n  <p>يعيش تيموثي وجوان هوفر بالقرب من مايرزتاون، بنسلفانيا، حيث يزرعان المنتجات العضوية ويبيعانها. ويحضر الزوجان وأطفالهما العشرة جماعة هارموني المسيحية القريبة.</p>\\n  <p>وُلدت هذه الترنيمة في صباح أحد الآحاد، حين ذهب تيموثي إلى الحظيرة للقيام بأعماله، وكان يصلي ويتأمل ويلتمس التوجيه لحياته. وعندما عاد إلى المنزل وهو يغني هذه الترنيمة، سألته زوجته: «من علّمك هذه الترنيمة؟» فأجاب: «الرب».</p>\\n  <p>وساعد شقيق تيموثي، جون ديفيد، وشقيقته إدنا في تدوين النوتة الموسيقية ووضع التناغم.</p>\\n</article>\\n\",\"section\":\"شعب الله يواصل الترنيم\",\"subtitle\":null,\"title\":\"ماء الحياة\"}",
+    "content_bytes": 1554,
+    "content_evidence_truncated": false,
+    "content_sha256": "b731069597a28d55da8330150633db52450dc3b24ca3df2fdfd073af5632b7ba",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 537,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 102,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1155,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1152,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1692
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

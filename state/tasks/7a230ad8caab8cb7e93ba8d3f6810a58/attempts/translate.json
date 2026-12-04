@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T14:45:24+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7-1.png\\\" alt=\\\"〈주님의 기름부음 받은 이를 찬양하라〉의 8절 악보\\\">\\n  </figure>\\n</article>\\n\",\"section\":null,\"subtitle\":\"시편 72편\",\"title\":\"주님의 기름부음 받은 이를 찬양하라\"}",
+    "content_bytes": 375,
+    "content_evidence_truncated": false,
+    "content_sha256": "9166e29272ee0b7a187aa59285471558f166784733a8679e8368383ba0bcc2c9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 242,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 85,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 954,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1196
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

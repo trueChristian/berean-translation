@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T14:44:48+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b820707c-fd83-47f5-b3da-d1e0aac6db2e\\\">\\n  <p><strong>Det här är de 22 frågor som medlemmarna i John Wesleys heliga klubb ställde sig varje dag i sina privata andakter för över 200 år sedan:</strong></p>\\n  <p>Skapar jag medvetet eller omedvetet intrycket att jag är bättre än jag egentligen är? Med andra ord: är jag en hycklare?</p>\\n  <p>Är jag ärlig i allt jag gör och säger, eller överdriver jag?</p>\\n  <p>För jag i förtroende vidare till någon annan något som berättats för mig i förtroende?</p>\\n  <p>Kan man lita på mig?</p>\\n  <p>Är jag slav under kläder, vänner, arbete eller vanor?</p>\\n  <p>Är jag självmedveten, självömkande eller själv rättfärdigande?</p>\\n  <p>Levde Bibeln i mig i dag?</p>\\n  <p>Ger jag den tid att tala till mig varje dag?</p>\\n  <p>Gläder jag mig åt bönen?</p>\\n  <p>När talade jag senast med någon annan om min tro?</p>\\n  <p>Ber jag om de pengar jag spenderar?</p>\\n  <p>Går jag och lägger mig i tid och stiger upp i tid?</p>\\n  <p>Lyder jag inte Gud i något avseende?</p>\\n  <p>Insisterar jag på att göra något som mitt samvete känner sig illa till mods inför?</p>\\n  <p>Är jag besegrad på något område i mitt liv?</p>\\n  <p>Är jag svartsjuk, oren, kritisk, lättirriterad, lättstött eller misstänksam?</p>\\n  <p>Hur använder jag min fritid?</p>\\n  <p>Är jag stolt?</p>\\n  <p>Tackar jag Gud för att jag inte är som andra människor, särskilt som farisén som föraktade publikanen?</p>\\n  <p>Finns det någon som jag fruktar, ogillar, tar avstånd från, kritiserar, hyser agg mot eller nonchalerar? Om så är fallet, vad gör jag åt det?</p>\\n  <p>Muttrar eller klagar jag ständigt?</p>\\n  <p>Är Kristus verklig för mig?</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Ett prov i självrannsakan\"}",
+    "content_bytes": 1850,
+    "content_evidence_truncated": false,
+    "content_sha256": "4775abdf4ed71453778dc451561e63681c1bdb803d622bb7685172c09609760a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 619,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1332,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 1329
+      },
+      "total_tokens": 1951
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

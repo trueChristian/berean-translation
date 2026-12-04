@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T14:45:19+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c802cb5c-a80a-4f32-bd6b-5ec2d5be3670\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/c802cb5c-a80a-4f32-bd6b-5ec2d5be3670-1.png\\\" alt=\\\"생수의 악보와 가사\\\">\\n  </figure>\\n\\n  <p>저작권이 없습니다.</p>\\n\\n  <h2>맞은편 페이지의 노래에 관하여 ...</h2>\\n  <figure>\\n    <img src=\\\"/images/articles/c802cb5c-a80a-4f32-bd6b-5ec2d5be3670-2.jpg\\\" alt=\\\"야외에 모인 후버 가족\\\">\\n  </figure>\\n  <p>티머시와 조앤 후버는 펜실베이니아주 마이어스타운 근처에 살며, 유기농 농산물을 재배해 판매합니다. 이들과 열 자녀는 인근의 하모니 크리스천 펠로십에 다닙니다.</p>\\n  <p>이 노래는 어느 일요일 아침, 티머시가 헛간에서 할 일을 하러 가서 자신의 삶의 방향을 구하며 기도하고 묵상하던 중에 탄생했습니다. 그가 이 노래를 부르며 집으로 돌아오자 아내가 “누가 그 노래를 가르쳐 주었나요?”라고 물었습니다. 그는 “주님이요”라고 대답했습니다.</p>\\n  <p>티머시의 형제 존 데이비드와 자매 에드나가 악보 표기와 화음을 돕었습니다.</p>\\n</article>\",\"section\":\"하나님의 백성은 계속 노래합니다\",\"subtitle\":null,\"title\":\"생수\"}",
+    "content_bytes": 1289,
+    "content_evidence_truncated": false,
+    "content_sha256": "43b49b9f46576a4f9e2a7c6175accb07a3ac8a928e88889ff1c913333d293e81",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 430,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1156,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1153,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1586
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}
