@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9c8e31343783441e9f620692823143cf",
   "campaign": "auto-fca0747094f76117d12dc786f9b30c9dd1559fbffc256bc82357f6ea97be3fec",
   "created_at": "2026-11-12T01:41:12+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 15615
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 78,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 46,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10190,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 10187
+        },
+        "total_tokens": 10268
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html: paragraph immediately preceding the heading «…اپنی ذات کا تحفظ کر رہے ہوں»",
-      "severity": "major",
-      "source_quote": "This anxiety rides on the waves of unbelief",
-      "suggested_fix": "یہ اضطراب ایمان کی کمی کی لہروں پر سوار ہوتا ہے",
-      "translation_quote": "یہ اضطراب بے ایمانی کی لہروں پر سوار ہوتا ہے"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T09:52:59+00:00",
   "id": "e0e8dbf8acc65ba2c214f186265def84",
   "issue_id": "1a7070c9-fd4f-546b-a220-f267ddb8cf5f",
   "language": "urd",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/a5f80ad335a5578b489f5e1ff55175ab3c10942655de5c784af044af1c73c841.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.605702,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "6ba0f430c997b1ea3450b766c83b9abcf64dbdc84cdd47383ef0cebf9766d0dd",
   "translation_model_actual": "gpt-6.1-sol"
