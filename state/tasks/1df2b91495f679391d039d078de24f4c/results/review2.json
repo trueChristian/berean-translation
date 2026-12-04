@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "017f6783-0a55-4a9f-90da-b3035c60753b",
+    "response_id": "chatcmpl-ErK7MhgF2TW2xZ6T320H0e51kOlTP",
+    "usage": {
+      "completion_tokens": 249,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 141,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8363,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7260,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8612
+    }
+  },
+  "received_at": "2026-12-04T09:52:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, p.drop-cap",
+        "severity": "minor",
+        "source_quote": "so he waited the long night through",
+        "suggested_fix": "Ändra ”så han väntade sig igenom den långa natten” till ”så han väntade hela den långa natten”.",
+        "translation_quote": "så han väntade sig igenom den långa natten"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}
