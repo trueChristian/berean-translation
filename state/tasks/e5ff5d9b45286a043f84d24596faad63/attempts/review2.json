@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T07:52:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"“As many of these awakened fathers and mothers have sought to bring their homes under biblical subjection”\",\"suggested_fix\":\"استبدل «إلى إخضاع بيوتهم للكتاب المقدس» بـ «إلى إخضاع بيوتهم لمبادئ الكتاب المقدس» لتوضيح أن المقصود هو الخضوع للتعاليم الكتابية.\",\"translation_quote\":\"«إلى إخضاع بيوتهم للكتاب المقدس»\"},{\"location\":\"Paragraph 5\",\"severity\":\"minor\",\"source_quote\":\"“this cry for help has continued to grow”\",\"suggested_fix\":\"استبدل «استمر هذا الاستغاثة طلبًا للمساعدة في التزايد» بـ «استمر هذا الاستغاثة طلبًا للمساعدة في التزايد»? Better: «ظل هذا النداء طلبًا للمساعدة يتزايد».\",\"translation_quote\":\"«استمر هذا الاستغاثة طلبًا للمساعدة في التزايد»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1092,
+    "content_evidence_truncated": false,
+    "content_sha256": "deb053322ae6ca840115f370f376768f6342e789fedd640827bcaa7ad6885342",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 753,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8447,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8444,
+        "cached_tokens": 0
+      },
+      "total_tokens": 9200
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

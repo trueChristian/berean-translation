@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9cb7c8cffb804c4790d50594074543d8",
   "campaign": "auto-558d2dff8b9c9ac02b164dac83847c25fed924c1dfb0dc305da7e042aea45b99",
   "created_at": "2026-11-30T10:33:37+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 12432
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 753,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8447,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8444,
+          "cached_tokens": 0
+        },
+        "total_tokens": 9200
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning «مع أن هذا الكتاب حافل...»",
-      "severity": "major",
-      "source_quote": "“there is one crucial prerequisite that must be in place before any of his recommendations may be employed successfully, and that is a clear conversion.”",
-      "suggested_fix": "استبدل «وهو اختبار تجديد واضح» بـ «وهو اهتداء واضح» لتوضيح أن المقصود هو اهتداء الشخص، لا خضوعه لاختبار.",
-      "translation_quote": "«وهو اختبار تجديد واضح»"
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "“As many of these awakened fathers and mothers have sought to bring their homes under biblical subjection”",
+      "suggested_fix": "استبدل «إلى إخضاع بيوتهم للكتاب المقدس» بـ «إلى إخضاع بيوتهم لمبادئ الكتاب المقدس» لتوضيح أن المقصود هو الخضوع للتعاليم الكتابية.",
+      "translation_quote": "«إلى إخضاع بيوتهم للكتاب المقدس»"
+    },
+    {
+      "location": "Paragraph 5",
+      "severity": "minor",
+      "source_quote": "“this cry for help has continued to grow”",
+      "suggested_fix": "استبدل «استمر هذا الاستغاثة طلبًا للمساعدة في التزايد» بـ «استمر هذا الاستغاثة طلبًا للمساعدة في التزايد»? Better: «ظل هذا النداء طلبًا للمساعدة يتزايد».",
+      "translation_quote": "«استمر هذا الاستغاثة طلبًا للمساعدة في التزايد»"
     }
   ],
+  "finished_at": "2026-12-04T07:52:33+00:00",
   "id": "e5ff5d9b45286a043f84d24596faad63",
   "issue_id": "14962b7b-2d94-5b43-a4c6-bbb78f074d1a",
   "language": "ara",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.090175,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "6920c856fa2a513b12f21cd4dcd109e9324f88124aabd26e3d963bd6ad2bdda8",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "“As many of these awakened fathers and mothers have sought to bring their homes under biblical subjection”",
+      "suggested_fix": "استبدل «إلى إخضاع بيوتهم للكتاب المقدس» بـ «إلى إخضاع بيوتهم لمبادئ الكتاب المقدس» لتوضيح أن المقصود هو الخضوع للتعاليم الكتابية.",
+      "translation_quote": "«إلى إخضاع بيوتهم للكتاب المقدس»"
+    },
+    {
+      "location": "Paragraph 5",
+      "severity": "minor",
+      "source_quote": "“this cry for help has continued to grow”",
+      "suggested_fix": "استبدل «استمر هذا الاستغاثة طلبًا للمساعدة في التزايد» بـ «استمر هذا الاستغاثة طلبًا للمساعدة في التزايد»? Better: «ظل هذا النداء طلبًا للمساعدة يتزايد».",
+      "translation_quote": "«استمر هذا الاستغاثة طلبًا للمساعدة في التزايد»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}
