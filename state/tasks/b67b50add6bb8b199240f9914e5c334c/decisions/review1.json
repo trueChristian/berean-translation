@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, Absatz beginnend mit „Wir kennen ihren Namen nicht“",
+      "severity": "minor",
+      "source_quote": "But she apparently had had a previous encounter with Jesus.",
+      "suggested_fix": "Doch offenbar war sie Jesus schon zuvor begegnet.",
+      "translation_quote": "Doch offenbar hatte sie Jesus schon zuvor begegnet."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

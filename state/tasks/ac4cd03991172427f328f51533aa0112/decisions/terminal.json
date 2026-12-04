@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, paragraph 8, sentence beginning “Ek maak nie aanspraak”",
+      "severity": "minor",
+      "source_quote": "but he <em>should</em> have believed without seeing Jesus",
+      "suggested_fix": "Replace “hy <em>behoort</em> te geglo het” with “hy <em>behoort</em> te glo het”. Preserve the rest of the sentence.",
+      "translation_quote": "maar hy <em>behoort</em> te geglo het sonder om Jesus te sien"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

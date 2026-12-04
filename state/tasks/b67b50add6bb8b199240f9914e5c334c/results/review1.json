@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-astra",
+    "request_id": "7fc593c9-47ac-4cfd-945f-f7faa3a048e9",
+    "response_id": "chatcmpl-ErKjoZcO7ZP88xDqrAfluSlBALczy",
+    "usage": {
+      "completion_tokens": 144,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 18,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8515,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7412,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8659
+    }
+  },
+  "received_at": "2026-12-04T10:35:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, Absatz beginnend mit „Wir kennen ihren Namen nicht“",
+        "severity": "minor",
+        "source_quote": "But she apparently had had a previous encounter with Jesus.",
+        "suggested_fix": "Doch offenbar war sie Jesus schon zuvor begegnet.",
+        "translation_quote": "Doch offenbar hatte sie Jesus schon zuvor begegnet."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

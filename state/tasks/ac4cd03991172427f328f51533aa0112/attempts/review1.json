@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:35:52+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, paragraph 8, sentence beginning “Ek maak nie aanspraak”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"but he <em>should</em> have believed without seeing Jesus\",\n      \"suggested_fix\": \"Replace “hy <em>behoort</em> te geglo het” with “hy <em>behoort</em> te glo het”. Preserve the rest of the sentence.\",\n      \"translation_quote\": \"maar hy <em>behoort</em> te geglo het sonder om Jesus te sien\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 98\n}",
+    "content_bytes": 548,
+    "content_evidence_truncated": false,
+    "content_sha256": "0c9e494fdfd9ff1ff1de74adcebe1488a7d0a1837a6eced5a3d0155f2a566214",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 187,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 14,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4656,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3553,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4843
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

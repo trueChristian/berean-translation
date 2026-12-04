@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:35:52+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, Absatz beginnend mit „Wir kennen ihren Namen nicht“\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"But she apparently had had a previous encounter with Jesus.\",\n      \"suggested_fix\": \"Doch offenbar war sie Jesus schon zuvor begegnet.\",\n      \"translation_quote\": \"Doch offenbar hatte sie Jesus schon zuvor begegnet.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 99\n}",
+    "content_bytes": 461,
+    "content_evidence_truncated": false,
+    "content_sha256": "ef25bc48a4d9dccbb30180c81178f250d7f62ecf58175274919b83c61669fd7e",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 144,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 18,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8515,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7412,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8659
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}
