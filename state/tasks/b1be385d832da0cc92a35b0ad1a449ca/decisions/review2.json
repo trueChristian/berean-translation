@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, näst sista stycket",
+      "severity": "minor",
+      "source_quote": "a church that is nothing less than completely confident in their GOD",
+      "suggested_fix": "Ändra ”en kyrka som har inget mindre än” till ”en kyrka som inte har något mindre än”. Behåll resten av meningen och dess HTML-markering oförändrade.",
+      "translation_quote": "en kyrka som har inget mindre än <strong>fullständig tillit</strong> till sin GUD"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

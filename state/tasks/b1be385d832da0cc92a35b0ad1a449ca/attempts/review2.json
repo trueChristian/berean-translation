@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T09:52:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, näst sista stycket\",\"severity\":\"minor\",\"source_quote\":\"a church that is nothing less than completely confident in their GOD\",\"suggested_fix\":\"Ändra ”en kyrka som har inget mindre än” till ”en kyrka som inte har något mindre än”. Behåll resten av meningen och dess HTML-markering oförändrade.\",\"translation_quote\":\"en kyrka som har inget mindre än <strong>fullständig tillit</strong> till sin GUD\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 511,
+    "content_evidence_truncated": false,
+    "content_sha256": "d3552ca09c70527cda8cf4aeca6f8fd6000448f25c6124d5ce73a14657c75f4a",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 209,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 74,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8448,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 8445
+      },
+      "total_tokens": 8657
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}
