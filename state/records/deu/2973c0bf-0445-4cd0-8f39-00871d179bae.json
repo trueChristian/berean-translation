@@ -12,9 +12,16 @@
       "event": "not_ready",
       "reason": "Scripture chapter/verse numbers or ranges changed at /article[1]/p[3]; missing: 3:15; extra: 1 Peter 3:15",
       "task": "3ebe297da0cb3bda89bcafc91aee4fa6"
+    },
+    {
+      "at": "2026-12-04T10:41:55+00:00",
+      "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
+      "event": "automatic_requested",
+      "previous_task": "3ebe297da0cb3bda89bcafc91aee4fa6",
+      "task": "f8bddd0eb97e50a1e4d3818ab50765ab"
     }
   ],
   "language": "deu",
-  "latest_task": "3ebe297da0cb3bda89bcafc91aee4fa6",
+  "latest_task": "f8bddd0eb97e50a1e4d3818ab50765ab",
   "published": null
 }

@@ -12,9 +12,16 @@
       "event": "not_ready",
       "reason": "Scripture chapter/verse numbers or ranges changed at /article[1]/p[18]; missing: 9:47; extra: Mark 9:47",
       "task": "912aa761fcc7a0482fc467066d5fd43d"
+    },
+    {
+      "at": "2026-12-04T10:41:49+00:00",
+      "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
+      "event": "automatic_requested",
+      "previous_task": "912aa761fcc7a0482fc467066d5fd43d",
+      "task": "85431e4d77e3603740ca59eb04dd8bbe"
     }
   ],
   "language": "heb",
-  "latest_task": "912aa761fcc7a0482fc467066d5fd43d",
+  "latest_task": "85431e4d77e3603740ca59eb04dd8bbe",
   "published": null
 }

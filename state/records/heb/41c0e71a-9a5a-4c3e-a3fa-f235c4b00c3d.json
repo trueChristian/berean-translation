@@ -12,9 +12,16 @@
       "event": "not_ready",
       "reason": "Scripture chapter/verse numbers or ranges changed at /article[1]/p[1]; missing: 23:27-28; extra: Luke 23:27-28",
       "task": "76a95ab8a8bdf0b44b26b0b4168b7e12"
+    },
+    {
+      "at": "2026-12-04T10:41:55+00:00",
+      "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
+      "event": "automatic_requested",
+      "previous_task": "76a95ab8a8bdf0b44b26b0b4168b7e12",
+      "task": "8a7a235ebc4e2fed7cfc2ba38573a110"
     }
   ],
   "language": "heb",
-  "latest_task": "76a95ab8a8bdf0b44b26b0b4168b7e12",
+  "latest_task": "8a7a235ebc4e2fed7cfc2ba38573a110",
   "published": null
 }

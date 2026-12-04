@@ -12,9 +12,16 @@
       "event": "not_ready",
       "reason": "Forbidden or valueless HTML attribute: ך",
       "task": "390f3103f91fd2b82ab11c99d136cf5f"
+    },
+    {
+      "at": "2026-12-04T10:41:53+00:00",
+      "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
+      "event": "automatic_requested",
+      "previous_task": "390f3103f91fd2b82ab11c99d136cf5f",
+      "task": "ec4a56e872b1942241c69ea1c8ae3e94"
     }
   ],
   "language": "heb",
-  "latest_task": "390f3103f91fd2b82ab11c99d136cf5f",
+  "latest_task": "ec4a56e872b1942241c69ea1c8ae3e94",
   "published": null
 }

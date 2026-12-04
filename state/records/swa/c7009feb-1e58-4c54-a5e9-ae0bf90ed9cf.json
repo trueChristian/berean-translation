@@ -12,9 +12,16 @@
       "event": "not_ready",
       "reason": "Missing, ambiguous, or truncated model response",
       "task": "cbacef9c36bcd9bff195b753e3d20466"
+    },
+    {
+      "at": "2026-12-04T10:41:51+00:00",
+      "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
+      "event": "automatic_requested",
+      "previous_task": "cbacef9c36bcd9bff195b753e3d20466",
+      "task": "edf5e452f74a21d416dcd582367e4d1a"
     }
   ],
   "language": "swa",
-  "latest_task": "cbacef9c36bcd9bff195b753e3d20466",
+  "latest_task": "edf5e452f74a21d416dcd582367e4d1a",
   "published": null
 }

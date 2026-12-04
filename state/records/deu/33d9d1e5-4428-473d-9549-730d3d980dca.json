@@ -12,9 +12,16 @@
       "event": "not_ready",
       "reason": "Scripture attention: quote_words_changed: Candidate Scripture words must exactly equal the retrieved target selections",
       "task": "794cf74fa4581fe9e726907726831306"
+    },
+    {
+      "at": "2026-12-04T10:41:48+00:00",
+      "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
+      "event": "automatic_requested",
+      "previous_task": "794cf74fa4581fe9e726907726831306",
+      "task": "d16d5462577ed7cb160d032d883f98f2"
     }
   ],
   "language": "deu",
-  "latest_task": "794cf74fa4581fe9e726907726831306",
+  "latest_task": "d16d5462577ed7cb160d032d883f98f2",
   "published": null
 }

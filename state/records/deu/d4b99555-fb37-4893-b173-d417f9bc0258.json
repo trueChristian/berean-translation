@@ -12,9 +12,16 @@
       "event": "not_ready",
       "reason": "Scripture chapter/verse numbers or ranges changed at /article[1]/p[21]; missing: 3:13-14; extra: Philippians 3:13-14",
       "task": "589e7392923829c96da865bf5701583f"
+    },
+    {
+      "at": "2026-12-04T10:41:55+00:00",
+      "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
+      "event": "automatic_requested",
+      "previous_task": "589e7392923829c96da865bf5701583f",
+      "task": "a48da2f28914fc450bb4be7a4ea413b5"
     }
   ],
   "language": "deu",
-  "latest_task": "589e7392923829c96da865bf5701583f",
+  "latest_task": "a48da2f28914fc450bb4be7a4ea413b5",
   "published": null
 }

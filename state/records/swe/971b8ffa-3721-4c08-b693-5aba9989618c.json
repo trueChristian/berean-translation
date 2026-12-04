@@ -12,9 +12,16 @@
       "event": "not_ready",
       "reason": "Scripture attention: citation_identity_changed: Quoted Scripture must retain the original book/chapter/verse identity and count",
       "task": "6134ebb324340cdee72aaecf45068154"
+    },
+    {
+      "at": "2026-12-04T10:41:48+00:00",
+      "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
+      "event": "automatic_requested",
+      "previous_task": "6134ebb324340cdee72aaecf45068154",
+      "task": "d44309ef180cfca460b95e2bc4323f5d"
     }
   ],
   "language": "swe",
-  "latest_task": "6134ebb324340cdee72aaecf45068154",
+  "latest_task": "d44309ef180cfca460b95e2bc4323f5d",
   "published": null
 }

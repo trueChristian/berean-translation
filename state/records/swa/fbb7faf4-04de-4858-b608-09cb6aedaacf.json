@@ -12,9 +12,16 @@
       "event": "not_ready",
       "reason": "Forbidden HTML element: phakuna",
       "task": "f5ceea23312f5a71ee842eee178c4ead"
+    },
+    {
+      "at": "2026-12-04T10:41:49+00:00",
+      "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
+      "event": "automatic_requested",
+      "previous_task": "f5ceea23312f5a71ee842eee178c4ead",
+      "task": "a2f429ac1e05d57580b78b50ed518421"
     }
   ],
   "language": "swa",
-  "latest_task": "f5ceea23312f5a71ee842eee178c4ead",
+  "latest_task": "a2f429ac1e05d57580b78b50ed518421",
   "published": null
 }

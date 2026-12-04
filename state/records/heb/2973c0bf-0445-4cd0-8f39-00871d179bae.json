@@ -12,9 +12,16 @@
       "event": "not_ready",
       "reason": "Scripture chapter/verse numbers or ranges changed at /article[1]/p[4]; missing: 21:26, 6:34; extra: Luke 21:26, Matthew 6:34",
       "task": "676b554d5abf664adab402acb658b40c"
+    },
+    {
+      "at": "2026-12-04T10:41:55+00:00",
+      "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
+      "event": "automatic_requested",
+      "previous_task": "676b554d5abf664adab402acb658b40c",
+      "task": "e62b597ad18b144a06853a7f98a455b9"
     }
   ],
   "language": "heb",
-  "latest_task": "676b554d5abf664adab402acb658b40c",
+  "latest_task": "e62b597ad18b144a06853a7f98a455b9",
   "published": null
 }

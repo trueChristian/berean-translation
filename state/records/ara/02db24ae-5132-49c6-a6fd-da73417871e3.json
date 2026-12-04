@@ -12,9 +12,16 @@
       "event": "not_ready",
       "reason": "Image alt text was omitted or invented",
       "task": "77b13db7781c0eddf0576ba3f7493bda"
+    },
+    {
+      "at": "2026-12-04T10:41:51+00:00",
+      "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
+      "event": "automatic_requested",
+      "previous_task": "77b13db7781c0eddf0576ba3f7493bda",
+      "task": "395b7521012a7dd49f7bd41094121fe5"
     }
   ],
   "language": "ara",
-  "latest_task": "77b13db7781c0eddf0576ba3f7493bda",
+  "latest_task": "395b7521012a7dd49f7bd41094121fe5",
   "published": null
 }

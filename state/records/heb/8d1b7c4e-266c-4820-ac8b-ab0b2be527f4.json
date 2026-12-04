@@ -12,9 +12,16 @@
       "event": "not_ready",
       "reason": "Scripture chapter/verse numbers or ranges changed at /article[1]/p[16]; missing: 3:2; extra: 2 Timothy 3:2",
       "task": "7ec4ad644cc6b17fc558b649eb746d76"
+    },
+    {
+      "at": "2026-12-04T10:41:55+00:00",
+      "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
+      "event": "automatic_requested",
+      "previous_task": "7ec4ad644cc6b17fc558b649eb746d76",
+      "task": "6dd438d12fc6a97c18c328c5ecfd0704"
     }
   ],
   "language": "heb",
-  "latest_task": "7ec4ad644cc6b17fc558b649eb746d76",
+  "latest_task": "6dd438d12fc6a97c18c328c5ecfd0704",
   "published": null
 }

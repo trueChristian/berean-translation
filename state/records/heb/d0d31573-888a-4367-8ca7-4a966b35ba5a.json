@@ -12,9 +12,16 @@
       "event": "not_ready",
       "reason": "Scripture chapter/verse numbers or ranges changed at /article[1]/p[9]; missing: 1 John 3:8; extra: 3:8",
       "task": "03e1b65a56c060d4955486b11d7a90cb"
+    },
+    {
+      "at": "2026-12-04T10:41:56+00:00",
+      "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
+      "event": "automatic_requested",
+      "previous_task": "03e1b65a56c060d4955486b11d7a90cb",
+      "task": "caec80528f24fd59e1dddc0616f23867"
     }
   ],
   "language": "heb",
-  "latest_task": "03e1b65a56c060d4955486b11d7a90cb",
+  "latest_task": "caec80528f24fd59e1dddc0616f23867",
   "published": null
 }

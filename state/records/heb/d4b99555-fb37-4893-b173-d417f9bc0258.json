@@ -12,9 +12,16 @@
       "event": "not_ready",
       "reason": "Scripture chapter/verse numbers or ranges changed at /article[1]/p[8]; missing: 9:24; extra: 1 Corinthians 9:24",
       "task": "551a553d5bc918a41bdc3937319ad731"
+    },
+    {
+      "at": "2026-12-04T10:41:55+00:00",
+      "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
+      "event": "automatic_requested",
+      "previous_task": "551a553d5bc918a41bdc3937319ad731",
+      "task": "f44d14a5dcac9fda7b9edbcfe91fa450"
     }
   ],
   "language": "heb",
-  "latest_task": "551a553d5bc918a41bdc3937319ad731",
+  "latest_task": "f44d14a5dcac9fda7b9edbcfe91fa450",
   "published": null
 }

@@ -12,9 +12,16 @@
       "event": "not_ready",
       "reason": "Scripture chapter/verse numbers or ranges changed at /article[1]/p[4]; missing: 12:12; extra: none",
       "task": "bdb227fcf3e98429b8928981a2a37f0d"
+    },
+    {
+      "at": "2026-12-04T10:41:49+00:00",
+      "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
+      "event": "automatic_requested",
+      "previous_task": "bdb227fcf3e98429b8928981a2a37f0d",
+      "task": "6118fd31e2e7088c900a350ecd951651"
     }
   ],
   "language": "deu",
-  "latest_task": "bdb227fcf3e98429b8928981a2a37f0d",
+  "latest_task": "6118fd31e2e7088c900a350ecd951651",
   "published": null
 }

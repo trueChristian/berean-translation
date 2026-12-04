@@ -12,9 +12,16 @@
       "event": "not_ready",
       "reason": "Scripture attention: incomplete_verse_selection: A complete source verse requires its complete target verse",
       "task": "8290835b3abb54db96b81e1ff864acdf"
+    },
+    {
+      "at": "2026-12-04T10:41:48+00:00",
+      "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
+      "event": "automatic_requested",
+      "previous_task": "8290835b3abb54db96b81e1ff864acdf",
+      "task": "7348f050c28a11c8847a1d7332a57185"
     }
   ],
   "language": "ara",
-  "latest_task": "8290835b3abb54db96b81e1ff864acdf",
+  "latest_task": "7348f050c28a11c8847a1d7332a57185",
   "published": null
 }

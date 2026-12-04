@@ -12,9 +12,16 @@
       "event": "not_ready",
       "reason": "Final review failed; no further automatic correction is allowed",
       "task": "f1ae6739b57976acc4fd864078982ba1"
+    },
+    {
+      "at": "2026-12-04T10:41:51+00:00",
+      "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
+      "event": "automatic_requested",
+      "previous_task": "f1ae6739b57976acc4fd864078982ba1",
+      "task": "62f47b3e85c0a96b5495cb5ad4f04902"
     }
   ],
   "language": "urd",
-  "latest_task": "f1ae6739b57976acc4fd864078982ba1",
+  "latest_task": "62f47b3e85c0a96b5495cb5ad4f04902",
   "published": null
 }

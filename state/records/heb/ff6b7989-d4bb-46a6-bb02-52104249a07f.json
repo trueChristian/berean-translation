@@ -12,9 +12,16 @@
       "event": "not_ready",
       "reason": "Scripture chapter/verse numbers or ranges changed at /article[1]/p[10]; missing: Revelation 3:16; extra: John 3:16",
       "task": "26ae9c8ff8ea56381236c69d84f85641"
+    },
+    {
+      "at": "2026-12-04T10:41:56+00:00",
+      "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
+      "event": "automatic_requested",
+      "previous_task": "26ae9c8ff8ea56381236c69d84f85641",
+      "task": "371dcbaf03e5e6e77ef2444297d5d1e9"
     }
   ],
   "language": "heb",
-  "latest_task": "26ae9c8ff8ea56381236c69d84f85641",
+  "latest_task": "371dcbaf03e5e6e77ef2444297d5d1e9",
   "published": null
 }

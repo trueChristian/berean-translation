@@ -12,9 +12,16 @@
       "event": "not_ready",
       "reason": "Scripture chapter/verse numbers or ranges changed at /article[1]/p[37]; missing: 1 John 4:7; extra: 4:7",
       "task": "741d881ad520b76d609c5e0c00859e43"
+    },
+    {
+      "at": "2026-12-04T10:41:54+00:00",
+      "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
+      "event": "automatic_requested",
+      "previous_task": "741d881ad520b76d609c5e0c00859e43",
+      "task": "784f19bb9d1fc6c7fb0acef62edd58eb"
     }
   ],
   "language": "heb",
-  "latest_task": "741d881ad520b76d609c5e0c00859e43",
+  "latest_task": "784f19bb9d1fc6c7fb0acef62edd58eb",
   "published": null
 }

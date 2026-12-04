@@ -12,9 +12,16 @@
       "event": "not_ready",
       "reason": "Scripture attention: unauthorized_omission: Discontinuous target fragments require a source ellipsis",
       "task": "5b2244d734d5de48b1a5fe63d4d886b9"
+    },
+    {
+      "at": "2026-12-04T10:41:48+00:00",
+      "campaign": "auto-9a1c9f5abc738192abeca4b34fa7d345641588916a5feea1956daa13a2bb68d5",
+      "event": "automatic_requested",
+      "previous_task": "5b2244d734d5de48b1a5fe63d4d886b9",
+      "task": "3f9cb47719d3fcf821d2cf95a3a2423b"
     }
   ],
   "language": "kor",
-  "latest_task": "5b2244d734d5de48b1a5fe63d4d886b9",
+  "latest_task": "3f9cb47719d3fcf821d2cf95a3a2423b",
   "published": null
 }
