@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4954a0e5-2d1f-45f5-a359-b180f30a6c94",
+    "response_id": "chatcmpl-ErJqIP8ipnV3zsvbggj8npZIJ0QHq",
+    "usage": {
+      "completion_tokens": 788,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 653,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8346,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7243,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9134
+    }
+  },
+  "received_at": "2026-12-04T09:35:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Alinea die begint met ‘Broeder Denny wijdt twee volledige hoofdstukken…’",
+        "severity": "major",
+        "source_quote": "“godly spanking”",
+        "suggested_fix": "Vervang ‘godvruchtige afranseling’ door ‘godvruchtige tik’ om de betekenis van ‘spanking’ weer te geven zonder de zwaardere betekenis van ‘afranseling’.",
+        "translation_quote": "‘godvruchtige afranseling’"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

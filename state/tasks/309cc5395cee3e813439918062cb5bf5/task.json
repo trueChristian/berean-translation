@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "d254fb23addb4c9196691f59eb7e3291",
   "campaign": "auto-8564a44c9f4474651d1cc8ae87d4e93ec36ed2f37b925943cdde2a0fde5f1b6f",
   "created_at": "2026-12-03T09:11:57+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 7992
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 788,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 653,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8346,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7243,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9134
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Alinea die begint met ‘Broeder Denny wijdt twee volledige hoofdstukken…’",
+      "severity": "major",
+      "source_quote": "“godly spanking”",
+      "suggested_fix": "Vervang ‘godvruchtige afranseling’ door ‘godvruchtige tik’ om de betekenis van ‘spanking’ weer te geven zonder de zwaardere betekenis van ‘afranseling’.",
+      "translation_quote": "‘godvruchtige afranseling’"
+    }
+  ],
   "id": "309cc5395cee3e813439918062cb5bf5",
   "issue_id": "14962b7b-2d94-5b43-a4c6-bbb78f074d1a",
   "language": "nld",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/472a699a4e84fccadc987ccf322e65a6edc4c6cf6fc0eb3890e2d694249f493a.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.090169,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "6920c856fa2a513b12f21cd4dcd109e9324f88124aabd26e3d963bd6ad2bdda8",
   "translation_model_actual": "gpt-6-luna"
