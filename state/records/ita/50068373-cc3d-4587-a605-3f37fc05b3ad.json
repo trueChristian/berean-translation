@@ -12,10 +12,17 @@
       "event": "complete",
       "reason": null,
       "task": "1e15d1b61ce0b90265b20befc4157456"
+    },
+    {
+      "at": "2026-12-04T11:00:36+00:00",
+      "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
+      "event": "automatic_requested",
+      "previous_task": "1e15d1b61ce0b90265b20befc4157456",
+      "task": "4cea08b3fb9787e0ecabf90b109452d4"
     }
   ],
   "language": "ita",
-  "latest_task": "1e15d1b61ce0b90265b20befc4157456",
+  "latest_task": "4cea08b3fb9787e0ecabf90b109452d4",
   "published": {
     "html_path": "content/ita/articles/50068373-cc3d-4587-a605-3f37fc05b3ad.html",
     "html_sha256": "ad5a8a66983cf487da2cfdd4087471d276209210258eb1f8b5b32466994550b4",
