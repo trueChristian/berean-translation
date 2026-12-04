@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T19:28:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph quoting Romans 7:15\",\"severity\":\"major\",\"source_quote\":\"“For that which I do I allow not”\",\"suggested_fix\":\"Replace the opening of the quotation with wording meaning “For I do not approve what I do,” for example: «کیونکہ جس کام کو میں کرتا ہوں اسے پسند نہیں کرتا»۔\",\"translation_quote\":\"”کیونکہ جس کام کو میں کرتا ہوں اسے نہیں جانتا“\"},{\"location\":\"HTML, final paragraph, quotation of Romans 10:17\",\"severity\":\"major\",\"source_quote\":\"“So then faith cometh by hearing, and hearing by the word of God”\",\"suggested_fix\":\"Change «مسیح کے کلام سے» to «خدا کے کلام سے» so the quotation matches the source.\",\"translation_quote\":\"”پس ایمان سننے سے پیدا ہوتا ہے اور سننا مسیح کے کلام سے“\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 940,
+    "content_evidence_truncated": false,
+    "content_sha256": "a9eeaf31a35223b54d3b687dea535228b5285327c2525f27a677e04f562919c8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 898,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 676,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10996,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9893,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11894
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}
