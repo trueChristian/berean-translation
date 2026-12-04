@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "176dae4e-b41c-4d51-b1f2-13a4974b7ff2",
+    "response_id": "chatcmpl-ErKILatcxZti1dLXK5vGLdul9LpGI",
+    "usage": {
+      "completion_tokens": 1176,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 969,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 25970,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 24867,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 27146
+    }
+  },
+  "received_at": "2026-12-04T10:17:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Heilige Geest en vuur, paragraph 2",
+        "severity": "minor",
+        "source_quote": "“A fire of divine love was lit within them, purging out the old self-centeredness.”",
+        "suggested_fix": "Change “de oude egocentrisme” to “het oude egocentrisme”.",
+        "translation_quote": "“In hen werd een vuur van goddelijke liefde ontstoken, dat de oude egocentrisme uitbrandde.”"
+      },
+      {
+        "location": "Het probleem en de belofte, paragraph beginning “Met andere woorden”",
+        "severity": "minor",
+        "source_quote": "“the infilling of God’s Spirit back into the human heart”",
+        "suggested_fix": "Change “de menselijke hart” to “het menselijke hart”.",
+        "translation_quote": "“dat Gods Geest de menselijke hart opnieuw vervulde.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

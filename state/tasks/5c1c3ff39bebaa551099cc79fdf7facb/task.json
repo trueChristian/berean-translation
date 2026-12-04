@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "0b8189086d20911858e071ead863e7297aed15c9e18de4267fa03d9eed96e933",
   "base_metadata_sha256": "e782e74ae5097c34db234b8d5df26fb42f3393aae7140e363e951d01a8230bc0",
-  "batch": "78f83f214bba4a30934bc7a5b39ca411",
   "campaign": "auto-fd9e0830f0631c7e661e4148032632f128cd3d9772b1b9beedff377bf017fd17",
   "created_at": "2026-10-31T11:06:30+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 25645
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1176,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 969,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 25970,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 24867,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 27146
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Heilige Geest en vuur, paragraph 2",
+      "severity": "minor",
+      "source_quote": "“A fire of divine love was lit within them, purging out the old self-centeredness.”",
+      "suggested_fix": "Change “de oude egocentrisme” to “het oude egocentrisme”.",
+      "translation_quote": "“In hen werd een vuur van goddelijke liefde ontstoken, dat de oude egocentrisme uitbrandde.”"
+    },
+    {
+      "location": "Het probleem en de belofte, paragraph beginning “Met andere woorden”",
+      "severity": "minor",
+      "source_quote": "“the infilling of God’s Spirit back into the human heart”",
+      "suggested_fix": "Change “de menselijke hart” to “het menselijke hart”.",
+      "translation_quote": "“dat Gods Geest de menselijke hart opnieuw vervulde.”"
+    }
+  ],
+  "finished_at": "2026-12-04T10:17:04+00:00",
   "id": "5c1c3ff39bebaa551099cc79fdf7facb",
   "issue_id": "05538f8e-6560-5f96-b313-890e87c05daf",
   "language": "nld",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/11b94d8a8e8a81e67a7fd3c0c4b463dbf9b119ac25d58f9d05d02c6535fa9d79.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.139934,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "ecc35e8cd4c57e2b467ba1c07b4baf9d8db122db80e2c80ae9e2a166783c3de1",
   "translation_model_actual": "gpt-6-luna"
