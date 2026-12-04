@@ -25,9 +25,16 @@
       "event": "not_ready",
       "reason": "Article UUID mismatch",
       "task": "494a378422ec611a54f9300ba57ab7ff"
+    },
+    {
+      "at": "2026-12-04T12:22:42+00:00",
+      "campaign": "auto-bfc48eb895289bf5b66d2fb5b7bd687c7eeee396f57af8301d72d336bc5f035c",
+      "event": "automatic_requested",
+      "previous_task": "494a378422ec611a54f9300ba57ab7ff",
+      "task": "66669d39975802da26c4198e9d1b1f30"
     }
   ],
   "language": "ara",
-  "latest_task": "494a378422ec611a54f9300ba57ab7ff",
+  "latest_task": "66669d39975802da26c4198e9d1b1f30",
   "published": null
 }

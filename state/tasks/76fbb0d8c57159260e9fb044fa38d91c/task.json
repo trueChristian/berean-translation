@@ -1,0 +1,158 @@
+{
+  "article_id": "a5c73ca1-d6f7-4c61-a33d-cbf8de22b7f3",
+  "automatic_previous_task": "d24026d6c4ba30e525723aff6665ff7c",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "batch": "51e0cecbd74d4e26a0a63262fb9f9dba",
+  "campaign": "auto-bfc48eb895289bf5b66d2fb5b7bd687c7eeee396f57af8301d72d336bc5f035c",
+  "created_at": "2026-12-04T12:22:41+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "translation.html, παράγραφος 2",
+      "severity": "minor",
+      "source_quote": "With new ball bearings",
+      "suggested_fix": "Αντικαταστήστε το «Με καινούργιους ρουλεμάν» με «Με καινούργια ρουλεμάν».",
+      "translation_quote": "Με καινούργιους ρουλεμάν"
+    },
+    {
+      "location": "translation.html, παράγραφοι 6–7",
+      "severity": "minor",
+      "source_quote": "whose bike is really the fastest; where the other boys were sitting",
+      "suggested_fix": "Αντικαταστήστε το «ποιος ποδήλατο» με «ποιανού το ποδήλατο» και το «όπου καθόταν τα άλλα αγόρια» με «όπου κάθονταν τα άλλα αγόρια».",
+      "translation_quote": "ποιος ποδήλατο είναι πραγματικά το πιο γρήγορο· όπου καθόταν τα άλλα αγόρια"
+    },
+    {
+      "location": "translation.html, παράγραφοι 9–10",
+      "severity": "minor",
+      "source_quote": "around the silo; the passing bicycle hit the dog",
+      "suggested_fix": "Αντικαταστήστε το «γύρω από τον σιλό» με «γύρω από το σιλό» και το «το προσπερνώντας ποδήλατο» με «το ποδήλατο που προσπερνούσε».",
+      "translation_quote": "γύρω από τον σιλό· το προσπερνώντας ποδήλατο χτύπησε το σκυλί"
+    },
+    {
+      "location": "translation.html, παράγραφος 11",
+      "severity": "minor",
+      "source_quote": "They were lying on a heap",
+      "suggested_fix": "Αντικαταστήστε το «Ξαπλώθηκαν σε μια στοίβα» με «Ήταν πεσμένα το ένα πάνω στο άλλο».",
+      "translation_quote": "Ξαπλώθηκαν σε μια στοίβα"
+    },
+    {
+      "location": "translation.html, παράγραφος 14",
+      "severity": "minor",
+      "source_quote": "bragging and showing off usually comes to a crashing end",
+      "suggested_fix": "Αντικαταστήστε το «το καυχημένο και το επιδεικτικό συνήθως καταλήγουν σε συντριπτικό τέλος» με «οι καυχησιές και οι επιδείξεις συνήθως καταλήγουν σε καταστροφή».",
+      "translation_quote": "το καυχημένο και το επιδεικτικό συνήθως καταλήγουν σε συντριπτικό τέλος"
+    }
+  ],
+  "id": "76fbb0d8c57159260e9fb044fa38d91c",
+  "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
+  "language": "ell",
+  "model": "gpt-6-astra",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 1,
+  "review_model": "gpt-6-astra",
+  "source_snapshot": "state/sources/b3f16398a20747d67e66eb67dbc050ebc81f356a674a0f664b03d16556ad5ae2.json",
+  "stage": "review1",
+  "stage_budget": {
+    "initial_stage": "review1",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 1.360832,
+      "review1": 0.542588,
+      "review2": 2.000438
+    },
+    "total_reserved_usd": 3.903858,
+    "version": 1
+  },
+  "status": "in_batch",
+  "translation_attempts": 0,
+  "translation_key": "b2d358ce80d345919a9aeec61b0c0a38e5f8adb553e707efe8d7b1d08ee3bf17",
+  "translation_model_actual": "gpt-5-mini-2025-08-07"
+}

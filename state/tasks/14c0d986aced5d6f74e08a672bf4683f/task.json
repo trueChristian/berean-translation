@@ -1,0 +1,144 @@
+{
+  "article_id": "47fbbdc9-6663-49d8-96d7-b5a6ecb8d689",
+  "automatic_previous_task": "b665c2ec04f14cda5bccfb13c9d019fa",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "batch": "51e0cecbd74d4e26a0a63262fb9f9dba",
+  "campaign": "auto-bfc48eb895289bf5b66d2fb5b7bd687c7eeee396f57af8301d72d336bc5f035c",
+  "created_at": "2026-12-04T12:22:41+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "translation.html, styckena om pärmen, barnens förmåga och dagliga vanor",
+      "severity": "minor",
+      "source_quote": "I use a paper clip … Don’t assume … It is too valuable to skip.",
+      "suggested_fix": "Ändra ”en gem” till ”ett gem”, ”göra. anta inte” till ”göra. Anta inte” och ”för att hoppas över” till ”för att hoppa över”.",
+      "translation_quote": "Jag använder en gem … göra. anta inte … Det är för värdefullt för att hoppas över."
+    },
+    {
+      "location": "translation.html, styckena om barnens talförmåga och belöningar",
+      "severity": "minor",
+      "source_quote": "verbal Bible memory was hardly possible … Back-to-school sales",
+      "suggested_fix": "Ersätt ”muntligt bibelminne var knappt möjligt” med ”det var knappast möjligt för dem att lära sig bibeltexter utantill och återge dem muntligt” och ”Tillbaka-till-skolan-reor” med ”Skolstartsreor”.",
+      "translation_quote": "muntligt bibelminne var knappt möjligt … Tillbaka-till-skolan-reor"
+    },
+    {
+      "location": "translation.html, citatet ur Femte Moseboken 6:5-7",
+      "severity": "minor",
+      "source_quote": "<strong>thou shalt love the LORD thy God</strong> … <strong>these words, which I command thee this day, shall be in thine heart:</strong> … <strong>thou shalt teach them diligently unto thy children,</strong>",
+      "suggested_fix": "Återställ de tre <strong>-markeringarna kring motsvarande svenska fraser: ”du skall älska HERREN, din Gud”, ”dessa ord, som jag i dag bjuder dig, skola vara i ditt hjärta;” och ”du skall inpränta dem i dina barn,”. Behåll det omgivande <em>-elementet.",
+      "translation_quote": "du skall älska HERREN, din Gud … dessa ord, som jag i dag bjuder dig, skola vara i ditt hjärta; … du skall inpränta dem i dina barn,"
+    }
+  ],
+  "id": "14c0d986aced5d6f74e08a672bf4683f",
+  "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
+  "language": "swe",
+  "model": "gpt-6-astra",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 1,
+  "review_model": "gpt-6-astra",
+  "source_snapshot": "state/sources/f34407a6165fb7e7a04ea7f397fc8013deb4a8e803dafc6f028dc9f7c426249a.json",
+  "stage": "review1",
+  "stage_budget": {
+    "initial_stage": "review1",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 1.415313,
+      "review1": 0.597069,
+      "review2": 2.037132
+    },
+    "total_reserved_usd": 4.049514,
+    "version": 1
+  },
+  "status": "in_batch",
+  "translation_attempts": 0,
+  "translation_key": "acee92c005287a538cca2ea8301c5c01a8922523349a8b855f3e2b33bcddbab6",
+  "translation_model_actual": "gpt-5-mini-2025-08-07"
+}
