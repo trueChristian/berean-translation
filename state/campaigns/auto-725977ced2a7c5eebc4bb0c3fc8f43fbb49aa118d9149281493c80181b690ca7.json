@@ -64442,7 +64442,8 @@
   },
   "status": "active",
   "task_counts": {
-    "in_batch": 1000
+    "in_batch": 500,
+    "queued": 500
   },
   "tasks": [
     "da565e74b675e9ae5fc17bc8892d2efe",
