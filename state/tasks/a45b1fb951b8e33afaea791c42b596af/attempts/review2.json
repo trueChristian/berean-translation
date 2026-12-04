@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T09:04:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, παράγραφος που αρχίζει «Όταν ήταν περίπου έξι μηνών»\",\"severity\":\"minor\",\"source_quote\":\"We requested an anointing by our ministry.\",\"suggested_fix\":\"Αντικαταστήστε το «τους διακόνους της εκκλησίας μας» με «τους λειτουργούς της εκκλησίας μας».\",\"translation_quote\":\"Ζητήσαμε από τους διακόνους της εκκλησίας μας να τον αλείψουν με λάδι.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 617,
+    "content_evidence_truncated": false,
+    "content_sha256": "5413325514dda94bf857f510e2962b5f28d25d2fa8aee70fa7df952a8077d2b0",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 254,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 117,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 19321,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 18218,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 19575
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 1
+}

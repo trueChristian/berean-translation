@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, παράγραφος που αρχίζει «Όταν ήταν περίπου έξι μηνών»",
+      "severity": "minor",
+      "source_quote": "We requested an anointing by our ministry.",
+      "suggested_fix": "Αντικαταστήστε το «τους διακόνους της εκκλησίας μας» με «τους λειτουργούς της εκκλησίας μας».",
+      "translation_quote": "Ζητήσαμε από τους διακόνους της εκκλησίας μας να τον αλείψουν με λάδι."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}
