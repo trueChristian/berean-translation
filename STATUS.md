@@ -2,7 +2,7 @@
 
 Generated from the pinned source catalogue and durable work records. No API call is made by this report.
 
-Generated: 2026-12-04T09:27:50+00:00.
+Generated: 2026-12-04T09:28:34+00:00.
 Published means an accepted translation is exportable here; live deployment is verified separately.
 Target categories are disjoint. Accepted publications remain published during replacement work. Source-stale versions and replacement outcomes are reported separately.
 Ready means source-compatible and exportable here; live deployment is verified separately.
@@ -12,7 +12,7 @@ Observed English revision: `ccefc5a5c3d79409cc78319f94b5490718d30670`
 
 Total target: 23360 article/language pairs. published: 4136 | unstarted: 0 | queued: 18951 | active: 35 | held without publication: 238.
 
-Last collection: 2026-12-04T09:12:47+00:00; newly published: 12; stop reason: wait_budget_exhausted; submitted batches remaining: 27.
+Last collection: 2026-12-04T09:28:34+00:00; newly published: 4; stop reason: wait_budget_exhausted; submitted batches remaining: 33.
 
 | Issue selector | Articles | Published / target | Unstarted | Queued / admission | Active | Held without publication | Source stale | Failed replacements |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
