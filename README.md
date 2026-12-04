@@ -14,7 +14,7 @@ All twenty configured languages participate. **Spending is managed by the owner 
 
 Discovery and collection share one serialized state writer. Manual requests persist unique immutable queue files, so concurrent requests are not lost to GitHub's limited pending-run concurrency queue. Submitted batches can run concurrently. Unknown submissions are reconciled by their stored submission identity and are never blindly resubmitted.
 
-The automatic `max_active_tasks` allowance is 50 active automatic tasks, separate from manual campaigns. Manual work does not consume those slots; article/language claims still prevent overlap. Concurrency, payload/context limits, bounded correction, and quality checks remain operational controls, not dollar budgets.
+The owner's December 4, 2026 instruction enables continuous processing toward publication. Automatic active-task, admission-page, per-tick campaign, and per-tick batch limits are `null` by default: there is no repository throughput ceiling. Exact article/language selections are grouped into campaigns of up to 1,000 tasks and provider batches of up to 500 requests, subject to payload size, model context, provider limits, and the runner deadline. Admission and submission are interleaved so the provider can start work before the archive is fully admitted. Pair claims still prevent overlap with manual or existing work.
 
 ## Workflows
 
@@ -23,8 +23,8 @@ Only five workflows are active:
 | Workflow | Responsibility | Schedule or trigger |
 | --- | --- | --- |
 | **AI — Translate articles** | Select an issue, languages, and models; persist a translation bundle. | Manual dispatch; free preview is the default. |
-| **AI — Discover English changes** | Discover upstream English changes and queue automatic work within its standing authority. | Scheduled hourly at minute 3, or manual dispatch. |
-| **AI — Collect and continue** | Submit authorized work, poll results, validate/correct, publish, recover eligible candidates, and perform explicit maintenance. | Automatic continuation while work remains; scheduled every 15 minutes as a fallback; successful manual/discovery workflows; published human edits; manual dispatch. |
+| **AI — Discover English changes** | Discover upstream English changes, queue automatic work, and explicitly hand it to collection. | Scheduled hourly at minute 3, collector handoff, or manual dispatch. |
+| **AI — Collect and continue** | Submit authorized work, poll results, validate/correct, publish, recover unfinished candidates, and perform explicit maintenance. | Explicit worker/discovery continuation while work remains; scheduled every 15 minutes as a fallback; successful manual workflows; published human edits; manual dispatch. |
 | **AI — Improve translations** | Review existing publications against English with stronger models; validate accepted replacements at 98. Saved unpublished candidates use the ordinary 95 threshold. | Manual dispatch; free preview is the default. |
 | **Translation runtime checks** | Run offline regression tests, dependency contract checks, and repository/source validation. | Pull requests, pushes to main, or manual dispatch; no paid requests. |
 
@@ -36,7 +36,7 @@ These are configured schedules, not guaranteed start times. GitHub delivers sche
 
 1. Merge the reviewed implementation into `main`. Production workflows use trusted `main`; a pull request does not activate them.
 2. Ensure the repository Actions secret **`OPENAI_API_KEY`** is set and Actions can commit runtime changes with `contents: write`. Manual enqueuers and discovery do not receive the OpenAI secret.
-3. Run **AI — Discover English changes**, then **AI — Collect and continue** if immediate pickup is wanted. Their configured schedules request subsequent runs automatically; start times remain best effort.
+3. Run **AI — Discover English changes** for immediate pickup. Its validated handoff starts **AI — Collect and continue** when work is actionable. Their configured schedules remain fallbacks; start times remain best effort.
 4. Read [STATUS.md](STATUS.md) and [RECOVERY.json](RECOVERY.json) for publications, primary progress counters, batches, reported usage, and specific holds.
 
 New manual requests default to **dry_run=true** and have no budget input. A preview makes no paid requests for that selection; it does not suspend other previously requested work. Select **dry_run=false** to process the selected bundle. The owner manages spending with the AI provider and can disable repository Actions or cancel individual campaigns when needed. Stopping a workflow does not cancel batches already accepted by the provider.
@@ -45,19 +45,19 @@ New manual requests default to **dry_run=true** and have no budget input. A prev
 
 Use the language dropdown for one code or **all**, or override it with a comma-separated **languages** list such as `afr,deu,spa`. Registered language-tag aliases are accepted. Duplicate aliases for one language are rejected.
 
-The issue selector supports **next**, **all**, **outstanding**, and **custom**. Supply comma-separated issue `source_id` values or UUIDs from `STATUS.md` or `state/source.json` in **issues** to override that preset. **next** selects the first catalogue issue with eligible work; it does not infer chronology from a seasonal label. Up to 1,000 article/language tasks can be selected in one manual request; automatic bounded pages continue through the whole archive.
+The issue selector supports **next**, **all**, **outstanding**, and **custom**. Supply comma-separated issue `source_id` values or UUIDs from `STATUS.md` or `state/source.json` in **issues** to override that preset. **next** selects the first catalogue issue with eligible work; it does not infer chronology from a seasonal label. Up to 1,000 article/language tasks can be selected in one manual request; automatic exact-pair groups continue through the whole archive without a total selection limit.
 
 Manual translation and its independent reviewer default to **gpt-6-luna**. Optional improvement and its independent validation default to **gpt-6.1-sol**. Models, context limits, and rates are frozen from `config/models.json` at acceptance. Existing accepted requests retain their original paid authorization, models, and history.
 
 ## Translation, review, and improvement
 
-The normal path is a translation, independent review, and publication at 95. A failed review can receive one correction followed by final review. At most two translation/correction requests and two reviews are submitted per task. The model receives the complete English article, context-preservation instructions, and configured terminology guidance. It must preserve meaning, negation, attribution, names, references, headings, paragraphs, images, captions, notes, and metadata; it must not summarize or invent.
+The normal path is a translation, independent review, and publication at 95. A failed review can receive one correction followed by final review. At most two translation/correction requests and two reviews are submitted per task. If that task remains unfinished, automatic recovery creates a new successor task and continues until acceptance, explicit cancellation, human ownership, or an unresolved external prerequisite. Historical attempt counts are never reset. The model receives the complete English article, context-preservation instructions, and configured terminology guidance. It must preserve meaning, negation, attribution, names, references, headings, paragraphs, images, captions, notes, and metadata; it must not summarize or invent.
 
 Each stage is submitted with a `24h` Batch completion window. Translation, review, correction, and final review use separate batches, so completing an article can span multiple windows plus collection delays.
 
 There is no special Scripture acceptance layer. Ordinary meaning review still checks quotations as article prose. Basic technical checks still reject incomplete responses, unsafe or malformed HTML, changed article identities or image URLs, missing substantive content, refusals, and invalid JSON. A score at the threshold does not excuse a substantive meaning error. Contradictory no-change reviewer findings are not automatically treated as substantive rejection evidence.
 
-Existing held candidates are reconsidered through the plain-translation policy. Saved candidates receive review before paying for another translation. Retired Scripture holds no longer require editions or evidence. Migration adds auditable processing events and preserves original requests, candidates, paid attempts, and findings. Uncertain provider outcomes and refusals are not silently converted into accepted work.
+Existing held candidates are reconsidered through the plain-translation policy. Saved candidates receive review before paying for another translation. Useful review findings drive correction; repeated unchanged candidates or defects trigger a fresh translation. Recovery starts with the registered `gpt-6.1-sol` settings and escalates repeated failures or known refusals to the registered `gpt-6-astra` settings. Truncated or incomplete responses receive more output room, bounded by the selected model's capability. Retired Scripture holds no longer require editions or evidence. Recovery preserves original requests, candidates, paid attempts, and findings. Every successor still needs ordinary validation and independent review.
 
 Optional improvement compares the existing accepted translation with original English and uses the 98 threshold. The current public translation remains available while a proposed replacement is processed. An accepted improvement archives the previous version and replaces the public files; a failed improvement leaves the previous publication available. Human-edited pairs remain permanently protected from AI replacement.
 
@@ -71,7 +71,7 @@ Reports include collection timing and provider state. A successful collector run
 
 English editors change HTML and canonical catalogue metadata in `berean-voice` and commit normally. They do not regenerate manifests, maintain hashes, or copy revisions into this repository. Discovery reads `index.json` and the format-2.0 catalogue, ignores source `manifest.json` and `navigation.json`, and computes translation-owned fingerprints from a coherent English checkout.
 
-The translation output remains `content/<code>/articles/<original-uuid>.html` with its matching `.json` sidecar. The sidecar contains translated `title`, `subtitle`, and `section`, preserving absent or empty values. Images remain shared `/images/articles/<uuid>-<sequence>.<ext>` URLs. No English articles, images, website, or database are duplicated here.
+The translation output remains `content/<code>/articles/<original-uuid>.html` with its matching `.json` sidecar. The sidecar contains translated `title`, `subtitle`, and `section`, preserving absent or empty values. Images remain shared `/images/articles/<uuid>-<sequence>.<ext>` URLs. Standard accessibility attributes such as `role` and `aria-labelledby` are accepted and preserved exactly. No English articles, images, website, or database are duplicated here.
 
 Accepted publications are retained when English changes or disappears, with truthful stale/source-removed status and their original source provenance. A source refresh does not remove the last accepted publication while its replacement is pending. Existing UUIDs, language codes, export structure, and the Remnant consumer contract are preserved.
 
@@ -108,7 +108,9 @@ A technically broken working file is preserved and isolated with a diagnostic. I
 
 ## Recovery and maintenance
 
-The collector automatically resumes eligible failures using saved candidates. Historical budget-only holds are reconsidered without changing their original records. New work has its own scheduling allocation so repairs cannot occupy every available slot. Unresolved provider outcomes, substantive repeated failures, and protected human content remain visible rather than being reset or silently bypassed.
+The collector automatically resumes unfinished translations using saved candidates and stronger recovery models. Historical budget-only holds, retry-count ceilings, and cooldown stops are reconsidered without changing their original records. New work and recovery are both admitted. Repeated failure changes the next strategy rather than permanently retiring the article. Explicit owner cancellations, protected human content, and genuinely unknown provider creation remain respected and visible.
+
+Confirmed provider rate-limit rejections retain the exact prepared request, uploaded input file, and attempt count. The collector observes provider retry timing and shares backoff across new creations while still collecting submitted batches. Provider quota/account restrictions have a specific diagnostic in `STATUS.md` and retry later to detect restored access. When only deferred creations remain, continuation yields to the scheduled fallback until the delay expires instead of repeatedly starting idle workers. Timeouts and server errors whose creation outcome is uncertain follow reconciliation instead.
 
 Use **AI — Collect and continue**, operation **cancel**, with a campaign ID to stop that campaign's unsubmitted work and request cancellation of submitted batches. Existing publications remain intact. Cancellation retains task history and allocations; it is not a refund. An interrupted historical acceptance is closed through this same cancellation path, not by deleting records.
 
@@ -147,7 +149,7 @@ python -m berean_translation tick --discover-only --publish
 python -m berean_translation tick --no-discover --publish --wait-seconds 600 --poll-seconds 60
 ```
 
-A successful collector automatically dispatches its next cycle while submitted batches, runnable queued tasks, or eligible archive work remain. During continued processing it requests discovery after an hour without a discovery attempt, so new English is noticed without depending only on cron. The existing collection and discovery schedules remain fallbacks. The handoff runs after validation, outside the shared state-writer lock, and yields to an existing queued collector or discovery run. It does not submit AI requests itself.
+A successful collector automatically dispatches its next cycle while submitted batches, runnable queued tasks, or eligible archive work remain. During continued processing it requests discovery after an hour without a discovery attempt, so new English is noticed without depending only on cron. Successful discovery explicitly hands work back to the collector. Both handoffs run after validation, outside the shared state-writer lock, and check actual writer-job activity so a finished writer's handoff cannot block its successor. The existing collection and discovery schedules remain fallbacks. Handoffs do not submit AI requests themselves.
 
 Set `automatic_collection_continuation` to `false` to stop self-continuation, or disable **AI — Collect and continue** in Actions to stop all future collector starts. Canceling a worker prevents its continuation; submitted provider batches can still finish. Failed validation stops the chain, and isolated holds or uncertain submissions alone do not keep it running. A failed handoff is visible in Actions; the next scheduled or manual run can recover.
 
