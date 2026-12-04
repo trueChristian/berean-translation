@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-astra",
+    "request_id": "971dc2fe-97b2-90c1-80db-22b4f99a1b86",
+    "response_id": "chatcmpl-ErLdBzvqUmKRojVSIcYz3TDf5iZnP",
+    "usage": {
+      "completion_tokens": 209,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 58,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8116,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7013,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8325
+    }
+  },
+  "received_at": "2026-12-04T11:33:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html: tweede paragraaf onder “Vrede bring liefde voort”",
+        "severity": "minor",
+        "source_quote": "Jacob made nothing of the hard service he was to endure for Rachel",
+        "suggested_fix": "Vervang “Jakob het nie opgekyk teen die harde diens wat hy vir Ragel moes verrig nie” met “Jakob het nie opgesien teen die harde diens wat hy vir Ragel moes verrig nie”.",
+        "translation_quote": "Jakob het nie opgekyk teen die harde diens wat hy vir Ragel moes verrig nie"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

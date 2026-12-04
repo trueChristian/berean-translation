@@ -465,6 +465,38 @@
       "translation_model": "gpt-6-luna"
     },
     {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/afr/articles/10933457-b503-48e1-9346-49ff54d1b6fe.html",
+      "html_sha256": "49d8a3af6a0289a4ab7a47864d26ae190f2dea2fd0a4ca7d04a5c9baeb99fc42",
+      "human_reviewed": false,
+      "id": "10933457-b503-48e1-9346-49ff54d1b6fe",
+      "images": [
+        {
+          "alt": "’n Oranje-en-swart skoenlapper tussen groen blare",
+          "public_path": "/images/articles/10933457-b503-48e1-9346-49ff54d1b6fe-1.jpg"
+        },
+        {
+          "alt": "’n Stingel met klein oranje orgideë",
+          "public_path": "/images/articles/10933457-b503-48e1-9346-49ff54d1b6fe-2.png"
+        }
+      ],
+      "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
+      "language": "afr",
+      "language_tag": "af",
+      "metadata": "content/afr/articles/10933457-b503-48e1-9346-49ff54d1b6fe.json",
+      "metadata_sha256": "63bb5a1781392a506409b29896e374c8e2283cd90df2bdc8d5145794f951eb65",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-astra",
+      "section": "OORWINNENDE CHRISTELIKE LEWE",
+      "source_revision": "515b02c3856faf0a131247f46824717e2758eadc",
+      "source_translation_key": "b862596e1902f47704d5b4543248cd118dbbf01a8d05be354c99504278ee33ab",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Krag, Liefde en ’n Gesonde Verstand",
+      "translation_model": "gpt-6-astra"
+    },
+    {
       "ai_notice_required": false,
       "direction": "ltr",
       "html": "content/afr/articles/10d20eec-3e71-404f-9f8d-8068b010381e.html",
@@ -1094,6 +1126,42 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/afr/articles/21853000-58b7-413f-b119-c9b1a6012369.html",
+      "html_sha256": "b0608db5d68edcb9c6b7b623b3b591af77be2455578fe80777980907278064c2",
+      "human_reviewed": false,
+      "id": "21853000-58b7-413f-b119-c9b1a6012369",
+      "images": [
+        {
+          "alt": "Ruïnes van Hiroshima ná die atoombomaanval",
+          "public_path": "/images/articles/21853000-58b7-413f-b119-c9b1a6012369-1.jpg"
+        },
+        {
+          "alt": "’n Hoop groen artisjokke",
+          "public_path": "/images/articles/21853000-58b7-413f-b119-c9b1a6012369-2.jpg"
+        },
+        {
+          "alt": "’n Ry verweerde grafstene",
+          "public_path": "/images/articles/21853000-58b7-413f-b119-c9b1a6012369-3.png"
+        }
+      ],
+      "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
+      "language": "afr",
+      "language_tag": "af",
+      "metadata": "content/afr/articles/21853000-58b7-413f-b119-c9b1a6012369.json",
+      "metadata_sha256": "2a742d084a05faacd18e6cc6de90f83a76d93952bf0b92ccd93ba7e8b780e778",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-astra",
+      "section": "EIENSKAPPE VAN GOD",
+      "source_revision": "7b6e977d0f0e2288ef90baea2b04b83b84f0ae1b",
+      "source_translation_key": "3526d7232367f018301aa220868e7605f6dcc0608e6b2e5d5a6771923f6938fe",
+      "status": "ready",
+      "subtitle": null,
+      "title": "God se getrouheid blyk selfs te midde van die vloek",
+      "translation_model": "gpt-6-astra"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/afr/articles/269bd2b1-418e-4d93-bd15-e7937c1adb85.html",
       "html_sha256": "3028464ca5d1422f71dc184fdfee4cf762239356cea226c7ab5e57485b713086",
       "human_reviewed": false,
@@ -1158,6 +1226,29 @@
       "subtitle": null,
       "title": "Om te Werk met Sinisme",
       "translation_model": "gpt-5-mini-2025-08-07"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/afr/articles/2b07502a-cbf0-4b92-8bb8-7910a5557f84.html",
+      "html_sha256": "9ffc283fa840a49f29aa966734002ecc403c80ac49b89ac73e752d8e806ac153",
+      "human_reviewed": false,
+      "id": "2b07502a-cbf0-4b92-8bb8-7910a5557f84",
+      "images": [],
+      "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
+      "language": "afr",
+      "language_tag": "af",
+      "metadata": "content/afr/articles/2b07502a-cbf0-4b92-8bb8-7910a5557f84.json",
+      "metadata_sha256": "8aa51b35bd8ccc8d3b6cc22fc2f48b2f3d456c2645dabdb9b6c347fc1303d829",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-astra",
+      "section": "Oorwinnende Christelike Leefwyse",
+      "source_revision": "9e6e1db340e802f71c7018950dc820482ecc4e5e",
+      "source_translation_key": "b3e43e634638cbb2acbfd582a6dcb7a3f9f4e2dc77e578bc59a693261f0aa67b",
+      "status": "ready",
+      "subtitle": "MENNONIETELEWE IN DIE CONESTOGA-VALLEI VAN KOLONIALE PENNSYLVANIA",
+      "title": "Mennoniete, Misverstande en Kruiemedisyne",
+      "translation_model": "gpt-6-astra"
     },
     {
       "ai_notice_required": true,
@@ -2355,6 +2446,34 @@
       "subtitle": null,
       "title": "’n Lydende Verlosser",
       "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/afr/articles/58963510-f56e-43e0-88dd-0eb9941ddea9.html",
+      "html_sha256": "84fd840c8f954c98a4b070a332684241e847967730db21bc533c24040f197beb",
+      "human_reviewed": false,
+      "id": "58963510-f56e-43e0-88dd-0eb9941ddea9",
+      "images": [
+        {
+          "alt": "’n driedelige collage van ’n houtkerkdeur, ’n kerk in sneeu en sneeubedekte immergroen takke",
+          "public_path": "/images/articles/58963510-f56e-43e0-88dd-0eb9941ddea9-1.jpg"
+        }
+      ],
+      "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
+      "language": "afr",
+      "language_tag": "af",
+      "metadata": "content/afr/articles/58963510-f56e-43e0-88dd-0eb9941ddea9.json",
+      "metadata_sha256": "a44e97a8866f8f9b1db646ae0364b3e17876ca37603d51e263e44aae951a4ace",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-astra",
+      "section": "GEDAGTES VAN ’N SENDELING",
+      "source_revision": "5c62ffa52b9fc80a270c9632a314e4be2373e292",
+      "source_translation_key": "717da8d77d6092ac85798d90532d1ee4a9c48672d09b7616b1eb527cfd86d893",
+      "status": "ready",
+      "subtitle": null,
+      "title": "’n Heerlike Kerk",
+      "translation_model": "gpt-6-astra"
     },
     {
       "ai_notice_required": true,
@@ -24711,6 +24830,38 @@
       "subtitle": null,
       "title": "医学的“谷歌化”",
       "translation_model": "gpt-5-mini-2025-08-07"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/cmn/articles/fbfb182b-bb05-434f-a664-b74c68153e61.html",
+      "html_sha256": "cfb9b083d97137f04864dad58baa33a1c550ec1626b32e67581d0ad6d0e514a4",
+      "human_reviewed": false,
+      "id": "fbfb182b-bb05-434f-a664-b74c68153e61",
+      "images": [
+        {
+          "alt": "房间里的一台洗衣机和几个洗衣篮",
+          "public_path": "/images/articles/fbfb182b-bb05-434f-a664-b74c68153e61-1.jpg"
+        },
+        {
+          "alt": "桌子上的笔记本、笔、咖啡和一株植物",
+          "public_path": "/images/articles/fbfb182b-bb05-434f-a664-b74c68153e61-2.jpg"
+        }
+      ],
+      "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
+      "language": "cmn",
+      "language_tag": "zh-Hans",
+      "metadata": "content/cmn/articles/fbfb182b-bb05-434f-a664-b74c68153e61.json",
+      "metadata_sha256": "0cdef18c18bed5f58c75a26421830167676190a006ceff51038ad73929dddf8d",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-astra",
+      "section": "姐妹对姐妹",
+      "source_revision": "515b02c3856faf0a131247f46824717e2758eadc",
+      "source_translation_key": "3ad21ca2ae65e6a4ddb873b598e502b898989a046001ba9ff166000764c01b7c",
+      "status": "ready",
+      "subtitle": null,
+      "title": "超负荷综合征",
+      "translation_model": "gpt-6-astra"
     },
     {
       "ai_notice_required": true,

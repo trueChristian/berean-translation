@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, tweede paragraaf",
+      "severity": "minor",
+      "source_quote": "the fields were left uncultivated for years",
+      "suggested_fix": "Vervang “die velde is jare lank onbewerkt gelaat” met “die velde is jare lank onbewerk gelaat”.",
+      "translation_quote": "die velde is jare lank onbewerkt gelaat"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

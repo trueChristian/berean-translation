@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "3bbcfa9616564d8c85a259c010fb4c18",
   "campaign": "auto-44488194b068fce3387f877b2c777287d72d499a3307eaf7c4cfd61989de64b2",
   "created_at": "2026-12-04T09:57:58+00:00",
   "events": [
@@ -48,46 +47,31 @@
         },
         "total_tokens": 7810
       }
+    },
+    {
+      "model": "gpt-6-astra",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 57,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 25,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5101,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3998,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5158
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "第2部分，第2段",
-      "severity": "major",
-      "source_quote": "I overestimate the amount of time I must have to complete a project and underestimate the amount of time a task will take.",
-      "suggested_fix": "将该句改为：“我常常高估自己可用于完成一个项目的时间，却低估任务实际需要花费的时间。”",
-      "translation_quote": "我高估了完成一个项目所需的时间，却低估了一个任务会花费多少时间。"
-    },
-    {
-      "location": "第1部分，第1段",
-      "severity": "minor",
-      "source_quote": "she questions if what she is working so hard to accomplish makes any difference at all. She didn’t always feel bogged down",
-      "suggested_fix": "将这两处分别改为“她怀疑自己如此努力所做的一切究竟有没有起到什么作用”和“她以前并非一直感到不堪重负”。",
-      "translation_quote": "她质疑自己如此努力工作的意义是否真的有什么不同。她并不总是感到沉重"
-    },
-    {
-      "location": "第2部分，第1段；“识别超负荷”下第2、3段",
-      "severity": "minor",
-      "source_quote": "stretched thin among commitments that go with home, family, and other activities; make us candidates for depression and burnout; No one can overextend themselves indefinitely.",
-      "suggested_fix": "分别改为“在家务、照顾家人及其他活动所带来的责任之间疲于奔命”、“使我们容易陷入抑郁和身心耗竭”及“没有人能无限期地透支自己”。这些比喻不宜按英语字面翻译。",
-      "translation_quote": "在与家庭、家务和其他活动相关的承诺之间被拉得很薄；让我们成为抑郁和倦怠的候选人；没有人能无限期地过度扩展自己。"
-    },
-    {
-      "location": "第2部分，“识别超负荷”第1段；“在承诺前让想法或请求沉淀一下”第1段",
-      "severity": "minor",
-      "source_quote": "Sometimes multiple activities take place in rapid sequence.; But if the flow of activities is never-ending; This has saved me a great deal of stress.",
-      "suggested_fix": "分别改为“有时，多项活动接连而来”、“但如果活动接连不断”和“这让我减轻了许多压力”。",
-      "translation_quote": "有时多项活动以快速序列发生。；但若活动的流动永无止境；这为我节省了大量压力。"
-    },
-    {
-      "location": "第1部分，“评估引起挫败感的原因”末段及“不完美的女人也能成为好家庭主妇”第1段；第2部分，第3段",
-      "severity": "minor",
-      "source_quote": "works for many problem areas; a few dust bunnies; dull our senses, and deaden our joy",
-      "suggested_fix": "分别改为“有助于解决许多方面的问题”、“几团积尘”及“使我们的感官变得迟钝，让我们失去喜乐”。",
-      "translation_quote": "对许多问题区域都有效；几只灰尘团；迟钝我们的感官，麻木我们的喜乐"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T11:33:26+00:00",
   "id": "87ebc0f8426ec3b6cf10c4d48148b9f5",
   "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
   "language": "cmn",
@@ -176,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 90,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-astra",
@@ -195,7 +179,7 @@
     "total_reserved_usd": 3.572813,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "3ad21ca2ae65e6a4ddb873b598e502b898989a046001ba9ff166000764c01b7c",
   "translation_model_actual": "gpt-6-astra"

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "3bbcfa9616564d8c85a259c010fb4c18",
   "campaign": "auto-44488194b068fce3387f877b2c777287d72d499a3307eaf7c4cfd61989de64b2",
   "created_at": "2026-12-04T09:57:58+00:00",
   "events": [
@@ -48,172 +47,31 @@
         },
         "total_tokens": 14313
       }
+    },
+    {
+      "model": "gpt-6-astra",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 56,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 24,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8282,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7179,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8338
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html: opening paragraph",
-      "severity": "major",
-      "source_quote": "live for God and others instead of themselves",
-      "suggested_fix": "Vervang met “om vir God en ander te leef eerder as vir hulself”.",
-      "translation_quote": "om vir God te leef en nie vir hulself nie"
-    },
-    {
-      "location": "html: Submission, second list item",
-      "severity": "major",
-      "source_quote": "[to those] that have the [spiritual] rule over you [us]",
-      "suggested_fix": "Gebruik “[aan diegene] wat die [geestelike] gesag oor julle [ons] het”, met die bestaande verwysing onveranderd.",
-      "translation_quote": "[aan diegene] wat die [geestelike] sorg oor julle het [ons]"
-    },
-    {
-      "location": "html: penultimate paragraph",
-      "severity": "major",
-      "source_quote": "Suffering for and with each other, plus denying ourselves for each other",
-      "suggested_fix": "Vervang die openingsfrase met “Om vir en saam met mekaar te ly, en onsself ter wille van mekaar te verloën”.",
-      "translation_quote": "Saam ly en vir mekaar onsself verloën"
-    },
-    {
-      "location": "html: final paragraph",
-      "severity": "major",
-      "source_quote": "Godly people throughout the ages",
-      "suggested_fix": "Vervang “Goddelike mense” met “Godvresende mense”. “Goddelike” beteken hier nie mense wat godvrugtig leef nie.",
-      "translation_quote": "Goddelike mense deur die eeue"
-    },
-    {
-      "location": "html: opening paragraph",
-      "severity": "minor",
-      "source_quote": "What do we think about ... others to choose from ... the results of following Christ",
-      "suggested_fix": "Gebruik onderskeidelik “Waaraan dink ons”, “ander om van te kies” → “ander om uit te kies”, en “die gevolg daarvan om Christus te volg”.",
-      "translation_quote": "Wat dink ons aan ... ander om van te kies ... die gevolg van om Christus te volg"
-    },
-    {
-      "location": "html: second paragraph",
-      "severity": "minor",
-      "source_quote": "lines are being crossed, blurred, and confused",
-      "suggested_fix": "Gebruik “grense oorgesteek, vervaag en verwar word”.",
-      "translation_quote": "lyne oorgetrek, vervaag en verwar word"
-    },
-    {
-      "location": "html: young man's testimony",
-      "severity": "minor",
-      "source_quote": "other professing Christians ... because it seemed that everyone was saying",
-      "suggested_fix": "Gebruik “ander mense wat bely dat hulle Christene is” en “omdat dit gelyk het asof almal sê”.",
-      "translation_quote": "ander bewerende Christene ... omdat dit blykbaar was dat almal ook gesê het"
-    },
-    {
-      "location": "html: image alt; changed-heart paragraph; Matthew 16:24 quotation; Alexander introduction and marching paragraph; Obedience heading",
-      "severity": "minor",
-      "source_quote": "wooden church door; seemingly; after me; diplomacy; start marching; Obedience",
-      "suggested_fix": "Vervang onderskeidelik met “houtkerkdeur”, “oënskynlik”, “agter My”, “diplomasie”, “begin marsjeer” en “Gehoorsaamheid”. Behou die bestaande HTML en beeldkenmerke.",
-      "translation_quote": "houten kerksdeur; ogenschynlik; achter My; diplomatie; begin marcheren; Gehoreensaamheid"
-    },
-    {
-      "location": "html: paragraph following image",
-      "severity": "minor",
-      "source_quote": "Many youth of today",
-      "suggested_fix": "Gebruik “Baie jongmense van vandag”.",
-      "translation_quote": "Baie jeug van vandag"
-    },
-    {
-      "location": "html: conversion testimony and following paragraph",
-      "severity": "minor",
-      "source_quote": "I repented of my sins ... freedom from bondage and a new life of victorious living",
-      "suggested_fix": "Gebruik “Ek het my van my sondes bekeer” en “vryheid van slawerny en ’n nuwe lewe van oorwinning”.",
-      "translation_quote": "Ek het van my sondes bekeer ... vryheid van die band van dwang en ’n nuwe lewe van oorwinningslewe"
-    },
-    {
-      "location": "html: encounter with unbelieving man",
-      "severity": "minor",
-      "source_quote": "I was witnessing to a man ... he gasped",
-      "suggested_fix": "Gebruik “Ek het teenoor ’n man getuig” en “hy het na sy asem gesnak en gesê”.",
-      "translation_quote": "Ek het ’n man getuig ... hy het gesnuif"
-    },
-    {
-      "location": "html: changed-heart paragraph",
-      "severity": "minor",
-      "source_quote": "The fighter now loves his enemies. The person with an anger problem now loves others unconditionally. Wretched sinners",
-      "suggested_fix": "Gebruik “Die vegter het nou sy vyande lief. Die persoon met ’n woedeprobleem het nou ander onvoorwaardelik lief.” Vervang “Verskriklike sondares en sondenaars” met “Ellendige sondaars”.",
-      "translation_quote": "Die vegter lief nou sy vyande. Die persoon met ’n woedeprobleem lief nou ander onvoorwaardelik. Verskriklike sondares en sondenaars"
-    },
-    {
-      "location": "html: Matthew 11:5 quotation",
-      "severity": "minor",
-      "source_quote": "the lame walk, the lepers are cleansed ... the poor have the gospel preached to them",
-      "suggested_fix": "Gebruik “die verlamdes loop, die melaatses word gereinig” en “aan die armes word die evangelie verkondig”, sonder om die verwysing te verander.",
-      "translation_quote": "die wat mank loop, loop; die leprose word genees ... die armes ontvang die evangelie verkondig"
-    },
-    {
-      "location": "html: second paragraph under A willingness to suffer",
-      "severity": "minor",
-      "source_quote": "a faith that people showed by their life, and their death was something worth dying for",
-      "suggested_fix": "Maak die verwysing na die geloof duidelik: “’n geloof wat mense deur hulle lewe en dood getoon het, ’n geloof wat die moeite werd was om voor te sterf”.",
-      "translation_quote": "’n geloof wat mense deur hulle lewe uitgeleef het, en hulle dood was iets werd om daarvoor te sterf"
-    },
-    {
-      "location": "html: Matthew 16:24 quotation",
-      "severity": "minor",
-      "source_quote": "let him deny himself, and take up his cross, and follow me",
-      "suggested_fix": "Gebruik “moet hy homself verloën, sy kruis opneem en My volg” om die opdrag grammatikaal korrek weer te gee.",
-      "translation_quote": "verlooën hy homself en neem sy kruis op en volg My"
-    },
-    {
-      "location": "html: boot camp paragraph",
-      "severity": "minor",
-      "source_quote": "after graduating from high school",
-      "suggested_fix": "Gebruik “nadat ek hoërskool voltooi het”.",
-      "translation_quote": "na ek matriek verlaat het"
-    },
-    {
-      "location": "html: paragraph immediately before Submission",
-      "severity": "minor",
-      "source_quote": "join forces with our brethren",
-      "suggested_fix": "Skrap die onvanpaste woord “kraan”: “saam met ons broeders saamspan”.",
-      "translation_quote": "saam met ons broeders kraan saamspan"
-    },
-    {
-      "location": "html: paragraph before Submission; first paragraph under Submission; king's reply and surrender; Obedience paragraph; second Love prose paragraph",
-      "severity": "minor",
-      "source_quote": "submit to the greater cause; submitting to their fellow man; submit to others; surrender to you; surrendered to Alexander the Great; submit to something or someone; submit to those who are over us; submitting to the brethren",
-      "suggested_fix": "Herstel die wederkerende konstruksies: “sal hy hom nooit aan die groter saak kan onderwerp nie”; “om hulle aan hul medemens te onderwerp”; “om ons aan ander te onderwerp”; “Waarom moet ek my aan jou oorgee?”; “het hulle dadelik aan Alexander die Grote oorgegee”; “om ons aan iets of iemand te onderwerp”; “om ons aan diegene wat oor ons is te onderwerp”; “en ons aan die broederskap te onderwerp”.",
-      "translation_quote": "sal hy nooit aan die groter saak kan onderwerp nie; om aan hul medemens te onderwerp; om aan ander te onderwerp; Waarom moet ek aan jou onderwerp?; het dadelik aan Alexander die Grote onderwerp; om aan iets of iemand te onderwerp; om aan diegene wat oor ons is te onderwerp; en aan die broederskap onderwerp"
-    },
-    {
-      "location": "html: second paragraph under Submission",
-      "severity": "minor",
-      "source_quote": "When getting our own way isn’t important to us ... The world was drawn to the church for centuries, wanting what it had",
-      "suggested_fix": "Gebruik “Wanneer dit nie vir ons belangrik is om ons sin te kry nie” en “Eeue lank is die wêreld na die kerk aangetrek omdat dit wou hê wat die kerk gehad het”.",
-      "translation_quote": "Wanneer om jou sin te kry nie belangrik vir ons is nie ... Die wêreld is oor eeue aangetrek tot die kerk, wat wou hê wat dit gehad het"
-    },
-    {
-      "location": "html: Alexander's arrival",
-      "severity": "minor",
-      "source_quote": "Standing outside the walls",
-      "suggested_fix": "Gebruik “Terwyl hy buite die mure gestaan het”.",
-      "translation_quote": "Buiten die mure staan"
-    },
-    {
-      "location": "html: Obedience paragraph and second Love prose paragraph",
-      "severity": "minor",
-      "source_quote": "God forbid if we begin to believe ... God forbid if we get angry",
-      "suggested_fix": "Gebruik “Mag God verhoed dat ons begin glo” en “Mag God verhoed dat ons kwaad word”.",
-      "translation_quote": "God verhoed as ons begin glo ... God verhoed as ons kwaad word"
-    },
-    {
-      "location": "html: Love section",
-      "severity": "minor",
-      "source_quote": "boxing gloves; Do we love our brother enough ... How much do we love him? ... We can’t afford",
-      "suggested_fix": "Gebruik “bokshandskoene”, “Het ons ons broer genoeg lief”, “Hoe lief het ons hom?” en “Ons kan dit nie bekostig”.",
-      "translation_quote": "boks handskoene; Hê ons ons broer genoeg lief ... Hoeveel liefhet ons hom? ... Ons kan dit ons nie bekostig"
-    },
-    {
-      "location": "html: final paragraph",
-      "severity": "minor",
-      "source_quote": "they have moved on to eternity",
-      "suggested_fix": "Gebruik “hulle het na die ewigheid oorgegaan”.",
-      "translation_quote": "hulle het opgetrek na die ewighede"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T11:33:26+00:00",
   "id": "2daae708edb1745c7c20b324898dae5b",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "afr",
@@ -302,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 82,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-astra",
@@ -321,7 +179,7 @@
     "total_reserved_usd": 3.769601,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "717da8d77d6092ac85798d90532d1ee4a9c48672d09b7616b1eb527cfd86d893",
   "translation_model_actual": "gpt-6-astra"
