@@ -1,0 +1,332 @@
+{
+  "article_id": "52b9a1f9-4f4d-419d-9b36-797dfc3cb10e",
+  "automatic_previous_task": "f85b9ace87c15bcf167cb2732ddcdabb",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "batch": "44c69c3a839e4dd08485eb15ffe0b7b9",
+  "campaign": "auto-898c250f19fa811f6428895b0a67986cc6580408d6f61488d1326f1e890fe6ab",
+  "created_at": "2026-12-04T10:58:05+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "translation.title; html, hymn stanza 1",
+      "severity": "major",
+      "source_quote": "The Sands of Time Are SINKING; The sands of time are sinking",
+      "suggested_fix": "Badilisha kichwa kuwa \"Mchanga wa Wakati Unazama\" na mstari wa kwanza wa wimbo kuwa \"Mchanga wa wakati unazama,\".",
+      "translation_quote": "Mwangaza wa Muda Unazama; Mwangaza wa nyakati unazama"
+    },
+    {
+      "location": "html, paragraph 1",
+      "severity": "major",
+      "source_quote": "the base things to bring to nothing the wisdom of earthly wise men",
+      "suggested_fix": "Badilisha kishazi hiki kuwa \"vitu vinavyodharauliwa kuubatilisha hekima ya wenye hekima wa dunia\".",
+      "translation_quote": "vitu vya chini kuufanya uzingo wa wana watu wenye hekima wa dunia kutokuwa na thamani"
+    },
+    {
+      "location": "html, paragraph 2",
+      "severity": "major",
+      "source_quote": "the man whose story had inspired this hymn had lost eight out of his nine children",
+      "suggested_fix": "Tumia \"mtu ambaye kisa chake kilikuwa kimechochea kutungwa kwa wimbo huu alikuwa amepoteza watoto wanane kati ya watoto wake tisa\".",
+      "translation_quote": "mtu aliyekuwa na hadithi iliyomhamasisha mwimbaji alimtangaza alipoteza watoto nane kati ya tisa wake"
+    },
+    {
+      "location": "html, paragraph 6, conversion quotation",
+      "severity": "major",
+      "source_quote": "When He first looked on me I was saved. It cost Him but a look to make hell quit to me.",
+      "suggested_fix": "Tumia \"Aliponitazama mara ya kwanza niliokolewa. Kwa mtazamo mmoja tu alinifanya niwe huru kutoka katika nguvu za kuzimu.\"",
+      "translation_quote": "Aliponitazama mara ya kwanza nilikuokoka. Ilimgharimu tu kuangalia kumfanya kuzimu kuniondolee."
+    },
+    {
+      "location": "html, paragraph 7",
+      "severity": "major",
+      "source_quote": "The zeal with which he preached and his concern for the welfare of his congregation had a great effect on them. ... Many times I thought he would have flown out of the pulpit",
+      "suggested_fix": "Rekebisha sentensi kuwa \"Bidii aliyohubiri nayo na kujali kwake ustawi wa waumini wake viliwaathiri sana.\" Katika nukuu, tumia \"Mara nyingi nilifikiri angeruka kutoka mimbarani\" badala ya kutoka kanisani.",
+      "translation_quote": "Waliopaa sana alivyohubiri na hamu yake kwa ustawi wa makanisa yao ilikuwa na athari kubwa kwao. ... Mara nyingi nilifikiria angeweza kuruka kutoka kanisani"
+    },
+    {
+      "location": "html, paragraph 8",
+      "severity": "major",
+      "source_quote": "he was banished to Aberdeen, where he was forbidden to preach the gospel",
+      "suggested_fix": "Tumia \"alipelekwa uhamishoni Aberdeen, ambako alikatazwa kuhubiri injili\".",
+      "translation_quote": "alitetewa hadi Aberdeen, ambapo aliamriwa kususia kuhubiri injili"
+    },
+    {
+      "location": "html, paragraphs 9 and 11, religious movement",
+      "severity": "major",
+      "source_quote": "the non-conformist Covenanters; the non-conformist movement in Scotland",
+      "suggested_fix": "Tumia \"wanachama wa Agano waliokataa kufuata mfumo rasmi wa kanisa\" katika aya ya 9 na \"harakati za waliokataa kufuata mfumo rasmi wa kanisa nchini Scotland\" katika aya ya 11.",
+      "translation_quote": "Wakili wa Agano waliositishwa; harakati za wasiobadilika nchini Scotland"
+    },
+    {
+      "location": "html, paragraph 9, appointment",
+      "severity": "major",
+      "source_quote": "he again reluctantly left Anwoth ... Professor of Divinity",
+      "suggested_fix": "Badilisha \"kwa kukasirika\" kuwa \"kwa shingo upande\" na \"Profesa wa Ustaarabu\" kuwa \"Profesa wa Theolojia\".",
+      "translation_quote": "aliondoka tena Anwoth kwa kukasirika ... Profesa wa Ustaarabu"
+    },
+    {
+      "location": "html, paragraph 10",
+      "severity": "major",
+      "source_quote": "having been alone for nearly ten years",
+      "suggested_fix": "Badilisha kuwa \"akiwa ameishi peke yake kwa karibu miaka kumi\".",
+      "translation_quote": "akiwa peke yake kwa karibu miongo miwili"
+    },
+    {
+      "location": "html, paragraph 11, prosecution and illness",
+      "severity": "major",
+      "source_quote": "charged with high treason ... He was put in prison to await execution. However, before the king could put him to death, Samuel became quite sick.",
+      "suggested_fix": "Tumia \"akashtakiwa kwa uhaini mkubwa\" na \"Aliwekwa gerezani akisubiri kuuawa. Hata hivyo, kabla mfalme hajamuua, Samuel aliugua sana.\"",
+      "translation_quote": "na kumshtaki kwa uhaini ... Alitumwa gerezani kusubiri kutekelezwa adhabu. Hata hivyo, kabla mfalme angeweza kumtii, Samuel aliuma sana."
+    },
+    {
+      "location": "html, hymn stanza 1, lines 2–6",
+      "severity": "major",
+      "source_quote": "The dawn of heaven breaks, / The summer morn I’ve sighed for, / The fair, sweet morn awakes: / Dark, dark hath been the midnight, / But dayspring is at hand",
+      "suggested_fix": "Tumia mistari \"Alfajiri ya mbinguni inapambazuka,<br>Asubuhi ya kiangazi niliyoitamani,<br>Asubuhi nzuri, tamu inaamka:<br>Giza, giza limeutanda usiku wa manane,<br>Lakini mapambazuko yamekaribia,\" ukihifadhi tagi zilizopo.",
+      "translation_quote": "Alfajiri ya mbinguni inavunja, / Asubuhi ya majira ya joto niliyosikia jambo la kukitemea, / Asubuhi tamu, nzuri inafufuka: / Giza, giza limekuwa usiku wa giza, / Lakini asubuhi iko mikononi mwetu"
+    },
+    {
+      "location": "html, hymn stanza 2",
+      "severity": "major",
+      "source_quote": "Oh! well it is forever, / Oh! well forevermore / My nest hung in no forest / Of all this death-doomed shore!",
+      "suggested_fix": "Badilisha mistari hii kuwa \"Ee! ni heri milele,<br>Ee! ni heri hata milele<br>Kiota changu hakikuning'inia katika msitu wowote<br>Wa pwani hii yote iliyohukumiwa kifo!\"",
+      "translation_quote": "Oo! si vizuri milele, / Oo! si vizuri milele zaidi / Kinara changu hakikuwishi msituni / Cha mwambao huu uliokufa kwa kifo!"
+    },
+    {
+      "location": "html, hymn stanza 3",
+      "severity": "major",
+      "source_quote": "There the Red Rose of Sharon / Unfolds its heart-most bloom. / And fills the air of Heaven ... Oh, to behold its blossom, / While by its fragrance fann’d",
+      "suggested_fix": "Tumia \"Pale Waridi Jekundu la Sharoni<br>Linafungua ua lake la ndani kabisa,<br>Na kuijaza hewa ya mbinguni\"; baadaye tumia \"Ee, kulitazama ua lake,<br>Nikiwa napuliziwa harufu yake nzuri,\".",
+      "translation_quote": "Pale Maua Mekundu ya Sharon / Yanafumbua maua yake ya ndani kabisa. / Na kuyatimia anga la Mbingu ... Ee, kuangalia tunda la maua yake, / Wakati nikivurugwa na harufu yake"
+    },
+    {
+      "location": "html, hymn stanza 5",
+      "severity": "major",
+      "source_quote": "The streams on earth I’ve tasted, / More deep I’ll drink above; / There, to an ocean fullness, / His mercy doth expand",
+      "suggested_fix": "Tumia \"Nimeonja vijito vyake duniani,<br>Nitakunywa kwa kina zaidi huko juu;<br>Huko, kwa wingi unaofanana na bahari,<br>Rehema Yake hutanuka,\".",
+      "translation_quote": "Mito duniani niliyoyamewa, / Nita kunywa kwa kina zaidi juu; / Hapo, hadi ukame wa bahari, / Rehema Yake inapanuka"
+    },
+    {
+      "location": "html, hymn stanza 6",
+      "severity": "major",
+      "source_quote": "E’en preaching was not Christ; / And in my sea-beat prison / My Lord and I held tryst",
+      "suggested_fix": "Tumia \"Hata kuhubiri hakukuwa Kristo;<br>Na katika gereza langu lililopigwa na mawimbi ya bahari<br>Bwana wangu nami tulikutana:\".",
+      "translation_quote": "Hata kuhubiri hakukuwepo Kristo; / Na katika kifungo changu cha pwani / Bwana wangu na mimi tulikutana"
+    },
+    {
+      "location": "html, hymn stanza 7",
+      "severity": "major",
+      "source_quote": "But that He built a heaven / Of His surpassing love ... “Lord, take me o’er the water,” / Had been my loud demand",
+      "suggested_fix": "Anza kwa \"Kama asingejenga mbingu<br>Kwa upendo Wake unaozidi yote,\" na badilisha ombi kuwa \"Bwana, nivushe maji,\". Hifadhi uhusiano wa sharti na mstari \"Lingekuwa ombi langu la sauti kuu,\".",
+      "translation_quote": "Lakini kwamba Alijenga mbingu / Kwa upendo Wake ulioshinda yote ... \"Ee Bwana, niondolee kwa maji,\" / Ingekuwa ombi langu kubwa kwa sauti"
+    },
+    {
+      "location": "html, hymn stanza 8",
+      "severity": "major",
+      "source_quote": "night’s cool darkness ... So Christ, from one who loved it, / His shining oft withdrew; / And then, for cause of absence, / My troubled soul I scann’d",
+      "suggested_fix": "Tumia \"giza lenye ubaridi la usiku\" na \"Hivyo Kristo mara nyingi aliiondoa nuru Yake<br>Kwa mtu aliyeipenda;<br>Ndipo nikaitafakari nafsi yangu yenye dhiki,<br>Nikitafuta sababu ya kutokuwapo Kwake—\".",
+      "translation_quote": "giza la usiku ... Hivyo Kristo, kwa mmoja aliyependa hili, / Mara nyingi alikata nuru Yake; / Na kisha, kutokana na sababu ya kutokuwepo, / Nafsi yangu iliyosumbuliwa nilijitazama"
+    },
+    {
+      "location": "html, hymn stanza 9",
+      "severity": "major",
+      "source_quote": "The little birds of Anwoth, / used to count them blest,— / Now, beside happier alters, / go to built my nest: / O’er these there broods no silence, / No graves around them stand",
+      "suggested_fix": "Tumia \"Ndege wadogo wa Anwoth,<br>Nilikuwa nikiwaona wamebarikiwa,—<br>Sasa, kando ya madhabahu zenye furaha zaidi,<br>Naenda kujenga kiota changu:<br>Hizi hazijagubikwa na ukimya,<br>Wala hakuna makaburi yanayozizunguka,\".",
+      "translation_quote": "Ndege wadogo wa Anwoth, / waliwaona wenye baraka,— / Sasa, karibu madhehebu yenye furaha zaidi, / wanaunda kiota changu: / Juu yao hakuna ukimya unaotawala, / Hakuazi karibu nao haziishi"
+    },
+    {
+      "location": "html, hymn stanza 10",
+      "severity": "major",
+      "source_quote": "I drop for thee a tear. / Oh! if one soul from Anwoth / Meet me at God’s right hand",
+      "suggested_fix": "Tumia \"Ninakudondoshea chozi.<br>Ee! ikiwa nafsi moja kutoka Anwoth<br>Itakutana nami upande wa kulia wa Mungu,\".",
+      "translation_quote": "Nachora karibu machozi kwa ajili yako. / Ee! ikiwa nafsi moja kutoka Anwoth / Yangemkuta mkono wa kulia wa Mungu"
+    },
+    {
+      "location": "html, hymn stanza 11",
+      "severity": "major",
+      "source_quote": "That leaneth on his guide",
+      "suggested_fix": "Badilisha kuwa \"Anayemtegemea kiongozi wake,\" ili kuhifadhi mtu anayemwongoza msafiri.",
+      "translation_quote": "Anaye tegemea mwongozo wake"
+    },
+    {
+      "location": "html, hymn stanza 13",
+      "severity": "major",
+      "source_quote": "My web of time He wove ... I’ll bless the hand that guided",
+      "suggested_fix": "Tumia \"Aliufuma utando wa maisha yangu\" na \"Nitaubariki mkono ulioniongoza,\".",
+      "translation_quote": "Mtandao wa wakati wangu Aliounda ... Nitamtukuza yule aliyenuia mkono"
+    },
+    {
+      "location": "html, hymn stanza 14",
+      "severity": "major",
+      "source_quote": "Soon shall the desert brier / Break into Eden’s rose ... The name on earth that’s bann’d, / Be graven on the white stone",
+      "suggested_fix": "Tumia \"Hivi karibuni kichaka cha miiba cha jangwani<br>Kitachanua kuwa waridi la Edeni:\" na \"Jina lililopigwa marufuku duniani,<br>Litachongwa kwenye jiwe jeupe\".",
+      "translation_quote": "Hivi karibuni mwituni nitapambwa / Na waridi wa Bustani ya Edeni ... Jina la duniani lililofukuzwa, / Litakwaimbwa kwenye jiwe jekundu"
+    },
+    {
+      "location": "html, hymn stanza 15",
+      "severity": "major",
+      "source_quote": "I stand upon His merit, / I know no other stand, / Not e’en where glory dwelleth",
+      "suggested_fix": "Tumia \"Nasimama kwa kustahili Kwake,<br>Sijui msingi mwingine wa kusimamia,<br>Wala hata huko ambako utukufu unakaa\".",
+      "translation_quote": "Nanasimama juu ya sifa Yake, / Sifahamu simo jingine lolote, / Hata pale utukufu unaoishi"
+    },
+    {
+      "location": "html, hymn stanza 16",
+      "severity": "major",
+      "source_quote": "Then—then for glory dwelling / In Immanuel’s land!",
+      "suggested_fix": "Badilisha mistari ya mwisho kuwa \"Ndipo—ndipo nitakapoufikia utukufu unaokaa<br>Katika nchi ya Imanueli!\"",
+      "translation_quote": "Kisha—kisha kwa mallika wa utukufu / Katika nchi ya Immanuel!"
+    },
+    {
+      "location": "html, hymn stanza 17",
+      "severity": "major",
+      "source_quote": "But on His pierced hand",
+      "suggested_fix": "Badilisha kuwa \"Bali mkono Wake uliotobolewa:\".",
+      "translation_quote": "Bali mkono Wake uliopigwa sawa"
+    },
+    {
+      "location": "html, hymn stanza 18",
+      "severity": "major",
+      "source_quote": "I have borne scorn and hatred, / I have borne wrong and shame, / Earth’s proud ones have reproach’d me",
+      "suggested_fix": "Tumia \"Nimevumilia dharau na chuki,<br>Nimevumilia kudhulumiwa na aibu,<br>Wenye kiburi wa dunia wamenishutumu,\".",
+      "translation_quote": "Nimeshughulika na aibu na chuki, / Nimevumilia maovu na aibu, / Watu wa kiburi wa dunia wamenipingana"
+    },
+    {
+      "location": "html, hymn stanza 19",
+      "severity": "major",
+      "source_quote": "They’ve summoned me before them ... My King now at His white throne, / My presence doth command",
+      "suggested_fix": "Tumia \"Wameniita nifike mbele yao,\" na \"Mfalme wangu sasa akiwa kwenye kiti Chake cheupe cha enzi,<br>Anaamuru nifike mbele Zake,\".",
+      "translation_quote": "Wamenituma mbele yao ... Mfalme wangu sasa kwenye kiti chake cheupe, / Uwepo wangu unatuma agizo"
+    },
+    {
+      "location": "html, paragraph after hymn",
+      "severity": "major",
+      "source_quote": "composed in the early 1800s ... its solemn tempo matches the solemnity of the words",
+      "suggested_fix": "Tumia \"ulitungwa mwanzoni mwa karne ya kumi na tisa\" na \"mwendo wake wa taratibu na wa taadhima unalingana na uzito wa maneno\".",
+      "translation_quote": "ilitengenezwa mwanzoni mwa 1800 ... tembo yake ya hamsini inalingana na uzito wa maneno"
+    },
+    {
+      "location": "html, concluding paragraph",
+      "severity": "major",
+      "source_quote": "the providence of God in the lives of those who have gone before us",
+      "suggested_fix": "Badilisha kuwa \"uongozi na utunzaji wa Mungu katika maisha ya wale waliotutangulia\".",
+      "translation_quote": "uenyeuzi wa Mungu katika maisha ya wale walio mbele yetu"
+    },
+    {
+      "location": "html, concluding paragraph, final quotation",
+      "severity": "major",
+      "source_quote": "They lose nothing who gain Christ.",
+      "suggested_fix": "Tafsiri nukuu kuwa \"Wanaompata Kristo hawapotezi chochote.\"",
+      "translation_quote": "They lose nothing who gain Christ."
+    }
+  ],
+  "id": "dc9e055a041cc84ca4145cb5fcf0ca78",
+  "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
+  "language": "swa",
+  "model": "gpt-6-astra",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6-astra",
+  "source_snapshot": "state/sources/c48182e3f5033a08822c2237c3e9e7faab5b80302e823695d8ba3dd0faead4e3.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 1.158175,
+      "review2": 2.067125
+    },
+    "total_reserved_usd": 3.2253,
+    "version": 1
+  },
+  "status": "in_batch",
+  "translation_attempts": 1,
+  "translation_key": "cd18d5fc7f7fd47ee706d00362265a4cee23ac0316d015c15a44e23fb67dbfe4",
+  "translation_model_actual": "gpt-5-mini-2025-08-07"
+}
