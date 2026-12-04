@@ -41432,6 +41432,38 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/fra/articles/f896076d-76e2-4e42-8532-6cb2a3c029f0.html",
+      "html_sha256": "36d72ad55260e433ad42a0f6f0cd15776a2b76b558ac5e819e0dbddd1632574d",
+      "human_reviewed": false,
+      "id": "f896076d-76e2-4e42-8532-6cb2a3c029f0",
+      "images": [
+        {
+          "alt": "Un cheval tirant une voiture à deux roues conduite par un homme.",
+          "public_path": "/images/articles/f896076d-76e2-4e42-8532-6cb2a3c029f0-1.jpg"
+        },
+        {
+          "alt": "Deux hommes assis près d’une table portant des livres.",
+          "public_path": "/images/articles/f896076d-76e2-4e42-8532-6cb2a3c029f0-2.jpg"
+        }
+      ],
+      "issue_id": "07955de4-6574-4a4b-9c1b-f216374c02ee",
+      "language": "fra",
+      "language_tag": "fr",
+      "metadata": "content/fra/articles/f896076d-76e2-4e42-8532-6cb2a3c029f0.json",
+      "metadata_sha256": "91e8330e0d336e3706f379f8efa535fce3ff80a6607d15fb2e6c0aba15c1afef",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-astra",
+      "section": null,
+      "source_revision": "704a06895ec026dd5c3a74902250c8b07ed74728",
+      "source_translation_key": "12ecac15cfbc01dc73c6465f6e9b62b72e07659904a3aab7621b587b0c2472e4",
+      "status": "ready",
+      "subtitle": null,
+      "title": "LE témoignage personnel",
+      "translation_model": "gpt-6-astra"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/fra/articles/fac37c80-d157-4543-8b49-8bdf869e9d4a.html",
       "html_sha256": "9782d1f09dd6fc35cce8d155c98897fce7f53d9a61f6373d8d9b7cd79e6a8515",
       "human_reviewed": false,
@@ -84908,6 +84940,38 @@
       "subtitle": null,
       "title": "Uma reflexão sobre a igreja menonita americana primitiva",
       "translation_model": "gpt-5-mini-2025-08-07"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/por/articles/324b0fa1-c057-471e-8e90-8eb699e8285a.html",
+      "html_sha256": "7e800e9c08e6001c11420729c53988c318f12c1a0995d9f283dd8154f394e25b",
+      "human_reviewed": false,
+      "id": "324b0fa1-c057-471e-8e90-8eb699e8285a",
+      "images": [
+        {
+          "alt": "Uma Bíblia aberta e um vaso com uma planta verde junto a uma janela com cortina.",
+          "public_path": "/images/articles/324b0fa1-c057-471e-8e90-8eb699e8285a-1.jpg"
+        },
+        {
+          "alt": "Brotos vermelhos em ramos de árvore contra um fundo suavemente desfocado.",
+          "public_path": "/images/articles/324b0fa1-c057-471e-8e90-8eb699e8285a-2.jpg"
+        }
+      ],
+      "issue_id": "103c93e0-6e9a-44f6-a6bc-377af8e08e38",
+      "language": "por",
+      "language_tag": "pt",
+      "metadata": "content/por/articles/324b0fa1-c057-471e-8e90-8eb699e8285a.json",
+      "metadata_sha256": "7dcdfbad429a3f3947e0c5142828d394d13ce24e68ff52348609033e65bfddc5",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-astra",
+      "section": null,
+      "source_revision": "bcb4169f4e852e7a2cc4c3beb402fbfef313a0df",
+      "source_translation_key": "ffc57a5aa833a4ec2481350c59b2f0532517af685342cc26f3ca07aadfae2d52",
+      "status": "ready",
+      "subtitle": "Encontrar paz numa crise emocional",
+      "title": "Jesus Cristo, a resposta para a humanidade ferida",
+      "translation_model": "gpt-6-astra"
     },
     {
       "ai_notice_required": true,
