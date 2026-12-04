@@ -6597,6 +6597,38 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/afr/articles/fbfb182b-bb05-434f-a664-b74c68153e61.html",
+      "html_sha256": "1e098c3cdcfed92a2feb808231917991e09aa16022cd5466f149883638ba8018",
+      "human_reviewed": false,
+      "id": "fbfb182b-bb05-434f-a664-b74c68153e61",
+      "images": [
+        {
+          "alt": "’n Wasmasjien en wasmandjies in ’n kamer",
+          "public_path": "/images/articles/fbfb182b-bb05-434f-a664-b74c68153e61-1.jpg"
+        },
+        {
+          "alt": "’n Notaboek, penne, koffie en ’n plant op ’n lessenaar",
+          "public_path": "/images/articles/fbfb182b-bb05-434f-a664-b74c68153e61-2.jpg"
+        }
+      ],
+      "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
+      "language": "afr",
+      "language_tag": "af",
+      "metadata": "content/afr/articles/fbfb182b-bb05-434f-a664-b74c68153e61.json",
+      "metadata_sha256": "16149df749387d38f517679cd76b93dafdde1e5019814fe260aa8fb4163adc5d",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-astra",
+      "section": "SUSTER TOT SUSTER",
+      "source_revision": "515b02c3856faf0a131247f46824717e2758eadc",
+      "source_translation_key": "3ad21ca2ae65e6a4ddb873b598e502b898989a046001ba9ff166000764c01b7c",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Die oorladingsindroom",
+      "translation_model": "gpt-6-astra"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/afr/articles/fc4c9504-47f0-4d15-9e2e-848dd10c349e.html",
       "html_sha256": "43a33161b03fe52fb7befefea3b2be16df9f70630b0a776011e537df911581a6",
       "human_reviewed": false,
@@ -48501,6 +48533,38 @@
       "subtitle": null,
       "title": "מאת העורך",
       "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "rtl",
+      "html": "content/heb/articles/fbfb182b-bb05-434f-a664-b74c68153e61.html",
+      "html_sha256": "4e652352401485c5734dec55d6723ca38a8b72c64025a852cffa4dd2dcb26e3d",
+      "human_reviewed": false,
+      "id": "fbfb182b-bb05-434f-a664-b74c68153e61",
+      "images": [
+        {
+          "alt": "מכונת כביסה וסלי כביסה בחדר",
+          "public_path": "/images/articles/fbfb182b-bb05-434f-a664-b74c68153e61-1.jpg"
+        },
+        {
+          "alt": "מחברת, עטים, קפה וצמח על שולחן עבודה",
+          "public_path": "/images/articles/fbfb182b-bb05-434f-a664-b74c68153e61-2.jpg"
+        }
+      ],
+      "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
+      "language": "heb",
+      "language_tag": "he",
+      "metadata": "content/heb/articles/fbfb182b-bb05-434f-a664-b74c68153e61.json",
+      "metadata_sha256": "233f8fe77dcecac97dfa9556cb9086080c83720e1b65c9a680e5a2f8953211d3",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-astra",
+      "section": "אחות לאחות",
+      "source_revision": "515b02c3856faf0a131247f46824717e2758eadc",
+      "source_translation_key": "3ad21ca2ae65e6a4ddb873b598e502b898989a046001ba9ff166000764c01b7c",
+      "status": "ready",
+      "subtitle": null,
+      "title": "תסמונת עומס היתר",
+      "translation_model": "gpt-6-astra"
     },
     {
       "ai_notice_required": true,

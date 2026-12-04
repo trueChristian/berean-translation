@@ -32,9 +32,32 @@
       "event": "automatic_requested",
       "previous_task": "2231909f91165b66762fedac8151bfb1",
       "task": "69fd263afb68437291d1275c2292bc88"
+    },
+    {
+      "at": "2026-12-04T11:53:24+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "69fd263afb68437291d1275c2292bc88"
     }
   ],
   "language": "afr",
   "latest_task": "69fd263afb68437291d1275c2292bc88",
-  "published": null
+  "published": {
+    "html_path": "content/afr/articles/fbfb182b-bb05-434f-a664-b74c68153e61.html",
+    "html_sha256": "1e098c3cdcfed92a2feb808231917991e09aa16022cd5466f149883638ba8018",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
+    "metadata_path": "content/afr/articles/fbfb182b-bb05-434f-a664-b74c68153e61.json",
+    "metadata_sha256": "16149df749387d38f517679cd76b93dafdde1e5019814fe260aa8fb4163adc5d",
+    "model": "gpt-6-astra",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"af\" dir=\"ltr\" role=\"note\">\n  <p>Hierdie artikel is met kunsmatige intelligensie van OpenAI (model: gpt-6-astra) vertaal en is nog nie deur ’n mens nagegaan nie. Die Engelse oorspronklike is die gesaghebbende weergawe. Raadpleeg die Engelse oorspronklike indien daar onsekerheid oor die betekenis is. <a href=\"/en/articles/fbfb182b-bb05-434f-a664-b74c68153e61/\" data-source-article-id=\"fbfb182b-bb05-434f-a664-b74c68153e61\" hreflang=\"en\">Engelse oorspronklike</a></p>\n</aside>",
+    "published_at": "2026-12-04T11:53:24+00:00",
+    "quality_score": 98,
+    "review_model": "gpt-6-astra",
+    "source_revision": "515b02c3856faf0a131247f46824717e2758eadc",
+    "source_snapshot": "state/sources/57473773ac5b1974a223c6159a928ec4b7d4781abd867e42854e5f7e38041953.json",
+    "task": "69fd263afb68437291d1275c2292bc88",
+    "translation_key": "3ad21ca2ae65e6a4ddb873b598e502b898989a046001ba9ff166000764c01b7c"
+  }
 }
