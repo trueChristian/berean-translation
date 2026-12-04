@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b1b304a2-296d-480d-91cd-1817f7758755",
+    "response_id": "chatcmpl-ErL0x4TAcjFF0J02xptq5cWExk1Bu",
+    "usage": {
+      "completion_tokens": 525,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 121,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1194,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1191,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1719
+    }
+  },
+  "received_at": "2026-12-04T11:51:20+00:00",
+  "result": {
+    "html": "<article data-article-id=\"09f037f6-74ca-41c0-864c-e3c4c09cd451\">\n  <figure>\n    <img src=\"/images/articles/09f037f6-74ca-41c0-864c-e3c4c09cd451-1.png\" alt=\"Partitura y letra de Tus atrios, oh Señor\">\n  </figure>\n  <ol class=\"lyrics\">\n    <li>Tus atrios, oh Señor, lugar santificado, donde cantamos tus alabanzas,<br>\n    y elevamos mil voces en ferviente adoración.<br>\n    Tus verdades son pan para las almas hambrientas; tus aguas calman nuestra sed,<br>\n    y por tu misericordia y tu gracia, sanas nuestros espíritus heridos.</li>\n    <li>Anciano de días, fuente de nuestra vida, principio y fin,<br>\n    y ante tu trono, oh Rey del cielo, haz que los corazones se inclinen y se postren.<br>\n    Gobiernas y reinas con majestad; el hombre actúa por mandato tuyo.<br>\n    Levantas a los caídos con tu mano extendida.</li>\n    <li>Venimos a tu presencia, Señor, con corazones alegres para ofrecerte<br>\n    todos nuestros dones y todas las alabanzas que brotan de nuestros labios.<br>\n    Nuestra morada estará siempre en torno a tu glorioso trono;<br>\n    oh, nunca más nos apartaremos de ti, nunca más vagaremos.</li>\n  </ol>\n</article>\n",
+    "section": "El pueblo de Dios sigue cantando",
+    "subtitle": null,
+    "title": "Tus atrios, oh Señor"
+  }
+}

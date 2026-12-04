@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T11:51:28+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"67bceb61-cb79-40a3-851f-a9e4de0a2269\\\">\\n  <figure><img src=\\\"/images/articles/67bceb61-cb79-40a3-851f-a9e4de0a2269-1.jpg\\\" alt=\\\"Des moutons et des agneaux dans un champ\\\"></figure>\\n  <p>« Je suis le bon berger ; <strong>je connais mes brebis.</strong> » Jean 10:14</p>\\n  <p>Le Christ connaît <em>toutes</em> ses brebis. Le fait qu’il <em>connaisse</em> ses brebis signifie qu’il les <em>aime</em>. Quelle grande consolation !</p>\\n  <p>Il connaît le <strong>nom</strong> de chacune d’elles. Jean 10:3 : « Il appelle ses propres brebis par leur nom. »</p>\\n  <p>Il connaît tous les <strong>soupirs</strong> et les <strong>gémissements</strong> qu’elles poussent. Psaume 38:9 : « Mes gémissements ne te sont pas cachés. »</p>\\n  <p>Le Christ connaît chacune des <strong>larmes</strong> qu’elles versent. « J’ai vu tes larmes ! » 2 Rois 20:5. Il recueille leurs larmes comme un vin précieux. Psaume 56:8 : « Tu comptes toutes mes peines. Tu as recueilli toutes mes larmes dans ton outre. Tu les as toutes inscrites dans ton livre. »</p>\\n  <p>Il connaît toutes leurs <strong>souffrances.</strong> « J’ai vu la manière dont les Égyptiens les oppriment. » Exode 3:9. « Le Seigneur vit l’amère souffrance de tous les Israélites. » 2 Rois 14:26</p>\\n  <p>Le Christ connaît toutes leurs bonnes <strong>œuvres</strong> — toutes leurs œuvres de piété et de charité. « Je connais toutes les choses que tu fais. J’ai vu ton dur labeur et ta persévérance patiente. » Apocalypse 2:2</p>\\n  <p>« Je suis le bon berger ; <strong>je connais mes brebis.</strong> » <strong>Quelle consolation !</strong></p>\\n  <p>« Il placera les <em>brebis</em> à sa droite et les <em>boucs</em> à sa gauche. Alors le Roi dira à ceux qui sont à sa droite : Venez, vous qui êtes bénis de mon Père, recevez en héritage le Royaume qui vous a été préparé depuis la fondation du monde ! » Matthieu 25:33-34</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Je connais mes brebis\"}",
+    "content_bytes": 2063,
+    "content_evidence_truncated": false,
+    "content_sha256": "e87e41ff3d46ea9cc4ee1b5e4e1be51beffe8b981a07ec7491b79ed039f4d8c2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 770,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 106,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1387,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1384,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2157
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

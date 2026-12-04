@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T11:51:15+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"55214f9d-c56b-440d-b932-2e067a22dd9a\\\">\\n  <figure><img src=\\\"/images/articles/55214f9d-c56b-440d-b932-2e067a22dd9a-1.jpg\\\" alt=\\\"ایک شخص لکڑی کے ایک بڑے دروازے کی طرف ہاتھ بڑھا رہا ہے، جبکہ دوسرے لوگ دیکھ رہے ہیں\\\"></figure>\\n  <p>جب بھی آپ کوئی عبارت نہ سمجھ سکیں، اپنی بائبل کھولیں، گھٹنے ٹیکیں اور اس عبارت کے لیے دعا کریں؛ اور اگر وہ ذرے ذرے ہو کر خود نہ کھل جائے، تو پھر کوشش کریں۔</p>\\n  <p>اگر دعا سے اس کی وضاحت نہ ہو، تو وہ ان چیزوں میں سے ہے جنہیں خدا نے آپ کے لیے جاننا مقصود نہیں کیا، اور آپ اس سے ناواقف رہنے پر قناعت کر سکتے ہیں۔</p>\\n  <p>دعا وہ کنجی ہے جو راز کے صندوق کھولتی ہے!</p>\\n  <p>دعا اور ایمان مقدس نقب زن اوزار ہیں جو رازوں کے دروازے کھول سکتے ہیں اور بڑے بڑے خزانے حاصل کر سکتے ہیں! پاکیزہ تعلیم کے لیے روحِ مبارک کے مدرسے جیسا کوئی کالج نہیں، کیونکہ وہ ہمیشہ حاضر رہنے والے استاد ہیں؛ ہمیں صرف گھٹنے ٹیکنے کی ضرورت ہے، اور وہ ہمارے پاس، سچائی کے عظیم مفسر، موجود ہوتے ہیں!</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"مقدس نقب زن اوزار\"}",
+    "content_bytes": 1592,
+    "content_evidence_truncated": false,
+    "content_sha256": "758b143d8d417c32b0e8fa2fb580b2fbde1791332d9fef6e287991d6a61d7682",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 372,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1097,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1094,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1469
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

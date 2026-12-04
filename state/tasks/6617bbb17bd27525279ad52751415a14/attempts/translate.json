@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T11:51:46+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"43153834-8298-4c82-b7f2-b003c96499da\\\">\\n  <figure><img src=\\\"/images/articles/43153834-8298-4c82-b7f2-b003c96499da-1.jpg\\\" alt=\\\"En eldre kvinne sitter sammen med en mor og barn; ett av barna holder en bok\\\"></figure>\\n  <p><em>«Lær barnet den veien det skal gå.» Ordspråkene 22,6</em></p>\\n  <p>Utdanning i moderne språkbruk betyr ikke noe mer enn undervisning, eller formidling av kunnskap til sinnet; og en god utdanning betyr muligheten til å tilegne seg alle slags kunnskaper, vitenskap og det som kalles prestasjoner.</p>\\n  <p>Men når vi snakker presist, betyr oppdragelse i ordets sanne og høyere betydning: «å innplante gode sinnelag, å utvikle hjertet, å lede temperamentet, å forme karakteren».</p>\\n  <p>Den viktigste delen av oppdragelsen er den som handler om å formidle <strong>gudfryktige prinsipper</strong> og å forme <strong>moralske vaner</strong>.</p>\\n  <p>Du oppdrar barna dine <strong>gjennom:</strong> ditt eksempel, samtalene dine, det du liker og misliker, hjemmelivet ditt, den daglige oppførselen din – alt dette, alt dette vil oppdra dem!</p>\\n  <p>Du begynte å oppdra barna dine i det øyeblikket de var i stand til å danne seg en tanke. Denne ubevisste oppdragelsen virker mer vedvarende og kraftfullt, og har langt større betydning enn den som er direkte og tydelig. Denne oppdragelsen foregår hvert eneste øyeblikk. Den går sin gang som tiden – du kan verken stanse den eller snu retningen på den.</p>\\n  <p>Barna dine <em>kan</em> lese mange bøker, men den <strong>første boken de leser</strong>, og den de fortsetter å lese, og den som langt på vei har størst innflytelse, er foreldrenes eksempel og daglige opptreden.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Den første boken de leser\"}",
+    "content_bytes": 1813,
+    "content_evidence_truncated": false,
+    "content_sha256": "37180d00a79221306de3320f2b9880c2e314f5a37dd200bcaa9f36bfff8d2e6e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 782,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 220,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1283,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1280,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2065
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

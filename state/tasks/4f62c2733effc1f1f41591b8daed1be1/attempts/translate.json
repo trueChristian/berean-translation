@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T11:51:34+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"55214f9d-c56b-440d-b932-2e067a22dd9a\\\">\\n  <figure><img src=\\\"/images/articles/55214f9d-c56b-440d-b932-2e067a22dd9a-1.jpg\\\" alt=\\\"En person strekker seg mot en stor tredør mens andre ser på\\\"></figure>\\n  <p>Når du ikke kan forstå en tekst, åpne Bibelen, bøy kne og be over teksten; og hvis den ikke deler seg i atomer og åpner seg selv, prøv igjen.</p>\\n  <p>Hvis bønn ikke forklarer den, er det en av de tingene Gud ikke hadde til hensikt at du skulle vite, og du kan være tilfreds med å være uvitende om den.</p>\\n  <p>Bønn er nøkkelen som åpner mysterienes skap!</p>\\n  <p>Bønn og tro er hellige dirker som kan åpne hemmeligheter og skaffe store skatter! Det finnes ingen skole for hellig opplæring som kan måle seg med den velsignede Ånds, for Han er en alltid nærværende lærer som vi bare trenger å bøye kne for, og Han er ved vår side, sannhetens store utlegger!</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Hellige dirker\"}",
+    "content_bytes": 1007,
+    "content_evidence_truncated": false,
+    "content_sha256": "e4895c5aca07eabaa8912ff52fe5baa9a6bfb21fb00270e4bbd941839ea59c0b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 468,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 139,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1101,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1098,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1569
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

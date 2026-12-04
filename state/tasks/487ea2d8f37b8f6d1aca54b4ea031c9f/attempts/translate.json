@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T11:51:31+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"70a6ffc9-7d3b-472d-b886-39c63de6fa50\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/70a6ffc9-7d3b-472d-b886-39c63de6fa50-1.jpg\\\" alt=\\\"Ciel de coucher de soleil aux teintes chaudes derrière des palmes en silhouette\\\" loading=\\\"lazy\\\">\\n  </figure>\\n\\n  <div class=\\\"poem\\\">\\n    <p>Ô Seigneur, insuffle ta vie dans chaque<br>\\n    parole que je prononce ;<br>\\n    Aide-moi, dans chaque phrase, à chercher<br>\\n    à t’honorer.<br>\\n    Retiens-moi lorsque des paroles qui<br>\\n    ne feront de bien à personne<br>\\n    me viennent aux lèvres ; aide-moi<br>\\n    à dire ce que je dois.<br>\\n    Et lorsque l’occasion<br>\\n    se présente à moi<br>\\n    de témoigner pour toi, guide, ô<br>\\n    Seigneur, mes paroles.<br>\\n    Ô donne-moi le courage de<br>\\n    parler comme il le faut —<br>\\n    d’exalter ton nom et les<br>\\n    enseignements que tu nous as donnés ;<br>\\n    afin que personne n’ait de motif<br>\\n    de condamner mes paroles,<br>\\n    et que, par mes mots, le Christ<br>\\n    rayonne à leurs yeux.</p>\\n\\n    <p class=\\\"byline\\\"><em>~Rebecca Weber</em></p>\\n  </div>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Une prière pour des paroles justes\"}",
+    "content_bytes": 1239,
+    "content_evidence_truncated": false,
+    "content_sha256": "91bb8a43432fecdb4d3d69e0bee94c1207f62deb2bb66a6818c41d8f6571cf2c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 508,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 106,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1163,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1160,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1671
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

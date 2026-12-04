@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T11:51:46+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"9b698649-bc80-4909-bdb5-ac16d0c029c9\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/9b698649-bc80-4909-bdb5-ac16d0c029c9-1.jpg\\\" alt=\\\"Des mains jointes en prière, estompées sur un fond semblable à du parchemin aux coins ornés\\\">\\n  </figure>\\n\\n  <p class=\\\"epigraph\\\"><em>Persévérez dans la prière, et veillez-y avec des actions de grâces... -Colossiens 4:2</em></p>\\n\\n  <div class=\\\"poem\\\">\\n    <p>Le juge à qui la veuve plaidait<br>\\n    L’aurait ignorée,<br>\\n    Mais elle l’a supplié<br>\\n    De la venger. Alors il a déclaré<br>\\n    Qu’il l’écouterait<br>\\n    Et comblerait son besoin.<br>\\n    Il ne craignait pas Dieu,<br>\\n    Mais était intelligent,<br>\\n    Sans aucun respect<br>\\n    Pour les hommes. Ses insistances répétées le lassaient,<br>\\n    Et ses cris anxieux ;<br>\\n    Ses yeux remplis de larmes.</p>\\n\\n    <p>Nous, chrétiens, devons prier et crier<br>\\n    À haute voix vers Dieu,<br>\\n    Les pieds nus<br>\\n    Sur un sol sacré où l’on dépose ses soucis :<br>\\n    « Que ta volonté soit faite » —<br>\\n    Nous renonçons à la nôtre ;<br>\\n    Nous devons prier sans cesse,<br>\\n    Avec des actions de grâce ou des supplications,<br>\\n    À genoux ;<br>\\n    Tout au long de nos travaux, chaque jour ;<br>\\n    À la maison, au loin —<br>\\n    Nous parlons avec Dieu.</p>\\n\\n    <p>Un humain juge ses semblables —<br>\\n    Notre Dieu, ses saints,<br>\\n    Bien qu’il attende<br>\\n    Le moment qu’il a choisi — comment et quand.<br>\\n    Le peuple de Dieu doit<br>\\n    Se soumettre et faire confiance :<br>\\n    Il voit ce qui nous échappe<br>\\n    Et sait ce qui est le mieux,<br>\\n    Alors reposons-nous.<br>\\n    Les voies de Dieu sont élevées ; ses méthodes, sûres…<br>\\n    D’un même cœur,<br>\\n    Parlons à notre Seigneur.</p>\\n  </div>\\n</article>\\n\",\"section\":null,\"subtitle\":\"(Luc 18)\",\"title\":\"Persévérer avec endurance\"}",
+    "content_bytes": 1972,
+    "content_evidence_truncated": false,
+    "content_sha256": "e5edf2f2b85313368310932248267502db52e4b9d89cd9e0f9a129fe15afe350",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 812,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 175,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1345,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1342,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2157
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

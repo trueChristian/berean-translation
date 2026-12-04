@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T11:51:48+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"55214f9d-c56b-440d-b932-2e067a22dd9a\\\">\\n  <figure><img src=\\\"/images/articles/55214f9d-c56b-440d-b932-2e067a22dd9a-1.jpg\\\" alt=\\\"Человек тянется к большой деревянной двери, а другие наблюдают за ним\\\"></figure>\\n  <p>Если вы не можете понять какой-либо текст, откройте Библию, преклоните колени и помолитесь об этом тексте; и если он не расщепится на атомы и не раскроется сам, попробуйте снова.</p>\\n  <p>Если молитва не проясняет его, значит, это одно из того, чего Бог не намеревался открывать вам, и вы можете смириться с тем, что не знаете этого.</p>\\n  <p>Молитва — ключ, открывающий шкафы тайн!</p>\\n  <p>Молитва и вера — священные отмычки, способные открыть тайны и обрести великие сокровища! Нет училища святого познания, подобного училищу благословенного Духа, ибо Он — всегда присутствующий наставник; нам нужно лишь преклонить колени, и Он уже рядом с нами — великий истолкователь истины!</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Священные отмычки\"}",
+    "content_bytes": 1624,
+    "content_evidence_truncated": false,
+    "content_sha256": "a539b4cf810180f143e9442bfdd907e0bb6cc428d972238e94432bd955164aff",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 440,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 95,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1089,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1086,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1529
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

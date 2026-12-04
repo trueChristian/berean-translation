@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T11:51:41+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"09f037f6-74ca-41c0-864c-e3c4c09cd451\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/09f037f6-74ca-41c0-864c-e3c4c09cd451-1.png\\\" alt=\\\"হে প্রভু, তোমার প্রাঙ্গণ—এর স্বরলিপি ও গানের কথা\\\">\\n  </figure>\\n  <ol class=\\\"lyrics\\\">\\n    <li>হে প্রভু, তোমার প্রাঙ্গণ পবিত্র স্থান, যেখানে তোমার প্রশংসা গাই,<br>\\n    আর ভক্তিভরে নিবেদন করি, সহস্র কণ্ঠে ধ্বনি তুলি।<br>\\n    ক্ষুধিত প্রাণের আহার তোমার সত্য, তোমার জল মেটায় আমাদের তৃষ্ণা,<br>\\n    তোমার করুণা ও অনুগ্রহে সেরে ওঠে আমাদের ক্ষতবিক্ষত আত্মা।</li>\\n    <li>অনাদিকালের প্রভু, জীবনের উৎস তুমি, আদি ও অন্ত,<br>\\n    আর স্বর্গের রাজা, তোমার সিংহাসনে হৃদয়কে নত ও অবনত করো।<br>\\n    মহিমায় তুমি শাসন করো, তোমার আদেশেই মানুষ চলে।<br>\\n    প্রসারিত হাতে তুমি পতিতদের তুলে ধরো।</li>\\n    <li>হে প্রভু, আনন্দিত হৃদয়ে তোমার সান্নিধ্যে আসি, নিয়ে আসি<br>\\n    আমাদের সব উপহার আর সব প্রশংসা, যা আমাদের ওষ্ঠ থেকে উৎসারিত হয়।<br>\\n    তোমার মহিমান্বিত সিংহাসনের চারপাশেই হবে আমাদের চিরস্থায়ী বাস,<br>\\n    আর কখনো তোমার কাছ থেকে দূরে যাব না, কখনো পথ হারাব না।</li>\\n  </ol>\\n</article>\\n\",\"section\":\"ঈশ্বরের লোকেরা গান গেয়ে চলেন\",\"subtitle\":null,\"title\":\"হে প্রভু, তোমার প্রাঙ্গণ\"}",
+    "content_bytes": 2397,
+    "content_evidence_truncated": false,
+    "content_sha256": "f20e036f2ff058a466fecb843cd6c86d0213e07f77fea0952c0969ecced21da5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 484,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1194,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1191,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1678
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T11:51:53+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"09f037f6-74ca-41c0-864c-e3c4c09cd451\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/09f037f6-74ca-41c0-864c-e3c4c09cd451-1.png\\\" alt=\\\"Noter och sångtext till Dina gårdar, o Herre\\\">\\n  </figure>\\n  <ol class=\\\"lyrics\\\">\\n    <li>Dina gårdar, o Herre, en helgad plats, där vi sjunger ditt lov,<br>\\n    och i stark tillbedjan höjer tusen röster sin sång.<br>\\n    Din sanning är bröd för hungriga själar, ditt vatten släcker vår törst,<br>\\n    och genom din barmhärtighet och nåd får våra sårade andar läkedom.</li>\\n    <li>Du som är från evighet, vår livskälla, början och slut,<br>\\n    och vid din tron, o himlens konung, låt hjärtan böja sig.<br>\\n    Du råder och regerar i majestät, människan rör sig på din befallning.<br>\\n    Du lyfter upp de fallna med din utsträckta hand.</li>\\n    <li>Vi kommer inför dig, Herre, med glada hjärtan för att bära fram<br>\\n    alla våra gåvor och allt vårt lov som kan komma från våra läppar.<br>\\n    Vår boning ska alltid vara kring din härliga tron,<br>\\n    å, aldrig mer vandra bort från dig, aldrig mer irra omkring.</li>\\n  </ol>\\n</article>\\n\",\"section\":\"Guds folk fortsätter sjunga\",\"subtitle\":null,\"title\":\"Dina gårdar, o Herre\"}",
+    "content_bytes": 1272,
+    "content_evidence_truncated": false,
+    "content_sha256": "ae8174ca021638e1c4ff089b5bccbebf86bc51bd5f29b6dab2439c0c0f7a3c40",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 603,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 176,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1190,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1187,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1793
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

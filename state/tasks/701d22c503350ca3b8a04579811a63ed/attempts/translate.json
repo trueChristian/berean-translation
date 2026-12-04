@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T11:51:50+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"43153834-8298-4c82-b7f2-b003c96499da\\\">\\n  <figure><img src=\\\"/images/articles/43153834-8298-4c82-b7f2-b003c96499da-1.jpg\\\" alt=\\\"一位年长的妇女与一位母亲和孩子们坐在一起，其中一个孩子手里拿着一本书\\\"></figure>\\n  <p><em>“教养孩童，使他走当行的道。”箴言 22:6</em></p>\\n  <p>用现代的话来说，教育不过是教导，或向头脑传授知识；而良好的教育，则意味着有机会获得各种学问、科学知识以及所谓的才艺。</p>\\n  <p>然而，严格来说，教育一词真正而更高层面的含义是：“植入正确的品性，陶冶心灵，引导性情，塑造品格。”</p>\\n  <p>教育中最重要的部分，是传授<strong>敬虔的原则</strong>并养成<strong>道德习惯</strong>。</p>\\n  <p>你是<strong>通过</strong>自己的榜样、谈话、喜好与厌恶、家庭生活和日常行为来教育孩子的；正是这些，这些在教育他们！</p>\\n  <p>从孩子能够形成想法的那一刻起，你就开始教育他们了。这种无意识的教育，影响更为持久有力，也远比直接而明显的教育重要得多。这种教育时时刻刻都在进行。它如同时间一样向前流逝——你既无法让它停下，也无法改变它的进程。</p>\\n  <p>你的孩子<em>可能</em>读过许多书，但他们<strong>读到的第一本书</strong>，以及他们一直在读的、影响也远为深刻的那本书——就是父母的榜样和日常举止。</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"他们读到的第一本书\"}",
+    "content_bytes": 1616,
+    "content_evidence_truncated": false,
+    "content_sha256": "c6af5e157502762b8233d8f2b5352299e01eb173681b60c358aaa25cbf216388",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 496,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1283,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1280,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1779
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

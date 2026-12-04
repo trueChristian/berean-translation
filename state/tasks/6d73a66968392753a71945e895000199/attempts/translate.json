@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T11:51:50+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"09f037f6-74ca-41c0-864c-e3c4c09cd451\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/09f037f6-74ca-41c0-864c-e3c4c09cd451-1.png\\\" alt=\\\"‘हे प्रभु, तेरे आँगन’ के लिए संगीत-लिपि और गीत के बोल\\\">\\n  </figure>\\n  <ol class=\\\"lyrics\\\">\\n    <li>हे प्रभु, तेरे आँगन पवित्र स्थान हैं, जहाँ तेरी स्तुति गाएँ,<br>\\n    और सामर्थ्यपूर्ण आराधना में हज़ारों स्वर उठाएँ।<br>\\n    तेरे सत्य भूखी आत्माओं के लिए रोटी हैं, तेरे जल हमारी प्यास बुझाते हैं,<br>\\n    और तेरी दया तथा अनुग्रह से हमारी घायल आत्माएँ सँभलती हैं।</li>\\n    <li>हे अनादिकाल के प्रभु, जीवन के स्रोत, आरंभ और अंत,<br>\\n    हे स्वर्ग के राजा, अपने सिंहासन पर, हृदयों को झुकने और नमन करने दे।<br>\\n    तू महिमा में शासन करता है, मनुष्य तेरी आज्ञा से चलता है।<br>\\n    तू अपने फैले हुए हाथ से गिरे हुओं को उठाता है।</li>\\n    <li>हे प्रभु, हम तेरी उपस्थिति में प्रसन्न हृदयों से आते हैं,<br>\\n    अपने सारे उपहार और सारी स्तुति अर्पित करने, जो हमारे होंठों से फूटे।<br>\\n    हमारा निवास सदा तेरे महिमामय सिंहासन के पास होगा,<br>\\n    ओह, अब कभी तुझसे भटकेंगे नहीं, कभी दूर नहीं जाएँगे।</li>\\n  </ol>\\n</article>\\n\",\"section\":\"परमेश्वर के लोग गाते रहते हैं\",\"subtitle\":null,\"title\":\"हे प्रभु, तेरे आँगन\"}",
+    "content_bytes": 2432,
+    "content_evidence_truncated": false,
+    "content_sha256": "c6330d6d40f171006181c9700330e52e2a3d564d32298660e741eac8105056ac",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 701,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 226,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1194,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1191,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1895
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T11:51:44+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"70a6ffc9-7d3b-472d-b886-39c63de6fa50\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/70a6ffc9-7d3b-472d-b886-39c63de6fa50-1.jpg\\\" alt=\\\"غروبِ آفتاب کا سنہری آسمان، جس کے سامنے کھجور کے پتوں کے سائے ہیں\\\" loading=\\\"lazy\\\">\\n  </figure>\\n\\n  <div class=\\\"poem\\\">\\n    <p>اے خداوند، اپنی زندگی کی سانس بھر دے ہر<br>\\n    اُس لفظ میں جو میں کہوں؛<br>\\n    ہر جملے میں تیری<br>\\n    عزت ڈھونڈنے میں میری مدد کر۔<br>\\n    جب ایسے الفاظ جو کسی کے<br>\\n    کام نہ آئیں،<br>\\n    میرے ہونٹوں تک آئیں تو مجھے روک؛<br>\\n    جو کہنا چاہیے، وہ کہنے میں میری مدد کر۔<br>\\n    اور جب موقع<br>\\n    میرے راستے میں آئے<br>\\n    کہ تیری گواہی دوں، تو اے<br>\\n    خداوند، میرے الفاظ کی رہنمائی کر۔<br>\\n    اے، مجھے وہ کہنے کی ہمت دے جو<br>\\n    مجھے کہنا چاہیے—<br>\\n    تیرا نام اور وہ باتیں بلند کرنے کے لیے<br>\\n    جو تُو نے سکھائی ہیں؛<br>\\n    تاکہ کسی کو میری<br>\\n    باتوں کی مذمت کا موقع نہ ملے،<br>\\n    بلکہ میرے الفاظ کے ذریعے مسیح<br>\\n    اُن پر جلوہ گر ہو۔</p>\\n\\n    <p class=\\\"byline\\\"><em>~ربیکا ویبر</em></p>\\n  </div>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"درست طور پر کہے گئے الفاظ کے لیے دعا\"}",
+    "content_bytes": 1639,
+    "content_evidence_truncated": false,
+    "content_sha256": "887942d74ac284703865ae34f6ed8ff4d2ac75e8e02aa66b713944480031c541",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 595,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 135,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1169,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1166,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1764
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T11:51:26+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"43153834-8298-4c82-b7f2-b003c96499da\\\">\\n  <figure><img src=\\\"/images/articles/43153834-8298-4c82-b7f2-b003c96499da-1.jpg\\\" alt=\\\"En äldre kvinna sitter tillsammans med en mor och barn, varav ett håller i en bok\\\"></figure>\\n  <p><em>”Fostra barnet på den väg det bör gå.” Ordspråksboken 22:6</em></p>\\n  <p>Utbildning i modern språkbruk innebär inget mer än undervisning eller förmedling av kunskap till sinnet; och en god utbildning innebär möjligheten att tillägna sig alla slags kunskaper, vetenskap och det som kallas bildning.</p>\\n  <p>Men rätt förstått innebär utbildning i ordets sanna och högre bemärkelse: ”att inpränta rätta sinnelag, odla hjärtat, vägleda temperamentet och forma karaktären.”</p>\\n  <p>Den viktigaste delen av utbildningen är den som gäller förmedlingen av <strong>gudfruktiga principer</strong> och formandet av <strong>moraliska vanor</strong>.</p>\\n  <p>Ni fostrar era barn <strong>genom:</strong> ert exempel, era samtal, det ni tycker om och inte tycker om, ert familjeliv, ert dagliga uppförande – allt detta, allt detta fostrar dem!</p>\\n  <p>Ni började fostra era barn i samma ögonblick som de kunde forma en tanke. Denna omedvetna fostran har en mer fortlöpande och kraftfull verkan och är av mycket större betydelse än den fostran som är direkt och uppenbar. Denna fostran pågår hela tiden. Den fortskrider som tiden – ni kan varken stoppa den eller ändra dess riktning.</p>\\n  <p>Era barn <em>kan</em> läsa många böcker, men den <strong>första bok de läser</strong>, och den som de fortsätter att läsa, och den i särklass mest inflytelserika, är deras föräldrars exempel och dagliga uppförande.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Den första bok de läser\"}",
+    "content_bytes": 1821,
+    "content_evidence_truncated": false,
+    "content_sha256": "9c5b17dd524b487ec5e0f1e6611011c31044963c6063a230763751b9d6987b9f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 540,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1272,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1269,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1812
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

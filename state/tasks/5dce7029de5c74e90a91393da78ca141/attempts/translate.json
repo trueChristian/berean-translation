@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T11:51:41+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"09f037f6-74ca-41c0-864c-e3c4c09cd451\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/09f037f6-74ca-41c0-864c-e3c4c09cd451-1.png\\\" alt=\\\"Noten und Liedtext zu ‚Deine Höfe, o Herr‘\\\">\\n  </figure>\\n  <ol class=\\\"lyrics\\\">\\n    <li>Deine Höfe, o Herr, ein heiliger Ort, darin wir dein Lob singen,<br>\\n    und im Gottesdienst mit Kraft tausend Stimmen erheben.<br>\\n    Deine Wahrheit ist Brot für hungrige Seelen, dein Wasser stillt unseren Durst,<br>\\n    und durch deine Barmherzigkeit und Gnade werden unsere verwundeten Geister geheilt.</li>\\n    <li>Uralter, Quelle unseres Lebens, Anfang und Ende,<br>\\n    und an deinem Thron, o König des Himmels, beuge die Herzen und lass sie sich neigen.<br>\\n    Du herrschst und regierst in Majestät, der Mensch handelt auf dein Geheiß.<br>\\n    Du richtest die Gefallenen auf mit deiner ausgestreckten Hand.</li>\\n    <li>Wir kommen in deine Gegenwart, Herr, mit frohen Herzen, um darzubringen,<br>\\n    all unsere Gaben und all unser Lob, das unseren Lippen entspringt.<br>\\n    Unsere Wohnstatt soll stets sein rings um deinen herrlichen Thron,<br>\\n    o, nie mehr von dir fortzugehen, nie mehr umherzuirren.</li>\\n  </ol>\\n</article>\\n\",\"section\":\"Gottes Volk singt weiter\",\"subtitle\":null,\"title\":\"Deine Höfe, o Herr\"}",
+    "content_bytes": 1314,
+    "content_evidence_truncated": false,
+    "content_sha256": "cde55f0090f7cfc99d6bec42269bf181f2db0dff8ff8cb2ac75ebb392a3249eb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 569,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 148,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1189,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1186,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1758
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

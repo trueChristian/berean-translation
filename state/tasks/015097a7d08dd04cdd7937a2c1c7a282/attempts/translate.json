@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T11:50:53+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"9b698649-bc80-4909-bdb5-ac16d0c029c9\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/9b698649-bc80-4909-bdb5-ac16d0c029c9-1.jpg\\\" alt=\\\"Mãos em oração desbotadas sobre um fundo semelhante a pergaminho, com cantos ornamentados\\\">\\n  </figure>\\n\\n  <p class=\\\"epigraph\\\"><em>Perseverai na oração e vigiai nela com ações de graças... -Colossenses 4:2</em></p>\\n\\n  <div class=\\\"poem\\\">\\n    <p>O juiz a quem a viúva suplicava<br>\\n    tê-la-ia ignorado,<br>\\n    mas ela implorou<br>\\n    que a vingasse. Então ele declarou<br>\\n    que a atenderia<br>\\n    e sua necessidade supriria.<br>\\n    Ele não temia a Deus,<br>\\n    mas tinha inteligência<br>\\n    sem consideração<br>\\n    pelos homens. Detestava os frequentes apelos dela<br>\\n    e seus clamores aflitos;<br>\\n    seus olhos cheios de lágrimas.</p>\\n\\n    <p>Nós, cristãos, devemos clamar em oração<br>\\n    em voz alta a Deus,<br>\\n    com os pés descalços<br>\\n    em solo santo, onde deixamos as preocupações:<br>\\n    “Seja feita a tua vontade”—<br>\\n    renunciamos à nossa;<br>\\n    devemos orar sem cessar,<br>\\n    com agradecimentos ou súplicas,<br>\\n    de joelhos dobrados;<br>\\n    durante todo o nosso trabalho, a cada dia;<br>\\n    em casa ou longe—<br>\\n    falamos com Deus.</p>\\n\\n    <p>Um ser humano julga seus semelhantes—<br>\\n    nosso Deus, os seus santos,<br>\\n    embora espere<br>\\n    o momento certo—como e quando.<br>\\n    O povo de Deus deve<br>\\n    submeter-se e confiar:<br>\\n    Ele vê o que para nós é obscuro<br>\\n    e sabe o que é melhor,<br>\\n    então descansemos.<br>\\n    Os caminhos de Deus são elevados; seus métodos, seguros…<br>\\n    Unidos em acordo,<br>\\n    falemos com nosso Senhor.</p>\\n  </div>\\n</article>\\n\",\"section\":null,\"subtitle\":\"(Lucas 18)\",\"title\":\"Perseverança contínua\"}",
+    "content_bytes": 1878,
+    "content_evidence_truncated": false,
+    "content_sha256": "d5a1892480bcbe668a9ae506ac83125f04dd85b5a5fd0148d7784dc3f5d61e50",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 819,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 218,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1352,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1349,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2171
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T11:51:00+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"70a6ffc9-7d3b-472d-b886-39c63de6fa50\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/70a6ffc9-7d3b-472d-b886-39c63de6fa50-1.jpg\\\" alt=\\\"Warme zonsondergang achter silhouetten van palmbladeren\\\" loading=\\\"lazy\\\">\\n  </figure>\\n\\n  <div class=\\\"poem\\\">\\n    <p>O Heer, adem uw leven in elk<br>\\n    woord dat ik spreek;<br>\\n    help mij in elke zin uw<br>\\n    eer te zoeken.<br>\\n    Houd mij tegen wanneer woorden die<br>\\n    niemand goeddoen<br>\\n    op mijn lippen willen komen; help mij<br>\\n    te zeggen wat ik moet.<br>\\n    En wanneer de gelegenheid<br>\\n    zich voordoet<br>\\n    om van u te getuigen, leid dan, o<br>\\n    Heer, wat ik zeg.<br>\\n    O geef mij de moed om te<br>\\n    spreken zoals het hoort—<br>\\n    om uw naam en de<br>\\n    dingen die u hebt geleerd hoog te houden;<br>\\n    zodat niemand aanleiding heeft<br>\\n    mijn spreken te veroordelen,<br>\\n    en Christus door mijn woorden<br>\\n    voor hen zal schitteren.</p>\\n\\n    <p class=\\\"byline\\\"><em>~Rebecca Weber</em></p>\\n  </div>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Een gebed om de juiste woorden te spreken\"}",
+    "content_bytes": 1153,
+    "content_evidence_truncated": false,
+    "content_sha256": "7bf748940bc64c5a59ab91734094ecb3dc90e09f6f6ef80f94d70ce0af8d8d9e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 373,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1161,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1158,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1534
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

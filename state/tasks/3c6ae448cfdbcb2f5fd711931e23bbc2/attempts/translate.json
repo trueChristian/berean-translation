@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T11:51:23+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"09f037f6-74ca-41c0-864c-e3c4c09cd451\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/09f037f6-74ca-41c0-864c-e3c4c09cd451-1.png\\\" alt=\\\"نوتة موسيقية وكلمات ترنيمة «في ديارك يا رب»\\\">\\n  </figure>\\n  <ol class=\\\"lyrics\\\">\\n    <li>ديارك يا رب، موضعٌ مقدّس، فيها نرفع تسبيحك،<br>\\n    وبعبادةٍ عظيمة نرفع ألف صوتٍ معًا.<br>\\n    حقائقك خبزٌ للنفوس الجائعة، ومياهك تروي ظمأنا،<br>\\n    وبرحمتك ونعمتك تلتئم أرواحنا الجريحة.</li>\\n    <li>يا قديم الأيام، يا مصدر حياتنا، يا البداية والنهاية،<br>\\n    وعند عرشك، يا ملك السماء، اجعل القلوب تخضع وتنحني.<br>\\n    أنت تحكم وتسود في مجدٍ، والإنسان يتحرك بأمرك.<br>\\n    وترفع الساقطين بيدك الممدودة.</li>\\n    <li>نأتي إلى حضرتك يا رب، بقلوبٍ مفعمة بالفرح لنقدم،<br>\\n    كل عطايانا وكل تسبيحنا الذي ينبع من شفاهنا.<br>\\n    وسيكون مسكننا دائمًا حول عرشك المجيد،<br>\\n    آه، لن نضل عنك بعد الآن أبدًا، ولن نرحل تائهين.</li>\\n  </ol>\\n</article>\\n\",\"section\":\"شعب الله يواصل الترنيم\",\"subtitle\":null,\"title\":\"ديارك يا رب\"}",
+    "content_bytes": 1491,
+    "content_evidence_truncated": false,
+    "content_sha256": "6fc9830f41441cc7cc291750298087143903daa51c65a02fc95c9fc163c25ca0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 589,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 157,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1194,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1191,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1783
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}
