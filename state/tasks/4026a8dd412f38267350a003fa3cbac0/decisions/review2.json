@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "major",
+      "source_quote": "“It began in a gracious awareness of God sweeping through the parish of Barvas.”",
+      "suggested_fix": "«Άρχισε όταν μια βαθιά και γεμάτη χάρη επίγνωση του Θεού απλώθηκε σε όλη την ενορία του Μπάρβας.»",
+      "translation_quote": "«Άρχισε όταν μια χάρη γεμάτη επίγνωση του Θεού απλώθηκε σε όλη την ενορία του Μπάρβας.»"
+    },
+    {
+      "location": "Paragraph beginning “That continued for some weeks”",
+      "severity": "major",
+      "source_quote": "“It seems to me to be so much humbug to be praying as we are praying, to be waiting as we are waiting…”",
+      "suggested_fix": "«Μου φαίνεται πως είναι μεγάλη ανοησία να προσευχόμαστε όπως προσευχόμαστε και να περιμένουμε όπως περιμένουμε…»",
+      "translation_quote": "«Μου φαίνεται πως είναι μεγάλη υποκρισία να προσευχόμαστε όπως προσευχόμαστε και να περιμένουμε όπως περιμένουμε…»"
+    },
+    {
+      "location": "Paragraph beginning “This is Holy Ghost conviction!”",
+      "severity": "major",
+      "source_quote": "“This is Holy Ghost conviction!”",
+      "suggested_fix": "«Αυτή είναι η βαθιά συναίσθηση της αμαρτίας που δίνει το Άγιο Πνεύμα!»",
+      "translation_quote": "«Αυτή είναι η πεποίθηση που δίνει το Άγιο Πνεύμα!»"
+    },
+    {
+      "location": "Throughout article, occurrences of the term for “revival”",
+      "severity": "minor",
+      "source_quote": "“revival”",
+      "suggested_fix": "Replace the misspelled «αναζωπύπνιση» throughout with the standard Modern Greek «αναζωπύρωση».",
+      "translation_quote": "«αναζωπύπνιση»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

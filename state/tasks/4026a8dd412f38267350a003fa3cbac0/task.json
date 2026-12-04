@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "d1488e0b4db342d992f8c05326aefd1e",
   "campaign": "auto-e2a253f79fec2d4cd9df31b919c7371e13d0a6e920b1edd2dc467e164dda9d3a",
   "created_at": "2026-11-19T03:20:06+00:00",
   "events": [
@@ -68,39 +67,61 @@
         },
         "total_tokens": 20748
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 999,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 559,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13162,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12059,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14161
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, paragraph beginning «Έπειτα, θα ήθελα…»",
+      "location": "Opening paragraph",
       "severity": "major",
-      "source_quote": "«Revival is something altogether different from evangelism on its highest level.»",
-      "suggested_fix": "«Η αναζωπύπνιση είναι κάτι εντελώς διαφορετικό από τον ευαγγελισμό στην ανώτατη βαθμίδα του.»",
-      "translation_quote": "«Η αναζωπύπνιση είναι κάτι εντελώς διαφορετικό από τον ευαγγελισμό στην ανώτατη βαθμίδα του.»"
+      "source_quote": "“It began in a gracious awareness of God sweeping through the parish of Barvas.”",
+      "suggested_fix": "«Άρχισε όταν μια βαθιά και γεμάτη χάρη επίγνωση του Θεού απλώθηκε σε όλη την ενορία του Μπάρβας.»",
+      "translation_quote": "«Άρχισε όταν μια χάρη γεμάτη επίγνωση του Θεού απλώθηκε σε όλη την ενορία του Μπάρβας.»"
     },
     {
-      "location": "HTML, paragraph beginning «Έπειτα, θα ήθελα…»",
+      "location": "Paragraph beginning “That continued for some weeks”",
       "severity": "major",
-      "source_quote": "«Revival is a moving of God in the community»",
-      "suggested_fix": "«Η αναζωπύπνιση είναι μια κίνηση του Θεού μέσα στην κοινότητα»",
-      "translation_quote": "«Είναι μια κίνηση του Θεού μέσα στην κοινότητα»"
+      "source_quote": "“It seems to me to be so much humbug to be praying as we are praying, to be waiting as we are waiting…”",
+      "suggested_fix": "«Μου φαίνεται πως είναι μεγάλη ανοησία να προσευχόμαστε όπως προσευχόμαστε και να περιμένουμε όπως περιμένουμε…»",
+      "translation_quote": "«Μου φαίνεται πως είναι μεγάλη υποκρισία να προσευχόμαστε όπως προσευχόμαστε και να περιμένουμε όπως περιμένουμε…»"
     },
     {
-      "location": "HTML, paragraph beginning «Έπειτα, θα ήθελα…»",
+      "location": "Paragraph beginning “This is Holy Ghost conviction!”",
       "severity": "major",
-      "source_quote": "«before a word is said by any man representing any special effort.»",
-      "suggested_fix": "«πριν ειπωθεί έστω και μια λέξη από κάποιον άνθρωπο που εκπροσωπεί οποιαδήποτε ειδική προσπάθεια.»",
-      "translation_quote": "«πριν ειπωθεί έστω και μια λέξη από κάποιον άνθρωπο που εκπροσωπεί οποιαδήποτε ειδική προσπάθεια.»"
+      "source_quote": "“This is Holy Ghost conviction!”",
+      "suggested_fix": "«Αυτή είναι η βαθιά συναίσθηση της αμαρτίας που δίνει το Άγιο Πνεύμα!»",
+      "translation_quote": "«Αυτή είναι η πεποίθηση που δίνει το Άγιο Πνεύμα!»"
     },
     {
-      "location": "HTML, paragraph beginning «Είμαι βέβαιος ότι θα σας ενδιαφέρει…»",
-      "severity": "major",
-      "source_quote": "«Two old women, one of them 84 years of age and the other 82»",
-      "suggested_fix": "«Δύο ηλικιωμένες γυναίκες, η μία 84 ετών και η άλλη 82»",
-      "translation_quote": "«Δύο ηλικιωμένες γυναίκες, η μία 84 ετών και η άλλη 82»"
+      "location": "Throughout article, occurrences of the term for “revival”",
+      "severity": "minor",
+      "source_quote": "“revival”",
+      "suggested_fix": "Replace the misspelled «αναζωπύπνιση» throughout with the standard Modern Greek «αναζωπύρωση».",
+      "translation_quote": "«αναζωπύπνιση»"
     }
   ],
+  "finished_at": "2026-12-04T10:17:29+00:00",
   "id": "4026a8dd412f38267350a003fa3cbac0",
   "issue_id": "14962b7b-2d94-5b43-a4c6-bbb78f074d1a",
   "language": "ell",
@@ -189,7 +210,7 @@
     }
   },
   "protected": false,
-  "quality_score": 84,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +230,7 @@
     "total_reserved_usd": 0.091479,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "a51f02e689fe1b52df8c601e4466a1281a16cd42b6829edfba58bdfdf76d1ea0",
   "translation_model_actual": "gpt-6-luna"
