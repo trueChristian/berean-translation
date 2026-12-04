@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "CNN 기사 소개 문단의 기사 제목",
+      "severity": "minor",
+      "source_quote": "WHY SOME KIDS ARE HAPPIER RIGHT NOW, AND OTHER UNEXPECTED EFFECTS OF QUARANTINE",
+      "suggested_fix": "인용된 기사 제목을 ‘일부 아이들이 지금 더 행복한 이유, 그리고 격리의 또 다른 뜻밖의 영향’으로 수정하십시오.",
+      "translation_quote": "지금 더 행복해진 아이들, 그리고 격리의 뜻밖의 영향"
+    },
+    {
+      "location": "전문가 연구를 소개하는 문단 및 아이들의 자신감을 설명하는 문단",
+      "severity": "minor",
+      "source_quote": "tracks with what we [they] know about the causes of childhood anxiety and depression today. / small acts can give them [children] a much-needed confidence boost.",
+      "suggested_fix": "첫 위치의 ‘원인에 대해 그들이</em> [그들이] <em>알고’를 ‘원인에 대해 우리가</em> [그들이] <em>알고’로, 두 번째 위치의 ‘작은 행동이 아이들에게</em> [아이들에게]’를 ‘작은 행동이 그들에게</em> [아이들에게]’로 수정하여 원문의 인용문과 편집자 보충 설명을 구분하십시오.",
+      "translation_quote": "원인에 대해 그들이</em> [그들이] <em>알고 / 작은 행동이 아이들에게</em> [아이들에게]"
+    },
+    {
+      "location": "피터 그레이 소개 문단의 마지막 문장",
+      "severity": "minor",
+      "source_quote": "He believes that children need to develop healthily and happily—[have] time to play and explore.",
+      "suggested_fix": "문장 끝의 ‘놀고 탐험할 시간이 필요합니다.</em>’를 ‘놀고 탐험할 시간이 필요하다고</em> 믿습니다.’로 수정하여 ‘그는’에 호응하는 서술어와 원문의 견해 귀속을 자연스럽게 표현하십시오.",
+      "translation_quote": "그는 <em>아이들이 건강하고 행복하게 발달하려면—</em>[아이들에게는]<em> 놀고 탐험할 시간이 필요합니다.</em>"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[127]: source /article[1]/p[15]/em[3] ('start', 'em', ()); translation /article[1]/p[15] ('end', 'p')",
+  "stage": "terminal"
+}

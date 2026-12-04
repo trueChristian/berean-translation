@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:11:23+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: Skrifverwysings by 1 Korintiërs 9:24 en 9:25, Filippense 3:13-14 en 1 Johannes 3:2\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"1Co 9:24; 1Co 9:25; Php 3:13-14; 1Jn 3:2\",\n      \"suggested_fix\": \"Gebruik konvensionele Afrikaanse boekname: “1 Korintiërs 9:24”, “1 Korintiërs 9:25”, “Filippense 3:13-14” en “1 Johannes 3:2”. Behou die verwysings op hul bestaande plekke.\",\n      \"translation_quote\": \"1Co 9:24; 1Co 9:25; Php 3:13-14; 1Jn 3:2\"\n    },\n    {\n      \"location\": \"html: paragraaf wat met “My liewe vriend” begin\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"if you do not persevere in disciplining your spiritual life, <u>you</u> <u>will</u> <u>lose!</u>\",\n      \"suggested_fix\": \"Verander die sinsvolgorde na: “as jy nie volhard om jou geestelike lewe te dissiplineer nie, <u>sal</u> <u>jy</u> <u>verloor!</u>”\",\n      \"translation_quote\": \"as jy nie volhard om jou geestelike lewe te dissiplineer nie, <u>jy</u> <u>sal</u> <u>verloor!</u>\"\n    },\n    {\n      \"location\": \"html: paragraaf wat met “Het jy dieselfde dryfkrag” begin\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"your softball glove\",\n      \"suggested_fix\": \"Vervang “sagtebalkolfhandskoen” met “sagtebalhandskoen”; die bron verwys na die handskoen, nie na ’n kolfhandskoen nie.\",\n      \"translation_quote\": \"jou sagtebalkolfhandskoen\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 96\n}",
+    "content_bytes": 1491,
+    "content_evidence_truncated": false,
+    "content_sha256": "d3d606a0fdf62c6c1b47f3ac70f9b1323be1729f1d0a8d1fcc1408fd572974b0",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 615,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 86,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11997,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10894,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12612
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

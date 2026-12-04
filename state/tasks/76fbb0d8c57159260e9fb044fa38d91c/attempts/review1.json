@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:11:23+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, final paragraph\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Even though Little Davy is now a grandpa ... bragging and showing off usually comes to a crashing end.\",\n      \"suggested_fix\": \"Replace «Ακόμη κι αν» with «Παρόλο που» and replace «το καυχημένο και το επιδεικτικό συνήθως καταλήγουν σε συντριπτικό τέλος» with «οι καυχησιές και οι επιδείξεις συνήθως καταλήγουν σε καταστροφή».\",\n      \"translation_quote\": \"Ακόμη κι αν ο μικρός Ντέιβι τώρα είναι παππούς ... το καυχημένο και το επιδεικτικό συνήθως καταλήγουν σε συντριπτικό τέλος.\"\n    },\n    {\n      \"location\": \"translation.html, paragraphs 2 and 9\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"With new ball bearings ... around the silo\",\n      \"suggested_fix\": \"Replace «καινούργιους ρουλεμάν» with «καινούργια ρουλεμάν» and «από τον σιλό» with «από το σιλό».\",\n      \"translation_quote\": \"Με καινούργιους ρουλεμάν ... γύρω από τον σιλό\"\n    },\n    {\n      \"location\": \"translation.html, paragraph 6\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"see whose bike is really the fastest\",\n      \"suggested_fix\": \"Replace «ποιος ποδήλατο» with «ποιανού το ποδήλατο».\",\n      \"translation_quote\": \"θα δούμε ποιος ποδήλατο είναι πραγματικά το πιο γρήγορο\"\n    },\n    {\n      \"location\": \"translation.html, paragraph 7\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"where the other boys were sitting\",\n      \"suggested_fix\": \"Replace «καθόταν τα άλλα αγόρια» with «κάθονταν τα άλλα αγόρια».\",\n      \"translation_quote\": \"όπου καθόταν τα άλλα αγόρια\"\n    },\n    {\n      \"location\": \"translation.html, paragraph 10\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"the passing bicycle hit the dog\",\n      \"suggested_fix\": \"Replace «το προσπερνώντας ποδήλατο» with «το ποδήλατο που προσπερνούσε». The adverbial participle cannot modify the noun in this construction.\",\n      \"translation_quote\": \"το προσπερνώντας ποδήλατο χτύπησε το σκυλί\"\n    },\n    {\n      \"location\": \"translation.html, paragraph 11\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"They were lying on a heap, scratched and streaked with tar.\",\n      \"suggested_fix\": \"Replace «Ξαπλώθηκαν σε μια στοίβα» with «Κείτονταν σωριασμένα το ένα πάνω στο άλλο».\",\n      \"translation_quote\": \"Ξαπλώθηκαν σε μια στοίβα, γρατζουνισμένα και μουτζουρωμένα με πίσσα.\"\n    },\n    {\n      \"location\": \"translation.html, figure/figcaption\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"\\\"PRIDE GOETH BEFORE<br>\\n    DESTRUCTION, AND AN<br>\\n    HAUGHTY SPIRIT BEFORE<br>\\n    A FALL\\\"<br>\",\n      \"suggested_fix\": \"Restore the four-line quotation structure: «Η υπερηφάνεια προηγείται<br>\\n    της καταστροφής, και το<br>\\n    αλαζονικό πνεύμα προηγείται<br>\\n    της πτώσης»<br>\",\n      \"translation_quote\": \"«Η υπερηφάνεια προηγείται της καταστροφής, και το αλαζονικό πνεύμα προηγείται της πτώσης»<br>\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 91\n}",
+    "content_bytes": 3832,
+    "content_evidence_truncated": false,
+    "content_sha256": "d6248c541d6b05341f7f8606917b1ddf162b026cca012350966a87d54194c0a4",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 977,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 62,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3748,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 3745
+      },
+      "total_tokens": 4725
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

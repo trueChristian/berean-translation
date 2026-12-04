@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:11:23+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, div.poem, प्रथम पद, पंक्तियाँ 1–2\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"City of God, how broad and far / outspread thy walls sublime!\",\n      \"suggested_fix\": \"इन पंक्तियों को करें: “हे ईश्वर के नगर, कितनी दूर-दूर तक<br>\\n  फैली हैं तेरी भव्य दीवारें!”\",\n      \"translation_quote\": \"ईश्वर का नगर, कितना विस्तृत और विशाल<br>\\n  फैले तेरे प्राचण्ड दीवारें!\"\n    },\n    {\n      \"location\": \"translation.html, div.poem, प्रथम पद, पंक्तियाँ 3–4\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"The true thy chartered freemen are / of every age and clime:\",\n      \"suggested_fix\": \"नागरिकता और अधिकार का संबंध स्पष्ट करें: “हर युग और हर देश के सत्यनिष्ठ लोग<br>\\n  तेरे अधिकार-प्राप्त स्वतंत्र नागरिक हैं:”\",\n      \"translation_quote\": \"सच्चे तेरे लिखित अधिकार वाले स्वाधीन हैं<br>\\n  हर युग और हर देश के लोग:\"\n    },\n    {\n      \"location\": \"translation.html, div.poem, तृतीय पद, पंक्ति 2\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"from man's primaeval youth!\",\n      \"suggested_fix\": \"“मानव की प्राचीन यौवन से!” के स्थान पर “मानव के आदिकालीन यौवन से!” करें।\",\n      \"translation_quote\": \"मानव की प्राचीन यौवन से!\"\n    },\n    {\n      \"location\": \"translation.html, div.poem, चतुर्थ पद\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"How gleam thy watch-fires through the night / with never-fainting ray! ... to meet the dawning day!\",\n      \"suggested_fix\": \"“कितने चमकते हैं तेरे प्रहरी-प्रज्वलित दीप रात में” को “कैसी चमकती हैं तेरी पहरे की आग रात भर” और “भोर के दिन से मिलने के लिए!” को “उगते दिन का स्वागत करने के लिए!” करें। मौजूदा <br> टैग रखें।\",\n      \"translation_quote\": \"कितने चमकते हैं तेरे प्रहरी-प्रज्वलित दीप रात में ... भोर के दिन से मिलने के लिए!\"\n    },\n    {\n      \"location\": \"translation.html, div.poem, पंचम पद\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"In vain the surge's angry shock, / in vain the drifting sands: / unharmed upon the eternal Rock / the eternal city stands.\",\n      \"suggested_fix\": \"पद को व्याकरणसम्मत करते हुए चार पंक्तियाँ बहाल करें: “निष्फल है लहरों का क्रुद्ध आघात,<br>\\n  निष्फल है खिसकती रेत:<br>\\n  अनन्त चट्टान पर अक्षत<br>\\n  खड़ी है वह अनन्त नगरी।”\",\n      \"translation_quote\": \"निष्फल है समुद्र के क्रुद्ध आघात,<br>\\n  निष्फल हैं बहते रेत के ढेर:<br>\\n  अनन्त चट्टान पर अविनष्ट खड़ी है वह अनन्त नगरी।\"\n    },\n    {\n      \"location\": \"translation.html, figure > img, alt\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"A snowy path beside bare winter trees\",\n      \"suggested_fix\": \"alt का पाठ करें: “सर्दियों में पत्तेहीन पेड़ों के पास बर्फ़ से ढका एक रास्ता”।\",\n      \"translation_quote\": \"नग्न सर्दियों के पेड़ों के बगल में बर्फ़ से ढका एक रास्ता\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 95\n}",
+    "content_bytes": 4625,
+    "content_evidence_truncated": false,
+    "content_sha256": "d9d60880e2b0c6463b53ff03af9d1bfe86cfd4599237c768681e28b43c3ad3f6",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1086,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 191,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2013,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 910,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3099
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

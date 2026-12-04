@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, sjette p.poem, siste linje",
+      "severity": "major",
+      "source_quote": "“Be an example to the world;<br>\n    You need not tell the way.”",
+      "suggested_fix": "Endre siste linje til «du trenger ikke å fortelle om veien.» Behold <br> og avsnittsstrukturen.",
+      "translation_quote": "«Vær et eksempel for verden;<br>\n    du trenger ikke å vise vei.»"
+    },
+    {
+      "location": "translation.html, åttende p.poem",
+      "severity": "minor",
+      "source_quote": "Is it that in America,<br>\n    The fire has grown cold?<br>\n    Since faith is good, why don’t we share<br>\n    As did the saints of old?",
+      "suggested_fix": "Gjenopprett strofens fire verselinjer: «Er det slik at i Amerika<br>\n    har ilden blitt kald?<br>\n    Siden troen er god, hvorfor deler vi den ikke<br>\n    slik de hellige gjorde før?» Behold p-elementet og dets attributter.",
+      "translation_quote": "Har ilden sluknet i Amerika?<br>\n    Siden troen er god, hvorfor deler vi den ikke<br>\n    slik de hellige gjorde før?"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,80 @@
+{
+  "provenance": {
+    "model": "gpt-6-astra",
+    "request_id": "7ec240fd-0a3d-4ce2-88d5-03ff0ff14a87",
+    "response_id": "chatcmpl-ErMdTNMNN7Z2ibp3z9A3lJLhkCedb",
+    "usage": {
+      "completion_tokens": 938,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 83,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3368,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2265,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4306
+    }
+  },
+  "received_at": "2026-12-04T13:11:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, paragraphs 9 and 11",
+        "severity": "major",
+        "source_quote": "Nellie zoomed around the silo ... Nellie limped back beside the silo",
+        "suggested_fix": "Заменить «вокруг силоса» на «вокруг силосной башни», а «к силосу» — на «к силосной башне». Силос — это корм, а не сооружение.",
+        "translation_quote": "Нелли нестись вокруг силоса ... Нелли прихрамывая вернулась к силосу"
+      },
+      {
+        "location": "translation.html, paragraph 9",
+        "severity": "minor",
+        "source_quote": "Nellie zoomed around the silo as fast as her four little legs could carry her.",
+        "suggested_fix": "Заменить «Нелли нестись» на «Нелли помчалась».",
+        "translation_quote": "Нелли нестись вокруг силоса так быстро, как могли нести её четыре маленькие лапки."
+      },
+      {
+        "location": "translation.html, paragraph 9",
+        "severity": "minor",
+        "source_quote": "Little Davy’s rat terrier dog, Nellie",
+        "suggested_fix": "Уточнить породу: «собаку Маленького Дэви породы рэт-терьер по кличке Нелли».",
+        "translation_quote": "терьера Дэви по кличке Нелли"
+      },
+      {
+        "location": "translation.html, paragraph 9",
+        "severity": "minor",
+        "source_quote": "She headed straight for Big David’s bicycle in the front",
+        "suggested_fix": "Уточнить, что велосипед Дэвида шёл первым: «Она рванула прямо к велосипеду Большого Дэвида, ехавшего впереди».",
+        "translation_quote": "Она рванула прямо к велосипеду Большого Дэвида спереди"
+      },
+      {
+        "location": "translation.html, paragraph 2",
+        "severity": "minor",
+        "source_quote": "the chip-and seal road",
+        "suggested_fix": "Передать тип покрытия точнее: «по дороге с битумно-щебёночным покрытием».",
+        "translation_quote": "по асфальтовой дороге"
+      },
+      {
+        "location": "translation.html, paragraph 2",
+        "severity": "minor",
+        "source_quote": "with hardly any effort being applied to the pedals",
+        "suggested_fix": "Заменить «требуя почти никакого усилия при нажатии на педали» на «почти не требуя усилий при вращении педалей».",
+        "translation_quote": "требуя почти никакого усилия при нажатии на педали"
+      },
+      {
+        "location": "translation.html, figcaption",
+        "severity": "minor",
+        "source_quote": "\"PRIDE GOETH BEFORE ... DESTRUCTION, AND AN ... HAUGHTY SPIRIT BEFORE ... A FALL\"",
+        "suggested_fix": "Исправить синтаксис, сохранив имеющиеся теги: «ГОРДОСТЬ ПРЕДШЕСТВУЕТ ГИБЕЛИ,<br> И НАДМЕННЫЙ ДУХ —<br> ПАДЕНИЮ». Ссылку на Притчи 16:18 оставить без изменений.",
+        "translation_quote": "«ГОРДОСТЬ ПРЕДВЕСТНИК РАЗРУШЕНИЯ,<br>\n    И НАДМЕННЫЙ ДУХ ПЕРЕД<br>\n    ПАДЕНИЕМ»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

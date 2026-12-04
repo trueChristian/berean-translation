@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:11:23+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, alinea over de Britse atleet\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"By about the age of 14, a British athlete will have decided\",\n      \"suggested_fix\": \"Vervang ‘Rond hun veertiende’ door ‘Rond zijn veertiende’.\",\n      \"translation_quote\": \"Rond hun veertiende heeft een Britse atleet besloten\"\n    },\n    {\n      \"location\": \"html, alinea beginnend met ‘Als christen van het Koninkrijk’\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"a reward that will outlast anything on this earth\",\n      \"suggested_fix\": \"Vervang ‘een beloning die alles op deze aarde zal overtreffen’ door ‘een beloning die langer zal blijven bestaan dan alles op deze aarde’. Zo blijft de nadruk op de duur van de beloning behouden.\",\n      \"translation_quote\": \"een beloning die alles op deze aarde zal overtreffen\"\n    },\n    {\n      \"location\": \"html, alinea beginnend met ‘Mijn beste vriend’\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"if you do not persevere in disciplining your spiritual life, <u>you</u> <u>will</u> <u>lose!</u>\",\n      \"suggested_fix\": \"Corrigeer de woordvolgorde tot: ‘als je niet volhardt in het disciplineren van je geestelijke leven, <u>zul</u> <u>je</u> <u>verliezen!</u>’.\",\n      \"translation_quote\": \"als je niet volhardt in het disciplineren van je geestelijke leven, <u>je</u> <u>zult</u> <u>verliezen!</u>\"\n    },\n    {\n      \"location\": \"html, laatste alinea vóór ‘Niemand kent het tijdstip’\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Maybe you need to get desperate with God.\",\n      \"suggested_fix\": \"Vervang deze zin door ‘Misschien moet je je in diepe nood tot God wenden.’ De huidige formulering is geen begrijpelijke Nederlandse uitdrukking.\",\n      \"translation_quote\": \"Misschien moet je wanhopig tot God worden.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 96\n}",
+    "content_bytes": 1931,
+    "content_evidence_truncated": false,
+    "content_sha256": "ec00f664f9d65f445b003130f06e117a93f3be2374653acba132566bfe1d80bb",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 645,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 107,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11398,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 11395
+      },
+      "total_tokens": 12043
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

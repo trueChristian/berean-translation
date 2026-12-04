@@ -5,45 +5,73 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "51e0cecbd74d4e26a0a63262fb9f9dba",
   "campaign": "auto-bfc48eb895289bf5b66d2fb5b7bd687c7eeee396f57af8301d72d336bc5f035c",
   "created_at": "2026-12-04T12:22:41+00:00",
-  "events": [],
+  "events": [
+    {
+      "model": "gpt-6-astra",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 874,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 113,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3269,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2166,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4143
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
   "findings": [
+    {
+      "location": "translation.html, paragraphe 7",
+      "severity": "major",
+      "source_quote": "“You bet!” Paul agreed.",
+      "suggested_fix": "Remplacer «Pariez !» par «Ça marche !» : Paul accepte avec enthousiasme, il ne demande pas de parier.",
+      "translation_quote": "«Pariez !» acquiesça Paul."
+    },
     {
       "location": "translation.html, paragraphes 1, 7 et 12",
       "severity": "minor",
-      "source_quote": "on the road bank / the road bank where the other boys were sitting / stood on the bank",
-      "suggested_fix": "Remplacer « la berge de la route » par « le talus au bord de la route » aux paragraphes 1 et 7, et « sur la berge » par « sur le talus » au paragraphe 12.",
-      "translation_quote": "sur la berge de la route / la berge de la route où les autres garçons étaient assis / sur la berge"
+      "source_quote": "sitting on the road bank / pointing to the road bank / stood on the bank",
+      "suggested_fix": "Remplacer «la berge de la route» par «le talus au bord de la route» aux paragraphes 1 et 7, et «sur la berge» par «sur le talus» au paragraphe 12.",
+      "translation_quote": "assis sur la berge de la route / en montrant la berge de la route / restèrent sur la berge"
     },
     {
       "location": "translation.html, paragraphe 2",
       "severity": "minor",
-      "source_quote": "glided smoothly on the chip-and seal road without a rattle",
-      "suggested_fix": "Remplacer cette proposition par « Ces bicyclettes roulaient tout en douceur sur la route gravillonnée et bitumée, sans le moindre cliquetis. »",
-      "translation_quote": "glissaient sans à-coup sur la route recouverte de gravillons et de scellant"
-    },
-    {
-      "location": "translation.html, paragraphe 7",
-      "severity": "minor",
-      "source_quote": "“You bet!” Paul agreed.",
-      "suggested_fix": "Remplacer « Pariez ! » par « Et comment ! ».",
-      "translation_quote": "«Pariez !» acquiesça Paul."
+      "source_quote": "These bicycles glided smoothly on the chip-and seal road without a rattle.",
+      "suggested_fix": "Remplacer cette phrase par «Ces bicyclettes glissaient sans à-coup et sans cliquetis sur la route revêtue de bitume et de gravillons.»",
+      "translation_quote": "Ces bicyclettes glissaient sans à-coup sur la route recouverte de gravillons et de scellant."
     },
     {
       "location": "translation.html, paragraphe 9",
       "severity": "minor",
       "source_quote": "Little Davy’s rat terrier dog, Nellie",
-      "suggested_fix": "Remplacer « le terrier de Little Davy, Nellie » par « Nellie, la chienne rat-terrier du petit Davy » afin de conserver la précision sur la race et la désignation déjà employée pour Davy.",
+      "suggested_fix": "Remplacer «le terrier de Little Davy, Nellie» par «Nellie, la chienne rat-terrier du petit Davy», pour conserver la précision de race et harmoniser le nom avec le reste du récit.",
       "translation_quote": "le terrier de Little Davy, Nellie"
     },
     {
       "location": "translation.html, paragraphe 11",
       "severity": "minor",
       "source_quote": "They were lying on a heap",
-      "suggested_fix": "Remplacer « Elles étaient gisant en tas » par « Elles gisaient en tas ».",
+      "suggested_fix": "Remplacer «Elles étaient gisant en tas» par «Elles gisaient en tas».",
       "translation_quote": "Elles étaient gisant en tas"
+    },
+    {
+      "location": "translation.html, paragraphes 10 et 14",
+      "severity": "minor",
+      "source_quote": "Thump, the passing bicycle hit the dog! Crash, bang / bragging and showing off usually comes to a crashing end",
+      "suggested_fix": "Au paragraphe 10, remplacer «Thump» par «Boum» et «Crash, boum» par «Crac, patatras». Au paragraphe 14, remplacer «se termine généralement en un crash» par «finit généralement par une chute fracassante».",
+      "translation_quote": "Thump, la bicyclette qui doublait heurta le chien ! Crash, boum / se vanter et se pavaner se termine généralement en un crash"
     }
   ],
   "id": "d70f1379e130b448bd7bca1c88470b6e",
@@ -134,11 +162,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-astra",
+  "review_model_actual": "gpt-6-astra",
   "source_snapshot": "state/sources/b3f16398a20747d67e66eb67dbc050ebc81f356a674a0f664b03d16556ad5ae2.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -151,7 +181,7 @@
     "total_reserved_usd": 3.871695,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "b2d358ce80d345919a9aeec61b0c0a38e5f8adb553e707efe8d7b1d08ee3bf17",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-astra",
+    "request_id": "7a4ed77a-f409-4ff7-9250-2bed0f21e0a7",
+    "response_id": "chatcmpl-ErMeSfFf8deKUoZM6yo9zbcMO3bAj",
+    "usage": {
+      "completion_tokens": 182,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 30,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5946,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4843,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6128
+    }
+  },
+  "received_at": "2026-12-04T13:11:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html: article/@data-article-id",
+        "severity": "minor",
+        "source_quote": "data-article-id=\"990a208c-f150-486c-9de0-93da42e22dfa\"",
+        "suggested_fix": "أعد قيمة السمة إلى data-article-id=\"990a208c-f150-486c-9de0-93da42e22dfa\" دون تغيير بقية الوسم.",
+        "translation_quote": "data-article-id=\"990a208c-f150-486c-9de0-93da42e2dfa\""
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

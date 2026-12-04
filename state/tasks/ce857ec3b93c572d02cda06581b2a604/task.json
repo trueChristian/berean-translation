@@ -5,23 +5,44 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "51e0cecbd74d4e26a0a63262fb9f9dba",
   "campaign": "auto-bfc48eb895289bf5b66d2fb5b7bd687c7eeee396f57af8301d72d336bc5f035c",
   "created_at": "2026-12-04T12:22:41+00:00",
-  "events": [],
+  "events": [
+    {
+      "model": "gpt-6-astra",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 468,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 155,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2019,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 916,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2487
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "translation.html, div.poem 첫 번째 연 마지막 행",
-      "severity": "minor",
+      "location": "html: div.poem 첫 번째 연의 마지막 문장",
+      "severity": "major",
       "source_quote": "The true thy chartered freemen are<br>\n  of every age and clime:",
-      "suggested_fix": "해당 행을 다음 두 행으로 바꾸어 ‘참된 이들’이 도시의 공인된 자유 시민이라는 관계와 원문의 행 구분을 살리십시오: 참된 이들은 그대의 헌장이 보장하는 자유 시민들이니<br>\n  모든 시대와 땅에서 왔도다:",
+      "suggested_fix": "해당 문장을 “모든 시대와 모든 땅의 진실한 이들이<br>\n  그대의 헌장으로 자유를 보장받은 시민들이로다:”로 수정하십시오.",
       "translation_quote": "모든 시대와 지방의 참된 그대 자유인들이 있도다:"
     },
     {
-      "location": "translation.html, div.poem 세 번째 연 첫 번째 행",
+      "location": "html: div.poem 세 번째 연의 첫 문장",
       "severity": "minor",
       "source_quote": "How purely hath thy speech come down<br>\n  from man's primaeval youth!",
-      "suggested_fix": "능동형 ‘전하였는가’를 ‘전해 내려왔는가’로 바로잡고 원문의 두 행을 살리십시오: 그대의 말은 얼마나 순수하게 전해 내려왔는가<br>\n  인류의 태초 시절로부터!",
+      "suggested_fix": "“그대의 말은 인류의 태초부터<br>\n  얼마나 순수하게 전해 내려왔는가!”로 수정하여 말이 전승되어 왔다는 뜻과 원문의 행 구분을 살리십시오.",
       "translation_quote": "그대의 말은 얼마나 순수하게 인류의 태초의 젊음으로부터 전하였는가!"
     }
   ],
@@ -113,11 +134,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-astra",
+  "review_model_actual": "gpt-6-astra",
   "source_snapshot": "state/sources/d3ca99062c7b8454e6587c9b32705a7d35c0d70cbcf6c1f6f8eaefeb762c95bf.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -130,7 +153,7 @@
     "total_reserved_usd": 3.79152,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "63f32eb5571bce4d8b82e7103273aaf0a3a4bf91449228454d16a781256867bd",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

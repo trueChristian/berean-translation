@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:11:23+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, paragraphs 9 and 11\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Nellie zoomed around the silo ... Nellie limped back beside the silo\",\n      \"suggested_fix\": \"Заменить «вокруг силоса» на «вокруг силосной башни», а «к силосу» — на «к силосной башне». Силос — это корм, а не сооружение.\",\n      \"translation_quote\": \"Нелли нестись вокруг силоса ... Нелли прихрамывая вернулась к силосу\"\n    },\n    {\n      \"location\": \"translation.html, paragraph 9\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Nellie zoomed around the silo as fast as her four little legs could carry her.\",\n      \"suggested_fix\": \"Заменить «Нелли нестись» на «Нелли помчалась».\",\n      \"translation_quote\": \"Нелли нестись вокруг силоса так быстро, как могли нести её четыре маленькие лапки.\"\n    },\n    {\n      \"location\": \"translation.html, paragraph 9\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Little Davy’s rat terrier dog, Nellie\",\n      \"suggested_fix\": \"Уточнить породу: «собаку Маленького Дэви породы рэт-терьер по кличке Нелли».\",\n      \"translation_quote\": \"терьера Дэви по кличке Нелли\"\n    },\n    {\n      \"location\": \"translation.html, paragraph 9\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"She headed straight for Big David’s bicycle in the front\",\n      \"suggested_fix\": \"Уточнить, что велосипед Дэвида шёл первым: «Она рванула прямо к велосипеду Большого Дэвида, ехавшего впереди».\",\n      \"translation_quote\": \"Она рванула прямо к велосипеду Большого Дэвида спереди\"\n    },\n    {\n      \"location\": \"translation.html, paragraph 2\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"the chip-and seal road\",\n      \"suggested_fix\": \"Передать тип покрытия точнее: «по дороге с битумно-щебёночным покрытием».\",\n      \"translation_quote\": \"по асфальтовой дороге\"\n    },\n    {\n      \"location\": \"translation.html, paragraph 2\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"with hardly any effort being applied to the pedals\",\n      \"suggested_fix\": \"Заменить «требуя почти никакого усилия при нажатии на педали» на «почти не требуя усилий при вращении педалей».\",\n      \"translation_quote\": \"требуя почти никакого усилия при нажатии на педали\"\n    },\n    {\n      \"location\": \"translation.html, figcaption\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"\\\"PRIDE GOETH BEFORE ... DESTRUCTION, AND AN ... HAUGHTY SPIRIT BEFORE ... A FALL\\\"\",\n      \"suggested_fix\": \"Исправить синтаксис, сохранив имеющиеся теги: «ГОРДОСТЬ ПРЕДШЕСТВУЕТ ГИБЕЛИ,<br> И НАДМЕННЫЙ ДУХ —<br> ПАДЕНИЮ». Ссылку на Притчи 16:18 оставить без изменений.\",\n      \"translation_quote\": \"«ГОРДОСТЬ ПРЕДВЕСТНИК РАЗРУШЕНИЯ,<br>\\n    И НАДМЕННЫЙ ДУХ ПЕРЕД<br>\\n    ПАДЕНИЕМ»\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 92\n}",
+    "content_bytes": 3685,
+    "content_evidence_truncated": false,
+    "content_sha256": "14a917834f6918ae3ebe9fc79ed2d279df7e56027fabdb91b0477c2758bbd34c",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 938,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 83,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3368,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2265,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4306
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "html: párrafo en negrita «Y así, los reprende...»",
+      "severity": "minor",
+      "source_quote": "And so, He deftly rebukes them—Weep Not!",
+      "suggested_fix": "Cambiar «los reprende» por «las reprende», pues se refiere a las mujeres.",
+      "translation_quote": "Y así, los reprende con destreza: ¡No lloren!"
+    },
+    {
+      "location": "html: primer párrafo bajo «…Ustedes mismos»",
+      "severity": "minor",
+      "source_quote": "We are the cause for such a livid scene",
+      "suggested_fix": "Sustituir «una escena tan vívida» por «una escena tan atroz» para transmitir el carácter terrible de la escena, no su viveza.",
+      "translation_quote": "Nosotros somos la causa de una escena tan vívida"
+    },
+    {
+      "location": "html: cita de Lucas 23:29-31 bajo «…El pecado de la nación»",
+      "severity": "minor",
+      "source_quote": "the wombs that never bare",
+      "suggested_fix": "Sustituir «los vientres que no concibieron» por «los vientres que nunca dieron a luz»: el texto habla de no haber parido, no de no haber concebido.",
+      "translation_quote": "los vientres que no concibieron"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[30]: source /article[1]/p[5]/em[5] ('start', 'em', ()); translation /article[1]/p[5] ('end', 'p')",
+  "stage": "terminal"
+}

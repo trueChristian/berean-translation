@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:11:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, deuxième paragraphe, après la citation de 2 Pierre 3:3-4\",\"severity\":\"minor\",\"source_quote\":\"Surely, we weren’t <em>scoffing…</em> Hopefully we weren’t <em>walking after our own lusts…</em>\",\"suggested_fix\":\"Rétablir les balises d’emphase : « Nous ne nous <em>moquions sûrement pas…</em> Espérons que nous ne <em>marchions pas selon nos propres convoitises…</em> »\",\"translation_quote\":\"Nous ne nous moquions sûrement pas… Espérons que nous ne marchions pas selon nos propres convoitises…\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 613,
+    "content_evidence_truncated": false,
+    "content_sha256": "3dd54aeb3b6dd97995e9951a4691260eccb3f5953c6eec2d691966bf7776239b",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 324,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 145,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6451,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5348,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6775
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

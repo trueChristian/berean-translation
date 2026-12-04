@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:11:23+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, paragrafo 4, citazione di Kurt Lewin\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"individuals formed into a group\",\n      \"suggested_fix\": \"Sostituire «individui formati in un gruppo» con «individui riuniti in un gruppo».\",\n      \"translation_quote\": \"individui formati in un gruppo\"\n    },\n    {\n      \"location\": \"translation.html, paragrafo 5, ultima frase\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"This can easily be observed among all ages who are part of a group by virtue of common interests.\",\n      \"suggested_fix\": \"Sostituire la frase con «Questo si può osservare facilmente tra persone di tutte le età che fanno parte di un gruppo in virtù di interessi comuni.»\",\n      \"translation_quote\": \"Questo può essere osservato facilmente in tutte le età che fanno parte di un gruppo per virtù di interessi comuni.\"\n    },\n    {\n      \"location\": \"translation.html, paragrafo 8, citazione di Romani 2:5-6\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"<strong>according to his <u>deeds</u></strong>\",\n      \"suggested_fix\": \"Ripristinare i tag di enfasi sostituendo «secondo le sue opere» con «<strong>secondo le sue <u>opere</u></strong>», mantenendo il tag <em> esterno.\",\n      \"translation_quote\": \"secondo le sue opere\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 96\n}",
+    "content_bytes": 1401,
+    "content_evidence_truncated": false,
+    "content_sha256": "06b150407916f5a2a66d4ffcbd6683ceeb589ef43ef6fea6c3dd406010520c03",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 446,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 55,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4451,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3348,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4897
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

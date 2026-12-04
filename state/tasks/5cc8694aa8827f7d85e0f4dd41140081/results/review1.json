@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-astra",
+    "request_id": "0265a927-e0df-4427-9f25-11ab0cbd1ec2",
+    "response_id": "chatcmpl-ErMdvQ7EZHp0oye9FFectviezxpLi",
+    "usage": {
+      "completion_tokens": 615,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 86,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11997,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10894,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12612
+    }
+  },
+  "received_at": "2026-12-04T13:11:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: Skrifverwysings by 1 Korintiërs 9:24 en 9:25, Filippense 3:13-14 en 1 Johannes 3:2",
+        "severity": "minor",
+        "source_quote": "1Co 9:24; 1Co 9:25; Php 3:13-14; 1Jn 3:2",
+        "suggested_fix": "Gebruik konvensionele Afrikaanse boekname: “1 Korintiërs 9:24”, “1 Korintiërs 9:25”, “Filippense 3:13-14” en “1 Johannes 3:2”. Behou die verwysings op hul bestaande plekke.",
+        "translation_quote": "1Co 9:24; 1Co 9:25; Php 3:13-14; 1Jn 3:2"
+      },
+      {
+        "location": "html: paragraaf wat met “My liewe vriend” begin",
+        "severity": "minor",
+        "source_quote": "if you do not persevere in disciplining your spiritual life, <u>you</u> <u>will</u> <u>lose!</u>",
+        "suggested_fix": "Verander die sinsvolgorde na: “as jy nie volhard om jou geestelike lewe te dissiplineer nie, <u>sal</u> <u>jy</u> <u>verloor!</u>”",
+        "translation_quote": "as jy nie volhard om jou geestelike lewe te dissiplineer nie, <u>jy</u> <u>sal</u> <u>verloor!</u>"
+      },
+      {
+        "location": "html: paragraaf wat met “Het jy dieselfde dryfkrag” begin",
+        "severity": "minor",
+        "source_quote": "your softball glove",
+        "suggested_fix": "Vervang “sagtebalkolfhandskoen” met “sagtebalhandskoen”; die bron verwys na die handskoen, nie na ’n kolfhandskoen nie.",
+        "translation_quote": "jou sagtebalkolfhandskoen"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

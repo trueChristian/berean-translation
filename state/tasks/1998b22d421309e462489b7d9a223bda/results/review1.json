@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-astra",
+    "request_id": "95197864-ea9e-4059-afad-20ae885847e7",
+    "response_id": "chatcmpl-ErMcoIzDNmEMPzNfbkWm9fGBzQ6C8",
+    "usage": {
+      "completion_tokens": 357,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 66,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11204,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10101,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11561
+    }
+  },
+  "received_at": "2026-12-04T13:11:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, cita de Hebreos 12:1",
+        "severity": "minor",
+        "source_quote": "the sin which doth so easily beset us",
+        "suggested_fix": "Cambiar «del pecado que nos asedia» por «del pecado que tan fácilmente nos asedia», conservando las etiquetas y la referencia.",
+        "translation_quote": "del pecado que nos asedia"
+      },
+      {
+        "location": "translation.html, párrafo que comienza «Mi querido amigo»",
+        "severity": "minor",
+        "source_quote": "if you do not persevere in disciplining your spiritual life, <u>you</u> <u>will</u> <u>lose!</u>",
+        "suggested_fix": "Añadir el signo de apertura: «¡<u>tú</u> <u>vas a</u> <u>perder!</u>».",
+        "translation_quote": "si no perseveras en disciplinar tu vida espiritual, <u>tú</u> <u>vas a</u> <u>perder!</u>"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

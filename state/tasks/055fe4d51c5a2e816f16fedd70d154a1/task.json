@@ -5,17 +5,45 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "51e0cecbd74d4e26a0a63262fb9f9dba",
   "campaign": "auto-bfc48eb895289bf5b66d2fb5b7bd687c7eeee396f57af8301d72d336bc5f035c",
   "created_at": "2026-12-04T12:22:42+00:00",
-  "events": [],
+  "events": [
+    {
+      "model": "gpt-6-astra",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 440,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 136,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2927,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2924,
+          "cached_tokens": 0
+        },
+        "total_tokens": 3367
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "translation.html, sjette strofe, siste linje",
-      "severity": "minor",
-      "source_quote": "“Be an example to the world; / You need not tell the way.”",
-      "suggested_fix": "Endre «du trenger ikke å vise vei.» til «du trenger ikke å fortelle om veien.» for å bevare kontrasten mellom å være et eksempel og å forkynne med ord.",
+      "location": "translation.html, sjette p.poem, siste linje",
+      "severity": "major",
+      "source_quote": "“Be an example to the world;<br>\n    You need not tell the way.”",
+      "suggested_fix": "Endre siste linje til «du trenger ikke å fortelle om veien.» Behold <br> og avsnittsstrukturen.",
       "translation_quote": "«Vær et eksempel for verden;<br>\n    du trenger ikke å vise vei.»"
+    },
+    {
+      "location": "translation.html, åttende p.poem",
+      "severity": "minor",
+      "source_quote": "Is it that in America,<br>\n    The fire has grown cold?<br>\n    Since faith is good, why don’t we share<br>\n    As did the saints of old?",
+      "suggested_fix": "Gjenopprett strofens fire verselinjer: «Er det slik at i Amerika<br>\n    har ilden blitt kald?<br>\n    Siden troen er god, hvorfor deler vi den ikke<br>\n    slik de hellige gjorde før?» Behold p-elementet og dets attributter.",
+      "translation_quote": "Har ilden sluknet i Amerika?<br>\n    Siden troen er god, hvorfor deler vi den ikke<br>\n    slik de hellige gjorde før?"
     }
   ],
   "id": "055fe4d51c5a2e816f16fedd70d154a1",
@@ -106,11 +134,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-astra",
+  "review_model_actual": "gpt-6-astra",
   "source_snapshot": "state/sources/e72319de5a9064e915ac8e2394006c00431f8c8787168b47fb44816c4213b2fe.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -123,7 +153,7 @@
     "total_reserved_usd": 3.840995,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "a0224141a83bd1fc3541d51be937f42cc2ca1dba143c0bf06d13684203c9148e",
   "translation_model_actual": "gpt-6-luna"

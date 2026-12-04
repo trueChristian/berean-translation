@@ -1,0 +1,49 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, div.poem, प्रथम पद, पंक्तियाँ 1–2",
+      "severity": "minor",
+      "source_quote": "City of God, how broad and far / outspread thy walls sublime!",
+      "suggested_fix": "इन पंक्तियों को करें: “हे ईश्वर के नगर, कितनी दूर-दूर तक<br>\n  फैली हैं तेरी भव्य दीवारें!”",
+      "translation_quote": "ईश्वर का नगर, कितना विस्तृत और विशाल<br>\n  फैले तेरे प्राचण्ड दीवारें!"
+    },
+    {
+      "location": "translation.html, div.poem, प्रथम पद, पंक्तियाँ 3–4",
+      "severity": "minor",
+      "source_quote": "The true thy chartered freemen are / of every age and clime:",
+      "suggested_fix": "नागरिकता और अधिकार का संबंध स्पष्ट करें: “हर युग और हर देश के सत्यनिष्ठ लोग<br>\n  तेरे अधिकार-प्राप्त स्वतंत्र नागरिक हैं:”",
+      "translation_quote": "सच्चे तेरे लिखित अधिकार वाले स्वाधीन हैं<br>\n  हर युग और हर देश के लोग:"
+    },
+    {
+      "location": "translation.html, div.poem, तृतीय पद, पंक्ति 2",
+      "severity": "minor",
+      "source_quote": "from man's primaeval youth!",
+      "suggested_fix": "“मानव की प्राचीन यौवन से!” के स्थान पर “मानव के आदिकालीन यौवन से!” करें।",
+      "translation_quote": "मानव की प्राचीन यौवन से!"
+    },
+    {
+      "location": "translation.html, div.poem, चतुर्थ पद",
+      "severity": "minor",
+      "source_quote": "How gleam thy watch-fires through the night / with never-fainting ray! ... to meet the dawning day!",
+      "suggested_fix": "“कितने चमकते हैं तेरे प्रहरी-प्रज्वलित दीप रात में” को “कैसी चमकती हैं तेरी पहरे की आग रात भर” और “भोर के दिन से मिलने के लिए!” को “उगते दिन का स्वागत करने के लिए!” करें। मौजूदा <br> टैग रखें।",
+      "translation_quote": "कितने चमकते हैं तेरे प्रहरी-प्रज्वलित दीप रात में ... भोर के दिन से मिलने के लिए!"
+    },
+    {
+      "location": "translation.html, div.poem, पंचम पद",
+      "severity": "minor",
+      "source_quote": "In vain the surge's angry shock, / in vain the drifting sands: / unharmed upon the eternal Rock / the eternal city stands.",
+      "suggested_fix": "पद को व्याकरणसम्मत करते हुए चार पंक्तियाँ बहाल करें: “निष्फल है लहरों का क्रुद्ध आघात,<br>\n  निष्फल है खिसकती रेत:<br>\n  अनन्त चट्टान पर अक्षत<br>\n  खड़ी है वह अनन्त नगरी।”",
+      "translation_quote": "निष्फल है समुद्र के क्रुद्ध आघात,<br>\n  निष्फल हैं बहते रेत के ढेर:<br>\n  अनन्त चट्टान पर अविनष्ट खड़ी है वह अनन्त नगरी।"
+    },
+    {
+      "location": "translation.html, figure > img, alt",
+      "severity": "minor",
+      "source_quote": "A snowy path beside bare winter trees",
+      "suggested_fix": "alt का पाठ करें: “सर्दियों में पत्तेहीन पेड़ों के पास बर्फ़ से ढका एक रास्ता”।",
+      "translation_quote": "नग्न सर्दियों के पेड़ों के बगल में बर्फ़ से ढका एक रास्ता"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

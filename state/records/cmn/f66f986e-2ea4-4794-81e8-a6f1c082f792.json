@@ -32,6 +32,12 @@
       "event": "automatic_requested",
       "previous_task": "be4a2547391c054ee6dce4295a504bf7",
       "task": "7d6b25b5566e78ac58ded165f303e60e"
+    },
+    {
+      "at": "2026-12-04T13:11:23+00:00",
+      "event": "not_ready",
+      "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[15]: source /article[1]/p[1]/br[11] ('start', 'br', ()); translation /article[1]/p[1] ('end', 'p')",
+      "task": "7d6b25b5566e78ac58ded165f303e60e"
     }
   ],
   "language": "cmn",

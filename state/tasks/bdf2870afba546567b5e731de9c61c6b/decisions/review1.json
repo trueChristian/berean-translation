@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, παράγραφος που αρχίζει «Όμως ξαφνικά», τελευταία πρόταση",
+      "severity": "minor",
+      "source_quote": "forcing families to start entertaining themselves and each other at home",
+      "suggested_fix": "Αντικαταστήστε το «να αρχίσουν να ψυχαγωγούν τον εαυτό τους και η μία την άλλη στο σπίτι» με «να αρχίσουν να ψυχαγωγούνται τα μέλη τους μόνα τους και μεταξύ τους στο σπίτι».",
+      "translation_quote": "αναγκάζοντας τις οικογένειες να αρχίσουν να ψυχαγωγούν τον εαυτό τους και η μία την άλλη στο σπίτι"
+    },
+    {
+      "location": "translation.html, πρώτη παράγραφος",
+      "severity": "minor",
+      "source_quote": "a previously unheard-of virus",
+      "suggested_fix": "Αντικαταστήστε το «ένας ιός που μέχρι τότε κανείς δεν είχε ακούσει» με «ένας ιός για τον οποίο μέχρι τότε κανείς δεν είχε ακούσει».",
+      "translation_quote": "ένας ιός που μέχρι τότε κανείς δεν είχε ακούσει"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

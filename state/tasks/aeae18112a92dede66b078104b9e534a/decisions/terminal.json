@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, deuxième paragraphe, après la citation de 2 Pierre 3:3-4",
+      "severity": "minor",
+      "source_quote": "Surely, we weren’t <em>scoffing…</em> Hopefully we weren’t <em>walking after our own lusts…</em>",
+      "suggested_fix": "Rétablir les balises d’emphase : « Nous ne nous <em>moquions sûrement pas…</em> Espérons que nous ne <em>marchions pas selon nos propres convoitises…</em> »",
+      "translation_quote": "Nous ne nous moquions sûrement pas… Espérons que nous ne marchions pas selon nos propres convoitises…"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[9]: source /article[1]/p[2]/em[2] ('start', 'em', ()); translation /article[1]/p[2] ('end', 'p')",
+  "stage": "terminal"
+}

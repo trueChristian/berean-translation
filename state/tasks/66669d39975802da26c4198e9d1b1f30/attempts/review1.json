@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:11:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html: article/@data-article-id\",\"severity\":\"minor\",\"source_quote\":\"data-article-id=\\\"990a208c-f150-486c-9de0-93da42e22dfa\\\"\",\"suggested_fix\":\"أعد قيمة السمة إلى data-article-id=\\\"990a208c-f150-486c-9de0-93da42e22dfa\\\" دون تغيير بقية الوسم.\",\"translation_quote\":\"data-article-id=\\\"990a208c-f150-486c-9de0-93da42e2dfa\\\"\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 441,
+    "content_evidence_truncated": false,
+    "content_sha256": "4d27ebf73efa96cbf94c488b74f349cbaefa7b4543042c4f1b1b0312bb175e42",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 182,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 30,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5946,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4843,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6128
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

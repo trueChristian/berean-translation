@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:11:23+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html — h2 « Les exigences de ton temps »\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"The Demand for Your Time\",\n      \"suggested_fix\": \"Remplacer le texte du titre par « Les sollicitations de ton temps », en conservant la balise <h2>.\",\n      \"translation_quote\": \"Les exigences de ton temps\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 98\n}",
+    "content_bytes": 435,
+    "content_evidence_truncated": false,
+    "content_sha256": "16bb681203f10fce8e0698e96ec6a6e68481ba59a40a626d713548b0024e1b0a",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 180,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 50,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11790,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10687,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11970
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

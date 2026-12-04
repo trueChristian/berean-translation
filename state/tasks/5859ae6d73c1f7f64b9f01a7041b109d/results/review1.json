@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-astra",
+    "request_id": "65605116-1bef-48a6-b97a-83e98b8cd279",
+    "response_id": "chatcmpl-ErMdqPJIcxElDXHeghokUoXtj6gzT",
+    "usage": {
+      "completion_tokens": 180,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 50,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11790,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10687,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11970
+    }
+  },
+  "received_at": "2026-12-04T13:11:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html — h2 « Les exigences de ton temps »",
+        "severity": "minor",
+        "source_quote": "The Demand for Your Time",
+        "suggested_fix": "Remplacer le texte du titre par « Les sollicitations de ton temps », en conservant la balise <h2>.",
+        "translation_quote": "Les exigences de ton temps"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

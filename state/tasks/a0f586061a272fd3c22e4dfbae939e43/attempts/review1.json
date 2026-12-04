@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:11:23+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"CNN 기사 소개 문단의 기사 제목\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"WHY SOME KIDS ARE HAPPIER RIGHT NOW, AND OTHER UNEXPECTED EFFECTS OF QUARANTINE\",\n      \"suggested_fix\": \"인용된 기사 제목을 ‘일부 아이들이 지금 더 행복한 이유, 그리고 격리의 또 다른 뜻밖의 영향’으로 수정하십시오.\",\n      \"translation_quote\": \"지금 더 행복해진 아이들, 그리고 격리의 뜻밖의 영향\"\n    },\n    {\n      \"location\": \"전문가 연구를 소개하는 문단 및 아이들의 자신감을 설명하는 문단\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"tracks with what we [they] know about the causes of childhood anxiety and depression today. / small acts can give them [children] a much-needed confidence boost.\",\n      \"suggested_fix\": \"첫 위치의 ‘원인에 대해 그들이</em> [그들이] <em>알고’를 ‘원인에 대해 우리가</em> [그들이] <em>알고’로, 두 번째 위치의 ‘작은 행동이 아이들에게</em> [아이들에게]’를 ‘작은 행동이 그들에게</em> [아이들에게]’로 수정하여 원문의 인용문과 편집자 보충 설명을 구분하십시오.\",\n      \"translation_quote\": \"원인에 대해 그들이</em> [그들이] <em>알고 / 작은 행동이 아이들에게</em> [아이들에게]\"\n    },\n    {\n      \"location\": \"피터 그레이 소개 문단의 마지막 문장\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"He believes that children need to develop healthily and happily—[have] time to play and explore.\",\n      \"suggested_fix\": \"문장 끝의 ‘놀고 탐험할 시간이 필요합니다.</em>’를 ‘놀고 탐험할 시간이 필요하다고</em> 믿습니다.’로 수정하여 ‘그는’에 호응하는 서술어와 원문의 견해 귀속을 자연스럽게 표현하십시오.\",\n      \"translation_quote\": \"그는 <em>아이들이 건강하고 행복하게 발달하려면—</em>[아이들에게는]<em> 놀고 탐험할 시간이 필요합니다.</em>\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 96\n}",
+    "content_bytes": 2154,
+    "content_evidence_truncated": false,
+    "content_sha256": "a5fc44e2f156c418b29470df6cc841ea478adf6f9a8da01b320ec1e468d446ff",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 624,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 77,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6671,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5568,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7295
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

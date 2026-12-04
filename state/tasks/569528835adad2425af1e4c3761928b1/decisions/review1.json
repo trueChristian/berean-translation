@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "html: citazione dell’atleta, paragrafo che inizia «Un atleta ha detto»",
+      "severity": "minor",
+      "source_quote": "All the hard work will be worth it, though, to simply compete in front of a home crowd",
+      "suggested_fix": "Sostituire l’inizio della citazione con: «Sarà però valsa la pena fare tutto questo duro lavoro anche solo per gareggiare davanti al pubblico di casa». Conservare il seguito della citazione.",
+      "translation_quote": "Tutto il duro lavoro ne sarà valsa la pena, però, anche solo per gareggiare davanti al pubblico di casa"
+    },
+    {
+      "location": "html: riferimenti a Filippesi 3:13-14, Apocalisse 3:16, Ebrei 12:1 e 1 Giovanni 3:2",
+      "severity": "minor",
+      "source_quote": "–Php 3:13-14.; (see Rev. 3:16); –Heb 12:1.; –1Jn 3:2.",
+      "suggested_fix": "Usare abbreviazioni italiane convenzionali: «–Fil 3:13-14.», «(vedi Ap 3:16)», «–Eb 12:1.» e «–1Gv 3:2.», senza cambiare numeri o collocazione dei riferimenti.",
+      "translation_quote": "–Php 3:13-14.; (vedi Rev. 3:16); –Heb 12:1.; –1Jn 3:2."
+    },
+    {
+      "location": "html: titolo «Le richieste del tuo tempo» e paragrafo successivo alla poesia",
+      "severity": "minor",
+      "source_quote": "The Demand for Your Time; The demands for our time could not be greater.",
+      "suggested_fix": "Rendere il titolo «Le richieste che assorbono il tuo tempo» e la frase «Le richieste che assorbono il nostro tempo non potrebbero essere maggiori». Conservare i tag esistenti.",
+      "translation_quote": "Le richieste del tuo tempo; Le richieste del nostro tempo non potrebbero essere maggiori."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

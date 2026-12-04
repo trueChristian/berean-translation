@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:11:23+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, cita de Hebreos 12:1\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"the sin which doth so easily beset us\",\n      \"suggested_fix\": \"Cambiar «del pecado que nos asedia» por «del pecado que tan fácilmente nos asedia», conservando las etiquetas y la referencia.\",\n      \"translation_quote\": \"del pecado que nos asedia\"\n    },\n    {\n      \"location\": \"translation.html, párrafo que comienza «Mi querido amigo»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"if you do not persevere in disciplining your spiritual life, <u>you</u> <u>will</u> <u>lose!</u>\",\n      \"suggested_fix\": \"Añadir el signo de apertura: «¡<u>tú</u> <u>vas a</u> <u>perder!</u>».\",\n      \"translation_quote\": \"si no perseveras en disciplinar tu vida espiritual, <u>tú</u> <u>vas a</u> <u>perder!</u>\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 98\n}",
+    "content_bytes": 926,
+    "content_evidence_truncated": false,
+    "content_sha256": "9855f873843454441ba3e592d494803588f9fbbe1708a0d7e3c0702fe986b1ae",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 357,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 66,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11204,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10101,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11561
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

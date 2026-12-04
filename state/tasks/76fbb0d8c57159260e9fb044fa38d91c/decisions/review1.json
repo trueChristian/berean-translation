@@ -1,0 +1,56 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, final paragraph",
+      "severity": "major",
+      "source_quote": "Even though Little Davy is now a grandpa ... bragging and showing off usually comes to a crashing end.",
+      "suggested_fix": "Replace «Ακόμη κι αν» with «Παρόλο που» and replace «το καυχημένο και το επιδεικτικό συνήθως καταλήγουν σε συντριπτικό τέλος» with «οι καυχησιές και οι επιδείξεις συνήθως καταλήγουν σε καταστροφή».",
+      "translation_quote": "Ακόμη κι αν ο μικρός Ντέιβι τώρα είναι παππούς ... το καυχημένο και το επιδεικτικό συνήθως καταλήγουν σε συντριπτικό τέλος."
+    },
+    {
+      "location": "translation.html, paragraphs 2 and 9",
+      "severity": "minor",
+      "source_quote": "With new ball bearings ... around the silo",
+      "suggested_fix": "Replace «καινούργιους ρουλεμάν» with «καινούργια ρουλεμάν» and «από τον σιλό» with «από το σιλό».",
+      "translation_quote": "Με καινούργιους ρουλεμάν ... γύρω από τον σιλό"
+    },
+    {
+      "location": "translation.html, paragraph 6",
+      "severity": "minor",
+      "source_quote": "see whose bike is really the fastest",
+      "suggested_fix": "Replace «ποιος ποδήλατο» with «ποιανού το ποδήλατο».",
+      "translation_quote": "θα δούμε ποιος ποδήλατο είναι πραγματικά το πιο γρήγορο"
+    },
+    {
+      "location": "translation.html, paragraph 7",
+      "severity": "minor",
+      "source_quote": "where the other boys were sitting",
+      "suggested_fix": "Replace «καθόταν τα άλλα αγόρια» with «κάθονταν τα άλλα αγόρια».",
+      "translation_quote": "όπου καθόταν τα άλλα αγόρια"
+    },
+    {
+      "location": "translation.html, paragraph 10",
+      "severity": "minor",
+      "source_quote": "the passing bicycle hit the dog",
+      "suggested_fix": "Replace «το προσπερνώντας ποδήλατο» with «το ποδήλατο που προσπερνούσε». The adverbial participle cannot modify the noun in this construction.",
+      "translation_quote": "το προσπερνώντας ποδήλατο χτύπησε το σκυλί"
+    },
+    {
+      "location": "translation.html, paragraph 11",
+      "severity": "minor",
+      "source_quote": "They were lying on a heap, scratched and streaked with tar.",
+      "suggested_fix": "Replace «Ξαπλώθηκαν σε μια στοίβα» with «Κείτονταν σωριασμένα το ένα πάνω στο άλλο».",
+      "translation_quote": "Ξαπλώθηκαν σε μια στοίβα, γρατζουνισμένα και μουτζουρωμένα με πίσσα."
+    },
+    {
+      "location": "translation.html, figure/figcaption",
+      "severity": "minor",
+      "source_quote": "\"PRIDE GOETH BEFORE<br>\n    DESTRUCTION, AND AN<br>\n    HAUGHTY SPIRIT BEFORE<br>\n    A FALL\"<br>",
+      "suggested_fix": "Restore the four-line quotation structure: «Η υπερηφάνεια προηγείται<br>\n    της καταστροφής, και το<br>\n    αλαζονικό πνεύμα προηγείται<br>\n    της πτώσης»<br>",
+      "translation_quote": "«Η υπερηφάνεια προηγείται της καταστροφής, και το αλαζονικό πνεύμα προηγείται της πτώσης»<br>"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

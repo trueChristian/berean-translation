@@ -32,6 +32,12 @@
       "event": "automatic_requested",
       "previous_task": "3850dacc8d1a67a084a0737fa17ea674",
       "task": "375cfc482350570ac1939a531bd38bc2"
+    },
+    {
+      "at": "2026-12-04T13:11:23+00:00",
+      "event": "not_ready",
+      "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[17]: source /article[1]/p[8]/em[1]/strong[1] ('start', 'strong', ()); translation /article[1]/p[8]/em[1] ('end', 'em')",
+      "task": "375cfc482350570ac1939a531bd38bc2"
     }
   ],
   "language": "ita",

@@ -5,33 +5,56 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "51e0cecbd74d4e26a0a63262fb9f9dba",
   "campaign": "auto-bfc48eb895289bf5b66d2fb5b7bd687c7eeee396f57af8301d72d336bc5f035c",
   "created_at": "2026-12-04T12:22:42+00:00",
-  "events": [],
+  "events": [
+    {
+      "model": "gpt-6-astra",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 508,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 133,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12755,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11652,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13263
+      }
+    }
+  ],
+  "failure": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[94]: source /article[1]/p[27]/em[1] ('start', 'em', ()); translation /article[1]/p[27] ('end', 'p')",
+  "failure_kind": "invalid_result",
   "findings": [
     {
-      "location": "html: کھلاڑی کا اقتباس، پیراگراف 6",
+      "location": "html، کھلاڑی کے قول والا پیراگراف",
       "severity": "minor",
       "source_quote": "to simply compete in front of a home crowd",
-      "suggested_fix": "صرف اپنے ملک کے تماشائیوں کے سامنے مقابلہ کرنے کا موقع مل جائے",
-      "translation_quote": "اگر صرف اپنے گھر کے لوگوں کے سامنے مقابلہ کرنے کا موقع مل جائے"
+      "suggested_fix": "”اپنے گھر کے لوگوں کے سامنے“ کی جگہ ”اپنے ملک کے تماشائیوں کے سامنے“ لکھیں۔",
+      "translation_quote": "صرف اپنے گھر کے لوگوں کے سامنے مقابلہ کرنے کا موقع مل جائے"
     },
     {
-      "location": "html: دنیا کی موسیقی سے متعلق پیراگراف",
+      "location": "html، دنیا کی موسیقی والا پیراگراف",
       "severity": "minor",
       "source_quote": "Listening to the world’s music",
-      "suggested_fix": "دنیا کی موسیقی سننے سے",
+      "suggested_fix": "”دنیا کا موسیقی سننے سے“ کو ”دنیا کی موسیقی سننے سے“ کریں۔",
       "translation_quote": "دنیا کا موسیقی سننے سے"
     },
     {
-      "location": "html: عنوان «وقت کوئی انسان نہیں جانتا» کے تحت پہلے دو پیراگراف",
+      "location": "html، عنوان ”وقت کوئی انسان نہیں جانتا“ کے بعد پہلے دو پیراگراف؛ تین مقامات",
       "severity": "minor",
-      "source_quote": "on God’s calendar; listed on God’s calendar; another appointed date on God’s calendar",
-      "suggested_fix": "ان تینوں مقامات پر «خدا کے تقویم میں» کی جگہ «خدا کی تقویم میں» لکھیں، کیونکہ «تقویم» مؤنث ہے۔",
-      "translation_quote": "خدا کے تقویم میں ہم سب کے لیے؛ خدا کے تقویم میں درج ہے؛ خدا کے تقویم میں ایک اور مقررہ تاریخ"
+      "source_quote": "on God’s calendar / on God’s calendar / on God’s calendar",
+      "suggested_fix": "تینوں مقامات پر ”خدا کے تقویم میں“ کو ”خدا کی تقویم میں“ کریں، کیونکہ ”تقویم“ مؤنث ہے۔",
+      "translation_quote": "خدا کے تقویم میں ہم سب / خدا کے تقویم میں درج ہے / خدا کے تقویم میں ایک اور مقررہ تاریخ"
     }
   ],
+  "finished_at": "2026-12-04T13:11:23+00:00",
   "id": "36ebafa92c3433099c23152825efd93e",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "urd",
@@ -120,9 +143,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-astra",
+  "review_model_actual": "gpt-6-astra",
   "source_snapshot": "state/sources/9212878d9903b55c6f8ce131ec4ce1c097dbedd5b5e58506db3fa61a73dd59c7.json",
   "stage": "review1",
   "stage_budget": {
@@ -137,7 +162,7 @@
     "total_reserved_usd": 4.519307,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 0,
   "translation_key": "f9a03af7f8bdd10cb2787f84e1719152da6649fcbd7e8f5cf7ba8e8ce50c94f2",
   "translation_model_actual": "gpt-6-luna"

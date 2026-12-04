@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — h2 « Les exigences de ton temps »",
+      "severity": "minor",
+      "source_quote": "The Demand for Your Time",
+      "suggested_fix": "Remplacer le texte du titre par « Les sollicitations de ton temps », en conservant la balise <h2>.",
+      "translation_quote": "Les exigences de ton temps"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[66]: source /article[1]/p[20]/em[1] ('start', 'em', ()); translation /article[1]/p[20] ('end', 'p')",
+  "stage": "terminal"
+}

@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "html, alinea over de Britse atleet",
+      "severity": "minor",
+      "source_quote": "By about the age of 14, a British athlete will have decided",
+      "suggested_fix": "Vervang ‘Rond hun veertiende’ door ‘Rond zijn veertiende’.",
+      "translation_quote": "Rond hun veertiende heeft een Britse atleet besloten"
+    },
+    {
+      "location": "html, alinea beginnend met ‘Als christen van het Koninkrijk’",
+      "severity": "minor",
+      "source_quote": "a reward that will outlast anything on this earth",
+      "suggested_fix": "Vervang ‘een beloning die alles op deze aarde zal overtreffen’ door ‘een beloning die langer zal blijven bestaan dan alles op deze aarde’. Zo blijft de nadruk op de duur van de beloning behouden.",
+      "translation_quote": "een beloning die alles op deze aarde zal overtreffen"
+    },
+    {
+      "location": "html, alinea beginnend met ‘Mijn beste vriend’",
+      "severity": "minor",
+      "source_quote": "if you do not persevere in disciplining your spiritual life, <u>you</u> <u>will</u> <u>lose!</u>",
+      "suggested_fix": "Corrigeer de woordvolgorde tot: ‘als je niet volhardt in het disciplineren van je geestelijke leven, <u>zul</u> <u>je</u> <u>verliezen!</u>’.",
+      "translation_quote": "als je niet volhardt in het disciplineren van je geestelijke leven, <u>je</u> <u>zult</u> <u>verliezen!</u>"
+    },
+    {
+      "location": "html, laatste alinea vóór ‘Niemand kent het tijdstip’",
+      "severity": "minor",
+      "source_quote": "Maybe you need to get desperate with God.",
+      "suggested_fix": "Vervang deze zin door ‘Misschien moet je je in diepe nood tot God wenden.’ De huidige formulering is geen begrijpelijke Nederlandse uitdrukking.",
+      "translation_quote": "Misschien moet je wanhopig tot God worden."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[66]: source /article[1]/p[20]/em[1] ('start', 'em', ()); translation /article[1]/p[20] ('end', 'p')",
+  "stage": "terminal"
+}

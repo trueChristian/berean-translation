@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:11:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, παράγραφος που αρχίζει «Όμως ξαφνικά», τελευταία πρόταση\",\"severity\":\"minor\",\"source_quote\":\"forcing families to start entertaining themselves and each other at home\",\"suggested_fix\":\"Αντικαταστήστε το «να αρχίσουν να ψυχαγωγούν τον εαυτό τους και η μία την άλλη στο σπίτι» με «να αρχίσουν να ψυχαγωγούνται τα μέλη τους μόνα τους και μεταξύ τους στο σπίτι».\",\"translation_quote\":\"αναγκάζοντας τις οικογένειες να αρχίσουν να ψυχαγωγούν τον εαυτό τους και η μία την άλλη στο σπίτι\"},{\"location\":\"translation.html, πρώτη παράγραφος\",\"severity\":\"minor\",\"source_quote\":\"a previously unheard-of virus\",\"suggested_fix\":\"Αντικαταστήστε το «ένας ιός που μέχρι τότε κανείς δεν είχε ακούσει» με «ένας ιός για τον οποίο μέχρι τότε κανείς δεν είχε ακούσει».\",\"translation_quote\":\"ένας ιός που μέχρι τότε κανείς δεν είχε ακούσει\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1347,
+    "content_evidence_truncated": false,
+    "content_sha256": "0fe46e49167fa377bcbaf8491753f593e05baf32d2dbfbc105bbd3e6aeb513bf",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 329,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 61,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7646,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6543,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7975
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

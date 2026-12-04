@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:11:23+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, Skrifverwysing in die tweede paragraaf\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"–2Pe 3:3-4.\",\n      \"suggested_fix\": \"Gebruik die konvensionele Afrikaanse boeknaam: “–2 Petrus 3:3-4.”\",\n      \"translation_quote\": \"–2Pe 3:3-4.\"\n    },\n    {\n      \"location\": \"translation.html, tweede paragraaf, sinne ná die Skrifaanhaling\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Surely, we weren’t <em>scoffing…</em> Hopefully we weren’t <em>walking after our own lusts…</em>\",\n      \"suggested_fix\": \"Herstel die twee beklemtoningselemente: “Ons het tog seker nie <em>gespot nie…</em> Hopelik het ons nie <em>volgens ons eie begeerlikhede gewandel nie…</em>”\",\n      \"translation_quote\": \"Ons het tog seker nie gespot nie… Hopelik het ons nie volgens ons eie begeerlikhede gewandel nie…\"\n    },\n    {\n      \"location\": \"translation.html, paragraaf wat begin met “Volgens die nuusberig”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"According to the news article, <em>the sense that they</em> [children] <em>are in control of their own lives and can handle disruptions on their own</em> [is] <em>a crucial element of emotional well-being.</em>\",\n      \"suggested_fix\": \"Verwyder die eerste, onnodige “is”: verander “Volgens die nuusberig is” na “Volgens die nuusberig,” en behou die latere “[is]”.\",\n      \"translation_quote\": \"Volgens die nuusberig is <em>die gevoel dat hulle</em> [kinders] <em>beheer oor hul eie lewens het en ontwrigtings op hul eie kan hanteer</em> [is] <em>’n noodsaaklike element van emosionele welstand.</em>\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 97\n}",
+    "content_bytes": 1735,
+    "content_evidence_truncated": false,
+    "content_sha256": "49d1765db8a81f69bc94f68609da344c7d700fe9648c76708e0de50712ac4906",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 583,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 67,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6662,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5559,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7245
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

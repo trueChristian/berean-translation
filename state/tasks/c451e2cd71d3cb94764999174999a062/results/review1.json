@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-astra",
+    "request_id": "631c8788-cd50-44a1-932d-e8879bf64a8c",
+    "response_id": "chatcmpl-ErMfkXNlGGtX6TDIDeJYd64kn8skZ",
+    "usage": {
+      "completion_tokens": 468,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 170,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9440,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8337,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9908
+    }
+  },
+  "received_at": "2026-12-04T13:11:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: párrafo en negrita «Y así, los reprende...»",
+        "severity": "minor",
+        "source_quote": "And so, He deftly rebukes them—Weep Not!",
+        "suggested_fix": "Cambiar «los reprende» por «las reprende», pues se refiere a las mujeres.",
+        "translation_quote": "Y así, los reprende con destreza: ¡No lloren!"
+      },
+      {
+        "location": "html: primer párrafo bajo «…Ustedes mismos»",
+        "severity": "minor",
+        "source_quote": "We are the cause for such a livid scene",
+        "suggested_fix": "Sustituir «una escena tan vívida» por «una escena tan atroz» para transmitir el carácter terrible de la escena, no su viveza.",
+        "translation_quote": "Nosotros somos la causa de una escena tan vívida"
+      },
+      {
+        "location": "html: cita de Lucas 23:29-31 bajo «…El pecado de la nación»",
+        "severity": "minor",
+        "source_quote": "the wombs that never bare",
+        "suggested_fix": "Sustituir «los vientres que no concibieron» por «los vientres que nunca dieron a luz»: el texto habla de no haber parido, no de no haber concebido.",
+        "translation_quote": "los vientres que no concibieron"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

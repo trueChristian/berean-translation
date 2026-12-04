@@ -1,0 +1,49 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, paragraphe 7",
+      "severity": "major",
+      "source_quote": "“You bet!” Paul agreed.",
+      "suggested_fix": "Remplacer «Pariez !» par «Ça marche !» : Paul accepte avec enthousiasme, il ne demande pas de parier.",
+      "translation_quote": "«Pariez !» acquiesça Paul."
+    },
+    {
+      "location": "translation.html, paragraphes 1, 7 et 12",
+      "severity": "minor",
+      "source_quote": "sitting on the road bank / pointing to the road bank / stood on the bank",
+      "suggested_fix": "Remplacer «la berge de la route» par «le talus au bord de la route» aux paragraphes 1 et 7, et «sur la berge» par «sur le talus» au paragraphe 12.",
+      "translation_quote": "assis sur la berge de la route / en montrant la berge de la route / restèrent sur la berge"
+    },
+    {
+      "location": "translation.html, paragraphe 2",
+      "severity": "minor",
+      "source_quote": "These bicycles glided smoothly on the chip-and seal road without a rattle.",
+      "suggested_fix": "Remplacer cette phrase par «Ces bicyclettes glissaient sans à-coup et sans cliquetis sur la route revêtue de bitume et de gravillons.»",
+      "translation_quote": "Ces bicyclettes glissaient sans à-coup sur la route recouverte de gravillons et de scellant."
+    },
+    {
+      "location": "translation.html, paragraphe 9",
+      "severity": "minor",
+      "source_quote": "Little Davy’s rat terrier dog, Nellie",
+      "suggested_fix": "Remplacer «le terrier de Little Davy, Nellie» par «Nellie, la chienne rat-terrier du petit Davy», pour conserver la précision de race et harmoniser le nom avec le reste du récit.",
+      "translation_quote": "le terrier de Little Davy, Nellie"
+    },
+    {
+      "location": "translation.html, paragraphe 11",
+      "severity": "minor",
+      "source_quote": "They were lying on a heap",
+      "suggested_fix": "Remplacer «Elles étaient gisant en tas» par «Elles gisaient en tas».",
+      "translation_quote": "Elles étaient gisant en tas"
+    },
+    {
+      "location": "translation.html, paragraphes 10 et 14",
+      "severity": "minor",
+      "source_quote": "Thump, the passing bicycle hit the dog! Crash, bang / bragging and showing off usually comes to a crashing end",
+      "suggested_fix": "Au paragraphe 10, remplacer «Thump» par «Boum» et «Crash, boum» par «Crac, patatras». Au paragraphe 14, remplacer «se termine généralement en un crash» par «finit généralement par une chute fracassante».",
+      "translation_quote": "Thump, la bicyclette qui doublait heurta le chien ! Crash, boum / se vanter et se pavaner se termine généralement en un crash"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

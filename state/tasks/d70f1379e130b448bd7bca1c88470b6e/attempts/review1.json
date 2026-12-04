@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:11:23+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, paragraphe 7\",\n      \"severity\": \"major\",\n      \"source_quote\": \"“You bet!” Paul agreed.\",\n      \"suggested_fix\": \"Remplacer «Pariez !» par «Ça marche !» : Paul accepte avec enthousiasme, il ne demande pas de parier.\",\n      \"translation_quote\": \"«Pariez !» acquiesça Paul.\"\n    },\n    {\n      \"location\": \"translation.html, paragraphes 1, 7 et 12\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"sitting on the road bank / pointing to the road bank / stood on the bank\",\n      \"suggested_fix\": \"Remplacer «la berge de la route» par «le talus au bord de la route» aux paragraphes 1 et 7, et «sur la berge» par «sur le talus» au paragraphe 12.\",\n      \"translation_quote\": \"assis sur la berge de la route / en montrant la berge de la route / restèrent sur la berge\"\n    },\n    {\n      \"location\": \"translation.html, paragraphe 2\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"These bicycles glided smoothly on the chip-and seal road without a rattle.\",\n      \"suggested_fix\": \"Remplacer cette phrase par «Ces bicyclettes glissaient sans à-coup et sans cliquetis sur la route revêtue de bitume et de gravillons.»\",\n      \"translation_quote\": \"Ces bicyclettes glissaient sans à-coup sur la route recouverte de gravillons et de scellant.\"\n    },\n    {\n      \"location\": \"translation.html, paragraphe 9\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Little Davy’s rat terrier dog, Nellie\",\n      \"suggested_fix\": \"Remplacer «le terrier de Little Davy, Nellie» par «Nellie, la chienne rat-terrier du petit Davy», pour conserver la précision de race et harmoniser le nom avec le reste du récit.\",\n      \"translation_quote\": \"le terrier de Little Davy, Nellie\"\n    },\n    {\n      \"location\": \"translation.html, paragraphe 11\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"They were lying on a heap\",\n      \"suggested_fix\": \"Remplacer «Elles étaient gisant en tas» par «Elles gisaient en tas».\",\n      \"translation_quote\": \"Elles étaient gisant en tas\"\n    },\n    {\n      \"location\": \"translation.html, paragraphes 10 et 14\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Thump, the passing bicycle hit the dog! Crash, bang / bragging and showing off usually comes to a crashing end\",\n      \"suggested_fix\": \"Au paragraphe 10, remplacer «Thump» par «Boum» et «Crash, boum» par «Crac, patatras». Au paragraphe 14, remplacer «se termine généralement en un crash» par «finit généralement par une chute fracassante».\",\n      \"translation_quote\": \"Thump, la bicyclette qui doublait heurta le chien ! Crash, boum / se vanter et se pavaner se termine généralement en un crash\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 92\n}",
+    "content_bytes": 2776,
+    "content_evidence_truncated": false,
+    "content_sha256": "6a1b5537e2b926f5a06c5c3146158826338519c8a8f92495c2fb5a5c2975c86d",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 874,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 113,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3269,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2166,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4143
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

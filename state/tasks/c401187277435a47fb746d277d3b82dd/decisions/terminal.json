@@ -1,0 +1,6 @@
+{
+  "findings": [],
+  "outcome": "not_ready",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[80]: source /article[1]/div[1]/p[16]/br[3] ('start', 'br', ()); translation /article[1]/div[1]/p[16] ('end', 'p')",
+  "stage": "terminal"
+}

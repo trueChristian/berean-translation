@@ -5,19 +5,56 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "51e0cecbd74d4e26a0a63262fb9f9dba",
   "campaign": "auto-bfc48eb895289bf5b66d2fb5b7bd687c7eeee396f57af8301d72d336bc5f035c",
   "created_at": "2026-12-04T12:22:42+00:00",
-  "events": [],
-  "findings": [
+  "events": [
     {
-      "location": "html: CNN 연구 결과를 소개하는 문단 및 ‘아이들이 더 이상 삶의 쳇바퀴’로 시작하는 문단",
-      "severity": "minor",
-      "source_quote": "what we [they] know about the causes of childhood anxiety and depression today; small acts can give them [children] a much-needed confidence boost",
-      "suggested_fix": "이미 본문에 반영된 대괄호 속 지시 대상이 중복되지 않도록 각각 '<em>오늘날 아동 불안과 우울증의 원인에 대해 그들이 알고 있는 것과 일치합니다.</em>', '<em>작은 행동이 아이들에게 꼭 필요한 자신감의 향상을 가져다줄 수 있습니다.</em>'로 정리하십시오.",
-      "translation_quote": "<em>오늘날 아동 불안과 우울증의 원인에 대해 그들이</em> [그들이] <em>알고 있는 것과 일치합니다.</em>; <em>작은 행동이 아이들에게</em> [아이들에게] <em>꼭 필요한 자신감의 향상을 가져다줄 수 있습니다.</em>"
+      "model": "gpt-6-astra",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 624,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 77,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6671,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5568,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7295
+      }
     }
   ],
+  "failure": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[127]: source /article[1]/p[15]/em[3] ('start', 'em', ()); translation /article[1]/p[15] ('end', 'p')",
+  "failure_kind": "invalid_result",
+  "findings": [
+    {
+      "location": "CNN 기사 소개 문단의 기사 제목",
+      "severity": "minor",
+      "source_quote": "WHY SOME KIDS ARE HAPPIER RIGHT NOW, AND OTHER UNEXPECTED EFFECTS OF QUARANTINE",
+      "suggested_fix": "인용된 기사 제목을 ‘일부 아이들이 지금 더 행복한 이유, 그리고 격리의 또 다른 뜻밖의 영향’으로 수정하십시오.",
+      "translation_quote": "지금 더 행복해진 아이들, 그리고 격리의 뜻밖의 영향"
+    },
+    {
+      "location": "전문가 연구를 소개하는 문단 및 아이들의 자신감을 설명하는 문단",
+      "severity": "minor",
+      "source_quote": "tracks with what we [they] know about the causes of childhood anxiety and depression today. / small acts can give them [children] a much-needed confidence boost.",
+      "suggested_fix": "첫 위치의 ‘원인에 대해 그들이</em> [그들이] <em>알고’를 ‘원인에 대해 우리가</em> [그들이] <em>알고’로, 두 번째 위치의 ‘작은 행동이 아이들에게</em> [아이들에게]’를 ‘작은 행동이 그들에게</em> [아이들에게]’로 수정하여 원문의 인용문과 편집자 보충 설명을 구분하십시오.",
+      "translation_quote": "원인에 대해 그들이</em> [그들이] <em>알고 / 작은 행동이 아이들에게</em> [아이들에게]"
+    },
+    {
+      "location": "피터 그레이 소개 문단의 마지막 문장",
+      "severity": "minor",
+      "source_quote": "He believes that children need to develop healthily and happily—[have] time to play and explore.",
+      "suggested_fix": "문장 끝의 ‘놀고 탐험할 시간이 필요합니다.</em>’를 ‘놀고 탐험할 시간이 필요하다고</em> 믿습니다.’로 수정하여 ‘그는’에 호응하는 서술어와 원문의 견해 귀속을 자연스럽게 표현하십시오.",
+      "translation_quote": "그는 <em>아이들이 건강하고 행복하게 발달하려면—</em>[아이들에게는]<em> 놀고 탐험할 시간이 필요합니다.</em>"
+    }
+  ],
+  "finished_at": "2026-12-04T13:11:23+00:00",
   "id": "a0f586061a272fd3c22e4dfbae939e43",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "kor",
@@ -106,9 +143,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-astra",
+  "review_model_actual": "gpt-6-astra",
   "source_snapshot": "state/sources/b7ff765f8559bfa449bcc3fa96998af8c080e379e2aabf4990c01d10eb68d98c.json",
   "stage": "review1",
   "stage_budget": {
@@ -123,7 +162,7 @@
     "total_reserved_usd": 4.10057,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 0,
   "translation_key": "2278bba221fce4c7f455fbe76f70569dee5c08465296c08eaa606e4d04a36e48",
   "translation_model_actual": "gpt-6-luna"

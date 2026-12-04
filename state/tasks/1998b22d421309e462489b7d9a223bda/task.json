@@ -5,19 +5,49 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "51e0cecbd74d4e26a0a63262fb9f9dba",
   "campaign": "auto-bfc48eb895289bf5b66d2fb5b7bd687c7eeee396f57af8301d72d336bc5f035c",
   "created_at": "2026-12-04T12:22:42+00:00",
-  "events": [],
-  "findings": [
+  "events": [
     {
-      "location": "translation.html, párrafo que comienza «Entonces, mientras te preparas...»",
-      "severity": "minor",
-      "source_quote": "enough for you to fight the intense spiritual battles with the enemy?",
-      "suggested_fix": "Sustituir «para luchar contra las intensas batallas espirituales con el enemigo» por «para librar las intensas batallas espirituales contra el enemigo».",
-      "translation_quote": "para luchar contra las intensas batallas espirituales con el enemigo?"
+      "model": "gpt-6-astra",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 357,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 66,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11204,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10101,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11561
+      }
     }
   ],
+  "failure": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[66]: source /article[1]/p[20]/em[1] ('start', 'em', ()); translation /article[1]/p[20] ('end', 'p')",
+  "failure_kind": "invalid_result",
+  "findings": [
+    {
+      "location": "translation.html, cita de Hebreos 12:1",
+      "severity": "minor",
+      "source_quote": "the sin which doth so easily beset us",
+      "suggested_fix": "Cambiar «del pecado que nos asedia» por «del pecado que tan fácilmente nos asedia», conservando las etiquetas y la referencia.",
+      "translation_quote": "del pecado que nos asedia"
+    },
+    {
+      "location": "translation.html, párrafo que comienza «Mi querido amigo»",
+      "severity": "minor",
+      "source_quote": "if you do not persevere in disciplining your spiritual life, <u>you</u> <u>will</u> <u>lose!</u>",
+      "suggested_fix": "Añadir el signo de apertura: «¡<u>tú</u> <u>vas a</u> <u>perder!</u>».",
+      "translation_quote": "si no perseveras en disciplinar tu vida espiritual, <u>tú</u> <u>vas a</u> <u>perder!</u>"
+    }
+  ],
+  "finished_at": "2026-12-04T13:11:23+00:00",
   "id": "1998b22d421309e462489b7d9a223bda",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "spa",
@@ -106,9 +136,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-astra",
+  "review_model_actual": "gpt-6-astra",
   "source_snapshot": "state/sources/9212878d9903b55c6f8ce131ec4ce1c097dbedd5b5e58506db3fa61a73dd59c7.json",
   "stage": "review1",
   "stage_budget": {
@@ -123,7 +155,7 @@
     "total_reserved_usd": 4.372951,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 0,
   "translation_key": "f9a03af7f8bdd10cb2787f84e1719152da6649fcbd7e8f5cf7ba8e8ce50c94f2",
   "translation_model_actual": "gpt-6-luna"

@@ -5,31 +5,66 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "51e0cecbd74d4e26a0a63262fb9f9dba",
   "campaign": "auto-bfc48eb895289bf5b66d2fb5b7bd687c7eeee396f57af8301d72d336bc5f035c",
   "created_at": "2026-12-04T12:22:41+00:00",
-  "events": [],
+  "events": [
+    {
+      "model": "gpt-6-astra",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 713,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 83,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3452,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2349,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4165
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "translation.html, 넬리가 깨어나 달리는 문단",
-      "severity": "minor",
+      "location": "translation.html, 7번째 문단",
+      "severity": "major",
+      "source_quote": "“You bet!” Paul agreed.",
+      "suggested_fix": "“내기다!”를 “좋아!”로 바꾸어, 내기를 제안하는 것이 아니라 경주에 흔쾌히 동의하는 뜻을 전달하세요.",
+      "translation_quote": "“내기다!” 폴이 동의했다."
+    },
+    {
+      "location": "translation.html, 9번째 문단",
+      "severity": "major",
       "source_quote": "Yapping loudly, Nellie zoomed around the silo as fast as her four little legs could carry her.",
-      "suggested_fix": "해당 문장을 “넬리는 요란스럽게 짖으며 네 개의 작은 다리로 낼 수 있는 최대한의 속도로 사일로 주위를 내달렸다.”로 수정하세요.",
+      "suggested_fix": "해당 문장을 “요란스럽게 짖으며 넬리는 작은 네 다리로 달릴 수 있는 만큼 빠르게 사일로를 돌아 달려왔다.”로 수정하세요.",
       "translation_quote": "요란스럽게 짖으며 넬리는 네 개의 작은 다리로 실로처럼 실컷 달려 사일로를 빙글빙글 돌았다."
     },
     {
-      "location": "translation.html, 충돌 직후 두 소년이 떨어지는 문장",
+      "location": "translation.html, 2·3·6·9·14번째 문단",
+      "severity": "minor",
+      "source_quote": "Big David",
+      "suggested_fix": "해당 문단의 “큰 데이비”를 모두 “큰 데이비드”로 수정하여, 원문의 David와 어린 소년의 이름 Davy를 구별하세요.",
+      "translation_quote": "큰 데이비"
+    },
+    {
+      "location": "translation.html, 11번째 문단",
       "severity": "minor",
       "source_quote": "Two boys flew over the handlebars and landed hard on the road.",
-      "suggested_fix": "“두 소년이 핸들바 너머로 튕겨 나가 도로에 세게 떨어졌다.”로 수정하세요.",
+      "suggested_fix": "“두 소년이 핸들바 위로 튕겨 나가 도로에 세게 떨어졌다.”로 수정하세요.",
       "translation_quote": "두 소년이 핸들바를 넘겨 도로에 세게 떨어졌다."
     },
     {
-      "location": "translation.html, 사고 후 폴의 마지막 대사",
+      "location": "translation.html, 13번째 문단",
       "severity": "minor",
-      "source_quote": "Who even cares whose bike is the fastest.",
-      "suggested_fix": "“누구의 자전거가 제일 빠른지 누가 신경 쓰겠어.”로 수정하세요.",
-      "translation_quote": "누가 자전거가 더 빠른지 누가 신경 쓰겠어."
+      "source_quote": "but no more races. Who even cares whose bike is the fastest.",
+      "suggested_fix": "“하지만 경주는 이제 그만이야. 누구 자전거가 제일 빠른지가 뭐 그리 중요하겠어.”로 수정하여 경주를 그만두겠다는 뜻을 명시하고 잘못된 조사 연결을 바로잡으세요.",
+      "translation_quote": "하지만 이제 그만이야. 누가 자전거가 더 빠른지 누가 신경 쓰겠어."
     }
   ],
   "id": "239123d89ea7e33796cb338663389bd8",
@@ -120,11 +155,13 @@
     }
   },
   "protected": false,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-astra",
+  "review_model_actual": "gpt-6-astra",
   "source_snapshot": "state/sources/b3f16398a20747d67e66eb67dbc050ebc81f356a674a0f664b03d16556ad5ae2.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -137,7 +174,7 @@
     "total_reserved_usd": 3.872839,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "b2d358ce80d345919a9aeec61b0c0a38e5f8adb553e707efe8d7b1d08ee3bf17",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

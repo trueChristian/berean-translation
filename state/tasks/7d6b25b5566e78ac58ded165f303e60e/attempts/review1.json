@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:11:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html：第一节诗，“要除去一切丑陋”至“远离我的心”\",\"severity\":\"minor\",\"source_quote\":\"Will all ugliness take<br>\\n  Away from my heart,\",\"suggested_fix\":\"改为“要除去我心中<br>\\n  的一切丑陋，”以保留原有换行标签并明确除去丑陋的所在。\",\"translation_quote\":\"要除去一切丑陋，<br>\\n  远离我的心，\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 459,
+    "content_evidence_truncated": false,
+    "content_sha256": "3a8bd1dbf5565c350c963252fd044c60eaf8a05e28362c4761fcc99942ce56ae",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 217,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 65,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1976,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 1973
+      },
+      "total_tokens": 2193
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

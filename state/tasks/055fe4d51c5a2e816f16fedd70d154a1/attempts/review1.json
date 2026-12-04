@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:11:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, sjette p.poem, siste linje\",\"severity\":\"major\",\"source_quote\":\"“Be an example to the world;<br>\\n    You need not tell the way.”\",\"suggested_fix\":\"Endre siste linje til «du trenger ikke å fortelle om veien.» Behold <br> og avsnittsstrukturen.\",\"translation_quote\":\"«Vær et eksempel for verden;<br>\\n    du trenger ikke å vise vei.»\"},{\"location\":\"translation.html, åttende p.poem\",\"severity\":\"minor\",\"source_quote\":\"Is it that in America,<br>\\n    The fire has grown cold?<br>\\n    Since faith is good, why don’t we share<br>\\n    As did the saints of old?\",\"suggested_fix\":\"Gjenopprett strofens fire verselinjer: «Er det slik at i Amerika<br>\\n    har ilden blitt kald?<br>\\n    Siden troen er god, hvorfor deler vi den ikke<br>\\n    slik de hellige gjorde før?» Behold p-elementet og dets attributter.\",\"translation_quote\":\"Har ilden sluknet i Amerika?<br>\\n    Siden troen er god, hvorfor deler vi den ikke<br>\\n    slik de hellige gjorde før?\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 1063,
+    "content_evidence_truncated": false,
+    "content_sha256": "8118bbd71cee5fe5270cf98e8f353091817194f0b92ce73f5fe8d85ecad4e196",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 440,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 136,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2927,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2924,
+        "cached_tokens": 0
+      },
+      "total_tokens": 3367
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

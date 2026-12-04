@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:11:23+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, 7번째 문단\",\n      \"severity\": \"major\",\n      \"source_quote\": \"“You bet!” Paul agreed.\",\n      \"suggested_fix\": \"“내기다!”를 “좋아!”로 바꾸어, 내기를 제안하는 것이 아니라 경주에 흔쾌히 동의하는 뜻을 전달하세요.\",\n      \"translation_quote\": \"“내기다!” 폴이 동의했다.\"\n    },\n    {\n      \"location\": \"translation.html, 9번째 문단\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Yapping loudly, Nellie zoomed around the silo as fast as her four little legs could carry her.\",\n      \"suggested_fix\": \"해당 문장을 “요란스럽게 짖으며 넬리는 작은 네 다리로 달릴 수 있는 만큼 빠르게 사일로를 돌아 달려왔다.”로 수정하세요.\",\n      \"translation_quote\": \"요란스럽게 짖으며 넬리는 네 개의 작은 다리로 실로처럼 실컷 달려 사일로를 빙글빙글 돌았다.\"\n    },\n    {\n      \"location\": \"translation.html, 2·3·6·9·14번째 문단\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Big David\",\n      \"suggested_fix\": \"해당 문단의 “큰 데이비”를 모두 “큰 데이비드”로 수정하여, 원문의 David와 어린 소년의 이름 Davy를 구별하세요.\",\n      \"translation_quote\": \"큰 데이비\"\n    },\n    {\n      \"location\": \"translation.html, 11번째 문단\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Two boys flew over the handlebars and landed hard on the road.\",\n      \"suggested_fix\": \"“두 소년이 핸들바 위로 튕겨 나가 도로에 세게 떨어졌다.”로 수정하세요.\",\n      \"translation_quote\": \"두 소년이 핸들바를 넘겨 도로에 세게 떨어졌다.\"\n    },\n    {\n      \"location\": \"translation.html, 13번째 문단\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"but no more races. Who even cares whose bike is the fastest.\",\n      \"suggested_fix\": \"“하지만 경주는 이제 그만이야. 누구 자전거가 제일 빠른지가 뭐 그리 중요하겠어.”로 수정하여 경주를 그만두겠다는 뜻을 명시하고 잘못된 조사 연결을 바로잡으세요.\",\n      \"translation_quote\": \"하지만 이제 그만이야. 누가 자전거가 더 빠른지 누가 신경 쓰겠어.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 90\n}",
+    "content_bytes": 2360,
+    "content_evidence_truncated": false,
+    "content_sha256": "4f58c2e614e60911969f9ef7b9476ed3eb7882ca6c49556a14b50d5ae228baff",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 713,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 83,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3452,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2349,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4165
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -5,33 +5,56 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "51e0cecbd74d4e26a0a63262fb9f9dba",
   "campaign": "auto-bfc48eb895289bf5b66d2fb5b7bd687c7eeee396f57af8301d72d336bc5f035c",
   "created_at": "2026-12-04T12:22:42+00:00",
-  "events": [],
+  "events": [
+    {
+      "model": "gpt-6-astra",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 583,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 67,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6662,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5559,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7245
+      }
+    }
+  ],
+  "failure": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[9]: source /article[1]/p[2]/em[2] ('start', 'em', ()); translation /article[1]/p[2] ('end', 'p')",
+  "failure_kind": "invalid_result",
   "findings": [
     {
-      "location": "translation.html, Scripture quotation in the second paragraph",
+      "location": "translation.html, Skrifverwysing in die tweede paragraaf",
       "severity": "minor",
-      "source_quote": "–2Pe 3:3-4",
-      "suggested_fix": "Use the conventional Afrikaans reference form: “–2 Pet. 3:3-4”.",
-      "translation_quote": "–2Pe 3:3-4"
+      "source_quote": "–2Pe 3:3-4.",
+      "suggested_fix": "Gebruik die konvensionele Afrikaanse boeknaam: “–2 Petrus 3:3-4.”",
+      "translation_quote": "–2Pe 3:3-4."
     },
     {
-      "location": "translation.html, paragraph beginning “Volgens een ouer”",
+      "location": "translation.html, tweede paragraaf, sinne ná die Skrifaanhaling",
       "severity": "minor",
-      "source_quote": "has given them something to bond over",
-      "suggested_fix": "Replace “het dit hulle iets gegee om oor ’n band te vorm” with “het dit hulle iets gegee wat hulle nader aan mekaar bring”, retaining the <em> tags.",
-      "translation_quote": "het dit hulle iets gegee om oor ’n band te vorm"
+      "source_quote": "Surely, we weren’t <em>scoffing…</em> Hopefully we weren’t <em>walking after our own lusts…</em>",
+      "suggested_fix": "Herstel die twee beklemtoningselemente: “Ons het tog seker nie <em>gespot nie…</em> Hopelik het ons nie <em>volgens ons eie begeerlikhede gewandel nie…</em>”",
+      "translation_quote": "Ons het tog seker nie gespot nie… Hopelik het ons nie volgens ons eie begeerlikhede gewandel nie…"
     },
     {
-      "location": "translation.html, paragraph beginning “Volgens die nuusberig”",
+      "location": "translation.html, paragraaf wat begin met “Volgens die nuusberig”",
       "severity": "minor",
-      "source_quote": "According to the news article, the sense that they [children] are in control of their own lives and can handle disruptions on their own [is] a crucial element of emotional well-being.",
-      "suggested_fix": "Remove the introductory “is” after “Volgens die nuusberig”, retaining the later “[is]” and all existing emphasis tags.",
+      "source_quote": "According to the news article, <em>the sense that they</em> [children] <em>are in control of their own lives and can handle disruptions on their own</em> [is] <em>a crucial element of emotional well-being.</em>",
+      "suggested_fix": "Verwyder die eerste, onnodige “is”: verander “Volgens die nuusberig is” na “Volgens die nuusberig,” en behou die latere “[is]”.",
       "translation_quote": "Volgens die nuusberig is <em>die gevoel dat hulle</em> [kinders] <em>beheer oor hul eie lewens het en ontwrigtings op hul eie kan hanteer</em> [is] <em>’n noodsaaklike element van emosionele welstand.</em>"
     }
   ],
+  "finished_at": "2026-12-04T13:11:23+00:00",
   "id": "bce70592fda5d96829651c60af279ff9",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "afr",
@@ -120,9 +143,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-astra",
+  "review_model_actual": "gpt-6-astra",
   "source_snapshot": "state/sources/b7ff765f8559bfa449bcc3fa96998af8c080e379e2aabf4990c01d10eb68d98c.json",
   "stage": "review1",
   "stage_budget": {
@@ -137,7 +162,7 @@
     "total_reserved_usd": 4.082889,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 0,
   "translation_key": "2278bba221fce4c7f455fbe76f70569dee5c08465296c08eaa606e4d04a36e48",
   "translation_model_actual": "gpt-6-luna"

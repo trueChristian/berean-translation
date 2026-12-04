@@ -5,40 +5,56 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "51e0cecbd74d4e26a0a63262fb9f9dba",
   "campaign": "auto-bfc48eb895289bf5b66d2fb5b7bd687c7eeee396f57af8301d72d336bc5f035c",
   "created_at": "2026-12-04T12:22:41+00:00",
-  "events": [],
+  "events": [
+    {
+      "model": "gpt-6-astra",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 446,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 55,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4451,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3348,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4897
+      }
+    }
+  ],
+  "failure": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[17]: source /article[1]/p[8]/em[1]/strong[1] ('start', 'strong', ()); translation /article[1]/p[8]/em[1] ('end', 'em')",
+  "failure_kind": "invalid_result",
   "findings": [
     {
-      "location": "translation.html, paragrafo 5",
+      "location": "translation.html, paragrafo 4, citazione di Kurt Lewin",
+      "severity": "minor",
+      "source_quote": "individuals formed into a group",
+      "suggested_fix": "Sostituire «individui formati in un gruppo» con «individui riuniti in un gruppo».",
+      "translation_quote": "individui formati in un gruppo"
+    },
+    {
+      "location": "translation.html, paragrafo 5, ultima frase",
       "severity": "minor",
       "source_quote": "This can easily be observed among all ages who are part of a group by virtue of common interests.",
-      "suggested_fix": "Sostituire la frase con: «Questo si può osservare facilmente tra persone di tutte le età che fanno parte di un gruppo in virtù di interessi comuni.»",
+      "suggested_fix": "Sostituire la frase con «Questo si può osservare facilmente tra persone di tutte le età che fanno parte di un gruppo in virtù di interessi comuni.»",
       "translation_quote": "Questo può essere osservato facilmente in tutte le età che fanno parte di un gruppo per virtù di interessi comuni."
     },
     {
       "location": "translation.html, paragrafo 8, citazione di Romani 2:5-6",
       "severity": "minor",
       "source_quote": "<strong>according to his <u>deeds</u></strong>",
-      "suggested_fix": "Ripristinare i tag di enfasi: «<strong>secondo le sue <u>opere</u></strong>».",
+      "suggested_fix": "Ripristinare i tag di enfasi sostituendo «secondo le sue opere» con «<strong>secondo le sue <u>opere</u></strong>», mantenendo il tag <em> esterno.",
       "translation_quote": "secondo le sue opere"
-    },
-    {
-      "location": "translation.html, paragrafo 11, citazione di Giuda 1:3",
-      "severity": "minor",
-      "source_quote": "the church will remain sound in <em>…the faith which was once delivered unto the saints",
-      "suggested_fix": "Correggere il raccordo grammaticale in «la chiesa rimarrà salda nella <em>…fede che una volta è stata consegnata ai santi», mantenendo invariato il resto della citazione.",
-      "translation_quote": "la chiesa rimarrà salda in <em>…la fede che una volta è stata consegnata ai santi"
-    },
-    {
-      "location": "translation.html, paragrafo 12",
-      "severity": "minor",
-      "source_quote": "May each one of us, both collectively and individually, focus our faith on Jesus Christ.",
-      "suggested_fix": "Correggere la concordanza: «Possa ciascuno di noi, collettivamente e individualmente, concentrare la propria fede su Gesù Cristo.»",
-      "translation_quote": "Possa ciascuno di noi, collettivamente e individualmente, concentrare la nostra fede su Gesù Cristo."
     }
   ],
+  "finished_at": "2026-12-04T13:11:23+00:00",
   "id": "375cfc482350570ac1939a531bd38bc2",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "ita",
@@ -127,9 +143,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-astra",
+  "review_model_actual": "gpt-6-astra",
   "source_snapshot": "state/sources/007fc316198faf474d16a29be6ce55b2d1edd73a2740466b844468e370ef99fd.json",
   "stage": "review1",
   "stage_budget": {
@@ -144,7 +162,7 @@
     "total_reserved_usd": 3.960644,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 0,
   "translation_key": "1f7c34bc947a663a71aab745b050e25b087d38fd1ef4f605c7cdf8255d9c68b7",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

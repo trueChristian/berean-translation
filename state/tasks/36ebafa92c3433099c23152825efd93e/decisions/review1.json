@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "html، کھلاڑی کے قول والا پیراگراف",
+      "severity": "minor",
+      "source_quote": "to simply compete in front of a home crowd",
+      "suggested_fix": "”اپنے گھر کے لوگوں کے سامنے“ کی جگہ ”اپنے ملک کے تماشائیوں کے سامنے“ لکھیں۔",
+      "translation_quote": "صرف اپنے گھر کے لوگوں کے سامنے مقابلہ کرنے کا موقع مل جائے"
+    },
+    {
+      "location": "html، دنیا کی موسیقی والا پیراگراف",
+      "severity": "minor",
+      "source_quote": "Listening to the world’s music",
+      "suggested_fix": "”دنیا کا موسیقی سننے سے“ کو ”دنیا کی موسیقی سننے سے“ کریں۔",
+      "translation_quote": "دنیا کا موسیقی سننے سے"
+    },
+    {
+      "location": "html، عنوان ”وقت کوئی انسان نہیں جانتا“ کے بعد پہلے دو پیراگراف؛ تین مقامات",
+      "severity": "minor",
+      "source_quote": "on God’s calendar / on God’s calendar / on God’s calendar",
+      "suggested_fix": "تینوں مقامات پر ”خدا کے تقویم میں“ کو ”خدا کی تقویم میں“ کریں، کیونکہ ”تقویم“ مؤنث ہے۔",
+      "translation_quote": "خدا کے تقویم میں ہم سب / خدا کے تقویم میں درج ہے / خدا کے تقویم میں ایک اور مقررہ تاریخ"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

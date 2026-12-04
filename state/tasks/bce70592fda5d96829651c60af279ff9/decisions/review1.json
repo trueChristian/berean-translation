@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, Skrifverwysing in die tweede paragraaf",
+      "severity": "minor",
+      "source_quote": "–2Pe 3:3-4.",
+      "suggested_fix": "Gebruik die konvensionele Afrikaanse boeknaam: “–2 Petrus 3:3-4.”",
+      "translation_quote": "–2Pe 3:3-4."
+    },
+    {
+      "location": "translation.html, tweede paragraaf, sinne ná die Skrifaanhaling",
+      "severity": "minor",
+      "source_quote": "Surely, we weren’t <em>scoffing…</em> Hopefully we weren’t <em>walking after our own lusts…</em>",
+      "suggested_fix": "Herstel die twee beklemtoningselemente: “Ons het tog seker nie <em>gespot nie…</em> Hopelik het ons nie <em>volgens ons eie begeerlikhede gewandel nie…</em>”",
+      "translation_quote": "Ons het tog seker nie gespot nie… Hopelik het ons nie volgens ons eie begeerlikhede gewandel nie…"
+    },
+    {
+      "location": "translation.html, paragraaf wat begin met “Volgens die nuusberig”",
+      "severity": "minor",
+      "source_quote": "According to the news article, <em>the sense that they</em> [children] <em>are in control of their own lives and can handle disruptions on their own</em> [is] <em>a crucial element of emotional well-being.</em>",
+      "suggested_fix": "Verwyder die eerste, onnodige “is”: verander “Volgens die nuusberig is” na “Volgens die nuusberig,” en behou die latere “[is]”.",
+      "translation_quote": "Volgens die nuusberig is <em>die gevoel dat hulle</em> [kinders] <em>beheer oor hul eie lewens het en ontwrigtings op hul eie kan hanteer</em> [is] <em>’n noodsaaklike element van emosionele welstand.</em>"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:11:23+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, paragraph beginning “Min man och jag”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"every evening during our family devotions\",\n      \"suggested_fix\": \"Ersätt ”varje kväll under vår familjetid” med ”varje kväll under vår familjeandakt”.\",\n      \"translation_quote\": \"varje kväll under vår familjetid\"\n    },\n    {\n      \"location\": \"translation.html, lead paragraph\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Most of the verses that I memorized were taught during a vacation Bible School which I attended each summer.\",\n      \"suggested_fix\": \"Skriv: ”De flesta av verserna jag lärde mig utantill fick jag lära mig på en sommarbibelskola som jag deltog i varje sommar.”\",\n      \"translation_quote\": \"De flesta av verserna jag lärde mig utantill undervisades under en bibelskola på sommaren som jag deltog i varje sommar.\"\n    },\n    {\n      \"location\": \"translation.html, paragraph beginning “Vi memorerar som en familj”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"so verbal Bible memory was hardly possible\",\n      \"suggested_fix\": \"Ersätt ”så muntligt bibelminne var knappt möjligt” med ”så det var knappast möjligt för dem att återge bibeltexter utantill”.\",\n      \"translation_quote\": \"så muntligt bibelminne var knappt möjligt\"\n    },\n    {\n      \"location\": \"translation.html, reward paragraph\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Back-to-school sales\",\n      \"suggested_fix\": \"Ersätt ”Tillbaka-till-skolan-reor” med ”Reor inför skolstarten”.\",\n      \"translation_quote\": \"Tillbaka-till-skolan-reor\"\n    },\n    {\n      \"location\": \"translation.html, paragraph beginning “En dag läste jag”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"I use a paper clip\",\n      \"suggested_fix\": \"Ersätt ”Jag använder en gem” med ”Jag använder ett gem”.\",\n      \"translation_quote\": \"Jag använder en gem\"\n    },\n    {\n      \"location\": \"translation.html, paragraph beginning “Detta är de metoder”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Don’t assume that because they are young, they can only memorize a verse or two.\",\n      \"suggested_fix\": \"Ändra meningsinledningen ”anta inte” till ”Anta inte”.\",\n      \"translation_quote\": \"anta inte att eftersom de är unga kan de bara memorera en eller två verser.\"\n    },\n    {\n      \"location\": \"translation.html, Deuteronomy quotation\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"<strong>thou shalt love the LORD thy God</strong>; <strong>these words, which I command thee this day, shall be in thine heart:</strong>; <strong>thou shalt teach them diligently unto thy children,</strong>\",\n      \"suggested_fix\": \"Återställ de tre strong-taggarna runt ”du skall älska HERREN, din Gud”, ”dessa ord, som jag i dag bjuder dig, skola vara i ditt hjärta;” respektive ”du skall inpränta dem i dina barn,” inom den befintliga em-taggen.\",\n      \"translation_quote\": \"du skall älska HERREN, din Gud ... dessa ord, som jag i dag bjuder dig, skola vara i ditt hjärta; ... du skall inpränta dem i dina barn,\"\n    },\n    {\n      \"location\": \"translation.html, paragraph beginning “Vi gör många saker”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"This is how it should be with scripture memorization.\",\n      \"suggested_fix\": \"Ersätt ”Så ska det också vara med skriftminnet” med ”Så ska det också vara med att lära sig bibeltexter utantill”.\",\n      \"translation_quote\": \"Så ska det också vara med skriftminnet.\"\n    },\n    {\n      \"location\": \"translation.html, concluding exhortation before Galatians quotation\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"bear fruit in its season\",\n      \"suggested_fix\": \"Ersätt ”bära frukt i sin säsong” med ”bära frukt i rätt tid”.\",\n      \"translation_quote\": \"bära frukt i sin säsong\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 92\n}",
+    "content_bytes": 4007,
+    "content_evidence_truncated": false,
+    "content_sha256": "a63b04aa8f862540f1ac471b2a4a2d6851e25630a31c4d2f25c538cbb9042642",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1120,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 88,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6022,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4919,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7142
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

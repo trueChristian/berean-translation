@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-astra",
+    "request_id": "ad768572-bf89-4e63-bc47-b18209b93092",
+    "response_id": "chatcmpl-ErMfM6EUqNJjRsvuagCABO18dArG0",
+    "usage": {
+      "completion_tokens": 583,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 67,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6662,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5559,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7245
+    }
+  },
+  "received_at": "2026-12-04T13:11:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, Skrifverwysing in die tweede paragraaf",
+        "severity": "minor",
+        "source_quote": "–2Pe 3:3-4.",
+        "suggested_fix": "Gebruik die konvensionele Afrikaanse boeknaam: “–2 Petrus 3:3-4.”",
+        "translation_quote": "–2Pe 3:3-4."
+      },
+      {
+        "location": "translation.html, tweede paragraaf, sinne ná die Skrifaanhaling",
+        "severity": "minor",
+        "source_quote": "Surely, we weren’t <em>scoffing…</em> Hopefully we weren’t <em>walking after our own lusts…</em>",
+        "suggested_fix": "Herstel die twee beklemtoningselemente: “Ons het tog seker nie <em>gespot nie…</em> Hopelik het ons nie <em>volgens ons eie begeerlikhede gewandel nie…</em>”",
+        "translation_quote": "Ons het tog seker nie gespot nie… Hopelik het ons nie volgens ons eie begeerlikhede gewandel nie…"
+      },
+      {
+        "location": "translation.html, paragraaf wat begin met “Volgens die nuusberig”",
+        "severity": "minor",
+        "source_quote": "According to the news article, <em>the sense that they</em> [children] <em>are in control of their own lives and can handle disruptions on their own</em> [is] <em>a crucial element of emotional well-being.</em>",
+        "suggested_fix": "Verwyder die eerste, onnodige “is”: verander “Volgens die nuusberig is” na “Volgens die nuusberig,” en behou die latere “[is]”.",
+        "translation_quote": "Volgens die nuusberig is <em>die gevoel dat hulle</em> [kinders] <em>beheer oor hul eie lewens het en ontwrigtings op hul eie kan hanteer</em> [is] <em>’n noodsaaklike element van emosionele welstand.</em>"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:11:23+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: citazione dell’atleta, paragrafo che inizia «Un atleta ha detto»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"All the hard work will be worth it, though, to simply compete in front of a home crowd\",\n      \"suggested_fix\": \"Sostituire l’inizio della citazione con: «Sarà però valsa la pena fare tutto questo duro lavoro anche solo per gareggiare davanti al pubblico di casa». Conservare il seguito della citazione.\",\n      \"translation_quote\": \"Tutto il duro lavoro ne sarà valsa la pena, però, anche solo per gareggiare davanti al pubblico di casa\"\n    },\n    {\n      \"location\": \"html: riferimenti a Filippesi 3:13-14, Apocalisse 3:16, Ebrei 12:1 e 1 Giovanni 3:2\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"–Php 3:13-14.; (see Rev. 3:16); –Heb 12:1.; –1Jn 3:2.\",\n      \"suggested_fix\": \"Usare abbreviazioni italiane convenzionali: «–Fil 3:13-14.», «(vedi Ap 3:16)», «–Eb 12:1.» e «–1Gv 3:2.», senza cambiare numeri o collocazione dei riferimenti.\",\n      \"translation_quote\": \"–Php 3:13-14.; (vedi Rev. 3:16); –Heb 12:1.; –1Jn 3:2.\"\n    },\n    {\n      \"location\": \"html: titolo «Le richieste del tuo tempo» e paragrafo successivo alla poesia\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"The Demand for Your Time; The demands for our time could not be greater.\",\n      \"suggested_fix\": \"Rendere il titolo «Le richieste che assorbono il tuo tempo» e la frase «Le richieste che assorbono il nostro tempo non potrebbero essere maggiori». Conservare i tag esistenti.\",\n      \"translation_quote\": \"Le richieste del tuo tempo; Le richieste del nostro tempo non potrebbero essere maggiori.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 96\n}",
+    "content_bytes": 1773,
+    "content_evidence_truncated": false,
+    "content_sha256": "7e150f0f59a12efe3ba36bcd9cbe10142dcdb0c31c39997836ec9c2d26a1bee3",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 673,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 136,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11731,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10628,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12404
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

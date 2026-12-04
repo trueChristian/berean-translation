@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, cita de Hebreos 12:1",
+      "severity": "minor",
+      "source_quote": "the sin which doth so easily beset us",
+      "suggested_fix": "Cambiar «del pecado que nos asedia» por «del pecado que tan fácilmente nos asedia», conservando las etiquetas y la referencia.",
+      "translation_quote": "del pecado que nos asedia"
+    },
+    {
+      "location": "translation.html, párrafo que comienza «Mi querido amigo»",
+      "severity": "minor",
+      "source_quote": "if you do not persevere in disciplining your spiritual life, <u>you</u> <u>will</u> <u>lose!</u>",
+      "suggested_fix": "Añadir el signo de apertura: «¡<u>tú</u> <u>vas a</u> <u>perder!</u>».",
+      "translation_quote": "si no perseveras en disciplinar tu vida espiritual, <u>tú</u> <u>vas a</u> <u>perder!</u>"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[66]: source /article[1]/p[20]/em[1] ('start', 'em', ()); translation /article[1]/p[20] ('end', 'p')",
+  "stage": "terminal"
+}

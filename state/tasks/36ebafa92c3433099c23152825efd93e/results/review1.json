@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-astra",
+    "request_id": "9f0d41f8-414a-44a0-ba6e-473dfaf63465",
+    "response_id": "chatcmpl-ErMdBBPzmDaJMDxnggQqLSXknQhAU",
+    "usage": {
+      "completion_tokens": 508,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 133,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12755,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11652,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13263
+    }
+  },
+  "received_at": "2026-12-04T13:11:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html، کھلاڑی کے قول والا پیراگراف",
+        "severity": "minor",
+        "source_quote": "to simply compete in front of a home crowd",
+        "suggested_fix": "”اپنے گھر کے لوگوں کے سامنے“ کی جگہ ”اپنے ملک کے تماشائیوں کے سامنے“ لکھیں۔",
+        "translation_quote": "صرف اپنے گھر کے لوگوں کے سامنے مقابلہ کرنے کا موقع مل جائے"
+      },
+      {
+        "location": "html، دنیا کی موسیقی والا پیراگراف",
+        "severity": "minor",
+        "source_quote": "Listening to the world’s music",
+        "suggested_fix": "”دنیا کا موسیقی سننے سے“ کو ”دنیا کی موسیقی سننے سے“ کریں۔",
+        "translation_quote": "دنیا کا موسیقی سننے سے"
+      },
+      {
+        "location": "html، عنوان ”وقت کوئی انسان نہیں جانتا“ کے بعد پہلے دو پیراگراف؛ تین مقامات",
+        "severity": "minor",
+        "source_quote": "on God’s calendar / on God’s calendar / on God’s calendar",
+        "suggested_fix": "تینوں مقامات پر ”خدا کے تقویم میں“ کو ”خدا کی تقویم میں“ کریں، کیونکہ ”تقویم“ مؤنث ہے۔",
+        "translation_quote": "خدا کے تقویم میں ہم سب / خدا کے تقویم میں درج ہے / خدا کے تقویم میں ایک اور مقررہ تاریخ"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

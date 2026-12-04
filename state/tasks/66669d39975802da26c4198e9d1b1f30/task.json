@@ -5,19 +5,42 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "51e0cecbd74d4e26a0a63262fb9f9dba",
   "campaign": "auto-bfc48eb895289bf5b66d2fb5b7bd687c7eeee396f57af8301d72d336bc5f035c",
   "created_at": "2026-12-04T12:22:42+00:00",
-  "events": [],
+  "events": [
+    {
+      "model": "gpt-6-astra",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 182,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 30,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5946,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4843,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6128
+      }
+    }
+  ],
+  "failure": "Article UUID mismatch",
+  "failure_kind": "invalid_result",
   "findings": [
     {
-      "location": "translation.html — article[data-article-id]",
+      "location": "translation.html: article/@data-article-id",
       "severity": "minor",
       "source_quote": "data-article-id=\"990a208c-f150-486c-9de0-93da42e22dfa\"",
-      "suggested_fix": "أعد قيمة السمة إلى data-article-id=\"990a208c-f150-486c-9de0-93da42e22dfa\" مع إبقاء بقية الوسم كما هي.",
+      "suggested_fix": "أعد قيمة السمة إلى data-article-id=\"990a208c-f150-486c-9de0-93da42e22dfa\" دون تغيير بقية الوسم.",
       "translation_quote": "data-article-id=\"990a208c-f150-486c-9de0-93da42e2dfa\""
     }
   ],
+  "finished_at": "2026-12-04T13:11:23+00:00",
   "id": "66669d39975802da26c4198e9d1b1f30",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
   "language": "ara",
@@ -106,9 +129,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-astra",
+  "review_model_actual": "gpt-6-astra",
   "source_snapshot": "state/sources/66f7fdcc5b56c4fdf7e61fc75ffa7c8ca76a36923f6f0b8dc853c1ad691641d2.json",
   "stage": "review1",
   "stage_budget": {
@@ -123,7 +148,7 @@
     "total_reserved_usd": 4.067708,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 0,
   "translation_key": "a593f92f896d3fb94fb2b71d6bb389c91feed59aa90c7c3abb18ea827f0f0d09",
   "translation_model_actual": "gpt-6-luna"

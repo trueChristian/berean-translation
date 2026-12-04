@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T13:11:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html: párrafo en negrita «Y así, los reprende...»\",\"severity\":\"minor\",\"source_quote\":\"And so, He deftly rebukes them—Weep Not!\",\"suggested_fix\":\"Cambiar «los reprende» por «las reprende», pues se refiere a las mujeres.\",\"translation_quote\":\"Y así, los reprende con destreza: ¡No lloren!\"},{\"location\":\"html: primer párrafo bajo «…Ustedes mismos»\",\"severity\":\"minor\",\"source_quote\":\"We are the cause for such a livid scene\",\"suggested_fix\":\"Sustituir «una escena tan vívida» por «una escena tan atroz» para transmitir el carácter terrible de la escena, no su viveza.\",\"translation_quote\":\"Nosotros somos la causa de una escena tan vívida\"},{\"location\":\"html: cita de Lucas 23:29-31 bajo «…El pecado de la nación»\",\"severity\":\"minor\",\"source_quote\":\"the wombs that never bare\",\"suggested_fix\":\"Sustituir «los vientres que no concibieron» por «los vientres que nunca dieron a luz»: el texto habla de no haber parido, no de no haber concebido.\",\"translation_quote\":\"los vientres que no concibieron\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 1106,
+    "content_evidence_truncated": false,
+    "content_sha256": "04c334bdafa226d7fd74f2cb64e1ecaba9e29003c877595523cdfe9d1ea13d5a",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 468,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 170,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9440,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8337,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9908
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}
