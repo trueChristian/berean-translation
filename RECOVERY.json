@@ -9,8 +9,7 @@
     "already_translated": 106,
     "automatic_capacity_wait": 238,
     "human_reviewed_or_edited_protected": 2,
-    "pending_automatic_admission": 19163,
-    "source_error_requires_attention": 40
+    "pending_automatic_admission": 19203
   },
   "derived": true,
   "format_version": "2",
@@ -1200,11 +1199,13 @@
       "request_id": "auto-8c11a2c0f1a096525d9f2d814f83cae9df83ee06226c28e4233c80aa00bc129d"
     },
     {
+      "admission_status": "pending",
       "article_id": "27d98489-2986-4710-bc1e-590b9ad02133",
       "language": "afr",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "accepted_cycles": 0,
@@ -2113,11 +2114,13 @@
       "request_id": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f"
     },
     {
+      "admission_status": "pending",
       "article_id": "42605c52-4ee9-4342-bf2b-9dc35b62c5ac",
       "language": "afr",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "admission_status": "pending",
@@ -10021,11 +10024,13 @@
       "request_id": "auto-8c11a2c0f1a096525d9f2d814f83cae9df83ee06226c28e4233c80aa00bc129d"
     },
     {
+      "admission_status": "pending",
       "article_id": "27d98489-2986-4710-bc1e-590b9ad02133",
       "language": "ara",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "accepted_cycles": 0,
@@ -10964,11 +10969,13 @@
       "request_id": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f"
     },
     {
+      "admission_status": "pending",
       "article_id": "42605c52-4ee9-4342-bf2b-9dc35b62c5ac",
       "language": "ara",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "admission_status": "pending",
@@ -18919,11 +18926,13 @@
       "request_id": "auto-8c11a2c0f1a096525d9f2d814f83cae9df83ee06226c28e4233c80aa00bc129d"
     },
     {
+      "admission_status": "pending",
       "article_id": "27d98489-2986-4710-bc1e-590b9ad02133",
       "language": "ben",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "accepted_cycles": 0,
@@ -19852,11 +19861,13 @@
       "request_id": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f"
     },
     {
+      "admission_status": "pending",
       "article_id": "42605c52-4ee9-4342-bf2b-9dc35b62c5ac",
       "language": "ben",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "admission_status": "pending",
@@ -27924,11 +27935,13 @@
       "request_id": "auto-8c11a2c0f1a096525d9f2d814f83cae9df83ee06226c28e4233c80aa00bc129d"
     },
     {
+      "admission_status": "pending",
       "article_id": "27d98489-2986-4710-bc1e-590b9ad02133",
       "language": "cmn",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "admission_status": "pending",
@@ -28859,11 +28872,13 @@
       "request_id": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f"
     },
     {
+      "admission_status": "pending",
       "article_id": "42605c52-4ee9-4342-bf2b-9dc35b62c5ac",
       "language": "cmn",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "admission_status": "pending",
@@ -36804,11 +36819,13 @@
       "request_id": "auto-8c11a2c0f1a096525d9f2d814f83cae9df83ee06226c28e4233c80aa00bc129d"
     },
     {
+      "admission_status": "pending",
       "article_id": "27d98489-2986-4710-bc1e-590b9ad02133",
       "language": "deu",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "admission_status": "pending",
@@ -37728,11 +37745,13 @@
       "request_id": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f"
     },
     {
+      "admission_status": "pending",
       "article_id": "42605c52-4ee9-4342-bf2b-9dc35b62c5ac",
       "language": "deu",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "admission_status": "pending",
@@ -45753,11 +45772,13 @@
       "request_id": "auto-8c11a2c0f1a096525d9f2d814f83cae9df83ee06226c28e4233c80aa00bc129d"
     },
     {
+      "admission_status": "pending",
       "article_id": "27d98489-2986-4710-bc1e-590b9ad02133",
       "language": "ell",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "accepted_cycles": 0,
@@ -46665,11 +46686,13 @@
       "request_id": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f"
     },
     {
+      "admission_status": "pending",
       "article_id": "42605c52-4ee9-4342-bf2b-9dc35b62c5ac",
       "language": "ell",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "admission_status": "pending",
@@ -54608,11 +54631,13 @@
       "request_id": "auto-8c11a2c0f1a096525d9f2d814f83cae9df83ee06226c28e4233c80aa00bc129d"
     },
     {
+      "admission_status": "pending",
       "article_id": "27d98489-2986-4710-bc1e-590b9ad02133",
       "language": "fra",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "accepted_cycles": 0,
@@ -55510,11 +55535,13 @@
       "request_id": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f"
     },
     {
+      "admission_status": "pending",
       "article_id": "42605c52-4ee9-4342-bf2b-9dc35b62c5ac",
       "language": "fra",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "admission_status": "pending",
@@ -63363,11 +63390,13 @@
       "request_id": "auto-8c11a2c0f1a096525d9f2d814f83cae9df83ee06226c28e4233c80aa00bc129d"
     },
     {
+      "admission_status": "pending",
       "article_id": "27d98489-2986-4710-bc1e-590b9ad02133",
       "language": "heb",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "admission_status": "pending",
@@ -64318,11 +64347,13 @@
       "request_id": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f"
     },
     {
+      "admission_status": "pending",
       "article_id": "42605c52-4ee9-4342-bf2b-9dc35b62c5ac",
       "language": "heb",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "admission_status": "pending",
@@ -72532,11 +72563,13 @@
       "request_id": "auto-8c11a2c0f1a096525d9f2d814f83cae9df83ee06226c28e4233c80aa00bc129d"
     },
     {
+      "admission_status": "pending",
       "article_id": "27d98489-2986-4710-bc1e-590b9ad02133",
       "language": "hin",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "accepted_cycles": 0,
@@ -73424,11 +73457,13 @@
       "request_id": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f"
     },
     {
+      "admission_status": "pending",
       "article_id": "42605c52-4ee9-4342-bf2b-9dc35b62c5ac",
       "language": "hin",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "admission_status": "pending",
@@ -81413,11 +81448,13 @@
       "request_id": "auto-8c11a2c0f1a096525d9f2d814f83cae9df83ee06226c28e4233c80aa00bc129d"
     },
     {
+      "admission_status": "pending",
       "article_id": "27d98489-2986-4710-bc1e-590b9ad02133",
       "language": "ind",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "accepted_cycles": 0,
@@ -82314,11 +82351,13 @@
       "request_id": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f"
     },
     {
+      "admission_status": "pending",
       "article_id": "42605c52-4ee9-4342-bf2b-9dc35b62c5ac",
       "language": "ind",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "admission_status": "pending",
@@ -90151,11 +90190,13 @@
       "request_id": "auto-8c11a2c0f1a096525d9f2d814f83cae9df83ee06226c28e4233c80aa00bc129d"
     },
     {
+      "admission_status": "pending",
       "article_id": "27d98489-2986-4710-bc1e-590b9ad02133",
       "language": "ita",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "accepted_cycles": 0,
@@ -91065,11 +91106,13 @@
       "request_id": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f"
     },
     {
+      "admission_status": "pending",
       "article_id": "42605c52-4ee9-4342-bf2b-9dc35b62c5ac",
       "language": "ita",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "admission_status": "pending",
@@ -98915,11 +98958,13 @@
       "request_id": "auto-8c11a2c0f1a096525d9f2d814f83cae9df83ee06226c28e4233c80aa00bc129d"
     },
     {
+      "admission_status": "pending",
       "article_id": "27d98489-2986-4710-bc1e-590b9ad02133",
       "language": "kor",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "admission_status": "pending",
@@ -99820,11 +99865,13 @@
       "request_id": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f"
     },
     {
+      "admission_status": "pending",
       "article_id": "42605c52-4ee9-4342-bf2b-9dc35b62c5ac",
       "language": "kor",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "admission_status": "pending",
@@ -107765,11 +107812,13 @@
       "request_id": "auto-8c11a2c0f1a096525d9f2d814f83cae9df83ee06226c28e4233c80aa00bc129d"
     },
     {
+      "admission_status": "pending",
       "article_id": "27d98489-2986-4710-bc1e-590b9ad02133",
       "language": "nld",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "accepted_cycles": 0,
@@ -108668,11 +108717,13 @@
       "request_id": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f"
     },
     {
+      "admission_status": "pending",
       "article_id": "42605c52-4ee9-4342-bf2b-9dc35b62c5ac",
       "language": "nld",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "admission_status": "pending",
@@ -116501,11 +116552,13 @@
       "request_id": "auto-8c11a2c0f1a096525d9f2d814f83cae9df83ee06226c28e4233c80aa00bc129d"
     },
     {
+      "admission_status": "pending",
       "article_id": "27d98489-2986-4710-bc1e-590b9ad02133",
       "language": "nob",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "admission_status": "pending",
@@ -117425,11 +117478,13 @@
       "request_id": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f"
     },
     {
+      "admission_status": "pending",
       "article_id": "42605c52-4ee9-4342-bf2b-9dc35b62c5ac",
       "language": "nob",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "admission_status": "pending",
@@ -125306,11 +125361,13 @@
       "request_id": "auto-8c11a2c0f1a096525d9f2d814f83cae9df83ee06226c28e4233c80aa00bc129d"
     },
     {
+      "admission_status": "pending",
       "article_id": "27d98489-2986-4710-bc1e-590b9ad02133",
       "language": "por",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "accepted_cycles": 0,
@@ -126189,11 +126246,13 @@
       "request_id": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f"
     },
     {
+      "admission_status": "pending",
       "article_id": "42605c52-4ee9-4342-bf2b-9dc35b62c5ac",
       "language": "por",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "admission_status": "pending",
@@ -133916,11 +133975,13 @@
       "request_id": "auto-8c11a2c0f1a096525d9f2d814f83cae9df83ee06226c28e4233c80aa00bc129d"
     },
     {
+      "admission_status": "pending",
       "article_id": "27d98489-2986-4710-bc1e-590b9ad02133",
       "language": "rus",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "admission_status": "pending",
@@ -134811,11 +134872,13 @@
       "request_id": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f"
     },
     {
+      "admission_status": "pending",
       "article_id": "42605c52-4ee9-4342-bf2b-9dc35b62c5ac",
       "language": "rus",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "admission_status": "pending",
@@ -142762,11 +142825,13 @@
       "request_id": "auto-8c11a2c0f1a096525d9f2d814f83cae9df83ee06226c28e4233c80aa00bc129d"
     },
     {
+      "admission_status": "pending",
       "article_id": "27d98489-2986-4710-bc1e-590b9ad02133",
       "language": "spa",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "accepted_cycles": 0,
@@ -143634,11 +143699,13 @@
       "request_id": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f"
     },
     {
+      "admission_status": "pending",
       "article_id": "42605c52-4ee9-4342-bf2b-9dc35b62c5ac",
       "language": "spa",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "admission_status": "pending",
@@ -151485,11 +151552,13 @@
       "request_id": "auto-8c11a2c0f1a096525d9f2d814f83cae9df83ee06226c28e4233c80aa00bc129d"
     },
     {
+      "admission_status": "pending",
       "article_id": "27d98489-2986-4710-bc1e-590b9ad02133",
       "language": "swa",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "accepted_cycles": 0,
@@ -152447,11 +152516,13 @@
       "request_id": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f"
     },
     {
+      "admission_status": "pending",
       "article_id": "42605c52-4ee9-4342-bf2b-9dc35b62c5ac",
       "language": "swa",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "admission_status": "pending",
@@ -160592,11 +160663,13 @@
       "request_id": "auto-8c11a2c0f1a096525d9f2d814f83cae9df83ee06226c28e4233c80aa00bc129d"
     },
     {
+      "admission_status": "pending",
       "article_id": "27d98489-2986-4710-bc1e-590b9ad02133",
       "language": "swe",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "admission_status": "pending",
@@ -161477,11 +161550,13 @@
       "request_id": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f"
     },
     {
+      "admission_status": "pending",
       "article_id": "42605c52-4ee9-4342-bf2b-9dc35b62c5ac",
       "language": "swe",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "admission_status": "pending",
@@ -169374,11 +169449,13 @@
       "request_id": "auto-8c11a2c0f1a096525d9f2d814f83cae9df83ee06226c28e4233c80aa00bc129d"
     },
     {
+      "admission_status": "pending",
       "article_id": "27d98489-2986-4710-bc1e-590b9ad02133",
       "language": "urd",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "accepted_cycles": 0,
@@ -170276,11 +170353,13 @@
       "request_id": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f"
     },
     {
+      "admission_status": "pending",
       "article_id": "42605c52-4ee9-4342-bf2b-9dc35b62c5ac",
       "language": "urd",
       "latest_task": null,
-      "processing_status": "held_without_publication",
-      "reason": "source_error_requires_attention"
+      "processing_status": "queued",
+      "reason": "pending_automatic_admission",
+      "request_id": "auto-7543b3af4336c8716c67eb684552e639087da78e71f38251ce74d50a05745209"
     },
     {
       "admission_status": "pending",
