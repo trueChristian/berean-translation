@@ -63,7 +63,7 @@ class Fragment(HTMLParser):
                 continue
             if value is None or key.startswith('on') or key in ('style','srcdoc','srcset'):
                 raise ContractError(f'Forbidden or valueless HTML attribute: {key}')
-            if not (key in ('id','class','alt','title','href','src','lang','dir','width','height',
+            if not (key in ('id','class','role','alt','title','href','src','lang','dir','width','height',
                             'colspan','rowspan','scope','start','type','datetime','loading','decoding')
                     or key.startswith('data-') or key.startswith('aria-')):
                 raise ContractError(f'Unsupported HTML attribute: {key}')
