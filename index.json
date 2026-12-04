@@ -9858,6 +9858,38 @@
     {
       "ai_notice_required": true,
       "direction": "rtl",
+      "html": "content/ara/articles/8887e7f5-1047-4baf-a9d7-db2644e0fd7a.html",
+      "html_sha256": "efd730695e2521e1f1aed59b94429e70f51afd498bcf7111ba327f9904d50a17",
+      "human_reviewed": false,
+      "id": "8887e7f5-1047-4baf-a9d7-db2644e0fd7a",
+      "images": [
+        {
+          "alt": "خيام كبيرة لاجتماعات النهضة يحيط بها حشد من الناس",
+          "public_path": "/images/articles/8887e7f5-1047-4baf-a9d7-db2644e0fd7a-1.png"
+        },
+        {
+          "alt": "تجمع ديني في الهواء الطلق في مخيم بين الأشجار، وواعظ يخاطب حشدًا",
+          "public_path": "/images/articles/8887e7f5-1047-4baf-a9d7-db2644e0fd7a-2.jpg"
+        }
+      ],
+      "issue_id": "14962b7b-2d94-5b43-a4c6-bbb78f074d1a",
+      "language": "ara",
+      "language_tag": "ar",
+      "metadata": "content/ara/articles/8887e7f5-1047-4baf-a9d7-db2644e0fd7a.json",
+      "metadata_sha256": "25746109302468e915c254d5e923dfcc8567ae5f9a156c8bde6fdb9f5a51189a",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "e2b492210d043d06ffd0912132ecb4f7893b24d6919894c9749c88b4c9993674",
+      "status": "ready",
+      "subtitle": null,
+      "title": "نهضات تبقى",
+      "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "rtl",
       "html": "content/ara/articles/8a3dfa09-f40f-4615-8f83-59a8fccb1a2f.html",
       "html_sha256": "8940d00bddac01fca9c59d85119e83db62ff98ddbaad77cbe66eee9a93b8f08e",
       "human_reviewed": false,
@@ -101814,6 +101846,29 @@
       "subtitle": null,
       "title": "La adoración de una madre",
       "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/spa/articles/47fbbdc9-6663-49d8-96d7-b5a6ecb8d689.html",
+      "html_sha256": "307cd40728f9bb20f2c1c7b835504ce3832891072f137642756918c78d713165",
+      "human_reviewed": false,
+      "id": "47fbbdc9-6663-49d8-96d7-b5a6ecb8d689",
+      "images": [],
+      "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
+      "language": "spa",
+      "language_tag": "es",
+      "metadata": "content/spa/articles/47fbbdc9-6663-49d8-96d7-b5a6ecb8d689.json",
+      "metadata_sha256": "fca1ba899d9b495ecb2bb7af960db4ca832c5146a593df2727cb9a57c853ce3a",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": "De hermana a hermana",
+      "source_revision": "9e6e1db340e802f71c7018950dc820482ecc4e5e",
+      "source_translation_key": "acee92c005287a538cca2ea8301c5c01a8922523349a8b855f3e2b33bcddbab6",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Guardaré la Palabra de Dios en mi corazón (y en el de mi hijo)",
+      "translation_model": "gpt-6.1-sol"
     },
     {
       "ai_notice_required": true,
