@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "bb097bbf-0ae0-44ff-81bf-38736bb7f1d1",
+    "response_id": "chatcmpl-ErKjTv0cY1UrQHAwv2V47is6ds6rD",
+    "usage": {
+      "completion_tokens": 378,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 80,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 28641,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 27538,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 29019
+    }
+  },
+  "received_at": "2026-12-04T10:35:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html — “ঐশ্বরিক স্বভাবের অংশীদার” শিরোনামের পরের অনুচ্ছেদ",
+        "severity": "minor",
+        "source_quote": "Although he was martyred in his late 20s",
+        "suggested_fix": "“বিশের দশকের শেষ দিকে শহিদ হওয়া সত্ত্বেও” বদলে লিখুন “বিশের কোঠার শেষ দিকে বয়স থাকতেই শহিদ হওয়া সত্ত্বেও”।",
+        "translation_quote": "বিশের দশকের শেষ দিকে শহিদ হওয়া সত্ত্বেও"
+      },
+      {
+        "location": "translation.html — aside.publication-note, দ্বিতীয় অনুচ্ছেদ",
+        "severity": "minor",
+        "source_quote": "this article focuses mostly upon the initial reception of the Spirit in the believer",
+        "suggested_fix": "বাক্যটি করুন: “সংক্ষেপে, এই প্রবন্ধটি প্রধানত বিশ্বাসীর প্রথমবার পবিত্র আত্মা গ্রহণের ওপর আলোকপাত করেছে।”",
+        "translation_quote": "এই প্রবন্ধটি প্রধানত বিশ্বাসীর আত্মা প্রথম গ্রহণ করার ওপর আলোকপাত করেছে।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

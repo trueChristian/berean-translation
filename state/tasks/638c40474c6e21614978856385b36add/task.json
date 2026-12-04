@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": "c16a30c886ede9999272cf060d236371047366901b2f2380b04b08fe53dcb8d4",
   "base_metadata_sha256": "8229973703f3afb795895727cc0d9281d2cd26600c25b30a13d89b753642d7ad",
-  "batch": "4614fb21c6124ce2ac03b6477cd191eb",
   "campaign": "auto-3e1a1fda963a9ddec67346f5e67cccf38f33bd8fd1fa2a470a3047471e209592",
   "created_at": "2026-12-04T09:57:11+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 21110
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 69,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 37,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14108,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13005,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14177
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[89]: source /article[1]/p[26]/em[1] ('start', 'em', ()); translation /article[1]/p[26] ('end', 'p')",
-      "translation_quote": ""
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T10:35:36+00:00",
   "id": "638c40474c6e21614978856385b36add",
   "issue_id": "05538f8e-6560-5f96-b313-890e87c05daf",
   "language": "rus",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/33ad0ad60a5f5ec04a7ed30b13ecc8850d1965f6058e2e8355ee5137b5cdc0af.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 1.003763,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "0af4e8eba8d76fd3ebe2cccff019f1ce29d88581ec1120c33079d9f90b1288d6",
   "translation_model_actual": "gpt-6.1-sol"

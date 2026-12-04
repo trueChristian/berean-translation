@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4614fb21c6124ce2ac03b6477cd191eb",
   "campaign": "auto-3e1a1fda963a9ddec67346f5e67cccf38f33bd8fd1fa2a470a3047471e209592",
   "created_at": "2026-12-04T09:57:11+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 15818
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 116,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 84,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10155,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9052,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10271
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Article paragraph beginning “আগামীকাল কী হবে, তোমরা তা জানো না” (1 Pet 4:1)",
-      "severity": "major",
-      "source_quote": "While those who, in ages past, suffered in the flesh and ceased from sin (1 Pet 4:1), I see no reason why those who experience the frail sufferings of a clouded mind may not share the same glory if they will but endure and trust to God the results.",
-      "suggested_fix": "অতীত যুগে যারা দেহে দুঃখভোগ করে পাপ থেকে বিরত হয়েছিলেন (১ পিতর ৪:১), তেমনি মেঘাচ্ছন্ন মনের ভঙ্গুর দুঃখভোগের মধ্য দিয়ে যারা যান, তারা ধৈর্য ধরে ফলাফল ঈশ্বরের হাতে সঁপে দিলে একই মহিমার অংশীদার হতে পারবেন না—এমন কোনো কারণ আমি দেখি না।",
-      "translation_quote": "অতীত যুগে যারা দেহে দুঃখভোগ করে পাপ থেকে বিরত হয়েছিলেন (১ পিতর ৪:১), তাদের কথা থাক; আমার তো কোনো কারণ দেখি না যে মেঘাচ্ছন্ন মনের ভঙ্গুর দুঃখভোগের মধ্য দিয়ে যারা যান, তারা ধৈর্য ধরে ঈশ্বরের হাতে ফলাফল সঁপে দিলে একই মহিমার অংশীদার হতে পারবেন না।"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T10:35:36+00:00",
   "id": "6bfe605c96dd8d3804e4cf8377ae1bfe",
   "issue_id": "749fd67f-e1cb-556f-b9a4-ab27a8dd2b36",
   "language": "ben",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/f21854eda9595c6207cdc4cbcb742b192d11d5881fa07482e9893a209054724e.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.617332,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "5e08311e38de27f67efb33e0f8866913925fb09e3540e0acb41c4bd0fc8eda61",
   "translation_model_actual": "gpt-6.1-sol"

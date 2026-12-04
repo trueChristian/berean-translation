@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "3c7376d5-f45f-958b-88a9-fb6f026c8475",
+    "response_id": "chatcmpl-ErKjdiFkS5VqyH2mUiTTjA0ApY51x",
+    "usage": {
+      "completion_tokens": 242,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 88,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14380,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13277,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14622
+    }
+  },
+  "received_at": "2026-12-04T10:35:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: הפסקה הראשונה תחת ״ומה אתכם?״",
+        "severity": "minor",
+        "source_quote": "And, doubtless, some among <em>you</em> are of the number.",
+        "suggested_fix": "החליפו את ״ואין ספק שיש גם בין <em>אתם</em> מי שנמנים עמם״ ב״ואין ספק שיש גם <em>ביניכם</em> מי שנמנים עמם״.",
+        "translation_quote": "ואין ספק שיש גם בין <em>אתם</em> מי שנמנים עמם."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

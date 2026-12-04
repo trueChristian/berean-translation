@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html: הפסקה הראשונה תחת ״ומה אתכם?״",
+      "severity": "minor",
+      "source_quote": "And, doubtless, some among <em>you</em> are of the number.",
+      "suggested_fix": "החליפו את ״ואין ספק שיש גם בין <em>אתם</em> מי שנמנים עמם״ ב״ואין ספק שיש גם <em>ביניכם</em> מי שנמנים עמם״.",
+      "translation_quote": "ואין ספק שיש גם בין <em>אתם</em> מי שנמנים עמם."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

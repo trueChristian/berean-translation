@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4614fb21c6124ce2ac03b6477cd191eb",
   "campaign": "auto-3e1a1fda963a9ddec67346f5e67cccf38f33bd8fd1fa2a470a3047471e209592",
   "created_at": "2026-12-04T09:57:11+00:00",
   "events": [
@@ -28,18 +27,46 @@
         },
         "total_tokens": 44690
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 378,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 80,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 28641,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 27538,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 29019
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[118]: source /article[1]/figure[3]/img[1] ('start', 'img', (('alt', '<translated>'), ('loading', 'lazy'), ('src', '/images/articles/f87354d0-0bb8-4271-a8db-792c77d0d090-3.png'))); translation /article[1]/figure[3]/img[1] ('start', 'img', (('alt', '<translated>'), ('src', '/images/articles/f87354d0-0bb8-4271-a8db-792c77d0d090-3.png')))",
-      "translation_quote": ""
+      "location": "translation.html — “ঐশ্বরিক স্বভাবের অংশীদার” শিরোনামের পরের অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "Although he was martyred in his late 20s",
+      "suggested_fix": "“বিশের দশকের শেষ দিকে শহিদ হওয়া সত্ত্বেও” বদলে লিখুন “বিশের কোঠার শেষ দিকে বয়স থাকতেই শহিদ হওয়া সত্ত্বেও”।",
+      "translation_quote": "বিশের দশকের শেষ দিকে শহিদ হওয়া সত্ত্বেও"
+    },
+    {
+      "location": "translation.html — aside.publication-note, দ্বিতীয় অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "this article focuses mostly upon the initial reception of the Spirit in the believer",
+      "suggested_fix": "বাক্যটি করুন: “সংক্ষেপে, এই প্রবন্ধটি প্রধানত বিশ্বাসীর প্রথমবার পবিত্র আত্মা গ্রহণের ওপর আলোকপাত করেছে।”",
+      "translation_quote": "এই প্রবন্ধটি প্রধানত বিশ্বাসীর আত্মা প্রথম গ্রহণ করার ওপর আলোকপাত করেছে।"
     }
   ],
+  "finished_at": "2026-12-04T10:35:36+00:00",
   "id": "5a95630aa159e2042e591ea1c87f2f1c",
   "issue_id": "05538f8e-6560-5f96-b313-890e87c05daf",
   "language": "ben",
@@ -128,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/11b94d8a8e8a81e67a7fd3c0c4b463dbf9b119ac25d58f9d05d02c6535fa9d79.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +173,7 @@
     "total_reserved_usd": 1.183672,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "ecc35e8cd4c57e2b467ba1c07b4baf9d8db122db80e2c80ae9e2a166783c3de1",
   "translation_model_actual": "gpt-6.1-sol"

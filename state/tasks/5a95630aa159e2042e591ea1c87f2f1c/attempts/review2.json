@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:35:36+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html — “ঐশ্বরিক স্বভাবের অংশীদার” শিরোনামের পরের অনুচ্ছেদ\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Although he was martyred in his late 20s\",\n      \"suggested_fix\": \"“বিশের দশকের শেষ দিকে শহিদ হওয়া সত্ত্বেও” বদলে লিখুন “বিশের কোঠার শেষ দিকে বয়স থাকতেই শহিদ হওয়া সত্ত্বেও”।\",\n      \"translation_quote\": \"বিশের দশকের শেষ দিকে শহিদ হওয়া সত্ত্বেও\"\n    },\n    {\n      \"location\": \"translation.html — aside.publication-note, দ্বিতীয় অনুচ্ছেদ\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"this article focuses mostly upon the initial reception of the Spirit in the believer\",\n      \"suggested_fix\": \"বাক্যটি করুন: “সংক্ষেপে, এই প্রবন্ধটি প্রধানত বিশ্বাসীর প্রথমবার পবিত্র আত্মা গ্রহণের ওপর আলোকপাত করেছে।”\",\n      \"translation_quote\": \"এই প্রবন্ধটি প্রধানত বিশ্বাসীর আত্মা প্রথম গ্রহণ করার ওপর আলোকপাত করেছে।\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 97\n}",
+    "content_bytes": 1635,
+    "content_evidence_truncated": false,
+    "content_sha256": "ca2a76396e8a345cb859ff4e5d4bcdd904fb7efef7cccadee29a31da8c745ff3",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 378,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 80,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 28641,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 27538,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 29019
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

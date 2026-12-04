@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T10:35:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html: הפסקה הראשונה תחת ״ומה אתכם?״\",\"severity\":\"minor\",\"source_quote\":\"And, doubtless, some among <em>you</em> are of the number.\",\"suggested_fix\":\"החליפו את ״ואין ספק שיש גם בין <em>אתם</em> מי שנמנים עמם״ ב״ואין ספק שיש גם <em>ביניכם</em> מי שנמנים עמם״.\",\"translation_quote\":\"ואין ספק שיש גם בין <em>אתם</em> מי שנמנים עמם.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 531,
+    "content_evidence_truncated": false,
+    "content_sha256": "cbd411717656e645a8a6fe0c94c53333dc6e0d21ac35509ee23dcc585802aac4",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 242,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 88,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14380,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13277,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14622
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4614fb21c6124ce2ac03b6477cd191eb",
   "campaign": "auto-3e1a1fda963a9ddec67346f5e67cccf38f33bd8fd1fa2a470a3047471e209592",
   "created_at": "2026-12-04T09:57:11+00:00",
   "events": [
@@ -28,18 +27,39 @@
         },
         "total_tokens": 21884
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 242,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 88,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14380,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13277,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14622
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[22]: source /article[1]/p[5]/em[2] ('start', 'em', ()); translation /article[1]/p[5] ('end', 'p')",
-      "translation_quote": ""
+      "location": "html: הפסקה הראשונה תחת ״ומה אתכם?״",
+      "severity": "minor",
+      "source_quote": "And, doubtless, some among <em>you</em> are of the number.",
+      "suggested_fix": "החליפו את ״ואין ספק שיש גם בין <em>אתם</em> מי שנמנים עמם״ ב״ואין ספק שיש גם <em>ביניכם</em> מי שנמנים עמם״.",
+      "translation_quote": "ואין ספק שיש גם בין <em>אתם</em> מי שנמנים עמם."
     }
   ],
+  "finished_at": "2026-12-04T10:35:36+00:00",
   "id": "e6af4824f7edc90af0e5d19b5c628d36",
   "issue_id": "05538f8e-6560-5f96-b313-890e87c05daf",
   "language": "heb",
@@ -128,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/33ad0ad60a5f5ec04a7ed30b13ecc8850d1965f6058e2e8355ee5137b5cdc0af.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +166,7 @@
     "total_reserved_usd": 0.992443,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "0af4e8eba8d76fd3ebe2cccff019f1ce29d88581ec1120c33079d9f90b1288d6",
   "translation_model_actual": "gpt-6.1-sol"

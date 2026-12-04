@@ -46,26 +46,39 @@
       "event": "automatic_requested",
       "previous_task": "aff3b4e2ec72220707e45a720bfe8377",
       "task": "638c40474c6e21614978856385b36add"
+    },
+    {
+      "archive": "state/publication-history/rus/816d80f0-e3dd-46a6-ae6e-03214e209890/005437b1b2b6a9060cf1602ba4861a285c4e6c40d69b5752370d42071bef93cc.json",
+      "at": "2026-12-04T10:35:36+00:00",
+      "event": "publication_replaced",
+      "previous_task": "099b59d13f11a09b257e04724dd5c01d",
+      "task": "638c40474c6e21614978856385b36add"
+    },
+    {
+      "at": "2026-12-04T10:35:36+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "638c40474c6e21614978856385b36add"
     }
   ],
   "language": "rus",
   "latest_task": "638c40474c6e21614978856385b36add",
   "published": {
     "html_path": "content/rus/articles/816d80f0-e3dd-46a6-ae6e-03214e209890.html",
-    "html_sha256": "c16a30c886ede9999272cf060d236371047366901b2f2380b04b08fe53dcb8d4",
+    "html_sha256": "ab32f797065805871c6c311f1798bc05567bd58c73d6bc6383ade91df8efbe76",
     "human_review": null,
     "human_reviewed": false,
     "issue_id": "05538f8e-6560-5f96-b313-890e87c05daf",
     "metadata_path": "content/rus/articles/816d80f0-e3dd-46a6-ae6e-03214e209890.json",
-    "metadata_sha256": "8229973703f3afb795895727cc0d9281d2cd26600c25b30a13d89b753642d7ad",
+    "metadata_sha256": "7ce2e346bb58cfeb2a3467be4a8e0a45520cf37cf83fcc3d8982b8efcb2b4f1f",
     "model": "gpt-6.1-sol",
     "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"ru\" dir=\"ltr\" role=\"note\">\n  <p>Эта статья переведена с помощью искусственного интеллекта OpenAI (модель: gpt-6.1-sol) и ещё не проверена человеком. Английский оригинал является авторитетной версией. При сомнениях в смысле обращайтесь к английскому оригиналу. <a href=\"/en/articles/816d80f0-e3dd-46a6-ae6e-03214e209890/\" data-source-article-id=\"816d80f0-e3dd-46a6-ae6e-03214e209890\" hreflang=\"en\">Английский оригинал</a></p>\n</aside>",
-    "published_at": "2026-10-16T12:23:26+00:00",
-    "quality_score": 98,
+    "published_at": "2026-12-04T10:35:36+00:00",
+    "quality_score": 99,
     "review_model": "gpt-6.1-sol",
-    "source_revision": "4c7b25b348edeeef4eb5f9d22a221d06f0d80f02",
-    "source_snapshot": "state/sources/5e2252ac02ddb599c2244c7baf344430c19411d77f300bbb67e2aa0df85be7ef.json",
-    "task": "099b59d13f11a09b257e04724dd5c01d",
-    "translation_key": "8d7f7210e0a149932ebfe132fd8b73952eaaa5a22998215dd9873c6b2ebbdac8"
+    "source_revision": "bcb4169f4e852e7a2cc4c3beb402fbfef313a0df",
+    "source_snapshot": "state/sources/33ad0ad60a5f5ec04a7ed30b13ecc8850d1965f6058e2e8355ee5137b5cdc0af.json",
+    "task": "638c40474c6e21614978856385b36add",
+    "translation_key": "0af4e8eba8d76fd3ebe2cccff019f1ce29d88581ec1120c33079d9f90b1288d6"
   }
 }
