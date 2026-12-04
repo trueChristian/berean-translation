@@ -25,7 +25,8 @@ on:
     # the top of the hour; GitHub does not guarantee scheduled start times.
     - cron: '7,22,37,52 * * * *'
   workflow_run:
-    workflows: ["AI — Translate articles", "AI — Improve translations", "AI — Discover English changes"]
+    # Discovery explicitly dispatches collection after releasing its writer.
+    workflows: ["AI — Translate articles", "AI — Improve translations"]
     types: [completed]
   push:
     branches: [main]
