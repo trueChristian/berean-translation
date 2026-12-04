@@ -2,7 +2,7 @@
 
 Generated from the pinned source catalogue and durable work records. No API call is made by this report.
 
-Generated: 2026-12-04T14:24:22+00:00.
+Generated: 2026-12-04T14:32:49+00:00.
 Published means an accepted translation is exportable here; live deployment is verified separately.
 Target categories are disjoint. Accepted publications remain published during replacement work. Source-stale versions and replacement outcomes are reported separately.
 Ready means source-compatible and exportable here; live deployment is verified separately.
@@ -10,7 +10,7 @@ Finished means processing has stopped, not that every requested translation pass
 
 Observed English revision: `ccefc5a5c3d79409cc78319f94b5490718d30670`
 
-Total target: 23360 article/language pairs. published: 4731 | unstarted: 0 | queued: 9961 | active: 8458 | held without publication: 210.
+Total target: 23360 article/language pairs. published: 4731 | unstarted: 0 | queued: 9962 | active: 8458 | held without publication: 209.
 
 Last collection: 2026-12-04T14:24:22+00:00; newly published: 0; stop reason: wait_budget_exhausted; submitted batches remaining: 31.
 
@@ -25,7 +25,7 @@ New API batch submissions are spaced by 180 seconds. The next interval opens at 
 | `heartbeat-remnant-2023-spring` | 10 | 158 / 200 | 0 | 16 | 0 | 26 | 0 | 0 |
 | `heartbeat-remnant-2023-winter` | 12 | 224 / 240 | 0 | 4 | 12 | 0 | 8 | 0 |
 | `heartbeat-remnant-2022-winter` | 10 | 187 / 200 | 0 | 13 | 0 | 0 | 7 | 0 |
-| `heartbeat-remnant-2022-fall` | 11 | 191 / 220 | 0 | 15 | 0 | 14 | 12 | 0 |
+| `heartbeat-remnant-2022-fall` | 11 | 191 / 220 | 0 | 16 | 0 | 13 | 12 | 0 |
 | `heartbeat-remnant-2022-summer` | 9 | 169 / 180 | 0 | 2 | 0 | 9 | 0 | 0 |
 | `heartbeat-remnant-2022-spring` | 9 | 174 / 180 | 0 | 1 | 0 | 5 | 0 | 0 |
 | `heartbeat-remnant-2021-summer` | 11 | 206 / 220 | 0 | 14 | 0 | 0 | 26 | 0 |
@@ -123,7 +123,7 @@ New API batch submissions are spaced by 180 seconds. The next interval opens at 
 
 | Language | Published / source articles | Unstarted | Queued / admission | Active | Held without publication | Source stale | Failed replacements | Human reviewed | Corrected candidates |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `cmn` (zh-Hans) | 238 / 1168 | 0 | 516 | 404 | 10 | 13 | 5 | 0 | 59 |
+| `cmn` (zh-Hans) | 238 / 1168 | 0 | 517 | 404 | 9 | 13 | 5 | 0 | 59 |
 | `hin` (hi) | 236 / 1168 | 0 | 499 | 420 | 13 | 13 | 7 | 0 | 74 |
 | `spa` (es) | 242 / 1168 | 0 | 499 | 420 | 7 | 18 | 5 | 0 | 67 |
 | `ara` (ar) | 238 / 1168 | 0 | 491 | 431 | 8 | 11 | 9 | 0 | 77 |
@@ -290,7 +290,7 @@ Every source issue and configured language appears, including unstarted work. Re
 | `heartbeat-remnant-2022-winter` | `ell` | 9 / 10 | 0 | 1 | 0 | 0 | 0 |
 | `heartbeat-remnant-2022-winter` | `swe` | 10 / 10 | 0 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2022-winter` | `nob` | 9 / 10 | 0 | 1 | 0 | 0 | 0 |
-| `heartbeat-remnant-2022-fall` | `cmn` | 9 / 11 | 0 | 1 | 0 | 1 | 0 |
+| `heartbeat-remnant-2022-fall` | `cmn` | 9 / 11 | 0 | 2 | 0 | 0 | 0 |
 | `heartbeat-remnant-2022-fall` | `hin` | 9 / 11 | 0 | 1 | 0 | 1 | 0 |
 | `heartbeat-remnant-2022-fall` | `spa` | 10 / 11 | 0 | 1 | 0 | 0 | 0 |
 | `heartbeat-remnant-2022-fall` | `ara` | 9 / 11 | 0 | 2 | 0 | 0 | 0 |
@@ -2165,7 +2165,7 @@ Progressing repairs can continue beyond three historical cycles. Repeated or unc
 Accepted shared allocations: $6.000000 across 6 runs. Allocations are not recycled after failure or cancellation.
 Separately authorized manual workflow allocations: $160.000000 across 10 accepted runs. Historical monetary limits are preserved as audit data and no longer restrict processing.
 [Recovery frontier](RECOVERY.json) lists missing work, admission holds, latest task outcomes and explicit blocking reasons. It is a derived report, not spending authority.
-active: 18566 | already_translated: 106 | automatic_capacity_wait: 209 | eligible_automatic: 1 | human_reviewed_or_edited_protected: 2 | pending_automatic_admission: 99
+active: 18566 | already_translated: 106 | automatic_capacity_wait: 209 | human_reviewed_or_edited_protected: 2 | pending_automatic_admission: 100
 A finished original campaign remains historical; current publication readiness is shown in the issue/language rows.
 
 ## Preserved overlong negative reviews
