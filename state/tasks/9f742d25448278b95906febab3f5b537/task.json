@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "fef4a685ee7c42aa83528d3578b5cb58",
   "campaign": "auto-ff92ced06e7a52ea523ff6235a04641c654f2f71211dd4336b31f966cebc6947",
   "created_at": "2026-12-01T10:51:48+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 15826
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 65,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 33,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10441,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9338,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10506
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Final paragraph, quoted words to the Thessalonians",
-      "severity": "major",
-      "source_quote": "“your whole spirit and soul and body be preserved blameless”",
-      "suggested_fix": "Replace «bevaras hela och oskadda» with «bevaras hela och oklanderliga» to preserve both “whole” and “blameless.”",
-      "translation_quote": "”må er ande, själ och kropp bevaras hela och oskadda vid vår Herre Jesu Kristi ankomst”"
-    },
-    {
-      "location": "John Wesley quotation",
-      "severity": "minor",
-      "source_quote": "“The sinner’s commandment”",
-      "suggested_fix": "Change «Synderens bud» to «Syndarens bud».",
-      "translation_quote": "”Synderens bud”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-04T09:54:01+00:00",
   "id": "9f742d25448278b95906febab3f5b537",
   "issue_id": "14962b7b-2d94-5b43-a4c6-bbb78f074d1a",
   "language": "swe",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/9f48bb8a39d5f8de8d1814e6969bc693ec5434d0f0dda1d3bc418bd049e989dc.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 0.597997,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "ea51f31c39d67550bc13bf21da23d563f3907e21a14007ac0d7515daa6bf7299",
   "translation_model_actual": "gpt-6.1-sol"
