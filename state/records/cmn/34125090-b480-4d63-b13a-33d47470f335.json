@@ -12,9 +12,16 @@
       "event": "not_ready",
       "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[97]: source /article[1]/p[32]/em[1] ('start', 'em', ()); translation /article[1]/p[32] ('end', 'p')",
       "task": "ecbccbf99127125ed6d3e936e24400d4"
+    },
+    {
+      "at": "2026-12-04T12:58:55+00:00",
+      "campaign": "auto-195c293097da4910a03de5c28f8679a74a20d475ec5c59c580930d62dbbc63fd",
+      "event": "automatic_requested",
+      "previous_task": "ecbccbf99127125ed6d3e936e24400d4",
+      "task": "c65715dbce9fb3656f3284045b93c0b7"
     }
   ],
   "language": "cmn",
-  "latest_task": "ecbccbf99127125ed6d3e936e24400d4",
+  "latest_task": "c65715dbce9fb3656f3284045b93c0b7",
   "published": null
 }
