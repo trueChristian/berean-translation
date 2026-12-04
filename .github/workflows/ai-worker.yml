@@ -40,6 +40,9 @@ on:
 permissions:
   contents: write
 
+env:
+  BEREAN_BATCH_SUBMISSION_INTERVAL_SECONDS: ${{ vars.BEREAN_BATCH_SUBMISSION_INTERVAL_SECONDS }}
+
 jobs:
   worker:
     # Release the shared writer before deciding whether to start another cycle.
