@@ -3,18 +3,18 @@
   "approved_total_usd": null,
   "budget_enforcement": "none",
   "counts": {
-    "active": 2,
-    "held_without_publication": 1068,
+    "active": 22,
+    "held_without_publication": 278,
     "published": 4119,
-    "queued": 146,
-    "unstarted": 18025
+    "queued": 18941,
+    "unstarted": 0
   },
-  "generated_at": "2026-12-04T08:18:24+00:00",
-  "pending_requests": 337,
+  "generated_at": "2026-12-04T08:34:22+00:00",
+  "pending_requests": 368,
   "replacement_counts": {
     "active": 0,
-    "held": 139,
-    "queued": 1
+    "held": 135,
+    "queued": 250
   },
   "spending_policy": "owner-2026-10-29-provider-managed-spending",
   "target_pairs": 23360
