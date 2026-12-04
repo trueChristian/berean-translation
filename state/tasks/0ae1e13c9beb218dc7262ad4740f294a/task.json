@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c406729a50ea4fbc9532b7159f246f07",
   "campaign": "auto-dea2e1446276956c7abf8550cdac9724ccf1ae8b84dfa50932e29a4aeac21947",
   "created_at": "2026-11-22T20:24:12+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 11140
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 852,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 730,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7498,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6395,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8350
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph containing Nehemiah 8:10",
-      "severity": "major",
-      "source_quote": "“the joy of the LORD is my strength”",
-      "suggested_fix": "«gleden i Herren er min styrke»",
-      "translation_quote": "«gleden i Herren er deres styrke»"
-    },
-    {
-      "location": "Paragraph beginning «Guds Ord er fullt av det samme budskapet»; Philippians 4:11 quotation",
-      "severity": "major",
-      "source_quote": "“Not that I speak in respect of want: for I have learned, in whatsoever state I am, therewith to be content.”",
-      "suggested_fix": "«Jeg sier ikke dette fordi jeg lider nød, for jeg har lært å være tilfreds i den tilstanden jeg er i.»",
-      "translation_quote": "«Jeg sier ikke dette fordi jeg lider nød, for jeg har lært å være tilfreds med det jeg har. å være tilfreds.»"
+      "location": "HTML, paragraph beginning “Hva er tilfredshet?”",
+      "severity": "minor",
+      "source_quote": "“a resting or satisfaction of mind without disquiet; acquiescence.”",
+      "suggested_fix": "«et sinn som hviler eller er tilfreds, uten uro; aksept»",
+      "translation_quote": "«et sinn som hviler eller er tilfredsstilt, uten uro; føyelighet»"
     }
   ],
+  "finished_at": "2026-12-04T09:34:40+00:00",
   "id": "0ae1e13c9beb218dc7262ad4740f294a",
   "issue_id": "14962b7b-2d94-5b43-a4c6-bbb78f074d1a",
   "language": "nob",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.089193,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "62bd3b8d5120818defff7fd66e6ca15022624bbed7e6fe7b6efb17cae98a6e3d",
   "translation_model_actual": "gpt-6-luna"

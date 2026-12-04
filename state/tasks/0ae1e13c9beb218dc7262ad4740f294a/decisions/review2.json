@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Hva er tilfredshet?”",
+      "severity": "minor",
+      "source_quote": "“a resting or satisfaction of mind without disquiet; acquiescence.”",
+      "suggested_fix": "«et sinn som hviler eller er tilfreds, uten uro; aksept»",
+      "translation_quote": "«et sinn som hviler eller er tilfredsstilt, uten uro; føyelighet»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T09:34:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Hva er tilfredshet?”\",\"severity\":\"minor\",\"source_quote\":\"“a resting or satisfaction of mind without disquiet; acquiescence.”\",\"suggested_fix\":\"«et sinn som hviler eller er tilfreds, uten uro; aksept»\",\"translation_quote\":\"«et sinn som hviler eller er tilfredsstilt, uten uro; føyelighet»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 407,
+    "content_evidence_truncated": false,
+    "content_sha256": "d380c66d8ad97d2e7c5da804d18d59044856276409d312cae569c2388d396474",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 852,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 730,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7498,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6395,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8350
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}
