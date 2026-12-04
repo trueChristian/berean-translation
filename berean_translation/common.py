@@ -17,6 +17,10 @@ class ContractError(ValueError):
     """An input, source, translation, or state violates the repository contract."""
 
 
+class CheckpointError(ContractError):
+    """A durable checkpoint failed; the current writer pass must stop."""
+
+
 def now() -> str:
     return datetime.now(timezone.utc).isoformat(timespec='seconds')
 

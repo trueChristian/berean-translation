@@ -77,13 +77,16 @@ def usage_cost(model: dict, usage: dict) -> float | None:
     return float((input_cost + output_tokens * output) / 1000000)
 
 
-def build_request(config, state, task):
+def build_request(config, state, task, *, campaign=None):
     source = state.source(task)
     review = task['stage'] in ('review1','review2')
     chosen = task['review_model'] if review else task['model']
     model = task['models'][chosen]
     # Model rates, language settings, and funding remain frozen. New stages use current prompts.
-    campaign = state.read(f'state/campaigns/{task["campaign"]}.json')
+    if campaign is None:
+        campaign = state.read(f'state/campaigns/{task["campaign"]}.json')
+    elif campaign.get('id') != task['campaign']:
+        raise ContractError('Request task and frozen campaign identity differ')
     # Corrupt historical schema identities cannot reserve or submit paid work.
     frozen_version(campaign)
     from .plain_policy import effective_campaign

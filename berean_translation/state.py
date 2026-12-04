@@ -272,17 +272,20 @@ class State:
             request = read_json(path)
             if path.stem in campaigns or self.read(f'state/queue-errors/{path.stem}.json'):
                 continue
-            selection = request.get('selection')
-            if not isinstance(selection, dict) or not selection.get('article_id'):
+            from .autonomous import request_selections
+            selections = request_selections(request)
+            if not selections:
                 continue
             if request.get('autonomous'):
                 pending_automatic_requests += 1
             from .spending import current_hold
             hold = current_hold(self.read(f'state/automatic-holds/{path.stem}.json', {}))
             reason = hold.get('reason')
-            admit(selection['language'], selection['article_id'],
-                  'attention' if reason and reason != 'prefetch_wait_budget' else 'pending',
-                  reason or 'pending_automatic_admission')
+            for selection in selections:
+                if selection.get('article_id') and selection.get('language'):
+                    admit(selection['language'], selection['article_id'],
+                          'attention' if reason and reason != 'prefetch_wait_budget' else 'pending',
+                          reason or 'pending_automatic_admission')
 
         categories = ('published', 'unstarted', 'queued', 'active', 'held_without_publication')
         counts = dict.fromkeys(categories, 0)
@@ -378,6 +381,14 @@ class State:
                      f'newly published: {last_collection.get("newly_published", 0)}; '
                      f'stop reason: {collection.get("stop_reason", "not recorded")}; '
                      f'submitted batches remaining: {collection.get("submitted_batches", "not recorded")}.', '']
+        backoff = self.read('state/provider-backoff.json', {})
+        if (backoff.get('retry_not_before') and generated_at != 'not recorded'
+                and datetime.fromisoformat(backoff['retry_not_before']) > datetime.fromisoformat(generated_at)):
+            action = (' Check the provider account quota or billing settings.'
+                      if backoff.get('provider_action_required') else '')
+            rows += [f'Provider creation backoff: `{backoff.get("code", "rate_limit")}`. '
+                     f'New submissions resume no earlier than {backoff["retry_not_before"]}.'
+                     f'{action} Collection of submitted batches continues.', '']
         rows += ['| Issue selector | Articles | Published / target | Unstarted | Queued / admission | Active | Held without publication | Source stale | Failed replacements |',
                  '| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |']
         for issue in source['issues']:
@@ -524,6 +535,12 @@ class State:
                     diagnostics.append(f'- {link}: Provider read failed. Check provider availability and project access; collection can resume without resubmitting the batch.')
                 if batch.get('reconciliation_error_type') or batch['status'] == 'submission_unknown':
                     diagnostics.append(f'- {link}: Submission remains uncertain. Reconcile the submission key; never retry creation without verified absence and explicit owner confirmation.')
+                if batch.get('creation_rejection_code'):
+                    action = (' Check provider account quota or billing settings.'
+                              if batch.get('provider_action_required') else '')
+                    diagnostics.append(f'- {link}: Creation was rejected with HTTP 429 '
+                        f'`{batch["creation_rejection_code"]}`. The exact prepared request and input file are retained; '
+                        f'retry no earlier than {batch["retry_not_before"]}.{action}')
                 for error in batch.get('remote_errors',[]):
                     safe = provider_error(error)
                     diagnostics.append(f'- {link}: `{safe["code"]}`. {safe["action"]}')

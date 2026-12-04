@@ -17,7 +17,7 @@ from berean_translation.collector import collect_window
 from berean_translation.config import Config
 from berean_translation.common import ContractError, canonical, json_hash, loads
 from berean_translation.queue import github_request
-from berean_translation.scheduler import continue_collection, work_reason
+from berean_translation.scheduler import DISCOVERY, WORKER, continue_collection, work_reason
 from support import A, B, drive, queue, setup
 
 
@@ -36,10 +36,10 @@ ENVIRONMENT = {
 
 class FakeGitHub:
     """Named Actions records with an explicit, observable dispatch boundary."""
-    def __init__(self):
+    def __init__(self, workflow=WORKER):
         self.calls = []
         self.current = {'id': 501, 'head_branch': 'main',
-                        'path': '.github/workflows/ai-worker.yml', 'status': 'in_progress'}
+                        'path': '.github/workflows/' + workflow, 'status': 'in_progress'}
         self.current_reads = 0
         self.cancel_before_dispatch = False
         self.default_branch = 'main'
@@ -51,6 +51,11 @@ class FakeGitHub:
         }
         self.jobs = {501: [{'name':'worker', 'status':'completed', 'conclusion':'success'},
                           {'name':'continue', 'status':'in_progress', 'conclusion':None}]}
+        if workflow == DISCOVERY:
+            self.histories[WORKER] = []
+            self.histories[DISCOVERY] = [
+                {'id':501, 'status':'in_progress', 'created_at':NOW.isoformat()}]
+            self.jobs[501][0]['name'] = 'discover'
         self.post_error = None
 
     def __call__(self, method, url, token, data=None):
@@ -152,6 +157,52 @@ class WorkReasonTests(SchedulerFixture):
         self.assertEqual(self.snapshot(), before)
         self.assertEqual((self.provider.upload_calls,self.provider.create_calls), (0,0))
 
+    def test_shared_provider_backoff_stops_prepared_and_new_work_until_due(self):
+        self.engine.accept_request(queue(self.state))
+        with patch.object(self.engine, 'submit'):
+            self.engine.prepare()
+        self.automatic()
+        deadline = NOW + timedelta(hours=1)
+        self.state.write('state/provider-backoff.json', {'retry_not_before': deadline.isoformat()})
+        before = self.snapshot()
+        self.assertIsNone(work_reason(self.engine, at=NOW))
+        self.assertEqual(work_reason(self.engine, at=deadline), 'prepared_batches')
+        self.assertEqual(work_reason(self.engine, at=deadline + timedelta(seconds=1)), 'prepared_batches')
+        self.assertEqual(self.snapshot(), before)
+        self.assertEqual((self.provider.upload_calls, self.provider.create_calls), (0, 0))
+
+    def test_shared_provider_backoff_stops_new_archive_only_continuation(self):
+        self.automatic()
+        deadline = NOW + timedelta(hours=1)
+        self.state.write('state/provider-backoff.json', {'retry_not_before': deadline.isoformat()})
+        self.assertIsNone(work_reason(self.engine, at=NOW))
+        self.assertEqual(work_reason(self.engine, at=deadline), 'eligible_automatic_work')
+
+    def test_shared_provider_backoff_preserves_remote_collection_despite_prepared_work(self):
+        self.engine.accept_request(queue(self.state, 'first'))
+        with patch.object(self.engine, 'submit'):
+            self.engine.prepare()
+        prepared = self.state.batches()[0]
+        remote = {**prepared, 'id': 'remote-fixture', 'status': 'submitted', 'remote_id': 'batch-existing'}
+        self.state.save_batch(remote)
+        self.state.write('state/provider-backoff.json', {
+            'retry_not_before': (NOW + timedelta(hours=1)).isoformat()})
+        for status in ('submitted', 'cancelling'):
+            with self.subTest(status=status):
+                remote['status'] = status
+                self.state.save_batch(remote)
+                with patch.object(self.engine.state, 'batches', return_value=[prepared, remote]):
+                    self.assertEqual(work_reason(self.engine, at=NOW), 'submitted_batches')
+        self.assertEqual(self.provider.create_calls, 0)
+
+    def test_invalid_shared_provider_deadline_does_not_dispatch_new_work(self):
+        self.automatic()
+        for value in ('not-a-time', NOW.replace(tzinfo=None).isoformat()):
+            with self.subTest(value=value):
+                self.state.write('state/provider-backoff.json', {'retry_not_before': value})
+                with self.assertRaises(ContractError):
+                    work_reason(self.engine, at=NOW)
+
     def test_unknown_submission_alone_does_not_create_an_endless_continuation_chain(self):
         self.engine.accept_request(queue(self.state))
         self.provider.raise_create = 'before'
@@ -187,7 +238,7 @@ class WorkReasonTests(SchedulerFixture):
             config.runtime['automatic_new_translation'] = False
             self.assertIsNone(work_reason(engine))
 
-    def test_human_controlled_paths_and_refusals_are_not_work_to_resubmit(self):
+    def test_human_paths_stay_protected_while_refused_work_can_resume(self):
         campaign = self.engine.accept_request(queue(self.state))
         for task in self.state.tasks():
             target = self.state.path(f'content/{task["language"]}/articles/{task["article_id"]}.html')
@@ -200,7 +251,8 @@ class WorkReasonTests(SchedulerFixture):
             self.state.save_task(task)
             self.engine.finish(task, 'not_ready', 'Provider refusal')
         self.automatic()
-        self.assertIsNone(work_reason(self.engine))
+        self.assertEqual(work_reason(self.engine), 'eligible_automatic_work')
+        self.assertEqual(self.provider.create_calls, 0)
         self.assertEqual(self.state.read(f'state/campaigns/{campaign["id"]}.json')['tasks'], campaign['tasks'])
 
     def test_permanent_automatic_admission_errors_do_not_keep_the_chain_alive(self):
@@ -279,6 +331,15 @@ class ContinuationDispatchTests(SchedulerFixture):
         self.assertFalse(self.run_continuation()['dispatched'])
         self.assertFalse(self.github.calls)
 
+    def test_shared_backoff_prevents_dispatch_until_the_provider_deadline(self):
+        self.state.write('state/provider-backoff.json', {
+            'retry_not_before': (NOW + timedelta(hours=1)).isoformat()})
+        self.assertEqual(self.run_continuation(), {'dispatched': False, 'reason': 'no_actionable_work'})
+        self.assertEqual(self.github.calls, [])
+        self.state.write('state/provider-backoff.json', {'retry_not_before': NOW.isoformat()})
+        self.assertTrue(self.run_continuation()['dispatched'])
+        self.assertEqual(len(self.github.posts), 1)
+
     def test_wrong_branch_workflow_operation_and_missing_token_never_contact_github(self):
         for override in ({'GITHUB_REF':'refs/heads/feature'}, {'OPERATION':'cancel'},
                          {'GITHUB_WORKFLOW_REF':'fixture/repo/.github/workflows/other.yml@refs/heads/main'},
@@ -327,6 +388,25 @@ class ContinuationDispatchTests(SchedulerFixture):
                                  {'name':'continue','status':'queued','conclusion':None}]
         self.assertTrue(self.run_continuation()['dispatched'])
         self.assertEqual(len(self.github.posts),1)
+
+    def test_discovery_finishing_only_its_handoff_does_not_block_progress(self):
+        self.github.histories[DISCOVERY].insert(0, {
+            'id':502, 'status':'in_progress', 'created_at':NOW.isoformat()})
+        self.github.jobs[502] = [
+            {'name':'discover', 'status':'completed', 'conclusion':'success'},
+            {'name':'continue', 'status':'queued', 'conclusion':None}]
+        self.assertEqual(self.run_continuation()['workflow'], WORKER)
+        self.assertEqual(len(self.github.posts), 1)
+
+    def test_another_discovery_writer_or_missing_writer_status_yields(self):
+        for jobs in ([], [{'name':'discover', 'status':'in_progress', 'conclusion':None}]):
+            with self.subTest(jobs=jobs):
+                self.github = FakeGitHub()
+                self.github.histories[DISCOVERY].insert(0, {
+                    'id':502, 'status':'in_progress', 'created_at':NOW.isoformat()})
+                self.github.jobs[502] = jobs
+                self.assertEqual(self.run_continuation()['reason'], 'discovery_already_pending')
+                self.assertFalse(self.github.posts)
 
     def test_discovery_refresh_is_automatic_after_one_hour_and_uses_existing_workflow(self):
         self.github.histories['ai-discover.yml'][0]['created_at'] = (NOW-timedelta(hours=2)).isoformat()
@@ -392,6 +472,105 @@ class ContinuationDispatchTests(SchedulerFixture):
         self.assertEqual(request.call_args.kwargs['timeout'],60)
 
 
+class DiscoveryContinuationDispatchTests(SchedulerFixture):
+    def setUp(self):
+        super().setUp()
+        queue(self.state)
+        self.github = FakeGitHub(DISCOVERY)
+
+    def run_continuation(self, **environment):
+        return continue_collection(self.config, {
+            **ENVIRONMENT,
+            'GITHUB_WORKFLOW_REF': REPOSITORY + '/.github/workflows/' + DISCOVERY + '@refs/heads/main',
+            'GITHUB_EVENT_NAME': 'workflow_dispatch',
+            **environment,
+        }, self.github, now=NOW)
+
+    def test_discovery_explicitly_starts_first_collection_without_workflow_run(self):
+        self.assertIsNone(self.state.read('state/last-collection.json'))
+        before = self.snapshot()
+        for event in ('workflow_dispatch', 'schedule'):
+            with self.subTest(event=event):
+                self.github = FakeGitHub(DISCOVERY)
+                result = self.run_continuation(GITHUB_EVENT_NAME=event)
+                self.assertEqual(result['workflow'], WORKER)
+                self.assertEqual(self.github.posts, [(
+                    'https://api.github.com/repos/fixture/repo/actions/workflows/ai-worker.yml/dispatches',
+                    {'ref':'main', 'inputs':{'operation':'collect'}})])
+                self.assertEqual(self.snapshot(), before)
+                self.assertEqual((self.provider.upload_calls, self.provider.create_calls), (0, 0))
+
+    def test_delayed_discovery_handoff_never_dispatches_discovery_again(self):
+        self.github.histories[DISCOVERY][0]['created_at'] = (NOW-timedelta(hours=2)).isoformat()
+        self.assertEqual(self.run_continuation()['workflow'], WORKER)
+        self.assertEqual(len(self.github.posts), 1)
+
+    def test_completed_work_does_not_keep_discovery_and_collection_running(self):
+        drive(self.engine, self.provider)
+        result = self.run_continuation()
+        self.assertEqual(result, {'dispatched':False, 'reason':'no_actionable_work'})
+        self.assertFalse(self.github.calls)
+
+    def test_discovery_requires_a_successful_writer_and_a_matching_current_run(self):
+        for outcome in ('failure', 'cancelled', 'running', 'wrong_workflow'):
+            with self.subTest(outcome=outcome):
+                self.github = FakeGitHub(DISCOVERY)
+                if outcome == 'wrong_workflow':
+                    self.github.current['path'] = '.github/workflows/' + WORKER
+                elif outcome == 'running':
+                    self.github.jobs[501][0]['status'] = 'in_progress'
+                    self.github.jobs[501][0]['conclusion'] = None
+                else:
+                    self.github.jobs[501][0]['conclusion'] = outcome
+                self.assertFalse(self.run_continuation()['dispatched'])
+                self.assertFalse(self.github.posts)
+
+    def test_discovery_obeys_disable_controls_and_cancellation_during_handoff(self):
+        self.config.runtime['automatic_collection_continuation'] = False
+        self.assertEqual(self.run_continuation()['reason'], 'continuation_disabled')
+        self.assertFalse(self.github.calls)
+        self.config.runtime['automatic_collection_continuation'] = True
+        for workflow in (WORKER, DISCOVERY):
+            with self.subTest(workflow=workflow):
+                self.github = FakeGitHub(DISCOVERY)
+                self.github.states[workflow] = 'disabled_manually'
+                self.assertFalse(self.run_continuation()['dispatched'])
+                self.assertFalse(self.github.posts)
+        self.github = FakeGitHub(DISCOVERY)
+        self.github.cancel_before_dispatch = True
+        self.assertFalse(self.run_continuation()['dispatched'])
+        self.assertFalse(self.github.posts)
+
+    def test_discovery_does_not_displace_queued_or_active_writers(self):
+        for workflow, job in ((WORKER, 'worker'), (DISCOVERY, 'discover')):
+            for status in ('queued', 'pending', 'requested', 'waiting', 'in_progress'):
+                with self.subTest(workflow=workflow, status=status):
+                    self.github = FakeGitHub(DISCOVERY)
+                    self.github.histories[workflow].insert(0, {
+                        'id':502, 'status':status, 'created_at':NOW.isoformat()})
+                    self.github.jobs[502] = [{'name':job, 'status':status, 'conclusion':None}]
+                    self.assertFalse(self.run_continuation()['dispatched'])
+                    self.assertFalse(self.github.posts)
+
+    def test_discovery_does_not_mistake_a_finished_writer_handoff_for_active_work(self):
+        for workflow, job in ((WORKER, 'worker'), (DISCOVERY, 'discover')):
+            with self.subTest(workflow=workflow):
+                self.github = FakeGitHub(DISCOVERY)
+                self.github.histories[workflow].insert(0, {
+                    'id':502, 'status':'in_progress', 'created_at':NOW.isoformat()})
+                self.github.jobs[502] = [
+                    {'name':job, 'status':'completed', 'conclusion':'success'},
+                    {'name':'continue', 'status':'queued', 'conclusion':None}]
+                self.assertEqual(self.run_continuation()['workflow'], WORKER)
+                self.assertEqual(len(self.github.posts), 1)
+
+    def test_unexpected_discovery_events_do_not_contact_github(self):
+        for event in ('push', 'workflow_run', 'pull_request'):
+            with self.subTest(event=event), self.assertRaises(ContractError):
+                self.run_continuation(GITHUB_EVENT_NAME=event)
+            self.assertFalse(self.github.calls)
+
+
 class AutomaticWindowChainTests(SchedulerFixture):
     def window(self):
         # One bounded worker visit per Actions run. Provider completion happens
@@ -449,6 +628,34 @@ class AutomaticWindowChainTests(SchedulerFixture):
         self.assertEqual(self.snapshot(),before)
         self.assertEqual(self.provider.create_calls,calls)
         self.assertTrue(any(batch['status']=='submitted' for batch in self.state.batches()))
+
+    def test_explicit_discovery_handoff_keeps_collection_moving_without_cron(self):
+        self.automatic()
+        self.config.runtime['autonomous_translation'].update(page_size=1, max_active_tasks=1)
+        self.window()
+        github = FakeGitHub()
+        github.histories[DISCOVERY][0]['created_at'] = (NOW-timedelta(hours=2)).isoformat()
+        self.assertEqual(continue_collection(self.config, ENVIRONMENT, github, now=NOW)['workflow'],
+                         DISCOVERY)
+        provider_calls = self.provider.create_calls
+        self.engine.tick(discover_only=True)
+        self.assertEqual(self.provider.create_calls, provider_calls)
+        discovery_environment = {**ENVIRONMENT,
+            'GITHUB_WORKFLOW_REF': REPOSITORY + '/.github/workflows/' + DISCOVERY + '@refs/heads/main',
+            'GITHUB_EVENT_NAME': 'workflow_dispatch'}
+        handoff = continue_collection(self.config, discovery_environment, FakeGitHub(DISCOVERY), now=NOW)
+        self.assertEqual(handoff['workflow'], WORKER)
+        for _ in range(8):
+            self.provider.complete_all()
+            self.window()
+            handoff = continue_collection(self.config, ENVIRONMENT, FakeGitHub(), now=NOW)
+            if not handoff['dispatched']:
+                break
+        else:
+            self.fail('Explicit handoffs must finish the backlog and then stop')
+        self.assertEqual(len(self.state.projection(self.config)['articles']), 2)
+        self.assertTrue(all(task['status'] == 'complete' for task in self.state.tasks()))
+        self.assertEqual(handoff['reason'], 'no_actionable_work')
 
     def test_rejected_first_request_does_not_starve_later_articles_or_spin_the_chain(self):
         self.automatic()

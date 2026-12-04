@@ -42,7 +42,7 @@ class AutonomousQueueTests(unittest.TestCase):
         self.assertEqual(self.provider.create_calls, before)
         self.validate()
 
-    def test_preserved_overlong_negative_review_does_not_trigger_paid_retry(self):
+    def test_preserved_overlong_negative_review_resumes_correction_without_erasing_evidence(self):
         previous, _ = self.make_saved(stage='review1', kind='invalid_result')
         findings = [{'severity':'major', 'location':'p', 'source_quote':'Faith',
                      'translation_quote':str(i), 'suggested_fix':'Restore meaning'} for i in range(49)]
@@ -51,12 +51,14 @@ class AutonomousQueueTests(unittest.TestCase):
         self.state.write(path, archived)
         frozen = canonical(self.state.read(f'state/tasks/{previous["id"]}/task.json'))
         self.assertEqual(autonomous.resume_stage(self.state, previous),
-                         (None, 'preserved_review_overflow_requires_attention'))
+                         ('correct', None))
         self.upstream.articles = [a for a in self.upstream.articles if a['id'] == previous['article_id']]
         self.upstream.rebuild()
         before = self.provider.create_calls
-        drive(self.engine, self.provider, ticks=3)
-        self.assertEqual(self.provider.create_calls, before)
+        self.assertIsNone(self.state.record('afr', previous['article_id'])['published'])
+        drive(self.engine, self.provider, ticks=5)
+        self.assertGreater(self.provider.create_calls, before)
+        self.assertIsNotNone(self.state.record('afr', previous['article_id'])['published'])
         self.assertEqual(self.state.read(path), archived)
         self.assertEqual(canonical(self.state.read(f'state/tasks/{previous["id"]}/task.json')), frozen)
 
@@ -221,14 +223,16 @@ class AutonomousQueueTests(unittest.TestCase):
         self.assertEqual(self.state.record('afr', A)['published']['task'], current['id'])
         self.validate()
 
-    def test_refusals_unknown_outcomes_and_human_pairs_never_enqueue(self):
+    def test_known_refusal_resumes_while_human_pairs_remain_protected(self):
         previous, _ = self.make_saved(kind='provider_refusal')
         self.engine.tick()
-        self.assertFalse([t for t in self.tasks() if t.get('autonomous')])
-        self.assertEqual(self.provider.create_calls, 0)
+        children = [t for t in self.tasks() if t.get('automatic_previous_task') == previous['id']]
+        self.assertEqual(len(children), 1)
+        self.assertEqual(children[0]['stage'], 'review2')
+        self.assertEqual(self.provider.create_calls, 1)
         with patch.object(self.engine, 'human_protected', return_value=True):
             self.upstream.change_source(); self.engine.tick()
-            self.assertEqual(self.provider.create_calls, 0)
+            self.assertEqual(self.provider.create_calls, 1)
 
     def test_retired_shared_budget_cannot_pause_existing_pending_requests(self):
         self.limited_languages()
@@ -351,7 +355,7 @@ class AutonomousQueueTests(unittest.TestCase):
         stage, reason = autonomous.resume_stage(self.state, records[-1])
         self.assertEqual((stage, reason), ('correct', None))
         records[-1]['findings'] = records[-2]['findings']
-        self.assertEqual(autonomous.resume_stage(self.state, records[-1])[1], 'continuation_repeated_findings_requires_attention')
+        self.assertEqual(autonomous.resume_stage(self.state, records[-1]), ('translate', None))
 
 
 if __name__ == '__main__':

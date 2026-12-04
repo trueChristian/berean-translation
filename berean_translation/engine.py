@@ -6,15 +6,19 @@ Batch creation. Uncertain submissions are reconciled, never blindly retried.
 """
 from __future__ import annotations
 import copy
+from datetime import datetime, timedelta, timezone
+import math
 import re
 from collections import defaultdict
 from uuid import uuid4
 from .batch_telemetry import failure_reason, observe_batch, request_failure
-from .common import (ContractError, canonical, csv_values, digest, json_hash, loads, now,
+from .common import (CheckpointError, ContractError, canonical, csv_values, digest, json_hash, loads, now,
                      read_json, read_regular_bytes, write_text)
 from .html import notice, validate_translation
 from .requests import accepted_review, build_request, parse_response
 from .state import State, TERMINAL
+from .publication_cache import PublicationIndexInputs
+from .provider import BatchCreationBlocked, BatchCreationDeferred
 from . import downstream, autonomous, stage_budget, manual_admission
 from . import plain_policy, spending
 from .attempts import archive, decision
@@ -31,6 +35,7 @@ class Engine:
     def __init__(self, config, source_client, provider, gitstore):
         self.config, self.source_client, self.provider, self.gitstore = config,source_client,provider,gitstore
         self.state = State(config.root)
+        self._publication_inputs = PublicationIndexInputs(self.state)
         self._publication_index_key = None
         self._publication_index = None
 
@@ -38,20 +43,22 @@ class Engine:
         # Website polling may select any checkpoint, including the first one
         # after a publication or source/editorial change. Keep its index in the
         # same commit; detailed reports still wait until the end of the pass.
-        publications = [(record['language'], record['article_id'], record['published'])
-                        for record in self.state.records() if record.get('published')]
-        key = json_hash({'source': self.state.read('state/source.json'),
-                         'source_repository': self.config.runtime['source_repository'],
-                         'languages': self.config.languages, 'publications': publications})
-        if key != self._publication_index_key:
-            # Published hashes and source snapshots are immutable between
-            # publication changes. GitStore separately verifies changed content
-            # before staging it. Provider/task-only checkpoints reuse this scan.
-            self._publication_index = self.state.projection(self.config)
-            self._publication_index_key = key
-        self.state.write('index.json', self._publication_index)
-        # Durable task/provider checkpoints still precede external effects.
-        self.gitstore.checkpoint(message)
+        try:
+            key = self._publication_inputs.key(self.config)
+            if key != self._publication_index_key:
+                # Published hashes and source snapshots are immutable between
+                # publication changes. GitStore separately verifies changed content
+                # before staging it. Provider/task-only checkpoints reuse this scan.
+                self._publication_index = self.state.projection(self.config)
+                self._publication_index_key = key
+            self.state.write('index.json', self._publication_index)
+            # Durable task/provider checkpoints still precede external effects.
+            self.gitstore.checkpoint(message)
+        except ContractError as exc:
+            # A failed durable write is not a malformed queue item. Continuing
+            # with cached allocation state could reuse an allocation index or
+            # submit work whose authorization was never committed.
+            raise CheckpointError(str(exc)) from exc
 
     def task_campaign(self, task):
         campaign = self.state.read(f'state/campaigns/{task["campaign"]}.json')
@@ -200,8 +207,9 @@ class Engine:
             return False,'already_attempted_use_review_or_explicit_retry'
         return True,'new_or_changed_source'
 
-    def accept_request(self, request):
-        manual_admission.restore_orphans(self.state)
+    def accept_request(self, request, *, restore_orphans=True):
+        if restore_orphans:
+            manual_admission.restore_orphans(self.state)
         if request.get('autonomous'):
             return autonomous.accept(self, request)
         if request.get('operation') == 'repair':
@@ -305,40 +313,50 @@ class Engine:
         self.state.save_campaign(campaign)
         return campaign
 
-    def accept_queue(self, *, continue_work=None):
+    def accept_queue(self, *, continue_work=None, after_accept=None):
         count = 0
+        limit = self.config.runtime['max_pending_campaigns_per_tick']
+        manual_admission.restore_orphans(self.state)
         paths = sorted((self.config.root/'state/queue').glob('*.json'), key=lambda p: (
                 p.stem.startswith('auto-'),
                 self.state.read(f'state/automatic-holds/{p.stem}.json', {}).get('last_checked_at', ''), p.name))
         paths = autonomous.fair_admission_paths(self.state, paths)
-        for path in paths:
-            if not may_continue(continue_work):
-                break
-            request = read_json(path)
-            existing = self.state.read(f'state/campaigns/{path.stem}.json')
-            if (existing is not None and not manual_admission.needs_resume(self.state, existing)
-                    or self.state.read(f'state/queue-errors/{path.stem}.json') is not None):
-                continue
-            if count >= self.config.runtime['max_pending_campaigns_per_tick']:
-                break
-            if request.get('id') != path.stem:
-                raise ContractError('Queue filename and identity mismatch')
-            if request.get('source_refresh') or (request.get('operation') == 'repair' and not request.get('manual_authorization')):
-                continue  # Unaccepted legacy automatic requests are superseded by the shared authority.
-            if request.get('autonomous') and not autonomous.enabled(self.config):
-                continue
-            if request.get('autonomous'):
-                count += 1  # Held automatic admissions still consume this pass's bounded page.
-            try:
-                self.accept_request(request)
-            except autonomous.AdmissionPaused:
-                continue  # A scheduler pause is resumable, never a permanent queue error.
-            except ContractError as exc:
-                self.state.write(f'state/queue-errors/{path.stem}.json',{'error':str(exc),'request':path.stem})
-                # Invalid queue entries are durable diagnostics, not a reason to stop other requests.
-                continue
-            if not request.get('autonomous'):
-                count += 1
+        # Historical allocation evidence is validated once and incrementally
+        # extended by this serialized admission pass, rather than reparsed for
+        # every article. Durable checkpoints still precede provider submission.
+        with autonomous.admission_session(self):
+            for path in paths:
+                if not may_continue(continue_work):
+                    break
+                request = read_json(path)
+                existing = self.state.read(f'state/campaigns/{path.stem}.json')
+                if (existing is not None and not manual_admission.needs_resume(self.state, existing)
+                        or self.state.read(f'state/queue-errors/{path.stem}.json') is not None):
+                    continue
+                if limit is not None and count >= limit:
+                    break
+                if request.get('id') != path.stem:
+                    raise ContractError('Queue filename and identity mismatch')
+                if request.get('source_refresh') or (request.get('operation') == 'repair' and not request.get('manual_authorization')):
+                    continue  # Unaccepted legacy automatic requests are superseded by the shared authority.
+                if request.get('autonomous') and not autonomous.enabled(self.config):
+                    continue
+                if request.get('autonomous'):
+                    count += 1
+                try:
+                    campaign = self.accept_request(request, restore_orphans=False)
+                except autonomous.AdmissionPaused:
+                    continue  # A scheduler pause is resumable, never a permanent queue error.
+                except CheckpointError:
+                    raise
+                except ContractError as exc:
+                    self.state.write(f'state/queue-errors/{path.stem}.json',{'error':str(exc),'request':path.stem})
+                    # Invalid queue entries are durable diagnostics, not a reason to stop other requests.
+                    continue
+                if not request.get('autonomous'):
+                    count += 1
+                if after_accept is not None and may_continue(continue_work):
+                    after_accept(campaign)
         self.checkpoint('runtime: accept pending translation requests')
 
     def finish(self, task, status, reason=None):
@@ -541,6 +559,24 @@ class Engine:
             return
         if batch['status'] != 'prepared':
             return
+        # A received provider rejection is different from a lost response. The
+        # same durable request can resume after its deadline without another
+        # input upload, task attempt, reservation or guessed remote identity.
+        # This shared gate applies only to new uploads/creates; collect() keeps
+        # retrieving and downloading already-submitted batches while it waits.
+        backoff = self.state.read('state/provider-backoff.json', {})
+        checked_at = datetime.fromisoformat(now())
+        for value in (batch.get('retry_not_before'), backoff.get('retry_not_before')):
+            if value is None:
+                continue
+            try:
+                deadline = datetime.fromisoformat(value)
+                if deadline.tzinfo is None:
+                    raise ValueError('missing timezone')
+            except (TypeError, ValueError) as exc:
+                raise ContractError('Provider retry deadline is invalid; do not guess permission to submit') from exc
+            if deadline > checked_at:
+                return
         campaign = self.state.read(f'state/campaigns/{batch["campaign"]}.json')
         from .review_contract import frozen_version
         frozen_version(campaign)
@@ -556,8 +592,9 @@ class Engine:
             if not downstream.submission_enabled(self.config, campaign):
                 return
         if campaign.get('downstream_recovery') or campaign.get('autonomous'):
+            inventory = self.state.read('state/source.json', {})
             tasks = [self.state.read(f'state/tasks/{identity}/task.json') for identity in batch['tasks']]
-            if any(not downstream.current(self, task) for task in tasks):
+            if any(not downstream.current(self, task, inventory=inventory) for task in tasks):
                 for task in tasks:
                     self.finish(task, 'source_error', 'English source changed before downstream batch submission')
                 batch['status'] = 'cancelled_before_submission'
@@ -600,7 +637,44 @@ class Engine:
         try:
             remote = self.provider.create(batch['input_file_id'],batch['id'],batch['campaign'])
             batch.update(remote_id=remote['id'],status='submitted')
+            for field in ('retry_not_before', 'creation_rejection_code', 'provider_action_required', 'error_type'):
+                batch.pop(field, None)
             observe_batch(batch,remote,now())
+        except BatchCreationDeferred as exc:
+            rejected_at = now()
+            blocked = isinstance(exc, BatchCreationBlocked)
+            prior = batch.setdefault('creation_rejections', [])
+            delay = exc.retry_after_seconds
+            if type(delay) not in (int, float) or not math.isfinite(delay) or delay < 0:
+                # Provider account access needs external restoration; periodic
+                # checks notice that restoration without a permanent local hold.
+                delay = 3600 if blocked else min(3600, 60 * 2 ** min(len(prior), 6))
+            # Never shorten a long Retry-After response. Saturating an otherwise
+            # unrepresentable deadline also prevents an accidental immediate retry.
+            try:
+                retry_at = datetime.fromisoformat(rejected_at) + timedelta(seconds=max(1, delay))
+            except OverflowError:
+                retry_at = datetime.max.replace(tzinfo=timezone.utc)
+            retry_not_before = retry_at.isoformat(timespec='microseconds')
+            prior.append({'submission_started_at': batch['submission_started_at'],
+                          'rejected_at': rejected_at, 'http_status': 429, 'code': exc.code,
+                          'retry_not_before': retry_not_before,
+                          'provider_action_required': blocked})
+            batch.update(status='prepared', retry_not_before=retry_not_before,
+                         creation_rejection_code=exc.code, provider_action_required=blocked)
+            # The current intent ended in a definite rejection, and its exact
+            # timestamp is retained above. A crash before this checkpoint keeps
+            # the preceding submitting intent on the conservative recovery path.
+            batch.pop('submission_started_at', None)
+            batch.pop('error_type', None)
+            self.state.save_batch(batch)
+            self.state.write('state/provider-backoff.json', {
+                'reason': 'provider_account_limit' if blocked else 'provider_rate_limit',
+                'code': exc.code, 'http_status': 429, 'observed_at': rejected_at,
+                'retry_not_before': retry_not_before, 'batch_id': batch['id'],
+                'provider_action_required': blocked})
+            self.checkpoint('runtime: retain rejected batch creation and the provider retry deadline')
+            return
         except Exception as exc:
             # Do not store exception bodies: upstream exceptions may contain sensitive headers.
             batch.update(status='submission_unknown',error_type=type(exc).__name__)
@@ -766,7 +840,7 @@ class Engine:
             self.state.save_batch(batch)
             self.checkpoint('runtime: collect batch results and bounded quality decisions')
 
-    def prepare(self, *, continue_work=None, max_batches=None):
+    def prepare(self, *, continue_work=None, max_batches=None, campaign_ids=None):
         if not self.provider:
             return 0
         limit = self.config.runtime['max_batches_per_tick'] if max_batches is None else max_batches
@@ -775,6 +849,8 @@ class Engine:
         manual_admission.validate_history(self.state)
         groups = defaultdict(list)
         for task in self.state.tasks():
+            if campaign_ids is not None and task['campaign'] not in campaign_ids:
+                continue
             if task['status'] == 'queued':
                 if not manual_admission.admitted(self.state, task):
                     continue  # A partially materialized admission cannot become billable.
@@ -785,7 +861,7 @@ class Engine:
                 groups[(task['campaign'],task['stage'],chosen)].append(task)
         prepared_count = 0
         for (campaign_id,stage,model), tasks in sorted(groups.items()):
-            while (tasks and prepared_count < limit
+            while (tasks and (limit is None or prepared_count < limit)
                    and may_continue(continue_work)):
                 campaign = self.state.read(f'state/campaigns/{campaign_id}.json')
                 if campaign.get('autonomous'):
@@ -803,13 +879,17 @@ class Engine:
                         self.finish(task,'cancelled','Campaign cancelled by owner')
                     break
                 selected, lines, costs, size = [],[],[],0
+                # No checkpoint or external operation occurs while constructing
+                # this payload. Reuse the coherent source inventory and frozen
+                # campaign, then read them afresh for the next batch.
+                source_inventory = self.state.read('state/source.json', {})
                 while tasks and len(selected) < self.config.runtime['max_batch_requests']:
                     task = tasks[0]
-                    if task.get('autonomous') and not downstream.current(self, task):
+                    if task.get('autonomous') and not downstream.current(self, task, inventory=source_inventory):
                         self.finish(task, 'source_error', 'English source changed before automatic submission')
                         tasks.pop(0); continue
                     if task.get('downstream_recovery'):
-                        if not downstream.current(self, task):
+                        if not downstream.current(self, task, inventory=source_inventory):
                             self.finish(task, 'source_error', 'English source changed before downstream submission')
                             tasks.pop(0); continue
                         if ((task['translation_attempts'] >= 1 and stage in ('translate', 'correct')) or
@@ -823,7 +903,7 @@ class Engine:
                         continue
                     try:
                         stage_budget.enforce(task, self.state.candidate(task))
-                        line,cost,input_bound = build_request(self.config,self.state,task)
+                        line,cost,input_bound = build_request(self.config,self.state,task, campaign=campaign)
                     except ContractError as exc:
                         self.finish(task,'not_ready',str(exc)); tasks.pop(0); continue
                     raw = canonical(line)+b'\n'
@@ -928,10 +1008,25 @@ class Engine:
         for campaign in self.state.campaigns():
             if campaign.get('autonomous') and not campaign.get('automatic_acceptance_complete') and not campaign.get('cancel_requested'):
                 autonomous.stage_accepted(self, campaign)
+        remaining_batches = self.config.runtime['max_batches_per_tick']
+
+        def prepare_available(campaign=None):
+            nonlocal remaining_batches
+            if (discover_only or not may_continue(continue_work) or remaining_batches == 0
+                    or campaign is not None and not campaign.get('tasks')):
+                return
+            prepared = self.prepare(continue_work=continue_work, max_batches=remaining_batches,
+                                    campaign_ids={campaign['id']} if campaign is not None else None)
+            if remaining_batches is not None:
+                remaining_batches -= prepared
+
+        # Existing queued stages go first. Then each admitted campaign can fill
+        # provider batches immediately, before a large archive admission backlog
+        # consumes this runner's whole window. A configured finite preparation
+        # limit is shared across all calls; null leaves throughput to the provider.
+        prepare_available()
         if not discover_only and source_available and may_continue(continue_work):
-            self.accept_queue(continue_work=continue_work)
-        if not discover_only and may_continue(continue_work):
-            self.prepare(continue_work=continue_work)
+            self.accept_queue(continue_work=continue_work, after_accept=prepare_available)
         autonomous.settle(self)
         for campaign in self.state.campaigns():
             if campaign.get('downstream_recovery') and not campaign.get('downstream_acceptance_complete'):

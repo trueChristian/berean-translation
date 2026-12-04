@@ -771,27 +771,35 @@ class RecoveryContinuationTests(unittest.TestCase):
         self.assertEqual(active_campaign['status'], 'active')
         state_bytes = {path: path.read_bytes() for path in self.state.path('state').rglob('*.json')
                        if path.name != 'automatic-status.json'}
-        future = datetime.fromisoformat(held['finished_at']) + timedelta(hours=2)
-        with patch('berean_translation.autonomous.datetime') as clock:
-            clock.now.return_value = future
-            clock.fromisoformat.side_effect = datetime.fromisoformat
-            self.state.derive(self.config)
-        self.assertEqual(state_bytes,
-                         {path: path.read_bytes() for path in self.state.path('state').rglob('*.json')
-                          if path.name != 'automatic-status.json'})
-        report = self.state.read('RECOVERY.json')
-        self.assertTrue(report['derived'])
-        self.assertFalse(report['automatic_enabled'])
-        rows = {item['language']: item for item in report['items']}
-        expected = {'afr': 'continuation_no_candidate_progress_requires_attention',
-                    languages[0]: 'automatic_paused', languages[1]: 'terminal_outcome_requires_attention',
-                    languages[2]: 'terminal_outcome_requires_attention',
-                    languages[3]: 'terminal_outcome_requires_attention', active_language: 'active'}
-        self.assertEqual({language: rows[language]['reason'] for language in expected}, expected)
-        self.assertEqual(sum(report['counts'].values()), len(expected))
+        calls = (self.provider.upload_calls, self.provider.create_calls)
+        # The unchanged rejected candidate needs fresh generation immediately.
+        # Its historical cycle remains counted, without imposing the old
+        # continuation-progress hold or requiring the cooldown clock to advance.
+        from berean_translation.autonomous import resume_stage
+        self.assertEqual(resume_stage(self.state, held,
+                                     prompt_version=self.config.runtime['prompt_version']),
+                         ('translate', None))
+        for enabled in (False, True):
+            with self.subTest(automatic_enabled=enabled):
+                self.config.runtime['autonomous_translation']['enabled'] = enabled
+                self.state.derive(self.config)
+                self.assertEqual(state_bytes,
+                                 {path: path.read_bytes() for path in self.state.path('state').rglob('*.json')
+                                  if path.name != 'automatic-status.json'})
+                report = self.state.read('RECOVERY.json')
+                self.assertTrue(report['derived'])
+                self.assertEqual(report['automatic_enabled'], enabled)
+                rows = {item['language']: item for item in report['items']}
+                eligible = 'eligible_automatic' if enabled else 'automatic_paused'
+                expected = {'afr': eligible, languages[0]: eligible,
+                            languages[1]: 'cancelled_by_owner', languages[2]: eligible,
+                            languages[3]: 'terminal_outcome_requires_attention', active_language: 'active'}
+                self.assertEqual({language: rows[language]['reason'] for language in expected}, expected)
+                self.assertEqual(sum(report['counts'].values()), len(expected))
+                self.assertEqual(rows['afr']['accepted_cycles'], 1)
+        self.assertEqual((self.provider.upload_calls, self.provider.create_calls), calls)
         summary = self.state.read('state/automatic-status.json')
         self.assertEqual(summary['counts']['unstarted'], len(self.config.languages) - len(expected))
-        self.assertEqual(rows['afr']['accepted_cycles'], 1)
         self.assertEqual(self.state.read(f'state/campaigns/{campaign["id"]}.json')['status'], 'finished')
         self.assertFalse(self.state.projection(self.config)['articles'])
         status = self.state.path('STATUS.md').read_text(encoding='utf-8')

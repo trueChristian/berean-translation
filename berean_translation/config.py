@@ -64,10 +64,13 @@ class Config:
                     if type(value) not in (int, float) or not math.isfinite(value) or value < 1:
                         raise ContractError('Long-context multipliers must be finite and at least one')
         for field in ('max_tasks_per_request','max_batch_requests','max_batch_bytes','max_output_tokens',
-                      'review_output_tokens','reasoning_review_output_tokens','max_source_html_bytes','max_result_bytes',
-                      'max_batches_per_tick','max_pending_campaigns_per_tick'):
+                      'review_output_tokens','reasoning_review_output_tokens','max_source_html_bytes','max_result_bytes'):
             if type(self.runtime.get(field)) is not int or self.runtime[field] <= 0:
                 raise ContractError('Runtime size/count limits must be positive integers')
+        for field in ('max_batches_per_tick', 'max_pending_campaigns_per_tick'):
+            value = self.runtime.get(field)
+            if value is not None and (type(value) is not int or value <= 0):
+                raise ContractError('Runtime processing limits must be null or positive integers')
         if type(self.runtime.get('automatic_collection_continuation', True)) is not bool:
             raise ContractError('Automatic collection continuation must be boolean')
         from .autonomous import policy as autonomous_policy
@@ -76,6 +79,8 @@ class Config:
             raise ContractError('Automatic new work requires the automatic scheduler to be enabled')
         from .downstream import validate_policy
         validate_policy(self)
+        from .automatic_recovery import validate_policy as validate_recovery_policy
+        validate_recovery_policy(self)
         if self.runtime.get('structural_feedback_version') not in (None, '1'):
             raise ContractError('Unsupported structural correction feedback version')
         if self.runtime['max_translation_attempts'] != 2:

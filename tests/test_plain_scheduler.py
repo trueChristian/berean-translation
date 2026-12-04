@@ -148,7 +148,7 @@ class PlainSchedulerTests(unittest.TestCase):
                           for identity in new_ids], ['review1'])
         self.assertEqual(autonomous.ledger(self.state)['allocated_usd'], 0)
 
-    def test_new_contract_review_does_not_repeat_for_current_review_overflow(self):
+    def test_current_invalid_review_resumes_without_accepting_its_malformed_report(self):
         old = self.old_candidate('invalid_result')
         self.state.write(f'state/tasks/{old["id"]}/results/review2.json',
                          {'result': {'findings': [{} for _ in range(49)]}})
@@ -158,10 +158,11 @@ class PlainSchedulerTests(unittest.TestCase):
         self.state.write('state/campaigns/current-review.json', current_campaign)
         current_review = {**old, 'campaign': 'current-review'}
         self.assertEqual(autonomous.resume_stage(self.state, current_review),
-                         (None, 'preserved_review_overflow_requires_attention'))
+                         ('review2', None))
         resumed_manual_review = {**old, 'plain_policy_resumed': True}
         self.assertEqual(autonomous.resume_stage(self.state, resumed_manual_review),
-                         (None, 'preserved_review_overflow_requires_attention'))
+                         ('review2', None))
+        self.assertIsNone(self.state.record('afr', A)['published'])
 
     def test_unknown_paid_outcome_is_held_even_with_a_saved_candidate(self):
         old = self.old_candidate()
@@ -170,10 +171,10 @@ class PlainSchedulerTests(unittest.TestCase):
         self.assertEqual(autonomous.resume_stage(self.state, old),
                          (None, 'legacy_response_outcome_unknown_requires_owner_attention'))
 
-    def test_refusals_remain_held_and_proven_unsubmitted_policy_retirement_can_translate(self):
+    def test_known_refusal_and_proven_unsubmitted_retirement_resume_ordinary_work(self):
         old = self.old_candidate('provider_refusal')
         self.assertEqual(autonomous.resume_stage(self.state, old),
-                         (None, 'provider_refusal_requires_owner_attention'))
+                         ('review1', None))
         retired = {**old, 'id': 'f' * 32, 'failure_kind': 'policy_retired',
                    'failure': 'Never-submitted stage retired', 'provider_failure': {}}
         self.assertEqual(autonomous.resume_stage(self.state, retired), ('translate', None))
