@@ -2283,13 +2283,18 @@
       "translation_key": "cfddb82410216ddf6f2b28ce80bc5eb29a1aff15f4f3deef679bd1ea1e91f17a"
     },
     "27d98489-2986-4710-bc1e-590b9ad02133": {
-      "fingerprints": null,
+      "fingerprints": {
+        "html_sha256": "bbb5b373cdeb178591eb1919daf3bb490b2a8a76947f15299b44fb8dfca1241d",
+        "metadata_sha256": "473ac20ee653f60228cc4756628bb193266477d3babb46b8791a28f6bb26959c",
+        "structure_sha256": "9432236ded4a29f51cd91f38cfdb4608afb2f56036fb03013e2faadb3c97ff38",
+        "text_sha256": "acc25149b21867263ef9247a04fef668d5fade46f7ca6b6e394b89f41b5a6ca3",
+        "translation_metadata_sha256": "9dc61806268c6fc48f848b75f597cc6c0fd8e6883b0744f6baea933289b86b49"
+      },
       "id": "27d98489-2986-4710-bc1e-590b9ad02133",
       "issue_id": "741bac3b-c01c-483d-8837-db76602fbe4f",
       "sequence": 9,
-      "source_error": "Source article 27d98489-2986-4710-bc1e-590b9ad02133: Unsupported HTML attribute: role",
       "title": "Peter Riedemann’s Confessions",
-      "translation_key": null
+      "translation_key": "9fd869050c67fffd73acd87679e62c8312ac616d29be250ba873eabf300f05bc"
     },
     "28cd0392-f481-4e7c-9674-fbeb3c49fdf1": {
       "fingerprints": {
@@ -3986,13 +3991,18 @@
       "translation_key": "0d634cca522387c6130e90c2c4464c48241f5522bc6f27c6940b1cd2d8a11573"
     },
     "42605c52-4ee9-4342-bf2b-9dc35b62c5ac": {
-      "fingerprints": null,
+      "fingerprints": {
+        "html_sha256": "d3ec4fc7a5ad959095d8c1aacc2604db61ddc33eaf10e6803d5536988cd35690",
+        "metadata_sha256": "546da381b9838f6937a8721fa035208570688e37a1a91744c4e04fe02abde254",
+        "structure_sha256": "4b393e3c47d280d6ffd73c9b872873f9f682c012ec212f28a4c5abe2bdb9ab1c",
+        "text_sha256": "b56284c84616326fca376adb7d5be9edbf8ee317f2364f478a1582c246319021",
+        "translation_metadata_sha256": "a4c7990ab6a4f7da4fd7a6c08102b01d424c19d5f97ef314864302d18898c57f"
+      },
       "id": "42605c52-4ee9-4342-bf2b-9dc35b62c5ac",
       "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
       "sequence": 10,
-      "source_error": "Source article 42605c52-4ee9-4342-bf2b-9dc35b62c5ac: Unsupported HTML attribute: role",
       "title": "Vaccines—",
-      "translation_key": null
+      "translation_key": "3c8bde06709b5ab9c12b466c479c6eb4eb1b760aba987245117e1e4dde1e5536"
     },
     "43153834-8298-4c82-b7f2-b003c96499da": {
       "fingerprints": {
@@ -16343,7 +16353,7 @@
       "translation_key": "9ea9ca2e6ca2535eb81fffe7e7a9d7a7b70294c3f61cd7aa67870a24643f38b1"
     }
   },
-  "content_sha256": "03634faa79303f50af9ceab933fdfbf638d14a0c5565ecd989137028a55239f8",
+  "content_sha256": "2b0e29f6fb8878fedc71229a2467e0fb50828fbeb6fd4763eb495d20b0058ff1",
   "fingerprint_origin": "translation-runtime",
   "format_version": "1.0",
   "issues": [
@@ -17759,17 +17769,5 @@
     }
   ],
   "repository": "trueChristian/berean-voice",
-  "revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
-  "source_errors": {
-    "27d98489-2986-4710-bc1e-590b9ad02133": {
-      "article_id": "27d98489-2986-4710-bc1e-590b9ad02133",
-      "issue_id": "741bac3b-c01c-483d-8837-db76602fbe4f",
-      "reason": "Source article 27d98489-2986-4710-bc1e-590b9ad02133: Unsupported HTML attribute: role"
-    },
-    "42605c52-4ee9-4342-bf2b-9dc35b62c5ac": {
-      "article_id": "42605c52-4ee9-4342-bf2b-9dc35b62c5ac",
-      "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
-      "reason": "Source article 42605c52-4ee9-4342-bf2b-9dc35b62c5ac: Unsupported HTML attribute: role"
-    }
-  }
+  "revision": "ccefc5a5c3d79409cc78319f94b5490718d30670"
 }
