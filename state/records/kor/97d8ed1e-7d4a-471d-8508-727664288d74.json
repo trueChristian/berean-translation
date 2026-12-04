@@ -12,10 +12,17 @@
       "event": "complete",
       "reason": null,
       "task": "75d52b41c4b3db7a2820cad84f5ef596"
+    },
+    {
+      "at": "2026-12-04T12:38:52+00:00",
+      "campaign": "auto-8c11a2c0f1a096525d9f2d814f83cae9df83ee06226c28e4233c80aa00bc129d",
+      "event": "automatic_requested",
+      "previous_task": "75d52b41c4b3db7a2820cad84f5ef596",
+      "task": "3eca2ebeb1084d22d73dc9ec77fbc5e5"
     }
   ],
   "language": "kor",
-  "latest_task": "75d52b41c4b3db7a2820cad84f5ef596",
+  "latest_task": "3eca2ebeb1084d22d73dc9ec77fbc5e5",
   "published": {
     "html_path": "content/kor/articles/97d8ed1e-7d4a-471d-8508-727664288d74.html",
     "html_sha256": "fa2b9670350d708833bb80bc6641dde6863b509af416be9282785ce62a914d67",
