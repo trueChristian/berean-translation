@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:33:44+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"ba84cac6-413c-49f5-a229-d74ed4913f69\\\">\\n  <p class=\\\"poem\\\">Oh, por que estou aqui neste lugar de aflição,<br />\\nEnquanto outros entraram na terra da salvação?<br />\\nAos homens foi pregado o caminho da salvação de Deus;<br />\\nEu o ouvi e ouvi, muitas vezes, sem parar.</p>\\n  <p class=\\\"poem\\\">Por que não escutei e abandonei meu pecado,<br />\\nNão abri meu coração e deixei Jesus entrar?<br />\\nPor prazeres terrenos vãos, vendi minha alma;<br />\\nO caminho que escolhi me trouxe ao inferno.</p>\\n  <p class=\\\"poem\\\">Queria estar sonhando, mas, ah, é verdade.<br />\\nEu tinha ouvido e conhecia o caminho da salvação;<br />\\nMeu tempo na terra passou tão depressa,<br />\\nMal pensei no dia em que morreria.</p>\\n  <p class=\\\"poem\\\">Quando o Espírito Santo de Deus insistia comigo,<br />\\nEndureci o coração e rejeitei Seu apelo.<br />\\nO caminho pecaminoso, a estrada larga,<br />\\nEscolhi e percorri até o dia em que morri.</p>\\n  <p class=\\\"poem\\\">Agora, eternamente, devo habitar neste lugar.<br />\\nQuem dera eu pudesse apagar da memória<br />\\nOs pensamentos do meu passado, que tanto me assombram.<br />\\nOh, onde há um refúgio para onde eu possa ir?</p>\\n  <p class=\\\"poem\\\">Este tormento e sofrimento, por quanto tempo posso suportar?<br />\\nIsso foi planejado somente para Satanás e os demônios.<br />\\nO refúgio de Deus é Jesus, Aquele que rejeitei;<br />\\nEle ofereceu a salvação, mas eu me afastei Dele.</p>\\n  <p class=\\\"poem\\\">Meus irmãos e minhas irmãs, quem dera eu pudesse avisá-los.<br />\\nMuito melhor seria se eu não tivesse nascido.<br />\\nO preço que devo pagar é terrível demais para contar;<br />\\nMinha vida sem Deus me levou diretamente ao inferno.</p>\\n  <p class=\\\"poem\\\">Ó alma sem Cristo, serão estas palavras o seu clamor?<br />\\nA Palavra de Deus declara que todos os homens têm de morrer.<br />\\nFuja do inferno e de seus terrores, enquanto ainda pode!<br />\\nVenha, então, ao Salvador; Ele o salvará hoje!</p>\\n  <figure><img src=\\\"/images/articles/ba84cac6-413c-49f5-a229-d74ed4913f69-1.jpg\\\" alt=\\\"Chamas amarelas e alaranjadas brilhantes contra um fundo escuro.\\\" /></figure>\\n</article>\\n\",\"section\":\"Poema\",\"subtitle\":null,\"title\":\"Uma voz do inferno\"}",
+    "content_bytes": 2271,
+    "content_evidence_truncated": false,
+    "content_sha256": "60e0d00df3d784b71e37e77e63be0dca3e7e11975d5bf5b918b4db6eb16be8c1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 762,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 61,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1469,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1466,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2231
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

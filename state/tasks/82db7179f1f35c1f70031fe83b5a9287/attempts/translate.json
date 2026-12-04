@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:34:34+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"f957067f-a69c-4321-a3cd-b28fe861eb40\\\">\\n  <p class=\\\"poem\\\">Cet homme est un homme de contrastes !<br>\\n    Pour Juda, il est un lion,<br>\\n    Et pourtant, il est l’Agneau de Dieu.<br>\\n    Il est un agneau,<br>\\n    Et pourtant, il est aussi le Bon Berger.<br>\\n    Il a payé le tribut,<br>\\n    Et pourtant, il est un roi.<br>\\n    Il est le Roi des rois,<br>\\n    Et pourtant, il est venu pour servir et mourir.</p>\\n  <p class=\\\"poem\\\">Cet homme est un homme de véritables contrastes !<br>\\n    Il est le Pain de vie,<br>\\n    Et pourtant, il a eu faim dans le désert.<br>\\n    Il est l’eau de la vie,<br>\\n    Et pourtant, il a eu soif sur la croix.<br>\\n    Il est la source de vie,<br>\\n    Et pourtant, il est aussi un rocher.<br>\\n    Il n’a pas d’endroit où reposer sa tête,<br>\\n    Et pourtant, il est notre repos et notre refuge.<br>\\n    Il a été traité de démon,<br>\\n    Et pourtant, il chasse les démons.<br>\\n    Il a prié,<br>\\n    Et pourtant, il entend nos prières.</p>\\n  <p class=\\\"poem\\\">Cet homme est un homme de véritables contrastes !<br>\\n    L’humble charpentier de Nazareth,<br>\\n    Et pourtant, le Grand Architecte de l’univers.<br>\\n    Il a été vendu pour trente pièces d’argent,<br>\\n    Et pourtant, il rachète les pécheurs.<br>\\n    Il a pleuré,<br>\\n    Et pourtant, il essuie nos larmes.<br>\\n    Il est mort,<br>\\n    Et pourtant, il a détruit la mort.</p>\\n  <p class=\\\"poem\\\">Cet homme, oui ! un homme de contrastes éternels !<br>\\n    Ainsi, le Fils de Dieu<br>\\n    Est aussi le Fils de l’homme.<br>\\n    Le Fils de Dieu, éternellement juste,<br>\\n    Et pourtant, tué comme un criminel par les hommes.<br>\\n    Mais puisque Dieu n’est pas un homme,<br>\\n    Et que l’homme n’est pas Dieu,<br>\\n    Les contrastes en Jésus<br>\\n    signifient l’unité de Dieu et de l’homme.</p>\\n  <p>~Par un Ghanéen inconnu</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Jésus\"}",
+    "content_bytes": 2009,
+    "content_evidence_truncated": false,
+    "content_sha256": "f9202e2066c5d02ed213627368df9c7cab207a4f84d8e0ea733454298f696ef9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 731,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 91,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1352,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1349,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2083
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

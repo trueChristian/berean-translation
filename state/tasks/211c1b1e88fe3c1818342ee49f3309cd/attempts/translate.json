@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:33:49+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"7a286672-8be3-4e14-a9ca-f1780d9845b6\\\">\\n<figure>\\n  <img src=\\\"/images/articles/7a286672-8be3-4e14-a9ca-f1780d9845b6-1.jpg\\\" alt=\\\"एक व्यक्ति बड़ी गठरी के बोझ से झुककर, हाथ में लाठी लिए चलता हुआ\\\">\\n</figure>\\n<p class=\\\"poem\\\"><strong>मैं एक व्यक्ति को झुकते देखता हूँ<br>भारी बोझ के नीचे<br>कितने ही “क्यों” और “कैसे”<br>उस बोझ में समाए हैं<br>हर दिन भार बढ़ता जाता है<br>पीठ और अधिक झुकती जाती है<br>निराश और हताश<br>भीतर का हृदय विदीर्ण है!</strong></p>\\n<p class=\\\"poem\\\"><strong>पर फैलाए हुए हाथ प्रतीक्षा कर रहे हैं<br>हर बोझिल दिन के भीतर<br>एक फुसफुसाती आवाज़ विनती कर रही है<br>उसके अँधेरे पथ पर<br>अपना बोझ छोड़ दो, प्रिय जन<br>बस उसे मुझे सौंप दो<br>तब तुम सीधे चल सकोगे<br>मेरे मार्ग को और स्पष्ट देख सकोगे!</strong></p>\\n<p class=\\\"poem\\\"><strong>ओह, “क्यों” और “कैसे” को बदलो<br>और परमेश्वर की इच्छा पूरी होने दो<br>क्योंकि हे बच्चे, जब वे उठा दिए जाते हैं<br>तो आधी लड़ाई जीत ली जाती है<br>बोझ बहुत हल्का हो जाता है<br>आगे का रास्ता अधिक सुगम हो जाता है<br>जब परमेश्वर आपके साथ उसे उठाता है<br>उस कुचल डालने वाले सीसे के बोझ को!</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"मैं एक व्यक्ति को झुकते देखता हूँ\"}",
+    "content_bytes": 2365,
+    "content_evidence_truncated": false,
+    "content_sha256": "d9ba78e8d4e8721f9e679966abd0af20e685a56ccc090d3c16c8614904f857e8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 450,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1168,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1165,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1618
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

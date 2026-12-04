@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:34:10+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"1c6bc9f7-00f7-490f-8b4e-97310b31eb9e\\\">\\n  <figure><img src=\\\"/images/articles/1c6bc9f7-00f7-490f-8b4e-97310b31eb9e-1.jpg\\\" alt=\\\"Marinheiros na mastreação e no convés de um navio.\\\"></figure>\\n  <p class=\\\"poem\\\">Ah, que tripulação! A tripulação que guarnece<br>Esse imponente navio, cuja viagem atravessa<br>O mar do tempo, da terra ao céu,<br>Uma tripulação escolhida, um navio sublime.</p>\\n  <p class=\\\"poem\\\">Uma tripulação diferente de todas, a bordo<br>De um navio diferente de todos; o Senhor<br>E Capitão, ao leme, a conduzir,<br>É o próprio Cristo. Ao redor dele se ajoelham</p>\\n  <p class=\\\"poem\\\">A tripulação que o adora. Morrerão, viverão,<br>Darão seu suor, trabalho e lágrimas<br>Só pela oportunidade de guarnecer seu navio<br>Nesta viagem imortal, celestial!</p>\\n  <p class=\\\"poem\\\">São homens corajosos, jovens e velhos;<br>Feitos ousados por lealdade absoluta,<br>Vêm de todas as nações para servir<br>Com braços e músculos, coração e coragem,</p>\\n  <p class=\\\"poem\\\">Não fogem do perigo, não sentem medo;<br>Sua fé é firme, sua missão é clara;<br>Sua vocação e seu compromisso são certos,<br>Seus corações e motivos são puros</p>\\n  <p class=\\\"poem\\\">Na calmaria, na tormenta, na noite terrível,<br>Marinheiros antigos, veteranos da luta —<br>Marinheiros novos, fazendo tudo o que podem —<br>Todos são apenas aprendizes daquele Homem</p>\\n  <p class=\\\"poem\\\">Que guia o navio. Não homens famosos,<br>Nem uma elite habilidosa que conquistou renome,<br>Nem clérigos pomposos com vestes<br>De santidade artificial;</p>\\n  <p class=\\\"poem\\\">Nenhuma veste engomada demais, nenhuma mente grandiosa demais<br>Para se curvar e erguer um companheiro caído,<br>Ou mergulhar numa onda turva<br>Para salvar a vida de um pecador moribundo.</p>\\n  <p class=\\\"poem\\\">Sua aristocracia, seu orgulho,<br>Seu passado, tudo foi deixado para trás.<br>Ah, que tripulação! Uma tripulação improvável,<br>Cada um único, e, no entanto, cada um fiel;</p>\\n  <p class=\\\"poem\\\">Original, autêntica, feita<br>Para o seu próprio lugar (ninguém representa um papel),<br>Sem se desviar do plano do Piloto,<br>Seu único Modelo é aquele Homem!</p>\\n  <p class=\\\"poem\\\">Por eles, Ele lutou, sofreu e sangrou;<br>Agora, por Ele, derramariam até a última gota<br>De sangue. Nisto, somente nisto,<br>Esses homens tão diferentes se tornam um...</p>\\n  <p class=\\\"poem\\\">Conhecem seu Capitão! Que vida!<br>Foram redimidos; nenhuma tempestade ou luta<br>Pode matar sua alegria. Libertados, renovados,<br>Ah, que tripulação alegre e tão diversa!</p>\\n  <p class=\\\"poem\\\">O amor é a palavra de ordem nos conveses;<br>Com amor, estendem a mão aos destroços<br>De outros navios perdidos ao redor,<br>Às almas lançadas de um lado para outro nas ondas.</p>\\n  <p class=\\\"poem\\\">Com corações tão ternos quanto o de seu Senhor,<br>Enfrentam o inimigo e desembainham suas espadas,<br>E fazem as hostes do inferno recuar.<br>Um amor que jamais conhece a derrota.</p>\\n  <p class=\\\"poem\\\">Amam tanto que esse amor transborda;<br>Não há alegria maior para um companheiro de tripulação<br>Do que quando, das profundezas ondulantes do pecado,<br>Um homem que se afogava é trazido a salvo,</p>\\n  <p class=\\\"poem\\\">Encontra alegria e vida sempre renovadas,<br>E comunhão entre a tripulação.</p>\\n  <p>—James Troyer<br>—Santiago, Costa Rica</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Ah, que tripulação tão diversa!\"}",
+    "content_bytes": 3528,
+    "content_evidence_truncated": false,
+    "content_sha256": "4cb9388234d767379c3956d9ef7d23df1dfbea626e4ea766807a79f3d1896cb1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1169,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 86,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1761,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1758,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2930
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:34:23+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"7a286672-8be3-4e14-a9ca-f1780d9845b6\\\">\\n<figure>\\n  <img src=\\\"/images/articles/7a286672-8be3-4e14-a9ca-f1780d9845b6-1.jpg\\\" alt=\\\"אדם הולך בעזרת מקל, כפוף תחת משא כבד\\\">\\n</figure>\\n<p class=\\\"poem\\\"><strong>אני רואה אדם כפוף<br>תחת משא כבד<br>כל כך הרבה שאלות של „למה”<br>וסיבות טמונות במשא ההוא<br>בכל יום המשקל גדל<br>והגב מתעקם עוד ועוד<br>מיואש ושבור רוח<br>הלב שבפנים נקרע!</strong></p>\\n<p class=\\\"poem\\\"><strong>אך ידיים מושטות ממתינות<br>בכל יום עמוס<br>קול לוחש מתחנן<br>בדרכו החשוכה<br>הנח את משאך, יקירי<br>פשוט מסור אותו לי<br>ואז תוכל ללכת זקוף<br>ולראות את דרכי ביתר בהירות!</strong></p>\\n<p class=\\\"poem\\\"><strong>הו, החלף את שאלות ה„למה” והסיבות<br>והנח לרצון האל להיעשות<br>כי ילדי, כשמסירים אותן<br>כבר ניצחנו חצי מהקרב<br>המשא קל בהרבה<br>והדרך שלפנים חלקה יותר<br>כשאלוהים נושא לצדך<br>את משא העופרת המוחץ הזה!</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"אני רואה אדם כפוף\"}",
+    "content_bytes": 1385,
+    "content_evidence_truncated": false,
+    "content_sha256": "b4e778bb680ae7bd4913b37417eea1372bfedefd931965548368509a14748b56",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 490,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 78,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1169,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1166,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1659
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

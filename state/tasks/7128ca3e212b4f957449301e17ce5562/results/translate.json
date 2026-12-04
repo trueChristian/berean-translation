@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5b42dab5-9791-4fc8-991b-d02e9eb12768",
+    "response_id": "chatcmpl-ErLyV0esy1yCtP4sXukerRHiKo3YN",
+    "usage": {
+      "completion_tokens": 507,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 117,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1172,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1169,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1679
+    }
+  },
+  "received_at": "2026-12-04T12:34:25+00:00",
+  "result": {
+    "html": "<article data-article-id=\"7a286672-8be3-4e14-a9ca-f1780d9845b6\">\n<figure>\n  <img src=\"/images/articles/7a286672-8be3-4e14-a9ca-f1780d9845b6-1.jpg\" alt=\"Um homem caminhando com um cajado, curvado sob um grande fardo\">\n</figure>\n<p class=\"poem\"><strong>Vejo alguém curvado<br>Sob um pesado fardo<br>Tantos “porquês” e “como assim”<br>Estão nesse peso guardados<br>A cada dia, o peso aumenta<br>As costas se curvam mais<br>Desesperado e abatido<br>O coração se parte por dentro!</strong></p>\n<p class=\"poem\"><strong>Mas mãos estendidas esperam<br>Em cada dia carregado<br>Uma voz sussurrante suplica<br>Em seu caminho obscurecido<br>Deixe seu fardo, querido<br>Apenas entregue-o a Mim<br>Então poderá andar ereto<br>E ver Meu caminho com mais clareza!</strong></p>\n<p class=\"poem\"><strong>Oh, mude os “porquês” e “como assim”<br>E deixe que se faça a vontade de Deus<br>Pois, filho, quando eles são erguidos<br>Metade da batalha está vencida<br>O fardo fica bem mais leve<br>E o caminho à frente, mais suave<br>Quando Deus carrega ao seu lado<br>Esse esmagador fardo de chumbo!</strong></p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": "Vejo alguém curvado"
+  }
+}

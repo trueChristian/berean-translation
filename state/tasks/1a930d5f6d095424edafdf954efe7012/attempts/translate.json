@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:33:47+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"0d0d5884-baa0-4a6d-8bd6-e68853060e6e\\\">\\n  <figure><img src=\\\"/images/articles/0d0d5884-baa0-4a6d-8bd6-e68853060e6e-1.jpg\\\" alt=\\\"Partition et cinq couplets de « Trust in God » de Jeremiah Stump.\\\"></figure>\\n  <p>Jeremiah Stump vit près de Denver, en Pennsylvanie, avec ses parents, Dean et Vera Stump, et ses six frères et sœurs. Au sujet de la naissance de ce chant (qui fut d’abord écrit sous forme de poème, puis mis en musique avec quelques légères modifications du texte), Jeremiah écrit :</p>\\n  <blockquote><p>À l’époque, notre église traversait des difficultés, et je me sentais pris au milieu de tout cela, souvent déconcerté par les différentes opinions et idées. Bien que découragé, ces paroles me sont venues, car je savais que je pouvais m’appuyer sur un Père omniscient et infaillible, et faire pleinement confiance à Dieu.</p></blockquote>\\n  <p>Oui, le peuple de Dieu continue de chanter au milieu de ses épreuves !</p>\\n  <figure><img src=\\\"/images/articles/0d0d5884-baa0-4a6d-8bd6-e68853060e6e-2.jpg\\\" alt=\\\"Jeremiah Stump assis devant un mur de pierre.\\\"></figure>\\n</article>\\n\",\"section\":\"Le peuple de Dieu continue de chanter\",\"subtitle\":null,\"title\":\"Faire confiance à Dieu\"}",
+    "content_bytes": 1266,
+    "content_evidence_truncated": false,
+    "content_sha256": "07d53b972fe7cf5898d4520027a3af926fee3b4a57dbd78437b917bbf3204f9d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 379,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1185,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1182,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1564
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

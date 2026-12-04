@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:33:39+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b0a77b5a-bb21-41df-a1f9-1f3feba16a5a\\\">\\n<p class=\\\"drop-cap\\\">יום אחד עברו ג'וני הקטן ואחותו במנהרה ארוכה וצרה. חברת הרכבות חצבה במנהרה גומחות קטנות במקומות שונים, כדי שאם מישהו ייתפס במנהרה בזמן שהרכבת חולפת, הוא יוכל להינצל.</p>\\n<p>אחרי שהילד והילדה הקטנים התקדמו כברת דרך במנהרה, הם שמעו רכבת מתקרבת. תחילה הם נבהלו, אבל האחות פשוט הכניסה את אחיה הקטן לאחת הגומחות, ומיהרה להתחבא באחרת. הרכבת חלפה ברעש אדיר, וכשעברה צעקה האחות: „ג'וני, היצמד חזק אל הסלע!” וכך הם ניצלו.</p>\\n<figure>\\n  <img src=\\\"/images/articles/b0a77b5a-bb21-41df-a1f9-1f3feba16a5a-1.jpg\\\" alt=\\\"רכבת יוצאת ממנהרה בהר, עם מבט פנימי משובץ\\\">\\n</figure>\\n<p>„צור עולמים” עשוי להיחבט בסערות ובגלי המצוקה, אבל „היצמדו חזק אל הסלע”, נוצרים, והכול יהיה בסדר. הגלים אינם נוגעים בנוצרי; הוא מוגן בצור „הנישא ממני”, על ידי מי שזרועו חזקה, והמושיע רב הכוח והרצון להציל.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"היצמדו חזק אל הסלע\"}",
+    "content_bytes": 1487,
+    "content_evidence_truncated": false,
+    "content_sha256": "2799d7397a7e15f69863ee32edb2c92d168fd1fc0e34968fde756c8f2eb2ce44",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 534,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 112,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1149,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1146,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1683
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

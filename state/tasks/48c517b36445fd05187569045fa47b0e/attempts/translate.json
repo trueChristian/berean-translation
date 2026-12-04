@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:34:07+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"22d6c0e1-ac83-46e4-b80c-e24fde12e8d0\\\">\\n  <blockquote>\\n    <p>« La chose est tout à fait simple. La Bible est très facile à comprendre. Mais nous, les chrétiens, sommes une bande d’escrocs qui manigancent. Nous prétendons être incapables de la comprendre parce que nous savons très bien qu’à l’instant même où nous comprendrons, nous serons obligés d’agir en conséquence. Prenez n’importe quelles paroles du Nouveau Testament et oubliez tout, sauf l’engagement à agir en conséquence. « Mon Dieu, direz-vous, si je fais cela, toute ma vie sera ruinée. »</p>\\n    <p>C’est là que réside le véritable rôle de l’érudition chrétienne. L’érudition chrétienne est l’invention prodigieuse de l’Église pour se défendre contre la Bible, afin que nous puissions continuer à être de bons chrétiens sans que la Bible s’approche trop près. Terrible est le fait de tomber entre les mains du Dieu vivant. Oui, il est même terrible d’être seul avec le Nouveau Testament. »</p>\\n  </blockquote>\\n  <p>—Søren Kierkegaard</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"La chose est tout à fait simple\"}",
+    "content_bytes": 1197,
+    "content_evidence_truncated": false,
+    "content_sha256": "414cee3b5c0217cecfc2f14caa6444ff97663c1d5119ef85ffe0a3bc6799573c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 482,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 157,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1080,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1077,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1562
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

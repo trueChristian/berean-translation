@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:34:24+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"bfff16aa-7646-43a4-b51a-e96de425fc88\\\">\\n<p class=\\\"drop-cap\\\">Gårsdagens ondskap er borte, og det som er bestemt for morgendagen, har ennå ikke kommet. Ville det ikke være godt om vi kunne leve med Herren én dag av gangen? Dette minner meg om en fabel. En far ba et lite barn om å bære en stor vedstabel. Barnet prøvde, men det var mer enn kreftene strakk til; det klarte ikke å løfte den. Da tok faren av båndene og sa: «Bær én vedkubbe om gangen.» Dette gjorde barnet lett, helt til det hadde fjernet hele stabelen.</p>\\n<figure>\\n  <img src=\\\"/images/articles/bfff16aa-7646-43a4-b51a-e96de425fc88-1.jpg\\\" alt=\\\"En eldre mann ved siden av en yngre mann som bærer en vedbunt\\\">\\n</figure>\\n<p>Slik blir prøvelsene som varer en måned eller et år, og som ville være for tunge for oss hvis de kom på én gang, delt opp av vår kloke og nådige Herre i daglige porsjoner. Vi må så å si bære én vedkubbe hver dag. Men ofte, når vi har båret kubben hele dagen, <em>kan vi ikke</em> eller <em>vil vi ikke</em> legge den fra oss om kvelden. Og vi plukker opp kubbene som er tilmålt fremtidige dager eller uker, lenge før den fastsatte tiden. Det er ikke rart at vi sier: «Å, for en tung byrde!» «Å, så utmattet jeg er.» Vel, dagen kommer da vi håper å legge fra oss all byrde og ta farvel med synd, sorg og bekymring for alltid.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Én vedkubbe om gangen\"}",
+    "content_bytes": 1480,
+    "content_evidence_truncated": false,
+    "content_sha256": "4ea71f1d0b93db224b373d3ccae60d3b8a05a202d93a1271864916647fed3c95",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 522,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 61,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1214,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1211,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1736
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

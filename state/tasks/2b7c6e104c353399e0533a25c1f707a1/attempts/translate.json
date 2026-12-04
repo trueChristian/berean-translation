@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:33:53+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b0a77b5a-bb21-41df-a1f9-1f3feba16a5a\\\">\\n<p class=\\\"drop-cap\\\">어느 날 어린 조니와 그의 여동생은 길고 좁은 터널을 지나가고 있었습니다. 철도 회사는 터널 곳곳에 작은 대피 공간을 만들어 두었습니다. 기차가 지나갈 때 터널 안에 갇힌 사람이 있으면 그곳에서 몸을 피할 수 있도록 한 것이었습니다.</p>\\n<p>이 어린 남매가 터널 안으로 한참 들어갔을 때, 기차가 오는 소리를 들었습니다. 처음에는 겁이 났지만, 누나는 어린 동생을 한 대피 공간에 넣고 서둘러 다른 대피 공간에 숨었습니다. 기차가 굉음을 내며 달려왔고, 지나가면서 누나가 외쳤습니다. “조니, 바위에 바짝 붙어 있어!” 그들은 무사했습니다.</p>\\n<figure>\\n  <img src=\\\"/images/articles/b0a77b5a-bb21-41df-a1f9-1f3feba16a5a-1.jpg\\\" alt=\\\"산속 터널에서 나오는 기차와 터널 내부를 보여 주는 삽입 화면\\\">\\n</figure>\\n<p>“만세 반석”은 역경의 폭풍과 파도에 시달릴 수 있지만, 그리스도인들이여, “바위에 바짝 붙어 있으십시오.” 그러면 모든 일이 잘될 것입니다. 파도는 그리스도인에게 닿지 않습니다. 그리스도인은 “나보다 높은 바위”이시며 강한 팔이시고, 구원하실 능력과 뜻을 지니신 구주이신 분의 보호를 받습니다.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"바위에 바짝 붙으라\"}",
+    "content_bytes": 1526,
+    "content_evidence_truncated": false,
+    "content_sha256": "75c5afbc63911738208dd43429bd9511a4fe3822747b110c30f57bfe329b9e9f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 440,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1149,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1146,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1589
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:34:32+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"bfff16aa-7646-43a4-b51a-e96de425fc88\\\">\\n<p class=\\\"drop-cap\\\">어제의 고난은 지나갔고, 내일을 위해 정해진 것은 아직 오지 않았습니다. 우리가 하루하루 주님과 함께 살아갈 수 있다면 얼마나 좋을까요? 이 이야기는 한 우화를 떠올리게 합니다. 한 아버지가 어린아이에게 큰 장작더미를 옮기라고 했습니다. 아이는 해 보았지만 힘에 부쳐 들어 올릴 수 없었습니다. 그러자 아버지는 묶음 끈을 풀고 “한 번에 장작 하나씩 옮기렴”이라고 말했습니다. 아이는 그렇게 쉽게 하나씩 옮겼고, 마침내 장작더미를 모두 치웠습니다.</p>\\n<figure>\\n  <img src=\\\"/images/articles/bfff16aa-7646-43a4-b51a-e96de425fc88-1.jpg\\\" alt=\\\"장작 묶음을 나르는 젊은이 곁에 선 노인\\\">\\n</figure>\\n<p>이와 같이 한 달이나 한 해 동안의 근심은 한꺼번에 닥친다면 우리에게 너무 버거울 테지만, 지혜롭고 은혜로우신 주님께서는 그것을 하루하루의 몫으로 나누어 주십니다. 말하자면 우리는 날마다 장작 하나씩 옮기면 됩니다. 그러나 우리는 종종 하루 종일 장작을 옮기고도 밤이 되어 그것을 내려놓지 <em>못하거나</em>, 내려놓으려 <em>하지 않습니다</em>. 그리고 정해진 때가 한참 남았는데도 앞으로 올 날이나 몇 주 동안 맡겨질 장작까지 집어 듭니다. 그러니 우리가 “아, 짐이 참 무겁구나!” “아, 얼마나 지치는가!”라고 말하는 것도 놀랄 일이 아닙니다. 언젠가 모든 짐을 내려놓고 죄와 슬픔과 근심에 영원히 작별을 고할 날이 오기를 바랍니다.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"장작 하나씩\"}",
+    "content_bytes": 1821,
+    "content_evidence_truncated": false,
+    "content_sha256": "0ad579e3bc7dcb99eb9fbe59295122ae93c41e5734a5c5c742009628ba4c9f92",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 567,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 62,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1208,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1205,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1775
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

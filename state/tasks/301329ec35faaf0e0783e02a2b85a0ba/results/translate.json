@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5eb742ab-6f1f-4107-a01e-09b220412a82",
+    "response_id": "chatcmpl-ErLwFJ4FiDpd6WaqhBx8ZflmbbK6E",
+    "usage": {
+      "completion_tokens": 474,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 67,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1165,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1162,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1639
+    }
+  },
+  "received_at": "2026-12-04T12:33:55+00:00",
+  "result": {
+    "html": "<article data-article-id=\"7a286672-8be3-4e14-a9ca-f1780d9845b6\">\n<figure>\n  <img src=\"/images/articles/7a286672-8be3-4e14-a9ca-f1780d9845b6-1.jpg\" alt=\"Un homme marche avec un bâton, courbé sous un lourd fardeau\">\n</figure>\n<p class=\"poem\"><strong>Je vois quelqu’un qui se courbe<br>Sous un lourd fardeau<br>Tant de « pourquoi » et de « comment »<br>Sont cachés dans ce poids<br>Chaque jour, le poids s’alourdit<br>Le dos se courbe davantage<br>Désespéré, abattu,<br>Le cœur en est déchiré !</strong></p>\n<p class=\"poem\"><strong>Mais des mains tendues attendent<br>Au fil de chaque jour chargé<br>Une voix murmurante supplie<br>Sur son chemin assombri<br>Dépose ton fardeau, mon cher<br>Remets-le simplement entre Mes mains<br>Alors tu pourras marcher droit<br>Et voir plus clairement Ma voie !</strong></p>\n<p class=\"poem\"><strong>Oh, transforme ces « pourquoi » et ces « comment »<br>Et que la volonté de Dieu s’accomplisse<br>Car, mon enfant, quand on les dépose,<br>La moitié du combat est gagnée<br>Le fardeau est tellement plus léger<br>Le chemin devant soi plus facile<br>Quand Dieu porte à tes côtés<br>Ce lourd fardeau de plomb écrasant !</strong></p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": "Je vois quelqu’un qui se courbe"
+  }
+}

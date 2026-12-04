@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:34:01+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"f957067f-a69c-4321-a3cd-b28fe861eb40\\\">\\n  <p class=\\\"poem\\\">Este homem é um homem de contrastes!<br>\\n    Para Judá, Ele é um leão,<br>\\n    E, no entanto, Ele é o Cordeiro de Deus.<br>\\n    Ele é um Cordeiro,<br>\\n    E, no entanto, também é o Bom Pastor.<br>\\n    Pagou tributo,<br>\\n    E, no entanto, é um Rei.<br>\\n    Ele é Rei dos reis,<br>\\n    E, no entanto, veio para servir e morrer.</p>\\n  <p class=\\\"poem\\\">Este homem é um homem de verdadeiros contrastes!<br>\\n    Ele é o Pão da Vida,<br>\\n    E, no entanto, sentiu fome no deserto.<br>\\n    Ele é a água da vida,<br>\\n    E, no entanto, teve sede na cruz.<br>\\n    Ele é a fonte da vida,<br>\\n    E, no entanto, também é uma rocha.<br>\\n    Não tem onde reclinar a cabeça,<br>\\n    E, no entanto, é o nosso descanso e o nosso refúgio.<br>\\n    Foi chamado de diabo,<br>\\n    E, no entanto, expulsa demónios.<br>\\n    Ele orou,<br>\\n    E, no entanto, ouve as nossas orações.</p>\\n  <p class=\\\"poem\\\">Este homem é um homem de contrastes verdadeiros!<br>\\n    O humilde carpinteiro de Nazaré,<br>\\n    E, no entanto, o Grande Arquiteto do universo.<br>\\n    Foi vendido por trinta moedas de prata,<br>\\n    E, no entanto, redime os pecadores.<br>\\n    Chorou,<br>\\n    E, no entanto, enxuga as nossas lágrimas.<br>\\n    Morreu,<br>\\n    E, no entanto, destruiu a morte.</p>\\n  <p class=\\\"poem\\\">Este homem, sim! um homem de contrastes eternos!<br>\\n    E assim o Filho de Deus<br>\\n    É também o Filho do homem.<br>\\n    O Filho de Deus eternamente justo,<br>\\n    E, no entanto, morto como criminoso pelos homens.<br>\\n    Mas, como Deus não é homem,<br>\\n    E o homem não é Deus,<br>\\n    Os contrastes em Jesus<br>\\n    significam a unidade de Deus e do homem.</p>\\n  <p>~Por um ganês desconhecido</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Jesus\"}",
+    "content_bytes": 1904,
+    "content_evidence_truncated": false,
+    "content_sha256": "8afeb042892fb1ca9b079416e374c79eebd2cca2e5141ff8a83563bd7dec1c00",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 782,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 152,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1359,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1356,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2141
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

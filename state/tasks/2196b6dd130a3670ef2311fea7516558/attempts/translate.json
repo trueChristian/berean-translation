@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:33:49+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"6fb626a6-774a-43be-8268-918f4adcaffc\\\">\\n  <p class=\\\"poem\\\">تم کہتے ہو کہ تم آزاد ہو؛<br>مگر تم بندھے ہو<br>لذت کے ساتھ،<br>نفرت کے ساتھ،<br>اپنے ہم عمروں کی رائے کے ساتھ۔</p>\\n  <p class=\\\"poem\\\">میں کہتا ہوں کہ میں بندھا ہوں؛<br>مگر میں آزاد ہوں<br>خدمت کے لیے،<br>محبت کے لیے،<br>اپنے خدا کی مرضی کے آگے سرِ تسلیم خم کرنے کے لیے۔</p>\\n  <p class=\\\"poem\\\">اور اپنی اس پابند آزادی میں،<br>میں کہیں زیادہ آزاد ہوں<br>تم سے،<br>تمہاری آزاد بندگی میں۔</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"واقعی آزاد\"}",
+    "content_bytes": 804,
+    "content_evidence_truncated": false,
+    "content_sha256": "de6dc312454ed8a91471780df996a007cd8dcf9d5f69314d1fdf7c8072f6e884",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 326,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 93,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1005,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1331
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

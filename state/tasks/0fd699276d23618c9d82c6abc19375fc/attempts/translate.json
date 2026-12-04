@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:33:41+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"6fb626a6-774a-43be-8268-918f4adcaffc\\\">\\n  <p class=\\\"poem\\\">Je zegt dat je vrij bent;<br>toch ben je gebonden<br>aan genot,<br>aan haat,<br>aan de meningen van je leeftijdgenoten.</p>\\n  <p class=\\\"poem\\\">Ik zeg dat ik gebonden ben;<br>toch ben ik vrij<br>om te dienen,<br>om lief te hebben,<br>om me te onderwerpen aan de wil van mijn God.</p>\\n  <p class=\\\"poem\\\">En in deze gebonden vrijheid<br>ben ik veel vrijer<br>dan jij bent<br>in je bevrijde gebondenheid.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Werkelijk vrij\"}",
+    "content_bytes": 577,
+    "content_evidence_truncated": false,
+    "content_sha256": "723893dc231c2d0ee9a9acd2b6c14a50c1a83828d724ba69f0464fdf4a2d03d4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 200,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 997,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1197
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

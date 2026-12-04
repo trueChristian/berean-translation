@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "22a3ba05-4f99-4515-929e-eb733f338dad",
+    "response_id": "chatcmpl-ErLwqN9ND2uGyD8oWmX8rzsP1qcGz",
+    "usage": {
+      "completion_tokens": 200,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1009,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1209
+    }
+  },
+  "received_at": "2026-12-04T12:34:00+00:00",
+  "result": {
+    "html": "<article data-article-id=\"6fb626a6-774a-43be-8268-918f4adcaffc\">\n  <p class=\"poem\">Du sier at du er fri;<br>Likevel er du bundet<br>Til nytelse,<br>Til hat,<br>Til jevnaldrendes meninger.</p>\n  <p class=\"poem\">Jeg sier at jeg er bundet;<br>Likevel er jeg fri<br>Til tjeneste,<br>Til kjærlighet,<br>Til å underordne meg Guds vilje.</p>\n  <p class=\"poem\">Og i denne min bundne frihet<br>Er jeg langt friere<br>Enn du er<br>I ditt frigjorte slaveri.</p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": "Virkelig fri"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:33:47+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"7a286672-8be3-4e14-a9ca-f1780d9845b6\\\">\\n<figure>\\n  <img src=\\\"/images/articles/7a286672-8be3-4e14-a9ca-f1780d9845b6-1.jpg\\\" alt=\\\"’n Man wat met ’n staf loop terwyl hy onder ’n swaar vrag buk\\\">\\n</figure>\\n<p class=\\\"poem\\\"><strong>Ek sien iemand vooroor buig<br>Onder ’n swaar vrag<br>So baie “waaroms” en “hoekom”<br>Is in dié las gepak<br>Elke dag word die gewig groter<br>Die rug al krommer gebuig<br>Wanhopig en mismoedig<br>Is die hart daarbinne stukkend!</strong></p>\\n<p class=\\\"poem\\\"><strong>Maar uitgestrekte hande wag<br>In elke dag vol las<br>’n Fluisterstem pleit<br>Op sy donker pad<br>Gee jou las af, geliefde<br>Gee dit net vir My<br>Dan kan jy regop loop<br>My weg duideliker sien!</strong></p>\\n<p class=\\\"poem\\\"><strong>O, verander die “waaroms” en “hoekom”<br>En laat God se wil geskied<br>Want kind, wanneer hulle opgelig word<br>Is die helfte van die stryd reeds gewen<br>Die vrag is soveel ligter<br>Die pad vorentoe gladder<br>Wanneer God langs jou die vrag dra<br>Daardie verpletterende loodlas!</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Ek sien iemand vooroor buig\"}",
+    "content_bytes": 1185,
+    "content_evidence_truncated": false,
+    "content_sha256": "d77b1da92164ca81568de84041755fa7aee44017356222ce2e9ac337badcdb9f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 528,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 125,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1166,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1163,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1694
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

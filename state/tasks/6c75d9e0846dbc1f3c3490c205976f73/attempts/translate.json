@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:34:23+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"f957067f-a69c-4321-a3cd-b28fe861eb40\\\">\\n  <p class=\\\"poem\\\">Quest’uomo è un uomo di contrasti!<br>\\n    Per Giuda è un leone,<br>\\n    eppure è l’Agnello di Dio.<br>\\n    È un agnello,<br>\\n    eppure è anche il Buon Pastore.<br>\\n    Pagò il tributo,<br>\\n    eppure è un Re.<br>\\n    È il Re dei re,<br>\\n    eppure venne per servire e morire.</p>\\n  <p class=\\\"poem\\\">Quest’uomo è un uomo dai veri contrasti!<br>\\n    È il Pane della vita,<br>\\n    eppure ebbe fame nel deserto.<br>\\n    È l’acqua della vita,<br>\\n    eppure ebbe sete sulla croce.<br>\\n    È la sorgente della vita,<br>\\n    eppure è anche una roccia.<br>\\n    Non ha un luogo dove posare il capo,<br>\\n    eppure è il nostro riposo e il nostro rifugio.<br>\\n    Fu chiamato demonio,<br>\\n    eppure scaccia i demoni.<br>\\n    Pregò,<br>\\n    eppure ascolta le nostre preghiere.</p>\\n  <p class=\\\"poem\\\">Quest’uomo è un uomo dai veri contrasti!<br>\\n    L’umile carpentiere di Nazaret,<br>\\n    eppure il Grande Architetto dell’universo.<br>\\n    Fu venduto per trenta monete d’argento,<br>\\n    eppure redime i peccatori.<br>\\n    Pianse,<br>\\n    eppure asciuga le nostre lacrime.<br>\\n    Morì,<br>\\n    eppure distrusse la morte.</p>\\n  <p class=\\\"poem\\\">Quest’uomo, sì! un uomo dai contrasti eterni!<br>\\n    E così il Figlio di Dio<br>\\n    è anche il Figlio dell’uomo.<br>\\n    L’eternamente giusto Figlio di Dio,<br>\\n    eppure ucciso dagli uomini come un criminale.<br>\\n    Ma come Dio non è un uomo,<br>\\n    e l’uomo non è Dio,<br>\\n    i contrasti in Gesù<br>\\n    significano l’unità di Dio e dell’uomo.</p>\\n  <p>~Di un ghanese sconosciuto</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Gesù\"}",
+    "content_bytes": 1782,
+    "content_evidence_truncated": false,
+    "content_sha256": "40091dac8f63a1d1483f30de1d58152bf3e7ac5fc173e6707ddadcfc3417917a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 743,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 112,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1350,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1347,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2093
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

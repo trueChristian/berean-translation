@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:34:08+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"0d0d5884-baa0-4a6d-8bd6-e68853060e6e\\\">\\n  <figure><img src=\\\"/images/articles/0d0d5884-baa0-4a6d-8bd6-e68853060e6e-1.jpg\\\" alt=\\\"خدا پر بھروسا کے عنوان سے جیریمیا اسٹمپ کا شیٹ میوزک اور پانچ بند۔\\\"></figure>\\n  <p>جیریمیا اسٹمپ اپنے والدین، ڈین اور ویرا اسٹمپ، اور اپنے چھ بہن بھائیوں کے ساتھ ڈینور، پنسلوانیا کے قریب رہتے ہیں۔ اس گیت کی ابتدا کے بارے میں (جو پہلے نظم کے طور پر لکھا گیا تھا، لیکن الفاظ میں کچھ معمولی تبدیلیوں کے ساتھ اس کی دھن بنائی گئی)، جیریمیا لکھتے ہیں:</p>\\n  <blockquote><p>اس وقت ہمارا کلیسیا کچھ مشکلات سے گزر رہا تھا، اور مجھے محسوس ہوتا تھا کہ میں اس کے بیچ میں پھنس گیا ہوں؛ مختلف آرا اور خیالات کی وجہ سے اکثر الجھن میں پڑ جاتا تھا۔ اگرچہ دل شکستہ تھا، یہ الفاظ میرے دل سے نکلے، کیونکہ میں جانتا تھا کہ میں ایک ہمہ دان، کبھی ناکام نہ ہونے والے باپ کی طرف رجوع کر سکتا ہوں اور خدا پر پورا بھروسا رکھ سکتا ہوں۔</p></blockquote>\\n  <p>ہاں، خدا کے لوگ اپنی آزمائشوں کے دوران بھی گاتے رہتے ہیں!</p>\\n  <figure><img src=\\\"/images/articles/0d0d5884-baa0-4a6d-8bd6-e68853060e6e-2.jpg\\\" alt=\\\"جیریمیا اسٹمپ پتھر کی دیوار کے سامنے بیٹھے ہوئے۔\\\"></figure>\\n</article>\\n\",\"section\":\"خدا کے لوگ گاتے رہتے ہیں\",\"subtitle\":null,\"title\":\"خدا پر بھروسا\"}",
+    "content_bytes": 1845,
+    "content_evidence_truncated": false,
+    "content_sha256": "d598a77be9957b2479c65d228989fe7563f7eef3fe877f517786f4b4bfac3365",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 445,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1191,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1188,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1636
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

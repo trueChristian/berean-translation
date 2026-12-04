@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:33:48+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"47fc224f-59d6-491f-83f9-bfd6a435bfe1\\\">\\n<p>Conta-se uma bela lenda sobre um menino que era o primogênito de uma família no Egito, quando o anjo destruidor percorreu aquela terra; por isso, ele teria sido vítima naquela noite se o sangue protetor não tivesse sido aspergido nos umbrais da casa de seu pai. A ordem era que os primogênitos fossem mortos em todo o Egito. Esse menino estava doente e sabia que a morte o levaria, e que poderia ser vítima daquela ordem. Perguntou ao pai se o sangue havia sido aspergido nos umbrais. O pai disse que sim, que havia mandado fazer isso. O menino perguntou se ele o tinha visto ali. O pai disse que não, mas que não tinha dúvida de que isso havia sido feito. Ele vira o cordeiro ser morto e dissera ao servo que cuidasse disso. Mas o menino não ficou satisfeito: pediu ao pai que fosse verificar e insistiu para que o pegasse nos braços e o levasse até a porta para ver. Descobriram que o servo, de fato, havia se esquecido de pôr o sangue nos umbrais! O menino ficou exposto à morte até que encontraram o sangue e o aspergiram nos umbrais; então, ficou a salvo. Certifique-se de que você está a salvo em Cristo!</p>\\n<figure>\\n  <img src=\\\"/images/articles/47fc224f-59d6-491f-83f9-bfd6a435bfe1-1.jpg\\\" alt=\\\"Um homem aplicando uma substância na parte superior de uma entrada\\\">\\n</figure>\\n<blockquote><p><em>“O sangue será para vocês um sinal nas casas em que estiverem. Quando eu vir o sangue, passarei por vocês, e a praga não os atingirá para destruí-los, quando eu ferir a terra do Egito (Êxodo 12:13).”</em></p></blockquote>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Há SANGUE nos umbrais?\"}",
+    "content_bytes": 1720,
+    "content_evidence_truncated": false,
+    "content_sha256": "04252962dcd7db4bf40847e2f4c7c99b8fdbab0791dcdb2d0ff820e28cee52bb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 592,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 101,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1272,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1269,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1864
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

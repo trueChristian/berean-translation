@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:34:08+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b0a77b5a-bb21-41df-a1f9-1f3feba16a5a\\\">\\n<p class=\\\"drop-cap\\\">Siku moja, Johnny mdogo na dada yake walikuwa wakipita kwenye handaki refu na jembamba. Kampuni ya reli ilikuwa imechimba maficho madogo hapa na pale ndani ya handaki, ili mtu yeyote akikwama humo treni inapopita, aweze kujiokoa.</p>\\n<p>Baada ya mvulana na msichana hawa wadogo kupita umbali fulani ndani ya handaki, walisikia treni ikija. Mwanzoni waliogopa, lakini dada yake alimwekea tu mdogo wake katika maficho moja, naye akaharakisha kujificha katika jingine. Treni ilikuja kwa kishindo, na ilipopita, dada yake akapaza sauti, “Johnny, jikaze karibu na mwamba!” nao wakawa salama.</p>\\n<figure>\\n  <img src=\\\"/images/articles/b0a77b5a-bb21-41df-a1f9-1f3feba16a5a-1.jpg\\\" alt=\\\"Treni ikitoka kwenye handaki la mlima, pamoja na picha ndogo inayoonyesha ndani ya handaki\\\">\\n</figure>\\n<p>“Mwamba wa Zama” unaweza kupigwa na dhoruba na mawimbi ya taabu, lakini “jikazeni karibu na mwamba,” enyi Wakristo, na yote yatakuwa sawa. Mawimbi hayamgusi Mkristo; amehifadhiwa na Mwamba “ulio juu kuliko mimi,” na Yeye aliye mkono wenye nguvu, Mwokozi aliye hodari na aliye tayari kuokoa.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Jikazeni Karibu na Mwamba\"}",
+    "content_bytes": 1285,
+    "content_evidence_truncated": false,
+    "content_sha256": "0e42dd0e7a770932b65da924aec9f549f253c97fe76f9d8235794abcb88e4c30",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 420,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1146,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1143,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1566
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

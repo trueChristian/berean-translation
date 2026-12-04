@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8105a9b5-bbe3-4cd1-98c5-f7fb44f87a7c",
+    "response_id": "chatcmpl-ErLzPsobvnI8cFeLzlPNN6WXiuz1h",
+    "usage": {
+      "completion_tokens": 202,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 999,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1201
+    }
+  },
+  "received_at": "2026-12-04T12:34:31+00:00",
+  "result": {
+    "html": "<article data-article-id=\"6fb626a6-774a-43be-8268-918f4adcaffc\">\n  <p class=\"poem\">Tu dis que tu es libre ;<br>Pourtant, tu es lié<br>Au plaisir,<br>À la haine,<br>À l’opinion de tes pairs.</p>\n  <p class=\"poem\">Je dis que je suis lié ;<br>Pourtant, je suis libre<br>Pour servir,<br>Pour aimer,<br>Pour me soumettre à la volonté de mon Dieu.</p>\n  <p class=\"poem\">Et dans cette liberté qui me lie,<br>Je suis bien plus libre<br>Que tu ne l’es<br>Dans ta servitude affranchie.</p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": "Vraiment libre"
+  }
+}

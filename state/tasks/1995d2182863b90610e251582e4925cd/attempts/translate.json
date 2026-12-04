@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:33:46+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"0d0d5884-baa0-4a6d-8bd6-e68853060e6e\\\">\\n  <figure><img src=\\\"/images/articles/0d0d5884-baa0-4a6d-8bd6-e68853060e6e-1.jpg\\\" alt=\\\"نوتة موسيقية وخمسة أبيات من ترنيمة «الثقة بالله» لجيرميا ستَمب.\\\"></figure>\\n  <p>يعيش جيرميا ستَمب بالقرب من دنفر في بنسلفانيا مع والديه دين وفيرا ستَمب وإخوته الستة. وعن نشأة هذه الترنيمة (التي كُتبت في الأصل قصيدةً، ثم وُضعت لها ألحان مع إدخال بعض التغييرات الطفيفة على كلماتها)، يكتب جيرميا:</p>\\n  <blockquote><p>في ذلك الوقت، كانت كنيستنا تمر ببعض الصعوبات، وكنت أشعر بأنني عالق في خضمها، وكثيرًا ما كنت أشعر بالحيرة بسبب اختلاف الآراء والأفكار. وعلى الرغم من الإحباط، خرجت هذه الكلمات إلى النور، إذ كنت أعلم أنني أستطيع أن أستند إلى أبٍ عليمٍ بكل شيء لا يخفق، وأن أثق بالله ثقةً كاملة.</p></blockquote>\\n  <p>نعم، يواصل شعب الله الترنيم في خضم تجاربهم!</p>\\n  <figure><img src=\\\"/images/articles/0d0d5884-baa0-4a6d-8bd6-e68853060e6e-2.jpg\\\" alt=\\\"جيرميا ستَمب جالسًا أمام جدار حجري.\\\"></figure>\\n</article>\\n\",\"section\":\"شعب الله يواصل الترنيم\",\"subtitle\":null,\"title\":\"الثقة بالله\"}",
+    "content_bytes": 1597,
+    "content_evidence_truncated": false,
+    "content_sha256": "942f1960aa0ce362aa356c72e065ed0b1994d1da83f205b34a4570de971757b0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 425,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1188,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1185,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1613
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

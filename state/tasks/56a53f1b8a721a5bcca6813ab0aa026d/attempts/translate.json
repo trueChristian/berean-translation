@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:34:13+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"1c6bc9f7-00f7-490f-8b4e-97310b31eb9e\\\">\\n  <figure><img src=\\\"/images/articles/1c6bc9f7-00f7-490f-8b4e-97310b31eb9e-1.jpg\\\" alt=\\\"Mabaharia wakiwa kwenye kamba za mlingoti na sitaha ya meli.\\\"></figure>\\n  <p class=\\\"poem\\\">Lo, Kikosi hicho! Kikosi kinachoendesha<br>Meli hiyo ya kutisha, safari yake ikivuka<br>Kutoka duniani hadi mbinguni, bahari ya wakati,<br>Kikosi kilichochaguliwa, Meli ya fahari.</p>\\n  <p class=\\\"poem\\\">Kikosi kisicho kama vikosi vingine, ndani ya<br>Meli isiyo kama meli nyingine; Bwana<br>Na Nahodha, akiwa amesimama kwenye usukani,<br>Ni Kristo Mwenyewe. Kumzunguka wanapiga magoti</p>\\n  <p class=\\\"poem\\\">Wahudumu wenye kumwabudu. Watakufa, wataishi,<br>Jasho lao, taabu na machozi watatoa<br>Ili tu wapate nafasi ya kuiendesha Meli Yake<br>Katika safari hii ya mbinguni, isiyokoma!</p>\\n  <p class=\\\"poem\\\">Ni watu jasiri, vijana kwa wazee;<br>Uaminifu kamili umewapa ujasiri,<br>Kutoka kila taifa, wamekuja kutumikia<br>Kwa mikono na nguvu, moyo na ujasiri,</p>\\n  <p class=\\\"poem\\\">Hawakimbii hatari, hawaogopi;<br>Imani yao imara, dhamira yao wazi;<br>Wito na kujitoa kwao ni thabiti,<br>Mioyo na nia zao zote ni safi</p>\\n  <p class=\\\"poem\\\">Katika utulivu, tufani na usiku wa kutisha,<br>Mabaharia wa zamani, mashujaa wa mapambano—<br>Mabaharia wapya, wakifanya wawezalo—<br>Wote ni wanafunzi tu wa Yule Mtu</p>\\n  <p class=\\\"poem\\\">Anayeiongoza Meli. Si watu mashuhuri,<br>Si tabaka teule lenye ustadi na jina,<br>Wala viongozi wa kanisa wenye majivuno, waliovalia<br>Vazi la utakatifu wa kujifanya;</p>\\n  <p class=\\\"poem\\\">Hakuna mavazi yaliyokunjwa kwa wanga kupita kiasi, wala akili kubwa mno,<br>Kiasi cha kushindwa kuinama na kumwinua mwenzao aliyeanguka,<br>Au kutumbukia katika mawimbi yenye giza<br>Ili kuokoa uhai wa mwenye dhambi anayekufa.</p>\\n  <p class=\\\"poem\\\">Hadhi yao ya tabaka la juu, fahari yao,<br>Yote ya zamani wameyaweka kando,<br>Lo, Kikosi cha ajabu! Kikosi kisichotarajiwa,<br>Kila mmoja wa kipekee, lakini kila mmoja mwaminifu;</p>\\n  <p class=\\\"poem\\\">Wa asili, wa kweli, wameumbwa<br>Kwa nafasi yake mwenyewe (hakuna anayeigiza),<br>Hawageuki kutoka mpango wa Mwelekezi,<br>Kielelezo chao pekee ni Yule Mtu!</p>\\n  <p class=\\\"poem\\\">Kwa ajili yao Alijitahidi, akateseka, akamwaga damu,<br>Sasa wangemwaga tone lao la mwisho la damu<br>Kwa ajili Yake. Katika hili, katika hili pekee<br>Watu hawa wa aina mbalimbali wanaunganishwa ...</p>\\n  <p class=\\\"poem\\\">Wanajua Nahodha wao! Maisha ya ajabu!<br>Wamekombolewa; hakuna tufani wala taabu<br>Vinavyoweza kuua furaha yao. Wamewekwa huru, wamefanywa wapya,<br>Lo, Kikosi cha namna mbalimbali, chenye furaha!</p>\\n  <p class=\\\"poem\\\">Upendo ndio kauli mbiu kwenye sitaha;<br>Kwa upendo huwafikia waliovunjikiwa na meli<br>Za meli nyingine zilizopotea karibu nao,<br>Na nafsi zilizotupwa huku na huku na mawimbi.</p>\\n  <p class=\\\"poem\\\">Kwa mioyo iliyo laini kama ya Bwana wao<br>Hukabiliana na adui na kuchomoa panga zao<br>Na kuyafanya majeshi ya kuzimu yarudi nyuma.<br>Upendo usiowahi kushindwa.</p>\\n  <p class=\\\"poem\\\">Wanapenda sana kiasi kwamba upendo hufurika,<br>Hakuna furaha kubwa zaidi anayojua mwenzao wa Kikosi<br>Kuliko mtu anayezama kuokolewa salama<br>Kutoka vilindi vya mawimbi ya dhambi,</p>\\n  <p class=\\\"poem\\\">Apata furaha na uzima mpya wa milele,<br>Na ushirika miongoni mwa Kikosi.</p>\\n  <p>—James Troyer<br>—Santiago, Costa Rica</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Lo, Kikosi Hicho cha Aina Mbalimbali!\"}",
+    "content_bytes": 3514,
+    "content_evidence_truncated": false,
+    "content_sha256": "8e2ce1189714a87b3019d36e2ded16f778f794e93bca0a824a2477bcd071237b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1384,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 158,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1755,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1752,
+        "cached_tokens": 0
+      },
+      "total_tokens": 3139
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

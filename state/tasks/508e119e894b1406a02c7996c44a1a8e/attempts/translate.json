@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:34:09+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"7a286672-8be3-4e14-a9ca-f1780d9845b6\\\">\\n<figure>\\n  <img src=\\\"/images/articles/7a286672-8be3-4e14-a9ca-f1780d9845b6-1.jpg\\\" alt=\\\"En man går med en stav, böjd under en tung börda\\\">\\n</figure>\\n<p class=\\\"poem\\\"><strong>Jag ser en människa böjd<br>Under en tung börda<br>Så många ”varför” och ”hur kommer det sig”<br>Ryms i den bördan<br>För varje dag blir vikten större<br>Ryggen böjs allt mer<br>Förtvivlad och modlös<br>Brister hjärtat därinne!</strong></p>\\n<p class=\\\"poem\\\"><strong>Men utsträckta händer väntar<br>Varje dag då bördan tynger<br>En viskande röst vädjar<br>På hans mörka väg<br>Lägg ifrån dig din börda, kära du<br>Ge den bara till mig<br>Då kan du gå rakryggad<br>Och tydligare se min väg!</strong></p>\\n<p class=\\\"poem\\\"><strong>Åh, byt ut ”varför” och ”hur kommer det sig”<br>Och låt Guds vilja ske<br>För kära barn, när de lyfts bort<br>Är halva striden vunnen<br>Bördan blir så mycket lättare<br>Stigen framför dig jämnare<br>När Gud bär den vid din sida<br>Den blytunga bördan!</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Jag ser en människa böjd\"}",
+    "content_bytes": 1203,
+    "content_evidence_truncated": false,
+    "content_sha256": "85cba80d23a4e406ccca6cb711fdaf8caebb471c4b9bbc78c2f2f146713a28e5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 484,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 74,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1164,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1161,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1648
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

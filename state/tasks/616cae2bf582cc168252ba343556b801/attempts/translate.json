@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:34:18+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"0d0d5884-baa0-4a6d-8bd6-e68853060e6e\\\">\\n  <figure><img src=\\\"/images/articles/0d0d5884-baa0-4a6d-8bd6-e68853060e6e-1.jpg\\\" alt=\\\"Karatasi ya muziki na beti tano za ‘Mtumaini Mungu’ zilizoandikwa na Jeremiah Stump.\\\"></figure>\\n  <p>Jeremiah Stump anaishi karibu na Denver, Pennsylvania, pamoja na wazazi wake Dean na Vera Stump na ndugu zake sita. Kuhusu kuzaliwa kwa wimbo huu (ambao hapo awali uliandikwa kama shairi, lakini ukawekewa muziki huku maneno yakibadilishwa kidogo), Jeremiah anaandika:</p>\\n  <blockquote><p>Wakati huo, kanisa letu lilikuwa likipitia matatizo fulani, nami nilihisi nimeshikwa katikati yake, mara nyingi nikichanganyikiwa na maoni na mawazo tofauti. Ingawa nilivunjika moyo, maneno haya yalijitokeza, kwa kuwa nilijua ningeweza kumtegemea Baba ajuaye yote, asiyeshindwa kamwe, na kumtumaini Mungu kikamilifu.</p></blockquote>\\n  <p>Naam, watu wa Mungu wanaendelea kuimba katikati ya majaribu yao!</p>\\n  <figure><img src=\\\"/images/articles/0d0d5884-baa0-4a6d-8bd6-e68853060e6e-2.jpg\\\" alt=\\\"Jeremiah Stump akiwa ameketi mbele ya ukuta wa mawe.\\\"></figure>\\n</article>\\n\",\"section\":\"Watu wa Mungu Wanaendelea Kuimba\",\"subtitle\":null,\"title\":\"Mtumaini Mungu\"}",
+    "content_bytes": 1228,
+    "content_evidence_truncated": false,
+    "content_sha256": "57689340b316b0d9f87dadfa24fc75dbe328011e2c56052f9fbafa46334a8396",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 416,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1186,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1183,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1602
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

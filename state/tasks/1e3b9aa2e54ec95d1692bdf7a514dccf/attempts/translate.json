@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:33:48+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"ba84cac6-413c-49f5-a229-d74ed4913f69\\\">\\n  <p class=\\\"poem\\\">Loo, kwa nini niko hapa, mahali hapa pa taabu,<br />\\nWakati wengine wameingia nchi ya wenye heri?<br />\\nNjia ya Mungu ya wokovu ilihubiriwa kwa watu;<br />\\nNiliisikia na kuisikia, tena na tena.</p>\\n  <p class=\\\"poem\\\">Kwa nini sikusikiliza na kuacha dhambi yangu,<br />\\nNa kuufungua moyo wangu na kumruhusu Yesu aingie?<br />\\nNiliiuza nafsi yangu kwa anasa za dunia zisizo na maana;<br />\\nNjia niliyoichagua imenileta kuzimu.</p>\\n  <p class=\\\"poem\\\">Natamani ningekuwa naota, lakini la, ni kweli.<br />\\nNilikuwa nimesikia na kujua njia ya kuokolewa;<br />\\nMaisha yangu duniani yalipita haraka mno,<br />\\nSikuwaza sana kuhusu siku ambayo ningekufa.</p>\\n  <p class=\\\"poem\\\">Roho Mtakatifu wa Mungu alipokuwa akinisihi,<br />\\nNiliufanya moyo wangu kuwa mgumu na nikakataa ombi Lake.<br />\\nNjia ya dhambi, njia pana,<br />\\nNiliichagua na nikatembea humo hadi nilipokufa.</p>\\n  <p class=\\\"poem\\\">Sasa, milele, lazima niishi mahali hapa.<br />\\nLaiti ningeweza kufuta kutoka akilini mwangu<br />\\nMawazo ya maisha yangu ya zamani yanayonisumbua sana.<br />\\nLoo, ni wapi pa kujificha ninapoweza kwenda?</p>\\n  <p class=\\\"poem\\\">Mateso haya, maumivu haya, nitawezaje kuyavumilia kwa muda gani?<br />\\nHaya yalipangwa kwa ajili ya Shetani na mashetani pekee.<br />\\nKimbilio la Mungu ni Yesu, Yeye niliyemkataa;<br />\\nAlitoa wokovu, lakini nilimwacha.</p>\\n  <p class=\\\"poem\\\">Laiti ningeweza kuwaonya ndugu na dada zangu.<br />\\nIngekuwa afadhali zaidi kama nisingezaliwa.<br />\\nGharama nitakayolipa ni ya kutisha mno kueleza;<br />\\nMaisha yangu bila Mungu yaliniongoza moja kwa moja kuzimu.</p>\\n  <p class=\\\"poem\\\">Loo, nafsi isiyo na Kristo, je, maneno haya yatakuwa kilio chako?<br />\\nNeno la Mungu latangaza wazi kwamba watu wote lazima wafe.<br />\\nIkimbie kuzimu na vitisho vyake, loo, ukiwa bado na nafasi!<br />\\nBasi, njoo kwa Mwokozi; atakuokoa leo!</p>\\n  <figure><img src=\\\"/images/articles/ba84cac6-413c-49f5-a229-d74ed4913f69-1.jpg\\\" alt=\\\"Miali ya moto ya manjano angavu na ya rangi ya chungwa dhidi ya mandhari yenye giza.\\\" /></figure>\\n</article>\\n\",\"section\":\"Shairi\",\"subtitle\":null,\"title\":\"Sauti kutoka Kuzimu\"}",
+    "content_bytes": 2244,
+    "content_evidence_truncated": false,
+    "content_sha256": "6fd31f0220324347ddcbf3d99d85d788294feffbeae8acdfa22498211007d0e4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1006,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 222,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1463,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1460,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2469
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

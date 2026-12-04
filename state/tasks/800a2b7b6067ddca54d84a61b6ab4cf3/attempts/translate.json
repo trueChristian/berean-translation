@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:34:32+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"0d0d5884-baa0-4a6d-8bd6-e68853060e6e\\\">\\n  <figure><img src=\\\"/images/articles/0d0d5884-baa0-4a6d-8bd6-e68853060e6e-1.jpg\\\" alt=\\\"Partitura e cinco estrofes de ‘Confia em Deus’, de Jeremiah Stump.\\\"></figure>\\n  <p>Jeremiah Stump mora perto de Denver, na Pensilvânia, com seus pais, Dean e Vera Stump, e seus seis irmãos. Sobre o nascimento desta canção (que foi originalmente escrita como um poema, mas recebeu uma melodia com algumas pequenas alterações na letra), Jeremiah escreve:</p>\\n  <blockquote><p>Na época, nossa igreja estava passando por algumas dificuldades, e eu me sentia envolvido em meio a tudo isso, muitas vezes confuso com as diferentes opiniões e ideias. Embora desanimado, estas palavras surgiram, pois eu sabia que poderia contar com um Pai onisciente e infalível e confiar plenamente em Deus.</p></blockquote>\\n  <p>Sim, o povo de Deus continua cantando em meio às suas provações!</p>\\n  <figure><img src=\\\"/images/articles/0d0d5884-baa0-4a6d-8bd6-e68853060e6e-2.jpg\\\" alt=\\\"Jeremiah Stump sentado diante de um muro de pedra.\\\"></figure>\\n</article>\\n\",\"section\":\"O povo de Deus continua cantando\",\"subtitle\":null,\"title\":\"Confia em Deus\"}",
+    "content_bytes": 1215,
+    "content_evidence_truncated": false,
+    "content_sha256": "541a54188a18fcdd7382da47adc9608bb5204f76469d4c4fa8eb0202f80e0c5a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 363,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1192,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1189,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1555
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

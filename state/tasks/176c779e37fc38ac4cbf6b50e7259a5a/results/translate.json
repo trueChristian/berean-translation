@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "92c88414-8069-47cd-95b3-7d363d79641d",
+    "response_id": "chatcmpl-ErLwpwpuRB8pzBv87gmMgsKzulbJZ",
+    "usage": {
+      "completion_tokens": 200,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 997,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1197
+    }
+  },
+  "received_at": "2026-12-04T12:33:44+00:00",
+  "result": {
+    "html": "<article data-article-id=\"6fb626a6-774a-43be-8268-918f4adcaffc\">\n  <p class=\"poem\">Dici di essere libero;<br>Eppure sei schiavo<br>Del piacere,<br> Dell’odio,<br>Delle opinioni dei tuoi pari.</p>\n  <p class=\"poem\">Dico di essere schiavo;<br>Eppure sono libero<br>Per servire,<br>Per amare,<br>Per sottomettermi alla volontà del mio Dio.</p>\n  <p class=\"poem\">E in questa mia libertà vincolata,<br>Sono molto più libero<br>Di quanto tu non sia<br>Nella tua schiavitù liberata.</p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": "Davvero libero"
+  }
+}

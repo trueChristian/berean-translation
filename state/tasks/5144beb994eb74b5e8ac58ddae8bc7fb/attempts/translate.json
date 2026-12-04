@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:34:10+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b0a77b5a-bb21-41df-a1f9-1f3feba16a5a\\\">\\n<p class=\\\"drop-cap\\\">छोटा जॉनी और उसकी बहन एक दिन एक लंबी, संकरी सुरंग से होकर जा रहे थे। रेल कंपनी ने सुरंग में जगह-जगह छोटी-छोटी खाँचें बनाई थीं, ताकि ट्रेन के गुजरते समय यदि कोई सुरंग में फँस जाए, तो वह उनमें छिपकर अपनी जान बचा सके।</p>\\n<p>जब यह छोटा लड़का और लड़की सुरंग में कुछ दूर जा चुके थे, तो उन्हें एक ट्रेन के आने की आवाज़ सुनाई दी। पहले वे डर गए, लेकिन बहन ने अपने छोटे भाई को एक खाँचे में बैठा दिया और जल्दी से खुद दूसरी खाँचे में छिप गई। ट्रेन गर्जना करती हुई वहाँ से गुज़री और उसके गुजरते समय बहन चिल्लाई, “जॉनी, चट्टान से सटकर रहना!” और वे सुरक्षित रहे।</p>\\n<figure>\\n  <img src=\\\"/images/articles/b0a77b5a-bb21-41df-a1f9-1f3feba16a5a-1.jpg\\\" alt=\\\"पहाड़ की सुरंग से निकलती ट्रेन, साथ में सुरंग के भीतर का दृश्य\\\">\\n</figure>\\n<p>“युगों की चट्टान” विपत्ति के तूफ़ानों और लहरों से आहत हो सकती है, लेकिन “चट्टान से सटकर रहो,” मसीहियो, और सब कुशल होगा। लहरें मसीही को नहीं छूतीं; वह उस चट्टान की शरण में है “जो मुझसे ऊँची है,” उस बलवान भुजा वाले के द्वारा, और उस उद्धारकर्ता के द्वारा जो सामर्थी है और बचाने को तत्पर है।</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"चट्टान से सटकर रहो\"}",
+    "content_bytes": 2603,
+    "content_evidence_truncated": false,
+    "content_sha256": "7c8cdbbc7502e6a247f4374f04fa7f7a4b42659718d0bbd0e7951b3dbc646489",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 455,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1148,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1145,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1603
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

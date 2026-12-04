@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:33:55+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b0a77b5a-bb21-41df-a1f9-1f3feba16a5a\\\">\\n<p class=\\\"drop-cap\\\">Certo dia, o pequeno Johnny e sua irmã atravessavam um túnel longo e estreito. A companhia ferroviária havia construído pequenas reentrâncias aqui e ali ao longo do túnel, para que, se alguém ficasse preso ali quando o trem passasse, pudesse se salvar.</p>\\n<p>Depois que o menino e a menina haviam percorrido certa distância pelo túnel, ouviram um trem se aproximando. A princípio, ficaram assustados, mas a irmã simplesmente colocou o irmãozinho em uma reentrância e correu para se esconder em outra. O trem veio estrondeando e, ao passar, a irmã gritou: “Johnny, fique bem junto à rocha!”, e eles ficaram a salvo.</p>\\n<figure>\\n  <img src=\\\"/images/articles/b0a77b5a-bb21-41df-a1f9-1f3feba16a5a-1.jpg\\\" alt=\\\"Um trem saindo de um túnel na montanha, com uma vista interna em detalhe\\\">\\n</figure>\\n<p>A “Rocha dos Séculos” pode ser açoitada pelas tempestades e ondas da adversidade, mas “fiquem bem junto à rocha”, cristãos, e tudo ficará bem. As ondas não atingem o cristão; ele está abrigado pela Rocha “que é mais alta do que eu”, por aquele que é o braço forte e o Salvador poderoso e disposto a salvar.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Fiquem bem junto à Rocha\"}",
+    "content_bytes": 1339,
+    "content_evidence_truncated": false,
+    "content_sha256": "bda9a36eeaddca5873e1986a2cbf72c4a20631845fa8975617da912792f878c9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 383,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1152,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1149,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1535
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

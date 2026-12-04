@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:34:32+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b0a77b5a-bb21-41df-a1f9-1f3feba16a5a\\\">\\n<p class=\\\"drop-cap\\\">Однажды маленький Джонни и его сестра шли по длинному узкому туннелю. Железнодорожная компания устроила в разных местах туннеля небольшие ниши, чтобы, если кого-нибудь застанет в туннеле проходящий поезд, тот мог укрыться.</p>\\n<p>Когда мальчик и девочка прошли уже некоторое расстояние по туннелю, они услышали приближающийся поезд. Сначала они испугались, но сестра просто усадила младшего брата в одну нишу, а сама поспешила спрятаться в другой. Поезд с грохотом пронёсся мимо, и, когда он проезжал, сестра крикнула: «Джонни, прижмись к скале!» — и они были в безопасности.</p>\\n<figure>\\n  <img src=\\\"/images/articles/b0a77b5a-bb21-41df-a1f9-1f3feba16a5a-1.jpg\\\" alt=\\\"Поезд выходит из горного туннеля; во вставке показан вид изнутри\\\">\\n</figure>\\n<p>«Скала веков» может подвергаться ударам бурь и волн невзгод, но «держитесь близко к скале», христиане, — и всё будет хорошо. Волны не коснутся христианина: его укрывает Скала, «которая выше меня», Тот, чья рука сильна и кто как Спаситель силён и готов спасти.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Держитесь близко к скале\"}",
+    "content_bytes": 1953,
+    "content_evidence_truncated": false,
+    "content_sha256": "4ae0968c47161cbfe740a6b85a3fcb4159b8420f621e30698ae4faf6ab3ef529",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 418,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1143,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1140,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1561
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

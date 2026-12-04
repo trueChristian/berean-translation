@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:34:00+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b0a77b5a-bb21-41df-a1f9-1f3feba16a5a\\\">\\n<p class=\\\"drop-cap\\\">Kleine Johnny en zijn zus liepen op een dag door een lange, smalle tunnel. De spoorwegmaatschappij had hier en daar kleine uitsparingen in de tunnel aangebracht, zodat iedereen die tijdens het passeren van de trein in de tunnel terechtkwam, zichzelf in veiligheid kon brengen.</p>\\n<p>Nadat deze jongen en dit meisje een eindje de tunnel in waren gegaan, hoorden ze een trein aankomen. Eerst waren ze bang, maar zijn zus zette haar kleine broertje in een van de uitsparingen en haastte zich om zich in een andere te verstoppen. De trein denderde voorbij en terwijl hij passeerde, riep de zus: ‘Johnny, houd je dicht tegen de rots aan!’ en ze waren veilig.</p>\\n<figure>\\n  <img src=\\\"/images/articles/b0a77b5a-bb21-41df-a1f9-1f3feba16a5a-1.jpg\\\" alt=\\\"Een trein die uit een bergtunnel komt, met een ingevoegde afbeelding van de binnenkant\\\">\\n</figure>\\n<p>De ‘Rots der eeuwen’ kan worden geteisterd door de stormen en golven van tegenspoed, maar ‘blijf dicht tegen de rots aan’, christenen, en alles zal goed komen. De golven raken de christen niet; hij wordt beschut door de Rots ‘die hoger is dan ik’, door Hem die een sterke arm is, en de Heiland die machtig is en bereid om te redden.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Blijf dicht bij de Rots\"}",
+    "content_bytes": 1389,
+    "content_evidence_truncated": false,
+    "content_sha256": "8abedea8560b3e76c50812c8c31711f1026ce0512816e0e386354c26f9b47dd3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 403,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1143,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1140,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1546
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

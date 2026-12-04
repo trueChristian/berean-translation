@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-04T12:33:56+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"22d6c0e1-ac83-46e4-b80c-e24fde12e8d0\\\">\\n  <blockquote>\\n    <p>«Saken er ganske enkel. Bibelen er svært lett å forstå. Men vi kristne er en gjeng utspekulerte bedragere. Vi later som om vi ikke kan forstå den, fordi vi vet så altfor godt at i det øyeblikket vi forstår, er vi forpliktet til å handle deretter. Ta hvilke som helst ord i Det nye testamente, og glem alt annet enn å forplikte deg til å handle i samsvar med dem. «Min Gud», vil du si, «hvis jeg gjør det, blir hele livet mitt ødelagt.»</p>\\n    <p>Her ligger den kristne lærdommens egentlige plass. Kristen lærdom er Kirkens kolossale oppfinnelse for å forsvare seg mot Bibelen, for å sikre at vi kan fortsette å være gode kristne uten at Bibelen kommer for nær. Det er fryktelig å falle i den levende Guds hender. Ja, det er til og med fryktelig å være alene med Det nye testamente.»</p>\\n  </blockquote>\\n  <p>—Soren Kierkegaard</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Saken er ganske enkel\"}",
+    "content_bytes": 1043,
+    "content_evidence_truncated": false,
+    "content_sha256": "3cf1bcdfe33d83bb1132a24c6934ae9cdb9581d4da56824b4912af72f5ebd0fa",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 319,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1090,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1087,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1409
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}
