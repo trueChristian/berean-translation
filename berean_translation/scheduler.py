@@ -9,7 +9,7 @@ from datetime import datetime, timedelta, timezone
 import re
 from urllib.error import HTTPError
 
-from . import autonomous, downstream, manual_admission
+from . import autonomous, downstream, manual_admission, submission_pacing
 from .common import ContractError, json_hash, read_json
 from .engine import Engine
 from .queue import github_request
@@ -44,6 +44,8 @@ def work_reason(engine, *, at=None):
         # creation alone never authorizes another create or a perpetual loop.
         if batch['status'] in ('submitted', 'cancelling') and batch.get('remote_id'):
             return 'submitted_batches'
+    if not submission_pacing.ready(config, state, at=at, batches=batches):
+        return None  # Scheduled fallback revisits a queue waiting only for pacing.
     # A received provider rejection temporarily prevents every new creation.
     # Keep collecting existing remote work above, but let the scheduled fallback
     # revisit a backoff-only queue instead of dispatching idle workers repeatedly.

@@ -73,6 +73,8 @@ class Config:
                 raise ContractError('Runtime processing limits must be null or positive integers')
         if type(self.runtime.get('automatic_collection_continuation', True)) is not bool:
             raise ContractError('Automatic collection continuation must be boolean')
+        from .submission_pacing import configure as configure_submission_pacing
+        configure_submission_pacing(self)
         from .autonomous import policy as autonomous_policy
         automatic = autonomous_policy(self)
         if type(self.runtime.get('automatic_new_translation')) is not bool or (self.runtime['automatic_new_translation'] and not automatic['enabled']):
