@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:02:59+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a424ee6a-78e6-435b-b6bf-1bff6ae49e6a\\\">\\n<p class=\\\"poem\\\">Dio non ha promesso cieli sempre azzurri,<br>\\nsentieri cosparsi di fiori per tutta la vita;<br>\\nDio non ha promesso sole senza pioggia,<br>\\ngioia senza dolore, pace senza sofferenza.</p>\\n<p class=\\\"poem\\\">Dio non ha promesso che non conosceremo<br>\\nfatica e tentazione, affanni e sventure;<br>\\nnon ci ha detto che non dovremo sopportare<br>\\ntanti pesi, tante preoccupazioni.</p>\\n<p class=\\\"poem\\\">Dio non ha promesso strade lisce e ampie,<br>\\nviaggi rapidi e facili, senza bisogno di una guida;<br>\\nmai una montagna rocciosa e scoscesa,<br>\\nmai un fiume torbido e profondo.</p>\\n<p class=\\\"poem\\\"><em>Ritornello<br>\\nMa Dio ha promesso forza per ogni giorno,<br>\\nriposo dopo la fatica, luce sul cammino,<br>\\ngrazia nelle prove, aiuto dall’alto,<br>\\ncomprensione che non viene meno, amore eterno.</em></p>\\n<figure><img src=\\\"/images/articles/a424ee6a-78e6-435b-b6bf-1bff6ae49e6a-1.jpg\\\" alt=\\\"Una strada fiancheggiata da alberi autunnali, accanto all’erba e all’acqua.\\\"></figure>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Ciò che Dio ha promesso\"}",
+    "content_bytes": 1177,
+    "content_evidence_truncated": false,
+    "content_sha256": "c5b92dab30295c6ea62223896ce135ca675c654c4bd9048a32406fe02e00f4f0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 489,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 77,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1150,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1147,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1639
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

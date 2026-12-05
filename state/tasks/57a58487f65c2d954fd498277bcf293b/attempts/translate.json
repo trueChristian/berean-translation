@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:03:31+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"35229f2e-80ab-484b-a435-9acf9818975f\\\">\\n  <p>‘Zeg, geloof jij eigenlijk in leven na de geboorte?’ vraagt de ene tweeling.</p>\\n  <p>‘Ja, absoluut! Binnenin groeien we en worden we voorbereid op wat ons buiten te wachten staat,’ antwoordt de andere tweeling.</p>\\n  <p>‘Ik denk dat dat onzin is!’ zegt de eerste. ‘Er kan geen leven na de geboorte zijn—hoe zou dat er dan uit moeten zien?’</p>\\n  <p>‘Ik weet het ook niet precies. Maar er zal zeker veel meer licht zijn dan hierbinnen. En misschien zullen we rondlopen en met onze mond eten?’</p>\\n  <p>‘Zo’n onzin heb ik nog nooit gehoord! Eten met je mond? Wat een gek idee. We hebben toch de navelstreng die ons voedt. En hoe wil je rondlopen? De navelstreng is veel te kort.’</p>\\n  <figure>\\n    <img src=\\\"/images/articles/35229f2e-80ab-484b-a435-9acf9818975f-1.jpg\\\" alt=\\\"Een potloodachtige illustratie van ongeboren tweelingen die ineengedoken in een baarmoeder liggen\\\">\\n  </figure>\\n  <p>‘Ik weet zeker dat het kan. Alleen zal alles een beetje anders zijn.’</p>\\n  <p>‘Je bent gek! Na de geboorte is er nog nooit iemand teruggekomen. Met de geboorte is het leven voorbij. Dat is alles.’</p>\\n  <p>‘Ik geef toe dat niemand weet hoe het leven na de geboorte eruit zal zien. Maar ik weet wel dat we onze moeder dan zullen zien en dat ze voor ons zal zorgen.’</p>\\n  <p>‘Moeder???? Maar je gelooft toch niet in een moeder? Waar is ze?’</p>\\n  <p>‘Ze is hier, overal om ons heen. We zijn en leven in haar en door haar. Zonder haar zouden we helemaal niet kunnen bestaan!’</p>\\n  <p>‘Onzin! Ik heb nog nooit een moeder gevoeld, dus bestaat ze niet.’</p>\\n  <p>‘Jawel, soms, als we heel stil zijn, kun je haar horen zingen of voelen hoe ze onze wereld streelt.’</p>\\n  <p>—Onbekende auteur</p>\\n</article>\\n\",\"section\":null,\"subtitle\":\"Het gesprek van een tweeling in de baarmoeder van hun moeder ...\",\"title\":\"Het gesprek van de ongeboren tweeling\"}",
+    "content_bytes": 1998,
+    "content_evidence_truncated": false,
+    "content_sha256": "ef731edb1fd0318337b62381889a540c860836a31b7304e04a5a1667a50d7e7c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 653,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 60,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1360,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1357,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2013
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

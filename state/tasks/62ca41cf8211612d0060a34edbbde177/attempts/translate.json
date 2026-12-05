@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:03:38+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a61b77e0-a9b3-49f7-ae47-8a5253457c01\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/a61b77e0-a9b3-49f7-ae47-8a5253457c01-1.jpg\\\" alt=\\\"رسم توضيحي لشخص يسير بين مبانٍ قروية مسقوفة بالقش.\\\">\\n  </figure>\\n  <p class=\\\"drop-cap\\\">قبل سنوات، حين كان روبرت موفات في أفريقيا، سافر بعيدًا إلى الداخل. وفي أحد الأيام وصل إلى شجرة ثُبّتت عليها لافتة كُتب عليها أن مدرسة مسيحية موجودة في قرية ليست بعيدة.</p>\\n  <p>دُهش، لأنه كان يعتقد أنه أول رجل أبيض في تلك المنطقة. وبينما كان يشق طريقه نحو القرية، قابل فتاة صغيرة من السكان المحليين، تبلغ نحو الثانية عشرة من العمر، فقال لها: «رأيت لافتة مثبتة على شجرة تقول إن في القرية مدرسة مسيحية؛ فهل تتكرمين باقتيادي إلى المعلم؟»</p>\\n  <p>أطرقت الفتاة الصغيرة خجلًا ولم تجب.</p>\\n  <p>«هل تعرفين المعلم؟» سألها. فأجابته هذه المرة بإيماءة.</p>\\n  <p>«حسنًا، من هو المعلم؟» ألحّ في السؤال. رفعت نظرها إلى وجهه الآن، لكنها بقيت خجولة، وأجابت: «أنا المعلمة».</p>\\n  <p>اكتشف السيد موفات أن الفتاة الصغيرة كانت قد أُخذت ذات مرة إلى قبيلة بعيدة، حيث سمعت مبشرًا يخبر الناس عن محبة يسوع؛ وقد أصبحت الآن أول مبشرة بين أبناء شعبها.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"مبشّرة في الثانية عشرة من عمرها\"}",
+    "content_bytes": 1882,
+    "content_evidence_truncated": false,
+    "content_sha256": "0bec3b509e1e533e29dcc9740d766edd2b016b2692eac61702b1da2bbab1f5af",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 526,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 64,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1202,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1199,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1728
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

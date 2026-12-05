@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:02:50+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b82a0428-e9b3-4ea3-9f2b-cbbf80d908b8\\\">\\n  <p>Een zekere koning hield een nar in huis, zoals sommige rijke mensen dat vroeger voor hun vermaak deden. Deze koning gaf zijn nar een staf en droeg hem op die te bewaren totdat hij iemand ontmoette die nog dwazer was dan hijzelf. Als hij zo iemand ontmoette, moest hij de staf aan hem overhandigen.</p>\\n  <p>Enkele jaren later werd de koning ziek. Zijn nar kwam bij hem op bezoek en hoorde dat zijn meester aan een dodelijke ziekte leed. ‘En waar gaat u naartoe?’ vroeg de nar. ‘Op een lange reis,’ antwoordde de koning. ‘En wanneer komt u terug, binnen een maand?’ ‘Nee.’ ‘Over een jaar?’ Opnieuw antwoordde de koning: ‘Nee.’ ‘Wanneer dan — nooit?’ En de koning antwoordde: ‘Nooit.’</p>\\n  <figure><img src=\\\"/images/articles/b82a0428-e9b3-4ea3-9f2b-cbbf80d908b8-1.jpg\\\" alt=\\\"Een knielende figuur met een staf voor een staande koning.\\\"></figure>\\n  <p>‘En welke voorzieningen hebt u getroffen voor de plaats waar u naartoe gaat?’ vroeg de nar. ‘Helemaal geen,’ antwoordde de koning. ‘Dus u vertrekt voorgoed en hebt niets geregeld voor uw vertrek? Hier, neem mijn staf,’ zei de nar, ‘want ik ben niet schuldig aan zo’n dwaasheid.’</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"De nar\"}",
+    "content_bytes": 1335,
+    "content_evidence_truncated": false,
+    "content_sha256": "ad7891954730a934bfc5de439a0ed18636a7795594006729718ebadddc69aad0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 383,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1150,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1147,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1533
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

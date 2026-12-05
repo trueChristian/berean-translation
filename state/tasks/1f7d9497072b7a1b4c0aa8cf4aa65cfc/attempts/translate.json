@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:03:02+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"eae04170-ac94-4f14-b0dd-64726d9eca20\\\">\\n  <figure><img src=\\\"/images/articles/eae04170-ac94-4f14-b0dd-64726d9eca20-1.jpg\\\" alt=\\\"Et sverd over blå stormskyer og lyn, over en mørk trerekke.\\\"></figure>\\n  <p class=\\\"poem\\\">Himmelske Far,<br>Din kriger gjør seg klar til kamp.<br>I dag seirer jeg over Satan ved å ta på meg<br>Guds fulle rustning!</p>\\n  <p class=\\\"poem\\\">Jeg tar på meg sannhetens belte!<br>Må jeg stå fast i sannheten i ditt Ord,<br>så jeg ikke blir et offer for Satans løgner.</p>\\n  <p class=\\\"poem\\\">Jeg tar på meg rettferdighetens brynje!<br>Må den beskytte hjertet mitt mot det onde,<br>så jeg forblir ren og hellig,<br>beskyttet under Jesu Kristi blod.</p>\\n  <p class=\\\"poem\\\">Jeg tar på meg fredens sko!<br>Må jeg stå fast i evangeliets gode nyheter,<br>så din fred kan skinne gjennom meg<br>og være et lys for alle jeg møter.</p>\\n  <p class=\\\"poem\\\">Jeg tar troens skjold!<br>Må jeg være klar for Satans brennende piler<br>av tvil, fornektelse og bedrag,<br>så jeg ikke blir sårbar for åndelig nederlag.</p>\\n  <p class=\\\"poem\\\">Jeg tar på meg frelsens hjelm!<br>Må jeg holde tankene mine rettet mot deg,<br>så Satan ikke får et sterkt grep om<br>tankene mine.</p>\\n  <p class=\\\"poem\\\">Jeg tar Åndens sverd!<br>Må det tveeggede sverdet, ditt Ord,<br>være klart i hendene mine,<br>så jeg kan avsløre Satans fristende ord.</p>\\n  <p class=\\\"poem\\\">I tro har din kriger tatt på seg<br>Guds fulle rustning!</p>\\n  <p class=\\\"poem\\\">Jeg er beredt til å leve denne dagen<br>i åndelig seier!</p>\\n  <p class=\\\"poem\\\">Amen.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"En krigers bønn\"}",
+    "content_bytes": 1693,
+    "content_evidence_truncated": false,
+    "content_sha256": "bf3e7c525c3d7659ebfacb050f99a4fa091b7635f2871c5cf680844c3358a91c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 574,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1313,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1310,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1887
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

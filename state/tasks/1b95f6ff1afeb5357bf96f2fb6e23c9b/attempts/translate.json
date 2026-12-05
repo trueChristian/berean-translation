@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:03:00+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"71e30451-7860-462c-9956-310b0ff431bc\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/71e30451-7860-462c-9956-310b0ff431bc-1.jpg\\\" alt=\\\"Uma porta de igreja emoldurada por pedras e folhas de outono.\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">A Casa do Senhor tem muitos aposentos,<br>\\n  Amplos e altos, ou baixos e pequenos;<br>\\n  E alguns que se afastam das largas estradas do mundo<br>\\n  E encontram a porta para o vestíbulo de entrada,<br>\\n  Contentam-se com sua sombra e frescor,<br>\\n  Por saberem que chegaram à Casa de um Amigo,<br>\\n  E, ali descansando em paz e quietude,<br>\\n  Pensam ter chegado ao fim da jornada.</p>\\n  <p class=\\\"poem\\\">E alguns se contentam com a antessala,<br>\\n  Que se abre a partir do vestíbulo de entrada,<br>\\n  Com os ventos que sopram dos jardins perfumados,<br>\\n  O musical respingar da água da fonte;<br>\\n  Banqueteiam-se com os frutos que o Espírito concede<br>\\n  E meditam sobre os júbilos que virão,<br>\\n  E, ali descansando em paz e quietude,<br>\\n  Alegres, pois o Senhor os trouxe para casa.</p>\\n  <p class=\\\"poem\\\">Mas aqueles que atenderam ao Seu convite<br>\\n  Para subir mais alto e entrar<br>\\n  No aposento superior da morada do Mestre,<br>\\n  Alcançarão os tesouros ali guardados.<br>\\n  Que olho os viu? Que mente os concebeu?<br>\\n  Que coração sonhou com as coisas ocultas,<br>\\n  As alegrias preparadas para os amados do Senhor,<br>\\n  Reveladas somente àqueles que as buscam?</p>\\n  <p class=\\\"poem\\\">Revestidos de Sua glória, deixam Sua presença,<br>\\n  Cingidos de Seu poder, saem pelo mundo<br>\\n  Os que encontram a porta para o aposento interior,<br>\\n  O lugar secreto do Deus Altíssimo.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"O aposento interior\"}",
+    "content_bytes": 1787,
+    "content_evidence_truncated": false,
+    "content_sha256": "8466830114b47dcebdd4da6e21254308a01cbadbf03d1fdb9daf2d82874e3a7b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 658,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 92,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1348,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1345,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2006
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:02:58+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a424ee6a-78e6-435b-b6bf-1bff6ae49e6a\\\">\\n<p class=\\\"poem\\\">Ο Θεός δεν υποσχέθηκε ουρανούς πάντα γαλάζιους,<br>\\nμονοπάτια στρωμένα με λουλούδια σε όλη μας τη ζωή·<br>\\nΟ Θεός δεν υποσχέθηκε ήλιο χωρίς βροχή,<br>\\nχαρά χωρίς λύπη, ειρήνη χωρίς πόνο.</p>\\n<p class=\\\"poem\\\">Ο Θεός δεν υποσχέθηκε πως δεν θα γνωρίσουμε<br>\\nκόπο και πειρασμούς, δυσκολίες και συμφορές·<br>\\nΔεν μας είπε πως δεν θα σηκώσουμε<br>\\nπολλά βάρη, πολλές έγνοιες.</p>\\n<p class=\\\"poem\\\">Ο Θεός δεν υποσχέθηκε ομαλούς και πλατιούς δρόμους,<br>\\nγρήγορο, εύκολο ταξίδι, χωρίς να χρειάζεται οδηγός·<br>\\nούτε βουνά που να μην είναι απόκρημνα και πετρώδη,<br>\\nούτε ποτάμια που να μην είναι θολά και βαθιά.</p>\\n<p class=\\\"poem\\\"><em>Επωδός<br>\\nΜα ο Θεός υποσχέθηκε δύναμη για κάθε μέρα,<br>\\nανάπαυση για τον μόχθο, φως για τον δρόμο,<br>\\nχάρη για τις δοκιμασίες, βοήθεια από ψηλά,<br>\\nακλόνητη συμπόνια, αγάπη που δεν σβήνει.</em></p>\\n<figure><img src=\\\"/images/articles/a424ee6a-78e6-435b-b6bf-1bff6ae49e6a-1.jpg\\\" alt=\\\"Ένας δρόμος με δέντρα του φθινοπώρου, δίπλα σε γρασίδι και νερό.\\\"></figure>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Τι έχει υποσχεθεί ο Θεός\"}",
+    "content_bytes": 1832,
+    "content_evidence_truncated": false,
+    "content_sha256": "205ad631ebe5f444fda7bfcfd213c6bd50e052580ed054adeac982bff743ccf1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 683,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 181,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1157,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1154,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1840
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

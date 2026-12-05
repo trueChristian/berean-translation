@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:03:02+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"d6ce18ae-ec67-4637-9a0c-2221d588d26a\\\">\\n  <figure><img src=\\\"/images/articles/d6ce18ae-ec67-4637-9a0c-2221d588d26a-1.jpg\\\" alt=\\\"Cena do julgamento acima das chamas.\\\"></figure>\\n  <p>Para vocês que não estão salvos, a palavra “ressurreição” não tem música — quando ouvem que o corpo tornará a erguer-se — sim, que a alma e o corpo viverão e Cristo se sentará para julgar. Não pensem que, quando seu corpo for posto na terra, tudo estará acabado. Vocês não podem descartar nem deixar de lado a própria revelação de Deus — a Bíblia —, que diz tão claramente que pequenos e grandes ressuscitarão quando soar a trombeta do Arcanjo. Sim, então, do cemitério, do mar e do campo de batalha, milhares e milhares que dormiram despertarão, todos estarão lá, diante daquele grande tribunal — aquele “grande e terrível dia”, como é chamado. Pecador não salvo, pense em qual será sua situação então — a menos que, em vida, você tenha reconhecido o Senhor Jesus Cristo como seu Salvador. Então suas palavras lhe virão à mente:</p>\\n  <blockquote>\\n    <p>“Então clamarão a mim, mas não responderei; procurar-me-ão de madrugada, mas não me encontrarão: porque odiaram o conhecimento e não escolheram o temor do SENHOR. Não quiseram o meu conselho; desprezaram toda a minha repreensão. Portanto, comerão do fruto do seu próprio caminho e se fartarão dos seus próprios desígnios. Pois o desvio dos ingênuos os matará, e a prosperidade dos tolos os destruirá. Mas quem me der ouvidos habitará em segurança e viverá tranquilo, sem temer o mal.”<br>Provérbios 1:28-33</p>\\n  </blockquote>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"A ressurreição dos não salvos\"}",
+    "content_bytes": 1777,
+    "content_evidence_truncated": false,
+    "content_sha256": "c1049d18e8ebd372eb88552b8097712ece57e8698557ec5947869e084724fd12",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 482,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1245,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1242,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1727
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

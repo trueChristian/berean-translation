@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:03:37+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"35229f2e-80ab-484b-a435-9acf9818975f\\\">\\n  <p>“있잖아, 너는 정말 태어난 뒤에도 삶이 있다고 믿어?” 한 쌍둥이가 묻습니다.</p>\\n  <p>“응, 물론이지! 우리는 안에서 자라며 바깥에서 맞이할 일을 준비하고 있어.” 다른 쌍둥이가 대답합니다.</p>\\n  <p>“그건 말도 안 된다고 생각해!” 첫째가 말합니다. “태어난 뒤에 삶이 있을 리가 없어. 그게 대체 어떤 모습이라는 거야?”</p>\\n  <p>“나도 정확히는 몰라. 하지만 분명 여기보다 훨씬 더 밝을 거야. 그리고 어쩌면 걸어 다니고 입으로 먹게 될지도 몰라.”</p>\\n  <p>“그런 말도 안 되는 소리는 들어 본 적이 없어! 입으로 먹는다고? 정말 황당한 생각이야. 우리에게는 영양을 공급하는 탯줄이 있잖아. 그리고 어떻게 걸어 다닌다는 거야? 탯줄이 너무 짧아.”</p>\\n  <figure>\\n    <img src=\\\"/images/articles/35229f2e-80ab-484b-a435-9acf9818975f-1.jpg\\\" alt=\\\"자궁 안에서 몸을 웅크린 채 함께 있는 태아 쌍둥이를 연필화로 그린 그림\\\">\\n  </figure>\\n  <p>“분명 가능할 거야. 그저 모든 것이 조금 달라질 뿐이야.”</p>\\n  <p>“너 정말 이상하구나! 태어난 뒤에 돌아온 사람은 아무도 없어. 삶은 태어나는 순간 끝나는 거야. 그게 전부야.”</p>\\n  <p>“태어난 뒤의 삶이 어떤 모습일지는 아무도 모른다는 건 인정해. 하지만 그때 우리는 엄마를 보게 될 거고, 엄마가 우리를 돌봐 주실 거라는 건 알아.”</p>\\n  <p>“엄마???? 하지만 너 엄마가 있다고 믿는 건 아니지? 엄마가 어디 있는데?”</p>\\n  <p>“엄마는 여기, 우리 주위 어디에나 계셔. 우리는 엄마 안에서, 엄마를 통해 존재하고 살아가. 엄마가 없다면 우리는 아예 존재할 수 없어!”</p>\\n  <p>“말도 안 돼! 나는 엄마를 한 번도 느껴 본 적이 없어. 그러니 엄마는 존재하지 않아.”</p>\\n  <p>“그래, 우리가 아주 조용히 있을 때면 가끔 엄마가 노래하시는 소리를 들을 수 있고, 우리 세상을 어루만지시는 것도 느낄 수 있어.”</p>\\n  <p>—작자 미상</p>\\n</article>\\n\",\"section\":null,\"subtitle\":\"엄마 뱃속에 있는 쌍둥이의 대화 ...\",\"title\":\"태어나지 않은 쌍둥이의 대화\"}",
+    "content_bytes": 2427,
+    "content_evidence_truncated": false,
+    "content_sha256": "8bf28bafa6cf8b334395fb45b613ca50db56acc96765b19fe1cfa406d0440317",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 719,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1366,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1363,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2085
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

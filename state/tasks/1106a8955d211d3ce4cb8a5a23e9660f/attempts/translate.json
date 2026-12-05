@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:02:55+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"f3803ae2-ef28-4366-9d5b-37b3bf380de3\\\">\\n  <figure><img src=\\\"/images/articles/f3803ae2-ef28-4366-9d5b-37b3bf380de3-1.jpg\\\" alt=\\\"一名脸上沾满煤灰的矿工。\\\"></figure>\\n  <p>陌生人到“煤矿区”参观时，往往想看看采矿作业是如何进行的；为此，他们会和一些矿工一起下到煤矿井下。</p>\\n  <p>一天，一位先生正要下井，一名矿工陪同他，准备带他参观矿井，并向他说明矿井各个部分的运作情况。这名矿工心地淳朴，是一位虔诚的基督徒。当他们被放进黑暗的井下时，矿工听见那位先生说话，感到震惊：他几乎每说一句话，都会加上一句诅咒或亵渎神明的话。他们不断往下走，这时那位先生问：“你觉得到地狱的距离，和到这根矿井竖井底部的距离一样远吗？”</p>\\n  <p>“先生，我不知道，”矿工回答说，“我不确定到地狱有多远。不过，听你说话的样子，要是绳子断了，你不到一分钟就会到那里。”</p>\\n  <figure><img src=\\\"/images/articles/f3803ae2-ef28-4366-9d5b-37b3bf380de3-2.jpg\\\" alt=\\\"一团风格化的火焰。\\\"></figure>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"到地狱有多远？\"}",
+    "content_bytes": 1275,
+    "content_evidence_truncated": false,
+    "content_sha256": "f3517d33a4c59f6d59063cd5d8bf3de094c6b059d2d22c62ce04dfab2b9acd83",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 474,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 35,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1203,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1200,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1677
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

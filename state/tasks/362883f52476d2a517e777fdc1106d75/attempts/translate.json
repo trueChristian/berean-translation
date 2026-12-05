@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:03:15+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a424ee6a-78e6-435b-b6bf-1bff6ae49e6a\\\">\\n<p class=\\\"poem\\\">אלוהים לא הבטיח שמיים שתמיד תכלת,<br>\\nשבילים זרועי פרחים לאורך כל חיינו;<br>\\nאלוהים לא הבטיח שמש בלי גשם,<br>\\nשמחה בלי צער, שלום בלי כאב.</p>\\n<p class=\\\"poem\\\">אלוהים לא הבטיח שלא נדע<br>\\nעמל ופיתוי, צרה ומצוקה;<br>\\nהוא לא אמר שלא נישא<br>\\nמשאות רבים ודאגות רבות.</p>\\n<p class=\\\"poem\\\">אלוהים לא הבטיח דרכים רחבות וחלקות,<br>\\nמסע מהיר וקל שאינו זקוק למורה דרך;<br>\\nלעולם לא הר סלעי ותלול,<br>\\nלעולם לא נהר עכור ועמוק.</p>\\n<p class=\\\"poem\\\"><em>פזמון<br>\\nאך אלוהים הבטיח כוח ליום,<br>\\nמנוחה לעמל, אור לדרך,<br>\\nחסד בעתות ניסיון, עזרה מן המרומים,<br>\\nהזדהות שאינה כושלת, אהבה שאינה מתה.</em></p>\\n<figure><img src=\\\"/images/articles/a424ee6a-78e6-435b-b6bf-1bff6ae49e6a-1.jpg\\\" alt=\\\"דרך שלאורכה עצים בשלכת, לצד עשב ומים.\\\"></figure>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"מה הבטיח אלוהים\"}",
+    "content_bytes": 1314,
+    "content_evidence_truncated": false,
+    "content_sha256": "3cdd8310cfdb1d5d7cc6cda7014c7baf61f8283101838684365eaf828afdd9fc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 508,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 109,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1156,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1153,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1664
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

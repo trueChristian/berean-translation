@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:03:26+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"f3803ae2-ef28-4366-9d5b-37b3bf380de3\\\">\\n  <figure><img src=\\\"/images/articles/f3803ae2-ef28-4366-9d5b-37b3bf380de3-1.jpg\\\" alt=\\\"Ein Bergmann mit geschwärztem Gesicht.\\\"></figure>\\n  <p>Fremde, die die „Kohlereviere“ besuchen, möchten oft sehen, wie der Bergbau betrieben wird, und zu diesem Zweck fahren sie zusammen mit einigen Bergleuten in die Gruben ein.</p>\\n  <p>Eines Tages fuhr ein Herr in Begleitung eines Bergmanns ein, der ihm die Grube zeigen und die Arbeit in den verschiedenen Bereichen erklären sollte. Dieser Bergmann war ein schlichtes, aufrichtiges Christ und war entsetzt über die Ausdrucksweise des Herrn, als sie in die Dunkelheit hinabgelassen wurden: Fast jedem Satz fügte er einen Fluch oder eine blasphemische Äußerung hinzu. Tiefer und tiefer fuhren sie, als der Herr fragte: „Glauben Sie, dass es bis zur Hölle genauso weit ist wie bis zum Grund dieses Förderschachts?“</p>\\n  <p>„Das weiß ich nicht, mein Herr“, erwiderte der Bergmann. „Ich bin mir nicht sicher, wie weit es bis zur Hölle ist. Aber nach Ihrer Ausdrucksweise zu urteilen, wären Sie in weniger als einer Minute dort, wenn das Seil reißen würde.“</p>\\n  <figure><img src=\\\"/images/articles/f3803ae2-ef28-4366-9d5b-37b3bf380de3-2.jpg\\\" alt=\\\"Eine stilisierte Flamme.\\\"></figure>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Wie weit ist es bis zur Hölle?\"}",
+    "content_bytes": 1426,
+    "content_evidence_truncated": false,
+    "content_sha256": "21e9be62fa614d73765581de0b30b82e0f5db4a0fbbc4b215e970a36fb54c92a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 428,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1191,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1188,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1619
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

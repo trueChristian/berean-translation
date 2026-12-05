@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:03:01+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b82a0428-e9b3-4ea3-9f2b-cbbf80d908b8\\\">\\n  <p>En konge hadde en narr i huset sitt, slik noen rike menn gjorde i gamle dager for å more seg. Kongen ga narren en stav og ba ham ta vare på den til han møtte en større narr enn seg selv, og dersom han møtte en slik, skulle han gi staven videre til ham.</p>\\n  <p>Ikke mange år senere ble kongen syk. Narren kom for å besøke ham og fikk høre om sin herres dødelige sykdom. «Og hvor skal du dra?» spurte narren. «På en lang reise», svarte kongen. «Og når kommer du tilbake, innen en måned?» «Nei.» «Om et år?» Igjen svarte kongen: «Nei.» «Når da – aldri?» Og kongen svarte: «Aldri.»</p>\\n  <figure><img src=\\\"/images/articles/b82a0428-e9b3-4ea3-9f2b-cbbf80d908b8-1.jpg\\\" alt=\\\"En knelende skikkelse holder en stav foran en stående konge.\\\"></figure>\\n  <p>«Og hvilke forberedelser har du gjort for stedet du skal dra til?» spurte narren. «Ingen i det hele tatt», svarte kongen. «Så du skal dra bort for alltid og har ikke gjort noen forberedelser til avreisen? Her, ta staven min», sa narren, «for jeg er ikke skyldig i en slik dårskap.»</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Narren\"}",
+    "content_bytes": 1229,
+    "content_evidence_truncated": false,
+    "content_sha256": "fd2a59420642fbc7e74df814dfdf8d22ffddce1ebb11ecd91035447c866d54a9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 390,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1162,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1159,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1552
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

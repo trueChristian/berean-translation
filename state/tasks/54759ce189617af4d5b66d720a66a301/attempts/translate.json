@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:03:29+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b82a0428-e9b3-4ea3-9f2b-cbbf80d908b8\\\">\\n  <p>Ein gewisser König hielt sich einen Narren in seinem Haus, wie es manche reiche Männer in alten Zeiten zu ihrem Vergnügen taten. Dieser König gab seinem Narren einen Stab und trug ihm auf, ihn so lange zu behalten, bis er einem größeren Narren als sich selbst begegnete; sollte er einem solchen begegnen, sollte er ihm den Stab übergeben.</p>\\n  <p>Einige Jahre später wurde der König krank. Sein Narr kam ihn besuchen, und man erzählte ihm, dass sein Herr unheilbar krank sei. „Und wohin wirst du gehen?“, fragte der Narr. „Auf eine lange Reise“, antwortete der König. „Und wann kommst du zurück, innerhalb eines Monats?“ „Nein.“ „In einem Jahr?“ Wieder antwortete der König: „Nein.“ „Wann dann – niemals?“ Und der König antwortete: „Niemals.“</p>\\n  <figure><img src=\\\"/images/articles/b82a0428-e9b3-4ea3-9f2b-cbbf80d908b8-1.jpg\\\" alt=\\\"Eine kniende Gestalt hält einen Stab vor einem stehenden König.\\\"></figure>\\n  <p>„Und welche Vorsorge hast du für den Ort getroffen, an den du gehst?“, fragte der Narr. „Gar keine“, antwortete der König. „Du gehst also für immer fort und hast keinerlei Vorsorge für deine Abreise getroffen? Hier, nimm meinen Stab“, sagte der Narr, „denn ich bin keiner solchen Torheit schuldig.“</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Der Narr\"}",
+    "content_bytes": 1441,
+    "content_evidence_truncated": false,
+    "content_sha256": "a65325522ec26ddb96f0aebb06ed6ca19c58d7e48781021b51f56a96aacced9d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 401,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1150,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 1147
+      },
+      "total_tokens": 1551
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

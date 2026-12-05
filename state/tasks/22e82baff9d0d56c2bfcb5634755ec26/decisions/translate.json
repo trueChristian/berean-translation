@@ -1,0 +1,6 @@
+{
+  "findings": [],
+  "outcome": "structural_rejection",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[193]: source /article[1]/section[1] ('start', 'section', (('aria-label', 'Footnotes'), ('class', 'footnotes'))); translation /article[1]/section[1] ('start', 'section', (('aria-label', 'Notas de rodapé'), ('class', 'footnotes')))",
+  "stage": "translate"
+}

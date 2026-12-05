@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:03:00+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a61b77e0-a9b3-49f7-ae47-8a5253457c01\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/a61b77e0-a9b3-49f7-ae47-8a5253457c01-1.jpg\\\" alt=\\\"Illustrasie van ’n persoon wat tussen dorpgeboue met grasdakke loop.\\\">\\n  </figure>\\n  <p class=\\\"drop-cap\\\">Jare gelede, toe Robert Moffat in Afrika was, het hy diep die binneland ingetrek. Op ’n dag het hy by ’n boom gekom waaraan ’n bord vasgemaak was. Daarop het gestaan dat daar in ’n dorpie nie ver daarvandaan ’n Christelike skool was.</p>\\n  <p>Hy was verbaas, want hy het geglo dat hy die eerste wit man in daardie deel was. Op pad na die dorpie het hy ’n klein inheemse meisie van omtrent twaalf jaar oud ontmoet, vir wie hy gesê het: “Ek het ’n bord gesien wat aan ’n boom vasgemaak was en gesê het dat daar ’n Christelike skool in die dorpie gehou word; sal jy asseblief so goed wees om my na die onderwyser te lei?”</p>\\n  <p>Die klein meisie het skaam haar kop laat sak en geen antwoord gegee nie.</p>\\n  <p>“Ken jy die onderwyser?” het hy gevra. Hierdie keer het sy met ’n knik geantwoord.</p>\\n  <p>“Wel, wie is die onderwyser?” het hy aangedring. Sy het nou in sy gesig opgekyk, maar steeds skaam, en geantwoord: “Ek is die onderwyser.”</p>\\n  <p>Mnr. Moffat het ontdek dat die klein meisie eens na ’n afgeleë stam geneem is, waar sy ’n sendeling die mense van Jesus se liefde hoor vertel het; en sy het nou die eerste sendeling na haar eie mense geword.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"’n Twaalfjarige sendeling\"}",
+    "content_bytes": 1578,
+    "content_evidence_truncated": false,
+    "content_sha256": "8ac055404450b065887393bf2532967874328c0be885aed36ed78cad70738a2c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 637,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 131,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1200,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1197,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1837
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

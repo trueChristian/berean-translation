@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:03:45+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"f3803ae2-ef28-4366-9d5b-37b3bf380de3\\\">\\n  <figure><img src=\\\"/images/articles/f3803ae2-ef28-4366-9d5b-37b3bf380de3-1.jpg\\\" alt=\\\"ایک کان کن، جس کا چہرہ سیاہی سے کالا پڑا ہوا ہے۔\\\"></figure>\\n  <p>جب اجنبی لوگ کوئلے کی کانوں کے علاقوں کا دورہ کرتے ہیں تو اکثر یہ دیکھنا چاہتے ہیں کہ کان کنی کا کام کیسے کیا جاتا ہے، اور اسی مقصد سے وہ کچھ کان کنوں کے ساتھ کوئلے کی کانوں میں اترتے ہیں۔</p>\\n  <p>ایک دن ایک صاحب ایک کان کن کے ساتھ نیچے اتر رہے تھے، جسے انہیں کان دکھانی تھی اور اس کے مختلف حصوں میں کام کرنے کا طریقہ سمجھانا تھا۔ یہ کان کن سادہ دل اور مخلص مسیحی تھا۔ جب وہ اندھیرے میں نیچے اتارے جا رہے تھے تو صاحب کی زبان سن کر اسے صدمہ پہنچا، کیونکہ وہ اپنی تقریباً ہر بات میں کوئی گالی یا گستاخانہ جملہ شامل کر دیتے تھے۔ وہ نیچے اترتے چلے گئے، یہاں تک کہ صاحب نے کہا، ”کیا آپ کے خیال میں جہنم اتنی ہی دور ہے جتنا اس کان کے شافٹ کی تہہ تک پہنچنے کا فاصلہ ہے؟“</p>\\n  <p>”مجھے معلوم نہیں، جناب،“ کان کن نے جواب دیا، ”مجھے یقین سے نہیں معلوم کہ جہنم کتنی دور ہے۔ لیکن آپ کی زبان سے اندازہ لگاؤں تو، اگر رسی ٹوٹ جائے، تو آپ ایک منٹ سے بھی کم وقت میں وہاں پہنچ جائیں گے۔“</p>\\n  <figure><img src=\\\"/images/articles/f3803ae2-ef28-4366-9d5b-37b3bf380de3-2.jpg\\\" alt=\\\"شعلے کا ایک تجریدی نقش۔\\\"></figure>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"جہنم کتنی دور ہے؟\"}",
+    "content_bytes": 2048,
+    "content_evidence_truncated": false,
+    "content_sha256": "671e8b8fdf7cf44b2dca5a57b3204d1797bdec29db3bc814318f4101dae12828",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 555,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 62,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1199,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1196,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1754
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

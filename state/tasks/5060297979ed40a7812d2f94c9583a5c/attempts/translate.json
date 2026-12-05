@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:03:27+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a424ee6a-78e6-435b-b6bf-1bff6ae49e6a\\\">\\n<p class=\\\"poem\\\">Deus não prometeu céus sempre azuis,<br>\\nCaminhos floridos por toda a vida;<br>\\nDeus não prometeu sol sem chuva,<br>\\nAlegria sem tristeza, paz sem dor.</p>\\n<p class=\\\"poem\\\">Deus não prometeu que não conheceríamos<br>\\nLabuta e tentação, aflição e pesar;<br>\\nEle não nos disse que não suportaríamos<br>\\nMuitos fardos, muitas preocupações.</p>\\n<p class=\\\"poem\\\">Deus não prometeu estradas planas e largas,<br>\\nViagens rápidas e fáceis, sem precisar de guia;<br>\\nNem montanhas rochosas e íngremes,<br>\\nNem rios turvos e profundos.</p>\\n<p class=\\\"poem\\\"><em>Refrão<br>\\nMas Deus prometeu força para o dia,<br>\\nDescanso para o labor, luz para o caminho,<br>\\nGraça para as provações, auxílio do alto,<br>\\nCompaixão infalível, amor eterno.</em></p>\\n<figure><img src=\\\"/images/articles/a424ee6a-78e6-435b-b6bf-1bff6ae49e6a-1.jpg\\\" alt=\\\"Uma estrada ladeada por árvores no outono, junto à grama e à água.\\\"></figure>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"O que Deus prometeu\"}",
+    "content_bytes": 1126,
+    "content_evidence_truncated": false,
+    "content_sha256": "1244a2e7dd073e3b84e24da90dedf6504bf2430edef12a755b68c91d7ed148a8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 466,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 85,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1159,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1156,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1625
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

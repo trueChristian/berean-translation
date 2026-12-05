@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:03:08+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b82a0428-e9b3-4ea3-9f2b-cbbf80d908b8\\\">\\n  <pایک بادشاہ نے اپنے گھر میں ایک مسخرہ رکھا ہوا تھا، جیسا کہ پرانے زمانے میں بعض دولت مند لوگ اپنی تفریح کے لیے رکھا کرتے تھے۔ بادشاہ نے اپنے مسخرے کو ایک عصا دیا اور اسے حکم دیا کہ اسے اس وقت تک اپنے پاس رکھے جب تک اسے اپنے سے بڑا کوئی احمق نہ مل جائے، اور اگر ایسا کوئی شخص ملے تو عصا اسے دے دے۔</p>\\n  <p>چند ہی برس بعد بادشاہ بیمار پڑ گیا۔ اس کا مسخرہ اس کی عیادت کے لیے آیا اور اسے اپنے آقا کی جان لیوا بیماری کے بارے میں بتایا گیا۔ مسخرے نے پوچھا، «اور آپ کہاں جائیں گے؟» بادشاہ نے جواب دیا، «ایک طویل سفر پر۔» «اور کیا آپ ایک ماہ کے اندر واپس آئیں گے؟» «نہیں۔» «ایک سال میں؟» بادشاہ نے پھر جواب دیا، «نہیں۔» «تو پھر کب—کبھی نہیں؟» بادشاہ نے جواب دیا، «کبھی نہیں۔»</p>\\n  <figure><img src=\\\"/images/articles/b82a0428-e9b3-4ea3-9f2b-cbbf80d908b8-1.jpg\\\" alt=\\\"ایک گھٹنے ٹیکے ہوئے شخص کے ہاتھ میں عصا ہے اور وہ کھڑے بادشاہ کے سامنے ہے۔\\\"></figure>\\n  <p>مسخرے نے پوچھا، «اور جس جگہ آپ جا رہے ہیں، وہاں کے لیے آپ نے کیا تیاری کی ہے؟» بادشاہ نے جواب دیا، «کچھ بھی نہیں۔» مسخرے نے کہا، «تو آپ ہمیشہ کے لیے جا رہے ہیں اور اپنے سفر کے لیے کوئی تیاری نہیں کی؟ لیجیے، میرا عصا پکڑیے، کیونکہ میں ایسی حماقت کا قصوروار نہیں ہوں۔»</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"احمق\"}",
+    "content_bytes": 2055,
+    "content_evidence_truncated": false,
+    "content_sha256": "5d9233af4bb42f8b9724967391ea181e84e31b6d14ffd65873bab75869dd7cfe",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 479,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1158,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1155,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1637
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:03:33+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"540be2d2-b67d-4b83-a1ba-6eabbdd06c8f\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/540be2d2-b67d-4b83-a1ba-6eabbdd06c8f-1.jpg\\\" alt=\\\"Njia ya msituni wakati wa majira ya vuli, iliyozungukwa na miti yenye rangi angavu nyekundu na chungwa\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">Baba, katika asubuhi ya ujana wa maisha yangu,<br>\\n  Sasa ninakudaiwa yote;<br>\\n  Unastahili kilicho bora zaidi, naam, cha hali ya juu kabisa,<br>\\n  Kwa maana ulilipa gharama kwa ajili yangu.</p>\\n  <p class=\\\"poem\\\">Maisha yanaonekana machanga na yenye kuvutia,<br>\\n  Lakini sijui ni saa gani,<br>\\n  Maisha haya yatakapokoma milele,<br>\\n  Nami nitakuona katika enzi yako!</p>\\n  <p class=\\\"poem\\\">Ningeweza kuyapoteza maisha yangu na kuyaharibu,<br>\\n  Baraka hizi zote nilizo nazo bure;<br>\\n  Lakini ningevuna matokeo yake, na kwa gharama kubwa;<br>\\n  Ni bora zaidi kuwa wako!</p>\\n  <p class=\\\"poem\\\">Bwana, juu ya madhabahu naweka chini,<br>\\n  Nafsi yangu yote, matarajio na kiburi.<br>\\n  Nichunguze, nijaribu, Mwokozi, unitakase,<br>\\n  Kwa maana siwezi kujificha kutoka kwako.</p>\\n  <p class=\\\"poem\\\">Unitumie, unijaze na unitawale,<br>\\n  Kwa Roho wako mtakatifu kabisa.<br>\\n  Nikiacha furaha zote za dunia ili nikutumikie,<br>\\n  Nafurahi sana kukuita wangu!</p>\\n  <p class=\\\"poem\\\">Vipawa, mawazo, matamanio na huduma,<br>\\n  Ibada ya upendo, na wakati wangu:<br>\\n  Bwana, ni vyako; navitoa kwa hiari<br>\\n  Kwako, nikiwa katika ujana wa maisha.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Wakati Maisha Yanapokuwa Katika Ujana Wake\"}",
+    "content_bytes": 1584,
+    "content_evidence_truncated": false,
+    "content_sha256": "e5841b8d49f9dd94981f456cba83737fb141870e3e495c881f13a3e479fd3d19",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 563,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1290,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1287,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1853
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

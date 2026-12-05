@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:03:17+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"540be2d2-b67d-4b83-a1ba-6eabbdd06c8f\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/540be2d2-b67d-4b83-a1ba-6eabbdd06c8f-1.jpg\\\" alt=\\\"शरद ऋतु के वन-पथ को घेरे हुए चटकीले लाल और नारंगी पेड़\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">पिता, मेरे जीवन की इस नवयौवन-भरी भोर में,<br>\\n  अब मैं अपना सब कुछ तुझे अर्पित करता हूँ;<br>\\n  तू मेरे सर्वोत्तम, हाँ, सर्वस्व का अधिकारी है,<br>\\n  क्योंकि तूने मेरे लिए कीमत चुकाई है।</p>\\n  <p class=\\\"poem\\\">जीवन युवा लगता है, मनमोहक दिखाई देता है,<br>\\n  पर मुझे वह घड़ी ज्ञात नहीं,<br>\\n  जब यह जीवन सदा के लिए समाप्त हो जाएगा,<br>\\n  और मैं तुझे तेरे प्रताप में देखूँगा!</p>\\n  <p class=\\\"poem\\\">मैं अपना जीवन व्यर्थ गँवा सकता हूँ,<br>\\n  ये सारी आशीषें, जो मुझे सहज ही मिली हैं, गँवा सकता हूँ;<br>\\n  पर इसका फल मुझे भारी कीमत देकर भोगना पड़ेगा;<br>\\n  तेरा होना कितना बेहतर है!</p>\\n  <p class=\\\"poem\\\">प्रभु, वेदी पर मैं रख देता हूँ,<br>\\n  अपना समूचा स्वत्व, महत्वाकांक्षाएँ और अभिमान।<br>\\n  मुझे जाँच, परख, हे उद्धारकर्ता, मुझे शुद्ध कर,<br>\\n  क्योंकि मैं तुझसे छिप नहीं सकता।</p>\\n  <p class=\\\"poem\\\">मेरा उपयोग कर, मुझे भर दे और मुझ पर अधिकार कर,<br>\\n  अपनी दिव्य आत्मा से।<br>\\n  तेरी सेवा के लिए धरती के सारे सुख छोड़कर,<br>\\n  तुझे अपना कहने में मुझे कितना आनंद है!</p>\\n  <p class=\\\"poem\\\">प्रतिभाएँ, विचार, इच्छाएँ और सेवा,<br>\\n  प्रेममय समर्पण और मेरा समय:<br>\\n  प्रभु, ये तेरे हैं; मैं इन्हें स्वेच्छा से सौंपता हूँ<br>\\n  तुझे, अपने जीवन के सर्वोत्तम समय में।</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"जब जीवन युवावस्था के उत्कर्ष पर है\"}",
+    "content_bytes": 3127,
+    "content_evidence_truncated": false,
+    "content_sha256": "5ca87601f864856194f827c84c6e0cdc5a804b3be27715ca8da420e1c356a61b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 596,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1292,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1289,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1888
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

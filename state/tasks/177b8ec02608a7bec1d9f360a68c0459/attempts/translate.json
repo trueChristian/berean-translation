@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:02:59+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"35229f2e-80ab-484b-a435-9acf9818975f\\\">\\n  <p>«Si, tror du faktisk på livet etter fødselen?» spør den ene tvillingen.</p>\\n  <p>«Ja, helt sikkert! Her inne vokser vi og blir forberedt på det som venter utenfor», svarte den andre tvillingen.</p>\\n  <p>«Jeg tror det er tull!» sier den første. «Det kan ikke finnes noe liv etter fødselen – hvordan skulle det se ut?»</p>\\n  <p>«Jeg vet det ikke helt selv heller. Men det blir helt sikkert mye lysere enn her inne. Og kanskje kommer vi til å gå omkring og spise med munnen?»</p>\\n  <p>«Jeg har aldri hørt sånt tull! Spise med munnen? For en sprø idé. Vi har navlestrengen som gir oss næring. Og hvordan har du tenkt at vi skal gå omkring? Navlestrengen er altfor kort.»</p>\\n  <figure>\\n    <img src=\\\"/images/articles/35229f2e-80ab-484b-a435-9acf9818975f-1.jpg\\\" alt=\\\"En blyanttegning av ufødte tvillinger som ligger tett sammen i en livmor\\\">\\n  </figure>\\n  <p>«Jeg er sikker på at det er mulig. Det er bare det at alt kommer til å være litt annerledes.»</p>\\n  <p>«Du er sprø! Ingen har noen gang kommet tilbake etter fødselen. Livet er over når vi blir født. Sånn er det.»</p>\\n  <p>«Jeg innrømmer at ingen vet hvordan livet etter fødselen kommer til å se ut. Men jeg vet at vi kommer til å se moren vår da, og at hun kommer til å ta vare på oss.»</p>\\n  <p>«Moren???? Men du tror vel ikke på en mor? Hvor er hun?»</p>\\n  <p>«Hun er her, rundt oss på alle kanter. Vi er til og lever i henne og gjennom henne. Uten henne kunne vi ikke ha eksistert i det hele tatt!»</p>\\n  <p>«Tull! Jeg har aldri merket noen mor, derfor finnes hun ikke.»</p>\\n  <p>«Jo, noen ganger, når vi er helt stille, kan vi høre henne synge eller kjenne hvordan hun stryker over vår verden.»</p>\\n  <p>—Ukjent forfatter</p>\\n</article>\\n\",\"section\":null,\"subtitle\":\"Samtalen mellom et tvillingpar i mors livmor ...\",\"title\":\"Samtalen mellom de ufødte tvillingene\"}",
+    "content_bytes": 1991,
+    "content_evidence_truncated": false,
+    "content_sha256": "e1f8fd459fc7f150b2cfce398d54eaf5664118ed032fda03e7aa267e98e5b30f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 723,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 91,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1372,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1369,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2095
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

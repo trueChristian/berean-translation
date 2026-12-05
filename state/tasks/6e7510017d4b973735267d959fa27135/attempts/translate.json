@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:03:43+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"f3803ae2-ef28-4366-9d5b-37b3bf380de3\\\">\\n  <figure><img src=\\\"/images/articles/f3803ae2-ef28-4366-9d5b-37b3bf380de3-1.jpg\\\" alt=\\\"Mchimba-madini mwenye uso uliotiwa giza.\\\"></figure>\\n  <p>Wageni wanapotembelea “maeneo ya migodi ya makaa ya mawe,” mara nyingi hutamani kuona shughuli za uchimbaji zinavyoendeshwa, na kwa kusudi hilo hushuka ndani ya migodi ya makaa ya mawe pamoja na baadhi ya wachimba-madini.</p>\\n  <p>Siku moja bwana mmoja alikuwa akishuka, akiandamana na mchimba-madini ambaye alipaswa kumwonyesha mgodi na kumweleza jinsi sehemu zake mbalimbali zilivyofanya kazi. Mchimba-madini huyo alikuwa Mkristo mnyofu na mwenye bidii, na walipokuwa wakishushwa gizani, alishtushwa na lugha ya bwana huyo, ambaye aliongeza kiapo au kauli fulani ya kumkufuru Mungu karibu kila sentensi aliyotamka. Walizidi kushuka chini, ndipo bwana huyo akasema, “Unafikiri ni mbali kiasi gani kufika kuzimu, ikilinganishwa na kufika chini kabisa kwenye shimo hili la mgodi?”</p>\\n  <p>“Sijui, bwana,” akajibu mchimba-madini, “Sina uhakika kuzimu iko umbali gani. Lakini, nikihukumu kutokana na lugha yako, kama kamba ingekatika, ungefika huko chini ya dakika moja.”</p>\\n  <figure><img src=\\\"/images/articles/f3803ae2-ef28-4366-9d5b-37b3bf380de3-2.jpg\\\" alt=\\\"Mwali wa moto uliochorwa kwa mtindo wa kisanaa.\\\"></figure>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Kuzimu Kuna Umbali Gani?\"}",
+    "content_bytes": 1448,
+    "content_evidence_truncated": false,
+    "content_sha256": "d937a28ed167fe1a03cf39263eff366ab34b2021bb2b7a9f8d6afe23694769e9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 475,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1194,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 1191
+      },
+      "total_tokens": 1669
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}
