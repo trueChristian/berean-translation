@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:56:51+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7-1.png\\\" alt=\\\"《向主的受膏者欢呼》的乐谱，共八节\\\">\\n  </figure>\\n</article>\\n\",\"section\":null,\"subtitle\":\"诗篇72篇\",\"title\":\"向主的受膏者欢呼\"}",
+    "content_bytes": 330,
+    "content_evidence_truncated": false,
+    "content_sha256": "9da934b73de9f1e78bc409fb27804a4f78d630c3e755250bb8be88e83bf5b199",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 141,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 960,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1101
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

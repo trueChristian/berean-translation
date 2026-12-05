@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:56:55+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7-1.png\\\" alt=\\\"Ноты гимна «Славься, Помазанник Господень» с восемью строфами\\\">\\n  </figure>\\n</article>\\n\",\"section\":null,\"subtitle\":\"ПСАЛОМ 72\",\"title\":\"Славься, Помазанник Господень\"}",
+    "content_bytes": 428,
+    "content_evidence_truncated": false,
+    "content_sha256": "7009c4a52800ae03e997c63c9984fa8d3c88596c0bcdb3c54637ca8b87a184cd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 425,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 266,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 948,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1373
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

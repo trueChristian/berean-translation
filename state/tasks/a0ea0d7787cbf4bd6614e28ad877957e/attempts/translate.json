@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:56:32+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b820707c-fd83-47f5-b3da-d1e0aac6db2e\\\">\\n  <p><strong>Voici les 22 questions que les membres du Saint-Club de John Wesley se posaient chaque jour dans leurs dévotions privées il y a plus de 200 ans :</strong></p>\\n  <p>Est-ce que, consciemment ou inconsciemment, je donne l’impression d’être meilleur que je ne le suis réellement ? En d’autres termes, suis-je hypocrite ?</p>\\n  <p>Suis-je honnête dans tous mes actes et toutes mes paroles, ou est-ce que j’exagère ?</p>\\n  <p>Est-ce que je rapporte à quelqu’un, sous le sceau de la confidence, ce qui m’a été confié ?</p>\\n  <p>Peut-on me faire confiance ?</p>\\n  <p>Suis-je esclave de ma tenue vestimentaire, de mes amis, de mon travail ou de mes habitudes ?</p>\\n  <p>Suis-je préoccupé par l’image que je donne, apitoyé sur moi-même ou enclin à me justifier ?</p>\\n  <p>La Bible a-t-elle vécu en moi aujourd’hui ?</p>\\n  <p>Est-ce que je lui donne chaque jour le temps de me parler ?</p>\\n  <p>Est-ce que la prière me réjouit ?</p>\\n  <p>Quand ai-je parlé pour la dernière fois de ma foi à quelqu’un d’autre ?</p>\\n  <p>Est-ce que je prie au sujet de l’argent que je dépense ?</p>\\n  <p>Est-ce que je me couche et me lève à l’heure ?</p>\\n  <p>Désobéis-je à Dieu en quoi que ce soit ?</p>\\n  <p>Est-ce que je m’obstine à faire quelque chose qui trouble ma conscience ?</p>\\n  <p>Suis-je vaincu dans un domaine de ma vie ?</p>\\n  <p>Suis-je jaloux, impur, critique, irritable, susceptible ou méfiant ?</p>\\n  <p>Comment est-ce que je passe mon temps libre ?</p>\\n  <p>Suis-je orgueilleux ?</p>\\n  <p>Est-ce que je remercie Dieu de ne pas être comme les autres, en particulier comme le pharisien qui méprisait le publicain ?</p>\\n  <p>Y a-t-il quelqu’un que je crains, que je n’aime pas, que je renie, que je critique, envers qui j’éprouve du ressentiment ou que je néglige ? Si oui, qu’est-ce que je fais à ce sujet ?</p>\\n  <p>Est-ce que je râle ou me plains constamment ?</p>\\n  <p>Le Christ est-il réel pour moi ?</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Un examen de conscience\"}",
+    "content_bytes": 2159,
+    "content_evidence_truncated": false,
+    "content_sha256": "2661e5e7eb34ec200a52ed0282e03683ec2a74bf4abeede17ce3ab00cf1fd5e7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 680,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1333,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1330,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2013
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

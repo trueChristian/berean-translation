@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:56:45+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c5c62fa7-3024-4d4c-9aa9-de190736188c\\\">\\n  <p class=\\\"poem\\\"><strong><em>दुःख के बादलों से घिरा हुआ,<br>\\nऔर हर आशा त्यागने को विवश,<br>\\nमैं तेरे मुख के प्रकाश के लिए तरसता हूँ,<br>\\nताकि तेरी सुंदरता में मैं भी दमकूँ।<br>\\nइतनी देर तक प्रतीक्षा करते-करते निराश,<br>\\nअपने बोझ समेत तेरे चरणों में गिर पड़ता हूँ;<br>\\nकरुण स्वर में अपना गीत उँडेलता हूँ,<br>\\nऔर परमेश्वर की ओर अपने हाथ फैलाता हूँ।</em></strong></p>\\n  <p class=\\\"poem\\\"><strong><em>हे प्रभु, प्रकाश कर, मेरा भय मिट जाएगा;<br>\\nप्रायश्चित का रक्त मुझ पर लगा;<br>\\nऔर शांति के लिए मुझे यीशु तक ले चल,<br>\\nउस चट्टान तक, जो मुझसे ऊँची है।<br>\\nहे उद्धारकर्ता, बोल, तेरी वाणी मधुर है;<br>\\nतेरी उपस्थिति देखने में मनोहर है;<br>\\nमैं तेरे आत्मा के लिए प्यासा हूँ, पुकारों के साथ<br>\\nऔर ऐसी कराहों के साथ जिन्हें शब्दों में नहीं कहा जा सकता।</em></strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"घिरा हुआ\"}",
+    "content_bytes": 1875,
+    "content_evidence_truncated": false,
+    "content_sha256": "15c9d8c1ea1dce82bfa4e63c103a1d6103229f290d4d687b9b0e388665347d25",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 481,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 115,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1092,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1089,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1573
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

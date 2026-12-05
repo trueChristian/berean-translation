@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:56:42+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c5c62fa7-3024-4d4c-9aa9-de190736188c\\\">\\n  <p class=\\\"poem\\\"><strong><em>Von Wolken der Not umgeben,<br>\\nund versucht, alle Hoffnung aufzugeben,<br>\\nsehne ich mich nach dem Licht deines Angesichts,<br>\\nauf dass ich in deiner Schönheit erstrahle.<br>\\nEntmutigt vom langen Warten,<br>\\nsinke ich mit meiner Last zu deinen Füßen;<br>\\nklagend schütte ich mein Lied aus<br>\\nund strecke meine Hände zu Gott empor.</em></strong></p>\\n  <p class=\\\"poem\\\"><strong><em>Leuchte, Herr, und mein Schrecken wird weichen;<br>\\nwende das Blut der Versöhnung an;<br>\\nund führe mich zu Jesus, der Frieden schenkt,<br>\\ndem Felsen, der höher ist als ich.<br>\\nSprich, Retter, denn süß ist deine Stimme;<br>\\ndeine Gegenwart ist schön anzusehen;<br>\\nnach deinem Geist dürste ich, mit Rufen<br>\\nund Seufzern, die sich nicht ausdrücken lassen.</em></strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Umgeben\"}",
+    "content_bytes": 962,
+    "content_evidence_truncated": false,
+    "content_sha256": "470ce889a7e6e2d31b36e199a867d88bc677f6a8f5386e3ad620827aea9e00a5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 383,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 72,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1087,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1084,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1470
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

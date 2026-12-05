@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a2f63a14-ade7-4243-8418-ca203a227516",
+    "response_id": "chatcmpl-ErT5OGAQ0CToXsnfTvNYQpELJRexk",
+    "usage": {
+      "completion_tokens": 473,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 95,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1150,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1147,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1623
+    }
+  },
+  "received_at": "2026-12-05T04:56:51+00:00",
+  "result": {
+    "html": "<article data-article-id=\"c802cb5c-a80a-4f32-bd6b-5ec2d5be3670\">\n  <figure>\n    <img src=\"/images/articles/c802cb5c-a80a-4f32-bd6b-5ec2d5be3670-1.png\" alt=\"Muzieknotatie en songtekst van Levend water\">\n  </figure>\n\n  <p>Niet auteursrechtelijk beschermd.</p>\n\n  <h2>Over het lied op de tegenoverliggende pagina ...</h2>\n  <figure>\n    <img src=\"/images/articles/c802cb5c-a80a-4f32-bd6b-5ec2d5be3670-2.jpg\" alt=\"De familie Hoover buiten bijeen\">\n  </figure>\n  <p>Timothy en Joan Hoover wonen in de buurt van Myerstown, Pennsylvania, waar ze biologische producten telen en verkopen. Zij en hun tien kinderen bezoeken de nabijgelegen Harmony Christian Fellowship.</p>\n  <p>Dit lied ontstond op een zondagochtend, toen Timothy naar de schuur ging om zijn klusjes te doen, terwijl hij bad, nadacht en richting zocht voor zijn leven. Toen hij zingend met dit lied terugkwam in huis, vroeg zijn vrouw hem: ‘Wie heeft je dat lied geleerd?’ ‘De Heer,’ antwoordde hij.</p>\n  <p>Timothy’s broer John David en zus Edna hielpen met de muzieknotatie en de harmonie.</p>\n</article>",
+    "section": "Gods volk blijft zingen",
+    "subtitle": null,
+    "title": "Levend water"
+  }
+}

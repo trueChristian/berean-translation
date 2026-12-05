@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:56:39+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c5c62fa7-3024-4d4c-9aa9-de190736188c\\\">\\n  <p class=\\\"poem\\\"><strong><em>愁云密布，<br>\\n几乎要放弃一切盼望，<br>\\n我渴慕你面上的光辉，<br>\\n好使我在你的荣美中发光。<br>\\n久候不至，心灰意冷，<br>\\n我背负重担，伏在你脚前；<br>\\n我满怀哀伤，倾诉我的歌，<br>\\n向上帝伸出双手。</em></strong></p>\\n  <p class=\\\"poem\\\"><strong><em>主啊，求你发光，我的恐惧便会止息；<br>\\n求你施行赎罪的宝血；<br>\\n领我到耶稣那里，得享平安，<br>\\n他是高过我的磐石。<br>\\n救主啊，求你说话，你的声音何等甘甜；<br>\\n你的同在何等美好；<br>\\n我切慕你的圣灵，发出呼求，<br>\\n倾吐难以言传的叹息。</em></strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"愁云密布\"}",
+    "content_bytes": 867,
+    "content_evidence_truncated": false,
+    "content_sha256": "be1ce85c43394718f0e1bad6621c117361a5668e84a898aa29b32e7748815c4a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 337,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1099,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1096,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1436
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

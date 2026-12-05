@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:56:52+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c5c62fa7-3024-4d4c-9aa9-de190736188c\\\">\\n  <p class=\\\"poem\\\"><strong><em>Envolto por nuvens de aflição,<br>\\nE tentado a renunciar a toda esperança,<br>\\nAnseio pela luz do teu rosto,<br>\\nPara que eu brilhe na tua beleza.<br>\\nDesalentado por esperar tanto tempo,<br>\\nAos teus pés, sucumbo sob meu fardo;<br>\\nEm lamento, derramo meu canto,<br>\\nE estendo as mãos a Deus.</em></strong></p>\\n  <p class=\\\"poem\\\"><strong><em>Brilha, Senhor, e meu terror cessará;<br>\\nAplica o sangue da expiação;<br>\\nE conduz-me a Jesus, para que eu tenha paz,<br>\\nA Rocha mais alta do que eu.<br>\\nFala, Salvador, pois doce é tua voz;<br>\\nTua presença é bela de contemplar;<br>\\nTenho sede do teu Espírito, com clamores<br>\\nE gemidos que não se podem expressar.</em></strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Envolto\"}",
+    "content_bytes": 882,
+    "content_evidence_truncated": false,
+    "content_sha256": "8bbf39dd1ae33189fdb37d0e6b10b53c638078b1519b37ba1e035bf3e978a419",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 459,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 158,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1096,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1093,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1555
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

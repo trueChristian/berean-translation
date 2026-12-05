@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:56:53+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c5c62fa7-3024-4d4c-9aa9-de190736188c\\\">\\n  <p class=\\\"poem\\\"><strong><em>Περικυκλωμένος από σύννεφα θλίψης,<br>\\nΚαι πειρασμένος να εγκαταλείψω κάθε ελπίδα,<br>\\nΛαχταρώ το φως του προσώπου σου,<br>\\nΓια να λάμψω μέσα στην ομορφιά σου.<br>\\nΑποκαρδιωμένος από την τόσο μακρά αναμονή,<br>\\nΚαταρρέω στα πόδια σου με το βάρος μου·<br>\\nΜε παράπονο χύνω το τραγούδι μου,<br>\\nΚαι απλώνω τα χέρια μου προς τον Θεό.</em></strong></p>\\n  <p class=\\\"poem\\\"><strong><em>Λάμψε, Κύριε, και ο τρόμος μου θα πάψει·<br>\\nΕφάρμοσε πάνω μου το αίμα της εξιλέωσης·<br>\\nΚαι οδήγησέ με στον Ιησού για ειρήνη,<br>\\nΤον Βράχο που είναι ψηλότερος από μένα.<br>\\nΜίλησε, Σωτήρα, γιατί γλυκιά είναι η φωνή σου·<br>\\nΗ παρουσία σου είναι ωραία να τη βλέπει κανείς·<br>\\nΔιψώ για το Πνεύμα σου, με κραυγές<br>\\nΚαι στεναγμούς που δεν μπορούν να εκφραστούν.</em></strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Περικυκλωμένος\"}",
+    "content_bytes": 1485,
+    "content_evidence_truncated": false,
+    "content_sha256": "f4e5515d3a802abeffa07dfd4caaa4a98497a13548a1f777b3da5f11580b9fdd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 560,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 144,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1094,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1091,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1654
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:56:58+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c5c62fa7-3024-4d4c-9aa9-de190736188c\\\">\\n  <p class=\\\"poem\\\"><strong><em>Nimezingirwa na mawingu ya dhiki,<br>\\nNimejaribiwa kuiacha kabisa matumaini,<br>\\nNinatamani nuru ya uso wako,<br>\\nIli nipate kung’aa katika uzuri wako.<br>\\nNimevunjika moyo kwa kusubiri kwa muda mrefu,<br>\\nNinazama miguuni pako nikiwa na mzigo wangu;<br>\\nKwa huzuni ninamimina wimbo wangu,<br>\\nNami naiinua mikono yangu kwa Mungu.</em></strong></p>\\n  <p class=\\\"poem\\\"><strong><em>Uangaze, Bwana, na hofu yangu itakoma;<br>\\nUipake damu ya upatanisho;<br>\\nUniongoze kwa Yesu nipate amani,<br>\\nMwamba ulio juu kuliko mimi.<br>\\nSema, Mwokozi, maana sauti yako ni tamu;<br>\\nUwepo wako ni mzuri kutazama;<br>\\nNina kiu ya Roho wako, kwa vilio<br>\\nNa miguno isiyoweza kusemwa.</em></strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Nimezingirwa\"}",
+    "content_bytes": 883,
+    "content_evidence_truncated": false,
+    "content_sha256": "5eaaa7b8de305305ab94ae3d243785f9031d3cef2c28db027f3daf6ff6f81009",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 417,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 86,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1090,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1087,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1507
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

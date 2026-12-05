@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:56:50+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"ca098c32-fa2a-4cde-b2de-4c1f8332a529\\\">\\n  <p>Porque si no vuelven a ser como niños pequeños y nacen de nuevo, como dice la Escritura, no recibirán al Padre verdaderamente existente ni entrarán jamás en el reino de los cielos.</p>\\n\\n  <p>Pues ¿de qué manera se le permite entrar a un extranjero? Bueno, según entiendo, cuando queda inscrito y se convierte en ciudadano, y recibe a alguien que se relaciona con él como padre. Cuando esto sucede:</p>\\n\\n  <ul>\\n    <li>se ocupará de los asuntos del Padre</li>\\n    <li>será considerado digno de convertirse en su heredero</li>\\n    <li>compartirá el reino del Padre con su propio Hijo amado</li>\\n  </ul>\\n\\n  <p>Porque esta es la Iglesia de los primogénitos, compuesta por muchos hijos buenos; estos son «los primogénitos inscritos en el cielo, que celebran una gran fiesta junto con tantas miríadas de ángeles». También nosotros somos hijos primogénitos, criados por Dios, que somos los verdaderos amigos del Primogénito.</p>\\n\\n  <p>Somos los primeros entre todos los demás hombres que han alcanzado el conocimiento de Dios; los primeros que han sido arrancados de nuestros pecados y los primeros que han sido separados del diablo. ~Orígenes</p>\\n</article>\\n\",\"section\":\"Voces de la Iglesia primitiva\",\"subtitle\":null,\"title\":\"¡Venid, venid, jóvenes míos!\"}",
+    "content_bytes": 1373,
+    "content_evidence_truncated": false,
+    "content_sha256": "6b0f7d622b0d37862f7a435161292678469e516226b994a524c580298853b67a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 377,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1169,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1166,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1546
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

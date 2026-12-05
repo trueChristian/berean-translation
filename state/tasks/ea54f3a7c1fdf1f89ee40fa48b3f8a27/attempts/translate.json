@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:56:55+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c802cb5c-a80a-4f32-bd6b-5ec2d5be3670\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/c802cb5c-a80a-4f32-bd6b-5ec2d5be3670-1.png\\\" alt=\\\"Noten und Liedtext zu Lebendiges Wasser\\\">\\n  </figure>\\n\\n  <p>Darf nicht urheberrechtlich geschützt werden.</p>\\n\\n  <h2>Über das Lied auf der gegenüberliegenden Seite …</h2>\\n  <figure>\\n    <img src=\\\"/images/articles/c802cb5c-a80a-4f32-bd6b-5ec2d5be3670-2.jpg\\\" alt=\\\"Die Familie Hoover versammelt sich im Freien\\\">\\n  </figure>\\n  <p>Timothy und Joan Hoover leben in der Nähe von Myerstown, Pennsylvania, wo sie Bio-Erzeugnisse anbauen und verkaufen. Sie und ihre zehn Kinder besuchen die nahegelegene Harmony Christian Fellowship.</p>\\n  <p>Dieses Lied entstand an einem Sonntagmorgen, als Timothy in die Scheune ging, um seine Arbeit zu erledigen, während er betete, nachsann und um Führung für sein Leben bat. Als er ins Haus zurückkehrte und dieses Lied sang, fragte ihn seine Frau: „Wer hat dir dieses Lied beigebracht?“ „Der Herr“, antwortete er.</p>\\n  <p>Timothys Bruder John David und seine Schwester Edna halfen bei der Notation und dem Harmoniesatz.</p>\\n</article>\\n\",\"section\":\"Gottes Volk singt weiter\",\"subtitle\":null,\"title\":\"Lebendiges Wasser\"}",
+    "content_bytes": 1257,
+    "content_evidence_truncated": false,
+    "content_sha256": "95e1b83805260da536daa76733aebb4e0d46b80caf5070f2feb51dd079337f9e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 561,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 169,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1150,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1147,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1711
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

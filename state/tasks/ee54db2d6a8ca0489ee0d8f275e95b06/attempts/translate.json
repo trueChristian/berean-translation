@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:56:56+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c802cb5c-a80a-4f32-bd6b-5ec2d5be3670\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/c802cb5c-a80a-4f32-bd6b-5ec2d5be3670-1.png\\\" alt=\\\"Noter och sångtext till Levande vatten\\\">\\n  </figure>\\n\\n  <p>Får inte upphovsrättsskyddas.</p>\\n\\n  <h2>Om sången på motstående sida ...</h2>\\n  <figure>\\n    <img src=\\\"/images/articles/c802cb5c-a80a-4f32-bd6b-5ec2d5be3670-2.jpg\\\" alt=\\\"Familjen Hoover samlad utomhus\\\">\\n  </figure>\\n  <p>Timothy och Joan Hoover bor nära Myerstown i Pennsylvania, där de odlar och säljer ekologiska grönsaker. De och deras tio barn går i den närliggande Harmony Christian Fellowship.</p>\\n  <p>Sången kom till en söndagsmorgon när Timothy gick ut i ladugården för att utföra sina sysslor, samtidigt som han bad, begrundade och sökte vägledning för sitt liv. När han kom tillbaka till huset sjungande på sången frågade hans fru: ”Vem lärde dig den sången?” ”Det var Herren”, svarade han.</p>\\n  <p>Timothys bror John David och syster Edna hjälpte till med notskriften och stämmorna.</p>\\n</article>\\n\",\"section\":\"Guds folk fortsätter sjunga\",\"subtitle\":null,\"title\":\"Levande vatten\"}",
+    "content_bytes": 1180,
+    "content_evidence_truncated": false,
+    "content_sha256": "739077c436587a7431cc79477c912e66649983b3dc3441674e32456f952763aa",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 479,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 70,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1151,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1148,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1630
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}
