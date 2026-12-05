@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:46:18+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"630d2537-83ca-4d87-91fe-bd028457f99b\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/630d2537-83ca-4d87-91fe-bd028457f99b-1.png\\\" alt=\\\"무릎을 꿇고 기도하는 남자의 실루엣\\\">\\n  </figure>\\n\\n  <div class=\\\"poem\\\">\\n    <p>홀로 집에 있던 죄인이 은혜를 입었다.<br>\\n    자신이 무엇을 맞닥뜨리게 될지 정확히 알지 못했다.<br>\\n    자신이 찾은 것을 부인할 수 없었기에,<br>\\n    누군가에게 말해야 했다. 적어도 말해 보려 했다.</p>\\n\\n    <p>하나님을 찾고 나니 세상은 참 어두워 보였고,<br>\\n    사람들은 고개 한 번 끄덕이지 않고 지나갔다.<br>\\n    “좋은 소식이 있어요.” 그는 계속 말했지만,<br>\\n    돌아오는 대답은 “싫어요” 아니면 “오늘은 안 돼요”였다.<br>\\n    “이 사람들은 관심이 없어. 이해가 안 돼!<br>\\n    기뻐하며 내 손을 잡아 줄 줄 알았는데.”<br>\\n    “그분이 내 삶을 바꾸셨어! 길을 잃었지만 이제 찾았어!”<br>\\n    그러나 사람들은 아무 말도 없이 지나갔다.<br>\\n    그러자 눈물이 뺨을 타고 흘러내렸다.<br>\\n    “그들이 알기만 한다면, 그들도 찾으려 할 텐데.<br>\\n    삶에 너무 바쁘고, 죄에 너무 얽매여 있어.<br>\\n    쟁취할 승리가 있다는 것조차 깨닫지 못하고 있어!”</p>\\n\\n    <p>“천국 아니면 지옥이에요. 죽을 준비가 안 됐잖아요!”<br>\\n    “죄를 회개하세요. 종말이 가까웠어요!”<br>\\n    사람들은 걸어가며 아무 말도 하지 않았다.<br>\\n    “아, 제발 깨어나세요. 지옥으로 가고 있어요!”<br>\\n    그는 한 영혼이라도 찾기를 바라며 계속 설교했지만,<br>\\n    사람들은 그가 제정신이 아니라고 말하며 그저 웃었다.<br>\\n    기쁨이 너무나 컸기에 그는 포기하지 않았다.<br>\\n    계속 설교하며 기다렸다.<br>\\n    날마다 거리로 나갔다.<br>\\n    날마다 박해를 당했다.</p>\\n\\n    <p>그러던 어느 날, 그의 목소리가 들리지 않았다.<br>\\n    사탄에게 유혹된 사람들이 그 곁을 지나갔다.<br>\\n    아무도 말하지 않았지만, 모두 알고 있었다.<br>\\n    그 무거운 짐을 진 사람, 설교자가 죽었다.</p>\\n  </div>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"설교자\"}",
+    "content_bytes": 2431,
+    "content_evidence_truncated": false,
+    "content_sha256": "58b29e8d0f60c30cd2dc381fd4a64412ad1a04c34a2896943fb4881ea3f32637",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 837,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 92,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1420,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1417,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2257
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

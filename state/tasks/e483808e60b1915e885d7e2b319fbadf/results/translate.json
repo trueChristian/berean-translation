@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "49e5386c-2b13-46ee-8b22-775ffda43df9",
+    "response_id": "chatcmpl-ErUQdbYThiL8OLPPP2POfmyQjsSyA",
+    "usage": {
+      "completion_tokens": 457,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 65,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1151,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1148,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1608
+    }
+  },
+  "received_at": "2026-12-05T07:46:09+00:00",
+  "result": {
+    "html": "<article data-article-id=\"a424ee6a-78e6-435b-b6bf-1bff6ae49e6a\">\n<p class=\"poem\">Gud har inte lovat himlar alltid blå,<br>\nblomsterströdda stigar genom hela livet att gå;<br>\nGud har inte lovat sol utan regn,<br>\nglädje utan sorg, frid utan smärta.</p>\n<p class=\"poem\">Gud har inte lovat att vi aldrig ska möta<br>\nslit och frestelser, bekymmer och nöd;<br>\nHan har inte sagt att vi slipper bära<br>\nmånga bördor, många bekymmer.</p>\n<p class=\"poem\">Gud har inte lovat jämna, breda vägar,<br>\nsnabb, lätt färd där ingen vägvisare behövs;<br>\ningen bergsväg stenig och brant,<br>\ningen flod grumlig och djup.</p>\n<p class=\"poem\"><em>Refräng<br>\nMen Gud har lovat kraft för dagen,<br>\nvila efter mödan, ljus på vägen,<br>\nnåd i prövningarna, hjälp från ovan,<br>\nständig medkänsla, evig kärlek.</em></p>\n<figure><img src=\"/images/articles/a424ee6a-78e6-435b-b6bf-1bff6ae49e6a-1.jpg\" alt=\"En höstlig väg kantad av träd, intill gräs och vatten.\"></figure>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": "Vad Gud har lovat"
+  }
+}

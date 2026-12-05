@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:45:49+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"f3803ae2-ef28-4366-9d5b-37b3bf380de3\\\">\\n  <figure><img src=\\\"/images/articles/f3803ae2-ef28-4366-9d5b-37b3bf380de3-1.jpg\\\" alt=\\\"Een mijnwerker met een zwartgeblakerd gezicht.\\\"></figure>\\n  <p>Vreemdelingen die de ‘kolenvelden’ bezoeken, willen vaak zien hoe het mijnwerk wordt uitgevoerd. Daarom dalen ze samen met enkele mijnwerkers af in de kolenmijnen.</p>\\n  <p>Op een dag daalde een heer af, begeleid door een mijnwerker die hem de mijn zou laten zien en de werking van de verschillende delen ervan zou uitleggen. Deze mijnwerker was een eenvoudige, oprechte christen. Toen ze in de duisternis werden neergelaten, schrok hij van het taalgebruik van de heer, die bijna aan elke zin die hij uitsprak een vloek of een godslasterlijke uitdrukking toevoegde. Ze daalden steeds verder af, toen de heer zei: ‘Denkt u dat het net zo ver is naar de hel als naar de bodem van deze mijnschacht?’</p>\\n  <p>‘Dat weet ik niet, meneer,’ antwoordde de mijnwerker. ‘Ik weet niet zeker hoe ver het naar de hel is. Maar als ik op uw taalgebruik afga, zou u er zijn voordat er een minuut voorbij is als het touw zou breken.’</p>\\n  <figure><img src=\\\"/images/articles/f3803ae2-ef28-4366-9d5b-37b3bf380de3-2.jpg\\\" alt=\\\"Een gestileerde vlam.\\\"></figure>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Hoe ver is het naar de hel?\"}",
+    "content_bytes": 1378,
+    "content_evidence_truncated": false,
+    "content_sha256": "156f1998057203525ca0d7679c9575e61712bb1a0ed0646b3d7a215f75e35d91",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 422,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1191,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1188,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1613
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

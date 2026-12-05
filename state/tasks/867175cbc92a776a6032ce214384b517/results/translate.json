@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "28761e15-3f56-4590-b13b-f62be7cf38f8",
+    "response_id": "chatcmpl-ErUQt7K7JeZZIVqg2LI4MuD8XFBuu",
+    "usage": {
+      "completion_tokens": 638,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 182,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1202,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1199,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1840
+    }
+  },
+  "received_at": "2026-12-05T07:45:40+00:00",
+  "result": {
+    "html": "<article data-article-id=\"a61b77e0-a9b3-49f7-ae47-8a5253457c01\">\n  <figure>\n    <img src=\"/images/articles/a61b77e0-a9b3-49f7-ae47-8a5253457c01-1.jpg\" alt=\"Ilustración de una persona caminando entre edificios de una aldea con techos de paja.\">\n  </figure>\n  <p class=\"drop-cap\">Hace años, cuando Robert Moffat estaba en África, viajó muy lejos, hacia el interior. Un día llegó a un árbol en el que había fijado un letrero que decía que en una aldea no muy lejana había una escuela cristiana.</p>\n  <p>Se quedó asombrado, pues creía ser el primer hombre blanco en aquella región. Mientras se dirigía a la aldea, se encontró con una niña nativa de unos doce años, a quien le dijo: «Vi un letrero sujeto a un árbol que decía que en la aldea había una escuela cristiana. ¿Serías tan amable de llevarme ante el maestro?»</p>\n  <p>La niña bajó la cabeza con timidez y no respondió.</p>\n  <p>«¿Conoces al maestro?», le preguntó. Esta vez ella respondió con un movimiento de cabeza.</p>\n  <p>«Bueno, ¿quién es el maestro?», insistió él. Entonces ella levantó la mirada hacia él y, todavía tímida, contestó: «Yo soy la maestra».</p>\n  <p>El señor Moffat descubrió que la niña había sido llevada una vez a una tribu lejana, donde oyó a un misionero hablar a la gente del amor de Jesús; y ahora se había convertido en la primera misionera de su propio pueblo.</p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": "Una misionera de doce años"
+  }
+}

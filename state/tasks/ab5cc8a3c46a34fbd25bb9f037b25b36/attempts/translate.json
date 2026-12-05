@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:45:50+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"eae04170-ac94-4f14-b0dd-64726d9eca20\\\">\\n  <figure><img src=\\\"/images/articles/eae04170-ac94-4f14-b0dd-64726d9eca20-1.jpg\\\" alt=\\\"Una espada sobre nubes de tormenta azules y relámpagos, por encima de una línea oscura de árboles.\\\"></figure>\\n  <p class=\\\"poem\\\">Padre celestial,<br>Tu guerrero se prepara para la batalla.<br>Hoy reclamo la victoria sobre Satanás al ponerme<br>¡toda la armadura de Dios!</p>\\n  <p class=\\\"poem\\\">¡Me pongo el cinturón de la verdad!<br>Que pueda permanecer firme en la verdad de tu Palabra<br>para no ser víctima de las mentiras de Satanás.</p>\\n  <p class=\\\"poem\\\">¡Me pongo la coraza de justicia!<br>Que proteja mi corazón del mal<br>para que permanezca puro y santo,<br>protegido bajo la sangre de Jesucristo.</p>\\n  <p class=\\\"poem\\\">¡Me pongo el calzado de la paz!<br>Que pueda permanecer firme en las buenas nuevas del evangelio<br>para que tu paz resplandezca a través de mí<br>y sea una luz para todos aquellos con quienes me encuentre.</p>\\n  <p class=\\\"poem\\\">¡Tomo el escudo de la fe!<br>Que esté preparado para los dardos encendidos de Satanás:<br>la duda, la negación y el engaño,<br>para no ser vulnerable a la derrota espiritual.</p>\\n  <p class=\\\"poem\\\">¡Me pongo el casco de la salvación!<br>Que mantenga mi mente centrada en ti<br>para que Satanás no tenga un bastión en<br>mis pensamientos.</p>\\n  <p class=\\\"poem\\\">¡Tomo la espada del Espíritu!<br>Que la espada de doble filo de tu Palabra<br>esté lista en mis manos<br>para que pueda poner al descubierto las palabras tentadoras de Satanás.</p>\\n  <p class=\\\"poem\\\">Por la fe, tu guerrero se ha puesto<br>¡toda la armadura de Dios!</p>\\n  <p class=\\\"poem\\\">Estoy preparado para vivir este día<br>¡en victoria espiritual!</p>\\n  <p class=\\\"poem\\\">Amén.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Oración de un guerrero\"}",
+    "content_bytes": 1906,
+    "content_evidence_truncated": false,
+    "content_sha256": "c14f84e4b60d1e6fc7d1da56b084bae69fcff83356f4fd50cfebff498e4ed0d9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 579,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1306,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1303,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1885
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

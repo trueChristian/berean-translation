@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:45:37+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"834dcbc2-39c5-4942-acc6-234ebca43d1c\\\">\\n<p class=\\\"poem\\\">Ó Santo Espírito de Deus, vem ao meu coração e enche-o;<br>\\nAbro as janelas da minha alma para que entres.<br>\\nEntrego-te toda a minha vida;<br>\\nVem e toma posse de mim, enche-me de luz e verdade.<br>\\nOfereço-te a única coisa que realmente possuo:<br>\\nA capacidade de ser preenchido por ti.<br>\\nPor mim mesmo, sou um vaso vazio.<br>\\nEnche-me para que eu possa viver a vida do Espírito,<br>\\nA vida da Verdade e da Bondade,<br>\\nA vida da Beleza e do Amor,<br>\\nA vida da Sabedoria e da Força.<br>\\nE guia-me hoje em todas as coisas:<br>\\nGuia-me até às pessoas que devo encontrar ou ajudar,<br>\\nÀs circunstâncias em que melhor te possa servir,<br>\\nSeja por meio das minhas ações ou dos meus sofrimentos.<br>\\nMas, acima de tudo, faz com que Cristo se forme em mim,<br>\\nPara que eu destrone o eu no meu coração e o faça Rei,<br>\\nDe modo que ele esteja em mim e eu nele,<br>\\nHoje e para sempre.</p>\\n<p class=\\\"poem\\\">Amém</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Uma oração para um momento de quietude\"}",
+    "content_bytes": 1147,
+    "content_evidence_truncated": false,
+    "content_sha256": "bcc39fb57f9ce1195175737d5d5ea56d3521193141566cef20957987b0d17106",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 354,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1127,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1124,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1481
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

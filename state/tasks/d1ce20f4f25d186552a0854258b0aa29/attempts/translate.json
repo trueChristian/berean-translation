@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:46:03+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a61b77e0-a9b3-49f7-ae47-8a5253457c01\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/a61b77e0-a9b3-49f7-ae47-8a5253457c01-1.jpg\\\" alt=\\\"Illustrasjon av en person som går blant landsbyhus med stråtak.\\\">\\n  </figure>\\n  <p class=\\\"drop-cap\\\">For mange år siden, da Robert Moffat var i Afrika, reiste han langt inn i landet. En dag kom han til et tre med et skilt festet på, der det sto at det fantes en kristen skole i en landsby ikke langt unna.</p>\\n  <p>Han ble forbauset, for han trodde at han var den første hvite mannen i den delen av landet. På vei mot landsbyen møtte han en liten innfødt jente på omkring tolv år. Han sa til henne: «Jeg så et skilt festet på et tre der det sto at det var en kristen skole i landsbyen. Ville du være så snill å vise meg veien til læreren?»</p>\\n  <p>Den lille jenta senket sjenert hodet og svarte ikke.</p>\\n  <p>«Kjenner du læreren?» spurte han. Denne gangen svarte hun med et nikk.</p>\\n  <p>«Vel, hvem er læreren?» insisterte han. Nå så hun opp i ansiktet hans, men fortsatt sjenert, og svarte: «Jeg er læreren.»</p>\\n  <p>Mr. Moffat oppdaget at den lille jenta en gang var blitt tatt med til en fjern stamme, der hun hadde hørt en misjonær fortelle folket om Jesu kjærlighet. Nå var hun blitt den første misjonæren blant sitt eget folk.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"En tolv år gammel misjonær\"}",
+    "content_bytes": 1442,
+    "content_evidence_truncated": false,
+    "content_sha256": "56d3897f117e886d73766228bf48c6e1171ab0cbe7efe182b4e9094f94dc3576",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 537,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 72,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1209,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1206,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1746
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:45:37+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"71e30451-7860-462c-9956-310b0ff431bc\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/71e30451-7860-462c-9956-310b0ff431bc-1.jpg\\\" alt=\\\"’n Kerkdeur, omraam deur klipwerk en herfsblare.\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">Die huis van die Here het baie kamers,<br>\\n  Ruim en hoog, of laag en klein;<br>\\n  En sommige wat die wêreld se breë weë verlaat<br>\\n  En die deur na die ingangsportaal vind,<br>\\n  Is tevrede met sy skaduwee en koelte,<br>\\n  Bly dat hulle by die huis van ’n Vriend aangekom het,<br>\\n  En, daar rusend in vrede en stilte,<br>\\n  Dink hulle dat hulle die einde van hul reis bereik het.</p>\\n  <p class=\\\"poem\\\">En sommige is tevrede met die voorkamer,<br>\\n  Wat uit die ingangsportaal oopmaak,<br>\\n  Met die winde wat uit die geurige tuine waai,<br>\\n  Die musikale geklater van die vallende fontein;<br>\\n  Hulle smul aan die vrugte wat die Gees skenk<br>\\n  En peins oor die vreugdes wat kom,<br>\\n  En, daar rusend in vrede en stilte,<br>\\n  Is bly dat die Here hulle tuis gebring het.</p>\\n  <p class=\\\"poem\\\">Maar dié wat op Sy uitnodiging ag geslaan het<br>\\n  Om hoër op te kom en binne te gaan<br>\\n  Na die Bovertrek van die Meester se woning,<br>\\n  Sal hul weg vind na skatte in oorvloed.<br>\\n  Watter oog het hulle gesien? Watter verstand hulle bedink?<br>\\n  Watter hart het gedroom van die dinge wat verborge is,<br>\\n  Die vreugdes wat vir die Here se geliefdes berei is,<br>\\n  En wat slegs aan dié wat daarna soek, geopenbaar word?</p>\\n  <p class=\\\"poem\\\">Beklee met Sy heerlikheid verlaat hulle Sy teenwoordigheid,<br>\\n  Met Sy krag omgord, wandel hulle rond<br>\\n  Wat die deur na die Binnekamer vind,<br>\\n  Die geheime plek van God, die Allerhoogste.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Die Binnekamer\"}",
+    "content_bytes": 1824,
+    "content_evidence_truncated": false,
+    "content_sha256": "6a7004a7469b0fe99fd340ea51d34c61e8d5b3337e1d22f3f3f7a0bf121b14ce",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 701,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 91,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1342,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1339,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2043
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

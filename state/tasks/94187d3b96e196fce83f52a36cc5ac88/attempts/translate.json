@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:45:43+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"834dcbc2-39c5-4942-acc6-234ebca43d1c\\\">\\n<p class=\\\"poem\\\">오 하나님의 성령이여, 제 마음에 오셔서 저를 채워 주소서;<br>\\n제 영혼의 창문을 활짝 열어 주님을 모셔 들입니다.<br>\\n제 삶 전체를 주님께 맡깁니다;<br>\\n오셔서 저를 차지하시고 빛과 진리로 채워 주소서.<br>\\n제가 참으로 가진 단 하나를 주님께 드립니다.<br>\\n주님으로 채워질 수 있는 저의 능력입니다.<br>\\n저는 본래 빈 그릇입니다.<br>\\n성령의 삶을 살 수 있도록 저를 채워 주소서,<br>\\n진리와 선의 삶을,<br>\\n아름다움과 사랑의 삶을,<br>\\n지혜와 힘의 삶을.<br>\\n그리고 오늘 모든 일에서 저를 인도해 주소서:<br>\\n제가 만나거나 도와야 할 사람들에게로 인도하시고,<br>\\n행동으로든 고난으로든 주님을 가장 잘 섬길 수 있는<br>\\n상황으로 인도하소서.<br>\\n무엇보다 제 안에 그리스도의 형상이 이루어지게 하시고,<br>\\n제 마음에서 자아를 왕좌에서 끌어내려 그분을 왕으로 모시게 하소서,<br>\\n그리하여 그분이 제 안에 계시고 제가 그분 안에 있게 하소서,<br>\\n오늘도 영원히.</p>\\n<p class=\\\"poem\\\">아멘</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"고요한 시간을 위한 기도\"}",
+    "content_bytes": 1375,
+    "content_evidence_truncated": false,
+    "content_sha256": "7c6f7fcc5e8a41d601e52ae5cb91a8c3fcae7b35e30924c48445dd50c21f8834",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 541,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 118,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1124,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1121,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1665
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

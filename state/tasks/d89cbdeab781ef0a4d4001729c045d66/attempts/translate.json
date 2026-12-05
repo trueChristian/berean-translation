@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:46:05+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a424ee6a-78e6-435b-b6bf-1bff6ae49e6a\\\">\\n<p class=\\\"poem\\\">Mungu hajaahidi anga kuwa la buluu daima,<br>\\nNjia zilizotapakaa maua maisha yetu yote;<br>\\nMungu hajaahidi jua lisilo na mvua,<br>\\nFuraha isiyo na huzuni, amani isiyo na maumivu.</p>\\n<p class=\\\"poem\\\">Mungu hajaahidi kwamba hatutajua<br>\\nTaabu na majaribu, shida na dhiki;<br>\\nHajatuambia kwamba hatutachukua<br>\\nMizigo mingi, mahangaiko mengi.</p>\\n<p class=\\\"poem\\\">Mungu hajaahidi barabara tambarare na pana,<br>\\nSafari ya haraka na rahisi, isiyohitaji mwongozo;<br>\\nHakuna mlima wenye miamba na mwinuko mkali,<br>\\nHakuna mto wenye maji yenye tope na kina kirefu.</p>\\n<p class=\\\"poem\\\"><em>Kiitikio<br>\\nLakini Mungu ameahidi nguvu kwa kila siku,<br>\\nPumziko kwa kazi, nuru kwa njia,<br>\\nNeema kwa majaribu, msaada kutoka juu,<br>\\nHuruma isiyokoma, upendo usiokufa.</em></p>\\n<figure><img src=\\\"/images/articles/a424ee6a-78e6-435b-b6bf-1bff6ae49e6a-1.jpg\\\" alt=\\\"Barabara iliyo kando ya nyasi na maji, ikiwa imezungukwa na miti ya vuli.\\\"></figure>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Mambo Ambayo Mungu Ameahidi\"}",
+    "content_bytes": 1146,
+    "content_evidence_truncated": false,
+    "content_sha256": "c8a14413e90716f4211affa3fccd09284e03a1e606978316947ea40db5bd28f4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 531,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 114,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1153,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1150,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1684
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

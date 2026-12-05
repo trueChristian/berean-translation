@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:46:09+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"35229f2e-80ab-484b-a435-9acf9818975f\\\">\\n  <p>«Dimmi, credi davvero nella vita dopo la nascita?» chiede un gemello.</p>\\n  <p>«Sì, certamente! Qui dentro cresciamo e ci prepariamo a ciò che ci aspetta fuori», risponde l’altro gemello.</p>\\n  <p>«Secondo me è una sciocchezza!» dice il primo. «Non può esserci vita dopo la nascita: come dovrebbe essere?»</p>\\n  <p>«Nemmeno io lo so esattamente. Ma di certo ci sarà molta più luce che qui dentro. E forse cammineremo e mangeremo con la bocca?»</p>\\n  <p>«Non ho mai sentito una sciocchezza simile! Mangiare con la bocca? Che idea folle. C’è il cordone ombelicale che ci nutre. E come pensi di camminare? Il cordone ombelicale è troppo corto.»</p>\\n  <figure>\\n    <img src=\\\"/images/articles/35229f2e-80ab-484b-a435-9acf9818975f-1.jpg\\\" alt=\\\"Illustrazione a matita di due gemelli non ancora nati, rannicchiati insieme nell’utero\\\">\\n  </figure>\\n  <p>«Sono sicuro che sia possibile. È solo che tutto sarà un po’ diverso.»</p>\\n  <p>«Sei matto! Nessuno è mai tornato dopo la nascita. La vita finisce con la nascita. Tutto qui.»</p>\\n  <p>«Ammetto che nessuno sa come sarà la vita dopo la nascita. Ma so che allora vedremo nostra madre e che lei si prenderà cura di noi.»</p>\\n  <p>«La madre???? Ma non credi in una madre, vero? Dov’è?»</p>\\n  <p>«È qui, tutto intorno a noi. Siamo e viviamo dentro di lei e grazie a lei. Senza di lei non potremmo esistere affatto!»</p>\\n  <p>«Sciocchezze! Non ho mai percepito una madre, quindi non esiste.»</p>\\n  <p>«Sì, a volte, quando siamo molto tranquilli, puoi sentirla cantare o sentire come accarezza il nostro mondo.»</p>\\n  <p>—Autore sconosciuto</p>\\n</article>\\n\",\"section\":null,\"subtitle\":\"La conversazione di una coppia di gemelli nel grembo della madre ...\",\"title\":\"La conversazione dei gemelli non ancora nati\"}",
+    "content_bytes": 1902,
+    "content_evidence_truncated": false,
+    "content_sha256": "7bdaa405687b794a6a5014f2adfcc8e4f09bfec183f1c7bbaa95cf8152ee8c2d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 618,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1360,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1357,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1978
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

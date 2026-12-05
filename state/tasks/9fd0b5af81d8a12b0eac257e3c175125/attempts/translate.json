@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:45:47+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b82a0428-e9b3-4ea3-9f2b-cbbf80d908b8\\\">\\n  <p>এক রাজা তাঁর বাড়িতে একজন ভাঁড় পুষতেন, যেমন পুরোনো দিনে কিছু ধনী ব্যক্তি আমোদ-প্রমোদের জন্য ভাঁড় পুষতেন। রাজা তাঁর ভাঁড়কে একটি লাঠি দিয়ে বলেছিলেন, নিজের চেয়ে বড় বোকা কারও সঙ্গে দেখা না হওয়া পর্যন্ত সেটি রেখে দিতে; আর তেমন কারও দেখা পেলে লাঠিটি তাকে দিয়ে দিতে।</p>\\n  <p>বেশি বছর কাটল না, রাজা অসুস্থ হয়ে পড়লেন। তাঁর ভাঁড় তাঁকে দেখতে এলে তাকে জানানো হলো যে তার প্রভু মরণাপন্ন। “আর তুমি কোথায় যাবে?” ভাঁড় জিজ্ঞেস করল। “দীর্ঘ এক সফরে,” রাজা উত্তর দিলেন। “এক মাসের মধ্যে ফিরবেন?” “না।” “এক বছরের মধ্যে?” রাজা আবার বললেন, “না।” “তাহলে কখন—কখনোই না?” রাজা উত্তর দিলেন, “কখনোই না।”</p>\\n  <figure><img src=\\\"/images/articles/b82a0428-e9b3-4ea3-9f2b-cbbf80d908b8-1.jpg\\\" alt=\\\"হাঁটু গেড়ে বসা এক ব্যক্তি দাঁড়িয়ে থাকা রাজার সামনে একটি লাঠি ধরে আছে।\\\"></figure>\\n  <p>“আপনি যে জায়গায় যাচ্ছেন, সেখানকার জন্য কী ব্যবস্থা করেছেন?” ভাঁড় জিজ্ঞেস করল। “একেবারেই কিছু না,” রাজা উত্তর দিলেন। “তা হলে আপনি চিরদিনের জন্য চলে যাচ্ছেন, অথচ বিদায়ের জন্য কোনো ব্যবস্থাই করেননি? এই নিন, আমার লাঠিটা নিন,” ভাঁড় বলল, “কারণ এমন কোনো বোকামির জন্য আমি দোষী নই।”</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"বোকা\"}",
+    "content_bytes": 2711,
+    "content_evidence_truncated": false,
+    "content_sha256": "5b4f511b19ff86eb9e86cd2954fa3c12e4ccd99243a45413369f2fbf3c368724",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 470,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1155,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1152,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1625
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

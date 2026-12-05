@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:46:11+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a61b77e0-a9b3-49f7-ae47-8a5253457c01\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/a61b77e0-a9b3-49f7-ae47-8a5253457c01-1.jpg\\\" alt=\\\"Illustration einer Person, die zwischen strohgedeckten Dorfhäusern geht.\\\">\\n  </figure>\\n  <p class=\\\"drop-cap\\\">Vor Jahren, als Robert Moffat in Afrika war, reiste er weit ins Landesinnere. Eines Tages kam er zu einem Baum, an dem ein Brett befestigt war. Darauf stand, dass sich in einem nicht weit entfernten Dorf eine christliche Schule befand.</p>\\n  <p>Er war erstaunt, denn er glaubte, der erste weiße Mann in dieser Gegend zu sein. Auf dem Weg zum Dorf begegnete er einem etwa zwölfjährigen einheimischen Mädchen und sagte zu ihr: „Ich habe ein Brett an einem Baum gesehen, auf dem steht, dass es in dem Dorf eine christliche Schule gibt. Wärst du so freundlich, mich zum Lehrer zu führen?“</p>\\n  <p>Das kleine Mädchen senkte schüchtern den Kopf und antwortete nicht.</p>\\n  <p>„Kennst du den Lehrer?“, fragte er. Diesmal antwortete sie mit einem Nicken.</p>\\n  <p>„Nun, wer ist der Lehrer?“, fragte er beharrlich. Jetzt blickte sie ihm ins Gesicht, antwortete jedoch immer noch schüchtern: „Ich bin die Lehrerin.“</p>\\n  <p>Mr. Moffat erfuhr, dass das kleine Mädchen einst zu einem weit entfernten Stamm gebracht worden war, wo sie einen Missionar den Menschen von der Liebe Jesu erzählen hörte. Nun war sie selbst die erste Missionarin ihres eigenen Volkes geworden.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Eine zwölfjährige Missionarin\"}",
+    "content_bytes": 1572,
+    "content_evidence_truncated": false,
+    "content_sha256": "06ebb28b00a5c7c75a8ec48a1a420ed7d6e73b01bfafee8ced19b49ae6102af6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 448,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1197,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1194,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1645
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

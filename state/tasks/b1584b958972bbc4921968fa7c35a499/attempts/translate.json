@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:45:52+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"f3803ae2-ef28-4366-9d5b-37b3bf380de3\\\">\\n  <figure><img src=\\\"/images/articles/f3803ae2-ef28-4366-9d5b-37b3bf380de3-1.jpg\\\" alt=\\\"Un mineur au visage noirci.\\\"></figure>\\n  <p>Les visiteurs qui se rendent dans les « bassins houillers » souhaitent souvent voir comment se déroulent les opérations minières. Pour cela, ils descendent dans les puits de mine avec quelques mineurs.</p>\\n  <p>Un jour, un gentleman descendait, accompagné d’un mineur chargé de lui faire visiter la mine et de lui expliquer le fonctionnement de ses différentes parties. Ce mineur était un chrétien simple et sincère. Alors qu’on les descendait dans l’obscurité, il fut choqué par le langage du gentleman, qui ajoutait un juron ou une expression blasphématoire à presque chaque phrase. Ils descendaient toujours plus bas lorsque le gentleman demanda : « Pensez-vous que la distance jusqu’à l’enfer soit aussi grande que celle qui nous sépare du fond de ce puits de mine ? »</p>\\n  <p>« Je ne sais pas, monsieur, répondit le mineur. Je ne suis pas sûr de la distance jusqu’à l’enfer. Mais à en juger par votre langage, si la corde venait à se rompre, vous y seriez en moins d’une minute. »</p>\\n  <figure><img src=\\\"/images/articles/f3803ae2-ef28-4366-9d5b-37b3bf380de3-2.jpg\\\" alt=\\\"Une flamme stylisée.\\\"></figure>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"À quelle distance est l’enfer ?\"}",
+    "content_bytes": 1462,
+    "content_evidence_truncated": false,
+    "content_sha256": "b1a901b7896e7503bf7902b3cf77986b7c8df68b17dd1c9a90de466b13481a22",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 418,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1193,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1190,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1611
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

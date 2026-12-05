@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:45:42+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"834dcbc2-39c5-4942-acc6-234ebca43d1c\\\">\\n<p class=\\\"poem\\\">O Heilige Gees van God, kom in my hart en vul my;<br>\\nEk maak die vensters van my siel oop om U in te laat.<br>\\nEk gee my hele lewe aan U oor;<br>\\nKom en neem besit van my, vul my met lig en waarheid.<br>\\nEk bied U die een ding aan wat ek werklik besit:<br>\\nMy vermoë om deur U gevul te word.<br>\\nUit myself is ek ’n leë vat.<br>\\nVul my sodat ek die lewe van die Gees kan leef,<br>\\nDie lewe van Waarheid en Goedheid,<br>\\nDie lewe van Skoonheid en Liefde,<br>\\nDie lewe van Wysheid en Krag.<br>\\nEn lei my vandag in alle dinge:<br>\\nLei my na die mense wat ek moet ontmoet of help,<br>\\nNa die omstandighede waarin ek U die beste kan dien,<br>\\nOf dit deur my dade of my lyding is.<br>\\nMaar laat Christus bowenal in my gestalte aanneem,<br>\\nSodat ek die self in my hart kan onttroon en Hom Koning kan maak,<br>\\nSodat Hy in my en ek in Hom is,<br>\\nVandag en vir ewig.</p>\\n<p class=\\\"poem\\\">Amen</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"’n Gebed vir ’n Tyd van Stilte\"}",
+    "content_bytes": 1101,
+    "content_evidence_truncated": false,
+    "content_sha256": "db51054d17f42dabe81cb451c45186a8010afe7856d924efe29b733469308458",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 375,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1121,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1118,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1496
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

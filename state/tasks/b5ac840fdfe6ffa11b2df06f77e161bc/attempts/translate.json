@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:45:53+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"f3803ae2-ef28-4366-9d5b-37b3bf380de3\\\">\\n  <figure><img src=\\\"/images/articles/f3803ae2-ef28-4366-9d5b-37b3bf380de3-1.jpg\\\" alt=\\\"En gruvarbetare med sotigt ansikte.\\\"></figure>\\n  <p>Främlingar som besöker kolgruveområdena vill ofta se hur gruvarbetet går till, och därför följer de med några av gruvarbetarna ner i gruvschakten.</p>\\n  <p>En dag var en gentleman på väg ner, tillsammans med en gruvarbetare som skulle visa honom runt i gruvan och förklara hur de olika delarna fungerade. Gruvarbetaren var en godhjärtad och uppriktig kristen, och när de firades ner i mörkret blev han chockad över gentlemannens språkbruk: nästan varje mening han yttrade innehöll en svordom eller något hädiskt uttryck. De fortsatte neråt, allt längre ner, när gentlemannen frågade: ”Tror du att det är lika långt till helvetet som till botten av det här gruvschaktet?”</p>\\n  <p>”Det vet jag inte, sir”, svarade gruvarbetaren. ”Jag vet inte säkert hur långt det är till helvetet. Men att döma av hur du talar skulle du vara där på mindre än en minut om repet gick av.”</p>\\n  <figure><img src=\\\"/images/articles/f3803ae2-ef28-4366-9d5b-37b3bf380de3-2.jpg\\\" alt=\\\"En stiliserad låga.\\\"></figure>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Hur långt är det till helvetet?\"}",
+    "content_bytes": 1355,
+    "content_evidence_truncated": false,
+    "content_sha256": "7d270bd8602340c3a2ff3bc382912d1f55ef7a0eafc71eb6f6ab5fb34a53e979",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 434,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1192,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1189,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1626
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

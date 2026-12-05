@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:46:07+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a424ee6a-78e6-435b-b6bf-1bff6ae49e6a\\\">\\n<p class=\\\"poem\\\">Бог не обещал нам всегда голубого неба,<br>\\nУсыпанных цветами дорог на всём нашем жизненном пути;<br>\\nБог не обещал солнца без дождя,<br>\\nРадости без печали, мира без боли.</p>\\n<p class=\\\"poem\\\">Бог не обещал, что мы не узнаем<br>\\nТруда и искушений, бед и скорби;<br>\\nОн не говорил, что нам не придётся нести<br>\\nМножество бремён, множество забот.</p>\\n<p class=\\\"poem\\\">Бог не обещал ровных и широких дорог,<br>\\nБыстрого и лёгкого пути, не требующего проводника;<br>\\nНи одной каменистой и крутой горы,<br>\\nНи одной мутной и глубокой реки.</p>\\n<p class=\\\"poem\\\"><em>Припев<br>\\nНо Бог обещал силы на каждый день,<br>\\nОтдых после трудов, свет на пути,<br>\\nБлагодать в испытаниях, помощь свыше,<br>\\nНеизменное сочувствие, вечную любовь.</em></p>\\n<figure><img src=\\\"/images/articles/a424ee6a-78e6-435b-b6bf-1bff6ae49e6a-1.jpg\\\" alt=\\\"Окаймлённая осенними деревьями дорога у травы и воды.\\\"></figure>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Что Бог обещал\"}",
+    "content_bytes": 1622,
+    "content_evidence_truncated": false,
+    "content_sha256": "27cf900aa3ce902817a2006c913bca31783494cd3ede0e7ab19836ea4b52c441",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 399,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1150,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1147,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1549
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

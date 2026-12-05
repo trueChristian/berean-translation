@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:46:17+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"35229f2e-80ab-484b-a435-9acf9818975f\\\">\\n  <p>”Säg, tror du verkligen på liv efter födseln?” frågar den ena tvillingen.</p>\\n  <p>”Ja, absolut! Här inne växer vi och förbereds för det som kommer att finnas där ute”, svarar den andra tvillingen.</p>\\n  <p>”Jag tror att det där är nonsens!” säger den första. ”Det kan inte finnas något liv efter födseln – hur skulle det se ut?”</p>\\n  <p>”Jag vet inte riktigt heller. Men det kommer säkert att finnas mycket mer ljus än här inne. Och kanske kommer vi att gå omkring och äta med munnen?”</p>\\n  <p>”Jag har aldrig hört sådant nonsens! Äta med munnen? Vilken galen idé. Det finns ju navelsträngen som ger oss näring. Och hur skulle du kunna gå omkring? Navelsträngen är alldeles för kort.”</p>\\n  <figure>\\n    <img src=\\\"/images/articles/35229f2e-80ab-484b-a435-9acf9818975f-1.jpg\\\" alt=\\\"En blyertsliknande illustration av ofödda tvillingar som ligger hopkrupna tillsammans i en livmoder\\\">\\n  </figure>\\n  <p>”Jag är säker på att det är möjligt. Det är bara det att allt kommer att vara lite annorlunda.”</p>\\n  <p>”Du är galen! Ingen har någonsin kommit tillbaka efter födseln. Livet tar slut vid födseln. Så är det.”</p>\\n  <p>”Jag medger att ingen vet hur livet efter födseln kommer att se ut. Men jag vet att vi då kommer att få se vår mamma, och att hon kommer att ta hand om oss.”</p>\\n  <p>”Mamma???? Men du tror väl inte på någon mamma? Var är hon?”</p>\\n  <p>”Hon är här, runt omkring oss. Vi är och lever i henne och genom henne. Utan henne skulle vi inte alls kunna finnas till!”</p>\\n  <p>”Nonsens! Jag har aldrig känt av någon mamma, alltså finns hon inte.”</p>\\n  <p>”Jo, ibland, när vi är alldeles tysta, kan man höra henne sjunga eller känna hur hon smeker vår värld.”</p>\\n  <p>—Okänd författare</p>\\n</article>\\n\",\"section\":null,\"subtitle\":\"Samtalet mellan ett tvillingpar i sin mammas livmoder ...\",\"title\":\"De ofödda tvillingarnas samtal\"}",
+    "content_bytes": 2068,
+    "content_evidence_truncated": false,
+    "content_sha256": "7f38ba4b2b1b122d3c44d7e96f76b7b9920b58d22b291a68cfb15d58d55ee38b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 634,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1361,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1358,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1995
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

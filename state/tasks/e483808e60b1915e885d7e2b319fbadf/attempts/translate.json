@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:46:09+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a424ee6a-78e6-435b-b6bf-1bff6ae49e6a\\\">\\n<p class=\\\"poem\\\">Gud har inte lovat himlar alltid blå,<br>\\nblomsterströdda stigar genom hela livet att gå;<br>\\nGud har inte lovat sol utan regn,<br>\\nglädje utan sorg, frid utan smärta.</p>\\n<p class=\\\"poem\\\">Gud har inte lovat att vi aldrig ska möta<br>\\nslit och frestelser, bekymmer och nöd;<br>\\nHan har inte sagt att vi slipper bära<br>\\nmånga bördor, många bekymmer.</p>\\n<p class=\\\"poem\\\">Gud har inte lovat jämna, breda vägar,<br>\\nsnabb, lätt färd där ingen vägvisare behövs;<br>\\ningen bergsväg stenig och brant,<br>\\ningen flod grumlig och djup.</p>\\n<p class=\\\"poem\\\"><em>Refräng<br>\\nMen Gud har lovat kraft för dagen,<br>\\nvila efter mödan, ljus på vägen,<br>\\nnåd i prövningarna, hjälp från ovan,<br>\\nständig medkänsla, evig kärlek.</em></p>\\n<figure><img src=\\\"/images/articles/a424ee6a-78e6-435b-b6bf-1bff6ae49e6a-1.jpg\\\" alt=\\\"En höstlig väg kantad av träd, intill gräs och vatten.\\\"></figure>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Vad Gud har lovat\"}",
+    "content_bytes": 1102,
+    "content_evidence_truncated": false,
+    "content_sha256": "9905e79e495c457f6128c4858816aec29f208090892c2138423796640d8d210a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 457,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 65,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1151,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1148,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1608
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

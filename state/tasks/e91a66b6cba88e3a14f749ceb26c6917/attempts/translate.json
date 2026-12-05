@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:46:11+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b82a0428-e9b3-4ea3-9f2b-cbbf80d908b8\\\">\\n  <p>Один король держал при себе шута, как в старину некоторые богачи держали шутов для своего развлечения. Король дал своему шуту посох и велел хранить его, пока тот не встретит глупца глупее себя; если же встретит такого, то должен будет отдать ему посох.</p>\\n  <p>Несколько лет спустя король заболел. Шут пришёл навестить его, и ему сообщили, что болезнь его господина смертельна. «Куда же вы отправляетесь?» — спросил шут. «В дальний путь», — ответил король. «И когда вы вернётесь — через месяц?» «Нет». «Через год?» Король снова ответил: «Нет». «А когда же — никогда?» И король ответил: «Никогда».</p>\\n  <figure><img src=\\\"/images/articles/b82a0428-e9b3-4ea3-9f2b-cbbf80d908b8-1.jpg\\\" alt=\\\"Коленопреклонённый человек с посохом перед стоящим королём.\\\"></figure>\\n  <p>«А какие приготовления вы сделали к месту, куда отправляетесь?» — спросил шут. «Никаких», — ответил король. «Так вы навсегда уезжаете и ничего не приготовили к отъезду? Вот, возьмите мой посох, — сказал шут, — ведь я не виновен в подобной глупости».</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Шут\"}",
+    "content_bytes": 1901,
+    "content_evidence_truncated": false,
+    "content_sha256": "27045ed88dde1f0a264ec1942d83da18b77832a6af782f19307d6fd8c569a182",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 409,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1150,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1147,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1559
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}
