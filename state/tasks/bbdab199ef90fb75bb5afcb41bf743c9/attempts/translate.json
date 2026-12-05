@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T13:59:30+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"268417aa-9fc3-49d2-973e-d92dac80d8a3\\\">\\n  <p><strong><em>Det fanns en man sänd av Gud<br>vars namn var Johannes.</em></strong></p>\\n  <p class=\\\"poem\\\"><em>Han var ett brinnande och lysande ljus.<br>....uppfylld av den helige Ande från moderlivet.<br>....ingen större, född av kvinnor.<br>....rösten av en som ropar i öknen.<br>....i öknarna, ända till den dag då han trädde fram.<br>....den Högstes profet.</em></p>\\n  <p class=\\\"poem\\\"><em>Han gick före Herrens ansikte<br>för att vända fädernas hjärtan.</em></p>\\n  <p class=\\\"poem\\\"><em>Han sade: Se, Guds lamm.<br>....Bana en jämn väg genom öknen,<br>en landsväg för vår Gud.<br>....Omvänd er.</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 777,
+    "content_evidence_truncated": false,
+    "content_sha256": "61e4cd25420e1d7d76a6e640f644df6677109e7c9dc0006ba5ebd348f76ec19a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 280,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1040,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1037,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1320
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

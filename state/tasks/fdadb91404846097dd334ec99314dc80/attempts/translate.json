@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T13:59:51+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c267120e-7b49-4a5a-8267-9aeda224aa3a\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/c267120e-7b49-4a5a-8267-9aeda224aa3a-1.jpg\\\" alt=\\\"Deux jeunes lions debout dans l’herbe\\\">\\n  </figure>\\n  <blockquote>\\n    <p>« ils s’étaient disputés pour savoir lequel d’entre eux était le plus grand. » Marc 9:34</p>\\n  </blockquote>\\n  <p>C’est un fait terrible : l’orgueil est l’un des péchés les plus courants qui assaillent la nature humaine. Nous naissons tous pharisiens.</p>\\n  <p>Nous avons tous naturellement une bien meilleure opinion de nous-mêmes que nous ne le devrions. Nous imaginons tous naturellement mériter mieux que ce que nous avons.</p>\\n  <p>L’orgueil est un vieux péché. Il a commencé dans le jardin d’Éden, quand Adam et Ève ont pensé ne pas avoir tout ce que leurs mérites leur valaient.</p>\\n  <p>L’orgueil est un péché subtil. Il gouverne et règne dans bien des cœurs sans être décelé, et peut même revêtir les apparences de l’humilité.</p>\\n  <p>L’orgueil est un péché qui ruine profondément l’âme. Il empêche la repentance, détourne les hommes du Christ, entrave l’amour fraternel et étouffe dans l’œuf les désirs spirituels.</p>\\n  <p>Veillons à nous en garder et restons sur nos gardes.</p>\\n  <p>De tous les vêtements, aucun n’est aussi élégant, aucun ne se porte aussi bien et aucun n’est aussi rare que la véritable humilité.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"L’orgueil\"}",
+    "content_bytes": 1532,
+    "content_evidence_truncated": false,
+    "content_sha256": "caf6321fc93ce9695c9ca5bb8b675877acbbe54b32ee4e1a4003029055004153",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 610,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 149,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1199,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1196,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1809
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

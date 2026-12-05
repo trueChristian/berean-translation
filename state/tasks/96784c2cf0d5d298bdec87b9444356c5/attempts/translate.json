@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T13:59:18+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"494ad7cd-d4b9-41d4-b393-52c277f86298\\\">\\n  <p class=\\\"poem\\\"><strong>若基督是我生命，我便珍惜每一天<br>\\n遵行祂的训诫，留心听从并顺服，<br>\\n凡事寻求祂的喜悦，<br>\\n活出祂的旨意，成就祂的计划。</strong></p>\\n  <p class=\\\"poem\\\"><strong>今生的一切便显得平凡而渺小，<br>\\n当祂成为我的倚靠——祂曾倾尽所有；<br>\\n那些占据我光阴的盼望与志向，<br>\\n当祂的旨意成为我的旨意，便都消逝无踪。</strong></p>\\n  <p class=\\\"poem\\\"><strong>若基督是我生命，我便会切切祷告，<br>\\n愿所有受我影响的人都能在天上与祂相见。<br>\\n我的生命将充满意义——全然属于祂，<br>\\n祂爱我、拯救我，使我脱离罪恶。</strong></p>\\n  <p><strong>詹妮弗·蕾妮·丹尼尔</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"若基督是我的生命\"}",
+    "content_bytes": 948,
+    "content_evidence_truncated": false,
+    "content_sha256": "d2f6827c7c745995219eff43520d4ec3ce5c525ff4c2b72c1a6de958866d5dc6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 573,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 223,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1087,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1084,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1660
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

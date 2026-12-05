@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T13:59:42+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"05f07674-20dd-446e-aa36-5c7e43cef66d\\\">\\n  <figure><img src=\\\"/images/articles/05f07674-20dd-446e-aa36-5c7e43cef66d-1.jpg\\\" alt=\\\"Rozen in een tros\\\"></figure>\\n  <p class=\\\"poem\\\">Als de heerlijkste roos verscheen ze<br>\\n    In een wervelend fluwelen kader;<br>\\n    Dat was alles wat mijn geest kon zien—<br>\\n    Niet alles, want ik zag Christus en aarzelde—<br>\\n    Maar dit lokte me, riep me<br>\\n    Terwijl ik daar verblind zat.</p>\\n  <p class=\\\"poem\\\">Ik wist amper wat er was gekomen<br>\\n    Toen het er eenmaal was, maar waar<br>\\n    Het vandaan kwam, wist ik goed;<br>\\n    In een aanzwellende symfonie zong het,<br>\\n    Greep al mijn hartstochten, klonk<br>\\n    Met een lieflijke, verlangende zwelling.</p>\\n  <figure><img src=\\\"/images/articles/05f07674-20dd-446e-aa36-5c7e43cef66d-2.jpg\\\" alt=\\\"Enkele roos met donkere bloemblaadjes in het hart\\\"></figure>\\n  <p class=\\\"poem\\\">Nu ik erdoor omringd was, reikte ik ernaar en pakte haar<br>\\n    En hield haar vast—en haar aanblik,<br>\\n    Haar gevoel, haar geur waren zoet voor mij.<br>\\n    Maar de geur onder mijn neus was verdwenen!<br>\\n    Wat ik in mijn hand houd, is geen roos!<br>\\n    Er is alleen een lange, wrede doorn.</p>\\n  <p class=\\\"poem\\\">Een doorn waarvan het bloed zal opdrogen,<br>\\n    Een teken waarvan de tranen zullen ophouden te vloeien …<br>\\n    Maar het litteken, de herinnering<br>\\n    Aan die fluwelen roos die ik stevig vastgreep<br>\\n    Zal blijven hangen en me kwellen: vecht<br>\\n    Tegen de fluwelen rozen die jou roepen.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Verleid\"}",
+    "content_bytes": 1643,
+    "content_evidence_truncated": false,
+    "content_sha256": "1d92a9e51454da5faf9cc133829022a621665c744bf109b27bce82de2751f3fe",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 689,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 141,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1276,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1273,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1965
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

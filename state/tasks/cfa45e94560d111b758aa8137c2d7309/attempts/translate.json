@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T13:59:36+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"8a62851e-33fe-410c-a6af-0a6b0bcf4f29\\\">\\n  <h3><em>... hva?</em></h3>\\n\\n  <p>Tenk over det, hvis du ikke allerede har gjort det. Hva er egentlig grunnlaget for at du og/eller menigheten din danner et fellesskap, et brorskap av troende?</p>\\n\\n  <p>I fortellingen vi ser på, ser vi en «kamp» mellom fellesskap basert på <em>erfaring</em> og fellesskap basert på <em>lydighet</em>. Det finnes mange andre muligheter: fellesskap basert på <em>teologi</em>, fellesskap bygget rundt en <em>person/personlighet</em>, fellesskap basert på et <em>felles mål (f.eks. misjon i utlandet)</em>, fellesskap basert på en <em>felles reaksjon (f.eks. antikatolisisme)</em>.</p>\\n\\n  <p>Kanskje tenker du: «Mitt fellesskap er basert på en person, mennesket Kristus Jesus!» Selv om det høres bra ut og ser bra ut på papiret, er poenget at folk stadig bruker denne formuleringen for å mene <em>ett aspekt ved Kristus eller kristendommen</em>. Det ville være nyttig for oss alle å grunne over hva vi egentlig forventer når vi tenker på fellesskap. Krever vi lydighet? Forventer vi en felles teologi? Er vi forent rundt en felles iver vi kanskje har? Er vi samlet rundt en god predikant?</p>\\n\\n  <p>Hvis det kreves et omvendelsesvitnesbyrd for å være en del av menigheten din, hva forventes det da at dette vitnesbyrdet skal inneholde? Hvis man vitner om <em>visshet om frelsen</em>, hva bygger denne vissheten på? Visshet basert på <em>en følelse man har fått gjennom en opplevelse?</em> (Som i amerikansk vekkelsesbevegelse.) Eller visshet basert på at Kristus lever i en og frembringer <em>seier over synden?</em> (Som i den tidlige anabaptismen og Salme 41,11.)</p>\\n\\n  <p>Hensikten med artikkelen ovenfor er å få oss til å tenke over grunnlaget for brorskapene våre. Grunnlag kan få menigheter til å lykkes eller gå under!</p>\\n</article>\\n\",\"section\":null,\"subtitle\":\"... hva?\",\"title\":\"Grunnlaget for fellesskapet ditt er ...\"}",
+    "content_bytes": 1985,
+    "content_evidence_truncated": false,
+    "content_sha256": "98d33830a311a165915da726326490301a6413500b9f192e1e9243f9d91933a2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 619,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1290,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1287,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1909
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

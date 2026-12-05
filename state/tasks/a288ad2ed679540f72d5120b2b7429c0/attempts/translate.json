@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T13:59:22+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"96a4b941-e99e-4705-89c4-3d1c505f9c27\\\">\\n  <p class=\\\"poem\\\">Herre, gör mig till ett redskap för din frid<br>\\n<em>Där det finns hat ... låt mig visa kärlek<br>\\nDär det finns oförrätt ... förlåtelse<br>\\nDär det finns tvivel ... tro<br>\\nDär det finns förtvivlan ... hopp<br>\\nDär det finns mörker ... ljus<br>\\nDär det finns sorg ... glädje</em></p>\\n  <p class=\\\"poem\\\">O Mästare, låt mig inte så mycket söka<br>\\n<em>Att bli tröstad ... som att trösta<br>\\nAtt bli förstådd ... som att förstå<br>\\nAtt bli älskad ... som att älska<br>\\nFör det är genom att ge ... som vi får<br>\\nDet är genom att förlåta ... som vi blir förlåtna<br>\\nOch det är genom att dö ... som vi föds till evigt liv</em></p>\\n  <p><em>Franciskus av Assisi</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Den helige Franciskus bön\"}",
+    "content_bytes": 902,
+    "content_evidence_truncated": false,
+    "content_sha256": "d87060d4516e3a529724fa80ecf746ca4bc957fc5c6efee4ac00d883f13f3a18",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 476,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 158,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1073,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1070,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1549
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

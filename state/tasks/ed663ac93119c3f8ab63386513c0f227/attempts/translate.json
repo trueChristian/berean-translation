@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T13:59:46+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"05f07674-20dd-446e-aa36-5c7e43cef66d\\\">\\n  <figure><img src=\\\"/images/articles/05f07674-20dd-446e-aa36-5c7e43cef66d-1.jpg\\\" alt=\\\"אשכול ורדים\\\"></figure>\\n  <p class=\\\"poem\\\">כמו ורד מתוק מכל הוא בא<br>\\n    בתוך מסגרת קטיפה מסתחררת;<br>\\n    זה כל מה שמחשבתי ראתה—<br>\\n    לא הכול, כי ראיתי את המשיח ונעצרתי—<br>\\n    אך זה פיתה אותי, קרא לי<br>\\n    בעוד ישבתי שם מסונוורת.</p>\\n  <p class=\\\"poem\\\">בקושי ידעתי מה הגיע<br>\\n    כשהיה שם, אך ידעתי היטב<br>\\n    מאין בא;<br>\\n    הוא שר בסימפוניה גוברת,<br>\\n    אחז בכל תשוקותיי, צלצל<br>\\n    בהתרגשות מתוקה וכמהה.</p>\\n  <figure><img src=\\\"/images/articles/05f07674-20dd-446e-aa36-5c7e43cef66d-2.jpg\\\" alt=\\\"ורד יחיד ובמרכזו עלי כותרת כהים\\\"></figure>\\n  <p class=\\\"poem\\\">כעת, כשהוא סביבי, הושטתי יד ולקחתי<br>\\n    ואחזתי בו—והמראה,<br>\\n    המגע והריח היו מתוקים לי.<br>\\n    אך הריח נעלם מתחת לאפי!<br>\\n    זה שבידי אינו ורד!<br>\\n    רק קוץ ארוך ואכזרי יש כאן.</p>\\n  <p class=\\\"poem\\\">קוץ שדמו יתייבש,<br>\\n    סימן שדמעותיו יפסיקו לזלוג …<br>\\n    אך הצלקת, הזיכרון<br>\\n    של אותו ורד קטיפה שאחזתי בחוזקה<br>\\n    יישארו לרדוף אותי: הילחם<br>\\n    בוורדי הקטיפה הקוראים לך.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"נתון בפיתוי\"}",
+    "content_bytes": 1745,
+    "content_evidence_truncated": false,
+    "content_sha256": "fc27432b2ae45fd4c5c949716a83e225a5906793aa2dd746921e48b3365bd96e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 707,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 169,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1282,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1279,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1989
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

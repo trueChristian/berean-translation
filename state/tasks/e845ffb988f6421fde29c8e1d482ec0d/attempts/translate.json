@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T13:59:44+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"96a4b941-e99e-4705-89c4-3d1c505f9c27\\\">\\n  <p class=\\\"poem\\\">Κύριε, κάνε με όργανο της ειρήνης σου<br>\\n<em>Όπου υπάρχει μίσος... ας δείξω αγάπη<br>\\nΌπου υπάρχει πληγή... συγχώρηση<br>\\nΌπου υπάρχει αμφιβολία... πίστη<br>\\nΌπου υπάρχει απελπισία... ελπίδα<br>\\nΌπου υπάρχει σκοτάδι... φως<br>\\nΌπου υπάρχει θλίψη... χαρά</em></p>\\n  <p class=\\\"poem\\\">Ω Δέσποτα, δώσε μου να μη ζητώ τόσο<br>\\n<em>Να παρηγορηθώ... όσο να παρηγορήσω<br>\\nΝα με καταλάβουν... όσο να καταλάβω<br>\\nΝα με αγαπήσουν... όσο να αγαπήσω<br>\\nΓιατί δίνοντας... παίρνουμε<br>\\nΣυγχωρώντας... συγχωρούμαστε<br>\\nΚαι πεθαίνοντας... γεννιόμαστε στην αιώνια ζωή</em></p>\\n  <p><em>Φραγκίσκος της Ασίζης</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Η Προσευχή του Αγίου Φραγκίσκου\"}",
+    "content_bytes": 1216,
+    "content_evidence_truncated": false,
+    "content_sha256": "6d1c15442d8af8dc059e19c6fb7f4c76969009cefddc2f1be1c44d4567955523",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 584,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 237,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1079,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1076,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1663
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b9c5ebe0-e21e-4086-b66e-2e56d21923c2",
+    "response_id": "chatcmpl-ErUTC7VM8tFU2dA6abqjfsGesruuh",
+    "usage": {
+      "completion_tokens": 422,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 128,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1072,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1069,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1494
+    }
+  },
+  "received_at": "2026-12-05T13:59:27+00:00",
+  "result": {
+    "html": "<article data-article-id=\"96a4b941-e99e-4705-89c4-3d1c505f9c27\">\n  <p class=\"poem\">Heer, maak mij een instrument van uw vrede<br>\n<em>Waar haat is...laat mij liefde tonen<br>\nWaar kwetsing is...vergeving<br>\nWaar twijfel is...geloof<br>\nWaar wanhoop is...hoop<br>\nWaar duisternis is...licht<br>\nWaar droefheid is...vreugde</em></p>\n  <p class=\"poem\">O Meester, geef dat ik niet zozeer zoek<br>\n<em>Getroost te worden...als wel te troosten<br>\nBegrepen te worden...als wel te begrijpen<br>\nGeliefd te worden...als wel lief te hebben<br>\nWant door te geven...ontvangen wij<br>\nDoor te vergeven...wordt ons vergeven<br>\nEn door te sterven...worden wij geboren tot het eeuwige leven</em></p>\n  <p><em>Franciscus van Assisi</em></p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": "Het gebed van Sint-Franciscus"
+  }
+}

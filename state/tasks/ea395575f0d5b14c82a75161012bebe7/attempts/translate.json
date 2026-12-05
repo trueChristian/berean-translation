@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T13:59:45+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"e02adb88-4d36-4b8b-bd39-406cc23e16f3\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/e02adb88-4d36-4b8b-bd39-406cc23e16f3-1.jpg\\\" alt=\\\"Sinar matahari menembus langit berawan di atas perbukitan yang gelap\\\">\\n  </figure>\\n  <p class=\\\"lyrics\\\">Roh Kudus, usirlah kesedihan kami;<br>\\n  Tembuslah awan malam alam;<br>\\n  Datanglah, Sumber agung sukacita dan kegembiraan,<br>\\n  Embuskan hidup-Mu dan pancarkan terang-Mu.<br>\\n  Dari ketinggian yang tak terukur,<br>\\n  Turunlah seperti hujan kemurahan,<br>\\n  Membawa harta paling berharga<br>\\n  Yang dapat diharapkan manusia, atau dikirimkan Allah.</p>\\n  <p class=\\\"lyrics\\\">Pencipta ciptaan baru,<br>\\n  Datanglah dengan berkat dan kuasa.<br>\\n  Jadikan hati kami kediaman-Mu;<br>\\n  Curahkan anugerah-Mu ke atas jiwa kami.<br>\\n  Dengarlah, oh dengarlah permohonan kami,<br>\\n  Roh yang terberkati, Allah damai sejahtera!<br>\\n  Berdiam di tengah jemaat ini,<br>\\n  Dengan kepenuhan anugerah-Mu.</p>\\n  <p><em>Johann Cruger</em><br>\\n  <em>Praxis Pietatis Melica, 1648</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 1127,
+    "content_evidence_truncated": false,
+    "content_sha256": "e5cb4e8a5885793e5c18524065cda0c56de71ba661e8fcf272f05e9e12f4e34e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 518,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 95,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1160,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1157,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1678
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

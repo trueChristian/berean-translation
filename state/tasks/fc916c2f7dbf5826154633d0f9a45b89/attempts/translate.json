@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T13:59:50+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"268417aa-9fc3-49d2-973e-d92dac80d8a3\\\">\\n  <p><strong><em>Il y eut un homme envoyé par Dieu,<br>qui s’appelait Jean.</em></strong></p>\\n  <p class=\\\"poem\\\"><em>Il était une lumière ardente et brillante.<br>....rempli du Saint-Esprit dès le sein maternel.<br>....nul n’était plus grand parmi ceux qui sont nés de femmes.<br>....la voix de celui qui crie dans le désert.<br>....dans les déserts, jusqu’au jour où il se manifesta.<br>....le prophète du Très-Haut.</em></p>\\n  <p class=\\\"poem\\\"><em>Il marcha devant le Seigneur<br>pour ramener le cœur des pères.</em></p>\\n  <p class=\\\"poem\\\"><em>Il dit : Voici l’Agneau de Dieu.<br>....Préparez dans le désert<br>une route pour notre Dieu.<br>....Repentez-vous.</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 836,
+    "content_evidence_truncated": false,
+    "content_sha256": "680df3a682e0791824d22c17d6a6cb03c2733cc23930e578cffeaf1407eaf840",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 270,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1041,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1038,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1311
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

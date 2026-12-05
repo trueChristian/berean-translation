@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T13:59:27+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"96a4b941-e99e-4705-89c4-3d1c505f9c27\\\">\\n  <p class=\\\"poem\\\">प्रभु, मुझे अपनी शांति का साधन बना<br>\\n<em>जहाँ घृणा हो...वहाँ मुझे प्रेम दिखाने दे<br>\\nजहाँ चोट पहुँची हो...वहाँ क्षमा<br>\\nजहाँ संदेह हो...वहाँ विश्वास<br>\\nजहाँ निराशा हो...वहाँ आशा<br>\\nजहाँ अँधकार हो...वहाँ प्रकाश<br>\\nजहाँ दुःख हो...वहाँ आनंद</em></p>\\n  <p class=\\\"poem\\\">हे स्वामी, मुझे यह अनुग्रह दे कि मैं इतना न चाहूँ<br>\\n<em>कि मुझे सांत्वना मिले...बल्कि मैं सांत्वना दूँ<br>\\nकि मुझे समझा जाए...बल्कि मैं समझूँ<br>\\nकि मुझसे प्रेम किया जाए...बल्कि मैं प्रेम करूँ<br>\\nक्योंकि देने में ही...हमें मिलता है<br>\\nक्षमा करने में ही...हमें क्षमा मिलती है<br>\\nऔर मरने में ही...हम अनंत जीवन के लिए जन्म लेते हैं</em></p>\\n  <p><em>असीसी के संत फ्रांसिस</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"संत फ्रांसिस की प्रार्थना\"}",
+    "content_bytes": 1718,
+    "content_evidence_truncated": false,
+    "content_sha256": "150982fe394876a083e8876b724e923f7a1114be4dcad8bf0099edbdbb285dd6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 453,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 114,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1077,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1074,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1530
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

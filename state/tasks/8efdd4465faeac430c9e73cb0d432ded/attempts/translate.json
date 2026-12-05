@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T13:59:15+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"e02adb88-4d36-4b8b-bd39-406cc23e16f3\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/e02adb88-4d36-4b8b-bd39-406cc23e16f3-1.jpg\\\" alt=\\\"קרני שמש חודרות מבעד לשמים מעוננים מעל גבעות כהות\\\">\\n  </figure>\\n  <p class=\\\"lyrics\\\">רוח הקודש, הפגי את עצבותנו;<br>\\n  בקעי את ענני ליל הטבע;<br>\\n  בואי, מקור אדיר של שמחה ועליצות,<br>\\n  הפיחי בנו את חייך והפיצי את אורך.<br>\\n  מן הגובה שאין לו מידה,<br>\\n  רדי כמטר חסד,<br>\\n  והביאי את האוצר היקר ביותר<br>\\n  שהאדם יכול לייחל לו, או שאלוהים יכול להעניק.</p>\\n  <p class=\\\"lyrics\\\">מחברת הבריאה החדשה,<br>\\n  בואי בברכה ובכוח.<br>\\n  הפכי את לבנו למשכנך;<br>\\n  הרעיפי על נפשותינו את חסדייך.<br>\\n  שמעי, הו שמעי את תחינתנו,<br>\\n  רוח מבורכת, אלוהי השלום!<br>\\n  שרי על הקהילה הזאת,<br>\\n  במלוא חסדך.</p>\\n  <p><em>יוהאן קרוגר</em><br>\\n  <em>Praxis Pietatis Melica, 1648</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 1280,
+    "content_evidence_truncated": false,
+    "content_sha256": "c52016b01f18f529b29c88286ba1f5c7a2d48439d5ff96c3bc04fcbccc6e0a54",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 413,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1164,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1161,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1577
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T13:59:42+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"db843985-881d-46b7-9730-62a66089c97b\\\">\\n  <p class=\\\"poem\\\">בכל מחיר, הו אדון, בכל עלות<br>ולעולם לא אקרא לכך הקרבה<br>יש חסד אחד, דבר אחד שעליי לרכוש<br>ענווה היא הצורך שלי; אין בי ממנה, עליי להודות.</p>\\n  <p class=\\\"poem\\\">אני ירא שהגאווה האומללה הזאת אחזה בי<br>ומונעת מאדוני להתקרב אליי<br>היא גורמת לי לשרת את עצמי, ובכל זאת<br>להפנות עורף כשאחרים זועקים: „עזרו!”</p>\\n  <p class=\\\"poem\\\">המידה הרעה הזאת מכרסמת בנפש מבפנים<br>אי אפשר לקרוא לה פחות מחטא חסר יראת אלוהים<br>לעיתים קרובות מדי מתעלמים ממנה בחייהם של נוצרים רבים<br>היא המקור והשורש לכל מריבה.</p>\\n  <p class=\\\"poem\\\">עקור את העשבים המזיקים שזרעה הגאווה<br>הלוואי שאהיה בעל טבע כמו שלך<br>האם לא תעניק לי, אדוני,<br>את תפילתי זו: לב של משרת עניו?</p>\\n  <p class=\\\"poem\\\">לב שאין בו מחשבה עליי או על שלי<br>בלי שבח או כבוד, שהרי הם שלך<br>עשה אותי כלי שפל בידך<br>ממתין תמיד לפקודתך.</p>\\n  <p class=\\\"poem\\\">כשאחרים יפגשו אותי, הלוואי שיראו<br>את השה העניו והשפל שבי.<br>מוסר שוב את חייו<br>כדי להציל את העם מחטאו</p>\\n  <p class=\\\"poem\\\">כמידת אחיזתה של הגאווה בי כעת<br>כך תן לי לרכוש ענווה במלואה<br>בכל מחיר, הו אדון, בכל עלות<br>ולעולם לא אקרא לכך הקרבה.</p>\\n  <p><em>—טמי וולמן סטולצפוס<br>21 בנובמבר 2000</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"ענווה\"}",
+    "content_bytes": 1992,
+    "content_evidence_truncated": false,
+    "content_sha256": "03a513e43928f8fa9d1e3b3549c30dddff2b9d44bc8e456c8329e597893e6443",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 794,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 236,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1275,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1272,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2069
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

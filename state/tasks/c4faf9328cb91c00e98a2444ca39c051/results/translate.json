@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6468aa49-210c-46ea-b986-2659b32cf610",
+    "response_id": "chatcmpl-ErUV3sraWsLTkaCApuzQwGPMoQxfP",
+    "usage": {
+      "completion_tokens": 380,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 111,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1044,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1041,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1424
+    }
+  },
+  "received_at": "2026-12-05T13:59:32+00:00",
+  "result": {
+    "html": "<article data-article-id=\"268417aa-9fc3-49d2-973e-d92dac80d8a3\">\n  <p><strong><em>كان إنسان مرسل من الله<br>اسمه يوحنا.</em></strong></p>\n  <p class=\"poem\"><em>كان سراجًا متقدًا ومضيئًا.<br>....ممتلئًا بالروح القدس منذ بطن أمه.<br>....ليس أعظم منه مولودًا من النساء.<br>....صوت صارخ في البرية.<br>....في الصحارى، إلى يوم ظهوره.<br>....نبي العلي.</em></p>\n  <p class=\"poem\"><em>تقدم أمام وجه الرب<br>ليرد قلوب الآباء.</em></p>\n  <p class=\"poem\"><em>قال: هوذا حمل الله.<br>....أعدوا طريقًا مستقيمًا في البرية،<br>طريقًا ممهدًا لإلهنا.<br>....توبوا.</em></p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": null
+  }
+}

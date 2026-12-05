@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T13:59:48+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"96a4b941-e99e-4705-89c4-3d1c505f9c27\\\">\\n  <p class=\\\"poem\\\">Tuhan, jadikanlah aku alat damai-Mu<br>\\n<em>Di mana ada kebencian...biarlah aku menunjukkan kasih<br>\\nDi mana ada luka...pengampunan<br>\\nDi mana ada keraguan...iman<br>\\nDi mana ada keputusasaan...harapan<br>\\nDi mana ada kegelapan...terang<br>\\nDi mana ada kesedihan...sukacita</em></p>\\n  <p class=\\\"poem\\\">O Tuan, anugerahkanlah agar aku tidak begitu mencari<br>\\n<em>Untuk dihibur...melainkan menghibur<br>\\nUntuk dipahami...melainkan memahami<br>\\nUntuk dicintai...melainkan mencintai<br>\\nSebab dengan memberi...kita menerima<br>\\nDengan mengampuni...kita diampuni<br>\\nDan dengan mati...kita dilahirkan ke dalam hidup kekal</em></p>\\n  <p><em>Fransiskus dari Assisi</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Doa Santo Fransiskus\"}",
+    "content_bytes": 859,
+    "content_evidence_truncated": false,
+    "content_sha256": "72941096cbf9d58fb330550669d62df15be9ba2fc85c23d60c9d9f2c3c4548de",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 298,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1074,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1071,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1372
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "47e7ffab-bc9b-4d8d-94f0-512dea343892",
+    "response_id": "chatcmpl-ErUT17UlJeflFi0OtUAYlQtGYF5GJ",
+    "usage": {
+      "completion_tokens": 422,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 153,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1045,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1042,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1467
+    }
+  },
+  "received_at": "2026-12-05T13:59:38+00:00",
+  "result": {
+    "html": "<article data-article-id=\"268417aa-9fc3-49d2-973e-d92dac80d8a3\">\n  <p><strong><em>היה איש שנשלח מאת אלוהים,<br>ושמו היה יוחנן.</em></strong></p>\n  <p class=\"poem\"><em>הוא היה אור בוער ומאיר.<br>....מלא ברוח הקודש מרחם אמו.<br>....לא קם גדול ממנו בין ילודי אישה.<br>....קול קורא במדבר.<br>....במדבריות, עד יום התגלותו.<br>....נביא העליון.</em></p>\n  <p class=\"poem\"><em>הוא הלך לפני אדון,<br>להשיב את לב האבות.</em></p>\n  <p class=\"poem\"><em>הוא אמר: הנה שה האלוהים.<br>....פנו דרך במדבר,<br>מסילה לאלוהינו.<br>....חזרו בתשובה.</em></p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": null
+  }
+}

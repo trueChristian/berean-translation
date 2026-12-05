@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T13:59:35+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"8a62851e-33fe-410c-a6af-0a6b0bcf4f29\\\">\\n  <h3><em>... ¿qué?</em></h3>\\n\\n  <p>Piénsalo, si aún no lo has hecho. ¿Cuál es exactamente el fundamento sobre el que tú o tu congregación forman una comunión, una hermandad de creyentes?</p>\\n\\n  <p>En la historia que estamos examinando, vemos una «batalla» entre la comunión basada en la <em>experiencia</em> y la comunión basada en la <em>obediencia</em>. Hay muchas otras posibilidades: la comunión basada en la <em>teología</em>, la comunión centrada en una <em>persona o personalidad</em>, la comunión basada en un <em>objetivo común (p. ej., las misiones en el extranjero)</em>, la comunión basada en una <em>reacción común (p. ej., el anticatolicismo)</em>.</p>\\n\\n  <p>Quizá estés pensando: «¡Mi comunión se basa en una persona, el hombre Cristo Jesús!». Aunque eso suena bien y queda bien sobre el papel, la realidad es que la gente usa esa frase todo el tiempo para referirse a <em>un aspecto de Cristo o del cristianismo</em>. A todos nos haría bien reflexionar sobre cuáles son exactamente nuestras expectativas cuando pensamos en la comunión. ¿Exigimos obediencia? ¿Esperamos una teología común? ¿Estamos unidos en torno a un celo que compartimos? ¿Nos reunimos en torno a un buen predicador?</p>\\n\\n  <p>Si para formar parte de tu congregación se requiere un testimonio de conversión, ¿qué se espera de ese testimonio? Si se da testimonio de la <em>seguridad de la salvación</em>, ¿en qué se basa esa seguridad? ¿En una seguridad basada en <em>un sentimiento que surge de una experiencia</em>? (Como en el avivamiento estadounidense). ¿O en una seguridad basada en Cristo que vive en el interior y produce <em>victoria sobre el pecado</em>? (Como en el anabaptismo temprano y en Salmo 41:11).</p>\\n\\n  <p>El propósito del artículo anterior es impulsarnos a considerar el fundamento de nuestras hermandades. ¡Los fundamentos determinan el éxito o el fracaso de las congregaciones!</p>\\n</article>\\n\",\"section\":null,\"subtitle\":\"... ¿qué?\",\"title\":\"El fundamento de tu comunión es...\"}",
+    "content_bytes": 2129,
+    "content_evidence_truncated": false,
+    "content_sha256": "437b7d75ea864b43fcac258558f217a193c45bc3a7c4fb43fe54c2156e56e881",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 698,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 112,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1283,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1280,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1981
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

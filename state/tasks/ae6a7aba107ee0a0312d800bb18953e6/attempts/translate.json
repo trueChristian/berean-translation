@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T13:59:25+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"dfc80edf-efff-4f43-a0b6-f0328948b30b\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/dfc80edf-efff-4f43-a0b6-f0328948b30b-1.png\\\" alt=\\\"জীর্ণ কোট ও টুপি পরা এক খালি-পায়ের নারীর চিত্র\\\" loading=\\\"lazy\\\">\\n  </figure>\\n\\n  <div class=\\\"poem\\\">\\n    <p>কখনো কখনো তাকে দেখেছি …<br>\\n    হয়তো শপিংমলে<br>\\n    ওই ঠেলাগাড়িগুলোর একটিকে ঠেলতে,<br>\\n    যেগুলো সব সময় ভুল দিকে হেলে থাকে,<br>\\n    আঁকাবাঁকা চলে,<br>\\n    ঝুঁকে পড়ে —<br>\\n    ঠিক তার নিজের জীবনের মতো।<br>\\n    তার মুখ বিবর্ণ,<br>\\n    ফ্যাকাশে আর কুঞ্চিত,<br>\\n    ক্ষুধার্ত, তবে খাবারের জন্য নয়,<br>\\n    সামলানোর চেয়ে অনেক বড় এক বোঝা বহন করছে।<br>\\n    তারপর তার দিকে তাকিয়ে<br>\\n    ভাবি, কেন সে আমি নই।</p>\\n\\n    <p>রাস্তাতেও তাকে দেখেছি,<br>\\n    নানা রকম অবস্থায় —<br>\\n    সে সব সময় এক রকম নয়,<br>\\n    কিন্তু সে সব সময়ই,<br>\\n    সব সময় হারিয়ে গেছে।<br>\\n    ভিড়ের মধ্যে হারিয়ে যাওয়া কোনো ছোট্ট শিশুর মতো,<br>\\n    যেখানে হাজার হাজার মানুষ<br>\\n    সমানভাবে পথ হারিয়েছে,<br>\\n    অথবা পথ দেখানোর মতো সময়ই নেই তাদের,<br>\\n    যাতে সে<br>\\n    পথ খুঁজে পায়।<br>\\n    আমি তাকে চিনি, কারণ আমি সব সময় তার খোঁজ রাখি।<br>\\n    কিন্তু সে কে?<br>\\n    সে সেই মেয়েটি,<br>\\n    যে আমি হতে পারতাম।</p>\\n\\n    <p>কখনো কখনো মনে হয়, যেদিকেই তাকাই<br>\\n    তাকেই দেখি,<br>\\n    বিপর্যস্ত ও ক্ষতবিক্ষত; পাপময় দুঃখে,<br>\\n    হৃদয়ে নিদারুণ দরিদ্র,<br>\\n    মনের শোকে ডুবে যাচ্ছে —<br>\\n    হয়তো সে যা করেছে তার জন্য<br>\\n    অথবা হয়তো<br>\\n    অন্যেরা তার সঙ্গে যা করেছে তার জন্য।</p>\\n\\n    <p>কখনো …<br>\\n    যখন তার দিকে তাকাই,<br>\\n    অহংকারে চোখ ফিরিয়ে নিই,<br>\\n    যাতে দেখতে না হয়<br>\\n    তার যন্ত্রণা<br>\\n    আর তার নোংরামি;</p>\\n\\n    <p>যতক্ষণ না ঈশ্বর<br>\\n    তাঁর দুই ধারওয়ালা তরবারি দিয়ে<br>\\n    আমার হৃদয় চিরে খুলে দেন<br>\\n    আর আমি উলঙ্গ হয়ে দাঁড়াই,<br>\\n    কাঁপতে কাঁপতে।<br>\\n    মনে পড়ে,<br>\\n    ঈশ্বরের অনুগ্রহ না থাকলে<br>\\n    আমিও তার জায়গায় থাকতাম।</p>\\n  </div>\\n\\n  <p class=\\\"byline\\\"><em>~L.H.</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"যে মেয়েটি আমি হতে পারতাম\"}",
+    "content_bytes": 4005,
+    "content_evidence_truncated": false,
+    "content_sha256": "8ed56a52318db7fb6ffa7c01a3f227d430b0ef8235a846f00a0de87de9dcdcb9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 827,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1458,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1455,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2285
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

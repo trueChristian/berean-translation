@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T13:59:19+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"96a4b941-e99e-4705-89c4-3d1c505f9c27\\\">\\n  <p class=\\\"poem\\\">Господи, сделай меня орудием Твоего мира<br>\\n<em>Где ненависть... дай мне явить любовь<br>\\nГде обида... прощение<br>\\nГде сомнение... веру<br>\\nГде отчаяние... надежду<br>\\nГде тьма... свет<br>\\nГде печаль... радость</em></p>\\n  <p class=\\\"poem\\\">О Владыка, даруй мне не столько стремиться<br>\\n<em>Чтобы меня утешали... сколько утешать<br>\\nЧтобы меня понимали... сколько понимать<br>\\nЧтобы меня любили... сколько любить<br>\\nИбо отдавая... мы получаем<br>\\nПрощая... мы сами получаем прощение<br>\\nИ умирая... рождаемся к вечной жизни</em></p>\\n  <p><em>Франциск Ассизский</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Молитва святого Франциска\"}",
+    "content_bytes": 1146,
+    "content_evidence_truncated": false,
+    "content_sha256": "e0aff9f0b4b4aa50fa94d29892aa79c45cc658fc34a14f99952f9053c04b0640",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 484,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 188,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1072,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1069,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1556
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

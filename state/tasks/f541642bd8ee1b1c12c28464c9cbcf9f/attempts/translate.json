@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T13:59:48+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"268417aa-9fc3-49d2-973e-d92dac80d8a3\\\">\\n  <p><strong><em>Er was een man door God gezonden<br>wiens naam Johannes was.</em></strong></p>\\n  <p class=\\\"poem\\\"><em>Hij was een brandend en stralend licht.<br>....vervuld met de Heilige Geest, vanaf de moederschoot.<br>....niemand groter, geboren uit vrouwen.<br>....de stem van iemand die roept in de woestijn.<br>....in de woestijnen, tot de dag waarop hij zich openbaarde.<br>....de profeet van de Allerhoogste.</em></p>\\n  <p class=\\\"poem\\\"><em>Hij ging voor het aangezicht van de Heer uit<br>om de harten van de vaderen om te keren.</em></p>\\n  <p class=\\\"poem\\\"><em>Hij zei: Zie, het Lam van God.<br>....Maak in de woestijn een rechte weg,<br>een hoofdweg voor onze God.<br>....Bekeert u.</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 845,
+    "content_evidence_truncated": false,
+    "content_sha256": "3f865bf4074eee12b86572e892eea838021dd368f15320f19e279f08447161cc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 570,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 277,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1039,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1036,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1609
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

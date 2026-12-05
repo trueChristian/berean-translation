@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T13:59:33+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"494ad7cd-d4b9-41d4-b393-52c277f86298\\\">\\n  <p class=\\\"poem\\\"><strong>그리스도께서 내 생명이시라면, 하루하루를 귀히 여기리라<br>\\n그분의 계명을 따르고, 귀 기울여 순종하며,<br>\\n내 모든 모습으로 그분의 인정을 구하고,<br>\\n그분의 뜻을 살아 내며 계획을 이루리라.</strong></p>\\n  <p class=\\\"poem\\\"><strong>그분이 내 버팀목이시니, 자신의 모든 것을 내어 주신 그분이 계시면<br>\\n이 세상의 일들은 평범하고 하찮게 보이리라.<br>\\n내 시간을 사로잡았던 희망과 야망은<br>\\n그분의 뜻이 내 뜻이 될 때 흔적도 없이 사라지리라.</strong></p>\\n  <p class=\\\"poem\\\"><strong>그리스도께서 내 생명이시라면, 기도의 짐을 지리라<br>\\n내게 영향을 받는 모든 이가 그분을 ‘저 위에서’ 만나기를.<br>\\n내 삶은 의미를 지니리라—그분 안에 온전히 감싸이리라<br>\\n나를 사랑하시고 구원하시며 죄에서 해방하신 그분 안에.</strong></p>\\n  <p><strong>제니퍼 르네 대니얼</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"그리스도께서 내 생명이시라면\"}",
+    "content_bytes": 1225,
+    "content_evidence_truncated": false,
+    "content_sha256": "42fa8d676aa91303674439f6ba0c54ce6a2ffd5b24138199dc4b9c277b9f4d50",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 458,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 76,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1081,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1078,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1539
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

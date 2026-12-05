@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T13:59:39+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c267120e-7b49-4a5a-8267-9aeda224aa3a\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/c267120e-7b49-4a5a-8267-9aeda224aa3a-1.jpg\\\" alt=\\\"Dos leones jóvenes de pie en la hierba\\\">\\n  </figure>\\n  <blockquote>\\n    <p>«habían estado discutiendo sobre cuál de ellos era el más importante». Marcos 9:34</p>\\n  </blockquote>\\n  <p>Es un hecho terrible que el orgullo sea uno de los pecados más comunes que acosan a la naturaleza humana. Todos nacemos fariseos.</p>\\n  <p>Todos, por naturaleza, pensamos de nosotros mismos mucho mejor de lo que deberíamos. Todos imaginamos, por naturaleza, que merecemos algo mejor de lo que tenemos.</p>\\n  <p>El orgullo es un pecado antiguo. Comenzó en el jardín del Edén, cuando Adán y Eva pensaron que no tenían todo lo que sus méritos merecían.</p>\\n  <p>El orgullo es un pecado sutil. Gobierna y reina en muchos corazones sin que se lo detecte, e incluso puede vestir el ropaje de la humildad.</p>\\n  <p>El orgullo es un pecado que arruina profundamente el alma. Impide el arrepentimiento; aleja a los hombres de Cristo; frena el amor fraternal; y corta de raíz los deseos espirituales.</p>\\n  <p>Velemos contra él y estemos en guardia.</p>\\n  <p>De todas las vestiduras, ninguna es tan elegante, ninguna sienta tan bien y ninguna es tan rara como la verdadera humildad.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"El orgullo\"}",
+    "content_bytes": 1428,
+    "content_evidence_truncated": false,
+    "content_sha256": "368da13879ac1484c801f199011e9778b9a3ff9b3814871af3750aaff952fe21",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 431,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1202,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1199,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1633
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

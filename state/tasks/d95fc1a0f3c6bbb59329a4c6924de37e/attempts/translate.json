@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T13:59:40+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"268417aa-9fc3-49d2-973e-d92dac80d8a3\\\">\\n  <p><strong><em>Vi fu un uomo mandato da Dio,<br>il cui nome era Giovanni.</em></strong></p>\\n  <p class=\\\"poem\\\"><em>Era una luce ardente e splendente.<br>....pieno di Spirito Santo fin dal grembo materno.<br>....nessuno più grande tra i nati da donna.<br>....la voce di uno che grida nel deserto.<br>....nei deserti, fino al giorno della sua manifestazione.<br>....il profeta dell’Altissimo.</em></p>\\n  <p class=\\\"poem\\\"><em>Egli andò davanti al Signore<br>per volgere i cuori dei padri.</em></p>\\n  <p class=\\\"poem\\\"><em>Disse: Ecco l’Agnello di Dio.<br>....Spianate nel deserto<br>una strada maestra per il nostro Dio.<br>....Pentitevi.</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 794,
+    "content_evidence_truncated": false,
+    "content_sha256": "202ba46dc5f800a60b9bd5ac758a169318da18e420ec39eba9b4f6ebc9235b6d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 489,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 212,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1039,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1036,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1528
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

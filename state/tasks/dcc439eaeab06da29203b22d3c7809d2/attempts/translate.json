@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T13:59:41+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"494ad7cd-d4b9-41d4-b393-52c277f86298\\\">\\n  <p class=\\\"poem\\\"><strong>Si Cristo es mi vida, cada día valoraría<br>\\nseguir sus preceptos, escuchar y obedecer,<br>\\nbuscar su aprobación en todo lo que soy,<br>\\nvivir su propósito y cumplir su plan.</strong></p>\\n  <p class=\\\"poem\\\"><strong>Las cosas de esta vida parecerán triviales y pequeñas<br>\\ncuando él sea mi sostén, pues lo entregó todo;<br>\\nlas esperanzas y ambiciones que consumían mi tiempo<br>\\nse desvanecerán en la nada cuando su voluntad sea la mía.</strong></p>\\n  <p class=\\\"poem\\\"><strong>Si Cristo es mi vida, llevaría la oración como una carga:<br>\\nque todos aquellos en quienes influya se encuentren con él «allá arriba».<br>\\nMi vida tendrá sentido: estará ligada a él,<br>\\nque me amó, me salvó y me libró del pecado.</strong></p>\\n  <p><strong>Jennifer René Daniel</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Si Cristo es mi vida\"}",
+    "content_bytes": 991,
+    "content_evidence_truncated": false,
+    "content_sha256": "7714f9a9d03e43fa2acaef14a8803a877dd3f643a3bff42a57a32325ce307202",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 400,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 99,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1080,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1077,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1480
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

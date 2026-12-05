@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T13:59:31+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c267120e-7b49-4a5a-8267-9aeda224aa3a\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/c267120e-7b49-4a5a-8267-9aeda224aa3a-1.jpg\\\" alt=\\\"أسدان صغيران يقفان في العشب\\\">\\n  </figure>\\n  <blockquote>\\n    <p>«كانوا يتجادلون حول من هو الأعظم بينهم». مرقس 9:34</p>\\n  </blockquote>\\n  <p>إنها حقيقة مفزعة أن الكبرياء من أكثر الخطايا شيوعًا التي تبتلي الطبيعة البشرية. فنحن جميعًا فريسيون منذ ولادتنا.</p>\\n  <p>كلنا نرى أنفسنا بطبيعتنا أفضل بكثير مما ينبغي. وكلنا نتخيل بطبيعتنا أننا نستحق ما هو أفضل مما لدينا.</p>\\n  <p>الكبرياء خطيئة قديمة. فقد بدأت في جنة عدن، حين ظن آدم وحواء أنهما لا يملكان كل ما تستحقه فضائلهما.</p>\\n  <p>الكبرياء خطيئة خفية. فهي تحكم وتستبد في قلوب كثيرة من دون أن تُكتشف، بل قد ترتدي حتى رداء التواضع.</p>\\n  <p>الكبرياء خطيئة مدمرة للنفس إلى أقصى حد. فهي تحول دون التوبة؛ وتصد الناس عن المسيح؛ وتعيق المحبة الأخوية؛ وتئد الرغبات الروحية في مهدها.</p>\\n  <p>فلنحذر منها، ولنكن على أهبة الاستعداد.</p>\\n  <p>من بين كل الملابس، لا شيء أكثر أناقة، ولا شيء يدوم ارتداؤه أكثر، ولا شيء أندر من التواضع الحقيقي.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"الكبرياء\"}",
+    "content_bytes": 1751,
+    "content_evidence_truncated": false,
+    "content_sha256": "121b0e2146125856749d8a4a508141e361af4705701b6c9f91e090332c06a788",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 456,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1202,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1199,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1658
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

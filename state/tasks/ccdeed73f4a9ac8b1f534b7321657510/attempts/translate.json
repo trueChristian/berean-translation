@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T13:59:35+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"e02adb88-4d36-4b8b-bd39-406cc23e16f3\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/e02adb88-4d36-4b8b-bd39-406cc23e16f3-1.jpg\\\" alt=\\\"Miale ya jua ikipenya mawingu juu ya vilima vyenye giza\\\">\\n  </figure>\\n  <p class=\\\"lyrics\\\">Roho Mtakatifu, ondoa huzuni yetu;<br>\\n  Penya mawingu ya giza la hali yetu ya asili;<br>\\n  Njoo, Chanzo kikuu cha furaha na shangwe,<br>\\n  Pulizia uhai wako na utandaze nuru yako.<br>\\n  Kutoka kwenye kilele kisicho na kipimo,<br>\\n  Shuka kama manyunyu ya neema,<br>\\n  Ukileta chini hazina iliyo bora kabisa<br>\\n  Ambayo mwanadamu anaweza kutamani, au Mungu kutoa.</p>\\n  <p class=\\\"lyrics\\\">Muumba wa uumbaji mpya,<br>\\n  Njoo pamoja na baraka na nguvu.<br>\\n  Fanya mioyo yetu iwe makao yako;<br>\\n  Miminia neema zako juu ya nafsi zetu.<br>\\n  Sikiliza, ee, sikiliza dua yetu,<br>\\n  Roho aliyebarikiwa, Mungu wa amani!<br>\\n  Kaa juu ya kusanyiko hili,<br>\\n  Kwa utimilifu wa neema yako.</p>\\n  <p><em>Johann Cruger</em><br>\\n  <em>Praxis Pietatis Melica, 1648</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 1108,
+    "content_evidence_truncated": false,
+    "content_sha256": "ddb4081a4dfbd7ce76d1f1441c1c5c1b00ebfacd368a71782eaf614df08583a1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 553,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 123,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1161,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1158,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1714
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

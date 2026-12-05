@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T13:59:38+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"96a4b941-e99e-4705-89c4-3d1c505f9c27\\\">\\n  <p class=\\\"poem\\\">اے خداوند، مجھے اپنے امن کا وسیلہ بنا<br>\\n<em>جہاں نفرت ہو...مجھے محبت دکھانے دے<br>\\nجہاں زخم ہو...معافی<br>\\nجہاں شک ہو...ایمان<br>\\nجہاں مایوسی ہو...امید<br>\\nجہاں تاریکی ہو...روشنی<br>\\nجہاں اداسی ہو...خوشی</em></p>\\n  <p class=\\\"poem\\\">اے آقا، مجھے یہ عطا کر کہ میں اتنی جستجو نہ کروں<br>\\n<em>کہ مجھے تسلی دی جائے...بلکہ میں تسلی دوں<br>\\nکہ مجھے سمجھا جائے...بلکہ میں سمجھوں<br>\\nکہ مجھ سے محبت کی جائے...بلکہ میں محبت کروں<br>\\nکیونکہ دینے ہی سے...ہم پاتے ہیں<br>\\nمعاف کرنے ہی سے...ہمیں معاف کیا جاتا ہے<br>\\nاور مرنے ہی سے...ہم ابدی زندگی کے لیے جنم لیتے ہیں</em></p>\\n  <p><em>اسیسی کے سینٹ فرانسس</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"سینٹ فرانسس کی دعا\"}",
+    "content_bytes": 1170,
+    "content_evidence_truncated": false,
+    "content_sha256": "cfe9bc0ce2fb839ccaf6c1f7bae67b9188cd58e8456060cb89604bdcbd444e56",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 404,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 77,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1080,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1077,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1484
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T13:59:23+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"dfc80edf-efff-4f43-a0b6-f0328948b30b\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/dfc80edf-efff-4f43-a0b6-f0328948b30b-1.png\\\" alt=\\\"Illustrasjon av en barbeint kvinne i en slitt frakk og hatt\\\" loading=\\\"lazy\\\">\\n  </figure>\\n\\n  <div class=\\\"poem\\\">\\n    <p>Noen ganger har jeg sett henne …<br>\\n    Kanskje på kjøpesenteret<br>\\n    Mens hun skyver en av de vognene<br>\\n    Som alltid heller feil vei,<br>\\n    Går på skrå,<br>\\n    Bøyd —<br>\\n    Som sitt eget liv.<br>\\n    Ansiktet hennes utvasket,<br>\\n    Blekt og innsunket,<br>\\n    Sulten, men ikke på mat,<br>\\n    Med en byrde for stor til å bære.<br>\\n    Så ser jeg på henne<br>\\n    Og undrer meg over hvorfor det ikke er meg.</p>\\n\\n    <p>Jeg har også sett henne på gaten,<br>\\n    På mange forskjellige måter —<br>\\n    Hun er ikke alltid den samme<br>\\n    Men hun er alltid,<br>\\n    Alltid fortapt.<br>\\n    Som et lite barn i en folkemengde<br>\\n    På tusenvis av mennesker<br>\\n    Som alle er like fortapt,<br>\\n    Eller bare altfor opptatt til å vise vei<br>\\n    Så hun kan<br>\\n    Finne veien.<br>\\n    Jeg kjenner henne fordi jeg alltid ser etter henne.<br>\\n    Men hvem er hun?<br>\\n    Hun er jenta<br>\\n    Som kunne vært meg.</p>\\n\\n    <p>Noen ganger virker det som om jeg ser henne<br>\\n    Uansett hvor jeg ser,<br>\\n    Plaget og mishandlet; i syndig elendighet,<br>\\n    Uslelig fattig i hjertet,<br>\\n    Druknende i sinnets sorg —<br>\\n    Kanskje på grunn av det hun har gjort<br>\\n    Eller kanskje<br>\\n    Det andre har gjort mot henne.</p>\\n\\n    <p>Noen ganger …<br>\\n    Når jeg ser på henne<br>\\n    Vender jeg stolt blikket bort<br>\\n    Så jeg slipper å se<br>\\n    Smerten hennes<br>\\n    Og skitten hennes;</p>\\n\\n    <p>Helt til Gud<br>\\n    Med sitt tveeggete sverd<br>\\n    Skjærer opp hjertet mitt<br>\\n    Og jeg står naken,<br>\\n    Skjelvende.<br>\\n    Og husker at<br>\\n    Uten Guds nåde<br>\\n    Kunne jeg vært der.</p>\\n  </div>\\n\\n  <p class=\\\"byline\\\"><em>~L.H.</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Jenta som kunne vært meg\"}",
+    "content_bytes": 2151,
+    "content_evidence_truncated": false,
+    "content_sha256": "9c9b5843db3700b58ea5929dcec85d82e5670cf70a8fa7d8f66e76ceb2e2e072",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 875,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 151,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1465,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1462,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2340
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

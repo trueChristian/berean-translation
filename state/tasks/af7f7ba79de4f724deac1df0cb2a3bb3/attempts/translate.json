@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T13:59:26+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"268417aa-9fc3-49d2-973e-d92dac80d8a3\\\">\\n  <p><strong><em>Es war ein Mensch, von Gott gesandt,<br>dessen Name Johannes war.</em></strong></p>\\n  <p class=\\\"poem\\\"><em>Er war ein brennendes und leuchtendes Licht.<br>....vom Mutterleib an mit dem Heiligen Geist erfüllt.<br>....keiner größer, von Frauen geboren.<br>....die Stimme eines Rufenden in der Wüste.<br>....in den Wüsten, bis zum Tag seines Auftretens.<br>....der Prophet des Höchsten.</em></p>\\n  <p class=\\\"poem\\\"><em>Er ging vor dem Angesicht des Herrn her,<br>um die Herzen der Väter zuzuwenden.</em></p>\\n  <p class=\\\"poem\\\"><em>Er sagte: Seht, das Lamm Gottes.<br>....Macht gerade in der Wüste<br>eine Straße für unseren Gott.<br>....Tut Buße.</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 823,
+    "content_evidence_truncated": false,
+    "content_sha256": "83568f0415a45bacdef64b37c02007319209e7b416d589561aed534ae0ebbfa1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 434,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 156,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1039,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1036,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1473
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

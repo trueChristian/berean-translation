@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T13:59:35+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"8a62851e-33fe-410c-a6af-0a6b0bcf4f29\\\">\\n  <h3><em>... nini?</em></h3>\\n\\n  <p>Fikiria jambo hilo, ikiwa bado hujawahi kufanya hivyo. Ni nini hasa msingi ambao wewe na/au kusanyiko lako mnatumia kuunda ushirika, undugu wa waumini?</p>\\n\\n  <p>Katika simulizi tunaloangalia, tunaona “pambano” kati ya ushirika unaotegemea <em>uzoefu</em> na ushirika unaotegemea <em>utii</em>. Kuna uwezekano mwingine mwingi: ushirika unaotegemea <em>teolojia</em>, ushirika unaomzunguka <em>mtu/utu wa mtu</em>, ushirika unaotegemea <em>lengo la pamoja (kwa mfano, huduma za umisheni nje ya nchi)</em>, ushirika unaotegemea <em>mwitikio wa pamoja (kwa mfano, kupinga Ukatoliki)</em>.</p>\\n\\n  <p>Labda unafikiri, “Ushirika wangu unategemea mtu, mwanadamu Kristo Yesu!” Ingawa hilo linasikika vizuri na linaonekana vizuri kwenye karatasi, ukweli ni kwamba watu hutumia kauli hiyo kila wakati wakimaanisha <em>kipengele kimoja cha Kristo au Ukristo</em>. Itatufaa sote kutafakari hasa matarajio yetu ni nini tunapofikiria kuhusu ushirika. Je, tunadai utii? Je, tunatarajia kuwa na teolojia moja? Je, tumeunganishwa na juhudi ya pamoja ambayo huenda tunayo? Je, tumekusanyika kumzunguka mhubiri mzuri?</p>\\n\\n  <p>Ikiwa ushuhuda wa kuongoka unahitajika ili kuwa sehemu ya kusanyiko lenu, ni nini kinachotarajiwa katika ushuhuda huo? Ikiwa <em>uhakika wa wokovu</em> unashuhudiwa, msingi wa uhakika huo ni nini? Je, ni uhakika unaotegemea <em>hisia iliyopatikana kutokana na uzoefu?</em> (Kama ilivyo katika vuguvugu la uamsho la Marekani.) Au ni uhakika unaotegemea Kristo kuishi ndani ya mtu na kuleta <em>ushindi dhidi ya dhambi?</em> (Kama ilivyokuwa katika Anabaptisti wa awali, na Zaburi 41:11.)</p>\\n\\n  <p>Madhumuni ya makala iliyo hapo juu ni kutuchochea kutafakari msingi wa undugu wetu. Misingi huamua kama makusanyiko yatafanikiwa au kuvunjika!</p>\\n</article>\\n\",\"section\":null,\"subtitle\":\"... nini?\",\"title\":\"Msingi wa ushirika wenu ni ...\"}",
+    "content_bytes": 1978,
+    "content_evidence_truncated": false,
+    "content_sha256": "3994c1e44f7822506d8dff9221489a4b01115fa3f476d943ae0beb68c100434a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 755,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 68,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1281,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1278,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2036
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

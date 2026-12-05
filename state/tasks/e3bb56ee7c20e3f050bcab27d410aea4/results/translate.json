@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e8a6a08a-49dc-4799-b74d-b0a931846ada",
+    "response_id": "chatcmpl-ErUTcTsFOPeMhbXcK2z1L3XooEgwU",
+    "usage": {
+      "completion_tokens": 296,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1075,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1072,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1371
+    }
+  },
+  "received_at": "2026-12-05T13:59:43+00:00",
+  "result": {
+    "html": "<article data-article-id=\"96a4b941-e99e-4705-89c4-3d1c505f9c27\">\n  <p class=\"poem\">Bwana, nifanye chombo cha amani yako<br>\n<em>Palipo na chuki...niweze kuonyesha upendo<br>\nPalipo na jeraha...msamaha<br>\nPalipo na shaka...imani<br>\nPalipo na kukata tamaa...tumaini<br>\nPalipo na giza...nuru<br>\nPalipo na huzuni...furaha</em></p>\n  <p class=\"poem\">Ee Bwana, nijalie nisitafute sana<br>\n<em>Kufarijiwa...bali kufariji<br>\nKueleweka...bali kuelewa<br>\nKupendwa...bali kupenda<br>\nKwa maana ni katika kutoa...ndipo tunapokea<br>\nNi katika kusamehe...ndipo tunasamehewa<br>\nNa ni katika kufa...ndipo tunazaliwa kwa uzima wa milele</em></p>\n  <p><em>Francis wa Assisi</em></p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": "Sala ya Mtakatifu Francis"
+  }
+}

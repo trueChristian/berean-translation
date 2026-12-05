@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T13:59:43+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"96a4b941-e99e-4705-89c4-3d1c505f9c27\\\">\\n  <p class=\\\"poem\\\">Bwana, nifanye chombo cha amani yako<br>\\n<em>Palipo na chuki...niweze kuonyesha upendo<br>\\nPalipo na jeraha...msamaha<br>\\nPalipo na shaka...imani<br>\\nPalipo na kukata tamaa...tumaini<br>\\nPalipo na giza...nuru<br>\\nPalipo na huzuni...furaha</em></p>\\n  <p class=\\\"poem\\\">Ee Bwana, nijalie nisitafute sana<br>\\n<em>Kufarijiwa...bali kufariji<br>\\nKueleweka...bali kuelewa<br>\\nKupendwa...bali kupenda<br>\\nKwa maana ni katika kutoa...ndipo tunapokea<br>\\nNi katika kusamehe...ndipo tunasamehewa<br>\\nNa ni katika kufa...ndipo tunazaliwa kwa uzima wa milele</em></p>\\n  <p><em>Francis wa Assisi</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Sala ya Mtakatifu Francis\"}",
+    "content_bytes": 785,
+    "content_evidence_truncated": false,
+    "content_sha256": "815a5d451cfb71a258a26a21c9a39e8397d6ec1e1e09556099efcb8b4102b2c1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 296,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1075,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1072,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1371
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

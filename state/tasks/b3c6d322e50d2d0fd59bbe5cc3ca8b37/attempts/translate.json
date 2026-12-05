@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T13:59:27+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"494ad7cd-d4b9-41d4-b393-52c277f86298\\\">\\n  <p class=\\\"poem\\\"><strong>Kama Kristo ndiye uzima wangu, nitaithamini kila siku<br>\\nKufuata maagizo yake, kuyasikia na kuyatii,<br>\\nKutafuta kibali chake katika yote niliyo,<br>\\nKuishi kulingana na kusudi lake, kutimiza mpango wake.</strong></p>\\n  <p class=\\\"poem\\\"><strong>Mambo ya maisha haya yataonekana ya kawaida na madogo<br>\\nAtakapokuwa tegemeo langu, yeye aliyejitoa kikamilifu,<br>\\nMatumaini na matarajio yaliyonichukua muda mwingi<br>\\nYatayeyuka na kuwa kitu bure mapenzi yake yanapokuwa yangu.</strong></p>\\n  <p class=\\\"poem\\\"><strong>Kama Kristo ndiye uzima wangu, ningekuwa na mzigo wa kuomba<br>\\nKwamba wote ninaowashawishi watakutana naye ‘huko juu’.<br>\\nMaisha yangu yatakuwa na maana—yamefungamana naye<br>\\nAliyenipenda, akaniokoa na kunikomboa kutoka dhambini.</strong></p>\\n  <p><strong>Jennifer René Daniel</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Kama Kristo ndiye Uzima Wangu\"}",
+    "content_bytes": 1023,
+    "content_evidence_truncated": false,
+    "content_sha256": "828e59b01166f1c3a3dd9a7ec2d9b05923a050dbdba4ae2200965cde298a0e45",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 327,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1078,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1075,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1405
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

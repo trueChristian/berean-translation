@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T13:59:37+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"e02adb88-4d36-4b8b-bd39-406cc23e16f3\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/e02adb88-4d36-4b8b-bd39-406cc23e16f3-1.jpg\\\" alt=\\\"Zonnestralen die door een bewolkte hemel breken boven donkere heuvels\\\">\\n  </figure>\\n  <p class=\\\"lyrics\\\">Heilige Geest, verdrijf ons verdriet;<br>\\n  doorboor de wolken van de nacht der natuur;<br>\\n  kom, grote Bron van vreugde en blijdschap,<br>\\n  adem uw leven in en verspreid uw licht.<br>\\n  Daal neer uit de onmetelijke hoogte,<br>\\n  als een milde regenbui,<br>\\n  en breng de rijkste schat,<br>\\n  die de mens kan wensen of God kan schenken.</p>\\n  <p class=\\\"lyrics\\\">Schepper van de nieuwe schepping,<br>\\n  kom met zegen en met kracht.<br>\\n  Maak onze harten tot uw woning;<br>\\n  stort uw genade uit over onze ziel.<br>\\n  Hoor, o hoor ons gebed,<br>\\n  gezegende Geest, God van vrede!<br>\\n  rust op deze gemeente,<br>\\n  met de volheid van uw genade.</p>\\n  <p><em>Johann Cruger</em><br>\\n  <em>Praxis Pietatis Melica, 1648</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 1084,
+    "content_evidence_truncated": false,
+    "content_sha256": "e8c3f002c1c103c42195f8bb74164bef69af055ee95628b11cfa6f3103a352eb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 389,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1158,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1155,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1547
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}
