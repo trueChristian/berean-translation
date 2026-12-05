@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "d1116bb8d96c417c9aa55f9e2af21a07",
   "campaign": "auto-e36425d4584a7d9bf9474281295805778919eede7b310f945ddb68c984482e6a",
   "created_at": "2026-11-22T03:10:57+00:00",
   "events": [
@@ -28,10 +27,94 @@
         },
         "total_tokens": 7750
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 874,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8103,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8100,
+          "cached_tokens": 0
+        },
+        "total_tokens": 8977
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML، پیراگراف ۱، ابتدائی برسوں کا بیان",
+      "severity": "major",
+      "source_quote": "“toddlers hanging on my skirts and a preschooler”",
+      "suggested_fix": "“چھوٹے بچے میرے دامن سے لپٹے رہتے اور ایک قبل از اسکول عمر کا بچہ بھی ہوتا”",
+      "translation_quote": "“چھوٹے بچے میرے دامن سے لپٹے رہتے اور ایک بچہ اسکول جانے کی عمر سے پہلے کا ہوتا”"
+    },
+    {
+      "location": "HTML، پیراگراف ۱، آخری جملہ",
+      "severity": "major",
+      "source_quote": "“Some ladies never have problems sleeping even with hormone changes....”",
+      "suggested_fix": "“کچھ خواتین کو ہارمونز کی تبدیلیوں کے باوجود سونے میں کبھی مسئلہ نہیں ہوتا....”",
+      "translation_quote": "“کچھ خواتین کو ہارمونز کی تبدیلیوں کے باوجود سونے میں کبھی مسئلہ نہیں ہوتا....”"
+    },
+    {
+      "location": "HTML، پیراگراف ۲",
+      "severity": "major",
+      "source_quote": "“discontentment and murmuring”",
+      "suggested_fix": "“عدمِ اطمینان اور بڑبڑانا”",
+      "translation_quote": "“عدمِ اطمینان اور کڑکڑانا”"
+    },
+    {
+      "location": "HTML، پیراگراف ۵، بلاہٹ کا بیان",
+      "severity": "major",
+      "source_quote": "“the challenge to contentment”",
+      "suggested_fix": "“اطمینان کا چیلنج”",
+      "translation_quote": "“اطمینان کی آزمائش”"
+    },
+    {
+      "location": "HTML، پیراگراف ۷، نو بچوں اور چھ پوتے نواسیوں کا بیان",
+      "severity": "major",
+      "source_quote": "“a grandmother of six”",
+      "suggested_fix": "“اور چھ نواسے نواسیوں یا پوتے پوتیوں کی نانی/دادی ہوں”",
+      "translation_quote": "“اور چھ نواسے نواسیوں/پوتے پوتیوں کی دادی ہوں”"
+    },
+    {
+      "location": "HTML، پیراگراف ۸، ۱ کرنتھیوں 10:10 کے بعد مصنفہ کے سوال کی وضاحت",
+      "severity": "major",
+      "source_quote": "“It is not having many babies close together, being short in finances, suffering from poor health or having a husband who doesn’t help us with the housework that steals our happiness.”",
+      "suggested_fix": "“ہماری خوشی ان باتوں سے نہیں چھنتی کہ ہمارے ہاں قریب قریب بہت سے بچے ہوں، مالی تنگی ہو، صحت خراب ہو یا شوہر گھر کے کاموں میں مدد نہ کرے۔”",
+      "translation_quote": "“اس کی وجہ یہ نہیں کہ یکے بعد دیگرے بہت سے بچے پیدا ہوں، مالی تنگی ہو، خراب صحت کا سامنا ہو یا ایسا شوہر ہو جو گھر کے کاموں میں ہماری مدد نہ کرے اور ہماری خوشی چھین لے۔”"
+    },
+    {
+      "location": "HTML، پیراگراف ۸، “a discontented, murmuring spirit”",
+      "severity": "major",
+      "source_quote": "“A discontented, murmuring spirit will destroy us”",
+      "suggested_fix": "“عدمِ اطمینان اور بڑبڑانے والی روح ہمیں تباہ کر دے گی”",
+      "translation_quote": "“عدمِ اطمینان اور بڑبڑانے والی روح ہمیں اسی طرح تباہ کر دے گی”"
+    },
+    {
+      "location": "HTML، پیراگراف ۹",
+      "severity": "major",
+      "source_quote": "“the children whine”",
+      "suggested_fix": "“بچے کُڑکُڑاتے ہیں”",
+      "translation_quote": "“بچے کُڑکُڑاتے ہیں”"
+    },
+    {
+      "location": "HTML، نظم، آخری سطر سے پہلے",
+      "severity": "major",
+      "source_quote": "“That weary look, the martyred air / You have assumed, so unaware”",
+      "suggested_fix": "“وہ تھکی ہوئی صورت، شہیدوں جیسا انداز / جو تم نے بے خبری میں اپنا لیا”",
+      "translation_quote": "“وہ تھکی ہوئی صورت، شہیدوں جیسا انداز / جو تم نے اپنا لیا، بے خبری میں”"
+    }
+  ],
   "id": "4a0dda71f92792fbffd6ca9f87173277",
   "issue_id": "14962b7b-2d94-5b43-a4c6-bbb78f074d1a",
   "language": "urd",
@@ -120,11 +203,13 @@
     }
   },
   "protected": false,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/0b11e974f5f2f9ecf44763d5d2c37b55d2b48a4b00d9d3025f375656efffc92b.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +223,7 @@
     "total_reserved_usd": 0.08919,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "62bd3b8d5120818defff7fd66e6ca15022624bbed7e6fe7b6efb17cae98a6e3d",
   "translation_model_actual": "gpt-6-luna"
