@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:54:39+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"45af3d42-e93e-4fa7-ba27-4839bceb092a\\\">\\n  <p class=\\\"poem\\\">Le Seigneur réclame ton amour ;<br>\\n    Il le veut pour lui seul.<br>\\n    Dieu jaloux, il ne peut avoir<br>\\n    Un autre sur son trône.<br>\\n    Mais lorsque tu lui abandonnes ton amour,<br>\\n    Il déverse son amour sur toi ;<br>\\n    Il demande beaucoup, mais donne tant,<br>\\n    Comme nul autre ne saurait le faire.</p>\\n  <p class=\\\"poem\\\">Le Seigneur demande que les rêves<br>\\n    Que tu chéris dans ton cœur —<br>\\n    Ces choses obscures et à venir —<br>\\n    Lui soient réservées.<br>\\n    Mais lorsque tu lui abandonnes tes rêves,<br>\\n    Ses projets prendront leur place ;<br>\\n    Il demande beaucoup, mais donne tant —<br>\\n    Un avenir baigné de grâce !</p>\\n  <p class=\\\"poem\\\">Le Seigneur demande que ta vie<br>\\n    Lui soit entièrement consacrée,<br>\\n    Avec tout ce qui la fait tienne —<br>\\n    Ce qui est au-dehors comme au-dedans.<br>\\n    Mais lorsque tu lui abandonnes ta vie,<br>\\n    Il répand sa vie sur toi.<br>\\n    Il demande beaucoup, mais donne tant :<br>\\n    Ses richesses abondantes et débordantes —<br>\\n    Lui-même — pour toujours !</p>\\n</article>\\n\",\"section\":\"Poème\",\"subtitle\":null,\"title\":\"En retour\"}",
+    "content_bytes": 1279,
+    "content_evidence_truncated": false,
+    "content_sha256": "642e2c1e413dc296705a3287dc46f0a0c85be32aadee3df583db623afb787029",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 387,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1168,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1165,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1555
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

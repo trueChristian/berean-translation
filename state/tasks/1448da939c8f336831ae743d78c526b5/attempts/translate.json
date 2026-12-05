@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:54:15+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"45af3d42-e93e-4fa7-ba27-4839bceb092a\\\">\\n  <p class=\\\"poem\\\">Die Here vra jou liefde;<br>\\n    Hy wil dit vir Homself hê.<br>\\n    ’n Jaloerse God kan nie<br>\\n    ’n Ander op sy troon hê nie.<br>\\n    Maar wanneer jy jou liefde aan Hom oorgee,<br>\\n    stort Hy sy liefde oor jou uit;<br>\\n    Hy vra baie, maar gee soveel,<br>\\n    soos niemand anders ooit sou kon nie.</p>\\n  <p class=\\\"poem\\\">Die Here vra dat die drome<br>\\n    wat jy in jou hart koester—<br>\\n    van skaduagtige en toekomstige dinge—<br>\\n    aan Hom toegewy word.<br>\\n    Maar wanneer jy jou drome aan Hom oorgee,<br>\\n    sal sy planne hulle plek inneem;<br>\\n    Hy vra baie, maar gee soveel—<br>\\n    ’n toekoms deurdrenk van genade!</p>\\n  <p class=\\\"poem\\\">Die Here vra dat jou lewe<br>\\n    aan Hom oorgegee word,<br>\\n    saam met alles wat dit joune maak—<br>\\n    die dinge buite en binne.<br>\\n    Maar wanneer jy jou lewe aan Hom oorgee,<br>\\n    stort Hy sy lewe oor jou uit.<br>\\n    Hy vra baie, maar gee soveel:<br>\\n    sy rykdom wat oorloop—<br>\\n    Homself—vir ewig!</p>\\n</article>\\n\",\"section\":\"Gedig\",\"subtitle\":null,\"title\":\"In ruil\"}",
+    "content_bytes": 1189,
+    "content_evidence_truncated": false,
+    "content_sha256": "ce1c830cbc20a95ab7132c360809904fe84cdb62810bf30f35579b59ebc2d222",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 507,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 102,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1169,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1166,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1676
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

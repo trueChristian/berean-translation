@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:54:45+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"6dab7baf-2a6c-4bc0-802c-0c738872497f\\\">\\n<figure>\\n  <img src=\\\"/images/articles/6dab7baf-2a6c-4bc0-802c-0c738872497f-1.jpg\\\" alt=\\\"Plantas flotantes y reflejos en el agua del estanque\\\">\\n</figure>\\n<p class=\\\"poem\\\"><strong>Hoy viven hombres sobre la tierra<br>aborrecidos y despreciados por el mundo;<br>llevan una vida discreta,<br>no se despliegan banderas en su honor.<br>No destacan por su intelecto<br>ni brillan por su pluma o su palabra;<br>pero sus rostros reflejan la luz del Señor<br>y sus almas se conmueven con su amor.</strong></p>\\n<p class=\\\"poem\\\"><strong>Hoy hay hombres que caminan por la tierra<br>sin ningún signo que los distinga;<br>trabajan para ganar dinero y pagar sus cuentas;<br>sus casas y sus coches no son lujosos;<br>no llevan títulos detrás de sus nombres<br>ni medallas en sus paredes,<br>y no aparecen en los salones de la fama terrenales,<br>pero se los menciona en los salones del cielo.</strong></p>\\n<p class=\\\"poem\\\"><strong>Dentro de un millón de años, cuando el mundo haya pasado,<br>y con él su pompa y su orgullo,<br>la fama y la riqueza del hombre habrán quedado<br>en las tumbas junto a los hombres que murieron.<br>Los elevados pensamientos de los más sabios,<br>junto con sus medallas, serán cenizas;<br>pero los hombres con la eternidad en sus ojos<br>vivirán por toda la eternidad.</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"De quienes el mundo no era digno\"}",
+    "content_bytes": 1483,
+    "content_evidence_truncated": false,
+    "content_sha256": "5742f19f05def6c44b545630626d1c0dc318fb84159d1db7bff60a82ed6014b6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 443,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1212,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1209,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1655
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

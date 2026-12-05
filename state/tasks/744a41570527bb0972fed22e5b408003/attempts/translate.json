@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:54:43+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c93eb933-a776-4294-b21d-340cfbb192a8\\\">\\n  <p class=\\\"poem\\\">Luister! De heidense landen roepen,<br>\\n    Vragen, smeken: hoor hun roep?!<br>\\n    ‘Stuur alstublieft iemand die ons vertelt<br>\\n    hoe de Heiland stierf!’</p>\\n  <p class=\\\"poem\\\">Verloren in de droeve pijn van de zonde;<br>\\n    Wie vertelt hun van Christus’ liefde?<br>\\n    Wie zal zijn leven in dienst stellen,<br>\\n    voor Hem die hun liefde heeft getoond?</p>\\n  <p class=\\\"poem\\\">God gaf Zijn kostbare Zoon,<br>\\n    en betaalde zo de hoge prijs;<br>\\n    O, maar iemand moet het hun gaan vertellen,<br>\\n    voordat zij verloren gaan—voordat zij sterven!</p>\\n  <p class=\\\"poem\\\">‘Heer, zie de velden, klaar om te oogsten,<br>\\n    de gouden graanhalmen zijn rijp;<br>\\n    stuur meer arbeiders om ze te verzamelen,<br>\\n    opdat Christus’ dood voor hen niet vergeefs is!’</p>\\n  <p class=\\\"poem\\\">Andere naties, vreemde culturen,<br>\\n    wat trekken ze aan mijn hart!<br>\\n    Om hun de liefde van Jezus te tonen,<br>\\n    verlaat ik graag dit land.</p>\\n  <p class=\\\"poem\\\">‘Hier ben ik, o Vader, zend mij,<br>\\n    waarheen U ook kiest;<br>\\n    alleen om meer zielen bij Jezus te brengen,<br>\\n    zou ik mijn leven in U verliezen!’</p>\\n</article>\\n\",\"section\":\"Gedicht\",\"subtitle\":null,\"title\":\"De roep van heidense landen\"}",
+    "content_bytes": 1362,
+    "content_evidence_truncated": false,
+    "content_sha256": "f9c580bec8971879dc3185b9e4f07a10e9e048539e67cef1ad8ba17f1ebc51e9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 434,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1215,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1212,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1649
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

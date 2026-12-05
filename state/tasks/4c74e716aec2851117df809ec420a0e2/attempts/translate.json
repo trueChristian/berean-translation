@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:54:32+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"64555f1c-017c-4ac5-a941-3b577cf58ff3\\\">\\n  <figure><img src=\\\"/images/articles/64555f1c-017c-4ac5-a941-3b577cf58ff3-1.jpg\\\" alt=\\\"\\\"></figure>\\n  <figure><img src=\\\"/images/articles/64555f1c-017c-4ac5-a941-3b577cf58ff3-2.jpg\\\" alt=\\\"\\\"></figure>\\n  <p class=\\\"poem\\\">그분은 나를 자신을 위해 창조하셨고—내 죄를 짊어지셨네.<br>\\n    나를 자유롭게 하시려 내 죄를 짊어지셨네,<br>\\n    거룩한 자유를 주시려,<br>\\n    그분의 가까운 친구가 되게 하시려,<br>\\n    모든 죄에서 깨끗하게 하시려.</p>\\n  <p class=\\\"poem\\\">그분은 나와 교제하기를 원하시네—“주님, 정말 그럴 수 있나요?<br>\\n    이것이 사실일 수 있나요,<br>\\n    제가 주님을 좇는 것이 아니라,<br>\\n    오히려 주님께서 저를 좇으신다는 것이요?<br>\\n    주님, 정말 그럴 수 있나요?”</p>\\n  <p class=\\\"poem\\\">“위대하고 고귀한 일을 하라는 게 아니고요? 그저 저를—주님을 위해서요?<br>\\n    제가 애쓴 것은 모두 헛되었네요.<br>\\n    주님께서 수고를 짊어지시고 고통을 견디셨네요.<br>\\n    저는 이 위대한 한 가지 일을 하기로 합니다.<br>\\n    여기 있습니다—주님을 위한 저입니다!”</p>\\n  <p class=\\\"poem\\\">“제 마음을 주님의 보좌 앞에 드립니다—그곳을 다스려 주소서, 홀로.<br>\\n    나의 구주…아버지…가장 친한 친구.<br>\\n    끝없는 달콤한 교제,<br>\\n    제가 아는 그 어떤 기쁨보다 큰 기쁨:<br>\\n    오직 주님만!”</p>\\n  <p class=\\\"poem\\\">“놀라운 사랑이여, 어떻게 그럴 수 있나요—주님께서 저를 원하시다니요?<br>\\n    저는 주님의 귀하신 얼굴을 바라봅니다.<br>\\n    주님의 따스한 품 안에 안깁니다.<br>\\n    이것이 제가 보는 가장 큰 복입니다:<br>\\n    주님께서 바로 저를 원하신다는 것!”</p>\\n  <p><em>- 앤 브루베이커 -</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"나와의 교제\"}",
+    "content_bytes": 2094,
+    "content_evidence_truncated": false,
+    "content_sha256": "f76a0b97cdd6ba85faeb99be3f5454472d5fe1cc202127f65604a47b6b39479a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 795,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 112,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1337,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1334,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2132
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

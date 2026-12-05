@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:54:23+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"64555f1c-017c-4ac5-a941-3b577cf58ff3\\\">\\n  <figure><img src=\\\"/images/articles/64555f1c-017c-4ac5-a941-3b577cf58ff3-1.jpg\\\" alt=\\\"\\\"></figure>\\n  <figure><img src=\\\"/images/articles/64555f1c-017c-4ac5-a941-3b577cf58ff3-2.jpg\\\" alt=\\\"\\\"></figure>\\n  <p class=\\\"poem\\\">Με δημιούργησε για Εκείνον—κι έπειτα σήκωσε την αμαρτία μου.<br>\\n    Σήκωσε την αμαρτία μου για να με ελευθερώσει,<br>\\n    Για να μου χαρίσει άγια ελευθερία,<br>\\n    Για να γίνω στενός φίλος Του,<br>\\n    Καθαρισμένος από κάθε αμαρτία.</p>\\n  <p class=\\\"poem\\\">Θέλει κοινωνία μαζί μου—«Κύριε, μπορεί να συμβαίνει;<br>\\n    Μπορεί να είναι αλήθεια αυτό,<br>\\n    πως δεν είμαι εγώ που Σε αναζητώ,<br>\\n    αλλά Εσύ που με αναζητάς;<br>\\n    Κύριε, μπορεί να συμβαίνει;»</p>\\n  <p class=\\\"poem\\\">«Δεν έχω κάποιο μεγάλο έργο να κάνω; Μόνο εγώ—για Σένα;<br>\\n    Όλος ο κόπος μου είναι μάταιος·<br>\\n    Εσύ σήκωσες τον μόχθο, υπέμεινες τον πόνο.<br>\\n    Διαλέγω να κάνω αυτό το ένα μεγάλο έργο:<br>\\n    Να ’μαι εγώ—για Σένα!»</p>\\n  <p class=\\\"poem\\\">«Ακουμπώ την καρδιά μου μπροστά στον θρόνο Σου—κυβέρνησε εκεί, μόνος.<br>\\n    Σωτήρα μου…Πατέρα…καλύτερέ μου Φίλε.<br>\\n    Γλυκιά κοινωνία που δεν έχει τέλος,<br>\\n    Μεγαλύτερη χαρά δεν έχω γνωρίσει:<br>\\n    Μόνο Εσύ!»</p>\\n  <p class=\\\"poem\\\">«Θαυμαστή αγάπη, πώς γίνεται να με θέλεις;<br>\\n    Κοιτάζω το πολύτιμο πρόσωπό Σου·<br>\\n    Αναπαύομαι στη ζεστή αγκαλιά Σου.<br>\\n    Αυτή βλέπω πως είναι η μεγαλύτερη ευλογία μου:<br>\\n    Ότι ΕΣΥ με θέλεις!»</p>\\n  <p><em>- Ann Brubaker -</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"ΚΟΙΝΩΝΊΑ ΜΑΖΊ ΜΟΥ\"}",
+    "content_bytes": 2409,
+    "content_evidence_truncated": false,
+    "content_sha256": "630af41a10f1a9c5dead58aefe066a37fd2d4eba10b9a9584c741c390f7ecbc1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 691,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1338,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1335,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2029
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

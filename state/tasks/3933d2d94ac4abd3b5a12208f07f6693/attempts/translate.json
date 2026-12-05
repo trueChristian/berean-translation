@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:54:25+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c93eb933-a776-4294-b21d-340cfbb192a8\\\">\\n  <p class=\\\"poem\\\">Dengarlah! Negeri-negeri kafir memanggil,<br>\\n    Meminta, memohon—Dengarlah seruan mereka?!<br>\\n    “Tolong kirim seseorang untuk memberi tahu kami<br>\\n    Bagaimana Sang Juruselamat datang untuk mati!”</p>\\n  <p class=\\\"poem\\\">Binasa dalam nestapa dosa yang memilukan;<br>\\n    Siapa yang akan menceritakan kasih Kristus kepada mereka?<br>\\n    Siapa yang akan mengabdikan hidupnya untuk melayani,<br>\\n    bagi Dia yang telah menunjukkan kasih kepada mereka?</p>\\n  <p class=\\\"poem\\\">Allah telah mengaruniakan Putra-Nya yang begitu berharga,<br>\\n    Dengan demikian membayar harga yang begitu mahal;<br>\\n    Oh, tetapi seseorang harus pergi memberi tahu mereka,<br>\\n    Sebelum mereka binasa—sebelum mereka mati!</p>\\n  <p class=\\\"poem\\\">“Tuhan, lihatlah ladang-ladang yang siap dituai,<br>\\n    Bulir-bulir gandum keemasan yang telah masak;<br>\\n    Kirimkan lebih banyak pekerja untuk mengumpulkannya,<br>\\n    Agar kematian Kristus bagi mereka tidak sia-sia!”</p>\\n  <p class=\\\"poem\\\">Bangsa-bangsa lain, budaya-budaya asing,<br>\\n    Betapa semuanya menarik hatiku!<br>\\n    Untuk menunjukkan kasih Yesus kepada mereka,<br>\\n    Dengan sukacita akan kutinggalkan negeri ini.</p>\\n  <p class=\\\"poem\\\">“Inilah aku, ya Bapa, utuslah aku,<br>\\n    Ke mana pun Engkau berkenan memilih;<br>\\n    Hanya untuk membawa lebih banyak jiwa kepada Yesus,<br>\\n    Rela kuserahkan hidupku kepada-Mu!”</p>\\n</article>\\n\",\"section\":\"Puisi\",\"subtitle\":null,\"title\":\"Seruan Negeri-Negeri Kafir\"}",
+    "content_bytes": 1603,
+    "content_evidence_truncated": false,
+    "content_sha256": "d5464c40e652f0c1cccc99aef552c397e2d4583706622ef4c168711999d68b8f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 705,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 213,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1217,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1214,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1922
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

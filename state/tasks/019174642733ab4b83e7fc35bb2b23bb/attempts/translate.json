@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:54:10+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"64555f1c-017c-4ac5-a941-3b577cf58ff3\\\">\\n  <figure><img src=\\\"/images/articles/64555f1c-017c-4ac5-a941-3b577cf58ff3-1.jpg\\\" alt=\\\"\\\"></figure>\\n  <figure><img src=\\\"/images/articles/64555f1c-017c-4ac5-a941-3b577cf58ff3-2.jpg\\\" alt=\\\"\\\"></figure>\\n  <p class=\\\"poem\\\">Han skapte meg for seg – så bar han min synd.<br>\\n    Han bar min synd for å sette meg fri,<br>\\n    For å gi meg hellig frihet,<br>\\n    Så jeg kunne bli hans nære venn,<br>\\n    Renset fra all synd.</p>\\n  <p class=\\\"poem\\\">Han ønsker fellesskap med meg – «Herre, kan det være sant?<br>\\n    Kan det være sant,<br>\\n    At det ikke er jeg som søker deg,<br>\\n    Men at det er du som søker meg?<br>\\n    Herre, kan det være sant?»</p>\\n  <p class=\\\"poem\\\">«Ingen stor og mektig gjerning å gjøre? Bare meg – for deg?<br>\\n    Alt mitt strev er forgjeves;<br>\\n    Du har båret slitet, utholdt smerten.<br>\\n    Jeg velger å gjøre denne ene store gjerningen:<br>\\n    Her er jeg – for deg!»</p>\\n  <p class=\\\"poem\\\">«Jeg legger hjertet mitt for din trone – hersk der, du alene.<br>\\n    Min frelser … min far … min beste venn.<br>\\n    Et søtt fellesskap som aldri tar slutt,<br>\\n    En større glede har jeg aldri kjent:<br>\\n    Bare deg, alene!»</p>\\n  <p class=\\\"poem\\\">«Forunderlige kjærlighet, hvordan kan det være – at du vil ha meg?<br>\\n    Jeg ser inn i ditt dyrebare ansikt;<br>\\n    Jeg hviler i din varme omfavnelse.<br>\\n    Dette ser jeg som min største velsignelse:<br>\\n    At du vil ha MEG!»</p>\\n  <p><em>- Ann Brubaker -</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Fellesskap med meg\"}",
+    "content_bytes": 1674,
+    "content_evidence_truncated": false,
+    "content_sha256": "453b4e7476d687bc17c918028e93a6abb566ff17ad457bf92cec073542a70820",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 712,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 134,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1343,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1340,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2055
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

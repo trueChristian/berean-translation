@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:54:43+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c93eb933-a776-4294-b21d-340cfbb192a8\\\">\\n  <p class=\\\"poem\\\">Hør! Hedninglandene kaller,<br>\\n    ber og trygler – hør deres rop!<br>\\n    «Vær så snill, send noen som kan fortelle oss<br>\\n    hvordan Frelseren kom for å dø!»</p>\\n  <p class=\\\"poem\\\">De går til grunne i syndens sorgfulle nød;<br>\\n    hvem vil fortelle dem om Kristi kjærlighet?<br>\\n    Hvem vil vie livet sitt til tjeneste<br>\\n    for ham som har vist dem kjærlighet?</p>\\n  <p class=\\\"poem\\\">Gud har gitt sin dyrebare Sønn,<br>\\n    og slik betalt den høye prisen;<br>\\n    å, men noen må dra og fortelle dem,<br>\\n    før de går til grunne – før de dør!</p>\\n  <p class=\\\"poem\\\">«Herre, se høstmarkene,<br>\\n    gyldne aks, modne til å høstes;<br>\\n    send flere arbeidere for å samle dem,<br>\\n    så Kristi død for dem ikke skal være forgjeves!»</p>\\n  <p class=\\\"poem\\\">Andre nasjoner, fremmede kulturer,<br>\\n    hvor de rører ved hjertet mitt!<br>\\n    For å vise dem Jesu kjærlighet<br>\\n    skiller jeg meg gjerne fra dette landet.</p>\\n  <p class=\\\"poem\\\">«Her er jeg, å Far, send meg<br>\\n    hvor enn du måtte velge;<br>\\n    bare for å føre flere sjeler til Jesus<br>\\n    vil jeg gjerne miste livet mitt i deg!»</p>\\n</article>\\n\",\"section\":\"Dikt\",\"subtitle\":null,\"title\":\"Kallet fra hedninglandene\"}",
+    "content_bytes": 1365,
+    "content_evidence_truncated": false,
+    "content_sha256": "cbd88edb33c271ef57d79667238d8dab696e7a67a3662c140949225fe557c2ff",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 449,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1227,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1224,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1676
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

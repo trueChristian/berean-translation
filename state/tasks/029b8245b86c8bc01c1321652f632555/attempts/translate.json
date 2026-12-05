@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:54:10+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"6dab7baf-2a6c-4bc0-802c-0c738872497f\\\">\\n<figure>\\n  <img src=\\\"/images/articles/6dab7baf-2a6c-4bc0-802c-0c738872497f-1.jpg\\\" alt=\\\"Flytande växter och speglingar på dammens vatten\\\">\\n</figure>\\n<p class=\\\"poem\\\"><strong>Det finns män som lever på jorden i dag<br>Som världen avskyr och föraktar;<br>De lever sina liv på ett stillsamt vis—<br>Ingen fana för dem man hissar.<br>De är inte särskilt begåvade intellektuellt,<br>Inte heller lysande i skrift eller tal;<br>Men deras ansikten återspeglar Herrens ljus<br>Och deras själar fylls av hans kärlek.</strong></p>\\n<p class=\\\"poem\\\"><strong>Det finns män som vandrar på jorden i dag<br>Utan något särskiljande tecken;<br>De arbetar för pengar att betala sina räkningar med;<br>Deras hus och bilar är inte fina;<br>De har inga titlar efter sina namn,<br>Inga medaljer på sina väggar,<br>Och de syns inte i jordens berömmelsens salar,<br>Men de nämns i himlens salar.</strong></p>\\n<p class=\\\"poem\\\"><strong>Om en miljon år, när världen har gått under,<br>Och med den dess prakt och dess stolthet,<br>Har människans berömmelse och rikedom kastats<br>I gravarna med dem som dog.<br>De allra visaste mäns höga tankar<br>Blir aska, liksom deras medaljer;<br>Men männen med evigheten i sina ögon<br>Kommer att leva i evighet.</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Om vilka världen inte var värdig\"}",
+    "content_bytes": 1451,
+    "content_evidence_truncated": false,
+    "content_sha256": "572956dbc7fc93cc3f4773aff233cdac4d310f399ab25da0d7e172616b6dd05c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 599,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 127,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1208,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1205,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1807
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:54:14+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"ba7f20c3-2e74-4b84-a54c-50d79e57354d\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/ba7f20c3-2e74-4b84-a54c-50d79e57354d-1.jpg\\\" alt=\\\"Une croix au-dessus d’un globe terrestre.\\\">\\n  </figure>\\n  <figure>\\n    <img src=\\\"/images/articles/ba7f20c3-2e74-4b84-a54c-50d79e57354d-2.jpg\\\" alt=\\\"Une cassette audio.\\\">\\n  </figure>\\n  <h2>Une prière pour tous nos soutiens</h2>\\n  <p>Père céleste bien-aimé, je prie au nom de Jésus pour tous les chers frères et sœurs qui soutiennent ce ministère. Ils ont donné, Seigneur. Accorde-leur des bénédictions spirituelles, une bonne mesure, tassée, secouée et débordante. Père, ils donnent avec joie. Accorde-leur la promesse que Paul a écrite aux Corinthiens. Fais abonder toute grâce envers eux, afin qu’ils aient toujours tout ce qui leur est nécessaire en toutes choses. Qu’ils abondent en toute œuvre bonne par la grâce. Ils ont distribué leurs biens et donné aux pauvres. Que leur justice demeure éternellement et que les fruits de celle-ci augmentent dans la vie de chacun d’eux.</p>\\n  <p>Au nom de Jésus-Christ,<br>Le rédacteur</p>\\n  <table>\\n    <tbody>\\n      <tr><th>07/01/02 Solde d’ouverture</th><td><strong>$1,123.35</strong></td></tr>\\n      <tr><th colspan=\\\"2\\\">Recettes</th></tr>\\n      <tr><td>Dons au ministère des cassettes</td><td>$56,567.63</td></tr>\\n      <tr><td>Dons d’abonnement au Remnant</td><td>$9,487.28</td></tr>\\n      <tr><th>Total des recettes</th><td><strong>$66,054.91</strong></td></tr>\\n      <tr><th colspan=\\\"2\\\">Débours</th></tr>\\n      <tr><td>UPS et frais postaux</td><td>$6,839.85</td></tr>\\n      <tr><td>Cassettes, albums et étiquettes</td><td>$28,999.48</td></tr>\\n      <tr><td>Achats d’équipement et de logiciels</td><td>$1,247.96</td></tr>\\n      <tr><td>Entretien et réparations de l’équipement</td><td>$2,012.79</td></tr>\\n      <tr><td>Frais d’expédition et fournitures de bureau</td><td>$1,543.64</td></tr>\\n      <tr><td>Loyer, logement et électricité</td><td>$3,837.50</td></tr>\\n      <tr><td>Téléphone</td><td>$1,359.85</td></tr>\\n      <tr><td>Développement et maintenance du site Web</td><td>$449.01</td></tr>\\n      <tr><td>Divers</td><td>$74.29</td></tr>\\n      <tr><td>Frais de personnel</td><td>$9,800.01</td></tr>\\n      <tr><td>Livres et catalogues</td><td>$275.55</td></tr>\\n      <tr><td>Publication et expédition du Remnant</td><td>$10,941.43</td></tr>\\n      <tr><th>Total des débours</th><td><strong>$67,381.36</strong></td></tr>\\n      <tr><th>09/30/02 Solde de clôture</th><td><strong>-$203.10</strong></td></tr>\\n      <tr><th>Différence</th><td><strong>-$1,326.45</strong></td></tr>\\n    </tbody>\\n  </table>\\n</article>\\n\",\"section\":null,\"subtitle\":\"Rapport financier de juillet à septembre 2002\",\"title\":\"Ministère caritatif de cassettes évangéliques et Le battement de cœur du Remnant\"}",
+    "content_bytes": 2906,
+    "content_evidence_truncated": false,
+    "content_sha256": "8fedb64f98fbffdddae0b8f54352eef870e81bffd28ec2e39337b585cd05d8f9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1203,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 191,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1741,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1738,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2944
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

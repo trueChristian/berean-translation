@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:54:29+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"6dab7baf-2a6c-4bc0-802c-0c738872497f\\\">\\n<figure>\\n  <img src=\\\"/images/articles/6dab7baf-2a6c-4bc0-802c-0c738872497f-1.jpg\\\" alt=\\\"Mimea inayoelea na taswira yake kwenye maji ya bwawa\\\">\\n</figure>\\n<p class=\\\"poem\\\"><strong>Kuna wanaume walio hai duniani leo<br>Wanaochukiwa na kudharauliwa na ulimwengu;<br>Wanaishi maisha yao kwa utulivu—<br>Hakuna bendera zinazotandazwa kwa ajili yao.<br>Hawana vipawa vya akili,<br>Wala si mahiri katika maandishi au maneno;<br>Lakini nyuso zao huakisi nuru ya Bwana<br>Na nafsi zao huchochewa na upendo Wake.</strong></p>\\n<p class=\\\"poem\\\"><strong>Kuna wanaume wanaotembea duniani leo<br>Wasio na alama yoyote ya kuwabainisha;<br>Hufanya kazi ili kupata pesa za kulipa bili zao;<br>Nyumba na magari yao si ya kifahari;<br>Hawana vyeo vya kitaaluma baada ya majina yao,<br>Wala medali ukutani mwao,<br>Na hawaonekani katika kumbi za umaarufu duniani,<br>Lakini wanatajwa katika kumbi za mbinguni.</strong></p>\\n<p class=\\\"poem\\\"><strong>Baada ya miaka milioni, ulimwengu utakapokuwa umepita,<br>Na fahari na majivuno yake pamoja nao,<br>Umaarufu na utajiri wa mwanadamu vitakuwa vimetupwa<br>Makaburini pamoja na watu waliokufa.<br>Mawazo ya juu ya wenye hekima sana,<br>Pamoja na medali zao, yatakuwa majivu;<br>Lakini wanaume wenye umilele machoni mwao<br>Wataishi milele.</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Ambao Ulimwengu Haukustahili\"}",
+    "content_bytes": 1452,
+    "content_evidence_truncated": false,
+    "content_sha256": "dbc3dd7d958d9d2bd423297e789384e893a980325498b68d5bdfc9456741f844",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 654,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 154,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1210,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1207,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1864
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:54:42+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"64555f1c-017c-4ac5-a941-3b577cf58ff3\\\">\\n  <figure><img src=\\\"/images/articles/64555f1c-017c-4ac5-a941-3b577cf58ff3-1.jpg\\\" alt=\\\"\\\"></figure>\\n  <figure><img src=\\\"/images/articles/64555f1c-017c-4ac5-a941-3b577cf58ff3-2.jpg\\\" alt=\\\"\\\"></figure>\\n  <p class=\\\"poem\\\">Er schuf mich für sich – dann trug er meine Sünde.<br>\\n    Er trug meine Sünde, um mich zu befreien,<br>\\n    mir heilige Freiheit zu schenken,<br>\\n    damit ich ihm ein Herzensfreund sei,<br>\\n    gereinigt von aller Sünde.</p>\\n  <p class=\\\"poem\\\">Er wünscht sich Gemeinschaft mit mir – „Herr, kann das sein?<br>\\n    Kann es sein, dass dies wahr ist,<br>\\n    dass nicht ich dir nachgehe,<br>\\n    sondern du mir nachgehst?<br>\\n    Herr, kann das sein?“</p>\\n  <p class=\\\"poem\\\">„Keine große, erhabene Aufgabe? Nur ich – für dich?<br>\\n    All meine Mühe ist vergebens;<br>\\n    du hast die Arbeit auf dich genommen und den Schmerz ertragen.<br>\\n    Ich wähle diese eine große Aufgabe:<br>\\n    Hier bin ich – für dich!“</p>\\n  <p class=\\\"poem\\\">„Ich lege mein Herz vor deinen Thron – herrsche dort, du allein.<br>\\n    Mein Retter … Vater … mein bester Freund.<br>\\n    Süße Gemeinschaft, die niemals endet,<br>\\n    größere Freude habe ich nie gekannt:<br>\\n    Nur du allein!“</p>\\n  <p class=\\\"poem\\\">„Erstaunliche Liebe, wie kann es sein – dass du mich willst?<br>\\n    Ich blicke in dein kostbares Angesicht;<br>\\n    ich ruhe in deiner warmen Umarmung.<br>\\n    Dies erkenne ich als meinen größten Segen:<br>\\n    Dass du MICH willst!“</p>\\n  <p><em>- Ann Brubaker -</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Gemeinschaft mit mir\"}",
+    "content_bytes": 1719,
+    "content_evidence_truncated": false,
+    "content_sha256": "97e0efb0164e2a7aaf4a471f7f15bbf84a11ab80395edb98fef2b95752c74ad4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 556,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1331,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1328,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1887
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

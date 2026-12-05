@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:54:15+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"6dab7baf-2a6c-4bc0-802c-0c738872497f\\\">\\n<figure>\\n  <img src=\\\"/images/articles/6dab7baf-2a6c-4bc0-802c-0c738872497f-1.jpg\\\" alt=\\\"Плавающие растения и отражения на поверхности пруда\\\">\\n</figure>\\n<p class=\\\"poem\\\"><strong>На земле сегодня живут люди,<br>Которых мир ненавидит и презирает;<br>Они живут тихо, незаметно —<br>Для них не развеваются знамёна.<br>Они не наделены острым умом,<br>Не блещут ни пером, ни словом;<br>Но их лица отражают свет Господа,<br>А души тронуты Его любовью.</strong></p>\\n<p class=\\\"poem\\\"><strong>На земле сегодня ходят люди,<br>Не имеющие никаких отличительных знаков;<br>Они зарабатывают деньги, чтобы оплачивать счета;<br>Их дома и машины непритязательны;<br>За их именами не следуют учёные степени,<br>На стенах у них нет медалей,<br>И их имена не появляются в залах земной славы,<br>Но о них упоминают в небесных чертогах.</strong></p>\\n<p class=\\\"poem\\\"><strong>Через миллион лет, когда мир исчезнет,<br>А вместе с ним — его пышность и гордыня,<br>Слава и богатство людей окажутся<br>В могилах вместе с умершими.<br>Высокие мысли мудрейших,<br>Вместе с их медалями, станут прахом;<br>Но люди, в чьих глазах — вечность,<br>Будут жить вечно.</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Те, кого мир был недостоин\"}",
+    "content_bytes": 2031,
+    "content_evidence_truncated": false,
+    "content_sha256": "a111c62d4048d9c6e3a022b4b4275fd396750a0ed38f5e70821617d9a54e927c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 467,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1207,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1204,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1674
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:54:36+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"45af3d42-e93e-4fa7-ba27-4839bceb092a\\\">\\n  <p class=\\\"poem\\\">Ο Κύριος ζητά την αγάπη σου·<br>\\n    Τη θέλει για δική Του.<br>\\n    Θεός ζηλότυπος, δεν μπορεί<br>\\n    άλλον στον θρόνο Του να έχει.<br>\\n    Μα καθώς Του προσφέρεις την αγάπη σου,<br>\\n    ξεχειλίζει πάνω σου η αγάπη Του·<br>\\n    Ζητά πολλά, μα δίνει τόσα,<br>\\n    όσα κανείς άλλος δεν θα μπορούσε.</p>\\n  <p class=\\\"poem\\\">Ο Κύριος ζητά τα όνειρα<br>\\n    που φυλάς στην καρδιά σου—<br>\\n    για όσα αθέατα και μελλοντικά—<br>\\n    να Του αφιερωθούν.<br>\\n    Μα καθώς Του προσφέρεις τα όνειρά σου,<br>\\n    τα σχέδιά Του θα πάρουν τη θέση τους·<br>\\n    Ζητά πολλά, μα δίνει τόσα—<br>\\n    ένα μέλλον πλημμυρισμένο χάρη!</p>\\n  <p class=\\\"poem\\\">Ο Κύριος ζητά να Του παραδώσεις<br>\\n    τη ζωή σου,<br>\\n    μαζί με καθετί που την κάνει δική σου—<br>\\n    όσα είναι έξω και μέσα σου.<br>\\n    Μα καθώς Του παραδίδεις τη ζωή σου,<br>\\n    τη δική Του ζωή χύνει πάνω σου.<br>\\n    Ζητά πολλά, μα δίνει τόσα:<br>\\n    τον πλούσιο και ανεξάντλητο θησαυρό Του—<br>\\n    τον ίδιο Του τον εαυτό—για πάντα!</p>\\n</article>\\n\",\"section\":\"Ποίημα\",\"subtitle\":null,\"title\":\"Σε αντάλλαγμα\"}",
+    "content_bytes": 1806,
+    "content_evidence_truncated": false,
+    "content_sha256": "1b8a32e496d19b4fdf7d50190a1224645baed69cc6cafb0e584145da376f0c6f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 467,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1173,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1170,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1640
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:54:28+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"64555f1c-017c-4ac5-a941-3b577cf58ff3\\\">\\n  <figure><img src=\\\"/images/articles/64555f1c-017c-4ac5-a941-3b577cf58ff3-1.jpg\\\" alt=\\\"\\\"></figure>\\n  <figure><img src=\\\"/images/articles/64555f1c-017c-4ac5-a941-3b577cf58ff3-2.jpg\\\" alt=\\\"\\\"></figure>\\n  <p class=\\\"poem\\\">Hy het my vir Hom geskep—en toe my sonde gedra.<br>\\n    Hy het my sonde gedra om my vry te maak,<br>\\n    Om my heilige vryheid te gee,<br>\\n    Om vir Hom ’n boesemvriend te wees,<br>\\n    Gereinig van alle sonde.</p>\\n  <p class=\\\"poem\\\">Hy wil gemeenskap met my hê—“Here, kan dit wees?<br>\\n    Kan dit waar wees,<br>\\n    Dat dit nie ek is wat U nastreef nie,<br>\\n    Maar eerder U wat my nastreef?<br>\\n    Here, kan dit wees?”</p>\\n  <p class=\\\"poem\\\">“Geen verhewe, magtige werk om te doen nie? Net ek—vir U?<br>\\n    Al my geswoeg is tevergeefs;<br>\\n    U het die moeite gedra, die pyn verduur.<br>\\n    Ek kies hierdie een groot werk om te doen:<br>\\n    Hier is ek—vir U!”</p>\\n  <p class=\\\"poem\\\">“Ek lê my hart voor U troon neer—regeer daar, U alleen.<br>\\n    My Verlosser…Vader…my Beste Vriend.<br>\\n    Soete gemeenskap wat nooit eindig nie,<br>\\n    Geen groter vreugde het ek ooit geken nie:<br>\\n    Net U alleen!”</p>\\n  <p class=\\\"poem\\\">“Wonderbare liefde, hoe kan dit wees—dat U my wil hê?<br>\\n    Ek kyk in U kosbare gesig;<br>\\n    Ek rus in U warm omhelsing.<br>\\n    Dit sien ek as my grootste seën:<br>\\n    Dat U MY wil hê!”</p>\\n  <p><em>- Ann Brubaker -</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Gemeenskap MET my\"}",
+    "content_bytes": 1613,
+    "content_evidence_truncated": false,
+    "content_sha256": "2398b6b04fb18900b4dc039584ef983d1e07cd618416783dcf7b719d4cf37105",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 774,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 193,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1334,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1331,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2108
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

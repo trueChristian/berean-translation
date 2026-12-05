@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:54:31+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"6dab7baf-2a6c-4bc0-802c-0c738872497f\\\">\\n<figure>\\n  <img src=\\\"/images/articles/6dab7baf-2a6c-4bc0-802c-0c738872497f-1.jpg\\\" alt=\\\"Schwimmende Pflanzen und Spiegelungen auf dem Teichwasser\\\">\\n</figure>\\n<p class=\\\"poem\\\"><strong>Es leben heute Männer auf der Erde,<br>von der Welt verabscheut und verachtet;<br>sie führen ihr Leben still und unauffällig –<br>für sie werden keine Banner gehisst.<br>Sie sind weder besonders intelligent<br>noch brillante Schreiber oder Redner;<br>doch ihre Gesichter spiegeln das Licht des Herrn wider,<br>und ihre Seelen sind von seiner Liebe bewegt.</strong></p>\\n<p class=\\\"poem\\\"><strong>Es gibt Männer, die heute auf der Erde wandeln<br>und kein besonderes Kennzeichen tragen;<br>sie verdienen Geld, um ihre Rechnungen zu bezahlen;<br>ihre Häuser und Autos sind nicht luxuriös;<br>hinter ihrem Namen stehen keine Titel,<br>an ihren Wänden hängen keine Medaillen,<br>und sie tauchen in den Ruhmeshallen der Erde nicht auf,<br>doch in den Hallen des Himmels werden sie erwähnt.</strong></p>\\n<p class=\\\"poem\\\"><strong>In einer Million Jahren, wenn die Welt vergangen ist<br>und mit ihr ihr Pomp und ihr Stolz,<br>wird man den Ruhm und den Reichtum der Menschen<br>mit den verstorbenen Männern in die Gräber getragen haben.<br>Die erhabenen Gedanken der ganz Weisen<br>werden samt ihren Medaillen zu Asche;<br>doch die Männer, in deren Augen die Ewigkeit liegt,<br>werden in Ewigkeit leben.</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Von denen, derer die Welt nicht würdig war\"}",
+    "content_bytes": 1592,
+    "content_evidence_truncated": false,
+    "content_sha256": "1144de0b7463ba985621c666f45aaae18f1c46309aeecc3f50057ec54231d162",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 455,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1207,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1204,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1662
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

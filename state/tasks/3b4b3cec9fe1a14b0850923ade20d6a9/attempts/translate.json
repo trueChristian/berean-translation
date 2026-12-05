@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:54:26+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"45af3d42-e93e-4fa7-ba27-4839bceb092a\\\">\\n  <p class=\\\"poem\\\">Bwana anataka upendo wako;<br>\\n    Anautaka uwe wake mwenyewe.<br>\\n    Mungu mwenye wivu, hawezi kuwa na<br>\\n    Mwingine kwenye kiti chake cha enzi.<br>\\n    Lakini unapomkabidhi upendo wako,<br>\\n    Hukumiminia upendo wake;<br>\\n    Anaomba mengi, lakini hutoa mengi sana,<br>\\n    Kama ambavyo hakuna mwingine awezaye kufanya.</p>\\n  <p class=\\\"poem\\\">Bwana anataka kwamba ndoto<br>\\n    Unazozithamini moyoni mwako—<br>\\n    Za mambo yasiyo dhahiri na yajayo—<br>\\n    Ziwekwe wakfu kwake.<br>\\n    Lakini unapomkabidhi ndoto zako,<br>\\n    Mipango yake itachukua nafasi yake;<br>\\n    Anaomba mengi, lakini hutoa mengi sana—<br>\\n    Wakati ujao uliojaa neema!</p>\\n  <p class=\\\"poem\\\">Bwana anataka kwamba maisha yako<br>\\n    Yakabidhiwe kwake,<br>\\n    Pamoja na kila kitu kinachoyafanya yawe yako—<br>\\n    Vitu vya nje na vya ndani.<br>\\n    Lakini unapomkabidhi maisha yako,<br>\\n    Anakumiminia maisha yake.<br>\\n    Anaomba mengi, lakini hutoa mengi sana:<br>\\n    Hazina yake tele na inayofurika—<br>\\n    Yeye mwenyewe—milele!</p>\\n</article>\\n\",\"section\":\"Shairi\",\"subtitle\":null,\"title\":\"Kwa Kubadilishana\"}",
+    "content_bytes": 1238,
+    "content_evidence_truncated": false,
+    "content_sha256": "63b07059e661f6d2d9797c9da4518b1931788ae4a1344cd8d91de97ca568b2e0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 416,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1169,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1166,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1585
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

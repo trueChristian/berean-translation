@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:54:10+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"926bfde7-3eb5-4bb7-9eca-d38a90d92dab\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/926bfde7-3eb5-4bb7-9eca-d38a90d92dab-1.png\\\" alt=\\\"Une cassette audio.\\\">\\n  </figure>\\n  <figure>\\n    <img src=\\\"/images/articles/926bfde7-3eb5-4bb7-9eca-d38a90d92dab-2.jpg\\\" alt=\\\"De l’eau qui ruisselle dans un bois verdoyant.\\\">\\n  </figure>\\n  <p>Chers frères et sœurs,</p>\\n  <p>Vous trouverez ci-dessous les relevés financiers trimestriels du ministère des cassettes et du Remnant. Le solde final mérite quelques explications. Deux raisons expliquent ce solde négatif important. Tout d’abord, nous avons changé notre façon de produire la série « Godly Home ». La demande pour cette collection continue d’augmenter, ce qui représente un véritable défi pour les personnes qui fabriquent les cassettes. Nous avons donc cherché d’autres moyens de répondre à cette demande croissante. Nous avons trouvé un fournisseur qui les produirait pour nous à un prix à peine supérieur à ce que nous devons payer. Cependant, nous devons les commander par lots de mille exemplaires. Nous devons aussi les payer à leur réception. Cela a représenté une dépense importante en une seule fois. La deuxième raison concerne les coffrets de cassettes. Nous en avons commandé une très grande quantité, avec une remise importante. Il a également fallu les payer à l’avance, ce qui a entraîné un autre solde négatif important.</p>\\n  <p>Nous tenons à ce que ces ministères continuent de fonctionner sur la base de dons volontaires. Cela présente parfois des difficultés, comme vous pouvez l’imaginer. Nous recevons tant de témoignages positifs et reconnaissants de personnes qui ont été touchées et transformées, mais qui n’avaient pas les moyens de payer, que l’autre solution n’est pas envisageable. À ceux qui nous apportent une aide financière, merci encore. Votre travail n’est pas vain. En vingt-cinq ans de ministère, je n’ai jamais vu de ministère plus fécond que celui des cassettes et des autres ministères qui en sont issus. Les lettres ne cessent d’arriver : de beaux témoignages comme « Dieu a changé ma vie grâce à une cassette » ou « Dieu a changé ma vie grâce à un article que j’ai reçu ».</p>\\n  <p><strong>Que Dieu vous bénisse tous !</strong></p>\\n  <p><em>--Frère Denny</em></p>\\n  <table>\\n    <tbody>\\n      <tr><th scope=\\\"row\\\">01/01/01 Solde initial</th><td><strong>1 294,00 $</strong></td></tr>\\n      <tr><th colspan=\\\"2\\\">Recettes</th></tr>\\n      <tr><td>Dons au ministère des cassettes</td><td>36 875,33 $</td></tr>\\n      <tr><td>Dons d’abonnement au Remnant</td><td>4 753,37 $</td></tr>\\n      <tr><th scope=\\\"row\\\">Total des recettes</th><td><strong>41 628,70 $</strong></td></tr>\\n      <tr><th colspan=\\\"2\\\">Dépenses</th></tr>\\n      <tr><td>UPS et frais de port</td><td>6 431,46 $</td></tr>\\n      <tr><td>Cassettes et coffrets</td><td>41 107,78 $</td></tr>\\n      <tr><td>Ordinateur/équipement/fournitures</td><td>1 696,16 $</td></tr>\\n      <tr><td>Entretien et réparations du matériel</td><td>1 055,36 $</td></tr>\\n      <tr><td>Électricité</td><td>306,22 $</td></tr>\\n      <tr><td>Téléphone</td><td>940,93 $</td></tr>\\n      <tr><td>Divers</td><td>800,00 $</td></tr>\\n      <tr><td>Frais de paie</td><td>5 675,00 $</td></tr>\\n      <tr><td>Livres et catalogues</td><td>519,00 $</td></tr>\\n      <tr><td>Édition et envoi du Remnant</td><td>10 906,56 $</td></tr>\\n      <tr><th scope=\\\"row\\\">Total des dépenses</th><td><strong>69 438,47 $</strong></td></tr>\\n      <tr><th scope=\\\"row\\\">31/03/00 Solde final</th><td><strong>-26 515,77 $</strong></td></tr>\\n      <tr><th scope=\\\"row\\\">Différence</th><td><strong>-27 809,77 $</strong></td></tr>\\n    </tbody>\\n  </table>\\n</article>\\n\",\"section\":\"Ministère caritatif de cassettes évangéliques &\\nLe cœur battant de The Remnant\",\"subtitle\":\"Janvier – mars 2001\",\"title\":\"Rapport financier trimestriel\"}",
+    "content_bytes": 4000,
+    "content_evidence_truncated": false,
+    "content_sha256": "eddf02a66e7721a68ebd1331a24321307408592d23a8ebe9bf9d17d0e8b216fb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1222,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1924,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1921,
+        "cached_tokens": 0
+      },
+      "total_tokens": 3146
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

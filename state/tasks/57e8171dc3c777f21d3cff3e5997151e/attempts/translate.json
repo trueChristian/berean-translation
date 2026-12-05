@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:54:36+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c93eb933-a776-4294-b21d-340cfbb192a8\\\">\\n  <p class=\\\"poem\\\">听啊！异教之地在呼唤，<br>\\n    哀求恳请——听见他们的哭喊了吗？！<br>\\n    “求求你们派人来告诉我们，<br>\\n    救主如何为我们受死！”</p>\\n  <p class=\\\"poem\\\">他们在罪的悲苦中走向灭亡；<br>\\n    谁来告诉他们基督的爱？<br>\\n    谁愿献上一生来服事，<br>\\n    为那位向他们显明慈爱的主？</p>\\n  <p class=\\\"poem\\\">上帝赐下祂宝贵的独生子，<br>\\n    因此付上了极其高昂的代价；<br>\\n    啊，必须有人去告诉他们，<br>\\n    趁他们尚未灭亡——尚未死去！</p>\\n  <p class=\\\"poem\\\">“主啊，请看收割的田地，<br>\\n    金黄的谷穗已经成熟；<br>\\n    求差派更多工人来收割，<br>\\n    免得基督为他们的死白白付出！”</p>\\n  <p class=\\\"poem\\\">别的国家，异邦文化，<br>\\n    它们多么牵动我的心！<br>\\n    为向他们显明耶稣的爱，<br>\\n    我甘愿离开这片土地。</p>\\n  <p class=\\\"poem\\\">“父啊，我在这里，求差遣我，<br>\\n    无论祢拣选我去何方；<br>\\n    只为带更多灵魂归向耶稣，<br>\\n    我愿在祢里面舍去此生！”</p>\\n</article>\\n\",\"section\":\"诗歌\",\"subtitle\":null,\"title\":\"异教之地的呼唤\"}",
+    "content_bytes": 1355,
+    "content_evidence_truncated": false,
+    "content_sha256": "f13af3b308cf0e3613e0fada657eca550364ad0f3828cb4cc342e448b356a1f1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 567,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 66,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1227,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1224,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1794
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}
