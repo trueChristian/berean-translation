@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:45:09+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"05f07674-20dd-446e-aa36-5c7e43cef66d\\\">\\n  <figure><img src=\\\"/images/articles/05f07674-20dd-446e-aa36-5c7e43cef66d-1.jpg\\\" alt=\\\"Grappe de roses\\\"></figure>\\n  <p class=\\\"poem\\\">Comme la plus douce des roses, elle vint<br>\\n    Dans un tourbillon de velours ;<br>\\n    Tout ce que mon esprit pouvait voir, c’était cela —<br>\\n    Pas tout, car je vis le Christ et m’arrêtai —<br>\\n    Mais elle m’attira, m’appela,<br>\\n    Tandis que j’étais assis là, ébloui.</p>\\n  <p class=\\\"poem\\\">Je savais à peine ce qui était arrivé<br>\\n    Quand elle fut là, mais d’où<br>\\n    Elle venait, je le savais bien ;<br>\\n    Dans une symphonie grandissante, elle chantait,<br>\\n    S’emparait de toutes mes passions, résonnait<br>\\n    D’un doux élan plein de désir.</p>\\n  <figure><img src=\\\"/images/articles/05f07674-20dd-446e-aa36-5c7e43cef66d-2.jpg\\\" alt=\\\"Rose solitaire aux pétales sombres en son centre\\\"></figure>\\n  <p class=\\\"poem\\\">Maintenant cerné, je tendis la main et la pris,<br>\\n    Et la tins — et son apparence,<br>\\n    Son toucher, son parfum m’étaient doux.<br>\\n    Mais le parfum s’évanouit sous mon nez !<br>\\n    Ce que je tiens là n’est pas une rose !<br>\\n    Il ne reste qu’une longue et cruelle épine.</p>\\n  <p class=\\\"poem\\\">Une épine dont le sang séchera,<br>\\n    Une marque dont les larmes cesseront de couler…<br>\\n    Mais la cicatrice, le souvenir<br>\\n    De cette rose de velours que j’ai saisie fermement<br>\\n    Me hantera encore : lutte<br>\\n    Contre les roses de velours qui t’appellent.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Tenté\"}",
+    "content_bytes": 1684,
+    "content_evidence_truncated": false,
+    "content_sha256": "4abec5844615b898a23788a45469f2ff8915463c2cef07fc8cfbb4c3db12af14",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 542,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1278,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1275,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1820
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

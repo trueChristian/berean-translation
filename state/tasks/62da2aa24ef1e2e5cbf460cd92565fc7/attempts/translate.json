@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:45:18+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"8a62851e-33fe-410c-a6af-0a6b0bcf4f29\\\">\\n  <h3><em>... o quê?</em></h3>\\n\\n  <p>Pense nisso, caso ainda não o tenha feito. Afinal, qual é a base sobre a qual você e/ou sua congregação formam uma comunhão, uma fraternidade de crentes?</p>\\n\\n  <p>Na história que estamos examinando, vemos uma “batalha” entre a comunhão baseada na <em>experiência</em> e a comunhão baseada na <em>obediência</em>. Há muitas outras possibilidades: comunhão baseada na <em>teologia</em>, comunhão em torno de uma <em>pessoa/personalidade</em>, comunhão baseada em um <em>objetivo comum (por exemplo, missões no exterior)</em>, comunhão baseada em uma <em>reação comum (por exemplo, anticatolicismo)</em>.</p>\\n\\n  <p>Talvez você esteja pensando: “Minha comunhão se baseia em uma pessoa, o homem Cristo Jesus!” Embora isso soe bem e fique bem no papel, o fato é que as pessoas usam essa frase o tempo todo para se referir a <em>um aspecto de Cristo ou do cristianismo</em>. Seria bom que todos nós ponderássemos sobre quais são exatamente nossas expectativas quando pensamos em comunhão. Exigimos obediência? Esperamos uma teologia comum? Estamos unidos em torno de um zelo que talvez tenhamos em comum? Estamos reunidos em torno de um bom pregador?</p>\\n\\n  <p>Se um testemunho de conversão é exigido para fazer parte de sua congregação, o que se espera desse testemunho? Se há um testemunho de <em>certeza da salvação</em>, em que se baseia essa certeza? Uma certeza baseada em <em>um sentimento decorrente de uma experiência?</em> (Como no avivalismo americano.) Ou uma certeza baseada em Cristo vivendo no interior da pessoa, produzindo <em>vitória sobre o pecado?</em> (Como no anabatismo primitivo e no Salmo 41:11.)</p>\\n\\n  <p>O propósito do artigo acima é nos levar a considerar o fundamento de nossas fraternidades. Os fundamentos fazem ou desfazem as congregações!</p>\\n</article>\\n\",\"section\":null,\"subtitle\":\"... o quê?\",\"title\":\"O fundamento da sua comunhão é ...\"}",
+    "content_bytes": 2046,
+    "content_evidence_truncated": false,
+    "content_sha256": "0e35e815384445aeabac1b90986543a360d010750b32942c6c175a749c893fdd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 625,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 61,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1287,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1284,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1912
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

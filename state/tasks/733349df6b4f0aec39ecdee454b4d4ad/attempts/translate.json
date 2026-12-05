@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:45:22+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"96a4b941-e99e-4705-89c4-3d1c505f9c27\\\">\\n  <p class=\\\"poem\\\">Here, maak my ’n instrument van u vrede<br>\\n<em>Waar daar haat is...laat my liefde betoon<br>\\nWaar daar seerkry is...vergifnis<br>\\nWaar daar twyfel is...geloof<br>\\nWaar daar wanhoop is...hoop<br>\\nWaar daar duisternis is...lig<br>\\nWaar daar droefheid is...vreugde</em></p>\\n  <p class=\\\"poem\\\">O Meester, gee dat ek nie soseer sal streef<br>\\n<em>Om vertroos te word...as om te vertroos<br>\\nOm verstaan te word...as om te verstaan<br>\\nOm geliefd te wees...as om lief te hê<br>\\nWant dit is deur te gee...dat ons ontvang<br>\\nDit is deur te vergewe...dat ons vergewe word<br>\\nEn dit is deur te sterwe...dat ons tot die ewige lewe gebore word</em></p>\\n  <p><em>Franciscus van Assisi</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Die gebed van Sint Franciscus\"}",
+    "content_bytes": 885,
+    "content_evidence_truncated": false,
+    "content_sha256": "8735a51315ed0e1f17b3e04002f8eb08809b5d7f57000106212856eda8e3c5fe",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 307,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1075,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1072,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1382
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

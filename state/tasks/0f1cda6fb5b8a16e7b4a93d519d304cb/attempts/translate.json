@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:44:52+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"05f07674-20dd-446e-aa36-5c7e43cef66d\\\">\\n  <figure><img src=\\\"/images/articles/05f07674-20dd-446e-aa36-5c7e43cef66d-1.jpg\\\" alt=\\\"गुलाबों का गुच्छा\\\"></figure>\\n  <p class=\\\"poem\\\">सबसे मधुर गुलाब-सी वह आई<br>\\n    मखमली भँवर के घेरे में समाई;<br>\\n    मेरा सारा मन बस उसी को देख पाया—<br>\\n    पूरा नहीं, क्योंकि मसीह को देखा और ठिठक गया—<br>\\n    फिर भी उसने मुझे लुभाया, पुकारा,<br>\\n    और मैं चकित-सी वहीं बैठी रही।</p>\\n  <p class=\\\"poem\\\">मुझे मुश्किल से समझ आया कि क्या आया था,<br>\\n    जब वह वहाँ मौजूद था, पर यह<br>\\n    कि कहाँ से आया, मैं अच्छी तरह जानती थी;<br>\\n    उमड़ते संगीत में वह गाने लगा,<br>\\n    मेरे सारे आवेगों को जकड़ लिया, गूँज उठा<br>\\n    मधुर, लालसा-भरी लय के साथ।</p>\\n  <figure><img src=\\\"/images/articles/05f07674-20dd-446e-aa36-5c7e43cef66d-2.jpg\\\" alt=\\\"बीच में गहरी पंखुड़ियों वाला अकेला गुलाब\\\"></figure>\\n  <p class=\\\"poem\\\">अब उससे घिरी, मैंने हाथ बढ़ाकर उसे लिया<br>\\n    और थाम लिया—और उसका रूप,<br>\\n    उसका स्पर्श, उसकी गंध मुझे मधुर लगी।<br>\\n    पर मेरी नाक के नीचे से ही उसकी खुशबू गायब हो गई!<br>\\n    मेरे हाथ में यह गुलाब नहीं है!<br>\\n    बस एक लंबा, निर्दयी काँटा है।</p>\\n  <p class=\\\"poem\\\">एक काँटा, जिसका खून सूख जाएगा,<br>\\n    एक निशान, जिसके आँसू बहना बंद कर देंगे …<br>\\n    मगर उस मखमली गुलाब का दाग़, उसकी याद<br>\\n    जिसे मैंने कसकर थामा था,<br>\\n    मुझे सताने के लिए बनी रहेगी: लड़ो<br>\\n    उन मखमली गुलाबों के खिलाफ, जो तुम्हें पुकारते हैं।</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"प्रलोभित\"}",
+    "content_bytes": 2888,
+    "content_evidence_truncated": false,
+    "content_sha256": "fad37c718d1bdfd629c24cd1453deaac7f0c43b47bc95b59a89400fdc5439b17",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 718,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 121,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1281,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1278,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1999
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

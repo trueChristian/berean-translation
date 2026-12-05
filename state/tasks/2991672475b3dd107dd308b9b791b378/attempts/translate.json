@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:45:00+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"494ad7cd-d4b9-41d4-b393-52c277f86298\\\">\\n  <p class=\\\"poem\\\"><strong>Если Христос — моя жизнь, я ценил бы каждый день,<br>\\nЧтобы следовать Его заповедям, внимать Ему и повиноваться,<br>\\nИскать Его одобрения во всём, чем я являюсь,<br>\\nЖить согласно Его замыслу и исполнять Его план.</strong></p>\\n  <p class=\\\"poem\\\"><strong>Всё земное покажется обыденным и малым,<br>\\nКогда моей опорой будет Тот, Кто отдал всё,<br>\\nНадежды и стремления, что поглощали моё время,<br>\\nОбратятся в ничто, когда я приму Его волю.</strong></p>\\n  <p class=\\\"poem\\\"><strong>Если Христос — моя жизнь, я с усердием молился бы<br>\\nО том, чтобы все, на кого я влияю, встретились с Ним там, на небесах.<br>\\nМоя жизнь обретёт смысл — будет целиком связана с Ним,<br>\\nКто возлюбил меня, спас и освободил от греха.</strong></p>\\n  <p><strong>Jennifer René Daniel</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Если Христос — моя жизнь\"}",
+    "content_bytes": 1467,
+    "content_evidence_truncated": false,
+    "content_sha256": "446bc0bd4445c6f5566f5720c49ee3dc6b0f65313ccc7a42f9fc3b15737c21c3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 507,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 159,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1075,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1072,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1582
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "89da6455-35a7-4ee7-8458-c3f92a97a465",
+    "response_id": "chatcmpl-ErUT7ethfmye31mqQ6dA3JQmAxtX6",
+    "usage": {
+      "completion_tokens": 307,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1075,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1072,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1382
+    }
+  },
+  "received_at": "2026-12-05T07:45:22+00:00",
+  "result": {
+    "html": "<article data-article-id=\"96a4b941-e99e-4705-89c4-3d1c505f9c27\">\n  <p class=\"poem\">Here, maak my ’n instrument van u vrede<br>\n<em>Waar daar haat is...laat my liefde betoon<br>\nWaar daar seerkry is...vergifnis<br>\nWaar daar twyfel is...geloof<br>\nWaar daar wanhoop is...hoop<br>\nWaar daar duisternis is...lig<br>\nWaar daar droefheid is...vreugde</em></p>\n  <p class=\"poem\">O Meester, gee dat ek nie soseer sal streef<br>\n<em>Om vertroos te word...as om te vertroos<br>\nOm verstaan te word...as om te verstaan<br>\nOm geliefd te wees...as om lief te hê<br>\nWant dit is deur te gee...dat ons ontvang<br>\nDit is deur te vergewe...dat ons vergewe word<br>\nEn dit is deur te sterwe...dat ons tot die ewige lewe gebore word</em></p>\n  <p><em>Franciscus van Assisi</em></p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": "Die gebed van Sint Franciscus"
+  }
+}

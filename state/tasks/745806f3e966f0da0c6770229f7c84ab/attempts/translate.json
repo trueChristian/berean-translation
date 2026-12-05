@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:45:23+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"e02adb88-4d36-4b8b-bd39-406cc23e16f3\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/e02adb88-4d36-4b8b-bd39-406cc23e16f3-1.jpg\\\" alt=\\\"Solstråler bryter gjennom en skyet himmel over mørke åser\\\">\\n  </figure>\\n  <p class=\\\"lyrics\\\">Hellige Ånd, jag bort vår sorg;<br>\\n  Gjennomtreng naturens nattlige skyer;<br>\\n  Kom, store kilde til glede og fryd,<br>\\n  Blås ditt liv inn og spre ditt lys.<br>\\n  Fra høyden uten mål,<br>\\n  Kom ned som en nådig regnskur,<br>\\n  Bring den rikeste skatt<br>\\n  Mennesket kan ønske seg, eller Gud kan sende.</p>\\n  <p class=\\\"lyrics\\\">Du som er opphav til den nye skapelsen,<br>\\n  Kom med velsignelse og kraft.<br>\\n  Gjør våre hjerter til din bolig;<br>\\n  Øs din nåde over våre sjeler.<br>\\n  Hør, å hør vår bønn,<br>\\n  Velsignede Ånd, fredens Gud!<br>\\n  Hvil over denne menigheten,<br>\\n  Med din nådes fylde.</p>\\n  <p><em>Johann Cruger</em><br>\\n  <em>Praxis Pietatis Melica, 1648</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 1053,
+    "content_evidence_truncated": false,
+    "content_sha256": "c6968de4ccbcea5b652fcd9526b48c368dd83249c306802fd74a2943956cb3b8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 534,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 137,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1170,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1167,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1704
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

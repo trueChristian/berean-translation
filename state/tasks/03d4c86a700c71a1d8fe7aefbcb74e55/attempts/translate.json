@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:44:49+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"db843985-881d-46b7-9730-62a66089c97b\\\">\\n  <p class=\\\"poem\\\">Ten koste van alles, o Here, teen enige prys<br>En mag ek dit nooit ’n offer noem nie<br>Daar is een genade, een ding wat ek moet besit<br>Nederigheid is wat ek nodig het; ek het geen, moet ek bely.</p>\\n  <p class=\\\"poem\\\">Ek vrees dat hierdie ellendige trots my besit<br>En my Here daarvan weerhou om nader aan my te kom<br>Dit laat my myself dien, en tog<br>Wend ek my af wanneer ander uitroep: “Help.”</p>\\n  <p class=\\\"poem\\\">Hierdie bose ondeug verteer die siel van binne<br>Ons kan dit nie anders as goddelose sonde noem nie<br>Te dikwels word dit in menige Christen se lewe geïgnoreer<br>Dit is die bron en wortel van elke stryd.</p>\\n  <p class=\\\"poem\\\">Wortel die vernietigende onkruid uit wat trots gesaai het<br>Ek wil ’n natuur soos U eie besit<br>Sal U nie, Here, aan my skenk<br>Dit is my gebed: ’n nederige dienskneg se hart?</p>\\n  <p class=\\\"poem\\\">’n Hart sonder ’n enkele gedagte aan myself of myne<br>Geen lof of eer nie, want dit behoort aan U<br>Maak my ’n nederige werktuig in U hand<br>Wat altyd op U bevel wag.</p>\\n  <p class=\\\"poem\\\">Wanneer ander my ontmoet, mag hulle<br>Die sagmoedige en nederige Lam in my sien.<br>Wat weer sy lewe aflê<br>Om die mense van hulle sonde te red</p>\\n  <p class=\\\"poem\\\">Net soveel as wat trots my nou besit<br>Laat my dan volkome nederigheid besit<br>Ten koste van alles, o Here, teen enige prys<br>En mag ek dit nooit ’n offer noem nie.</p>\\n  <p><em>—Tammy Wollman Stoltzfus<br>21 November 2000</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Nederigheid\"}",
+    "content_bytes": 1656,
+    "content_evidence_truncated": false,
+    "content_sha256": "92b16db519b7eca2724ad65eebb48d552dadeef9bc0c874626edfbe304eb3f6c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 859,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 323,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1272,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1269,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2131
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

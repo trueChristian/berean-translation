@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:44:50+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"268417aa-9fc3-49d2-973e-d92dac80d8a3\\\">\\n  <p><strong><em>하나님께서 보내신 한 사람이 있었으니<br>그의 이름은 요한이었다.</em></strong></p>\\n  <p class=\\\"poem\\\"><em>그는 타오르며 빛나는 등불이었다.<br>....태중에서부터 성령으로 충만했으며.<br>....여자에게서 태어난 이들 가운데 그보다 큰 이가 없었다.<br>....광야에서 외치는 이의 목소리였다.<br>....그가 모습을 드러내는 날까지 사막에 있었다.<br>....지극히 높으신 이의 선지자였다.</em></p>\\n  <p class=\\\"poem\\\"><em>그는 주님의 앞에 나아가<br>아버지들의 마음을 돌이키려 했다.</em></p>\\n  <p class=\\\"poem\\\"><em>그는 말했다. 보라, 하나님의 어린양이다.<br>....사막에 큰길을 곧게 내어라,<br>우리 하나님을 위한 길을.<br>....회개하라.</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 965,
+    "content_evidence_truncated": false,
+    "content_sha256": "a74adfa1b60a2077fabeadc8f086d43f27775b0d8427e3cc1a25db92e8908db4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 430,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 119,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1045,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1042,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1475
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

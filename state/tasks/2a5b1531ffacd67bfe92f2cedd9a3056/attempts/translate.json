@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:45:00+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"268417aa-9fc3-49d2-973e-d92dac80d8a3\\\">\\n  <p><strong><em>Был человек, посланный от Бога,<br>имя ему было Иоанн.</em></strong></p>\\n  <p class=\\\"poem\\\"><em>Он был светильником, горящим и светящим.<br>....исполненный Святого Духа от чрева матери.<br>....не было никого больше среди рожденных женщинами.<br>....голос вопиющего в пустыне.<br>....в пустынях, до дня явления своего.<br>....пророк Всевышнего.</em></p>\\n  <p class=\\\"poem\\\"><em>Он шел пред лицом Господа,<br>чтобы обратить сердца отцов.</em></p>\\n  <p class=\\\"poem\\\"><em>Он сказал: «Вот Агнец Божий».<br>....Приготовьте в пустыне<br>дорогу для Бога нашего.<br>....Покайтесь.</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 1068,
+    "content_evidence_truncated": false,
+    "content_sha256": "7584816baae9cc97f8f046d4f16ac86cadf0a7e9b47c439dba487d1e84f52600",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 544,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 263,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1039,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1036,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1583
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

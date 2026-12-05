@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:45:21+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"96a4b941-e99e-4705-89c4-3d1c505f9c27\\\">\\n  <p class=\\\"poem\\\">Signore, fa’ di me uno strumento della tua pace<br>\\n<em>Dove c’è odio... che io mostri amore<br>\\nDove c’è offesa... perdono<br>\\nDove c’è dubbio... fede<br>\\nDove c’è disperazione... speranza<br>\\nDove c’è oscurità... luce<br>\\nDove c’è tristezza... gioia</em></p>\\n  <p class=\\\"poem\\\">O Maestro, fa’ che io non cerchi tanto<br>\\n<em>Di essere consolato... quanto di consolare<br>\\nDi essere compreso... quanto di comprendere<br>\\nDi essere amato... quanto di amare<br>\\nPerché è donando... che riceviamo<br>\\nÈ perdonando... che siamo perdonati<br>\\nEd è morendo... che nasciamo alla vita eterna</em></p>\\n  <p><em>Francesco d’Assisi</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"La preghiera di san Francesco\"}",
+    "content_bytes": 858,
+    "content_evidence_truncated": false,
+    "content_sha256": "480ec6848cc6d59697f14ecf723dd6a39a1bc2866013b5661ada229fee6bcd9e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 423,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 126,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1072,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1495
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

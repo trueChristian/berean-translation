@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:44:48+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"05f07674-20dd-446e-aa36-5c7e43cef66d\\\">\\n  <figure><img src=\\\"/images/articles/05f07674-20dd-446e-aa36-5c7e43cef66d-1.jpg\\\" alt=\\\"Букет роз\\\"></figure>\\n  <p class=\\\"poem\\\">Как самая нежная роза, она явилась<br>\\n    В кружащем бархатном обрамлении;<br>\\n    Я видел лишь её —<br>\\n    Не только её: я увидел Христа и замер, —<br>\\n    Но она манила меня, звала,<br>\\n    Пока я сидел, ослеплённый её сиянием.</p>\\n  <p class=\\\"poem\\\">Я едва понимал, что случилось,<br>\\n    Когда она явилась, но откуда<br>\\n    Она пришла, знал хорошо;<br>\\n    Она пела нарастающей симфонией,<br>\\n    Захватила все мои чувства, звучала<br>\\n    Прекрасным, томительным напевом.</p>\\n  <figure><img src=\\\"/images/articles/05f07674-20dd-446e-aa36-5c7e43cef66d-2.jpg\\\" alt=\\\"Одинокая роза с тёмными лепестками в центре\\\"></figure>\\n  <p class=\\\"poem\\\">Теперь, окружённый ею, я протянул руку, взял её<br>\\n    И держал — и вид,<br>\\n    Ощущение, запах были мне сладки.<br>\\n    Но вот аромат у самого моего носа исчез!<br>\\n    То, что у меня в руке, — не роза!<br>\\n    Остался лишь длинный, жестокий шип.</p>\\n  <p class=\\\"poem\\\">Шип, чья кровь высохнет,<br>\\n    Рана, чьи слёзы перестанут литься…<br>\\n    Но шрам, воспоминание<br>\\n    О той бархатной розе, что я крепко сжал,<br>\\n    Будут преследовать меня: борись<br>\\n    С бархатными розами, что манят тебя.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Искушение\"}",
+    "content_bytes": 2128,
+    "content_evidence_truncated": false,
+    "content_sha256": "8d45c6b31cc23f83a88b7bded256daf67b99e647d91bb53938f42781b5a6d1cd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 722,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 164,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1276,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1273,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1998
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

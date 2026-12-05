@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:45:26+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"e02adb88-4d36-4b8b-bd39-406cc23e16f3\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/e02adb88-4d36-4b8b-bd39-406cc23e16f3-1.jpg\\\" alt=\\\"बादलों से भरे आकाश के बीच से अँधेरी पहाड़ियों पर पड़ती सूर्य-किरणें\\\">\\n  </figure>\\n  <p class=\\\"lyrics\\\">हे पवित्र आत्मा, हमारी उदासी दूर करो;<br>\\n  प्रकृति की रात के बादलों को भेदो;<br>\\n  आओ, आनंद और उल्लास के महान स्रोत,<br>\\n  अपना जीवन फूँको और अपना प्रकाश फैलाओ।<br>\\n  उस असीम ऊँचाई से,<br>\\n  कृपा की वर्षा बनकर उतर आओ,<br>\\n  और लाओ सबसे अनमोल खज़ाना,<br>\\n  जिसकी मनुष्य कामना कर सकता है, या जिसे परमेश्वर दे सकता है।</p>\\n  <p class=\\\"lyrics\\\">हे नई सृष्टि के रचयिता,<br>\\n  आशीष और सामर्थ्य लेकर आओ।<br>\\n  हमारे हृदयों को अपना निवास बनाओ;<br>\\n  हमारी आत्माओं पर अपनी कृपाएँ बरसाओ।<br>\\n  सुनो, हाँ, सुनो हमारी विनती,<br>\\n  हे धन्य आत्मा, शांति के परमेश्वर!<br>\\n  इस मंडली पर ठहरो,<br>\\n  अपनी कृपा की परिपूर्णता के साथ।</p>\\n  <p><em>योहान क्रूगर</em><br>\\n  <em>प्राक्सिस पीएटाटिस मेलिका, 1648</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 2016,
+    "content_evidence_truncated": false,
+    "content_sha256": "28917a1f0c519c3a8600fcdc568d38ba461d495ec23333541355b71b5991236a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 578,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 126,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1163,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1160,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1741
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

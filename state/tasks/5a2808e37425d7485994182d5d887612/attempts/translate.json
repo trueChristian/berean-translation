@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:45:14+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c267120e-7b49-4a5a-8267-9aeda224aa3a\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/c267120e-7b49-4a5a-8267-9aeda224aa3a-1.jpg\\\" alt=\\\"풀밭에 서 있는 어린 사자 두 마리\\\">\\n  </figure>\\n  <blockquote>\\n    <p>“그들은 자기들 가운데 누가 가장 큰 자인지 서로 다투고 있었다.” 마가복음 9:34</p>\\n  </blockquote>\\n  <p>교만이 인간 본성을 괴롭히는 가장 흔한 죄 가운데 하나라는 것은 참으로 두려운 사실입니다. 우리는 모두 본래 바리새인입니다.</p>\\n  <p>우리는 모두 마땅히 그래야 할 것보다 자신을 훨씬 더 낫게 여기는 경향이 있습니다. 또한 자신이 지금 가진 것보다 더 나은 것을 누릴 자격이 있다고 자연스럽게 생각합니다.</p>\\n  <p>교만은 오래된 죄입니다. 아담과 하와가 자신들의 공로로 마땅히 누려야 할 모든 것을 다 얻지 못했다고 생각했을 때, 에덴동산에서 시작되었습니다.</p>\\n  <p>교만은 교묘한 죄입니다. 교만은 들키지 않은 채 많은 사람의 마음을 다스리고 지배하며, 심지어 겸손의 옷을 입을 수도 있습니다.</p>\\n  <p>교만은 영혼을 가장 크게 파멸시키는 죄입니다. 회개를 가로막고, 사람들을 그리스도에게서 멀어지게 하며, 형제 사랑을 저해하고, 영적인 소망이 싹트기도 전에 꺾어 버립니다.</p>\\n  <p>교만을 경계하고 늘 조심합시다.</p>\\n  <p>모든 옷 가운데 참된 겸손만큼 우아하고, 오래도록 잘 어울리며, 그만큼 드문 옷은 없습니다.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"교만\"}",
+    "content_bytes": 1703,
+    "content_evidence_truncated": false,
+    "content_sha256": "e3e00d7fed19594335a50a2f999568d1a70ab0fc79d98bb84737b641c2243b43",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 512,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1203,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1200,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1715
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

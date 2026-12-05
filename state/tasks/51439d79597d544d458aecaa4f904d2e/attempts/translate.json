@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:45:12+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"96a4b941-e99e-4705-89c4-3d1c505f9c27\\\">\\n  <p class=\\\"poem\\\">يا رب، اجعلني أداةً لسلامك<br>\\n<em>حيثما وُجدت الكراهية... دعني أُظهر المحبة<br>\\nوحيثما وُجد الأذى... العفو<br>\\nوحيثما وُجد الشك... الإيمان<br>\\nوحيثما وُجد اليأس... الرجاء<br>\\nوحيثما وُجد الظلام... النور<br>\\nوحيثما وُجد الحزن... الفرح</em></p>\\n  <p class=\\\"poem\\\">يا سيدي، امنحني ألا أسعى كثيرًا<br>\\n<em>إلى أن أُعزّى... بل إلى أن أُعزّي<br>\\nوإلى أن أُفهَم... بل إلى أن أَفهَم<br>\\nوإلى أن أُحَبّ... بل إلى أن أُحِبّ<br>\\nفبالعطاء... ننال<br>\\nوبالعفو... يُعفى عنا<br>\\nوبالموت... نولد للحياة الأبدية</em></p>\\n  <p><em>فرنسيس الأسيزي</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"صلاة القديس فرنسيس\"}",
+    "content_bytes": 1063,
+    "content_evidence_truncated": false,
+    "content_sha256": "4d394ac320c1f24fe0bbad70660a07702a626ef39b35214d15d1cc21db2c2034",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 461,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 124,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1077,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1074,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1538
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

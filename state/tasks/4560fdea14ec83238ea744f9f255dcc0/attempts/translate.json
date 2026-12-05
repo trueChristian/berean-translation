@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:45:08+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"14a3e3e5-448e-495a-9e00-c5316912c679\\\">\\n  <p class=\\\"poem\\\">Som fallna löv har människor dött,<br>\\n  och tiden har snabbt suddat ut deras namn;<br>\\n  som vinterscener har de trängts undan<br>\\n  av dem som måste lämna plats åt andra.</p>\\n  <p class=\\\"poem\\\">Det är bara några få vars namn lever kvar<br>\\n  för rikedom, makt eller ädla syften;<br>\\n  men ingen får en hyllning så stark<br>\\n  som den som världen stannar upp för.</p>\\n  <p class=\\\"poem\\\">Varje år visar fattig och kung<br>\\n  respekt för Jesu namn;<br>\\n  katedralernas klockor ringer världen över,<br>\\n  gatorna tystnar den dag han kom.</p>\\n  <p class=\\\"poem\\\">Världen som en gång mötte honom med hat<br>\\n  och knappt unte honom hälften av hans år<br>\\n  firar i dag hans födelse<br>\\n  med högtidlig vaka, gåvor och jubel.</p>\\n  <p class=\\\"poem\\\">En sådan förvandling, klar och sublim,<br>\\n  en sådan upprättelse, passande och rättvis,<br>\\n  kan bara förklaras med det sublima!<br>\\n  Om inte – besinna dig – sådant väcker misstro!</p>\\n  <p class=\\\"poem\\\">Om det inte är så att han inte är här<br>\\n  för att blotta vår skenheliga vördnad;<br>\\n  för att ifrågasätta våra kära traditioner<br>\\n  och skona varken våra skådespel eller ikoner.</p>\\n  <p class=\\\"poem\\\">Inte här för att fråga: ”Varför kallar ni mig Herre,<br>\\n  men förklarar ändå bort mina ord?”<br>\\n  Missta dig inte: religionens svärd<br>\\n  skulle säkert genomborra hans sida i dag.</p>\\n  <p class=\\\"poem\\\">Nej, ingenting har förändrats – varken världen eller Kristus,<br>\\n  hans kärlek är stark och vännerna få;<br>\\n  han vars vilja offrades<br>\\n  kräver lika mycket av dig i dag.</p>\\n  <p class=\\\"poem\\\">Sök uppriktigt att lära känna hans vilja<br>\\n  och lyd sedan hans ord i kärlek;<br>\\n  enkel lydnad är ändå bättre<br>\\n  än all religionens fåfänga uppvisning.</p>\\n  <p>—J. från Ky.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Som fallna löv\"}",
+    "content_bytes": 2049,
+    "content_evidence_truncated": false,
+    "content_sha256": "ea22c0accd021d78c9eddfd30abcf90e58b0a591290f1e5f69f396c640b44143",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1077,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 403,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1368,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1365,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2445
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

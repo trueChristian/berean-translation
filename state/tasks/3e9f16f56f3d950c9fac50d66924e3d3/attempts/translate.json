@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:45:07+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c267120e-7b49-4a5a-8267-9aeda224aa3a\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/c267120e-7b49-4a5a-8267-9aeda224aa3a-1.jpg\\\" alt=\\\"Twee jong leeus wat in die gras staan\\\">\\n  </figure>\\n  <blockquote>\\n    <p>“hulle het gestry oor wie van hulle die grootste was.” Markus 9:34</p>\\n  </blockquote>\\n  <p>Dit is ’n verskriklike feit dat hoogmoed een van die algemeenste sondes is wat die menslike natuur teister. Ons word almal as Fariseërs gebore.</p>\\n  <p>Ons dink almal van nature veel beter van onsself as wat ons behoort. Ons verbeel ons almal van nature dat ons iets beters verdien as wat ons het.</p>\\n  <p>Hoogmoed is ’n ou sonde. Dit het in die tuin van Eden begin, toe Adam en Eva gedink het dat hulle nie alles gehad het wat hulle verdienste waardig was nie.</p>\\n  <p>Hoogmoed is ’n subtiele sonde. Dit heers in talle harte sonder dat dit raakgesien word, en kan selfs die kleed van nederigheid dra.</p>\\n  <p>Hoogmoed is ’n sonde wat die siel ten gronde rig. Dit verhinder bekering; hou mense weg van Christus; strem broederliefde; en smoor geestelike begeertes in die kiem.</p>\\n  <p>Laat ons daarteen waak en op ons hoede wees.</p>\\n  <p>Van alle klere is geen een so sierlik, geen een sit so goed nie, en geen een is so skaars soos ware nederigheid nie.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Hoogmoed\"}",
+    "content_bytes": 1392,
+    "content_evidence_truncated": false,
+    "content_sha256": "0016dd1ada988ed440b953fe85f5506acfbba21b05e5267e54cb8f2221b4579a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 457,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1200,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1197,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1657
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "539c934b-494c-4a0d-9a80-6ae0e4be9482",
+    "response_id": "chatcmpl-ErUUg1hMlGFG58EM4waXuwTeC4w1H",
+    "usage": {
+      "completion_tokens": 511,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 158,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1046,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1043,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1557
+    }
+  },
+  "received_at": "2026-12-05T07:45:22+00:00",
+  "result": {
+    "html": "<article data-article-id=\"268417aa-9fc3-49d2-973e-d92dac80d8a3\">\n  <p><strong><em>Υπήρξε ένας άνθρωπος σταλμένος από τον Θεό,<br>που το όνομά του ήταν Ιωάννης.</em></strong></p>\n  <p class=\"poem\"><em>Ήταν ένα φως που έκαιγε και έλαμπε.<br>....γεμάτος με το Άγιο Πνεύμα, από την κοιλιά της μητέρας του.<br>....κανείς δεν ήταν μεγαλύτερος, από όσους γεννήθηκαν από γυναίκα.<br>....η φωνή εκείνου που κράζει στην έρημο.<br>....στις ερημιές, μέχρι την ημέρα που φανερώθηκε.<br>....ο προφήτης του Υψίστου.</em></p>\n  <p class=\"poem\"><em>Προπορεύτηκε μπροστά στον Κύριο,<br>για να στρέψει τις καρδιές των πατέρων.</em></p>\n  <p class=\"poem\"><em>Είπε: Ιδού ο Αμνός του Θεού.<br>....Ετοιμάστε ίσιο δρόμο στην έρημο,<br>μια λεωφόρο για τον Θεό μας.<br>....Μετανοείτε.</em></p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": null
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:45:27+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"494ad7cd-d4b9-41d4-b393-52c277f86298\\\">\\n  <p class=\\\"poem\\\"><strong>As Christus my lewe is, sal ek elke dag waardeer<br>\\nOm sy voorskrifte te volg, daarop ag te slaan en dit te gehoorsaam,<br>\\nOm in alles wat ek is sy goedkeuring te soek,<br>\\nOm sy doel uit te leef en sy plan te volbring.</strong></p>\\n  <p class=\\\"poem\\\"><strong>Die dinge van hierdie lewe sal alledaags en klein lyk<br>\\nWanneer Hy my steunpilaar is, Hy wat alles opgegee het,<br>\\nDie hoop en ambisies wat my tyd in beslag geneem het,<br>\\nSal in nietigheid vervaag wanneer sy wil myne is.</strong></p>\\n  <p class=\\\"poem\\\"><strong>As Christus my lewe is, sal gebed my swaar op die hart lê,<br>\\nDat almal op wie ek ’n invloed het, Hom ‘daarbo’ sal ontmoet.<br>\\nMy lewe sal betekenis hê—heeltemal in Hom vervleg,<br>\\nHy wat my liefgehad en gered het en my van sonde bevry het.</strong></p>\\n  <p><strong>Jennifer René Daniel</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"As Christus my lewe is\"}",
+    "content_bytes": 1041,
+    "content_evidence_truncated": false,
+    "content_sha256": "4f62175faf4a99f805e41b4ec310fe36748a561c0c4393d10e29b27a6406d9bb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 425,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 89,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1078,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1075,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1503
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

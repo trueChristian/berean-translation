@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:45:03+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"05f07674-20dd-446e-aa36-5c7e43cef66d\\\">\\n  <figure><img src=\\\"/images/articles/05f07674-20dd-446e-aa36-5c7e43cef66d-1.jpg\\\" alt=\\\"Eine Ansammlung von Rosen\\\"></figure>\\n  <p class=\\\"poem\\\">Wie die süßeste Rose kam sie<br>\\n    in wirbelndem Samtrahmen;<br>\\n    All mein Denken sah nur das—<br>\\n    Nicht alles, denn ich sah Christus und hielt inne—<br>\\n    Doch dies, es lockte mich, rief,<br>\\n    während ich geblendet dasaß.</p>\\n  <p class=\\\"poem\\\">Ich wusste kaum, was gekommen war,<br>\\n    als es da war, doch woher<br>\\n    es kam, wusste ich genau;<br>\\n    In anschwellender Symphonie sang es,<br>\\n    ergriff all meine Leidenschaften, erklang<br>\\n    in lieblichem, sehnsüchtigem Schwellen.</p>\\n  <figure><img src=\\\"/images/articles/05f07674-20dd-446e-aa36-5c7e43cef66d-2.jpg\\\" alt=\\\"Einzelne Rose mit dunklen Blütenblättern in ihrer Mitte\\\"></figure>\\n  <p class=\\\"poem\\\">Nun ringsumher, griff ich danach und nahm sie,<br>\\n    hielt sie fest—und ihr Anblick,<br>\\n    ihr Gefühl, ihr Duft waren süß für mich.<br>\\n    Doch der Duft unter meiner Nase war verschwunden!<br>\\n    Was ich in der Hand halte, ist keine Rose!<br>\\n    Nur ein langer, grausamer Dorn ist geblieben.</p>\\n  <p class=\\\"poem\\\">Ein Dorn, dessen Blut trocknen wird,<br>\\n    eine Wunde, deren Tränen versiegen werden …<br>\\n    Doch die Narbe, die Erinnerung<br>\\n    an jene Samtrose, die ich fest umklammert hielt,<br>\\n    wird bleiben und mich verfolgen: Kämpfe<br>\\n    gegen die Samtrosen, die dich rufen.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"In Versuchung\"}",
+    "content_bytes": 1633,
+    "content_evidence_truncated": false,
+    "content_sha256": "e2897ef86c3a598c626d3415f36b2a2412a0b2b426561694eab220d9e34a28dc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 683,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 149,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1276,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1273,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1959
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:45:18+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"4a6c3692-ef19-4f15-9f56-69dc686f5ed5\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/4a6c3692-ef19-4f15-9f56-69dc686f5ed5-1.jpg\\\" alt=\\\"Traudl Junge marchant aux côtés de trois hommes en uniforme\\\">\\n  </figure>\\n  <p>Gertraud « Traudl » Junge était la secrétaire d’Adolf Hitler pendant la Seconde Guerre mondiale. Après la guerre, Traudl éprouvait beaucoup de remords au sujet de son implication dans le parti nazi. Peu avant sa mort, en 2002, elle a raconté ses expériences et ses regrets dans un entretien vidéo intitulé <em>Blindspot</em>. Tout au long de l’entretien, Traudl évoque son temps auprès du parti nazi, et surtout auprès d’Adolf Hitler. Lorsqu’elle raconte cette triste période, la plupart de ses souvenirs ressemblent davantage à une confession qu’à autre chose.</p>\\n  <p>Un élément de l’entretien a retenu mon attention, car je pense qu’il a un lien avec l’histoire de Dietrich Bonhoeffer. Dans l’entretien, Traudl évoque l’effet émotionnel qu’a eu sur Hitler la tentative d’assassinat contre lui, au moyen d’une bombe placée dans une mallette lors d’une réunion avec son état-major. Bonhoeffer a pris part à la tentative d’assassinat, et c’est cette participation qui l’a conduit à abandonner sa position antérieure de non-résistance.</p>\\n  <p>Il est intéressant de noter que Traudl raconte qu’après l’échec de l’attentat à la bombe, Hitler était plus convaincu que jamais que Dieu le protégeait, lui et sa mission. Elle dit qu’Hitler a personnellement conduit Mussolini sur les lieux de l’attentat et s’est vanté d’avoir été épargné, avec un sourire « triomphant ». Traudl déplore qu’après la tentative d’assassinat, tout espoir de paix ait disparu. Hitler était plus que jamais convaincu de la justesse de sa devise « Gott Mit Uns » (Dieu est avec nous), et estimait que sa tâche était de débarrasser le monde du mal.</p>\\n  <p>« Et si vous pouviez tuer Hitler ? » Quelques décennies seulement après la Seconde Guerre mondiale, cette question est presque devenue proverbiale dans les débats sur la non-résistance. Nous voyons ici un parfait exemple du fait que, lorsque des moyens humains sont employés pour atteindre une fin spirituelle, le résultat est souvent dévastateur. Au lieu de débarrasser le monde d’Hitler, la tentative d’assassinat n’a fait que l’encourager davantage. ~Dean Taylor</p>\\n  <p><strong>« Telle voie paraît droite à un homme, mais son issue, ce sont les voies de la mort. »</strong> (Pr 16,25)</p>\\n</article>\\n\",\"section\":null,\"subtitle\":\"De quel côté Dieu est-il ?\",\"title\":\"Gott Mit Uns (Dieu est avec nous)\"}",
+    "content_bytes": 2722,
+    "content_evidence_truncated": false,
+    "content_sha256": "db0a86da3e5a5b19a454026df2a38114ed5d531724395e3df3f2e105e437e11a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 799,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 88,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1400,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1397,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2199
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:45:10+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"e02adb88-4d36-4b8b-bd39-406cc23e16f3\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/e02adb88-4d36-4b8b-bd39-406cc23e16f3-1.jpg\\\" alt=\\\"Solstrålar bryter igenom en molnig himmel ovanför mörka kullar\\\">\\n  </figure>\\n  <p class=\\\"lyrics\\\">Helige Ande, skingra vår sorg;<br>\\n  träng igenom naturens nattliga moln;<br>\\n  kom, du stora källa till glädje och fröjd,<br>\\n  andas ditt liv och sprid ditt ljus.<br>\\n  Från höjden utan mått,<br>\\n  sänk dig som ett nådefullt regn,<br>\\n  för ner den rikaste skatten<br>\\n  som människan kan önska eller Gud sända.</p>\\n  <p class=\\\"lyrics\\\">Du som skapar den nya skapelsen,<br>\\n  kom med välsignelse och kraft.<br>\\n  Gör våra hjärtan till din boning;<br>\\n  låt dina nådegåvor regna över våra själar.<br>\\n  Hör, ja, hör vår bön,<br>\\n  välsignade Ande, fridens Gud!<br>\\n  Vila över denna församling<br>\\n  med din nåds fullhet.</p>\\n  <p><em>Johann Cruger</em><br>\\n  <em>Praxis Pietatis Melica, 1648</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 1089,
+    "content_evidence_truncated": false,
+    "content_sha256": "cd37432c2542f7cfba7de34b8eb83af26202a09a30ebf69f27797875415296e1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 407,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1159,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1156,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1566
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

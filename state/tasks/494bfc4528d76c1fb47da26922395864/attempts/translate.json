@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:45:10+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"268417aa-9fc3-49d2-973e-d92dac80d8a3\\\">\\n  <p><strong><em>Houve um homem enviado por Deus<br>cujo nome era João.</em></strong></p>\\n  <p class=\\\"poem\\\"><em>Ele era uma luz ardente e resplandecente.<br>....cheio do Espírito Santo desde o ventre materno.<br>....ninguém maior, entre os nascidos de mulher.<br>....a voz daquele que clama no deserto.<br>....nos desertos, até o dia em que se manifestou.<br>....o profeta do Altíssimo.</em></p>\\n  <p class=\\\"poem\\\"><em>Ele foi adiante da presença do Senhor<br>Para converter o coração dos pais.</em></p>\\n  <p class=\\\"poem\\\"><em>Ele disse: Eis o Cordeiro de Deus.<br>....Preparai no deserto<br>um caminho para o nosso Deus.<br>....Arrependei-vos.</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 805,
+    "content_evidence_truncated": false,
+    "content_sha256": "93eafdc606cdd2c6d7bd1fa4ee049e53c5adf7dc053e4ce3afd2cf5be91ee532",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 266,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1048,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1045,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1314
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

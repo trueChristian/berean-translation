@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:45:27+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"494ad7cd-d4b9-41d4-b393-52c277f86298\\\">\\n  <p class=\\\"poem\\\"><strong>Se Cristo è la mia vita, darei valore a ogni giorno<br>\\nPer seguire i Suoi precetti, ascoltare e obbedire,<br>\\nPer cercare la Sua approvazione in tutto ciò che sono,<br>\\nPer vivere il Suo proposito e compiere il Suo piano.</strong></p>\\n  <p class=\\\"poem\\\"><strong>Le cose di questa vita sembreranno banali e piccole<br>\\nQuando Lui sarà il mio sostegno, Lui che ha dato tutto,<br>\\nLe speranze e le ambizioni che consumavano il mio tempo<br>\\nSvaniranno nel nulla quando la Sua volontà sarà la mia.</strong></p>\\n  <p class=\\\"poem\\\"><strong>Se Cristo è la mia vita, sarei assiduo nella preghiera<br>\\nChe tutti coloro sui quali influisco Lo incontrino «lassù».<br>\\nLa mia vita avrà un significato: sarà racchiusa in Lui,<br>\\nChe mi ha amato, mi ha salvato e mi ha liberato dal peccato.</strong></p>\\n  <p><strong>Jennifer René Daniel</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Se Cristo è la mia vita\"}",
+    "content_bytes": 1051,
+    "content_evidence_truncated": false,
+    "content_sha256": "083d87c502ad303f5958acd6abf21f2c1a8a4b0fb339f4f3661a09ec55fc10cb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 386,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 50,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1075,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1072,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1461
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

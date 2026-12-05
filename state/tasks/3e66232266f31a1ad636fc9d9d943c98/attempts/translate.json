@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:45:06+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"96a4b941-e99e-4705-89c4-3d1c505f9c27\\\">\\n  <p class=\\\"poem\\\">Senhor, faz de mim um instrumento da tua paz<br>\\n<em>Onde houver ódio... que eu leve amor<br>\\nOnde houver ofensa... perdão<br>\\nOnde houver dúvida... fé<br>\\nOnde houver desespero... esperança<br>\\nOnde houver escuridão... luz<br>\\nOnde houver tristeza... alegria</em></p>\\n  <p class=\\\"poem\\\">Ó Mestre, concede que eu não busque tanto<br>\\n<em>Ser consolado... mas consolar<br>\\nSer compreendido... mas compreender<br>\\nSer amado... mas amar<br>\\nPois é dando... que recebemos<br>\\nÉ perdoando... que somos perdoados<br>\\nE é morrendo... que nascemos para a vida eterna</em></p>\\n  <p><em>Francisco de Assis</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"A Oração de São Francisco\"}",
+    "content_bytes": 813,
+    "content_evidence_truncated": false,
+    "content_sha256": "eb9907d7773e04532ff5aa135453ce23dc35b04e2080a08bf848fd9cd69e15ed",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 378,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 110,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1081,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1078,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1459
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

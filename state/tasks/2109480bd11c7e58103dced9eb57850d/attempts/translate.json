@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:44:58+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"96a4b941-e99e-4705-89c4-3d1c505f9c27\\\">\\n  <p class=\\\"poem\\\">Herre, gjør meg til et redskap for din fred<br>\\n<em>Der det er hat ... la meg vise kjærlighet<br>\\nDer det er skade ... tilgivelse<br>\\nDer det er tvil ... tro<br>\\nDer det er fortvilelse ... håp<br>\\nDer det er mørke ... lys<br>\\nDer det er sorg ... glede</em></p>\\n  <p class=\\\"poem\\\">Å Mester, gi at jeg ikke så mye søker<br>\\n<em>Å bli trøstet ... som å trøste<br>\\nÅ bli forstått ... som å forstå<br>\\nÅ bli elsket ... som å elske<br>\\nFor det er ved å gi ... at vi mottar<br>\\nDet er ved å tilgi ... at vi blir tilgitt<br>\\nOg det er ved å dø ... at vi blir født til evig liv</em></p>\\n  <p><em>Frans av Assisi</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Den hellige Frans' bønn\"}",
+    "content_bytes": 827,
+    "content_evidence_truncated": false,
+    "content_sha256": "6b8ca92418ff3ae2c98e7b04794a53e588dc6aef013742517713a343d2cbe141",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 438,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 138,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1084,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1081,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1522
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

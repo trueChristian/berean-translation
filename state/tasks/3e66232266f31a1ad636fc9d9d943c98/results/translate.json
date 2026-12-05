@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f491097b-c043-4d92-b2f5-1de3b30a58c8",
+    "response_id": "chatcmpl-ErUUq6nAZK7vINUlJXaRVzYJ68SDd",
+    "usage": {
+      "completion_tokens": 378,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 110,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1081,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1078,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1459
+    }
+  },
+  "received_at": "2026-12-05T07:45:07+00:00",
+  "result": {
+    "html": "<article data-article-id=\"96a4b941-e99e-4705-89c4-3d1c505f9c27\">\n  <p class=\"poem\">Senhor, faz de mim um instrumento da tua paz<br>\n<em>Onde houver ódio... que eu leve amor<br>\nOnde houver ofensa... perdão<br>\nOnde houver dúvida... fé<br>\nOnde houver desespero... esperança<br>\nOnde houver escuridão... luz<br>\nOnde houver tristeza... alegria</em></p>\n  <p class=\"poem\">Ó Mestre, concede que eu não busque tanto<br>\n<em>Ser consolado... mas consolar<br>\nSer compreendido... mas compreender<br>\nSer amado... mas amar<br>\nPois é dando... que recebemos<br>\nÉ perdoando... que somos perdoados<br>\nE é morrendo... que nascemos para a vida eterna</em></p>\n  <p><em>Francisco de Assis</em></p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": "A Oração de São Francisco"
+  }
+}

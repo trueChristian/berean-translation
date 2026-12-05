@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:44:57+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"db843985-881d-46b7-9730-62a66089c97b\\\">\\n  <p class=\\\"poem\\\">À tout prix, ô Seigneur, quel qu’en soit le coût<br>Et que jamais je n’appelle cela un sacrifice<br>Il est une grâce, une chose que je dois posséder<br>L’humilité : voilà ce dont j’ai besoin, je ne l’ai pas, je dois l’avouer.</p>\\n  <p class=\\\"poem\\\">Je crains que cette misérable fierté ne me possède<br>Et qu’elle empêche mon Seigneur de s’approcher de moi<br>Elle me pousse à me servir moi-même, et pourtant<br>À me détourner quand les autres crient : « À l’aide ! »</p>\\n  <p class=\\\"poem\\\">Ce vice funeste ronge l’âme au-dedans<br>On ne peut le qualifier autrement que de péché impie<br>Trop souvent ignoré dans la vie de tant de chrétiens<br>Il est la source et la racine de tout conflit.</p>\\n  <p class=\\\"poem\\\">Arrache les ivraies destructrices que l’orgueil a semées<br>Je voudrais posséder une nature semblable à la tienne<br>Ne veux-tu pas, Seigneur, m’accorder<br>Cette prière : un cœur de humble serviteur ?</p>\\n  <p class=\\\"poem\\\">Un cœur qui ne pense ni à moi ni aux miens<br>Sans louange ni honneur, car ils sont tiens<br>Fais de moi un humble vase entre tes mains<br>Toujours prêt à recevoir tes ordres.</p>\\n  <p class=\\\"poem\\\">Quand les autres me rencontreront, puissent-ils voir<br>L’Agneau doux et humble en moi.<br>Qui donne de nouveau sa vie<br>Pour sauver le peuple de son péché</p>\\n  <p class=\\\"poem\\\">Autant l’orgueil me possède à présent<br>Autant, fais que je possède pleinement l’humilité<br>À tout prix, ô Seigneur, quel qu’en soit le coût<br>Et que jamais je n’appelle cela un sacrifice.</p>\\n  <p><em>—Tammy Wollman Stoltzfus<br>21 novembre 2000</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Humilité\"}",
+    "content_bytes": 1831,
+    "content_evidence_truncated": false,
+    "content_sha256": "3fba0bf45ebd371b708546bf4bdb128c63d48bc339e9727ea9ba69c313b27752",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 536,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1271,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1268,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1807
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:45:21+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"db843985-881d-46b7-9730-62a66089c97b\\\">\\n  <p class=\\\"poem\\\">A cualquier costo, oh Señor, por cualquier precio<br>Y que nunca lo llame sacrificio<br>Hay una gracia, una cosa que debo poseer<br>La humildad es lo que necesito; no la tengo, debo confesarlo.</p>\\n  <p class=\\\"poem\\\">Temo que este miserable orgullo me posea<br>Y no deje que mi Señor se acerque a mí<br>Me lleva a servirme a mí mismo y, aun así,<br>A apartarme cuando otros claman: «¡Ayuda!»</p>\\n  <p class=\\\"poem\\\">Este vicio maligno corroe el alma por dentro<br>No podemos llamarlo sino pecado impío<br>Demasiado a menudo ignorado en la vida de muchos cristianos<br>Es la fuente y la raíz de toda discordia.</p>\\n  <p class=\\\"poem\\\">Arranca la cizaña destructiva que ha sembrado el orgullo<br>Quisiera tener una naturaleza como la tuya<br>¿No querrás, Señor, concederme<br>Esta oración mía: un corazón de siervo humilde?</p>\\n  <p class=\\\"poem\\\">Un corazón sin un pensamiento para mí ni para lo mío<br>Sin alabanza ni honor, pues tuyos son<br>Haz de mí un humilde recipiente en tus manos<br>Siempre a la espera de tu mandato.</p>\\n  <p class=\\\"poem\\\">Cuando otros se encuentren conmigo, que vean<br>En mí al Cordero manso y humilde.<br>Que vuelve a entregar su vida<br>Para salvar al pueblo de su pecado</p>\\n  <p class=\\\"poem\\\">Así como ahora me posee el orgullo<br>Haz que posea plenamente la humildad<br>A cualquier costo, oh Señor, por cualquier precio<br>Y que nunca lo llame sacrificio.</p>\\n  <p><em>—Tammy Wollman Stoltzfus<br>21 de noviembre de 2000</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Humildad\"}",
+    "content_bytes": 1661,
+    "content_evidence_truncated": false,
+    "content_sha256": "8d6818a6632ddf41712c41d570a0e192dc3f3c973fcfd73d9a0dcc3b4d2c3dbe",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 682,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 181,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1274,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1271,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1956
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:45:11+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"494ad7cd-d4b9-41d4-b393-52c277f86298\\\">\\n  <p class=\\\"poem\\\"><strong>Als Christus mijn leven is, waardeer ik elke dag<br>\\nOm Zijn voorschriften te volgen, te horen en te gehoorzamen,<br>\\nOm in alles wat ik ben Zijn goedkeuring te zoeken,<br>\\nOm Zijn doel na te streven, Zijn plan te volbrengen.</strong></p>\\n  <p class=\\\"poem\\\"><strong>De dingen van dit leven lijken alledaags en klein<br>\\nWanneer Hij mijn steun en toeverlaat is, die alles gaf,<br>\\nDe hoop en ambities die mijn tijd in beslag namen<br>\\nVerbleken tot niets wanneer Zijn wil de mijne is.</strong></p>\\n  <p class=\\\"poem\\\"><strong>Als Christus mijn leven is, zal ik bidden met een last op mijn hart<br>\\nDat allen op wie ik invloed heb Hem ‘daarboven’ zullen ontmoeten.<br>\\nMijn leven zal betekenis hebben—helemaal in Hem zijn verankerd,<br>\\nDie mij liefhad, mij redde en mij van zonde bevrijdde.</strong></p>\\n  <p><strong>Jennifer René Daniel</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Als Christus mijn leven is\"}",
+    "content_bytes": 1058,
+    "content_evidence_truncated": false,
+    "content_sha256": "5f749aefeaaa2958b4b0d1f42db75922ae33edbbd306ae66645fa00f898bb4a1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 415,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 96,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1075,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1072,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1490
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

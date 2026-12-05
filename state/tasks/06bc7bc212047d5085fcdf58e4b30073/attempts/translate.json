@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:44:49+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c267120e-7b49-4a5a-8267-9aeda224aa3a\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/c267120e-7b49-4a5a-8267-9aeda224aa3a-1.jpg\\\" alt=\\\"Två unga lejon som står i gräset\\\">\\n  </figure>\\n  <blockquote>\\n    <p>”de hade diskuterat vem av dem som var störst.” Mark 9:34</p>\\n  </blockquote>\\n  <p>Det är ett fruktansvärt faktum att högmod är en av de vanligaste synderna som hemsöker människans natur. Vi föds alla som fariséer.</p>\\n  <p>Vi tycker alla naturligtvis mycket bättre om oss själva än vi borde. Vi föreställer oss alla naturligtvis att vi förtjänar något bättre än det vi har.</p>\\n  <p>Högmod är en gammal synd. Den började i Edens lustgård, när Adam och Eva tyckte att de inte hade allt som deras förtjänster berättigade dem till.</p>\\n  <p>Högmod är en subtil synd. Den härskar och råder i många hjärtan utan att upptäckas och kan till och med bära ödmjukhetens dräkt.</p>\\n  <p>Högmod är en synd som förstör själen i högsta grad. Den hindrar omvändelse, håller människor borta från Kristus, hämmar den broderliga kärleken och kväver andliga begär i sin linda.</p>\\n  <p>Låt oss vaka mot den och vara på vår vakt.</p>\\n  <p>Av alla klädnader är ingen så graciös, ingen sitter så väl och ingen är så sällsynt som sann ödmjukhet.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Högmod\"}",
+    "content_bytes": 1416,
+    "content_evidence_truncated": false,
+    "content_sha256": "4d658ac334ffe8a15415feccfcf0c23fe60910a0fdba77c3da270fb6908f7b7a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 625,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 158,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1198,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1195,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1823
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}
