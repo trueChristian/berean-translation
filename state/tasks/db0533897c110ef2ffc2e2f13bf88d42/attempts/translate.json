@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:52:31+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"663da224-39d7-4c13-8154-e155dc2aaffc\\\">\\n  <p class=\\\"poem\\\"><strong>האין לך צלקת?<br>האין לך צלקת נסתרת בכף הרגל, בצד הגוף או ביד?<br>אני שומע אותך מושר כגיבור בארץ,<br>אני שומע אותם מריעים לכוכב הזוהר שלך, העולה מעלה:<br>האין לך צלקת?</strong></p>\\n  <p class=\\\"poem\\\"><strong>האין לך פצע?<br>ואילו אני נפצעתי בידי הקשתים, ואפסו כוחותיי.<br>השענו אותי אל העץ כדי למות, וקרוע<br>בידי חיות טרף שהקיפו אותי, התעלפתי:<br>האין לך פצע?</strong></p>\\n  <p class=\\\"poem\\\"><strong>אין פצע? אין צלקת?<br>כן, כשם שהאדון כך יהיה גם המשרת,<br>וגם רגלי ההולכים בעקבותיי מנוקבות;<br>אך רגליך שלמות. האם ייתכן שהלך בעקבותיי מרחוק<br>מי שאין לו פצע? אין לו צלקת?</strong></p>\\n  <p><strong>איימי קרמייקל</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 1158,
+    "content_evidence_truncated": false,
+    "content_sha256": "624c48d216d4f95a102989c20ca6f268db5d1ec62a8057224e88a46b071e96e4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 340,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1084,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1081,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1424
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

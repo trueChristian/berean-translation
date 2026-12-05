@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:52:11+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"663da224-39d7-4c13-8154-e155dc2aaffc\\\">\\n  <p class=\\\"poem\\\"><strong>Har du ingen arr?<br>Intet skjult arr på foten, siden eller hånden?<br>Jeg hører deg lovprises som mektig i landet,<br>jeg hører dem hylle din strålende oppadstigende stjerne:<br>Har du ingen arr?</strong></p>\\n  <p class=\\\"poem\\\"><strong>Har du intet sår?<br>Likevel ble jeg såret av bueskytterne, utmattet.<br>De lente meg mot treet for å dø, og revet<br>av glupske dyr som omringet meg, besvimte jeg:<br>Har du intet sår?</strong></p>\\n  <p class=\\\"poem\\\"><strong>Intet sår? Intet arr?<br>Ja, som Mesteren skal tjeneren være,<br>og føttene som følger meg, er gjennomboret;<br>men dine er uskadde. Kan han ha fulgt langt<br>som ikke har noe sår? Intet arr?</strong></p>\\n  <p><strong>Amy Carmichael</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 893,
+    "content_evidence_truncated": false,
+    "content_sha256": "d4aac7dd2493e5ed23598a4d0c09b45caf88ff2ff650180063a5a5083438874f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 312,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1090,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1087,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1402
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

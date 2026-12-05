@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:52:25+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"388a13e3-6075-4bdd-8dda-1304b5ee92c4\\\">\\n  <p class=\\\"poem\\\"><strong>Vi har hört med våra öron, o Gud, våra fäder har berättat för oss,<br>\\nvilka verk du utförde i deras dagar, i forna tider.<br>\\nHur du med din hand drev ut hednafolken och planterade dem,<br>\\nhur du hemsökte folken och fördrev dem.<br>\\nTy det var inte med sitt eget svärd de tog landet i besittning,<br>\\ninte heller var det deras egen arm som räddade dem, utan din högra hand och din arm<br>\\noch ditt ansiktes ljus, eftersom du hade behag till dem.<br>\\nDu är min kung, o Gud: befall att Jakob blir räddad.<br>\\nGenom dig ska vi slå ner våra fiender,<br>\\ni ditt namn ska vi trampa ner dem som reser sig mot oss.<br>\\nTy jag förtröstar inte på min båge, och mitt svärd ska inte rädda mig.<br>\\nMen du har räddat oss från våra fiender<br>\\noch låtit dem som hatar oss komma på skam.<br>\\nI Gud berömmer vi oss hela dagen,<br>\\noch prisar ditt namn för evigt.<br>\\nSela.</strong></p>\\n  <p><strong>Psaltaren 44:1–8.</strong></p>\\n  <figure><img src=\\\"/images/articles/388a13e3-6075-4bdd-8dda-1304b5ee92c4-1.jpg\\\" alt=\\\"Solnedgångens ljus lyser upp molnen\\\"></figure>\\n</article>\\n\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 1269,
+    "content_evidence_truncated": false,
+    "content_sha256": "b422013c411651b179f5bf4f95152a66216fb4da20e9aafaec38ddb61cf080df",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 425,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1172,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1169,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1597
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

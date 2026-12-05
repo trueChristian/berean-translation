@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:52:19+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"663da224-39d7-4c13-8154-e155dc2aaffc\\\">\\n  <p class=\\\"poem\\\"><strong>أما من ندبة لديك؟<br>أما من ندبة خفية في قدم أو جنب أو يد؟<br>أسمعهم ينشدون أنك قويّ في البلاد،<br>وأسمعهم يهتفون لنجمك الساطع الصاعد:<br>أما من ندبة لديك؟</strong></p>\\n  <p class=\\\"poem\\\"><strong>أما من جرح لديك؟<br>ومع ذلك، جرحتني سهام الرماة، وأنهكني التعب.<br>أسندوني إلى الشجرة لأموت، ومزقتني<br>الوحوش الضارية التي أحاطت بي، فأغمي عليّ:<br>أما من جرح لديك؟</strong></p>\\n  <p class=\\\"poem\\\"><strong>لا جرح؟ لا ندبة؟<br>نعم، كما يكون السيد يكون الخادم،<br>وقد ثُقبت أقدام الذين يتبعونني؛<br>أما قدماك فسليمتان. أيمكن أن يكون قد تبع بعيدًا<br>من لا جرح له؟ لا ندبة؟</strong></p>\\n  <p><strong>إيمي كارمايكل</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 1162,
+    "content_evidence_truncated": false,
+    "content_sha256": "da230baf697dbfcfee09f345dc489f2f8f91b0ae9cb73e7b9751f7e924d15d3c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 607,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 272,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1083,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1080,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1690
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

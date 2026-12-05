@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2d7159de-e5d1-4dbe-9304-33cd216ac40f",
+    "response_id": "chatcmpl-ErUeOfFtU7M2RT1qivi90jNxVC3Xi",
+    "usage": {
+      "completion_tokens": 621,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 227,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1085,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1082,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1706
+    }
+  },
+  "received_at": "2026-12-05T04:52:36+00:00",
+  "result": {
+    "html": "<article data-article-id=\"663da224-39d7-4c13-8154-e155dc2aaffc\">\n  <p class=\"poem\"><strong>Δεν έχεις ουλή;<br>Καμιά κρυφή ουλή στο πόδι, στο πλευρό ή στο χέρι;<br>Σε ακούω να σε υμνούν ως ισχυρό στη χώρα,<br>Ακούω να χαιρετίζουν το λαμπρό άστρο που ανατέλλει:<br>Δεν έχεις ουλή;</strong></p>\n  <p class=\"poem\"><strong>Δεν έχεις πληγή;<br>Κι όμως, με πλήγωσαν οι τοξότες, εξαντλημένο.<br>Με ακούμπησαν στο δέντρο για να πεθάνω, κι ύστερα με κατασπάραξαν<br>Τα αρπακτικά θηρία που με περικύκλωσαν, κι έχασα τις αισθήσεις μου:<br>Δεν έχεις πληγή;</strong></p>\n  <p class=\"poem\"><strong>Καμιά πληγή; Καμιά ουλή;<br>Ναι, όπως είναι ο κύριος, έτσι θα είναι και ο δούλος,<br>Και τρυπημένα είναι τα πόδια όσων με ακολουθούν·<br>Μα τα δικά σου είναι σώα. Μπορεί να με ακολούθησε μακριά<br>Όποιος δεν έχει πληγή; Καμιά ουλή;</strong></p>\n  <p><strong>Έιμι Καρμάικλ</strong></p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": null
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:52:12+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"663da224-39d7-4c13-8154-e155dc2aaffc\\\">\\n  <p class=\\\"poem\\\"><strong>Неужели у тебя нет шрама?<br>Нет скрытого шрама на ноге, боку или руке?<br>Я слышу, как тебя воспевают за твоё могущество в стране,<br>Слышу, как тебя приветствуют, видя, как ярко восходит твоя звезда:<br>Неужели у тебя нет шрама?</strong></p>\\n  <p class=\\\"poem\\\"><strong>Неужели у тебя нет раны?<br>А ведь я был ранен лучниками, измождён.<br>Меня прислонили к дереву, чтобы я умер, и растерзанный<br>Хищными зверями, окружившими меня, я лишился чувств:<br>Неужели у тебя нет раны?</strong></p>\\n  <p class=\\\"poem\\\"><strong>Нет раны? Нет шрама?<br>Да, слуга будет таким же, как господин,<br>И пронзены стопы тех, кто следует за Мной;<br>Но твои целы. Разве мог далеко зайти тот,<br>У кого нет раны? Нет шрама?</strong></p>\\n  <p><strong>Эми Кармайкл</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 1396,
+    "content_evidence_truncated": false,
+    "content_sha256": "dea7ff75a7fc9c5fec9b1bcd30c3e8e92947d40d37592db48c5b197410468020",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 341,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1078,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1075,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1419
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

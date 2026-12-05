@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f3a837d8-955d-4633-9336-ca91928a68aa",
+    "response_id": "chatcmpl-ErUcFUgSuil7NG16ZpVfauMcTEBMj",
+    "usage": {
+      "completion_tokens": 303,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1078,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1075,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1381
+    }
+  },
+  "received_at": "2026-12-05T04:52:11+00:00",
+  "result": {
+    "html": "<article data-article-id=\"663da224-39d7-4c13-8154-e155dc2aaffc\">\n  <p class=\"poem\"><strong>Non hai cicatrici?<br>Nessuna cicatrice nascosta sul piede, sul fianco o sulla mano?<br>Ti sento cantare come potente sulla terra,<br>Li sento salutare la tua fulgida stella nascente:<br>Non hai cicatrici?</strong></p>\n  <p class=\"poem\"><strong>Non hai ferite?<br>Eppure, io fui ferito dagli arcieri, sfinito.<br>Mi appoggiai all’albero per morire, e lacerato<br>Dalle bestie voraci che mi circondavano, svenni:<br>Non hai ferite?</strong></p>\n  <p class=\"poem\"><strong>Nessuna ferita? Nessuna cicatrice?<br>Sì, il servo sarà come il padrone,<br>E trafitti sono i piedi di chi mi segue;<br>Ma i tuoi sono integri. Può aver seguito a lungo<br>Chi non ha ferite? Nessuna cicatrice?</strong></p>\n  <p><strong>Amy Carmichael</strong></p>\n</article>",
+    "section": null,
+    "subtitle": null,
+    "title": null
+  }
+}

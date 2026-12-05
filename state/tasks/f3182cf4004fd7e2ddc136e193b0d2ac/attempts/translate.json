@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:52:38+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"388a13e3-6075-4bdd-8dda-1304b5ee92c4\\\">\\n  <p class=\\\"poem\\\"><strong>אלוהים, באוזנינו שמענו, אבותינו סיפרו לנו,<br>\\nאיזה מעשה עשית בימיהם, בימי קדם.<br>\\nאיך גירשת בידך עמים נוכרים ונטעת אותם;<br>\\nאיך הִכְאבת לעמים והשלכת אותם.<br>\\nכי לא בחרבם ירשו את הארץ,<br>\\nוגם זרועם לא הושיעה להם; אלא ימינך וזרועך,<br>\\nואור פניך, כי חפצת בהם.<br>\\nאתה מלכי, אלוהים; צווה על ישועות ליעקב.<br>\\nבעזרתך נכריע את אויבינו;<br>\\nבשמך נרמוס את הקמים עלינו.<br>\\nכי לא אבטח בקשתי, וחרבי לא תושיעני.<br>\\nאלא אתה הושעת אותנו מאויבינו,<br>\\nוהבשת את שונאינו.<br>\\nבאלוהים נתהלל כל היום,<br>\\nונודה לשמך לעולם.<br>\\nסֶלָה.</strong></p>\\n  <p><strong>תהילים מ״ד:1–8.</strong></p>\\n  <figure><img src=\\\"/images/articles/388a13e3-6075-4bdd-8dda-1304b5ee92c4-1.jpg\\\" alt=\\\"אור השקיעה מאיר את העננים\\\"></figure>\\n</article>\\n\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 1277,
+    "content_evidence_truncated": false,
+    "content_sha256": "b768fa0d02ed01a55fc507431d95731e5295ee3058daa52c20646dfedc7d4df8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 532,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 127,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1177,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1174,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1709
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

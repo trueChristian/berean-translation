@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "eb6085b3-6f27-4237-a1c7-f262b8663ec6",
+    "response_id": "chatcmpl-ErUcDLhn2dCqOkZC7ZJBm00YijvET",
+    "usage": {
+      "completion_tokens": 641,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 336,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1087,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1084,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1728
+    }
+  },
+  "received_at": "2026-12-05T04:52:40+00:00",
+  "result": {
+    "html": "<article data-article-id=\"663da224-39d7-4c13-8154-e155dc2aaffc\">\n  <p class=\"poem\"><strong>Tu não tens cicatriz?<br>Nenhuma cicatriz oculta no pé, ou no lado, ou na mão?<br>Ouço-te cantar como poderoso na terra,<br>Ouço-os saudar tua brilhante estrela ascendente:<br>Tu não tens cicatriz?</strong></p>\n  <p class=\"poem\"><strong>Tu não tens ferida?<br>Ainda assim, fui ferido pelos arqueiros, exausto.<br>Encostaram-me à árvore para morrer, e, dilacerado<br>Por bestas vorazes que me cercavam, desfaleci:<br>Tu não tens ferida?</strong></p>\n  <p class=\"poem\"><strong>Nenhuma ferida? Nenhuma cicatriz?<br>Sim, como o mestre, assim será o servo,<br>E perfurados são os pés que Me seguem;<br>Mas os teus estão intactos. Poderá ter seguido longe<br>Aquele que não tem ferida? Nenhuma cicatriz?</strong></p>\n  <p><strong>Amy Carmichael</strong></p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": null
+  }
+}

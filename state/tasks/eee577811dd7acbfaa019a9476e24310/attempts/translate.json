@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:52:37+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"663da224-39d7-4c13-8154-e155dc2aaffc\\\">\\n  <p class=\\\"poem\\\"><strong>Je, huna kovu?<br>Hakuna kovu lililofichika mguuni, ubavuni, au mkononi?<br>Nakusikia ukiimbwa kuwa hodari nchini,<br>Nawasikia wakilisifu nyota yako ing’aayo inayochomoza:<br>Je, huna kovu?</strong></p>\\n  <p class=\\\"poem\\\"><strong>Je, huna jeraha?<br>Hata hivyo, nilijeruhiwa na wapiga mishale, nikiwa nimeishiwa nguvu.<br>Waliniegemeza kwenye mti nife, nami nikararuliwa<br>Na wanyama wakali walionizunguka, nikazimia:<br>Je, huna jeraha?</strong></p>\\n  <p class=\\\"poem\\\"><strong>Hakuna jeraha? Hakuna kovu?<br>Naam, mtumishi atakuwa kama bwana wake,<br>Na miguu ya wale wanaonifuata imetobolewa;<br>Lakini yako ni mizima. Je, angefuata kwa muda mrefu<br>Yule asiye na jeraha? Asiye na kovu?</strong></p>\\n  <p><strong>Amy Carmichael</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 917,
+    "content_evidence_truncated": false,
+    "content_sha256": "2bede08cb020ab01563583568a21c154d0525a75eaaf6f079311ffeadbed27f7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 520,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 180,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1081,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1078,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1601
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

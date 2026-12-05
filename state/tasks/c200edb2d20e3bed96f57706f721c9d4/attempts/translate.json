@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:52:24+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"388a13e3-6075-4bdd-8dda-1304b5ee92c4\\\">\\n  <p class=\\\"poem\\\"><strong>Kami telah mendengar dengan telinga kami, ya Allah, nenek moyang kami telah menceritakan kepada kami,<br>\\npekerjaan yang Kaulakukan pada zaman mereka, pada zaman dahulu.<br>\\nBetapa Engkau menghalau bangsa-bangsa dengan tangan-Mu dan menanamkan mereka;<br>\\nbetapa Engkau menindas bangsa-bangsa itu dan mengusir mereka.<br>\\nSebab mereka tidak memperoleh negeri itu dengan pedang mereka sendiri,<br>\\ndan lengan mereka sendiri pun tidak menyelamatkan mereka: melainkan tangan kanan-Mu dan lengan-Mu,<br>\\ndan cahaya wajah-Mu, sebab Engkau berkenan kepada mereka.<br>\\nEngkaulah Rajaku, ya Allah: perintahkanlah keselamatan bagi Yakub.<br>\\nDengan pertolongan-Mu kami akan mengalahkan musuh-musuh kami:<br>\\ndengan nama-Mu kami akan menginjak-injak mereka yang bangkit melawan kami.<br>\\nSebab aku tidak akan percaya kepada busurku, dan pedangku pun tidak akan menyelamatkanku.<br>\\nNamun Engkau telah menyelamatkan kami dari musuh-musuh kami,<br>\\ndan telah mempermalukan mereka yang membenci kami.<br>\\nDi dalam Allah kami bermegah sepanjang hari,<br>\\ndan memuji nama-Mu untuk selama-lamanya.<br>\\nSela.</strong></p>\\n  <p><strong>Mazmur 44:1-8.</strong></p>\\n  <figure><img src=\\\"/images/articles/388a13e3-6075-4bdd-8dda-1304b5ee92c4-1.jpg\\\" alt=\\\"Cahaya matahari terbenam menerangi awan\\\"></figure>\\n</article>\\n\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 1470,
+    "content_evidence_truncated": false,
+    "content_sha256": "06b30236f42e876bf5990b84d48ce162893299d8d3ddcdbf1c2aef9e5989319e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 722,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 261,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1173,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1170,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1895
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:52:15+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"3ffcb3c6-d608-4d9a-8efb-bf25a3652040\\\">\\n  <p class=\\\"poem\\\">Vergesst euer Erbe nicht,<br>\\n  ihr Christen von heute,<br>\\n  denn viele andere kämpften und weinten,<br>\\n  während sie diesen Weg gingen;<br>\\n  sie fürchteten und liebten, sie lebten und starben<br>\\n  für die Liebe des Allmächtigen.<br>\\n  Sie ebneten die Pfade, auf denen wir jetzt gehen,<br>\\n  und führten uns nach oben.</p>\\n  <p class=\\\"poem\\\">In den Tagen des alten Rom<br>\\n  verbreiteten die Apostel die Nachricht<br>\\n  von endloser Liebe für alle,<br>\\n  seien sie Griechen oder Juden;<br>\\n  sie scharten sich um das Kreuz Christi<br>\\n  und wichen nicht zurück und fürchteten sich nicht.<br>\\n  Sie entzündeten die Fackel, die wir jetzt tragen,<br>\\n  hell und klar brennend.</p>\\n  <p class=\\\"poem\\\">Durch die „Dunklen Zeitalter“ zogen sie weiter,<br>\\n  ein kleiner und schwacher Rest.<br>\\n  Die „Kirche“ kämpfte hart gegen jene,<br>\\n  die zu Jesu Füßen saßen;<br>\\n  sie glaubten an die überragende Liebe Christi<br>\\n  und vertrauten auf seinen Plan.<br>\\n  Die Pforten der Hölle überwältigten sie nicht –<br>\\n  Gott hielt sie in seiner Hand.</p>\\n  <p class=\\\"poem\\\">Als die Feuer der Reformation brannten<br>\\n  und viele das Licht sahen,<br>\\n  als in Europas Ebenen<br>\\n  der Aufruhr zwischen Unrecht und Recht tobte,<br>\\n  da folgten Hunderte Christus, ihrem König,<br>\\n  durch Feuer und Schwert.<br>\\n  Selbst angesichts des Todes<br>\\n  wollten sie den Herrn nicht verleugnen.</p>\\n  <p class=\\\"poem\\\">Das Kreuz und Banner des Lammes<br>\\n  haben im Lauf der Jahre triumphiert.<br>\\n  Die Segnungen, die wir heute genießen,<br>\\n  wurden mit Blut und Tränen gesät.<br>\\n  Vergesst also euer Erbe nicht,<br>\\n  ihr Nachfolger des Weges –<br>\\n  viele andere starben für Schätze,<br>\\n  die heute uns gehören.</p>\\n  <p class=\\\"author-signoff\\\"><em>—Claudia Esh</em></p>\\n  <p class=\\\"author-note\\\">(Claudia ist die Tochter von Dave Esh, dem Autor des Artikels über Michael Sattler.)</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Das Erbe der Treuen\"}",
+    "content_bytes": 2134,
+    "content_evidence_truncated": false,
+    "content_sha256": "0e8eca82b30f1806b9c1b40685fef86e2529f1eacfb4bebea300aad6972c4add",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 666,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1405,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1402,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2071
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

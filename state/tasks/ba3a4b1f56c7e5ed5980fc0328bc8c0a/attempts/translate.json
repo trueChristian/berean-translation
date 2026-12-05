@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:52:22+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"663da224-39d7-4c13-8154-e155dc2aaffc\\\">\\n  <p class=\\\"poem\\\"><strong>তোমার কি কোনো ক্ষতচিহ্ন নেই?<br>পায়ে, পাশে কিংবা হাতে কোনো গোপন ক্ষতচিহ্ন নেই?<br>দেশজুড়ে তোমার মহিমার গান শুনি,<br>তোমার উজ্জ্বল ঊর্ধ্বগামী নক্ষত্রকে বন্দনা করতে শুনি:<br>তোমার কি কোনো ক্ষতচিহ্ন নেই?</strong></p>\\n  <p class=\\\"poem\\\"><strong>তোমার কি কোনো ক্ষত নেই?<br>অথচ, তীরন্দাজদের আঘাতে আমি ক্ষতবিক্ষত, নিঃশেষিত।<br>মৃত্যুর জন্য গাছের গায়ে ঠেস দিয়ে রেখেছিল তারা, আর<br>আমাকে ঘিরে থাকা হিংস্র পশুদের আক্রমণে ছিন্নভিন্ন হয়ে আমি অচেতন হলাম:<br>তোমার কি কোনো ক্ষত নেই?</strong></p>\\n  <p class=\\\"poem\\\"><strong>কোনো ক্ষত নেই? কোনো ক্ষতচিহ্ন নেই?<br>হ্যাঁ, প্রভু যেমন, ভৃত্যও তেমন হবে,<br>আর যারা আমাকে অনুসরণ করে, তাদের পা বিদ্ধ;<br>কিন্তু তোমার পা অক্ষত। যার কোনো ক্ষত নেই, কোনো ক্ষতচিহ্ন নেই,<br>সে কি খুব দূর পর্যন্ত অনুসরণ করতে পারে?</strong></p>\\n  <p><strong>অ্যামি কারমাইকেল</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 1992,
+    "content_evidence_truncated": false,
+    "content_sha256": "fe725d2f8e4ee1cbc7f9af4d60bfdc986a79ce312501399a37d48c093a06bf70",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 558,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 158,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1083,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1080,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1641
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}
