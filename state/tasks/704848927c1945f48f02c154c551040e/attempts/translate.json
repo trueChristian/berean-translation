@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:57+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"251afbdd-4081-4d15-9688-7d72e9bb5e80\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/251afbdd-4081-4d15-9688-7d72e9bb5e80-1.jpg\\\" alt=\\\"草岸之间的溪流，远处可见树木和山丘\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">听着！我的灵魂！你能带来什么，<br>\\n  才能赢得你君王的喜悦？<br>\\n  我必日夜劳苦，竭力不懈，<br>\\n  总会找到蒙祂悦纳的办法。</p>\\n  <p class=\\\"poem\\\">我试图凭伟大的作为，赢得祂的喜悦，<br>\\n  然而一切努力都未能让我得益。<br>\\n  我挣扎、搏斗，终于叹息，<br>\\n  希望尽失，我向你呼求。</p>\\n  <p class=\\\"poem\\\">主啊，你看见我微弱的尝试，<br>\\n  我的踉跄、失败，以及绝望的呼喊。<br>\\n  我明白，凭我微小的力量，<br>\\n  永远不足以使我在你面前全然荣美。</p>\\n  <p class=\\\"poem\\\">“我宝贵的女儿，你难道不知道，<br>\\n  我的能力成就了何等奇妙的事？<br>\\n  你难道不愿全然安息在我里面？<br>\\n  因为在你里面动工，正是我的喜乐。”</p>\\n  <p class=\\\"poem\\\">是的，我愿将自己交托给你，<br>\\n  因我的努力已使我疲惫不堪；<br>\\n  啊，我所有的劳碌，全都徒然！<br>\\n  只让我的灵魂承受重压。</p>\\n  <p class=\\\"poem\\\">“安息吧，孩子，只要安息在我的看顾中，<br>\\n  我必使你成为无比美丽的样式。<br>\\n  我必照着我的形象塑造你、陶冶你、建立你，<br>\\n  只要你愿安息在我里面，静默不动。”</p>\\n  <p class=\\\"poem\\\">终于！一位公主，令人赞叹！<br>\\n  经炼净而珍贵，如同黄金；<br>\\n  然而世上一切财富都无法偿还，<br>\\n  上帝所造的这无价珍宝。</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"听着！我的灵魂！\"}",
+    "content_bytes": 1847,
+    "content_evidence_truncated": false,
+    "content_sha256": "cdab089dc0c6656e0b1165b0e95f3c1eba4267ea793bc297bb34cfbdbdeb770f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 753,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 68,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1364,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1361,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2117
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

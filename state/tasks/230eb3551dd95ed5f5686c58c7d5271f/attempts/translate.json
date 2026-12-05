@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:22+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"0058ff44-5979-4240-89d5-d9a0cab2c773\\\">\\n  <figure><img src=\\\"/images/articles/0058ff44-5979-4240-89d5-d9a0cab2c773-1.png\\\" alt=\\\"Аудиокассета\\\"></figure>\\n  <figure><img src=\\\"/images/articles/0058ff44-5979-4240-89d5-d9a0cab2c773-2.png\\\" alt=\\\"Обложка журнала The Remnant с изображением ягнёнка\\\"></figure>\\n  <p>И снова мы от всей души говорим нашим многочисленным сторонникам: «Большое спасибо!»</p>\\n  <p>Многие из вас откликнулись на заметку в январско-февральском выпуске, в которой мы сообщили о предстоящих расходах на заказ кассет «Благочестивый дом». Если вы помните, в прошлый раз заказ кассет «Благочестивый дом» привёл к дефициту в размере 40 000 долларов. Теперь мы купили эти кассеты; если вы обратите внимание на строку <em>Кассеты, альбомы, CD и наклейки</em>, то увидите, что эти расходы включены в указанную сумму. Также мы хотели бы обратить ваше внимание на <em>Остаток на конец периода</em>. Положительный остаток! Спасибо! Мы так признательны вам за поддержку.</p>\\n  <p>Итак, снова от имени всех сотрудников <em>Charity Gospel Tape Ministry</em> и <em>The Heartbeat of The Remnant</em> мы говорим: «БОЛЬШОЕ СПАСИБО!»</p>\\n  <table>\\n    <tbody>\\n      <tr><th>01/01/04 Остаток на начало периода</th><td><strong>$48,924.21</strong></td></tr>\\n      <tr><th colspan=\\\"2\\\">Поступления</th></tr>\\n      <tr><td>Пожертвования на кассетное служение</td><td>$70,817.92</td></tr>\\n      <tr><td>Пожертвования на подписку на The Remnant</td><td>$5,272.85</td></tr>\\n      <tr><th>Всего поступлений</th><td><strong>$76,090.77</strong></td></tr>\\n      <tr><th colspan=\\\"2\\\">Расходы</th></tr>\\n      <tr><td>UPS и почтовые расходы</td><td>$9,221.01</td></tr>\\n      <tr><td>Кассеты, альбомы, CD и наклейки</td><td>$77,962.77</td></tr>\\n      <tr><td>Покупка оборудования и программного обеспечения</td><td>$1,215.34</td></tr>\\n      <tr><td>Обслуживание и ремонт оборудования</td><td>$1,409.58</td></tr>\\n      <tr><td>Почтовые и офисные принадлежности</td><td>$2,315.61</td></tr>\\n      <tr><td>Аренда</td><td>$1,800.00</td></tr>\\n      <tr><td>Телефон</td><td>$1,090.57</td></tr>\\n      <tr><td>Разработка и обслуживание веб-сайта</td><td>$353.06</td></tr>\\n      <tr><td>Прочие расходы</td><td>$1,039.59</td></tr>\\n      <tr><td>Расходы на оплату труда</td><td>$13,400.01</td></tr>\\n      <tr><td>Книги и каталоги</td><td>$2,694.83</td></tr>\\n      <tr><td>Издание и рассылка журнала The Remnant</td><td>$10,915.37</td></tr>\\n      <tr><th>Всего расходов</th><td><strong>$123,417.74</strong></td></tr>\\n      <tr><th>03/31/04 Остаток на конец периода</th><td><strong>$1,597.24</strong></td></tr>\\n    </tbody>\\n  </table>\\n</article>\\n\",\"section\":null,\"subtitle\":\"Финансовый отчёт за январь–март 2004 года\",\"title\":\"Charity Gospel Tape Ministry и The Heartbeat of The Remnant\"}",
+    "content_bytes": 3891,
+    "content_evidence_truncated": false,
+    "content_sha256": "bdac56a4037012e8a8ef18fe73328047683e5a7a991f4a8614ff2b4fba52eeac",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1046,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1716,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1713,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2762
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

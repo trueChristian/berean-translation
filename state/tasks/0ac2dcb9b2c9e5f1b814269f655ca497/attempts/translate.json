@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:10+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a3b8ac83-47f6-4fb5-b9df-ad8696077a05\\\">\\n  <p>كانت لديّ مشكلة مع المخدرات عندما كنت يافعًا ومراهقًا.</p>\\n  <p>كانوا يجرّونني إلى الكنيسة صباح الأحد. وكانوا يجرّونني إلى الكنيسة مساء الأحد. وكانوا يجرّونني إلى الكنيسة مساء الأربعاء. وكانوا يجرّونني إلى مدرسة الأحد كل أسبوع. وكانوا يجرّونني إلى مدرسة الكتاب المقدس الصيفية.</p>\\n  <p>كانوا يجرّونني إلى مذبح العائلة لقراءة الكتاب المقدس والصلاة. وكانوا أيضًا يجرّونني إلى كوخ العقاب عندما أعصي والديّ.</p>\\n  <p>ما زالت تلك المخدرات تسري في عروقي، وهي تؤثر في سلوكي في كل ما أفعله وأقوله وأفكر فيه. إنها أقوى من الكوكايين والكراك والهيروين.</p>\\n  <p>لو ابتُلي أطفالنا بمشكلة المخدرات هذه، لكان العالم بالتأكيد مكانًا أفضل.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"مشكلة المخدرات\"}",
+    "content_bytes": 1281,
+    "content_evidence_truncated": false,
+    "content_sha256": "1fd9abd330b35f5393c86d89ea577c991c93c4f60faac1686fcb4d1712ad2ada",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 297,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1028,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 1025
+      },
+      "total_tokens": 1325
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

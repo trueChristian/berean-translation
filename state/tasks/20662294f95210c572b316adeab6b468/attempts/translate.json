@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:20+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"da69b76d-a7fe-4454-92f6-50b72a863990\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/da69b76d-a7fe-4454-92f6-50b72a863990-1.png\\\" alt=\\\"\\\">\\n  </figure>\\n  <blockquote>\\n    <p>«Det er ikke kritikeren som teller,<br>\\n    heller ikke mannen som peker på hvordan<br>\\n    den sterke mannen snublet,<br>\\n    eller hvor den som utfører gjerninger<br>\\n    kunne ha gjort det bedre.</p>\\n    <p>Æren tilhører mannen<br>\\n    som faktisk befinner seg på arenaen –<br>\\n    han hvis ansikt er skjemmet<br>\\n    av støv og svette og blod;<br>\\n    som kjemper tappert –<br>\\n    som feiler og kommer til kort igjen<br>\\n    og igjen –<br>\\n    som kjenner den store begeistringen,<br>\\n    den store hengivenheten,<br>\\n    og gir alt av seg selv for en<br>\\n    verdig sak;</p>\\n    <p>Som i beste fall kjenner slutten på<br>\\n    triumfen ved store prestasjoner,<br>\\n    og som i verste fall, hvis han mislykkes,<br>\\n    i det minste mislykkes mens han gjør noe stort,<br>\\n    slik at hans plass aldri skal være<br>\\n    blant de kalde og engstelige sjelene<br>\\n    som verken kjenner seier eller<br>\\n    nederlag!»</p>\\n  </blockquote>\\n  <p>~Theodore Roosevelt</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Det er ikke kritikeren som teller\"}",
+    "content_bytes": 1311,
+    "content_evidence_truncated": false,
+    "content_sha256": "f0cf693c9abf925e245c4519f67d73f26e77e02b307b11a90fdb18496cb8394e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 674,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 239,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1206,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1203,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1880
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

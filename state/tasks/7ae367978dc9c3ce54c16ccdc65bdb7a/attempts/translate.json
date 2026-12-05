@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:05:02+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"6c54330e-c4e3-4ce1-a4ad-e1a016caa68b\\\">\\n  <p>Auf dem Titelbild dieser Ausgabe des Remnant ist ein Riese zu sehen. Kannst du ihn finden? Wie wir die Riesen in unserem christlichen Leben betrachten, entscheidet über unsere Siege und Niederlagen. Das war in der Geschichte Israels so und gilt auch heute noch für uns, dreitausend Jahre später. Der Psalmist David war ein „Riesentöter“. Er hatte eine geheiligte Sicht auf die Riesen in seinem Leben. Wie siehst du die, die in deinem Leben sind?</p>\\n  <p>Manche Christen sehen die Riesen nicht einmal, obwohl sie hoch aufragen und über ihnen thronen.<br>\\n  Manche Christen sehen sie und zittern und verstecken sich wie Saul und seine Männer zwischen den Felsen.<br>\\n  Manche Christen sehen sie viel größer, als sie wirklich sind: „In ihren Augen sind wir wie Heuschrecken.“<br>\\n  Manche Christen betrachten sie wie Kaleb: „Sie sind unser Brot.“<br>\\n  Manche Christen sehen sie tot auf dem Schlachtfeld liegen: „Keine Angst.“</p>\\n  <p>Das Bild auf dem Titel dieser Ausgabe des Remnant hat für mich eine ganz besondere Bedeutung. Es hängt an der Wand meines Büros bei Charity, wo viele Riesen gefallen sind. Ich muss zugeben, dass ich die Riesen nicht immer richtig betrachtet habe. Manchmal habe ich mich geduckt, wenn ich einen Riesen betrachtete, der das Leben eines Menschen zerstörte. Das Bild ist ein Geschenk einer lieben Frau, die es an ihrer Wand hängen hatte. Ich machte den Fehler, zu sagen, wie sehr mir die Botschaft des Bildes gefiel. Sie schenkte es mir und ließ mich kein „Nein“ sagen. Ich weiß nicht, wer der Künstler ist. Falls es jemand weiß, sagt mir bitte Bescheid. Wir möchten ihm Anerkennung für seine von Gott gegebene Gabe zollen. <em>-Bruder Denny</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Siehst du den Riesen auf dem Titelbild?\"}",
+    "content_bytes": 1904,
+    "content_evidence_truncated": false,
+    "content_sha256": "77bc0038a7b7ba25fa21b04629e8fe99199fc428c9852993b0e1a4884250b79d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 487,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1248,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1245,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1735
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

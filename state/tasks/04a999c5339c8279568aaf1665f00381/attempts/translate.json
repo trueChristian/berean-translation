@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:06+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"251afbdd-4081-4d15-9688-7d72e9bb5e80\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/251afbdd-4081-4d15-9688-7d72e9bb5e80-1.jpg\\\" alt=\\\"풀로 덮인 둑 사이로 흐르는 개울, 그 너머로 보이는 나무와 언덕\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">들으라! 내 영혼아! 무엇을 가져가야<br>\\n  왕이신 주님의 인정을 얻을 수 있을까?<br>\\n  밤낮으로 수고하고 애쓰면<br>\\n  분명 어떻게든 주님의 은총을 얻으리라.</p>\\n  <p class=\\\"poem\\\">큰일을 이루어 주님의 은총을 얻으려 애썼지만<br>\\n  내 모든 시도는 아무런 보탬이 되지 않았네.<br>\\n  몸부림치고 씨름하다 마침내 한숨을 쉬며,<br>\\n  모든 희망을 잃고 주님께 부르짖네.</p>\\n  <p class=\\\"poem\\\">주님, 주님은 보셨나이다, 나의 연약한 노력과<br>\\n  비틀거림과 실패와 절망의 부르짖음을.<br>\\n  나의 보잘것없는 힘으로는 결코<br>\\n  주님을 위해 온전히 영광스러워질 수 없음을 아나이다.</p>\\n  <p class=\\\"poem\\\">“오, 귀한 딸아, 너는 알지 못하느냐,<br>\\n  내 권능이 얼마나 놀라운 일을 이루었는지?<br>\\n  나를 온전히 의지하며 쉬려 하지 않느냐?<br>\\n  네 안에서 일하는 것이 나의 기쁨이니라.”</p>\\n  <p class=\\\"poem\\\">그러하오니, 주님께 나 자신을 맡기리이다.<br>\\n  애쓴 일들로 나는 지쳤나이다.<br>\\n  오, 그 모든 수고는 헛되었고<br>\\n  내 영혼에 큰 고통만 안겨 주었나이다.</p>\\n  <p class=\\\"poem\\\">“아이야, 내 돌봄 안에서 그저 쉬어라.<br>\\n  내가 너를 더없이 아름답게 빚으리라.<br>\\n  내 형상을 따라 너를 다듬고 빚어 세우리니,<br>\\n  내 안에서 쉬며 잠잠히 있기만 하여라.”</p>\\n  <p class=\\\"poem\\\">마침내! 바라볼 만한 공주로다!<br>\\n  정련되어 귀하니, 금과 같구나.<br>\\n  그러나 세상의 모든 재물로도 갚을 수 없으리,<br>\\n  하나님께서 빚으신 더없이 귀한 보화를.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"들으라! 내 영혼아!\"}",
+    "content_bytes": 2159,
+    "content_evidence_truncated": false,
+    "content_sha256": "2fe37d22409023056b6f9c9404204b5e6da1dbff9c243fc219edf6b9de627b4e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 804,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 79,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1358,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1355,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2162
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:14+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a3b8ac83-47f6-4fb5-b9df-ad8696077a05\\\">\\n  <p>Da giovane e adolescente avevo un problema di droga.</p>\\n  <p>La domenica mattina mi trascinavano in chiesa. La domenica sera mi trascinavano in chiesa. Il mercoledì sera mi trascinavano in chiesa. Ogni settimana mi trascinavano alla Scuola domenicale. Mi trascinavano alla Scuola biblica estiva.</p>\\n  <p>Mi trascinavano all’altare di famiglia per leggere la Bibbia e pregare. Mi trascinavano anche nella legnaia quando disobbedivo ai miei genitori.</p>\\n  <p>Quelle droghe sono ancora nelle mie vene. E influenzano il mio comportamento in tutto ciò che faccio, dico e penso. Sono più forti della cocaina, del crack o dell’eroina.</p>\\n  <p>Se i nostri figli avessero questo problema di droga, il mondo sarebbe certamente un posto migliore.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"PROBLEMA DI DROGA\"}",
+    "content_bytes": 911,
+    "content_evidence_truncated": false,
+    "content_sha256": "a402543bc61a0afdf30ee04849ddf031f6e13b0919f1be3443d9178a4b2ed2f6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 277,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1023,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1300
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

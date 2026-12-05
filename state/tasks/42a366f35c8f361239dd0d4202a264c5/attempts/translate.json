@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:36+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a3b8ac83-47f6-4fb5-b9df-ad8696077a05\\\">\\n  <p>Eu tinha um problema com drogas quando era criança e adolescente.</p>\\n  <p>Eu era levado à força à igreja no domingo de manhã. Eu era levado à força à igreja no domingo à noite. Eu era levado à força à igreja na quarta-feira à noite. Eu era levado à força à Escola Dominical todas as semanas. Eu era levado à força à Escola Bíblica de Férias.</p>\\n  <p>Eu era levado à força ao altar da família para ler a Bíblia e orar. Também era levado à força ao galpão de lenha quando desobedecia aos meus pais.</p>\\n  <p>Essas drogas ainda estão nas minhas veias. E afetam o meu comportamento em tudo o que faço, digo e penso. São mais fortes do que a cocaína, o crack ou a heroína.</p>\\n  <p>Se os nossos filhos tivessem esse problema com drogas, o mundo certamente seria um lugar melhor.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"PROBLEMA COM DROGAS\"}",
+    "content_bytes": 976,
+    "content_evidence_truncated": false,
+    "content_sha256": "b2a8e2b1f0ec589fb422601d62dacb39c359c174178f31392e6bb59d2ebcef62",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 559,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 278,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1032,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1029,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1591
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

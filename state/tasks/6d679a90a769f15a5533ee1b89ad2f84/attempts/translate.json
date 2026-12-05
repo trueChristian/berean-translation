@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:56+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"095ed998-d5e3-49fb-a63f-a2e4c434c1aa\\\">\\n  <div class=\\\"poem\\\">\\n    <p>Suchst du nur in Herzensnot,<br>\\n    wenn Verwirrung dich umtost,<br>\\n    wirklich Zuflucht in den Armen deines Heilands<br>\\n    und wendest ihm deinen Willen zu?</p>\\n\\n    <p>Suchst du nur in der Dunkelheit,<br>\\n    wenn du deinen Weg nicht siehst;<br>\\n    oder wenn man dich nach etwas fragt, das du nicht weißt,<br>\\n    denkst du dann daran, innezuhalten und zu beten?</p>\\n\\n    <p>Suchst du nur dann,<br>\\n    wenn du die Macht des Bösen<br>\\n    rings um dich versammelt spürst,<br>\\n    seinen Schutz,<br>\\n    um in seinen Armen geborgen zu sein?</p>\\n\\n    <p>O, törichtes Herz von mir!<br>\\n    Wie kannst du ihn deinen besten Freund nennen,<br>\\n    wenn du dich nur in deinen Prüfungen<br>\\n    auf ihn verlässt?</p>\\n\\n    <p>Auch in guten Zeiten brauchst du ihn,<br>\\n    vielleicht noch dringender;<br>\\n    denn wenn du den Weg vor dir zu erkennen glaubst,<br>\\n    vergisst du leichter, ihn zu suchen.</p>\\n\\n    <p>Selbst wenn du versäumst, ihn zu hören,<br>\\n    wenn du es versäumst, an seiner Seite zu bleiben,<br>\\n    wird er dich hören, wenn du zu ihm rufst<br>\\n    und ihm deine Sorgen anvertraust.</p>\\n\\n    <p>Doch wie viel besser wäre es,<br>\\n    sein Angesicht ernstlich zu suchen,<br>\\n    in den ruhigeren Zeiten des Lebens ebenso sehr<br>\\n    wie in den stürmischeren!</p>\\n\\n    <p>Ihn zu suchen und nach ihm zu forschen, an seiner Seite zu bleiben,<br>\\n    Freude und Kummer zu teilen,<br>\\n    das Ungewisse in seine Hände zu legen – er wird an deiner Seite sein,<br>\\n    was auch immer der morgige Tag bringen mag.</p>\\n\\n    <p class=\\\"byline\\\"><em>– von Katie Good</em></p>\\n  </div>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Nur in der Dunkelheit\"}",
+    "content_bytes": 1838,
+    "content_evidence_truncated": false,
+    "content_sha256": "a73e7c1f4a9a348e1e958b2b6017808c7de01317cfb774265e03a638c2d0644c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 755,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 173,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1307,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1304,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2062
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

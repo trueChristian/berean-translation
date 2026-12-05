@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:27+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"4555de9e-2f32-4ab5-acc9-fe0e8394101f\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/4555de9e-2f32-4ab5-acc9-fe0e8394101f-1.jpg\\\" alt=\\\"অন্ধকার, মেঘাচ্ছন্ন আকাশের উজ্জ্বল আলোর নিচে পাথুরে তটের ওপর বিদ্যুৎ চমকাচ্ছে\\\">\\n  </figure>\\n  <blockquote>\\n    <p>তিনি আকাশমণ্ডল নত করলেন এবং নেমে এলেন; তাঁর পায়ের নিচে ছিল ঘন অন্ধকার। তিনি এক করূবের ওপর আরোহণ করে উড়ে গেলেন; বাতাসের ডানায় তাঁকে দেখা গেল। তিনি নিজের চারদিকে অন্ধকারকে তাঁবুর মতো করলেন, জলরাশি ও আকাশের ঘন মেঘকে। তাঁর সম্মুখের দীপ্তিতে আগুনের অঙ্গার জ্বলে উঠল। সদাপ্রভু স্বর্গ থেকে বজ্রধ্বনি করলেন, পরাৎপর তাঁর স্বর উচ্চারণ করলেন।</p>\\n  </blockquote>\\n  <p>২ শমূয়েল ২২:১০-১৪</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"প্রভুর কণ্ঠস্বর\"}",
+    "content_bytes": 1487,
+    "content_evidence_truncated": false,
+    "content_sha256": "5e37ffca41fdbbab8347dc139afc845e08631a319f9b7bfb692d1b2e3f086e32",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 569,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 239,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1049,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1046,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1618
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

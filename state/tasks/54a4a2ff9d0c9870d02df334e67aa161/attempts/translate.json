@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:44+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"095ed998-d5e3-49fb-a63f-a2e4c434c1aa\\\">\\n  <div class=\\\"poem\\\">\\n    <p>Será só na dor do coração partido,<br>\\n    Quando a confusão ao meu redor se agita,<br>\\n    Que busco de verdade os braços do meu Salvador<br>\\n    E a Ele volto minha vontade?</p>\\n\\n    <p>Será só na escuridão,<br>\\n    Quando não consigo enxergar meu caminho;<br>\\n    Ou quando me perguntam algo que não sei<br>\\n    Que penso em parar e orar?</p>\\n\\n    <p>Será só quando sinto<br>\\n    A força do mal reunida ao meu redor,<br>\\n    Que busco Sua proteção;<br>\\n    Para encontrar abrigo em Seus braços?</p>\\n\\n    <p>Ó, coração tolo que é meu!<br>\\n    Como pode chamá-Lo de seu melhor amigo<br>\\n    Se é somente nas provações<br>\\n    Que você dependerá Dele?</p>\\n\\n    <p>Nos bons momentos também, você precisa Dele,<br>\\n    Talvez ainda mais desesperadamente;<br>\\n    Pois é mais fácil esquecer de buscá-Lo<br>\\n    Quando você pensa estar enxergando o caminho.</p>\\n\\n    <p>Mesmo quando você não consegue ouvi-Lo,<br>\\n    Quando não consegue permanecer ao Seu lado,<br>\\n    Ele o ouvirá quando você clamar a Ele<br>\\n    E entregar a Ele suas preocupações.</p>\\n\\n    <p>Mas quanto melhor seria<br>\\n    Buscar sinceramente a Sua face<br>\\n    Tanto nos momentos mais tranquilos da vida<br>\\n    Quanto nos mais difíceis!</p>\\n\\n    <p>Buscar e procurar, permanecer ao Seu lado,<br>\\n    Compartilhar a alegria e a tristeza,<br>\\n    O desconhecido em Suas mãos; Ele estará ao seu lado<br>\\n    Para o que quer que o amanhã traga.</p>\\n\\n    <p class=\\\"byline\\\"><em>–por Katie Good</em></p>\\n  </div>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Só na escuridão\"}",
+    "content_bytes": 1748,
+    "content_evidence_truncated": false,
+    "content_sha256": "9344b78f9ae1333d894ce8eea6f7e2bbd8a085716d827ad9f37613de0fc5ace4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 733,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 211,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1316,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1313,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2049
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -5,10 +5,31 @@
   "autonomous_recovery": false,
   "base_html_sha256": "5aa249c7805f61948c32853c763aa56638f7391a9d62975834e0eee300a5df52",
   "base_metadata_sha256": "a8f23a0e0ad56eed2bb9e0691f1333dfc6fad1167a9f09bea87ed24deed8b1db",
-  "batch": "60ac66d3e40443dbb3fe0d26aff62170",
   "campaign": "auto-9d412ecd7998a82ceaa03c46cebfa8a13b644683b2dc7e3e85f07f36c42182ea",
   "created_at": "2026-12-04T12:39:31+00:00",
-  "events": [],
+  "events": [
+    {
+      "model": "gpt-6-luna",
+      "stage": "translate",
+      "usage": {
+        "completion_tokens": 541,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1307,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1304,
+          "cached_tokens": 0
+        },
+        "total_tokens": 1848
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
   "findings": [],
   "id": "67827d7c9a127ac04db5138eaa5f80dd",
   "issue_id": "ce5b62a6-87cb-57ad-8488-aacc67d06b00",
@@ -102,7 +123,7 @@
   "review_attempts": 0,
   "review_model": "gpt-6-luna",
   "source_snapshot": "state/sources/c434e773b43ec325ea05525675932b0964615a28aaf9ae2249906b1d27bb75fa.json",
-  "stage": "translate",
+  "stage": "review1",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -116,8 +137,8 @@
     "total_reserved_usd": 0.086099,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "705372f522f7317e2d009d2aaa9998e4d73cb36568790be910c48675e591d5e6",
-  "translation_model_actual": null
+  "translation_model_actual": "gpt-6-luna"
 }

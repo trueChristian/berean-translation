@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:43+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a3b8ac83-47f6-4fb5-b9df-ad8696077a05\\\">\\n  <p>Jeg hadde et narkotikaproblem da jeg var ung og tenåring.</p>\\n  <p>Jeg ble slept med til kirken søndag morgen. Jeg ble slept med til kirken søndag kveld. Jeg ble slept med til kirken onsdag kveld. Jeg ble slept med til søndagsskolen hver uke. Jeg ble slept med til bibelskolen i ferien.</p>\\n  <p>Jeg ble slept med til familiealteret for å lese Bibelen og be. Jeg ble også slept med til vedskjulet når jeg var ulydig mot foreldrene mine.</p>\\n  <p>Disse stoffene er fortsatt i blodet mitt. Og de påvirker oppførselen min i alt jeg gjør, sier og tenker. De er sterkere enn kokain, crack eller heroin.</p>\\n  <p>Hvis barna våre hadde dette narkotikaproblemet, ville verden helt sikkert vært et bedre sted.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"NARKOTIKAPROBLEM\"}",
+    "content_bytes": 876,
+    "content_evidence_truncated": false,
+    "content_sha256": "9520e5782a8e5722d5526d7f07127b6df2a54208df13a6bfbe901c974cc67998",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 271,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1035,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1032,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1306
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

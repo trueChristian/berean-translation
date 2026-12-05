@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:28+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a3b8ac83-47f6-4fb5-b9df-ad8696077a05\\\">\\n  <p>我年轻时、十几岁时曾有过毒品问题。</p>\\n  <p>星期天早上，我被人“拖”去教会。星期天晚上，我被人“拖”去教会。星期三晚上，我被人“拖”去教会。每个星期，我都被人“拖”去主日学。我还被人“拖”去参加假期圣经学校。</p>\\n  <p>我被人“拖”到家庭祭坛前读圣经、祷告。若我不听父母的话，他们也会把我“拖”到柴房去。</p>\\n  <p>那些“毒品”至今仍在我的血管里。它们影响着我所做、所说、所想的一切。它们比可卡因、快克可卡因或海洛因更强烈。</p>\\n  <p>如果我们的孩子也有这种毒品问题，世界肯定会变得更美好。</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"毒品问题\"}",
+    "content_bytes": 866,
+    "content_evidence_truncated": false,
+    "content_sha256": "20accfa30d2cc18bf01e58f7d436c4718b7019cf2a019da4f5fa47bcd68a3240",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 289,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1035,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 1032
+      },
+      "total_tokens": 1324
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

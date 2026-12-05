@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:38+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"f53bd262-dbd0-4792-9e75-7f3ccfa520d5\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/f53bd262-dbd0-4792-9e75-7f3ccfa520d5-1.jpg\\\" alt=\\\"Illustration einer Person, die in einer Hängematte unter Bäumen neben einem Haus ruht\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">Meine Seele findet keine Ruh,<br>Mein Herz drängt mich zur Tat,<br>Denn ich sah die Ketten der Sünde<br>Und schauderte vor ihrer Bitterkeit.</p>\\n  <p class=\\\"poem\\\">Gottes Gelübde über meinem Leben<br>Drängen jede Kraft und jeden Nerv.<br>Sein Ruf durchbohrte mich wie ein Messer;<br>Ihm allein will ich dienen!</p>\\n  <p class=\\\"poem\\\">Die Stimmen der Lieben, Freiheit und Ruhm<br>Sind alle seltsam verblasst;<br>Mein Herzenswunsch ist nun darauf aus,<br>Ihm ganz und gar zu folgen!</p>\\n  <p class=\\\"poem\\\">Er war ein Mann voller Schmerzen, voller Leid,<br>Nun folge ich seinen Spuren;<br>Darf ich eigennützige Erleichterung suchen,<br>Während er den Lauf vollendet hat?</p>\\n  <p class=\\\"poem\\\">Doch nein! Auch ich werde den Kampf kämpfen,<br>Den er für mich geplant hat!<br>Was immer das Rechte auch kosten mag,<br>Dies soll auch meine Aufgabe sein:</p>\\n  <p class=\\\"poem\\\">Von seiner wunderbaren Liebe zu erzählen,<br>Von dem freien Ruf zur Erlösung.<br>Und Menschen auf meinen Herrn dort oben hinzuweisen,<br>Der so viel für mich getan hat.</p>\\n  <p class=\\\"poem\\\">Du hältst es für ein Opfer,<br>Dieses sichere Land zu verlassen,<br>Auf so schöne Annehmlichkeiten zu verzichten<br>Und auf prächtige Häuser;</p>\\n  <p class=\\\"poem\\\">Doch ich denke an meinen Herrn,<br>Der seine Gottheit zurückließ,<br>Auf die Erde wurde sein Blut vergossen,<br>Er erkaufte die Erlösung umsonst.</p>\\n  <p class=\\\"poem\\\">So werde ich eines Tages in einem fernen Land<br>Meine sterbenden Augen erheben,<br>Auf Afrikas glühenden Sand blicken,<br>Mein Leben niederlegen – ein Geschenk.</p>\\n  <p class=\\\"poem\\\">Dann, wenn am goldenen Ufer des Himmels<br>Die Einheimischen seinen Lobpreis singen,<br>Wird mein Herz noch mehr vor Freude schwellen<br>Und dort Dank erheben!</p>\\n  <p><strong>-RLK-</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Keine Ruhe\"}",
+    "content_bytes": 2183,
+    "content_evidence_truncated": false,
+    "content_sha256": "0f685410f8b1cc19e1c4fb46a347784cd6e7c10421869621bed56458cecb63ef",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 657,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1397,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1394,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2054
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

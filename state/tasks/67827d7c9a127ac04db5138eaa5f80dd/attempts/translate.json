@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:52+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"095ed998-d5e3-49fb-a63f-a2e4c434c1aa\\\">\\n  <div class=\\\"poem\\\">\\n    <p>Is het alleen in het hartzeer,<br>\\n    wanneer verwarring om me heen woedt,<br>\\n    dat ik werkelijk de armen van mijn Heiland zoek<br>\\n    en mijn wil zich naar Hem keert?</p>\\n\\n    <p>Is het alleen in de duisternis,<br>\\n    wanneer ik mijn weg niet kan zien;<br>\\n    of wanneer mij iets wordt gevraagd wat ik niet weet,<br>\\n    dat ik eraan denk stil te staan en te bidden?</p>\\n\\n    <p>Is het alleen wanneer ik voel<br>\\n    hoe de macht van het kwaad zich om mij heen verzamelt,<br>\\n    dat ik Zijn bescherming zoek;<br>\\n    om in Zijn armen beschutting te vinden?</p>\\n\\n    <p>O, dwaas hart van mij!<br>\\n    Hoe kun je Hem je beste vriend noemen,<br>\\n    als je alleen in je beproevingen<br>\\n    op Hem vertrouwt?</p>\\n\\n    <p>Ook in goede tijden heb je Hem nodig,<br>\\n    misschien wel dringender;<br>\\n    want het is makkelijker te vergeten Hem te zoeken<br>\\n    wanneer je denkt je weg te zien.</p>\\n\\n    <p>Zelfs wanneer je Hem niet hoort,<br>\\n    wanneer je er niet in slaagt aan Zijn zijde te blijven,<br>\\n    zal Hij je horen wanneer je tot Hem roept<br>\\n    en je zorgen bij Hem neerlegt.</p>\\n\\n    <p>Maar hoeveel beter zou het zijn<br>\\n    ernstig Zijn aangezicht te zoeken,<br>\\n    evenzeer in de rustigere tijden van het leven<br>\\n    als op de ruigere momenten!</p>\\n\\n    <p>Hem zoeken en Hem zoeken, aan Zijn zijde blijven,<br>\\n    de vreugde en het verdriet delen,<br>\\n    het onbekende in Zijn handen: Hij zal aan je zijde staan<br>\\n    wat morgen ook mag brengen.</p>\\n\\n    <p class=\\\"byline\\\"><em>–door Katie Good</em></p>\\n  </div>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Alleen in de duisternis\"}",
+    "content_bytes": 1777,
+    "content_evidence_truncated": false,
+    "content_sha256": "f6ced78d32df1b39a4032407b8fc9d104918d942d38e1070847ca1df4b224bfd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 541,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1307,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1304,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1848
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

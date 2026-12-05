@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:08+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"4555de9e-2f32-4ab5-acc9-fe0e8394101f\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/4555de9e-2f32-4ab5-acc9-fe0e8394101f-1.jpg\\\" alt=\\\"Relâmpago sobre uma costa rochosa, sob uma luz brilhante num céu escuro e nublado\\\">\\n  </figure>\\n  <blockquote>\\n    <p>“Também curvou os céus e desceu; havia trevas sob os seus pés. Cavalgou sobre um querubim e voou; foi visto sobre as asas do vento. Fez das trevas pavilhões ao seu redor, águas escuras e densas nuvens dos céus. Diante do brilho que estava perante ele, acenderam-se brasas de fogo. O SENHOR trovejou desde os céus, e o Altíssimo fez ouvir a sua voz.”</p>\\n  </blockquote>\\n  <p>2 Samuel 22:10-14</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"A voz do Senhor\"}",
+    "content_bytes": 779,
+    "content_evidence_truncated": false,
+    "content_sha256": "3e28d1957e4d23c44c3d2e8b934aa89587ef99188de3e5bad9cb213a963343ea",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 394,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 116,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1053,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1050,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1447
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

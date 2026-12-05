@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:52+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"251afbdd-4081-4d15-9688-7d72e9bb5e80\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/251afbdd-4081-4d15-9688-7d72e9bb5e80-1.jpg\\\" alt=\\\"Arroyo entre orillas cubiertas de hierba, con árboles y colinas al fondo\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">¡Escucha, alma mía! ¿Qué puedes ofrecer<br>\\n  para obtener la aprobación de tu Rey soberano?<br>\\n  Trabajaré y me esforzaré, noche y día;<br>\\n  sin duda encontraré alguna manera de obtener su favor.</p>\\n  <p class=\\\"poem\\\">Intento hacer grandes obras para obtener su favor,<br>\\n  pero todos mis esfuerzos no me reportan ganancia alguna.<br>\\n  Lucho, me debato y, al fin, suspiro;<br>\\n  perdida toda esperanza, clamo a ti.</p>\\n  <p class=\\\"poem\\\">Señor, has visto mis débiles intentos,<br>\\n  mis tropiezos, mis fracasos, mis gritos de desesperación.<br>\\n  Veo que mis escasas fuerzas nunca serán<br>\\n  suficientes para hacerme plenamente gloriosa para ti.</p>\\n  <p class=\\\"poem\\\">«Oh, hija querida, ¿no sabes<br>\\n  cuán maravillosas cosas ha obrado mi poder?<br>\\n  ¿No descansarías plenamente en mí?<br>\\n  Pues es mi gozo obrar en ti».</p>\\n  <p class=\\\"poem\\\">Sí, me entregaría a ti,<br>\\n  pues mis esfuerzos me han agotado,<br>\\n  y, ¡oh, todo ese trabajo, en vano!<br>\\n  Solo ha causado gran angustia a mi alma.</p>\\n  <p class=\\\"poem\\\">«Descansa, hija mía, simplemente descansa bajo mi cuidado,<br>\\n  y haré de ti una belleza excepcional.<br>\\n  Te moldearé, formaré y edificaré a mi semejanza,<br>\\n  si descansas en mí y permaneces quieta».</p>\\n  <p class=\\\"poem\\\">¡Por fin! ¡Una princesa digna de contemplar!<br>\\n  Refinada y preciosa, como el oro.<br>\\n  Sin embargo, todas las riquezas de la tierra no podrían pagar<br>\\n  el tesoro inapreciable que Dios ha creado.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"¡Escucha, alma mía!\"}",
+    "content_bytes": 1893,
+    "content_evidence_truncated": false,
+    "content_sha256": "6a9f7ca43037df52e36952d175097e0c43208ef096d4ac4760a8d05abfa44c1b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 674,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 57,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1357,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1354,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2031
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

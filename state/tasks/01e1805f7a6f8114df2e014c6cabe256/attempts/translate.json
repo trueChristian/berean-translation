@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:04+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"0058ff44-5979-4240-89d5-d9a0cab2c773\\\">\\n  <figure><img src=\\\"/images/articles/0058ff44-5979-4240-89d5-d9a0cab2c773-1.png\\\" alt=\\\"音频磁带\\\"></figure>\\n  <figure><img src=\\\"/images/articles/0058ff44-5979-4240-89d5-d9a0cab2c773-2.png\\\" alt=\\\"封面上有一只羔羊的《余民》杂志\\\"></figure>\\n  <p>我们再次向众多支持者衷心地说一声：“谢谢！”</p>\\n  <p>你们当中许多人回应了我们在一月/二月刊中的说明；当时我们提到了订购《敬虔的家庭》录音带即将产生的费用。你们或许还记得，上次我们订购《敬虔的家庭》录音带时，账面出现了4万美元的赤字。如今我们已经买下了这些录音带；如果你们留意“录音带、专辑、CD及标签”这一项，就会看到这笔费用计入其中。同样，我们也想请你们关注“期末余额”。这是一个正数！谢谢你们！我们由衷感谢你们的支持。</p>\\n  <p>因此，慈善福音录音带事工和《余民的心跳》的全体同工再次向大家说：“非常感谢！”</p>\\n  <table>\\n    <tbody>\\n      <tr><th>2004年1月1日 期初余额</th><td><strong>$48,924.21</strong></td></tr>\\n      <tr><th colspan=\\\"2\\\">收入</th></tr>\\n      <tr><td>录音带事工捐款</td><td>$70,817.92</td></tr>\\n      <tr><td>《余民》订阅捐款</td><td>$5,272.85</td></tr>\\n      <tr><th>收入总额</th><td><strong>$76,090.77</strong></td></tr>\\n      <tr><th colspan=\\\"2\\\">支出</th></tr>\\n      <tr><td>UPS及邮资</td><td>$9,221.01</td></tr>\\n      <tr><td>录音带、专辑、CD及标签</td><td>$77,962.77</td></tr>\\n      <tr><td>设备及软件购置</td><td>$1,215.34</td></tr>\\n      <tr><td>设备维护及维修</td><td>$1,409.58</td></tr>\\n      <tr><td>邮寄及办公用品</td><td>$2,315.61</td></tr>\\n      <tr><td>租金</td><td>$1,800.00</td></tr>\\n      <tr><td>电话费</td><td>$1,090.57</td></tr>\\n      <tr><td>网站开发及维护</td><td>$353.06</td></tr>\\n      <tr><td>杂项</td><td>$1,039.59</td></tr>\\n      <tr><td>工资支出</td><td>$13,400.01</td></tr>\\n      <tr><td>书籍及目录</td><td>$2,694.83</td></tr>\\n      <tr><td>《余民》出版及邮寄</td><td>$10,915.37</td></tr>\\n      <tr><th>支出总额</th><td><strong>$123,417.74</strong></td></tr>\\n      <tr><th>2004年3月31日 期末余额</th><td><strong>$1,597.24</strong></td></tr>\\n    </tbody>\\n  </table>\\n</article>\\n\",\"section\":null,\"subtitle\":\"2004年1月至3月财务报告\",\"title\":\"慈善福音录音带事工与《余民的心跳》\"}",
+    "content_bytes": 2575,
+    "content_evidence_truncated": false,
+    "content_sha256": "0bdbdd6e5fc47025af93d5d5844d799ce62273547556d87f28c2accaff35e061",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 970,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1728,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1725,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2698
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

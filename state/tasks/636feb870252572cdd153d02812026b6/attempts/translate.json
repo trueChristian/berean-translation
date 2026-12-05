@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:51+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"4555de9e-2f32-4ab5-acc9-fe0e8394101f\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/4555de9e-2f32-4ab5-acc9-fe0e8394101f-1.jpg\\\" alt=\\\"Kilat menyambar di atas pantai berbatu di bawah cahaya terang, di langit gelap berawan\\\">\\n  </figure>\\n  <blockquote>\\n    <p>Ia menundukkan langit dan turun; kegelapan ada di bawah kaki-Nya. Ia mengendarai kerub dan terbang; Ia tampak di atas sayap angin. Ia menjadikan kegelapan sebagai kemah-kemah di sekeliling-Nya, air yang gelap dan awan-awan tebal di langit. Oleh terang yang ada di hadapan-Nya, bara api menyala. TUHAN menggelegar dari langit, Yang Mahatinggi mengeluarkan suara-Nya.</p>\\n  </blockquote>\\n  <p>2 Samuel 22:10-14</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Suara Tuhan\"}",
+    "content_bytes": 782,
+    "content_evidence_truncated": false,
+    "content_sha256": "3f9e612f7312f16412f2934a66973b711d93437055c061b828e3030e8b520f79",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 392,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 111,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1046,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1043,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1438
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

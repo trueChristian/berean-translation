@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:08+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"6c54330e-c4e3-4ce1-a4ad-e1a016caa68b\\\">\\n  <p>本期《余民》的封面图片里有一个巨人。你能找到他吗？我们如何看待基督徒生命中的巨人，决定了我们的得胜与失败。以色列的历史是如此，三千年后的今天，对我们仍然如此。诗人戴维是个“巨人杀手”。他以圣洁的眼光看待自己生命中的巨人。你如何看待出现在你生命中的那些巨人？</p>\\n  <p>有些基督徒甚至看不见巨人，尽管他们高高耸立，俯视着这些基督徒。<br>\\n  有些基督徒看见了巨人便战栗，像扫罗和他的人一样躲在岩石中。<br>\\n  有些基督徒把巨人看得比实际大得多：“在他们眼中，我们不过是蚱蜢。”<br>\\n  有些基督徒像迦勒那样看待巨人：“他们是我们的食物。”<br>\\n  有些基督徒看见巨人倒在战场上：“毫无惧怕。”</p>\\n  <p>本期《余民》的封面图片对我有着特别的意义。它挂在我在 Charity 的办公室墙上，那里曾有许多巨人倒下。我不得不承认，我并非总能正确看待巨人。有时，当我凝视着一个正在毁掉某人生命的巨人时，我也曾畏缩不前。这幅画是一个亲爱的女士送给我的，她原先把它挂在自己的墙上。我犯了个错误，评论说自己多么喜欢这幅画所传达的信息。她把画送给了我，不让我说“不”。我不知道画家是谁。如果有人知道，请告诉我。我们想为他从上帝所得的恩赐致谢。<em>-Denny弟兄</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"你看见封面上的巨人了吗？\"}",
+    "content_bytes": 1677,
+    "content_evidence_truncated": false,
+    "content_sha256": "24420d65004781034f38bf5aa1543d2035f9e59ce411f826486fc27ed9d034c1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 614,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 99,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1260,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1257,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1874
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

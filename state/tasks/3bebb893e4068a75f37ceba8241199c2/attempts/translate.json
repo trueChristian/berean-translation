@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:33+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"62ffed2a-03a2-44bc-94a2-97a38cf1a64e\\\">\\n<p><em>هذا يلخّص روح فيلبي ٢:٥-٨:</em></p>\\n<p class=\\\"poem\\\">لأننا نحن أبناء آدم نريد أن نكون عظماء<br><strong>–صَارَ صَغِيرًا.</strong><br>لأننا نسعى دائمًا إلى الارتقاء أعلى<br><strong>–نَزَلَ.</strong><br>لأننا لا نرضى أن نتواضع<br><strong>–أَذَلَّ نَفْسَهُ.</strong><br>لأننا نريد أن نحكم<br><strong>–جَاءَ لِيَخْدِمَ.</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 644,
+    "content_evidence_truncated": false,
+    "content_sha256": "c13a28a822210fdf287d7b1e7c5f258a2da0f1ca6e6d30b109f9503b9c08d9db",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 324,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 100,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 995,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1319
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

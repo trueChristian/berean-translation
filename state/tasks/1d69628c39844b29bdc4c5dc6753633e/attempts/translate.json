@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:19+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"16200f43-1163-4e2b-94a5-730b2aaf30a5\\\">\\n  <p class=\\\"poem\\\">Moge mijn leven vrij van afgoden zijn,<br>\\n  bevrijd van zondige ketens,<br>\\n  ook al buigen allen om mij heen<br>\\n  voor afgoden en vallen daarvoor neer.<br>\\n  Lieve Heer, reinig mijn hart hiervan,<br>\\n  en moge ik U voor altijd behagen.</p>\\n  <p class=\\\"poem\\\">Mijn leven is van U, en van U alleen.<br>\\n  Niet langer zit <u>ik</u> op de troon.<br>\\n  Voor mij en anderen, ver en wijd,<br>\\n  hebt U aan het kruis gebloed en bent U gestorven.<br>\\n  En TOEN, mijn Heer, stond U weer op,<br>\\n  en behaalde U de overwinning op dood en hel.</p>\\n  <p class=\\\"poem\\\">Lieve Heer, laat mij nu gaan,<br>\\n  en het anderen vertellen, zodat zij het weten.<br>\\n  Hoe U voor hen Uw leven gaf,<br>\\n  het grootste offer ter wereld.<br>\\n  En hoe ik mij niet langer afwend<br>\\n  en wierook brand voor mijn afgoden.</p>\\n  <p class=\\\"poem\\\">En nu, o Heer, haal neer<br>\\n  de afgoden in elk dorp en elke stad.<br>\\n  Van ieder mens tot alle mensen.<br>\\n  Hun afgoden moeten <u>nu</u> vallen.<br>\\n  Want God zal komen met macht en kracht.<br>\\n  En ALLEN zullen op dat uur aanbidden.</p>\\n  <p>~Nancy Esh</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Een roep uit het hart\"}",
+    "content_bytes": 1282,
+    "content_evidence_truncated": false,
+    "content_sha256": "8f160f54c572c8f33950ea78241125f732a38e860ac967dbf3269539f4a49a4b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 674,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 231,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1211,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1208,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1885
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:35+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b51fb03c-eeff-4104-8b5d-3f6caeb6cddb\\\">\\n  <figure><img src=\\\"/images/articles/b51fb03c-eeff-4104-8b5d-3f6caeb6cddb-1.png\\\" alt=\\\"אנשים ליד ספינה המיטלטלת בסערה\\\"></figure>\\n  <p>נהר האמזונס האדיר מזרים אל האוקיינוס האטלנטי זרם כה עצום של מים מתוקים, עד שבמרחק קילומטרים מהחוף, מול שפך הנהר, מי האוקיינוס מתוקים לחלוטין. לפני שנים אחדות יצאה ספינת מפרשים מאירופה לנמל בדרום אמריקה, ובשל סערות ותקלות התארכה הפלגתה כל כך, עד שהמים שעל סיפונה החלו לאזול; ולמרות כל מאמצי הצוות לחסוך במים, עד מהרה מצאו אנשיו את עצמם כשמכל המים או החבית האחרונים שלהם ריקים.</p>\\n  <p>יום או יומיים לאחר מכן, כשנאלצו להמתין ללא רוח באזור חם, ראו להקלתם ולשמחתם הרבה כלי שיט אחר. כשהתקרבו די הצורך כדי לאותת, הניפו את דגליהם וסיפרו על מצבם הנואש: „אנחנו גוועים מחוסר מים.” לתדהמתם, התשובה שהגיעה במהירות כמעט נשמעה כלעג: „יש מים סביבכם; הורידו את הדלי למים!” הם כלל לא ידעו שבאותו רגע הם חצו את זרם האמזונס האדיר, ובמקום לשוט במים מלוחים, הם למעשה שטו במים מתוקים בלי לדעת זאת.</p>\\n  <p>מים סביבכם! שותף למסע, אולי אתה קורא: „מה עליי לעשות כדי להיוושע?”, ואינך מבין שאוקיינוס אהבתו של אלוהים מקיף אותך. הו! „הורד את הדלי למים!”</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"הורד את הדלי למים!\"}",
+    "content_bytes": 1987,
+    "content_evidence_truncated": false,
+    "content_sha256": "a1fed0b3a66b971f6cc43439bf657bdca42855c5d5cfd6ed89e45958361ded8a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 616,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 102,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1210,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1207,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1826
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:25+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"251afbdd-4081-4d15-9688-7d72e9bb5e80\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/251afbdd-4081-4d15-9688-7d72e9bb5e80-1.jpg\\\" alt=\\\"Bekken mellom gresskledde bredder, med trær og åser i bakgrunnen\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">Hør, min sjel! Hva kan du bringe<br>\\n  for å vinne din konges gunst og glede?<br>\\n  Jeg skal arbeide og streve natt og dag,<br>\\n  sikkert finner jeg hans gunst på et vis.</p>\\n  <p class=\\\"poem\\\">Jeg prøver store gjerninger for å vinne hans gunst,<br>\\n  men alt jeg forsøker, blir ikke til gagn.<br>\\n  Jeg kjemper og strever, til sist sukker jeg,<br>\\n  uten håp igjen roper jeg til deg.</p>\\n  <p class=\\\"poem\\\">Herre, du har sett mine svake forsøk,<br>\\n  mine feiltrinn, nederlag og fortvilte rop.<br>\\n  Jeg ser at mine små krefter aldri vil<br>\\n  være nok til å gjøre meg helt herlig for deg.</p>\\n  <p class=\\\"poem\\\">«Å, dyrebare datter, vet du ikke<br>\\n  hvor underfulle ting min kraft har gjort?<br>\\n  Vil du ikke hvile helt i meg?<br>\\n  For det er min glede å virke i deg.»</p>\\n  <p class=\\\"poem\\\">Ja, jeg vil overgi meg til deg,<br>\\n  for mine anstrengelser har trettet meg,<br>\\n  og, å, alt mitt strev har vært forgjeves!<br>\\n  Det har bare tynget min sjel så svært.</p>\\n  <p class=\\\"poem\\\">«Hvil, mitt barn, hvil ganske enkelt i min omsorg,<br>\\n  så skal jeg gjøre deg til en sjelden skjønnhet.<br>\\n  Jeg skal forme og danne deg i mitt bilde,<br>\\n  om du vil hvile i meg og være stille.»</p>\\n  <p class=\\\"poem\\\">Endelig! En prinsesse å skue!<br>\\n  Lutret og dyrebar som gull.<br>\\n  Men all verdens rikdom kunne ikke betale<br>\\n  den uvurderlige skatten Gud har skapt.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Hør, min sjel!\"}",
+    "content_bytes": 1780,
+    "content_evidence_truncated": false,
+    "content_sha256": "7a1536925f1817bbe04da54d2d777f2dbb9a9ef862d404e79d8498d7d956fbb7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 758,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 134,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1364,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1361,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2122
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

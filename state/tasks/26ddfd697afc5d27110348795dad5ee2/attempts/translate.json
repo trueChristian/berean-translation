@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:24+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"16200f43-1163-4e2b-94a5-730b2aaf30a5\\\">\\n  <p class=\\\"poem\\\">Пусть жизнь моя от идолов свободной будет,<br>\\n  Пусть цепи греха спадут,<br>\\n  Пусть, даже если все вокруг меня склоняются<br>\\n  Перед идолами и падают ниц,<br>\\n  Господь мой дорогой, очисти от них сердце моё,<br>\\n  И пусть я вечно буду Тебе угождать.</p>\\n  <p class=\\\"poem\\\">Жизнь моя принадлежит Тебе, только Тебе.<br>\\n  Больше не <u>я</u> восседаю на троне.<br>\\n  За меня и за всех людей повсюду<br>\\n  Ты пролил кровь и умер на кресте.<br>\\n  И ТОГДА, Господь мой, Ты воскрес,<br>\\n  Победу над смертью и адом одержал.</p>\\n  <p class=\\\"poem\\\">Теперь, Господь мой дорогой, позволь мне идти<br>\\n  И рассказать другим, чтобы они узнали,<br>\\n  Как ради них Ты отдал Свою жизнь —<br>\\n  Величайшую жертву в мире.<br>\\n  И как я больше не поворачиваюсь<br>\\n  И не воскуряю фимиам своим идолам.</p>\\n  <p class=\\\"poem\\\">И теперь, о Господь, низвергни<br>\\n  Идолов в каждой деревне и каждом городе.<br>\\n  У всех людей, повсюду.<br>\\n  Их идолы <u>теперь</u> должны пасть.<br>\\n  Ибо Бог придёт в силе и могуществе.<br>\\n  И ВСЕ в тот час поклонятся.</p>\\n  <p>~Nancy Esh</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Крик из глубины сердца\"}",
+    "content_bytes": 1938,
+    "content_evidence_truncated": false,
+    "content_sha256": "01d0b86380b3af366954d479da2a364b23c0108f4df71048fedb7e2c787cfe5b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 487,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1211,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1208,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1698
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

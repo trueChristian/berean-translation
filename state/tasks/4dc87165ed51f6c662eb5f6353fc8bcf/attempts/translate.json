@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:41+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"4555de9e-2f32-4ab5-acc9-fe0e8394101f\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/4555de9e-2f32-4ab5-acc9-fe0e8394101f-1.jpg\\\" alt=\\\"Relámpagos sobre una costa rocosa, bajo una luz brillante en un cielo oscuro y cubierto de nubes\\\">\\n  </figure>\\n  <blockquote>\\n    <p>Inclinó también los cielos y descendió; había oscuridad bajo sus pies. Cabalgó sobre un querubín y voló; se dejó ver sobre las alas del viento. Hizo de las tinieblas su pabellón alrededor, de las aguas oscuras y de las densas nubes del cielo. Por el resplandor que había delante de él se encendieron brasas de fuego. El SEÑOR tronó desde el cielo, y el Altísimo hizo oír su voz.</p>\\n  </blockquote>\\n  <p>II Samuel 22:10-14</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"La voz del Señor\"}",
+    "content_bytes": 828,
+    "content_evidence_truncated": false,
+    "content_sha256": "6e807cf6f8c7e712a8098b59c256d925904ee9fa38f36b28daa7c2e702a88410",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 275,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1049,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1046,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1324
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

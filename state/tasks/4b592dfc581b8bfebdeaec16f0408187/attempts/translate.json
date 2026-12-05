@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:41+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"f53bd262-dbd0-4792-9e75-7f3ccfa520d5\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/f53bd262-dbd0-4792-9e75-7f3ccfa520d5-1.jpg\\\" alt=\\\"Illustrasie van iemand wat in ’n hangmat onder bome langs ’n huis rus\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">My siel vind binne-in geen rus,<br>My hart roep my tot daad,<br>Want ek het sonde se kettings gesien,<br>En het geril oor die bitterheid daarvan.</p>\\n  <p class=\\\"poem\\\">God se geloftes oor my lewe<br>Bind elke krag en senuwee.<br>Sy roep het my deurboor soos ’n mes;<br>Hom alleen sal ek dien!</p>\\n  <p class=\\\"poem\\\">Die stem van geliefdes, vryheid, roem,<br>Het alles vreemdweg dof geword;<br>My hart se begeerte is nou gevorm<br>Om Hom ten volle te volg!</p>\\n  <p class=\\\"poem\\\">Hy was ’n man van smarte, van verdriet;<br>Sy voetspore volg ek nou.<br>Durf ek selfsugtige verligting soek,<br>Terwyl Hy die wedloop voltooi het?</p>\\n  <p class=\\\"poem\\\">Maar nee! Ook ek sal die stryd stry<br>Wat Hy vir my beplan het!<br>Wat ook al die prys van die regte daad,<br>Dit sal my strewe wees:</p>\\n  <p class=\\\"poem\\\">Om van al sy wonderbare liefde te vertel,<br>Van die vrye roepstem tot verlossing.<br>En siele te wys na my Heer daarbo,<br>Wat soveel vir my gedoen het.</p>\\n  <p class=\\\"poem\\\">Jy dink dis ’n offer<br>Om hierdie veilige land te verlaat,<br>Om gerief, o so aangenaam,<br>En grootse huise prys te gee;</p>\\n  <p class=\\\"poem\\\">Maar ek dink aan my Heer<br>Wat sy godheid agtergelaat het;<br>Op die grond is sy bloed uitgestort,<br>En vrye verlossing gekoop.</p>\\n  <p class=\\\"poem\\\">En eendag, in ’n verre land,<br>Sal ek my sterwende oë oplig<br>Om na Afrika se brandende sand te kyk;<br>My lewe neerlê—’n geskenk.</p>\\n  <p class=\\\"poem\\\">Dan, wanneer die inboorlinge<br>Op die goue hemelstrand sy lof besing,<br>Sal my hart nog meer van vreugde swel<br>En daar danksegging bring!</p>\\n  <p><strong>-RLK-</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Geen rus\"}",
+    "content_bytes": 1999,
+    "content_evidence_truncated": false,
+    "content_sha256": "3b96962945b743857f8584b3753afb1195fd31e1c20443d83b252dcb5be84668",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1011,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 308,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1400,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1397,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2411
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

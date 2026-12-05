@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:05:04+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"da69b76d-a7fe-4454-92f6-50b72a863990\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/da69b76d-a7fe-4454-92f6-50b72a863990-1.png\\\" alt=\\\"\\\">\\n  </figure>\\n  <blockquote>\\n    <p>«Δεν είναι ο επικριτής αυτός που μετρά,<br>\\n    ούτε εκείνος που επισημαίνει πώς<br>\\n    σκόνταψε ο δυνατός,<br>\\n    ούτε πού θα μπορούσε να είχε κάνει<br>\\n    καλύτερα ο άνθρωπος της δράσης.</p>\\n    <p>Η αναγνώριση ανήκει σε εκείνον<br>\\n    που βρίσκεται πραγματικά στην αρένα—<br>\\n    που το πρόσωπό του είναι σημαδεμένο<br>\\n    από σκόνη, ιδρώτα και αίμα·<br>\\n    που αγωνίζεται γενναία—<br>\\n    που σφάλλει και αποτυγχάνει ξανά<br>\\n    και ξανά—<br>\\n    που γνωρίζει τον μεγάλο ενθουσιασμό,<br>\\n    τις μεγάλες αφοσιώσεις,<br>\\n    και αφιερώνει τον εαυτό του σε έναν<br>\\n    άξιο σκοπό·</p>\\n    <p>Που, στην καλύτερη περίπτωση, γνωρίζει<br>\\n    το τέλος του θριάμβου της μεγάλης επίτευξης,<br>\\n    και που, στη χειρότερη, αν αποτύχει,<br>\\n    τουλάχιστον αποτυγχάνει ενώ πράττει σπουδαία,<br>\\n    ώστε η θέση του να μην είναι ποτέ<br>\\n    ανάμεσα σε εκείνες τις ψυχρές και δειλές ψυχές<br>\\n    που δεν γνωρίζουν ούτε τη νίκη ούτε<br>\\n    την ήττα!»</p>\\n  </blockquote>\\n  <p>~Theodore Roosevelt</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Δεν είναι ο επικριτής αυτός που μετρά\"}",
+    "content_bytes": 1994,
+    "content_evidence_truncated": false,
+    "content_sha256": "2b2c9f5b79b19f4f81d36389ca3daadb5b941d904da151cfab73b8c279ba1757",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 502,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1201,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 1198
+      },
+      "total_tokens": 1703
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

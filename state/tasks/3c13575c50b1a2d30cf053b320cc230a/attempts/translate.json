@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:33+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b51fb03c-eeff-4104-8b5d-3f6caeb6cddb\\\">\\n  <figure><img src=\\\"/images/articles/b51fb03c-eeff-4104-8b5d-3f6caeb6cddb-1.png\\\" alt=\\\"폭풍에 흔들리는 배 근처의 사람들\\\"></figure>\\n  <p>거대한 아마존강은 대서양으로 엄청난 양의 담수를 쏟아냅니다. 그래서 강어귀 바로 맞은편, 육지가 보이지 않을 만큼 멀리 떨어진 곳에서도 바닷물이 전부 담수일 정도입니다. 몇 해 전, 한 범선이 유럽을 떠나 남아메리카의 항구로 향했습니다. 그러나 폭풍과 여러 사고를 겪으며 항해가 너무 길어졌고, 배에 실은 물이 바닥나기 시작했습니다. 선원들이 온갖 주의를 기울였지만, 얼마 지나지 않아 마지막 물탱크나 물통마저 비어 있는 것을 알게 되었습니다.</p>\\n  <p>하루 이틀 뒤, 더운 기후 속에서 바람이 잠잠해져 표류하던 그들은 큰 기쁨과 안도감 속에 다른 배를 발견했습니다. 신호를 보낼 만큼 가까워지자, 자신들의 비참한 처지를 알리려고 깃발을 올렸습니다. “물이 없어 죽어 가고 있습니다.” 놀랍게도 곧 돌아온 답신은 그들을 조롱하는 듯했습니다. “주변에 물이 가득하니, 양동이를 내려 보시지 않겠습니까?” 그들은 바로 그때 거대한 아마존강의 물줄기를 가로지르고 있었고, 소금물 속이 아니라 담수 위를 항해하고 있다는 사실을 전혀 알지 못했습니다.</p>\\n  <p>온 사방에 물이 있습니다! 길을 함께 가는 여러분, 여러분은 “구원을 받으려면 무엇을 해야 합니까?” 하고 부르짖으면서도, 하나님의 사랑의 바다가 여러분을 둘러싸고 있다는 사실을 깨닫지 못하고 있을지도 모릅니다. 아, “양동이를 내려 보십시오!”</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"양동이를 내려 보십시오!\"}",
+    "content_bytes": 1964,
+    "content_evidence_truncated": false,
+    "content_sha256": "969b433435b7af09a1e9252a4a32688dff696c925ac3a4f35b91f4d7d5b70edd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 536,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1210,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1207,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1746
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

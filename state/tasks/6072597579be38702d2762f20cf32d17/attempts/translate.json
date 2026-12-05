@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:49+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"618e8fb5-f7a3-430f-ae11-717f4f98e216\\\">\\n  <p class=\\\"drop-cap\\\">لو أن الله منحنا البصيرة، لاختفت كلمة «تضحية» من شفاهنا وأفكارنا؛ ولأبغضنا الأشياء التي تبدو لنا الآن عزيزة إلى هذا الحد؛ ولأصبحت حياتنا فجأة أقصر مما يكفي؛ ولزهدنا في الملهيات التي تسرق الوقت، ولواجهنا العدو بكل طاقاتنا باسم المسيح. ليت الله يعيننا على أن نحكم على أنفسنا بمقاييس الأبدية التي تفصل بين شعب الأوكاس وفهم عيد الميلاد، وبمقياس ذاك الذي، مع أنه كان غنيًا، افتقر من أجلنا لكي نصير نحن أغنياء بفقره. يا رب الله، كلّم قلبي أنا، وامنحني أن أعرف مشيئتك المقدسة وفرح السير فيها. آمين. ~</p>\\n  <p><em>بقلم نيت سانت، كُتبت هذه الكلمات قبيل استشهاده على يد هنود الأوكا في أمريكا الجنوبية.</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 1234,
+    "content_evidence_truncated": false,
+    "content_sha256": "e6ed04727c1e22fe4dc91fb55e22a6e744bb3da2dc088392e1089b7dad04338e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 294,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1078,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1075,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1372
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

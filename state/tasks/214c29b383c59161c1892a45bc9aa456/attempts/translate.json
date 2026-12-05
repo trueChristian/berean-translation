@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:21+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"095ed998-d5e3-49fb-a63f-a2e4c434c1aa\\\">\\n  <div class=\\\"poem\\\">\\n    <p>难道只有在心碎之时，<br>\\n    当困惑在我周围翻涌，<br>\\n    我才真正寻求救主的怀抱，<br>\\n    我的心志才转向祂？</p>\\n\\n    <p>难道只有在黑暗之中，<br>\\n    当我看不清前路；<br>\\n    或是有人问起我不懂的事，<br>\\n    我才想到停下来祷告？</p>\\n\\n    <p>难道只有当我感受到<br>\\n    邪恶的势力聚集在我周围，<br>\\n    我才寻求祂的保护，<br>\\n    好在祂的怀抱中得着庇护？</p>\\n\\n    <p>哦，我这愚昧的心！<br>\\n    当你只在遭遇试炼时<br>\\n    才倚靠祂，<br>\\n    又怎能称祂为你最好的朋友？</p>\\n\\n    <p>顺境之中，你也需要祂，<br>\\n    或许更是迫切；<br>\\n    因为当你以为自己看清前路时，<br>\\n    反倒更容易忘记寻求祂。</p>\\n\\n    <p>即使你未能听见祂，<br>\\n    未能留在祂身旁，<br>\\n    当你向祂呼求、<br>\\n    将烦恼交托给祂时，祂必垂听。</p>\\n\\n    <p>但若能在生命较顺遂之时，<br>\\n    如同在艰难之境一样，<br>\\n    恳切寻求祂的面，<br>\\n    那该有多好！</p>\\n\\n    <p>寻求祂，追寻祂，留在祂身旁，<br>\\n    同享喜乐与忧伤；<br>\\n    未知之事交在祂手中，无论明日如何，<br>\\n    祂都会在你身旁。</p>\\n\\n    <p class=\\\"byline\\\"><em>–作者：Katie Good</em></p>\\n  </div>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"唯有在黑暗之中\"}",
+    "content_bytes": 1578,
+    "content_evidence_truncated": false,
+    "content_sha256": "6cc20690039985960652a88361865e7e6e214f92310bafd0051285e460217f99",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 620,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1319,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1316,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1939
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

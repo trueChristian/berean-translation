@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:53+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a3b8ac83-47f6-4fb5-b9df-ad8696077a05\\\">\\n  <p>В юности и подростковом возрасте у меня была проблема с наркотиками.</p>\\n  <p>По воскресеньям утром меня волокли в церковь. По воскресеньям вечером меня волокли в церковь. По средам вечером меня волокли в церковь. Каждую неделю меня волокли в воскресную школу. Меня волокли в библейскую школу на каникулах.</p>\\n  <p>Меня волокли к семейному алтарю, чтобы читать Библию и молиться. А когда я не слушался родителей, меня также тащили в сарай для порки.</p>\\n  <p>Эти наркотики до сих пор у меня в крови. И они влияют на мое поведение — на всё, что я делаю, говорю и думаю. Они сильнее кокаина, крэка или героина.</p>\\n  <p>Если бы у наших детей была такая наркотическая зависимость, мир, несомненно, стал бы лучше.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"ПРОБЛЕМА С НАРКОТИКАМИ\"}",
+    "content_bytes": 1443,
+    "content_evidence_truncated": false,
+    "content_sha256": "f5f2f1f4dc4bea1c62611738227f6fdc2d77e8ce01149cf839d3f91c5ea176f4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 303,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1023,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1326
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

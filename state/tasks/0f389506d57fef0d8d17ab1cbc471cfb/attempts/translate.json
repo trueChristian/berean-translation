@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:12+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"095ed998-d5e3-49fb-a63f-a2e4c434c1aa\\\">\\n  <div class=\\\"poem\\\">\\n    <p>শুধু কি হৃদয়ভাঙার সময়েই,<br>\\n    যখন বিভ্রান্তি চারদিকে ঘূর্ণি তোলে,<br>\\n    তখনই সত্যি আমি ত্রাণকর্তার বাহু খুঁজি<br>\\n    আর তাঁর দিকেই আমার ইচ্ছা ফেরে?</p>\\n\\n    <p>শুধু কি অন্ধকারেই,<br>\\n    যখন নিজের পথ দেখতে পাই না;<br>\\n    কিংবা এমন কিছু জানতে চাইলে, যা আমি জানি না,<br>\\n    তখনই কি থেমে প্রার্থনা করার কথা ভাবি?</p>\\n\\n    <p>শুধু কি তখনই, যখন অনুভব করি<br>\\n    অশুভের শক্তি চারদিকে জড়ো হয়েছে,<br>\\n    তখনই তাঁর সুরক্ষা খুঁজি;<br>\\n    তাঁর বাহুতে আশ্রয় নিতে চাই?</p>\\n\\n    <p>হায়, আমার নির্বোধ হৃদয়!<br>\\n    কীভাবে তাঁকে তোমার সবচেয়ে ভালো বন্ধু বলো,<br>\\n    যখন শুধু বিপদের সময়েই<br>\\n    তাঁর ওপর নির্ভর করো?</p>\\n\\n    <p>সুখের সময়েও তোমার তাঁকে প্রয়োজন,<br>\\n    হয়তো আরও মরিয়া হয়ে;<br>\\n    কারণ পথটা যেমন দেখছ, তেমনই যখন মনে হয়,<br>\\n    তখন তাঁর খোঁজ নিতে ভুলে যাওয়া সহজ।</p>\\n\\n    <p>এমনকি যখন তাঁর কথা শুনতে পাও না,<br>\\n    যখন তাঁর পাশে থাকতে ব্যর্থ হও,<br>\\n    তাঁর কাছে কেঁদে ডাকলে তিনি শুনবেন<br>\\n    আর তোমার দুশ্চিন্তাগুলো তাঁর হাতে তুলে দেবেন।</p>\\n\\n    <p>তবে আরও কত ভালো হতো,<br>\\n    যদি আন্তরিকভাবে তাঁর মুখের সন্ধান করতে<br>\\n    জীবনের মসৃণ সময়গুলোতে ঠিক ততটাই,<br>\\n    যতটা কঠিন সময়ে!</p>\\n\\n    <p>তাঁর খোঁজ করা, তাঁকে অন্বেষণ করা, তাঁর পাশে থাকা,<br>\\n    আনন্দ আর দুঃখ ভাগ করে নেওয়া,<br>\\n    অজানাগুলো তাঁর হাতে—আগামীকাল যা-ই আসুক,<br>\\n    তিনি থাকবেন তোমার পাশে।</p>\\n\\n    <p class=\\\"byline\\\"><em>— লিখেছেন Katie Good</em></p>\\n  </div>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"শুধু অন্ধকারেই\"}",
+    "content_bytes": 3258,
+    "content_evidence_truncated": false,
+    "content_sha256": "478ddd6a03db18c3beff2d0fbee0081b8c43b1767c9175ba234c68e935151f0a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 811,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 181,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1312,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1309,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2123
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

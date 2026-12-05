@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:34+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"62ffed2a-03a2-44bc-94a2-97a38cf1a64e\\\">\\n<p><em>Isto resume o espírito de Filipenses 2:5-8:</em></p>\\n<p class=\\\"poem\\\">Porque nós, filhos de Adão, queremos ser grandes<br><strong>– ELE SE FEZ PEQUENO.</strong><br>Porque estamos sempre buscando subir mais alto<br><strong>– ELE DESCEU.</strong><br>Porque não queremos nos rebaixar<br><strong>– ELE SE HUMILHOU.</strong><br>Porque queremos governar<br><strong>– ELE VEIO PARA SERVIR.</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 553,
+    "content_evidence_truncated": false,
+    "content_sha256": "5a37d0fae0891a806b6c4d5ba4b064ab9a575beee46ac02cb8145d3c37880693",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 262,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 73,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 999,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1261
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

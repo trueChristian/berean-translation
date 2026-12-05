@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ce400200-16f6-47f1-bab2-8d90cd7674a4",
+    "response_id": "chatcmpl-ErN2GEKVaA1e7o1FOdS6vxIMIZDUs",
+    "usage": {
+      "completion_tokens": 196,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 991,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1187
+    }
+  },
+  "received_at": "2026-12-05T00:04:37+00:00",
+  "result": {
+    "html": "<article data-article-id=\"62ffed2a-03a2-44bc-94a2-97a38cf1a64e\">\n<p><em>Detta sammanfattar andan i Fil. 2:5–8:</em></p>\n<p class=\"poem\">Eftersom vi, Adams barn, vill vara stora<br><strong>– BLEV HAN LITEN.</strong><br>Eftersom vi alltid strävar efter att komma högre<br><strong>– STEG HAN NED.</strong><br>Eftersom vi inte vill böja oss<br><strong>– ÖDMJUKADE HAN SIG.</strong><br>Eftersom vi vill härska<br><strong>– KOM HAN FÖR ATT TJÄNA.</strong></p>\n</article>",
+    "section": null,
+    "subtitle": null,
+    "title": null
+  }
+}

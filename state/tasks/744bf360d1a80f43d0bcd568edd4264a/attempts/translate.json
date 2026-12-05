@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:59+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"6c54330e-c4e3-4ce1-a4ad-e1a016caa68b\\\">\\n  <p>이번 호 《렘넌트》 표지 그림에 거인이 한 명 있습니다. 찾을 수 있습니까? 그리스도인의 삶에 있는 거인들을 우리가 어떻게 바라보느냐에 따라 승리와 패배가 결정됩니다. 이는 이스라엘 역사에서도 그러했고, 삼천 년이 지난 오늘날 우리에게도 여전히 그러합니다. 시편 기자 다윗은 “거인 사냥꾼”이었습니다. 그는 자신의 삶에 있는 거인들을 성화된 시각으로 바라보았습니다. 여러분은 자신의 삶에 있는 거인들을 어떻게 바라보십니까?</p>\\n  <p>어떤 그리스도인들은 거인들이 우뚝 서서 자신들을 내려다보고 있는데도 아예 보지 못합니다.<br>\\n  어떤 그리스도인들은 거인들을 보고 사울과 그의 부하들처럼 바위틈에 숨어 떱니다.<br>\\n  어떤 그리스도인들은 거인들을 실제보다 훨씬 크게 보며 이렇게 말합니다. “우리는 그들 눈에 메뚜기 같았습니다.”<br>\\n  어떤 그리스도인들은 갈렙처럼 거인들을 바라보며 말합니다. “그들은 우리의 먹이입니다.”<br>\\n  어떤 그리스도인들은 전쟁터에 쓰러져 죽은 거인들을 보며 이렇게 말합니다. “두려울 것 없습니다.”</p>\\n  <p>이번 호 《렘넌트》 표지 그림은 제게 아주 특별한 의미가 있습니다. 그 그림은 거인들이 많이 쓰러진 채리티의 제 사무실 벽에 걸려 있습니다. 고백하자면, 저는 거인들을 늘 올바로 바라본 것은 아니었습니다. 누군가의 삶을 파괴하고 있는 거인을 바라보며 때로는 움츠러들기도 했습니다. 이 그림은 한 소중한 여성분이 제게 선물해 주신 것입니다. 그분의 벽에 걸려 있던 그림이었죠. 제가 그림의 메시지가 얼마나 마음에 드는지 말한 것이 실수였습니다. 그분은 그림을 제게 주셨고, 제가 “아니요”라고 말하지 못하게 하셨습니다. 화가가 누구인지는 모릅니다. 혹시 아시는 분이 있다면 알려 주십시오. 그분이 하나님께 받은 재능에 대해 공을 돌리고 싶습니다. <em>-데니 형제</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"표지의 거인이 보이십니까?\"}",
+    "content_bytes": 2379,
+    "content_evidence_truncated": false,
+    "content_sha256": "1569b10289bbb2d0acca7694611d339865820fd5ee2bbcf96b39a72cd579db8d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 699,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 84,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1254,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1251,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1953
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

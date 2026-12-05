@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:55+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a3b8ac83-47f6-4fb5-b9df-ad8696077a05\\\">\\n  <p>Saya punya masalah narkoba ketika masih muda dan beranjak remaja.</p>\\n  <p>Saya diseret ke gereja pada Minggu pagi. Saya diseret ke gereja pada Minggu malam. Saya diseret ke gereja pada Rabu malam. Saya diseret ke Sekolah Minggu setiap pekan. Saya diseret ke Sekolah Alkitab Liburan.</p>\\n  <p>Saya diseret ke altar keluarga untuk membaca Alkitab dan berdoa. Saya juga diseret ke gudang kayu ketika tidak menaati orang tua saya.</p>\\n  <p>Narkoba itu masih mengalir dalam darah saya. Dan itu memengaruhi perilaku saya dalam segala hal yang saya lakukan, katakan, dan pikirkan. Narkoba itu lebih kuat daripada kokain, crack, atau heroin.</p>\\n  <p>Seandainya anak-anak kita punya masalah narkoba seperti ini, dunia pasti akan menjadi tempat yang lebih baik.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"MASALAH NARKOBA\"}",
+    "content_bytes": 916,
+    "content_evidence_truncated": false,
+    "content_sha256": "0b76150983948a85841bc00089ff15bc6d5ad4ff82b85e20c1cc86d05f2d020e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 414,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 132,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1025,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1439
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

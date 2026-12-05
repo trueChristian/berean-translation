@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:36+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"4555de9e-2f32-4ab5-acc9-fe0e8394101f\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/4555de9e-2f32-4ab5-acc9-fe0e8394101f-1.jpg\\\" alt=\\\"Bliksem boven een rotsachtige kust onder een helder licht in een donkere, bewolkte hemel\\\">\\n  </figure>\\n  <blockquote>\\n    <p>Hij boog de hemel en daalde neer; duisternis was onder zijn voeten. Hij reed op een cherub en vloog; hij werd gezien op de vleugels van de wind. Hij maakte duistere tenten om zich heen, donkere wateren en dichte wolken aan de hemel. Door de helderheid vóór hem werden vurige kolen aangestoken. De HEER deed het vanuit de hemel donderen, de Allerhoogste verhief zijn stem.</p>\\n  </blockquote>\\n  <p>II Samuel 22:10-14</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"De stem van de Heer\"}",
+    "content_bytes": 801,
+    "content_evidence_truncated": false,
+    "content_sha256": "ddccaebd11bbb18b376d0183f07abfa8e0f9b2f7dbabd600c1281938776e9f5e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 265,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1044,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1041,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1309
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

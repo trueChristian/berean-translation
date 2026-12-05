@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:04:14+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"62ffed2a-03a2-44bc-94a2-97a38cf1a64e\\\">\\n<p><em>Dette oppsummerer ånden i Fil 2,5–8:</em></p>\\n<p class=\\\"poem\\\">Fordi vi, Adams barn, ønsker å være store<br><strong>– BLE HAN LITEN.</strong><br>Fordi vi alltid søker å klatre høyere<br><strong>– STEG HAN NED.</strong><br>Fordi vi ikke vil bøye oss<br><strong>– YDMYKET HAN SEG.</strong><br>Fordi vi ønsker å herske<br><strong>– KOM HAN FOR Å TJENE.</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 529,
+    "content_evidence_truncated": false,
+    "content_sha256": "e1f04b564cbcf9b3ec7cfaab37f97ea5bc6b5ef869ed98028d1205681090c777",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 190,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1002,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1192
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}
