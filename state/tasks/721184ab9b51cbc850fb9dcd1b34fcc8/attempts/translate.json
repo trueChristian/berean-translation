@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:55:28+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"ea488dfe-cd5b-4e2b-b6e2-e18f2bebf4cd\\\">\\n  <blockquote><p><em>והמטפחת שהייתה על ראשו,<br>לא הייתה מונחת עם בדי הפשתן,<br>אלא הייתה כרוכה ומונחת לבדה במקום אחד.<br>יוחנן 20:7</em></p></blockquote>\\n  <figure><img src=\\\"/images/articles/ea488dfe-cd5b-4e2b-b6e2-e18f2bebf4cd-1.jpg\\\" alt=\\\"ציור של בד רקום ומקופל\\\"></figure>\\n  <figure><img src=\\\"/images/articles/ea488dfe-cd5b-4e2b-b6e2-e18f2bebf4cd-2.jpg\\\" alt=\\\"איור של דמות עטויה גלימה בקבר סלעי\\\"></figure>\\n  <p class=\\\"drop-cap\\\">מדוע ״כרוכה ומונחת לבדה במקום אחד״? משום שישוע רצה להראות שקם לתחייה בשלווה: בלי חיפזון, בלי למהר, לא כאילו נמלט מן הקבר, אלא בניצחון חגיגי ובנחת. כך הוא רוצה שגם עמו יהיו שלווים. ״המאמין לא ימהר״. כן, והנה! הוא קיפל את המטפחת בקפידה והניח אותה לבדה.</p>\\n  <p>אבל יש עוד הרבה מעבר לכך… את המטפחת הניחו שם יוסף ונקדימון. סביר מאוד שישו היה יפה תואר כמשה, אך פניו הושחתו בשל הסבל. לאחר מותו שבה אליו כל יופיו, וזו הסיבה שלא כיסו את פניו במטפחת, כפי שמתואר ביוחנן 11:44. כשראו את הפצעים המדממים שגרם כתר הקוצים, כרכו בעדינות ובזהירות את המטפחת סביב מצחו. כשהתעורר ישוע ביום השלישי, הבחין במעשה החסד הזה, קיפל את המטפחת והניח אותה לבדה במקום אחד, שכן הייתה יקרה לו, כי העידה על הרוך והדאגה שהרעיפו עליו. הם ישמעו עוד על המטפחת הזאת כשישוב.</p>\\n  <p>כך הוא דואג למעשי החסד הקטנים ביותר שאנו עושים למענו וכלפיו; על אחת כמה וכמה למה שאנו עושים בעת קשיים ובסבל, ולא פחות מכך, למאמצינו לזכות בנפשות.</p>\\n</article>\\n\\n\",\"section\":null,\"subtitle\":null,\"title\":\"המטפחת שעל ראשו של המשיח\"}",
+    "content_bytes": 2320,
+    "content_evidence_truncated": false,
+    "content_sha256": "67678612a9aeddc1f314911f5abe2c80f87b32f5be2203e76484b5a479de9dca",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 774,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 144,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1338,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1335,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2112
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:54:56+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"e003fde2-1cfc-4ff8-80e6-eb08eb3c9f91\\\">\\n  <figure><img src=\\\"/images/articles/e003fde2-1cfc-4ff8-80e6-eb08eb3c9f91-1.jpg\\\" alt=\\\"Un rey coronado sentado en un trono.\\\"></figure>\\n  <p>Cuando te olvidan, te descuidan o te menosprecian deliberadamente, y el insulto o el desaire no te hiere ni te duele, sino que tu corazón está feliz de ser considerado digno de sufrir por Cristo, eso es morir a uno mismo.</p>\\n  <p>Cuando se habla mal de tus buenas obras, cuando se frustran tus deseos, se ignoran tus consejos o se ridiculizan tus opiniones, y te niegas a dejar que la ira surja en tu corazón o siquiera a defenderte, sino que lo aceptas todo en un silencio paciente y amoroso, eso es morir a uno mismo.</p>\\n  <p>Cuando soportas con amor y paciencia cualquier desorden e irregularidad, cualquier impuntualidad o molestia; cuando te encuentras cara a cara con el derroche, la insensatez, la extravagancia y la insensibilidad espiritual, y lo soportas como lo soportó Jesús, eso es morir a uno mismo.</p>\\n  <p>Cuando estás conforme con cualquier alimento, cualquier ofrenda, cualquier vestimenta, cualquier clima, cualquier compañía, cualquier soledad y cualquier interrupción que llegue por voluntad de Dios, eso es morir a uno mismo.</p>\\n  <p>Cuando nunca hablas de ti en una conversación, ni mencionas tus propias buenas obras, ni ansías los elogios; cuando de verdad puedes amar pasar inadvertido, eso es morir a uno mismo.</p>\\n  <p>Cuando puedes ver que tu hermano o hermana tiene satisfechas sus necesidades y alegrarte sinceramente en espíritu, sin sentir envidia ni cuestionar a Dios, mientras tus propias necesidades son mucho mayores y tus circunstancias mucho más desesperadas, eso es morir a uno mismo.</p>\\n  <p>Cuando puedes recibir corrección y reprensión de alguien de menor estatura que tú y someterte humildemente, tanto interior como exteriormente, sin que surja rebeldía ni resentimiento en tu corazón, eso es morir a uno mismo.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":\"Morir a uno mismo\",\"title\":\"Destronar al rey\"}",
+    "content_bytes": 2100,
+    "content_evidence_truncated": false,
+    "content_sha256": "806cc8bc84388e5d91c35f22eb9dc3b30025af6f3fb684de6cb0d946c7988e73",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 553,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1300,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 1297
+      },
+      "total_tokens": 1853
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

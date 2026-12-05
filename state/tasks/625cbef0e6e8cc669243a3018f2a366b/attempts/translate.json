@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:55:22+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"663da224-39d7-4c13-8154-e155dc2aaffc\\\">\\n  <p class=\\\"poem\\\"><strong>¿No tienes cicatriz?<br>¿Ninguna cicatriz oculta en el pie, el costado o la mano?<br>Te oigo celebrar como poderoso en la tierra,<br>Oigo cómo aclaman tu brillante estrella ascendente:<br>¿No tienes cicatriz?</strong></p>\\n  <p class=\\\"poem\\\"><strong>¿No tienes herida?<br>Sin embargo, los arqueros me hirieron y quedé exhausto.<br>Me apoyé contra el árbol para morir, y desgarrado<br>Por las bestias voraces que me rodeaban, desfallecí:<br>¿No tienes herida?</strong></p>\\n  <p class=\\\"poem\\\"><strong>¿Ninguna herida? ¿Ninguna cicatriz?<br>Sí, el siervo será como su señor,<br>Y traspasados están los pies de quienes me siguen;<br>Pero los tuyos están intactos. ¿Pudo haber seguido muy lejos<br>quien no tiene herida ni cicatriz?</strong></p>\\n  <p><strong>Amy Carmichael</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 968,
+    "content_evidence_truncated": false,
+    "content_sha256": "be3276dd1b9e1c2d86a538beded0f7c464eeef9b4be407916f654716aea32c18",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 311,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1083,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1080,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1394
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

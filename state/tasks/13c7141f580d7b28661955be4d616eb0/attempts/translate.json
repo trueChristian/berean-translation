@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:54:59+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"388a13e3-6075-4bdd-8dda-1304b5ee92c4\\\">\\n  <p class=\\\"poem\\\"><strong>Tumesikia kwa masikio yetu, Ee Mungu, baba zetu wametueleza,<br>\\nni kazi gani uliyotenda katika siku zao, nyakati za kale.<br>\\nJinsi ulivyowafukuza mataifa kwa mkono wako, ukawapanda mahali pake;<br>\\njinsi ulivyowatesa watu, ukawatupa nje.<br>\\nKwa maana hawakuitwaa nchi kwa kumiliki kwa upanga wao wenyewe,<br>\\nwala mkono wao wenyewe haukuwaokoa; bali mkono wako wa kuume na mkono wako,<br>\\nna nuru ya uso wako, kwa kuwa uliwapendelea.<br>\\nWewe ndiwe Mfalme wangu, Ee Mungu: amuru wokovu kwa Yakobo.<br>\\nKwa wewe tutawashinda adui zetu:<br>\\nkwa jina lako tutawakanyaga wanaoinuka dhidi yetu.<br>\\nKwa maana sitautumaini upinde wangu, wala upanga wangu hautaniokoa.<br>\\nLakini umetukoa kutoka kwa adui zetu,<br>\\nna umewaaibisha waliotuchukia.<br>\\nKatika Mungu tunajisifu mchana kutwa,<br>\\nna kulisifu jina lako milele.<br>\\nSela.</strong></p>\\n  <p><strong>Zaburi 44:1-8.</strong></p>\\n  <figure><img src=\\\"/images/articles/388a13e3-6075-4bdd-8dda-1304b5ee92c4-1.jpg\\\" alt=\\\"Mwanga wa machweo ukiangaza mawingu\\\"></figure>\\n</article>\\n\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 1202,
+    "content_evidence_truncated": false,
+    "content_sha256": "f21a17a207e0f9ac9bad76d40ba3d3ccc30718c5337345368129d29c43c15266",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 426,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1174,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1171,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1600
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

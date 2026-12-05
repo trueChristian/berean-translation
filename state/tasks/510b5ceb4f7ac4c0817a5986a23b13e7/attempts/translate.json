@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:55:16+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"bb70a7bb-68b1-4cdd-b85a-f732afefeaa2\\\">\\n  <figure><img src=\\\"/images/articles/bb70a7bb-68b1-4cdd-b85a-f732afefeaa2-1.png\\\" alt=\\\"Askari aliyevaa sare, akiwa amebeba bunduki yenye bayoneti.\\\"></figure>\\n  <figure><img src=\\\"/images/articles/bb70a7bb-68b1-4cdd-b85a-f732afefeaa2-2.png\\\" alt=\\\"Moyo wenye mlango uliofungwa katikati yake.\\\"></figure>\\n  <div class=\\\"poem\\\">\\n    <p><strong>Rafiki yangu, chaguo unalofanya,<br>Mambo mengi uyatendayo…<br>Maamuzi, ingawa yaweza kuonekana madogo,<br>Mwishowe hukufafanua.</strong></p>\\n    <p><strong>Vitabu unavyosoma, vitu unavyonunua,<br>Mahali unapoenda…<br>Kila siku hukabili maamuzi;<br>Hujibu “ndiyo” au “hapana.”</strong></p>\\n    <p><strong>Kila chaguo unalofanya ni kama mbegu;<br>Mbegu hiyo hakika itamea;<br>Maana kile unachopanda moyoni mwako<br>Hutia mizizi ndani ya nafsi yako.</strong></p>\\n    <p><strong>Ule usemi wa hasira ulionukia ghafla—<br>Ajali tu?—La hasha!<br>Uliufichua tu hali halisi ya moyo,<br>Ukaweka wazi ili wote wajue.</strong></p>\\n    <p><strong>“Lakini, mimi si hivyo hasa,” wasema.<br>La? Basi naweza kuuliza,<br>Ulitoka wapi—kwa kweli, rafiki—<br>Ikiwa si kutoka nyuma ya kinyago?</strong></p>\\n    <p><strong>Je, maneno, mawazo au matendo yanaweza kutoka<br>Mahali ambapo hayajawahi kuwapo?<br>Maana kilichoingia hakika hutoka;<br>Hili limethibitishwa.</strong></p>\\n    <p><strong>Starehe za siri unazozifurahia,<br>Ambazo roho yako hulishwa nazo,<br>Mambo yanayotawala mawazo yako<br>Hivi karibuni yataonekana katika matendo.</strong></p>\\n    <p><strong>Unachofanya wakati hakuna anayekuona<br>Ndicho wewe hasa;<br>Na matendo, kama kioo,<br>Yataakisi hali ya moyo.</strong></p>\\n    <p><strong>Unachagua—na chaguo hilo hukufanya uwe jinsi ulivyo—<br>Ni kanuni ya maisha isiyobadilika.<br>Basi tafakari kila chaguo, rafiki yangu,<br>Unapopanga mipango.</strong></p>\\n    <p><strong>Basi, kuuhusu moyo wako, uwe mwangalifu,<br>Na kuulinda kwa bidii.<br>Maana mambo yahusuyo uzima<br>Hutoka ndani yake!</strong></p>\\n  </div>\\n</article>\\n\",\"section\":null,\"subtitle\":\"Mithali 4:23\",\"title\":\"Linda Moyo Wako kwa Bidii Yote\"}",
+    "content_bytes": 2172,
+    "content_evidence_truncated": false,
+    "content_sha256": "98a4b967610a970a8e2ade935f57efee79af1139dd10330a94fa667f9917ba18",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 887,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 99,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1472,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1469,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2359
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

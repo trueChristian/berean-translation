@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:55:05+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"663da224-39d7-4c13-8154-e155dc2aaffc\\\">\\n  <p class=\\\"poem\\\"><strong>Het jy geen litteken nie?<br>Geen verborge litteken aan voet, sy of hand nie?<br>Ek hoor hoe jy in die land as magtig besing word,<br>Ek hoor hoe hulle jou helder opgaande ster toejuig:<br>Het jy geen litteken nie?</strong></p>\\n  <p class=\\\"poem\\\"><strong>Het jy geen wond nie?<br>En tog is ek deur die boogskutters verwond, uitgeput.<br>Hulle het my teen die boom laat leun om te sterf, en verskeur<br>Deur verskeurende diere wat my omsingel het, het ek my bewussyn verloor:<br>Het jy geen wond nie?</strong></p>\\n  <p class=\\\"poem\\\"><strong>Geen wond nie? Geen litteken nie?<br>Ja, soos die Meester sal die dienskneg wees,<br>En deurboor is die voete van dié wat My volg;<br>Maar joune is heel. Kon hy ver gevolg het<br>Wat geen wond het nie? Geen litteken nie?</strong></p>\\n  <p><strong>Amy Carmichael</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 985,
+    "content_evidence_truncated": false,
+    "content_sha256": "06aaaf81f8ae2a3c20c10dd8d0d4eeda9b81657ae5b38bdb83303d5c8163066f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 447,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 114,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1081,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1078,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1528
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

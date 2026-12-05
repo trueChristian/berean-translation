@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:55:19+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"bb70a7bb-68b1-4cdd-b85a-f732afefeaa2\\\">\\n  <figure><img src=\\\"/images/articles/bb70a7bb-68b1-4cdd-b85a-f732afefeaa2-1.png\\\" alt=\\\"Um soldado fardado, carregando um rifle com baioneta.\\\"></figure>\\n  <figure><img src=\\\"/images/articles/bb70a7bb-68b1-4cdd-b85a-f732afefeaa2-2.png\\\" alt=\\\"Um coração com uma porta fechada no centro.\\\"></figure>\\n  <div class=\\\"poem\\\">\\n    <p><strong>Meu amigo, as escolhas que fazes,<br>As muitas coisas que fazes…<br>As decisões, por pequenas que pareçam,<br>Acabam por definir quem és.</strong></p>\\n    <p><strong>Os livros que lês, as coisas que compras,<br>Os lugares aonde vais…<br>Todos os dias tens decisões a tomar;<br>Respondes «sim» ou «não».</strong></p>\\n    <p><strong>Cada escolha que fazes é como uma semente;<br>Essa semente certamente crescerá;<br>Pois aquilo que plantas no teu coração<br>Cria raízes na tua alma.</strong></p>\\n    <p><strong>Aquela palavra irada, dita de repente—<br>Um acidente?—Ah, não!<br>Ela apenas revelou o verdadeiro estado do coração,<br>Exposto para todos verem.</strong></p>\\n    <p><strong>«Mas não sou realmente assim», dizes.<br>Ah, não? Então posso perguntar:<br>De onde veio isso—de verdade, amigo—<br>Se não de trás da máscara?</strong></p>\\n    <p><strong>Podem palavras, pensamentos ou ações vir<br>De onde nunca estiveram?<br>Pois o que entra certamente sai;<br>Isso está comprovado.</strong></p>\\n    <p><strong>Os prazeres secretos em que te deleitas,<br>Dos quais o teu espírito se alimenta,<br>Aquilo que ocupa os teus pensamentos<br>Em breve se manifestará em atos.</strong></p>\\n    <p><strong>O que farás quando ninguém te vê<br>É quem realmente és;<br>E, como um espelho, as ações<br>Refletirão o estado do coração.</strong></p>\\n    <p><strong>Fazes uma escolha—essa escolha faz de ti quem és—<br>Uma lei da vida que permanece.<br>Por isso, pensa em cada escolha, meu amigo,<br>Quando estiveres a fazer planos.</strong></p>\\n    <p><strong>E, quanto ao teu coração, vigia-o<br>E guarda-o diligentemente.<br>Pois dele fluirão<br>As questões da vida!</strong></p>\\n  </div>\\n</article>\\n\",\"section\":null,\"subtitle\":\"Provérbios 4:23\",\"title\":\"Guarda o teu coração com toda a diligência\"}",
+    "content_bytes": 2285,
+    "content_evidence_truncated": false,
+    "content_sha256": "bcb294f1e2aa2cb6387eaf026b6018d3a95719b784c392d38dc598960b2399df",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 789,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 88,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1478,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1475,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2267
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

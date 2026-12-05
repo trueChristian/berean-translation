@@ -1,0 +1,6 @@
+{
+  "findings": [],
+  "outcome": "structural_rejection",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[2]: source /article[1]/figure[1]/img[1] ('start', 'img', (('alt', '<translated>'), ('src', '/images/articles/2f529a90-827a-4d07-9c2d-1a4aa8fc0eb7-1.jpg'))); translation /article[1]/figure[1]/img[1] ('start', 'img', (('alt', '<translated>'), ('src', '/images/articles/2f529a90-827a-a4d07-9c2d-1a4aa8fc0eb7-1.jpg')))",
+  "stage": "translate"
+}

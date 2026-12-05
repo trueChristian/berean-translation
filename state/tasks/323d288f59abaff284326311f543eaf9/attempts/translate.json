@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:55:08+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"bb70a7bb-68b1-4cdd-b85a-f732afefeaa2\\\">\\n  <figure><img src=\\\"/images/articles/bb70a7bb-68b1-4cdd-b85a-f732afefeaa2-1.png\\\" alt=\\\"Un soldat en uniforme portant un fusil muni d’une baïonnette.\\\"></figure>\\n  <figure><img src=\\\"/images/articles/bb70a7bb-68b1-4cdd-b85a-f732afefeaa2-2.png\\\" alt=\\\"Un cœur avec une porte fermée en son centre.\\\"></figure>\\n  <div class=\\\"poem\\\">\\n    <p><strong>Mon ami, les choix que tu fais,<br>Les nombreuses choses que tu fais…<br>Les décisions, même si elles semblent petites,<br>Finissent par te définir.</strong></p>\\n    <p><strong>Les livres que tu lis, les choses que tu achètes,<br>Les endroits où tu vas…<br>Chaque jour, tu dois prendre des décisions ;<br>Tu réponds « oui » ou « non ».</strong></p>\\n    <p><strong>Chaque choix que tu fais est comme une semence ;<br>Cette semence poussera sûrement ;<br>Car ce que tu plantes dans ton cœur<br>Prend racine dans ton âme.</strong></p>\\n    <p><strong>Cette parole coléreuse, quand tu es pris au dépourvu —<br>Un accident ? — Oh non !<br>Elle n’a fait que révéler le véritable état du cœur,<br>Exposé aux yeux de tous.</strong></p>\\n    <p><strong>« Mais ce n’est pas vraiment moi », dis-tu.<br>Ah non ? Alors, puis-je te demander,<br>D’où cela vient-il vraiment, mon ami,<br>Si ce n’est de derrière le masque ?</strong></p>\\n    <p><strong>Des paroles, des pensées ou des actes peuvent-ils venir<br>D’un endroit où ils n’ont jamais été ?<br>Car ce qui entre ressort assurément ;<br>C’est un fait avéré.</strong></p>\\n    <p><strong>Les plaisirs secrets dont tu te délectes,<br>Dont ton esprit se nourrit,<br>Ces choses qui occupent tes pensées<br>Se manifesteront bientôt dans tes actes.</strong></p>\\n    <p><strong>Ce que tu fais quand personne ne te voit,<br>C’est qui tu es vraiment ;<br>Et, tels un miroir, tes actes<br>Refléteront l’état de ton cœur.</strong></p>\\n    <p><strong>Tu fais un choix — ce choix te façonne —<br>Une loi de la vie qui demeure.<br>Alors réfléchis à chaque choix, mon ami,<br>Quand tu fais tes projets.</strong></p>\\n    <p><strong>Et ainsi, prends garde à ton cœur,<br>Et veille soigneusement sur lui.<br>Car les choses qui touchent à la vie<br>En jailliront !</strong></p>\\n  </div>\\n</article>\\n\",\"section\":null,\"subtitle\":\"Proverbes 4:23\",\"title\":\"Garde ton cœur avec le plus grand soin\"}",
+    "content_bytes": 2432,
+    "content_evidence_truncated": false,
+    "content_sha256": "d27235b2ee346dad5c7cf20c75084bb7aae089841a7141f1219339a03e923029",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 735,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1471,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1468,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2206
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

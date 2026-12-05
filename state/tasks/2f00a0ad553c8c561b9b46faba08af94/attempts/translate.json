@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:55:07+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"663da224-39d7-4c13-8154-e155dc2aaffc\\\">\\n  <p class=\\\"poem\\\"><strong>کیا تجھے کوئی داغ نہیں؟<br>پاؤں، پہلو یا ہاتھ پر کوئی چھپا ہوا داغ نہیں؟<br>میں سنتا ہوں کہ ملک میں تجھے زورآور کہا جاتا ہے،<br>میں سنتا ہوں کہ لوگ تیرے روشن اقبال کے ستارے کی ستائش کرتے ہیں:<br>کیا تجھے کوئی داغ نہیں؟</strong></p>\\n  <p class=\\\"poem\\\"><strong>کیا تجھے کوئی زخم نہیں؟<br>مگر مجھے تیراندازوں نے زخمی کیا، اور میں نڈھال ہو گیا۔<br>مرنے کے لیے مجھے درخت سے ٹیک لگا دیا گیا، اور<br>مجھے گھیرنے والے خونخوار درندوں نے چیر ڈالا، تو میں بے ہوش ہو گیا:<br>کیا تجھے کوئی زخم نہیں؟</strong></p>\\n  <p class=\\\"poem\\\"><strong>کوئی زخم نہیں؟ کوئی داغ نہیں؟<br>ہاں، جیسا آقا ہوگا، ویسا ہی خادم بھی ہوگا،<br>اور میرے پیچھے چلنے والوں کے پاؤں چھیدے گئے ہیں؛<br>مگر تیرے پاؤں سلامت ہیں۔ کیا وہ دور تک میرے پیچھے چل سکا ہے<br>جسے کوئی زخم نہیں؟ کوئی داغ نہیں؟</strong></p>\\n  <p><strong>ایمی کارمائیکل</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 1491,
+    "content_evidence_truncated": false,
+    "content_sha256": "c25e6b7f837487332db6ed99052840c54cba31308091c6d263cc543bbe1f1bb3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 517,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 127,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1086,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1083,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1603
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

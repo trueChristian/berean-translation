@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:54:57+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"388a13e3-6075-4bdd-8dda-1304b5ee92c4\\\">\\n  <p class=\\\"poem\\\"><strong>上帝啊，我们亲耳听见，我们的祖先告诉我们，<br>\\n你在他们的日子，在古时所行的作为。<br>\\n你用手赶出异族，把他们栽植；<br>\\n你苦待那些民族，把他们驱逐。<br>\\n他们得地为业，并非凭自己的刀剑，<br>\\n自己的膀臂也不能救他们；而是你的右手、你的膀臂，<br>\\n以及你脸上的光，因为你喜悦他们。<br>\\n上帝啊，你是我的王；求你为雅各命定拯救。<br>\\n靠着你，我们必击倒仇敌；<br>\\n靠你的名，我们必践踏起来攻击我们的人。<br>\\n我必不倚靠我的弓，我的刀剑也不能救我。<br>\\n但你救了我们脱离仇敌，<br>\\n使恨我们的人蒙羞。<br>\\n我们终日因上帝夸胜，<br>\\n永远赞美你的名。<br>\\n细拉。</strong></p>\\n  <p><strong>诗篇 44:1-8。</strong></p>\\n  <figure><img src=\\\"/images/articles/388a13e3-6075-4bdd-8dda-1304b5ee92c4-1.jpg\\\" alt=\\\"夕阳的光照亮云层\\\"></figure>\\n</article>\\n\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 1140,
+    "content_evidence_truncated": false,
+    "content_sha256": "df7562bf6c50d7207f4e12880d26db149cc5f9606def60513e45d388f51e0e1c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 403,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1183,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1180,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1586
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

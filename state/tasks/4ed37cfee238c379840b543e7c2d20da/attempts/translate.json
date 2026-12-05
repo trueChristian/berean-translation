@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:55:15+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"3ffcb3c6-d608-4d9a-8efb-bf25a3652040\\\">\\n  <p class=\\\"poem\\\">Não esqueçam sua herança,<br>\\n  Cristãos de hoje,<br>\\n  Pois muitos outros lutaram e choraram,<br>\\n  Enquanto percorriam este Caminho;<br>\\n  Temeram e amaram, viveram e morreram,<br>\\n  Pelo amor do Todo-Poderoso,<br>\\n  Aplainaram os caminhos que percorremos agora,<br>\\n  Conduzindo-nos ao alto.</p>\\n  <p class=\\\"poem\\\">Nos antigos dias de Roma,<br>\\n  Os apóstolos espalharam a notícia<br>\\n  Do amor sem fim por todos,<br>\\n  Fossem gregos ou judeus;<br>\\n  Reuniram-se em torno da cruz de Cristo<br>\\n  E não recuaram nem temeram,<br>\\n  Acenderam a tocha que carregamos agora,<br>\\n  Ardendo brilhante e clara.</p>\\n  <p class=\\\"poem\\\">Atravessaram a «Idade das Trevas»,<br>\\n  Um pequeno e fraco remanescente,<br>\\n  A «Igreja» combateu duramente aqueles<br>\\n  Que se sentavam aos pés de Jesus;<br>\\n  Acreditavam no amor supremo de Cristo<br>\\n  E confiavam em Seu plano;<br>\\n  As portas do Inferno não prevaleceram —<br>\\n  Deus os manteve em Suas mãos.</p>\\n  <p class=\\\"poem\\\">Quando arderam as chamas da Reforma,<br>\\n  E muitos viram a Luz,<br>\\n  Quando o tumulto assolou as planícies da Europa,<br>\\n  O mal contra o bem,<br>\\n  Então centenas seguiram Cristo, seu Rei,<br>\\n  Em meio ao fogo e à espada;<br>\\n  Mesmo diante da morte,<br>\\n  Não negariam o Senhor.</p>\\n  <p class=\\\"poem\\\">A cruz e o estandarte do Cordeiro<br>\\n  Triunfaram ao longo dos anos.<br>\\n  As bênçãos de que desfrutamos hoje<br>\\n  Foram semeadas com sangue e lágrimas.<br>\\n  Portanto, não esqueçam sua herança,<br>\\n  Ó seguidores do Caminho —<br>\\n  Muitos outros morreram por tesouros<br>\\n  Que hoje são nossos.</p>\\n  <p class=\\\"author-signoff\\\"><em>—Claudia Esh</em></p>\\n  <p class=\\\"author-note\\\">(Claudia é filha de Dave Esh, autor do artigo sobre Michael Sattler.)</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"A herança dos fiéis\"}",
+    "content_bytes": 1989,
+    "content_evidence_truncated": false,
+    "content_sha256": "7153b77dfd1827171a9cde78e6acc04e1346f2e561a3e376e90cf9c9dfcef616",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 795,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 129,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1414,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1411,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2209
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

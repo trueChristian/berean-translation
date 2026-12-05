@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:55:11+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"3ffcb3c6-d608-4d9a-8efb-bf25a3652040\\\">\\n  <p class=\\\"poem\\\">No olviden su herencia,<br>\\n  cristianos de hoy,<br>\\n  pues muchos otros lucharon y lloraron<br>\\n  mientras recorrían este Camino;<br>\\n  temieron y amaron, vivieron y murieron<br>\\n  por el amor del Todopoderoso,<br>\\n  allanaron los senderos que ahora recorremos,<br>\\n  guiándonos hacia lo alto.</p>\\n  <p class=\\\"poem\\\">En los antiguos días de Roma,<br>\\n  los apóstoles difundieron la noticia<br>\\n  de un amor sin fin para todos,<br>\\n  fueran griegos o judíos;<br>\\n  se agruparon en torno a la cruz de Cristo<br>\\n  y no retrocedieron ni tuvieron miedo;<br>\\n  encendieron la antorcha que ahora llevamos,<br>\\n  que arde brillante y clara.</p>\\n  <p class=\\\"poem\\\">A través de la «Edad Oscura» siguieron marchando,<br>\\n  un pequeño y débil remanente;<br>\\n  la «Iglesia» luchó con fuerza contra aquellos<br>\\n  que se sentaban a los pies de Jesús;<br>\\n  creían en el amor de Cristo por encima de todo<br>\\n  y confiaban en su plan;<br>\\n  las puertas del infierno no prevalecieron:<br>\\n  Dios los mantuvo en sus manos.</p>\\n  <p class=\\\"poem\\\">Cuando ardieron los fuegos de la Reforma<br>\\n  y muchos vieron la Luz,<br>\\n  cuando el tumulto arreciaba en las llanuras de Europa,<br>\\n  entre el mal y el bien,<br>\\n  entonces cientos siguieron a Cristo, su Rey,<br>\\n  a través del fuego y la espada;<br>\\n  ni siquiera ante la muerte<br>\\n  negarían al Señor.</p>\\n  <p class=\\\"poem\\\">La cruz y el estandarte del Cordero<br>\\n  han triunfado a lo largo de los años.<br>\\n  Las bendiciones de las que disfrutamos hoy<br>\\n  se sembraron con sangre y lágrimas.<br>\\n  Así que no olviden su herencia,<br>\\n  oh seguidores del Camino:<br>\\n  muchos otros murieron por los tesoros<br>\\n  que hoy son nuestros.</p>\\n  <p class=\\\"author-signoff\\\"><em>—Claudia Esh</em></p>\\n  <p class=\\\"author-note\\\">(Claudia es hija de Dave Esh, autor del artículo sobre Michael Sattler.)</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"La herencia de los fieles\"}",
+    "content_bytes": 2088,
+    "content_evidence_truncated": false,
+    "content_sha256": "1a16d8d6effc3efbacd3716582defbea98afc6bb914478f22610597afb82ef60",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 910,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 243,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1410,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1407,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2320
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}
