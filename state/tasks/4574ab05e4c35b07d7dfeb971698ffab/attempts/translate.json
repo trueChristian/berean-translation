@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:57:32+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a95a8fdd-8aa8-44b6-a9f9-fd83772d1706\\\">\\n<figure>\\n<img src=\\\"/images/articles/a95a8fdd-8aa8-44b6-a9f9-fd83772d1706-1.jpeg\\\" alt=\\\"\\\">\\n</figure>\\n<figure>\\n<img src=\\\"/images/articles/a95a8fdd-8aa8-44b6-a9f9-fd83772d1706-2.jpeg\\\" alt=\\\"Un couple avec un nourrisson lit un livre ouvert\\\">\\n</figure>\\n<p class=\\\"poem\\\"><strong>Reste, reste au foyer, mon cœur, et repose-toi ;<br>Les cœurs qui restent chez eux sont les plus heureux ;<br>Car ceux qui errent sans savoir où aller<br>Sont accablés de troubles et de soucis ;<br>Le mieux est de rester chez soi.</strong></p>\\n<p class=\\\"poem\\\"><strong>Las, nostalgiques et tourmentés,<br>Ils errent vers l’est, ils errent vers l’ouest,<br>Déconcertés, vaincus et ballottés<br>Par les vents du désert du doute ;<br>Le mieux est de rester chez soi.</strong></p>\\n<p class=\\\"poem\\\"><strong>Alors reste au foyer, mon cœur, et repose-toi ;<br>L’oiseau est plus en sécurité dans son nid ;<br>Au-dessus de tous ceux qui battent des ailes et s’envolent,<br>Un faucon plane dans le ciel ;<br>Le mieux est de rester chez soi.</strong></p>\\n<p><em>-Henry Wadsworth Longfellow</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Chanson du foyer\"}",
+    "content_bytes": 1249,
+    "content_evidence_truncated": false,
+    "content_sha256": "b7f2e86982db0e6c81c21f6076da0c6b474df1b9be5f641781156ec9929f17d9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 542,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 119,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1184,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1181,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1726
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

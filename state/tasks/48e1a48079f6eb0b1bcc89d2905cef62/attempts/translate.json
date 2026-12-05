@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:57:33+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"4d346a56-cc11-4d40-99b8-6983743bef15\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/4d346a56-cc11-4d40-99b8-6983743bef15-1.jpg\\\" alt=\\\"Un homme et son reflet dans un miroir, avec une autre personne assise à proximité\\\">\\n  </figure>\\n  <figure>\\n    <img src=\\\"/images/articles/4d346a56-cc11-4d40-99b8-6983743bef15-2.jpg\\\" alt=\\\"\\\">\\n  </figure>\\n<p>Un très jeune homme riche alla consulter un rabbin pour lui demander conseil sur ce qu’il devait faire de sa vie. Le rabbin le conduisit près de la fenêtre et lui demanda :</p>\\n<p>« Que peux-tu voir à travers la vitre ? »</p>\\n<p>« Je vois des gens qui vont et viennent, ainsi qu’un aveugle qui mendie dans la rue. »</p>\\n<p>Puis le rabbin lui montra un grand miroir et lui dit :</p>\\n<p>« Regarde-toi dans ce miroir et dis-moi ce que tu vois. »</p>\\n<p>« Je me vois. »</p>\\n<p>« Et tu ne vois pas les autres. Remarque que la fenêtre et le miroir sont tous deux faits du même matériau de base : le verre. Mais, dans le miroir, parce que le verre est recouvert d’une fine couche d’argent, tu ne vois que toi-même. Tu devrais te comparer à ces deux sortes de verre. Pauvre, tu voyais les autres et éprouvais de la compassion pour eux. Riche — recouvert d’argent —, tu ne te vois que toi-même. Tu ne vaudras quelque chose que lorsque tu auras le courage d’arracher la couche d’argent qui te couvre les yeux, afin de pouvoir à nouveau voir tes semblables et les aimer. »</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"La fenêtre et le miroir\"}",
+    "content_bytes": 1582,
+    "content_evidence_truncated": false,
+    "content_sha256": "652f7e0b077d7e44187329ff7db9c826e229c84efb658363c499af123c5727f0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 475,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1232,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1229,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1707
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

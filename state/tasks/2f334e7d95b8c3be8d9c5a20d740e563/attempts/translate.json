@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:57:25+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"fee24365-2464-4f49-977e-ef36ac95c530\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/fee24365-2464-4f49-977e-ef36ac95c530-1.jpg\\\" alt=\\\"ידו של קדר מעצבת כלי חרס על אובניים\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">עשה כרצונך, אדוני! עשה כרצונך! אתה הקדר, ואני החומר.<br>\\n  עצב אותי ועשה אותי כרצונך, בעוד אני ממתין, נכנע ושקט.</p>\\n  <p class=\\\"poem\\\">עשה כרצונך, אדוני! עשה כרצונך! חקור אותי ובחן אותי, אדון, היום!<br>\\n  הלבן אותי משלג, אדוני, רחץ אותי כעת, בעוד אני כורע בענווה בנוכחותך.</p>\\n  <p class=\\\"poem\\\">עשה כרצונך, אדוני! עשה כרצונך! פצוע ויגע, עזור לי, אני מתפלל!<br>\\n  הכוח, כל הכוח, ודאי שלך! גע בי ורפא אותי, מושיע אלוהי.</p>\\n  <p class=\\\"poem\\\">עשה כרצונך, אדוני! עשה כרצונך! משל באופן מוחלט על כל הווייתי!<br>\\n  מלא אותי ברוחך עד שכולם יראו שרק המשיח חי בי תמיד.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 1257,
+    "content_evidence_truncated": false,
+    "content_sha256": "4243ef31c3ec5903f7ce1dd843c257713bf33b0f9e7627c00eff93a70fb1936d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 382,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1144,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1141,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1526
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

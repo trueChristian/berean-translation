@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:57:16+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"ecfb477d-6699-41f3-a6d9-bc1442a3bcf9\\\">\\n<p class=\\\"drop-cap\\\">据说，有一天拿破仑正在检阅他的军队时，他的马被什么东西吓了一跳，皇帝也失去了缰绳。马失去控制，全速奔跑，使皇帝的生命处于极大的危险之中。他竭尽全力，却始终抓不住缰绳。突然，队列中的一名列兵看到了这一幕，便冲出队列奔向那匹马，冒着自己的生命危险，成功抓住了马头。皇帝非常高兴。他摸了摸帽子，对他说：“我任命你为我的卫队队长。”</p>\\n<p>这名士兵甚至没有回到自己的队列，而是径直走到了队形前方。他走出普通步兵不得前往的地方，来到卫队主力所在之处。卫队队长命令他回到队列中去，但他说：“不！我不回去！”“为什么不？”“因为我是卫队队长。”“<em>你</em>是卫队队长？”“是的。”士兵回答。“谁说的？”这时，这名前列兵指着皇帝说：“他说的。”这就足够了。</p>\\n<p>再没有什么可说的了。他相信皇帝所说的话。朋友们，如果上帝说了什么，我们就当相信祂的话。“信靠主耶稣基督的人必不灭亡，反得永生。”你不相信吗？你不相信自己已经得了永生吗？每一个上帝的儿女都有这样的福分：相信，然后知道自己已经得了永生。</p>\\n<figure>\\n<img src=\\\"/images/articles/ecfb477d-6699-41f3-a6d9-bc1442a3bcf9-1.jpeg\\\" alt=\\\"骑兵和部队经过一所房屋\\\">\\n</figure>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"“我任命你为我的卫队队长！”\"}",
+    "content_bytes": 1653,
+    "content_evidence_truncated": false,
+    "content_sha256": "52bb6fd015165044ff9954ec833c733ce341b0ae04850ee70b14ee97200149f1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 495,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1283,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1280,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1778
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

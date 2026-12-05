@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:57:47+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a95a8fdd-8aa8-44b6-a9f9-fd83772d1706\\\">\\n<figure>\\n<img src=\\\"/images/articles/a95a8fdd-8aa8-44b6-a9f9-fd83772d1706-1.jpeg\\\" alt=\\\"\\\">\\n</figure>\\n<figure>\\n<img src=\\\"/images/articles/a95a8fdd-8aa8-44b6-a9f9-fd83772d1706-2.jpeg\\\" alt=\\\"এক দম্পতি শিশুকে নিয়ে খোলা বই পড়ছেন\\\">\\n</figure>\\n<p class=\\\"poem\\\"><strong>থাকো, থাকো ঘরেই, হে মন, বিশ্রাম নাও;<br>ঘরকুনো মনই সবচেয়ে সুখী;<br>যারা জানে না কোথায় ঘুরে বেড়ায়,<br>তারা দুশ্চিন্তা আর উৎকণ্ঠায় ভরে থাকে;<br>ঘরে থাকাই শ্রেয়।</strong></p>\\n<p class=\\\"poem\\\"><strong>ক্লান্ত, ঘরকাতর ও বিষণ্ন হয়ে,<br>তারা ঘুরে বেড়ায় পূর্বে, ঘুরে বেড়ায় পশ্চিমে,<br>আর বিভ্রান্ত, পরাস্ত, এদিক-ওদিক উড়ে বেড়ায়<br>সন্দেহের প্রান্তরের ঝোড়ো হাওয়ায়;<br>ঘরে থাকাই শ্রেয়।</strong></p>\\n<p class=\\\"poem\\\"><strong>তাই ঘরেই থাকো, হে মন, বিশ্রাম নাও;<br>নিজের বাসায় পাখি সবচেয়ে নিরাপদ;<br>ডানা ঝাপটে উড়ে বেড়ানো সবার ওপরে<br>আকাশে চক্কর দেয় এক বাজপাখি;<br>ঘরে থাকাই শ্রেয়।</strong></p>\\n<p><em>-হেনরি ওয়াডসওয়ার্থ লংফেলো</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"ঘরের গান\"}",
+    "content_bytes": 1964,
+    "content_evidence_truncated": false,
+    "content_sha256": "26350e9885a5c6fcfcf19192285a5c40bbab13614f879c8cb6d9e71ca4dd7982",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 541,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 60,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1187,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1184,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1728
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

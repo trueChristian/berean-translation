@@ -7,6 +7,12 @@
       "event": "automatic_requested",
       "previous_task": null,
       "task": "6bb1f657f73bbd947024102f50ef17ca"
+    },
+    {
+      "at": "2026-12-05T04:57:43+00:00",
+      "event": "not_ready",
+      "reason": "Missing, ambiguous, or truncated model response",
+      "task": "6bb1f657f73bbd947024102f50ef17ca"
     }
   ],
   "language": "deu",

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:57:43+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"ecfb477d-6699-41f3-a6d9-bc1442a3bcf9\\\">\\n<p class=\\\"drop-cap\\\">Si racconta di Napoleone che un giorno, mentre passava in rassegna il suo esercito, il suo cavallo si spaventò per qualcosa e l’Imperatore perse le redini. Il cavallo si imbizzarrì e partì al galoppo, mettendo in grave pericolo la vita dell’Imperatore. Per quanto si sforzasse, non riusciva proprio ad afferrare le redini. Improvvisamente un soldato semplice tra le file se ne accorse e si slanciò fuori dai ranghi verso il cavallo, riuscendo ad afferrarlo per la testa a rischio della propria vita. L’Imperatore ne fu molto compiaciuto. Toccandosi il cappello, gli disse: «Ti nomino capitano della mia Guardia».</p>\\n<p>Il soldato non tornò nemmeno al suo posto, ma si diresse proprio verso la testa dello schieramento. Uscendo dal punto in cui non vanno i comuni fanti, raggiunse il luogo dove si trovava il capo della guardia del corpo. Il capitano della guardia del corpo gli ordinò di tornare nei ranghi, ma lui disse: «No! Non ci torno!» «Perché no?» «Perché sono capitano della Guardia». «<em>Tu</em>, capitano della Guardia?» «Sì», rispose il soldato. «Chi l’ha detto?» A quel punto, l’ex soldato semplice indicò l’Imperatore e disse: «L’ha detto lui». Questo bastò.</p>\\n<p>Non si poteva aggiungere altro. Aveva preso l’Imperatore in parola. Amici miei, se Dio dice qualcosa, prendiamolo in parola. «Chi crede nel Signore Gesù Cristo non perirà, ma avrà la vita eterna». Non ci credete? Non credete di avere la vita eterna? Ogni figlio di Dio può avere il privilegio di credere e poi sapere di averla.</p>\\n<figure>\\n<img src=\\\"/images/articles/ecfb477d-6699-41f3-a6d9-bc1442a3bcf9-1.jpeg\\\" alt=\\\"Soldati a cavallo e truppe passano davanti a una casa\\\">\\n</figure>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"«Ti nomino capitano della mia Guardia!»\"}",
+    "content_bytes": 1920,
+    "content_evidence_truncated": false,
+    "content_sha256": "33f751226ff6ad9eb8844739f00bec234683a950d89a65b28b5584229b70c9ad",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 564,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1271,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1268,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1835
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

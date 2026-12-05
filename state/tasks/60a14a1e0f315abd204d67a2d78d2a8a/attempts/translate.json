@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:57:40+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"4d346a56-cc11-4d40-99b8-6983743bef15\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/4d346a56-cc11-4d40-99b8-6983743bef15-1.jpg\\\" alt=\\\"Ein Mann und sein Spiegelbild in einem Spiegel, daneben sitzt eine weitere Gestalt\\\">\\n  </figure>\\n  <figure>\\n    <img src=\\\"/images/articles/4d346a56-cc11-4d40-99b8-6983743bef15-2.jpg\\\" alt=\\\"\\\">\\n  </figure>\\n<p>Ein sehr reicher junger Mann ging zu einem Rabbi, um ihn um Rat zu fragen, was er mit seinem Leben anfangen sollte. Der Rabbi führte ihn zum Fenster und fragte ihn:</p>\\n<p>„Was kannst du durch das Glas sehen?“</p>\\n<p>„Ich sehe Männer kommen und gehen und einen blinden Mann, der auf der Straße um Almosen bettelt.“</p>\\n<p>Dann zeigte der Rabbi ihm einen großen Spiegel und sagte zu ihm:</p>\\n<p>„Schau in diesen Spiegel und sag mir, was du siehst.“</p>\\n<p>„Ich sehe mich selbst.“</p>\\n<p>„Und die anderen kannst du nicht sehen. Beachte, dass Fenster und Spiegel beide aus demselben Grundmaterial bestehen: Glas. Doch im Spiegel kannst du, weil das Glas mit einer dünnen Silberschicht überzogen ist, nur dich selbst sehen. Du solltest dich mit diesen beiden Arten von Glas vergleichen. Als Armer sahst du andere Menschen und empfandest Mitgefühl für sie. Als Reicher – mit Silber überzogen – siehst du dich selbst. Du wirst erst dann etwas wert sein, wenn du den Mut hast, die Silberschicht, die deine Augen bedeckt, abzureißen, damit du wieder sehen und deine Mitmenschen lieben kannst.“</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Das Fenster und der Spiegel\"}",
+    "content_bytes": 1602,
+    "content_evidence_truncated": false,
+    "content_sha256": "703e1a48027d40bb80e198417a3de914353ded3457da902f258d92b4a310fe99",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 511,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 46,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1230,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1227,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1741
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

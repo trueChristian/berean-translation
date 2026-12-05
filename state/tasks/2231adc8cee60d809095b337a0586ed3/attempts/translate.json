@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:57:21+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"fee24365-2464-4f49-977e-ef36ac95c530\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/fee24365-2464-4f49-977e-ef36ac95c530-1.jpg\\\" alt=\\\"চাকার ওপর কুমোরের হাত মাটির পাত্র গড়ে তুলছে\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">প্রভু, তোমার ইচ্ছাই হোক! তোমার ইচ্ছাই হোক! তুমিই কুমোর, আমি মাটি।<br>\\n  তোমার ইচ্ছামতো আমাকে গড়ে তোলো, রূপ দাও; অপেক্ষায় আছি, সমর্পিত ও নীরব।</p>\\n  <p class=\\\"poem\\\">প্রভু, তোমার ইচ্ছাই হোক! তোমার ইচ্ছাই হোক! আজ আমাকে খুঁটিয়ে দেখো, পরীক্ষা করো, হে প্রভু!<br>\\n  হে প্রভু, এখনই আমাকে তুষারের চেয়েও শুভ্র করে ধুয়ে দাও, তোমার সান্নিধ্যে বিনত হয়ে মাথা নত করি।</p>\\n  <p class=\\\"poem\\\">প্রভু, তোমার ইচ্ছাই হোক! তোমার ইচ্ছাই হোক! আহত ও ক্লান্ত, মিনতি করি, আমাকে সাহায্য করো!<br>\\n  সমস্ত ক্ষমতা, নিশ্চয়ই তোমারই! হে দিব্য ত্রাণকর্তা, আমাকে স্পর্শ করো, সুস্থ করো।</p>\\n  <p class=\\\"poem\\\">প্রভু, তোমার ইচ্ছাই হোক! তোমার ইচ্ছাই হোক! আমার সমগ্র সত্তার ওপর সম্পূর্ণ কর্তৃত্ব রাখো!<br>\\n  তোমার আত্মায় আমাকে পূর্ণ করো, যতক্ষণ না সকলে দেখে—সর্বদা, কেবল খ্রিস্টই আমার মধ্যে জীবন্ত হয়ে আছেন।</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 2263,
+    "content_evidence_truncated": false,
+    "content_sha256": "75c3bcc27590eb92bb51253aadcaf1f14cad1d5fbe2e15dd9dd18046dcd5a723",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 469,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1143,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1140,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1612
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

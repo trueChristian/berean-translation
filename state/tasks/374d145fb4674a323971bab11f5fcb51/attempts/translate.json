@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:57:28+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a95a8fdd-8aa8-44b6-a9f9-fd83772d1706\\\">\\n<figure>\\n<img src=\\\"/images/articles/a95a8fdd-8aa8-44b6-a9f9-fd83772d1706-1.jpeg\\\" alt=\\\"\\\">\\n</figure>\\n<figure>\\n<img src=\\\"/images/articles/a95a8fdd-8aa8-44b6-a9f9-fd83772d1706-2.jpeg\\\" alt=\\\"זוג עם תינוק קורא בספר פתוח\\\">\\n</figure>\\n<p class=\\\"poem\\\"><strong>הישאר, הישאר בבית, לבי, ונוח;<br>לבבות שנשארים בבית הם המאושרים ביותר;<br>ואלה שנודדים ואינם יודעים לאן<br>מלאים בצרות ומלאים בדאגה;<br>הכי טוב להישאר בבית.</strong></p>\\n<p class=\\\"poem\\\"><strong>עייפים, מתגעגעים לבית ומיוסרים,<br>הם נודדים מזרחה, נודדים מערבה,<br>ונבוכים, מובסים ומיטלטלים<br>ברוחותיה של שממת הספק;<br>הכי טוב להישאר בבית.</strong></p>\\n<p class=\\\"poem\\\"><strong>אז הישאר בבית, לבי, ונוח;<br>הציפור בטוחה ביותר בקִנהּ;<br>מעל כל אלה שמנפנפים בכנפיהם ועפים<br>מרחף נץ בשמיים;<br>הכי טוב להישאר בבית.</strong></p>\\n<p><em>-הנרי וודסוורת' לונגפלו</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"שיר הבית\"}",
+    "content_bytes": 1343,
+    "content_evidence_truncated": false,
+    "content_sha256": "240cd053ae8c5d6de919acdb93c2bdafd432f5f040d35910986d405b7b99b188",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 647,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 220,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1188,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1185,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1835
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

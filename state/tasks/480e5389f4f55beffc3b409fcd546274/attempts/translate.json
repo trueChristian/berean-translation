@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:57:32+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a95a8fdd-8aa8-44b6-a9f9-fd83772d1706\\\">\\n<figure>\\n<img src=\\\"/images/articles/a95a8fdd-8aa8-44b6-a9f9-fd83772d1706-1.jpeg\\\" alt=\\\"\\\">\\n</figure>\\n<figure>\\n<img src=\\\"/images/articles/a95a8fdd-8aa8-44b6-a9f9-fd83772d1706-2.jpeg\\\" alt=\\\"Ein Paar liest mit einem Säugling ein aufgeschlagenes Buch\\\">\\n</figure>\\n<p class=\\\"poem\\\"><strong>Bleib, bleib daheim, mein Herz, und ruh;<br>Wer daheim bleibt, ist am glücklichsten dazu;<br>Denn jene, die umherirren, ohne zu wissen, wohin,<br>sind voller Kummer und voller Sorgen;<br>Daheim zu bleiben ist das Beste.</strong></p>\\n<p class=\\\"poem\\\"><strong>Müde, heimwehkrank und bedrückt,<br>irren sie nach Osten, irren nach Westen,<br>und werden vereitelt, geschlagen und umhergetrieben<br>von den Winden der Wildnis des Zweifels;<br>Daheim zu bleiben ist das Beste.</strong></p>\\n<p class=\\\"poem\\\"><strong>So bleib daheim, mein Herz, und ruh;<br>Der Vogel ist sicherer in seinem Nest;<br>Über all jene, die mit den Flügeln flattern und fliegen,<br>schwebt ein Habicht am Himmel;<br>Daheim zu bleiben ist das Beste.</strong></p>\\n<p><em>-Henry Wadsworth Longfellow</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Lied vom Zuhause\"}",
+    "content_bytes": 1231,
+    "content_evidence_truncated": false,
+    "content_sha256": "1da91673cebc8df699d47786e5ae8bc3b62a9039c2e7d17894ab1b6518e7f675",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 512,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 89,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1182,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1179,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1694
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

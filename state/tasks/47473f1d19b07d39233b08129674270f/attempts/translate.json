@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:57:32+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"4d346a56-cc11-4d40-99b8-6983743bef15\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/4d346a56-cc11-4d40-99b8-6983743bef15-1.jpg\\\" alt=\\\"Un hombre y su reflejo en un espejo, con otra figura sentada cerca\\\">\\n  </figure>\\n  <figure>\\n    <img src=\\\"/images/articles/4d346a56-cc11-4d40-99b8-6983743bef15-2.jpg\\\" alt=\\\"\\\">\\n  </figure>\\n<p>Un joven muy rico fue a visitar a un rabino para pedirle consejo sobre lo que debía hacer con su vida. El rabino lo condujo hasta la ventana y le preguntó:</p>\\n<p>«¿Qué puedes ver a través del cristal?»</p>\\n<p>«Puedo ver a hombres que van y vienen y a un ciego que pide limosna en la calle».</p>\\n<p>Entonces el rabino le mostró un espejo grande y le dijo:</p>\\n<p>«Mírate en este espejo y dime qué ves».</p>\\n<p>«Puedo verme a mí mismo».</p>\\n<p>«Y no puedes ver a los demás. Fíjate en que tanto la ventana como el espejo están hechos del mismo material básico: vidrio; pero en el espejo, como el vidrio está recubierto por una fina capa de plata, lo único que puedes ver eres tú mismo. Deberías compararte con estos dos tipos de vidrio. Cuando eras pobre, veías a otras personas y sentías compasión por ellas. Rico —cubierto de plata—, te ves a ti mismo. Solo valdrás algo cuando tengas el valor de arrancar la capa de plata que cubre tus ojos para poder volver a ver y amar a tus semejantes».</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"La ventana y el espejo\"}",
+    "content_bytes": 1488,
+    "content_evidence_truncated": false,
+    "content_sha256": "f8210b4da057edcc2eab35da6eab8cbce62c6af5cc2474d0988350768b953b08",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 455,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1235,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1232,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1690
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

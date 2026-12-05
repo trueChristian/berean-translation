@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:57:45+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"4d346a56-cc11-4d40-99b8-6983743bef15\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/4d346a56-cc11-4d40-99b8-6983743bef15-1.jpg\\\" alt=\\\"Seorang pria dan bayangannya di cermin, dengan sosok lain duduk di dekatnya\\\">\\n  </figure>\\n  <figure>\\n    <img src=\\\"/images/articles/4d346a56-cc11-4d40-99b8-6983743bef15-2.jpg\\\" alt=\\\"\\\">\\n  </figure>\\n<p>Seorang pemuda yang sangat kaya pergi menemui seorang rabi untuk meminta nasihatnya tentang apa yang sebaiknya ia lakukan dalam hidupnya. Rabi itu membawanya ke dekat jendela dan bertanya:</p>\\n<p>“Apa yang dapat kaulihat melalui kaca?”</p>\\n<p>“Saya dapat melihat orang-orang berlalu-lalang dan seorang buta mengemis sedekah di jalan.”</p>\\n<p>Kemudian Rabi itu menunjukkan sebuah cermin besar kepadanya dan berkata:</p>\\n<p>“Lihatlah ke dalam cermin ini dan katakan kepadaku apa yang kaulihat.”</p>\\n<p>“Saya dapat melihat diri saya sendiri.”</p>\\n<p>“Dan kamu tidak dapat melihat orang lain. Perhatikan bahwa jendela dan cermin sama-sama terbuat dari bahan dasar yang sama, yaitu kaca; tetapi pada cermin, karena kacanya dilapisi lapisan tipis perak, yang dapat kaulihat hanyalah dirimu sendiri. Kamu harus membandingkan dirimu dengan kedua jenis kaca ini. Saat miskin, kamu melihat orang lain dan merasa iba kepada mereka. Saat kaya—terlapisi perak—kamu melihat dirimu sendiri. Kamu baru akan berarti jika kamu memiliki keberanian untuk menyingkirkan lapisan perak yang menutupi matamu agar kamu dapat melihat kembali dan mengasihi sesamamu.”</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Jendela dan Cermin\"}",
+    "content_bytes": 1631,
+    "content_evidence_truncated": false,
+    "content_sha256": "91f9222244c32ea64464ee50ddd8471cccb392a2176d602ea4ab7ea920100127",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 483,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1232,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1229,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1715
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:57:26+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"fee24365-2464-4f49-977e-ef36ac95c530\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/fee24365-2464-4f49-977e-ef36ac95c530-1.jpg\\\" alt=\\\"La mano di un vasaio modella un recipiente di argilla al tornio\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">Fa’ di me ciò che vuoi, Signore! Fa’ di me ciò che vuoi! Tu sei il vasaio, io sono l’argilla.<br>\\n  Plasmami e formami secondo la tua volontà, mentre attendo, arreso e quieto.</p>\\n  <p class=\\\"poem\\\">Fa’ di me ciò che vuoi, Signore! Fa’ di me ciò che vuoi! Esaminami e mettimi alla prova, Maestro, oggi!<br>\\n  Più bianco della neve, Signore, lavami proprio ora, mentre mi inchino umilmente alla tua presenza.</p>\\n  <p class=\\\"poem\\\">Fa’ di me ciò che vuoi, Signore! Fa’ di me ciò che vuoi! Ferito e stanco, aiutami, ti prego!<br>\\n  La potenza, tutta la potenza, è certamente tua! Toccami e guariscimi, divino Salvatore.</p>\\n  <p class=\\\"poem\\\">Fa’ di me ciò che vuoi, Signore! Fa’ di me ciò che vuoi! Esercita un dominio assoluto su tutto il mio essere!<br>\\n  Riempimi del tuo Spirito, finché tutti vedranno soltanto Cristo, sempre, vivere in me.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 1220,
+    "content_evidence_truncated": false,
+    "content_sha256": "130afdd6693e3cc182b22cb469c50da131eb503de5cbf9e7f46a844e7f7d09b9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 411,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1138,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1135,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1549
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:57:12+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"4d346a56-cc11-4d40-99b8-6983743bef15\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/4d346a56-cc11-4d40-99b8-6983743bef15-1.jpg\\\" alt=\\\"Un uomo e il suo riflesso in uno specchio, con un'altra figura seduta lì vicino\\\">\\n  </figure>\\n  <figure>\\n    <img src=\\\"/images/articles/4d346a56-cc11-4d40-99b8-6983743bef15-2.jpg\\\" alt=\\\"\\\">\\n  </figure>\\n<p>Un giovane molto ricco andò a trovare un rabbino per chiedergli consiglio su cosa fare della propria vita. Il rabbino lo accompagnò alla finestra e gli chiese:</p>\\n<p>«Che cosa riesci a vedere attraverso il vetro?»</p>\\n<p>«Vedo persone che vanno e vengono e un cieco che chiede l'elemosina per strada.»</p>\\n<p>Poi il rabbino gli mostrò un grande specchio e gli disse:</p>\\n<p>«Guardati in questo specchio e dimmi che cosa vedi.»</p>\\n<p>«Vedo me stesso.»</p>\\n<p>«E non riesci a vedere gli altri. Nota che la finestra e lo specchio sono entrambi fatti dello stesso materiale di base, il vetro; ma nello specchio, poiché il vetro è rivestito da un sottile strato d'argento, riesci a vedere soltanto te stesso. Dovresti paragonarti a questi due tipi di vetro. Da povero, vedevi gli altri e provavi compassione per loro. Da ricco—rivestito d'argento—vedi te stesso. Avrai valore soltanto quando avrai il coraggio di strappare via il rivestimento d'argento che ti copre gli occhi, per poter vedere di nuovo e amare il tuo prossimo.»</p>\\n</article>\",\"section\":null,\"subtitle\":null,\"title\":\"La finestra e lo specchio\"}",
+    "content_bytes": 1521,
+    "content_evidence_truncated": false,
+    "content_sha256": "3c84fdca6f1dde5d0c2c16be9a0d1f311a17fd5eb0f0b77f05f3540c7ac5fb7a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 490,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1230,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1227,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1720
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

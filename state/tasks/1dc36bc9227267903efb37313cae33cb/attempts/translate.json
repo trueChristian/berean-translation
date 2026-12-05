@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:57:20+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"31a32215-85bd-44d1-a1b1-f5e6141aad51\\\">\\n<figure>\\n<img src=\\\"/images/articles/31a32215-85bd-44d1-a1b1-f5e6141aad51-1.jpeg\\\" alt=\\\"Una locomotora de vapor y su ténder\\\">\\n</figure>\\n<p class=\\\"drop-cap\\\">Con Dios no hay condiciones para la salvación: «todo el que quiera»; pero sí hay muchas condiciones para tener poder en el servicio. Una de ellas es que no solo debemos dejar a un lado todo «pecado», sino también toda «carga»: debemos ser vasos puros y limpios, o Dios no podrá usarnos. Para ilustrarlo, el Dr. Pentecost cuenta la historia de un maquinista en Estados Unidos que, después de ser despedido por mala conducta, se puso a pensar cómo podía causar algún daño a la compañía ferroviaria sin poner en peligro la vida de ningún pasajero.</p>\\n<p>Por fin, al recordar que ninguna locomotora puede funcionar mucho tiempo si el agua de la caldera contiene jabón, decidió subir a uno de los depósitos de agua de los que los trenes de pasajeros se abastecían y echar dentro una o varias pastillas de jabón. Estas pronto se disolverían e impregnarían el agua. Tras encontrar la oportunidad y hacerlo, había cumplido plenamente su propósito. El tren expreso que pasó aquella noche pronto tuvo que detenerse, pues, después de llenar la caldera de agua, apenas podía generar vapor… ¡pero sí muchas burbujas!</p>\\n<p>¿Te falta poder en su servicio porque el adversario ha introducido algo que impide por completo que el Maestro te use? Encuentra la pastilla de jabón y mantenla fuera. Basta con que haya algo pequeño que esté mal en nuestra vida interior para que Él no pueda usarnos.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":\"Por qué el testimonio de un cristiano suele carecer de poder\",\"title\":\"JABÓN EN EL DEPÓSITO DE AGUA\"}",
+    "content_bytes": 1812,
+    "content_evidence_truncated": false,
+    "content_sha256": "9ddbdf8519b7e95cc8ac79c753095316dec038df56c6dc51195a3f791d71e6dc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 462,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1218,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1215,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1680
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}
