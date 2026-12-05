@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:44:32+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"22d6c0e1-ac83-46e4-b80c-e24fde12e8d0\\\">\\n  <blockquote>\\n    <p>«El asunto es muy sencillo. La Biblia es muy fácil de entender. Pero los cristianos somos un montón de estafadores intrigantes. Fingimos no poder entenderla porque sabemos muy bien que, en cuanto la entendamos, estaremos obligados a actuar en consecuencia. Toma cualquier palabra del Nuevo Testamento y olvida todo, excepto comprometerte a actuar en consecuencia. “Dios mío”, dirás, “si hago eso, mi vida entera quedará arruinada”.</p>\\n    <p>Aquí reside el verdadero lugar de la erudición cristiana. La erudición cristiana es el prodigioso invento de la Iglesia para defenderse de la Biblia, para asegurarse de que podamos seguir siendo buenos cristianos sin que la Biblia se acerque demasiado. ¡Qué terrible es caer en manos del Dios vivo! Sí, incluso es terrible estar a solas con el Nuevo Testamento».</p>\\n  </blockquote>\\n  <p>—Soren Kierkegaard</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"El asunto es muy sencillo\"}",
+    "content_bytes": 1062,
+    "content_evidence_truncated": false,
+    "content_sha256": "511127ce8b14f29aa6850b182e7d2ecabb3a0fb7ef95a017ebadc8e113f93cf2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 409,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 117,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1083,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1080,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1492
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

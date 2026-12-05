@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:44:23+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"47fc224f-59d6-491f-83f9-bfd6a435bfe1\\\">\\n<p>Se cuenta una hermosa leyenda sobre un niño pequeño que era el primogénito de una familia en Egipto, cuando el ángel destructor recorrió aquella tierra y que, por consiguiente, habría sido víctima esa noche si la sangre protectora no se hubiera rociado sobre los postes de la puerta de la casa de su padre. La orden era que los primogénitos fueran heridos de muerte por todo Egipto. Este niño estaba enfermo y sabía que la muerte se lo llevaría, y que podía ser víctima de la orden. Le preguntó a su padre si habían rociado sangre sobre los postes de la puerta. Él le dijo que sí, que había ordenado que lo hicieran. El niño le preguntó si la había visto allí. Su padre dijo que no, pero que no dudaba de que se hubiera hecho. Había visto matar al cordero y le había dicho al sirviente que se ocupara de ello. Pero el niño no quedó satisfecho y le pidió a su padre que fuera a comprobarlo; le insistió en que lo tomara en brazos y lo llevara hasta la puerta para verlo. ¡Descubrieron que el sirviente, en realidad, se había olvidado de poner la sangre en los postes! El niño estuvo expuesto a la muerte hasta que encontraron la sangre y la rociaron sobre los postes; entonces quedó a salvo. ¡Asegúrate de estar a salvo en Cristo!</p>\\n<figure>\\n  <img src=\\\"/images/articles/47fc224f-59d6-491f-83f9-bfd6a435bfe1-1.jpg\\\" alt=\\\"Un hombre aplicando una sustancia en la parte superior de una entrada\\\">\\n</figure>\\n<blockquote><p><em>«La sangre os servirá de señal en las casas donde estéis. Cuando yo vea la sangre, pasaré de largo, y no habrá entre vosotros plaga que os destruya cuando hiera la tierra de Egipto (Éxodo 12:13)».</em></p></blockquote>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"¿Hay SANGRE en el dintel?\"}",
+    "content_bytes": 1854,
+    "content_evidence_truncated": false,
+    "content_sha256": "685d6f7b97d8d81669b9b468be036d6ab12be894777f9eca9f888e25422636f0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 675,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 164,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1268,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1265,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1943
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ed3d9d9b-faac-4e01-8bf9-59c211d13dfc",
+    "response_id": "chatcmpl-ErNfmrGc14gzXZaZEZ2ZqkVmDawy4",
+    "usage": {
+      "completion_tokens": 198,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 997,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1195
+    }
+  },
+  "received_at": "2026-12-05T07:43:59+00:00",
+  "result": {
+    "html": "<article data-article-id=\"6fb626a6-774a-43be-8268-918f4adcaffc\">\n  <p class=\"poem\">Du sagst, du seist frei;<br>Doch bist du gebunden<br>An Vergnügen,<br>An Hass,<br>An die Meinungen deiner Altersgenossen.</p>\n  <p class=\"poem\">Ich sage, ich sei gebunden;<br>Doch bin ich frei<br>Zum Dienen,<br>Zum Lieben,<br>Zur Unterwerfung unter den Willen meines Gottes.</p>\n  <p class=\"poem\">Und in dieser meiner gebundenen Freiheit<br>Bin ich weit freier<br>Als du<br>In deiner befreiten Knechtschaft.</p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": "Wahrhaft frei"
+  }
+}

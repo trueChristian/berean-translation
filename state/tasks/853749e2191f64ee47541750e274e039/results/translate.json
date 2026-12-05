@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "20e8fe84-3943-46c9-be1a-2a45de27d25f",
+    "response_id": "chatcmpl-ErNAnmUMUoTbukUA5RTWg4nYYVZXO",
+    "usage": {
+      "completion_tokens": 256,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1004,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1260
+    }
+  },
+  "received_at": "2026-12-05T07:43:59+00:00",
+  "result": {
+    "html": "<article data-article-id=\"6fb626a6-774a-43be-8268-918f4adcaffc\">\n  <p class=\"poem\">Λες πως είσαι ελεύθερος·<br>Κι όμως είσαι δεμένος<br>Με την ηδονή,<br>Με το μίσος,<br>Με τις απόψεις των συνομηλίκων σου.</p>\n  <p class=\"poem\">Λέω πως είμαι δεμένος·<br>Κι όμως είμαι ελεύθερος<br>Για να υπηρετώ,<br>Για να αγαπώ,<br>Για να υποτάσσομαι στο θέλημα του Θεού μου.</p>\n  <p class=\"poem\">Και μέσα σε αυτή τη δεσμευμένη ελευθερία μου,<br>Είμαι πολύ πιο ελεύθερος<br>Απ’ όσο είσαι εσύ<br>Μέσα στη χειραφετημένη δουλεία σου.</p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": "Πραγματικά ελεύθερος"
+  }
+}

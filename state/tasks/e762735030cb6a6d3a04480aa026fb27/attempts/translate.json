@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:44:33+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"6fb626a6-774a-43be-8268-918f4adcaffc\\\">\\n  <p class=\\\"poem\\\">Você diz que é livre;<br>No entanto, está preso<br>Ao prazer,<br>Ao ódio,<br>Às opiniões de seus pares.</p>\\n  <p class=\\\"poem\\\">Eu digo que estou preso;<br>No entanto, sou livre<br>Para servir,<br>Para amar,<br>Para me submeter à vontade do meu Deus.</p>\\n  <p class=\\\"poem\\\">E, nessa minha liberdade limitada,<br>Sou muito mais livre<br>Do que você<br>Em sua servidão libertada.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Verdadeiramente livre\"}",
+    "content_bytes": 569,
+    "content_evidence_truncated": false,
+    "content_sha256": "725f3f5bda078c580002c365910c9787f22a34d36a560dc6bee3ddd1fa1d3626",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 300,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 108,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1006,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1306
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

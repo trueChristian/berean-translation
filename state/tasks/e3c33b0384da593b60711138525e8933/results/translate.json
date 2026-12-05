@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7d726e5a-9e41-4b18-ab18-6d4aba75bf04",
+    "response_id": "chatcmpl-ErNrdQQwcuzSYdIS9oPSnytUi9A2D",
+    "usage": {
+      "completion_tokens": 205,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1003,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1208
+    }
+  },
+  "received_at": "2026-12-05T07:44:32+00:00",
+  "result": {
+    "html": "<article data-article-id=\"6fb626a6-774a-43be-8268-918f4adcaffc\">\n  <p class=\"poem\">אתה אומר שאתה חופשי;<br>ובכל זאת אתה כבול<br>לתענוגות,<br>לשנאה,<br>לדעותיהם של בני גילך.</p>\n  <p class=\"poem\">אני אומר שאני כבול;<br>ובכל זאת אני חופשי<br>לשרת,<br>לאהוב,<br>ולהיכנע לרצון אלוהיי.</p>\n  <p class=\"poem\">ובתוך החירות הכבולה הזאת שלי,<br>אני חופשי הרבה יותר<br>מכפי שאתה<br>בשיעבודך המשוחרר.</p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": "חופשי באמת"
+  }
+}

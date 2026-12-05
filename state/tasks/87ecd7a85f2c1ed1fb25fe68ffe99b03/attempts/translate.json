@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:43:59+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"6fb626a6-774a-43be-8268-918f4adcaffc\\\">\\n  <p class=\\\"poem\\\">Du sagst, du seist frei;<br>Doch bist du gebunden<br>An Vergnügen,<br>An Hass,<br>An die Meinungen deiner Altersgenossen.</p>\\n  <p class=\\\"poem\\\">Ich sage, ich sei gebunden;<br>Doch bin ich frei<br>Zum Dienen,<br>Zum Lieben,<br>Zur Unterwerfung unter den Willen meines Gottes.</p>\\n  <p class=\\\"poem\\\">Und in dieser meiner gebundenen Freiheit<br>Bin ich weit freier<br>Als du<br>In deiner befreiten Knechtschaft.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Wahrhaft frei\"}",
+    "content_bytes": 586,
+    "content_evidence_truncated": false,
+    "content_sha256": "973fcf4b87c8c83cb72bcd9aff0677f6daeacf039a835ebe3032adb829d3bdd0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 198,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 997,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1195
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

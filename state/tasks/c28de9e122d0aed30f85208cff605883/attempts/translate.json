@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:44:21+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b0a77b5a-bb21-41df-a1f9-1f3feba16a5a\\\">\\n<p class=\\\"drop-cap\\\">Un giorno il piccolo Johnny e sua sorella stavano attraversando un lungo e stretto tunnel. La compagnia ferroviaria aveva scavato qua e là, lungo il tunnel, delle piccole nicchie, così che chiunque si fosse trovato nel tunnel al passaggio del treno potesse mettersi in salvo.</p>\\n<p>Dopo che i due fratellini ebbero percorso un tratto del tunnel, udirono arrivare un treno. All’inizio si spaventarono, ma la sorella mise il fratellino in una nicchia e si affrettò a nascondersi in un’altra. Il treno arrivò sferragliando e, mentre passava, la sorella gridò: «Johnny, tieniti stretto alla roccia!» E così si salvarono.</p>\\n<figure>\\n  <img src=\\\"/images/articles/b0a77b5a-bb21-41df-a1f9-1f3feba16a5a-1.jpg\\\" alt=\\\"Un treno che esce da un tunnel di montagna, con un riquadro che mostra l’interno\\\">\\n</figure>\\n<p>La «Roccia dei secoli» può essere flagellata dalle tempeste e dalle onde delle avversità, ma «tenetevi stretti alla roccia», cristiani, e tutto andrà bene. Le onde non toccano il cristiano: egli è protetto dalla Roccia «che è più alta di me», da Colui che è il braccio forte, e dal Salvatore che è potente e disposto a salvare.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Tieniti stretto alla roccia\"}",
+    "content_bytes": 1357,
+    "content_evidence_truncated": false,
+    "content_sha256": "b7f6ec9863f5fadfa6479c3784ab75709ca09ef503d3b81b9568acb9e5a99b85",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 421,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1143,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1140,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1564
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

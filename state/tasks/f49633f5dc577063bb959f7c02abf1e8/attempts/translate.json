@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:44:37+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"47fc224f-59d6-491f-83f9-bfd6a435bfe1\\\">\\n<p>מסופרת אגדה יפה על ילד קטן שהיה הבכור במשפחה במצרים, כאשר מלאך המשחית עבר בארץ ההיא, ולכן היה נופל קורבן באותו לילה אילו לא נמרח דם ההגנה על מזוזות בית אביה. הצו היה שהבכורים יומתו בכל רחבי מצרים. הילד הקטן הזה היה חולה, והוא ידע שהמוות ייקח אותו, וייתכן שייפול קורבן לצו. הוא שאל את אביו אם הדם נמרח על מזוזות הדלת. אביו אמר שכן, שהוא הורה לעשות זאת. הוא שאל אותו אם ראה אותו שם. אביו אמר שלא, אך אין לו ספק שהדבר נעשה. הוא ראה את השה נשחט, ואמר למשרת לדאוג לכך. אבל הילד לא הסתפק בכך, וביקש מאביו ללכת לבדוק, והפציר בו לקחת אותו בזרועותיו ולשאת אותו אל הדלת כדי לראות. הם גילו שהמשרת אכן התרשל ולא מרח את הדם על המזוזות! הילד היה חשוף למוות עד שמצאו את הדם ומרחו אותו על המזוזות, ואז היה בטוח. דאגו להיות בטוחים במשיח!</p>\\n<figure>\\n  <img src=\\\"/images/articles/47fc224f-59d6-491f-83f9-bfd6a435bfe1-1.jpg\\\" alt=\\\"אדם מורח חומר על חלקה העליון של פתח דלת\\\">\\n</figure>\\n<blockquote><p><em>״והיה הדם לכם לאות על הבתים אשר אתם שם; וראיתי את הדם, ופסחתי עליכם, ולא תהיה בכם מגפה להשחית, בהכותי בארץ מצרים (שמות יב:יג).״</em></p></blockquote>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"האם יש דם על מזוזת הדלת?\"}",
+    "content_bytes": 1902,
+    "content_evidence_truncated": false,
+    "content_sha256": "be0662dd098f5be482108bdef3773c38f5a969338c763b3be53d3e4768820d5e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 596,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 107,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1269,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1266,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1865
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

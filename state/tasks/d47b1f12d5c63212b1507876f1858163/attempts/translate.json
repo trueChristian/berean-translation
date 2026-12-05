@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:44:27+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"6fb626a6-774a-43be-8268-918f4adcaffc\\\">\\n  <p class=\\\"poem\\\">তুমি বলো, তুমি মুক্ত;<br>তবু তুমি বাঁধা<br>ভোগের কাছে,<br>ঘৃণার কাছে,<br>তোমার সমবয়সীদের মতামতের কাছে।</p>\\n  <p class=\\\"poem\\\">আমি বলি, আমি বাঁধা;<br>তবু আমি মুক্ত<br>সেবার জন্য,<br>ভালোবাসার জন্য,<br>আমার ঈশ্বরের ইচ্ছার কাছে সমর্পণের জন্য।</p>\\n  <p class=\\\"poem\\\">আর আমার এই বাঁধা স্বাধীনতায়,<br>আমি অনেক বেশি মুক্ত<br>তোমার চেয়ে,<br>তোমার মুক্তির শৃঙ্খলে।</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"সত্যিই মুক্ত\"}",
+    "content_bytes": 1003,
+    "content_evidence_truncated": false,
+    "content_sha256": "d65bbb4e17d0c17f46459aedf3c851b86cdf849c5d1b7fea2292d7bf2fd8f489",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 230,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1002,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1232
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

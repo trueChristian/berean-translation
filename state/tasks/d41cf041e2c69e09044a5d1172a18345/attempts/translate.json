@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:44:27+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"0d0d5884-baa0-4a6d-8bd6-e68853060e6e\\\">\\n  <figure><img src=\\\"/images/articles/0d0d5884-baa0-4a6d-8bd6-e68853060e6e-1.jpg\\\" alt=\\\"תווים וחמישה בתים של השיר ״בטח באלוהים״ מאת ג׳רמיה סטאמפ.\\\"></figure>\\n  <p>ג׳רמיה סטאמפ מתגורר ליד דנוור שבפנסילבניה עם הוריו, דין וורה סטאמפ, ועם ששת אחיו ואחיותיו. על הולדתו של השיר הזה (שנכתב במקור כשיר פיוטי, אך הולחן תוך שינויים קלים בנוסח), כותב ג׳רמיה:</p>\\n  <blockquote><p>באותה תקופה הכנסייה שלנו עברה קשיים, והרגשתי שאני נתון בעיצומם, ולעיתים קרובות התבלבלתי לנוכח הדעות והרעיונות השונים. אף שהתייאשתי, המילים האלה נבעו ממני, כי ידעתי שאוכל להישען על אב יודע־כול ולעולם אינו כושל, ולבטוח באלוהים בלב שלם.</p></blockquote>\\n  <p>כן, בני עמו של אלוהים ממשיכים לשיר גם בעיצומם של ניסיונותיהם!</p>\\n  <figure><img src=\\\"/images/articles/0d0d5884-baa0-4a6d-8bd6-e68853060e6e-2.jpg\\\" alt=\\\"ג׳רמיה סטאמפ יושב לפני קיר אבן.\\\"></figure>\\n</article>\\n\",\"section\":\"בני עמו של אלוהים ממשיכים לשיר\",\"subtitle\":null,\"title\":\"בטח באלוהים\"}",
+    "content_bytes": 1493,
+    "content_evidence_truncated": false,
+    "content_sha256": "440800546a294f464d5bbbea3c30b2567a9ef483b9579256f24599831a712b31",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 437,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1189,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1186,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1626
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

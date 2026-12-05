@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:44:24+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"6fb626a6-774a-43be-8268-918f4adcaffc\\\">\\n  <p class=\\\"poem\\\">تقول إنك حر؛<br>لكنّك مقيّد<br>باللذة،<br>وبالكراهية،<br>وبآراء أقرانك.</p>\\n  <p class=\\\"poem\\\">أقول إنني مقيّد؛<br>لكنني حر<br>للخدمة،<br>وللحب،<br>وللخضوع لإرادة إلهي.</p>\\n  <p class=\\\"poem\\\">وفي حريتي المقيّدة هذه،<br>أنا أكثر حرية بكثير<br>مما أنت<br>في عبوديتك المتحررة.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"حر حقًا\"}",
+    "content_bytes": 609,
+    "content_evidence_truncated": false,
+    "content_sha256": "6da628b2f219d717e3dfb6162871e3531314c118d8864c4b101be0d36eb119f8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 347,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 133,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1002,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1349
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "12028c31-9aed-4611-9a6e-ebfce80eb5df",
+    "response_id": "chatcmpl-ErNf22biyPcveqepDmNBcwOAxnYdq",
+    "usage": {
+      "completion_tokens": 191,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1002,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1193
+    }
+  },
+  "received_at": "2026-12-05T07:44:19+00:00",
+  "result": {
+    "html": "<article data-article-id=\"6fb626a6-774a-43be-8268-918f4adcaffc\">\n  <p class=\"poem\">Dices que eres libre;<br>sin embargo, estás atado<br>al placer,<br>al odio,<br>a las opiniones de tus semejantes.</p>\n  <p class=\"poem\">Digo que estoy atado;<br>sin embargo, soy libre<br>para servir,<br>para amar,<br>para someterme a la voluntad de mi Dios.</p>\n  <p class=\"poem\">Y en esta libertad que me ata,<br>soy mucho más libre<br>que tú<br>en tu esclavitud liberada.</p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": "Verdaderamente libre"
+  }
+}

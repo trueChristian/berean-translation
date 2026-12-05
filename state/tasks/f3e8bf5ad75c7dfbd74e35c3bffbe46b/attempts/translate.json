@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:44:37+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"47fc224f-59d6-491f-83f9-bfd6a435bfe1\\\">\\n<p>Si racconta una bella leggenda a proposito di un bambino, primogenito di una famiglia in Egitto, quando l’angelo distruttore attraversò quella terra: quella notte sarebbe stato una vittima, se il sangue protettore non fosse stato spruzzato sugli stipiti della casa di suo padre. L’ordine era che tutti i primogeniti d’Egitto fossero colpiti a morte. Questo bambino era malato e sapeva che la morte lo avrebbe raggiunto, e che avrebbe potuto essere vittima di quell’ordine. Chiese a suo padre se il sangue fosse stato spruzzato sugli stipiti. Il padre rispose di sì, che aveva dato ordine di farlo. Il bambino gli chiese se l’avesse visto con i propri occhi. Rispose di no, ma di non avere dubbi che fosse stato fatto. Aveva visto uccidere l’agnello e aveva detto al servitore di occuparsene. Ma il bambino non era soddisfatto, e chiese al padre di andare a controllare; lo pregò di prenderlo in braccio e portarlo alla porta perché potesse vedere. Scoprirono che il servitore aveva davvero trascurato di mettere il sangue sugli stipiti! Il bambino rimase esposto alla morte finché non trovarono il sangue e lo spruzzarono sugli stipiti; allora fu al sicuro. Accertati di essere al sicuro in Cristo!</p>\\n<figure>\\n  <img src=\\\"/images/articles/47fc224f-59d6-491f-83f9-bfd6a435bfe1-1.jpg\\\" alt=\\\"Un uomo applica una sostanza sulla parte superiore di una porta\\\">\\n</figure>\\n<blockquote><p><em>«Il sangue sarà per voi un segno sulle case in cui vi trovate; quando vedrò il sangue, passerò oltre e il flagello non vi colpirà per distruggervi, quando colpirò il paese d’Egitto (Esodo 12:13).»</em></p></blockquote>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"C’è SANGUE sugli stipiti?\"}",
+    "content_bytes": 1803,
+    "content_evidence_truncated": false,
+    "content_sha256": "559eabbb6df1b844973b217c5bc98f436fb9013572a5773650244dffe4f7168e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 692,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 165,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1263,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1260,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1955
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

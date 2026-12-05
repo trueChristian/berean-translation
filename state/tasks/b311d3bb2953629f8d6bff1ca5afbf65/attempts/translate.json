@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:44:15+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b0a77b5a-bb21-41df-a1f9-1f3feba16a5a\\\">\\n<p class=\\\"drop-cap\\\">كان جوني الصغير وأخته يسيران ذات يوم في نفق طويل ضيق. وكانت شركة السكك الحديدية قد حفرت شقوقًا صغيرة هنا وهناك في النفق، لكي يتمكن أي شخص يُحاصر فيه أثناء مرور القطار من إنقاذ نفسه.</p>\\n<p>وبعد أن قطع هذا الصبي الصغير وأخته مسافة في النفق، سمعا قطارًا قادمًا. فخافا في البداية، لكن الأخت وضعت أخاها الصغير في أحد الشقوق، وأسرعت هي واختبأت في شق آخر. وأقبل القطار مدويًا، وبينما كان يمر، صاحت الأخت: «يا جوني، التصق بالصخرة!» فنجوا.</p>\\n<figure>\\n  <img src=\\\"/images/articles/b0a77b5a-bb21-41df-a1f9-1f3feba16a5a-1.jpg\\\" alt=\\\"قطار يخرج من نفق جبلي مع مشهد داخلي مُدرج\\\">\\n</figure>\\n<p>قد تضرب عواصف الشدائد وأمواجها «صخرة الدهور»، لكن «التصقوا بالصخرة» أيها المسيحيون، وسيكون كل شيء على ما يرام. فأمواج الشدائد لا تمس المسيحي؛ إذ تحميه الصخرة «التي هي أعلى مني»، وتحميه ذراع القوي، والمخلّص القادر والراغب في أن يخلّص.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"التصقوا بالصخرة\"}",
+    "content_bytes": 1578,
+    "content_evidence_truncated": false,
+    "content_sha256": "ad5b23d5bfa8af22829f2d8d4b303179d19b6e99b7289aed0501a6f87dbaa64f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 399,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1148,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1145,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1547
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

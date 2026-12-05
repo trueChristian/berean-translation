@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:44:07+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b0a77b5a-bb21-41df-a1f9-1f3feba16a5a\\\">\\n<p class=\\\"drop-cap\\\">Der kleine Johnny und seine Schwester gingen eines Tages durch einen langen, schmalen Tunnel. Die Eisenbahngesellschaft hatte hier und da kleine Nischen in den Tunnel gebaut, damit sich jeder, der sich im Tunnel befand, wenn der Zug vorbeifuhr, in Sicherheit bringen konnte.</p>\\n<p>Nachdem der kleine Junge und das Mädchen ein Stück in den Tunnel hineingegangen waren, hörten sie einen Zug kommen. Zuerst erschraken sie, doch die Schwester setzte ihren kleinen Bruder einfach in eine Nische und eilte dann in eine andere, um sich dort zu verstecken. Der Zug donnerte heran, und als er vorbeifuhr, rief die Schwester: „Johnny, halte dich dicht am Felsen!“ So waren sie in Sicherheit.</p>\\n<figure>\\n  <img src=\\\"/images/articles/b0a77b5a-bb21-41df-a1f9-1f3feba16a5a-1.jpg\\\" alt=\\\"Ein Zug fährt aus einem Tunnel in einem Berg; daneben eine Innenansicht des Tunnels\\\">\\n</figure>\\n<p>Der „Fels der Zeitalter“ mag von den Stürmen und Wogen des Unglücks geschlagen werden, doch „haltet euch dicht am Felsen“, Christen, dann wird alles gut. Die Wogen erreichen den Christen nicht; er ist geschützt durch den Felsen, „der höher ist als ich“, durch den, dessen Arm stark ist, und den Retter, der mächtig und willens ist zu retten.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Haltet euch dicht am Felsen\"}",
+    "content_bytes": 1436,
+    "content_evidence_truncated": false,
+    "content_sha256": "7d94bca4a9497eca74030c091290945cc52ad64f54ef78580c26f9f3a5d4e329",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 400,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1143,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1140,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1543
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

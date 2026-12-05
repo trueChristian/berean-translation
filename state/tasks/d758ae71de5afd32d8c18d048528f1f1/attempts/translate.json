@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:44:28+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"bfff16aa-7646-43a4-b51a-e96de425fc88\\\">\\n<p class=\\\"drop-cap\\\">Uovu wa jana umepita, na ule uliopangiwa kesho bado haujafika. Je, haingekuwa vizuri kama tungeweza kuishi pamoja na Bwana siku moja baada ya nyingine? Hili linanikumbusha hadithi ya kubuni. Baba mmoja alimwomba mtoto mdogo abebe rundo kubwa la kuni. Mtoto alijaribu, lakini lilikuwa zito kuliko nguvu zake; hakuweza kulinyanyua. Kisha baba akafungua vifungo na kusema, “beba kijiti kimoja kwa wakati.” Mtoto alifanya hivyo kwa urahisi, hadi alipokuwa ameondoa rundo lote.</p>\\n<figure>\\n  <img src=\\\"/images/articles/bfff16aa-7646-43a4-b51a-e96de425fc88-1.jpg\\\" alt=\\\"Mzee akiwa kando ya kijana anayebeba fungu la kuni\\\">\\n</figure>\\n<p>Vivyo hivyo, matatizo ya mwezi au mwaka, ambayo yangekuwa mazito mno kwetu kama yangetujia yote kwa pamoja, hugawanywa na Bwana wetu mwenye hekima na neema katika mafungu ya kila siku. Ni kana kwamba tunapaswa kubeba kijiti kimoja kila siku. Lakini mara nyingi, baada ya kukibeba kijiti hicho siku nzima, <em>hatuwezi</em> au <em>hatutaki</em> kukiweka chini usiku. Nasi huchukua vijiti vilivyotengewa siku au majuma yajayo, muda mrefu kabla ya wakati wake uliopangwa. Si ajabu kusema, “Loo, mzigo huu ni mzito!” “Loo, nimechoka kiasi gani.” Naam, siku inakuja tunayotumaini kwamba tutaweka chini kila mzigo, na kuagana na dhambi, huzuni, na mahangaiko milele.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Kijiti Kimoja kwa Wakati\"}",
+    "content_bytes": 1495,
+    "content_evidence_truncated": false,
+    "content_sha256": "fee78c1ce6615f536497d39c4a87f13ed447ad016b37d90155a99b1267e2dca9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 474,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1205,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1202,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1679
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

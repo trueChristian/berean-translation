@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:44:18+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"0d0d5884-baa0-4a6d-8bd6-e68853060e6e\\\">\\n  <figure><img src=\\\"/images/articles/0d0d5884-baa0-4a6d-8bd6-e68853060e6e-1.jpg\\\" alt=\\\"Partitura y cinco estrofas de «Confía en Dios», de Jeremiah Stump.\\\"></figure>\\n  <p>Jeremiah Stump vive cerca de Denver, Pensilvania, con sus padres, Dean y Vera Stump, y sus seis hermanos. Sobre el nacimiento de esta canción (que originalmente se escribió como poema, pero se musicalizó con algunos pequeños cambios en la letra), Jeremiah escribe:</p>\\n  <blockquote><p>En aquel momento, nuestra iglesia atravesaba algunas dificultades, y yo me sentía atrapado en medio de ellas, a menudo confundido por las distintas opiniones e ideas. Aunque desanimado, escribí estas palabras, pues sabía que podía apoyarme en un Padre omnisciente e infalible y confiar plenamente en Dios.</p></blockquote>\\n  <p>¡Sí, el pueblo de Dios sigue cantando en medio de sus pruebas!</p>\\n  <figure><img src=\\\"/images/articles/0d0d5884-baa0-4a6d-8bd6-e68853060e6e-2.jpg\\\" alt=\\\"Jeremiah Stump sentado delante de un muro de piedra.\\\"></figure>\\n</article>\\n\",\"section\":\"El pueblo de Dios sigue cantando\",\"subtitle\":null,\"title\":\"Confía en Dios\"}",
+    "content_bytes": 1204,
+    "content_evidence_truncated": false,
+    "content_sha256": "ca810271b80b73f4212b04f074ec66a5410fc41ddfc8977391d6c112009e5154",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 359,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1188,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1185,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1547
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

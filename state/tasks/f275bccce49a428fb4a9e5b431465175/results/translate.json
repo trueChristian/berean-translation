@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f5748810-35ba-4c0a-bd0c-e73762f5fad2",
+    "response_id": "chatcmpl-ErNsXGce8JbIDbnwNZpBuJ3lDq7tX",
+    "usage": {
+      "completion_tokens": 384,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 160,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1003,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1387
+    }
+  },
+  "received_at": "2026-12-05T07:44:36+00:00",
+  "result": {
+    "html": "<article data-article-id=\"6fb626a6-774a-43be-8268-918f4adcaffc\">\n  <p class=\"poem\">당신은 자유롭다고 말하지만,<br>당신은 속박되어 있지요<br>쾌락에,<br>미움에,<br>또래들의 의견에.</p>\n  <p class=\"poem\">나는 속박되어 있다고 말하지만,<br>나는 자유롭지요<br>섬기기 위해,<br>사랑하기 위해,<br>나의 하나님의 뜻에 복종하기 위해.</p>\n  <p class=\"poem\">그리고 이렇게 속박된 자유 안에서,<br>나는 훨씬 더 자유롭지요<br>당신이<br>해방된 속박 안에서 누리는 자유보다.</p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": "참으로 자유롭다"
+  }
+}

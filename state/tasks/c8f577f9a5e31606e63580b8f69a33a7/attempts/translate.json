@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:44:23+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"0d0d5884-baa0-4a6d-8bd6-e68853060e6e\\\">\\n  <figure><img src=\\\"/images/articles/0d0d5884-baa0-4a6d-8bd6-e68853060e6e-1.jpg\\\" alt=\\\"Notenblatt und fünf Strophen von „Vertrauen auf Gott“ von Jeremiah Stump.\\\"></figure>\\n  <p>Jeremiah Stump lebt mit seinen Eltern Dean und Vera Stump und seinen sechs Geschwistern in der Nähe von Denver, Pennsylvania. Über die Entstehung dieses Liedes (das ursprünglich als Gedicht verfasst und dann mit einigen geringfügigen Änderungen am Wortlaut vertont wurde) schreibt Jeremiah:</p>\\n  <blockquote><p>Damals machte unsere Gemeinde einige Schwierigkeiten durch, und ich fühlte mich mitten hineingezogen. Oft war ich verwirrt von den unterschiedlichen Meinungen und Vorstellungen. Obwohl ich entmutigt war, kamen mir diese Worte in den Sinn, denn ich wusste, dass ich mich auf einen allwissenden, niemals versagenden Vater verlassen und Gott uneingeschränkt vertrauen konnte.</p></blockquote>\\n  <p>Ja, Gottes Volk singt auch mitten in seinen Prüfungen weiter!</p>\\n  <figure><img src=\\\"/images/articles/0d0d5884-baa0-4a6d-8bd6-e68853060e6e-2.jpg\\\" alt=\\\"Jeremiah Stump sitzt vor einer Steinmauer.\\\"></figure>\\n</article>\\n\",\"section\":\"Gottes Volk singt weiter\",\"subtitle\":null,\"title\":\"Vertrauen auf Gott\"}",
+    "content_bytes": 1288,
+    "content_evidence_truncated": false,
+    "content_sha256": "7a1b8d88582501e63ae40eb6139c96585f01337f4ac0ec9fce4a980b1fa67847",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 474,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 94,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1183,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1180,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1657
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

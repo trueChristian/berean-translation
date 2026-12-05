@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:44:08+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"0d0d5884-baa0-4a6d-8bd6-e68853060e6e\\\">\\n  <figure><img src=\\\"/images/articles/0d0d5884-baa0-4a6d-8bd6-e68853060e6e-1.jpg\\\" alt=\\\"Noteark og fem vers av «Trust in God» av Jeremiah Stump.\\\"></figure>\\n  <p>Jeremiah Stump bor i nærheten av Denver i Pennsylvania sammen med foreldrene sine, Dean og Vera Stump, og sine seks søsken. Om hvordan denne sangen ble til (den ble opprinnelig skrevet som et dikt, men ble satt musikk til med noen mindre endringer i ordlyden), skriver Jeremiah:</p>\\n  <blockquote><p>På den tiden gikk menigheten vår gjennom noen vanskeligheter, og jeg følte meg fanget midt oppi det hele, ofte forvirret av de ulike meningene og ideene. Selv om jeg var motløs, kom disse ordene til meg, for jeg visste at jeg kunne støtte meg til en allvitende, trofast Far og stole fullt og helt på Gud.</p></blockquote>\\n  <p>Ja, Guds folk fortsetter å synge midt i prøvelsene sine!</p>\\n  <figure><img src=\\\"/images/articles/0d0d5884-baa0-4a6d-8bd6-e68853060e6e-2.jpg\\\" alt=\\\"Jeremiah Stump sitter foran en steinmur.\\\"></figure>\\n</article>\\n\",\"section\":\"Guds folk fortsetter å synge\",\"subtitle\":null,\"title\":\"Stol på Gud\"}",
+    "content_bytes": 1182,
+    "content_evidence_truncated": false,
+    "content_sha256": "dc081810de9846d1fd04a3257663c4a84baf5172682ba4834c4a0b2a8db9e1b4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 386,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1195,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1192,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1581
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

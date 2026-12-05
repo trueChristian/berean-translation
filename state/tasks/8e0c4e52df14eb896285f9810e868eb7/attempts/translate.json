@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:44:02+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"f957067f-a69c-4321-a3cd-b28fe861eb40\\\">\\n  <p class=\\\"poem\\\">هذا الرجل رجل التناقضات!<br>\\n    ليهوذا، هو أسد،<br>\\n    لكنه حمل الله.<br>\\n    هو حمل،<br>\\n    لكنه أيضًا الراعي الصالح.<br>\\n    دفع الجزية،<br>\\n    لكنه ملك.<br>\\n    هو ملك الملوك،<br>\\n    لكنه جاء ليخدم ويموت.</p>\\n  <p class=\\\"poem\\\">هذا الرجل رجل التناقضات الحقيقية!<br>\\n    هو خبز الحياة،<br>\\n    لكنه جاع في البرية.<br>\\n    هو ماء الحياة،<br>\\n    لكنه عطش على الصليب.<br>\\n    هو ينبوع الحياة،<br>\\n    لكنه أيضًا صخرة.<br>\\n    ليس له موضع يسند إليه رأسه،<br>\\n    لكنه راحتنا وملجؤنا.<br>\\n    دُعي شيطانًا،<br>\\n    لكنه يخرج الشياطين.<br>\\n    صلى،<br>\\n    لكنه يسمع صلواتنا.</p>\\n  <p class=\\\"poem\\\">هذا الرجل رجل التناقضات الحقيقية!<br>\\n    النجار المتواضع من الناصرة،<br>\\n    لكنه المهندس العظيم للكون.<br>\\n    بيع بثلاثين قطعة من الفضة،<br>\\n    لكنه يفدي الخطاة.<br>\\n    بكى،<br>\\n    لكنه يمسح دموعنا.<br>\\n    مات،<br>\\n    لكنه دمّر الموت.</p>\\n  <p class=\\\"poem\\\">هذا الرجل، أجل! رجل التناقضات الأبدية!<br>\\n    وهكذا فإن ابن الله<br>\\n    هو أيضًا ابن الإنسان.<br>\\n    ابن الله البار أزليًا،<br>\\n    لكنه قُتل على أيدي الناس كمجرم.<br>\\n    ولكن بما أن الله ليس إنسانًا،<br>\\n    والإنسان ليس الله،<br>\\n    فإن التناقضات في يسوع<br>\\n    تعني وحدة الله والإنسان.</p>\\n  <p>~بقلم غاني مجهول</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"يسوع\"}",
+    "content_bytes": 2053,
+    "content_evidence_truncated": false,
+    "content_sha256": "87caf9dd9b345a9ec8e27f59dff8c2eb6692b337e8b256a6e950374c0f7b4eff",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 684,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 125,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1355,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1352,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2039
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

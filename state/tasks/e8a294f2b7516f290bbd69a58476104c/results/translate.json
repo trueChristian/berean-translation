@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2b2f868b-8cc7-42c3-8fda-fc076521d2b4",
+    "response_id": "chatcmpl-ErNB6EIft3YsGMTX2PoKknsB3mP3c",
+    "usage": {
+      "completion_tokens": 208,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 998,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1206
+    }
+  },
+  "received_at": "2026-12-05T07:44:34+00:00",
+  "result": {
+    "html": "<article data-article-id=\"6fb626a6-774a-43be-8268-918f4adcaffc\">\n  <p class=\"poem\">Du säger att du är fri;<br>ändå är du bunden<br>till njutning,<br>till hat,<br>till dina jämnårigas åsikter.</p>\n  <p class=\"poem\">Jag säger att jag är bunden;<br>ändå är jag fri<br>att tjäna,<br>att älska,<br>att underordna mig min Guds vilja.</p>\n  <p class=\"poem\">Och i denna min bundna frihet<br>är jag mycket friare<br>än du är<br>i ditt frigjorda slaveri.</p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": "Verkligen fri"
+  }
+}

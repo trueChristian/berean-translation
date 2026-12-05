@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:44:04+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"47fc224f-59d6-491f-83f9-bfd6a435bfe1\\\">\\n<p>Kuna hekaya nzuri inayosimuliwa kuhusu mvulana mdogo aliyekuwa mzaliwa wa kwanza katika familia moja nchini Misri, wakati malaika waangamizao alipokuwa akipita katika nchi hiyo; kwa hiyo, angekuwa mwathiriwa usiku huo kama damu ya kumlinda isingepakwa kwenye miimo ya mlango wa nyumba ya baba yake. Amri ilikuwa kwamba wazaliwa wa kwanza wauawe katika Misri yote. Mvulana huyu mdogo alikuwa mgonjwa, na alijua kwamba kifo kingemchukua, naye huenda angekuwa mwathiriwa wa amri hiyo. Alimuuliza baba yake ikiwa damu ilikuwa imepakwa kwenye miimo ya mlango. Baba yake akasema ilikuwa imepakwa, na kwamba alikuwa ameagiza jambo hilo lifanywe. Akamuuliza kama alikuwa ameiona hapo. Akasema hapana, lakini hakuwa na shaka kwamba ilikuwa imepakwa. Alikuwa ameona mwana-kondoo akichinjwa, na alikuwa amemwambia mtumishi ahakikishe jambo hilo limefanywa. Lakini mvulana hakuridhika, akamwomba baba yake aende akaangalie, na akamsihi amchukue mikononi mwake na kumbeba hadi mlangoni ili waone. Waligundua kwamba kwa kweli mtumishi alikuwa amepuuza kupaka damu kwenye miimo hiyo! Hapo mtoto alikuwa katika hatari ya kufa hadi walipoipata damu na kuipaka kwenye miimo, ndipo akawa salama. Hakikisha kwamba uko salama ndani ya Kristo!</p>\\n<figure>\\n  <img src=\\\"/images/articles/47fc224f-59d6-491f-83f9-bfd6a435bfe1-1.jpg\\\" alt=\\\"Mwanamume akipaka kitu juu ya fremu ya mlango\\\">\\n</figure>\\n<blockquote><p><em>“Na hiyo damu itakuwa ishara kwenu juu ya nyumba mtakazokuwamo; nami nitakapoiona hiyo damu, nitapita juu yenu, wala halitakuwa juu yenu pigo la kuwaangamiza, nitakapoipiga nchi ya Misri (Kutoka 12:13).”</em></p></blockquote>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Je, Kuna DAMU Kwenye Miimo ya Mlango?\"}",
+    "content_bytes": 1802,
+    "content_evidence_truncated": false,
+    "content_sha256": "f1e9eb016833e3b4891b7ca4cf11ae87af667499ba845d03b481a43aa7f2c045",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 683,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 118,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1266,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1263,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1949
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

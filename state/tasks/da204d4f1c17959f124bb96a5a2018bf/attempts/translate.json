@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:44:29+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"f957067f-a69c-4321-a3cd-b28fe861eb40\\\">\\n  <p class=\\\"poem\\\">Этот человек — человек контрастов!<br>\\n    Для Иуды Он — лев,<br>\\n    И всё же Он — Агнец Божий.<br>\\n    Он — Агнец,<br>\\n    И всё же Он — Добрый Пастырь.<br>\\n    Он платил дань,<br>\\n    И всё же Он — Царь.<br>\\n    Он — Царь царей,<br>\\n    И всё же пришёл служить и умереть.</p>\\n  <p class=\\\"poem\\\">Этот человек — человек подлинных контрастов!<br>\\n    Он — Хлеб жизни,<br>\\n    И всё же Он голодал в пустыне.<br>\\n    Он — вода жизни,<br>\\n    И всё же Он жаждал на кресте.<br>\\n    Он — источник жизни,<br>\\n    И всё же Он также скала.<br>\\n    Ему негде преклонить голову,<br>\\n    И всё же Он — наш покой и наше прибежище.<br>\\n    Его называли дьяволом,<br>\\n    И всё же Он изгоняет бесов.<br>\\n    Он молился,<br>\\n    И всё же Он слышит наши молитвы.</p>\\n  <p class=\\\"poem\\\">Этот человек — человек истинных контрастов!<br>\\n    Смиренный плотник из Назарета,<br>\\n    И всё же Великий Зодчий вселенной.<br>\\n    Его продали за тридцать серебряников,<br>\\n    И всё же Он искупает грешников.<br>\\n    Он плакал,<br>\\n    И всё же Он отирает наши слёзы.<br>\\n    Он умер,<br>\\n    И всё же Он победил смерть.</p>\\n  <p class=\\\"poem\\\">Этот человек — да! человек вечных контрастов!<br>\\n    И потому Сын Божий<br>\\n    Также и Сын человеческий.<br>\\n    Вечно праведный Сын Божий,<br>\\n    И всё же убитый людьми как преступник.<br>\\n    Но как Бог не есть человек,<br>\\n    И человек не есть Бог,<br>\\n    Контрасты в Иисусе<br>\\n    означают единство Бога и человека.</p>\\n  <p>~Автор — неизвестный ганец</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Иисус\"}",
+    "content_bytes": 2568,
+    "content_evidence_truncated": false,
+    "content_sha256": "a431559b0fbbe15f9be2386eb4c38ff30c47ff96fd08985395caefa3b9069713",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 753,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 135,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1350,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1347,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2103
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:44:02+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"7a286672-8be3-4e14-a9ca-f1780d9845b6\\\">\\n<figure>\\n  <img src=\\\"/images/articles/7a286672-8be3-4e14-a9ca-f1780d9845b6-1.jpg\\\" alt=\\\"Een man die met een staf loopt, gebukt onder een zware last\\\">\\n</figure>\\n<p class=\\\"poem\\\"><strong>Ik zie iemand gebukt gaan<br>Onder een zware last<br>Zoveel waaromvragen en hoezo’s<br>Zijn in die last gepakt<br>Elke dag wordt het gewicht groter<br>De rug steeds krommer gebogen<br>Wanhopig en moedeloos<br>Is het hart vanbinnen verscheurd!</strong></p>\\n<p class=\\\"poem\\\"><strong>Maar uitgestrekte handen wachten<br>In elke dag vol last<br>Een fluisterende stem smeekt<br>Op zijn verduisterde weg<br>Geef je last op, geliefde<br>Draag die maar aan Mij over<br>Dan kun je rechtop lopen<br>En Mijn weg duidelijker zien!</strong></p>\\n<p class=\\\"poem\\\"><strong>O, verander de waaromvragen en hoezo’s<br>En laat Gods wil geschieden<br>Want kind, als die zijn losgelaten<br>Is de helft van de strijd gestreden<br>De last is zoveel lichter<br>Het pad vooruit is effener<br>Wanneer God naast je draagt<br>Die verpletterende loden last!</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Ik zie iemand gebukt gaan\"}",
+    "content_bytes": 1200,
+    "content_evidence_truncated": false,
+    "content_sha256": "2eb8d208ac7351f64bfd00104ad181d6330f86cd49c9ed331fa4c28996df3cb4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 633,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 256,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1163,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1160,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1796
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

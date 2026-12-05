@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:44:39+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"47fc224f-59d6-491f-83f9-bfd6a435bfe1\\\">\\n<p>Det fortelles en vakker legende om en liten gutt som var den førstefødte i en familie i Egypt da ødeleggelsens engel fór gjennom landet, og som derfor ville ha blitt et offer den natten hvis ikke det beskyttende blodet var blitt strøket på dørstolpene i farens hus. Ordren var at de førstefødte skulle rammes av døden over hele Egypt. Denne lille gutten var syk, og han visste at døden ville ta ham, og at han kunne bli et offer for ordren. Han spurte faren sin om blodet var strøket på dørstolpene. Faren sa at det var det, og at han hadde gitt ordre om at det skulle gjøres. Han spurte om faren hadde sett det der. Faren sa nei, men han var ikke i tvil om at det var gjort. Han hadde sett lammet bli slaktet og hadde bedt tjeneren om å ordne det. Men gutten var ikke fornøyd. Han ba faren gå og se etter, og oppfordret ham til å ta ham i armene og bære ham bort til døren så han kunne se. De oppdaget at tjeneren faktisk hadde forsømt å stryke blodet på stolpene! Barnet var utsatt for døden helt til de fant blodet og strøk det på stolpene. Da var det trygt. Sørg for at du er trygg i Kristus!</p>\\n<figure>\\n  <img src=\\\"/images/articles/47fc224f-59d6-491f-83f9-bfd6a435bfe1-1.jpg\\\" alt=\\\"En mann påfører et stoff på toppen av en døråpning\\\">\\n</figure>\\n<blockquote><p><em>«Blodet skal være et tegn for dere på husene der dere er. Når jeg ser blodet, vil jeg gå forbi dere, og plagen skal ikke ramme dere og ødelegge dere når jeg slår Egypts land (2. Mosebok 12:13).»</em></p></blockquote>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Er det BLOD på dørstolpen?\"}",
+    "content_bytes": 1703,
+    "content_evidence_truncated": false,
+    "content_sha256": "7b4a0880ed02c0e1732ea2664e7f524d4d9c777a09cec71c073622f4db90825b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 644,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 105,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1275,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1272,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1919
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}
