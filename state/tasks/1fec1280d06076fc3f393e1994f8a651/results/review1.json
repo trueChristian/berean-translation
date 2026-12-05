@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a05c0068-a7e6-4180-b066-4db221a526f7",
+    "response_id": "chatcmpl-ErNTz3RDjawqEc2ENm4qE7YYmlTJs",
+    "usage": {
+      "completion_tokens": 610,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 496,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3142,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2039,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3752
+    }
+  },
+  "received_at": "2026-12-05T04:53:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML第2段，以利亚的回答",
+        "severity": "minor",
+        "source_quote": "“thrown down thine altars”",
+        "suggested_fix": "将“拆毁了你的祭坛”改为“拆毁了你的祭坛们”或“拆毁了你的诸祭坛”，保留原文复数。",
+        "translation_quote": "拆毁了你的祭坛"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

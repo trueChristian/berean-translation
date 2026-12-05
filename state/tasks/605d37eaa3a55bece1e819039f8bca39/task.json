@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 4987
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 954,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 749,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5341,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4238,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6295
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Billy Sunday-এর উদ্ধৃতি",
+      "severity": "minor",
+      "source_quote": "“The man who breaks all the rules but at last dies fighting in the trenches is better than you God-forsaken mutts who won’t enlist.”",
+      "suggested_fix": "“যে লোক সব নিয়ম ভাঙে, কিন্তু শেষ পর্যন্ত পরিখায় যুদ্ধ করতে করতে মারা যায়, সে তোমাদের মতো ঈশ্বর-পরিত্যক্ত নেড়ি কুকুরদের চেয়ে ভালো, যারা সেনাবাহিনীতে যোগ দেবে না।”",
+      "translation_quote": "“যে লোক সব নিয়ম ভাঙে, কিন্তু শেষ পর্যন্ত পরিখায় যুদ্ধ করতে করতে মারা যায়, সে তোমাদের মতো ঈশ্বর-পরিত্যক্ত জারজদের চেয়ে ভালো, যারা সেনাবাহিনীতে যোগ দেবে না।”"
+    }
+  ],
+  "finished_at": "2026-12-05T04:53:41+00:00",
   "id": "605d37eaa3a55bece1e819039f8bca39",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "ben",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/8c32f46a6f0b797d8f378e39a9924c449ace593d3adfceebe411e0406ecaf1fb.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.087758,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "7261d85e3b488e500a4b4538fc0476735d45c9f85e4ff444118ec830d4381eeb",
   "translation_model_actual": "gpt-6-luna"

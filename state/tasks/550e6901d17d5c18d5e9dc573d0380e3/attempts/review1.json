@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문 3문단\",\"severity\":\"major\",\"source_quote\":\"“So that He in us might be all that He allowed the Father to be in Him—everything; without Whom He could do nothing.”\",\"suggested_fix\":\"‘이는 그분 안에 계신 그분이 우리 안에서도 아버지께서 그분 안에서 그러하시도록 허락하신 모든 것이 되시게 하려는 것이었다. 그분은 아버지 없이는 아무것도 하실 수 없었다.’처럼, 그분이 우리 안에서 모든 것이 되시며 아버지께서 그분 안에서 모든 것이 되셨다는 뜻과 ‘아버지 없이는’이라는 관계를 살려 주세요.\",\"translation_quote\":\"“이는 그분 안에 있는 우리가, 아버지께서 그분 안에 계시도록 허락하신 그대로, 모든 것이 될 수 있게 하려는 것이었다. 그분 없이는 아무것도 할 수 없다.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 936,
+    "content_evidence_truncated": false,
+    "content_sha256": "7ffa2e77dfb8712ad148b84d5af2c24b02e55b317676faf2f01819a2f090dd84",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 636,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 400,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2477,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1374,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3113
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

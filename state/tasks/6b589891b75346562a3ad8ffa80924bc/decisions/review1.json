@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Medical Treatments, paragraph beginning “Both of these medications…”",
+      "severity": "major",
+      "source_quote": "“Both of these medications are generic”",
+      "suggested_fix": "Replace “ni za kawaida” with “ni dawa zisizo za chapa” (or another standard Kiswahili term for generic medicines), so the sentence means these medicines are available as generics.",
+      "translation_quote": "“Dawa hizi zote mbili ni za kawaida”"
+    },
+    {
+      "location": "Caring For Someone with Dementia, paragraph beginning “The danger of driving…”",
+      "severity": "major",
+      "source_quote": "“The danger of driving a car or a buggy is twofold.”",
+      "suggested_fix": "Translate “buggy” as a horse-drawn carriage, for example “gari linalokokotwa na farasi,” rather than a small vehicle used in the countryside.",
+      "translation_quote": "“Hatari za kuendesha gari au gari dogo la mashambani ni za aina mbili.”"
+    },
+    {
+      "location": "Conclusion, paragraph beginning “The key is to put…”",
+      "severity": "minor",
+      "source_quote": "“The key is to put the fruit of the Spirit into practice.”",
+      "suggested_fix": "Use the singular “tunda la Roho” to match the source and the wording of the Scripture quotation that follows.",
+      "translation_quote": "“Jambo kuu ni kuyatekeleza matunda ya Roho.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

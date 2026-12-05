@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "022813d8-fd6c-4ee7-9af7-23fd1bee130f",
+    "response_id": "chatcmpl-ErNURzftHgnX2DbsLVMOLRhrLwVGh",
+    "usage": {
+      "completion_tokens": 769,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 575,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1973,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 870,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2742
+    }
+  },
+  "received_at": "2026-12-05T04:53:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, stanza 2, line 1",
+        "severity": "minor",
+        "source_quote": "Ancient of days, our source of life",
+        "suggested_fix": "Tidenes gamle, vår livskilde",
+        "translation_quote": "Dagenes gamle, vår livskilde"
+      },
+      {
+        "location": "HTML, stanza 1, line 3",
+        "severity": "minor",
+        "source_quote": "Thy waters quench our thirst",
+        "suggested_fix": "Ditt vann slukker vår tørst",
+        "translation_quote": "dine vann slukker vår tørst"
+      },
+      {
+        "location": "HTML, stanza 3, line 4",
+        "severity": "minor",
+        "source_quote": "Nevermore to roam.",
+        "suggested_fix": "aldri mer streife omkring.",
+        "translation_quote": "aldri mer fare vill."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

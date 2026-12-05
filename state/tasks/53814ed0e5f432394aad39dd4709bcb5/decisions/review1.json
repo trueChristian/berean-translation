@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Vilken försmak av himlen…”",
+      "severity": "major",
+      "source_quote": "“God wants us to know that He also lives with the person who has a lowly spirit.”",
+      "suggested_fix": "Ändra ”hos den som har en lågmäld ande” till ”hos den som har en ödmjuk ande” för att bevara betydelsen av ”lowly spirit”.",
+      "translation_quote": "“Gud vill att vi ska veta att han också bor hos den som har en lågmäld ande.”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Jesus berättade en historia…”; Luke 18:13 quotation",
+      "severity": "major",
+      "source_quote": "“…God be merciful to me a sinner –Luk 18:13.”",
+      "suggested_fix": "Ändra citatet till exempelvis ”…Gud, förbarma dig över mig, som är en syndare –Luk 18:13.”",
+      "translation_quote": "“…Gud, förbarma dig över mig, syndare –Luk 18:13.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

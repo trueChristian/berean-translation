@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "minor",
+      "source_quote": "He starts by giving the story of how he had an affinity to airplanes ever since he was a little boy.",
+      "suggested_fix": "Anaanza kwa kusimulia jinsi alivyopenda sana ndege tangu akiwa mvulana mdogo.",
+      "translation_quote": "Anza kwa kusimulia jinsi alivyopenda sana ndege tangu akiwa mvulana mdogo."
+    },
+    {
+      "location": "HTML, paragraph beginning “Mimi hufanya kazi katika sekta ya chakula”",
+      "severity": "minor",
+      "source_quote": "before he got convictions otherwise",
+      "suggested_fix": "kabla hajapata msimamo wa dhamiri ulio tofauti …",
+      "translation_quote": "kabla hajapata conviction vinginevyo …"
+    },
+    {
+      "location": "HTML, heading “Watoto wa ufalme,” first paragraph",
+      "severity": "minor",
+      "source_quote": "We are indeed—if we are born again—a member of the kingdom of God.",
+      "suggested_fix": "Kwa kweli sisi ni—ikiwa tumezaliwa mara ya pili—washiriki wa ufalme wa Mungu.",
+      "translation_quote": "Kwa kweli sisi ni—ikiwa tumezaliwa mara ya pili—mwanachama wa ufalme wa Mungu."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

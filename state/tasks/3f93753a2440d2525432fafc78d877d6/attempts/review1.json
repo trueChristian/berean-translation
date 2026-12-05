@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"Christians should focus on the three Cs: Context, Covenant Connection, and Consider Other Scriptures.\",\"suggested_fix\":\"Replace “mambo matatu C” with “kanuni tatu za C” for more natural Kiswahili while retaining the three-part structure.\",\"translation_quote\":\"Wakristo wanapaswa kuzingatia mambo matatu C: Muktadha, Uhusiano na Agano, na Kuzingatia Maandiko Mengine.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 508,
+    "content_evidence_truncated": false,
+    "content_sha256": "2e9b82d8d861f2ab6f906d5a8f8ba157c7a2ad1a874f5204c14b17321a2406af",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 648,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3468,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2365,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4116
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

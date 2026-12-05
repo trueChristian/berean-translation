@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Kristus mengetahui semua perbuatan baik mereka”\",\"severity\":\"minor\",\"source_quote\":\"“all their works of piety and charity”\",\"suggested_fix\":\"Ganti “semua perbuatan kesalehan dan kasih mereka” dengan “semua perbuatan kesalehan dan amal mereka” agar makna tindakan amal tetap tersampaikan.\",\"translation_quote\":\"“semua perbuatan kesalehan dan kasih mereka”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 481,
+    "content_evidence_truncated": false,
+    "content_sha256": "37b7822f9431ea7e75745ba4f843178ce9b319cab8097bb4092ca4d434a86906",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 456,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 328,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2444,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1341,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2900
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8ae139c0-f3dd-49fc-90a6-98c433ef588e",
+    "response_id": "chatcmpl-ErNU5uy5hijUkhEzn8kURhnLEQHHt",
+    "usage": {
+      "completion_tokens": 812,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 701,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8090,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6987,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8902
+    }
+  },
+  "received_at": "2026-12-05T04:53:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "正文，关于2025年联合卫理公会的段落",
+        "severity": "minor",
+        "source_quote": "to allow it to accept same sex marriages into membership",
+        "suggested_fix": "以便接纳处于同性婚姻关系中的人加入教会。",
+        "translation_quote": "以便接纳同性婚姻者成为会员"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

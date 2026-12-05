@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Our husband has perfect confidence…” — Scripture reference\",\"severity\":\"major\",\"source_quote\":\"“She will do him good . . . ALL the days of her life. . .She looks well to the ways of her household, and eateth not the bread of idleness” (Proverbs13-16, 24, 27).\",\"suggested_fix\":\"Preserve the printed reference without supplying a chapter number or changing the verse numbers: (হিতোপদেশ ১৩-১৬, ২৪, ২৭).\",\"translation_quote\":\"“সে তার মঙ্গল করবে... তার জীবনের সমস্ত দিন... সে তার পরিবারের পথের দিকে নজর রাখে, আর অলসতার রুটি খায় না” (হিতোপদেশ ৩১:১২-১৬, ২৪, ২৭)।\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 899,
+    "content_evidence_truncated": false,
+    "content_sha256": "8dfa34a30fd514292b0f60fd5ff51355ef56448a59d5b800b233e89b87a7758e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 850,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 640,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6671,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5568,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7521
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "मत्ती 11:12 का उद्धरण",
+      "severity": "major",
+      "source_quote": "“the kingdom of heaven suffereth violence”",
+      "suggested_fix": "“स्वर्ग का राज्य हिंसा सहता है”",
+      "translation_quote": "“स्वर्ग का राज्य बलपूर्वक आगे बढ़ रहा है”"
+    },
+    {
+      "location": "1 थिस्सलुनीकियों 5:22 का उद्धरण",
+      "severity": "major",
+      "source_quote": "“Abstain from all appearance of evil.”",
+      "suggested_fix": "“बुराई के हर आभास से दूर रहो।”",
+      "translation_quote": "“हर प्रकार की बुराई से दूर रहो।”"
+    },
+    {
+      "location": "पश्चिमी ओंटारियो के मिशन का उल्लेख",
+      "severity": "minor",
+      "source_quote": "“the Indian reservations way up north in Canada”",
+      "suggested_fix": "“कनाडा के बहुत उत्तर में स्थित आदिवासी आरक्षणों”",
+      "translation_quote": "“कनाडा के बहुत उत्तर में स्थित इंडियन आरक्षणों”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

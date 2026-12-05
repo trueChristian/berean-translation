@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a849a12c-98ba-4fd9-8792-b75fcdabbbbd",
+    "response_id": "chatcmpl-ErNTcqJ3FwuaOYuDsQrC8P4GxZm9M",
+    "usage": {
+      "completion_tokens": 483,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 376,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1888,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 785,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2371
+    }
+  },
+  "received_at": "2026-12-05T04:53:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza beginning “O geef mij de moed”",
+        "severity": "major",
+        "source_quote": "“the things you have taught”",
+        "suggested_fix": "Change “dingen die u hebt geleerd” to “dingen die u hebt onderwezen” so it means the things God has taught.",
+        "translation_quote": "“de dingen die u hebt geleerd”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

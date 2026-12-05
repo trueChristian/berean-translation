@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Scripture quotations: Matthew 5:3; Isaiah 57:15; Luke 18:11, 13; Galatians 6:14",
+      "severity": "minor",
+      "source_quote": "“Blessed are the poor in spirit”; “to revive the spirit of the humble”; “God be merciful to me a sinner”",
+      "suggested_fix": "Render the quoted passages in contemporary Modern Greek while preserving their printed meaning and the references; for example, use «Μακάριοι οι φτωχοί στο πνεύμα» and «Θεέ, δείξε έλεος σε μένα τον αμαρτωλό».",
+      "translation_quote": "«Μακάριοι οι πτωχοί τω πνεύματι»; «διά να αναζωογονώ το πνεύμα των ταπεινών»; «Θεέ, ιλάσθητί μοι τω αμαρτωλώ»"
+    },
+    {
+      "location": "Paragraph beginning «Προσέξατε ότι ο Ιησούς…»",
+      "severity": "minor",
+      "source_quote": "“all the other Beatitudes”",
+      "suggested_fix": "Change «όλες οι άλλες Μακαρισμοί» to «όλοι οι άλλοι Μακαρισμοί» or «όλες οι άλλες μακαριότητες».",
+      "translation_quote": "«όλες οι άλλες Μακαρισμοί»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

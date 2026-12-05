@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d2f172ea-4543-4242-a635-f835a321954a",
+    "response_id": "chatcmpl-ErNTcJhQoWdt73KAsMKO8xl8YRF69",
+    "usage": {
+      "completion_tokens": 816,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 673,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15508,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14405,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16324
+    }
+  },
+  "received_at": "2026-12-05T04:53:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "§ « Entièrement saints », citation de 1 Thessaloniciens 5:22-23",
+        "severity": "major",
+        "source_quote": "“Abstain from all appearance of evil.”",
+        "suggested_fix": "Remplacer « Abstenez-vous de toute espèce de mal » par « Abstenez-vous de toute apparence de mal » afin de préserver le sens de la citation et son lien avec l’explication qui suit.",
+        "translation_quote": "« Abstenez-vous de toute espèce de mal. »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

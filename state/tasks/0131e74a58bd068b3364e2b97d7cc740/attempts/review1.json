@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Blockquote, first paragraph\",\"severity\":\"major\",\"source_quote\":\"“the brains of fellow Methodists”\",\"suggested_fix\":\"Replace „ihren methodistischen Mitmenschen“ with „ihren methodistischen Glaubensbrüdern“ or another wording that explicitly preserves that the men were fellow Methodists.\",\"translation_quote\":\"„ihren methodistischen Mitmenschen das Gehirn herauszuschießen“\"},{\"location\":\"Paragraph beginning “It is like a starter on an engine.”\",\"severity\":\"major\",\"source_quote\":\"“what if you take the starter by itself and call it the engine?”\",\"suggested_fix\":\"Change „Doch was wäre, wenn man den Anlasser herausnähme und ihn den Motor nennte?“ to „Doch was wäre, wenn man den Anlasser für sich nähme und ihn den Motor nennte?“\",\"translation_quote\":\"„Doch was wäre, wenn man den Anlasser herausnähme und ihn den Motor nennte?“\"},{\"location\":\"Paragraphs beginning “First, we will address…”, “And finally, the most important point…”, and “What is a ‘kingdom Christian’?”\",\"severity\":\"minor\",\"source_quote\":\"“Anabaptism had a ‘kingdom gospel.’”\",\"suggested_fix\":\"Use the neuter article consistently with „Täufertum“: for example, „Das Täufertum hatte ein ‚Reich-Gottes-Evangelium‘“ and „als das Täufertum“.\",\"translation_quote\":\"„Der Täufertum hatte ein ‚Reich-Gottes-Evangelium‘“\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1462,
+    "content_evidence_truncated": false,
+    "content_sha256": "75c90cc6b0176983594d213d150043e2116e327d503f744baf78804a74133ea7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1010,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 640,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4799,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3696,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5809
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

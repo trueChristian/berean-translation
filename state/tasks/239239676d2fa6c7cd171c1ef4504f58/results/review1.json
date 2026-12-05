@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "10ecc088-aa89-46df-8692-71373bd528f1",
+    "response_id": "chatcmpl-ErNUMfzlj7c9MQ6XBjECb4mwu9BEm",
+    "usage": {
+      "completion_tokens": 798,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 683,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3225,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2122,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4023
+    }
+  },
+  "received_at": "2026-12-05T04:53:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 2",
+        "severity": "minor",
+        "source_quote": "“...and that came up with little cruises of water from nothing...”",
+        "suggested_fix": "« … et qui a fait surgir de rien de petites cruches d’eau… »",
+        "translation_quote": "« … et qui a fait jaillir un mince filet d’eau de rien du tout… »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

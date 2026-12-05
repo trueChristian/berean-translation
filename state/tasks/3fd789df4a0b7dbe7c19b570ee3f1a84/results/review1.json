@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "28d934ca-0459-472c-9370-b1ded066f2a5",
+    "response_id": "chatcmpl-ErNTfEMTNyTFffMcXmdwhZ9c4iZCQ",
+    "usage": {
+      "completion_tokens": 994,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 692,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10421,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9318,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11415
+    }
+  },
+  "received_at": "2026-12-05T04:53:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «Στις αρχές του 20ού αιώνα…»",
+        "severity": "major",
+        "source_quote": "“as society kept raising its hem while lowering its norms and standards”",
+        "suggested_fix": "Replace «μακραίνει τα στριφώματα» with «κονταίνει τα στριφώματα», preserving the image of skirt hems rising as standards decline.",
+        "translation_quote": "«καθώς η κοινωνία συνέχιζε να μακραίνει τα στριφώματα και να χαμηλώνει τα ήθη και τα πρότυπά της»"
+      },
+      {
+        "location": "Paragraph beginning «Το 1755, ο Ότερμπαϊν…»",
+        "severity": "minor",
+        "source_quote": "“had been infant baptized, confirmed, and highly-educated in the faith”",
+        "suggested_fix": "Use «είχε βαπτιστεί ως βρέφος, είχε λάβει το χρίσμα της επιβεβαίωσης και είχε λάβει υψηλή μόρφωση στην πίστη» to render “confirmed” without suggesting anointing.",
+        "translation_quote": "«είχε βαπτιστεί ως βρέφος, είχε λάβει το χρίσμα και είχε λάβει υψηλή θεολογική μόρφωση»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

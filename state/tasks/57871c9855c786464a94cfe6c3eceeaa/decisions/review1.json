@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Imagem, texto alternativo",
+      "severity": "minor",
+      "source_quote": "“A close-up of a pink flower”",
+      "suggested_fix": "Substituir “Close de” por “Plano fechado de”: “Plano fechado de uma flor cor-de-rosa que ocupa o fundo de duas páginas do artigo”.",
+      "translation_quote": "“Close de uma flor cor-de-rosa”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

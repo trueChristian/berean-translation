@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 8008
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 952,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 707,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8362,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7259,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9314
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Bildtext till porträttet av Phillip William Otterbein",
+      "severity": "minor",
+      "source_quote": "“He was a large-framed man, well refined and highly educated”",
+      "suggested_fix": "Överväg ”Han var storväxt, kultiverad och högutbildad” för att återge ”well refined” som en beskrivning av hans förfining snarare än hans yttre skötsel.",
+      "translation_quote": "“Han var storväxt, välvårdad och högutbildad”"
+    },
+    {
+      "location": "Stycket som börjar ”År 1755 upplevde Otterbein”",
+      "severity": "minor",
+      "source_quote": "“highly-educated in the faith”",
+      "suggested_fix": "Överväg ”välutbildad i tron” i stället för ”gedigen teologisk utbildning”, som snävar in utbildningen till teologi.",
+      "translation_quote": "“fått en gedigen teologisk utbildning”"
+    }
+  ],
+  "finished_at": "2026-12-05T04:53:29+00:00",
   "id": "3fbccb30446a8bc9fc55ef58d908c692",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "swe",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4239ffa02c921f13e364092817bb92f621ff5159177a3588f9f4d427710341a0.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.089965,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "33b844bc4b149131ffb3b6bf8a7147291e0ca92e7865e0539804793d0489dfcd",
   "translation_model_actual": "gpt-6-luna"

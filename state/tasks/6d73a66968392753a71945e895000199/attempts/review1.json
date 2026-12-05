@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, stanza 3, line 3\",\"severity\":\"minor\",\"source_quote\":\"Our dwelling place shall always be Around Thy glorious throne,\",\"suggested_fix\":\"हमारा निवास सदा तेरे महिमामय सिंहासन के चारों ओर होगा,\",\"translation_quote\":\"हमारा निवास सदा तेरे महिमामय सिंहासन के पास होगा,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 514,
+    "content_evidence_truncated": false,
+    "content_sha256": "baf5a49faba4f8c86da4394af2bb81e13669058f2b4025d8872588280850f18e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 769,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 652,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2017,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 914,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2786
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a3460b62-7339-4bf8-aa75-7e0a2fa870f9",
+    "response_id": "chatcmpl-ErNTcW1Nm976KJsFrpVbIlJBZ0KS7",
+    "usage": {
+      "completion_tokens": 724,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 612,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3175,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2072,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3899
+    }
+  },
+  "received_at": "2026-12-05T04:53:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First letter, paragraph 2",
+        "severity": "major",
+        "source_quote": "We have had some of the articles translated into the language of the Basotho people.",
+        "suggested_fix": "Hemos hecho traducir algunos de los artículos al idioma del pueblo basotho.",
+        "translation_quote": "Hemos traducido algunos de los artículos al idioma del pueblo basotho."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

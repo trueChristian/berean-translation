@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "a2d01b6f3b9c3f7b9e18c6637c83c45d58dc0b5134ce8956c2814ea2fa08ec01",
   "base_metadata_sha256": "c22c79ced5227717e9801b4408f6206f2f60247e3b2c246a9588d685bea2662a",
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 8507
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 298,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8861,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7758,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9159
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragrafo «Sii trasparente»",
+      "severity": "major",
+      "source_quote": "Those hidden things can be sent before to judgment, and a guilt-free life can be a reality today.",
+      "suggested_fix": "Quelle cose nascoste possono essere portate davanti al giudizio, e oggi è possibile vivere liberi dal senso di colpa.",
+      "translation_quote": "Quelle cose nascoste possono essere portate in giudizio in anticipo, e oggi può diventare realtà una vita libera dal senso di colpa."
+    },
+    {
+      "location": "Paragrafo «Insegnare ai nostri figli»",
+      "severity": "major",
+      "source_quote": "someone else will teach them to be secretive and make them feel impure.",
+      "suggested_fix": "qualcun altro insegnerà loro a essere riservati e li farà sentire impuri.",
+      "translation_quote": "qualcun altro insegnerà loro a essere riservati e li farà sentire impuri."
+    },
+    {
+      "location": "Paragrafo «Sii umile»",
+      "severity": "major",
+      "source_quote": "Confess your faults one to another that ye may be healed.",
+      "suggested_fix": "Confessate i vostri peccati gli uni agli altri, affinché siate guariti.",
+      "translation_quote": "Confessate i vostri falli gli uni agli altri, affinché siate guariti."
+    }
+  ],
   "id": "350e8fd8834b051aded629cf6220054d",
   "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
   "language": "ita",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/772042d7089acee87a7ef59fb7e9547142b1dd04bf75839a39dbc648e10df8bf.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.090129,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "05180aad8b6f332174c4db1a9228046444c6580c1849b90249b36d79fe00c330",
   "translation_model_actual": "gpt-6-luna"

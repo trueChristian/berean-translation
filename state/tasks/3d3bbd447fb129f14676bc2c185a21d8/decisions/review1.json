@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Ik moet in het verborgene bidden, want als ik zondig…”",
+      "severity": "major",
+      "source_quote": "“Away from God’s presence,” He will “take His Holy Spirit from us.”",
+      "suggested_fix": "Vervang de geciteerde aanhef door een formulering die het zich verwijderen van Gods aanwezigheid weergeeft, bijvoorbeeld: „Als wij ons van Gods aangezicht verwijderen, zal Hij ‘zijn Heilige Geest van ons wegnemen’.”",
+      "translation_quote": "„Wijk niet van Gods aangezicht”, anders zal Hij „zijn Heilige Geest van ons wegnemen”."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "All Scripture references in the article",
+      "severity": "minor",
+      "source_quote": "References include “–Mat 27:46,” “–Mar 12:30,” “–Joh 4:35,” “–Psa 145:18,” “–Luk 21:36,” and “–Jas 4:3.”",
+      "suggested_fix": "Use conventional Dutch book abbreviations in all references, preserving their exact chapter and verse numbers and placement; for example, “Mat” → “Matt.”, “Mar” → “Mark.”, “Psa” → “Ps.”, and “Jas” → “Jak.”",
+      "translation_quote": "The translation retains the source abbreviations, including “–Mat 27:46,” “–Mar 12:30,” “–Joh 4:35,” “–Psa 145:18,” and “–Jas 4:3.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

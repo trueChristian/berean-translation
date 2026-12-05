@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "74ba4511-ffa6-4290-8350-c9721a9d8b30",
+    "response_id": "chatcmpl-ErNUBWuSbiVj1BwFv22ZzAws28nIA",
+    "usage": {
+      "completion_tokens": 719,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 617,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4021,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2918,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4740
+    }
+  },
+  "received_at": "2026-12-05T04:53:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning ‘Nee, Caleb.’",
+        "severity": "minor",
+        "source_quote": "My phone has a safety lock on it for a reason",
+        "suggested_fix": "‘Mijn telefoon is niet voor niets beveiligd’",
+        "translation_quote": "Mijn telefoon heeft een veiligheidsvergrendeling met een reden"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

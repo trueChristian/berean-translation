@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 11751
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 535,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 306,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12105,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11002,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12640
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "פסקת „כלים בידי אלוהים” והפסקה המסכמת",
+      "severity": "major",
+      "source_quote": "“He’s simply looking for willing instruments”; “let’s aspire to be ‘willing instruments of a great God!’”; “who dared to be willing instruments of the King of kings!”",
+      "suggested_fix": "בכל שלושת המקומות החליפו את „כלים נכונים” בניסוח שמשמעותו „כלים המוכנים להיענות” או „כלים נכונים ברוחם” — למשל: „כלים נענים” — כדי לשמר את רעיון הנכונות, ולא להציג את הכלים כמתאימים או נכונים בלבד.",
+      "translation_quote": "„הוא פשוט מחפש כלים נכונים”; „נשאף להיות ‘כלים נכונים של אל גדול’”; „שהעזו להיות כלים נכונים בידיו של מלך המלכים”"
+    }
+  ],
   "id": "3e88bfecdb2ab487756f8d9c731dd2db",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "heb",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/50ef6787f736045c0acc39db6522b9e5885efbdf3a02011a5e44c542e44ec4c1.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.09118,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "350856db21009862fda4a64769d668c4a645ccdd33fa6478aa26050e3f899982",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "43cba92d-4c90-475d-a3fc-e75c5e342ba4",
+    "response_id": "chatcmpl-ErNThfbhq2GKqhQQiDScWtJXIHqet",
+    "usage": {
+      "completion_tokens": 70,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6417,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5314,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6487
+    }
+  },
+  "received_at": "2026-12-05T04:53:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פסקה 1",
+        "severity": "minor",
+        "source_quote": "our Bibles",
+        "suggested_fix": "בספרי הקודש שלנו",
+        "translation_quote": "בתנ״ך ובברית החדשה"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

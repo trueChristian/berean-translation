@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8e8f784f-c17c-4edc-bdf7-73d1990d83e6",
+    "response_id": "chatcmpl-ErNTdtQ1ao2XWJQZHxlBSHzUNJC4b",
+    "usage": {
+      "completion_tokens": 913,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 680,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13587,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12484,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14500
+    }
+  },
+  "received_at": "2026-12-05T04:53:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "PG promises table, item 2, 1 Corinthians 1:26–29",
+        "severity": "major",
+        "source_quote": "“For ye see your calling, brethren, how that not many wise men after the flesh, not many mighty, not many noble, are called”",
+        "suggested_fix": "Revise the opening to preserve the reference to God’s calling, for example: «Βλέπετε, αδελφοί, την κλήση σας: δεν κλήθηκαν πολλοί σοφοί κατά τα ανθρώπινα κριτήρια, ούτε πολλοί δυνατοί, ούτε πολλοί ευγενικής καταγωγής.»",
+        "translation_quote": "«Βλέπετε, αδελφοί, την κλήση σας: δεν είναι πολλοί ανάμεσά σας σοφοί κατά τα ανθρώπινα κριτήρια, ούτε πολλοί δυνατοί, ούτε πολλοί ευγενικής καταγωγής.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

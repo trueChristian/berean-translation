@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "ওষুধ বাদ দেওয়া—অ্যান্টিকোলিনার্জিক-সংক্রান্ত অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“for the equivalent of three years”",
+      "suggested_fix": "“তিন বছরের সমপরিমাণ সময় ধরে” লিখুন, যাতে বোঝায় এটি তিন বছরের সমতুল্য মোট ব্যবহার, অনিবার্যভাবে টানা তিন বছর নয়।",
+      "translation_quote": "“যারা তিন বছর ধরে অ্যান্টিকোলিনার্জিক ওষুধ সেবন করেছেন”"
+    },
+    {
+      "location": "ওষুধবিহীন থেরাপি—নতুন দক্ষতা শেখার অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“help their memories quite a bit”",
+      "suggested_fix": "“তাদের স্মৃতিশক্তি বেশ ভালোভাবে সহায়তা করে” লিখুন; উৎসে স্মৃতিশক্তির উন্নতি হয়েছে বলে নির্দিষ্ট দাবি করা হয়নি।",
+      "translation_quote": "“তাদের স্মৃতিশক্তির যথেষ্ট উন্নতি হয়”"
+    },
+    {
+      "location": "ডিমেনশিয়ায় আক্রান্ত কারও যত্ন নেওয়া—ঘর ও বাড়ির পরিবেশ-সংক্রান্ত অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“Try to keep things the same within the room and the home.”",
+      "suggested_fix": "“ঘর ও বাড়ির পরিবেশ যথাসম্ভব অপরিবর্তিত রাখার চেষ্টা করুন।” লিখুন; উৎস জিনিসপত্র একই স্থানে রাখার নির্দেশ দেয় না।",
+      "translation_quote": "“ঘর ও বাড়ির জিনিসপত্র যথাসম্ভব একই জায়গায় রাখার চেষ্টা করুন।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

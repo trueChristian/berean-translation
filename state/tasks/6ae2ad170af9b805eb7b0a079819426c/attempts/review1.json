@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Hope section, paragraph beginning “Der Engel, der mich …”\",\"severity\":\"major\",\"source_quote\":\"“Though his outward man is perishing, his inward man is being renewed day by day.”\",\"suggested_fix\":\"„Obwohl sein äußerer Mensch vergeht, wird sein innerer Mensch Tag für Tag erneuert.“\",\"translation_quote\":\"„Obwohl sein äußerer Mensch vergeht, wird sein innerer Tag für Tag erneuert.“\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 484,
+    "content_evidence_truncated": false,
+    "content_sha256": "fe818e261d02b14433b95da0006ee96e1711d13889541ea03239dec140f46aad",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 911,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 780,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8288,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7185,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9199
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

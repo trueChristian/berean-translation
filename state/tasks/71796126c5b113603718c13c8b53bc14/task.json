@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 6491
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1079,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 849,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6771,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5668,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7850
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "The Manner Of It, item 2",
+      "severity": "major",
+      "source_quote": "“because his sons made themselves vile, and he restrained them not”!",
+      "suggested_fix": "Replace ״כי בניו עשו להם שם רע והוא לא עצר בעדם״ with wording that conveys that Eli’s sons made themselves vile and that he did not restrain them, for example: ״כי בניו השחיתו את דרכם והוא לא עצר בעדם״.",
+      "translation_quote": "״כי בניו עשו להם שם רע והוא לא עצר בעדם״!"
+    },
+    {
+      "location": "Scripture Examples Of It, item 4",
+      "severity": "minor",
+      "source_quote": "“the faith of his mother Eunice.”",
+      "suggested_fix": "Change אוניקה to the conventional Hebrew form אויניקי (or another established Hebrew form of Eunice).",
+      "translation_quote": "״אמונתה של אמו אוניקה״"
+    }
+  ],
   "id": "71796126c5b113603718c13c8b53bc14",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "heb",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/296f43808ca2fe0b249c27ca7fa69727fdd23f65a9410c4e63a1f3424099c98a.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.088695,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "5275267221c2d72e03631572812d78d30937568a59c959f201b3c3c77dfaa40f",
   "translation_model_actual": "gpt-6-luna"

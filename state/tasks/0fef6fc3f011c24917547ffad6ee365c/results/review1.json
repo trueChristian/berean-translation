@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "efdac24c-af12-408a-86c0-a01deafec509",
+    "response_id": "chatcmpl-ErNU6Bapg1ygZLI2klyz1HR115k2K",
+    "usage": {
+      "completion_tokens": 959,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 794,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4077,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2974,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5036
+    }
+  },
+  "received_at": "2026-12-05T04:53:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «حدق كول في أمه»",
+        "severity": "minor",
+        "source_quote": "He blinked as his eyes burned.",
+        "suggested_fix": "«رمش بعينيه فيما كان الحرقان يلسعهما.»",
+        "translation_quote": "رمش بعينيه فيما احمرّتا واغرورقتا بالدموع."
+      },
+      {
+        "location": "Paragraph beginning «احتج قائلًا»",
+        "severity": "minor",
+        "source_quote": "Abbie tossed her hair.",
+        "suggested_fix": "«نفضت آبي شعرها.»",
+        "translation_quote": "هزت آبي شعرها."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

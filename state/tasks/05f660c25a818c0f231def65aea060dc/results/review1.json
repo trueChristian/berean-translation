@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "deeb6582-a716-46f8-8a02-fcc12521909a",
+    "response_id": "chatcmpl-ErNUEUC753ZfOsvi8lbxwTClQcmE5",
+    "usage": {
+      "completion_tokens": 658,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2852,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1749,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3510
+    }
+  },
+  "received_at": "2026-12-05T04:53:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 8, Psalm 23:2 quotation",
+        "severity": "major",
+        "source_quote": "“He maketh me to lie down in green pastures: he leadeth me beside the still waters”",
+        "suggested_fix": "Replace the first clause with a Hebrew rendering meaning “He makes me lie down in green pastures,” for example: „בנאות דשא ירביצני; על מי מנוחות ינהלני”",
+        "translation_quote": "„הוא מרביץ אותי בנאות דשא, על מי מנוחות ינהלני”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

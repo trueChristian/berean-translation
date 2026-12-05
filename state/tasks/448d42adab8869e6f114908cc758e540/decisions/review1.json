@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Absatz beginnend „Ich arbeite in der Lebensmittelbranche“",
+      "severity": "major",
+      "source_quote": "“like my brother-in-law used to before he got convictions otherwise”",
+      "suggested_fix": "Replace „wie mein Schwager es früher tat, bevor er aus anderen Gründen zu Überzeugungen gelangte“ with „wie mein Schwager es früher tat, bevor er zu einer anderen Überzeugung gelangte“ (or „bevor er davon überzeugt wurde, dass es nicht das Richtige für ihn war“).",
+      "translation_quote": "„wie mein Schwager es früher tat, bevor er aus anderen Gründen zu Überzeugungen gelangte“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

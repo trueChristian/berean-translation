@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf terakhir sebelum penutup\",\"severity\":\"minor\",\"source_quote\":\"“risking the provocation and jealousy of the Lord”\",\"suggested_fix\":\"Ganti “mempertaruhkan kemurkaan dan kecemburuan Tuhan” dengan “berisiko membangkitkan kemarahan dan kecemburuan Tuhan” agar gagasan memprovokasi Tuhan tetap tersampaikan.\",\"translation_quote\":\"“dengan mempertaruhkan kemurkaan dan kecemburuan Tuhan”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 483,
+    "content_evidence_truncated": false,
+    "content_sha256": "f6c42b39b6950ff68195474f382e46641b652ca48ef56e67c3bf899b98bc8ec6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1038,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 900,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13179,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12076,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14217
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "PG promises table, item 6 (Romans 8:1)",
+      "severity": "major",
+      "source_quote": "“There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit.”",
+      "suggested_fix": "Preserve the omitted qualifying clause, for example: “Basi, sasa hakuna hukumu ya adhabu kwa walio katika Kristo Yesu, wasioenenda kwa kufuata mambo ya mwili, bali kwa Roho.”",
+      "translation_quote": "“Sasa, basi, hakuna hukumu ya adhabu juu yao walio katika Kristo Yesu.”"
+    },
+    {
+      "location": "PG promises table, item 10 (Matthew 5:10)",
+      "severity": "major",
+      "source_quote": "“Blessed are they which are persecuted for righteousness' sake: for theirs is the kingdom of heaven.”",
+      "suggested_fix": "Translate “persecuted” as “wanaoteswa” (or an equivalent conveying persecution), e.g. “Heri wanaoteswa kwa ajili ya haki; maana ufalme wa mbinguni ni wao.”",
+      "translation_quote": "“Heri wenye kuudhiwa kwa ajili ya haki; maana ufalme wa mbinguni ni wao.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a15e714c-6af2-4a65-939e-44d8911fb24d",
+    "response_id": "chatcmpl-ErNUgCrG3iTMYjh41Ol7Cr6bbR8dq",
+    "usage": {
+      "completion_tokens": 368,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6570,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5467,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6938
+    }
+  },
+  "received_at": "2026-12-05T04:53:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, paragraph beginning “Hivi karibuni jeshi…”",
+        "severity": "major",
+        "source_quote": "“our compound in the village was taken over by the local army”",
+        "suggested_fix": "Badilisha “jeshi la eneo hilo lilichukua makazi yetu kwenye kijiji” kuwa “jeshi la eneo hilo lilichukua udhibiti wa kiwanja chetu kijijini” ili kuhifadhi maana ya compound kuchukuliwa na jeshi.",
+        "translation_quote": "“jeshi la eneo hilo lilichukua makazi yetu kwenye kijiji”"
+      },
+      {
+        "location": "html, paragraph beginning “Mume wangu amechoka…”",
+        "severity": "major",
+        "source_quote": "“to ‘heap on coals of fire’ by giving the angry army officer a solar panel and a transformer”",
+        "suggested_fix": "Rekebisha “kumkusanyia makaa ya moto” kuwa “kumwekea makaa ya moto” au msemo mwingine wa Kiswahili unaowasilisha maana ya kumtendea adui wema kwa kumpa paneli ya sola na transfoma.",
+        "translation_quote": "“ili ‘kumkusanyia makaa ya moto’ afisa wa jeshi aliyekasirika”"
+      },
+      {
+        "location": "html, paragraph beginning “Mume wangu amechoka…”",
+        "severity": "major",
+        "source_quote": "“It’s our reasonable service.”",
+        "suggested_fix": "Badilisha “Hiyo ndiyo huduma yetu ya busara” kuwa “Hiyo ndiyo wajibu wetu unaofaa” ili kuwasilisha maana ya reasonable service, si huduma inayotolewa kwa busara.",
+        "translation_quote": "“Hiyo ndiyo huduma yetu ya busara.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, абзац под заголовком «Смирение Иисуса»",
+      "severity": "minor",
+      "source_quote": "We are called to a life of selfless service.",
+      "suggested_fix": "Заменить «Мы призваны к жизни бескорыженного служения» на «Мы призваны к жизни бескорыстного служения».",
+      "translation_quote": "Мы призваны к жизни бескорыженного служения."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

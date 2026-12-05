@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first paragraph",
+      "severity": "minor",
+      "source_quote": "Imagine the proverbial man who lives in a room of mirrors.",
+      "suggested_fix": "Представьте себе, как говорится, человека, который живёт в комнате, полной зеркал.",
+      "translation_quote": "Представьте себе человека из известной притчи, который живёт в комнате, полной зеркал."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

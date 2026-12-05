@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cd8ac854-ab87-4add-a45b-3297a9491ac2",
+    "response_id": "chatcmpl-ErNTxNCgOqpckgOcLQVtJaPTjiRbA",
+    "usage": {
+      "completion_tokens": 105,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7969,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6866,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8074
+    }
+  },
+  "received_at": "2026-12-05T04:53:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Åpningsavsnitt",
+        "severity": "major",
+        "source_quote": "(Haiti is one of the easiest places for a child to be kidnapped.)",
+        "suggested_fix": "(Haiti er et av de enkleste stedene der et barn kan bli bortført.)",
+        "translation_quote": "(Haiti er et av de enkleste stedene å bortføre et barn.)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

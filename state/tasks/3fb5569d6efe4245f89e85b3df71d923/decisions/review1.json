@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph 2",
+      "severity": "minor",
+      "source_quote": "Education in modern parlance",
+      "suggested_fix": "Utbildning i modernt språkbruk",
+      "translation_quote": "Utbildning i modern språkbruk"
+    },
+    {
+      "location": "Article paragraph 8 and title",
+      "severity": "minor",
+      "source_quote": "the first book they read",
+      "suggested_fix": "Den första boken de läser",
+      "translation_quote": "den första bok de läser / Den första bok de läser"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

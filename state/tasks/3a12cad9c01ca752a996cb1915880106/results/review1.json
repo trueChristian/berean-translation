@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "095d0ae8-7962-4fc1-ac79-5297426342cf",
+    "response_id": "chatcmpl-ErNUK2xVaW2h5x6TC9XmpJe0fwt7f",
+    "usage": {
+      "completion_tokens": 1169,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1023,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2315,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1212,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3484
+    }
+  },
+  "received_at": "2026-12-05T04:53:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, first stanza, lines 7–10",
+        "severity": "major",
+        "source_quote": "“He didn’t have a fear for God, / But intellect / Without respect / For men.”",
+        "suggested_fix": "Preserve the reference to intellect, for example: “Hy het geen vrees vir God gehad nie, / Maar wel verstand / Sonder respek / Vir mense.”",
+        "translation_quote": "“Hy het geen vrees vir God gehad nie, / Maar geen respek / Vir mense nie—”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

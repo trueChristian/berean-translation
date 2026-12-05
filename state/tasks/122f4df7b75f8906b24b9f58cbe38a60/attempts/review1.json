@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 5\",\"severity\":\"minor\",\"source_quote\":\"Come out of the lonely grotto of your discouragement\",\"suggested_fix\":\"Kom ut av den ensomme grotten i motløsheten din\",\"translation_quote\":\"Kom ut av motløsheten ensomme grotte\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 307,
+    "content_evidence_truncated": false,
+    "content_sha256": "df7dd826ab8755427f8d9a5bf077ab3b3d833ac55cefe74ab1044e8d130b80f9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 789,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 691,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3191,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2088,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3980
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

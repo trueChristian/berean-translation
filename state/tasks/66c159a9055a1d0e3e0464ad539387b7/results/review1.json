@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "da2ead6e-8423-43d1-ad93-431f5aea971a",
+    "response_id": "chatcmpl-ErNTwEaxvFThNRaNJijrr1YPJHhqv",
+    "usage": {
+      "completion_tokens": 1362,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 951,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8048,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6945,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9410
+    }
+  },
+  "received_at": "2026-12-05T04:53:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Dit is deel van die Haïtiaanse kultuur”",
+        "severity": "major",
+        "source_quote": "“Praying for the praise of men is a stench to God”",
+        "suggested_fix": "Change to “Om te bid sodat mense jou kan prys, is ’n stank voor God” to convey praying in order to receive human praise.",
+        "translation_quote": "“Om vir mense se lof te bid, is ’n stank voor God”"
+      },
+      {
+        "location": "Paragraph beginning “Ek het gou heeltemal daarin opgegaan”",
+        "severity": "minor",
+        "source_quote": "“After repenting sorrowfully, my peace was restored.”",
+        "suggested_fix": "Use wording that conveys repentance, such as “Nadat ek my opreg bekeer het, is my vrede herstel.”",
+        "translation_quote": "“Nadat ek berouvol bely het, is my vrede herstel.”"
+      },
+      {
+        "location": "Scripture references throughout the article",
+        "severity": "minor",
+        "source_quote": "References include “–Mat 27:46,” “–Mar 12:30,” “–Psa 145:18,” and “–Jas 4:3.”",
+        "suggested_fix": "Use conventional Afrikaans book abbreviations consistently, for example “Matt,” “Mark,” “Ps” and “Jak,” while retaining each chapter and verse number.",
+        "translation_quote": "References include “–Mat 27:46,” “–Mar 12:30,” “–Psa 145:18,” and “–Jas 4:3.”"
+      },
+      {
+        "location": "section metadata",
+        "severity": "minor",
+        "source_quote": "“MUSINGS OF A MISSIONARY”",
+        "suggested_fix": "Correct the inconsistent capitalization: “GEDAGTES VAN ’N SENDELING”.",
+        "translation_quote": "“GEDAGTES VAN ’N SENDeling”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

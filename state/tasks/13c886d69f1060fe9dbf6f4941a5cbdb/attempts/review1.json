@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Artikeltext, stycket om beslaget i Idaho\",\"severity\":\"minor\",\"source_quote\":\"“The cultivators of that hemp are suing the police, the county, and an attorney.”\",\"suggested_fix\":\"Ändra till exempelvis: ”Hampodlarna stämmer polisen, länet och en advokat.”\",\"translation_quote\":\"“Hampar odlarna stämmer polisen, länet och en advokat.”\"},{\"location\":\"Artikeltext, stycket om cannabisprodukters kultur\",\"severity\":\"minor\",\"source_quote\":\"“LSD, Ecstasy and every other fleshly stimulant are sure to follow!”\",\"suggested_fix\":\"Ändra till exempelvis: ”LSD, ecstasy och varje annan köttslig stimulant kommer säkert att följa!”\",\"translation_quote\":\"“LSD, ecstasy och varje annan köttslig stimulantia säkert att följa!”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 824,
+    "content_evidence_truncated": false,
+    "content_sha256": "4d165110feb093ba0e6129175c12185e4d012c69ff3e327bb73ae891e9308557",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1117,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 890,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13464,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12361,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14581
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

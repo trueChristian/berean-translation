@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d839e0eb-ec48-452b-af8d-6a09563fbdfe",
+    "response_id": "chatcmpl-ErNTojCi6OmNAyksYFSSJIzo2VV7V",
+    "usage": {
+      "completion_tokens": 515,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 429,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2399,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1296,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2914
+    }
+  },
+  "received_at": "2026-12-05T04:53:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, paragraph 5",
+        "severity": "minor",
+        "source_quote": "He bottles their tears as precious wine.",
+        "suggested_fix": "Il conserve leurs larmes comme un vin précieux.",
+        "translation_quote": "Il recueille leurs larmes comme un vin précieux."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

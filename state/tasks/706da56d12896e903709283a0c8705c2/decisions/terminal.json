@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning « Maman le suivit dehors »",
+      "severity": "minor",
+      "source_quote": "“You can take her if you want,” Mom said. Cole felt something like a pliers squeezing his insides. “Cole thought the kitten was his, but if you want Snowflake, you may have her,” Mom concluded.",
+      "suggested_fix": "« Tu peux la prendre si tu veux, dit Maman. » Cole eut l’impression que des pinces lui serraient les entrailles. « Cole pensait que le chaton était à lui, mais si tu veux Flocon, tu peux l’avoir », conclut Maman.",
+      "translation_quote": "« Tu peux la prendre si tu veux, dit Maman. Cole pensait que le chaton était à lui, mais si tu veux Flocon, tu peux l’avoir », conclut Maman. Cole eut l’impression que des pinces lui serraient les entrailles."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Saved section, Luke 1:77 discussion",
+      "severity": "major",
+      "source_quote": "“remission” means to release in some cases",
+      "suggested_fix": "Change the discussion to preserve the lexical point, for example: «Ordet som her er oversatt med ‘syndenes forlatelse’, kan i noen tilfeller bety ‘frigivelse’ eller ‘frihet’ (se Lukas 4:18 ...)».",
+      "translation_quote": "Ordet «tilgivelse» betyr i noen tilfeller å sette fri"
+    },
+    {
+      "location": "Saved section, quotation and discussion of 1 Peter 3:21",
+      "severity": "major",
+      "source_quote": "“the answer of a good conscience toward God”",
+      "suggested_fix": "Translate the quoted phrase as «en bekjennelse/tilslutning fra en god samvittighet overfor Gud» (or another faithful rendering of «answer»), and adjust the following explanation accordingly; do not render it as a prayer asking for a good conscience.",
+      "translation_quote": "«en bønn til Gud om en god samvittighet»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

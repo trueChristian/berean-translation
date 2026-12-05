@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Párrafo sobre el joven boxeador\",\"severity\":\"major\",\"source_quote\":\"“he predicted that he would one day become a heavyweight boxer.”\",\"suggested_fix\":\"«predijo que algún día se convertiría en boxeador de peso pesado»\",\"translation_quote\":\"“predijo que algún día se convertiría en campeón de boxeo de peso pesado.”\"},{\"location\":\"Párrafo sobre la familia conservadora\",\"severity\":\"major\",\"source_quote\":\"“You will be found unfaithful and unfit.”\",\"suggested_fix\":\"«Se descubrirá que son infieles y que no están preparados»\",\"translation_quote\":\"“Se descubrirá que hemos sido infieles e indignos.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 708,
+    "content_evidence_truncated": false,
+    "content_sha256": "0207ef17bd51acb91f5fa8368621cc18e806b2c53f6fa7c6835373c86e2fec1b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 662,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 483,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6065,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4962,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6727
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

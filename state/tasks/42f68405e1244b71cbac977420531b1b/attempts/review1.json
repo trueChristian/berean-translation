@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz 3\",\"severity\":\"minor\",\"source_quote\":\"“the magnitude of how far and wide the gospel has been spread”\",\"suggested_fix\":\"„wie weit und breit das Evangelium für das Königreich verbreitet worden ist“\",\"translation_quote\":\"„das Ausmaß zu sehen, in dem das Evangelium für das Königreich in die Ferne und in die Breite getragen worden ist“\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 436,
+    "content_evidence_truncated": false,
+    "content_sha256": "c8d7e1ae1c734d8fbc71daac9d21e057ef6e54ea90530c3c336d45656f369a8b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 612,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 495,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3690,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2587,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4302
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

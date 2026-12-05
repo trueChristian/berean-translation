@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, third section, second paragraph\",\"severity\":\"major\",\"source_quote\":\"“Thaaaaaaank you for the words of Truth. I received the magazine Remnant and have studied. Baptism of the Holy Ghost and New Testament reality by you is wonderful to read and to preach here.”\",\"suggested_fix\":\"«Ευχαριστώ πάρα πολύ για τα λόγια της Αλήθειας. Έλαβα το περιοδικό The Remnant και το μελέτησα. Το [τίτλος όπως αναφέρεται στην πηγή] που γράψατε, «Baptism of the Holy Ghost and New Testament reality», είναι υπέροχο για να το διαβάζει και να το κηρύττει κανείς εδώ.»\",\"translation_quote\":\"«Ευχαριστώ πάαααρα πολύ για τα λόγια της Αλήθειας. Έλαβα το περιοδικό Remnant και το μελέτησα. Το άρθρο σας «Το βάπτισμα του Αγίου Πνεύματος και η πραγματικότητα της Καινής Διαθήκης» είναι υπέροχο για ανάγνωση και για κήρυγμα εδώ.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1236,
+    "content_evidence_truncated": false,
+    "content_sha256": "8f0b9e86a01c7a2f34af0a0e5acddd5aea6e9b1dee6ade24c4c990cfed70ae01",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 276,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3737,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2634,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4013
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

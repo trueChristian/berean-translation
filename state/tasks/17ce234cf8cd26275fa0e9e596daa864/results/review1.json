@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "027035c5-96dc-41c9-9c45-f11dad1f4e3d",
+    "response_id": "chatcmpl-ErNUJlWz7nP2T0lhpWIr7Of2iosU2",
+    "usage": {
+      "completion_tokens": 171,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4127,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3024,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4298
+    }
+  },
+  "received_at": "2026-12-05T04:53:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 23",
+        "severity": "major",
+        "source_quote": "“The police will only take people to jail who have been very naughty,” said Mother.",
+        "suggested_fix": "“Polisi hanya akan membawa ke penjara orang-orang yang sangat nakal,” kata Ibu.",
+        "translation_quote": "“Polisi hanya akan membawa ke penjara orang-orang yang sangat nakal,” kata Ibu."
+      },
+      {
+        "location": "Paragraf 24",
+        "severity": "major",
+        "source_quote": "She took Caleb to the bedroom and gave him a spanking.",
+        "suggested_fix": "Ibu membawa Caleb ke kamar tidur dan memukul pantatnya.",
+        "translation_quote": "Ibu membawa Caleb ke kamar tidur dan memukul pantatnya."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 100
+  }
+}

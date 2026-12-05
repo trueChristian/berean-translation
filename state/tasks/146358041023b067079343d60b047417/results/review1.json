@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e3724fe5-5b97-4c18-a6ef-519ac28024ab",
+    "response_id": "chatcmpl-ErNUUliLDicNLhMAnN5R4P2gSNJj4",
+    "usage": {
+      "completion_tokens": 606,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 398,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3605,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2502,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4211
+    }
+  },
+  "received_at": "2026-12-05T04:53:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 7",
+        "severity": "major",
+        "source_quote": "“we’ve embezzled God’s great gift of life”",
+        "suggested_fix": "Replace “خدا کی زندگی کی عظیم نعمت” with “خدا کی عطا کردہ زندگی کی عظیم نعمت” to convey that life is God’s gift to us.",
+        "translation_quote": "“ہم نے خدا کی زندگی کی عظیم نعمت کو غبن کیا”"
+      },
+      {
+        "location": "Final paragraph",
+        "severity": "major",
+        "source_quote": "“Let God liberate self”",
+        "suggested_fix": "Replace “خدا کو خودی سے آزاد کرانے دیں” with “خدا کو آپ کو خودی کی قید سے آزاد کرنے دیں” so God is the one liberating the person from self-centeredness.",
+        "translation_quote": "“خدا کو خودی سے آزاد کرانے دیں”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

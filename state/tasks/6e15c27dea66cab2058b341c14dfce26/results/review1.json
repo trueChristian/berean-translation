@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "97b5ad96-74b0-4051-841f-e050e679d53c",
+    "response_id": "chatcmpl-ErNTxUNs08uqTpv4JZyj1mEQERIt9",
+    "usage": {
+      "completion_tokens": 983,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 762,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8120,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7017,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9103
+    }
+  },
+  "received_at": "2026-12-05T04:53:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraaf over de EUB en de Koreaanse Oorlog",
+        "severity": "major",
+        "source_quote": "as society kept raising its hem while lowering its norms and standards.",
+        "suggested_fix": "Vervang de betreffende passage door: “terwijl de samenleving haar rokken steeds korter maakte en haar normen en maatstaven steeds verder liet zakken.”",
+        "translation_quote": "terwijl de samenleving haar normen en maatstaven steeds verder liet zakken"
+      },
+      {
+        "location": "Paragraaf over de splitsing van de United Methodist Church in 2025",
+        "severity": "minor",
+        "source_quote": "to allow it to accept same sex marriages into membership.",
+        "suggested_fix": "Vertaal dit als: “om het mogelijk te maken dat ook mensen in een gelijkgeslachtelijk huwelijk lid konden worden.”",
+        "translation_quote": "om homoseksuele huwelijken als lidmaatschapsgrond te kunnen aanvaarden"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

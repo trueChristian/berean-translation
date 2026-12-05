@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Anna was struck again”",
+      "severity": "minor",
+      "source_quote": "“a piece of wreckage that knocked her unconscious”",
+      "suggested_fix": "Replace ״שהפילה אותה למשכב ואיבדה את הכרתה״ with ״שהכתה בה והפילה אותה מחוסרת הכרה״.",
+      "translation_quote": "״חתיכת שברי אונייה שהפילה אותה למשכב ואיבדה את הכרתה״"
+    },
+    {
+      "location": "Paragraph beginning “Anna was struck again”",
+      "severity": "minor",
+      "source_quote": "“Some of the girls also surfaced and sought floating debris”",
+      "suggested_fix": "Replace ״ניסו להגיע אל שברי עץ צפים״ with ״ניסו להגיע אל שברים צפים״, avoiding the unsupported specification that the debris was wood.",
+      "translation_quote": "״כמה מהבנות צפו אף הן אל פני המים וניסו להגיע אל שברי עץ צפים״"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

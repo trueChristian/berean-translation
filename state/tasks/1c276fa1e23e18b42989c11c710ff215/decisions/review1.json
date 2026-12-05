@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "title; paragraph 4",
+      "severity": "major",
+      "source_quote": "“Sacred Picklocks”; “Prayer and faith are sacred picklocks that can open secrets”",
+      "suggested_fix": "Change the title to «أدوات مقدسة لفتح الأقفال» and paragraph 4’s «مفتاحان مقدسان» to «أداتان مقدستان لفتح الأقفال», preserving the subsequent reference to opening secrets.",
+      "translation_quote": "«مفاتيح مقدسة لفتح الأسرار»; «الصلاة والإيمان مفتاحان مقدسان قادران على فتح الأسرار»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

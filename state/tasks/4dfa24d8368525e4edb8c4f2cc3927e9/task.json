@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 7698
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 608,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 494,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8052,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6949,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8660
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Em 1968”",
+      "severity": "major",
+      "source_quote": "“to allow it to accept same sex marriages into membership”",
+      "suggested_fix": "Substitua por “para permitir que aceitasse casamentos entre pessoas do mesmo sexo entre seus membros.”",
+      "translation_quote": "“para permitir a aceitação de casamentos entre pessoas do mesmo sexo como condição de membresia.”"
+    }
+  ],
   "id": "4dfa24d8368525e4edb8c4f2cc3927e9",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "por",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4239ffa02c921f13e364092817bb92f621ff5159177a3588f9f4d427710341a0.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.089983,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "33b844bc4b149131ffb3b6bf8a7147291e0ca92e7865e0539804793d0489dfcd",
   "translation_model_actual": "gpt-6-luna"

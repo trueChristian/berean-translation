@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 7799
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1051,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 885,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8153,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7050,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9204
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "الفقرة التي تقتبس التكوين ٤٨:١٤-١٥",
+      "severity": "major",
+      "source_quote": "“God, before whom my fathers Abraham and Isaac did walk”",
+      "suggested_fix": "«الله الذي سار أمامه أجدادي إبراهيم وإسحاق» → «الله الذي سار أمامه أجدادي إبراهيم وإسحاق» لا تنقل المعنى المقصود؛ اقلب العلاقة لتصبح: «الله الذي سار أجدادي إبراهيم وإسحاق أمامه»",
+      "translation_quote": "«الله الذي سار أمامه أجدادي إبراهيم وإسحاق»"
+    }
+  ],
   "id": "5c28dc149bb8188a6c3ba3adb7d2e308",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "ara",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/59c1f4157b82d6ed9734eb438cae5b0f263e9c82bf1543bc104ff57c05de9b9c.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.090038,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "216d78f2ccb1e131e8efaa1fe823f3f3bc9d12b88cebc2715d1b69caeeb35d0c",
   "translation_model_actual": "gpt-6-luna"

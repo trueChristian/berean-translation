@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraphs beginning “Martin and Phillip continued…”; “This first-generation group…”; and “By the early 1900s…”",
+      "severity": "major",
+      "source_quote": "“non-resistance”; “They were, in principle, non-resistant”; “All semblance of non-resistance”",
+      "suggested_fix": "Translate “non-resistance” consistently as “kutopinga kwa kutumia nguvu” (or an equivalent that conveys refusal to resist by force), rather than “kutolipiza kisasi.” For example: change “kutolipiza kisasi” in the three affected passages to “kutopinga kwa kutumia nguvu.”",
+      "translation_quote": "“kutolipiza kisasi”; “Kimsingi, hawakuwa wakilipiza kisasi”; “Dalili zote za kutolipiza kisasi”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

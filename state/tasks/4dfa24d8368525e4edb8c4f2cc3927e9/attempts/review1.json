@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Em 1968”\",\"severity\":\"major\",\"source_quote\":\"“to allow it to accept same sex marriages into membership”\",\"suggested_fix\":\"Substitua por “para permitir que aceitasse casamentos entre pessoas do mesmo sexo entre seus membros.”\",\"translation_quote\":\"“para permitir a aceitação de casamentos entre pessoas do mesmo sexo como condição de membresia.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 466,
+    "content_evidence_truncated": false,
+    "content_sha256": "5ada7dc70247058f7d719bb842929db22de1a532603fe034b065e8038d547698",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 608,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 494,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8052,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6949,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8660
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

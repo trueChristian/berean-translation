@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Second reader letter, title of the poem and sentence about God’s standard",
+      "severity": "minor",
+      "source_quote": "“A Modest Dress” … “God’s standard of modesty”",
+      "suggested_fix": "Use “En modest klädsel” for the poem title and “Guds norm för en modest klädsel” in the later sentence, preserving the clothing-related sense of “modest.”",
+      "translation_quote": "“En anspråkslös klänning” … “Guds norm för anständighet”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf 2",
+      "severity": "major",
+      "source_quote": "“reduces you to all that God intended you to be apart from Him—nothing.”",
+      "suggested_fix": "Ganti bagian tersebut menjadi: “menjadikan kita sebagaimana Allah maksudkan kita tanpa Dia—bukan apa-apa.”",
+      "translation_quote": "“mereduksi kita menjadi segala sesuatu yang Allah kehendaki agar kita sadari tentang diri kita tanpa Dia—tidak ada apa-apanya.”"
+    },
+    {
+      "location": "Paragraf 3",
+      "severity": "major",
+      "source_quote": "“He made Himself all that He knew man to be apart from God—nothing.”",
+      "suggested_fix": "Ganti bagian tersebut menjadi: “Ia menjadikan diri-Nya sebagaimana Ia tahu manusia tanpa Allah—bukan apa-apa.”",
+      "translation_quote": "“Ia menjadikan diri-Nya segala sesuatu yang Ia tahu tentang manusia tanpa Allah—tidak ada apa-apanya.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

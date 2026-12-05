@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, closing signature (first line)\",\"severity\":\"minor\",\"source_quote\":\"Charity Gospel Tape Ministry\",\"suggested_fix\":\"Use a rendering that preserves this as the ministry’s name, for example: «Служение Charity Gospel по распространению аудиокассет».\",\"translation_quote\":\"Служение по распространению аудиокассет «Благотворительное Евангелие»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 526,
+    "content_evidence_truncated": false,
+    "content_sha256": "a21b97971deac50f5ced6f456c95238c6e83d4952050c26fc67c2f4c249d5990",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 725,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 602,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3789,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2686,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4514
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

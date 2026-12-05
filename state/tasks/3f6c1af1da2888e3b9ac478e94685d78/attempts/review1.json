@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"मत्ती 11:12 का उद्धरण\",\"severity\":\"major\",\"source_quote\":\"“the kingdom of heaven suffereth violence”\",\"suggested_fix\":\"“स्वर्ग का राज्य हिंसा सहता है”\",\"translation_quote\":\"“स्वर्ग का राज्य बलपूर्वक आगे बढ़ रहा है”\"},{\"location\":\"1 थिस्सलुनीकियों 5:22 का उद्धरण\",\"severity\":\"major\",\"source_quote\":\"“Abstain from all appearance of evil.”\",\"suggested_fix\":\"“बुराई के हर आभास से दूर रहो।”\",\"translation_quote\":\"“हर प्रकार की बुराई से दूर रहो।”\"},{\"location\":\"पश्चिमी ओंटारियो के मिशन का उल्लेख\",\"severity\":\"minor\",\"source_quote\":\"“the Indian reservations way up north in Canada”\",\"suggested_fix\":\"“कनाडा के बहुत उत्तर में स्थित आदिवासी आरक्षणों”\",\"translation_quote\":\"“कनाडा के बहुत उत्तर में स्थित इंडियन आरक्षणों”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1315,
+    "content_evidence_truncated": false,
+    "content_sha256": "c88e1645d852ce59371218e1ce0ff791da255992074b99be1c8891decae82ce6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 925,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 676,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16707,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15604,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17632
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

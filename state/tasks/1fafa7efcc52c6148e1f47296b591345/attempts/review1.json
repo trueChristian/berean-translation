@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Lead paragraph\",\"severity\":\"major\",\"source_quote\":\"“they have attended Nickel Mines Mennonite Church for the last 33 years”\",\"suggested_fix\":\"Replace “שייכים לכנסייה המנוניטית ניקל מיינס כבר 33 שנים” with “הם משתתפים בכנסייה המנוניטית ניקל מיינס כבר 33 שנים” to convey attendance rather than membership.\",\"translation_quote\":\"“ושייכים לכנסייה המנוניטית ניקל מיינס כבר 33 שנים”\"},{\"location\":\"Paragraphs 5–6\",\"severity\":\"major\",\"source_quote\":\"“Sunday morning services”; “the motions of ‘having church’”; “hold a worship service”\",\"suggested_fix\":\"Use wording that conveys church services or a worship gathering, not prayer: for example, change “בתפילות יום ראשון בבוקר” to “באספות יום ראשון בבוקר,” “קיום תפילה בכנסייה” to “קיום אספה בכנסייה,” and “לערוך תפילה שבה נעבוד את אלוהים” to “לקיים אספת עבודת אלוהים.”\",\"translation_quote\":\"“בתפילות יום ראשון בבוקר”; “קיום תפילה בכנסייה”; “לערוך תפילה שבה נעבוד את אלוהים”\"},{\"location\":\"Lead paragraph and paragraphs 2, 6–7\",\"severity\":\"minor\",\"source_quote\":\"“the hymn”; “several hymns”; “a contemporary hymn”\",\"suggested_fix\":\"Consider using “מזמור” or “שיר הלל” for “hymn” rather than “המנון,” which can suggest a national anthem in Hebrew.\",\"translation_quote\":\"“ההמנון”; “כמה המנונים”; “המנון בן זמננו”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1785,
+    "content_evidence_truncated": false,
+    "content_sha256": "3f577fb4ea9228c02220f19de0cb30c94d2b351ba375795911e8fb203263e06b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1017,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 604,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2961,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1858,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3978
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, final paragraph",
+      "severity": "major",
+      "source_quote": "“for He is an ever-present tutor … and He is at our side”",
+      "suggested_fix": "Replace both instances of “Εκείνο” with a personal reference to the Spirit, such as “γιατί είναι πάντοτε παρών δάσκαλος … και βρίσκεται στο πλευρό μας,” preserving the sentence’s existing structure.",
+      "translation_quote": "“γιατί Εκείνο είναι ένας πάντοτε παρών δάσκαλος … και Εκείνο βρίσκεται στο πλευρό μας”"
+    },
+    {
+      "location": "Title and final paragraph",
+      "severity": "minor",
+      "source_quote": "“Sacred Picklocks”; “Prayer and faith are sacred picklocks”",
+      "suggested_fix": "Use a term specifically meaning lock picks, such as “Ιερά εργαλεία παραβίασης κλειδαριών” in the title and “ιερά εργαλεία παραβίασης κλειδαριών” in the paragraph.",
+      "translation_quote": "“Ιερά εργαλεία διάρρηξης”; “ιερά εργαλεία διάρρηξης”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

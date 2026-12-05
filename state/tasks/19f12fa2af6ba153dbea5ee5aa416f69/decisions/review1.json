@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 9",
+      "severity": "major",
+      "source_quote": "“and then, perhaps, the sanctuary”",
+      "suggested_fix": "Replace “המקדש” with “הכנסייה” or another context-appropriate term for a Christian place of worship.",
+      "translation_quote": "“ואולי גם המקדש”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

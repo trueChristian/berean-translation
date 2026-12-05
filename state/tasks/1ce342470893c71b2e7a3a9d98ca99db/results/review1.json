@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "95ce9c82-bba3-4f3e-abbb-d7db79061285",
+    "response_id": "chatcmpl-ErNUHO4sgnhnZTpeFI5ykBNw4YKag",
+    "usage": {
+      "completion_tokens": 956,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 795,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7341,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6238,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8297
+    }
+  },
+  "received_at": "2026-12-05T04:53:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «Το να είμαι ένας ώμος...»",
+        "severity": "major",
+        "source_quote": "mentally alert",
+        "suggested_fix": "Αντικαταστήστε το «σε εγρήγορση πνευματικά» με «σε πνευματική εγρήγορση» μόνο αν εννοείται spiritual alertness· για το νόημα του πρωτοτύπου, χρησιμοποιήστε «με διανοητική εγρήγορση» ή «με οξύ πνεύμα».",
+        "translation_quote": "σε εγρήγορση πνευματικά"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

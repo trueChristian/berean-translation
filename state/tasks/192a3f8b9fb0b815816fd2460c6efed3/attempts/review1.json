@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"القسم: الأمور الثلاثة، الفقرة الثالثة\",\"severity\":\"major\",\"source_quote\":\"“from his earliest years”\",\"suggested_fix\":\"استبدل العبارة المختلطة بعبارة عربية كاملة، مثل: «منذ سنواته الأولى».\",\"translation_quote\":\"«منذ أ earliest سنواته»\"},{\"location\":\"متكرر: القسم الأول، النقطتان 1 و2؛ «منبع هذا الواجب»؛ «الرغبة في استخدام كل المواهب للمسيح»؛ «كيفية القيام به»، النقطتان 2 و3\",\"severity\":\"major\",\"source_quote\":\"“he will command his children and his household after him”; “he commanded them”; “He commands his children and his household after him”; “Command—use parental authority”; “Command servants as well as children.”\",\"suggested_fix\":\"استبدل «يوصي/أوصى» حيث تعني إصدار الأمر بعبارات تدل على استعمال السلطة وإلزامهم، مثل «يأمر أبناءه وأهل بيته» و«أمرهم»، مع إبقاء عنواني التوجيه بصيغة «أمِرْ» أو «استخدم سلطتك وألزمهم».\",\"translation_quote\":\"«لكي يوصي بنيه وبيته من بعده»؛ «فأوصاهم»؛ «أوصِ—واستخدم سلطتك الأبوية»؛ «أوصِ الخدم كما توصي الأبناء»\"},{\"location\":\"أمثلة كتابية على ذلك، فقرة أيوب\",\"severity\":\"major\",\"source_quote\":\"“Upon every one of his son’s birthdays Job offered sacrifice, according to the number of them all.”\",\"suggested_fix\":\"أوضح أن أيوب كان يقدم ذبائح بعدد أبنائه في كل عيد ميلاد، مثل: «كان أيوب يقدم ذبيحة عن كل واحد منهم، بحسب عددهم، في أعياد ميلاد أبنائه».\",\"translation_quote\":\"«في كل عيد ميلاد لأحد أبنائه، كان أيوب يقدم ذبيحة عنهم جميعًا»\"},{\"location\":\"كيفية القيام به، النقطة 2\",\"severity\":\"major\",\"source_quote\":\"“because his sons made themselves vile, and he restrained them not”\",\"suggested_fix\":\"ترجم وصف إساءة الأبناء أو جعلهم أنفسهم فاسدين، لا أنهم صاروا ملعونين؛ مثل: «لأن بنيه جعلوا أنفسهم فاسدين، وهو لم يردعهم».\",\"translation_quote\":\"«لأن بنيه جعلوا أنفسهم ملعونين وهو لم يردعهم»\"}],\"findings_complete\":true,\"passed\":false,\"score\":86}",
+    "content_bytes": 2624,
+    "content_evidence_truncated": false,
+    "content_sha256": "99c67f0ff71ef9cf337d0dff1690bad5ca5b8b20e081866ee727b9d5fc9fe127",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1051,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 481,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6535,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5432,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7586
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

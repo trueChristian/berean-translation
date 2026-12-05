@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «¡Aaaay, una gatita!»",
+      "severity": "minor",
+      "source_quote": "“Ooooh, a kitten!” Abbie breathed.",
+      "suggested_fix": "—¡Oh, una gatita! —dijo Abbie con entusiasmo.",
+      "translation_quote": "—¡Aaaay, una gatita! —exclamó Abbie sin aliento."
+    },
+    {
+      "location": "HTML, paragraph beginning «Abbie apartó con el hombro»",
+      "severity": "minor",
+      "source_quote": "“Do you own the mama cat?”",
+      "suggested_fix": "¿La gata mamá es tuya?",
+      "translation_quote": "¿La gata mamá es tuya?"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

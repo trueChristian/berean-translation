@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5a1d1f09-7340-44a2-99ad-163c56f0db7a",
+    "response_id": "chatcmpl-ErNTd1GMviDpNV3tCdd8uzYXQgw3k",
+    "usage": {
+      "completion_tokens": 694,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 563,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4126,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3023,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4820
+    }
+  },
+  "received_at": "2026-12-05T04:53:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Lo so»",
+        "severity": "major",
+        "source_quote": "The phone didn’t open up. It was locked with a password.",
+        "suggested_fix": "Replace «Il telefono non si accese» with «Il telefono non si sbloccò»: the issue was that the phone was locked, not that it failed to turn on.",
+        "translation_quote": "Il telefono non si accese. Era bloccato con una password."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

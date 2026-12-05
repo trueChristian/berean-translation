@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3bf8fe64-3168-45cd-a52c-657f56ee5e1a",
+    "response_id": "chatcmpl-ErNTzcls3rcPa3eSXurTAVuDw8nC2",
+    "usage": {
+      "completion_tokens": 755,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 641,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3375,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2272,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4130
+    }
+  },
+  "received_at": "2026-12-05T04:53:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first paragraph",
+        "severity": "minor",
+        "source_quote": "Imagine the proverbial man who lives in a room of mirrors.",
+        "suggested_fix": "Представьте себе, как говорится, человека, который живёт в комнате, полной зеркал.",
+        "translation_quote": "Представьте себе человека из известной притчи, который живёт в комнате, полной зеркал."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

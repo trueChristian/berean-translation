@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0d5e2fbd-98f4-42a9-8678-6dd353f568bf",
+    "response_id": "chatcmpl-ErNU2OLwv9w5FE8MpukQryo5gWTZz",
+    "usage": {
+      "completion_tokens": 467,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 339,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2166,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1063,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2633
+    }
+  },
+  "received_at": "2026-12-05T04:53:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph 2",
+        "severity": "minor",
+        "source_quote": "Education in modern parlance",
+        "suggested_fix": "Utbildning i modernt språkbruk",
+        "translation_quote": "Utbildning i modern språkbruk"
+      },
+      {
+        "location": "Article paragraph 8 and title",
+        "severity": "minor",
+        "source_quote": "the first book they read",
+        "suggested_fix": "Den första boken de läser",
+        "translation_quote": "den första bok de läser / Den första bok de läser"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

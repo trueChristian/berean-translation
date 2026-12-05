@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "160185b0-44bd-45a7-b258-8d40e0bbbb61",
+    "response_id": "chatcmpl-ErNUBEkR8TSCGeLYcxM5l08IkLm4C",
+    "usage": {
+      "completion_tokens": 462,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 372,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3475,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2372,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3937
+    }
+  },
+  "received_at": "2026-12-05T04:53:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "正文，理由列表第1项",
+        "severity": "minor",
+        "source_quote": "“and take time”",
+        "suggested_fix": "将“并且花时间等候”改为“并且花时间”。",
+        "translation_quote": "“并且花时间等候”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

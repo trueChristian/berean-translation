@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "12a76357-6716-46f9-8daa-817e14151e37",
+    "response_id": "chatcmpl-ErNTdLicTa40HJPFEy6Mf73dSh0IQ",
+    "usage": {
+      "completion_tokens": 785,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 674,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6913,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5810,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7698
+    }
+  },
+  "received_at": "2026-12-05T04:53:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “My husband is exhausted…”",
+        "severity": "minor",
+        "source_quote": "“It’s our reasonable service.”",
+        "suggested_fix": "Replace “یہی ہمارا معقول فرض ہے” with “یہی ہماری معقول خدمت ہے” to retain “service.”",
+        "translation_quote": "“یہی ہمارا معقول فرض ہے۔”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문, 비밀번호를 입력하는 장면\",\"severity\":\"major\",\"source_quote\":\"The phone didn’t open up. It was locked with a password.\",\"suggested_fix\":\"그는 버튼을 몇 개 눌렀습니다. 휴대전화의 잠금이 풀리지 않았습니다. 비밀번호로 잠겨 있었습니다.\",\"translation_quote\":\"휴대전화는 켜지지 않았습니다. 비밀번호로 잠겨 있었습니다.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 477,
+    "content_evidence_truncated": false,
+    "content_sha256": "9f3d62b07664e5dbd1d76bf3337f1cc87fd1277e1074584a5945bb5c8bdd41ef",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 637,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4469,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3366,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5106
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

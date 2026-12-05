@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 3448
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 478,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3802,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2699,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4280
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "পঞ্চম অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "They open it, and the first words they see are their “answer.”",
+      "suggested_fix": "তাঁরা এটি খুলে, প্রথমে যে শব্দগুলো চোখে পড়ে সেগুলোকেই তাঁদের “উত্তর” মনে করেন।",
+      "translation_quote": "তাঁরা বাইবেলটি খুলে প্রথমে যে কথাগুলো চোখে পড়ে, সেগুলোকেই তাঁদের “উত্তর” মনে করেন।"
+    },
+    {
+      "location": "তালিকার ২ নম্বর অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "You never find somebody opening the Bible and letting their finger land on a verse, thereby using the Bible as a genie to receive an instant answer.",
+      "suggested_fix": "কাউকে বাইবেল খুলে কোনো পদের ওপর আঙুল পড়তে দিয়ে তাৎক্ষণিক উত্তর পাওয়ার জন্য বাইবেলকে জিনের মতো ব্যবহার করতে কখনো দেখা যায় না।",
+      "translation_quote": "কাউকে বাইবেল খুলে কোনো পদে আঙুল পড়তে দিয়ে, তাৎক্ষণিক উত্তর পাওয়ার জন্য বাইবেলকে জিনের মতো ব্যবহার করতে কখনো দেখা যায় না।"
+    },
+    {
+      "location": "দাদুর চিঠির অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "Then I would read Grandpa’s letter to see if it provides any insight.",
+      "suggested_fix": "তারপর চিঠিটি পড়তাম, সেটি থেকে কোনো অন্তর্দৃষ্টি পাওয়া যায় কি না দেখতে।",
+      "translation_quote": "তারপর চিঠিটি পড়তাম, সেটি থেকে কোনো অন্তর্দৃষ্টি পাওয়া যায় কি না দেখতে।"
+    },
+    {
+      "location": "দাদুর চিঠির অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "thinking, “This is Grandpa’s specific answer to this specific decision that I am facing.”",
+      "suggested_fix": "এই ভেবে যে, “আমি যে নির্দিষ্ট সিদ্ধান্তটির মুখোমুখি, এটাই সে বিষয়ে দাদুর নির্দিষ্ট উত্তর।”",
+      "translation_quote": "এই ভেবে যে, “আমি যে নির্দিষ্ট সিদ্ধান্তটির মুখোমুখি, এটাই সে বিষয়ে দাদুর নির্দিষ্ট উত্তর।”"
+    }
+  ],
   "id": "4f792fd422b14c39185a35b00831eacf",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "ben",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b3fcc5b005a4bea175eeeb21ff2f7a161f298afb35ce2b69f799ddd3a0eb8dea.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.086919,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "0513e3948a8f733fd845ede34608a29c5a547cfe9e6ae1d23d0e1dcc5167d215",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 16353
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 925,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 676,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 16707,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 15604,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 17632
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "मत्ती 11:12 का उद्धरण",
+      "severity": "major",
+      "source_quote": "“the kingdom of heaven suffereth violence”",
+      "suggested_fix": "“स्वर्ग का राज्य हिंसा सहता है”",
+      "translation_quote": "“स्वर्ग का राज्य बलपूर्वक आगे बढ़ रहा है”"
+    },
+    {
+      "location": "1 थिस्सलुनीकियों 5:22 का उद्धरण",
+      "severity": "major",
+      "source_quote": "“Abstain from all appearance of evil.”",
+      "suggested_fix": "“बुराई के हर आभास से दूर रहो।”",
+      "translation_quote": "“हर प्रकार की बुराई से दूर रहो।”"
+    },
+    {
+      "location": "पश्चिमी ओंटारियो के मिशन का उल्लेख",
+      "severity": "minor",
+      "source_quote": "“the Indian reservations way up north in Canada”",
+      "suggested_fix": "“कनाडा के बहुत उत्तर में स्थित आदिवासी आरक्षणों”",
+      "translation_quote": "“कनाडा के बहुत उत्तर में स्थित इंडियन आरक्षणों”"
+    }
+  ],
   "id": "3f6c1af1da2888e3b9ac478e94685d78",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "hin",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/11d7f935dfe538603aa15af390d41559a229c4a73a1f0edf27ff4be03b0ec732.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.131114,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "0d634cca522387c6130e90c2c4464c48241f5522bc6f27c6940b1cd2d8a11573",
   "translation_model_actual": "gpt-6-luna"

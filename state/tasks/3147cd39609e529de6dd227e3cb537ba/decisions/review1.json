@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning « Quel rapport cela a-t-il avec… », quotation of 1 Corinthians 11:10",
+      "severity": "major",
+      "source_quote": "For this cause ought the woman to have power [exousia] on her head because of the angels.",
+      "suggested_fix": "Replace « une marque d’autorité » with « l’autorité [exousia] sur la tête », preserving the source’s statement that the woman is to have authority on her head rather than introducing a sign or mark.",
+      "translation_quote": "C’est pourquoi la femme doit avoir sur la tête une marque d’autorité [exousia], à cause des anges."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

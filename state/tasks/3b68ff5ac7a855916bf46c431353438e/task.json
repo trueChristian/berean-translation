@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 8157
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1104,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 814,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8511,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7408,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9615
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «واصل مارتن وفيليب الخدمة»",
+      "severity": "minor",
+      "source_quote": "he was disfellowshipped by his church",
+      "suggested_fix": "ففصلته كنيسته.",
+      "translation_quote": "فصله عنهـا كنيسته."
+    },
+    {
+      "location": "HTML, paragraph beginning «لا شك في أن النهضة الأصلية»",
+      "severity": "minor",
+      "source_quote": "like a rifle that fires only 1/16” off sight",
+      "suggested_fix": "لكن مثل بندقية اختلّت محاذاة منظارها بمقدار 1/16 بوصة، فإنها ستخطئ الهدف بفارق كبير على مسافة 500 ياردة، نحتاج إلى التأمل بعناية في الوجهة التي تقود إليها قراراتنا من أجل أبنائنا وأحفادنا والأجيال القادمة.",
+      "translation_quote": "لكننا، مثل بندقية لا تصيب خط التسديد إلا بانحراف قدره 1/16 بوصة، ستخطئ الهدف بفارق كبير على مسافة 500 ياردة، بحاجة إلى أن نتأمل بعناية في الوجهة التي تقود إليها قراراتنا، من أجل أبنائنا وأحفادنا والأجيال القادمة."
+    }
+  ],
+  "finished_at": "2026-12-05T04:53:27+00:00",
   "id": "3b68ff5ac7a855916bf46c431353438e",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "ara",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4239ffa02c921f13e364092817bb92f621ff5159177a3588f9f4d427710341a0.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.08997,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "33b844bc4b149131ffb3b6bf8a7147291e0ca92e7865e0539804793d0489dfcd",
   "translation_model_actual": "gpt-6-luna"

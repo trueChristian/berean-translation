@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"आरंभिक संवाद, एडिथ की प्रतिक्रिया\",\"severity\":\"major\",\"source_quote\":\"“Well, what do you know, but I won the scooter?”\",\"suggested_fix\":\"“खैर, सोचिए तो सही, स्कूटर कौन जीत गया? मैं ही!”\",\"translation_quote\":\"“खैर, बताइए, स्कूटर कौन जीत गया?”\"},{\"location\":\"बाइबल की अनिवार्य शिक्षा, कुलुस्सियों 4:2 का उद्धरण\",\"severity\":\"major\",\"source_quote\":\"“Continue in prayer, and watch in the same with thanksgiving”\",\"suggested_fix\":\"“प्रार्थना में लगे रहो, और धन्यवाद के साथ जागते रहो”\",\"translation_quote\":\"“प्रार्थना में लगे रहो, और धन्यवाद के साथ उस में जागृत रहो”\"},{\"location\":\"बाइबल की अनिवार्य शिक्षा, फिलिप्पियों 4:11-13 का उद्धरण\",\"severity\":\"major\",\"source_quote\":\"“I know both how to be abased, and I know how to abound”\",\"suggested_fix\":\"“मैं दीन होना भी जानता हूँ और बहुतायत में रहना भी”\",\"translation_quote\":\"“मैं दीन होना भी जानता हूँ और बढ़ना भी जानता हूँ”\"},{\"location\":\"बाइबल की अनिवार्य शिक्षा, फिलिप्पियों 4:11-13 का उद्धरण\",\"severity\":\"major\",\"source_quote\":\"“I have learned, in whatsoever state I am, therewith to be content.”\",\"suggested_fix\":\"“मैंने हर दशा में संतुष्ट रहना सीख लिया है।”\",\"translation_quote\":\"“क्योंकि मैं ने यह सीखा है कि जिस दशा में हूँ, उसी में संतोष करूँ।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 2218,
+    "content_evidence_truncated": false,
+    "content_sha256": "8f15e6f153e2487cfdfec544142f1745ce9c1c7daf2ac1b643b63c4e51e938f4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 387,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9413,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8310,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9800
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

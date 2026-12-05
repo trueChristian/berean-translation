@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 7397
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1042,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 814,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7750,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6647,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8792
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "All Scripture references in the article",
+      "severity": "minor",
+      "source_quote": "References include “–Mat 27:46,” “–Mar 12:30,” “–Joh 4:35,” “–Psa 145:18,” “–Luk 21:36,” and “–Jas 4:3.”",
+      "suggested_fix": "Use conventional Dutch book abbreviations in all references, preserving their exact chapter and verse numbers and placement; for example, “Mat” → “Matt.”, “Mar” → “Mark.”, “Psa” → “Ps.”, and “Jas” → “Jak.”",
+      "translation_quote": "The translation retains the source abbreviations, including “–Mat 27:46,” “–Mar 12:30,” “–Joh 4:35,” “–Psa 145:18,” and “–Jas 4:3.”"
+    }
+  ],
+  "finished_at": "2026-12-05T04:53:13+00:00",
   "id": "18f855d864f413ab3238f5ca3a7c20ad",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "nld",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e2dd029ae1d26a74339b41a570750cb4492c31e3addb7af96cb9cfce170819e3.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.089564,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "8cde7d4f3d5592de723355f1da1d2b96699049656aa84aa9248ab4121f72785d",
   "translation_model_actual": "gpt-6-luna"

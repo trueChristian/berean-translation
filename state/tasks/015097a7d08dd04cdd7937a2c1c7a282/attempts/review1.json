@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, final stanza, last two lines\",\"severity\":\"minor\",\"source_quote\":\"With one accord, / Speak to our Lord.\",\"suggested_fix\":\"Replace “Unidos em acordo” with “Em união” for a more idiomatic rendering of “With one accord.”\",\"translation_quote\":\"Unidos em acordo, / falemos com nosso Senhor.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 383,
+    "content_evidence_truncated": false,
+    "content_sha256": "16a2fa67e637e7ebd577b6405048e735e10e287f9e12587307743f484c7859da",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 933,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 820,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2301,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1198,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3234
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

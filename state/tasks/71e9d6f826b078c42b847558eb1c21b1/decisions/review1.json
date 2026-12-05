@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, heading “Be Sensitive,” third paragraph",
+      "severity": "major",
+      "source_quote": "Maybe you know someone who is edgy. They often say negative things about other people, or they are just negative in general.",
+      "suggested_fix": "হয়তো তুমি এমন কাউকে চেনো, যে খিটখিটে মেজাজের। সে প্রায়ই অন্যদের সম্পর্কে নেতিবাচক কথা বলে, অথবা সাধারণভাবেই নেতিবাচক মনোভাব পোষণ করে।",
+      "translation_quote": "হয়তো তুমি এমন কাউকে চেনো, যে সহজেই বিরক্ত হয়। সে প্রায়ই অন্যদের সম্পর্কে নেতিবাচক কথা বলে, অথবা সাধারণভাবেই নেতিবাচক।"
+    },
+    {
+      "location": "HTML, “Be Sensitive,” third paragraph",
+      "severity": "minor",
+      "source_quote": "because they simply think they have unfortunate circumstances",
+      "suggested_fix": "অথবা তারা শুধু মনে করে যে তাদের পরিস্থিতি দুর্ভাগ্যজনক",
+      "translation_quote": "কিংবা শুধু মনে করে তাদের পরিস্থিতি দুর্ভাগ্যজনক"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

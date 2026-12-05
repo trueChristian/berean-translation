@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, deuxième paragraphe sur les commérages",
+      "severity": "major",
+      "source_quote": "“There is a way to testify of God’s saving power without gossiping.”",
+      "suggested_fix": "Remplacer « Il existe une manière de témoigner de la puissance salvatrice de Dieu sans faire de commérages » par « Il existe une manière de témoigner de la puissance salvatrice de Dieu sans commérer » ou « sans colporter de ragots ».",
+      "translation_quote": "« Il existe une manière de témoigner de la puissance salvatrice de Dieu sans faire de commérages. »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

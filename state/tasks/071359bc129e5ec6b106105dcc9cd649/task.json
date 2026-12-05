@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 13074
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1003,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 831,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13428,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12325,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14431
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Абзац «2. Назидает ли это?» — цитата Притч 31:6",
+      "severity": "major",
+      "source_quote": "“Give strong drink unto him that is ready to perish, and wine unto those that be of heavy hearts”",
+      "suggested_fix": "Заменить цитату на: <em>Дайте крепкого напитка погибающему и вина огорчённому душою — Притч 31:6.</em>",
+      "translation_quote": "<em>Дайте сикеру и вину огорчённому душою – Притч 31:6.</em>"
+    }
+  ],
   "id": "071359bc129e5ec6b106105dcc9cd649",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "rus",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/29e3a450f2d43b4cb6cbc19ab6e45c49b360930fd7e4af291ae8285ca6cfefda.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.128552,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "583b2ed257d63cce34aac637d5c284531487791d2b91b20071fc5fb4863de661",
   "translation_model_actual": "gpt-6-luna"

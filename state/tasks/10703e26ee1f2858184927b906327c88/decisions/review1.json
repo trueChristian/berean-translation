@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Enfoque de la lección, segundo párrafo",
+      "severity": "major",
+      "source_quote": "“emotions are not retained when a person is converted”",
+      "suggested_fix": "Translate the source's claim that emotions are not retained upon conversion; for example, «las emociones no se conservan cuando una persona se convierte»; do not say that they do not disappear.",
+      "translation_quote": "«las emociones no desaparecen cuando una persona se convierte»"
+    },
+    {
+      "location": "Aplicación de la lección, heading “AVOIDING THE SNARE OF FOOLISHNESS” and the following three paragraphs",
+      "severity": "major",
+      "source_quote": "“AVOIDING THE SNARE OF FOOLISHNESS”; “foolishness is a counterfeit of true joy”; “link foolishness with mouthy, offensive speech”",
+      "suggested_fix": "Use «necedad» (or another accurate equivalent for foolishness) consistently in this heading and these paragraphs, including its repeated references, rather than «frivolidad»; for example, «EVITAR LA TRAMPA DE LA NECEDAD».",
+      "translation_quote": "«EVITAR LA TRAMPA DE LA FRIVOLIDAD»; «la frivolidad es una imitación del gozo verdadero»; «vincularla con el habla insolente y ofensiva»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, lines 15–16",
+      "severity": "major",
+      "source_quote": "To lift up your name and the things you have taught;",
+      "suggested_fix": "løfte fram ditt navn og det du har lært oss;",
+      "translation_quote": "løfte fram ditt navn og det du har lært;"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

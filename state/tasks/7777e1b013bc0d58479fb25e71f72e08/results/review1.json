@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "85f97133-5222-4690-9601-e94754a25d8e",
+    "response_id": "chatcmpl-ErNTo3n6HHfACCP1Hldt2TNIKh7hj",
+    "usage": {
+      "completion_tokens": 901,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 753,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14281,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13178,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15182
+    }
+  },
+  "received_at": "2026-12-05T04:53:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "উপসংহারের অনুচ্ছেদ",
+        "severity": "major",
+        "source_quote": "“its moral and ethical ideals are actually lived out to a higher degree in the kingdom that Christ established.”",
+        "suggested_fix": "“খ্রিস্ট যে রাজ্য প্রতিষ্ঠা করেছেন সেখানে তার নৈতিক ও নীতিগত আদর্শ বাস্তবে আরও উচ্চমাত্রায় পালিত হয়।”",
+        "translation_quote": "“খ্রিস্ট যে রাজ্য প্রতিষ্ঠা করেছেন সেখানে তার নৈতিক ও আচারগত আদর্শ বাস্তবে আরও উচ্চমাত্রায় পালিত হয়।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5f5ede67-7dc7-442c-a013-2d473597cc5a",
+    "response_id": "chatcmpl-ErNUrweqYssWnX7lwJTxXqWoyZlc5",
+    "usage": {
+      "completion_tokens": 524,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 413,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2133,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1030,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2657
+    }
+  },
+  "received_at": "2026-12-05T04:53:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 5",
+        "severity": "minor",
+        "source_quote": "these, these will educate them!",
+        "suggested_fix": "你正是通过自己的榜样、谈话、喜好与厌恶、家庭生活和日常行为来教育孩子的；这些，正是教育他们的因素！",
+        "translation_quote": "正是这些，这些在教育他们！"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

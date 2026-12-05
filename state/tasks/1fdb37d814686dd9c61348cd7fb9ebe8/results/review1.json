@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "50cf85d1-f0ee-4f00-bcee-707e3b68851d",
+    "response_id": "chatcmpl-ErNTyIcFaDbsLjy53mx00TEtEWWBg",
+    "usage": {
+      "completion_tokens": 557,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 466,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6228,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5125,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6785
+    }
+  },
+  "received_at": "2026-12-05T04:53:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Is He Lord of our lives?”",
+        "severity": "major",
+        "source_quote": "(Col. 1:18)",
+        "suggested_fix": "(קולוסים 1:18)",
+        "translation_quote": "(קולוסים א׳ 1:18)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

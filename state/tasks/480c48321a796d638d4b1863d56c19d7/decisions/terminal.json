@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, numbered list item 1",
+      "severity": "minor",
+      "source_quote": "It is lazy.",
+      "suggested_fix": "Det är latmaskens väg.",
+      "translation_quote": "Det är lathet."
+    },
+    {
+      "location": "HTML, numbered list item 3",
+      "severity": "minor",
+      "source_quote": "superstitious thinking and responses",
+      "suggested_fix": "vidskepligt tänkande och vidskepliga reaktioner",
+      "translation_quote": "vidskepligt tänkande och vidskepliga reaktioner"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

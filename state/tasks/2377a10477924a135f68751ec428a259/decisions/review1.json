@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Lo so»",
+      "severity": "major",
+      "source_quote": "The phone didn’t open up. It was locked with a password.",
+      "suggested_fix": "Replace «Il telefono non si accese» with «Il telefono non si sbloccò»: the issue was that the phone was locked, not that it failed to turn on.",
+      "translation_quote": "Il telefono non si accese. Era bloccato con una password."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

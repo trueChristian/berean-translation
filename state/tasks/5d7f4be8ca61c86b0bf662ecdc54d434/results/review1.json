@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3c7defd1-3407-494e-b014-478c6d68acca",
+    "response_id": "chatcmpl-ErNTsb20h1Ls3hK5BBYp2YFMAk7Dk",
+    "usage": {
+      "completion_tokens": 659,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 551,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2403,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1300,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3062
+    }
+  },
+  "received_at": "2026-12-05T04:53:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, terzo paragrafo",
+        "severity": "minor",
+        "source_quote": "made Himself of no reputation",
+        "suggested_fix": "Considera «si fece privo di reputazione» o una formulazione equivalente che non suggerisca soltanto la rinuncia alla notorietà.",
+        "translation_quote": "rinunciò a ogni reputazione"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

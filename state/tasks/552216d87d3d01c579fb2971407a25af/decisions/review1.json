@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4, final sentence",
+      "severity": "major",
+      "source_quote": "This is not impossible, but rather a visionary choice that David made despite his very present feelings.",
+      "suggested_fix": "Hili linawezekana, bali ni chaguo lenye maono ambalo Daudi alifanya licha ya hisia zake za wakati huo.",
+      "translation_quote": "Hili haliwezekani tu, bali ni chaguo lenye maono ambalo Daudi alifanya licha ya hisia zake za wakati huo."
+    },
+    {
+      "location": "Paragraph 6, Psalm 16:11 quotation",
+      "severity": "major",
+      "source_quote": "Thou wilt shew me the path of life",
+      "suggested_fix": "Utaniujulisha njia ya uzima",
+      "translation_quote": "Utaniuliza njia ya uzima"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

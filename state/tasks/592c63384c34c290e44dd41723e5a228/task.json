@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 8028
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 481,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8382,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7279,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8863
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Premier paragraphe",
+      "severity": "major",
+      "source_quote": "The early 1700s saw a large influx of German-speaking refugee pioneers coming to southern Pennsylvania.",
+      "suggested_fix": "Remplacer « pionniers réfugiés germanophones » par « pionniers germanophones réfugiés » ou « pionniers réfugiés parlant allemand » : la traduction actuelle présente « réfugiés » comme une catégorie de pionniers plutôt que de préciser qu’ils étaient germanophones.",
+      "translation_quote": "un grand nombre de pionniers réfugiés germanophones arrivèrent dans le sud de la Pennsylvanie"
+    },
+    {
+      "location": "Paragraphe sur l’Église méthodiste unie, dernière phrase",
+      "severity": "major",
+      "source_quote": "In 2025, the United Methodist Church in the United States split from the worldwide conference to allow it to accept same sex marriages into membership.",
+      "suggested_fix": "Remplacer « afin de pouvoir accepter les mariages entre personnes de même sexe comme condition d’adhésion » par « afin de pouvoir accueillir parmi ses membres des personnes mariées à une personne du même sexe » : la source porte sur l’acceptation de ces personnes comme membres, et non sur le mariage comme condition d’adhésion.",
+      "translation_quote": "En 2025, l’Église méthodiste unie des États-Unis se sépara de la conférence mondiale afin de pouvoir accepter les mariages entre personnes de même sexe comme condition d’adhésion."
+    },
+    {
+      "location": "Paragraphe sur la fusillade et la visée",
+      "severity": "minor",
+      "source_quote": "a rifle that fires only 1/16” off sight will miss the target by a great distance at 500 yards",
+      "suggested_fix": "Remplacer « 1/16 de pouce » et « 500 yards » par des unités métriques explicites, par exemple « 1/16 de pouce (environ 1,6 mm) » et « 500 yards (environ 457 m) », afin de préserver les mesures tout en les rendant intelligibles en français.",
+      "translation_quote": "un fusil dont la visée est décalée de seulement 1/16 de pouce manquera sa cible de beaucoup à 500 yards"
+    }
+  ],
   "id": "592c63384c34c290e44dd41723e5a228",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "fra",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4239ffa02c921f13e364092817bb92f621ff5159177a3588f9f4d427710341a0.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.089969,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "33b844bc4b149131ffb3b6bf8a7147291e0ca92e7865e0539804793d0489dfcd",
   "translation_model_actual": "gpt-6-luna"

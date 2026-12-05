@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “People who are poor in spirit give up…”",
+      "severity": "major",
+      "source_quote": "“As God’s creatures, we have a duty to Him”",
+      "suggested_fix": "ہم خدا کی مخلوق ہیں، اس لیے ہم پر اُس کا حق ہے۔",
+      "translation_quote": "“خدا کی مخلوق ہونے کے ناتے ہم پر اُس کا فرض ہے”"
+    },
+    {
+      "location": "Paragraph beginning “The person who is poor in spirit says…”",
+      "severity": "major",
+      "source_quote": "“God owes me nothing, yet He has given me everything.”",
+      "suggested_fix": "خدا میرا کچھ بھی مقروض نہیں، پھر بھی اُس نے مجھے سب کچھ دیا ہے۔",
+      "translation_quote": "“خدا مجھ سے کچھ بھی نہیں چاہتا، پھر بھی اُس نے مجھے سب کچھ دیا ہے۔”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

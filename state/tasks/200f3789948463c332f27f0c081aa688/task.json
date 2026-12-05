@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -28,10 +27,60 @@
         },
         "total_tokens": 8051
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 430,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8405,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7302,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8835
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, párrafo 2",
+      "severity": "minor",
+      "source_quote": "Edith was not someone who ever had anything nice happen to her – at least that I had heard her admit to anyone else in the human race.",
+      "suggested_fix": "«Edith no era alguien a quien alguna vez le hubiera ocurrido algo agradable, al menos no que yo la hubiera oído admitir ante nadie más.»",
+      "translation_quote": "Edith no era alguien a quien alguna vez le hubiera ocurrido algo agradable, al menos que yo la hubiera oído admitir ante otra persona."
+    },
+    {
+      "location": "HTML, párrafo 6",
+      "severity": "minor",
+      "source_quote": "The winning word was chrysanthemum – I can still spell it today!",
+      "suggested_fix": "«La palabra que tuve que deletrear para ganar fue “chrysanthemum”; ¡todavía sé deletrearla hoy!»",
+      "translation_quote": "La palabra ganadora era «chrysanthemum»; ¡todavía sé escribirla hoy!"
+    },
+    {
+      "location": "HTML, párrafo sobre el estudio de enfermeras de Harvard",
+      "severity": "minor",
+      "source_quote": "In the Harvard Nurses Trial, the most grateful people had 9% fewer deaths than the least grateful people.",
+      "suggested_fix": "«En el estudio de enfermeras de Harvard, las personas más agradecidas tuvieron un 9 % menos de muertes que las menos agradecidas.»",
+      "translation_quote": "En el estudio de enfermeras de Harvard, las personas más agradecidas tuvieron un 9 % menos de muertes que las menos agradecidas."
+    },
+    {
+      "location": "HTML, párrafo sobre el materialismo y los cohetes Apollo",
+      "severity": "minor",
+      "source_quote": "an espresso machine with more knobs and buttons than the original Apollo rockets had in them.",
+      "suggested_fix": "«una máquina de espresso con más perillas y botones que los cohetes originales del programa Apolo.»",
+      "translation_quote": "una máquina de espresso con más perillas y botones que los cohetes originales del programa Apolo."
+    }
+  ],
+  "finished_at": "2026-12-05T04:53:16+00:00",
   "id": "200f3789948463c332f27f0c081aa688",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "spa",
@@ -120,9 +169,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/23746a991db2a10ee3820a3f071a444ca5852fc3d045471c05ccc9aecb99ae54.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +189,7 @@
     "total_reserved_usd": 0.090256,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "bb013caf5ba48c2ab18bb3d6917edb496ac2f569468d4ac9f5feecee0ab9b968",
   "translation_model_actual": "gpt-6-luna"

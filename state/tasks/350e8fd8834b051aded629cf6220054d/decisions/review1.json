@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragrafo «Sii trasparente»",
+      "severity": "major",
+      "source_quote": "Those hidden things can be sent before to judgment, and a guilt-free life can be a reality today.",
+      "suggested_fix": "Quelle cose nascoste possono essere portate davanti al giudizio, e oggi è possibile vivere liberi dal senso di colpa.",
+      "translation_quote": "Quelle cose nascoste possono essere portate in giudizio in anticipo, e oggi può diventare realtà una vita libera dal senso di colpa."
+    },
+    {
+      "location": "Paragrafo «Insegnare ai nostri figli»",
+      "severity": "major",
+      "source_quote": "someone else will teach them to be secretive and make them feel impure.",
+      "suggested_fix": "qualcun altro insegnerà loro a essere riservati e li farà sentire impuri.",
+      "translation_quote": "qualcun altro insegnerà loro a essere riservati e li farà sentire impuri."
+    },
+    {
+      "location": "Paragrafo «Sii umile»",
+      "severity": "major",
+      "source_quote": "Confess your faults one to another that ye may be healed.",
+      "suggested_fix": "Confessate i vostri peccati gli uni agli altri, affinché siate guariti.",
+      "translation_quote": "Confessate i vostri falli gli uni agli altri, affinché siate guariti."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

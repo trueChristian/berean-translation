@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "68de51b5-8885-4816-999b-88ac20942057",
+    "response_id": "chatcmpl-ErNTwhOv53NhoFMEiKWmc5BSfTts0",
+    "usage": {
+      "completion_tokens": 1042,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 814,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7750,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6647,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8792
+    }
+  },
+  "received_at": "2026-12-05T04:53:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "All Scripture references in the article",
+        "severity": "minor",
+        "source_quote": "References include “–Mat 27:46,” “–Mar 12:30,” “–Joh 4:35,” “–Psa 145:18,” “–Luk 21:36,” and “–Jas 4:3.”",
+        "suggested_fix": "Use conventional Dutch book abbreviations in all references, preserving their exact chapter and verse numbers and placement; for example, “Mat” → “Matt.”, “Mar” → “Mark.”, “Psa” → “Ps.”, and “Jas” → “Jak.”",
+        "translation_quote": "The translation retains the source abbreviations, including “–Mat 27:46,” “–Mar 12:30,” “–Joh 4:35,” “–Psa 145:18,” and “–Jas 4:3.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 6687
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 999,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 732,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7004,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5901,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8003
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Telegram, paragraph beginning «Snart førte et annet fartøy»",
+      "severity": "minor",
+      "source_quote": "“SAVED ALONE. WHAT SHALL I DO?”",
+      "suggested_fix": "«JEG ER REDDET ALENE. HVA SKAL JEG GJØRE?»",
+      "translation_quote": "«REDD. ALENE. HVA SKAL JEG GJØRE?»"
+    },
+    {
+      "location": "Hymn, third verse",
+      "severity": "minor",
+      "source_quote": "“My sin, not in part but the whole”",
+      "suggested_fix": "«Min synd, ikke bare delvis, men i sin helhet,»",
+      "translation_quote": "«Min synd, ikke noe av den, men alt,»"
+    },
+    {
+      "location": "Paragraph beginning «Den franske dampskipet»",
+      "severity": "minor",
+      "source_quote": "“The French steamship set sail”",
+      "suggested_fix": "«Det franske dampskipet la ut fra havn 15. november 1873.»",
+      "translation_quote": "«Den franske dampskipet la ut fra havn 15. november 1873.»"
+    }
+  ],
+  "finished_at": "2026-12-05T04:53:41+00:00",
   "id": "6162a1b602e9f56f18927f447478177f",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "nob",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/36ee7ff4e8430e4e9abde2f3cb89180e77cc36e5a8fb287cd6efd8bcc20cf234.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.088985,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "8b1a3427fc872210ad92a7a74ab275fa1687d523ea7b6468ae66a8303bc7900a",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d1e746c7-a1fe-4bf5-bc98-e2984383e59c",
+    "response_id": "chatcmpl-ErNUUEAbIXowDSymiCqLLZS6BkmJV",
+    "usage": {
+      "completion_tokens": 999,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 732,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7004,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5901,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8003
+    }
+  },
+  "received_at": "2026-12-05T04:53:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Telegram, paragraph beginning «Snart førte et annet fartøy»",
+        "severity": "minor",
+        "source_quote": "“SAVED ALONE. WHAT SHALL I DO?”",
+        "suggested_fix": "«JEG ER REDDET ALENE. HVA SKAL JEG GJØRE?»",
+        "translation_quote": "«REDD. ALENE. HVA SKAL JEG GJØRE?»"
+      },
+      {
+        "location": "Hymn, third verse",
+        "severity": "minor",
+        "source_quote": "“My sin, not in part but the whole”",
+        "suggested_fix": "«Min synd, ikke bare delvis, men i sin helhet,»",
+        "translation_quote": "«Min synd, ikke noe av den, men alt,»"
+      },
+      {
+        "location": "Paragraph beginning «Den franske dampskipet»",
+        "severity": "minor",
+        "source_quote": "“The French steamship set sail”",
+        "suggested_fix": "«Det franske dampskipet la ut fra havn 15. november 1873.»",
+        "translation_quote": "«Den franske dampskipet la ut fra havn 15. november 1873.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

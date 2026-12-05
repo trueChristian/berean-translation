@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 1",
+      "severity": "minor",
+      "source_quote": "summer’s fullness bears fruit in glorious autumn",
+      "suggested_fix": "والصيف بوفرة خيراته يثمر في خريف مجيد",
+      "translation_quote": "ويمتلئ الصيف بالثمار التي تثمر في خريف مجيد"
+    },
+    {
+      "location": "HTML paragraph 2",
+      "severity": "minor",
+      "source_quote": "pass on to their eternal reward",
+      "suggested_fix": "ويرحل أصدقاء وأفراد من العائلة عرفناهم طويلًا إلى ثوابهم الأبدي",
+      "translation_quote": "ويرحل أصدقاء وأفراد من العائلة عرفناهم طويلًا إلى جزائهم الأبدي"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

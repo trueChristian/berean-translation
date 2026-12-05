@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 2",
+      "severity": "major",
+      "source_quote": "“But not only must I pray—pray in the family, in the social circle, in the walks of business, winging my thoughts in aspirations to the heaven—but I must also pray in secret.”",
+      "suggested_fix": "Replace “Lakini si lazima nisali tu—nisali katika familia, katika mikusanyiko ya kijamii, katika shughuli za kibiashara, nikiielekeza mioyo yangu mbinguni kwa matamanio—bali lazima pia nisali” with “Lakini lazima nisali—katika familia, katika mikusanyiko ya kijamii, katika shughuli za kibiashara, nikielekeza mawazo yangu mbinguni kwa shauku—na pia lazima nisali” to preserve that prayer in those settings is required, as is secret prayer.",
+      "translation_quote": "“Lakini si lazima nisali tu—nisali katika familia, katika mikusanyiko ya kijamii, katika shughuli za kibiashara, nikiielekeza mioyo yangu mbinguni kwa matamanio—bali lazima pia nisali”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

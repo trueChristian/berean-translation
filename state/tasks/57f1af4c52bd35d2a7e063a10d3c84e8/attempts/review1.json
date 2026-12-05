@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Párrafo 6\",\"severity\":\"minor\",\"source_quote\":\"We go through the motions of “having church,”\",\"suggested_fix\":\"Hacemos los gestos de «celebrar el culto»,\",\"translation_quote\":\"Hacemos los gestos de «celebrar la iglesia»,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 308,
+    "content_evidence_truncated": false,
+    "content_sha256": "dde94089cbc0c33519c910963fd2ff2bc052db7ba7a983695c2fb69527518ffa",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 871,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 769,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2846,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1743,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3717
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

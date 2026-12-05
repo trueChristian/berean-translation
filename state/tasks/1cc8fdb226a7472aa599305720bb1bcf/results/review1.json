@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f6ca2580-ba55-4d4d-82d3-904660dabac0",
+    "response_id": "chatcmpl-ErNU954xcAqWP9Dz45AtFirK8I3Tz",
+    "usage": {
+      "completion_tokens": 732,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 493,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2376,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1273,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3108
+    }
+  },
+  "received_at": "2026-12-05T04:53:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Laatste alinea, Matteüs 25:34",
+        "severity": "minor",
+        "source_quote": "“...inherit the Kingdom prepared for you from the foundation of the world!” Matthew 25:33-34",
+        "suggested_fix": "Vertaal ‘inherit the Kingdom’ als ‘beërf het Koninkrijk’ om de betekenis van erven te behouden.",
+        "translation_quote": "‘...ontvang het Koninkrijk dat vanaf de grondlegging van de wereld voor jullie is bereid! Matteüs 25:33-34"
+      },
+      {
+        "location": "Laatste alinea, Matteüs 25:33-34",
+        "severity": "minor",
+        "source_quote": "The Scripture quotation closes before the reference: ‘...from the foundation of the world!’ Matthew 25:33-34",
+        "suggested_fix": "Plaats het sluitende aanhalingsteken vóór de verwijzing: ‘...voor jullie is bereid!’ Matteüs 25:33-34",
+        "translation_quote": "‘...voor jullie is bereid! Matteüs 25:33-34"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

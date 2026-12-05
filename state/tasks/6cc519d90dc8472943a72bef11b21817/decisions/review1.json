@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “The owner is considering the employee’s plea for mercy!”",
+      "severity": "major",
+      "source_quote": "“Not only is he not putting his family in prison and making them all work, but he is also telling him he doesn’t have to pay any of the debt.”",
+      "suggested_fix": "“Hy sit nie sy gesin in die tronk en laat hulle almal werk nie; boonop sê hy vir hom dat hy niks van die skuld hoef terug te betaal nie.”",
+      "translation_quote": "“Hy sit nie net sy gesin in die tronk en laat hulle almal werk nie, maar sê ook vir hom dat hy niks van die skuld hoef terug te betaal nie.”"
+    },
+    {
+      "location": "Paragraph beginning “That very day, at quitting time”",
+      "severity": "major",
+      "source_quote": "“That very day, at quitting time”",
+      "suggested_fix": "“Juis daardie dag, aan die einde van die werkdag”",
+      "translation_quote": "“Juis daardie dag, met etenstyd”"
+    },
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“the darkness that seem to lurk around every turn”",
+      "suggested_fix": "“die donkerte wat om elke draai skuil”",
+      "translation_quote": "“donkerte wat om elke draai skuil te hou”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

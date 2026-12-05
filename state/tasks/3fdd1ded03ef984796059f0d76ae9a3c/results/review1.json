@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6829c5ba-3502-41c4-879f-ae7956137762",
+    "response_id": "chatcmpl-ErNU9Jgi8YBN1p1nXOy6kjkNSWWH8",
+    "usage": {
+      "completion_tokens": 591,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 470,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2215,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1112,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2806
+    }
+  },
+  "received_at": "2026-12-05T04:53:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "The First Book They Read",
+        "suggested_fix": "पहली किताब जिसे वे पढ़ते हैं",
+        "translation_quote": "वे पहली किताब जो वे पढ़ते हैं"
+      },
+      {
+        "location": "अंतिम अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "the first book they read",
+        "suggested_fix": "पहली किताब जिसे वे पढ़ते हैं",
+        "translation_quote": "वे पहली किताब जो पढ़ते हैं"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

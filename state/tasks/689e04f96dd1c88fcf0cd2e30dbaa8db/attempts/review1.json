@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Figure after the paragraph beginning “My encouragement to the young men is this”; image alt text and caption\",\"severity\":\"major\",\"source_quote\":\"<img ... alt=\\\"Pool tables in a billiards hall\\\"><figcaption>I would not want to spend my life on such a vanity as building pool tables!</figcaption>\",\"suggested_fix\":\"Restore the omitted figure in its original position, preserving its image and structure, with translated alt text such as “Meja-meja biliar di sebuah aula biliar” and the caption “Saya tidak ingin menghabiskan hidup untuk kesia-siaan seperti membuat meja biliar!”\",\"translation_quote\":\"No corresponding figure, image description, or caption appears; the next content is the paragraph beginning “Saya bekerja di industri makanan...”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 841,
+    "content_evidence_truncated": false,
+    "content_sha256": "baeb3c4253b1a44021133824c466a1d628dc5e2dd4d1a9143f2ff2e6b1c7f777",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 646,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 457,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15410,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14307,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16056
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

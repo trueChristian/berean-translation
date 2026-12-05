@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац 3\",\"severity\":\"major\",\"source_quote\":\"“emptied Himself, humbled Himself, made Himself of no reputation”\",\"suggested_fix\":\"Заменить «уничижил Себя» на «истощил Себя», чтобы передать отдельное утверждение «emptied Himself»; оставить последующие «смирил Себя, сделал Себя ничем».\",\"translation_quote\":\"«Он уничижил Себя, смирил Себя, сделал Себя ничем»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 604,
+    "content_evidence_truncated": false,
+    "content_sha256": "72f1efc27826cdade6e3b0047c3d17afcdca07ac01104798dafbc581588ca8b7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 817,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 672,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2383,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1280,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3200
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

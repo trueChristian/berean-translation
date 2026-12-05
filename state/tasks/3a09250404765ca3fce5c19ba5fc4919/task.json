@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 12666
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 877,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 743,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12984,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11881,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13861
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, sección «1. ¿Conviene?», lista, segundo y tercer elemento",
+      "severity": "minor",
+      "source_quote": "“advocates for such abuse—and more?”",
+      "suggested_fix": "En ambos elementos, sustituir «sino que también lo defiende, ¿y algo más?» por «sino que también promueve ese abuso y otras cosas?»",
+      "translation_quote": "«sino que también lo defiende, ¿y algo más?»"
+    }
+  ],
+  "finished_at": "2026-12-05T04:53:26+00:00",
   "id": "3a09250404765ca3fce5c19ba5fc4919",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "spa",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/29e3a450f2d43b4cb6cbc19ab6e45c49b360930fd7e4af291ae8285ca6cfefda.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.128569,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "583b2ed257d63cce34aac637d5c284531487791d2b91b20071fc5fb4863de661",
   "translation_model_actual": "gpt-6-luna"

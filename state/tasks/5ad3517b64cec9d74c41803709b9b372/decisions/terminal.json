@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 1",
+      "severity": "minor",
+      "source_quote": "“summer’s fullness bears fruit in glorious autumn”",
+      "suggested_fix": "Revise to “ukamilifu wa majira ya joto huzaa matunda katika majira matukufu ya kupukutika kwa majani” for smoother Kiswahili word order.",
+      "translation_quote": "“ukamilifu wa majira ya joto huzaa matunda katika majira ya kupukutika kwa majani yaliyo matukufu”"
+    },
+    {
+      "location": "HTML paragraph 4",
+      "severity": "minor",
+      "source_quote": "“The time is steadily approaching”",
+      "suggested_fix": "Use “Wakati huo unazidi kukaribia” for a more idiomatic rendering.",
+      "translation_quote": "“Wakati unakaribia hatua kwa hatua”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

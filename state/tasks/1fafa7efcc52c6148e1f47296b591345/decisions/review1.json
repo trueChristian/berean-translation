@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Lead paragraph",
+      "severity": "major",
+      "source_quote": "“they have attended Nickel Mines Mennonite Church for the last 33 years”",
+      "suggested_fix": "Replace “שייכים לכנסייה המנוניטית ניקל מיינס כבר 33 שנים” with “הם משתתפים בכנסייה המנוניטית ניקל מיינס כבר 33 שנים” to convey attendance rather than membership.",
+      "translation_quote": "“ושייכים לכנסייה המנוניטית ניקל מיינס כבר 33 שנים”"
+    },
+    {
+      "location": "Paragraphs 5–6",
+      "severity": "major",
+      "source_quote": "“Sunday morning services”; “the motions of ‘having church’”; “hold a worship service”",
+      "suggested_fix": "Use wording that conveys church services or a worship gathering, not prayer: for example, change “בתפילות יום ראשון בבוקר” to “באספות יום ראשון בבוקר,” “קיום תפילה בכנסייה” to “קיום אספה בכנסייה,” and “לערוך תפילה שבה נעבוד את אלוהים” to “לקיים אספת עבודת אלוהים.”",
+      "translation_quote": "“בתפילות יום ראשון בבוקר”; “קיום תפילה בכנסייה”; “לערוך תפילה שבה נעבוד את אלוהים”"
+    },
+    {
+      "location": "Lead paragraph and paragraphs 2, 6–7",
+      "severity": "minor",
+      "source_quote": "“the hymn”; “several hymns”; “a contemporary hymn”",
+      "suggested_fix": "Consider using “מזמור” or “שיר הלל” for “hymn” rather than “המנון,” which can suggest a national anthem in Hebrew.",
+      "translation_quote": "“ההמנון”; “כמה המנונים”; “המנון בן זמננו”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

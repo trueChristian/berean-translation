@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6bde4042-e662-4dea-bfe1-cd2e29377d31",
+    "response_id": "chatcmpl-ErNTyjpsqxt6mGimpdcXdxhOmv7x2",
+    "usage": {
+      "completion_tokens": 902,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 771,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6017,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4914,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6919
+    }
+  },
+  "received_at": "2026-12-05T04:53:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML Absatz 4",
+        "severity": "minor",
+        "source_quote": "“a burden to help others live for God during their youth and their courtship”",
+        "suggested_fix": "„sowie das Anliegen, anderen zu helfen, in ihrer Jugend und während ihrer vorehelichen Beziehung für Gott zu leben.“",
+        "translation_quote": "„sowie das Anliegen, anderen zu helfen, in ihrer Jugend und während ihrer Werbung um eine Partnerin für Gott zu leben.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

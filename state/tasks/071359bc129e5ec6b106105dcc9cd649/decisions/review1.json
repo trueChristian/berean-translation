@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Абзац «2. Назидает ли это?» — цитата Притч 31:6",
+      "severity": "major",
+      "source_quote": "“Give strong drink unto him that is ready to perish, and wine unto those that be of heavy hearts”",
+      "suggested_fix": "Заменить цитату на: <em>Дайте крепкого напитка погибающему и вина огорчённому душою — Притч 31:6.</em>",
+      "translation_quote": "<em>Дайте сикеру и вину огорчённому душою – Притч 31:6.</em>"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

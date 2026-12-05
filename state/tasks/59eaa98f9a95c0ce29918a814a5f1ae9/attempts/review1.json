@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Genesis 48:14–15 quotation\",\"severity\":\"major\",\"source_quote\":\"“... the God which fed me all my life long unto this day”\",\"suggested_fix\":\"Replace “जो परमेश्वर मेरे जन्म से लेकर आज तक मेरा चरवाहा बना है” with “वह परमेश्वर जिसने आज तक जीवन भर मेरा पालन-पोषण किया है” to preserve the source’s “fed me all my life long” wording.\",\"translation_quote\":\"“... और जो परमेश्वर मेरे जन्म से लेकर आज तक मेरा चरवाहा बना है”\"},{\"location\":\"Genesis 48:20–22 quotation\",\"severity\":\"major\",\"source_quote\":\"“In thee shall Israel bless, saying, God make thee as Ephraim and as Manasseh”\",\"suggested_fix\":\"Revise the opening to “तेरे द्वारा इस्राएल आशीर्वाद देगा, और कहेगा, ‘परमेश्वर तुझे एप्रैम और मनश्शे के समान करे’” so it says Israel blesses through the two grandsons, rather than people blessing within Israel.\",\"translation_quote\":\"“इस्राएल में लोग आशीर्वाद देते हुए कहेंगे, परमेश्वर तुझे एप्रैम और मनश्शे के समान करे”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1570,
+    "content_evidence_truncated": false,
+    "content_sha256": "80be7acde531f9ff82d075b199b8f32e13f42d603d135e18773fa079ece53049",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 960,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 660,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9012,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7909,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9972
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

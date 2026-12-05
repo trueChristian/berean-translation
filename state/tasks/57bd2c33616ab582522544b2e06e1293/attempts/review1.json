@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Anna skyndade upp på däck…”\",\"severity\":\"major\",\"source_quote\":\"“the three-mile-deep waters of the North Atlantic”\",\"suggested_fix\":\"Replace “vars vatten var tre miles djupt” with “vars vatten var tre engelska mil djupt” (or “vars vatten var nästan fem kilometer djupt”).\",\"translation_quote\":\"“Nordatlanten, vars vatten var tre miles djupt”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 472,
+    "content_evidence_truncated": false,
+    "content_sha256": "3108157b619e30c3cdce71bf7e4d55c63af53edd678d826771366db17b2ea9d5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 597,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 468,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7037,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5934,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7634
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

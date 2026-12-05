@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a9198540-baf5-4a15-be35-e79ea9ce36a9",
+    "response_id": "chatcmpl-ErNU4e9ILH5COCh6p8Ms3dNsCnMAO",
+    "usage": {
+      "completion_tokens": 826,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 573,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13014,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11911,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13840
+    }
+  },
+  "received_at": "2026-12-05T04:53:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Isaiah 47:2 quotation",
+        "severity": "major",
+        "source_quote": "“...uncover thy locks, make bare the leg, uncover the thigh.”",
+        "suggested_fix": "Replace the quoted wording with a faithful Bokmål rendering of the source: «Løs håret, blott leggene og avdekk lårene.»",
+        "translation_quote": "«Løs håret, brett opp kjolen, blott leggene, gå gjennom elvene!»"
+      },
+      {
+        "location": "“Ja … Hva med mennene?” paragraph",
+        "severity": "major",
+        "source_quote": "“The concern for wearing a two-layer garment by the women was equally shared by the men in Bible days.”",
+        "suggested_fix": "Correct the sentence to say that men shared the concern about wearing a two-layer garment: «Også mennene i bibelsk tid delte bekymringen for å bruke et plagg med to lag.»",
+        "translation_quote": "«Også mennene i bibelsk tid var like opptatt av at kvinner skulle ha plagg med to lag.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

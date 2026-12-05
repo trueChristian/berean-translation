@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7d925a13-f182-4c6e-8ec6-2abb5d2b93af",
+    "response_id": "chatcmpl-ErNTiWpx8Vu6XWQX6xJ76njB53I8Z",
+    "usage": {
+      "completion_tokens": 1079,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 849,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6771,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5668,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7850
+    }
+  },
+  "received_at": "2026-12-05T04:53:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "The Manner Of It, item 2",
+        "severity": "major",
+        "source_quote": "“because his sons made themselves vile, and he restrained them not”!",
+        "suggested_fix": "Replace ״כי בניו עשו להם שם רע והוא לא עצר בעדם״ with wording that conveys that Eli’s sons made themselves vile and that he did not restrain them, for example: ״כי בניו השחיתו את דרכם והוא לא עצר בעדם״.",
+        "translation_quote": "״כי בניו עשו להם שם רע והוא לא עצר בעדם״!"
+      },
+      {
+        "location": "Scripture Examples Of It, item 4",
+        "severity": "minor",
+        "source_quote": "“the faith of his mother Eunice.”",
+        "suggested_fix": "Change אוניקה to the conventional Hebrew form אויניקי (or another established Hebrew form of Eunice).",
+        "translation_quote": "״אמונתה של אמו אוניקה״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

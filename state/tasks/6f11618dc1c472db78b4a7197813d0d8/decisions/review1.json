@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Absatz 5, Psalm 56,8",
+      "severity": "major",
+      "source_quote": "“You keep track of all my sorrows. You have collected all my tears in Your bottle.”",
+      "suggested_fix": "„Du zählst meine ruhelosen Wanderungen. Lege meine Tränen in deinen Schlauch.“ (oder eine andere Übersetzung, die den Sinn des gedruckten englischen Wortlauts wiedergibt)",
+      "translation_quote": "„Du behältst all mein Leid im Blick. Du hast alle meine Tränen in deinem Schlauch gesammelt.“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

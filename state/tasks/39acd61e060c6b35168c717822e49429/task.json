@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 5453
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 710,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5807,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4704,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6517
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “Our husband has perfect confidence”; Scripture reference at the end of the quotation",
+      "severity": "major",
+      "source_quote": "“She will do him good . . . ALL the days of her life. . .She looks well to the ways of her household, and eateth not the bread of idleness” (Proverbs13-16, 24, 27).",
+      "suggested_fix": "Correct the reference to preserve the printed verse numbers and ranges: “(Provérbios 13–16, 24, 27).”",
+      "translation_quote": "“Ela lhe fará bem . . . todos os dias da sua vida. . . Atenta ao andamento da casa, e não come o pão da preguiça” (Provérbios 31:12, 27)."
+    }
+  ],
   "id": "39acd61e060c6b35168c717822e49429",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "por",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/5fd4d37d696491f0bcb228491e0095a2f9dc930b70ae6bc0043821efa603ef8c.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.088555,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "007ec7889e4a89c2aba2e946258bcb52014cc5fb10b970a5d89aca14fa03a839",
   "translation_model_actual": "gpt-6-luna"

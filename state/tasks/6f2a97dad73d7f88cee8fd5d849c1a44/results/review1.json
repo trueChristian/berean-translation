@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "eb03bb60-d050-4813-8148-704be55bd498",
+    "response_id": "chatcmpl-ErNU1Tul7GSadQJwo2BgwquVcD8g1",
+    "usage": {
+      "completion_tokens": 588,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 425,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4256,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3153,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4844
+    }
+  },
+  "received_at": "2026-12-05T04:53:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "Featured Board Member—Joe & Liz Tindall",
+        "suggested_fix": "বিশেষভাবে পরিচিত পরিচালনা পর্ষদ সদস্য—জো ও লিজ টিন্ডাল",
+        "translation_quote": "পরিচিত পরিচালনা পর্ষদ সদস্য—জো ও লিজ টিন্ডাল"
+      },
+      {
+        "location": "HTML paragraph 1",
+        "severity": "minor",
+        "source_quote": "we should look up to with respect",
+        "suggested_fix": "যাঁদের আমরা সম্মানের সঙ্গে শ্রদ্ধা করব",
+        "translation_quote": "যাঁদের প্রতি সম্মান দেখিয়ে আমাদের শ্রদ্ধার সঙ্গে তাকানো উচিত"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

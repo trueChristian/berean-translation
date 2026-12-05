@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c62421da-039c-49a3-9d7d-c5b8a7ad6c7d",
+    "response_id": "chatcmpl-ErNTvkN7YNfrL6QCEQsf6rBHk2eoL",
+    "usage": {
+      "completion_tokens": 697,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 607,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5803,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4700,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6500
+    }
+  },
+  "received_at": "2026-12-05T04:53:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lyrics, line 5",
+        "severity": "minor",
+        "source_quote": "Why should I gain from His reward?",
+        "suggested_fix": "Por que eu deveria ganhar com a recompensa dele?",
+        "translation_quote": "Por que eu receberia sua recompensa?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

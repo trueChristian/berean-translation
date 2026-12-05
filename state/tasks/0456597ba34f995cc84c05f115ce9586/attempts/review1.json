@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"শেষ অনুচ্ছেদ; একই পরিভাষা আগের অনুচ্ছেদের শেষ বাক্যেও আছে\",\"severity\":\"major\",\"source_quote\":\"“worship is when we tell the Godhead how glorious they are”\",\"suggested_fix\":\"এখানে এবং আগের অনুচ্ছেদের শেষ বাক্যে “ঈশ্বরত্ব” বদলে “ঈশ্বর, পবিত্র আত্মা ও যিশুকে” ব্যবহার করুন; এতে ঈশ্বরত্বের বিমূর্ত গুণের বদলে Godhead-কে—যাঁদের উদ্দেশে উপাসনা করা হচ্ছে—বোঝায়।\",\"translation_quote\":\"“উপাসনা হলো যখন আমরা ঈশ্বরত্বকে বলি তাঁরা কত মহিমান্বিত”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1006,
+    "content_evidence_truncated": false,
+    "content_sha256": "fdf4f5f5c00c15dd04667a7d811ea2a375a37034d94494df79a45bed04d444aa",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 853,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 659,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3107,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2004,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3960
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “It’s cold”",
+      "severity": "major",
+      "source_quote": "“It’s cold (45 degrees or colder in the morning).”",
+      "suggested_fix": "“Κάνει κρύο (45 βαθμοί Φαρενάιτ ή και λιγότερο το πρωί).”",
+      "translation_quote": "“Κάνει κρύο (45 βαθμοί ή και λιγότερο το πρωί).”"
+    },
+    {
+      "location": "Paragraph beginning “My husband is exhausted”",
+      "severity": "major",
+      "source_quote": "“It’s our reasonable service.”",
+      "suggested_fix": "“Είναι η λογική μας υπηρεσία προς τον Θεό.”",
+      "translation_quote": "“Είναι το λογικό μας καθήκον.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

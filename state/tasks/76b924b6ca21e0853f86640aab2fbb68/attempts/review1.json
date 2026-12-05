@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Lyrics, line 5\",\"severity\":\"minor\",\"source_quote\":\"Why should I gain from His reward?\",\"suggested_fix\":\"그분의 상급을 내가 왜 받아야 하는가?\",\"translation_quote\":\"그분의 상급으로 내가 얻을 것이 무엇인가?\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 315,
+    "content_evidence_truncated": false,
+    "content_sha256": "401f22b2de5fd494cd0767fc5fd72c437e1ac7866ff043851b2b74e9139358a5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 754,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 656,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6411,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5308,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7165
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

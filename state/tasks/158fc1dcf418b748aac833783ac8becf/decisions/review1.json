@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "« L’impératif biblique », citation de Psaume 100:4",
+      "severity": "major",
+      "source_quote": "“be thankful unto him, and bless his name”",
+      "suggested_fix": "Remplacer « célébrez-le, bénissez son nom » par « soyez reconnaissants envers lui et bénissez son nom » afin de restituer les deux propositions de la citation.",
+      "translation_quote": "« célébrez-le, bénissez son nom »"
+    },
+    {
+      "location": "« L’impératif biblique », citation de Philippiens 4:11-13",
+      "severity": "major",
+      "source_quote": "“I can do all things through Christ which strengtheneth me”",
+      "suggested_fix": "Rendre explicitement « Christ » dans cette proposition, par exemple : « Je peux tout par Christ, qui me fortifie. »",
+      "translation_quote": "« Je peux tout par celui qui me fortifie »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

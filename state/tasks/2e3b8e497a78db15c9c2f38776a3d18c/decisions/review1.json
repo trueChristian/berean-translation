@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final main-text paragraph, list of qualities",
+      "severity": "major",
+      "source_quote": "“mentally alert”",
+      "suggested_fix": "Replace “geestelijk alert” with “verstandelijk alert” to preserve the meaning “mentally alert.”",
+      "translation_quote": "“geestelijk alert”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

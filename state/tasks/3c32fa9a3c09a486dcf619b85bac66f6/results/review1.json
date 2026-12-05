@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6ccee368-93c9-486f-aba7-0377c637c1b6",
+    "response_id": "chatcmpl-ErNTmZt1b9yC0PT0gfU8WSKexPyzN",
+    "usage": {
+      "completion_tokens": 554,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 457,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6214,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5111,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6768
+    }
+  },
+  "received_at": "2026-12-05T04:53:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "首段",
+        "severity": "major",
+        "source_quote": "I was wallowing in emotional and physical burn out",
+        "suggested_fix": "几年前，我深陷身心俱疲的状态，努力适应……",
+        "translation_quote": "几年前，我身心俱疲，陷入了自怜之中"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"“summer’s fullness bears fruit in glorious autumn”\",\"suggested_fix\":\"Revise to “ukamilifu wa majira ya joto huzaa matunda katika majira matukufu ya kupukutika kwa majani” for smoother Kiswahili word order.\",\"translation_quote\":\"“ukamilifu wa majira ya joto huzaa matunda katika majira ya kupukutika kwa majani yaliyo matukufu”\"},{\"location\":\"HTML paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"“The time is steadily approaching”\",\"suggested_fix\":\"Use “Wakati huo unazidi kukaribia” for a more idiomatic rendering.\",\"translation_quote\":\"“Wakati unakaribia hatua kwa hatua”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 731,
+    "content_evidence_truncated": false,
+    "content_sha256": "c9931f5eb19e166f0d8db726af8c918d0365c34fd4ba22ebbc48895d73399635",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 603,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 407,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3004,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1901,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3607
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

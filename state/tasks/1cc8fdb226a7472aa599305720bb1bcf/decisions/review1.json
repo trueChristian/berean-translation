@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Laatste alinea, Matteüs 25:34",
+      "severity": "minor",
+      "source_quote": "“...inherit the Kingdom prepared for you from the foundation of the world!” Matthew 25:33-34",
+      "suggested_fix": "Vertaal ‘inherit the Kingdom’ als ‘beërf het Koninkrijk’ om de betekenis van erven te behouden.",
+      "translation_quote": "‘...ontvang het Koninkrijk dat vanaf de grondlegging van de wereld voor jullie is bereid! Matteüs 25:33-34"
+    },
+    {
+      "location": "Laatste alinea, Matteüs 25:33-34",
+      "severity": "minor",
+      "source_quote": "The Scripture quotation closes before the reference: ‘...from the foundation of the world!’ Matthew 25:33-34",
+      "suggested_fix": "Plaats het sluitende aanhalingsteken vóór de verwijzing: ‘...voor jullie is bereid!’ Matteüs 25:33-34",
+      "translation_quote": "‘...voor jullie is bereid! Matteüs 25:33-34"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

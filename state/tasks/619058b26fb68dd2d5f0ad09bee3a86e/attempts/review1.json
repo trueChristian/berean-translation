@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 1\",\"severity\":\"major\",\"source_quote\":\"“well-built with precious wood and stones of brokenness, humility, love.”\",\"suggested_fix\":\"Replace “kuvunjika moyo” with wording that conveys spiritual brokenness, for example: “mawe ya thamani yanayoashiria moyo uliovunjika, unyenyekevu na upendo.”\",\"translation_quote\":\"“imejengwa vizuri kwa mbao na mawe ya thamani ya kuvunjika moyo, unyenyekevu na upendo.”\"},{\"location\":\"Paragraph 9, Scripture reference\",\"severity\":\"major\",\"source_quote\":\"“(Proverbs13-16, 24, 27)”\",\"suggested_fix\":\"Preserve the printed reference numbers and format them without adding a chapter number, for example “(Mithali 13-16, 24, 27).”\",\"translation_quote\":\"“(Mithali 31:12-16, 24, 27)”\"},{\"location\":\"Paragraph 5\",\"severity\":\"minor\",\"source_quote\":\"“A bride filled with Christian character has a simple, inexpensive wardrobe”\",\"suggested_fix\":\"Use “mavazi rahisi na yasiyo ghali” for “simple, inexpensive wardrobe.”\",\"translation_quote\":\"“Bibi harusi mwenye tabia ya Kikristo ana mavazi mepesi na yasiyo ghali”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1165,
+    "content_evidence_truncated": false,
+    "content_sha256": "ce365bb0ed1129b2cd8ca32577e1b302af98ff58ab180681f4e8cb0afdffef68",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1236,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 912,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6342,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5239,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7578
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

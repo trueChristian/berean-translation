@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "94974de9-1d08-4ee1-aecc-b2e68b65514b",
+    "response_id": "chatcmpl-ErNUKi8nAwWNzGMlJQyXG90cp9iji",
+    "usage": {
+      "completion_tokens": 714,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5886,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4783,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6600
+    }
+  },
+  "received_at": "2026-12-05T04:53:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 9, Scripture reference",
+        "severity": "major",
+        "source_quote": "“She will do him good . . . ALL the days of her life. . .She looks well to the ways of her household, and eateth not the bread of idleness” (Proverbs13-16, 24, 27).",
+        "suggested_fix": "«Ella le dará bien... TODOS los días de su vida... Considera los caminos de su casa, y no come el pan de balde» (Proverbios 13-16, 24, 27).",
+        "translation_quote": "«Ella le dará bien... TODOS los días de su vida... Considera los caminos de su casa, y no come el pan de balde» (Proverbios 31:12-16, 24, 27)."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

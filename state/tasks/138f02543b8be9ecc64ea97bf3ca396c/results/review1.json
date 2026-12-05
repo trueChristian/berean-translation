@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3c1c38ed-4a3c-4de8-b57e-ba013b669ce3",
+    "response_id": "chatcmpl-ErNUVOBlQHmp4vvgeKXEorujGNj9C",
+    "usage": {
+      "completion_tokens": 532,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3866,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2763,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4398
+    }
+  },
+  "received_at": "2026-12-05T04:53:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph 1",
+        "severity": "minor",
+        "source_quote": "the men tightly and methodically wrapping their phylacteries around their arms",
+        "suggested_fix": "«mennene som stramt og metodisk viklet tefillin rundt armene»",
+        "translation_quote": "mennene som stramt og metodisk viklet bønneremmene rundt armene"
+      },
+      {
+        "location": "Article paragraph 2",
+        "severity": "minor",
+        "source_quote": "Making the drive from the “horse-and-buggy” community of Lancaster County to the phylactery-wearing community of Brooklyn, New York",
+        "suggested_fix": "«Bilturen fra «hest-og-vogn»-samfunnet i Lancaster County til det tefillin-bærende samfunnet i Brooklyn i New York»",
+        "translation_quote": "Bilturen fra «hest-og-vogn»-samfunnet i Lancaster County til samfunnet i Brooklyn i New York, der folk bruker bønneremmer"
+      },
+      {
+        "location": "Article paragraph 3",
+        "severity": "minor",
+        "source_quote": "if you have a problem in your home—ranging anywhere from marriage problems to finances—inevitably the problem could be traced back",
+        "suggested_fix": "«hvis du har et problem hjemme – alt fra ekteskapsproblemer til økonomiske problemer – kunne problemet uunngåelig spores tilbake»",
+        "translation_quote": "hvis du har et problem hjemme – alt fra ekteskapsproblemer til økonomi – kunne problemet uunngåelig spores tilbake"
+      },
+      {
+        "location": "Article paragraph 4",
+        "severity": "minor",
+        "source_quote": "Concepts like “grace” and “faith” are morphed into spiritual nuances without real meanings.",
+        "suggested_fix": "«Begreper som «nåde» og «tro» blir forvandlet til åndelige nyanser uten reelt innhold.»",
+        "translation_quote": "Begreper som «nåde» og «tro» blir omformet til åndelige nyanser uten virkelig mening."
+      },
+      {
+        "location": "Article paragraph 5",
+        "severity": "minor",
+        "source_quote": "a filtering system that will simplify and purify the decisions we make in our day by day walk",
+        "suggested_fix": "«et filtreringssystem som skal forenkle og rense beslutningene vi tar i vår daglige vandring»",
+        "translation_quote": "et system for å sile ut valg, som skal gjøre beslutningene vi tar i vår daglige vandring enklere og renere"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

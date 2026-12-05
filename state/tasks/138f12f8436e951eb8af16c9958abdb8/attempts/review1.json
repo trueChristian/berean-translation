@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Isaiah 47:2 quotation\",\"severity\":\"major\",\"source_quote\":\"“uncover thy locks, make bare the leg, uncover the thigh.” (Is. 47:2)\",\"suggested_fix\":\"Replace the quoted wording with a faithful translation of the printed source, such as: ”blotta dina lockar, gör benet bart, blotta låret.”\",\"translation_quote\":\"”Ta av dig slöjan, lyft upp kjolen, blotta benen, vada genom strömmarna.” (Jes. 47:2)\"},{\"location\":\"1 Corinthians 11:1–15 quotation\",\"severity\":\"major\",\"source_quote\":\"“But if a woman have long hair, it is a glory to her.”\",\"suggested_fix\":\"Translate the source’s meaning: ”Men om en kvinna har långt hår är det en ära för henne.”\",\"translation_quote\":\"”Men en kvinna ärad av att ha långt hår.”\"},{\"location\":\"John 21:7 quotation\",\"severity\":\"major\",\"source_quote\":\"“he girt his fisher’s coat unto him, (for he was naked,)”\",\"suggested_fix\":\"Translate the parenthetical as ”(för han var naken)” rather than saying that he had taken the garment off.\",\"translation_quote\":\"”knöt han ytterplagget om sig, för han hade tagit av sig det”\"},{\"location\":\"Paragraph beginning “Some have reasoned…”; KJV terminology and final sentence\",\"severity\":\"major\",\"source_quote\":\"“These pants were called ‘breeches’ in the KJV.” / “Nowhere in scripture are there any instructions for the women to wear these ‘breeches.’”\",\"suggested_fix\":\"Use ”byxor” or another accurate Swedish equivalent for ”breeches” in both places; ”underkläder/underbyxor” changes the garment being described.\",\"translation_quote\":\"”Dessa byxor kallades ’underkläder’ i King James-bibeln.” / ”Ingenstans i Bibeln instrueras kvinnor att bära dessa ’underbyxor’.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":86}",
+    "content_bytes": 1815,
+    "content_evidence_truncated": false,
+    "content_sha256": "4cc7dad30f88168d0356a6982bd40d3e8b37952227e881b4250edc5475dc83d5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1266,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 798,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13148,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12045,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14414
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

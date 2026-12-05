@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8c06ddd1-8b80-44c3-9d14-1018466066a7",
+    "response_id": "chatcmpl-ErNTln9YbfZyALugXnc15VDkj6Naq",
+    "usage": {
+      "completion_tokens": 595,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7913,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6810,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8508
+    }
+  },
+  "received_at": "2026-12-05T04:53:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "लेख का पहला अनुच्छेद",
+        "severity": "major",
+        "source_quote": "Everyone was now ordered to worship Jesus as their God or face prosecution by the emperor.",
+        "suggested_fix": "“अब हर किसी को आदेश दिया गया कि वह यीशु को अपना परमेश्वर मानकर उसकी आराधना करे, नहीं तो सम्राट द्वारा मुकदमे का सामना करे।”",
+        "translation_quote": "“नहीं तो सम्राट द्वारा अभियोजन का सामना करे।”"
+      },
+      {
+        "location": "लेख का छठा अनुच्छेद",
+        "severity": "major",
+        "source_quote": "The council upheld Zwingli’s appeal and withdrew from the jurisdiction of the Catholic Church, instituting Zurich as an independent reformed theocracy.",
+        "suggested_fix": "“परिषद ने ज़्विंगली की अपील स्वीकार की और कैथोलिक कलीसिया के अधिकार-क्षेत्र से अलग होकर ज़्यूरिख़ को एक स्वतंत्र सुधारित धर्मतंत्र के रूप में स्थापित किया।”",
+        "translation_quote": "“परिषद ने ज़्विंगली की अपील स्वीकार कर ली और कैथोलिक कलीसिया के अधिकार-क्षेत्र से अलग होकर ज़्यूरिख़ को एक स्वतंत्र सुधारित धर्मतंत्र के रूप में स्थापित किया।”"
+      },
+      {
+        "location": "लेख का दसवाँ अनुच्छेद",
+        "severity": "major",
+        "source_quote": "Zwingli’s group giving ominous threats both public and private.",
+        "suggested_fix": "“जबकि ज़्विंगली के समूह ने सार्वजनिक और निजी, दोनों रूपों में भयावह धमकियाँ दीं।”",
+        "translation_quote": "“जबकि ज़्विंगली के समूह ने सार्वजनिक और निजी, दोनों रूपों में भयावह धमकियाँ दीं।”"
+      },
+      {
+        "location": "लेख का बारहवाँ अनुच्छेद",
+        "severity": "major",
+        "source_quote": "or be exiled from the canton.",
+        "suggested_fix": "“वरना उन्हें कैंटन से निर्वासित कर दिया जाएगा।”",
+        "translation_quote": "“वरना उन्हें कैंटन से निर्वासित कर दिया जाता।”"
+      },
+      {
+        "location": "लेख का सोलहवाँ अनुच्छेद",
+        "severity": "major",
+        "source_quote": "on the march to the execution site he should have a piece of his tongue cut out and five times have pieces of his flesh torn out with glowing hot tongs.",
+        "suggested_fix": "“वध-स्थल तक ले जाते समय उसकी जीभ का एक टुकड़ा काटा जाना था और पाँच बार लाल-तपते चिमटों से उसके शरीर के टुकड़े नोचे जाने थे।”",
+        "translation_quote": "“वध-स्थल तक मार्च के दौरान उसकी जीभ का एक टुकड़ा काटा जाना था तथा पाँच बार लाल-तपते चिमटों से उसके शरीर के टुकड़े नोचे जाने थे।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 97
+  }
+}

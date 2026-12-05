@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz 5, Psalm 56,8\",\"severity\":\"major\",\"source_quote\":\"“You keep track of all my sorrows. You have collected all my tears in Your bottle.”\",\"suggested_fix\":\"„Du zählst meine ruhelosen Wanderungen. Lege meine Tränen in deinen Schlauch.“ (oder eine andere Übersetzung, die den Sinn des gedruckten englischen Wortlauts wiedergibt)\",\"translation_quote\":\"„Du behältst all mein Leid im Blick. Du hast alle meine Tränen in deinem Schlauch gesammelt.“\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 543,
+    "content_evidence_truncated": false,
+    "content_sha256": "c26dbc0f100b8051b41c02df5716a1f31f8ed399767c8546ed3fe432de347817",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 145,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2391,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1288,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2536
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

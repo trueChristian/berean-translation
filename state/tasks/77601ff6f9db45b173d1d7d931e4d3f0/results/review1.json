@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fd9343bd-cc89-4275-b1e4-64a455bdb0b6",
+    "response_id": "chatcmpl-ErNTtx5mi4Ywg6f0dupxwDcLUoeI5",
+    "usage": {
+      "completion_tokens": 609,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4223,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3120,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4832
+    }
+  },
+  "received_at": "2026-12-05T04:53:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning „קיילב לא התחשק לו לשחק”",
+        "severity": "minor",
+        "source_quote": "Caleb didn’t feel like playing",
+        "suggested_fix": "„לקיילב לא התחשק לשחק”",
+        "translation_quote": "קיילב לא התחשק לו לשחק"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

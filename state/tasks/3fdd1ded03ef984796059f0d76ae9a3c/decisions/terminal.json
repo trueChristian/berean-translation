@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "title",
+      "severity": "minor",
+      "source_quote": "The First Book They Read",
+      "suggested_fix": "पहली किताब जिसे वे पढ़ते हैं",
+      "translation_quote": "वे पहली किताब जो वे पढ़ते हैं"
+    },
+    {
+      "location": "अंतिम अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "the first book they read",
+      "suggested_fix": "पहली किताब जिसे वे पढ़ते हैं",
+      "translation_quote": "वे पहली किताब जो पढ़ते हैं"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

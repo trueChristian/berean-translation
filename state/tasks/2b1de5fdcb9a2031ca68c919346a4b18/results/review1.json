@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c0069d94-8ccc-45aa-b328-9c1e93f9241e",
+    "response_id": "chatcmpl-ErR6AxKx0GKd2QXiT4a0wUPeao2Cm",
+    "usage": {
+      "completion_tokens": 779,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 678,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6078,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4975,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6857
+    }
+  },
+  "received_at": "2026-12-05T04:53:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Hvorfor trenger vi en pause fra barna våre?»",
+        "severity": "major",
+        "source_quote": "Or are we just “pro-life”?",
+        "suggested_fix": "Or are we bare «mot abort»?",
+        "translation_quote": "Eller er vi bare «for livet»?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

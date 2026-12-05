@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "First letter, second paragraph",
+      "severity": "major",
+      "source_quote": "We have had some of the articles translated into the language of the Basotho people.",
+      "suggested_fix": "Replace with: \"כמה מן המאמרים תורגמו לשפתם של בני הבסותו.\"",
+      "translation_quote": "תרגמנו כמה מן המאמרים לשפתם של בני הבסותו."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

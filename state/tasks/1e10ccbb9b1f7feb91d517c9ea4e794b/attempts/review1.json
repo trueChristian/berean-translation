@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, 단락 2\",\"severity\":\"major\",\"source_quote\":\"Many went overseas as missionaries, never to be seen again.\",\"suggested_fix\":\"“많은 이들이 선교사로 해외에 나가 다시는 소식이 들리지 않았습니다.”처럼 ‘다시는 볼 수 없었다’는 뜻을 살려 주세요.\",\"translation_quote\":\"많은 이들이 선교사로 해외에 나가 다시는 돌아오지 않았습니다.\"},{\"location\":\"HTML, 단락 4\",\"severity\":\"major\",\"source_quote\":\"They have a natural instinct to conquer the world.\",\"suggested_fix\":\"“세상을 정복하려는 타고난 본능이 있습니다.”처럼 번역해 주세요.\",\"translation_quote\":\"세상을 정복하려는 타고난 본능이 있습니다.\"},{\"location\":\"HTML, 단락 11\",\"severity\":\"major\",\"source_quote\":\"By 20, he became the heavyweight champion of the world, knocking out all 19 men he faced—12 in the first round.\",\"suggested_fix\":\"“20세에 세계 헤비급 챔피언이 되었고”로 고쳐 주세요.\",\"translation_quote\":\"20세가 되기 전에 세계 헤비급 챔피언이 되었고\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1156,
+    "content_evidence_truncated": false,
+    "content_sha256": "9227df0d50a64175afaff0fb69ec76ddc30ca0c73f63bd7a84c5f83a46e85a89",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 281,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6751,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5648,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7032
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

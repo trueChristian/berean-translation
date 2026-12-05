@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문, 비밀번호를 입력하는 장면",
+      "severity": "major",
+      "source_quote": "The phone didn’t open up. It was locked with a password.",
+      "suggested_fix": "그는 버튼을 몇 개 눌렀습니다. 휴대전화의 잠금이 풀리지 않았습니다. 비밀번호로 잠겨 있었습니다.",
+      "translation_quote": "휴대전화는 켜지지 않았습니다. 비밀번호로 잠겨 있었습니다."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

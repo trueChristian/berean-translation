@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 7, kutipan Kolose 4:5\",\"severity\":\"minor\",\"source_quote\":\"“Walk in wisdom toward them that are without, redeeming the time.”\",\"suggested_fix\":\"“Hiduplah dengan bijaksana terhadap orang-orang di luar jemaat, pergunakanlah waktu yang ada.”\",\"translation_quote\":\"“Hiduplah dengan bijaksana terhadap orang-orang luar, pergunakanlah waktu yang ada.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 445,
+    "content_evidence_truncated": false,
+    "content_sha256": "d9062cf91763db5c890324ebd80ada3600aeb3b1c4e1f1ac689aa4939cbd2116",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 473,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 346,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2826,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1723,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3299
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

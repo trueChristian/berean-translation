@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "27f1f25f-8b4b-40af-a57b-63c3481bdf14",
+    "response_id": "chatcmpl-ErNThgLIg1G7Bb2ito3cOXKvQLqun",
+    "usage": {
+      "completion_tokens": 784,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 631,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7277,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6174,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8061
+    }
+  },
+  "received_at": "2026-12-05T04:53:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Uit zorg voor zijn kudde…”",
+        "severity": "minor",
+        "source_quote": "It was this loving pastor’s concern for his flock that motivated him to gather with some of his followers and co-pastors",
+        "suggested_fix": "De zorg van deze liefdevolle herder voor zijn kudde bracht hem ertoe om met enkele van zijn volgelingen en medeherders bijeen te komen",
+        "translation_quote": "Uit zorg voor zijn kudde, zoals een liefdevolle herder die voelt, kwam hij met enkele volgelingen en medeherders bijeen"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

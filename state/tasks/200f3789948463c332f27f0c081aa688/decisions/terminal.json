@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "HTML, párrafo 2",
+      "severity": "minor",
+      "source_quote": "Edith was not someone who ever had anything nice happen to her – at least that I had heard her admit to anyone else in the human race.",
+      "suggested_fix": "«Edith no era alguien a quien alguna vez le hubiera ocurrido algo agradable, al menos no que yo la hubiera oído admitir ante nadie más.»",
+      "translation_quote": "Edith no era alguien a quien alguna vez le hubiera ocurrido algo agradable, al menos que yo la hubiera oído admitir ante otra persona."
+    },
+    {
+      "location": "HTML, párrafo 6",
+      "severity": "minor",
+      "source_quote": "The winning word was chrysanthemum – I can still spell it today!",
+      "suggested_fix": "«La palabra que tuve que deletrear para ganar fue “chrysanthemum”; ¡todavía sé deletrearla hoy!»",
+      "translation_quote": "La palabra ganadora era «chrysanthemum»; ¡todavía sé escribirla hoy!"
+    },
+    {
+      "location": "HTML, párrafo sobre el estudio de enfermeras de Harvard",
+      "severity": "minor",
+      "source_quote": "In the Harvard Nurses Trial, the most grateful people had 9% fewer deaths than the least grateful people.",
+      "suggested_fix": "«En el estudio de enfermeras de Harvard, las personas más agradecidas tuvieron un 9 % menos de muertes que las menos agradecidas.»",
+      "translation_quote": "En el estudio de enfermeras de Harvard, las personas más agradecidas tuvieron un 9 % menos de muertes que las menos agradecidas."
+    },
+    {
+      "location": "HTML, párrafo sobre el materialismo y los cohetes Apollo",
+      "severity": "minor",
+      "source_quote": "an espresso machine with more knobs and buttons than the original Apollo rockets had in them.",
+      "suggested_fix": "«una máquina de espresso con más perillas y botones que los cohetes originales del programa Apolo.»",
+      "translation_quote": "una máquina de espresso con más perillas y botones que los cohetes originales del programa Apolo."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

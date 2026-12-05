@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "PG promises table, item 10 (Matthew 5:10)",
+      "severity": "minor",
+      "source_quote": "“Blessed are they which are persecuted for righteousness' sake”",
+      "suggested_fix": "استبدل «المطرودين» بـ«المضطهدين» لنقل معنى الاضطهاد الوارد في النص.",
+      "translation_quote": "«طوبى للمطرودين من أجل البر»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

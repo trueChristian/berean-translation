@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1f83ca06-d9f7-464c-9783-bc3fb86c486e",
+    "response_id": "chatcmpl-ErNU3laXvMowVB8iH7zGervplv9P2",
+    "usage": {
+      "completion_tokens": 150,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6035,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4932,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6185
+    }
+  },
+  "received_at": "2026-12-05T04:53:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, deuxième paragraphe sur les commérages",
+        "severity": "major",
+        "source_quote": "“There is a way to testify of God’s saving power without gossiping.”",
+        "suggested_fix": "Remplacer « Il existe une manière de témoigner de la puissance salvatrice de Dieu sans faire de commérages » par « Il existe une manière de témoigner de la puissance salvatrice de Dieu sans commérer » ou « sans colporter de ragots ».",
+        "translation_quote": "« Il existe une manière de témoigner de la puissance salvatrice de Dieu sans faire de commérages. »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

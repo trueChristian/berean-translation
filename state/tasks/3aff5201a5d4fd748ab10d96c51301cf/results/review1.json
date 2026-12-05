@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f096afae-7f29-4340-bac7-2dca2cb54c3b",
+    "response_id": "chatcmpl-ErNUSQNX1IE2ppJ70sJpzSsjyI6Tf",
+    "usage": {
+      "completion_tokens": 814,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 681,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6504,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5401,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7318
+    }
+  },
+  "received_at": "2026-12-05T04:53:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "मन के दीन लोगों के माँगने और प्रार्थना करने वाला अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "“People who are aware of what they have find it difficult to ask”",
+        "suggested_fix": "“जो लोग जानते हैं कि उनके पास क्या-क्या है, उन्हें माँगना कठिन लगता है”",
+        "translation_quote": "“जो लोग अपनी संपत्ति के प्रति सचेत हैं, उन्हें माँगना कठिन लगता है”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

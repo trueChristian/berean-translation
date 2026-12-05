@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "فقرة 15، وصف غرق آنا",
+      "severity": "major",
+      "source_quote": "She watched helplessly as her child disappeared into the vortex.",
+      "suggested_fix": "وشاهدت ابنتها تختفي في الدوامة وهي عاجزة عن إنقاذها.",
+      "translation_quote": "وشاهدت ابنتها تختفي في الدوامة دون أن تستطيع فعل شيء."
+    },
+    {
+      "location": "البيت الرابع من كلمات الترنيمة",
+      "severity": "major",
+      "source_quote": "If Jordan above me shall roll,",
+      "suggested_fix": "وإن تدحرج الأردن فوقي،",
+      "translation_quote": "وإن فاض الأردن فوقي،"
+    },
+    {
+      "location": "البيت الخامس من كلمات الترنيمة",
+      "severity": "major",
+      "source_quote": "Blessed hope, blessed rest of my soul.",
+      "suggested_fix": "يا رجاء نفسي المبارك، يا راحتها المباركة.",
+      "translation_quote": "يا رجاء نفسي المبارك وراحتها المباركة."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

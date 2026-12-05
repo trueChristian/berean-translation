@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d5bbd530-513e-4709-b206-2a18ee9c6a43",
+    "response_id": "chatcmpl-ErNToHBeqFVoJtiABF2V9YtCwmoRQ",
+    "usage": {
+      "completion_tokens": 711,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 576,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7154,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6051,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7865
+    }
+  },
+  "received_at": "2026-12-05T04:53:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section « Nous ne pouvons donner ce que nous n’avons pas », paragraphe 1",
+        "severity": "minor",
+        "source_quote": "He gives us the healing words and the burden to pray.",
+        "suggested_fix": "Remplacer « le désir de prier » par « le fardeau de prier » pour conserver l’idée d’une préoccupation qui pousse à intercéder.",
+        "translation_quote": "Il nous donne des paroles qui guérissent et le désir de prier."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

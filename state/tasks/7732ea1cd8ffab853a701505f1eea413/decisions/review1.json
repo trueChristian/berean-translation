@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 2 (Elijah’s quoted answer)",
+      "severity": "major",
+      "source_quote": "“I have been very jealous for the Lord God of hosts”",
+      "suggested_fix": "Replace «Έχω ζηλέψει πολύ για τον Κύριο» with «Έχω μεγάλο ζήλο για τον Κύριο, τον Θεό των δυνάμεων» so the line conveys Elijah’s zeal for God rather than envy.",
+      "translation_quote": "«Έχω ζηλέψει πολύ για τον Κύριο, τον Θεό των δυνάμεων»"
+    },
+    {
+      "location": "HTML, paragraph 4",
+      "severity": "minor",
+      "source_quote": "“burn the dross from your gold”",
+      "suggested_fix": "Replace «να κάψει τις σκουριές από το χρυσάφι σου» with «να κάψει τις ακαθαρσίες από το χρυσάφι σου» to preserve the image of refining gold by burning away impurities.",
+      "translation_quote": "«να κάψει τις σκουριές από το χρυσάφι σου»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

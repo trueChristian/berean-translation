@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 2\",\"severity\":\"major\",\"source_quote\":\"“But not only must I pray—pray in the family, in the social circle, in the walks of business, winging my thoughts in aspirations to the heaven—but I must also pray in secret.”\",\"suggested_fix\":\"Replace “Lakini si lazima nisali tu—nisali katika familia, katika mikusanyiko ya kijamii, katika shughuli za kibiashara, nikiielekeza mioyo yangu mbinguni kwa matamanio—bali lazima pia nisali” with “Lakini lazima nisali—katika familia, katika mikusanyiko ya kijamii, katika shughuli za kibiashara, nikielekeza mawazo yangu mbinguni kwa shauku—na pia lazima nisali” to preserve that prayer in those settings is required, as is secret prayer.\",\"translation_quote\":\"“Lakini si lazima nisali tu—nisali katika familia, katika mikusanyiko ya kijamii, katika shughuli za kibiashara, nikiielekeza mioyo yangu mbinguni kwa matamanio—bali lazima pia nisali”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1007,
+    "content_evidence_truncated": false,
+    "content_sha256": "de2c214e0d3583a4ddb1d6c1b9f79d3e854d7ebdab5a21e1cca54fcc44748605",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1034,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 756,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5645,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4542,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6679
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

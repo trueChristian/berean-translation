@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -28,10 +27,73 @@
         },
         "total_tokens": 11678
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 518,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12032,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10929,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12550
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Introduzione, paragrafo 1",
+      "severity": "major",
+      "source_quote": "“One of the best ever” seemed to be the opinion of many of the students, myself included.",
+      "suggested_fix": "«Una delle migliori di sempre» sembrava essere l’opinione di molti studenti, me compreso.",
+      "translation_quote": "«Una delle migliori di sempre»: questa sembrava essere l’opinione di molti studenti, me compreso."
+    },
+    {
+      "location": "DEAN TAYLOR, Santità, citazione di Zaccaria 14:20-21",
+      "severity": "major",
+      "source_quote": "HOLINESS UNTO THE LORD",
+      "suggested_fix": "«SANTITÀ AL SIGNORE»",
+      "translation_quote": "SANTO AL SIGNORE"
+    },
+    {
+      "location": "DENNY KENASTON, Virtù—“Fierce Loyalty”, citazione di Filippesi 3:7-8",
+      "severity": "major",
+      "source_quote": "those I counted loss for Christ",
+      "suggested_fix": "«le ho considerate una perdita a causa di Cristo»",
+      "translation_quote": "«l’ho considerato una perdita a causa di Cristo»"
+    },
+    {
+      "location": "DENNY KENASTON, Virtù—“Fierce Loyalty”, citazione di Filippesi 3:7-8",
+      "severity": "major",
+      "source_quote": "I have suffered the loss of all things, and do count them but dung",
+      "suggested_fix": "«ho subito la perdita di ogni cosa e considero tutto come spazzatura»",
+      "translation_quote": "«ho rinunciato a tutto e considero queste cose come rifiuti»"
+    },
+    {
+      "location": "DENNY KENASTON, Ricompensa finale, citazione di Matteo 25:21",
+      "severity": "major",
+      "source_quote": "“Well done, thou good and faithful servant”",
+      "suggested_fix": "«Ben fatto, servo buono e fedele»",
+      "translation_quote": "«Va bene, servo buono e fedele»"
+    },
+    {
+      "location": "JOHN D. MARTIN, Gioia, paragrafo 1",
+      "severity": "major",
+      "source_quote": "If we have joy in the middle of deep sorrow, we know that it is true joy",
+      "suggested_fix": "Se proviamo gioia nel mezzo di un profondo dolore, sappiamo che è vera gioia.",
+      "translation_quote": "Se proviamo gioia nel mezzo di un dolore profondo, sappiamo che è vera gioia"
+    }
+  ],
   "id": "2885b87e2ab849a5c5b38bbf32635beb",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "ita",
@@ -120,11 +182,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e8b530373f8abefd4cef660e23cb0c6a225ad41200a27a6606c8425e069b71f5.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +202,7 @@
     "total_reserved_usd": 0.091824,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "8f866c2ea8cfd79b5cb510d43ce201f06e473914308a88859653bf9b64f60149",
   "translation_model_actual": "gpt-6-luna"

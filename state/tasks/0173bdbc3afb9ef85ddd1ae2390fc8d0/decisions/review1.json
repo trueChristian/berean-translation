@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, primo paragrafo",
+      "severity": "major",
+      "source_quote": "“face prosecution by the emperor”",
+      "suggested_fix": "Sostituire «pena la persecuzione da parte dell’imperatore» con «pena un procedimento giudiziario da parte dell’imperatore» o «pena essere perseguitati dall’imperatore», secondo il senso di prosecution nel contesto.",
+      "translation_quote": "“pena la persecuzione da parte dell’imperatore”"
+    },
+    {
+      "location": "HTML, paragrafo sul dibattito e il battesimo dei neonati",
+      "severity": "major",
+      "source_quote": "“Zwingli ... brought things to a head by demanding that they bring their babies who had been born during this time and have them baptized or stand before the council for a public debate.”",
+      "suggested_fix": "Rendere esplicito che Zwingli chiese loro di far battezzare i bambini nati in quel periodo oppure di presentarsi davanti al consiglio per il dibattito, per esempio: «Zwingli portò la situazione al punto di rottura chiedendo loro di far battezzare i bambini nati in quel periodo, oppure di presentarsi davanti al consiglio per un dibattito pubblico».",
+      "translation_quote": "“chiedendo loro di presentare i bambini nati in quel periodo e farli battezzare, oppure di comparire davanti al consiglio per un dibattito pubblico”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

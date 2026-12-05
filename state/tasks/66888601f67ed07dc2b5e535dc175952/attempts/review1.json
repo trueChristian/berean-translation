@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 7\",\"severity\":\"major\",\"source_quote\":\"Joe and Liz both responded to God’s personal call in each of their hearts\",\"suggested_fix\":\"Joe og Liz svarte begge på Guds personlige kall i hver sine hjerter\",\"translation_quote\":\"både Joe og Liz svarte på Guds personlige kall i hverandres hjerter\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 389,
+    "content_evidence_truncated": false,
+    "content_sha256": "652936d45fd20392eebf5f3b98abab1eebaabbabe6013496e1f5f69f8a372870",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 497,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 388,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3896,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2793,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4393
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

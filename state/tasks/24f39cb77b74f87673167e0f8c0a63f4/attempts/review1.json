@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Párrafo sobre el juicio contra Babilonia; cita de Isaías 47:2-3\",\"severity\":\"major\",\"source_quote\":\"“Thy nakedness shall be uncovered, yea, thy shame shall be seen: I will take vengeance, and I will not meet thee as a man.” (Is. 47:3) … “uncover thy locks, make bare the leg, uncover the thigh.” (Is. 47:2)\",\"suggested_fix\":\"Corrige las frases de la cita para conservar su sentido: «Tu desnudez será descubierta, y también se verá tu vergüenza; tomaré venganza y no me encontraré contigo como un hombre» y «descubre tus cabellos, deja al descubierto la pierna, descubre el muslo».\",\"translation_quote\":\"«Tu desnudez será descubierta, y también tu vergüenza será vista; tomaré venganza, y no tendré misericordia de nadie». (Is. 47:3) … «… descubre los cabellos, descalza las piernas, descubre los muslos». (Is. 47:2)\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 932,
+    "content_evidence_truncated": false,
+    "content_sha256": "80fe475a7ffd352142d3dad2069f788be1d1e789c8c1e9ba0bd895476d8b4e02",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 930,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 653,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12565,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11462,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13495
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

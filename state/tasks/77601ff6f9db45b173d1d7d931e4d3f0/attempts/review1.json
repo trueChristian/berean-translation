@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning „קיילב לא התחשק לו לשחק”\",\"severity\":\"minor\",\"source_quote\":\"Caleb didn’t feel like playing\",\"suggested_fix\":\"„לקיילב לא התחשק לשחק”\",\"translation_quote\":\"קיילב לא התחשק לו לשחק\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 346,
+    "content_evidence_truncated": false,
+    "content_sha256": "02d963cee95205b62b20522aa0c310f2b078b962b38ccfe2e8b584d04821d5a7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 609,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4223,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3120,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4832
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

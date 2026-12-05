@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"He starts by giving the story of how he had an affinity to airplanes ever since he was a little boy.\",\"suggested_fix\":\"Anaanza kwa kusimulia jinsi alivyopenda sana ndege tangu akiwa mvulana mdogo.\",\"translation_quote\":\"Anza kwa kusimulia jinsi alivyopenda sana ndege tangu akiwa mvulana mdogo.\"},{\"location\":\"HTML, paragraph beginning “Mimi hufanya kazi katika sekta ya chakula”\",\"severity\":\"minor\",\"source_quote\":\"before he got convictions otherwise\",\"suggested_fix\":\"kabla hajapata msimamo wa dhamiri ulio tofauti …\",\"translation_quote\":\"kabla hajapata conviction vinginevyo …\"},{\"location\":\"HTML, heading “Watoto wa ufalme,” first paragraph\",\"severity\":\"minor\",\"source_quote\":\"We are indeed—if we are born again—a member of the kingdom of God.\",\"suggested_fix\":\"Kwa kweli sisi ni—ikiwa tumezaliwa mara ya pili—washiriki wa ufalme wa Mungu.\",\"translation_quote\":\"Kwa kweli sisi ni—ikiwa tumezaliwa mara ya pili—mwanachama wa ufalme wa Mungu.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1101,
+    "content_evidence_truncated": false,
+    "content_sha256": "dab6eb0e002784efef64465f014f0c28599a0c31776748cdbf1712d5fb77e8e9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 964,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 677,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16174,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15071,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17138
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

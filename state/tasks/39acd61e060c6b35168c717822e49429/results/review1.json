@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "92aa3084-2d3d-46ba-992b-896686ad741f",
+    "response_id": "chatcmpl-ErNU4555UH5HrQo360k3XTOyliiTB",
+    "usage": {
+      "completion_tokens": 710,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5807,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4704,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6517
+    }
+  },
+  "received_at": "2026-12-05T04:53:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph beginning “Our husband has perfect confidence”; Scripture reference at the end of the quotation",
+        "severity": "major",
+        "source_quote": "“She will do him good . . . ALL the days of her life. . .She looks well to the ways of her household, and eateth not the bread of idleness” (Proverbs13-16, 24, 27).",
+        "suggested_fix": "Correct the reference to preserve the printed verse numbers and ranges: “(Provérbios 13–16, 24, 27).”",
+        "translation_quote": "“Ela lhe fará bem . . . todos os dias da sua vida. . . Atenta ao andamento da casa, e não come o pão da preguiça” (Provérbios 31:12, 27)."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Satan paragraph\",\"severity\":\"major\",\"source_quote\":\"“the devil wants to steal, kill, and destroy. He wants to steal your purity, kill your character, and destroy” all godly relationships.\",\"suggested_fix\":\"“Die duiwel wil steel, doodmaak en verwoes. Hy wil jou suiwerheid steel, jou karakter vernietig en alle godvrugtige verhoudings verwoes.”\",\"translation_quote\":\"“Die duiwel wil steel, doodmaak en verwoes. Hy wil jou suiwerheid steel, jou karakter vernietig en” alle godvrugtige verhoudings verwoes.\"},{\"location\":\"Paragraph beginning “Be transparent”\",\"severity\":\"major\",\"source_quote\":\"“Those hidden things can be sent before to judgment, and a guilt-free life can be a reality today.”\",\"suggested_fix\":\"“Daardie verborge dinge kan vooraf voor die oordeel gebring word, en ’n skuldvrye lewe kan vandag reeds werklikheid wees.”\",\"translation_quote\":\"“Daardie verborge dinge kan vooraf vir die oordeel gebring word, en ’n skuldvrye lewe kan vandag reeds werklikheid wees.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1089,
+    "content_evidence_truncated": false,
+    "content_sha256": "0b5b4d344322bc076d000e5d9b98eb224b7a23d237c8ced3e2fadcc6da48bfa6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 275,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9019,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7916,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9294
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "85425fb3-14ec-467f-8537-789e7fedb315",
+    "response_id": "chatcmpl-ErNThL8qboYegN1hLzKe1lELAExau",
+    "usage": {
+      "completion_tokens": 758,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 507,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2395,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1292,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3153
+    }
+  },
+  "received_at": "2026-12-05T04:53:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3",
+        "severity": "major",
+        "source_quote": "“made Himself of no reputation”",
+        "suggested_fix": "Replace „חסר שם” with „חסר מוניטין” to convey that he made himself of no reputation, not that he became nameless.",
+        "translation_quote": "„והפך את עצמו לחסר שם”"
+      },
+      {
+        "location": "Paragraph 3",
+        "severity": "major",
+        "source_quote": "“So that He in us might be all that He allowed the Father to be in Him—everything; without Whom He could do nothing.”",
+        "suggested_fix": "Replace „וכך, באמצעותנו, הוא יהיה כל מה שאפשר לאב להיות בו — הכול; ובלעדיו לא היה יכול לעשות דבר” with „כדי שהוא, בתוכנו, יהיה כל מה שאִפשר לאב להיות בו — הכול; בלעדיו הוא לא יכול היה לעשות דבר.”",
+        "translation_quote": "„וכך, באמצעותנו, הוא יהיה כל מה שאפשר לאב להיות בו — הכול; ובלעדיו לא היה יכול לעשות דבר.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

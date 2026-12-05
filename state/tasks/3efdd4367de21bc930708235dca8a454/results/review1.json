@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7c44a378-13a0-42b8-aec2-20c7b2cc6149",
+    "response_id": "chatcmpl-ErNUCwFliMoStjvi1qpXz6dhI12Gp",
+    "usage": {
+      "completion_tokens": 926,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 626,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4833,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3730,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5759
+    }
+  },
+  "received_at": "2026-12-05T04:53:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Quoted letter, first paragraph",
+        "severity": "major",
+        "source_quote": "“ministering to criminals in prison is encouraging them in their crimes”",
+        "suggested_fix": "Replace with: “dat pastorale zorg verlenen aan criminelen in de gevangenis hen aanmoedigt tot hun misdaden”",
+        "translation_quote": "“criminelen in de gevangenis pastorale zorg bieden hen aanmoedigt tot hun misdaden”"
+      },
+      {
+        "location": "Engine-starter analogy",
+        "severity": "major",
+        "source_quote": "“what if you take the starter by itself and call it the engine?”",
+        "suggested_fix": "Replace with: “Maar wat als je de startmotor op zichzelf neemt en die de motor noemt?”",
+        "translation_quote": "“Maar wat als je de startmotor eruit haalt en die de motor noemt?”"
+      },
+      {
+        "location": "Paragraph beginning “Voor zover ik me kan herinneren”",
+        "severity": "major",
+        "source_quote": "“at worst a total perversion and ‘another gospel.’”",
+        "suggested_fix": "Replace “een totale verdorvenheid” with “een totale verdraaiing” (or another Dutch rendering that conveys a complete perversion of the message).",
+        "translation_quote": "“in het slechtste geval een totale verdorvenheid en ‘een ander evangelie’”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "PG promises table, item 2, 1 Corinthians 1:26–29",
+      "severity": "major",
+      "source_quote": "“For ye see your calling, brethren, how that not many wise men after the flesh, not many mighty, not many noble, are called”",
+      "suggested_fix": "Revise the opening to preserve the reference to God’s calling, for example: «Βλέπετε, αδελφοί, την κλήση σας: δεν κλήθηκαν πολλοί σοφοί κατά τα ανθρώπινα κριτήρια, ούτε πολλοί δυνατοί, ούτε πολλοί ευγενικής καταγωγής.»",
+      "translation_quote": "«Βλέπετε, αδελφοί, την κλήση σας: δεν είναι πολλοί ανάμεσά σας σοφοί κατά τα ανθρώπινα κριτήρια, ούτε πολλοί δυνατοί, ούτε πολλοί ευγενικής καταγωγής.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

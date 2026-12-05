@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"summer’s fullness bears fruit in glorious autumn\",\"suggested_fix\":\"والصيف بوفرة خيراته يثمر في خريف مجيد\",\"translation_quote\":\"ويمتلئ الصيف بالثمار التي تثمر في خريف مجيد\"},{\"location\":\"HTML paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"pass on to their eternal reward\",\"suggested_fix\":\"ويرحل أصدقاء وأفراد من العائلة عرفناهم طويلًا إلى ثوابهم الأبدي\",\"translation_quote\":\"ويرحل أصدقاء وأفراد من العائلة عرفناهم طويلًا إلى جزائهم الأبدي\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 748,
+    "content_evidence_truncated": false,
+    "content_sha256": "3804ceb4ab3b9123e32f56614b58cabb94180c5e3f6865f06498145d343c7c9f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 578,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 415,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2885,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1782,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3463
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

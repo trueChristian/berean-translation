@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 11930
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 550,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 356,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12284,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11181,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12834
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "의심하는 종의 KSP 방정식 > SW: 강점과 약점",
+      "severity": "major",
+      "source_quote": "In order to obtain their net value, he simply subtracts the total value of his weaknesses from the total value of his strengths.",
+      "suggested_fix": "순값을 구하려면 강점의 총합에서 약점의 총합을 빼면 됩니다.",
+      "translation_quote": "순수한 값을 구하기 위해 약점의 총합에서 강점의 총합을 빼면 됩니다."
+    },
+    {
+      "location": "골리앗의 SW 도표 > 약점",
+      "severity": "minor",
+      "source_quote": "Serving the wrong kingdom",
+      "suggested_fix": "잘못된 왕국을 섬김",
+      "translation_quote": "잘못된 나라를 섬김"
+    }
+  ],
   "id": "3d00fd5a0f0d8605476c48faaa08ff51",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "kor",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/50ef6787f736045c0acc39db6522b9e5885efbdf3a02011a5e44c542e44ec4c1.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.09118,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "350856db21009862fda4a64769d668c4a645ccdd33fa6478aa26050e3f899982",
   "translation_model_actual": "gpt-6-luna"

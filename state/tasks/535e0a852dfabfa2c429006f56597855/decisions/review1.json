@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "자연의 아름다움을 감상하며 시간 보내기 단락",
+      "severity": "major",
+      "source_quote": "It’s cold (45 degrees or colder in the morning).",
+      "suggested_fix": "“날씨는 춥다(아침에는 45도 이하로 내려간다).”처럼 온도 수치와 단위를 원문대로 옮기십시오.",
+      "translation_quote": "날씨는 춥다(아침에는 화씨 45도, 혹은 그보다 더 춥다)."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

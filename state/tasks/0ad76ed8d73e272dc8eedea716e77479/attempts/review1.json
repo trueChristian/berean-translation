@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Sección «Santidad», cita de Romanos 12:1\",\"severity\":\"major\",\"source_quote\":\"“which is your reasonable service”\",\"suggested_fix\":\"Añadir al final de la cita, antes de la referencia, una traducción de esta cláusula, por ejemplo: «que es su culto racional»; conservar la etiqueta de referencia «(Romanos 12:1)».\",\"translation_quote\":\"La cita termina con «santo y agradable a Dios» y no incluye el sentido de “which is your reasonable service”. \"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 543,
+    "content_evidence_truncated": false,
+    "content_sha256": "de29a72fa8cdbdae9f81f83b44a92e7bde280ba4355a1517de635a8b86355709",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 826,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 674,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11459,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10356,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12285
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

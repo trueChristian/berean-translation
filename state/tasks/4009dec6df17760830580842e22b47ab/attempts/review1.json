@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragrafo 3\",\"severity\":\"major\",\"source_quote\":\"We are humbled as we view the magnitude of how far and wide the gospel has been spread for the Kingdom.\",\"suggested_fix\":\"Siamo profondamente grati e umili nel constatare quanto lontano e in quanti luoghi si sia diffuso il Vangelo per il Regno.\",\"translation_quote\":\"Siamo umiliati nel vedere quanto lontano e in quanti luoghi si sia diffuso il Vangelo per il Regno.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 495,
+    "content_evidence_truncated": false,
+    "content_sha256": "fba7a4ca2557819cdf8dd32edf26cb76f3382267860e27e50837a709828da9c3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 596,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 456,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3715,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2612,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4311
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

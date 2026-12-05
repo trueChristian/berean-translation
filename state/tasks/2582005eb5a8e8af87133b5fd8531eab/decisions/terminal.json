@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «ويبدو أن رسم هذا الخط الفاصل»",
+      "severity": "minor",
+      "source_quote": "“it freed them from restraint”",
+      "suggested_fix": "استبدل «قد حررهما من القيود» بـ «قد حررهم من القيود» ليتضح أن المقصود أفراد الجماعة.",
+      "translation_quote": "«قد حررهما من القيود»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

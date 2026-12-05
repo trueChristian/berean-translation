@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d3963473-e7ad-4752-9f3a-28aa899ba9da",
+    "response_id": "chatcmpl-ErNULxIM4vwm2UTDpsF0lbxo43AQZ",
+    "usage": {
+      "completion_tokens": 950,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 688,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6166,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5063,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7116
+    }
+  },
+  "received_at": "2026-12-05T04:53:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Vilken försmak av himlen…”",
+        "severity": "major",
+        "source_quote": "“God wants us to know that He also lives with the person who has a lowly spirit.”",
+        "suggested_fix": "Ändra ”hos den som har en lågmäld ande” till ”hos den som har en ödmjuk ande” för att bevara betydelsen av ”lowly spirit”.",
+        "translation_quote": "“Gud vill att vi ska veta att han också bor hos den som har en lågmäld ande.”"
+      },
+      {
+        "location": "HTML, paragraph beginning “Jesus berättade en historia…”; Luke 18:13 quotation",
+        "severity": "major",
+        "source_quote": "“…God be merciful to me a sinner –Luk 18:13.”",
+        "suggested_fix": "Ändra citatet till exempelvis ”…Gud, förbarma dig över mig, som är en syndare –Luk 18:13.”",
+        "translation_quote": "“…Gud, förbarma dig över mig, syndare –Luk 18:13.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

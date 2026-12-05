@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Scripture quotations: Matthew 5:3; Isaiah 57:15; Luke 18:11, 13; Galatians 6:14\",\"severity\":\"minor\",\"source_quote\":\"“Blessed are the poor in spirit”; “to revive the spirit of the humble”; “God be merciful to me a sinner”\",\"suggested_fix\":\"Render the quoted passages in contemporary Modern Greek while preserving their printed meaning and the references; for example, use «Μακάριοι οι φτωχοί στο πνεύμα» and «Θεέ, δείξε έλεος σε μένα τον αμαρτωλό».\",\"translation_quote\":\"«Μακάριοι οι πτωχοί τω πνεύματι»; «διά να αναζωογονώ το πνεύμα των ταπεινών»; «Θεέ, ιλάσθητί μοι τω αμαρτωλώ»\"},{\"location\":\"Paragraph beginning «Προσέξατε ότι ο Ιησούς…»\",\"severity\":\"minor\",\"source_quote\":\"“all the other Beatitudes”\",\"suggested_fix\":\"Change «όλες οι άλλες Μακαρισμοί» to «όλοι οι άλλοι Μακαρισμοί» or «όλες οι άλλες μακαριότητες».\",\"translation_quote\":\"«όλες οι άλλες Μακαρισμοί»\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 1229,
+    "content_evidence_truncated": false,
+    "content_sha256": "551253d4efe300b625b852a7b8751318a22c7d328d3e39d15b338295e60e602d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1273,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 939,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7151,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6048,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8424
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

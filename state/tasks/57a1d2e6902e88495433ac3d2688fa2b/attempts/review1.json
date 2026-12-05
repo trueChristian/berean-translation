@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, पहला उद्धरणात्मक अनुच्छेद\",\"severity\":\"major\",\"source_quote\":\"“My soul, be on thy guard …”\",\"suggested_fix\":\"“हे मेरे मन, अपनी रक्षा में सावधान रह …” जैसे अर्थ में ‘अपनी रक्षा/चौकसी’ का भाव स्पष्ट करें।\",\"translation_quote\":\"“हे मेरे मन, सावधान रह …”\"},{\"location\":\"HTML, खरीदारी वाला अनुच्छेद\",\"severity\":\"major\",\"source_quote\":\"“thing-hungry”\",\"suggested_fix\":\"“चीज़ें पाने का लालची” या “वस्तुओं का लोभी” लिखें, ताकि भौतिक वस्तुओं की लालसा का अर्थ स्पष्ट हो।\",\"translation_quote\":\"“चीज़ों का लालच करना”\"},{\"location\":\"HTML, पति की खेती का वर्णन\",\"severity\":\"major\",\"source_quote\":\"“serving tailgate suppers with a smile”\",\"suggested_fix\":\"ट्रक के पिछले हिस्से/टेलगेट पर भोजन परोसने के बजाय खेत में काम कर रहे लोगों को मुस्कराकर रात का खाना परोसने का अर्थ दें।\",\"translation_quote\":\"“मुस्कराते हुए ट्रक के पिछले हिस्से पर रात का भोजन परोसकर”\"},{\"location\":\"HTML, पति की मंडली में अगुआई वाला अनुच्छेद\",\"severity\":\"major\",\"source_quote\":\"“working out God’s design for our family to be hospitable”\",\"suggested_fix\":\"“हमारे परिवार को अतिथि-सत्कार करने वाला बनाने की परमेश्वर की योजना को पूरा करने के हिस्से के रूप में” लिखें।\",\"translation_quote\":\"“अपने परिवार के लिए परमेश्वर की मेहमाननवाज़ी की योजना को पूरा करने के हिस्से के रूप में”\"},{\"location\":\"HTML, कविता की पहली पद्य-पंक्ति\",\"severity\":\"major\",\"source_quote\":\"“The battle ne’er give o’er.”\",\"suggested_fix\":\"“युद्ध कभी मत छोड़ो/समाप्त मत करो” का अर्थ दें।\",\"translation_quote\":\"“इस युद्ध को कभी समाप्त न होने दो।”\"},{\"location\":\"HTML, बेटियों को संबोधित अनुच्छेद\",\"severity\":\"major\",\"source_quote\":\"“with roots going deep into the soil of His Word”\",\"suggested_fix\":\"“उसके वचन की मिट्टी में तुम्हारी जड़ें गहरी उतरें” के बजाय “उसके वचन में तुम्हारी जड़ें गहरी हों” लिखें, ताकि ‘वचन’ को मिट्टी न कहा जाए।\",\"translation_quote\":\"“उसकी वाणी की मिट्टी में तुम्हारी जड़ें गहरी उतरें”\"}],\"findings_complete\":true,\"passed\":false,\"score\":84}",
+    "content_bytes": 3645,
+    "content_evidence_truncated": false,
+    "content_sha256": "45919642e389e65a4d573edfc75da5c48f07d5384906c8f853f6ca7f7e65a615",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 573,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6472,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5369,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7045
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning «¡Aaaay, una gatita!»\",\"severity\":\"minor\",\"source_quote\":\"“Ooooh, a kitten!” Abbie breathed.\",\"suggested_fix\":\"—¡Oh, una gatita! —dijo Abbie con entusiasmo.\",\"translation_quote\":\"—¡Aaaay, una gatita! —exclamó Abbie sin aliento.\"},{\"location\":\"HTML, paragraph beginning «Abbie apartó con el hombro»\",\"severity\":\"minor\",\"source_quote\":\"“Do you own the mama cat?”\",\"suggested_fix\":\"¿La gata mamá es tuya?\",\"translation_quote\":\"¿La gata mamá es tuya?\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 581,
+    "content_evidence_truncated": false,
+    "content_sha256": "b9e3e8caaf504fe1169eec24397f918f792bd6d2d86b28dc4d92bec8f1863a85",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 756,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 579,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3961,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2858,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4717
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

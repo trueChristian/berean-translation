@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e160f813-8681-445e-8ad9-77b07bc6a26e",
+    "response_id": "chatcmpl-ErNUCT0SlbxDRFAh8IxpBeTFDeR3K",
+    "usage": {
+      "completion_tokens": 605,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2788,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1685,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3393
+    }
+  },
+  "received_at": "2026-12-05T04:53:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "minor",
+        "source_quote": "every reunion",
+        "suggested_fix": "Replace „jedem Klassentreffen“ with „jedem Wiedersehen“ or „jedem Treffen“ to preserve the source’s general meaning.",
+        "translation_quote": "jedem Klassentreffen"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

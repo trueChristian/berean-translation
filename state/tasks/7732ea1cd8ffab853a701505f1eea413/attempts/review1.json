@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 2 (Elijah’s quoted answer)\",\"severity\":\"major\",\"source_quote\":\"“I have been very jealous for the Lord God of hosts”\",\"suggested_fix\":\"Replace «Έχω ζηλέψει πολύ για τον Κύριο» with «Έχω μεγάλο ζήλο για τον Κύριο, τον Θεό των δυνάμεων» so the line conveys Elijah’s zeal for God rather than envy.\",\"translation_quote\":\"«Έχω ζηλέψει πολύ για τον Κύριο, τον Θεό των δυνάμεων»\"},{\"location\":\"HTML, paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"“burn the dross from your gold”\",\"suggested_fix\":\"Replace «να κάψει τις σκουριές από το χρυσάφι σου» with «να κάψει τις ακαθαρσίες από το χρυσάφι σου» to preserve the image of refining gold by burning away impurities.\",\"translation_quote\":\"«να κάψει τις σκουριές από το χρυσάφι σου»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1052,
+    "content_evidence_truncated": false,
+    "content_sha256": "50985357d95a79e19c8565eeba098e93292f41c6c0ac1d4685e6dc97d70e0ba4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 983,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 724,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3605,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2502,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4588
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

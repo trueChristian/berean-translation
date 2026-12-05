@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7c4f0a00-2df6-4356-8d77-2efe8e15e812",
+    "response_id": "chatcmpl-ErNTxltFUfcFIE8xTpkmbmaZH8p2H",
+    "usage": {
+      "completion_tokens": 648,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 491,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12047,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10944,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12695
+    }
+  },
+  "received_at": "2026-12-05T04:53:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Tabella SW di Saul, debolezza",
+        "severity": "minor",
+        "source_quote": "Doubtful",
+        "suggested_fix": "Pieno di dubbi",
+        "translation_quote": "Perplesso"
+      },
+      {
+        "location": "Testo alternativo dell’immagine",
+        "severity": "minor",
+        "source_quote": "God’s measuring stick of faithfulness",
+        "suggested_fix": "Il criterio di Dio, fondato sulla fedeltà, a confronto con i criteri umani del successo e del confronto",
+        "translation_quote": "Il criterio di misura della fedeltà di Dio a confronto con i criteri di misura umani del successo e del confronto"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

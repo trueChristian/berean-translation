@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Bildtext till porträttet av Phillip William Otterbein",
+      "severity": "minor",
+      "source_quote": "“He was a large-framed man, well refined and highly educated”",
+      "suggested_fix": "Överväg ”Han var storväxt, kultiverad och högutbildad” för att återge ”well refined” som en beskrivning av hans förfining snarare än hans yttre skötsel.",
+      "translation_quote": "“Han var storväxt, välvårdad och högutbildad”"
+    },
+    {
+      "location": "Stycket som börjar ”År 1755 upplevde Otterbein”",
+      "severity": "minor",
+      "source_quote": "“highly-educated in the faith”",
+      "suggested_fix": "Överväg ”välutbildad i tron” i stället för ”gedigen teologisk utbildning”, som snävar in utbildningen till teologi.",
+      "translation_quote": "“fått en gedigen teologisk utbildning”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

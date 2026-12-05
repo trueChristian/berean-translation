@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Мой муж измучен…»",
+      "severity": "minor",
+      "source_quote": "to “heap on coals of fire” by giving the angry army officer",
+      "suggested_fix": "Replace «собирать горящие угли на голову» with the more idiomatic «возложить горящие угли на голову разгневанному армейскому офицеру».",
+      "translation_quote": "чтобы «собирать горящие угли на голову» разгневанному армейскому офицеру"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

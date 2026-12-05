@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "310b562c-085a-419f-b30f-e1bec450f11c",
+    "response_id": "chatcmpl-ErNUDe3mUqR2H1RNfOwBRie4vdVve",
+    "usage": {
+      "completion_tokens": 553,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 460,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3556,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2453,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4109
+    }
+  },
+  "received_at": "2026-12-05T04:53:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "अंतिम अनुच्छेद",
+        "severity": "major",
+        "source_quote": "Let God liberate self",
+        "suggested_fix": "परमेश्वर को आपको आत्म-केंद्रितता से मुक्त करने दें",
+        "translation_quote": "परमेश्वर को आत्म-केंद्रितता से मुक्त करने दें"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

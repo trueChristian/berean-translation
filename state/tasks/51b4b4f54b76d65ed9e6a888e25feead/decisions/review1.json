@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Isaiah 47:2 quotation",
+      "severity": "major",
+      "source_quote": "“...uncover thy locks, make bare the leg, uncover the thigh.”",
+      "suggested_fix": "Replace the quoted wording with a faithful Bokmål rendering of the source: «Løs håret, blott leggene og avdekk lårene.»",
+      "translation_quote": "«Løs håret, brett opp kjolen, blott leggene, gå gjennom elvene!»"
+    },
+    {
+      "location": "“Ja … Hva med mennene?” paragraph",
+      "severity": "major",
+      "source_quote": "“The concern for wearing a two-layer garment by the women was equally shared by the men in Bible days.”",
+      "suggested_fix": "Correct the sentence to say that men shared the concern about wearing a two-layer garment: «Også mennene i bibelsk tid delte bekymringen for å bruke et plagg med to lag.»",
+      "translation_quote": "«Også mennene i bibelsk tid var like opptatt av at kvinner skulle ha plagg med to lag.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

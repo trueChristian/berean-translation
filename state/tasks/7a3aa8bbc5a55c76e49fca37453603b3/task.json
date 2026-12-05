@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 6806
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 651,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7160,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6057,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7811
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Har du någon gång varit tillsammans…”",
+      "severity": "minor",
+      "source_quote": "you have this little (or big) left out feeling",
+      "suggested_fix": "…och du får en liten (eller stor) känsla av utanförskap.",
+      "translation_quote": "du får en känsla av att vara utanför, liten eller stor"
+    },
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "Building Up Relationships",
+      "suggested_fix": "Att bygga upp relationer",
+      "translation_quote": "Att bygga relationer"
+    }
+  ],
+  "finished_at": "2026-12-05T04:53:50+00:00",
   "id": "7a3aa8bbc5a55c76e49fca37453603b3",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "swe",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e003137b3b336baa846966dcd516163337b421ca6f6760c36c85cda23d982447.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.08917,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "3186106331d59a5f0271e8677490e153e1fe6ddc7290a148ed846dc4eaa5e16c",
   "translation_model_actual": "gpt-6-luna"

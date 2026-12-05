@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph under “Heiligheid,” quotation from 2 Corinthians 6:14–7:1",
+      "severity": "major",
+      "source_quote": "“what part hath he that believeth with an infidel?”",
+      "suggested_fix": "Replace “watter aandeel het die gelowige saam met die ongelowige?” with “watter deelgenootskap het die gelowige met die ongelowige?” or another rendering that preserves the source’s meaning of having a share with an unbeliever.",
+      "translation_quote": "“watter aandeel het die gelowige saam met die ongelowige?”"
+    },
+    {
+      "location": "HTML, paragraph under “Soldiers, Not ‘Casual Christians’”",
+      "severity": "major",
+      "source_quote": "“I tell my body what to do,” not, “I do whatever I feel like doing.”",
+      "suggested_fix": "Change “Ek doen net wat ek voel om te doen” to “Ek doen wat ek ook al voel om te doen” to preserve the source’s sense of acting according to whatever one feels like doing.",
+      "translation_quote": "“Ek sê vir my liggaam wat om te doen,” nie: “Ek doen net wat ek voel om te doen” nie."
+    },
+    {
+      "location": "HTML, paragraph under “Humility of Jesus,” immediately after the Philippians 2:5–11 quotation",
+      "severity": "major",
+      "source_quote": "“condemned by the very beings He created and forsaken by His Father because of our sins.”",
+      "suggested_fix": "Replace “deur sy Vader verlaat weens ons sondes” with “deur sy Vader verlaat omdat Hy ons sondes gedra het” or wording that makes clear the Father forsook Jesus because of our sins.",
+      "translation_quote": "“deur sy Vader verlaat weens ons sondes.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

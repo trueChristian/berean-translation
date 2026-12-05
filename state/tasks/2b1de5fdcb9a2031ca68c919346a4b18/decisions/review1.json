@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Hvorfor trenger vi en pause fra barna våre?»",
+      "severity": "major",
+      "source_quote": "Or are we just “pro-life”?",
+      "suggested_fix": "Or are we bare «mot abort»?",
+      "translation_quote": "Eller er vi bare «for livet»?"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

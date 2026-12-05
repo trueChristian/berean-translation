@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 9, Scripture reference",
+      "severity": "major",
+      "source_quote": "“She will do him good . . . ALL the days of her life. . .She looks well to the ways of her household, and eateth not the bread of idleness” (Proverbs13-16, 24, 27).",
+      "suggested_fix": "«Ella le dará bien... TODOS los días de su vida... Considera los caminos de su casa, y no come el pan de balde» (Proverbios 13-16, 24, 27).",
+      "translation_quote": "«Ella le dará bien... TODOS los días de su vida... Considera los caminos de su casa, y no come el pan de balde» (Proverbios 31:12-16, 24, 27)."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6d1bc9fa-f5be-4ad0-86be-2d5248ce12b9",
+    "response_id": "chatcmpl-ErNUbivJRpnLNHafOkYj1qSM1DzVi",
+    "usage": {
+      "completion_tokens": 808,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 703,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5551,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4448,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6359
+    }
+  },
+  "received_at": "2026-12-05T04:53:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 9",
+        "severity": "major",
+        "source_quote": "“and then, perhaps, the sanctuary”",
+        "suggested_fix": "Replace “המקדש” with “הכנסייה” or another context-appropriate term for a Christian place of worship.",
+        "translation_quote": "“ואולי גם המקדש”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 95
+  }
+}

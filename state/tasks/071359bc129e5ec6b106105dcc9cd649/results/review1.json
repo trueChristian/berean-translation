@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "23306860-f76b-444f-b75e-f8b5af9dc1a6",
+    "response_id": "chatcmpl-ErNTkSJFfKVJ9aslG51BvOHRmAMcY",
+    "usage": {
+      "completion_tokens": 1003,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 831,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13428,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12325,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14431
+    }
+  },
+  "received_at": "2026-12-05T04:53:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац «2. Назидает ли это?» — цитата Притч 31:6",
+        "severity": "major",
+        "source_quote": "“Give strong drink unto him that is ready to perish, and wine unto those that be of heavy hearts”",
+        "suggested_fix": "Заменить цитату на: <em>Дайте крепкого напитка погибающему и вина огорчённому душою — Притч 31:6.</em>",
+        "translation_quote": "<em>Дайте сикеру и вину огорчённому душою – Притч 31:6.</em>"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

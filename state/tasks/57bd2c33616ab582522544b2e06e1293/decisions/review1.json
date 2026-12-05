@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Anna skyndade upp på däck…”",
+      "severity": "major",
+      "source_quote": "“the three-mile-deep waters of the North Atlantic”",
+      "suggested_fix": "Replace “vars vatten var tre miles djupt” with “vars vatten var tre engelska mil djupt” (or “vars vatten var nästan fem kilometer djupt”).",
+      "translation_quote": "“Nordatlanten, vars vatten var tre miles djupt”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

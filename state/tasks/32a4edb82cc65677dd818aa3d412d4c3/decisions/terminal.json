@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "正文，理由列表第1项",
+      "severity": "minor",
+      "source_quote": "“and take time”",
+      "suggested_fix": "将“并且花时间等候”改为“并且花时间”。",
+      "translation_quote": "“并且花时间等候”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2fe28854-ec9f-4a9b-bb2b-ae9d68759c31",
+    "response_id": "chatcmpl-ErNTecxDH3jKh95kABrEY0s38tUgo",
+    "usage": {
+      "completion_tokens": 433,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 318,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4127,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3024,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4560
+    }
+  },
+  "received_at": "2026-12-05T04:53:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "अनुच्छेद 6",
+        "severity": "major",
+        "source_quote": "invited Joe and Liz to attend their upcoming revival meetings",
+        "suggested_fix": "जो और लिज़ को अपनी आने वाली जागृति सभाओं में शामिल होने का निमंत्रण दिया",
+        "translation_quote": "जो और लिज़ को अपनी आने वाली पुनरुत्थान सभाओं में शामिल होने का निमंत्रण दिया"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

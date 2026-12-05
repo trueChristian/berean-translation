@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Har du någon gång varit tillsammans…”",
+      "severity": "minor",
+      "source_quote": "you have this little (or big) left out feeling",
+      "suggested_fix": "…och du får en liten (eller stor) känsla av utanförskap.",
+      "translation_quote": "du får en känsla av att vara utanför, liten eller stor"
+    },
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "Building Up Relationships",
+      "suggested_fix": "Att bygga upp relationer",
+      "translation_quote": "Att bygga relationer"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

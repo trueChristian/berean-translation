@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "1 Korintiërs 11:10, Scripture quotation",
+      "severity": "major",
+      "source_quote": "“For this cause ought the woman to have power [exousia] on her head because of the angels.”",
+      "suggested_fix": "Vervang “’n teken van gesag [exousia] op haar hoof” met “gesag [exousia] op haar hoof” om nie “’n teken van” by die aangehaalde betekenis te voeg nie.",
+      "translation_quote": "“Daarom behoort die vrou ’n teken van gesag [exousia] op haar hoof te hê, ter wille van die engele.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

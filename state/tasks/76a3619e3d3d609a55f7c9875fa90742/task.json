@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "bf3669546ed091fc0611ab5ca1e2d0edeae41d45e98462e9cc33df1fa71b2636",
   "base_metadata_sha256": "902a1af67fee8aa741fa7c108f80540ce836db44802e49034f1a62a314cd52bb",
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 9161
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 839,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 720,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9483,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8380,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10322
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Demenz in der Bibel, Prediger 12,1-7 quotation",
+      "severity": "major",
+      "source_quote": "“the grasshopper shall be a burden”",
+      "suggested_fix": "Replace the phrase with „die Heuschrecke zur Last wird“ to preserve the printed metaphor.",
+      "translation_quote": "„die Heuschrecke sich mühsam dahinschleppt“"
+    }
+  ],
   "id": "76a3619e3d3d609a55f7c9875fa90742",
   "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
   "language": "deu",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b76b2540e8282f3b0d9324dd037bcf665a964391cad3d5d5feb9b4e840c791c5.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.09069,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "7e7b348e9386f6077f978add31035d06ae1a4b2d2fd977ccd4abc8bad69bd443",
   "translation_model_actual": "gpt-6-luna"

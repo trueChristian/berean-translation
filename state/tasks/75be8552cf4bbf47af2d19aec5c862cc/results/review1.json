@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "68df9d2b-6343-496a-b5ad-cf8f2b193764",
+    "response_id": "chatcmpl-ErOKKOd7Dq3W9Eqpzm3Q4H6bv2qEm",
+    "usage": {
+      "completion_tokens": 604,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 475,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6452,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5349,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7056
+    }
+  },
+  "received_at": "2026-12-05T04:53:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragrafo sotto «…Dedicare del tempo ad apprezzare la bellezza della natura»",
+        "severity": "major",
+        "source_quote": "It’s cold (45 degrees or colder in the morning).",
+        "suggested_fix": "Fa freddo (la mattina ci sono 45 gradi Fahrenheit o meno, circa 7 °C o meno).",
+        "translation_quote": "Fa freddo (la mattina ci sono 45 gradi o meno)."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, third section, second paragraph",
+      "severity": "major",
+      "source_quote": "“Thaaaaaaank you for the words of Truth. I received the magazine Remnant and have studied. Baptism of the Holy Ghost and New Testament reality by you is wonderful to read and to preach here.”",
+      "suggested_fix": "«Ευχαριστώ πάρα πολύ για τα λόγια της Αλήθειας. Έλαβα το περιοδικό The Remnant και το μελέτησα. Το [τίτλος όπως αναφέρεται στην πηγή] που γράψατε, «Baptism of the Holy Ghost and New Testament reality», είναι υπέροχο για να το διαβάζει και να το κηρύττει κανείς εδώ.»",
+      "translation_quote": "«Ευχαριστώ πάαααρα πολύ για τα λόγια της Αλήθειας. Έλαβα το περιοδικό Remnant και το μελέτησα. Το άρθρο σας «Το βάπτισμα του Αγίου Πνεύματος και η πραγματικότητα της Καινής Διαθήκης» είναι υπέροχο για ανάγνωση και για κήρυγμα εδώ.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1b01eafd-925a-4752-baa5-3abbb9b85a6f",
+    "response_id": "chatcmpl-ErNUbLLowufssk6uk7MkGTWWEO3dq",
+    "usage": {
+      "completion_tokens": 842,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 721,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6170,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5067,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7012
+    }
+  },
+  "received_at": "2026-12-05T04:53:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final blockquote, 1 Pet. 4:7",
+        "severity": "major",
+        "source_quote": "“be ye therefore sober, and watch unto prayer.”",
+        "suggested_fix": "Vervang die aangehaalde sin met: “wees daarom nugter en waak in gebed.”",
+        "translation_quote": "“wees daarom ingetoë en nugter, sodat julle kan bid.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

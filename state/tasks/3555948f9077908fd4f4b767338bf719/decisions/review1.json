@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, stanza 2, line 1",
+      "severity": "minor",
+      "source_quote": "Ancient of days, our source of life",
+      "suggested_fix": "Tidenes gamle, vår livskilde",
+      "translation_quote": "Dagenes gamle, vår livskilde"
+    },
+    {
+      "location": "HTML, stanza 1, line 3",
+      "severity": "minor",
+      "source_quote": "Thy waters quench our thirst",
+      "suggested_fix": "Ditt vann slukker vår tørst",
+      "translation_quote": "dine vann slukker vår tørst"
+    },
+    {
+      "location": "HTML, stanza 3, line 4",
+      "severity": "minor",
+      "source_quote": "Nevermore to roam.",
+      "suggested_fix": "aldri mer streife omkring.",
+      "translation_quote": "aldri mer fare vill."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Абзац о пророчестве против Вавилона, цитата Исайи 47:3",
+      "severity": "major",
+      "source_quote": "“I will take vengeance, and I will not meet thee as a man.”",
+      "suggested_fix": "Заменить окончание цитаты на перевод смысла оригинала: «Я отомщу и не встречу тебя как человек» (или другой точный русский эквивалент).",
+      "translation_quote": "«отмщу, и никто не защитит тебя»."
+    },
+    {
+      "location": "Абзац о пророчестве против Вавилона, цитата Исайи 47:2",
+      "severity": "major",
+      "source_quote": "“…uncover thy locks, make bare the leg, uncover the thigh.”",
+      "suggested_fix": "Перевести приведённый в источнике текст, сохранив смысл каждого действия, например: «…открой свои волосы, обнажи ногу, открой бедро».",
+      "translation_quote": "«Открой голени, переходи реки. Откроется нагота твоя, виден будет и срам твой»."
+    },
+    {
+      "location": "Абзац «Одежда», описание греческой katastole",
+      "severity": "minor",
+      "source_quote": "“the ‘katastole’ was a free-flowing dress worn over a stole”",
+      "suggested_fix": "Заменить непонятное «поверх столы» на ясное обозначение одежды, например: «свободно ниспадающее платье, которое носили поверх другой одежды».",
+      "translation_quote": "«свободно ниспадающим платьем, которое носили поверх столы»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

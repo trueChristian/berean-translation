@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Kristus mengetahui semua perbuatan baik mereka”",
+      "severity": "minor",
+      "source_quote": "“all their works of piety and charity”",
+      "suggested_fix": "Ganti “semua perbuatan kesalehan dan kasih mereka” dengan “semua perbuatan kesalehan dan amal mereka” agar makna tindakan amal tetap tersampaikan.",
+      "translation_quote": "“semua perbuatan kesalehan dan kasih mereka”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

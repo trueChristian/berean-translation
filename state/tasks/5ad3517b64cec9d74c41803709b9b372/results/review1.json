@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "628150ba-e8be-4aff-9a0f-1ffb9b0fa1b1",
+    "response_id": "chatcmpl-ErNTvTjDZSJnrv0G09F1V8LeYTfbg",
+    "usage": {
+      "completion_tokens": 603,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 407,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3004,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1901,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3607
+    }
+  },
+  "received_at": "2026-12-05T04:53:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 1",
+        "severity": "minor",
+        "source_quote": "“summer’s fullness bears fruit in glorious autumn”",
+        "suggested_fix": "Revise to “ukamilifu wa majira ya joto huzaa matunda katika majira matukufu ya kupukutika kwa majani” for smoother Kiswahili word order.",
+        "translation_quote": "“ukamilifu wa majira ya joto huzaa matunda katika majira ya kupukutika kwa majani yaliyo matukufu”"
+      },
+      {
+        "location": "HTML paragraph 4",
+        "severity": "minor",
+        "source_quote": "“The time is steadily approaching”",
+        "suggested_fix": "Use “Wakati huo unazidi kukaribia” for a more idiomatic rendering.",
+        "translation_quote": "“Wakati unakaribia hatua kwa hatua”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

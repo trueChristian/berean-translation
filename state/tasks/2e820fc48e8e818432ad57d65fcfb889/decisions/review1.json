@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Satan paragraph",
+      "severity": "major",
+      "source_quote": "“the devil wants to steal, kill, and destroy. He wants to steal your purity, kill your character, and destroy” all godly relationships.",
+      "suggested_fix": "“Die duiwel wil steel, doodmaak en verwoes. Hy wil jou suiwerheid steel, jou karakter vernietig en alle godvrugtige verhoudings verwoes.”",
+      "translation_quote": "“Die duiwel wil steel, doodmaak en verwoes. Hy wil jou suiwerheid steel, jou karakter vernietig en” alle godvrugtige verhoudings verwoes."
+    },
+    {
+      "location": "Paragraph beginning “Be transparent”",
+      "severity": "major",
+      "source_quote": "“Those hidden things can be sent before to judgment, and a guilt-free life can be a reality today.”",
+      "suggested_fix": "“Daardie verborge dinge kan vooraf voor die oordeel gebring word, en ’n skuldvrye lewe kan vandag reeds werklikheid wees.”",
+      "translation_quote": "“Daardie verborge dinge kan vooraf vir die oordeel gebring word, en ’n skuldvrye lewe kan vandag reeds werklikheid wees.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

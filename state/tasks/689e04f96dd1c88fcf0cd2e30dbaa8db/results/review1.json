@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "eaebad0f-5205-4147-a4e2-73eac4e0d89e",
+    "response_id": "chatcmpl-ErNU1OPSVCSAkm9VWoRVVWdkTsfcI",
+    "usage": {
+      "completion_tokens": 646,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 457,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15410,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14307,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16056
+    }
+  },
+  "received_at": "2026-12-05T04:53:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Figure after the paragraph beginning “My encouragement to the young men is this”; image alt text and caption",
+        "severity": "major",
+        "source_quote": "<img ... alt=\"Pool tables in a billiards hall\"><figcaption>I would not want to spend my life on such a vanity as building pool tables!</figcaption>",
+        "suggested_fix": "Restore the omitted figure in its original position, preserving its image and structure, with translated alt text such as “Meja-meja biliar di sebuah aula biliar” and the caption “Saya tidak ingin menghabiskan hidup untuk kesia-siaan seperti membuat meja biliar!”",
+        "translation_quote": "No corresponding figure, image description, or caption appears; the next content is the paragraph beginning “Saya bekerja di industri makanan...”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

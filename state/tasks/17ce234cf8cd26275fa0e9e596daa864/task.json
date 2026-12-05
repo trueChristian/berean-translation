@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 3773
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 171,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4127,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3024,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4298
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraf 23",
+      "severity": "major",
+      "source_quote": "“The police will only take people to jail who have been very naughty,” said Mother.",
+      "suggested_fix": "“Polisi hanya akan membawa ke penjara orang-orang yang sangat nakal,” kata Ibu.",
+      "translation_quote": "“Polisi hanya akan membawa ke penjara orang-orang yang sangat nakal,” kata Ibu."
+    },
+    {
+      "location": "Paragraf 24",
+      "severity": "major",
+      "source_quote": "She took Caleb to the bedroom and gave him a spanking.",
+      "suggested_fix": "Ibu membawa Caleb ke kamar tidur dan memukul pantatnya.",
+      "translation_quote": "Ibu membawa Caleb ke kamar tidur dan memukul pantatnya."
+    }
+  ],
+  "finished_at": "2026-12-05T04:53:13+00:00",
   "id": "17ce234cf8cd26275fa0e9e596daa864",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "ind",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/1fbec183a09bfb005b31a594968b688f98c49b250c27f78d82fd78a3fa9ffeda.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.08711,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "750cd136435e7f47140831183d132f119aa09f2607b366e72357cf45610f9bb0",
   "translation_model_actual": "gpt-6-luna"

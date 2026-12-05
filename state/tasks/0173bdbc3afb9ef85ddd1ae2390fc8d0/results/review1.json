@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6fc90f27-e772-4ba9-9f36-5f41b527c20e",
+    "response_id": "chatcmpl-ErNUAwu15G1BMBDGXm6RnzfpmD1mG",
+    "usage": {
+      "completion_tokens": 325,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7507,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6404,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7832
+    }
+  },
+  "received_at": "2026-12-05T04:53:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, primo paragrafo",
+        "severity": "major",
+        "source_quote": "“face prosecution by the emperor”",
+        "suggested_fix": "Sostituire «pena la persecuzione da parte dell’imperatore» con «pena un procedimento giudiziario da parte dell’imperatore» o «pena essere perseguitati dall’imperatore», secondo il senso di prosecution nel contesto.",
+        "translation_quote": "“pena la persecuzione da parte dell’imperatore”"
+      },
+      {
+        "location": "HTML, paragrafo sul dibattito e il battesimo dei neonati",
+        "severity": "major",
+        "source_quote": "“Zwingli ... brought things to a head by demanding that they bring their babies who had been born during this time and have them baptized or stand before the council for a public debate.”",
+        "suggested_fix": "Rendere esplicito che Zwingli chiese loro di far battezzare i bambini nati in quel periodo oppure di presentarsi davanti al consiglio per il dibattito, per esempio: «Zwingli portò la situazione al punto di rottura chiedendo loro di far battezzare i bambini nati in quel periodo, oppure di presentarsi davanti al consiglio per un dibattito pubblico».",
+        "translation_quote": "“chiedendo loro di presentare i bambini nati in quel periodo e farli battezzare, oppure di comparire davanti al consiglio per un dibattito pubblico”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «حدق كول في أمه»",
+      "severity": "minor",
+      "source_quote": "He blinked as his eyes burned.",
+      "suggested_fix": "«رمش بعينيه فيما كان الحرقان يلسعهما.»",
+      "translation_quote": "رمش بعينيه فيما احمرّتا واغرورقتا بالدموع."
+    },
+    {
+      "location": "Paragraph beginning «احتج قائلًا»",
+      "severity": "minor",
+      "source_quote": "Abbie tossed her hair.",
+      "suggested_fix": "«نفضت آبي شعرها.»",
+      "translation_quote": "هزت آبي شعرها."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

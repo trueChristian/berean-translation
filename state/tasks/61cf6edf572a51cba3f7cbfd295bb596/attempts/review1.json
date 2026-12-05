@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문, 페미니즘에 관한 단락\",\"severity\":\"major\",\"source_quote\":\"Let us place great importance on being biblical wives … truly reverencing our husbands and making our life about helping him\",\"suggested_fix\":\"성경적인 아내가 되는 것을 중요하게 여기고 … 남편을 진심으로 존경하며, 남편을 돕는 데 삶의 초점을 둡시다.\",\"translation_quote\":\"성경적인 아내가 되는 것을 중요하게 여기고 … 남편을 진심으로 존경하며, 삶을 자신의 관심사와 목표로 채우는 대신 남편을 돕는 일에 삶을 바칩시다.\"},{\"location\":\"본문, 농사와 남편을 돕는 일에 관한 단락\",\"severity\":\"major\",\"source_quote\":\"being sanctified thru farming—serving tailgate suppers with a smile\",\"suggested_fix\":\"때때로 농사일을 통해 성화되는 것, 이를테면 트럭의 테일게이트에서 웃는 얼굴로 저녁 식사를 대접하는 것을 뜻합니다.\",\"translation_quote\":\"때때로 농사를 통해 거룩하게 다듬어지는 것을 뜻합니다. 웃는 얼굴로 트럭 짐칸에서 저녁 식사를 대접하거나\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 1199,
+    "content_evidence_truncated": false,
+    "content_sha256": "087f95ecad1872e7c6186ea6eaf1ed389feb16f69cbbf0ddd9f1c04272cf97fe",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 294,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6332,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5229,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6626
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

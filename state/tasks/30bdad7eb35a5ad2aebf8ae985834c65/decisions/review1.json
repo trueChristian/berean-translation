@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Lead paragraph",
+      "severity": "major",
+      "source_quote": "“Michael Sattler, was tortured and burned at the stake!”",
+      "suggested_fix": "Replace «سولی پر جلا دیا گیا» with wording meaning he was burned at the stake, such as «داؤ پر باندھ کر جلا دیا گیا».",
+      "translation_quote": "«مائیکل ساٹلر کو اذیت دے کر سولی پر جلا دیا گیا!»"
+    },
+    {
+      "location": "VI. Final paragraph on serving as a magistrate",
+      "severity": "major",
+      "source_quote": "“The government magistracy is according to the flesh, but the Christian’s is according to the Spirit”",
+      "suggested_fix": "Render «government magistracy» as the office or institution of civil magistrates, rather than «حاکمیت» (sovereignty); for example, «حکومتی منصب جسمانی اصول کے مطابق ہے، مگر مسیحی کا منصب روح کے مطابق».",
+      "translation_quote": "«حکومتی حاکمیت جسمانی اصول کے مطابق ہے، مگر مسیحی کی حاکمیت روح کے مطابق»"
+    },
+    {
+      "location": "Final italicized line",
+      "severity": "major",
+      "source_quote": "“The Acts of Schleitheim on the Border”",
+      "suggested_fix": "Translate “Acts” as the articles/decrees of Schleitheim, not as incidents; for example, «سرحدی اشلائٹ ہائم کے احکام».",
+      "translation_quote": "«اشلائٹ ہائم کے مقام پر سرحد کے واقعات»"
+    },
+    {
+      "location": "Editor’s introductory paragraph",
+      "severity": "minor",
+      "source_quote": "“against the unsound teachings of that period”",
+      "suggested_fix": "Replace «غیر مستحکم تعلیمات» with a term conveying unsound or erroneous teachings, such as «غلط تعلیمات».",
+      "translation_quote": "«اس دور کی غیر مستحکم تعلیمات کے مقابلے میں»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

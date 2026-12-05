@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8f9d2746-af47-4acf-aee9-d360bac2ac3d",
+    "response_id": "chatcmpl-ErO6zWCcvrXH4ZopxQzn8IDAIzUS3",
+    "usage": {
+      "completion_tokens": 600,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2395,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2392,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2995
+    }
+  },
+  "received_at": "2026-12-05T04:53:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पहला पद्यांश, विधवा की विनती",
+        "severity": "major",
+        "source_quote": "“Him to avenge her.”",
+        "suggested_fix": "“कि वह उसके पक्ष में न्याय करे।”",
+        "translation_quote": "“कि वह उसका न्याय करे।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

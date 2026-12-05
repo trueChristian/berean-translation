@@ -1,0 +1,87 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "81b86800-ef0d-459e-a777-f7d3d9460edc",
+    "response_id": "chatcmpl-ErOILmxIn78b2y4BiXVT3eMMxxUnp",
+    "usage": {
+      "completion_tokens": 881,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9552,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8449,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10433
+    }
+  },
+  "received_at": "2026-12-05T04:53:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Pendahuluan, paragraf pertama",
+        "severity": "major",
+        "source_quote": "they were outlaws from both the Catholic and Protestant churches",
+        "suggested_fix": "Ganti dengan “mereka dianggap penjahat oleh gereja Katolik maupun Protestan” atau “mereka berada di luar hukum gereja Katolik maupun Protestan”, sesuai makna yang dimaksud; hindari menyatakan bahwa mereka diburu.",
+        "translation_quote": "mereka adalah orang-orang yang diburu baik oleh gereja Katolik maupun Protestan"
+      },
+      {
+        "location": "Pasal I, paragraf tentang baptisan",
+        "severity": "major",
+        "source_quote": "the highest and chief abomination of the Pope",
+        "suggested_fix": "Perbaiki menjadi “kekejian tertinggi dan terutama Paus” atau rumusan setara yang menyatakan bahwa baptisan bayi adalah kekejian menurut Paus, bukan kekejian yang berasal dari Paus.",
+        "translation_quote": "kekejian tertinggi dan terutama dari Paus"
+      },
+      {
+        "location": "Pasal III, paragraf pertama",
+        "severity": "major",
+        "source_quote": "All who lie in evil have no part in the good.",
+        "suggested_fix": "Ganti “terbaring dalam kejahatan” dengan “hidup dalam kejahatan” atau “berada dalam kejahatan”.",
+        "translation_quote": "Semua orang yang terbaring dalam kejahatan tidak mendapat bagian dalam kebaikan."
+      },
+      {
+        "location": "Pasal IV, paragraf tentang senjata kekerasan",
+        "severity": "major",
+        "source_quote": "all their use (either) for friends or against one’s enemies",
+        "suggested_fix": "Terjemahkan sebagai “segala penggunaannya, baik untuk teman maupun untuk melawan musuh”, tanpa menambahkan makna “membela”.",
+        "translation_quote": "serta segala penggunaannya, baik untuk membela teman maupun melawan musuh"
+      },
+      {
+        "location": "Pasal VI, paragraf tentang Kristus yang lemah lembut",
+        "severity": "major",
+        "source_quote": "and so shall we find rest to our souls",
+        "suggested_fix": "Ganti dengan “dan dengan demikian kita akan mendapat ketenangan bagi jiwa kita” agar hubungan sebab-akibat dan rujukan “jiwa kita” tetap terjaga.",
+        "translation_quote": "dan dengan demikian jiwa kita akan mendapat ketenangan"
+      },
+      {
+        "location": "Pasal VI, paragraf tentang perlengkapan senjata",
+        "severity": "major",
+        "source_quote": "the armor of God, with truth, righteousness, peace, faith, salvation and the Word of God",
+        "suggested_fix": "Terjemahkan “righteousness” sebagai “kebenaran” atau padanan yang tepat dalam konteks perlengkapan senjata; pertahankan “truth” sebagai unsur tersendiri.",
+        "translation_quote": "perlengkapan senjata Allah: kebenaran, keadilan, damai sejahtera, iman, keselamatan, dan firman Allah"
+      },
+      {
+        "location": "Pasal VI, paragraf tentang pikiran Allah dan anggota tubuh Kristus",
+        "severity": "major",
+        "source_quote": "as in the mind of God toward us, so shall the mind of the members of the body of Christ be through Him in all things",
+        "suggested_fix": "Perbaiki menjadi kurang lebih “Sebagaimana pikiran Allah terhadap kita, demikian pula hendaknya pikiran anggota-anggota tubuh Kristus terhadap satu sama lain melalui Dia dalam segala hal”.",
+        "translation_quote": "sebagaimana pikiran Allah terhadap kita, demikian pula pikiran anggota-anggota tubuh Kristus haruslah melalui Dia dalam segala hal"
+      },
+      {
+        "location": "Pasal VII, paragraf tentang sumpah Allah kepada Abraham",
+        "severity": "major",
+        "source_quote": "when He promised him that He would be with him and that He would be his God if he would keep His commandments",
+        "suggested_fix": "Perbaiki menjadi “ketika Dia berjanji kepadanya bahwa Dia akan menyertainya dan menjadi Allahnya jika Abraham menaati perintah-perintah-Nya”; jangan mengubah janji yang dikutip menjadi syarat yang tidak tercantum dalam teks sumber.",
+        "translation_quote": "ketika berjanji kepadanya bahwa Dia akan menyertainya dan menjadi Allahnya jika Abraham menaati perintah-perintah-Nya"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

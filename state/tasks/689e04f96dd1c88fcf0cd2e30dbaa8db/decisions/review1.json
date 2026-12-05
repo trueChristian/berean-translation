@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Figure after the paragraph beginning “My encouragement to the young men is this”; image alt text and caption",
+      "severity": "major",
+      "source_quote": "<img ... alt=\"Pool tables in a billiards hall\"><figcaption>I would not want to spend my life on such a vanity as building pool tables!</figcaption>",
+      "suggested_fix": "Restore the omitted figure in its original position, preserving its image and structure, with translated alt text such as “Meja-meja biliar di sebuah aula biliar” and the caption “Saya tidak ingin menghabiskan hidup untuk kesia-siaan seperti membuat meja biliar!”",
+      "translation_quote": "No corresponding figure, image description, or caption appears; the next content is the paragraph beginning “Saya bekerja di industri makanan...”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

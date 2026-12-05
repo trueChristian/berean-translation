@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0e31b844-ed3e-413c-bad9-31a5dfb2a2a5",
+    "response_id": "chatcmpl-ErNThA11N1GERdvwplksO6XOkmjjn",
+    "usage": {
+      "completion_tokens": 1051,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 885,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8153,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7050,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9204
+    }
+  },
+  "received_at": "2026-12-05T04:53:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة التي تقتبس التكوين ٤٨:١٤-١٥",
+        "severity": "major",
+        "source_quote": "“God, before whom my fathers Abraham and Isaac did walk”",
+        "suggested_fix": "«الله الذي سار أمامه أجدادي إبراهيم وإسحاق» → «الله الذي سار أمامه أجدادي إبراهيم وإسحاق» لا تنقل المعنى المقصود؛ اقلب العلاقة لتصبح: «الله الذي سار أجدادي إبراهيم وإسحاق أمامه»",
+        "translation_quote": "«الله الذي سار أمامه أجدادي إبراهيم وإسحاق»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

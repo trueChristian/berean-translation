@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “People who are poor in spirit give up…”\",\"severity\":\"major\",\"source_quote\":\"“As God’s creatures, we have a duty to Him”\",\"suggested_fix\":\"ہم خدا کی مخلوق ہیں، اس لیے ہم پر اُس کا حق ہے۔\",\"translation_quote\":\"“خدا کی مخلوق ہونے کے ناتے ہم پر اُس کا فرض ہے”\"},{\"location\":\"Paragraph beginning “The person who is poor in spirit says…”\",\"severity\":\"major\",\"source_quote\":\"“God owes me nothing, yet He has given me everything.”\",\"suggested_fix\":\"خدا میرا کچھ بھی مقروض نہیں، پھر بھی اُس نے مجھے سب کچھ دیا ہے۔\",\"translation_quote\":\"“خدا مجھ سے کچھ بھی نہیں چاہتا، پھر بھی اُس نے مجھے سب کچھ دیا ہے۔”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 894,
+    "content_evidence_truncated": false,
+    "content_sha256": "33434eb1071ecfebf638822ac0cfc25c665b117d55ba0ed100d7aa8f513fd4c0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 927,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 720,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6555,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5452,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7482
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

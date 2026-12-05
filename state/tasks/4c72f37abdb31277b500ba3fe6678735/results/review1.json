@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e1296770-8e1c-49c7-bbf8-c9d752e5f329",
+    "response_id": "chatcmpl-ErNUTJbURF83CtR2A0bglcVryIOUM",
+    "usage": {
+      "completion_tokens": 862,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 642,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6031,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4928,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6893
+    }
+  },
+  "received_at": "2026-12-05T04:53:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphs 3–4, repeated quotation and present-versus-future contrast",
+        "severity": "major",
+        "source_quote": "“Blessed are the poor in spirit, for theirs <strong>is</strong> the kingdom of heaven.” ... We might have expected Him to say, “for theirs <strong>will be</strong> the kingdom of heaven,”",
+        "suggested_fix": "Make the present/future contrast explicit in Arabic: render the present as «لأن ملكوت السماوات لهم» and the expected future as «لأن ملكوت السماوات سيكون لهم». Bold the Arabic wording that conveys the present-tense assertion, rather than «ملكوت».",
+        "translation_quote": "«طوبى للمساكين بالروح، لأن لهم <strong>ملكوت</strong> السماوات» ... «لأن لهم <strong>سيكون</strong> ملكوت السماوات»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

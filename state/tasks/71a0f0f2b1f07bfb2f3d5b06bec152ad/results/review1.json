@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cb482ae3-d200-4785-80cf-5408f76855ed",
+    "response_id": "chatcmpl-ErNTiIq7B30XdX3sLAUbfmhQFILco",
+    "usage": {
+      "completion_tokens": 1160,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 898,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20746,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19643,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21906
+    }
+  },
+  "received_at": "2026-12-05T04:53:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Saved section, Luke 1:77 discussion",
+        "severity": "major",
+        "source_quote": "“remission” means to release in some cases",
+        "suggested_fix": "Change the discussion to preserve the lexical point, for example: «Ordet som her er oversatt med ‘syndenes forlatelse’, kan i noen tilfeller bety ‘frigivelse’ eller ‘frihet’ (se Lukas 4:18 ...)».",
+        "translation_quote": "Ordet «tilgivelse» betyr i noen tilfeller å sette fri"
+      },
+      {
+        "location": "Saved section, quotation and discussion of 1 Peter 3:21",
+        "severity": "major",
+        "source_quote": "“the answer of a good conscience toward God”",
+        "suggested_fix": "Translate the quoted phrase as «en bekjennelse/tilslutning fra en god samvittighet overfor Gud» (or another faithful rendering of «answer»), and adjust the following explanation accordingly; do not render it as a prayer asking for a good conscience.",
+        "translation_quote": "«en bønn til Gud om en god samvittighet»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

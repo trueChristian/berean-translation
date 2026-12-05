@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bc062734-3594-482c-8e99-25f035c1c0c5",
+    "response_id": "chatcmpl-ErNUF75yuKAUimaZK5GvoVv4aveCx",
+    "usage": {
+      "completion_tokens": 881,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 748,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10404,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9301,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11285
+    }
+  },
+  "received_at": "2026-12-05T04:53:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "محور الدرس، الفقرة الثانية",
+        "severity": "major",
+        "source_quote": "“emotions are not retained when a person is converted”",
+        "suggested_fix": "استبدل «أن مشاعر الإنسان لا تتبدل حين يهتدي» بـ«أن مشاعر الإنسان لا تبقى كما هي حين يهتدي» ليحافظ النص على معنى المصدر.",
+        "translation_quote": "«أن مشاعر الإنسان لا تتبدل حين يهتدي»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"正文，理由列表第1项\",\"severity\":\"minor\",\"source_quote\":\"“and take time”\",\"suggested_fix\":\"将“并且花时间等候”改为“并且花时间”。\",\"translation_quote\":\"“并且花时间等候”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 293,
+    "content_evidence_truncated": false,
+    "content_sha256": "8570d33739a69b24e39032492bdf81e40a2cf160d02a691781317ecbeef3f70f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 462,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 372,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3475,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2372,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3937
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

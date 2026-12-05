@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza beginning “O geef mij de moed”",
+      "severity": "major",
+      "source_quote": "“the things you have taught”",
+      "suggested_fix": "Change “dingen die u hebt geleerd” to “dingen die u hebt onderwezen” so it means the things God has taught.",
+      "translation_quote": "“de dingen die u hebt geleerd”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

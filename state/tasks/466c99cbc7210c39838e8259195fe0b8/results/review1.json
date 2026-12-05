@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f32d6a8a-3496-45f8-b666-ff89b46b4f64",
+    "response_id": "chatcmpl-ErNUL6E63HEaUnFCiKn0UNTPlIvHv",
+    "usage": {
+      "completion_tokens": 712,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 563,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2812,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1709,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3524
+    }
+  },
+  "received_at": "2026-12-05T04:53:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 6",
+        "severity": "minor",
+        "source_quote": "I am always left to wonder if God is more pleased with getting that racket with a contemporary hymn than not getting anything from us.",
+        "suggested_fix": "Ik blijf me afvragen of God meer behagen schept in dat kabaal met een eigentijdse hymne dan in het helemaal niets van ons ontvangen.",
+        "translation_quote": "Ik blijf me afvragen of God meer behaagt aan dat kabaal met een eigentijdse hymne dan aan helemaal niets van ons ontvangen."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

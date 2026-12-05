@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Parágrafo sobre o juízo contra a Babilónia; citação de Isaías 47:2\",\"severity\":\"major\",\"source_quote\":\"“uncover thy locks”\",\"suggested_fix\":\"Substituir «tira o véu» por «descobre os teus cabelos» (ou uma formulação equivalente que preserve a referência aos cabelos).\",\"translation_quote\":\"«tira o véu»\"},{\"location\":\"Parágrafo sobre o juízo contra a Babilónia; citação de Isaías 47:3\",\"severity\":\"major\",\"source_quote\":\"“I will not meet thee as a man.”\",\"suggested_fix\":\"Substituir «não te pouparei como a um homem» por uma formulação como «não te tratarei como um homem».\",\"translation_quote\":\"«não te pouparei como a um homem»\"},{\"location\":\"Parágrafo que cita 1 Timóteo 2:9-10\",\"severity\":\"major\",\"source_quote\":\"“with shamefacedness and sobriety”\",\"suggested_fix\":\"Substituir «com pudor e modéstia» por «com pudor e sobriedade», preservando a distinção entre os dois termos.\",\"translation_quote\":\"«com pudor e modéstia»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1062,
+    "content_evidence_truncated": false,
+    "content_sha256": "06949a692897dc9bda7f2d4e577e4cd9be48ffd7818d8046efca97d8a8fcece4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1210,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 910,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12550,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11447,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13760
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

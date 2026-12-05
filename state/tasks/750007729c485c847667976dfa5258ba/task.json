@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 9376
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1071,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 797,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9730,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8627,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10801
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "अनुच्छेद 7",
+      "severity": "minor",
+      "source_quote": "“his demons”",
+      "suggested_fix": "“शैतान और उसकी दुष्टात्माओं को डाँटा” की जगह लिखें: “शैतान और उसकी दुष्टात्माओं को डाँटा” नहीं; व्याकरण-संगत रूप “शैतान और उसकी दुष्टात्माओं” की जगह “शैतान और उसके दुष्टात्माओं” को “शैतान और उसकी दुष्टात्माओं” से बदलकर “शैतान और उसकी दुष्टात्माओं” करें।",
+      "translation_quote": "“शैतान और उसके दुष्टात्माओं को डाँटा”"
+    },
+    {
+      "location": "अनुच्छेद 24",
+      "severity": "minor",
+      "source_quote": "“Your heart drops with sympathy for that poor, poor family.”",
+      "suggested_fix": "“उस बेचारी, बेचारी परिवार” को व्याकरण-संगत रूप में “उस बेचारे, बेचारे परिवार” करें।",
+      "translation_quote": "“उस बेचारी, बेचारी परिवार के लिए आपका दिल दया से भर आता है।”"
+    }
+  ],
+  "finished_at": "2026-12-05T04:53:48+00:00",
   "id": "750007729c485c847667976dfa5258ba",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "hin",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/590abebdb8ef62571fc2e188bd2fa231708cd71f5dfe786ecad326a284e5fd9c.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.09029,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "fc8b06f54059b02794784360a712e2291222e1747a28dc33feaa9c8533204fa1",
   "translation_model_actual": "gpt-6-luna"

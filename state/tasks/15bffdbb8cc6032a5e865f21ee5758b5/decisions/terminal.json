@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, closing signature (first line)",
+      "severity": "minor",
+      "source_quote": "Charity Gospel Tape Ministry",
+      "suggested_fix": "Use a rendering that preserves this as the ministry’s name, for example: «Служение Charity Gospel по распространению аудиокассет».",
+      "translation_quote": "Служение по распространению аудиокассет «Благотворительное Евангелие»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

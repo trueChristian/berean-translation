@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "768aa555-0ff8-4a07-aef1-26a6ec5818d1",
+    "response_id": "chatcmpl-ErNTz3s0kN1rDe8ZLcETvqjGJ0PgI",
+    "usage": {
+      "completion_tokens": 195,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7630,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6527,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7825
+    }
+  },
+  "received_at": "2026-12-05T04:53:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3",
+        "severity": "minor",
+        "source_quote": "then God would forgive them of their sins and bail them out of hell.",
+        "suggested_fix": "…basi Mungu angew asamehe dhambi zao na kuwaokoa na jehanamu.",
+        "translation_quote": "basi Mungu angew samehe dhambi zao na kuwaokoa na jehanamu."
+      },
+      {
+        "location": "Paragraph 19",
+        "severity": "major",
+        "source_quote": "She was drowned in the river eight days later, although she would have preferred to be burned alongside her husband.",
+        "suggested_fix": "Alizama mtoni siku nane baadaye, ingawa angependelea kuchomwa pamoja na mume wake.",
+        "translation_quote": "Aliz drownishwa mtoni siku nane baadaye, ingawa angependelea kuchomwa pamoja na mume wake."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

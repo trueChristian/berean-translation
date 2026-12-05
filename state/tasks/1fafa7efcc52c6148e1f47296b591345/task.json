@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 2754
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1017,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 604,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2961,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1858,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3978
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Lead paragraph",
+      "severity": "major",
+      "source_quote": "“they have attended Nickel Mines Mennonite Church for the last 33 years”",
+      "suggested_fix": "Replace “שייכים לכנסייה המנוניטית ניקל מיינס כבר 33 שנים” with “הם משתתפים בכנסייה המנוניטית ניקל מיינס כבר 33 שנים” to convey attendance rather than membership.",
+      "translation_quote": "“ושייכים לכנסייה המנוניטית ניקל מיינס כבר 33 שנים”"
+    },
+    {
+      "location": "Paragraphs 5–6",
+      "severity": "major",
+      "source_quote": "“Sunday morning services”; “the motions of ‘having church’”; “hold a worship service”",
+      "suggested_fix": "Use wording that conveys church services or a worship gathering, not prayer: for example, change “בתפילות יום ראשון בבוקר” to “באספות יום ראשון בבוקר,” “קיום תפילה בכנסייה” to “קיום אספה בכנסייה,” and “לערוך תפילה שבה נעבוד את אלוהים” to “לקיים אספת עבודת אלוהים.”",
+      "translation_quote": "“בתפילות יום ראשון בבוקר”; “קיום תפילה בכנסייה”; “לערוך תפילה שבה נעבוד את אלוהים”"
+    },
+    {
+      "location": "Lead paragraph and paragraphs 2, 6–7",
+      "severity": "minor",
+      "source_quote": "“the hymn”; “several hymns”; “a contemporary hymn”",
+      "suggested_fix": "Consider using “מזמור” or “שיר הלל” for “hymn” rather than “המנון,” which can suggest a national anthem in Hebrew.",
+      "translation_quote": "“ההמנון”; “כמה המנונים”; “המנון בן זמננו”"
+    }
+  ],
   "id": "1fafa7efcc52c6148e1f47296b591345",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "heb",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/422e537c2f0de418e92322af2dd9886da6df009db770243062c8d517f4e42586.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.086554,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "3313efd8d677d4cad3a1ec05e684e2880613fb51193f0810f0c9d2b1eb7b9b2e",
   "translation_model_actual": "gpt-6-luna"

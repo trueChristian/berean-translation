@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"פסקה 2, תיאור אדית\",\"severity\":\"major\",\"source_quote\":\"Edith was not someone who ever had anything nice happen to her – at least that I had heard her admit to anyone else in the human race.\",\"suggested_fix\":\"אדית לא הייתה מישהי שאי פעם קרה לה משהו נחמד — לפחות לא משהו ששמעתי אותה מודה בפני אדם אחר כלשהו.\",\"translation_quote\":\"אדית לא הייתה אדם שקרה לו אי פעם משהו נחמד — לפחות לא משהו ששמעתי אותה מודה שקרה למישהו אחר בעולם.\"},{\"location\":\"פסקה 16, יתרונות בריאותיים\",\"severity\":\"major\",\"source_quote\":\"when we experience a grateful heart.\",\"suggested_fix\":\"... ואולי יש בגופנו גורמים דלקתיים בסיסיים שפעילותם פוחתת כשאנחנו חשים הכרת תודה.\",\"translation_quote\":\"... ואולי יש בגופנו גורמים דלקתיים בסיסיים שפעילותם פוחתת כשאנחנו חווים הכרת תודה בלב.\"},{\"location\":\"פסקה 17, יתרונות בריאותיים\",\"severity\":\"major\",\"source_quote\":\"their lives would immediately explode into the health Adam and Eve experienced before the Fall\",\"suggested_fix\":\"... חייהם היו מיד מתמלאים בבריאות שאדם וחוה חוו לפני הנפילה\",\"translation_quote\":\"... חייו מיד יפרצו אל הבריאות שאדם וחוה חוו לפני הנפילה\"},{\"location\":\"פסקה 21, יתרונות פסיכולוגיים\",\"severity\":\"major\",\"source_quote\":\"you are undershooting your appreciation level by about eighty percent.\",\"suggested_fix\":\"... אתם מביעים הערכה בתדירות הנמוכה בכשמונים אחוזים מן התדירות הנדרשת.\",\"translation_quote\":\"... אתם מביעים פחות הערכה מכפי שצריך בכשמונים אחוזים.\"},{\"location\":\"פסקה 24, טיפוח הכרת תודה\",\"severity\":\"major\",\"source_quote\":\"I can make it through whole weeks and never think about it\",\"suggested_fix\":\"... אבל אני יכול לעבור שבועות שלמים בלי לחשוב עליו...\",\"translation_quote\":\"... אבל אני יכול לעבור שבועות שלמים בלי לחשוב עליו...\"},{\"location\":\"פסקה 30, אויבי הכרת התודה\",\"severity\":\"major\",\"source_quote\":\"Envy and covetousness also lead to a lack of thankfulness.\",\"suggested_fix\":\"קנאה וחמדנות מובילות גם הן לחוסר הכרת תודה.\",\"translation_quote\":\"גם קנאה וחמדנות מובילות לחוסר הכרת תודה.\"},{\"location\":\"פסקה 33, אויבי הכרת התודה\",\"severity\":\"major\",\"source_quote\":\"No one ever achieved contentment through the pursuit of things.\",\"suggested_fix\":\"איש מעולם לא הגיע להסתפקות במה שיש באמצעות רדיפה אחר דברים חומריים.\",\"translation_quote\":\"איש מעולם לא הגיע להסתפקות במה שיש באמצעות רדיפה אחר חפצים.\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 3180,
+    "content_evidence_truncated": false,
+    "content_sha256": "e740a724d9fbdb043a07a9b8671da6f4c109565b4686e4a9aa4b23eb6c48ea58",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 661,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9006,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7903,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9667
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

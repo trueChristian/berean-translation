@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 15822
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 964,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 677,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 16174,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 15071,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 17138
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "minor",
+      "source_quote": "He starts by giving the story of how he had an affinity to airplanes ever since he was a little boy.",
+      "suggested_fix": "Anaanza kwa kusimulia jinsi alivyopenda sana ndege tangu akiwa mvulana mdogo.",
+      "translation_quote": "Anza kwa kusimulia jinsi alivyopenda sana ndege tangu akiwa mvulana mdogo."
+    },
+    {
+      "location": "HTML, paragraph beginning “Mimi hufanya kazi katika sekta ya chakula”",
+      "severity": "minor",
+      "source_quote": "before he got convictions otherwise",
+      "suggested_fix": "kabla hajapata msimamo wa dhamiri ulio tofauti …",
+      "translation_quote": "kabla hajapata conviction vinginevyo …"
+    },
+    {
+      "location": "HTML, heading “Watoto wa ufalme,” first paragraph",
+      "severity": "minor",
+      "source_quote": "We are indeed—if we are born again—a member of the kingdom of God.",
+      "suggested_fix": "Kwa kweli sisi ni—ikiwa tumezaliwa mara ya pili—washiriki wa ufalme wa Mungu.",
+      "translation_quote": "Kwa kweli sisi ni—ikiwa tumezaliwa mara ya pili—mwanachama wa ufalme wa Mungu."
+    }
+  ],
+  "finished_at": "2026-12-05T04:53:10+00:00",
   "id": "10d0388b2a0786dc4c99897ccf182e5e",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "swa",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/11d7f935dfe538603aa15af390d41559a229c4a73a1f0edf27ff4be03b0ec732.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.131106,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "0d634cca522387c6130e90c2c4464c48241f5522bc6f27c6940b1cd2d8a11573",
   "translation_model_actual": "gpt-6-luna"

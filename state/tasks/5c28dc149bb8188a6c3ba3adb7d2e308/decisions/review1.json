@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة التي تقتبس التكوين ٤٨:١٤-١٥",
+      "severity": "major",
+      "source_quote": "“God, before whom my fathers Abraham and Isaac did walk”",
+      "suggested_fix": "«الله الذي سار أمامه أجدادي إبراهيم وإسحاق» → «الله الذي سار أمامه أجدادي إبراهيم وإسحاق» لا تنقل المعنى المقصود؛ اقلب العلاقة لتصبح: «الله الذي سار أجدادي إبراهيم وإسحاق أمامه»",
+      "translation_quote": "«الله الذي سار أمامه أجدادي إبراهيم وإسحاق»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

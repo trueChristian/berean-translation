@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8f33baeb-7d8d-4c4d-847b-c11c0cd8e9e1",
+    "response_id": "chatcmpl-ErNTyZwUdRuO5aStKxTFPfDvZfIBR",
+    "usage": {
+      "completion_tokens": 140,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10054,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8951,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10194
+    }
+  },
+  "received_at": "2026-12-05T04:53:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "课程重点，第二段",
+        "severity": "major",
+        "source_quote": "In our last lesson, we learned that emotions are not retained when a person is converted.",
+        "suggested_fix": "将“情绪并不会随之消失”改为“情绪不会因归信而改变/被保留下来”，例如：“在上一课中，我们了解到，一个人归信之后，情绪并不会随之改变。”",
+        "translation_quote": "在上一课中，我们了解到，一个人归信之后，情绪并不会随之消失。"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

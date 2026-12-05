@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, 第2节第3行",
+      "severity": "major",
+      "source_quote": "Man moves at Thy command.",
+      "suggested_fix": "你掌管人的行动，人都按你的命令行事。",
+      "translation_quote": "人世间的一切都听凭你的命令。"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

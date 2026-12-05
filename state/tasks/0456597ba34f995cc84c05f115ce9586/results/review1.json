@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ef0dbcdf-61bd-4994-bf89-32f1e0761f09",
+    "response_id": "chatcmpl-ErNU53aPkzLPd0OWh7s06vijbpBwy",
+    "usage": {
+      "completion_tokens": 853,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 659,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3107,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2004,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3960
+    }
+  },
+  "received_at": "2026-12-05T04:53:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "শেষ অনুচ্ছেদ; একই পরিভাষা আগের অনুচ্ছেদের শেষ বাক্যেও আছে",
+        "severity": "major",
+        "source_quote": "“worship is when we tell the Godhead how glorious they are”",
+        "suggested_fix": "এখানে এবং আগের অনুচ্ছেদের শেষ বাক্যে “ঈশ্বরত্ব” বদলে “ঈশ্বর, পবিত্র আত্মা ও যিশুকে” ব্যবহার করুন; এতে ঈশ্বরত্বের বিমূর্ত গুণের বদলে Godhead-কে—যাঁদের উদ্দেশে উপাসনা করা হচ্ছে—বোঝায়।",
+        "translation_quote": "“উপাসনা হলো যখন আমরা ঈশ্বরত্বকে বলি তাঁরা কত মহিমান্বিত”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

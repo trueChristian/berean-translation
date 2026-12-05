@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Health Benefits of Gratitude, paragraph beginning “It is worth noting”; Psychological Benefits of Gratitude, first two paragraphs\",\"severity\":\"major\",\"source_quote\":\"“Depression and anxiety do seem to be reduced” and “reduce feelings of depression by 7 percent”\",\"suggested_fix\":\"In both locations, translate “depression” as “unyogovu” rather than “msongo wa mawazo.” For example: “Inaonekana kwamba unyogovu na wasiwasi hupungua...” and “...kupunguza hisia za unyogovu kwa asilimia 7...”\",\"translation_quote\":\"“msongo wa mawazo na wasiwasi hupungua” and “kupunguza hisia za msongo wa mawazo kwa asilimia 7”\"},{\"location\":\"Enemies of Gratitude, paragraph beginning “Narcissism is one such thing”\",\"severity\":\"major\",\"source_quote\":\"“Narcissism is one such thing.”\",\"suggested_fix\":\"Replace “Ujipendekeza kupita kiasi” with “Unarcissisti” or a clear equivalent such as “Kujiona kuwa muhimu kupita kiasi.”\",\"translation_quote\":\"“Ujipendekeza kupita kiasi ni mojawapo ya mambo hayo.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1125,
+    "content_evidence_truncated": false,
+    "content_sha256": "16d7e25fab1c4eb082df996eacf5f4da18f8caa961d1de69f1499578a69661f5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 858,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 565,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9302,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8199,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10160
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

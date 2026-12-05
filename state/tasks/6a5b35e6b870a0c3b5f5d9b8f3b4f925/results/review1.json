@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8ad17698-df91-4da1-9e39-d1d8e06e53cd",
+    "response_id": "chatcmpl-ErNUJqaoWp7r4LuPa3PuIwq8N9qhD",
+    "usage": {
+      "completion_tokens": 459,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 356,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1782,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 679,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2241
+    }
+  },
+  "received_at": "2026-12-05T04:53:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 2",
+        "severity": "minor",
+        "source_quote": "it is one of the things God did not intend for you to know",
+        "suggested_fix": "«значит, это одно из того, чего Бог не предназначал вам знать»",
+        "translation_quote": "это одно из того, чего Бог не намеревался открывать вам"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

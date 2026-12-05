@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"We have also printed over 50,000 MP3 messages on over 2,600 discs.\",\"suggested_fix\":\"Ons het ook meer as 50 000 MP3-boodskappe op meer as 2 600 skywe vervaardig.\",\"translation_quote\":\"Ons het ook meer as 50 000 MP3-boodskappe op meer as 2 600 skywe gedruk.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 389,
+    "content_evidence_truncated": false,
+    "content_sha256": "611b08c8345497d5bdd25e7cb8692c4a9f4d7eb7c4128dd83cf01713ad6255df",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 641,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3748,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2645,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4389
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

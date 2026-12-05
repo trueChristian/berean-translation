@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "705af74d-7ed8-4da8-a87c-5af11924c27f",
+    "response_id": "chatcmpl-ErNTiidKkjIJQx1Ee3KgdwfWf6V7L",
+    "usage": {
+      "completion_tokens": 241,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7573,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6470,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7814
+    }
+  },
+  "received_at": "2026-12-05T04:53:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, heading “Be Sensitive,” third paragraph",
+        "severity": "major",
+        "source_quote": "Maybe you know someone who is edgy. They often say negative things about other people, or they are just negative in general.",
+        "suggested_fix": "হয়তো তুমি এমন কাউকে চেনো, যে খিটখিটে মেজাজের। সে প্রায়ই অন্যদের সম্পর্কে নেতিবাচক কথা বলে, অথবা সাধারণভাবেই নেতিবাচক মনোভাব পোষণ করে।",
+        "translation_quote": "হয়তো তুমি এমন কাউকে চেনো, যে সহজেই বিরক্ত হয়। সে প্রায়ই অন্যদের সম্পর্কে নেতিবাচক কথা বলে, অথবা সাধারণভাবেই নেতিবাচক।"
+      },
+      {
+        "location": "HTML, “Be Sensitive,” third paragraph",
+        "severity": "minor",
+        "source_quote": "because they simply think they have unfortunate circumstances",
+        "suggested_fix": "অথবা তারা শুধু মনে করে যে তাদের পরিস্থিতি দুর্ভাগ্যজনক",
+        "translation_quote": "কিংবা শুধু মনে করে তাদের পরিস্থিতি দুর্ভাগ্যজনক"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

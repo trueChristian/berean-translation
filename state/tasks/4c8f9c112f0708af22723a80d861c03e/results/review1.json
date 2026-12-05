@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2f9979b2-d828-426b-b40f-691843c4c9c2",
+    "response_id": "chatcmpl-ErOFl9g104sxG1uBdUy2nMHmTHB0h",
+    "usage": {
+      "completion_tokens": 817,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 672,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2383,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1280,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3200
+    }
+  },
+  "received_at": "2026-12-05T04:53:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац 3",
+        "severity": "major",
+        "source_quote": "“emptied Himself, humbled Himself, made Himself of no reputation”",
+        "suggested_fix": "Заменить «уничижил Себя» на «истощил Себя», чтобы передать отдельное утверждение «emptied Himself»; оставить последующие «смирил Себя, сделал Себя ничем».",
+        "translation_quote": "«Он уничижил Себя, смирил Себя, сделал Себя ничем»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

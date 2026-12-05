@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -28,10 +27,101 @@
         },
         "total_tokens": 13598
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1373,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13919,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12816,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 15292
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “Kuna spishi kuu mbili za Cannabis”",
+      "severity": "major",
+      "source_quote": "There are two main species of Cannabis. Hemp only comes from Cannabis sativa… Marijuana comes from Cannabis indica… but marijuana can also come from Cannabis sativa",
+      "suggested_fix": "Replace “Kuna spishi kuu mbili za Cannabis” with “Kuna spishi kuu mbili za mmea wa Cannabis,” to make clear that the two species are species of the plant, not two cannabis products.",
+      "translation_quote": "Kuna spishi kuu mbili za Cannabis."
+    },
+    {
+      "location": "Article, paragraph beginning “Kwa hiyo, je, bangi ya tiba ina matumizi ya kitabibu?”",
+      "severity": "major",
+      "source_quote": "there is no evidence that it adds anything to already approved FDA medicines",
+      "suggested_fix": "Change “hakuna ushahidi kwamba inaongeza manufaa yoyote kwa dawa” to “hakuna ushahidi kwamba inaongeza chochote kwenye dawa,” preserving the source’s broader claim that it adds nothing, not only no additional benefit.",
+      "translation_quote": "hakuna ushahidi kwamba inaongeza manufaa yoyote kwa dawa ambazo tayari zimeidhinishwa na FDA."
+    },
+    {
+      "location": "Article, section “1. Is it Expedient?”, paragraph beginning “Jimbo langu la Ohio”",
+      "severity": "major",
+      "source_quote": "Just this summer, with great exuberance, this legislative effort was passed unanimously in the Senate (31-0) and nearly so in the House (89-3)",
+      "suggested_fix": "Replace “kwa shauku kubwa” with “kwa shangwe kubwa” or “kwa hamasa kubwa,” retaining the author’s description of the effort’s exuberant passage, rather than suggesting the effort itself was enthusiastic.",
+      "translation_quote": "Msimu huu wa kiangazi tu, kwa shauku kubwa, juhudi hiyo ya kutunga sheria ilipitishwa kwa kauli moja katika Seneti (31-0) na karibu kwa kauli moja katika Baraza la Wawakilishi (89-3)."
+    },
+    {
+      "location": "Article, section “1. Is it Expedient?”, paragraph beginning “Je, ni rahisi, ingawa huenda si ya maadili?”, list item 2",
+      "severity": "major",
+      "source_quote": "a business that not only allows such abuse, but also advocates for such abuse—and more?",
+      "suggested_fix": "Change “ambayo hairuhusu tu matumizi mabaya kama hayo, bali pia inayaunga mkono” to “ambayo haiachii tu matumizi mabaya kama hayo yafanyike, bali pia inayatetea,” to preserve the source’s claim that the business permits and advocates abuse.",
+      "translation_quote": "biashara ambayo hairuhusu tu matumizi mabaya kama hayo, bali pia inayaunga mkono—na mengine zaidi?"
+    },
+    {
+      "location": "Article, section “1. Is it Expedient?”, list item 3",
+      "severity": "major",
+      "source_quote": "an industry that not only allows such abuse, but also advocates for such abuse—and more?",
+      "suggested_fix": "Change “sekta ambayo hairuhusu tu matumizi mabaya kama hayo, bali pia inayaunga mkono” to “sekta ambayo haiachii tu matumizi mabaya kama hayo yafanyike, bali pia inayatetea,” preserving both ‘allows’ and ‘advocates.’",
+      "translation_quote": "sekta ambayo hairuhusu tu matumizi mabaya kama hayo, bali pia inayaunga mkono—na mengine zaidi?"
+    },
+    {
+      "location": "Article, section “2. Is It Edifying?”, paragraph beginning “Ninawashauri vijana wetu”",
+      "severity": "major",
+      "source_quote": "I advise against our youth purchasing AR-15 rifles for hunting and shooting.",
+      "suggested_fix": "Replace “Ninawashauri vijana wetu wasinunue” with “Ninashauri dhidi ya vijana wetu kununua” or a natural equivalent meaning that the author advises against their purchasing the rifles; the current wording says he advises them not to buy, which reverses the source’s recommendation.",
+      "translation_quote": "Ninawashauri vijana wetu wasinunue bunduki za AR-15 kwa ajili ya kuwinda na kufyatua risasi."
+    },
+    {
+      "location": "Article, section “2. Is It Edifying?”, paragraph beginning “Vivyo hivyo, bidhaa za cannabis”",
+      "severity": "major",
+      "source_quote": "They do not need to speak to convey a message of moral relativism",
+      "suggested_fix": "Replace “Hazihitaji kusema chochote ili kuwasilisha ujumbe wa kutojali maadili” with “Hazihitaji kusema chochote ili kuwasilisha ujumbe wa uhusiano wa maadili” or another standard rendering of ‘moral relativism’; “kutojali maadili” means indifference to morality, a different idea.",
+      "translation_quote": "Hazihitaji kusema chochote ili kuwasilisha ujumbe wa kutojali maadili."
+    },
+    {
+      "location": "Article, section “3. Does It Work?”, paragraph beginning “Baadhi ya madai yana uwezekano wa kuwa kweli”",
+      "severity": "major",
+      "source_quote": "beneficial treatment for seizures, insomnia, inflammatory pain (arthritis), and neuropathic pain (diabetic neuropathy)",
+      "suggested_fix": "Replace “maumivu ya uchochezi” with “maumivu yanayotokana na uvimbe” or “maumivu ya uchochezi wa tishu,” conveying inflammatory pain rather than pain caused by provocation.",
+      "translation_quote": "maumivu ya uchochezi (ugonjwa wa yabisi)"
+    },
+    {
+      "location": "Article, section “4. Matatizo”, final paragraph",
+      "severity": "major",
+      "source_quote": "we seek the spiritual wealth of our fellow man over our own, personal, ‘best’ interests",
+      "suggested_fix": "Replace “utajiri wa kiroho wa jirani yetu” with “ustawi wa kiroho wa wanadamu wenzetu” or “wa jirani zetu,” preserving the collective sense of ‘our fellow man’ rather than narrowing it to one neighbor.",
+      "translation_quote": "tunatafuta utajiri wa kiroho wa jirani yetu badala ya maslahi yetu binafsi, yanayoonekana kuwa “bora.”"
+    },
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "CBD–Illegal No More",
+      "suggested_fix": "Consider “CBD—Si Haramu Tena” or “CBD—Sio Haramu Tena”; use “si haramu tena” rather than the unidiomatic “Si Haramu Tena” only if capitalization is retained as title styling.",
+      "translation_quote": "CBD—Si Haramu Tena"
+    }
+  ],
   "id": "44c478f4b266e96cea942a2f7098e16b",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "swa",
@@ -120,11 +210,13 @@
     }
   },
   "protected": false,
+  "quality_score": 86,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/29e3a450f2d43b4cb6cbc19ab6e45c49b360930fd7e4af291ae8285ca6cfefda.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +230,7 @@
     "total_reserved_usd": 0.128548,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "583b2ed257d63cce34aac637d5c284531487791d2b91b20071fc5fb4863de661",
   "translation_model_actual": "gpt-6-luna"

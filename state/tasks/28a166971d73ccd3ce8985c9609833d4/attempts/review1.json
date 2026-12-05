@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Table « Promesses de Dieu », promesse 21 (Ps 139:17,18)\",\"severity\":\"major\",\"source_quote\":\"“How precious also are thy thoughts unto me, O God!”\",\"suggested_fix\":\"Remplacer par une formulation qui conserve le sens de « précieuses », par exemple : « Que tes pensées me sont précieuses, ô Dieu ! »\",\"translation_quote\":\"« Que tes pensées, ô Dieu, me semblent impénétrables ! »\"},{\"location\":\"Table « Promesses de Dieu », promesse 4 (Rm 8:18)\",\"severity\":\"major\",\"source_quote\":\"“the glory which shall be revealed in us.”\",\"suggested_fix\":\"Remplacer « révélée pour nous » par « révélée en nous » afin de préserver le sens de la phrase source.\",\"translation_quote\":\"« la gloire à venir qui sera révélée pour nous. »\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 835,
+    "content_evidence_truncated": false,
+    "content_sha256": "57d0e2b38be76abd5992961ef1912be715ea69fcff30f30ce4e223dfcc23c818",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 844,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 620,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11868,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10765,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12712
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

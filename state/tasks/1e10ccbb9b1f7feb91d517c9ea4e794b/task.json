@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 6397
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 281,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6751,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5648,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7032
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, 단락 2",
+      "severity": "major",
+      "source_quote": "Many went overseas as missionaries, never to be seen again.",
+      "suggested_fix": "“많은 이들이 선교사로 해외에 나가 다시는 소식이 들리지 않았습니다.”처럼 ‘다시는 볼 수 없었다’는 뜻을 살려 주세요.",
+      "translation_quote": "많은 이들이 선교사로 해외에 나가 다시는 돌아오지 않았습니다."
+    },
+    {
+      "location": "HTML, 단락 4",
+      "severity": "major",
+      "source_quote": "They have a natural instinct to conquer the world.",
+      "suggested_fix": "“세상을 정복하려는 타고난 본능이 있습니다.”처럼 번역해 주세요.",
+      "translation_quote": "세상을 정복하려는 타고난 본능이 있습니다."
+    },
+    {
+      "location": "HTML, 단락 11",
+      "severity": "major",
+      "source_quote": "By 20, he became the heavyweight champion of the world, knocking out all 19 men he faced—12 in the first round.",
+      "suggested_fix": "“20세에 세계 헤비급 챔피언이 되었고”로 고쳐 주세요.",
+      "translation_quote": "20세가 되기 전에 세계 헤비급 챔피언이 되었고"
+    }
+  ],
   "id": "1e10ccbb9b1f7feb91d517c9ea4e794b",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "kor",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/526039ba33e53872c4d06ed72924fd239812162c009f60a5c267b513b60ec1e4.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.088614,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "fe88de4889565d6bc965eba72b73a9cb0154fddd16d0b99c43e52465f3ee3e64",
   "translation_model_actual": "gpt-6-luna"

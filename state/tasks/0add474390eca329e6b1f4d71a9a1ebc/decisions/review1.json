@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph beginning “She took Caleb to the bedroom…”",
+      "severity": "major",
+      "source_quote": "“She took Caleb to the bedroom and gave him a spanking.”",
+      "suggested_fix": "“তিনি ক্যালেবকে শোবার ঘরে নিয়ে গিয়ে তার নিতম্বে কয়েকটি চড় দিলেন।”",
+      "translation_quote": "“তিনি ক্যালেবকে শোবার ঘরে নিয়ে গিয়ে কয়েকটা চড় মারলেন।”"
+    },
+    {
+      "location": "First article paragraph",
+      "severity": "minor",
+      "source_quote": "“Caleb is tall, with blond hair, blue eyes, and freckles.”",
+      "suggested_fix": "“ক্যালেব লম্বা, তার চুল সোনালি, চোখ নীল, আর মুখে ফ্রেকলসের মতো ছোট ছোট বাদামি ছোপ আছে।”",
+      "translation_quote": "“ক্যালেব লম্বা, তার চুল সোনালি, চোখ নীল, আর মুখে ছোপ ছোপ তিল।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

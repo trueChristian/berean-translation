@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4f9f97a4-9dd7-43a6-b502-6c1709339fe8",
+    "response_id": "chatcmpl-ErNThG7jFZeuaUx354a7TMpIPnrs5",
+    "usage": {
+      "completion_tokens": 690,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11676,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10573,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12366
+    }
+  },
+  "received_at": "2026-12-05T04:53:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Denny Kenaston section, “Soldiers, Not ‘Casual Christians’,” quoted message",
+        "severity": "major",
+        "source_quote": "“It is not casual; it is not at ease in Zion. It is not sitting here, in the glorious land of Canaan, and enjoying all the good things of God.”",
+        "suggested_fix": "„Das ist nichts Lockeres; man lebt nicht bequem in Zion. Man sitzt nicht untätig hier im herrlichen Land Kanaan und genießt all die guten Dinge Gottes.“",
+        "translation_quote": "„Das ist nichts Lockeres; in Zion herrscht keine Ruhe. Man sitzt nicht hier im herrlichen Land Kanaan und genießt all die guten Dinge Gottes.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

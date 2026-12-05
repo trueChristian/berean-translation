@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8b4db8ad-8537-49db-93ed-2b49a7c30ca0",
+    "response_id": "chatcmpl-ErNTg3PAb9H0gb2sqCYbnb7OFcR0G",
+    "usage": {
+      "completion_tokens": 582,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8457,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7354,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9039
+    }
+  },
+  "received_at": "2026-12-05T04:53:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "Building Up Relationships",
+        "suggested_fix": "Καλλιεργώντας σχέσεις",
+        "translation_quote": "Χτίζοντας σχέσεις"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

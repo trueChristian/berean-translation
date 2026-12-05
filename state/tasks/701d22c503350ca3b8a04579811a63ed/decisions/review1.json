@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 5",
+      "severity": "minor",
+      "source_quote": "these, these will educate them!",
+      "suggested_fix": "你正是通过自己的榜样、谈话、喜好与厌恶、家庭生活和日常行为来教育孩子的；这些，正是教育他们的因素！",
+      "translation_quote": "正是这些，这些在教育他们！"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

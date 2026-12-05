@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6e9f22bb-e5c2-464b-b3f1-762f84cf86c4",
+    "response_id": "chatcmpl-ErNUOcVQPZXGNDdK3w5SrUUM2zIRl",
+    "usage": {
+      "completion_tokens": 846,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 680,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9557,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8454,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10403
+    }
+  },
+  "received_at": "2026-12-05T04:53:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “There is perhaps no bigger enemy to gratitude”",
+        "severity": "minor",
+        "source_quote": "“When he had enough and when he wasn’t certain when he would eat his next meal, Paul was grateful.”",
+        "suggested_fix": "“جب اُس کے پاس کافی ہوتا تھا، اور جب اسے معلوم نہ ہوتا تھا کہ اگلا کھانا کب ملے گا، پولس شکرگزار تھا۔”",
+        "translation_quote": "“جب اُس کے پاس ضرورت سے زیادہ ہوتا، اور جب اسے معلوم نہ ہوتا کہ اگلا کھانا کب ملے گا، پولس شکرگزار تھا۔”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

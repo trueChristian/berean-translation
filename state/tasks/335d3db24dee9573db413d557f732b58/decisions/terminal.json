@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, needs list: Computers",
+      "severity": "minor",
+      "source_quote": "some that we are using are outdated and need to be updated",
+      "suggested_fix": "<li>Computers—sommige die we gebruiken zijn verouderd en moeten worden bijgewerkt.</li>",
+      "translation_quote": "sommige die we gebruiken zijn verouderd en moeten worden vervangen"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1647b553-ed04-4984-8bf7-865959548fa1",
+    "response_id": "chatcmpl-ErNU8QC7vvFlapK6G9Rh0Wn0pQvTg",
+    "usage": {
+      "completion_tokens": 496,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 390,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1788,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 685,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2284
+    }
+  },
+  "received_at": "2026-12-05T04:53:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 4",
+        "severity": "major",
+        "source_quote": "There is no college for holy education like that of the blessed Spirit",
+        "suggested_fix": "Tidak ada lembaga pendidikan rohani yang menyamai pendidikan dari Roh yang terberkati",
+        "translation_quote": "Tidak ada perguruan tinggi untuk pendidikan rohani seperti Roh yang terberkati"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

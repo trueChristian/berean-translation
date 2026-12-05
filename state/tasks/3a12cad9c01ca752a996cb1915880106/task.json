@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 2186
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1169,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1023,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2315,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1212,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3484
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Poem, first stanza, lines 7–10",
+      "severity": "major",
+      "source_quote": "“He didn’t have a fear for God, / But intellect / Without respect / For men.”",
+      "suggested_fix": "Preserve the reference to intellect, for example: “Hy het geen vrees vir God gehad nie, / Maar wel verstand / Sonder respek / Vir mense.”",
+      "translation_quote": "“Hy het geen vrees vir God gehad nie, / Maar geen respek / Vir mense nie—”"
+    }
+  ],
   "id": "3a12cad9c01ca752a996cb1915880106",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "afr",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/fdd33722c5857e22fe5cd6186bab0aba91209f50d48cecbbce3767ec110fec6a.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.086128,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "5f7ff2dd95dfadaee289cb7a9a34b694217678685be5cd2761a9fcd0200edc04",
   "translation_model_actual": "gpt-6-luna"

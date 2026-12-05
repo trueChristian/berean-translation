@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "631cb678-09cc-4526-ba4f-f5cd99608c9d",
+    "response_id": "chatcmpl-ErNTfZGY7F7pqxjO8ZePupUXOGjUC",
+    "usage": {
+      "completion_tokens": 764,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 637,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11865,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10762,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12629
+    }
+  },
+  "received_at": "2026-12-05T04:53:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "PG promises table, item 10 (Matthew 5:10)",
+        "severity": "minor",
+        "source_quote": "“Blessed are they which are persecuted for righteousness' sake”",
+        "suggested_fix": "استبدل «المطرودين» بـ«المضطهدين» لنقل معنى الاضطهاد الوارد في النص.",
+        "translation_quote": "«طوبى للمطرودين من أجل البر»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

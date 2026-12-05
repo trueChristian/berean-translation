@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final paragraph, James 4:8 quotation\",\"severity\":\"minor\",\"source_quote\":\"Draw nigh to God, and he will draw nigh to you…\",\"suggested_fix\":\"<em>Mendekatlah kepada Allah, dan Ia akan mendekat kepadamu… –Yak 4:8.</em>\",\"translation_quote\":\" dekatlah kepada Allah, dan Ia akan dekat kepadamu… –Yak 4:8.\"},{\"location\":\"John 4:35 quotation\",\"severity\":\"minor\",\"source_quote\":\"the fields; for they are white already to harvest\",\"suggested_fix\":\"Layangkanlah matamu dan pandanglah ladang-ladang; sebab ladang-ladang itu sudah putih dan siap dituai –Yoh 4:35.\",\"translation_quote\":\"pandanglah ladang-ladang yang sudah menguning dan matang untuk dituai –Yoh 4:35.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 747,
+    "content_evidence_truncated": false,
+    "content_sha256": "eed9c1c50c16d0f05a2743771014b9388b02816b34619782a18cfdbc4f1dc958",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1001,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 778,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7935,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6832,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8936
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

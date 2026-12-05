@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "32c56c65-4248-4203-a382-95e2497eb043",
+    "response_id": "chatcmpl-ErNURlQaqtj10jyZb2YUueo7ERkDG",
+    "usage": {
+      "completion_tokens": 471,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 334,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3537,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2434,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4008
+    }
+  },
+  "received_at": "2026-12-05T04:53:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, numbered list item 1",
+        "severity": "minor",
+        "source_quote": "It is lazy.",
+        "suggested_fix": "Det är latmaskens väg.",
+        "translation_quote": "Det är lathet."
+      },
+      {
+        "location": "HTML, numbered list item 3",
+        "severity": "minor",
+        "source_quote": "superstitious thinking and responses",
+        "suggested_fix": "vidskepligt tänkande och vidskepliga reaktioner",
+        "translation_quote": "vidskepligt tänkande och vidskepliga reaktioner"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

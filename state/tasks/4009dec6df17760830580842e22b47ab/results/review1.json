@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dfb3218b-6884-4214-8965-4a4e97200c1d",
+    "response_id": "chatcmpl-ErNUVl3mZcATJnYuNOEuosaQW1amA",
+    "usage": {
+      "completion_tokens": 596,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 456,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3715,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2612,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4311
+    }
+  },
+  "received_at": "2026-12-05T04:53:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragrafo 3",
+        "severity": "major",
+        "source_quote": "We are humbled as we view the magnitude of how far and wide the gospel has been spread for the Kingdom.",
+        "suggested_fix": "Siamo profondamente grati e umili nel constatare quanto lontano e in quanti luoghi si sia diffuso il Vangelo per il Regno.",
+        "translation_quote": "Siamo umiliati nel vedere quanto lontano e in quanti luoghi si sia diffuso il Vangelo per il Regno."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

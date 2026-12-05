@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dd4ad61b-16e7-4c87-ad16-13b6d11d2c33",
+    "response_id": "chatcmpl-ErNUKCuXb3IO7md5hiZf2PbFl3sHI",
+    "usage": {
+      "completion_tokens": 597,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 468,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7037,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5934,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7634
+    }
+  },
+  "received_at": "2026-12-05T04:53:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Anna skyndade upp på däck…”",
+        "severity": "major",
+        "source_quote": "“the three-mile-deep waters of the North Atlantic”",
+        "suggested_fix": "Replace “vars vatten var tre miles djupt” with “vars vatten var tre engelska mil djupt” (or “vars vatten var nästan fem kilometer djupt”).",
+        "translation_quote": "“Nordatlanten, vars vatten var tre miles djupt”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

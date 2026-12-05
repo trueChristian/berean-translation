@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "247d5d7a-83cb-4227-b1bc-ff3a9c64587e",
+    "response_id": "chatcmpl-ErNTejAdX5jjDjaf9xQOFyK1GrJ2G",
+    "usage": {
+      "completion_tokens": 904,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 756,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3290,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2187,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4194
+    }
+  },
+  "received_at": "2026-12-05T04:53:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Second reader letter, title of the poem and sentence about God’s standard",
+        "severity": "minor",
+        "source_quote": "“A Modest Dress” … “God’s standard of modesty”",
+        "suggested_fix": "Use “En modest klädsel” for the poem title and “Guds norm för en modest klädsel” in the later sentence, preserving the clothing-related sense of “modest.”",
+        "translation_quote": "“En anspråkslös klänning” … “Guds norm för anständighet”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

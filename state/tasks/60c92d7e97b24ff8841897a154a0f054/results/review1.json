@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "80ad8985-61ec-49c9-a163-6aaa441a9b0d",
+    "response_id": "chatcmpl-ErNUF6UJC8jQxZmTjK4Z6yKfxt0SX",
+    "usage": {
+      "completion_tokens": 723,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 607,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1977,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 874,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2700
+    }
+  },
+  "received_at": "2026-12-05T04:53:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza beginning “O give me the courage”",
+        "severity": "minor",
+        "source_quote": "O give me the courage to speak as I ought--",
+        "suggested_fix": "اے خداوند، مجھے وہ کہنے کی ہمت دے جو مجھے کہنا چاہیے—",
+        "translation_quote": "اے، مجھے وہ کہنے کی ہمت دے جو مجھے کہنا چاہیے—"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

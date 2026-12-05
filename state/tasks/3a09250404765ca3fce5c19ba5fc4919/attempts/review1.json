@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, sección «1. ¿Conviene?», lista, segundo y tercer elemento\",\"severity\":\"minor\",\"source_quote\":\"“advocates for such abuse—and more?”\",\"suggested_fix\":\"En ambos elementos, sustituir «sino que también lo defiende, ¿y algo más?» por «sino que también promueve ese abuso y otras cosas?»\",\"translation_quote\":\"«sino que también lo defiende, ¿y algo más?»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 456,
+    "content_evidence_truncated": false,
+    "content_sha256": "3e336f2742d7f5d15bbe87c98649dfe786296dcbfad0c852887b94f51900b30e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 877,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 743,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12984,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11881,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13861
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

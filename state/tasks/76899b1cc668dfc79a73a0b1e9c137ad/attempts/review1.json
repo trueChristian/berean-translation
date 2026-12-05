@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “The veiled head of our sisters”\",\"severity\":\"minor\",\"source_quote\":\"“No, merely placing a veil on the head does not produce a supernatural result.”\",\"suggested_fix\":\"“아니요. 단지 머리에 가리개를 쓴다고 초자연적인 결과가 생기는 것은 아닙니다.”\",\"translation_quote\":\"“그렇습니다. 단지 머리에 가리개를 쓴다고 초자연적인 결과가 생기는 것은 아닙니다.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 536,
+    "content_evidence_truncated": false,
+    "content_sha256": "8c009e294ad8c400de6e1b8e102501e1e01b2894ec28460ee0531d27cd347714",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 770,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 623,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9420,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8317,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10190
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

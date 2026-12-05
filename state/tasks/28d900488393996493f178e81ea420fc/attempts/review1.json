@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section “Visão,” paragraph beginning “Quando José viu...”\",\"severity\":\"minor\",\"source_quote\":\"“If the children have not received the vision that fairness is not a prerequisite to happiness...”\",\"suggested_fix\":\"“Se os filhos não compreenderem que o tratamento justo não é um pré-requisito para a felicidade...”\",\"translation_quote\":\"“Se os filhos não compreenderem que a justiça igualitária não é pré-requisito para a felicidade...”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 544,
+    "content_evidence_truncated": false,
+    "content_sha256": "682589c9eaf84aaa9f70fb30a99201deb493d4474f4f1d26d5b96f66c218e0ad",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1094,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 961,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8021,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6918,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9115
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "554de0fb-36d4-4397-865d-1d10f8262d51",
+    "response_id": "chatcmpl-ErNUIpD0vANZVf6fdcyyZJUaNKCSs",
+    "usage": {
+      "completion_tokens": 491,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 298,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3752,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2649,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4243
+    }
+  },
+  "received_at": "2026-12-05T04:53:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “If you were a pagan…”",
+        "severity": "major",
+        "source_quote": "“If you were a pagan living in the Roman Empire…”",
+        "suggested_fix": "Replace “غیر قوم پرست” with “بت پرست” to convey the religious meaning of “pagan” in this context.",
+        "translation_quote": "“رومی سلطنت میں رہنے والے ایک غیر قوم پرست ہوتے”"
+      },
+      {
+        "location": "HTML, paragraph beginning “I have found that many well-meaning Christians…”",
+        "severity": "major",
+        "source_quote": "“those pagan Romans”",
+        "suggested_fix": "Replace “غیر قوم رومیوں” with “بت پرست رومیوں” to preserve the source’s religious distinction.",
+        "translation_quote": "“اُن غیر قوم رومیوں”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

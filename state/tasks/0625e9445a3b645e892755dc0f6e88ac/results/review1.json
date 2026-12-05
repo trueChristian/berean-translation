@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d007b808-56fb-4a9b-be08-0c93d76797df",
+    "response_id": "chatcmpl-ErNUAYdTnU9JhXP5VNZMVbJpS5QUe",
+    "usage": {
+      "completion_tokens": 742,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4669,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3566,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5411
+    }
+  },
+  "received_at": "2026-12-05T04:53:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “A lot more could be said”",
+        "severity": "major",
+        "source_quote": "“we see Evangelicalism (kingdomless gospel) as the biggest hindrance to God’s remnant in these days of ours.”",
+        "suggested_fix": "Replace “àqueles que restam a Deus” with “ao remanescente de Deus” to preserve the meaning of “God’s remnant.”",
+        "translation_quote": "“vemos o evangelicalismo (um evangelho sem o Reino) como o maior obstáculo àqueles que restam a Deus nestes nossos dias.”"
+      },
+      {
+        "location": "Quoted letter, first paragraph",
+        "severity": "minor",
+        "source_quote": "“God grant that I write this with the same burden and spirit.”",
+        "suggested_fix": "Consider replacing “pesar” with “encargo” to convey the sense of a spiritual burden rather than sorrow.",
+        "translation_quote": "“Que Deus conceda que eu escreva isto com o mesmo pesar e espírito.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

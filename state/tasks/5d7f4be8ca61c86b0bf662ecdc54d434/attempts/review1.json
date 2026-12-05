@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, terzo paragrafo\",\"severity\":\"minor\",\"source_quote\":\"made Himself of no reputation\",\"suggested_fix\":\"Considera «si fece privo di reputazione» o una formulazione equivalente che non suggerisca soltanto la rinuncia alla notorietà.\",\"translation_quote\":\"rinunciò a ogni reputazione\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 367,
+    "content_evidence_truncated": false,
+    "content_sha256": "4f3e40f14a158ae6472c7861631867f4be44ade4db13d28b4c8b6a576ad7d80d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 659,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 551,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2403,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1300,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3062
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

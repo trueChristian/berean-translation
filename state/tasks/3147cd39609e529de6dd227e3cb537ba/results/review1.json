@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8962d767-1c1b-48b3-babe-c20464c7bc97",
+    "response_id": "chatcmpl-ErNTtVwWnf0U8sSEmJZVMn7epzpNV",
+    "usage": {
+      "completion_tokens": 900,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 732,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8964,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7861,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9864
+    }
+  },
+  "received_at": "2026-12-05T04:53:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning « Quel rapport cela a-t-il avec… », quotation of 1 Corinthians 11:10",
+        "severity": "major",
+        "source_quote": "For this cause ought the woman to have power [exousia] on her head because of the angels.",
+        "suggested_fix": "Replace « une marque d’autorité » with « l’autorité [exousia] sur la tête », preserving the source’s statement that the woman is to have authority on her head rather than introducing a sign or mark.",
+        "translation_quote": "C’est pourquoi la femme doit avoir sur la tête une marque d’autorité [exousia], à cause des anges."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

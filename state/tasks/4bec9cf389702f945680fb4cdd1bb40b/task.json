@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 1618
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 669,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 574,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1972,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 869,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2641
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Verse 2, first line",
+      "severity": "minor",
+      "source_quote": "Ancient of days, our source of life",
+      "suggested_fix": "O Oue van Dae, ons bron van lewe",
+      "translation_quote": "O Ewige van dae, ons bron van lewe"
+    }
+  ],
+  "finished_at": "2026-12-05T04:53:33+00:00",
   "id": "4bec9cf389702f945680fb4cdd1bb40b",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "afr",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/c6c2a5113956046bba4253090370bdc5b49fea2acb28913593500b614b0a407d.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.085985,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "f8c01131370d193a9d8861638f71e5d078df46904b122954745179bae3abe31e",
   "translation_model_actual": "gpt-6-luna"

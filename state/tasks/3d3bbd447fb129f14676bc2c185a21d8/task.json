@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 5076
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 912,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 740,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5430,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4327,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6342
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Ik moet in het verborgene bidden, want als ik zondig…”",
+      "severity": "major",
+      "source_quote": "“Away from God’s presence,” He will “take His Holy Spirit from us.”",
+      "suggested_fix": "Vervang de geciteerde aanhef door een formulering die het zich verwijderen van Gods aanwezigheid weergeeft, bijvoorbeeld: „Als wij ons van Gods aangezicht verwijderen, zal Hij ‘zijn Heilige Geest van ons wegnemen’.”",
+      "translation_quote": "„Wijk niet van Gods aangezicht”, anders zal Hij „zijn Heilige Geest van ons wegnemen”."
+    }
+  ],
   "id": "3d3bbd447fb129f14676bc2c185a21d8",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "nld",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/1b6857628be19174f73d00621260875736ba69aae651dc41d43ceb072306a655.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.08804,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "4456fd1d607bdf844a5dfdb008457a1a25252d286d983ab951de468adb0676b9",
   "translation_model_actual": "gpt-6-luna"

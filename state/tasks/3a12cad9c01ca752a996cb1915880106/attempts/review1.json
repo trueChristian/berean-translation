@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, first stanza, lines 7–10\",\"severity\":\"major\",\"source_quote\":\"“He didn’t have a fear for God, / But intellect / Without respect / For men.”\",\"suggested_fix\":\"Preserve the reference to intellect, for example: “Hy het geen vrees vir God gehad nie, / Maar wel verstand / Sonder respek / Vir mense.”\",\"translation_quote\":\"“Hy het geen vrees vir God gehad nie, / Maar geen respek / Vir mense nie—”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 496,
+    "content_evidence_truncated": false,
+    "content_sha256": "a7e8f5c45dd92706e5648049d9e85da2c5b78a606851452f89e7e9a4b02e2ad5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1169,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1023,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2315,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1212,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3484
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Jambo hili lilitokea Jumamosi.”",
+      "severity": "major",
+      "source_quote": "“I had never been depressed in my life before. I didn’t understand what people were talking about when they said they were depressed, until that day.”",
+      "suggested_fix": "Replace “Sikuwa nimewahi kushuka moyo maishani mwangu. Sikuwa ninaelewa watu walimaanisha nini waliposema wamekata tamaa, hadi siku hiyo.” with “Sikuwa nimewahi kuwa na mshuko wa moyo maishani mwangu. Sikuwa ninaelewa watu walimaanisha nini waliposema wana mshuko wa moyo, hadi siku hiyo.”",
+      "translation_quote": "“Sikuwa nimewahi kushuka moyo maishani mwangu. Sikuwa ninaelewa watu walimaanisha nini waliposema wamekata tamaa, hadi siku hiyo.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

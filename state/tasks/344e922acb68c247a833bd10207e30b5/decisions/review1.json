@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, lyric stanza",
+      "severity": "major",
+      "source_quote": "“And the things of earth will grow strangely dim / In the light of His glory and grace.”",
+      "suggested_fix": "Сохраните смысл образа: например, «И всё земное померкнет / в свете Его славы и благодати».",
+      "translation_quote": "«И всё земное померкнет вдруг / В сиянье славы и благодати Его»"
+    },
+    {
+      "location": "HTML, poem, lines 3–5",
+      "severity": "major",
+      "source_quote": "“Lest I, as people will, / pass by someone’s Calvary / and think it just a hill.”",
+      "suggested_fix": "Передайте смысл: «Чтобы я, как многие, / не прошла мимо чьей-то Голгофы, / приняв её просто за холм».",
+      "translation_quote": "«И не прошла, как люди проходят, / мимо чьей-то Голгофы, / приняв её за холм»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

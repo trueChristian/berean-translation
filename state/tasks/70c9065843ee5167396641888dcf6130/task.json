@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 10149
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 365,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10503,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9400,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10868
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "ওষুধ বাদ দেওয়া—অ্যান্টিকোলিনার্জিক-সংক্রান্ত অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“for the equivalent of three years”",
+      "suggested_fix": "“তিন বছরের সমপরিমাণ সময় ধরে” লিখুন, যাতে বোঝায় এটি তিন বছরের সমতুল্য মোট ব্যবহার, অনিবার্যভাবে টানা তিন বছর নয়।",
+      "translation_quote": "“যারা তিন বছর ধরে অ্যান্টিকোলিনার্জিক ওষুধ সেবন করেছেন”"
+    },
+    {
+      "location": "ওষুধবিহীন থেরাপি—নতুন দক্ষতা শেখার অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“help their memories quite a bit”",
+      "suggested_fix": "“তাদের স্মৃতিশক্তি বেশ ভালোভাবে সহায়তা করে” লিখুন; উৎসে স্মৃতিশক্তির উন্নতি হয়েছে বলে নির্দিষ্ট দাবি করা হয়নি।",
+      "translation_quote": "“তাদের স্মৃতিশক্তির যথেষ্ট উন্নতি হয়”"
+    },
+    {
+      "location": "ডিমেনশিয়ায় আক্রান্ত কারও যত্ন নেওয়া—ঘর ও বাড়ির পরিবেশ-সংক্রান্ত অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“Try to keep things the same within the room and the home.”",
+      "suggested_fix": "“ঘর ও বাড়ির পরিবেশ যথাসম্ভব অপরিবর্তিত রাখার চেষ্টা করুন।” লিখুন; উৎস জিনিসপত্র একই স্থানে রাখার নির্দেশ দেয় না।",
+      "translation_quote": "“ঘর ও বাড়ির জিনিসপত্র যথাসম্ভব একই জায়গায় রাখার চেষ্টা করুন।”"
+    }
+  ],
   "id": "70c9065843ee5167396641888dcf6130",
   "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
   "language": "ben",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b76b2540e8282f3b0d9324dd037bcf665a964391cad3d5d5feb9b4e840c791c5.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.090695,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "7e7b348e9386f6077f978add31035d06ae1a4b2d2fd977ccd4abc8bad69bd443",
   "translation_model_actual": "gpt-6-luna"

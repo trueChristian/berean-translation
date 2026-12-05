@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Table « Promesses de Dieu », promesse 21 (Ps 139:17,18)",
+      "severity": "major",
+      "source_quote": "“How precious also are thy thoughts unto me, O God!”",
+      "suggested_fix": "Remplacer par une formulation qui conserve le sens de « précieuses », par exemple : « Que tes pensées me sont précieuses, ô Dieu ! »",
+      "translation_quote": "« Que tes pensées, ô Dieu, me semblent impénétrables ! »"
+    },
+    {
+      "location": "Table « Promesses de Dieu », promesse 4 (Rm 8:18)",
+      "severity": "major",
+      "source_quote": "“the glory which shall be revealed in us.”",
+      "suggested_fix": "Remplacer « révélée pour nous » par « révélée en nous » afin de préserver le sens de la phrase source.",
+      "translation_quote": "« la gloire à venir qui sera révélée pour nous. »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

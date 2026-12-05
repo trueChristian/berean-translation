@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 3\",\"severity\":\"major\",\"source_quote\":\"“made Himself of no reputation”\",\"suggested_fix\":\"Replace «δεν λογάριασε τη φήμη Του» with «δεν διεκδίκησε καμία φήμη για τον εαυτό Του» to convey that He made Himself of no reputation, rather than merely disregarding His reputation.\",\"translation_quote\":\"«δεν λογάριασε τη φήμη Του»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 506,
+    "content_evidence_truncated": false,
+    "content_sha256": "5fee2be421978bfe0226cb4ee35224336b45346a03c94194c9108a82ae6449ba",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 836,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 698,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2667,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1564,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3503
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

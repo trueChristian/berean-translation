@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6d7b7fbc-7101-4302-a1ce-3cb645b6b906",
+    "response_id": "chatcmpl-ErNTsv9xQfOFZR25h3nEwP6R5Az2X",
+    "usage": {
+      "completion_tokens": 933,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 820,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2301,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1198,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3234
+    }
+  },
+  "received_at": "2026-12-05T04:53:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, final stanza, last two lines",
+        "severity": "minor",
+        "source_quote": "With one accord, / Speak to our Lord.",
+        "suggested_fix": "Replace “Unidos em acordo” with “Em união” for a more idiomatic rendering of “With one accord.”",
+        "translation_quote": "Unidos em acordo, / falemos com nosso Senhor."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

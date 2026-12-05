@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz beginnend mit „Es schien, als hätte diese klare Grenzziehung …“\",\"severity\":\"minor\",\"source_quote\":\"“this clear line was drawn and their earthly possessions were taken from them, it freed them from restraint”\",\"suggested_fix\":\"Ändern zu: „Es schien, als hätten diese klare Grenzziehung und der Verlust ihres irdischen Besitzes sie von allen Fesseln befreit.“\",\"translation_quote\":\"„Es schien, als hätte diese klare Grenzziehung und der Verlust ihres irdischen Besitzes sie von allen Fesseln befreit.“\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 609,
+    "content_evidence_truncated": false,
+    "content_sha256": "db2189c65fb6f56a94739f125e70f8e15e2edeae0de92dbb1b0a27256772224f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 845,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 676,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7366,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6263,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8211
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

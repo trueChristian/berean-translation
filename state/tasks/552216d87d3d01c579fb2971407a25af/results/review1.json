@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "513a1695-032a-4cd8-ae24-8045a624cdf6",
+    "response_id": "chatcmpl-ErNUHYF7DZjyY92PNig1a861TpNr2",
+    "usage": {
+      "completion_tokens": 884,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 684,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8604,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7501,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9488
+    }
+  },
+  "received_at": "2026-12-05T04:53:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4, final sentence",
+        "severity": "major",
+        "source_quote": "This is not impossible, but rather a visionary choice that David made despite his very present feelings.",
+        "suggested_fix": "Hili linawezekana, bali ni chaguo lenye maono ambalo Daudi alifanya licha ya hisia zake za wakati huo.",
+        "translation_quote": "Hili haliwezekani tu, bali ni chaguo lenye maono ambalo Daudi alifanya licha ya hisia zake za wakati huo."
+      },
+      {
+        "location": "Paragraph 6, Psalm 16:11 quotation",
+        "severity": "major",
+        "source_quote": "Thou wilt shew me the path of life",
+        "suggested_fix": "Utaniujulisha njia ya uzima",
+        "translation_quote": "Utaniuliza njia ya uzima"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

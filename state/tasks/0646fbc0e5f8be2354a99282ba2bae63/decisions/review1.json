@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Guds løfter, punkt 6: sitatet fra Romerne 8:1",
+      "severity": "major",
+      "source_quote": "“There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit.”",
+      "suggested_fix": "«Så er det da ingen fordømmelse for dem som er i Kristus Jesus, som ikke vandrer etter kjøttet, men etter Ånden.»",
+      "translation_quote": "«Så er det da ingen fordømmelse for dem som er i Kristus Jesus.»"
+    },
+    {
+      "location": "Guds løfter, punkt 9: sitatet fra 1. Korinter 10:13",
+      "severity": "major",
+      "source_quote": "“There hath no temptation taken you but such as is common to man”",
+      "suggested_fix": "«Dere har ikke møtt noen annen fristelse enn den som er vanlig for mennesker.»",
+      "translation_quote": "«Dere har ikke møtt noen fristelse som mennesker ikke kan tåle.»"
+    },
+    {
+      "location": "Avsnittet «SW: Styrker og svakheter» under den tvilende tjenerens KSP-ligning",
+      "severity": "minor",
+      "source_quote": "“In order to obtain their net value”",
+      "suggested_fix": "«For å finne nettverdien»",
+      "translation_quote": "«For å finne nettoværdien»"
+    },
+    {
+      "location": "Innledningen, første avsnitt",
+      "severity": "minor",
+      "source_quote": "“some people are simply more talented and gifted than others”",
+      "suggested_fix": "«noen mennesker rett og slett er mer talentfulle og begavede enn andre»",
+      "translation_quote": "«noen mennesker rett og slett er mer talentfulle og begavet enn andre»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

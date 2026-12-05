@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "62a16ec3-bf44-4daa-a164-15f4a3957a95",
+    "response_id": "chatcmpl-ErNTc06hzVMOOWJTNvhxJjR7PnMhp",
+    "usage": {
+      "completion_tokens": 620,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6221,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5118,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6841
+    }
+  },
+  "received_at": "2026-12-05T04:53:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2, list of other Beatitudes",
+        "severity": "minor",
+        "source_quote": "“Those who hunger for righteousness shall be satisfied.”",
+        "suggested_fix": "“dié wat na geregtigheid honger, sal versadig word.”",
+        "translation_quote": "“dié wat na geregtigheid honger en dors, sal versadig word.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

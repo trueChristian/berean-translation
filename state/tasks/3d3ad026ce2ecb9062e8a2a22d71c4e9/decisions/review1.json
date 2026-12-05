@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "课程重点，第二段",
+      "severity": "major",
+      "source_quote": "In our last lesson, we learned that emotions are not retained when a person is converted.",
+      "suggested_fix": "将“情绪并不会随之消失”改为“情绪不会因归信而改变/被保留下来”，例如：“在上一课中，我们了解到，一个人归信之后，情绪并不会随之改变。”",
+      "translation_quote": "在上一课中，我们了解到，一个人归信之后，情绪并不会随之消失。"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

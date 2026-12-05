@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"अनुच्छेद 6\",\"severity\":\"major\",\"source_quote\":\"invited Joe and Liz to attend their upcoming revival meetings\",\"suggested_fix\":\"जो और लिज़ को अपनी आने वाली जागृति सभाओं में शामिल होने का निमंत्रण दिया\",\"translation_quote\":\"जो और लिज़ को अपनी आने वाली पुनरुत्थान सभाओं में शामिल होने का निमंत्रण दिया\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 635,
+    "content_evidence_truncated": false,
+    "content_sha256": "3efd6bd7eae2f99700667a21e759f436f9b70268c5e338b41267a0c3c16d1527",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 433,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 318,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4127,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3024,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4560
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

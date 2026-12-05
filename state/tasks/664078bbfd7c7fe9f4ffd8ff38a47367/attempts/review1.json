@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 1\",\"severity\":\"minor\",\"source_quote\":\"“Uniquely mine, well-built with precious wood and stones of brokenness, humility, love.”\",\"suggested_fix\":\"“Unik milik-Ku, dibangun dengan baik dari kayu berharga dan batu-batu kehancuran diri, kerendahan hati, dan kasih.”\",\"translation_quote\":\"“Unik milik-Ku, dibangun dengan baik dari kayu berharga dan batu-batu kepatahan hati, kerendahan hati, dan kasih.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 498,
+    "content_evidence_truncated": false,
+    "content_sha256": "8a6b1688d50125604223508b3daf65e5c93bd33c9281ef26683a17ee194d0894",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 887,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 734,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6165,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5062,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7052
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

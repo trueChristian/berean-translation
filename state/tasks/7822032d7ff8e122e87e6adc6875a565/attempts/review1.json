@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title; paragraph beginning “Najua, mwanangu”; final paragraph\",\"severity\":\"major\",\"source_quote\":\"Title: “Sharing Snowflake”; “you children can have happy times together if you share Snowflake”; “‘sharing’ Snowflake didn’t change as much”\",\"suggested_fix\":\"Use wording that conveys sharing Snowflake herself, rather than merely cooperating to care for her. For example: title “Kumgawana Snowflake”; in the mother’s speech, “mkigawana Snowflake”; and in the final paragraph, “kumgawana Snowflake hakukubadilisha mambo sana kama alivyoogopa.”\",\"translation_quote\":\"Title: “Kushirikiana Kumtunza Snowflake”; “mnaweza kuwa na nyakati za furaha pamoja mkishirikiana kumtunza Snowflake”; “'kushirikiana' kumtunza Snowflake hakukubadilisha mambo sana kama alivyoogopa”\"},{\"location\":\"Paragraph beginning “Najua, mwanangu”\",\"severity\":\"major\",\"source_quote\":\"“if Abbie ends up taking the kitten, though, we need to let her.”\",\"suggested_fix\":\"“Hata hivyo, Abbie akiishia kumchukua paka huyo mdogo, tunapaswa kumruhusu.”\",\"translation_quote\":\"“Hata hivyo, Abbie akiamua kumchukua paka huyo mdogo, tunapaswa kumruhusu.”\"},{\"location\":\"Paragraph beginning “Cole alimtazama Mama”\",\"severity\":\"minor\",\"source_quote\":\"“I found her, and I tamed her.”\",\"suggested_fix\":\"Replace “Nilimpaona” with “Nilimpata.”\",\"translation_quote\":\"“Nilimpaona, na nikamfuga.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1507,
+    "content_evidence_truncated": false,
+    "content_sha256": "f4ed6dc0189dbaa0b94609190cf2d96a6927d05c1db88f69c8ce3667216c5bae",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1127,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 728,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4108,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3005,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5235
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

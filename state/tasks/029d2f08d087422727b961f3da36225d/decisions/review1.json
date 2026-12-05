@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Grace section, list item citing Hebrews 10:29",
+      "severity": "major",
+      "source_quote": "Grace gives us the Spirit. Hebrews 10:29",
+      "suggested_fix": "অনুগ্রহ আমাদের পবিত্র আত্মা দান করে। ইব্রীয় ১০:২৯",
+      "translation_quote": "অনুগ্রহ আমাদের আত্মা দেয়। ইব্রীয় ১০:২৯"
+    },
+    {
+      "location": "“But wait, there’s more …” section, paragraph on Ephesians 2:10",
+      "severity": "major",
+      "source_quote": "Yes, “workmanship” is a translation for the Greek word poiema!",
+      "suggested_fix": "হ্যাঁ, “সৃষ্টিকর্ম” হলো গ্রিক পোয়েমা শব্দের একটি অনুবাদ!",
+      "translation_quote": "হ্যাঁ, “কর্ম” হলো গ্রিক পোয়েমা শব্দের একটি অনুবাদ!"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

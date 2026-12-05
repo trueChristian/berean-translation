@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section « Nous ne pouvons donner ce que nous n’avons pas », paragraphe 1\",\"severity\":\"minor\",\"source_quote\":\"He gives us the healing words and the burden to pray.\",\"suggested_fix\":\"Remplacer « le désir de prier » par « le fardeau de prier » pour conserver l’idée d’une préoccupation qui pousse à intercéder.\",\"translation_quote\":\"Il nous donne des paroles qui guérissent et le désir de prier.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 491,
+    "content_evidence_truncated": false,
+    "content_sha256": "05b8510c1d767bbe5f2d776574754d13c3a264d26400dff760074106f65c6ae8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 711,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 576,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7154,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6051,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7865
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

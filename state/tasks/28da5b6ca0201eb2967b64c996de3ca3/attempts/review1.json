@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section VII, paragraph beginning “Further some say”\",\"severity\":\"major\",\"source_quote\":\"“as Christ was promised to Abraham, whom we a long time afterwards received.”\",\"suggested_fix\":\"Reformule para deixar claro que Cristo foi recebido muito tempo depois: “como Cristo, prometido a Abraão, foi recebido por nós muito tempo depois.”\",\"translation_quote\":\"“como Cristo foi prometido a Abraão, a quem recebemos muito tempo depois.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":97}",
+    "content_bytes": 528,
+    "content_evidence_truncated": false,
+    "content_sha256": "454e077c67f8ad18cf2be5b47f25615816a0c71c88ba5a68813f2dc9780a6f1f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 939,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 804,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9131,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8028,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10070
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

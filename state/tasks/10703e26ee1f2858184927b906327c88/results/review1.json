@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6b5f1e6e-1c6e-4199-8f45-2d5e10f969a7",
+    "response_id": "chatcmpl-ErNTc9UrgNHOUZqlLA27KHxNAL2ah",
+    "usage": {
+      "completion_tokens": 818,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10081,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8978,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10899
+    }
+  },
+  "received_at": "2026-12-05T04:53:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Enfoque de la lección, segundo párrafo",
+        "severity": "major",
+        "source_quote": "“emotions are not retained when a person is converted”",
+        "suggested_fix": "Translate the source's claim that emotions are not retained upon conversion; for example, «las emociones no se conservan cuando una persona se convierte»; do not say that they do not disappear.",
+        "translation_quote": "«las emociones no desaparecen cuando una persona se convierte»"
+      },
+      {
+        "location": "Aplicación de la lección, heading “AVOIDING THE SNARE OF FOOLISHNESS” and the following three paragraphs",
+        "severity": "major",
+        "source_quote": "“AVOIDING THE SNARE OF FOOLISHNESS”; “foolishness is a counterfeit of true joy”; “link foolishness with mouthy, offensive speech”",
+        "suggested_fix": "Use «necedad» (or another accurate equivalent for foolishness) consistently in this heading and these paragraphs, including its repeated references, rather than «frivolidad»; for example, «EVITAR LA TRAMPA DE LA NECEDAD».",
+        "translation_quote": "«EVITAR LA TRAMPA DE LA FRIVOLIDAD»; «la frivolidad es una imitación del gozo verdadero»; «vincularla con el habla insolente y ofensiva»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Liedstrophe 2, Zeile 2",
+      "severity": "major",
+      "source_quote": "And at Thy throne, O King of Heav’n, Cause hearts to bow and bend.",
+      "suggested_fix": "und an deinem Thron, o König des Himmels, lass die Herzen sich beugen und niederwerfen.",
+      "translation_quote": "und an deinem Thron, o König des Himmels, beuge die Herzen und lass sie sich neigen."
+    },
+    {
+      "location": "Liedstrophe 2, Zeile 4",
+      "severity": "major",
+      "source_quote": "Thou liftest up the fallen ones, By Thy outstretched hand.",
+      "suggested_fix": "Du richtest die Gefallenen auf durch deine ausgestreckte Hand.",
+      "translation_quote": "Du richtest die Gefallenen auf mit deiner ausgestreckten Hand."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b2cf9ea2-c795-4ba7-9b6b-32167e6429be",
+    "response_id": "chatcmpl-ErNTrg4DrAYl0OUaXs2NwRIOO5Gnm",
+    "usage": {
+      "completion_tokens": 858,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 710,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6342,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5239,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7200
+    }
+  },
+  "received_at": "2026-12-05T04:53:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Мой муж измучен…»",
+        "severity": "minor",
+        "source_quote": "to “heap on coals of fire” by giving the angry army officer",
+        "suggested_fix": "Replace «собирать горящие угли на голову» with the more idiomatic «возложить горящие угли на голову разгневанному армейскому офицеру».",
+        "translation_quote": "чтобы «собирать горящие угли на голову» разгневанному армейскому офицеру"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

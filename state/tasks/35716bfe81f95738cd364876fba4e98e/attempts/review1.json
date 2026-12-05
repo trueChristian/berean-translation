@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 2\",\"severity\":\"major\",\"source_quote\":\"“reduces you to all that God intended you to be apart from Him—nothing.”\",\"suggested_fix\":\"Ganti bagian tersebut menjadi: “menjadikan kita sebagaimana Allah maksudkan kita tanpa Dia—bukan apa-apa.”\",\"translation_quote\":\"“mereduksi kita menjadi segala sesuatu yang Allah kehendaki agar kita sadari tentang diri kita tanpa Dia—tidak ada apa-apanya.”\"},{\"location\":\"Paragraf 3\",\"severity\":\"major\",\"source_quote\":\"“He made Himself all that He knew man to be apart from God—nothing.”\",\"suggested_fix\":\"Ganti bagian tersebut menjadi: “Ia menjadikan diri-Nya sebagaimana Ia tahu manusia tanpa Allah—bukan apa-apa.”\",\"translation_quote\":\"“Ia menjadikan diri-Nya segala sesuatu yang Ia tahu tentang manusia tanpa Allah—tidak ada apa-apanya.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 896,
+    "content_evidence_truncated": false,
+    "content_sha256": "e9e1d94271a2fe5bd70a0f803ea90ca4f0eea1389343730fadf62ccbd9f4b367",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 698,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 472,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2403,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1300,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3101
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

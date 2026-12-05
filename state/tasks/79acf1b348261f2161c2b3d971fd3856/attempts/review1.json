@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Biblical Imperative, Philippians 4:11–13 quotation\",\"severity\":\"major\",\"source_quote\":\"“I can do all things through Christ which strengtheneth me”\",\"suggested_fix\":\"End the quotation with «Alt makter jeg i Kristus, som gjør meg sterk» so the explicit reference to Christ is preserved.\",\"translation_quote\":\"«Alt makter jeg i ham som gjør meg sterk»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 441,
+    "content_evidence_truncated": false,
+    "content_sha256": "d46fe664e1dd2badeaf3dc57ba6f5c3284a17d10d55d1b40a3e467c0ae84295a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 828,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 704,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8921,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7818,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9749
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz 3\",\"severity\":\"major\",\"source_quote\":\"He emptied Himself, humbled Himself, made Himself of no reputation. Literally translated, He made Himself all that He knew man to be apart from God—nothing.\",\"suggested_fix\":\"Er entäußerte sich selbst, erniedrigte sich selbst und verzichtete auf jedes Ansehen. Wörtlich übersetzt machte er sich selbst zu allem, von dem er wusste, dass der Mensch ohne Gott es ist – zu nichts.\",\"translation_quote\":\"Er entäußerte sich selbst, erniedrigte sich selbst und machte sich selbst zu nichts. Wörtlich übersetzt machte er sich selbst zu allem, von dem er wusste, dass der Mensch ohne Gott es ist – zu nichts.\"},{\"location\":\"Absatz 3\",\"severity\":\"minor\",\"source_quote\":\"without Whom He could do nothing.\",\"suggested_fix\":\"ohne den Vater konnte er nichts tun.\",\"translation_quote\":\"ohne ihn konnte er nichts tun.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 941,
+    "content_evidence_truncated": false,
+    "content_sha256": "a6ba84932824830ec53d7314cb8235fec62cd0d94362227168129a86f3aa0f59",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 917,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 677,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2354,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1251,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3271
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

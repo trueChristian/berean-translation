@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Jambo hili lilitokea Jumamosi.”\",\"severity\":\"major\",\"source_quote\":\"“I had never been depressed in my life before. I didn’t understand what people were talking about when they said they were depressed, until that day.”\",\"suggested_fix\":\"Replace “Sikuwa nimewahi kushuka moyo maishani mwangu. Sikuwa ninaelewa watu walimaanisha nini waliposema wamekata tamaa, hadi siku hiyo.” with “Sikuwa nimewahi kuwa na mshuko wa moyo maishani mwangu. Sikuwa ninaelewa watu walimaanisha nini waliposema wana mshuko wa moyo, hadi siku hiyo.”\",\"translation_quote\":\"“Sikuwa nimewahi kushuka moyo maishani mwangu. Sikuwa ninaelewa watu walimaanisha nini waliposema wamekata tamaa, hadi siku hiyo.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 803,
+    "content_evidence_truncated": false,
+    "content_sha256": "ca63145dd6cab1e82ba769ef7bda90401b90d81a9ee9b09742d08607955992fe",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1007,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 784,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9297,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8194,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10304
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

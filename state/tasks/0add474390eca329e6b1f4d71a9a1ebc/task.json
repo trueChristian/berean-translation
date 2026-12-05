@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 4178
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 743,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 511,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4433,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3330,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5176
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article paragraph beginning “She took Caleb to the bedroom…”",
+      "severity": "major",
+      "source_quote": "“She took Caleb to the bedroom and gave him a spanking.”",
+      "suggested_fix": "“তিনি ক্যালেবকে শোবার ঘরে নিয়ে গিয়ে তার নিতম্বে কয়েকটি চড় দিলেন।”",
+      "translation_quote": "“তিনি ক্যালেবকে শোবার ঘরে নিয়ে গিয়ে কয়েকটা চড় মারলেন।”"
+    },
+    {
+      "location": "First article paragraph",
+      "severity": "minor",
+      "source_quote": "“Caleb is tall, with blond hair, blue eyes, and freckles.”",
+      "suggested_fix": "“ক্যালেব লম্বা, তার চুল সোনালি, চোখ নীল, আর মুখে ফ্রেকলসের মতো ছোট ছোট বাদামি ছোপ আছে।”",
+      "translation_quote": "“ক্যালেব লম্বা, তার চুল সোনালি, চোখ নীল, আর মুখে ছোপ ছোপ তিল।”"
+    }
+  ],
   "id": "0add474390eca329e6b1f4d71a9a1ebc",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "ben",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/1fbec183a09bfb005b31a594968b688f98c49b250c27f78d82fd78a3fa9ffeda.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.087118,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "750cd136435e7f47140831183d132f119aa09f2607b366e72357cf45610f9bb0",
   "translation_model_actual": "gpt-6-luna"

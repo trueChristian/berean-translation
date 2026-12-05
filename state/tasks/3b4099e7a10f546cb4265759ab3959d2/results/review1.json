@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9da49913-dd50-9ae2-ac1e-87a2e4629a83",
+    "response_id": "chatcmpl-ErNUYtnrPDgSObJsCoSxmFYwsaeLA",
+    "usage": {
+      "completion_tokens": 921,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 605,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7634,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6531,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8555
+    }
+  },
+  "received_at": "2026-12-05T04:53:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Scripture references throughout (Mat 27:46; Mar 12:30; Joh 4:35; Psa 145:18; Luk 21:36; Jas 4:3, 4:8; Joh 18:11)",
+        "severity": "minor",
+        "source_quote": "The source uses the references “Mat 27:46,” “Mar 12:30,” “Joh 4:35,” “Psa 145:18,” “Luk 21:36,” “Jas 4:3,” “Joh 18:11,” and “Jas 4:8.”",
+        "suggested_fix": "Use conventional Spanish book abbreviations while retaining the exact chapter and verse numbers: “Mt 27:46,” “Mr 12:30,” “Jn 4:35,” “Sal 145:18,” “Lc 21:36,” “Stg 4:3,” “Jn 18:11,” and “Stg 4:8.”",
+        "translation_quote": "The translation retains “Mat 27:46,” “Mar 12:30,” “Joh 4:35,” “Psa 145:18,” “Luk 21:36,” “Jas 4:3,” “Joh 18:11,” and “Jas 4:8.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

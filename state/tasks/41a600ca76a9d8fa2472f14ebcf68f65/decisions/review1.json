@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "الاقتباس الافتتاحي؛ الفقرة التي تبدأ «إن القول إن إي. إم. باوندز...»",
+      "severity": "major",
+      "source_quote": "Take off those Anabaptist glasses.",
+      "suggested_fix": "استبدل «النظارات المعمدانية الجديدة» بـ«نظارات القائلين بتجديد المعمودية» أو تعبير عربي مكافئ يحافظ على معنى Anabaptist، لا «المعمدانيين الجدد».",
+      "translation_quote": "اخلعوا تلك النظارات المعمدانية الجديدة."
+    },
+    {
+      "location": "الفقرة التي تبدأ «أولًا، سنتناول بإيجاز شديد...»؛ والفقرتان اللتان تبدآن «وأخيرًا، وهذه هي النقطة الأهم...» و«يمكن قول الكثير أيضًا...»",
+      "severity": "major",
+      "source_quote": "Anabaptism had a “kingdom gospel.” ... Evangelicalism has a different gospel than Anabaptism and other “kingdom Christians.” ... people of Anabaptist heritage. ... among Anabaptist people.",
+      "suggested_fix": "وحّد ترجمة Anabaptism وAnabaptist في هذه المواضع بصيغة عربية دقيقة مثل «القائلون بتجديد المعمودية» و«حركة القائلين بتجديد المعمودية»، بدل «حركة تجديد المعمودية» و«المعمدانيين الجدد»، حتى لا يُفهم المصطلح على أنه معمدانيون جدد أو حركة تجديد للمعمودية.",
+      "translation_quote": "«حركة تجديد المعمودية»؛ «المعمدانيين الجدد»؛ «ذوي التراث المعمداني الجديد»؛ «بين المعمدانيين الجدد»."
+    },
+    {
+      "location": "الفقرة التي تبدأ «لهذا نصدر تحذيرات بشأن رجال مثل إي. إم. باوندز...»؛ الاقتباس المنسوب إلى بيلي صنداي",
+      "severity": "major",
+      "source_quote": "“The man who breaks all the rules but at last dies fighting in the trenches is better than you God-forsaken mutts who won’t enlist.”",
+      "suggested_fix": "صحح وصف المخاطَبين بحيث يفيد أنهم «ممن تخلى الله عنهم» أو «الذين هجرهم الله»، لا أنهم هم الذين تخلوا عن الله؛ مثل: «أفضل منكم، أيها الأوغاد الذين تخلى الله عنهم ولا تريدون الالتحاق بالجيش».",
+      "translation_quote": "«أفضل منكم أيها الأوغاد الذين تخليتم عن الله ولا تريدون الالتحاق بالجيش»."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

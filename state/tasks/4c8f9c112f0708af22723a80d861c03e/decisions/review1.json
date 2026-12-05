@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Абзац 3",
+      "severity": "major",
+      "source_quote": "“emptied Himself, humbled Himself, made Himself of no reputation”",
+      "suggested_fix": "Заменить «уничижил Себя» на «истощил Себя», чтобы передать отдельное утверждение «emptied Himself»; оставить последующие «смирил Себя, сделал Себя ничем».",
+      "translation_quote": "«Он уничижил Себя, смирил Себя, сделал Себя ничем»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

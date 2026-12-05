@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body, paragraph 5\",\"severity\":\"minor\",\"source_quote\":\"He bottles their tears as precious wine.\",\"suggested_fix\":\"Il conserve leurs larmes comme un vin précieux.\",\"translation_quote\":\"Il recueille leurs larmes comme un vin précieux.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 321,
+    "content_evidence_truncated": false,
+    "content_sha256": "97830cbeeccd0975fad668dd4c74213c6bf8252003a6e15ee12be715d2adae3d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 515,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 429,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2399,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1296,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2914
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

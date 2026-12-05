@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Martin and Phillip continued to minister…”; also paragraph beginning “This first-generation group…” and paragraph beginning “By the early 1900s…”\",\"severity\":\"major\",\"source_quote\":\"“non-resistance” / “non-resistant”\",\"suggested_fix\":\"Use wording that conveys refusing to resist violence, such as “অহিংস প্রতিরোধে বিশ্বাসী” → “প্রতিরোধ না করার নীতিতে বিশ্বাসী” (and “অহিংস প্রতিরোধনীতি” → “প্রতিরোধ না করার নীতি”).\",\"translation_quote\":\"“অহিংস প্রতিরোধনীতি”; “নীতিগতভাবে তারা অহিংস প্রতিরোধে বিশ্বাসী ছিল”; “অহিংস প্রতিরোধ”\"},{\"location\":\"Paragraph beginning “In 1968, the EUB merged…”\",\"severity\":\"major\",\"source_quote\":\"“Eventually, even fornication was overlooked among the young people.”\",\"suggested_fix\":\"Replace “ব্যভিচারকেও” with “বিবাহবহির্ভূত যৌনাচারকেও” to convey fornication rather than adultery.\",\"translation_quote\":\"“তরুণদের মধ্যে ব্যভিচারকেও উপেক্ষা করা হতে থাকে।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1519,
+    "content_evidence_truncated": false,
+    "content_sha256": "bee4f77cf9871d4e8eb33a2d457c416a871eacf1b26b09802ab64e4d488b85ef",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1169,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 875,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9372,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8269,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10541
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

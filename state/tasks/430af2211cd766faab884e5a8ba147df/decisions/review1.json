@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "《传道书》12:1-7 引文",
+      "severity": "major",
+      "source_quote": "“and desire shall fail”",
+      "suggested_fix": "将“人也失去食欲”改为“人的欲望也消失”或“人也失去欲望”，以保留原文“欲望消退”的意思。",
+      "translation_quote": "“人也失去食欲”"
+    },
+    {
+      "location": "“停用相关药物”部分，Beers List",
+      "severity": "minor",
+      "source_quote": "“called the Beers List”",
+      "suggested_fix": "将“啤酒标准”（Beers List）改为“Beers药物清单”或“比尔斯标准”，避免将专名误解为普通的啤酒标准。",
+      "translation_quote": "“啤酒标准”（Beers List）"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

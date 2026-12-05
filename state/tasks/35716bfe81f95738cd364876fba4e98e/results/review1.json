@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dab45def-1b54-40bb-86b8-0661d945b631",
+    "response_id": "chatcmpl-ErNTe76IqDOlwmTjWY6ORpdigWfME",
+    "usage": {
+      "completion_tokens": 698,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 472,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2403,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1300,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3101
+    }
+  },
+  "received_at": "2026-12-05T04:53:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 2",
+        "severity": "major",
+        "source_quote": "“reduces you to all that God intended you to be apart from Him—nothing.”",
+        "suggested_fix": "Ganti bagian tersebut menjadi: “menjadikan kita sebagaimana Allah maksudkan kita tanpa Dia—bukan apa-apa.”",
+        "translation_quote": "“mereduksi kita menjadi segala sesuatu yang Allah kehendaki agar kita sadari tentang diri kita tanpa Dia—tidak ada apa-apanya.”"
+      },
+      {
+        "location": "Paragraf 3",
+        "severity": "major",
+        "source_quote": "“He made Himself all that He knew man to be apart from God—nothing.”",
+        "suggested_fix": "Ganti bagian tersebut menjadi: “Ia menjadikan diri-Nya sebagaimana Ia tahu manusia tanpa Allah—bukan apa-apa.”",
+        "translation_quote": "“Ia menjadikan diri-Nya segala sesuatu yang Ia tahu tentang manusia tanpa Allah—tidak ada apa-apanya.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

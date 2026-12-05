@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"শেষের দ্বিতীয় কবিতা, প্রথম দুই পঙ্‌ক্তি\",\"severity\":\"minor\",\"source_quote\":\"The more honestly I name / what is true about myself,\",\"suggested_fix\":\"নিজের সম্পর্কে সত্যকে / যত বেশি সততার সঙ্গে স্বীকার করি,\",\"translation_quote\":\"নিজের সম্পর্কে সত্যকে / যত বেশি সততার সঙ্গে নাম দিই,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 600,
+    "content_evidence_truncated": false,
+    "content_sha256": "d8fb4cd679433acc873afe5b65db0317c15110bdd7956cb89df5dae754853fc1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 699,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 582,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9629,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8526,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10328
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

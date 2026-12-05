@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, абзац 4\",\"severity\":\"minor\",\"source_quote\":\"“Or shake the very earth you stand on with the terrible earthquakes of upheaving circumstances?”\",\"suggested_fix\":\"Заменить неестественное «страшными землетрясениями потрясших обстоятельств» на «страшными землетрясениями, вызванными потрясениями в жизни» или другую естественную формулировку с тем же смыслом.\",\"translation_quote\":\"«Или потрясти саму землю под твоими ногами страшными землетрясениями потрясших обстоятельств?»\"},{\"location\":\"HTML, абзац 3\",\"severity\":\"minor\",\"source_quote\":\"“I am so discouraged.”\",\"suggested_fix\":\"Заменить «Я так уныл» на более естественное «Я так пал духом» или «Я так уныл и обескуражен».\",\"translation_quote\":\"«Я так уныл.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1151,
+    "content_evidence_truncated": false,
+    "content_sha256": "79fc6de25d2c11258f63aea105123528e4f1a9f2ea5ae54e9d34c66ddc16c05f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 899,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 661,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3159,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2056,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4058
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

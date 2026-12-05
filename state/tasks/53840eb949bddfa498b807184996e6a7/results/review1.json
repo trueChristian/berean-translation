@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fa66d7b8-c5bd-4364-8cfc-7208fd77acc5",
+    "response_id": "chatcmpl-ErNTup8lBWXJdHstpWUzde1FeVbCm",
+    "usage": {
+      "completion_tokens": 556,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 468,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4654,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3551,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5210
+    }
+  },
+  "received_at": "2026-12-05T04:53:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, quoted testimony by Joel Hostetler (third list item)",
+        "severity": "minor",
+        "source_quote": "The weekend was refreshing",
+        "suggested_fix": "كانت عطلة نهاية الأسبوع منعشة",
+        "translation_quote": "كان ذلك الأسبوع ممتعًا ومنعشًا"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

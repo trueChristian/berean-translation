@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "70c581a1-ca21-41b3-8510-bd5292d1609e",
+    "response_id": "chatcmpl-ErNTeETfeSfPW3OAoJU2jyonIo2CE",
+    "usage": {
+      "completion_tokens": 849,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 745,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1984,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 881,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2833
+    }
+  },
+  "received_at": "2026-12-05T04:53:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, 第2节第3行",
+        "severity": "major",
+        "source_quote": "Man moves at Thy command.",
+        "suggested_fix": "你掌管人的行动，人都按你的命令行事。",
+        "translation_quote": "人世间的一切都听凭你的命令。"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

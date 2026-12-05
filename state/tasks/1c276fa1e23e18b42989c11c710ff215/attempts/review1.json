@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title; paragraph 4\",\"severity\":\"major\",\"source_quote\":\"“Sacred Picklocks”; “Prayer and faith are sacred picklocks that can open secrets”\",\"suggested_fix\":\"Change the title to «أدوات مقدسة لفتح الأقفال» and paragraph 4’s «مفتاحان مقدسان» to «أداتان مقدستان لفتح الأقفال», preserving the subsequent reference to opening secrets.\",\"translation_quote\":\"«مفاتيح مقدسة لفتح الأسرار»; «الصلاة والإيمان مفتاحان مقدسان قادران على فتح الأسرار»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 660,
+    "content_evidence_truncated": false,
+    "content_sha256": "192ec157eee9cba1a5ff07605646170c1c462a3a8db52228f7ad52c1c7f59558",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 646,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 491,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1779,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 676,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2425
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

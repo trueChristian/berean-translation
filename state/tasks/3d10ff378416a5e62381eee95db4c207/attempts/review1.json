@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph quoting 1 Timothy 2:9–10\",\"severity\":\"major\",\"source_quote\":\"“that women adorn themselves in modest apparel, with shamefacedness and sobriety”\",\"suggested_fix\":\"Revise the phrase to distinguish all three ideas, for example: ״שהנשים תקשטנה את עצמן בלבוש צנוע, בבושת פנים ובאיפוק״.\",\"translation_quote\":\"״וכן גם הנשים תקשטנה את עצמן בלבוש צנוע, בצניעות ובאיפוק״\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 548,
+    "content_evidence_truncated": false,
+    "content_sha256": "e0d454526dfa20969200c2246c9597497f87af4e7b1e21d9fc31677b0ee79b4f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1014,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 865,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13291,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12188,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14305
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph quoting Deuteronomy 6:7\",\"severity\":\"major\",\"source_quote\":\"“And thou shalt teach them diligently unto thy children”\",\"suggested_fix\":\"Replace «Y las repetirás a tus hijos» with «Y las enseñarás diligentemente a tus hijos» to preserve the source’s instruction to teach them diligently.\",\"translation_quote\":\"«Y las repetirás a tus hijos»\"},{\"location\":\"HTML, paragraph beginning “We moved on to talking about other things”\",\"severity\":\"minor\",\"source_quote\":\"“His wife of 48 years”\",\"suggested_fix\":\"Use «Su esposa desde hacía 48 años» to make clear that they had been married for 48 years.\",\"translation_quote\":\"“Su esposa de 48 años”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 765,
+    "content_evidence_truncated": false,
+    "content_sha256": "244f4b8452adfcfb61225f52914b1f1beef6fbaa3c62c3f240379fdcf75cd595",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 784,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 589,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9257,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8154,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10041
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "পঞ্চম অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "They open it, and the first words they see are their “answer.”",
+      "suggested_fix": "তাঁরা এটি খুলে, প্রথমে যে শব্দগুলো চোখে পড়ে সেগুলোকেই তাঁদের “উত্তর” মনে করেন।",
+      "translation_quote": "তাঁরা বাইবেলটি খুলে প্রথমে যে কথাগুলো চোখে পড়ে, সেগুলোকেই তাঁদের “উত্তর” মনে করেন।"
+    },
+    {
+      "location": "তালিকার ২ নম্বর অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "You never find somebody opening the Bible and letting their finger land on a verse, thereby using the Bible as a genie to receive an instant answer.",
+      "suggested_fix": "কাউকে বাইবেল খুলে কোনো পদের ওপর আঙুল পড়তে দিয়ে তাৎক্ষণিক উত্তর পাওয়ার জন্য বাইবেলকে জিনের মতো ব্যবহার করতে কখনো দেখা যায় না।",
+      "translation_quote": "কাউকে বাইবেল খুলে কোনো পদে আঙুল পড়তে দিয়ে, তাৎক্ষণিক উত্তর পাওয়ার জন্য বাইবেলকে জিনের মতো ব্যবহার করতে কখনো দেখা যায় না।"
+    },
+    {
+      "location": "দাদুর চিঠির অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "Then I would read Grandpa’s letter to see if it provides any insight.",
+      "suggested_fix": "তারপর চিঠিটি পড়তাম, সেটি থেকে কোনো অন্তর্দৃষ্টি পাওয়া যায় কি না দেখতে।",
+      "translation_quote": "তারপর চিঠিটি পড়তাম, সেটি থেকে কোনো অন্তর্দৃষ্টি পাওয়া যায় কি না দেখতে।"
+    },
+    {
+      "location": "দাদুর চিঠির অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "thinking, “This is Grandpa’s specific answer to this specific decision that I am facing.”",
+      "suggested_fix": "এই ভেবে যে, “আমি যে নির্দিষ্ট সিদ্ধান্তটির মুখোমুখি, এটাই সে বিষয়ে দাদুর নির্দিষ্ট উত্তর।”",
+      "translation_quote": "এই ভেবে যে, “আমি যে নির্দিষ্ট সিদ্ধান্তটির মুখোমুখি, এটাই সে বিষয়ে দাদুর নির্দিষ্ট উত্তর।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

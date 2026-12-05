@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cdcca29b-987c-4e5a-b733-8fafd241882d",
+    "response_id": "chatcmpl-ErNTo6IK9TfJVS28Wb1TVNf2YX7kG",
+    "usage": {
+      "completion_tokens": 1342,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 848,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10492,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9389,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11834
+    }
+  },
+  "received_at": "2026-12-05T04:53:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Μερικοί άνθρωποι περνούν τη ζωή τους»",
+        "severity": "minor",
+        "source_quote": "“few silver linings present themselves without a dark cloud somewhere nearby”",
+        "suggested_fix": "«άλλοι είναι βέβαιοι ότι σπάνια βρίσκει κανείς κάτι θετικό αν δεν υπάρχει κάπου κοντά και μια δυσκολία»",
+        "translation_quote": "«άλλοι είναι βέβαιοι ότι σπάνια εμφανίζεται ασημένια επένδυση χωρίς να υπάρχει κάπου κοντά ένα σκοτεινό σύννεφο»"
+      },
+      {
+        "location": "HTML, paragraph beginning «Και τι να δείτε;»",
+        "severity": "minor",
+        "source_quote": "“The winning word was chrysanthemum – I can still spell it today!”",
+        "suggested_fix": "«Η λέξη με την οποία κέρδισα ήταν chrysanthemum (χρυσάνθεμο) — μπορώ ακόμα να τη συλλαβίσω!»",
+        "translation_quote": "«Η λέξη που κέρδισα ήταν chrysanthemum — μπορώ ακόμα να τη συλλαβίσω!»"
+      },
+      {
+        "location": "HTML, paragraph beginning «Αναρωτιέμαι αν οι μεγάλες ανέσεις»; paragraph beginning «Ο κόσμος υπόσχεται»; paragraph beginning «Η ευγνωμοσύνη είναι βιβλική επιταγή»",
+        "severity": "minor",
+        "source_quote": "“make me less grateful and more discontented”; “No one ever achieved contentment through the pursuit of things”; “along with contentment”",
+        "suggested_fix": "Στα παραπάνω σημεία αποδώστε το «discontent/contentment» ως «δυσαρέσκεια/ικανοποίηση» ή «δυσαρέσκεια/να αρκείται κανείς σε όσα έχει», αντί για «αυτάρκεια», που σημαίνει κυρίως self-sufficiency.",
+        "translation_quote": "«λιγότερο ευγνώμονες και περισσότερο δυσαρεστημένους»; «Κανείς δεν βρήκε ποτέ την αυτάρκεια κυνηγώντας τα υλικά αγαθά»; «μαζί με την αυτάρκεια»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

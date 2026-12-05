@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a3361a4e-fb31-4f64-bee8-bf962ce5e487",
+    "response_id": "chatcmpl-ErOI5ojM9P3nYdZsgpMR9R0MpSPfm",
+    "usage": {
+      "completion_tokens": 1061,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 772,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17057,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15954,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 18118
+    }
+  },
+  "received_at": "2026-12-05T04:53:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "متی 11:12 کا اقتباس",
+        "severity": "major",
+        "source_quote": "“the kingdom of heaven suffereth violence, and the violent take it by force.”",
+        "suggested_fix": "اس اقتباس میں بادشاہی کے ”زور آوروں کے ہاتھ میں“ ہونے کے بجائے اس کے تشدد کا نشانہ بننے کا مفہوم رکھیں، مثلاً: ”یوحنا بپتسمہ دینے والے کے دنوں سے اب تک آسمان کی بادشاہی تشدد کا نشانہ بنتی رہی ہے، اور زور آور اسے چھین لیتے ہیں۔“",
+        "translation_quote": "”یوحنا بپتسمہ دینے والے کے دنوں سے اب تک آسمان کی بادشاہی زور آوروں کے ہاتھ میں ہے، اور زور آور اسے چھین لیتے ہیں۔“"
+      },
+      {
+        "location": "1 تھسلنیکیوں 5:22-23 کا اقتباس",
+        "severity": "major",
+        "source_quote": "“Abstain from all appearance of evil.”",
+        "suggested_fix": "”بدی کی ہر صورت سے پرہیز کرو۔“",
+        "translation_quote": "”ہر طرح کی بدی سے پرہیز کرو۔“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

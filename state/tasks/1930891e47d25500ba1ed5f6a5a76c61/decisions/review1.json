@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, абзац 4",
+      "severity": "minor",
+      "source_quote": "“Or shake the very earth you stand on with the terrible earthquakes of upheaving circumstances?”",
+      "suggested_fix": "Заменить неестественное «страшными землетрясениями потрясших обстоятельств» на «страшными землетрясениями, вызванными потрясениями в жизни» или другую естественную формулировку с тем же смыслом.",
+      "translation_quote": "«Или потрясти саму землю под твоими ногами страшными землетрясениями потрясших обстоятельств?»"
+    },
+    {
+      "location": "HTML, абзац 3",
+      "severity": "minor",
+      "source_quote": "“I am so discouraged.”",
+      "suggested_fix": "Заменить «Я так уныл» на более естественное «Я так пал духом» или «Я так уныл и обескуражен».",
+      "translation_quote": "«Я так уныл.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 9715
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1164,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 733,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10069,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8966,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11233
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Lead paragraph",
+      "severity": "major",
+      "source_quote": "“Michael Sattler, was tortured and burned at the stake!”",
+      "suggested_fix": "Replace «سولی پر جلا دیا گیا» with wording meaning he was burned at the stake, such as «داؤ پر باندھ کر جلا دیا گیا».",
+      "translation_quote": "«مائیکل ساٹلر کو اذیت دے کر سولی پر جلا دیا گیا!»"
+    },
+    {
+      "location": "VI. Final paragraph on serving as a magistrate",
+      "severity": "major",
+      "source_quote": "“The government magistracy is according to the flesh, but the Christian’s is according to the Spirit”",
+      "suggested_fix": "Render «government magistracy» as the office or institution of civil magistrates, rather than «حاکمیت» (sovereignty); for example, «حکومتی منصب جسمانی اصول کے مطابق ہے، مگر مسیحی کا منصب روح کے مطابق».",
+      "translation_quote": "«حکومتی حاکمیت جسمانی اصول کے مطابق ہے، مگر مسیحی کی حاکمیت روح کے مطابق»"
+    },
+    {
+      "location": "Final italicized line",
+      "severity": "major",
+      "source_quote": "“The Acts of Schleitheim on the Border”",
+      "suggested_fix": "Translate “Acts” as the articles/decrees of Schleitheim, not as incidents; for example, «سرحدی اشلائٹ ہائم کے احکام».",
+      "translation_quote": "«اشلائٹ ہائم کے مقام پر سرحد کے واقعات»"
+    },
+    {
+      "location": "Editor’s introductory paragraph",
+      "severity": "minor",
+      "source_quote": "“against the unsound teachings of that period”",
+      "suggested_fix": "Replace «غیر مستحکم تعلیمات» with a term conveying unsound or erroneous teachings, such as «غلط تعلیمات».",
+      "translation_quote": "«اس دور کی غیر مستحکم تعلیمات کے مقابلے میں»"
+    }
+  ],
   "id": "30bdad7eb35a5ad2aebf8ae985834c65",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "urd",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/1cbb6beb3727950ef3bb2e6d3e419b1311969edd14ac654071931d8b04346da2.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.09063,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "b9fe7553d37252f89a4b2aefd4d1355c2eca089cdfe0ac72dbe17eb43b5533d7",
   "translation_model_actual": "gpt-6-luna"

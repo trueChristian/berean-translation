@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, final stanza, last two lines",
+      "severity": "minor",
+      "source_quote": "With one accord, / Speak to our Lord.",
+      "suggested_fix": "Replace “Unidos em acordo” with “Em união” for a more idiomatic rendering of “With one accord.”",
+      "translation_quote": "Unidos em acordo, / falemos com nosso Senhor."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f82e6d71-f4bf-404e-a743-5c2082cc4678",
+    "response_id": "chatcmpl-ErNTpIiuW9UxJrhCjAsB7WtSOLivF",
+    "usage": {
+      "completion_tokens": 734,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 631,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3920,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2817,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4654
+    }
+  },
+  "received_at": "2026-12-05T04:53:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "major",
+        "source_quote": "Featured Board Member—Joe & Liz Tindall",
+        "suggested_fix": "عضو مجلس الإدارة الذي نسلط الضوء عليه—جو وليز تيندال",
+        "translation_quote": "عضوا مجلس الإدارة موضع التعريف—جو وليز تيندال"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Lesson Texts, Psalm 42:3–6 quotation\",\"severity\":\"major\",\"source_quote\":\"“When I remember these things, I pour out my soul in me”\",\"suggested_fix\":\"Replace the corresponding phrase with “جب میں یہ باتیں یاد کرتا ہوں تو اپنے اندر اپنی جان انڈیل دیتا ہوں” or an equivalent Urdu rendering that preserves pouring out one’s soul.\",\"translation_quote\":\"“جب میں یہ باتیں یاد کرتا ہوں تو میرا دل میرے اندر پگھل جاتا ہے”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 607,
+    "content_evidence_truncated": false,
+    "content_sha256": "f2438e5be6a388681bf3f8390fcc3c26762a2e121bb48abdfb6ebcd1112d27e8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1041,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 896,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11114,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10011,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12155
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

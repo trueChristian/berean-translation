@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza 2, line 3\",\"severity\":\"major\",\"source_quote\":\"Thy arduous work will not be done\",\"suggested_fix\":\"Die mühevolle Arbeit wird nicht getan sein,\",\"translation_quote\":\"Deine mühevolle Arbeit ist nicht getan,\"},{\"location\":\"Poem, stanza 3, line 3\",\"severity\":\"major\",\"source_quote\":\"He’ll take thee at thy parting breath\",\"suggested_fix\":\"Er wird dich bei deinem letzten Atemzug\",\"translation_quote\":\"Er wird dich mit deinem letzten Atemzug\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 533,
+    "content_evidence_truncated": false,
+    "content_sha256": "fc13d2addd0611aa3cce2ce9e1281b6c66659fe936ae08a0e3341e69e1345957",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 140,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5999,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4896,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6139
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

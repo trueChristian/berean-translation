@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "95a43b0d-51f0-43a6-802a-3f78fe626693",
+    "response_id": "chatcmpl-ErNThT165pD2kXOIExEXH9ZD6muV8",
+    "usage": {
+      "completion_tokens": 798,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 615,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8830,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7727,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9628
+    }
+  },
+  "received_at": "2026-12-05T04:53:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Wat heeft dit te maken met exousia?”, quotation of 1 Corinthians 11:10",
+        "severity": "major",
+        "source_quote": "For this cause ought the woman to have power [exousia] on her head because of the angels.",
+        "suggested_fix": "Vervang in de citaattekst “een teken van gezag [exousia] op haar hoofd” door “gezag [exousia] op haar hoofd”, zodat de vertaling geen uitleg (“een teken”) aan de geciteerde tekst toevoegt.",
+        "translation_quote": "Daarom moet de vrouw een teken van gezag [exousia] op haar hoofd hebben, vanwege de engelen."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

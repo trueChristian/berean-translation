@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Martin and Phillip continued to minister…”; also paragraph beginning “This first-generation group…” and paragraph beginning “By the early 1900s…”",
+      "severity": "major",
+      "source_quote": "“non-resistance” / “non-resistant”",
+      "suggested_fix": "Use wording that conveys refusing to resist violence, such as “অহিংস প্রতিরোধে বিশ্বাসী” → “প্রতিরোধ না করার নীতিতে বিশ্বাসী” (and “অহিংস প্রতিরোধনীতি” → “প্রতিরোধ না করার নীতি”).",
+      "translation_quote": "“অহিংস প্রতিরোধনীতি”; “নীতিগতভাবে তারা অহিংস প্রতিরোধে বিশ্বাসী ছিল”; “অহিংস প্রতিরোধ”"
+    },
+    {
+      "location": "Paragraph beginning “In 1968, the EUB merged…”",
+      "severity": "major",
+      "source_quote": "“Eventually, even fornication was overlooked among the young people.”",
+      "suggested_fix": "Replace “ব্যভিচারকেও” with “বিবাহবহির্ভূত যৌনাচারকেও” to convey fornication rather than adultery.",
+      "translation_quote": "“তরুণদের মধ্যে ব্যভিচারকেও উপেক্ষা করা হতে থাকে।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

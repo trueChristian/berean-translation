@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning «Мой муж измучен…»\",\"severity\":\"minor\",\"source_quote\":\"to “heap on coals of fire” by giving the angry army officer\",\"suggested_fix\":\"Replace «собирать горящие угли на голову» with the more idiomatic «возложить горящие угли на голову разгневанному армейскому офицеру».\",\"translation_quote\":\"чтобы «собирать горящие угли на голову» разгневанному армейскому офицеру\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 642,
+    "content_evidence_truncated": false,
+    "content_sha256": "0984c826f3cf64dbe190a881150983f2b32623de755089dfcb43f9cfa420b28e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 858,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 710,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6342,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5239,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7200
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

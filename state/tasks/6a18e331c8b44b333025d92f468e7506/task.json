@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 7300
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 195,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7630,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6527,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7825
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "minor",
+      "source_quote": "then God would forgive them of their sins and bail them out of hell.",
+      "suggested_fix": "…basi Mungu angew asamehe dhambi zao na kuwaokoa na jehanamu.",
+      "translation_quote": "basi Mungu angew samehe dhambi zao na kuwaokoa na jehanamu."
+    },
+    {
+      "location": "Paragraph 19",
+      "severity": "major",
+      "source_quote": "She was drowned in the river eight days later, although she would have preferred to be burned alongside her husband.",
+      "suggested_fix": "Alizama mtoni siku nane baadaye, ingawa angependelea kuchomwa pamoja na mume wake.",
+      "translation_quote": "Aliz drownishwa mtoni siku nane baadaye, ingawa angependelea kuchomwa pamoja na mume wake."
+    }
+  ],
   "id": "6a18e331c8b44b333025d92f468e7506",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "swa",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ba42e22e6c3940512fc59f394ff028d3f2c5f046cf614d8e229388a3566ee018.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.08942,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "bb77b4e255b89e88c6f8eeb8d57d8acc01afaa73c9c0061f39422af4c65de7f5",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Opening quotation, Jeremiah 8:20-22",
+      "severity": "major",
+      "source_quote": "“I am black”",
+      "suggested_fix": "Replace «estoy de luto» with «estoy ennegrecido» to preserve the printed description.",
+      "translation_quote": "«estoy de luto»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

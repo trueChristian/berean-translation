@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 8, Psalm 23:2 quotation",
+      "severity": "major",
+      "source_quote": "“He maketh me to lie down in green pastures: he leadeth me beside the still waters”",
+      "suggested_fix": "Replace the first clause with a Hebrew rendering meaning “He makes me lie down in green pastures,” for example: „בנאות דשא ירביצני; על מי מנוחות ינהלני”",
+      "translation_quote": "„הוא מרביץ אותי בנאות דשא, על מי מנוחות ינהלני”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

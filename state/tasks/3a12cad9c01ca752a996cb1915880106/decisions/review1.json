@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, first stanza, lines 7–10",
+      "severity": "major",
+      "source_quote": "“He didn’t have a fear for God, / But intellect / Without respect / For men.”",
+      "suggested_fix": "Preserve the reference to intellect, for example: “Hy het geen vrees vir God gehad nie, / Maar wel verstand / Sonder respek / Vir mense.”",
+      "translation_quote": "“Hy het geen vrees vir God gehad nie, / Maar geen respek / Vir mense nie—”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

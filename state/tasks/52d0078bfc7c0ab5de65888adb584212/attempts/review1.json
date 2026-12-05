@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"CBD–Illegal No More\",\"suggested_fix\":\"CBD : désormais légal\",\"translation_quote\":\"CBD : désormais légal ?\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 233,
+    "content_evidence_truncated": false,
+    "content_sha256": "b61ec8641ef7dfeeef0176ce1e5b2f05ae3774392f3d0ecd20644a916a054c05",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 756,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 682,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13472,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12369,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14228
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

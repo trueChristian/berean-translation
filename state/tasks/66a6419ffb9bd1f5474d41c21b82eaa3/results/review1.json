@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5af4c6f4-2ab0-45a2-847b-296ecf3a3be0",
+    "response_id": "chatcmpl-ErNTvvcD2qhYFwKQZ143N14F5mRpc",
+    "usage": {
+      "completion_tokens": 1038,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 900,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13179,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12076,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14217
+    }
+  },
+  "received_at": "2026-12-05T04:53:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf terakhir sebelum penutup",
+        "severity": "minor",
+        "source_quote": "“risking the provocation and jealousy of the Lord”",
+        "suggested_fix": "Ganti “mempertaruhkan kemurkaan dan kecemburuan Tuhan” dengan “berisiko membangkitkan kemarahan dan kecemburuan Tuhan” agar gagasan memprovokasi Tuhan tetap tersampaikan.",
+        "translation_quote": "“dengan mempertaruhkan kemurkaan dan kecemburuan Tuhan”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

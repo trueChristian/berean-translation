@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"मन के दीन लोगों के माँगने और प्रार्थना करने वाला अनुच्छेद\",\"severity\":\"minor\",\"source_quote\":\"“People who are aware of what they have find it difficult to ask”\",\"suggested_fix\":\"“जो लोग जानते हैं कि उनके पास क्या-क्या है, उन्हें माँगना कठिन लगता है”\",\"translation_quote\":\"“जो लोग अपनी संपत्ति के प्रति सचेत हैं, उन्हें माँगना कठिन लगता है”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 737,
+    "content_evidence_truncated": false,
+    "content_sha256": "73406f3b1b1d29bb77c848fd1f2c3f3ec2ac4d5825588b4d68d87a88f9d9a9de",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 814,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 681,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6504,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5401,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7318
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

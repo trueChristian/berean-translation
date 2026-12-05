@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "80aa1f1f-b869-4cdd-a73a-213ceb4292d6",
+    "response_id": "chatcmpl-ErNThxyovQam9HwYmtOBzneq5U7ex",
+    "usage": {
+      "completion_tokens": 197,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1958,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 855,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2155
+    }
+  },
+  "received_at": "2026-12-05T04:53:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Liedstrophe 2, Zeile 2",
+        "severity": "major",
+        "source_quote": "And at Thy throne, O King of Heav’n, Cause hearts to bow and bend.",
+        "suggested_fix": "und an deinem Thron, o König des Himmels, lass die Herzen sich beugen und niederwerfen.",
+        "translation_quote": "und an deinem Thron, o König des Himmels, beuge die Herzen und lass sie sich neigen."
+      },
+      {
+        "location": "Liedstrophe 2, Zeile 4",
+        "severity": "major",
+        "source_quote": "Thou liftest up the fallen ones, By Thy outstretched hand.",
+        "suggested_fix": "Du richtest die Gefallenen auf durch deine ausgestreckte Hand.",
+        "translation_quote": "Du richtest die Gefallenen auf mit deiner ausgestreckten Hand."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

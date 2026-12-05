@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "53bdde88-1482-4938-9908-68c0fb8c3a45",
+    "response_id": "chatcmpl-ErO9spccRUlWfk1B1XCBZNVYNDVxq",
+    "usage": {
+      "completion_tokens": 814,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 573,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11112,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10009,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11926
+    }
+  },
+  "received_at": "2026-12-05T04:53:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "পাঠের মূল বিষয়, দ্বিতীয় অনুচ্ছেদ",
+        "severity": "major",
+        "source_quote": "“emotions are not retained when a person is converted.”",
+        "suggested_fix": "“একজন ব্যক্তি ধর্মান্তরিত হলে তার আবেগগুলো বজায় থাকে না।”",
+        "translation_quote": "“একজন ব্যক্তি ধর্মান্তরিত হলে তার আবেগগুলো দূর হয়ে যায় না।”"
+      },
+      {
+        "location": "নির্বুদ্ধিতার ফাঁদ এড়ানো, প্রথম অনুচ্ছেদ",
+        "severity": "major",
+        "source_quote": "“People with a sanguine nature might feel they are better than those with a melancholy temperament”",
+        "suggested_fix": "“উচ্ছল/প্রফুল্ল মেজাজের মানুষেরা হয়তো ভাবতে পারেন, বিষণ্ন প্রকৃতির মানুষদের চেয়ে তারা ভালো”",
+        "translation_quote": "“উদাসীন মেজাজের মানুষেরা হয়তো ভাবতে পারেন, বিষণ্ন প্রকৃতির মানুষদের চেয়ে তারা ভালো”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

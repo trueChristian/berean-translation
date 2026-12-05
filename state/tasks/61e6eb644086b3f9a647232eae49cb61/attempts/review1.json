@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, абзац под заголовком «Смирение Иисуса»\",\"severity\":\"minor\",\"source_quote\":\"We are called to a life of selfless service.\",\"suggested_fix\":\"Заменить «Мы призваны к жизни бескорыженного служения» на «Мы призваны к жизни бескорыстного служения».\",\"translation_quote\":\"Мы призваны к жизни бескорыженного служения.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 555,
+    "content_evidence_truncated": false,
+    "content_sha256": "833bf9752053ec4c34c6971ef5b9320fc7be1ab1c8a57d46d591db75b7e9d69f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 889,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 754,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11940,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10837,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12829
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

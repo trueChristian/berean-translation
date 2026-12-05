@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "PG promises table, item 9 (1 Corinthians 10:13)",
+      "severity": "major",
+      "source_quote": "“There hath no temptation taken you but such as is common to man”",
+      "suggested_fix": "“तुम पर ऐसी कोई परीक्षा नहीं आई है जो मनुष्यों पर न आती हो”",
+      "translation_quote": "“तुम किसी ऐसी परीक्षा में नहीं पड़े, जो मनुष्य के सहने से बाहर हो”"
+    },
+    {
+      "location": "David’s PG Chart, item 1",
+      "severity": "major",
+      "source_quote": "God’s deliverance from enemies.",
+      "suggested_fix": "शत्रुओं से परमेश्वर द्वारा छुटकारा दिलाया जाना।",
+      "translation_quote": "शत्रुओं से परमेश्वर का छुटकारा दिलाना।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

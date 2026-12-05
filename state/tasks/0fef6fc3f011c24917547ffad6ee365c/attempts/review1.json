@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «حدق كول في أمه»\",\"severity\":\"minor\",\"source_quote\":\"He blinked as his eyes burned.\",\"suggested_fix\":\"«رمش بعينيه فيما كان الحرقان يلسعهما.»\",\"translation_quote\":\"رمش بعينيه فيما احمرّتا واغرورقتا بالدموع.\"},{\"location\":\"Paragraph beginning «احتج قائلًا»\",\"severity\":\"minor\",\"source_quote\":\"Abbie tossed her hair.\",\"suggested_fix\":\"«نفضت آبي شعرها.»\",\"translation_quote\":\"هزت آبي شعرها.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 604,
+    "content_evidence_truncated": false,
+    "content_sha256": "95cfce816e273f5df1fea0823c178c960898db51f8f701feffeba2e2b851c4a1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 959,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 794,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4077,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2974,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5036
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

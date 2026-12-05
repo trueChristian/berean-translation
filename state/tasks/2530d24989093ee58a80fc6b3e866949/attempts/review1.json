@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"פסקת ״הקדשת זמן להערכת יופיו של הטבע״\",\"severity\":\"major\",\"source_quote\":\"Though I’ve never lived in the Garden of Eden or places of equal beauty\",\"suggested_fix\":\"אף שמעולם לא חייתי בגן עדן או במקומות יפים באותה מידה\",\"translation_quote\":\"אף שמעולם לא חייתי בגן עדן או במקום יפה באותה מידה\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 486,
+    "content_evidence_truncated": false,
+    "content_sha256": "81d9dda44f8ff1e60efd8f6cc1b6eb831929da538426645b99cf5ec704153c2b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 121,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6397,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5294,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6518
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 13109
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1117,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 890,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13464,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12361,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14581
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Artikeltext, stycket om beslaget i Idaho",
+      "severity": "minor",
+      "source_quote": "“The cultivators of that hemp are suing the police, the county, and an attorney.”",
+      "suggested_fix": "Ändra till exempelvis: ”Hampodlarna stämmer polisen, länet och en advokat.”",
+      "translation_quote": "“Hampar odlarna stämmer polisen, länet och en advokat.”"
+    },
+    {
+      "location": "Artikeltext, stycket om cannabisprodukters kultur",
+      "severity": "minor",
+      "source_quote": "“LSD, Ecstasy and every other fleshly stimulant are sure to follow!”",
+      "suggested_fix": "Ändra till exempelvis: ”LSD, ecstasy och varje annan köttslig stimulant kommer säkert att följa!”",
+      "translation_quote": "“LSD, ecstasy och varje annan köttslig stimulantia säkert att följa!”"
+    }
+  ],
+  "finished_at": "2026-12-05T04:53:11+00:00",
   "id": "13c886d69f1060fe9dbf6f4941a5cbdb",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "swe",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/29e3a450f2d43b4cb6cbc19ab6e45c49b360930fd7e4af291ae8285ca6cfefda.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.128552,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "583b2ed257d63cce34aac637d5c284531487791d2b91b20071fc5fb4863de661",
   "translation_model_actual": "gpt-6-luna"

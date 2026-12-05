@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "60e59c45-0edd-4ddf-9636-92f131ea3d2e",
+    "response_id": "chatcmpl-ErNUIYEknSM5rDc1bFFssP9u0Wd5F",
+    "usage": {
+      "completion_tokens": 1053,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 855,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10730,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9627,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11783
+    }
+  },
+  "received_at": "2026-12-05T04:53:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4",
+        "severity": "major",
+        "source_quote": "“We must show by example and teach our children and youth if we expect them to stay clean in this corrupt society.”",
+        "suggested_fix": "«Αν περιμένουμε από τα παιδιά και τους νέους μας να παραμείνουν καθαροί σε αυτή τη διεφθαρμένη κοινωνία, πρέπει να τους διδάσκουμε με το παράδειγμά μας και με άμεση διδασκαλία.»",
+        "translation_quote": "«Αν περιμένουμε από τα παιδιά και τους νέους μας να παραμείνουν καθαροί σε αυτή τη διεφθαρμένη κοινωνία, πρέπει να τους διδάσκουμε με το παράδειγμά μας.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

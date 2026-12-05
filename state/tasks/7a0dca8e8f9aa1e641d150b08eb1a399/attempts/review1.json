@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"PG promises table, item 9 (1 Corinthians 10:13)\",\"severity\":\"major\",\"source_quote\":\"“There hath no temptation taken you but such as is common to man”\",\"suggested_fix\":\"“तुम पर ऐसी कोई परीक्षा नहीं आई है जो मनुष्यों पर न आती हो”\",\"translation_quote\":\"“तुम किसी ऐसी परीक्षा में नहीं पड़े, जो मनुष्य के सहने से बाहर हो”\"},{\"location\":\"David’s PG Chart, item 1\",\"severity\":\"major\",\"source_quote\":\"God’s deliverance from enemies.\",\"suggested_fix\":\"शत्रुओं से परमेश्वर द्वारा छुटकारा दिलाया जाना।\",\"translation_quote\":\"शत्रुओं से परमेश्वर का छुटकारा दिलाना।\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 984,
+    "content_evidence_truncated": false,
+    "content_sha256": "d7365bbb0cac71545787ef5f0fc40ff34d9142ffe26d8aac7b81f1d3a8a262be",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 697,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12619,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11516,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13316
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

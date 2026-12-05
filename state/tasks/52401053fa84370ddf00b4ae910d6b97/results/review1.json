@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "016a840b-a9d9-45d4-8dc4-abebe5e1ceae",
+    "response_id": "chatcmpl-ErNU80LUGd99Z2DJEwPS1Qlz2vOWA",
+    "usage": {
+      "completion_tokens": 1138,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 659,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9337,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8234,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10475
+    }
+  },
+  "received_at": "2026-12-05T04:53:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац о песне надежды",
+        "severity": "major",
+        "source_quote": "“Sin has plagued mankind since it first entered the Garden of Eden, and its contagious nature has left no one exempt.”",
+        "suggested_fix": "Заменить на: «Грех мучает человечество с тех пор, как впервые вошёл в Эдемский сад, и его заразительная природа не пощадила никого» или «и никто не избежал его воздействия».",
+        "translation_quote": "«Грех мучает человечество с тех пор, как впервые вошёл в Эдемский сад, и его заразительная природа не оставила безучастным никого»"
+      },
+      {
+        "location": "Абзац о сыновьях Иакова и Иосифе",
+        "severity": "major",
+        "source_quote": "“After tossing the envied Joseph into a pit”",
+        "suggested_fix": "Заменить «завистного Иосифа» на «Иосифа, которому завидовали» или «Иосифа, вызывавшего зависть».",
+        "translation_quote": "«После того как сыновья Иакова бросили завистного Иосифа в яму»"
+      },
+      {
+        "location": "Заголовок перед абзацем «Христос был веден, как овца…»",
+        "severity": "major",
+        "source_quote": "“…Self-Defense”",
+        "suggested_fix": "Заменить заголовок «…Самооправдание» на «…Самозащита» или «…Защита себя», чтобы сохранить тему самообороны и отказа от ответной реакции.",
+        "translation_quote": "«…Самооправдание»"
+      },
+      {
+        "location": "Цитата Откровения 18:2–3",
+        "severity": "minor",
+        "source_quote": "“Babylon the great is fallen, is fallen”",
+        "suggested_fix": "Убрать добавленное пояснение «[город]» и передать фразу, например, как «пал, пал Вавилон великий».",
+        "translation_quote": "«пал, пал Вавилон, великая [город]»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

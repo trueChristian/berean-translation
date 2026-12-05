@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza beginning “O geef mij de moed”\",\"severity\":\"major\",\"source_quote\":\"“the things you have taught”\",\"suggested_fix\":\"Change “dingen die u hebt geleerd” to “dingen die u hebt onderwezen” so it means the things God has taught.\",\"translation_quote\":\"“de dingen die u hebt geleerd”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 388,
+    "content_evidence_truncated": false,
+    "content_sha256": "772931bfd8e9ef9ce475799faec669556b0e65214ffe96c9d6cfcbafeda4b09b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 483,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 376,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1888,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 785,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2371
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

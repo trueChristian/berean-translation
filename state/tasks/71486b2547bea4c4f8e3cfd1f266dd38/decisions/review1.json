@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "প্রথম সম্পাদকীয় উদ্ধৃতি (J.C. Wenger-এর মন্তব্য)",
+      "severity": "major",
+      "source_quote": "“They were written in days of fierce persecution when there was little interest in or possibility of erecting a grand system of Christian theology.”",
+      "suggested_fix": "“এগুলো লেখা হয়েছিল তীব্র নিপীড়নের সময়ে, যখন খ্রিষ্টীয় ধর্মতত্ত্বের একটি বিশাল ব্যবস্থা গড়ে তোলার প্রতি আগ্রহ বা সে কাজের সুযোগ—কোনোটিই খুব কম ছিল।” বাক্যাংশটি এভাবে সংশোধন করুন: “যখন খ্রিষ্টীয় ধর্মতত্ত্বের একটি বিশাল ব্যবস্থা গড়ে তোলার প্রতি আগ্রহ বা সে কাজের সুযোগ—দুটিই ছিল খুবই কম।”",
+      "translation_quote": "“এগুলো লেখা হয়েছিল তীব্র নিপীড়নের সময়ে, যখন খ্রিষ্টীয় ধর্মতত্ত্বের একটি বিশাল ব্যবস্থা গড়ে তোলার প্রতি আগ্রহ বা সে কাজের সুযোগ—কোনোটিই খুব কম ছিল।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

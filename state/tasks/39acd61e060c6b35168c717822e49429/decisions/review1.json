@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “Our husband has perfect confidence”; Scripture reference at the end of the quotation",
+      "severity": "major",
+      "source_quote": "“She will do him good . . . ALL the days of her life. . .She looks well to the ways of her household, and eateth not the bread of idleness” (Proverbs13-16, 24, 27).",
+      "suggested_fix": "Correct the reference to preserve the printed verse numbers and ranges: “(Provérbios 13–16, 24, 27).”",
+      "translation_quote": "“Ela lhe fará bem . . . todos os dias da sua vida. . . Atenta ao andamento da casa, e não come o pão da preguiça” (Provérbios 31:12, 27)."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

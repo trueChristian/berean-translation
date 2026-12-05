@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7a064566-16ca-4c64-a8fb-1ec07203e5c9",
+    "response_id": "chatcmpl-ErNTwJzaMS3kzImRA0HTgV1iy5BOh",
+    "usage": {
+      "completion_tokens": 945,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 809,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4028,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2925,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4973
+    }
+  },
+  "received_at": "2026-12-05T04:53:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph beginning “She took Caleb to the bedroom”",
+        "severity": "major",
+        "source_quote": "She took Caleb to the bedroom and gave him a spanking.",
+        "suggested_fix": "将“打了他一顿”改为“打了他的屁股”或“打了他几下屁股”，以准确表达 spanking，而不暗示更重的殴打。",
+        "translation_quote": "她带凯莱布去了卧室，打了他一顿。"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

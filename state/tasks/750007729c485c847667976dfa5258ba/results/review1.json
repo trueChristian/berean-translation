@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cc12a716-fe05-4f58-9529-bc3e6e8cbba0",
+    "response_id": "chatcmpl-ErNTxzRg5F81UOq7Pt5aBdN3SqFBk",
+    "usage": {
+      "completion_tokens": 1071,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 797,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9730,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8627,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10801
+    }
+  },
+  "received_at": "2026-12-05T04:53:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "अनुच्छेद 7",
+        "severity": "minor",
+        "source_quote": "“his demons”",
+        "suggested_fix": "“शैतान और उसकी दुष्टात्माओं को डाँटा” की जगह लिखें: “शैतान और उसकी दुष्टात्माओं को डाँटा” नहीं; व्याकरण-संगत रूप “शैतान और उसकी दुष्टात्माओं” की जगह “शैतान और उसके दुष्टात्माओं” को “शैतान और उसकी दुष्टात्माओं” से बदलकर “शैतान और उसकी दुष्टात्माओं” करें।",
+        "translation_quote": "“शैतान और उसके दुष्टात्माओं को डाँटा”"
+      },
+      {
+        "location": "अनुच्छेद 24",
+        "severity": "minor",
+        "source_quote": "“Your heart drops with sympathy for that poor, poor family.”",
+        "suggested_fix": "“उस बेचारी, बेचारी परिवार” को व्याकरण-संगत रूप में “उस बेचारे, बेचारे परिवार” करें।",
+        "translation_quote": "“उस बेचारी, बेचारी परिवार के लिए आपका दिल दया से भर आता है।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

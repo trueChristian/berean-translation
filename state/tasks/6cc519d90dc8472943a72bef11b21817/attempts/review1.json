@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “The owner is considering the employee’s plea for mercy!”\",\"severity\":\"major\",\"source_quote\":\"“Not only is he not putting his family in prison and making them all work, but he is also telling him he doesn’t have to pay any of the debt.”\",\"suggested_fix\":\"“Hy sit nie sy gesin in die tronk en laat hulle almal werk nie; boonop sê hy vir hom dat hy niks van die skuld hoef terug te betaal nie.”\",\"translation_quote\":\"“Hy sit nie net sy gesin in die tronk en laat hulle almal werk nie, maar sê ook vir hom dat hy niks van die skuld hoef terug te betaal nie.”\"},{\"location\":\"Paragraph beginning “That very day, at quitting time”\",\"severity\":\"major\",\"source_quote\":\"“That very day, at quitting time”\",\"suggested_fix\":\"“Juis daardie dag, aan die einde van die werkdag”\",\"translation_quote\":\"“Juis daardie dag, met etenstyd”\"},{\"location\":\"Opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"“the darkness that seem to lurk around every turn”\",\"suggested_fix\":\"“die donkerte wat om elke draai skuil”\",\"translation_quote\":\"“donkerte wat om elke draai skuil te hou”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 1209,
+    "content_evidence_truncated": false,
+    "content_sha256": "16d2912f62af398833e13f6270a1c70fcef923ddc86f0463e6eec235afa4a52c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 708,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 410,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9297,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8194,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10005
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

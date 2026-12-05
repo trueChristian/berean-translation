@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "html, paragraph beginning “Hivi karibuni jeshi…”",
+      "severity": "major",
+      "source_quote": "“our compound in the village was taken over by the local army”",
+      "suggested_fix": "Badilisha “jeshi la eneo hilo lilichukua makazi yetu kwenye kijiji” kuwa “jeshi la eneo hilo lilichukua udhibiti wa kiwanja chetu kijijini” ili kuhifadhi maana ya compound kuchukuliwa na jeshi.",
+      "translation_quote": "“jeshi la eneo hilo lilichukua makazi yetu kwenye kijiji”"
+    },
+    {
+      "location": "html, paragraph beginning “Mume wangu amechoka…”",
+      "severity": "major",
+      "source_quote": "“to ‘heap on coals of fire’ by giving the angry army officer a solar panel and a transformer”",
+      "suggested_fix": "Rekebisha “kumkusanyia makaa ya moto” kuwa “kumwekea makaa ya moto” au msemo mwingine wa Kiswahili unaowasilisha maana ya kumtendea adui wema kwa kumpa paneli ya sola na transfoma.",
+      "translation_quote": "“ili ‘kumkusanyia makaa ya moto’ afisa wa jeshi aliyekasirika”"
+    },
+    {
+      "location": "html, paragraph beginning “Mume wangu amechoka…”",
+      "severity": "major",
+      "source_quote": "“It’s our reasonable service.”",
+      "suggested_fix": "Badilisha “Hiyo ndiyo huduma yetu ya busara” kuwa “Hiyo ndiyo wajibu wetu unaofaa” ili kuwasilisha maana ya reasonable service, si huduma inayotolewa kwa busara.",
+      "translation_quote": "“Hiyo ndiyo huduma yetu ya busara.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

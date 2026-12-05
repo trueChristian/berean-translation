@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph beginning “She took Caleb to the bedroom…”\",\"severity\":\"major\",\"source_quote\":\"“She took Caleb to the bedroom and gave him a spanking.”\",\"suggested_fix\":\"“তিনি ক্যালেবকে শোবার ঘরে নিয়ে গিয়ে তার নিতম্বে কয়েকটি চড় দিলেন।”\",\"translation_quote\":\"“তিনি ক্যালেবকে শোবার ঘরে নিয়ে গিয়ে কয়েকটা চড় মারলেন।”\"},{\"location\":\"First article paragraph\",\"severity\":\"minor\",\"source_quote\":\"“Caleb is tall, with blond hair, blue eyes, and freckles.”\",\"suggested_fix\":\"“ক্যালেব লম্বা, তার চুল সোনালি, চোখ নীল, আর মুখে ফ্রেকলসের মতো ছোট ছোট বাদামি ছোপ আছে।”\",\"translation_quote\":\"“ক্যালেব লম্বা, তার চুল সোনালি, চোখ নীল, আর মুখে ছোপ ছোপ তিল।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1194,
+    "content_evidence_truncated": false,
+    "content_sha256": "de7204e24497407e4e222aedd85684ca66fcec85973566a2c0a2e4d36b810a80",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 743,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4433,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3330,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5176
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

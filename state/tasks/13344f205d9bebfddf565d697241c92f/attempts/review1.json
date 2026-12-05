@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"All Scripture citations throughout the article\",\"severity\":\"minor\",\"source_quote\":\"Examples: “–Jer 8:20-22,” “–Gen 37:25,” “–Rev 18:2-3,” and “–Act 10:14.”\",\"suggested_fix\":\"Use conventional Afrikaans book abbreviations in the citations, while preserving every chapter and verse number, range, and reference placement.\",\"translation_quote\":\"The citations retain the English abbreviations, for example “–Jer 8:20-22,” “–Gen 37:25,” “–Rev 18:2-3,” and “–Act 10:14.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 591,
+    "content_evidence_truncated": false,
+    "content_sha256": "bc8bfa5c8c47fa4e4d1c84ad33961ba923a0e8603f7277b46975768e6ee574d5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1126,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 951,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9460,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8357,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10586
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"গানের তৃতীয় স্তবক, শেষ পঙ্‌ক্তি\",\"severity\":\"minor\",\"source_quote\":\"Nevermore to wander, Nevermore to roam.\",\"suggested_fix\":\"আর কখনো তোমার কাছ থেকে দূরে যাব না, কখনো আর ঘুরে বেড়াব না।\",\"translation_quote\":\"আর কখনো তোমার কাছ থেকে দূরে যাব না, কখনো পথ হারাব না।\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 570,
+    "content_evidence_truncated": false,
+    "content_sha256": "07dee49f51cb6510761f46e40878e654264654f5fcd47cad29a3f9a85c793bfc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 859,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 733,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2032,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 929,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2891
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

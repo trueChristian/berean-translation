@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"فقرة 15، وصف غرق آنا\",\"severity\":\"major\",\"source_quote\":\"She watched helplessly as her child disappeared into the vortex.\",\"suggested_fix\":\"وشاهدت ابنتها تختفي في الدوامة وهي عاجزة عن إنقاذها.\",\"translation_quote\":\"وشاهدت ابنتها تختفي في الدوامة دون أن تستطيع فعل شيء.\"},{\"location\":\"البيت الرابع من كلمات الترنيمة\",\"severity\":\"major\",\"source_quote\":\"If Jordan above me shall roll,\",\"suggested_fix\":\"وإن تدحرج الأردن فوقي،\",\"translation_quote\":\"وإن فاض الأردن فوقي،\"},{\"location\":\"البيت الخامس من كلمات الترنيمة\",\"severity\":\"major\",\"source_quote\":\"Blessed hope, blessed rest of my soul.\",\"suggested_fix\":\"يا رجاء نفسي المبارك، يا راحتها المباركة.\",\"translation_quote\":\"يا رجاء نفسي المبارك وراحتها المباركة.\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1042,
+    "content_evidence_truncated": false,
+    "content_sha256": "1ef6eccd0d20fadcd119e7d4bde73a3e3e94a207604663fb20a16b5a81a35d91",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 219,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7178,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6075,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7397
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

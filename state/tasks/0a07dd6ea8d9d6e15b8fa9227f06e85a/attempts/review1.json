@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Permettimi di sostenere le mie affermazioni”\",\"severity\":\"major\",\"source_quote\":\"“I stand upon the Word of God.”\",\"suggested_fix\":\"Replace “Mi fondò sulla Parola di Dio” with “Mi baso sulla Parola di Dio” or “Mi fondo sulla Parola di Dio.”\",\"translation_quote\":\"“Mi fondò sulla Parola di Dio.”\"},{\"location\":\"Paragraph beginning “Che cosa ha a che fare questo con exousia?”; quotation of 1 Corinzi 11:10\",\"severity\":\"major\",\"source_quote\":\"“For this cause ought the woman to have power [exousia] on her head because of the angels.”\",\"suggested_fix\":\"Translate the quoted phrase as “Perciò la donna deve avere potere [exousia] sul capo, a motivo degli angeli”, without adding “un segno di”.\",\"translation_quote\":\"“Perciò la donna deve avere sul capo un segno di autorità [exousia], a motivo degli angeli.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 955,
+    "content_evidence_truncated": false,
+    "content_sha256": "2bd9647de6ff3d22b5626b04d3b354723b2cb127c6b02e2763ce6c514e744684",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 635,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 382,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9072,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7969,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9707
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

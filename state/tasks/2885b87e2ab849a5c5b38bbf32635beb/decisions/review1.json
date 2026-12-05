@@ -1,0 +1,49 @@
+{
+  "findings": [
+    {
+      "location": "Introduzione, paragrafo 1",
+      "severity": "major",
+      "source_quote": "“One of the best ever” seemed to be the opinion of many of the students, myself included.",
+      "suggested_fix": "«Una delle migliori di sempre» sembrava essere l’opinione di molti studenti, me compreso.",
+      "translation_quote": "«Una delle migliori di sempre»: questa sembrava essere l’opinione di molti studenti, me compreso."
+    },
+    {
+      "location": "DEAN TAYLOR, Santità, citazione di Zaccaria 14:20-21",
+      "severity": "major",
+      "source_quote": "HOLINESS UNTO THE LORD",
+      "suggested_fix": "«SANTITÀ AL SIGNORE»",
+      "translation_quote": "SANTO AL SIGNORE"
+    },
+    {
+      "location": "DENNY KENASTON, Virtù—“Fierce Loyalty”, citazione di Filippesi 3:7-8",
+      "severity": "major",
+      "source_quote": "those I counted loss for Christ",
+      "suggested_fix": "«le ho considerate una perdita a causa di Cristo»",
+      "translation_quote": "«l’ho considerato una perdita a causa di Cristo»"
+    },
+    {
+      "location": "DENNY KENASTON, Virtù—“Fierce Loyalty”, citazione di Filippesi 3:7-8",
+      "severity": "major",
+      "source_quote": "I have suffered the loss of all things, and do count them but dung",
+      "suggested_fix": "«ho subito la perdita di ogni cosa e considero tutto come spazzatura»",
+      "translation_quote": "«ho rinunciato a tutto e considero queste cose come rifiuti»"
+    },
+    {
+      "location": "DENNY KENASTON, Ricompensa finale, citazione di Matteo 25:21",
+      "severity": "major",
+      "source_quote": "“Well done, thou good and faithful servant”",
+      "suggested_fix": "«Ben fatto, servo buono e fedele»",
+      "translation_quote": "«Va bene, servo buono e fedele»"
+    },
+    {
+      "location": "JOHN D. MARTIN, Gioia, paragrafo 1",
+      "severity": "major",
+      "source_quote": "If we have joy in the middle of deep sorrow, we know that it is true joy",
+      "suggested_fix": "Se proviamo gioia nel mezzo di un profondo dolore, sappiamo che è vera gioia.",
+      "translation_quote": "Se proviamo gioia nel mezzo di un dolore profondo, sappiamo che è vera gioia"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

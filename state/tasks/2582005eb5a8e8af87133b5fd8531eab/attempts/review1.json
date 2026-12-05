@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning «ويبدو أن رسم هذا الخط الفاصل»\",\"severity\":\"minor\",\"source_quote\":\"“it freed them from restraint”\",\"suggested_fix\":\"استبدل «قد حررهما من القيود» بـ «قد حررهم من القيود» ليتضح أن المقصود أفراد الجماعة.\",\"translation_quote\":\"«قد حررهما من القيود»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 466,
+    "content_evidence_truncated": false,
+    "content_sha256": "37e641c9757f5e4d6590b58f8aa4cf6545e7a85ddbc8e76243a14f9674d7d2ac",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 811,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 690,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7249,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6146,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8060
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

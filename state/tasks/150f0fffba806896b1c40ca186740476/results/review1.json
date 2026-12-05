@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2badd667-678e-4876-a790-4b2e6f838fdf",
+    "response_id": "chatcmpl-ErNUgpGxBUACRXe7gp9ORSkb9w5UT",
+    "usage": {
+      "completion_tokens": 959,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 790,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8983,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7880,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9942
+    }
+  },
+  "received_at": "2026-12-05T04:53:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf “Rendah hatilah”, definisi kasih karunia",
+        "severity": "minor",
+        "source_quote": "“Regeneration is 'redeeming grace,' and sanctification is 'transforming grace.'”",
+        "suggested_fix": "Ganti “Pembaruan adalah ‘kasih karunia yang menebus’” menjadi “Kelahiran kembali adalah ‘kasih karunia yang menebus’” agar istilah teologis regeneration lebih tepat.",
+        "translation_quote": "“Pembaruan adalah ‘kasih karunia yang menebus,’ dan pengudusan adalah ‘kasih karunia yang mengubahkan.’”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

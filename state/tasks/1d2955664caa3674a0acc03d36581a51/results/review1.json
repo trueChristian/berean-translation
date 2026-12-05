@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4d868345-2795-4cf5-a53f-7bfe0c7696ea",
+    "response_id": "chatcmpl-ErNTub3S1rWy4kxHDRhl9UNfc636n",
+    "usage": {
+      "completion_tokens": 447,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 366,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3826,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2723,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4273
+    }
+  },
+  "received_at": "2026-12-05T04:53:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 1",
+        "severity": "minor",
+        "source_quote": "one of those with a hoary head",
+        "suggested_fix": "een van degenen met grijs haar",
+        "translation_quote": "een van degenen met een grijze kroon"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

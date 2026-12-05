@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "62d936a6-dbe7-4f22-a343-a9cf93075fc2",
+    "response_id": "chatcmpl-ErNUXIkZIIfyfhAbEvzP5Ke9KXhyT",
+    "usage": {
+      "completion_tokens": 593,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 502,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7424,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6321,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8017
+    }
+  },
+  "received_at": "2026-12-05T04:53:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Image 3 alt text",
+        "severity": "minor",
+        "source_quote": "Historical engraving of people gathered on a town street",
+        "suggested_fix": "Historisk stikk av mennesker samlet i en bygates gate",
+        "translation_quote": "Historisk stikk av mennesker samlet i en bygategate"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

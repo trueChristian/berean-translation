@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Parágrafo sobre o juízo contra a Babilónia; citação de Isaías 47:2",
+      "severity": "major",
+      "source_quote": "“uncover thy locks”",
+      "suggested_fix": "Substituir «tira o véu» por «descobre os teus cabelos» (ou uma formulação equivalente que preserve a referência aos cabelos).",
+      "translation_quote": "«tira o véu»"
+    },
+    {
+      "location": "Parágrafo sobre o juízo contra a Babilónia; citação de Isaías 47:3",
+      "severity": "major",
+      "source_quote": "“I will not meet thee as a man.”",
+      "suggested_fix": "Substituir «não te pouparei como a um homem» por uma formulação como «não te tratarei como um homem».",
+      "translation_quote": "«não te pouparei como a um homem»"
+    },
+    {
+      "location": "Parágrafo que cita 1 Timóteo 2:9-10",
+      "severity": "major",
+      "source_quote": "“with shamefacedness and sobriety”",
+      "suggested_fix": "Substituir «com pudor e modéstia» por «com pudor e sobriedade», preservando a distinção entre os dois termos.",
+      "translation_quote": "«com pudor e modéstia»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "minor",
+      "source_quote": "then God would forgive them of their sins and bail them out of hell.",
+      "suggested_fix": "…basi Mungu angew asamehe dhambi zao na kuwaokoa na jehanamu.",
+      "translation_quote": "basi Mungu angew samehe dhambi zao na kuwaokoa na jehanamu."
+    },
+    {
+      "location": "Paragraph 19",
+      "severity": "major",
+      "source_quote": "She was drowned in the river eight days later, although she would have preferred to be burned alongside her husband.",
+      "suggested_fix": "Alizama mtoni siku nane baadaye, ingawa angependelea kuchomwa pamoja na mume wake.",
+      "translation_quote": "Aliz drownishwa mtoni siku nane baadaye, ingawa angependelea kuchomwa pamoja na mume wake."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

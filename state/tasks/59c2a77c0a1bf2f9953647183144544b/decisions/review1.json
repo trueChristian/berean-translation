@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "major",
+      "source_quote": "“made Himself of no reputation”",
+      "suggested_fix": "Replace „חסר שם” with „חסר מוניטין” to convey that he made himself of no reputation, not that he became nameless.",
+      "translation_quote": "„והפך את עצמו לחסר שם”"
+    },
+    {
+      "location": "Paragraph 3",
+      "severity": "major",
+      "source_quote": "“So that He in us might be all that He allowed the Father to be in Him—everything; without Whom He could do nothing.”",
+      "suggested_fix": "Replace „וכך, באמצעותנו, הוא יהיה כל מה שאפשר לאב להיות בו — הכול; ובלעדיו לא היה יכול לעשות דבר” with „כדי שהוא, בתוכנו, יהיה כל מה שאִפשר לאב להיות בו — הכול; בלעדיו הוא לא יכול היה לעשות דבר.”",
+      "translation_quote": "„וכך, באמצעותנו, הוא יהיה כל מה שאפשר לאב להיות בו — הכול; ובלעדיו לא היה יכול לעשות דבר.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

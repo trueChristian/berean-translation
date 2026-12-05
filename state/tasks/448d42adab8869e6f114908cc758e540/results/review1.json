@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9d6ca21d-0c36-4367-87aa-0c1a252ba944",
+    "response_id": "chatcmpl-ErNUNjIbCYhQJPAJPDa7YQGLDObmA",
+    "usage": {
+      "completion_tokens": 1045,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 873,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15273,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14170,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16318
+    }
+  },
+  "received_at": "2026-12-05T04:53:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz beginnend „Ich arbeite in der Lebensmittelbranche“",
+        "severity": "major",
+        "source_quote": "“like my brother-in-law used to before he got convictions otherwise”",
+        "suggested_fix": "Replace „wie mein Schwager es früher tat, bevor er aus anderen Gründen zu Überzeugungen gelangte“ with „wie mein Schwager es früher tat, bevor er zu einer anderen Überzeugung gelangte“ (or „bevor er davon überzeugt wurde, dass es nicht das Richtige für ihn war“).",
+        "translation_quote": "„wie mein Schwager es früher tat, bevor er aus anderen Gründen zu Überzeugungen gelangte“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, stanza 3, final line\",\"severity\":\"minor\",\"source_quote\":\"Oh, nevermore from Thee to wander, Nevermore to roam.\",\"suggested_fix\":\"Ee, tusitangatange tena mbali nawe, tusizurure tena.\",\"translation_quote\":\"Ee, tusitangae tena mbali nawe, tusizurure tena.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 338,
+    "content_evidence_truncated": false,
+    "content_sha256": "9e6e5437547dc95ddde5e404c5b29c7d727ff26675343ebcb4b6ae4c217ebb68",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 804,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 692,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1997,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 894,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2801
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

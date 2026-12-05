@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bc11cb35-b839-4b06-836e-6ddaab636691",
+    "response_id": "chatcmpl-ErNUVaUxI7xVsez3AjEwYAxj5vB1U",
+    "usage": {
+      "completion_tokens": 883,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 500,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13019,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11916,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13902
+    }
+  },
+  "received_at": "2026-12-05T04:53:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац о пророчестве против Вавилона, цитата Исайи 47:3",
+        "severity": "major",
+        "source_quote": "“I will take vengeance, and I will not meet thee as a man.”",
+        "suggested_fix": "Заменить окончание цитаты на перевод смысла оригинала: «Я отомщу и не встречу тебя как человек» (или другой точный русский эквивалент).",
+        "translation_quote": "«отмщу, и никто не защитит тебя»."
+      },
+      {
+        "location": "Абзац о пророчестве против Вавилона, цитата Исайи 47:2",
+        "severity": "major",
+        "source_quote": "“…uncover thy locks, make bare the leg, uncover the thigh.”",
+        "suggested_fix": "Перевести приведённый в источнике текст, сохранив смысл каждого действия, например: «…открой свои волосы, обнажи ногу, открой бедро».",
+        "translation_quote": "«Открой голени, переходи реки. Откроется нагота твоя, виден будет и срам твой»."
+      },
+      {
+        "location": "Абзац «Одежда», описание греческой katastole",
+        "severity": "minor",
+        "source_quote": "“the ‘katastole’ was a free-flowing dress worn over a stole”",
+        "suggested_fix": "Заменить непонятное «поверх столы» на ясное обозначение одежды, например: «свободно ниспадающее платье, которое носили поверх другой одежды».",
+        "translation_quote": "«свободно ниспадающим платьем, которое носили поверх столы»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

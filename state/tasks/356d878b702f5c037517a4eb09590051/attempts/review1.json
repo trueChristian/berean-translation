@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, first paragraph\",\"severity\":\"minor\",\"source_quote\":\"“with amazing presence of mind”\",\"suggested_fix\":\"Replace «Med imponerende nærvær» with «Med imponerende snarrådighet» to convey the assistant’s quick, clear thinking.\",\"translation_quote\":\"«Med imponerende nærvær»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 369,
+    "content_evidence_truncated": false,
+    "content_sha256": "cff601e5ea1701406545a3b558d03b8bf39b1b24a90268e4a6bfc4469fae9b0f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 557,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 458,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2373,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1270,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2930
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Enfoque de la lección, segundo párrafo\",\"severity\":\"major\",\"source_quote\":\"“emotions are not retained when a person is converted”\",\"suggested_fix\":\"Translate the source's claim that emotions are not retained upon conversion; for example, «las emociones no se conservan cuando una persona se convierte»; do not say that they do not disappear.\",\"translation_quote\":\"«las emociones no desaparecen cuando una persona se convierte»\"},{\"location\":\"Aplicación de la lección, heading “AVOIDING THE SNARE OF FOOLISHNESS” and the following three paragraphs\",\"severity\":\"major\",\"source_quote\":\"“AVOIDING THE SNARE OF FOOLISHNESS”; “foolishness is a counterfeit of true joy”; “link foolishness with mouthy, offensive speech”\",\"suggested_fix\":\"Use «necedad» (or another accurate equivalent for foolishness) consistently in this heading and these paragraphs, including its repeated references, rather than «frivolidad»; for example, «EVITAR LA TRAMPA DE LA NECEDAD».\",\"translation_quote\":\"«EVITAR LA TRAMPA DE LA FRIVOLIDAD»; «la frivolidad es una imitación del gozo verdadero»; «vincularla con el habla insolente y ofensiva»\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 1233,
+    "content_evidence_truncated": false,
+    "content_sha256": "c42248909cb7763ccf765160dcc5106d7bf73b6f7503473a3de1c7884ff6262e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 818,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10081,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8978,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10899
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Telegram, paragraph beginning «Snart førte et annet fartøy»",
+      "severity": "minor",
+      "source_quote": "“SAVED ALONE. WHAT SHALL I DO?”",
+      "suggested_fix": "«JEG ER REDDET ALENE. HVA SKAL JEG GJØRE?»",
+      "translation_quote": "«REDD. ALENE. HVA SKAL JEG GJØRE?»"
+    },
+    {
+      "location": "Hymn, third verse",
+      "severity": "minor",
+      "source_quote": "“My sin, not in part but the whole”",
+      "suggested_fix": "«Min synd, ikke bare delvis, men i sin helhet,»",
+      "translation_quote": "«Min synd, ikke noe av den, men alt,»"
+    },
+    {
+      "location": "Paragraph beginning «Den franske dampskipet»",
+      "severity": "minor",
+      "source_quote": "“The French steamship set sail”",
+      "suggested_fix": "«Det franske dampskipet la ut fra havn 15. november 1873.»",
+      "translation_quote": "«Den franske dampskipet la ut fra havn 15. november 1873.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

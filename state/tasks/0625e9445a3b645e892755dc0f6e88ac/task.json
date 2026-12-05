@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 4315
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 742,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4669,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3566,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5411
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “A lot more could be said”",
+      "severity": "major",
+      "source_quote": "“we see Evangelicalism (kingdomless gospel) as the biggest hindrance to God’s remnant in these days of ours.”",
+      "suggested_fix": "Replace “àqueles que restam a Deus” with “ao remanescente de Deus” to preserve the meaning of “God’s remnant.”",
+      "translation_quote": "“vemos o evangelicalismo (um evangelho sem o Reino) como o maior obstáculo àqueles que restam a Deus nestes nossos dias.”"
+    },
+    {
+      "location": "Quoted letter, first paragraph",
+      "severity": "minor",
+      "source_quote": "“God grant that I write this with the same burden and spirit.”",
+      "suggested_fix": "Consider replacing “pesar” with “encargo” to convey the sense of a spiritual burden rather than sorrow.",
+      "translation_quote": "“Que Deus conceda que eu escreva isto com o mesmo pesar e espírito.”"
+    }
+  ],
   "id": "0625e9445a3b645e892755dc0f6e88ac",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "por",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/8c32f46a6f0b797d8f378e39a9924c449ace593d3adfceebe411e0406ecaf1fb.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.08777,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "7261d85e3b488e500a4b4538fc0476735d45c9f85e4ff444118ec830d4381eeb",
   "translation_model_actual": "gpt-6-luna"

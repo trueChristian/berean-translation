@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, stanza 2, line 1\",\"severity\":\"minor\",\"source_quote\":\"Ancient of days, our source of life\",\"suggested_fix\":\"Tidenes gamle, vår livskilde\",\"translation_quote\":\"Dagenes gamle, vår livskilde\"},{\"location\":\"HTML, stanza 1, line 3\",\"severity\":\"minor\",\"source_quote\":\"Thy waters quench our thirst\",\"suggested_fix\":\"Ditt vann slukker vår tørst\",\"translation_quote\":\"dine vann slukker vår tørst\"},{\"location\":\"HTML, stanza 3, line 4\",\"severity\":\"minor\",\"source_quote\":\"Nevermore to roam.\",\"suggested_fix\":\"aldri mer streife omkring.\",\"translation_quote\":\"aldri mer fare vill.\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 658,
+    "content_evidence_truncated": false,
+    "content_sha256": "f22bff4a62c38a6e0baa1e4d88da798a60d98e5245dd3a4091d485f069f9bb52",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 769,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 575,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1973,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 870,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2742
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 9727
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 818,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10081,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8978,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10899
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Enfoque de la lección, segundo párrafo",
+      "severity": "major",
+      "source_quote": "“emotions are not retained when a person is converted”",
+      "suggested_fix": "Translate the source's claim that emotions are not retained upon conversion; for example, «las emociones no se conservan cuando una persona se convierte»; do not say that they do not disappear.",
+      "translation_quote": "«las emociones no desaparecen cuando una persona se convierte»"
+    },
+    {
+      "location": "Aplicación de la lección, heading “AVOIDING THE SNARE OF FOOLISHNESS” and the following three paragraphs",
+      "severity": "major",
+      "source_quote": "“AVOIDING THE SNARE OF FOOLISHNESS”; “foolishness is a counterfeit of true joy”; “link foolishness with mouthy, offensive speech”",
+      "suggested_fix": "Use «necedad» (or another accurate equivalent for foolishness) consistently in this heading and these paragraphs, including its repeated references, rather than «frivolidad»; for example, «EVITAR LA TRAMPA DE LA NECEDAD».",
+      "translation_quote": "«EVITAR LA TRAMPA DE LA FRIVOLIDAD»; «la frivolidad es una imitación del gozo verdadero»; «vincularla con el habla insolente y ofensiva»"
+    }
+  ],
   "id": "10703e26ee1f2858184927b906327c88",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "spa",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/0f7ef7a02639114f0892f8a5709bfc4c5487395ab99ead7558ab42913bd2ee29.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.090879,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "9655f712e8d450b71f109331cda329bf45f04d8ac21eb07411275b467991fa47",
   "translation_model_actual": "gpt-6-luna"

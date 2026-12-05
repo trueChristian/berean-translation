@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац «2. Назидает ли это?» — цитата Притч 31:6\",\"severity\":\"major\",\"source_quote\":\"“Give strong drink unto him that is ready to perish, and wine unto those that be of heavy hearts”\",\"suggested_fix\":\"Заменить цитату на: <em>Дайте крепкого напитка погибающему и вина огорчённому душою — Притч 31:6.</em>\",\"translation_quote\":\"<em>Дайте сикеру и вину огорчённому душою – Притч 31:6.</em>\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 617,
+    "content_evidence_truncated": false,
+    "content_sha256": "9205e66ed853be0503dbfbccacc091d135f31d9ffb356940a7b00ce8c55b4462",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1003,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 831,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13428,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12325,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14431
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

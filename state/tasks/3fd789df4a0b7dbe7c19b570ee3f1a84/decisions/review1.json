@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Στις αρχές του 20ού αιώνα…»",
+      "severity": "major",
+      "source_quote": "“as society kept raising its hem while lowering its norms and standards”",
+      "suggested_fix": "Replace «μακραίνει τα στριφώματα» with «κονταίνει τα στριφώματα», preserving the image of skirt hems rising as standards decline.",
+      "translation_quote": "«καθώς η κοινωνία συνέχιζε να μακραίνει τα στριφώματα και να χαμηλώνει τα ήθη και τα πρότυπά της»"
+    },
+    {
+      "location": "Paragraph beginning «Το 1755, ο Ότερμπαϊν…»",
+      "severity": "minor",
+      "source_quote": "“had been infant baptized, confirmed, and highly-educated in the faith”",
+      "suggested_fix": "Use «είχε βαπτιστεί ως βρέφος, είχε λάβει το χρίσμα της επιβεβαίωσης και είχε λάβει υψηλή μόρφωση στην πίστη» to render “confirmed” without suggesting anointing.",
+      "translation_quote": "«είχε βαπτιστεί ως βρέφος, είχε λάβει το χρίσμα και είχε λάβει υψηλή θεολογική μόρφωση»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

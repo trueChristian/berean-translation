@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “I recall a time shortly after I was converted”\",\"severity\":\"major\",\"source_quote\":\"“Whose will do you want to be done?”\",\"suggested_fix\":\"«Τίνος το θέλημα θέλεις να γίνει;»\",\"translation_quote\":\"«Ποιο θέλημα θέλεις να γίνει;»\"},{\"location\":\"Paragraph beginning “I’ll share a personal testimony”\",\"severity\":\"major\",\"source_quote\":\"“A voodoo spell was cast on more than one occasion.”\",\"suggested_fix\":\"«Σε περισσότερες από μία περιπτώσεις ρίχτηκε ξόρκι βουντού.»\",\"translation_quote\":\"«Σε περισσότερες από μία περιπτώσεις έγινε βουντού τελετουργία για να προκληθεί κακό.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 870,
+    "content_evidence_truncated": false,
+    "content_sha256": "9aaae52eaeb31a1e0e0d8d15c31d45b5c0ef41d7eda1dea0e82972cab1abbfa8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 948,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 747,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9532,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8429,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10480
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

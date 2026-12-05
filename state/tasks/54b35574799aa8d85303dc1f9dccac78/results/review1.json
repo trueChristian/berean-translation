@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3d7c7fa3-21e0-4df1-98e9-8f837fc756b1",
+    "response_id": "chatcmpl-ErNU0pvSOTIrL1cpO5wm5i4R3Kej4",
+    "usage": {
+      "completion_tokens": 707,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 588,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3324,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2221,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4031
+    }
+  },
+  "received_at": "2026-12-05T04:53:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First letter, second paragraph",
+        "severity": "major",
+        "source_quote": "We have had some of the articles translated into the language of the Basotho people.",
+        "suggested_fix": "Replace with: \"כמה מן המאמרים תורגמו לשפתם של בני הבסותו.\"",
+        "translation_quote": "תרגמנו כמה מן המאמרים לשפתם של בני הבסותו."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

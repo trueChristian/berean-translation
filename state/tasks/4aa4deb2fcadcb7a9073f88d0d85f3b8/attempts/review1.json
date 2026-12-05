@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph under “Heiligheid,” quotation from 2 Corinthians 6:14–7:1\",\"severity\":\"major\",\"source_quote\":\"“what part hath he that believeth with an infidel?”\",\"suggested_fix\":\"Replace “watter aandeel het die gelowige saam met die ongelowige?” with “watter deelgenootskap het die gelowige met die ongelowige?” or another rendering that preserves the source’s meaning of having a share with an unbeliever.\",\"translation_quote\":\"“watter aandeel het die gelowige saam met die ongelowige?”\"},{\"location\":\"HTML, paragraph under “Soldiers, Not ‘Casual Christians’”\",\"severity\":\"major\",\"source_quote\":\"“I tell my body what to do,” not, “I do whatever I feel like doing.”\",\"suggested_fix\":\"Change “Ek doen net wat ek voel om te doen” to “Ek doen wat ek ook al voel om te doen” to preserve the source’s sense of acting according to whatever one feels like doing.\",\"translation_quote\":\"“Ek sê vir my liggaam wat om te doen,” nie: “Ek doen net wat ek voel om te doen” nie.\"},{\"location\":\"HTML, paragraph under “Humility of Jesus,” immediately after the Philippians 2:5–11 quotation\",\"severity\":\"major\",\"source_quote\":\"“condemned by the very beings He created and forsaken by His Father because of our sins.”\",\"suggested_fix\":\"Replace “deur sy Vader verlaat weens ons sondes” with “deur sy Vader verlaat omdat Hy ons sondes gedra het” or wording that makes clear the Father forsook Jesus because of our sins.\",\"translation_quote\":\"“deur sy Vader verlaat weens ons sondes.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1625,
+    "content_evidence_truncated": false,
+    "content_sha256": "6bebbbd8179567df2507fe6b2d58add7c586eb82354ce3b5a70a8133040ff04b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 391,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12183,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11080,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12574
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

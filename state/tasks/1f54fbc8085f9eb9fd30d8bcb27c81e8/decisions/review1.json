@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “My husband is exhausted…”",
+      "severity": "minor",
+      "source_quote": "“It’s our reasonable service.”",
+      "suggested_fix": "Replace “یہی ہمارا معقول فرض ہے” with “یہی ہماری معقول خدمت ہے” to retain “service.”",
+      "translation_quote": "“یہی ہمارا معقول فرض ہے۔”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

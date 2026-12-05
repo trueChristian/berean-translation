@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo sobre el joven boxeador",
+      "severity": "major",
+      "source_quote": "“he predicted that he would one day become a heavyweight boxer.”",
+      "suggested_fix": "«predijo que algún día se convertiría en boxeador de peso pesado»",
+      "translation_quote": "“predijo que algún día se convertiría en campeón de boxeo de peso pesado.”"
+    },
+    {
+      "location": "Párrafo sobre la familia conservadora",
+      "severity": "major",
+      "source_quote": "“You will be found unfaithful and unfit.”",
+      "suggested_fix": "«Se descubrirá que son infieles y que no están preparados»",
+      "translation_quote": "“Se descubrirá que hemos sido infieles e indignos.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

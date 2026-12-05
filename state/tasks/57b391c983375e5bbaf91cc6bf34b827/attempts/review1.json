@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4\",\"severity\":\"major\",\"source_quote\":\"“We must show by example and teach our children and youth if we expect them to stay clean in this corrupt society.”\",\"suggested_fix\":\"«Αν περιμένουμε από τα παιδιά και τους νέους μας να παραμείνουν καθαροί σε αυτή τη διεφθαρμένη κοινωνία, πρέπει να τους διδάσκουμε με το παράδειγμά μας και με άμεση διδασκαλία.»\",\"translation_quote\":\"«Αν περιμένουμε από τα παιδιά και τους νέους μας να παραμείνουν καθαροί σε αυτή τη διεφθαρμένη κοινωνία, πρέπει να τους διδάσκουμε με το παράδειγμά μας.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 894,
+    "content_evidence_truncated": false,
+    "content_sha256": "65bb00a309003c39c45396b3e690d86fe2a783d88a62c4ef51e539c3392f641a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1053,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 855,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10730,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9627,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11783
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

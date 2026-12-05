@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f23f29de-d377-4c7d-b520-19012ca87e65",
+    "response_id": "chatcmpl-ErNUYYfFie38ma0fZrwqxJjt0hoWD",
+    "usage": {
+      "completion_tokens": 950,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 634,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7155,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6052,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8105
+    }
+  },
+  "received_at": "2026-12-05T04:53:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "The Blessing Which Follows > The Performing Of It > first item; Jeremiah 10:25 quotation",
+        "severity": "major",
+        "source_quote": "“Pour out thy fury upon the heathen that know thee not, and upon the families that call not on thy name:”",
+        "suggested_fix": "“اپنا غضب اُن قوموں پر نازل کر جو تجھے نہیں جانتیں، اور اُن خاندانوں پر جو تجھے نہیں پکارتے۔”",
+        "translation_quote": "”اپنا غضب اُن قوموں پر نازل کر جو تجھے نہیں جانتیں، اور اُن خاندانوں پر جو تیرے نام سے نہیں پکارے جاتے۔“"
+      },
+      {
+        "location": "The Manner Of It > second item; quotation about Eli’s sons",
+        "severity": "major",
+        "source_quote": "“because his sons made themselves vile, and he restrained them not”!",
+        "suggested_fix": "”کیونکہ اُس کے بیٹوں نے اپنے آپ کو بدکردار بنایا، اور اُس نے اُنہیں نہ روکا“!",
+        "translation_quote": "”کیونکہ اُس کے بیٹوں نے اپنے آپ کو ذلیل کیا اور اُس نے اُنہیں نہ روکا“!"
+      },
+      {
+        "location": "Title",
+        "severity": "minor",
+        "source_quote": "Governing Your Family",
+        "suggested_fix": "اپنے خاندان پر حکمرانی",
+        "translation_quote": "اپنے خاندان کی رہنمائی"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Изображение после раздела «Что бы вы ни делали…», подпись",
+      "severity": "major",
+      "source_quote": "One cannot rip around in a sports car to the glory of God.",
+      "suggested_fix": "Нельзя лихачить на спортивном автомобиле во славу Божью.",
+      "translation_quote": "Нельзя лихачить на спортивном автомобиле во славу Божью."
+    },
+    {
+      "location": "Перед разделом «В заключение», последний абзац перед отсутствующей фигурой",
+      "severity": "major",
+      "source_quote": "<figure><img src=\"/images/articles/423a2c6e-a716-4b25-a80c-3bfd399858d5-4.jpg\" alt=\"Pool tables in a billiards hall\"><figcaption>I would not want to spend my life on such a vanity as building pool tables!</figcaption></figure>",
+      "suggested_fix": "Вставить на этом месте фигуру с исходным изображением и переводом alt и подписи, например: <figure><img src=\"/images/articles/423a2c6e-a716-4b25-a80c-3bfd399858d5-4.jpg\" alt=\"Бильярдные столы в зале для игры в бильярд\"><figcaption>Я бы не хотел посвятить свою жизнь такой суете, как изготовление бильярдных столов!</figcaption></figure>",
+      "translation_quote": "Фигура с изображением бильярдных столов и подписью отсутствует; следующий текст начинается: «Я работаю в пищевой промышленности…»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

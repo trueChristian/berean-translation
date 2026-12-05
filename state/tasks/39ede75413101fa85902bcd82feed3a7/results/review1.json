@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4756bffb-7bc2-4188-ba55-44764caf2940",
+    "response_id": "chatcmpl-ErNTuf64elvTsrJxDcfYnl48YuklW",
+    "usage": {
+      "completion_tokens": 984,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 637,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4832,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3729,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5816
+    }
+  },
+  "received_at": "2026-12-05T04:53:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphs beginning «Hva er en «rikekristen»?», «Vel, først og fremst benekter vi ikke soningsdøden», «Soningsdøden og den nye fødselen», «Dette budskapet om riket», «Så vidt jeg kan huske», «Det er derfor vi kommer med advarsler» and «Billy Sunday forkynte ikke»",
+        "severity": "major",
+        "source_quote": "The source repeatedly contrasts “the blood atonement” with the kingdom message, including: “the Protestant/Evangelical definition of the gospel is basically the blood atonement of Jesus”; “We do not deny the blood atonement”; and “the blood atonement—apart from the kingdom message—is presented as ‘the gospel.’”",
+        "suggested_fix": "In these passages, render “the blood atonement” as «Jesu blodsoning» or «blodsoningen», as appropriate, rather than «soningsdøden». For example: «evangeliet i bunn og grunn er Jesu blodsoning» and «Vi benekter ikke blodsoningen».",
+        "translation_quote": "The translation repeatedly renders “the blood atonement” as «soningsdøden», including «evangeliet i bunn og grunn er Jesu soningsdød», «Vi benekter ikke soningsdøden» and «soningsdøden – løsrevet fra budskapet om riket»."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

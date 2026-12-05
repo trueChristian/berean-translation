@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Health Benefits of Gratitude, paragraph beginning “It is worth noting”; Psychological Benefits of Gratitude, first two paragraphs",
+      "severity": "major",
+      "source_quote": "“Depression and anxiety do seem to be reduced” and “reduce feelings of depression by 7 percent”",
+      "suggested_fix": "In both locations, translate “depression” as “unyogovu” rather than “msongo wa mawazo.” For example: “Inaonekana kwamba unyogovu na wasiwasi hupungua...” and “...kupunguza hisia za unyogovu kwa asilimia 7...”",
+      "translation_quote": "“msongo wa mawazo na wasiwasi hupungua” and “kupunguza hisia za msongo wa mawazo kwa asilimia 7”"
+    },
+    {
+      "location": "Enemies of Gratitude, paragraph beginning “Narcissism is one such thing”",
+      "severity": "major",
+      "source_quote": "“Narcissism is one such thing.”",
+      "suggested_fix": "Replace “Ujipendekeza kupita kiasi” with “Unarcissisti” or a clear equivalent such as “Kujiona kuwa muhimu kupita kiasi.”",
+      "translation_quote": "“Ujipendekeza kupita kiasi ni mojawapo ya mambo hayo.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

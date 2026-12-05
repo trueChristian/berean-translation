@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "395110e2-e99c-4f6a-b4d3-0eb84e816878",
+    "response_id": "chatcmpl-ErNTgiOkkwF8vWNjTBA7lsSmX2qXM",
+    "usage": {
+      "completion_tokens": 948,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 747,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9532,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8429,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10480
+    }
+  },
+  "received_at": "2026-12-05T04:53:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “I recall a time shortly after I was converted”",
+        "severity": "major",
+        "source_quote": "“Whose will do you want to be done?”",
+        "suggested_fix": "«Τίνος το θέλημα θέλεις να γίνει;»",
+        "translation_quote": "«Ποιο θέλημα θέλεις να γίνει;»"
+      },
+      {
+        "location": "Paragraph beginning “I’ll share a personal testimony”",
+        "severity": "major",
+        "source_quote": "“A voodoo spell was cast on more than one occasion.”",
+        "suggested_fix": "«Σε περισσότερες από μία περιπτώσεις ρίχτηκε ξόρκι βουντού.»",
+        "translation_quote": "«Σε περισσότερες από μία περιπτώσεις έγινε βουντού τελετουργία για να προκληθεί κακό.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

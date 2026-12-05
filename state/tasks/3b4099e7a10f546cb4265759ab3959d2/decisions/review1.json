@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Scripture references throughout (Mat 27:46; Mar 12:30; Joh 4:35; Psa 145:18; Luk 21:36; Jas 4:3, 4:8; Joh 18:11)",
+      "severity": "minor",
+      "source_quote": "The source uses the references “Mat 27:46,” “Mar 12:30,” “Joh 4:35,” “Psa 145:18,” “Luk 21:36,” “Jas 4:3,” “Joh 18:11,” and “Jas 4:8.”",
+      "suggested_fix": "Use conventional Spanish book abbreviations while retaining the exact chapter and verse numbers: “Mt 27:46,” “Mr 12:30,” “Jn 4:35,” “Sal 145:18,” “Lc 21:36,” “Stg 4:3,” “Jn 18:11,” and “Stg 4:8.”",
+      "translation_quote": "The translation retains “Mat 27:46,” “Mar 12:30,” “Joh 4:35,” “Psa 145:18,” “Luk 21:36,” “Jas 4:3,” “Joh 18:11,” and “Jas 4:8.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

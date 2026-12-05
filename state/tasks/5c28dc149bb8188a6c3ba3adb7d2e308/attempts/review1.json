@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة التي تقتبس التكوين ٤٨:١٤-١٥\",\"severity\":\"major\",\"source_quote\":\"“God, before whom my fathers Abraham and Isaac did walk”\",\"suggested_fix\":\"«الله الذي سار أمامه أجدادي إبراهيم وإسحاق» → «الله الذي سار أمامه أجدادي إبراهيم وإسحاق» لا تنقل المعنى المقصود؛ اقلب العلاقة لتصبح: «الله الذي سار أجدادي إبراهيم وإسحاق أمامه»\",\"translation_quote\":\"«الله الذي سار أمامه أجدادي إبراهيم وإسحاق»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 688,
+    "content_evidence_truncated": false,
+    "content_sha256": "9906d7969807fa7b21402b84345c48ca64ffe913473fdf1f4da64ec28206c0d5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1051,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 885,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8153,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7050,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9204
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

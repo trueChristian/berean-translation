@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 3383
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 276,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3737,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2634,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4013
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, third section, second paragraph",
+      "severity": "major",
+      "source_quote": "“Thaaaaaaank you for the words of Truth. I received the magazine Remnant and have studied. Baptism of the Holy Ghost and New Testament reality by you is wonderful to read and to preach here.”",
+      "suggested_fix": "«Ευχαριστώ πάρα πολύ για τα λόγια της Αλήθειας. Έλαβα το περιοδικό The Remnant και το μελέτησα. Το [τίτλος όπως αναφέρεται στην πηγή] που γράψατε, «Baptism of the Holy Ghost and New Testament reality», είναι υπέροχο για να το διαβάζει και να το κηρύττει κανείς εδώ.»",
+      "translation_quote": "«Ευχαριστώ πάαααρα πολύ για τα λόγια της Αλήθειας. Έλαβα το περιοδικό Remnant και το μελέτησα. Το άρθρο σας «Το βάπτισμα του Αγίου Πνεύματος και η πραγματικότητα της Καινής Διαθήκης» είναι υπέροχο για ανάγνωση και για κήρυγμα εδώ.»"
+    }
+  ],
   "id": "01ba05cd3ff499f1a9a5d798b90d27e3",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "ell",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/21a21f89d4f254708652e41da3dfc6848db54f928757053e35c6f0caa40a0c4b.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.086755,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "3ce2d1fa2c4b0a4ea6b1cf56ea8c8060cb6c2b2f98cf781e98c368a7513601b1",
   "translation_model_actual": "gpt-6-luna"

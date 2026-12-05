@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"VI, paragraphs beginning “Tatu, kuhusu upanga…” and “Mwishowe…”\",\"severity\":\"major\",\"source_quote\":\"“Shall one be a magistrate if one should be chosen as such?”; “The government magistracy is according to the flesh”\",\"suggested_fix\":\"Tumia “mtawala/afisa wa serikali” badala ya “hakimu” katika swali kuhusu kushika wadhifa huo, na badala ya “Mahakama ya serikali” tumia “utawala wa serikali” katika ulinganisho wa wadhifa wa serikali na ule wa Mkristo.\",\"translation_quote\":\"“Je, mtu atakuwa hakimu iwapo atachaguliwa kuwa hivyo?”; “Mahakama ya serikali ni ya kimwili”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 693,
+    "content_evidence_truncated": false,
+    "content_sha256": "6c03e4f2f4b419bb1dd52840eb2dac7b7030493e77c6ba761e113e418f2993ae",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 896,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 700,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9769,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8666,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10665
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

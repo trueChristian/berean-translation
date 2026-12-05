@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “A lot more could be said”",
+      "severity": "major",
+      "source_quote": "“we see Evangelicalism (kingdomless gospel) as the biggest hindrance to God’s remnant in these days of ours.”",
+      "suggested_fix": "Replace “àqueles que restam a Deus” with “ao remanescente de Deus” to preserve the meaning of “God’s remnant.”",
+      "translation_quote": "“vemos o evangelicalismo (um evangelho sem o Reino) como o maior obstáculo àqueles que restam a Deus nestes nossos dias.”"
+    },
+    {
+      "location": "Quoted letter, first paragraph",
+      "severity": "minor",
+      "source_quote": "“God grant that I write this with the same burden and spirit.”",
+      "suggested_fix": "Consider replacing “pesar” with “encargo” to convey the sense of a spiritual burden rather than sorrow.",
+      "translation_quote": "“Que Deus conceda que eu escreva isto com o mesmo pesar e espírito.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

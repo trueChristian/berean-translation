@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ffc09e90-f2cd-4b9e-be02-2a0080c9afb6",
+    "response_id": "chatcmpl-ErNU9CDfLUWTGTKP5v1IHI9XiU5IV",
+    "usage": {
+      "completion_tokens": 954,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 749,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5341,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4238,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6295
+    }
+  },
+  "received_at": "2026-12-05T04:53:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Billy Sunday-এর উদ্ধৃতি",
+        "severity": "minor",
+        "source_quote": "“The man who breaks all the rules but at last dies fighting in the trenches is better than you God-forsaken mutts who won’t enlist.”",
+        "suggested_fix": "“যে লোক সব নিয়ম ভাঙে, কিন্তু শেষ পর্যন্ত পরিখায় যুদ্ধ করতে করতে মারা যায়, সে তোমাদের মতো ঈশ্বর-পরিত্যক্ত নেড়ি কুকুরদের চেয়ে ভালো, যারা সেনাবাহিনীতে যোগ দেবে না।”",
+        "translation_quote": "“যে লোক সব নিয়ম ভাঙে, কিন্তু শেষ পর্যন্ত পরিখায় যুদ্ধ করতে করতে মারা যায়, সে তোমাদের মতো ঈশ্বর-পরিত্যক্ত জারজদের চেয়ে ভালো, যারা সেনাবাহিনীতে যোগ দেবে না।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

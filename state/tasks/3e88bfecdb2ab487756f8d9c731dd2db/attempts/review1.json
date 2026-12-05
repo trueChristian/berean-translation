@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"פסקת „כלים בידי אלוהים” והפסקה המסכמת\",\"severity\":\"major\",\"source_quote\":\"“He’s simply looking for willing instruments”; “let’s aspire to be ‘willing instruments of a great God!’”; “who dared to be willing instruments of the King of kings!”\",\"suggested_fix\":\"בכל שלושת המקומות החליפו את „כלים נכונים” בניסוח שמשמעותו „כלים המוכנים להיענות” או „כלים נכונים ברוחם” — למשל: „כלים נענים” — כדי לשמר את רעיון הנכונות, ולא להציג את הכלים כמתאימים או נכונים בלבד.\",\"translation_quote\":\"„הוא פשוט מחפש כלים נכונים”; „נשאף להיות ‘כלים נכונים של אל גדול’”; „שהעזו להיות כלים נכונים בידיו של מלך המלכים”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 998,
+    "content_evidence_truncated": false,
+    "content_sha256": "eec5b2921243163f7d8cd383a809ba9eb94c6972c6dd6e9c9269e80d7786c5ba",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 535,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 306,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12105,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11002,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12640
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

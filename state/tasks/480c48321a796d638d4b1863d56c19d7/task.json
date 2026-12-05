@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 3183
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 471,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 334,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3537,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2434,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4008
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, numbered list item 1",
+      "severity": "minor",
+      "source_quote": "It is lazy.",
+      "suggested_fix": "Det är latmaskens väg.",
+      "translation_quote": "Det är lathet."
+    },
+    {
+      "location": "HTML, numbered list item 3",
+      "severity": "minor",
+      "source_quote": "superstitious thinking and responses",
+      "suggested_fix": "vidskepligt tänkande och vidskepliga reaktioner",
+      "translation_quote": "vidskepligt tänkande och vidskepliga reaktioner"
+    }
+  ],
+  "finished_at": "2026-12-05T04:53:32+00:00",
   "id": "480c48321a796d638d4b1863d56c19d7",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "swe",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b3fcc5b005a4bea175eeeb21ff2f7a161f298afb35ce2b69f799ddd3a0eb8dea.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.086914,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "0513e3948a8f733fd845ede34608a29c5a547cfe9e6ae1d23d0e1dcc5167d215",
   "translation_model_actual": "gpt-6-luna"

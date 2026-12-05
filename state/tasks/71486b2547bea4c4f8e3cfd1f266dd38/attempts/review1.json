@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"প্রথম সম্পাদকীয় উদ্ধৃতি (J.C. Wenger-এর মন্তব্য)\",\"severity\":\"major\",\"source_quote\":\"“They were written in days of fierce persecution when there was little interest in or possibility of erecting a grand system of Christian theology.”\",\"suggested_fix\":\"“এগুলো লেখা হয়েছিল তীব্র নিপীড়নের সময়ে, যখন খ্রিষ্টীয় ধর্মতত্ত্বের একটি বিশাল ব্যবস্থা গড়ে তোলার প্রতি আগ্রহ বা সে কাজের সুযোগ—কোনোটিই খুব কম ছিল।” বাক্যাংশটি এভাবে সংশোধন করুন: “যখন খ্রিষ্টীয় ধর্মতত্ত্বের একটি বিশাল ব্যবস্থা গড়ে তোলার প্রতি আগ্রহ বা সে কাজের সুযোগ—দুটিই ছিল খুবই কম।”\",\"translation_quote\":\"“এগুলো লেখা হয়েছিল তীব্র নিপীড়নের সময়ে, যখন খ্রিষ্টীয় ধর্মতত্ত্বের একটি বিশাল ব্যবস্থা গড়ে তোলার প্রতি আগ্রহ বা সে কাজের সুযোগ—কোনোটিই খুব কম ছিল।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1619,
+    "content_evidence_truncated": false,
+    "content_sha256": "120cbd2d924bab53da9a5ae705c78a1555a114b4bc35b75e43b97c8dacd34a7b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1044,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 783,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10391,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9288,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11435
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

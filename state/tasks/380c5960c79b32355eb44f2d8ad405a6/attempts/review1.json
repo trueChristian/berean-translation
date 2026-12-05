@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"Snowflake didn’t run away like she did when he first found her.\",\"suggested_fix\":\"Change “wegg gehardloop” to “weggehardloop”: “Snowflake het nie weggehardloop soos toe hy haar die eerste keer gekry het nie.”\",\"translation_quote\":\"Snowflake het nie wegg gehardloop soos toe hy haar die eerste keer gekry het nie.\"},{\"location\":\"Title\",\"severity\":\"minor\",\"source_quote\":\"Sharing Snowflake\",\"suggested_fix\":\"Use “Om Snowflake te deel” to convey the act of sharing Snowflake.\",\"translation_quote\":\"Snowflake deel\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 655,
+    "content_evidence_truncated": false,
+    "content_sha256": "74419475d933f6a09f0136e91d8f7b883a5b2c66b1955fc02b5aa43384509a58",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 646,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 476,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4077,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2974,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4723
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

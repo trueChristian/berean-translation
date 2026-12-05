@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "795e96d9-7454-4329-b82b-771f772aec6a",
+    "response_id": "chatcmpl-ErNUFSm63UjwOBSZadtYriQaYQCOI",
+    "usage": {
+      "completion_tokens": 644,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2907,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1804,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3551
+    }
+  },
+  "received_at": "2026-12-05T04:53:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 6",
+        "severity": "minor",
+        "source_quote": "“At least they called it worship, but I couldn’t really tell from all the noise.”",
+        "suggested_fix": "«I det minste kalte de det tilbedelse, men på grunn av all støyen kunne jeg egentlig ikke avgjøre om det var det.»",
+        "translation_quote": "«I det minste kalte de det tilbedelse, men jeg kunne egentlig ikke høre det gjennom all støyen.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

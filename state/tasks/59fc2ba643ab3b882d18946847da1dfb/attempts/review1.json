@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Wat heeft dit te maken met exousia?”, quotation of 1 Corinthians 11:10\",\"severity\":\"major\",\"source_quote\":\"For this cause ought the woman to have power [exousia] on her head because of the angels.\",\"suggested_fix\":\"Vervang in de citaattekst “een teken van gezag [exousia] op haar hoofd” door “gezag [exousia] op haar hoofd”, zodat de vertaling geen uitleg (“een teken”) aan de geciteerde tekst toevoegt.\",\"translation_quote\":\"Daarom moet de vrouw een teken van gezag [exousia] op haar hoofd hebben, vanwege de engelen.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 642,
+    "content_evidence_truncated": false,
+    "content_sha256": "38d122811d352b87f46d9e9477774781f0bfe67539f75c22cf88c0f087efe28f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 798,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 615,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8830,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7727,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9628
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

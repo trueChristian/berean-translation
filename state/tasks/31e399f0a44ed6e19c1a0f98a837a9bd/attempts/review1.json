@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"पहला पद्यांश, विधवा की विनती\",\"severity\":\"major\",\"source_quote\":\"“Him to avenge her.”\",\"suggested_fix\":\"“कि वह उसके पक्ष में न्याय करे।”\",\"translation_quote\":\"“कि वह उसका न्याय करे।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 403,
+    "content_evidence_truncated": false,
+    "content_sha256": "cb626b5025a29e55c04f44c6170e2b662ec835c12228275593b900076aac0bbe",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 600,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2395,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2392,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2995
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

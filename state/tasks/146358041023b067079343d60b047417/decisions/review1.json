@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 7",
+      "severity": "major",
+      "source_quote": "“we’ve embezzled God’s great gift of life”",
+      "suggested_fix": "Replace “خدا کی زندگی کی عظیم نعمت” with “خدا کی عطا کردہ زندگی کی عظیم نعمت” to convey that life is God’s gift to us.",
+      "translation_quote": "“ہم نے خدا کی زندگی کی عظیم نعمت کو غبن کیا”"
+    },
+    {
+      "location": "Final paragraph",
+      "severity": "major",
+      "source_quote": "“Let God liberate self”",
+      "suggested_fix": "Replace “خدا کو خودی سے آزاد کرانے دیں” with “خدا کو آپ کو خودی کی قید سے آزاد کرنے دیں” so God is the one liberating the person from self-centeredness.",
+      "translation_quote": "“خدا کو خودی سے آزاد کرانے دیں”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

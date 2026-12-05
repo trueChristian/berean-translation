@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 1",
+      "severity": "major",
+      "source_quote": "“well-built with precious wood and stones of brokenness, humility, love.”",
+      "suggested_fix": "Replace “kuvunjika moyo” with wording that conveys spiritual brokenness, for example: “mawe ya thamani yanayoashiria moyo uliovunjika, unyenyekevu na upendo.”",
+      "translation_quote": "“imejengwa vizuri kwa mbao na mawe ya thamani ya kuvunjika moyo, unyenyekevu na upendo.”"
+    },
+    {
+      "location": "Paragraph 9, Scripture reference",
+      "severity": "major",
+      "source_quote": "“(Proverbs13-16, 24, 27)”",
+      "suggested_fix": "Preserve the printed reference numbers and format them without adding a chapter number, for example “(Mithali 13-16, 24, 27).”",
+      "translation_quote": "“(Mithali 31:12-16, 24, 27)”"
+    },
+    {
+      "location": "Paragraph 5",
+      "severity": "minor",
+      "source_quote": "“A bride filled with Christian character has a simple, inexpensive wardrobe”",
+      "suggested_fix": "Use “mavazi rahisi na yasiyo ghali” for “simple, inexpensive wardrobe.”",
+      "translation_quote": "“Bibi harusi mwenye tabia ya Kikristo ana mavazi mepesi na yasiyo ghali”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

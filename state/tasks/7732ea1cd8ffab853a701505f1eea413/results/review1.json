@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7f7057fd-d875-4871-893b-8c273f344dc3",
+    "response_id": "chatcmpl-ErNToFQkqezG7KDetBx1gEkluqTtH",
+    "usage": {
+      "completion_tokens": 983,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 724,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3605,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2502,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4588
+    }
+  },
+  "received_at": "2026-12-05T04:53:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 2 (Elijah’s quoted answer)",
+        "severity": "major",
+        "source_quote": "“I have been very jealous for the Lord God of hosts”",
+        "suggested_fix": "Replace «Έχω ζηλέψει πολύ για τον Κύριο» with «Έχω μεγάλο ζήλο για τον Κύριο, τον Θεό των δυνάμεων» so the line conveys Elijah’s zeal for God rather than envy.",
+        "translation_quote": "«Έχω ζηλέψει πολύ για τον Κύριο, τον Θεό των δυνάμεων»"
+      },
+      {
+        "location": "HTML, paragraph 4",
+        "severity": "minor",
+        "source_quote": "“burn the dross from your gold”",
+        "suggested_fix": "Replace «να κάψει τις σκουριές από το χρυσάφι σου» with «να κάψει τις ακαθαρσίες από το χρυσάφι σου» to preserve the image of refining gold by burning away impurities.",
+        "translation_quote": "«να κάψει τις σκουριές από το χρυσάφι σου»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

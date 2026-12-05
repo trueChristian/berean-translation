@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 9178
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 948,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 747,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9532,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8429,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10480
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “I recall a time shortly after I was converted”",
+      "severity": "major",
+      "source_quote": "“Whose will do you want to be done?”",
+      "suggested_fix": "«Τίνος το θέλημα θέλεις να γίνει;»",
+      "translation_quote": "«Ποιο θέλημα θέλεις να γίνει;»"
+    },
+    {
+      "location": "Paragraph beginning “I’ll share a personal testimony”",
+      "severity": "major",
+      "source_quote": "“A voodoo spell was cast on more than one occasion.”",
+      "suggested_fix": "«Σε περισσότερες από μία περιπτώσεις ρίχτηκε ξόρκι βουντού.»",
+      "translation_quote": "«Σε περισσότερες από μία περιπτώσεις έγινε βουντού τελετουργία για να προκληθεί κακό.»"
+    }
+  ],
   "id": "4fd39e3297af269f10a6bff4186e2846",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "ell",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e2dd029ae1d26a74339b41a570750cb4492c31e3addb7af96cb9cfce170819e3.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.089571,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "8cde7d4f3d5592de723355f1da1d2b96699049656aa84aa9248ab4121f72785d",
   "translation_model_actual": "gpt-6-luna"

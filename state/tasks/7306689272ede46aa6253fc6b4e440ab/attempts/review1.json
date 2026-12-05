@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML Absatz 4\",\"severity\":\"minor\",\"source_quote\":\"“a burden to help others live for God during their youth and their courtship”\",\"suggested_fix\":\"„sowie das Anliegen, anderen zu helfen, in ihrer Jugend und während ihrer vorehelichen Beziehung für Gott zu leben.“\",\"translation_quote\":\"„sowie das Anliegen, anderen zu helfen, in ihrer Jugend und während ihrer Werbung um eine Partnerin für Gott zu leben.“\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 500,
+    "content_evidence_truncated": false,
+    "content_sha256": "ca826bcdaa14fd001bc02d7ba862fe9d3ed0b9a6842437bb73995e12ff7095b4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 902,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 771,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6017,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4914,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6919
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

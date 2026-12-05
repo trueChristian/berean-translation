@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "64e5f2f0-765c-410f-b5b2-ff26fe10f613",
+    "response_id": "chatcmpl-ErNUOP6SXzcGJd2JL2tXkCizC7CmY",
+    "usage": {
+      "completion_tokens": 1120,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 927,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7636,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6533,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8756
+    }
+  },
+  "received_at": "2026-12-05T04:53:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “It’s cold”",
+        "severity": "major",
+        "source_quote": "“It’s cold (45 degrees or colder in the morning).”",
+        "suggested_fix": "“Κάνει κρύο (45 βαθμοί Φαρενάιτ ή και λιγότερο το πρωί).”",
+        "translation_quote": "“Κάνει κρύο (45 βαθμοί ή και λιγότερο το πρωί).”"
+      },
+      {
+        "location": "Paragraph beginning “My husband is exhausted”",
+        "severity": "major",
+        "source_quote": "“It’s our reasonable service.”",
+        "suggested_fix": "“Είναι η λογική μας υπηρεσία προς τον Θεό.”",
+        "translation_quote": "“Είναι το λογικό μας καθήκον.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

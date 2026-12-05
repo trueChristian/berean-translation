@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"《传道书》12:1-7 引文\",\"severity\":\"major\",\"source_quote\":\"“and desire shall fail”\",\"suggested_fix\":\"将“人也失去食欲”改为“人的欲望也消失”或“人也失去欲望”，以保留原文“欲望消退”的意思。\",\"translation_quote\":\"“人也失去食欲”\"},{\"location\":\"“停用相关药物”部分，Beers List\",\"severity\":\"minor\",\"source_quote\":\"“called the Beers List”\",\"suggested_fix\":\"将“啤酒标准”（Beers List）改为“Beers药物清单”或“比尔斯标准”，避免将专名误解为普通的啤酒标准。\",\"translation_quote\":\"“啤酒标准”（Beers List）\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 714,
+    "content_evidence_truncated": false,
+    "content_sha256": "2a0d10d83cbf845ca6c4ca1e40a88e36384e7a4940e15a19c46346c95b8d7a00",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 944,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 727,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9341,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8238,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10285
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

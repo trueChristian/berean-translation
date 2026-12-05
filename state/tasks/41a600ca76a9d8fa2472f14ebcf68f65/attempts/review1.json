@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الاقتباس الافتتاحي؛ الفقرة التي تبدأ «إن القول إن إي. إم. باوندز...»\",\"severity\":\"major\",\"source_quote\":\"Take off those Anabaptist glasses.\",\"suggested_fix\":\"استبدل «النظارات المعمدانية الجديدة» بـ«نظارات القائلين بتجديد المعمودية» أو تعبير عربي مكافئ يحافظ على معنى Anabaptist، لا «المعمدانيين الجدد».\",\"translation_quote\":\"اخلعوا تلك النظارات المعمدانية الجديدة.\"},{\"location\":\"الفقرة التي تبدأ «أولًا، سنتناول بإيجاز شديد...»؛ والفقرتان اللتان تبدآن «وأخيرًا، وهذه هي النقطة الأهم...» و«يمكن قول الكثير أيضًا...»\",\"severity\":\"major\",\"source_quote\":\"Anabaptism had a “kingdom gospel.” ... Evangelicalism has a different gospel than Anabaptism and other “kingdom Christians.” ... people of Anabaptist heritage. ... among Anabaptist people.\",\"suggested_fix\":\"وحّد ترجمة Anabaptism وAnabaptist في هذه المواضع بصيغة عربية دقيقة مثل «القائلون بتجديد المعمودية» و«حركة القائلين بتجديد المعمودية»، بدل «حركة تجديد المعمودية» و«المعمدانيين الجدد»، حتى لا يُفهم المصطلح على أنه معمدانيون جدد أو حركة تجديد للمعمودية.\",\"translation_quote\":\"«حركة تجديد المعمودية»؛ «المعمدانيين الجدد»؛ «ذوي التراث المعمداني الجديد»؛ «بين المعمدانيين الجدد».\"},{\"location\":\"الفقرة التي تبدأ «لهذا نصدر تحذيرات بشأن رجال مثل إي. إم. باوندز...»؛ الاقتباس المنسوب إلى بيلي صنداي\",\"severity\":\"major\",\"source_quote\":\"“The man who breaks all the rules but at last dies fighting in the trenches is better than you God-forsaken mutts who won’t enlist.”\",\"suggested_fix\":\"صحح وصف المخاطَبين بحيث يفيد أنهم «ممن تخلى الله عنهم» أو «الذين هجرهم الله»، لا أنهم هم الذين تخلوا عن الله؛ مثل: «أفضل منكم، أيها الأوغاد الذين تخلى الله عنهم ولا تريدون الالتحاق بالجيش».\",\"translation_quote\":\"«أفضل منكم أيها الأوغاد الذين تخليتم عن الله ولا تريدون الالتحاق بالجيش».\"}],\"findings_complete\":true,\"passed\":false,\"score\":87}",
+    "content_bytes": 2704,
+    "content_evidence_truncated": false,
+    "content_sha256": "71272a7769548d6a008c54f30264d21295678002a315c0f2711953965fb9b854",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1317,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 731,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4804,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3701,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6121
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

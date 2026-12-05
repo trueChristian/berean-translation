@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0db98a3d-8607-48b7-ba2b-97146ef72e7a",
+    "response_id": "chatcmpl-ErNTvVYXIoZwisiH8mAh65SauKMxV",
+    "usage": {
+      "completion_tokens": 696,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 576,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2344,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1241,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3040
+    }
+  },
+  "received_at": "2026-12-05T04:53:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraphe 3",
+        "severity": "minor",
+        "source_quote": "“made Himself of no reputation”",
+        "suggested_fix": "Remplacer « s’est rendu sans réputation » par « a renoncé à toute réputation » ou une formulation idiomatique équivalente.",
+        "translation_quote": "« s’est dépouillé lui-même, s’est humilié et s’est rendu sans réputation »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

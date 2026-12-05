@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4",
+      "severity": "major",
+      "source_quote": "“We must show by example and teach our children and youth if we expect them to stay clean in this corrupt society.”",
+      "suggested_fix": "«Αν περιμένουμε από τα παιδιά και τους νέους μας να παραμείνουν καθαροί σε αυτή τη διεφθαρμένη κοινωνία, πρέπει να τους διδάσκουμε με το παράδειγμά μας και με άμεση διδασκαλία.»",
+      "translation_quote": "«Αν περιμένουμε από τα παιδιά και τους νέους μας να παραμείνουν καθαροί σε αυτή τη διεφθαρμένη κοινωνία, πρέπει να τους διδάσκουμε με το παράδειγμά μας.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

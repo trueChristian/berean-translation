@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf tentang 1860\",\"severity\":\"major\",\"source_quote\":\"\\\"on the verge of the U.S. Civil War\\\"\",\"suggested_fix\":\"Ubah menjadi “menjelang Perang Saudara AS” atau padanan yang menegaskan perang itu masih akan terjadi.\",\"translation_quote\":\"\\\"di ambang Perang Saudara AS\\\"\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 355,
+    "content_evidence_truncated": false,
+    "content_sha256": "c10fc62b1ca23b77b5935b1fe4a05a8c9aeaec2600f6afb186cd067785695578",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 101,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8245,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7142,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8346
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

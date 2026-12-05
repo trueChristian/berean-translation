@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "The Manner Of It, item 2",
+      "severity": "major",
+      "source_quote": "“because his sons made themselves vile, and he restrained them not”!",
+      "suggested_fix": "Replace ״כי בניו עשו להם שם רע והוא לא עצר בעדם״ with wording that conveys that Eli’s sons made themselves vile and that he did not restrain them, for example: ״כי בניו השחיתו את דרכם והוא לא עצר בעדם״.",
+      "translation_quote": "״כי בניו עשו להם שם רע והוא לא עצר בעדם״!"
+    },
+    {
+      "location": "Scripture Examples Of It, item 4",
+      "severity": "minor",
+      "source_quote": "“the faith of his mother Eunice.”",
+      "suggested_fix": "Change אוניקה to the conventional Hebrew form אויניקי (or another established Hebrew form of Eunice).",
+      "translation_quote": "״אמונתה של אמו אוניקה״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

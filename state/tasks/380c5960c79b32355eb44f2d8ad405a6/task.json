@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 3723
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 646,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 476,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4077,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2974,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4723
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "Snowflake didn’t run away like she did when he first found her.",
+      "suggested_fix": "Change “wegg gehardloop” to “weggehardloop”: “Snowflake het nie weggehardloop soos toe hy haar die eerste keer gekry het nie.”",
+      "translation_quote": "Snowflake het nie wegg gehardloop soos toe hy haar die eerste keer gekry het nie."
+    },
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "Sharing Snowflake",
+      "suggested_fix": "Use “Om Snowflake te deel” to convey the act of sharing Snowflake.",
+      "translation_quote": "Snowflake deel"
+    }
+  ],
+  "finished_at": "2026-12-05T04:53:25+00:00",
   "id": "380c5960c79b32355eb44f2d8ad405a6",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "afr",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/a3063785b566dd68e99991cc6fb74e03058b968a9010e40ffa0dea96777ca1ad.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.087085,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "9ef47680000448bfdfcf65c4bd9cfbe558492200c3fba8a067b539111e3f8a7e",
   "translation_model_actual": "gpt-6-luna"

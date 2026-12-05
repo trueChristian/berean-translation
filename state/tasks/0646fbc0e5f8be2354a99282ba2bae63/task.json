@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 11657
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1123,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 724,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12011,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10908,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13134
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Guds løfter, punkt 6: sitatet fra Romerne 8:1",
+      "severity": "major",
+      "source_quote": "“There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit.”",
+      "suggested_fix": "«Så er det da ingen fordømmelse for dem som er i Kristus Jesus, som ikke vandrer etter kjøttet, men etter Ånden.»",
+      "translation_quote": "«Så er det da ingen fordømmelse for dem som er i Kristus Jesus.»"
+    },
+    {
+      "location": "Guds løfter, punkt 9: sitatet fra 1. Korinter 10:13",
+      "severity": "major",
+      "source_quote": "“There hath no temptation taken you but such as is common to man”",
+      "suggested_fix": "«Dere har ikke møtt noen annen fristelse enn den som er vanlig for mennesker.»",
+      "translation_quote": "«Dere har ikke møtt noen fristelse som mennesker ikke kan tåle.»"
+    },
+    {
+      "location": "Avsnittet «SW: Styrker og svakheter» under den tvilende tjenerens KSP-ligning",
+      "severity": "minor",
+      "source_quote": "“In order to obtain their net value”",
+      "suggested_fix": "«For å finne nettverdien»",
+      "translation_quote": "«For å finne nettoværdien»"
+    },
+    {
+      "location": "Innledningen, første avsnitt",
+      "severity": "minor",
+      "source_quote": "“some people are simply more talented and gifted than others”",
+      "suggested_fix": "«noen mennesker rett og slett er mer talentfulle og begavede enn andre»",
+      "translation_quote": "«noen mennesker rett og slett er mer talentfulle og begavet enn andre»"
+    }
+  ],
   "id": "0646fbc0e5f8be2354a99282ba2bae63",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "nob",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/50ef6787f736045c0acc39db6522b9e5885efbdf3a02011a5e44c542e44ec4c1.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.091179,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "350856db21009862fda4a64769d668c4a645ccdd33fa6478aa26050e3f899982",
   "translation_model_actual": "gpt-6-luna"

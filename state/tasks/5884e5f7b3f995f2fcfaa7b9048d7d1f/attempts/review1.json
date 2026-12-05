@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"첫 번째 본문 문단\",\"severity\":\"major\",\"source_quote\":\"being a chaplain in a whorehouse and not teach against fornication and adultery\",\"suggested_fix\":\"‘간음과 음행을 반대하는 가르침을 하지 않는 매춘업소의 군목’에서 ‘매춘업소의 군목’이 아니라 ‘매춘업소에서 군목으로 일하면서’라는 뜻이 드러나도록 고치십시오. 예: ‘매춘업소에서 음행과 간음에 반대하는 가르침을 하지 않는 군목이 되는 것’\",\"translation_quote\":\"간음과 음행을 반대하는 가르침을 하지 않는 매춘업소의 군목이 되는 것은\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 706,
+    "content_evidence_truncated": false,
+    "content_sha256": "119b1cddae451c25ab1a35bb720cd2626aada3e44722368a469fcb6c87a2c166",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 184,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4998,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3895,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5182
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

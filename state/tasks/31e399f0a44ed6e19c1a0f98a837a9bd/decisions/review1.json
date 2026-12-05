@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "पहला पद्यांश, विधवा की विनती",
+      "severity": "major",
+      "source_quote": "“Him to avenge her.”",
+      "suggested_fix": "“कि वह उसके पक्ष में न्याय करे।”",
+      "translation_quote": "“कि वह उसका न्याय करे।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

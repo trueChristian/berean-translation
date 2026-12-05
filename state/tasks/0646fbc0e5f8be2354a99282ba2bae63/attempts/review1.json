@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Guds løfter, punkt 6: sitatet fra Romerne 8:1\",\"severity\":\"major\",\"source_quote\":\"“There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit.”\",\"suggested_fix\":\"«Så er det da ingen fordømmelse for dem som er i Kristus Jesus, som ikke vandrer etter kjøttet, men etter Ånden.»\",\"translation_quote\":\"«Så er det da ingen fordømmelse for dem som er i Kristus Jesus.»\"},{\"location\":\"Guds løfter, punkt 9: sitatet fra 1. Korinter 10:13\",\"severity\":\"major\",\"source_quote\":\"“There hath no temptation taken you but such as is common to man”\",\"suggested_fix\":\"«Dere har ikke møtt noen annen fristelse enn den som er vanlig for mennesker.»\",\"translation_quote\":\"«Dere har ikke møtt noen fristelse som mennesker ikke kan tåle.»\"},{\"location\":\"Avsnittet «SW: Styrker og svakheter» under den tvilende tjenerens KSP-ligning\",\"severity\":\"minor\",\"source_quote\":\"“In order to obtain their net value”\",\"suggested_fix\":\"«For å finne nettverdien»\",\"translation_quote\":\"«For å finne nettoværdien»\"},{\"location\":\"Innledningen, første avsnitt\",\"severity\":\"minor\",\"source_quote\":\"“some people are simply more talented and gifted than others”\",\"suggested_fix\":\"«noen mennesker rett og slett er mer talentfulle og begavede enn andre»\",\"translation_quote\":\"«noen mennesker rett og slett er mer talentfulle og begavet enn andre»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1495,
+    "content_evidence_truncated": false,
+    "content_sha256": "d89e3159bc79507e4a9c5cfed6932e340c713fd9f965e1e2beafcde07c3e7fb3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1123,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 724,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12011,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10908,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13134
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

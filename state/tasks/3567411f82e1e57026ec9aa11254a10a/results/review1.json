@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c8b16a08-f59e-4aab-b3fb-4c6edd2874a9",
+    "response_id": "chatcmpl-ErNUbErWRjfsC8U7AkVf1bBIEdQBB",
+    "usage": {
+      "completion_tokens": 697,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8351,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7248,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9048
+    }
+  },
+  "received_at": "2026-12-05T04:53:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, Otterbein caption",
+        "severity": "minor",
+        "source_quote": "He was a large-framed man, well refined and highly educated",
+        "suggested_fix": "Han var storvokst, kultivert og høyt utdannet",
+        "translation_quote": "Han var storvokst, veloppdragen og høyt utdannet"
+      },
+      {
+        "location": "HTML, second reflection list, item 1",
+        "severity": "minor",
+        "source_quote": "is there a difference between being “spirited” and “spiritual”?",
+        "suggested_fix": "men er det forskjell på å være «livlig» og «åndelig»?",
+        "translation_quote": "men er det forskjell på å være «oppskaket» og «åndelig»?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

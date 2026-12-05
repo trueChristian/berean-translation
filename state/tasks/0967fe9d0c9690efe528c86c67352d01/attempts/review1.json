@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Title\",\"severity\":\"minor\",\"source_quote\":\"Continuing Endurance\",\"suggested_fix\":\"Anhaltende Ausdauer\",\"translation_quote\":\"Standhaftigkeit im Gebet\"},{\"location\":\"Poem, first stanza, line 2\",\"severity\":\"minor\",\"source_quote\":\"Would have ignored,\",\"suggested_fix\":\"hätte sie missachtet,\",\"translation_quote\":\"hätt sie missachtet,\"},{\"location\":\"Poem, second stanza, line 4\",\"severity\":\"minor\",\"source_quote\":\"On holy ground that lays off care:\",\"suggested_fix\":\"auf heiligem Boden, wo wir Sorgen ablegen:\",\"translation_quote\":\"auf heiligem Grund, der Sorgen beiseiteschiebt:\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 655,
+    "content_evidence_truncated": false,
+    "content_sha256": "6b53d5512ecc74aae5e5f8e3413d618a4dbe0d00470ecee24abee9ee584802d8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 858,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 675,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2297,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1194,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3155
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 8, Psalm 23:2 quotation",
+      "severity": "major",
+      "source_quote": "“He maketh me to lie down in green pastures”",
+      "suggested_fix": "“वह मुझे हरी-हरी चराइयों में लिटाता है”",
+      "translation_quote": "“वह मुझे हरी-हरी चराइयों में बैठाता है”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

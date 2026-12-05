@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bd19a5f9-57d1-4a01-a3d2-de815323e581",
+    "response_id": "chatcmpl-ErNTd432NfA78JXghP6talVuP4uqt",
+    "usage": {
+      "completion_tokens": 753,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 652,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5971,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4868,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6724
+    }
+  },
+  "received_at": "2026-12-05T04:53:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final main-text paragraph, list of qualities",
+        "severity": "major",
+        "source_quote": "“mentally alert”",
+        "suggested_fix": "Replace “geestelijk alert” with “verstandelijk alert” to preserve the meaning “mentally alert.”",
+        "translation_quote": "“geestelijk alert”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

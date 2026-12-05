@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, lyric stanza\",\"severity\":\"major\",\"source_quote\":\"“And the things of earth will grow strangely dim / In the light of His glory and grace.”\",\"suggested_fix\":\"Сохраните смысл образа: например, «И всё земное померкнет / в свете Его славы и благодати».\",\"translation_quote\":\"«И всё земное померкнет вдруг / В сиянье славы и благодати Его»\"},{\"location\":\"HTML, poem, lines 3–5\",\"severity\":\"major\",\"source_quote\":\"“Lest I, as people will, / pass by someone’s Calvary / and think it just a hill.”\",\"suggested_fix\":\"Передайте смысл: «Чтобы я, как многие, / не прошла мимо чьей-то Голгофы, / приняв её просто за холм».\",\"translation_quote\":\"«И не прошла, как люди проходят, / мимо чьей-то Голгофы, / приняв её за холм»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1064,
+    "content_evidence_truncated": false,
+    "content_sha256": "5f0c36045b0d6b5a21edfa8a159b12e1974651e0b847a5eda733a8ceadfdc6d8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 240,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7080,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5977,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7320
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

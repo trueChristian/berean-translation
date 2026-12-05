@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 8617
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 483,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8939,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7836,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9422
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Artikelns stycke om Guds dom, Hebreerbrevet 4:13",
+      "severity": "major",
+      "source_quote": "Hebrews 4:13 says, “Neither is there any creature that is not manifest in his sight: but all things are naked and opened unto the eyes of him with whom (we will give account to).”",
+      "suggested_fix": "Ändra hänvisningen till ”Hebreerbrevet 4:13” och återge citatet så att det följer den tryckta källan, till exempel: ”Det finns ingen skapelse som är dold för honom. Allt ligger naket och blottat inför hans ögon, honom som vi ska stå till svars inför.”",
+      "translation_quote": "Hebreerbrevet 4:13 säger: ”Det finns ingen skapelse som är dold för honom. Allt ligger naket och blottat för hans ögon, och inför honom ska vi stå till svars.”"
+    },
+    {
+      "location": "Artikelns stycke om syndens konsekvenser, Andra Moseboken 32:23",
+      "severity": "major",
+      "source_quote": "Numbers 32:23 is still very true, saying, “Be sure your sin will find you out.”",
+      "suggested_fix": "Byt hänvisningen till ”Fjärde Moseboken 32:23” och behåll den översatta formuleringen av citatet.",
+      "translation_quote": "Andra Moseboken 32:23 är fortfarande högst sann: ”Var säkra på att er synd ska hinna upp er.”"
+    },
+    {
+      "location": "Artikelns stycke om sexuella synder, Jakobsbrevet 1:15–16",
+      "severity": "major",
+      "source_quote": "Verse 16 says, “Do not (be deceived) my beloved brethren.”",
+      "suggested_fix": "Ändra ”mina älskade bröder” till ”mina älskade bröder och systrar” eller en könsneutral motsvarighet som återger att källans ”brethren” tilltalar församlingen.",
+      "translation_quote": "I vers 16 står det: ”Låt er inte bedras, mina älskade bröder.”"
+    }
+  ],
   "id": "357ace3a7a716a7e8b4d24160c1c24c9",
   "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
   "language": "swe",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/772042d7089acee87a7ef59fb7e9547142b1dd04bf75839a39dbc648e10df8bf.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.090129,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "05180aad8b6f332174c4db1a9228046444c6580c1849b90249b36d79fe00c330",
   "translation_model_actual": "gpt-6-luna"

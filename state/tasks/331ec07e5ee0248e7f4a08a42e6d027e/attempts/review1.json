@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"طبی علاج، لیکانیمیب والا پیراگراف\",\"severity\":\"minor\",\"source_quote\":\"In the studies, dementia symptoms were only slowed by about 30 percent compared with a placebo.\",\"suggested_fix\":\"مطالعات میں، پلیسبو کے مقابلے میں ڈیمنشیا کی علامات کے بڑھنے کی رفتار صرف تقریباً 30 فیصد سست ہوئی۔\",\"translation_quote\":\"مطالعات میں، پلیسبو کے مقابلے میں ڈیمنشیا کی علامات میں صرف تقریباً 30 فیصد کمی کی رفتار آئی۔\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 661,
+    "content_evidence_truncated": false,
+    "content_sha256": "e6ecf72704a74f7c12a34c04895b17c9bbe08e1753187deb148411cb3ac34571",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 882,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 729,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10429,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9326,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11311
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

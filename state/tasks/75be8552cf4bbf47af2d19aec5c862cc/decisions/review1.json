@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragrafo sotto «…Dedicare del tempo ad apprezzare la bellezza della natura»",
+      "severity": "major",
+      "source_quote": "It’s cold (45 degrees or colder in the morning).",
+      "suggested_fix": "Fa freddo (la mattina ci sono 45 gradi Fahrenheit o meno, circa 7 °C o meno).",
+      "translation_quote": "Fa freddo (la mattina ci sono 45 gradi o meno)."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

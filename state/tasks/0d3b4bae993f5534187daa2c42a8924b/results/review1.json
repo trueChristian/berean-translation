@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dbbd3bf5-1085-4ace-a18a-385e3f93bf98",
+    "response_id": "chatcmpl-ErNTyy9U0LPMUE2IijEgQQXkx9rAm",
+    "usage": {
+      "completion_tokens": 654,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6470,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5367,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7124
+    }
+  },
+  "received_at": "2026-12-05T04:53:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 8",
+        "severity": "minor",
+        "source_quote": "Declension, inconsistency, formality, and backsliding, all begin in the closet",
+        "suggested_fix": "Replace «ο τύπος» with «η τυπολατρία» or «η τυπικότητα» to convey “formality” in this spiritual context.",
+        "translation_quote": "Η έκπτωση, η ασυνέπεια, ο τύπος και η οπισθοδρόμηση αρχίζουν στο ιδιαίτερο δωμάτιο"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

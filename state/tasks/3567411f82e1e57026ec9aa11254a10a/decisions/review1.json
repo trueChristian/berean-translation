@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, Otterbein caption",
+      "severity": "minor",
+      "source_quote": "He was a large-framed man, well refined and highly educated",
+      "suggested_fix": "Han var storvokst, kultivert og høyt utdannet",
+      "translation_quote": "Han var storvokst, veloppdragen og høyt utdannet"
+    },
+    {
+      "location": "HTML, second reflection list, item 1",
+      "severity": "minor",
+      "source_quote": "is there a difference between being “spirited” and “spiritual”?",
+      "suggested_fix": "men er det forskjell på å være «livlig» og «åndelig»?",
+      "translation_quote": "men er det forskjell på å være «oppskaket» og «åndelig»?"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

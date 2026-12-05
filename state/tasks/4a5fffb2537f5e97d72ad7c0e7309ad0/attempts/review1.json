@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Throughout: 1 Corinthians 10:23 quotation; questions and headings on expediency; discussion beginning “The Apostle Paul is saying…”; and the concluding question list and paragraph\",\"severity\":\"major\",\"source_quote\":\"“All things are lawful for me, but all things are not expedient” and “Webster’s dictionary describes expedient this way: governed by self-interest, something done to achieve a quick solution.”\",\"suggested_fix\":\"Use a consistent Urdu rendering that conveys “expedient” in the article’s stated sense of self-interested or convenient for a quick solution, rather than simply “beneficial.” For example, render the quotation’s “not expedient” as “مصلحت کے تحت یا فوری سہولت کے لیے مناسب نہیں” and adjust the related headings, questions, and explanatory sentences accordingly.\",\"translation_quote\":\"“سب چیزیں میرے لیے جائز تو ہیں، لیکن سب چیزیں فائدہ مند نہیں” and “ویبسٹر کی لغت میں اس کی تعریف یوں ہے: ذاتی مفاد کے تابع؛ کوئی کام جو فوری حل حاصل کرنے کے لیے کیا جائے۔”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1266,
+    "content_evidence_truncated": false,
+    "content_sha256": "e4d1e35b4d3dbb00136e5c8e5a0f4169024de40167fd327c54ab19a2ebcc4a27",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1094,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 828,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14490,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13387,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15584
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

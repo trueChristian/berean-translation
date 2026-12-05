@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c6ab35a2-1ad0-4c7e-8566-699f12c756e8",
+    "response_id": "chatcmpl-ErNUZRrst3pwWNP1sK5fB5ZqzBvTd",
+    "usage": {
+      "completion_tokens": 690,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 574,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6059,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4956,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6749
+    }
+  },
+  "received_at": "2026-12-05T04:53:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Imagem, texto alternativo",
+        "severity": "minor",
+        "source_quote": "“A close-up of a pink flower”",
+        "suggested_fix": "Substituir “Close de” por “Plano fechado de”: “Plano fechado de uma flor cor-de-rosa que ocupa o fundo de duas páginas do artigo”.",
+        "translation_quote": "“Close de uma flor cor-de-rosa”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

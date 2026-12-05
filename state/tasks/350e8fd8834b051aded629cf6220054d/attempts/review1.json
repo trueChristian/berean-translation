@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragrafo «Sii trasparente»\",\"severity\":\"major\",\"source_quote\":\"Those hidden things can be sent before to judgment, and a guilt-free life can be a reality today.\",\"suggested_fix\":\"Quelle cose nascoste possono essere portate davanti al giudizio, e oggi è possibile vivere liberi dal senso di colpa.\",\"translation_quote\":\"Quelle cose nascoste possono essere portate in giudizio in anticipo, e oggi può diventare realtà una vita libera dal senso di colpa.\"},{\"location\":\"Paragrafo «Insegnare ai nostri figli»\",\"severity\":\"major\",\"source_quote\":\"someone else will teach them to be secretive and make them feel impure.\",\"suggested_fix\":\"qualcun altro insegnerà loro a essere riservati e li farà sentire impuri.\",\"translation_quote\":\"qualcun altro insegnerà loro a essere riservati e li farà sentire impuri.\"},{\"location\":\"Paragrafo «Sii umile»\",\"severity\":\"major\",\"source_quote\":\"Confess your faults one to another that ye may be healed.\",\"suggested_fix\":\"Confessate i vostri peccati gli uni agli altri, affinché siate guariti.\",\"translation_quote\":\"Confessate i vostri falli gli uni agli altri, affinché siate guariti.\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1210,
+    "content_evidence_truncated": false,
+    "content_sha256": "7d061771a35906117386e50951e3f1f1c602ca297575c49327d594e3455fb6e9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 298,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8861,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7758,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9159
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

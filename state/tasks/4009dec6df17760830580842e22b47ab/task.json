@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 3361
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 596,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 456,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3715,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2612,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4311
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragrafo 3",
+      "severity": "major",
+      "source_quote": "We are humbled as we view the magnitude of how far and wide the gospel has been spread for the Kingdom.",
+      "suggested_fix": "Siamo profondamente grati e umili nel constatare quanto lontano e in quanti luoghi si sia diffuso il Vangelo per il Regno.",
+      "translation_quote": "Siamo umiliati nel vedere quanto lontano e in quanti luoghi si sia diffuso il Vangelo per il Regno."
+    }
+  ],
   "id": "4009dec6df17760830580842e22b47ab",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "ita",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/725b253a7f8394523f65768de83c599e4bc6e4d8d5ed351a50ac769630c8bbad.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.086875,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "f053280945e35394594640880d1740eb7325c7eb929638ba0acb40c67528b25e",
   "translation_model_actual": "gpt-6-luna"

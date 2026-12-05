@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Image 2 alt text\",\"severity\":\"minor\",\"source_quote\":\"Yellow birdhouse on a frost-covered fence post in a snowy field.\",\"suggested_fix\":\"তুষারময় মাঠে তুষারপাতে ঢাকা বেড়ার খুঁটির ওপর হলুদ পাখির ঘর।\",\"translation_quote\":\"তুষারঢাকা মাঠে তুষারে ঢাকা বেড়ার খুঁটির ওপর হলুদ পাখির বাসা।\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 569,
+    "content_evidence_truncated": false,
+    "content_sha256": "cc5403f0ff4b41a6f0ca0b166270a48e75a8f942450105bf696e46f216a500c8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 550,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 425,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3044,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1941,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3594
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

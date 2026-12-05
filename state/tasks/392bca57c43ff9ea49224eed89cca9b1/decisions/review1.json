@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “If you were a pagan…”",
+      "severity": "major",
+      "source_quote": "“If you were a pagan living in the Roman Empire…”",
+      "suggested_fix": "Replace “غیر قوم پرست” with “بت پرست” to convey the religious meaning of “pagan” in this context.",
+      "translation_quote": "“رومی سلطنت میں رہنے والے ایک غیر قوم پرست ہوتے”"
+    },
+    {
+      "location": "HTML, paragraph beginning “I have found that many well-meaning Christians…”",
+      "severity": "major",
+      "source_quote": "“those pagan Romans”",
+      "suggested_fix": "Replace “غیر قوم رومیوں” with “بت پرست رومیوں” to preserve the source’s religious distinction.",
+      "translation_quote": "“اُن غیر قوم رومیوں”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

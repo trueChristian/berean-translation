@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "93bbc9a4-15bc-4f6e-8888-16ca223c436b",
+    "response_id": "chatcmpl-ErNTuaK5rK7KzBtfJA282Lh4V41f8",
+    "usage": {
+      "completion_tokens": 830,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 600,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4041,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2938,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4871
+    }
+  },
+  "received_at": "2026-12-05T04:53:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning « Maman le suivit dehors »",
+        "severity": "minor",
+        "source_quote": "“You can take her if you want,” Mom said. Cole felt something like a pliers squeezing his insides. “Cole thought the kitten was his, but if you want Snowflake, you may have her,” Mom concluded.",
+        "suggested_fix": "« Tu peux la prendre si tu veux, dit Maman. » Cole eut l’impression que des pinces lui serraient les entrailles. « Cole pensait que le chaton était à lui, mais si tu veux Flocon, tu peux l’avoir », conclut Maman.",
+        "translation_quote": "« Tu peux la prendre si tu veux, dit Maman. Cole pensait que le chaton était à lui, mais si tu veux Flocon, tu peux l’avoir », conclut Maman. Cole eut l’impression que des pinces lui serraient les entrailles."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

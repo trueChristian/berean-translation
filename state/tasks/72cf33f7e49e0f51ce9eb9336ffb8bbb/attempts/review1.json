@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:53:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section “4. Kesederhanaan,” final sentence\",\"severity\":\"major\",\"source_quote\":\"“Teach the young women to be sober (sophrosune).” (Titus 2:4)\",\"suggested_fix\":\"Replace the quoted passage with an Indonesian rendering of the source’s wording, such as “Ajarlah perempuan-perempuan muda untuk hidup bijaksana (sōphrosynē),” while retaining the Titus 2:4 reference.\",\"translation_quote\":\"“mengajar perempuan-perempuan muda supaya mengasihi suami dan anak-anak mereka.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 563,
+    "content_evidence_truncated": false,
+    "content_sha256": "46d4939f447d46bd7b70a94dfc2e5d7aeedfaf9ab24f6141c7f15dd98d26467e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 548,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 396,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13020,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11917,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13568
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

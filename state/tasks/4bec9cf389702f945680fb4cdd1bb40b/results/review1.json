@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3f7d9360-fccb-42ed-970f-d12d6c1d2dd9",
+    "response_id": "chatcmpl-ErNU6FaTb0Kp5L4seuIC4YRMhO3ww",
+    "usage": {
+      "completion_tokens": 669,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 574,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1972,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 869,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2641
+    }
+  },
+  "received_at": "2026-12-05T04:53:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Verse 2, first line",
+        "severity": "minor",
+        "source_quote": "Ancient of days, our source of life",
+        "suggested_fix": "O Oue van Dae, ons bron van lewe",
+        "translation_quote": "O Ewige van dae, ons bron van lewe"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

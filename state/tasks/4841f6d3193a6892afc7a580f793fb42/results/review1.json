@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "509b84a0-a76a-4b25-9b91-2597775297b2",
+    "response_id": "chatcmpl-ErNTfXlhXVuXcBAeSSIqHGCb42Fhf",
+    "usage": {
+      "completion_tokens": 1239,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1011,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10179,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9076,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11418
+    }
+  },
+  "received_at": "2026-12-05T04:53:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph beginning «Ο γλυκός ψαλμωδός…»; also the quotation of Psalm 16:7",
+        "severity": "minor",
+        "source_quote": "“David ... allowed the reins to instruct him to gladness.” / “my reins also instruct me in the night seasons.”",
+        "suggested_fix": "Use a contemporary Greek expression for the inward self or inner thoughts rather than the literal organ, for example «άφησε τον εσωτερικό του εαυτό να τον οδηγήσει στη χαρά» and «οι ενδόμυχες σκέψεις μου με διδάσκουν τις νυχτερινές ώρες».",
+        "translation_quote": "«επέτρεψε στα νεφρά του να τον διδάξουν τη χαρά» / «ακόμη και τα νεφρά μου με διδάσκουν τις νυχτερινές ώρες»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

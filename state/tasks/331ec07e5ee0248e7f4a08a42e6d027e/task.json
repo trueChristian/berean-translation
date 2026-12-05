@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "5d2820c3d1bd970100bd293ab62e5d9e385069d9586c8199604adfb6b7155dd2",
   "base_metadata_sha256": "12e9dd980d17305fb13ed82b0b90fcf2e2844775fd03d86fdb0165faa2c7a893",
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 10075
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 882,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 729,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10429,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9326,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11311
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "طبی علاج، لیکانیمیب والا پیراگراف",
+      "severity": "minor",
+      "source_quote": "In the studies, dementia symptoms were only slowed by about 30 percent compared with a placebo.",
+      "suggested_fix": "مطالعات میں، پلیسبو کے مقابلے میں ڈیمنشیا کی علامات کے بڑھنے کی رفتار صرف تقریباً 30 فیصد سست ہوئی۔",
+      "translation_quote": "مطالعات میں، پلیسبو کے مقابلے میں ڈیمنشیا کی علامات میں صرف تقریباً 30 فیصد کمی کی رفتار آئی۔"
+    }
+  ],
+  "finished_at": "2026-12-05T04:53:23+00:00",
   "id": "331ec07e5ee0248e7f4a08a42e6d027e",
   "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
   "language": "urd",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b76b2540e8282f3b0d9324dd037bcf665a964391cad3d5d5feb9b4e840c791c5.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.090695,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "7e7b348e9386f6077f978add31035d06ae1a4b2d2fd977ccd4abc8bad69bd443",
   "translation_model_actual": "gpt-6-luna"

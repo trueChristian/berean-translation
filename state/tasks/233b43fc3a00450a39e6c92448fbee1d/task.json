@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 6797
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1273,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 939,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7151,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6048,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8424
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Scripture quotations: Matthew 5:3; Isaiah 57:15; Luke 18:11, 13; Galatians 6:14",
+      "severity": "minor",
+      "source_quote": "“Blessed are the poor in spirit”; “to revive the spirit of the humble”; “God be merciful to me a sinner”",
+      "suggested_fix": "Render the quoted passages in contemporary Modern Greek while preserving their printed meaning and the references; for example, use «Μακάριοι οι φτωχοί στο πνεύμα» and «Θεέ, δείξε έλεος σε μένα τον αμαρτωλό».",
+      "translation_quote": "«Μακάριοι οι πτωχοί τω πνεύματι»; «διά να αναζωογονώ το πνεύμα των ταπεινών»; «Θεέ, ιλάσθητί μοι τω αμαρτωλώ»"
+    },
+    {
+      "location": "Paragraph beginning «Προσέξατε ότι ο Ιησούς…»",
+      "severity": "minor",
+      "source_quote": "“all the other Beatitudes”",
+      "suggested_fix": "Change «όλες οι άλλες Μακαρισμοί» to «όλοι οι άλλοι Μακαρισμοί» or «όλες οι άλλες μακαριότητες».",
+      "translation_quote": "«όλες οι άλλες Μακαρισμοί»"
+    }
+  ],
+  "finished_at": "2026-12-05T04:53:17+00:00",
   "id": "233b43fc3a00450a39e6c92448fbee1d",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "ell",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b6a2659a28ddb31b74570b7d26fb32e612641f1c49230bb804bdec2ad51949ec.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.088479,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "a8c7045d50c405dd5d6706e5548a4e44584bf9b1880428e5abca53dc5d6df9f7",
   "translation_model_actual": "gpt-6-luna"

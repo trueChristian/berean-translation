@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Hope section, paragraph beginning “Der Engel, der mich …”",
+      "severity": "major",
+      "source_quote": "“Though his outward man is perishing, his inward man is being renewed day by day.”",
+      "suggested_fix": "„Obwohl sein äußerer Mensch vergeht, wird sein innerer Mensch Tag für Tag erneuert.“",
+      "translation_quote": "„Obwohl sein äußerer Mensch vergeht, wird sein innerer Tag für Tag erneuert.“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

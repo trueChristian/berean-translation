@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0f287157-471e-46c7-a5a8-51acfdb3d9c7",
+    "response_id": "chatcmpl-ErNU0DyLIaGjW8fEjvMoURWEqQpI1",
+    "usage": {
+      "completion_tokens": 1288,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1075,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8806,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7703,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10094
+    }
+  },
+  "received_at": "2026-12-05T04:53:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraphs beginning “Martin and Phillip continued…”; “This first-generation group…”; and “By the early 1900s…”",
+        "severity": "major",
+        "source_quote": "“non-resistance”; “They were, in principle, non-resistant”; “All semblance of non-resistance”",
+        "suggested_fix": "Translate “non-resistance” consistently as “kutopinga kwa kutumia nguvu” (or an equivalent that conveys refusal to resist by force), rather than “kutolipiza kisasi.” For example: change “kutolipiza kisasi” in the three affected passages to “kutopinga kwa kutumia nguvu.”",
+        "translation_quote": "“kutolipiza kisasi”; “Kimsingi, hawakuwa wakilipiza kisasi”; “Dalili zote za kutolipiza kisasi”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

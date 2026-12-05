@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ac1faa94-0f79-4ae8-a5f3-b87e2d8f0f2e",
+    "response_id": "chatcmpl-ErNUSJJrUyKSpNI9MKzKwgN9jsjXt",
+    "usage": {
+      "completion_tokens": 939,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 804,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9131,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8028,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10070
+    }
+  },
+  "received_at": "2026-12-05T04:53:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section VII, paragraph beginning “Further some say”",
+        "severity": "major",
+        "source_quote": "“as Christ was promised to Abraham, whom we a long time afterwards received.”",
+        "suggested_fix": "Reformule para deixar claro que Cristo foi recebido muito tempo depois: “como Cristo, prometido a Abraão, foi recebido por nós muito tempo depois.”",
+        "translation_quote": "“como Cristo foi prometido a Abraão, a quem recebemos muito tempo depois.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 97
+  }
+}

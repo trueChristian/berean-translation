@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraaf over de EUB en de Koreaanse Oorlog",
+      "severity": "major",
+      "source_quote": "as society kept raising its hem while lowering its norms and standards.",
+      "suggested_fix": "Vervang de betreffende passage door: “terwijl de samenleving haar rokken steeds korter maakte en haar normen en maatstaven steeds verder liet zakken.”",
+      "translation_quote": "terwijl de samenleving haar normen en maatstaven steeds verder liet zakken"
+    },
+    {
+      "location": "Paragraaf over de splitsing van de United Methodist Church in 2025",
+      "severity": "minor",
+      "source_quote": "to allow it to accept same sex marriages into membership.",
+      "suggested_fix": "Vertaal dit als: “om het mogelijk te maken dat ook mensen in een gelijkgeslachtelijk huwelijk lid konden worden.”",
+      "translation_quote": "om homoseksuele huwelijken als lidmaatschapsgrond te kunnen aanvaarden"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

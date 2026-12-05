@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a673c14d-b76b-4872-8bb7-e79e26963d37",
+    "response_id": "chatcmpl-ErNUG1HIv2ON9qu5hBigh4fKLX2Dh",
+    "usage": {
+      "completion_tokens": 833,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 720,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6820,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5717,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7653
+    }
+  },
+  "received_at": "2026-12-05T04:53:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Berkat yang Mengikutinya > Pelaksanaannya, paragraf pertama",
+        "severity": "minor",
+        "source_quote": "“These houses are over hell.”",
+        "suggested_fix": "“Rumah-rumah ini seolah-olah berada di ambang neraka.”",
+        "translation_quote": "“Rumah-rumah ini berada di atas neraka.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3, Gilead’s dimensions",
+      "severity": "major",
+      "source_quote": "“about sixty miles long and twenty miles wide”",
+      "suggested_fix": "Use Norwegian miles correctly by converting the measurements, for example: «omtrent 97 kilometer langt og 32 kilometer bredt».",
+      "translation_quote": "«omtrent seksti mil langt og tjue mil bredt»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

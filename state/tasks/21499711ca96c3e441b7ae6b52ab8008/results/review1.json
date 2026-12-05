@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8b49e535-3356-4c3a-b063-5f10a6f6959a",
+    "response_id": "chatcmpl-ErNTvWsqk2BNMI0b9Az2t52EOXLPa",
+    "usage": {
+      "completion_tokens": 111,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5976,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4873,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6087
+    }
+  },
+  "received_at": "2026-12-05T04:53:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "শেষ অনুচ্ছেদ",
+        "severity": "major",
+        "source_quote": "till from prayer on earth, I am raised to praise in heaven.",
+        "suggested_fix": "পৃথিবীতে প্রার্থনা থেকে স্বর্গে প্রশংসায় উন্নীত না হওয়া পর্যন্ত।",
+        "translation_quote": "যত দিন না পৃথিবীতে প্রার্থনা থেকে স্বর্গে প্রশংসা করতে উন্নীত হই।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

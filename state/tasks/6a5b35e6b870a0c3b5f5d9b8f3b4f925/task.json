@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9a95e193459a4ea4a381304f8c9c27a0",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 1529
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 459,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 356,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1782,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 679,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2241
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "minor",
+      "source_quote": "it is one of the things God did not intend for you to know",
+      "suggested_fix": "«значит, это одно из того, чего Бог не предназначал вам знать»",
+      "translation_quote": "это одно из того, чего Бог не намеревался открывать вам"
+    }
+  ],
+  "finished_at": "2026-12-05T04:53:44+00:00",
   "id": "6a5b35e6b870a0c3b5f5d9b8f3b4f925",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "rus",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/04fe9e54999cf2d7199a1c8644acf352b8c0977126231d3d8f752717c806fd4d.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.085894,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "993727d456db61a03bb587e6d73eda789c6ce282571077c9e9f700b88be3565d",
   "translation_model_actual": "gpt-6-luna"

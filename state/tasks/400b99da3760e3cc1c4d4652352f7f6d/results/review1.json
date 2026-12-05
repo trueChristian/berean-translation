@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ee768483-009c-44db-aaa7-84ef6135a92b",
+    "response_id": "chatcmpl-ErNUK7oAvyllmyWu64G66DToQY6nq",
+    "usage": {
+      "completion_tokens": 950,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 746,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11929,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10826,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12879
+    }
+  },
+  "received_at": "2026-12-05T04:53:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Denny Kenaston section, heading “Soldiers, Not ‘Casual Christians’” and opening of the quotation",
+        "severity": "minor",
+        "source_quote": "“Soldiers, Not ‘Casual Christians’” / “there is no room for casual Christians in the household of God”",
+        "suggested_fix": "Use a rendering closer to “halvhjärtade kristna” or “kristna som tar tron lätt” in both places, for example: “Soldater, inte halvhjärtade kristna” and “det finns ingen plats för halvhjärtade kristna i Guds hus”.",
+        "translation_quote": "“Soldater, inte ’söndagskristna’” / “det finns ingen plats för likgiltiga kristna i Guds hus”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}
