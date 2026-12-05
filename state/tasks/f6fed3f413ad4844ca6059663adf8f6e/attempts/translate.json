@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:56:13+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"70a6ffc9-7d3b-472d-b886-39c63de6fa50\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/70a6ffc9-7d3b-472d-b886-39c63de6fa50-1.jpg\\\" alt=\\\"שמיים חמימים בשעת שקיעה מאחורי עלי דקל בצללית\\\" loading=\\\"lazy\\\">\\n  </figure>\\n\\n  <div class=\\\"poem\\\">\\n    <p>הו, אדוני, הפח חיים בכל<br>\\n    מילה שאומר;<br>\\n    עזור לי לבקש בכל משפט את<br>\\n    כבודך.<br>\\n    עצור בעדי כשמילים שלא<br>\\n    יועילו לאיש<br>\\n    עומדות לעלות על שפתי; עזור לי<br>\\n    לומר את הראוי.<br>\\n    וכשהזדמנות<br>\\n    תיקָרה בדרכי<br>\\n    להעיד עליך, הנחה, הו<br>\\n    אדוני, את דבריי.<br>\\n    הו, תן לי אומץ<br>\\n    לדבר כראוי—<br>\\n    לרומם את שמך ואת<br>\\n    הדברים שלימדת;<br>\\n    שלא תהיה לאיש עילה<br>\\n    לגנות את דבריי,<br>\\n    ושדרך מילותיי יאיר המשיח<br>\\n    להם.</p>\\n\\n    <p class=\\\"byline\\\"><em>~רבקה ובר</em></p>\\n  </div>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"תפילה למילים הראויות להיאמר\"}",
+    "content_bytes": 1263,
+    "content_evidence_truncated": false,
+    "content_sha256": "fb7761eccec970048eb3b5ded77ac39334bd4996c166cf43ec1191717bd6167e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 639,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 239,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1167,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1164,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1806
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

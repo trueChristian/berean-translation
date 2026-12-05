@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:55:57+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"43153834-8298-4c82-b7f2-b003c96499da\\\">\\n  <figure><img src=\\\"/images/articles/43153834-8298-4c82-b7f2-b003c96499da-1.jpg\\\" alt=\\\"Uma mulher idosa sentada com uma mãe e crianças; uma delas segura um livro\\\"></figure>\\n  <p><em>“Instrui a criança no caminho em que deve andar.” Provérbios 22:6</em></p>\\n  <p>Na linguagem moderna, educação significa nada mais do que instrução, ou a transmissão de conhecimentos à mente; e uma boa educação significa a oportunidade de adquirir todo tipo de conhecimento, ciência e aquilo que se chama de habilidades.</p>\\n  <p>Mas, falando propriamente, educação, no sentido verdadeiro e mais elevado do termo, significa: “a implantação de disposições corretas, o cultivo do coração, a orientação do temperamento, a formação do caráter.”</p>\\n  <p>A parte mais importante da educação é aquela que diz respeito à transmissão de <strong>princípios piedosos</strong> e à formação de <strong>hábitos morais</strong>.</p>\\n  <p>Você educa seus filhos <strong>por meio de:</strong> seu exemplo, suas conversas, seus gostos e aversões, sua vida familiar, seu comportamento diário; tudo isso, tudo isso os educará!</p>\\n  <p>Você começou a educar seus filhos no momento em que eles foram capazes de formar uma ideia. Essa educação inconsciente tem um efeito mais constante e poderoso, e é muito mais importante do que aquela que é direta e evidente. Essa educação acontece a todo instante. Ela prossegue como o tempo — você não pode detê-la nem mudar seu curso.</p>\\n  <p>Seus filhos <em>podem</em> ler muitos livros, mas o <strong>primeiro livro que leem</strong>, e aquele que continuam a ler, e de longe o mais influente — é o exemplo e a conduta diária de seus pais.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"O primeiro livro que leem\"}",
+    "content_bytes": 1882,
+    "content_evidence_truncated": false,
+    "content_sha256": "8e96a5de74bdcc98363d12f4744694c88e0076fd3d36f7b0e9bd296f42b1536c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 599,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 102,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1280,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1277,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1879
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

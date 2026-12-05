@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:55:50+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"43153834-8298-4c82-b7f2-b003c96499da\\\">\\n  <figure><img src=\\\"/images/articles/43153834-8298-4c82-b7f2-b003c96499da-1.jpg\\\" alt=\\\"Eine ältere Frau sitzt mit einer Mutter und Kindern zusammen; ein Kind hält ein Buch\\\"></figure>\\n  <p><em>„Erziehe ein Kind auf dem Weg, den es gehen soll.“ Sprüche 22,6</em></p>\\n  <p>Bildung bedeutet im modernen Sprachgebrauch nichts weiter als Unterweisung oder die Vermittlung von Wissen an den Verstand; und eine gute Bildung bedeutet die Möglichkeit, sich Kenntnisse aller Art, Wissenschaften und das anzueignen, was man als Fertigkeiten bezeichnet.</p>\\n  <p>Genau genommen bedeutet Bildung in der wahren und höheren Bedeutung des Wortes jedoch: „die Einpflanzung rechter Gesinnungen, die Bildung des Herzens, die Lenkung des Temperaments, die Formung des Charakters.“</p>\\n  <p>Der wichtigste Teil der Bildung ist jener, der die Vermittlung <strong>gottgefälliger Grundsätze</strong> und die Ausbildung <strong>moralischer Gewohnheiten</strong> betrifft.</p>\\n  <p>Sie erziehen Ihre Kinder <strong>durch:</strong> Ihr Vorbild, Ihre Gespräche, das, was Ihnen gefällt und missfällt, Ihr Familienleben, Ihr tägliches Verhalten – all dies, all dies wird sie erziehen!</p>\\n  <p>Sie begannen, Ihre Kinder zu erziehen, sobald sie fähig waren, sich eine Vorstellung zu bilden. Diese unbewusste Erziehung wirkt beständiger und kraftvoller und ist weitaus bedeutsamer als jene, die direkt und offensichtlich erfolgt. Diese Erziehung findet ununterbrochen statt. Sie verläuft wie die Zeit – Sie können sie weder anhalten noch ihren Lauf ändern.</p>\\n  <p>Ihre Kinder <em>mögen</em> viele Bücher lesen, doch das <strong>erste Buch, das sie lesen</strong>, und das sie immer weiter lesen und das bei Weitem den größten Einfluss hat, ist das Vorbild ihrer Eltern und deren tägliches Verhalten.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Das erste Buch, das sie lesen\"}",
+    "content_bytes": 1979,
+    "content_evidence_truncated": false,
+    "content_sha256": "408a82d9c2156826de33bf2ab22b1fe119606f270c76ec14bd2911580b0368b7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 698,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 163,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1271,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1268,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1969
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

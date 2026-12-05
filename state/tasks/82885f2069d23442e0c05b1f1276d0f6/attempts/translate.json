@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:55:39+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"43153834-8298-4c82-b7f2-b003c96499da\\\">\\n  <figure><img src=\\\"/images/articles/43153834-8298-4c82-b7f2-b003c96499da-1.jpg\\\" alt=\\\"Una mujer mayor sentada con una madre y unos niños; uno de los niños sostiene un libro\\\"></figure>\\n  <p><em>«Instruye al niño en el camino que debe seguir». Proverbios 22:6</em></p>\\n  <p>En el lenguaje moderno, educación no significa más que instrucción, o la comunicación de conocimientos a la mente; y una buena educación significa tener la oportunidad de adquirir toda clase de aprendizajes, conocimientos científicos y lo que se llaman habilidades.</p>\\n  <p>Pero, hablando con propiedad, educación, en el sentido verdadero y más elevado del término, significa: «inculcar las disposiciones correctas, cultivar el corazón, orientar el temperamento y formar el carácter».</p>\\n  <p>La parte más importante de la educación es la que tiene que ver con la comunicación de <strong>principios piadosos</strong> y la formación de <strong>hábitos morales</strong>.</p>\\n  <p>Educan a sus hijos <strong>mediante:</strong> su ejemplo, sus conversaciones, sus gustos y aversiones, su vida familiar, su conducta cotidiana; ¡todo eso, todo eso los educará!</p>\\n  <p>Ustedes comenzaron a educar a sus hijos en el momento en que fueron capaces de formar una idea. Esta educación inconsciente tiene un efecto más constante y poderoso, y es mucho más importante que la que es directa y evidente. Esta educación continúa a cada instante. Continúa como el tiempo: no pueden detenerla ni cambiar su curso.</p>\\n  <p>Sus hijos <em>pueden</em> leer muchos libros, pero el <strong>primer libro que leen</strong>, y el que siguen leyendo, y con mucho el más influyente, es el ejemplo y la conducta diaria de sus padres.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"El primer libro que leen\"}",
+    "content_bytes": 1885,
+    "content_evidence_truncated": false,
+    "content_sha256": "ca1e4c611e0ab9734161a9cfc3cda6b2acacb6247b91f1cdc1af1aa8e20191b9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 491,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1276,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1273,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1767
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

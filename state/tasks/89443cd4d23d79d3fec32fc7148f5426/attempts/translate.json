@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:55:42+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"70a6ffc9-7d3b-472d-b886-39c63de6fa50\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/70a6ffc9-7d3b-472d-b886-39c63de6fa50-1.jpg\\\" alt=\\\"Warm sonsonderlug agter die silhoeët van palmblare\\\" loading=\\\"lazy\\\">\\n  </figure>\\n\\n  <div class=\\\"poem\\\">\\n    <p>O Here, blaas u lewe in elke<br>\\n    woord wat ek spreek;<br>\\n    Help my om in elke sin u<br>\\n    eer te soek.<br>\\n    Hou my terug wanneer woorde wat<br>\\n    niemand tot nut sal wees nie<br>\\n    op my lippe wil kom; help my<br>\\n    sê wat ek behoort te sê.<br>\\n    En wanneer die geleentheid<br>\\n    oor my pad kom<br>\\n    om vir U te getuig, lei, o<br>\\n    Here, wat ek sê.<br>\\n    O gee my die moed om te<br>\\n    spreek soos ek behoort—<br>\\n    om u Naam en die dinge wat<br>\\n    U my geleer het, te verhef;<br>\\n    sodat niemand rede het om my<br>\\n    woorde te veroordeel nie,<br>\\n    en Christus deur my woorde vir hulle<br>\\n    sal skyn.</p>\\n\\n    <p class=\\\"byline\\\"><em>~Rebecca Weber</em></p>\\n  </div>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"'n Gebed om gepaste woorde\"}",
+    "content_bytes": 1113,
+    "content_evidence_truncated": false,
+    "content_sha256": "25a22698279a68d40aa312b38f4d34091d37f991ea3f25ad44236a56c37523b7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 602,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 207,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1164,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1161,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1766
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

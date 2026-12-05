@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:55:48+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"70a6ffc9-7d3b-472d-b886-39c63de6fa50\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/70a6ffc9-7d3b-472d-b886-39c63de6fa50-1.jpg\\\" alt=\\\"सिल्हूट में दिखती ताड़ की पत्तियों के पीछे सूर्यास्त का सुनहरा आकाश\\\" loading=\\\"lazy\\\">\\n  </figure>\\n\\n  <div class=\\\"poem\\\">\\n    <p>हे प्रभु, मेरे हर<br>\\n    शब्द में अपना जीवन भर दें;<br>\\n    हर वाक्य में आपकी<br>\\n    महिमा खोजने में मेरी सहायता करें।<br>\\n    जब ऐसे शब्द, जिनसे<br>\\n    किसी का भला न हो,<br>\\n    मेरे होंठों तक आएँ, तो मुझे रोकें; मेरी<br>\\n    सहायता करें कि मैं वही कहूँ जो मुझे कहना चाहिए।<br>\\n    और जब आपके लिए<br>\\n    गवाही देने का अवसर<br>\\n    मेरे सामने आए,<br>\\n    तो हे प्रभु, मेरे शब्दों का मार्गदर्शन करें।<br>\\n    हे प्रभु, मुझे साहस दें कि<br>\\n    मैं वैसा बोलूँ जैसा मुझे बोलना चाहिए—<br>\\n    आपका नाम और वे बातें ऊँची उठाऊँ<br>\\n    जो आपने सिखाई हैं;<br>\\n    ताकि किसी को मेरी<br>\\n    बातों की निंदा करने का अवसर न मिले,<br>\\n    और मेरे शब्दों के द्वारा मसीह<br>\\n    उन पर प्रकाशमान हों।</p>\\n\\n    <p class=\\\"byline\\\"><em>~Rebecca Weber</em></p>\\n  </div>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"उचित शब्दों के लिए प्रार्थना\"}",
+    "content_bytes": 2157,
+    "content_evidence_truncated": false,
+    "content_sha256": "21876f83982b1ea9741d38ad12c873aba5627b8981b9098f80a67a9124e2f122",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 587,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 152,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1166,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1163,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1753
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

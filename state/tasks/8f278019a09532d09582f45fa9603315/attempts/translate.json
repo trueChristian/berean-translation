@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:55:43+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"9b698649-bc80-4909-bdb5-ac16d0c029c9\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/9b698649-bc80-4909-bdb5-ac16d0c029c9-1.jpg\\\" alt=\\\"ידיים מתפללות דהויות על רקע דמוי קלף עם פינות מעוטרות\\\">\\n  </figure>\\n\\n  <p class=\\\"epigraph\\\"><em>התמידו בתפילה, והיו ערים בה בהודיה... — קולוסים ד׳:ב׳</em></p>\\n\\n  <div class=\\\"poem\\\">\\n    <p>השופט שהאלמנה התחננה לפניו<br>\\n    היה מתעלם,<br>\\n    אך היא הפצירה<br>\\n    בו שינקום את נקמתה. אז אמר<br>\\n    שייענה לה<br>\\n    וימלא את צרכה.<br>\\n    הוא לא ירא את אלוהים,<br>\\n    אך היה נבון<br>\\n    ולא התחשב<br>\\n    בבני אדם. הוא תיעב את הצקותיה התכופות<br>\\n    ואת זעקותיה המודאגות;<br>\\n    את עיניה מלאות הדמעות.</p>\\n\\n    <p>עלינו, הנוצרים, לזעוק בתפילה<br>\\n    בקול אל אלוהים,<br>\\n    ברגליים יחפות<br>\\n    על אדמת קודש, ולהניח לדאגות:<br>\\n    ״ייעשה רצונך״ —<br>\\n    רצוננו שלנו נדחה;<br>\\n    עלינו להתפלל ללא הרף,<br>\\n    בהודיה או בתחינה,<br>\\n    על ברכיים כפופות;<br>\\n    לאורך כל עמלנו, מדי יום;<br>\\n    בבית, בחוץ לארץ —<br>\\n    אנו משוחחים עם אלוהים.</p>\\n\\n    <p>אדם שופט את בני האדם —<br>\\n    אלוהינו, את קדושיו,<br>\\n    אף שהוא ממתין<br>\\n    לעיתוי שלו — לאיך ולמתי.<br>\\n    על עם אלוהים<br>\\n    להיכנע ולבטוח:<br>\\n    הוא רואה את התמונה הנסתרת מעינינו,<br>\\n    ויודע מה הטוב ביותר,<br>\\n    לכן ננוח.<br>\\n    דרכי אלוהים נשגבות; שיטותיו בטוחות…<br>\\n    כאיש אחד,<br>\\n    נדבר אל אדוננו.</p>\\n  </div>\\n</article>\\n\",\"section\":null,\"subtitle\":\"(לוקס י״ח)\",\"title\":\"התמדה נמשכת\"}",
+    "content_bytes": 2161,
+    "content_evidence_truncated": false,
+    "content_sha256": "6a389ef646e27bf879f7018bab1ca82f185b5dde8a8c48f6fae09d0614dc5bb2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 830,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 183,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1349,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1346,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2179
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

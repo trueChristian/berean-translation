@@ -1,0 +1,31 @@
+{
+  "received_at": "2026-12-05T04:56:07+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"219f202d-bace-44dd-b3a4-5374a28523a3\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/219f202d-bace-44dd-b3a4-5374a28523a3-1.jpg\\\" alt=\\\"Eine sitzende Gestalt in einem Gewand\\\">\\n  </figure>\\n  <blockquote>\\n    <p>Wisst ihr nicht, dass euer Leib ein Tempel des Heiligen Geistes ist, der in euch wohnt und den",
+    "content_bytes": 344,
+    "content_evidence_truncated": false,
+    "content_sha256": "06ccdfc0b4ef0ba7d0acf69d107328da5c35a02a59a81a38e7c3dc7107898acc",
+    "finish_reason": "content_filter",
+    "model": "gpt-6-luna",
+    "outcome": "content_filter",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 132,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6211,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 6343
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

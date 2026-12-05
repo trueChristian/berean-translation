@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:55:44+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"55214f9d-c56b-440d-b932-2e067a22dd9a\\\">\\n  <figure><img src=\\\"/images/articles/55214f9d-c56b-440d-b932-2e067a22dd9a-1.jpg\\\" alt=\\\"אדם מושיט יד לעבר דלת עץ גדולה בזמן שאחרים מתבוננים\\\"></figure>\\n  <p>בכל פעם שאינך מצליח להבין טקסט, פתח את התנ״ך, כרע על ברכיך והתפלל על אותו טקסט; ואם הוא אינו מתפרק לאטומים ונפתח מעצמו, נסה שוב.</p>\\n  <p>אם התפילה אינה מסבירה אותו, הרי שזה אחד הדברים שאלוהים לא התכוון שתדע, ואתה יכול להסתפק בכך שאינך יודע אותו.</p>\\n  <p>התפילה היא המפתח הפותח את ארונות המסתורין!</p>\\n  <p>התפילה והאמונה הן כלי פריצה מקודשים שבכוחם לפתוח סודות ולהשיג אוצרות גדולים! אין מכללה ללימוד קדוש כמו זו של רוח הקודש המבורכת, שכן היא מורה הנוכחת תמיד; כל שעלינו לעשות הוא לכרוע על ברכינו, והיא לצידנו, הפרשנית הגדולה של האמת!</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"כלי פריצה מקודשים\"}",
+    "content_bytes": 1312,
+    "content_evidence_truncated": false,
+    "content_sha256": "cbc04486b3b8ef968b39f7f8114d899bc9ab16d386f734b48e3e443b0d15c9a2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 450,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 100,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1095,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1092,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1545
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

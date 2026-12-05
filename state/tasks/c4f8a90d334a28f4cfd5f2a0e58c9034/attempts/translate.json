@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:55:58+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"43153834-8298-4c82-b7f2-b003c96499da\\\">\\n  <figure><img src=\\\"/images/articles/43153834-8298-4c82-b7f2-b003c96499da-1.jpg\\\" alt=\\\"Mwanamke mwenye umri mkubwa ameketi pamoja na mama na watoto, mmoja wa watoto akiwa ameshika kitabu\\\"></figure>\\n  <p><em>“Mlee mtoto katika njia impasayo.” Mithali 22:6</em></p>\\n  <p>Katika matumizi ya kisasa ya lugha, elimu haimaanishi chochote zaidi ya kufundisha, au kuwasilisha maarifa akilini; na elimu bora humaanisha fursa ya kupata aina zote za maarifa, sayansi, na yale yanayoitwa mafanikio.</p>\\n  <p>Lakini kwa kusema kweli, elimu katika maana yake halisi na ya juu zaidi humaanisha: “kupandikiza mielekeo iliyo sawa, kuukuza moyo, kuongoza tabia, na kuunda utu.”</p>\\n  <p>Sehemu muhimu zaidi ya elimu ni ile inayohusu kuwasilisha <strong>kanuni za kumcha Mungu</strong>, na kujenga <strong>mazoea ya maadili</strong>.</p>\\n  <p>Unawaelimisha watoto wako <strong>kwa:</strong> mfano wako, mazungumzo yako, mambo unayopenda na usiyopenda, maisha ya nyumbani mwako, mwenendo wako wa kila siku; haya, haya ndiyo yatakayowaelimisha!</p>\\n  <p>Ulianza kuwaelimisha watoto wako mara tu walipoweza kufikiri wazo. Elimu hii isiyo ya makusudi huwa na athari ya kudumu na yenye nguvu zaidi, na ina umuhimu mkubwa zaidi kuliko ile iliyo ya moja kwa moja na inayoonekana. Elimu hii huendelea kila wakati. Huendelea kama wakati—huwezi kuisimamisha wala kuugeuza mkondo wake.</p>\\n  <p>Watoto wako <em>wanaweza</em> kusoma vitabu vingi, lakini <strong>kitabu cha kwanza wanachosoma</strong>, na kile wanachoendelea kukisoma, na chenye ushawishi mkubwa zaidi kuliko vyote—ni mfano wa wazazi wao na mwenendo wao wa kila siku.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Kitabu cha Kwanza Wanachosoma\"}",
+    "content_bytes": 1792,
+    "content_evidence_truncated": false,
+    "content_sha256": "d99f3bf7e9bd59c78ac9bc1d1abd71da2dd21da5ffd1140dc56bd9ed25bdcfe9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 562,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1274,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1271,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1836
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

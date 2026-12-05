@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:56:01+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"55214f9d-c56b-440d-b932-2e067a22dd9a\\\">\\n  <figure><img src=\\\"/images/articles/55214f9d-c56b-440d-b932-2e067a22dd9a-1.jpg\\\" alt=\\\"En person sträcker sig mot en stor trädörr medan andra ser på\\\"></figure>\\n  <p>När du inte kan förstå en text, öppna din bibel, böj knä och be över texten; och om den inte splittras i atomer och öppnar sig själv, försök igen.</p>\\n  <p>Om bönen inte förklarar den, är det en av de saker som Gud inte avsåg att du skulle känna till, och du kan nöja dig med att vara ovetande om den.</p>\\n  <p>Bönen är nyckeln som öppnar mysteriernas skåp!</p>\\n  <p>Bön och tro är heliga dyrkar som kan öppna hemligheter och skaffa stora skatter! Det finns ingen högskola för helig bildning som den välsignade Andens, för han är en ständigt närvarande lärare, och vi behöver bara böja knä för honom, så står han vid vår sida, sanningens store uttolkare!</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Heliga dyrkar\"}",
+    "content_bytes": 1021,
+    "content_evidence_truncated": false,
+    "content_sha256": "55d6d6ac44a5ea9169ce09b54f8d6913d2aebe2a969428af4568850d84ef28d4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 329,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1090,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1087,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1419
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:55:58+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"55214f9d-c56b-440d-b932-2e067a22dd9a\\\">\\n  <figure><img src=\\\"/images/articles/55214f9d-c56b-440d-b932-2e067a22dd9a-1.jpg\\\" alt=\\\"Uma pessoa estendendo a mão em direção a uma grande porta de madeira enquanto outras observam\\\"></figure>\\n  <p>Sempre que não conseguir entender um texto, abra a sua Bíblia, ajoelhe-se e ore sobre esse texto; e, se ele não se decompor em átomos e se revelar, tente novamente.</p>\\n  <p>Se a oração não o explicar, ele é uma das coisas que Deus não pretendeu que você soubesse, e você pode contentar-se em ignorá-lo.</p>\\n  <p>A oração é a chave que abre os armários do mistério!</p>\\n  <p>A oração e a fé são gazuas sagradas que podem abrir segredos e obter grandes tesouros! Não há escola de educação santa como a do bendito Espírito, pois Ele é um tutor sempre presente, diante de quem só temos de nos ajoelhar, e Ele está ao nosso lado, o grande expositor da verdade!</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Gazuas sagradas\"}",
+    "content_bytes": 1046,
+    "content_evidence_truncated": false,
+    "content_sha256": "816cb252d992b1f45e51e633ebfc8dc904f74957a03e042816ff07b990858ac7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 400,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 85,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1098,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1095,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1498
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

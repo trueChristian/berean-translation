@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:56:06+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"55214f9d-c56b-440d-b932-2e067a22dd9a\\\">\\n  <figure><img src=\\\"/images/articles/55214f9d-c56b-440d-b932-2e067a22dd9a-1.jpg\\\" alt=\\\"Mtu akinyoosha mkono kuelekea mlango mkubwa wa mbao huku wengine wakitazama\\\"></figure>\\n  <p>Wakati wowote unaposhindwa kuelewa kifungu fulani, fungua Biblia yako, piga magoti, na ukiombee kifungu hicho; na kisipojigawa katika chembechembe na kujifungua chenyewe, jaribu tena.</p>\\n  <p>Kama maombi hayakielezi, basi ni mojawapo ya mambo ambayo Mungu hakukusudia uyajue, nawe unaweza kuridhika kwa kutokuyajua.</p>\\n  <p>Maombi ndiyo ufunguo unaofungua makabati ya siri!</p>\\n  <p>Maombi na imani ni vifaa vitakatifu vya kufungulia kufuli, vinavyoweza kufungua siri na kupata hazina kubwa! Hakuna chuo cha elimu takatifu kinachofanana na kile cha Roho Mtakatifu aliyebarikiwa, kwani Yeye ni mwalimu anayepatikana daima, ambaye tunapaswa tu kumpigia magoti, naye huwa kando yetu, mfasiri mkuu wa ukweli!</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Vifaa Vitakatifu vya Kufungulia Kufuli\"}",
+    "content_bytes": 1069,
+    "content_evidence_truncated": false,
+    "content_sha256": "78c73ff7e3eac7442f7f43df5cdc99a56465885a4ccf5d730290086d331b8cae",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 458,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 90,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1092,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1089,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1550
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

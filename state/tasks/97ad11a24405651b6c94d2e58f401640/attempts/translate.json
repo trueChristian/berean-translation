@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:55:45+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"09f037f6-74ca-41c0-864c-e3c4c09cd451\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/09f037f6-74ca-41c0-864c-e3c4c09cd451-1.png\\\" alt=\\\"Partitura e letra de Teus átrios, ó Senhor\\\">\\n  </figure>\\n  <ol class=\\\"lyrics\\\">\\n    <li>Teus átrios, ó Senhor, lugar consagrado, onde cantar teu louvor,<br>\\n    E, em forte adoração, erguer mil vozes em uníssono.<br>\\n    Tuas verdades são pão para almas famintas, tuas águas saciam nossa sede,<br>\\n    E, por tua misericórdia e graça, nossos espíritos feridos são restaurados.</li>\\n    <li>Ancião de Dias, fonte da vida, princípio e fim,<br>\\n    E diante do teu trono, ó Rei dos Céus, faze os corações se curvarem.<br>\\n    Tu governas e reinas em majestade; o ser humano se move ao teu comando.<br>\\n    Tu ergues os que caíram com tua mão estendida.</li>\\n    <li>Entramos em tua presença, Senhor, com corações alegres para oferecer<br>\\n    Todos os nossos dons e todo o louvor que brota de nossos lábios.<br>\\n    Nossa morada será sempre junto ao teu glorioso trono;<br>\\n    Ah, nunca mais nos afastaremos de ti, nunca mais vaguearemos.</li>\\n  </ol>\\n</article>\\n\",\"section\":\"O povo de Deus continua cantando\",\"subtitle\":null,\"title\":\"Teus átrios, ó Senhor\"}",
+    "content_bytes": 1276,
+    "content_evidence_truncated": false,
+    "content_sha256": "39363865baa02678f435951e8ee2565afbfe06e56b5d060417345ec2f8caf472",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 585,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 172,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1198,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1195,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1783
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

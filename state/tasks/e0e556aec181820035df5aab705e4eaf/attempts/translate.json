@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:56:07+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"09f037f6-74ca-41c0-864c-e3c4c09cd451\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/09f037f6-74ca-41c0-864c-e3c4c09cd451-1.png\\\" alt=\\\"اے خداوند، تیری بارگاہ کے لیے نغمے اور کلام\\\">\\n  </figure>\\n  <ol class=\\\"lyrics\\\">\\n    <li>اے خداوند، تیری بارگاہ مقدس مقام ہے، جہاں تیری حمد کے نغمے گائے جائیں،<br>\\n    اور عبادت میں بلند آواز سے ہزاروں آوازیں مل کر اٹھیں۔<br>\\n    تیری سچائیاں بھوکی جانوں کی روٹی ہیں، تیرا پانی ہماری پیاس بجھاتا ہے،<br>\\n    اور تیری رحمتوں اور فضل سے ہماری زخمی روحوں کو شفا ملتی ہے۔</li>\\n    <li>اے ازلی خدا، ہماری زندگی کا سرچشمہ، ابتدا اور انتہا،<br>\\n    اور اے آسمان کے بادشاہ، اپنے تخت کے حضور دلوں کو جھکنے اور سرنگوں ہونے دے۔<br>\\n    تو جلال و عظمت سے حکومت کرتا اور فرمانروائی کرتا ہے، انسان تیرے حکم سے چلتا ہے۔<br>\\n    تو اپنے پھیلائے ہوئے ہاتھ سے گرے ہوؤں کو اٹھاتا ہے۔</li>\\n    <li>اے خداوند، ہم خوش دلوں کے ساتھ تیرے حضور آتے ہیں تاکہ پیش کریں،<br>\\n    اپنے سارے نذرانے اور اپنی ساری حمد جو ہمارے لبوں سے پھوٹتی ہے۔<br>\\n    ہماری سکونت ہمیشہ تیرے جلالی تخت کے گرد ہوگی،<br>\\n    اے، اب کبھی تجھ سے دور نہ بھٹکیں، کبھی پھر آوارہ نہ ہوں۔</li>\\n  </ol>\\n</article>\\n\",\"section\":\"خدا کے لوگ گاتے رہتے ہیں\",\"subtitle\":null,\"title\":\"اے خداوند، تیری بارگاہ\"}",
+    "content_bytes": 1899,
+    "content_evidence_truncated": false,
+    "content_sha256": "f4112e9697f5ca2c0114de652658485c95b911993f615466dccbccecc00e227d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 487,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1197,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1194,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1684
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:55:49+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"09f037f6-74ca-41c0-864c-e3c4c09cd451\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/09f037f6-74ca-41c0-864c-e3c4c09cd451-1.png\\\" alt=\\\"Partition et paroles de Tes parvis, ô Seigneur\\\">\\n  </figure>\\n  <ol class=\\\"lyrics\\\">\\n    <li>Tes parvis, ô Seigneur, lieu consacré, où chanter tes louanges,<br>\\n    Et faire monter, dans une adoration fervente, mille voix.<br>\\n    Tes vérités sont le pain des âmes affamées, tes eaux étanchent notre soif,<br>\\n    Et par tes miséricordes et ta grâce, nos esprits blessés sont nourris.</li>\\n    <li>Ancien des jours, source de notre vie, commencement et fin,<br>\\n    Et devant ton trône, ô Roi du ciel, fais ployer et s’incliner les cœurs.<br>\\n    Tu règnes en majesté, l’homme agit selon ton commandement.<br>\\n    Tu relèves ceux qui sont tombés, de ta main tendue.</li>\\n    <li>Nous venons en ta présence, Seigneur, le cœur joyeux, pour t’offrir<br>\\n    Tous nos dons et toutes les louanges qui jaillissent de nos lèvres.<br>\\n    Notre demeure sera toujours auprès de ton trône glorieux,<br>\\n    Oh, ne plus jamais nous éloigner de toi, ne plus jamais errer.</li>\\n  </ol>\\n</article>\\n\",\"section\":\"Le peuple de Dieu continue de chanter\",\"subtitle\":null,\"title\":\"Tes parvis, ô Seigneur\"}",
+    "content_bytes": 1307,
+    "content_evidence_truncated": false,
+    "content_sha256": "42c5c8ae7d2732bc116d47afaf60cb039e60a9ee614525810d0addcf17d50e65",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 660,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 250,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1191,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1188,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1851
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

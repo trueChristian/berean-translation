@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T04:56:05+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"70a6ffc9-7d3b-472d-b886-39c63de6fa50\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/70a6ffc9-7d3b-472d-b886-39c63de6fa50-1.jpg\\\" alt=\\\"Тёплое закатное небо за силуэтами пальмовых листьев\\\" loading=\\\"lazy\\\">\\n  </figure>\\n\\n  <div class=\\\"poem\\\">\\n    <p>О Господь, вдохни Свою жизнь в каждое<br>\\n    слово, что я произношу;<br>\\n    Помоги в каждом предложении искать<br>\\n    Твою честь.<br>\\n    Останови меня, когда слова, которые<br>\\n    никому не принесут добра,<br>\\n    готовы сорваться с моих губ; помоги<br>\\n    говорить то, что должно.<br>\\n    И когда на моём пути<br>\\n    представится возможность<br>\\n    свидетельствовать о Тебе, направь, о<br>\\n    Господь, мои слова.<br>\\n    О, дай мне смелость<br>\\n    говорить, как должно, —<br>\\n    возвышать Твоё имя и то,<br>\\n    чему Ты учил;<br>\\n    чтобы никто не мог осудить<br>\\n    мои слова,<br>\\n    чтобы через мои слова Христос<br>\\n    сиял для них.</p>\\n\\n    <p class=\\\"byline\\\"><em>~Ребекка Вебер</em></p>\\n  </div>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Молитва о словах, сказанных к месту\"}",
+    "content_bytes": 1606,
+    "content_evidence_truncated": false,
+    "content_sha256": "a9ca6a9416c12b2a7a2bb04b5d129bc64a474e70cae863a11c031d8944de92ef",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 408,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1161,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1158,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1569
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}
