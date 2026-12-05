@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:02:37+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"67bceb61-cb79-40a3-851f-a9e4de0a2269\\\">\\n  <figure><img src=\\\"/images/articles/67bceb61-cb79-40a3-851f-a9e4de0a2269-1.jpg\\\" alt=\\\"כבשים וטלאים בשדה\\\"></figure>\\n  <p>״אני הרועה הטוב; <strong>אני מכיר את צאני.</strong>״ יוחנן 10:14</p>\\n  <p>המשיח מכיר את <em>כל</em> צאנו. <em>היכרותו</em> עם צאנו היא <em>אהבתו</em> אליהם. נחמה גדולה היא זו.</p>\\n  <p>הוא מכיר כל אחד מהם ב<strong>שמו.</strong> יוחנן 10:3: ״הוא קורא לצאנו בשמותיהם.״</p>\\n  <p>הוא מכיר את כל ה<strong>אנחות</strong> וה<strong>גניחות</strong> שהם משמיעים. תהילים 38:9: ״אנחתי אינה נסתרת ממך.״</p>\\n  <p>המשיח מכיר כל <strong>דמעה</strong> שהם מזילים. ״ראיתי את דמעותיך!״ מלכים ב׳ 20:5. הוא אוסף את דמעותיהם בבקבוק, כיין יקר. תהילים 56:8: ״אתה עוקב אחר כל צערי. אספת את כל דמעותיי בנאדך. רשמת כל אחת בספרך.״</p>\\n  <p>הוא מכיר את כל <strong>סבלם.</strong> ״ראיתי כיצד המצרים מדכאים אותם.״ שמות 3:9. ״יהוה ראה את הסבל המר של כל בני ישראל.״ מלכים ב׳ 14:26</p>\\n  <p>המשיח מכיר את כל <strong>מעשיהם</strong> הטובים — את כל מעשי החסידות והצדקה שלהם. ״אני יודע את כל מעשיך. ראיתי את עמלך ואת עמידתך האיתנה.״ ההתגלות 2:2</p>\\n  <p>״אני הרועה הטוב; <strong>אני מכיר את צאני.</strong>״ <strong>איזו נחמה יש בכך!</strong></p>\\n  <p>״את <em>הכבשים</em> ישים לימינו ואת <em>העזים</em> לשמאלו. אז יאמר המלך לאלה אשר לימינו: בואו, אתם הברוכים מאת אבי, רשו את המלכות שהוכנה לכם מאז היווסד תבל!״ מתי 25:33-34</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"אני מכיר את צאני\"}",
+    "content_bytes": 2169,
+    "content_evidence_truncated": false,
+    "content_sha256": "bf8fa380aaa1ee20b1278dec12fc75eed88f56f67d0e0d4e9e9cbc86f2aeb69d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 829,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 149,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2193,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2190,
+        "cached_tokens": 0
+      },
+      "total_tokens": 3022
+    }
+  },
+  "review_attempts": 0,
+  "stage": "correct",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:02:33+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"43153834-8298-4c82-b7f2-b003c96499da\\\">\\n  <figure><img src=\\\"/images/articles/43153834-8298-4c82-b7f2-b003c96499da-1.jpg\\\" alt=\\\"امرأة مسنّة تجلس مع أمّ وأطفال، ويحمل أحد الأطفال كتابًا\\\"></figure>\\n  <p><em>«ربِّ الولد في طريقه.» الأمثال 22:6</em></p>\\n  <p>التعليم، في التعبير الحديث، لا يعني أكثر من التدريس أو إيصال المعرفة إلى الذهن؛ والتعليم الجيد يعني إتاحة فرصة اكتساب شتى أنواع التعلم والعلوم وما يُسمّى بالإنجازات.</p>\\n  <p>لكن التعليم، بالمعنى الصحيح والأسمى للكلمة، يعني: «غرس الاستعدادات القويمة، وتهذيب القلب، وتوجيه المزاج، وتكوين الشخصية».</p>\\n  <p>إن أهم جوانب التعليم هو ما يتصل بإيصال <strong>مبادئ التقوى</strong> وتكوين <strong>العادات الأخلاقية</strong>.</p>\\n  <p>إنك تعلّم أبناءك <strong>من خلال:</strong> قدوتك، وحديثك، وما تحب وما تكره، وحياتك المنزلية، وسلوكك اليومي؛ هذه، هذه هي ما يعلّمهم!</p>\\n  <p>لقد بدأت تعليم أبناءك منذ اللحظة التي أصبحوا فيها قادرين على تكوين فكرة. وهذا التعليم اللاواعي أشد دوامًا وتأثيرًا، وأعظم شأنًا بكثير من التعليم المباشر الظاهر. وهذا التعليم مستمر في كل لحظة. إنه يمضي كمرور الزمن؛ فلا تستطيع إيقافه ولا تغيير مساره.</p>\\n  <p>قد يقرأ أبناؤك كتبًا كثيرة، لكن <em>أول كتاب يقرؤونه</em>، والكتاب الذي يواصلون قراءته، والذي يفوق غيره كثيرًا في تأثيره، هو قدوة والديهم وسلوكهم اليومي.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"أول كتاب يقرؤونه\"}",
+    "content_bytes": 2166,
+    "content_evidence_truncated": false,
+    "content_sha256": "a7925091ac44542c6c13c5ac1f853a88d6ff9256c94766ffe22609544fc5d6c6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 643,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 136,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1917,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1914,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2560
+    }
+  },
+  "review_attempts": 0,
+  "stage": "correct",
+  "translation_attempts": 2
+}

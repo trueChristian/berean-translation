@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:02:32+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"67bceb61-cb79-40a3-851f-a9e4de0a2269\\\">\\n  <figure><img src=\\\"/images/articles/67bceb61-cb79-40a3-851f-a9e4de0a2269-1.jpg\\\" alt=\\\"Овцы и ягнята в поле\\\"></figure>\\n  <p>«Я есмь пастырь добрый; <strong>Я знаю Моих овец.</strong>» Иоанна 10:14</p>\\n  <p>Христос знает <em>всех</em> Своих овец. То, что Он <em>знает</em> Своих овец, означает, что Он их <em>любит</em>. Это великое утешение.</p>\\n  <p>Он знает имя каждой из них. Иоанна 10:3: «Он зовет Своих овец по имени».</p>\\n  <p>Он знает все их <strong>вздохи</strong> и <strong>стоны</strong>. Псалом 38:9: «Мой стон не сокрыт от Тебя».</p>\\n  <p>Христос знает каждую их <strong>слезу</strong>. «Я видел слезы твои!» 4 Царств 20:5. Он собирает их слезы, как драгоценное вино. Псалом 56:8: «Ты ведешь счет всем моим скорбям. Ты собрал все мои слезы в Свою бутылку. Ты записал каждую из них в Свою книгу».</p>\\n  <p>Он знает все их <strong>страдания</strong>. «Я видел, как египтяне притесняют их». Исход 3:9. «Господь видел горькое страдание каждого в Израиле». 4 Царств 14:26</p>\\n  <p>Христос знает все их добрые <strong>дела</strong> — все дела благочестия и милосердия. «Я знаю все, что ты делаешь. Я видел твой тяжелый труд и твое терпеливое перенесение испытаний». Откровение 2:2</p>\\n  <p>«Я есмь пастырь добрый; <strong>Я знаю Моих овец.</strong>» <strong>Какое это утешение!</strong></p>\\n  <p>«И поставит овец по правую Свою сторону, а козлов — по левую. Тогда Царь скажет тем, кто справа от Него: придите, благословенные Отца Моего, наследуйте Царство, приготовленное для вас от основания мира!» Матфея 25:33-34</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Я знаю Моих овец\"}",
+    "content_bytes": 2598,
+    "content_evidence_truncated": false,
+    "content_sha256": "e3402cb9d29a2dcf625448d499e5c7d45cddc85e1f0ab53047ee665d0f200351",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 922,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 235,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2194,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2191,
+        "cached_tokens": 0
+      },
+      "total_tokens": 3116
+    }
+  },
+  "review_attempts": 0,
+  "stage": "correct",
+  "translation_attempts": 2
+}
