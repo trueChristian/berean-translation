@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:46:33+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"90180fb7-c941-483c-a4e1-8d45335b1131\\\">\\n  <blockquote>\\n    <p><em>Se per la trasgressione di uno solo la morte ha regnato per mezzo di quell’uno, molto più quelli che ricevono l’abbondanza della grazia e il dono della giustizia regneranno nella vita per mezzo di uno solo, Gesù Cristo.</em><br>\\n    Romani 5:17</p>\\n  </blockquote>\\n\\n  <div class=\\\"lyrics\\\">\\n    <p>Trionfi, o mio fratello,<br>\\n    su questo mondo di peccato?<br>\\n    In ogni tempesta di tribolazione,<br>\\n    regna in te Gesù?</p>\\n\\n    <p><em>Rit.</em><br>\\n    Io regno, dolcemente regno,<br>\\n    ben al di sopra di questo mondo in lotta;<br>\\n    nel mio benedetto e amato Salvatore,<br>\\n    regno in questa vita.</p>\\n\\n    <p>Uno acclamiamo Re immortale,<br>\\n    che sconfisse la terra e l’inferno;<br>\\n    e lasciandoci in eredità la sua gloria,<br>\\n    anche noi siamo re consacrati.</p>\\n\\n    <p>Dobbiamo dunque essere umiliati dal peccato?<br>\\n    Dobbiamo cedere a qualche nemico?<br>\\n    No, per dono del cielo regniamo<br>\\n    su tutto questo mondo quaggiù.</p>\\n\\n    <p>Oh, quale grazia e quale alta dignità,<br>\\n    che in Gesù io sia<br>\\n    innalzato dal peccato all’onore regale,<br>\\n    fino a regnare, Signore, con te.</p>\\n\\n    <p>Tutta questa vita è un sole beato,<br>\\n    la terra è soggetta ai nostri piedi;<br>\\n    il cielo riversa le sue più ricche benedizioni<br>\\n    attorno al nostro trono d’amore perfetto.</p>\\n\\n    <p>Allora canteremo e proclameremo la storia<br>\\n    del meraviglioso sangue divino;<br>\\n    salvezza piena, gloria, gloria!<br>\\n    Io regno in ogni momento.</p>\\n  </div>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Regnare in questa vita\"}",
+    "content_bytes": 1752,
+    "content_evidence_truncated": false,
+    "content_sha256": "24abe996e4ea3f1e1ba69dbfe3fa9ec74396b67774bf33a735c369c68fe466b1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 724,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 132,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1328,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1325,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2052
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

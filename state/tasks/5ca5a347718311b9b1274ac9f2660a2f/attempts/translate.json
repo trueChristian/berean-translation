@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:46:57+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"cba5e203-d81e-40a3-a3be-690c4de11399\\\">\\n  <figure><img src=\\\"/images/articles/cba5e203-d81e-40a3-a3be-690c4de11399-1.jpg\\\" alt=\\\"Miamba ya milima iliyofunikwa na theluji juu ya vilele vya miti ya kijani kibichi isiyopukutisha majani, vilivyo gizani.\\\"></figure>\\n  <p class=\\\"poem\\\"><strong>Nimesimama, Bwana;<br>Kuna ukungu unaozuia nisione.<br>Miamba mikali yenye ncha kali, mbele, kushoto na kulia,<br>Chini, hafifu, mikubwa sana, gizani.<br>Njia iko wapi?</strong></p>\\n  <p class=\\\"poem\\\"><strong>Nimesimama, Bwana;<br>Miamba myeusi imenizingira nyuma.<br>Juu ya kichwa changu upepo unaolia<br>Unanifanya nihisi baridi na kukandamiza moyo na akili.<br>Ninaogopa!</strong></p>\\n  <p class=\\\"poem\\\"><strong>Alinijibu, na usoni Mwake<br>Kulikuwa na sura yenye neema isiyoelezeka,<br>Ya upendo mkamilifu, wenye kuelewa,<br>Ulioondoa manung’uniko yangu yote.</strong></p>\\n  <p class=\\\"poem\\\"><strong>Nimesimama, Bwana;<br>Tangu uliponena, Bwana, naona<br>Umenizunguka—miamba hii ni Wewe!<br>Na kwa kuwa upendo Wako umenizunguka,<br>Nasimama na kuimba.</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Nimesimama\"}",
+    "content_bytes": 1174,
+    "content_evidence_truncated": false,
+    "content_sha256": "efb87c36eb829d3fa5bbd7f6a638c3b1eba5bc266705f9a42963b423bad4474f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 425,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1158,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1155,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1583
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:46:34+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"7a66963a-8f7e-4083-bed3-227b354fae1b\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/7a66963a-8f7e-4083-bed3-227b354fae1b-1.jpg\\\" alt=\\\"غروب الشمس مؤطَّر بالأشجار، مع هيئة صلب باهتة.\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">ثم صرخ اليهود: «ليُصلَب <strong>الله</strong>.<br>\\n  وليكن دم <strong>الله</strong> علينا وعلى أولادنا».<br>\\n  ثم أخذ الجنود <strong>الله</strong> وجرّدوه من ثيابه.<br>\\n  وألبسوا <strong>الله</strong> رداءً قرمزيًّا للسخرية.<br>\\n  وضغطوا إكليلًا من الشوك على رأس <strong>الله</strong>.<br>\\n  ووضعوا قصبةً صولجانًا في يمين <strong>الله</strong>.<br>\\n  وجثوا أمام <strong>الله</strong> وسخروا منه.<br>\\n  وبصقوا على وجه <strong>الله</strong> وضربوه على رأسه.<br>\\n  ثم اقتادوا <strong>الله</strong> وصلبوه.<br>\\n  وكان كثيرون من المارّة يعيّرون <strong>الله</strong> وهم يهزّون رؤوسهم.<br>\\n  وخيّم الظلام على الأرض كلّها.<br>\\n  ثم صرخ <strong>الله</strong> بصوت عظيم: «<strong>قد أُكمل</strong>».</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"لقد صلبوا الله\"}",
+    "content_bytes": 1419,
+    "content_evidence_truncated": false,
+    "content_sha256": "03ec1f648ad902d1b9d36c99ed65db5072fdbfea8c723a22d30fab89fa071c1d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 425,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1195,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1192,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1620
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

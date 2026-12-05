@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:46:55+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"7a66963a-8f7e-4083-bed3-227b354fae1b\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/7a66963a-8f7e-4083-bed3-227b354fae1b-1.jpg\\\" alt=\\\"Un atardecer enmarcado por árboles, con una tenue figura de la crucifixión.\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">Entonces los judíos gritaron: «Que <strong>Dios</strong> sea crucificado.<br>\\n  Que la sangre de <strong>Dios</strong> caiga sobre nosotros y sobre nuestros hijos».<br>\\n  Entonces los soldados tomaron a <strong>Dios</strong> y le quitaron la ropa.<br>\\n  Le pusieron a <strong>Dios</strong> un manto escarlata de burla.<br>\\n  Le encajaron una corona de espinas en la cabeza a <strong>Dios</strong>.<br>\\n  Y pusieron una caña a modo de cetro en la mano derecha de <strong>Dios</strong>.<br>\\n  Se arrodillaron ante <strong>Dios</strong> y se burlaron de él.<br>\\n  Escupieron en el rostro de <strong>Dios</strong> y lo golpearon en la cabeza.<br>\\n  Y luego se llevaron a <strong>Dios</strong> y lo crucificaron.<br>\\n  Muchos de los que pasaban insultaban a <strong>Dios</strong>, meneando la cabeza.<br>\\n  Y hubo oscuridad sobre toda la tierra.<br>\\n  Entonces <strong>Dios</strong> gritó con voz fuerte: «<strong>Consumado es</strong>».</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Crucificaron a Dios\"}",
+    "content_bytes": 1319,
+    "content_evidence_truncated": false,
+    "content_sha256": "bba94131fa4e84c4e7efa26d6a444c41a3af566eb7cd4c8c520c9d6644e1fd60",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 433,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1195,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1192,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1628
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:46:39+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"90180fb7-c941-483c-a4e1-8d45335b1131\\\">\\n  <blockquote>\\n    <p><em>Car si, par la faute d’un seul homme, la mort a régné par cet homme, à bien plus forte raison ceux qui reçoivent l’abondance de la grâce et du don de la justice régneront-ils dans la vie par un seul homme, Jésus-Christ.</em><br>\\n    Romains 5:17</p>\\n  </blockquote>\\n\\n  <div class=\\\"lyrics\\\">\\n    <p>Triomphes-tu, ô mon frère,<br>\\n    Sur tout ce monde de péché ?<br>\\n    Dans chaque tempête d’épreuve,<br>\\n    Jésus règne-t-il en toi ?</p>\\n\\n    <p><em>Refrain</em><br>\\n    Je règne, je règne en douceur,<br>\\n    Bien au-dessus de ce monde en conflit ;<br>\\n    En mon Sauveur béni et aimant,<br>\\n    Je règne dans cette vie.</p>\\n\\n    <p>Nous saluons celui qui est Roi immortel,<br>\\n    Il a soumis la terre et l’enfer ;<br>\\n    Et nous léguant sa gloire,<br>\\n    Nous aussi, nous sommes des rois consacrés.</p>\\n\\n    <p>Alors, le péché nous humiliera-t-il ?<br>\\n    Devons-nous céder à quelque ennemi ?<br>\\n    Non, par le don du ciel, nous régnons<br>\\n    Sur tout ce monde d’ici-bas.</p>\\n\\n    <p>Oh, quelle grâce et quelle haute distinction,<br>\\n    Qu’en Jésus je sois<br>\\n    Élevé du péché à l’honneur royal,<br>\\n    Régnant même, Seigneur, avec toi.</p>\\n\\n    <p>Toute cette vie est un soleil radieux,<br>\\n    La terre est soumise à nos pieds ;<br>\\n    Le ciel répand ses plus riches bénédictions<br>\\n    Autour de notre trône d’amour parfait.</p>\\n\\n    <p>Alors nous chanterons et proclamerons cette histoire,<br>\\n    Celle du sang divin merveilleux ;<br>\\n    Salut complet, gloire, gloire !<br>\\n    Je règne en tout temps.</p>\\n  </div>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Régner dans cette vie\"}",
+    "content_bytes": 1820,
+    "content_evidence_truncated": false,
+    "content_sha256": "4ba050cdb7dce37526958280709fb4a17745f722be03166e81b0668da0e9bc7d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 715,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 121,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1330,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1327,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2045
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

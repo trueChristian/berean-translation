@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:47:02+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"cba5e203-d81e-40a3-a3be-690c4de11399\\\">\\n  <figure><img src=\\\"/images/articles/cba5e203-d81e-40a3-a3be-690c4de11399-1.jpg\\\" alt=\\\"白雪覆盖的山崖高耸于深色常青树梢之上。\\\"></figure>\\n  <p class=\\\"poem\\\"><strong>我站着，主啊；<br>雾霭弥漫，遮蔽我的视线。<br>陡峭嶙峋的岩石，前方、左边和右边，<br>在夜色中低沉、幽暗、庞大。<br>路在哪里？</strong></p>\\n  <p class=\\\"poem\\\"><strong>我站着，主啊；<br>黑色的岩石从身后将我围困。<br>头顶上，风在呜咽，<br>使我的心灵寒冷而受压。<br>我害怕！</strong></p>\\n  <p class=\\\"poem\\\"><strong>祂回答了我，祂脸上显露着<br>难以言喻的恩典，<br>完美而体察人心的爱，<br>消除了我所有的抱怨。</strong></p>\\n  <p class=\\\"poem\\\"><strong>我站着，主啊；<br>主啊，既然你已发言，我便看见：<br>你使这些岩石环绕我——它们就是你！<br>既然你的爱环绕着我，<br>我便站立歌唱。</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"我站着\"}",
+    "content_bytes": 1116,
+    "content_evidence_truncated": false,
+    "content_sha256": "840358bf8f458a5e3c01743d250da483272686790a3ecf43184e398526581a4f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 427,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1167,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1164,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1594
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

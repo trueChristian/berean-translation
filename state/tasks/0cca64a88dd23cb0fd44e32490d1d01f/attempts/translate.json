@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:46:31+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"cba5e203-d81e-40a3-a3be-690c4de11399\\\">\\n  <figure><img src=\\\"/images/articles/cba5e203-d81e-40a3-a3be-690c4de11399-1.jpg\\\" alt=\\\"Snötäckta bergsklippor ovanför mörka, ständigt gröna trädtoppar.\\\"></figure>\\n  <p class=\\\"poem\\\"><strong>Jag står här, Herre;<br>En dimma skymmer min syn.<br>Branta, taggiga klippor framför mig, till vänster och höger,<br>lägre, dunkla, väldiga i natten.<br>Var går vägen?</strong></p>\\n  <p class=\\\"poem\\\"><strong>Jag står här, Herre;<br>Den svarta klippan sluter sig bakom mig.<br>Ovanför mitt huvud suckar en vind,<br>kyler och tynger hjärta och sinne.<br>Jag är rädd!</strong></p>\\n  <p class=\\\"poem\\\"><strong>Han svarade mig, och i hans ansikte<br>fanns ett outsägligt uttryck av nåd,<br>av fullkomlig, förstående kärlek,<br>som fick allt mitt knot att upphöra.</strong></p>\\n  <p class=\\\"poem\\\"><strong>Jag står här, Herre;<br>Nu när du har talat, Herre, ser jag:<br>Du har omringat mig – dessa klippor är du!<br>Och eftersom din kärlek omsluter mig,<br>står jag här och sjunger.</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Jag står här\"}",
+    "content_bytes": 1174,
+    "content_evidence_truncated": false,
+    "content_sha256": "fc4d7a54ac5ba28b8df1fdc736fd99d0d932bd301bcbe9b0f0db514aadb73e58",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 408,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1156,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1153,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1564
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T07:46:53+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"cba5e203-d81e-40a3-a3be-690c4de11399\\\">\\n  <figure><img src=\\\"/images/articles/cba5e203-d81e-40a3-a3be-690c4de11399-1.jpg\\\" alt=\\\"Заснеженные горные скалы над тёмными верхушками вечнозелёных деревьев.\\\"></figure>\\n  <p class=\\\"poem\\\"><strong>Я стою, Господи;<br>Туман застилает мне взор.<br>Крутые, изрезанные скалы — впереди, слева и справа,<br>Внизу — тусклые, огромные, в ночи.<br>Где путь?</strong></p>\\n  <p class=\\\"poem\\\"><strong>Я стою, Господи;<br>Позади меня чёрная скала.<br>Над головой моей стонет ветер,<br>Он холодит и гнетёт сердце и разум.<br>Мне страшно!</strong></p>\\n  <p class=\\\"poem\\\"><strong>Он ответил мне, и на Его лице<br>Был неизреченный взгляд благодати,<br>Совершенной любви и понимания,<br>Который рассеял всё моё роптание.</strong></p>\\n  <p class=\\\"poem\\\"><strong>Я стою, Господи;<br>С тех пор как Ты сказал, Господи, я вижу:<br>Ты окружил меня — эти скалы и есть Ты!<br>И, поскольку Твоя любовь окружает меня,<br>Я стою и пою.</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Я стою\"}",
+    "content_bytes": 1561,
+    "content_evidence_truncated": false,
+    "content_sha256": "ce363b842c92be70ad22dfb2c1616b74ae91fe629f4ac8b5b96223226589bc5d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 617,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 206,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1155,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1152,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1772
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}
