@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:01:15+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"64555f1c-017c-4ac5-a941-3b577cf58ff3\\\">\\n  <figure><img src=\\\"/images/articles/64555f1c-017c-4ac5-a941-3b577cf58ff3-1.jpg\\\" alt=\\\"\\\"></figure>\\n  <figure><img src=\\\"/images/articles/64555f1c-017c-4ac5-a941-3b577cf58ff3-2.jpg\\\" alt=\\\"\\\"></figure>\\n  <p class=\\\"poem\\\">তিনি আমাকে তাঁর জন্য সৃষ্টি করেছেন—তারপর আমার পাপের ভার বহন করেছেন।<br>\\n    আমাকে মুক্ত করতে তিনি আমার পাপের ভার বহন করেছেন,<br>\\n    আমাকে পবিত্র স্বাধীনতা দিতে,<br>\\n    তাঁর অন্তরঙ্গ বন্ধু হতে,<br>\\n    সমস্ত পাপ থেকে শুচি হয়ে।</p>\\n  <p class=\\\"poem\\\">তিনি আমার সঙ্গে অন্তরঙ্গতা চান—“প্রভু, তা কি হতে পারে?<br>\\n    এ কি সত্যি হতে পারে,<br>\\n    যে আমিই আপনাকে খুঁজছি না,<br>\\n    বরং আপনিই আমাকে খুঁজছেন?<br>\\n    প্রভু, তা কি হতে পারে?”</p>\\n  <p class=\\\"poem\\\">“কোনো মহৎ, মহান কাজ নয়? শুধু আমি—আপনার জন্য?<br>\\n    আমার সমস্ত পরিশ্রমই বৃথা;<br>\\n    আপনিই শ্রমের ভার বহন করেছেন, যন্ত্রণা সহ্য করেছেন।<br>\\n    এই একটি মহান কাজই আমি বেছে নিই:<br>\\n    এই যে আমি—আপনার জন্য!”</p>\\n  <p class=\\\"poem\\\">“আপনার সিংহাসনের সামনে আমার হৃদয় রাখি—সেখানে আপনিই একা রাজত্ব করুন।<br>\\n    আমার ত্রাণকর্তা…পিতা…আমার পরম বন্ধু।<br>\\n    মধুর এই অন্তরঙ্গতা, যার শেষ নেই,<br>\\n    এর চেয়ে বড় আনন্দ আমি কখনো জানিনি:<br>\\n    শুধু আপনিই, একা!”</p>\\n  <p class=\\\"poem\\\">“অপরিসীম প্রেম, কী করে সম্ভব—আপনি আমাকে চান?<br>\\n    আমি আপনার অমূল্য মুখের দিকে তাকাই;<br>\\n    আপনার উষ্ণ আলিঙ্গনে আশ্রয় নিই।<br>\\n    আমার সবচেয়ে বড় আশীর্বাদ, এটাই আমি বুঝি:<br>\\n    আপনি যে আমাকেই চান!”</p>\\n  <p><em>- অ্যান ব্রুবেকার -</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"আমার সঙ্গে অন্তরঙ্গতা\"}",
+    "content_bytes": 3094,
+    "content_evidence_truncated": false,
+    "content_sha256": "005cc15ed53d148eb7bbe0e215e4ff72f7cd1f55c7154461a05049c6917e711d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 622,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1336,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1333,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1958
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

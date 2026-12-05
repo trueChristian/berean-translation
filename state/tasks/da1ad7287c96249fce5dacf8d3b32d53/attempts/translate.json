@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:01:47+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"45af3d42-e93e-4fa7-ba27-4839bceb092a\\\">\\n  <p class=\\\"poem\\\">El Señor pide tu amor;<br>\\n    Lo quiere para sí.<br>\\n    Dios celoso, no puede tener<br>\\n    A otro en su trono.<br>\\n    Pero cuando le entregas tu amor,<br>\\n    Él derrama su amor sobre ti;<br>\\n    Pide mucho, pero da tanto,<br>\\n    Como nadie más podría hacerlo.</p>\\n  <p class=\\\"poem\\\">El Señor pide que los sueños<br>\\n    Que atesoras en tu corazón—<br>\\n    De cosas sombrías y futuras—<br>\\n    Se reserven para Él.<br>\\n    Pero cuando le entregas tus sueños,<br>\\n    Sus planes ocuparán su lugar;<br>\\n    Pide mucho, pero da tanto—<br>\\n    ¡Un futuro empapado de gracia!</p>\\n  <p class=\\\"poem\\\">El Señor pide que tu vida<br>\\n    Le sea entregada<br>\\n    Junto con todo lo que la hace tuya—<br>\\n    Lo de fuera y lo de dentro.<br>\\n    Pero cuando le entregas tu vida,<br>\\n    Él derrama su vida sobre ti.<br>\\n    Pide mucho, pero da tanto:<br>\\n    Su abundante y desbordante tesoro—<br>\\n    ¡A sí mismo, para siempre!</p>\\n</article>\\n\",\"section\":\"Poema\",\"subtitle\":null,\"title\":\"A cambio\"}",
+    "content_bytes": 1143,
+    "content_evidence_truncated": false,
+    "content_sha256": "ad2d25ab237c18b066a4f3685b09b80d2b28b1361bc215070dc83300e90758e5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 480,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 103,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1171,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1168,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1651
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

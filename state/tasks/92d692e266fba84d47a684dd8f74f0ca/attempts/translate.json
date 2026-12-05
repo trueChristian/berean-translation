@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:01:14+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"64555f1c-017c-4ac5-a941-3b577cf58ff3\\\">\\n  <figure><img src=\\\"/images/articles/64555f1c-017c-4ac5-a941-3b577cf58ff3-1.jpg\\\" alt=\\\"\\\"></figure>\\n  <figure><img src=\\\"/images/articles/64555f1c-017c-4ac5-a941-3b577cf58ff3-2.jpg\\\" alt=\\\"\\\"></figure>\\n  <p class=\\\"poem\\\">Hij schiep mij voor Zichzelf — en droeg toen mijn zonde.<br>\\n    Hij droeg mijn zonde om mij te bevrijden,<br>\\n    mij heilige vrijheid te geven,<br>\\n    zodat ik Zijn boezemvriend kon zijn,<br>\\n    gereinigd van alle zonde.</p>\\n  <p class=\\\"poem\\\">Hij verlangt naar gemeenschap met mij — ‘Heer, kan dat waar zijn?<br>\\n    Kan het waar zijn,<br>\\n    dat ik U niet achterna zit,<br>\\n    maar dat U mij achternazit?<br>\\n    Heer, kan dat waar zijn?’</p>\\n  <p class=\\\"poem\\\">‘Geen grootse taak te doen? Alleen ik — voor U?<br>\\n    Al mijn inspanningen zijn vergeefs;<br>\\n    U hebt de moeite gedragen, de pijn doorstaan.<br>\\n    Ik kies dit ene grote werk om te doen:<br>\\n    Hier ben ik — voor U!’</p>\\n  <p class=\\\"poem\\\">‘Ik leg mijn hart voor Uw troon — regeer daar, U alleen.<br>\\n    Mijn Redder… Vader… mijn beste Vriend.<br>\\n    Een zoete gemeenschap die nooit eindigt,<br>\\n    nooit kende ik grotere vreugde:<br>\\n    alleen U!’</p>\\n  <p class=\\\"poem\\\">‘Wonderbare liefde, hoe kan het zijn — dat U mij wilt?<br>\\n    Ik kijk in Uw dierbare gezicht;<br>\\n    ik rust in Uw warme omhelzing.<br>\\n    Dit zie ik als mijn grootste zegen:<br>\\n    dat U MIJ wilt!’</p>\\n  <p><em>- Ann Brubaker -</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Gemeenschap met mij\"}",
+    "content_bytes": 1634,
+    "content_evidence_truncated": false,
+    "content_sha256": "b11e832d866a980774d814699100bde1f16d96a50e5cee60b6a65f08ed5de96b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 681,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 127,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1331,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1328,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2012
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

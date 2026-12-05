@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:01:33+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c93eb933-a776-4294-b21d-340cfbb192a8\\\">\\n  <p class=\\\"poem\\\">Ouçam! As terras pagãs estão chamando,<br>\\n    Pedindo, implorando — ouçam seu clamor!<br>\\n    “Por favor, enviem alguém que nos conte<br>\\n    Como o Salvador veio morrer!”</p>\\n  <p class=\\\"poem\\\">Perecendo na triste angústia do pecado;<br>\\n    Quem lhes falará do amor de Cristo?<br>\\n    Quem dedicará a vida ao serviço,<br>\\n    Daquele que lhes mostrou amor?</p>\\n  <p class=\\\"poem\\\">Deus deu Seu Filho tão precioso,<br>\\n    E assim pagou um preço tão alto;<br>\\n    Oh, mas alguém precisa ir contar-lhes,<br>\\n    Antes que pereçam — antes que morram!</p>\\n  <p class=\\\"poem\\\">“Senhor, contempla os campos da colheita,<br>\\n    As espigas douradas já amadurecidas;<br>\\n    Envia mais trabalhadores para colhê-las,<br>\\n    Para que a morte de Cristo por eles não seja em vão!”</p>\\n  <p class=\\\"poem\\\">Outras nações, culturas estrangeiras,<br>\\n    Como tocam o meu coração!<br>\\n    Para mostrar-lhes o amor de Jesus,<br>\\n    Deixarei de bom grado esta terra.</p>\\n  <p class=\\\"poem\\\">“Eis-me aqui; ó Pai, envia-me,<br>\\n    Para onde quer que escolhas;<br>\\n    Só para levar mais almas a Jesus,<br>\\n    Eu perderia minha vida em Ti!”</p>\\n</article>\\n\",\"section\":\"Poema\",\"subtitle\":null,\"title\":\"O chamado das terras pagãs\"}",
+    "content_bytes": 1379,
+    "content_evidence_truncated": false,
+    "content_sha256": "89e3a34ee6a2ebf2a69002b6cb842bbc944067d30c1d0395669277b998a62124",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 545,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 112,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1224,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1221,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1769
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

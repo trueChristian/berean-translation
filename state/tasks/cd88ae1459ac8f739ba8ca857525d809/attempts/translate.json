@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:01:41+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"45af3d42-e93e-4fa7-ba27-4839bceb092a\\\">\\n  <p class=\\\"poem\\\">Tuhan meminta kasihmu;<br>\\n    Dia menginginkannya bagi diri-Nya.<br>\\n    Allah yang cemburu, Dia tak dapat membiarkan<br>\\n    Yang lain menduduki takhta-Nya.<br>\\n    Namun saat kasihmu kauserahkan kepada-Nya,<br>\\n    Dia melimpahkan kasih-Nya kepadamu;<br>\\n    Dia meminta banyak, tetapi memberi begitu banyak,<br>\\n    Tak seorang pun dapat melakukannya.</p>\\n  <p class=\\\"poem\\\">Tuhan meminta agar mimpi-mimpi<br>\\n    Yang kausimpan di dalam hati—<br>\\n    Tentang hal-hal samar dan masa depan—<br>\\n    Dikhususkan bagi-Nya.<br>\\n    Namun saat mimpi-mimpimu kauserahkan kepada-Nya,<br>\\n    Rencana-Nya akan menggantikannya;<br>\\n    Dia meminta banyak, tetapi memberi begitu banyak—<br>\\n    Masa depan yang berlimpah dengan anugerah!</p>\\n  <p class=\\\"poem\\\">Tuhan meminta agar hidupmu<br>\\n    Diserahkan kepada-Nya,<br>\\n    Bersama segala sesuatu yang menjadikannya milikmu—<br>\\n    Hal-hal di luar maupun di dalam.<br>\\n    Namun saat hidupmu kauserahkan kepada-Nya,<br>\\n    Dia mencurahkan hidup-Nya kepadamu.<br>\\n    Dia meminta banyak, tetapi memberi begitu banyak:<br>\\n    Harta-Nya yang berlimpah dan meluap—<br>\\n    Diri-Nya sendiri—untuk selama-lamanya!</p>\\n</article>\\n\",\"section\":\"Puisi\",\"subtitle\":null,\"title\":\"Sebagai Balasan\"}",
+    "content_bytes": 1372,
+    "content_evidence_truncated": false,
+    "content_sha256": "71234c10f1674c5e82aa1b9d13db3aa2d800f078b2c5c948c4a4eff71904ff7e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 590,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 154,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1168,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1165,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1758
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:01:26+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"45af3d42-e93e-4fa7-ba27-4839bceb092a\\\">\\n  <p class=\\\"poem\\\">Il Signore chiede il tuo amore;<br>\\n    Lo vuole tutto per sé.<br>\\n    Dio geloso, non può avere<br>\\n    Un altro sul suo trono.<br>\\n    Ma quando gli doni il tuo amore,<br>\\n    Egli riversa su di te il suo;<br>\\n    Chiede molto, ma dà tanto,<br>\\n    Come nessun altro potrebbe fare.</p>\\n  <p class=\\\"poem\\\">Il Signore chiede che i sogni<br>\\n    Che custodisci nel cuore—<br>\\n    Di cose oscure e future—<br>\\n    Siano consacrati a Lui.<br>\\n    Ma quando gli doni i tuoi sogni,<br>\\n    I suoi piani prenderanno il loro posto;<br>\\n    Chiede molto, ma dà tanto—<br>\\n    Un futuro intriso di grazia!</p>\\n  <p class=\\\"poem\\\">Il Signore chiede che la tua vita<br>\\n    Sia affidata a Lui,<br>\\n    insieme a tutto ciò che la rende tua—<br>\\n    Le cose esteriori e interiori.<br>\\n    Ma quando gli doni la tua vita,<br>\\n    Egli riversa in te la sua vita.<br>\\n    Chiede molto, ma dà tanto:<br>\\n    La sua ricca e traboccante abbondanza—<br>\\n    Se stesso—per sempre!</p>\\n</article>\\n\",\"section\":\"Poesia\",\"subtitle\":null,\"title\":\"In cambio\"}",
+    "content_bytes": 1174,
+    "content_evidence_truncated": false,
+    "content_sha256": "ff7d2f600053ce06ebdda5a4410b4dd94ae80021582af25b05abe976458e0567",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 393,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1166,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1163,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1559
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

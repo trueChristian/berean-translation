@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:01:42+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"45af3d42-e93e-4fa7-ba27-4839bceb092a\\\">\\n  <p class=\\\"poem\\\">De Heer vraagt om jouw liefde;<br>\\n    Hij wil haar voor Zichzelf.<br>\\n    Een jaloerse God kan geen ander<br>\\n    Op Zijn troon dulden.<br>\\n    Maar als jij Hem jouw liefde geeft,<br>\\n    stort Hij Zijn liefde over je uit;<br>\\n    Hij vraagt veel, maar geeft zoveel,<br>\\n    zoals niemand anders dat kan.</p>\\n  <p class=\\\"poem\\\">De Heer vraagt dat de dromen<br>\\n    die je in je hart koestert—<br>\\n    over schimmige en toekomstige dingen—<br>\\n    aan Hem worden toegewijd.<br>\\n    Maar als jij Hem jouw dromen geeft,<br>\\n    nemen Zijn plannen hun plaats in;<br>\\n    Hij vraagt veel, maar geeft zoveel—<br>\\n    een toekomst doordrenkt van genade!</p>\\n  <p class=\\\"poem\\\">De Heer vraagt dat jouw leven<br>\\n    aan Hem wordt overgegeven,<br>\\n    samen met alles wat het tot jouw leven maakt—<br>\\n    de dingen van buiten en van binnen.<br>\\n    Maar als jij Hem jouw leven geeft,<br>\\n    stort Hij Zijn leven over jou uit.<br>\\n    Hij vraagt veel, maar geeft zoveel:<br>\\n    Zijn rijke, overvloeiende voorraad—<br>\\n    Zichzelf—voor altijd!</p>\\n</article>\\n\",\"section\":\"Gedicht\",\"subtitle\":null,\"title\":\"In ruil\"}",
+    "content_bytes": 1246,
+    "content_evidence_truncated": false,
+    "content_sha256": "7d2cf6dd78d52caa9a29600ced5a077253722ba03a234020924a73c3d64925fa",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 377,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1166,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1163,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1543
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

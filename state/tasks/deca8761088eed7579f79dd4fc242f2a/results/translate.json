@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a86f1903-f3a5-426d-9c00-f9c76f988ac1",
+    "response_id": "chatcmpl-ErSoD9RN7bOsSduf7wjYRavGqZj7h",
+    "usage": {
+      "completion_tokens": 610,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 187,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1172,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1169,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1782
+    }
+  },
+  "received_at": "2026-12-05T00:01:49+00:00",
+  "result": {
+    "html": "<article data-article-id=\"45af3d42-e93e-4fa7-ba27-4839bceb092a\">\n  <p class=\"poem\">האדון מבקש את אהבתך;<br>\n    הוא רוצה אותה לעצמו.<br>\n    אל קנאי הוא, ולא יוכל לשאת<br>\n    אחר על כסאו.<br>\n    אך כשתמסור לו את אהבתך,<br>\n    הוא ירעיף עליך מאהבתו;<br>\n    הוא מבקש הרבה, אך נותן כל כך הרבה,<br>\n    כפי שאיש אחר לא יוכל.</p>\n  <p class=\"poem\">האדון מבקש שהחלומות<br>\n    היקרים ללבך—<br>\n    על דברים מעורפלים ועתידיים—<br>\n    יוקדשו לו.<br>\n    אך כשתמסור לו את חלומותיך,<br>\n    תוכניותיו יתפסו את מקומם;<br>\n    הוא מבקש הרבה, אך נותן כל כך הרבה—<br>\n    עתיד ספוג בחסד!</p>\n  <p class=\"poem\">האדון מבקש שחייך<br>\n    יימסרו לו,<br>\n    יחד עם כל מה שהופך אותם לשלך—<br>\n    הדברים שמחוץ לך ובתוכך.<br>\n    אך כשתמסור לו את חייך,<br>\n    הוא ירעיף עליך מחייו.<br>\n    הוא מבקש הרבה, אך נותן כל כך הרבה:<br>\n    מאוצרו העשיר והגואה—<br>\n    את עצמו—לעולם ועד!</p>\n</article>\n",
+    "section": "שיר",
+    "subtitle": null,
+    "title": "בתמורה"
+  }
+}

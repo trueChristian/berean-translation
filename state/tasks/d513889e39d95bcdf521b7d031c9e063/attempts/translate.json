@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:01:45+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"45af3d42-e93e-4fa7-ba27-4839bceb092a\\\">\\n  <p class=\\\"poem\\\">O Senhor está pedindo o seu amor;<br>\\n    Ele o quer só para Si.<br>\\n    Sendo um Deus ciumento, não pode ter<br>\\n    Outro em Seu trono.<br>\\n    Mas, quando você Lhe entrega o seu amor,<br>\\n    Ele derrama Seu amor sobre você;<br>\\n    Ele pede muito, mas dá tanto,<br>\\n    Como ninguém mais poderia fazer.</p>\\n  <p class=\\\"poem\\\">O Senhor está pedindo que os sonhos<br>\\n    Que você guarda no coração—<br>\\n    De coisas sombrias e futuras-<br>\\n    Sejam consagrados a Ele.<br>\\n    Mas, quando você Lhe entrega os seus sonhos,<br>\\n    Os planos Dele tomarão o lugar deles;<br>\\n    Ele pede muito, mas dá tanto−<br>\\n    Um futuro encharcado de graça!</p>\\n  <p class=\\\"poem\\\">O Senhor está pedindo que sua vida<br>\\n    Seja entregue a Ele,<br>\\n    Junto com tudo o que a torna sua−<br>\\n    As coisas de fora e de dentro.<br>\\n    Mas, quando você Lhe entrega sua vida,<br>\\n    Ele derrama sobre você a vida Dele.<br>\\n    Ele pede muito, mas dá tanto:<br>\\n    Sua rica e transbordante abundância−<br>\\n    Ele mesmo−para todo o sempre!</p>\\n</article>\\n\",\"section\":\"Poema\",\"subtitle\":null,\"title\":\"Em troca\"}",
+    "content_bytes": 1254,
+    "content_evidence_truncated": false,
+    "content_sha256": "5fbb034db57613b5e47af9eafe2ff1f102f4dcc42941319e943d5c441a8d966e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 532,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 134,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1175,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1172,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1707
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

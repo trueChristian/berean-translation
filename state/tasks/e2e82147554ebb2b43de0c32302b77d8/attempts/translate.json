@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:01:51+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"64555f1c-017c-4ac5-a941-3b577cf58ff3\\\">\\n  <figure><img src=\\\"/images/articles/64555f1c-017c-4ac5-a941-3b577cf58ff3-1.jpg\\\" alt=\\\"\\\"></figure>\\n  <figure><img src=\\\"/images/articles/64555f1c-017c-4ac5-a941-3b577cf58ff3-2.jpg\\\" alt=\\\"\\\"></figure>\\n  <p class=\\\"poem\\\">Él me creó para sí; luego cargó con mi pecado.<br>\\n    Cargó con mi pecado para liberarme,<br>\\n    Para darme santa libertad,<br>\\n    Para que fuera su íntimo amigo,<br>\\n    Limpio de todo pecado.</p>\\n  <p class=\\\"poem\\\">Quiere tener comunión conmigo: «Señor, ¿puede ser?<br>\\n    ¿Puede ser verdad,<br>\\n    que no soy yo quien te busca,<br>\\n    sino que eres tú quien me busca?<br>\\n    Señor, ¿puede ser?»</p>\\n  <p class=\\\"poem\\\">«¿No hay ninguna gran obra que hacer? ¿Solo yo, para ti?<br>\\n    Todo mi esfuerzo es en vano;<br>\\n    Tú has cargado con el trabajo y soportado el dolor.<br>\\n    Elijo hacer esta gran obra:<br>\\n    ¡Aquí estoy, para ti!»</p>\\n  <p class=\\\"poem\\\">«Pongo mi corazón ante tu trono: gobierna allí, solo tú.<br>\\n    Mi Salvador… Padre… mi mejor amigo.<br>\\n    Dulce comunión que no tiene fin,<br>\\n    No he conocido alegría mayor:<br>\\n    ¡Solo tú!»</p>\\n  <p class=\\\"poem\\\">«Amor asombroso, ¿cómo puede ser que me quieras?<br>\\n    Miro tu rostro precioso;<br>\\n    Descanso en tu cálido abrazo.<br>\\n    Esta es mi mayor bendición:<br>\\n    ¡Que me quieres a MÍ!»</p>\\n  <p><em>- Ann Brubaker -</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Comunión conmigo\"}",
+    "content_bytes": 1569,
+    "content_evidence_truncated": false,
+    "content_sha256": "5e9f5c065f09c7ae76a08f0495533c6975bb76cfdfd23a412692ca15e587d15b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 531,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1336,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1333,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1867
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

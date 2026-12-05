@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:01:08+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"45af3d42-e93e-4fa7-ba27-4839bceb092a\\\">\\n  <p class=\\\"poem\\\">Господь просит любви твоей;<br>\\n    Себе её желает.<br>\\n    Ревнитель Бог, Он не терпит,<br>\\n    Чтоб трон другой занял.<br>\\n    Но лишь отдашь Ему любовь —<br>\\n    Он изольёт Свою;<br>\\n    Он просит много, но даёт так щедро,<br>\\n    Как не даст никто другой.</p>\\n  <p class=\\\"poem\\\">Господь желает, чтобы мечты,<br>\\n    Что в сердце бережёшь, —<br>\\n    О том, что скрыто и что ждёт впереди, —<br>\\n    Ты посвятил Ему.<br>\\n    Но лишь отдашь Ему мечты —<br>\\n    Их место займут Его планы;<br>\\n    Он просит много, но даёт так щедро —<br>\\n    Будущее, залитое благодатью!</p>\\n  <p class=\\\"poem\\\">Господь желает, чтобы жизнь<br>\\n    Ты отдал Ему,<br>\\n    И всё, что делает её твоей, —<br>\\n    И то, что снаружи, и то, что внутри.<br>\\n    Но лишь отдашь Ему свою жизнь,<br>\\n    Он изольёт на тебя Свою жизнь.<br>\\n    Он просит много, но даёт так щедро:<br>\\n    Свои богатые, неиссякаемые сокровища —<br>\\n    Самого Себя — навеки!</p>\\n</article>\\n\",\"section\":\"Стихотворение\",\"subtitle\":null,\"title\":\"В ответ\"}",
+    "content_bytes": 1694,
+    "content_evidence_truncated": false,
+    "content_sha256": "7da50fc0019288b5eff52306053b8513f51f35a3fd5063700fc8d79dac740501",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 575,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 135,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1166,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1163,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1741
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

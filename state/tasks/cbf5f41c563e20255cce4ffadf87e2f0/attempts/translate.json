@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:01:40+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"64555f1c-017c-4ac5-a941-3b577cf58ff3\\\">\\n  <figure><img src=\\\"/images/articles/64555f1c-017c-4ac5-a941-3b577cf58ff3-1.jpg\\\" alt=\\\"\\\"></figure>\\n  <figure><img src=\\\"/images/articles/64555f1c-017c-4ac5-a941-3b577cf58ff3-2.jpg\\\" alt=\\\"\\\"></figure>\\n  <p class=\\\"poem\\\">祂创造我，是为了祂自己——然后担当了我的罪。<br>\\n    祂担当我的罪，使我得自由，<br>\\n    赐我圣洁的自由，<br>\\n    使我成为祂亲密的朋友，<br>\\n    洗净一切罪污。</p>\\n  <p class=\\\"poem\\\">祂渴望与我相交——“主啊，竟会如此吗？<br>\\n    这竟然是真的吗，<br>\\n    不是我在追寻祢，<br>\\n    而是祢在追寻我？<br>\\n    主啊，竟会如此吗？”</p>\\n  <p class=\\\"poem\\\">“不必成就什么伟大崇高的事？只要我为祢而活？<br>\\n    我所有的劳苦都徒然；<br>\\n    劳苦是祢担当，痛苦是祢承受。<br>\\n    我选择只做这一件伟大的事：<br>\\n    看哪，我属于祢！”</p>\\n  <p class=\\\"poem\\\">“我把心呈在祢的宝座前——惟愿祢独自在那里掌权。<br>\\n    我的救主……我的父……我最好的朋友。<br>\\n    这甘甜的相交永无止境，<br>\\n    我从未体验过更大的喜乐：<br>\\n    只有祢，独有祢！”</p>\\n  <p class=\\\"poem\\\">“奇妙的爱，怎会如此——祢竟渴望我？<br>\\n    我凝望祢宝贵的面容；<br>\\n    安歇在祢温暖的怀抱中。<br>\\n    我看见，这是我最大的福分：<br>\\n    祢竟渴望我！”</p>\\n  <p><em>- Ann Brubaker -</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"与我相交\"}",
+    "content_bytes": 1662,
+    "content_evidence_truncated": false,
+    "content_sha256": "82d0d5180e84b8b500ca2e97e0a06f7b39aa7997728ddba512f7dddc674073a2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 623,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1343,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1340,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1966
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:01:42+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"01e1bd6f-f251-4835-8729-2a052e4d514d\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/01e1bd6f-f251-4835-8729-2a052e4d514d-1.png\\\" alt=\\\"《像你一样》的乐谱和歌词，作者卡丽莎·希伯特\\\" loading=\\\"lazy\\\">\\n  </figure>\\n\\n  <ol class=\\\"lyrics\\\">\\n    <li>主啊，我愿像你，拥有你一切的纯洁；我愿全然<br>\\n    属你，将我的一切献给你。哦，愿我遵行你的旨意：不求我的，<br>\\n    只求成全你的旨意；我如今献上我的心、我的意志；我一生只愿属于你。</li>\\n    <li>主啊，我愿像你；我恳求拥有你的样式；我愿全心<br>\\n    委身，忠心服侍你。求赐我真挚的爱，使我<br>\\n    为你甘愿做一切；哦，点燃我属灵生命的火焰；哦，愿你成为我唯一的渴望。</li>\\n    <li>主啊，我愿像你，使周围的人都能看见你那<br>\\n    从天而来的圣洁与慈爱。哦，求你使我亲近你，直到众人看见<br>\\n    基督在我里面；我献上生命，每天献上我的一切；亲爱的主啊，我祈求你使用我。</li>\\n  </ol>\\n\\n  <div class=\\\"lyrics\\\">\\n    <p><strong>副歌</strong></p>\\n    <p>像你一样，是我最大的渴望；哦，主啊，我在这里，我就在这里！哦，<br>\\n    求你接纳我，使我像你，蒙福的主；像你一样，是我最大的渴望。</p>\\n\\n    <p><em>最后一遍副歌后</em></p>\\n    <p>像你一样，是我最大的渴望。阿们！</p>\\n  </div>\\n\\n  <p><em>这首歌不受版权保护，可免费发表，归荣耀于上帝。</em></p>\\n\\n  <p>卡丽莎·希伯特与父母及六位兄弟姐妹住在加拿大曼尼托巴省洛农场附近。她帮忙做家务和在家教育，教钢琴，也喜爱音乐和写作。这首歌是在一个星期日早晨创作的：她在教会把弟弟带到楼下，哄他入睡时，开始唱歌给他听。歌词和曲调表达了她内心的渴望——成为像基督一样的人。卡丽莎协助出版一本面向基督里的年轻姐妹的杂志，<em>All Glorious Within</em>。如需了解这本杂志的信息，可致函：All Glorious Within, Box 2, Lowe Farm, MB R0G 1E0。网站：www.allgloriouswithin.org</p>\\n</article>\\n\",\"section\":\"上帝的子民继续歌唱\",\"subtitle\":null,\"title\":\"像你一样\"}",
+    "content_bytes": 2318,
+    "content_evidence_truncated": false,
+    "content_sha256": "e1424b57aa4226bf491fd34598df31b8587324519c27fbf2b55543db1cde16a2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 882,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 114,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1520,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1517,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2402
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

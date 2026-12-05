@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:01:14+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"6dab7baf-2a6c-4bc0-802c-0c738872497f\\\">\\n<figure>\\n  <img src=\\\"/images/articles/6dab7baf-2a6c-4bc0-802c-0c738872497f-1.jpg\\\" alt=\\\"نباتات طافية وانعكاسات على مياه البركة\\\">\\n</figure>\\n<p class=\\\"poem\\\"><strong>ثمة رجال أحياء على الأرض اليوم<br>يمقتهم العالم ويزدريهم؛<br>يعيشون حياتهم في هدوء—<br>ولا تُرفع لهم رايات.<br>ليسوا موهوبين في الذكاء،<br>ولا بارعين في الكتابة أو القول؛<br>لكن وجوههم تعكس نور الرب<br>وتتقد أرواحهم بمحبته.</strong></p>\\n<p class=\\\"poem\\\"><strong>ثمة رجال يسيرون على الأرض اليوم<br>ولا يحملون علامة تميزهم؛<br>يعملون ليكسبوا المال ويسددوا فواتيرهم؛<br>وليست بيوتهم وسياراتهم فاخرة؛<br>ليس وراء أسمائهم ألقاب علمية،<br>ولا ميداليات على جدرانهم،<br>ولا يظهرون في قاعات الشهرة في الدنيا،<br>لكن تُذكر أسماؤهم في قاعات السماء.</strong></p>\\n<p class=\\\"poem\\\"><strong>بعد مليون عام، حين يكون العالم قد زال،<br>ومعه بهرجته وكبرياؤه،<br>ستكون شهرة الإنسان وثروته قد دُفنتا<br>في القبور مع الرجال الذين ماتوا.<br>وستصير الأفكار السامية لأشد الحكماء حكمةً،<br>وميدالياتهم، رمادًا؛<br>لكن الرجال الذين تتطلع عيونهم إلى الأبدية<br>سيحيون إلى الأبد.</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"الذين لم يكن العالم مستحقًا لهم\"}",
+    "content_bytes": 1854,
+    "content_evidence_truncated": false,
+    "content_sha256": "fff91862e76c468ed9ef4aa6794a45ba2cad5d5b371ff5c19e5b37990793220e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 478,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1212,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1209,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1690
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

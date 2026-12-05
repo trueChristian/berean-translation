@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:01:52+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c93eb933-a776-4294-b21d-340cfbb192a8\\\">\\n  <p class=\\\"poem\\\">Hör! De hedniska länderna kallar,<br>\\n    ber och vädjar – hör deras rop?!<br>\\n    ”Skicka någon som kan berätta<br>\\n    hur Frälsaren kom för att dö!”</p>\\n  <p class=\\\"poem\\\">De går under i syndens sorg och ångest;<br>\\n    vem ska berätta om Kristi kärlek?<br>\\n    Vem vill tjäna hela sitt liv<br>\\n    för honom som har visat dem kärlek?</p>\\n  <p class=\\\"poem\\\">Gud har gett sin dyrbare Son<br>\\n    och därmed betalat det höga priset;<br>\\n    men någon måste gå och berätta för dem,<br>\\n    innan de går under – innan de dör!</p>\\n  <p class=\\\"poem\\\">”Herre, se skördefälten,<br>\\n    de gyllene axen som mognat;<br>\\n    sänd fler arbetare att skörda dem,<br>\\n    så att Kristi död för dem inte blir förgäves!”</p>\\n  <p class=\\\"poem\\\">Andra nationer, främmande kulturer,<br>\\n    så de drar i mitt hjärta!<br>\\n    För att visa dem Jesu kärlek<br>\\n    lämnar jag gärna detta land.</p>\\n  <p class=\\\"poem\\\">”Här är jag, Fader, sänd mig,<br>\\n    vart du än väljer;<br>\\n    bara för att föra fler själar till Jesus<br>\\n    vill jag förlora mitt liv i dig!”</p>\\n</article>\\n\",\"section\":\"Dikt\",\"subtitle\":null,\"title\":\"De hedniska ländernas kallelse\"}",
+    "content_bytes": 1330,
+    "content_evidence_truncated": false,
+    "content_sha256": "e3de11ddb1962b1c63ce3b5db6da2691ba5e1bd048aa615c723e1aad404d7e7b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 640,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 184,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1216,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1213,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1856
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

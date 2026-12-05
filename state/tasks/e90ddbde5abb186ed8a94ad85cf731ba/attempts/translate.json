@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:01:53+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"45af3d42-e93e-4fa7-ba27-4839bceb092a\\\">\\n  <p class=\\\"poem\\\">Herren ber om din kjærlighet;<br>\\n    Han vil ha den for seg selv.<br>\\n    En nidkjær Gud kan ikke ha<br>\\n    noen annen på sin trone.<br>\\n    Men når du gir Ham din kjærlighet,<br>\\n    øser Han sin kjærlighet over deg;<br>\\n    Han ber om mye, men gir så mye,<br>\\n    slik ingen andre kunne gjøre.</p>\\n  <p class=\\\"poem\\\">Herren ber om at drømmene<br>\\n    du verner i ditt hjerte –<br>\\n    om dunkle ting og det som skal komme –<br>\\n    må vies til Ham.<br>\\n    Men når du gir Ham dine drømmer,<br>\\n    vil Hans planer ta deres plass;<br>\\n    Han ber om mye, men gir så mye –<br>\\n    en fremtid gjennomvåt av nåde!</p>\\n  <p class=\\\"poem\\\">Herren ber om at ditt liv<br>\\n    blir overgitt til Ham,<br>\\n    sammen med alt som gjør det til ditt –<br>\\n    det ytre og det indre.<br>\\n    Men når du gir Ham ditt liv,<br>\\n    øser Han sitt liv over deg.<br>\\n    Han ber om mye, men gir så mye:<br>\\n    av sitt rike, overstrømmende forråd –<br>\\n    seg selv – for alltid!</p>\\n</article>\\n\",\"section\":\"Dikt\",\"subtitle\":null,\"title\":\"Til gjengjeld\"}",
+    "content_bytes": 1195,
+    "content_evidence_truncated": false,
+    "content_sha256": "4870438e47b5e1a551d792283763b93ca99e537a4079da1f971a6ba500ed4c4c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 557,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 150,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1178,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1175,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1735
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

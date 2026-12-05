@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:01:11+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"45af3d42-e93e-4fa7-ba27-4839bceb092a\\\">\\n  <p class=\\\"poem\\\">주님은 그대의 사랑을 바라십니다;<br>\\n    그 사랑을 오직 당신만의 것으로 원하십니다.<br>\\n    질투하시는 하나님, 주님은<br>\\n    자신의 보좌에 다른 이가 앉는 것을 용납하지 않으십니다.<br>\\n    그러나 그대가 사랑을 주님께 바치면<br>\\n    주님은 그대에게 사랑을 넘치도록 부어 주십니다;<br>\\n    많은 것을 바라시지만 그만큼 더 많이 주십니다,<br>\\n    그 누구도 그렇게 할 수 없듯이.</p>\\n  <p class=\\\"poem\\\">주님은 그대의 마음에 소중히 품은<br>\\n    꿈들을 바라십니다—<br>\\n    어렴풋한 것들과 미래의 일들을—<br>\\n    주님께 따로 바치기를 바라십니다.<br>\\n    그러나 그대가 꿈을 주님께 바치면<br>\\n    주님의 계획이 그 자리를 차지할 것입니다;<br>\\n    많은 것을 바라시지만 그만큼 더 많이 주십니다—<br>\\n    은혜에 흠뻑 젖은 미래를!</p>\\n  <p class=\\\"poem\\\">주님은 그대의 삶을<br>\\n    주님께 온전히 드리기를 바라십니다<br>\\n    그대를 그대답게 하는 모든 것과 함께—<br>\\n    겉에 있는 것과 마음속에 있는 것 모두를.<br>\\n    그러나 그대가 삶을 주님께 바치면,<br>\\n    주님은 그대에게 자신의 생명을 부어 주십니다.<br>\\n    많은 것을 바라시지만 그만큼 더 많이 주십니다:<br>\\n    풍성히 넘쳐흐르는 그분의 보물—<br>\\n    영원토록 그분 자신을!</p>\\n</article>\\n\",\"section\":\"시\",\"subtitle\":null,\"title\":\"그 보답으로\"}",
+    "content_bytes": 1687,
+    "content_evidence_truncated": false,
+    "content_sha256": "9da45473dfec789da28f05b531d04e71108724260b5bf244a84ed9fda30ac8ee",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 660,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 156,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1172,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1169,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1832
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

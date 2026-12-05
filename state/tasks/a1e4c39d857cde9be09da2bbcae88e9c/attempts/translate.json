@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:01:21+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"01e1bd6f-f251-4835-8729-2a052e4d514d\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/01e1bd6f-f251-4835-8729-2a052e4d514d-1.png\\\" alt=\\\"Noter och sångtext till To Be Like Thee av Karissa Hiebert\\\" loading=\\\"lazy\\\">\\n  </figure>\\n\\n  <ol class=\\\"lyrics\\\">\\n    <li>Herre, jag vill vara lik dig, i all din renhet; jag vill helt och hållet<br>\\n    vara din och ge dig allt jag äger. O, må jag göra din vilja: Inte min, utan<br>\\n    din, ske; mitt hjärta, min vilja överlåter jag nu; mitt liv ska endast vara ditt.</li>\\n    <li>Herre, jag vill vara lik dig; din likhet är min bön; jag vill vara<br>\\n    hängiven och tjäna dig troget. Ge mig en kärlek så sann att jag gör<br>\\n    allt för dig; tänd min andliga eld; var du mitt enda begär.</li>\\n    <li>Herre, jag vill vara lik dig, så att alla omkring mig kan se din helighet och<br>\\n    kärlek som kommer från himlen ovan. O, dra mig nära dig tills alla ser<br>\\n    Kristus i mig; jag ger dig mitt liv, allt jag har, varje dag; använd mig, käre Herre, ber jag.</li>\\n  </ol>\\n\\n  <div class=\\\"lyrics\\\">\\n    <p><strong>REFRÄNG</strong></p>\\n    <p>Att vara lik dig är min största längtan; o Mästare, här är jag, ja, här! O,<br>\\n    ta mig och gör mig lik dig, välsignade Herre; att vara lik dig är min största längtan.</p>\\n\\n    <p><em>Efter sista refrängen</em></p>\\n    <p>Att vara lik dig är min största längtan. Amen!</p>\\n  </div>\\n\\n  <p><em>Den här sången är inte upphovsrättsskyddad och får fritt publiceras till Guds ära.</em></p>\\n\\n  <p>Karissa Hiebert bor nära Lowe Farm i Manitoba, Kanada, tillsammans med sina föräldrar och sex av sina syskon. Hon hjälper till med hushållsarbetet och hemundervisningen, undervisar i piano och tycker om musik och skrivande. Just den här sången fick sin inspiration en söndagsmorgon när hon tog med sin lillebror ner i kyrkan för att vagga honom till sömns och började sjunga för honom. Orden och musiken är ett eko av hennes hjärtas längtan: att vara lik Kristus. Karissa hjälper till med att ge ut en tidskrift för unga systrar i Kristus, <em>All Glorious Within</em>. Information om tidskriften kan fås genom att skriva till: All Glorious Within, Box 2, Lowe Farm, MB R0G 1E0. Webbplats: www.allgloriouswithin.org</p>\\n</article>\\n\",\"section\":\"Guds folk fortsätter sjunga\",\"subtitle\":null,\"title\":\"Att vara lik dig\"}",
+    "content_bytes": 2426,
+    "content_evidence_truncated": false,
+    "content_sha256": "ff33ce6b043b5ba9c3b707efa0808eaf0aa4f5032be824a76163a0c54909c0e9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 877,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 112,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1509,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1506,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2386
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

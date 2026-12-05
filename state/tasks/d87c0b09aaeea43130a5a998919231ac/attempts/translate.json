@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:01:47+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c93eb933-a776-4294-b21d-340cfbb192a8\\\">\\n  <p class=\\\"poem\\\">Écoutez ! Les terres païennes appellent,<br>\\n    Demandent, implorent — entendez leur cri ?!<br>\\n    « S’il vous plaît, envoyez quelqu’un nous dire<br>\\n    Comment le Sauveur est venu mourir ! »</p>\\n  <p class=\\\"poem\\\">Périssant dans la douloureuse angoisse du péché ;<br>\\n    Qui leur parlera de l’amour du Christ ?<br>\\n    Qui consacrera sa vie à le servir,<br>\\n    Lui qui leur a témoigné son amour ?</p>\\n  <p class=\\\"poem\\\">Dieu a donné son Fils si précieux,<br>\\n    Et ainsi payé un si grand prix ;<br>\\n    Mais quelqu’un doit aller le leur dire,<br>\\n    Avant qu’ils ne périssent — avant qu’ils ne meurent !</p>\\n  <p class=\\\"poem\\\">« Seigneur, regarde les champs de la moisson,<br>\\n    Les épis dorés mûrs à récolter ;<br>\\n    Envoie davantage d’ouvriers les moissonner,<br>\\n    De peur que la mort du Christ pour eux soit vaine ! »</p>\\n  <p class=\\\"poem\\\">D’autres nations, des cultures étrangères,<br>\\n    Comme elles touchent mon cœur !<br>\\n    Pour leur montrer l’amour de Jésus,<br>\\n    Je quitterai volontiers ce pays.</p>\\n  <p class=\\\"poem\\\">« Me voici, ô Père, envoie-moi,<br>\\n    Où que tu choisisses de m’envoyer ;<br>\\n    Pour simplement conduire plus d’âmes à Jésus,<br>\\n    Je voudrais perdre ma vie en toi ! »</p>\\n</article>\\n\",\"section\":\"Poème\",\"subtitle\":null,\"title\":\"L’appel des terres païennes\"}",
+    "content_bytes": 1505,
+    "content_evidence_truncated": false,
+    "content_sha256": "bede95ad1efb2e552b564a4da60bcdb1eb64eef26b6b7c757048dd8d06345673",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 615,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 146,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1217,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1214,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1832
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-05T00:02:04+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"64555f1c-017c-4ac5-a941-3b577cf58ff3\\\">\\n  <figure><img src=\\\"/images/articles/64555f1c-017c-4ac5-a941-3b577cf58ff3-1.jpg\\\" alt=\\\"\\\"></figure>\\n  <figure><img src=\\\"/images/articles/64555f1c-017c-4ac5-a941-3b577cf58ff3-2.jpg\\\" alt=\\\"\\\"></figure>\\n  <p class=\\\"poem\\\">اس نے مجھے اپنے لیے پیدا کیا—پھر میرا گناہ اپنے اوپر اٹھایا۔<br>\\n    اس نے میرا گناہ اس لیے اٹھایا کہ مجھے آزاد کرے،<br>\\n    مجھے پاک آزادی عطا کرے،<br>\\n    تاکہ میں اس کا دلی دوست بن سکوں،<br>\\n    ہر گناہ سے پاک ہو کر۔</p>\\n  <p class=\\\"poem\\\">وہ مجھ سے رفاقت چاہتا ہے—”خداوند، کیا یہ ہو سکتا ہے؟<br>\\n    کیا یہ سچ ہے،<br>\\n    کہ میں تیرا پیچھا نہیں کر رہا،<br>\\n    بلکہ تو میرا پیچھا کر رہا ہے؟<br>\\n    خداوند، کیا یہ ہو سکتا ہے؟“</p>\\n  <p class=\\\"poem\\\">”کیا کرنے کو کوئی بلند و بالا کام نہیں؟ بس میں—تیرے لیے؟<br>\\n    میری ساری محنت بے کار ہے؛<br>\\n    تو نے مشقت اٹھائی، درد سہا۔<br>\\n    میں یہ ایک عظیم کام کرنے کا انتخاب کرتا ہوں:<br>\\n    میں حاضر ہوں—تیرے لیے!“</p>\\n  <p class=\\\"poem\\\">”میں اپنا دل تیرے تخت کے سامنے رکھتا ہوں—وہاں صرف تو حکومت کر۔<br>\\n    میرے نجات دہندہ…میرے باپ…میرے بہترین دوست۔<br>\\n    ایسی شیریں رفاقت جس کا کوئی اختتام نہیں،<br>\\n    اس سے بڑھ کر خوشی میں نے کبھی نہیں جانی:<br>\\n    بس تو، اکیلا!“</p>\\n  <p class=\\\"poem\\\">”عجب محبت، یہ کیسے ہو سکتا ہے—کہ تو مجھے چاہتا ہے؟<br>\\n    میں تیرے قیمتی چہرے کو دیکھتا ہوں؛<br>\\n    تیرے گرم آغوش میں آرام کرتا ہوں۔<br>\\n    میری سب سے بڑی برکت، یہ میں دیکھتا ہوں:<br>\\n    کہ تو مجھے چاہتا ہے!“</p>\\n  <p><em>- این بروبیکر -</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"مجھ سے رفاقت\"}",
+    "content_bytes": 2343,
+    "content_evidence_truncated": false,
+    "content_sha256": "403fdac8677e7e66a176b0af44b6007ce674526d728f2747b2ec7df4b4e645ff",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 643,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1339,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1336,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1982
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}
