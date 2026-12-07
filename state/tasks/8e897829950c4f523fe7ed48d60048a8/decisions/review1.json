@@ -1,0 +1,56 @@
+{
+  "findings": [
+    {
+      "location": "html, alinea over het vertrek van de discipelen, Matteüs 14:22",
+      "severity": "major",
+      "source_quote": "to go before him unto the other side, while he sent the multitudes away",
+      "suggested_fix": "Vervang “totdat Hij de menigten weggestuurd had” door “terwijl Hij de menigten wegstuurde”.",
+      "translation_quote": "vooruit te varen naar de overzijde, totdat Hij de menigten weggestuurd had"
+    },
+    {
+      "location": "html, citaat van Matteüs 17:20",
+      "severity": "major",
+      "source_quote": "Remove hence to yonder place; and it shall remove",
+      "suggested_fix": "Vervang “Verwijder u hiertoe yonder, en zij zal zich verwijderen” door “Verplaats u van hier naar daar, en hij zal zich verplaatsen”.",
+      "translation_quote": "Verwijder u hiertoe yonder, en zij zal zich verwijderen"
+    },
+    {
+      "location": "html, alinea die begint met “Misschien is het bewijs”",
+      "severity": "major",
+      "source_quote": "and tinier than the tiny grain of mustard seed",
+      "suggested_fix": "Vervang “<em>fijnzinniger</em>” door “<em>nietiger</em>”. Het gaat om de geringe grootte van het geloof, niet om fijnzinnigheid.",
+      "translation_quote": "en <em>fijnzinniger</em> dan het kleine mosterdzaad"
+    },
+    {
+      "location": "html, alinea over geloof en irrationaliteit",
+      "severity": "minor",
+      "source_quote": "Are we suggesting that faith is irrational?",
+      "suggested_fix": "Vervang de vraag door “Suggereren wij daarmee dat geloof irrationeel is?”",
+      "translation_quote": "Zegenen wij daarmee dat geloof irrationeel is?"
+    },
+    {
+      "location": "html, alinea over buitenlandse zending",
+      "severity": "minor",
+      "source_quote": "You do not need to go into foreign missions",
+      "suggested_fix": "Vervang “Je hoeft niet naar vreemde zending te gaan” door “Je hoeft niet in het buitenland zendingswerk te doen”.",
+      "translation_quote": "Je hoeft niet naar vreemde zending te gaan"
+    },
+    {
+      "location": "html, grammaticale fouten in vijf alinea’s",
+      "severity": "minor",
+      "source_quote": "the faint of heart; unreserved discipleship; faithful obedience; the created world; an absolute trust",
+      "suggested_fix": "Vervang respectievelijk door “mensen met een zwak hart”, “onvoorwaardelijk discipelschap”, “trouwe gehoorzaamheid”, “de geschapen wereld” en “een absoluut vertrouwen”.",
+      "translation_quote": "zwakke van hart; onvoorwaardelijke discipelschap; trouw gehoorzaamheid; de geschapene wereld; een absolute vertrouwen"
+    },
+    {
+      "location": "html, Bijbelcitaten, onder meer het openingscitaat en Lucas 9:3",
+      "severity": "minor",
+      "source_quote": "And when Peter was come down out of the ship; Take nothing for your journey",
+      "suggested_fix": "Gebruik hedendaags Nederlands in de citaten, met behoud van hun betekenis en verwijzingen: bijvoorbeeld “En toen Petrus uit het schip was gestapt” en “Neem niets mee op reis”. Pas ook de overige verouderde vormen zoals “Gij”, “zeide” en “des Geestes Gods” consequent aan.",
+      "translation_quote": "En als Petrus uit het schip nederstegen was; Neemt niets mede op de reis"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

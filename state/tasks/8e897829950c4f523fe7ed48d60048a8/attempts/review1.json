@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:45+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, alinea over het vertrek van de discipelen, Matteüs 14:22\",\n      \"severity\": \"major\",\n      \"source_quote\": \"to go before him unto the other side, while he sent the multitudes away\",\n      \"suggested_fix\": \"Vervang “totdat Hij de menigten weggestuurd had” door “terwijl Hij de menigten wegstuurde”.\",\n      \"translation_quote\": \"vooruit te varen naar de overzijde, totdat Hij de menigten weggestuurd had\"\n    },\n    {\n      \"location\": \"html, citaat van Matteüs 17:20\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Remove hence to yonder place; and it shall remove\",\n      \"suggested_fix\": \"Vervang “Verwijder u hiertoe yonder, en zij zal zich verwijderen” door “Verplaats u van hier naar daar, en hij zal zich verplaatsen”.\",\n      \"translation_quote\": \"Verwijder u hiertoe yonder, en zij zal zich verwijderen\"\n    },\n    {\n      \"location\": \"html, alinea die begint met “Misschien is het bewijs”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"and tinier than the tiny grain of mustard seed\",\n      \"suggested_fix\": \"Vervang “<em>fijnzinniger</em>” door “<em>nietiger</em>”. Het gaat om de geringe grootte van het geloof, niet om fijnzinnigheid.\",\n      \"translation_quote\": \"en <em>fijnzinniger</em> dan het kleine mosterdzaad\"\n    },\n    {\n      \"location\": \"html, alinea over geloof en irrationaliteit\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Are we suggesting that faith is irrational?\",\n      \"suggested_fix\": \"Vervang de vraag door “Suggereren wij daarmee dat geloof irrationeel is?”\",\n      \"translation_quote\": \"Zegenen wij daarmee dat geloof irrationeel is?\"\n    },\n    {\n      \"location\": \"html, alinea over buitenlandse zending\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"You do not need to go into foreign missions\",\n      \"suggested_fix\": \"Vervang “Je hoeft niet naar vreemde zending te gaan” door “Je hoeft niet in het buitenland zendingswerk te doen”.\",\n      \"translation_quote\": \"Je hoeft niet naar vreemde zending te gaan\"\n    },\n    {\n      \"location\": \"html, grammaticale fouten in vijf alinea’s\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"the faint of heart; unreserved discipleship; faithful obedience; the created world; an absolute trust\",\n      \"suggested_fix\": \"Vervang respectievelijk door “mensen met een zwak hart”, “onvoorwaardelijk discipelschap”, “trouwe gehoorzaamheid”, “de geschapen wereld” en “een absoluut vertrouwen”.\",\n      \"translation_quote\": \"zwakke van hart; onvoorwaardelijke discipelschap; trouw gehoorzaamheid; de geschapene wereld; een absolute vertrouwen\"\n    },\n    {\n      \"location\": \"html, Bijbelcitaten, onder meer het openingscitaat en Lucas 9:3\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"And when Peter was come down out of the ship; Take nothing for your journey\",\n      \"suggested_fix\": \"Gebruik hedendaags Nederlands in de citaten, met behoud van hun betekenis en verwijzingen: bijvoorbeeld “En toen Petrus uit het schip was gestapt” en “Neem niets mee op reis”. Pas ook de overige verouderde vormen zoals “Gij”, “zeide” en “des Geestes Gods” consequent aan.\",\n      \"translation_quote\": \"En als Petrus uit het schip nederstegen was; Neemt niets mede op de reis\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 90\n}",
+    "content_bytes": 3376,
+    "content_evidence_truncated": false,
+    "content_sha256": "1f5f6b042ca587b4e1bd4769d173f43fb855bf3f11e1a0229bfedfd73f0ba549",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 967,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 86,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7743,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7740,
+        "cached_tokens": 0
+      },
+      "total_tokens": 8710
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

@@ -5,11 +5,82 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "5c5074671a7241a6afca5fe736caccc4",
   "campaign": "auto-05c7931da2b0613869b74be35380f91220196faee2314b9f9382f6ae4daa05ec",
   "created_at": "2026-12-07T09:11:15+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 967,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 86,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7743,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7740,
+          "cached_tokens": 0
+        },
+        "total_tokens": 8710
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, alinea over het vertrek van de discipelen, Matteüs 14:22",
+      "severity": "major",
+      "source_quote": "to go before him unto the other side, while he sent the multitudes away",
+      "suggested_fix": "Vervang “totdat Hij de menigten weggestuurd had” door “terwijl Hij de menigten wegstuurde”.",
+      "translation_quote": "vooruit te varen naar de overzijde, totdat Hij de menigten weggestuurd had"
+    },
+    {
+      "location": "html, citaat van Matteüs 17:20",
+      "severity": "major",
+      "source_quote": "Remove hence to yonder place; and it shall remove",
+      "suggested_fix": "Vervang “Verwijder u hiertoe yonder, en zij zal zich verwijderen” door “Verplaats u van hier naar daar, en hij zal zich verplaatsen”.",
+      "translation_quote": "Verwijder u hiertoe yonder, en zij zal zich verwijderen"
+    },
+    {
+      "location": "html, alinea die begint met “Misschien is het bewijs”",
+      "severity": "major",
+      "source_quote": "and tinier than the tiny grain of mustard seed",
+      "suggested_fix": "Vervang “<em>fijnzinniger</em>” door “<em>nietiger</em>”. Het gaat om de geringe grootte van het geloof, niet om fijnzinnigheid.",
+      "translation_quote": "en <em>fijnzinniger</em> dan het kleine mosterdzaad"
+    },
+    {
+      "location": "html, alinea over geloof en irrationaliteit",
+      "severity": "minor",
+      "source_quote": "Are we suggesting that faith is irrational?",
+      "suggested_fix": "Vervang de vraag door “Suggereren wij daarmee dat geloof irrationeel is?”",
+      "translation_quote": "Zegenen wij daarmee dat geloof irrationeel is?"
+    },
+    {
+      "location": "html, alinea over buitenlandse zending",
+      "severity": "minor",
+      "source_quote": "You do not need to go into foreign missions",
+      "suggested_fix": "Vervang “Je hoeft niet naar vreemde zending te gaan” door “Je hoeft niet in het buitenland zendingswerk te doen”.",
+      "translation_quote": "Je hoeft niet naar vreemde zending te gaan"
+    },
+    {
+      "location": "html, grammaticale fouten in vijf alinea’s",
+      "severity": "minor",
+      "source_quote": "the faint of heart; unreserved discipleship; faithful obedience; the created world; an absolute trust",
+      "suggested_fix": "Vervang respectievelijk door “mensen met een zwak hart”, “onvoorwaardelijk discipelschap”, “trouwe gehoorzaamheid”, “de geschapen wereld” en “een absoluut vertrouwen”.",
+      "translation_quote": "zwakke van hart; onvoorwaardelijke discipelschap; trouw gehoorzaamheid; de geschapene wereld; een absolute vertrouwen"
+    },
+    {
+      "location": "html, Bijbelcitaten, onder meer het openingscitaat en Lucas 9:3",
+      "severity": "minor",
+      "source_quote": "And when Peter was come down out of the ship; Take nothing for your journey",
+      "suggested_fix": "Gebruik hedendaags Nederlands in de citaten, met behoud van hun betekenis en verwijzingen: bijvoorbeeld “En toen Petrus uit het schip was gestapt” en “Neem niets mee op reis”. Pas ook de overige verouderde vormen zoals “Gij”, “zeide” en “des Geestes Gods” consequent aan.",
+      "translation_quote": "En als Petrus uit het schip nederstegen was; Neemt niets mede op de reis"
+    }
+  ],
   "id": "8e897829950c4f523fe7ed48d60048a8",
   "issue_id": "1a7070c9-fd4f-546b-a220-f267ddb8cf5f",
   "language": "nld",
@@ -98,11 +169,13 @@
     }
   },
   "protected": false,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/47641161e24a4c36535a9aad69db399a5b74987fc191a5346da200439748cac7.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +188,7 @@
     "total_reserved_usd": 0.750463,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "73de90ede959b89d4fd696b2e9474c165d018804ec574570e47ca5f30322f740",
   "translation_model_actual": "gpt-5-mini-2025-08-07"
