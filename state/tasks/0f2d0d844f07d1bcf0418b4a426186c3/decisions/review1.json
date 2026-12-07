@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Primer pasaje bíblico citado, párrafo que empieza «Se agitó, muy perturbada…»",
+      "severity": "major",
+      "source_quote": "«Go, get thee to them of the captivity, unto the children of thy people, and speak to them.»",
+      "suggested_fix": "Sustituir «Ve y entra a los cautivos, a los hijos de tu pueblo, y háblales» por «Ve a los cautivos, a los hijos de tu pueblo, y háblales».",
+      "translation_quote": "«Ve y entra a los cautivos, a los hijos de tu pueblo, y háblales»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

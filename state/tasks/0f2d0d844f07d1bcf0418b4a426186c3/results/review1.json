@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b3557c8d-1187-4a0b-9bd3-af2ecbe0fba1",
+    "response_id": "chatcmpl-EsWxLP0zPZwc6BQeqkHY72opPRncV",
+    "usage": {
+      "completion_tokens": 1071,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 902,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9509,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9506,
+        "cached_tokens": 0
+      },
+      "total_tokens": 10580
+    }
+  },
+  "received_at": "2026-12-07T17:44:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Primer pasaje bíblico citado, párrafo que empieza «Se agitó, muy perturbada…»",
+        "severity": "major",
+        "source_quote": "«Go, get thee to them of the captivity, unto the children of thy people, and speak to them.»",
+        "suggested_fix": "Sustituir «Ve y entra a los cautivos, a los hijos de tu pueblo, y háblales» por «Ve a los cautivos, a los hijos de tu pueblo, y háblales».",
+        "translation_quote": "«Ve y entra a los cautivos, a los hijos de tu pueblo, y háblales»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}
