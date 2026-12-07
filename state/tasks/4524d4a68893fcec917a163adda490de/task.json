@@ -1,0 +1,156 @@
+{
+  "article_id": "5f89758a-572b-48a1-833e-729fd10a5378",
+  "automatic_previous_task": "132836b35d5ae4e22a3ebdf6a040b3c8",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-b89fcc3e60e5582982017adfb729425cdfc7f4acc11252748f80cbd3e0572d5b",
+  "created_at": "2026-12-07T18:41:35+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "Aya ya 8",
+      "severity": "major",
+      "source_quote": "“I’ll be there at six o’clock” ... “I’ll plan to be there at 6 o’clock Lord willing”",
+      "suggested_fix": "Tumia “saa sita” katika mifano yote miwili ili kuhifadhi saa iliyochapishwa bila kuibadilisha kuwa saa 6 kwa mfumo mwingine wa saa.",
+      "translation_quote": "“Nitakuwa hapo saa 6” ... “Nitapanga kuwa hapo saa 6, Mungu akipenda”"
+    },
+    {
+      "location": "Aya ya 12",
+      "severity": "major",
+      "source_quote": "“I can easily ‘shoot from the hip’ and assume we can get everything done in record time”",
+      "suggested_fix": "Badili “kufanya maamuzi bila kufikiri sana” kuwa “kutenda bila kupanga mapema” au msemo mwingine wa Kiswahili unaowasilisha kutenda/kukadiria bila maandalizi.",
+      "translation_quote": "“Ninaweza kwa urahisi kufanya maamuzi bila kufikiri sana na kudhani tunaweza kumaliza kila kitu kwa muda mfupi sana”"
+    },
+    {
+      "location": "Aya ya 12",
+      "severity": "major",
+      "source_quote": "“I would work late hours and even quite a few all-nighters.”",
+      "suggested_fix": "Badili “hadi usiku wa manane” kuwa “hadi usiku wa kuchelewa” ili kuonyesha saa za kazi za usiku, na hifadhi pia kwamba alifanya kazi usiku kucha mara kadhaa.",
+      "translation_quote": "“nilifanya kazi hadi usiku wa manane na hata mara kadhaa usiku kucha.”"
+    },
+    {
+      "location": "Aya ya 13",
+      "severity": "major",
+      "source_quote": "“Bali maneno yenu yawe, Yea, yea; Nay nay: for whatsoever is more than these cometh of evil.”",
+      "suggested_fix": "Tafsiri “Yea, yea; Nay, nay” kama “Ndiyo, ndiyo; Hapana, hapana” (au jozi nyingine ya ndiyo/hapana), badala ya “Siyo,” ambayo humaanisha siyo/si hivyo.",
+      "translation_quote": "“Bali maneno yenu yawe Ndiyo, ndiyo; Siyo, siyo; na lolote lililo zaidi ya hayo hutoka kwa yule mwovu.”"
+    },
+    {
+      "location": "Aya ya 14",
+      "severity": "major",
+      "source_quote": "“And Samuel grew, and the Lord was with him, and did let none of his words fall to the ground”",
+      "suggested_fix": "Rekebisha “wala hakuliacha neno lake lolote lianguke chini” ili ieleze kwamba Bwana hakuruhusu neno la Samweli lipotee/kushindwa kutimia; kwa sasa Kiswahili kinasema Samweli hakuliacha neno lake lianguke.",
+      "translation_quote": "“Samweli akakua, naye Bwana alikuwa pamoja naye, wala hakuliacha neno lake lolote lianguke chini.”"
+    }
+  ],
+  "id": "4524d4a68893fcec917a163adda490de",
+  "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
+  "language": "swa",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/18ab1c24a7987070593607fe1fdb9aa2ddd98004072ad5bfbd0f31edf85c0396.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.202507,
+      "review2": 0.365509
+    },
+    "total_reserved_usd": 0.568016,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "8afa04ef4a021b10257da4f6f46a7f3f78d9505f116be277a77d85d115248447",
+  "translation_model_actual": "gpt-6-luna"
+}

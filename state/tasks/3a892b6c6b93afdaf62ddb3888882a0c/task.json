@@ -1,0 +1,177 @@
+{
+  "article_id": "15567d7e-1146-48d9-9b34-a0f770ca06fc",
+  "automatic_previous_task": "0786dca6a8b4e91f177d969459e9db8e",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": "b95697170b9957f95bedbcd91dd58557e78c6c84078a039beb0392313b79ad50",
+  "base_metadata_sha256": "0636b2d38153c3faef4bfe5d3a3b5a18406d1d8558bb4a64721650c008ebd328",
+  "campaign": "auto-b89fcc3e60e5582982017adfb729425cdfc7f4acc11252748f80cbd3e0572d5b",
+  "created_at": "2026-12-07T18:41:37+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "第1段，浪子故事",
+      "severity": "major",
+      "source_quote": "It was a the younger prodigal brother that asked for an early draw on his inheritance then went and wasted it on riotous living.",
+      "suggested_fix": "曾有一个年幼的浪子弟弟，要求提前分得自己的产业，随后便去过放荡的生活，把产业挥霍一空。",
+      "translation_quote": "曾有一个年幼的浪子弟弟，要求提前分得自己的产业，随后便去放荡度日，把产业挥霍一空。"
+    },
+    {
+      "location": "第1段，底拿的后果",
+      "severity": "major",
+      "source_quote": "There, she was exposed to the heathen young men of the land and occasioned a bloody massacre, leaving Jacob as a stench in the land.",
+      "suggested_fix": "在那里，她接触了当地的异教青年，后来引发了一场血腥屠杀，使雅各在当地成为众人厌恶的对象。",
+      "translation_quote": "在那里，她接触了当地的异教青年，酿成了一场血腥屠杀，使雅各在那地成为臭名。"
+    },
+    {
+      "location": "第3段，约瑟的经文引用",
+      "severity": "major",
+      "source_quote": "Joseph, of sterling character, was sent by God into Egypt at the age of 17 to preserve life (–see Genesis 45:5).",
+      "suggested_fix": "……约瑟在十七岁时被卖到埃及，后来神差遣他先来，为要保全性命（——见创世记 45:5）。",
+      "translation_quote": "品格高尚的约瑟，在十七岁时受神差遣到埃及，为要保全性命（——见创世记 45:5）。"
+    },
+    {
+      "location": "第3段，大卫与歌利亚",
+      "severity": "major",
+      "source_quote": "…Am I a dog, that thou comest to me with staves… –1 Samuel 17:43.",
+      "suggested_fix": "……你拿着杖到我这里来，我岂是狗呢？……——撒母耳记上 17:43。",
+      "translation_quote": "……你拿着杖到我这里来，我岂是狗呢？……——撒母耳记上 17:43。"
+    },
+    {
+      "location": "第8段，所谓“DO”",
+      "severity": "major",
+      "source_quote": "Christ has not called us to foster a fondness for the past nor a wistful longing for the “DO” of our youth.",
+      "suggested_fix": "但基督并没有呼召我们沉溺于过去，也没有呼召我们怅然怀念青春时那种“行动力”。",
+      "translation_quote": "但基督并没有呼召我们沉溺于过去，也没有呼召我们怅然怀念青春时“干劲十足”的日子。"
+    },
+    {
+      "location": "第14段，毕士大池边的人",
+      "severity": "major",
+      "source_quote": "The impotent man of 38 years at Bethesda could only utter a hopeless complaint when Christ asked him, …Wilt thou be made whole? –John 5:6.",
+      "suggested_fix": "毕士大池边那个病了三十八年、不能行动的人，在基督问他“你要痊愈吗？”（——约翰福音 5:6）时，只能说出绝望的怨言。",
+      "translation_quote": "毕士大池边那个病了三十八年、不能行动的人，在基督问他你要痊愈吗？——约翰福音 5:6。时，只能说出绝望的怨言。"
+    },
+    {
+      "location": "第15段，约翰福音 21:18 引文",
+      "severity": "major",
+      "source_quote": "When thou wast young, thou girdedst thyself, and walkedst whither thou wouldest: but when thou shalt be old, thou shalt stretch forth thy hands, and another shall gird thee, and carry thee whither thou wouldest not.",
+      "suggested_fix": "我实实在在地告诉你，你年轻的时候，自己束上带子，随意往来；但年老的时候，你要伸出手来，别人要把你束上，带你到不愿意去的地方。",
+      "translation_quote": "我实实在在地告诉你，你年少的时候，自己束上带子，随意往来；但年老的时候，你要伸出手来，别人要把你束上，带你到不愿意去的地方。"
+    },
+    {
+      "location": "第17段，耶利米哀歌 3:27-29 引文",
+      "severity": "major",
+      "source_quote": "It is good for a man that he bear the yoke in his youth … He putteth his mouth in the dust; if so be there may be hope.",
+      "suggested_fix": "人在幼年负轭，这原是好的……他当口贴尘埃，或者有指望。",
+      "translation_quote": "人在幼年负轭，这原是好的……他当口贴尘埃，或者有指望。"
+    }
+  ],
+  "id": "3a892b6c6b93afdaf62ddb3888882a0c",
+  "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
+  "language": "cmn",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/e2f716495ed390607e60b17eeb3f15deb1edcd514d5f3d33b5c36f4eb283352a.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.217423,
+      "review2": 0.372809
+    },
+    "total_reserved_usd": 0.590232,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "a610be10aab1b53dce136eb21fab0dfa8b33bab993b8f8ef7f85268290048522",
+  "translation_model_actual": "gpt-6-luna"
+}

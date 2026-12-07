@@ -1,0 +1,156 @@
+{
+  "article_id": "44a8fdc0-8f22-43d0-b406-fb9b47df1dc6",
+  "automatic_previous_task": "1d4d4f4513916c42ef6ed16eb66ca659",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-b89fcc3e60e5582982017adfb729425cdfc7f4acc11252748f80cbd3e0572d5b",
+  "created_at": "2026-12-07T18:41:36+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "Paragraph 3 of the numbered objections",
+      "severity": "major",
+      "source_quote": "“The mother was also contacted for a book on the subject”",
+      "suggested_fix": "“Mama huyo pia aliwasiliana naye kwa ajili ya kitabu kuhusu mada hii” → “Mama huyo pia aliwasiliana naye kwa ajili ya kitabu kuhusu mada hii” is not correct for the source; use “Mama huyo pia alifuatwa/aliwasiliana naye kwa ajili ya kitabu kuhusu mada hii” only if the intended meaning is that she initiated contact. To preserve the source’s passive attribution, write: “Pia, mwandishi wa kitabu kuhusu mada hii aliwasiliana na mama huyo.”",
+      "translation_quote": "“Mama huyo pia aliwasiliana naye kwa ajili ya kitabu kuhusu mada hii”"
+    },
+    {
+      "location": "Paragraph 3 of the numbered objections",
+      "severity": "major",
+      "source_quote": "“the baby that resulted in WI-38”",
+      "suggested_fix": "Replace “Katika kisa cha mtoto aliyezaa WI-38” with “Katika kisa cha mtoto ambaye tishu zake zilitumiwa kutengeneza WI-38”.",
+      "translation_quote": "“Katika kisa cha mtoto aliyezaa WI-38”"
+    },
+    {
+      "location": "Paragraph describing the MMR vaccine",
+      "severity": "minor",
+      "source_quote": "“the ‘R’ is for Rubella, with the MM meaning that it also contains the Mumps and Measles vaccines as well”",
+      "suggested_fix": "Replace “chanjo za Mumps na Measles” with “chanjo za mabusha na surua”.",
+      "translation_quote": "“MM ikimaanisha kwamba pia ina chanjo za Mumps na Measles”"
+    },
+    {
+      "location": "Paragraph describing the first article’s research conclusion",
+      "severity": "minor",
+      "source_quote": "“the need to stay above reproach when doing such research”",
+      "suggested_fix": "Replace “umuhimu wa kuepuka lawama” with “umuhimu wa kuhakikisha utafiti huo hauna dosari zinazoweza kulaumiwa”.",
+      "translation_quote": "“umuhimu wa kuepuka lawama tunapofanya utafiti wa aina hiyo”"
+    },
+    {
+      "location": "Paragraph 4 of the numbered objections",
+      "severity": "minor",
+      "source_quote": "“children miscarried as a result of trauma (versus infection)”",
+      "suggested_fix": "Replace “baada ya mimba kuharibika kutokana na ajali” with “baada ya mimba kuharibika kutokana na jeraha au tukio la kutisha, badala ya maambukizi”.",
+      "translation_quote": "“baada ya mimba kuharibika kutokana na ajali (badala ya maambukizi)”"
+    }
+  ],
+  "id": "cf6f22883937c189e02b44f4446105ba",
+  "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
+  "language": "swa",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/f4a8b4c3789119803702811cd966d4afba083064970bcd7ad58fa8a8ed29d601.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.243728,
+      "review2": 0.75075
+    },
+    "total_reserved_usd": 0.994478,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "8270e0450d3bd3ae15e5053cbecc0915d8548ab5471c9b860c702d325c1193f4",
+  "translation_model_actual": "gpt-6-luna"
+}
