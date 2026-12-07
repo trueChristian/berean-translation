@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, paragraph beginning “Hierdie onderskeid is meer as grammatikaal”",
+      "severity": "minor",
+      "source_quote": "A renewed heart must neither lose its renewal nor let go its Renewer.",
+      "suggested_fix": "Replace “’n Vernuwe hart” with “’n Vernuwde hart”.",
+      "translation_quote": "’n Vernuwe hart moet nie sy vernuwing verloor of sy Vernuwer laat vaar nie."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

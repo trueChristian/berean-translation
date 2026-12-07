@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "30fa8cd209c24629a3f2016b70cb5908",
   "campaign": "auto-0f0a130aa3cca599150d834b20ca86089b620c0e27e57abbdf88d69bc75b2a59",
   "created_at": "2026-12-07T15:07:09+00:00",
   "events": [
@@ -28,32 +27,31 @@
         },
         "total_tokens": 18225
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 72,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 40,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12014,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10911,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12086
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Alinea onder ‘Een beslissende toewijding’",
-      "severity": "major",
-      "source_quote": "“I promise to keep from my child strong drink, tobacco, finery, wealth, hurtful reading, dangerous acquaintances, and everything that would hinder the child from being a soldier.”",
-      "suggested_fix": "Wijzig „rijkdom” in „opsmuk” en „opsmuk” in „luxe”/„weelde” (bijvoorbeeld: „sterke drank, tabak, luxe, weelde, schadelijke lectuur…”), zodat de twee afzonderlijke bronbegrippen finery en wealth beide behouden blijven.",
-      "translation_quote": "„sterke drank, tabak, opsmuk, rijkdom, schadelijke lectuur, gevaarlijke omgang…”"
-    },
-    {
-      "location": "Liedtekst, strofe 1",
-      "severity": "major",
-      "source_quote": "“Selfish ends shall claim no right / From the battle’s post to take us”",
-      "suggested_fix": "Vertaal dat zelfzuchtige belangen ons niet van onze strijdpost mogen weghalen, bijvoorbeeld: „Geen zelfzuchtig doel krijgt het recht / ons van onze strijdpost weg te halen.”",
-      "translation_quote": "„Zelfzuchtige doelen zullen ons / Niet van de strijdpost weghalen”"
-    },
-    {
-      "location": "Liedtekst, strofe 2",
-      "severity": "major",
-      "source_quote": "“Broken hearts and blighted hopes / Slaves of sin and degradation / Wait for thee in love to bring / Holy peace and liberation”",
-      "suggested_fix": "Behoud dat de gebroken harten, vervlogen hoop en slaven van zonde en vernedering wachten op de aangesprokene om hun in liefde heilige vrede en bevrijding te brengen; bijvoorbeeld: „Gebroken harten en vervlogen hoop, / slaven van zonde en vernedering, / wachten op jou, opdat je hun in liefde / heilige vrede en bevrijding brengt.”",
-      "translation_quote": "„Gebroken harten en vervlogen hoop / Slaven van zonde en verval / Wachten op jou om in liefde te brengen / Heilige vrede en bevrijding”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T15:38:42+00:00",
   "id": "71f928e272e57840c565845ec621daf8",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "nld",
@@ -142,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/15227c1cea8c113d2f690fc05b1289b3b292459145a0254666449c2aefdcc260.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +158,7 @@
     "total_reserved_usd": 0.98186,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "eabf128174edb1cde594f0ab3b692d2a2976f5aa9855625a9eb9c377bd11d866",
   "translation_model_actual": "gpt-6.1-sol"

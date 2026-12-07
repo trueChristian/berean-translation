@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "30fa8cd209c24629a3f2016b70cb5908",
   "campaign": "auto-0f0a130aa3cca599150d834b20ca86089b620c0e27e57abbdf88d69bc75b2a59",
   "created_at": "2026-12-07T15:07:09+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 8878
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 67,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 35,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6148,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5045,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6215
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph under the second “AVIVAMENTO É . . .” heading",
-      "severity": "major",
-      "source_quote": "“Re” in front of a word always means “to do again, as in restore, and renew.”",
-      "suggested_fix": "Make clear that this explanation concerns the English word “revival,” not the Portuguese “avivamento”; for example: “Na palavra inglesa revival, o prefixo ‘re’ significa ‘fazer de novo’, como em restore e renew.”",
-      "translation_quote": "“Re”, diante de uma palavra, sempre significa “fazer de novo, como em restaurar e renovar”."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T15:38:42+00:00",
   "id": "b85a4ebd6547a27bdea4d494852cb17a",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "por",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/af8ec00772ce937fa7120668055b939c0eeec910a4b609781f270d542179e05e.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.568082,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "5568f90fc205cceed8156e8b1acb073de79051175767d33179d5e1fb5412438a",
   "translation_model_actual": "gpt-6.1-sol"

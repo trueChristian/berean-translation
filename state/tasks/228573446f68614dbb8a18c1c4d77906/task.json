@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": "f04246e7413d20fceda0ba3494ec6c9dec7875ea7bac03e6a5b4a3987c4391f6",
   "base_metadata_sha256": "ed8496087bec0cf73112e0980c3bc8957f26c37d2f4999d4648612d2222fedd1",
-  "batch": "30fa8cd209c24629a3f2016b70cb5908",
   "campaign": "auto-0f0a130aa3cca599150d834b20ca86089b620c0e27e57abbdf88d69bc75b2a59",
   "created_at": "2026-12-07T15:07:11+00:00",
   "events": [
@@ -28,32 +27,31 @@
         },
         "total_tokens": 8812
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 68,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 36,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5847,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4744,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5915
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Article paragraph beginning «Но будьте осторожны…»",
-      "severity": "major",
-      "source_quote": "we cannot confuse our resignation to the smallness in our lives, with lethargy.",
-      "suggested_fix": "Replace «нельзя путать смирение с малым в нашей жизни с вялостью» with «нельзя путать примирение с малым в нашей жизни с вялостью»; the source warns against settling into smallness, not against humility.",
-      "translation_quote": "нельзя путать смирение с малым в нашей жизни с вялостью"
-    },
-    {
-      "location": "Article paragraph beginning «Соседка стучит в дверь»",
-      "severity": "major",
-      "source_quote": "I wipe the baby’s nose for the umpteenth time as she sits on top of the table disrupting her brother’s books and papers.",
-      "suggested_fix": "Use feminine forms for the baby: «Я в который раз вытираю нос малышке, которая сидит на столе, мешая брату…»",
-      "translation_quote": "Я в который раз вытираю нос малышу, который сидит на столе, мешая брату заниматься с книгами и бумагами."
-    },
-    {
-      "location": "Article paragraph beginning «Из этих примеров мы видим»",
-      "severity": "minor",
-      "source_quote": "God is not looking for the biggest, the strongest, or the best.",
-      "suggested_fix": "Replace «самых многочисленных» with «самых великих» or another contextually appropriate rendering of «the biggest».",
-      "translation_quote": "Бог ищет не самых многочисленных, сильных или лучших."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T15:38:42+00:00",
   "id": "228573446f68614dbb8a18c1c4d77906",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "rus",
@@ -142,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/e8d61e05d1738da1a8823e462dfcc4038bd5eee78a74f9e2e916118375debb25.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +158,7 @@
     "total_reserved_usd": 0.574336,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "9e4a61258447fcce60a821807a75b9fcdb015d33342d7861c1998270183f914c",
   "translation_model_actual": "gpt-6.1-sol"

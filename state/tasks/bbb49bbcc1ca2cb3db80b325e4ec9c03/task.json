@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "30fa8cd209c24629a3f2016b70cb5908",
   "campaign": "auto-0f0a130aa3cca599150d834b20ca86089b620c0e27e57abbdf88d69bc75b2a59",
   "created_at": "2026-12-07T15:07:10+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 6115
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 63,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 31,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4190,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3087,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4253
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML paragraph beginning “We have been receiving an increasing number of requests…”",
-      "severity": "major",
-      "source_quote": "requests for literature, discipleship, and help in understanding",
-      "suggested_fix": "ہمیں اشاعتی مواد، شاگرد سازی، اور ... کے بارے میں مدد کی درخواستوں کی تعداد بڑھتی ہوئی موصول ہو رہی ہے۔",
-      "translation_quote": "ہمیں ادب، شاگرد سازی، اور شاگرد سازی کے نمونے کو کامیابی سے بروئے کار لانے کے طریقے سمجھنے میں مدد کے لیے درخواستوں کی تعداد بڑھتی ہوئی موصول ہو رہی ہے۔"
-    },
-    {
-      "location": "HTML list under “Available Resources”",
-      "severity": "minor",
-      "source_quote": "Booklets",
-      "suggested_fix": "کتابچے",
-      "translation_quote": "کتچے"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T15:38:42+00:00",
   "id": "bbb49bbcc1ca2cb3db80b325e4ec9c03",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "urd",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/ee6417a21ea475fd14a68fe3d89b66117ca33ad0b428610936cbc656504e558e.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 0.556658,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "d1c41e4976eb97182ba68b292bbe6d76729d6655510a09c0c08aaf13885bfde3",
   "translation_model_actual": "gpt-6.1-sol"

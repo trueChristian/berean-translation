@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "30fa8cd209c24629a3f2016b70cb5908",
   "campaign": "auto-0f0a130aa3cca599150d834b20ca86089b620c0e27e57abbdf88d69bc75b2a59",
   "created_at": "2026-12-07T15:07:09+00:00",
   "events": [
@@ -28,32 +27,39 @@
         },
         "total_tokens": 10469
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 277,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 115,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6835,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5732,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7112
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "जागृति की प्रार्थना का 1953 का उदाहरण",
-      "severity": "major",
-      "source_quote": "“a half night of prayer was called. Duncan Campbell called on a local blacksmith to pray about midnight.”",
-      "suggested_fix": "“आधी रात की प्रार्थना सभा रखी गई। डंकन कैंपबेल ने आधी रात के आसपास एक स्थानीय लोहार से प्रार्थना करने को कहा।”",
-      "translation_quote": "“आधी रात तक चलने वाली प्रार्थना सभा रखी गई। डंकन कैंपबेल ने आधी रात के आसपास एक स्थानीय लोहार से प्रार्थना करने को कहा।”"
-    },
-    {
-      "location": "“REVIVAL IS . . .” के बाद का अनुच्छेद—परमेश्वर और उद्धार",
-      "severity": "major",
-      "source_quote": "“David said in the Psalms, ‘God is become my salvation.’”",
-      "suggested_fix": "“दाऊद ने भजनों में कहा, ‘परमेश्वर मेरा उद्धार बना है।’”",
-      "translation_quote": "“दाऊद ने भजनों में कहा, ‘परमेश्वर मेरा उद्धार हो गया है।’”"
-    },
-    {
-      "location": "अंतिम अनुच्छेद—प्रार्थना में लगे रहने का परिणाम",
-      "severity": "major",
-      "source_quote": "“they will prevail with God, and revival will come.”",
-      "suggested_fix": "“वे परमेश्वर से विनती करके उसे राज़ी करेंगे, और जागृति आएगी।”",
-      "translation_quote": "“वे परमेश्वर से विजय पाएँगे और जागृति आएगी।”"
+      "location": "html: 1953 की स्कॉटलैंड के द्वीपों की जागृति वाला अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "a half night of prayer was called",
+      "suggested_fix": "“आधी रात की अवधि तक चलने वाली प्रार्थना सभा रखी गई” को “आधी रात भर चलने वाली प्रार्थना सभा रखी गई” के बजाय अधिक स्पष्ट रूप से “रात के आधे हिस्से तक चलने वाली प्रार्थना सभा रखी गई” करें।",
+      "translation_quote": "आधी रात की अवधि तक चलने वाली प्रार्थना सभा रखी गई।"
     }
   ],
+  "finished_at": "2026-12-07T15:38:43+00:00",
   "id": "ddff665fcd1db33089b2afdd653eab39",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "hin",
@@ -142,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/af8ec00772ce937fa7120668055b939c0eeec910a4b609781f270d542179e05e.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +166,7 @@
     "total_reserved_usd": 0.585929,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "5568f90fc205cceed8156e8b1acb073de79051175767d33179d5e1fb5412438a",
   "translation_model_actual": "gpt-6.1-sol"

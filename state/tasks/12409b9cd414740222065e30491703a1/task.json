@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "30fa8cd209c24629a3f2016b70cb5908",
   "campaign": "auto-0f0a130aa3cca599150d834b20ca86089b620c0e27e57abbdf88d69bc75b2a59",
   "created_at": "2026-12-07T15:07:10+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 8821
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 69,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 37,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6020,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4917,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6089
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Article body, paragraph quoting Psalm 19:14",
-      "severity": "major",
-      "source_quote": "“O Lord, my strength, and my redeemer.”",
-      "suggested_fix": "“हे यहोवा, मेरा बल और मेरे छुड़ानेवाले,”",
-      "translation_quote": "“हे यहोवा, मेरी चट्टान और मेरे छुड़ानेवाले,”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T15:38:42+00:00",
   "id": "12409b9cd414740222065e30491703a1",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "hin",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/18ab1c24a7987070593607fe1fdb9aa2ddd98004072ad5bfbd0f31edf85c0396.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.581128,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "8afa04ef4a021b10257da4f6f46a7f3f78d9505f116be277a77d85d115248447",
   "translation_model_actual": "gpt-6.1-sol"

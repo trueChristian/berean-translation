@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "30fa8cd209c24629a3f2016b70cb5908",
   "campaign": "auto-0f0a130aa3cca599150d834b20ca86089b620c0e27e57abbdf88d69bc75b2a59",
   "created_at": "2026-12-07T15:07:09+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 6409
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 103,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 71,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4412,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3309,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4515
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraphs beginning “Apakah Allah menyebut…” and “Apa yang Allah firmankan…”; final paragraph before “Peran Gereja”",
-      "severity": "major",
-      "source_quote": "“Does God call children, or your child, a kid?”; “We might say kids, but we are speaking an inactive word”; “when we call our children kids, we are speaking an inactive, useless word.”",
-      "suggested_fix": "Use the English lexical term *kid/kids* in these claims rather than translating it as “bocah.” For example: “Apakah Allah menyebut anak-anak, atau anak Anda, dengan istilah *kid*?” and “Kita mungkin menyebut anak-anak kita *kids*, tetapi kita sedang mengucapkan kata yang tidak aktif dan tidak berguna.”",
-      "translation_quote": "“Apakah Allah menyebut anak-anak, atau anak Anda, dengan istilah ‘bocah’?”; “Kita mungkin mengatakan ‘bocah,’ tetapi kita mengucapkan kata yang tidak aktif”; “ketika kita menyebut anak-anak kita *kids*, kita mengucapkan kata yang tidak aktif dan tidak berguna.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T15:38:43+00:00",
   "id": "dbf6041a18c6f0eec08b8628ffc89b1b",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "ind",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/f9b336b6ff895b8618a4e293fd6bbdc859522c103a5a4545d3e37ba9f4b5dbe4.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.552807,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "fb2745811918ab42cec90adae5ccd0904e5d8ff368e99321e694fc06a9c356e3",
   "translation_model_actual": "gpt-6.1-sol"

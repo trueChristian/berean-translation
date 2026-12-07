@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "9991fa4c-1989-4ef1-bb8c-e9f92c2d6635",
+    "response_id": "chatcmpl-EsV3znJd4OFFt93sbKMRJ1p2P9uIr",
+    "usage": {
+      "completion_tokens": 246,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 102,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12249,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11146,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12495
+    }
+  },
+  "received_at": "2026-12-07T15:38:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html — הציטוט מישעיהו 55:6-9 ברשימה שבסעיף ״הדגם״",
+        "severity": "minor",
+        "source_quote": "Let the wicked forsake his way, and the unrighteous man his thoughts",
+        "suggested_fix": "להחליף את ״והאיש העוול את מחשבותיו״ ב״ואיש העוול את מחשבותיו״.",
+        "translation_quote": "יעזוב הרשע את דרכו והאיש העוול את מחשבותיו"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

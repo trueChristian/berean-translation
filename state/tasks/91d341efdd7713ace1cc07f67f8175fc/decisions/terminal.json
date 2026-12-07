@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — הציטוט מישעיהו 55:6-9 ברשימה שבסעיף ״הדגם״",
+      "severity": "minor",
+      "source_quote": "Let the wicked forsake his way, and the unrighteous man his thoughts",
+      "suggested_fix": "להחליף את ״והאיש העוול את מחשבותיו״ ב״ואיש העוול את מחשבותיו״.",
+      "translation_quote": "יעזוב הרשע את דרכו והאיש העוול את מחשבותיו"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

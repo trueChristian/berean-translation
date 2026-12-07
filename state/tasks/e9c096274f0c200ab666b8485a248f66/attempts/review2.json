@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:38:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, paragraph beginning “Hierdie onderskeid is meer as grammatikaal”\",\"severity\":\"minor\",\"source_quote\":\"A renewed heart must neither lose its renewal nor let go its Renewer.\",\"suggested_fix\":\"Replace “’n Vernuwe hart” with “’n Vernuwde hart”.\",\"translation_quote\":\"’n Vernuwe hart moet nie sy vernuwing verloor of sy Vernuwer laat vaar nie.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 453,
+    "content_evidence_truncated": false,
+    "content_sha256": "52782acb7ed77e7c64855fbf8aa32d01b7e0ceb9f619eed5e96e641206b97eb3",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 163,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 40,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11700,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10597,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11863
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

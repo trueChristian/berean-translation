@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "30fa8cd209c24629a3f2016b70cb5908",
   "campaign": "auto-0f0a130aa3cca599150d834b20ca86089b620c0e27e57abbdf88d69bc75b2a59",
   "created_at": "2026-12-07T15:07:10+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 10903
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 54,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 22,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7529,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6426,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7583
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Opening Scripture quotation (Titus 2:4)",
-      "severity": "major",
-      "source_quote": "That they may teach the young women to be sober, to love their husbands, to love their children",
-      "suggested_fix": "在“好指教年轻妇人”后补上“谨守”，如：“好指教年轻妇人谨守、爱丈夫、爱儿女……”",
-      "translation_quote": "作善事的教师，好指教年轻妇人爱丈夫、爱儿女"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T15:38:43+00:00",
   "id": "d1d04a690011772add954641a71e8fbb",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "cmn",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/f95ed20748566b1efee5997eac8a06bc76e5facfa4f4ef3f39e2fbc86af23ceb.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.580679,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "ea0865bebdbd42a30af5e925e660324ec251926204338bd9417ac5da073131e2",
   "translation_model_actual": "gpt-6.1-sol"

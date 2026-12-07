@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "30fa8cd209c24629a3f2016b70cb5908",
   "campaign": "auto-0f0a130aa3cca599150d834b20ca86089b620c0e27e57abbdf88d69bc75b2a59",
   "created_at": "2026-12-07T15:07:10+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 22655
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 176,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 144,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14599,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13496,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14775
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "উপাসনা ও সেবা—যাত্রাপুস্তক ২০:৩-৬-এর উদ্ধৃতি",
-      "severity": "major",
-      "source_quote": "“visiting the iniquity of the fathers upon the children unto the third and fourth generation of them that hate me; And shewing mercy unto thousands of them that love me”",
-      "suggested_fix": "উদ্ধৃতির এই অংশটি এভাবে সংশোধন করুন: “যারা আমাকে ঘৃণা করে, তাদের পিতাদের অপরাধের শাস্তি তৃতীয় ও চতুর্থ প্রজন্ম পর্যন্ত তাদের সন্তানদের ওপর দিই; কিন্তু যারা আমাকে ভালোবাসে ও আমার আদেশ পালন করে, তাদের হাজারো লোকের প্রতি দয়া করি।”",
-      "translation_quote": "“যারা আমাকে ঘৃণা করে, তাদের পিতাদের অপরাধের শাস্তি আমি সন্তানদের ওপর, তৃতীয় ও চতুর্থ প্রজন্ম পর্যন্ত দিই; কিন্তু যারা আমাকে ভালোবাসে ও আমার আদেশ পালন করে, তাদের হাজার হাজার প্রজন্মের প্রতি দয়া করি।”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T15:38:42+00:00",
   "id": "27c6ad38c1048d2a8b2096bf9681c271",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "ben",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/ff301e3a39b42d9b0bf9205a9413ac7962b0dfb803d8b87b364fc28a86c8d606.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 1.013878,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "79157557c6e2bf3578fed7ba9286fb16f91e26394b83e43db75ff18c6c40e6cb",
   "translation_model_actual": "gpt-6.1-sol"

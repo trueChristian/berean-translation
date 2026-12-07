@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "30fa8cd209c24629a3f2016b70cb5908",
   "campaign": "auto-0f0a130aa3cca599150d834b20ca86089b620c0e27e57abbdf88d69bc75b2a59",
   "created_at": "2026-12-07T15:07:09+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 5636
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 67,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 35,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3916,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2813,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3983
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, first paragraph",
-      "severity": "major",
-      "source_quote": "“a peculiar treasure unto me above all people”",
-      "suggested_fix": "“모든 백성보다 뛰어난 나의 특별한 보물이 될 것이다”처럼 ‘above all people’의 비교 의미를 살려 주세요.",
-      "translation_quote": "“모든 백성 가운데서 내 특별한 보물이 될 것이다”"
-    },
-    {
-      "location": "HTML, paragraph beginning “IF a man abide not in me”",
-      "severity": "major",
-      "source_quote": "“THEN ye shall ask what ye will, and it shall be done unto you.”",
-      "suggested_fix": "“그러면 너희가 원하는 것을 구할 것이며, 그것이 너희에게 이루어질 것이다”처럼 ‘구하라’는 명령형을 조건에 따른 약속으로 고쳐 주세요.",
-      "translation_quote": "“그러면 너희가 원하는 것을 구하라. 그러면 그것이 너희에게 이루어질 것이다.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T15:38:42+00:00",
   "id": "2997d5d80d3e34c1d6d0304af636124b",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "kor",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/38c61590860391fb2dab62999a525ba1b21ef82dd131ecd5a968c85a11a919d1.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 0.551162,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "34005d2fe074352ba2c33697f226cf46855f923126bbb7ca54231d9fa6b6671f",
   "translation_model_actual": "gpt-6.1-sol"

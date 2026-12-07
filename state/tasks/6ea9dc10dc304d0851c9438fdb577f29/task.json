@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "30fa8cd209c24629a3f2016b70cb5908",
   "campaign": "auto-0f0a130aa3cca599150d834b20ca86089b620c0e27e57abbdf88d69bc75b2a59",
   "created_at": "2026-12-07T15:07:11+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 20114
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 87,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 55,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13345,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12242,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13432
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Apocalisse 4:10-11, apertura",
-      "severity": "major",
-      "source_quote": "“for thy pleasure they are and were created.”",
-      "suggested_fix": "Sostituisci «per tua volontà esistono e sono state create» con una resa che conservi l’idea che tutte le cose furono create per il piacere o la gioia di Dio, per esempio «per il tuo piacere esistono e furono create».",
-      "translation_quote": "«per tua volontà esistono e sono state create»"
-    },
-    {
-      "location": "Esodo 20:3-6, citazione",
-      "severity": "major",
-      "source_quote": "“And shewing mercy unto thousands of them that love me, and keep my commandments.”",
-      "suggested_fix": "Sostituisci «uso misericordia fino a mille generazioni» con «uso misericordia verso migliaia di quelli che mi amano e osservano i miei comandamenti», senza aggiungere «generazioni».",
-      "translation_quote": "«e uso misericordia fino a mille generazioni verso quelli che mi amano e osservano i miei comandamenti»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T15:38:42+00:00",
   "id": "6ea9dc10dc304d0851c9438fdb577f29",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "ita",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/ff301e3a39b42d9b0bf9205a9413ac7962b0dfb803d8b87b364fc28a86c8d606.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 0.978143,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "79157557c6e2bf3578fed7ba9286fb16f91e26394b83e43db75ff18c6c40e6cb",
   "translation_model_actual": "gpt-6.1-sol"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:38:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html — הציטוט מישעיהו 55:6-9 ברשימה שבסעיף ״הדגם״\",\"severity\":\"minor\",\"source_quote\":\"Let the wicked forsake his way, and the unrighteous man his thoughts\",\"suggested_fix\":\"להחליף את ״והאיש העוול את מחשבותיו״ ב״ואיש העוול את מחשבותיו״.\",\"translation_quote\":\"יעזוב הרשע את דרכו והאיש העוול את מחשבותיו\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 512,
+    "content_evidence_truncated": false,
+    "content_sha256": "caa83ffbbe707eec832ce5c29bb3ce214f7dbdee1ebe95965a5ffc5d6f838616",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 246,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 102,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12249,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11146,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12495
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

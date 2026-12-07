@@ -20,9 +20,32 @@
       "event": "automatic_requested",
       "previous_task": "c63d57e6f2446ef34a2af419caf05f15",
       "task": "fb581b4457f6315c49899ceeb76b35a3"
+    },
+    {
+      "at": "2026-12-07T15:38:43+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "fb581b4457f6315c49899ceeb76b35a3"
     }
   ],
   "language": "nob",
   "latest_task": "fb581b4457f6315c49899ceeb76b35a3",
-  "published": null
+  "published": {
+    "html_path": "content/nob/articles/bbe1e18d-0b15-470f-80ce-c0ddf9c03a0d.html",
+    "html_sha256": "2991ef5a1fde54c0315ff46195b334857843ae9adfd1d031761c3e72d0e03a0d",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
+    "metadata_path": "content/nob/articles/bbe1e18d-0b15-470f-80ce-c0ddf9c03a0d.json",
+    "metadata_sha256": "1f1afd63f63c8e57b372dcd62926dbefe82bbd6d0d2aedd99a20d0baf588b2f0",
+    "model": "gpt-6.1-sol",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"nb\" dir=\"ltr\" role=\"note\">\n  <p>Denne artikkelen er oversatt med kunstig intelligens fra OpenAI (modell: gpt-6.1-sol) og er ennå ikke gjennomgått av et menneske. Den engelske originalen er den autoritative versjonen. Ved tvil om meningen, se den engelske originalen. <a href=\"/en/articles/bbe1e18d-0b15-470f-80ce-c0ddf9c03a0d/\" data-source-article-id=\"bbe1e18d-0b15-470f-80ce-c0ddf9c03a0d\" hreflang=\"en\">Engelsk original</a></p>\n</aside>",
+    "published_at": "2026-12-07T15:38:43+00:00",
+    "quality_score": 98,
+    "review_model": "gpt-6.1-sol",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/15227c1cea8c113d2f690fc05b1289b3b292459145a0254666449c2aefdcc260.json",
+    "task": "fb581b4457f6315c49899ceeb76b35a3",
+    "translation_key": "eabf128174edb1cde594f0ab3b692d2a2976f5aa9855625a9eb9c377bd11d866"
+  }
 }

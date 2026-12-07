@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "30fa8cd209c24629a3f2016b70cb5908",
   "campaign": "auto-0f0a130aa3cca599150d834b20ca86089b620c0e27e57abbdf88d69bc75b2a59",
   "created_at": "2026-12-07T15:07:11+00:00",
   "events": [
@@ -28,39 +27,31 @@
         },
         "total_tokens": 13767
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 67,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 35,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9242,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8139,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9309
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Rachel, párrafo sobre los hijos desaparecidos",
-      "severity": "major",
-      "source_quote": "“a local horse stable needed help cleaning out stalls”",
-      "suggested_fix": "«un establo local necesitaba ayuda para limpiar los boxes»",
-      "translation_quote": "«una cuadra local necesitaba ayuda para limpiar los establos»"
-    },
-    {
-      "location": "Rachel, párrafo sobre la sesión de orientación",
-      "severity": "major",
-      "source_quote": "“I had been taken to a pow wow doctor a few times in my childhood.”",
-      "suggested_fix": "«De niña me llevaron unas cuantas veces a un curandero de powwow»",
-      "translation_quote": "«De niña me llevaron unas cuantas veces a un curandero de los powwows.»"
-    },
-    {
-      "location": "Rachel, párrafo sobre la sesión de orientación",
-      "severity": "major",
-      "source_quote": "“This is the same as a witch doctor in heathen lands”",
-      "suggested_fix": "«Es lo mismo que un brujo en tierras paganas»",
-      "translation_quote": "«Es lo mismo que un médico brujo en tierras paganas»"
-    },
-    {
-      "location": "Ben, párrafo sobre la oración por Ryan",
-      "severity": "major",
-      "source_quote": "“I led him through in prayer and confession.”",
-      "suggested_fix": "«Lo guié en oración y confesión.»",
-      "translation_quote": "«Lo guié en una oración de confesión.»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T15:38:42+00:00",
   "id": "041bcf9de0b1ab887f2a890f36c10b88",
   "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
   "language": "spa",
@@ -149,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/63135185a7577e1b431efc0d8cddeff438fba1d5e2ed8e7232f605b8d5a2f5a1.json",
   "stage": "review2",
   "stage_budget": {
@@ -165,7 +158,7 @@
     "total_reserved_usd": 0.595182,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1659ae7a7e63d2363b2a1f855f9f15ba7913827558d414279f97364bc2ce3b4d",
   "translation_model_actual": "gpt-6.1-sol"
