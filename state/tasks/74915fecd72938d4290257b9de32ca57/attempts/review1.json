@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"Often lean and empty souls make noise to keep up a pretense.\",\"suggested_fix\":\"Dikwels maak geestelik uitgeteerde en leë siele geraas om ’n skyn voor te hou.\",\"translation_quote\":\"Dikwels maak maer en leë siele geraas om ’n skyn voor te hou.\"},{\"location\":\"HTML, paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"Be sure if you ride hobbies that finally you will be riding alone.\",\"suggested_fix\":\"Wees seker dat as jy op jou stokperdjies ry, jy uiteindelik alleen sal ry.\",\"translation_quote\":\"Wees seker dat as jy stokperdjies ry, jy uiteindelik alleen sal ry.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 700,
+    "content_evidence_truncated": false,
+    "content_sha256": "c82a36b69635ed96be98b2eb93c47d2a71eaefecdae4d93c15961f63603123c9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1029,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 826,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2945,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1842,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3974
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

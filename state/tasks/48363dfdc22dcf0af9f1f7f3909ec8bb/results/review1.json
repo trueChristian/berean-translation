@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "12ce6842-ac0b-433e-b98f-74166c9313b0",
+    "response_id": "chatcmpl-EsP6q2nX9z879T5FdpmbPGuRm38ZG",
+    "usage": {
+      "completion_tokens": 616,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5629,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4526,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6245
+    }
+  },
+  "received_at": "2026-12-07T09:55:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Alinea 7",
+        "severity": "major",
+        "source_quote": "“His acceptance of me is not based on my accomplishments.”",
+        "suggested_fix": "Vervang door: “dat zijn aanvaarding van mij niet berust op mijn prestaties.”",
+        "translation_quote": "“dat Hij mij niet aanvaardt op grond van mijn prestaties.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

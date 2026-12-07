@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 8",
+      "severity": "major",
+      "source_quote": "“the unveiling of His eternal identity with, and procession from, the Godhead”",
+      "suggested_fix": "“ईश्वरत्व के साथ उनकी शाश्वत पहचान और उससे उनके निर्गमन का अनावरण” को “ईश्वरत्व के साथ उनकी शाश्वत पहचान और उससे उनके निस्सरण का अनावरण” करें।",
+      "translation_quote": "“ईश्वरत्व के साथ उनकी शाश्वत पहचान और उससे उनके निर्गमन का अनावरण है।”"
+    },
+    {
+      "location": "Paragraph 16",
+      "severity": "minor",
+      "source_quote": "“every age has its own test of orthodoxy or apostasy”",
+      "suggested_fix": "“हर युग में सही विश्वास या धर्मत्याग की अपनी कसौटी होती है”",
+      "translation_quote": "“हर युग में सनातन सिद्धांत के प्रति निष्ठा या धर्मत्याग की अपनी कसौटी होती है”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

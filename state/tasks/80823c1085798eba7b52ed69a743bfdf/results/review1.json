@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2a4c4344-73d7-4495-b538-1b77f2d7feb8",
+    "response_id": "chatcmpl-EsP6pKB0qe4S0NlpKES5eSpS8HkxH",
+    "usage": {
+      "completion_tokens": 825,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 661,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3915,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2812,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4740
+    }
+  },
+  "received_at": "2026-12-07T09:56:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문 8문단",
+        "severity": "minor",
+        "source_quote": "Let married women consider whether they are deceiving themselves concerning the solace of their husbands with the desire of pleasing them.",
+        "suggested_fix": "기혼 여성들은 남편을 기쁘게 하려는 마음으로 남편을 위한다고 여기면서 스스로를 속이고 있는 것은 아닌지 생각해 보아야 합니다.",
+        "translation_quote": "기혼 여성들은 남편을 기쁘게 하려는 마음으로 남편의 위안을 꾀한다며 스스로를 속이고 있는 것은 아닌지 생각해 보아야 합니다."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

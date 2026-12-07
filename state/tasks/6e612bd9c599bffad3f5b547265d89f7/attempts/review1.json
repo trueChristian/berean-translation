@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Ρωμ. 6:12–19, παράγραφος που αρχίζει «Έπειτα, στα εδάφια 12-19»\",\"severity\":\"minor\",\"source_quote\":\"“yielding our ‘members as instruments of righteousness unto God’”\",\"suggested_fix\":\"Αντικαταστήστε το «ως όπλων δικαιοσύνης» με «ως οργάνων δικαιοσύνης», ώστε να αποδοθεί το «instruments» χωρίς να αλλάξει η εικόνα.\",\"translation_quote\":\"«μελών μας ως όπλων δικαιοσύνης στον Θεό»\"},{\"location\":\"Ενότητα «Το πρόβλημα», λίστα μετά το παράθεμα από Εφεσίους 4:17-18\",\"severity\":\"minor\",\"source_quote\":\"“Vain minds”\",\"suggested_fix\":\"Διορθώστε το σε «Μάταιοι νόες» ή «Μάταιος νους».\",\"translation_quote\":\"«Μάταιοι νου»\"},{\"location\":\"Ενότητα «Η διαδικασία», Φιλιππησίους 2:5\",\"severity\":\"minor\",\"source_quote\":\"“in hundreds of little ways”\",\"suggested_fix\":\"Αντικαταστήστε το «εκατοντάδες φορές με μικρούς τρόπους» με «με εκατοντάδες μικρούς τρόπους».\",\"translation_quote\":\"«Καθημερινά, εκατοντάδες φορές με μικρούς τρόπους»\"},{\"location\":\"Ενότητα «Η διαδικασία», παράθεση για τον εγκέφαλο και τις νευρωνικές συνδέσεις\",\"severity\":\"minor\",\"source_quote\":\"“can be lost in a process called pruning”\",\"suggested_fix\":\"Αφαιρέστε το «συναπτικό» και γράψτε «μέσω μιας διαδικασίας που ονομάζεται κλάδεμα», ώστε να μην προστεθεί ειδικότερος τεχνικός χαρακτηρισμός που δεν υπάρχει στο πρωτότυπο.\",\"translation_quote\":\"«μπορεί να χαθούν μέσω μιας διαδικασίας που ονομάζεται συναπτικό κλάδεμα»\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 2188,
+    "content_evidence_truncated": false,
+    "content_sha256": "7b3806e936a200fb3e19d2f45256b85d25aaf109e56233e559d225b135e63775",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1115,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 629,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14494,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13391,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15609
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

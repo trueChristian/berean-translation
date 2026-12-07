@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dd2ca888-8051-40bf-8291-2b44d7670579",
+    "response_id": "chatcmpl-EsP7rzqM2pZJjvekEozyVPswwiZ9t",
+    "usage": {
+      "completion_tokens": 991,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 629,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12598,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11495,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13589
+    }
+  },
+  "received_at": "2026-12-07T09:56:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Travel with me…”; Genesis 3:6 quotation",
+        "severity": "major",
+        "source_quote": "“a tree to be desired to make one wise.”",
+        "suggested_fix": "Replace “mti wa kutamanika kwa maarifa” with “mti wa kutamanika ili kumfanya mtu awe na hekima.”",
+        "translation_quote": "“mti wa kutamanika kwa maarifa.”"
+      },
+      {
+        "location": "Process → Through purposeful study of the Word of God; 1 Peter 2:2",
+        "severity": "major",
+        "source_quote": "“desire the sincere milk of the word that ye may grow thereby.”",
+        "suggested_fix": "Translate the printed meaning without adding “salvation,” for example: “yatamanini maziwa safi ya neno, ili kwa hayo mpate kukua.”",
+        "translation_quote": "“yatamanini maziwa ya akili yasiyoghoshiwa, ili kwa hayo mpate kuukulia wokovu.”"
+      },
+      {
+        "location": "Final paragraph before the footnotes; 2 Peter 3:18",
+        "severity": "major",
+        "source_quote": "“But grow in grace, and in the knowledge of our Lord and Savior Jesus Christ.”",
+        "suggested_fix": "Replace “Akini mwongoke katika neema, na katika kumjua Bwana wetu na Mwokozi Yesu Kristo” with “Lakini kueni katika neema na katika kumjua Bwana wetu na Mwokozi Yesu Kristo.”",
+        "translation_quote": "“Akini mwongoke katika neema, na katika kumjua Bwana wetu na Mwokozi Yesu Kristo.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

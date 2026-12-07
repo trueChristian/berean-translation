@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “כמה אנו מודות”\",\"severity\":\"major\",\"source_quote\":\"As wives, our goal in cooking should be to please our husbands.\",\"suggested_fix\":\"כנשים, מטרתנו בבישול צריכה להיות לרצות את בעלינו.\",\"translation_quote\":\"כמחוות, מטרתנו בבישול צריכה להיות לרצות את בעלינו.\"},{\"location\":\"HTML, paragraph beginning “בישול—אולי”\",\"severity\":\"minor\",\"source_quote\":\"the virtuous woman rises early to give meat to her household\",\"suggested_fix\":\"האישה אשת החיל משכימה לתת מזון לבני ביתה\",\"translation_quote\":\"האישה האשת חיל משכימה לתת מזון לבני ביתה\"},{\"location\":\"HTML, paragraph beginning “אלוהים הוא הנותן העליון”\",\"severity\":\"minor\",\"source_quote\":\"so that your youth is renewed like the eagle’s\",\"suggested_fix\":\"תתחדש כנשר נעוריכי\",\"translation_quote\":\"תתחדש כנשר נעורייכי\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1101,
+    "content_evidence_truncated": false,
+    "content_sha256": "073f19f19bea4e02ffd13a5e87bdf288ef9c490a3daca1d3147a89a9d8faadb3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1047,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 792,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8476,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7373,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9523
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

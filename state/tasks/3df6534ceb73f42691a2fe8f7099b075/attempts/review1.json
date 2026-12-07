@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第二段，括号内的例子\",\"severity\":\"major\",\"source_quote\":\"whether that be in witnessing at work\",\"suggested_fix\":\"无论是在工作中作见证\",\"translation_quote\":\"无论是在工作中为信仰作见证\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 296,
+    "content_evidence_truncated": false,
+    "content_sha256": "ea7c413578e47955dae14d5c7bbbdb1c134e5b75ee3f67eae4ee6c5615637e0c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 83,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4360,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3257,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4443
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

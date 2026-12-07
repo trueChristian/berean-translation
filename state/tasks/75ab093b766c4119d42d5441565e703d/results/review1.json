@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c1ee61af-b3ad-4a45-a6ba-e696e38e5bde",
+    "response_id": "chatcmpl-EsP6sowtJvP8zk1pK9urYlhVYvtu9",
+    "usage": {
+      "completion_tokens": 972,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 840,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2635,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1532,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3607
+    }
+  },
+  "received_at": "2026-12-07T09:56:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, biography paragraph",
+        "severity": "major",
+        "source_quote": "she took her little brother downstairs at church to rock him to sleep",
+        "suggested_fix": "Replace «ned i kjelleren i kirken» with «ned trappen i kirken» or another wording that conveys going downstairs without specifying a basement.",
+        "translation_quote": "hun tok med lillebroren sin ned i kjelleren i kirken for å vugge ham i søvn"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

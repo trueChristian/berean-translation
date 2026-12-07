@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "214cdcdc-c6ae-4c94-b3b3-4df2cca6bddd",
+    "response_id": "chatcmpl-EsP6y523KezAD0vxRip6o9lXtvz3I",
+    "usage": {
+      "completion_tokens": 1074,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 857,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8567,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7464,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9641
+    }
+  },
+  "received_at": "2026-12-07T09:55:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «لا تقارني وجبتك»",
+        "severity": "major",
+        "source_quote": "“She hath done what she could,”",
+        "suggested_fix": "استبدلي «عملت ما عندها» بـ«فعلت ما استطاعت» لنقل معنى أنها فعلت ما كان في وسعها.",
+        "translation_quote": "«عملت ما عندها»"
+      },
+      {
+        "location": "Paragraph beginning «الله هو واهب خبزنا اليومي»",
+        "severity": "major",
+        "source_quote": "“the God which fed me all my life long unto this day”",
+        "suggested_fix": "استبدلي «الإله الذي رعاني منذ كنت إلى هذا اليوم» بـ«الإله الذي أطعمني طوال حياتي إلى هذا اليوم» للحفاظ على معنى الإطعام الوارد في النص.",
+        "translation_quote": "«الإله الذي رعاني منذ كنت إلى هذا اليوم»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

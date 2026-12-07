@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "47c64fb8-a96c-4a9e-bc1c-05f62652c5cb",
+    "response_id": "chatcmpl-EsP7f19fOsypNmKmzQJuN8M6dJ3zS",
+    "usage": {
+      "completion_tokens": 885,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 755,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2911,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1808,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3796
+    }
+  },
+  "received_at": "2026-12-07T09:55:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 3",
+        "severity": "major",
+        "source_quote": "Keep the faith even at the cost of losing your charge and everything else, even your life.",
+        "suggested_fix": "Pertahankan iman, sekalipun harus kehilangan tugas pelayanan Anda dan segala sesuatu yang lain, bahkan nyawa Anda.",
+        "translation_quote": "Pertahankan iman, sekalipun harus kehilangan jemaat yang Anda layani dan segala sesuatu yang lain, bahkan nyawa Anda."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

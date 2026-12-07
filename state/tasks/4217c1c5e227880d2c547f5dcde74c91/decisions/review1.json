@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 6",
+      "severity": "major",
+      "source_quote": "“a detailed pornographic description involving perversion and fornication”",
+      "suggested_fix": "Replace “ניאוף” with “פריצות מינית” to convey fornication without narrowing it to adultery.",
+      "translation_quote": "“תיאור פורנוגרפי מפורט שכלל סטייה מינית וניאוף”"
+    },
+    {
+      "location": "Paragraph 14",
+      "severity": "major",
+      "source_quote": "“the silly old parents hardly know what happened”",
+      "suggested_fix": "Replace “ההורים הישנים והמטופשים” with “ההורים הזקנים והמטופשים” (or “ההורים המבוגרים והמטופשים”).",
+      "translation_quote": "“בעוד ההורים הישנים והמטופשים בקושי מבינים מה קרה”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

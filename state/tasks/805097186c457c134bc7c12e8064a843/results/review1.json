@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a2ab506a-a732-46de-ba5c-4e1cf6e87ace",
+    "response_id": "chatcmpl-EsP7jYPTedHoN3hVPDpC1W1g21WS7",
+    "usage": {
+      "completion_tokens": 771,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 664,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5439,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4336,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6210
+    }
+  },
+  "received_at": "2026-12-07T09:56:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 10",
+        "severity": "minor",
+        "source_quote": "“to make satisfaction with the ones to whom you have committed”",
+        "suggested_fix": "Haz lo que sea necesario para cumplir tus obligaciones y satisfacer a quienes les has hecho compromisos.",
+        "translation_quote": "“dejar satisfechos a quienes te has comprometido a servir”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

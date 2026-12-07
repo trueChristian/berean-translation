@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraphe 3\",\"severity\":\"minor\",\"source_quote\":\"I wipe the baby’s nose for the umpteenth time as she sits on top of the table disrupting her brother’s books and papers.\",\"suggested_fix\":\"J’essuie pour la énième fois le nez du bébé alors qu’elle est assise sur la table et met le désordre dans les livres et les papiers de son frère.\",\"translation_quote\":\"J’essuie pour la énième fois le nez du bébé, assise sur la table, où elle met le désordre dans les livres et les papiers de son frère.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 593,
+    "content_evidence_truncated": false,
+    "content_sha256": "011161ec52935aecc22b57ca8f5d647edef04f6b295266804e2b3c59362b8966",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 586,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 426,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5818,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4715,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6404
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

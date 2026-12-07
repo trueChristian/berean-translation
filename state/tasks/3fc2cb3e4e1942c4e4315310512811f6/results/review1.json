@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ccb4edef-0101-4294-8df8-ff205cce3589",
+    "response_id": "chatcmpl-EsP7JqiojHGEPXqXyzjadQkHzj548",
+    "usage": {
+      "completion_tokens": 751,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 608,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8911,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7808,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9662
+    }
+  },
+  "received_at": "2026-12-07T09:55:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section “…Onze gebreken geneest”, paragraph beginning “Ons lichaam is voor het graf bestemd”",
+        "severity": "major",
+        "source_quote": "“The impotent man of 38 years at Bethesda”",
+        "suggested_fix": "Vervang “De verlamde man die al 38 jaar bij Bethesda lag” door “De man die al 38 jaar verlamd was en bij Bethesda lag”.",
+        "translation_quote": "“De verlamde man die al 38 jaar bij Bethesda lag”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

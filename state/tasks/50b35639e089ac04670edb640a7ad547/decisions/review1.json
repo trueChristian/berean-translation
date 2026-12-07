@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, citatet om predikantens mål",
+      "severity": "major",
+      "source_quote": "If they be timid time servers, place seekers",
+      "suggested_fix": "Ändra till exempelvis: ”Om de är räddhågsna opportunister som anpassar sig efter tidsandan, personer som söker positioner …”",
+      "translation_quote": "Om de är räddhågsna tidsutnyttjare, personer som söker positioner"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

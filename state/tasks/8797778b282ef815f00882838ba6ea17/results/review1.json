@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d6c5a115-dbf0-4e91-b052-169a29337aae",
+    "response_id": "chatcmpl-EsP7bvadMgcP8YxmlNOz1mOEZZmYh",
+    "usage": {
+      "completion_tokens": 1062,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 959,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9193,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8090,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10255
+    }
+  },
+  "received_at": "2026-12-07T09:56:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة قبل الأخيرة، اقتباس متى 6:33",
+        "severity": "minor",
+        "source_quote": "who has promised to take care of His own",
+        "suggested_fix": "الذي وعد أن يعتني بخاصته",
+        "translation_quote": "الذي وعد أن يعتني بأهل بيته"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

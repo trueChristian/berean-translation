@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning « Je ne pense pas que Friedmann affirme… »\",\"severity\":\"major\",\"source_quote\":\"“a ‘faith that labels obedience and good works as self-righteousness or legalism’”\",\"suggested_fix\":\"Remplacer « autosatisfaction » par « propre justice » : « une “foi qui qualifie l’obéissance et les bonnes œuvres de propre justice ou de légalisme” »\",\"translation_quote\":\"« une “foi qui qualifie l’obéissance et les bonnes œuvres d’autosatisfaction ou de légalisme” »\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 589,
+    "content_evidence_truncated": false,
+    "content_sha256": "a3bc781385e312a53b76d87d70b3f4cd1a15e2a67026c3b6cb1896260529a225",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 835,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 681,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15958,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14855,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16793
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

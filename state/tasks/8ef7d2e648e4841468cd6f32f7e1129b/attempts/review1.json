@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"正文第6段，《启示录》3:14引文\",\"severity\":\"major\",\"source_quote\":\"the beginning of the creation of God\",\"suggested_fix\":\"将“在神创造万物之上为元首的”改为“神创造万物的根源”，以保留原文所说的“起初／根源”，而不是改成统治万物的元首。\",\"translation_quote\":\"在神创造万物之上为元首的\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 444,
+    "content_evidence_truncated": false,
+    "content_sha256": "31e810c7661f01cf4c58b03a176bd472d167fb6222e28a2c0ff083dbcf99c65b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 649,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4836,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3733,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5485
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

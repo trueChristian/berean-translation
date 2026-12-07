@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "331376b6-3149-4e03-96f8-fd807f49a659",
+    "response_id": "chatcmpl-EsP7Q2KbRv5Cf2JJsIe1SuCd5RDPW",
+    "usage": {
+      "completion_tokens": 893,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 657,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3913,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2810,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4806
+    }
+  },
+  "received_at": "2026-12-07T09:55:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first paragraph",
+        "severity": "major",
+        "source_quote": "“a peculiar treasure unto me above all people”",
+        "suggested_fix": "“모든 백성보다 뛰어난 나의 특별한 보물이 될 것이다”처럼 ‘above all people’의 비교 의미를 살려 주세요.",
+        "translation_quote": "“모든 백성 가운데서 내 특별한 보물이 될 것이다”"
+      },
+      {
+        "location": "HTML, paragraph beginning “IF a man abide not in me”",
+        "severity": "major",
+        "source_quote": "“THEN ye shall ask what ye will, and it shall be done unto you.”",
+        "suggested_fix": "“그러면 너희가 원하는 것을 구할 것이며, 그것이 너희에게 이루어질 것이다”처럼 ‘구하라’는 명령형을 조건에 따른 약속으로 고쳐 주세요.",
+        "translation_quote": "“그러면 너희가 원하는 것을 구하라. 그러면 그것이 너희에게 이루어질 것이다.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

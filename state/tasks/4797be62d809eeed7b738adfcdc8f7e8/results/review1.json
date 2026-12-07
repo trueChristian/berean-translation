@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2d0f7d41-84c9-46ea-a254-c619064ad6c1",
+    "response_id": "chatcmpl-EsP7ZTCERgpla2cexT32S6DDWKuYs",
+    "usage": {
+      "completion_tokens": 602,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1933,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 830,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2535
+    }
+  },
+  "received_at": "2026-12-07T09:55:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First stanza, fourth line",
+        "severity": "major",
+        "source_quote": "Another on His throne.",
+        "suggested_fix": "هو إله غيور، لا يقبل أن يجلس سواه على عرشه.",
+        "translation_quote": "لغيره عرشٌ إلى جانبه."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"তৃতীয় স্তবক, প্রথম পঙ্‌ক্তি\",\"severity\":\"major\",\"source_quote\":\"In a million years, when the world has passed,\",\"suggested_fix\":\"প্রথম পঙ্‌ক্তিতে “লক্ষ” বদলে “দশ লক্ষ” করুন, যেমন: “দশ লক্ষ বছর পরে, যখন পৃথিবী বিলীন হবে,”\",\"translation_quote\":\"লক্ষ বছর পরে, যখন পৃথিবী বিলীন হবে,\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 606,
+    "content_evidence_truncated": false,
+    "content_sha256": "99c4835cda6ac611588e8f3dcd77a4d4dc813d9b7576232e152b054e2ee3134a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 639,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2099,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 996,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2738
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, poem, paragraph beginning “He is my mighty Messiah”",
+      "severity": "major",
+      "source_quote": "He is my mighty Messiah;",
+      "suggested_fix": "هو مسيّاي القدير؛",
+      "translation_quote": "هو مسيحيّ العظيم القدير؛"
+    },
+    {
+      "location": "Article, poem, paragraph beginning “His name is Jesus!”",
+      "severity": "minor",
+      "source_quote": "The Christ, the Anointed One of God!",
+      "suggested_fix": "المسيح، مسيح الله!",
+      "translation_quote": "المسيح، ممسوح الله!"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

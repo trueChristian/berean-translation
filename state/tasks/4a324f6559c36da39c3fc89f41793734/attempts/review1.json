@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “The widow of Zarephath…”\",\"severity\":\"major\",\"source_quote\":\"The widow of Zarephath agreed to give her last handful of flour\",\"suggested_fix\":\"Replace “یزرعیل کی بیوہ” with “صرفات کی بیوہ” (or another conventional Urdu form of Zarephath), preserving the reference to the widow of Zarephath.\",\"translation_quote\":\"صرف یزرعیل کی بیوہ نے ایک اجنبی کو اپنا آخری مٹھی بھر آٹا\"},{\"location\":\"Paragraph beginning “We see from these examples…”\",\"severity\":\"major\",\"source_quote\":\"when we give what we have with a willing heart\",\"suggested_fix\":\"Replace “اپنا سب کچھ دیتے ہیں” with “جو کچھ ہمارے پاس ہے وہ آمادہ دل سے دیتے ہیں” to avoid saying that we must give everything.\",\"translation_quote\":\"جب ہم آمادہ دل سے اپنا سب کچھ دیتے ہیں\"},{\"location\":\"Paragraph beginning “But beware…”\",\"severity\":\"minor\",\"source_quote\":\"we cannot confuse our resignation to the smallness in our lives, with lethargy\",\"suggested_fix\":\"Clarify that accepting the small scale of one’s circumstances or duties is not the same as spiritual lethargy; for example, “ہمیں اپنی زندگی کے چھوٹے کاموں کو قبول کرنے کو روحانی سستی نہیں سمجھنا چاہیے۔”\",\"translation_quote\":\"ہمیں اپنی زندگی کی چھوٹی حیثیت کو قبول کرنے کو سستی نہیں سمجھنا چاہیے۔\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 1612,
+    "content_evidence_truncated": false,
+    "content_sha256": "f2771700a6d370fb6d03d88785bf95fd0d3c270e378e3fb3daab403a26a64c54",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 901,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 555,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6244,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5141,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7145
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

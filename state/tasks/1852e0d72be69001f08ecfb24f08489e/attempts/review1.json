@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Jesaja-Zitat, zweite Zeile\",\"severity\":\"minor\",\"source_quote\":\"“and whom shall he make to understand doctrine?”\",\"suggested_fix\":\"„Und wem will er die Lehre verständlich machen?“\",\"translation_quote\":\"„Und wem will er die Botschaft verständlich machen?“\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 347,
+    "content_evidence_truncated": false,
+    "content_sha256": "b3d988f05b625024ac0bb93b70ce20dab7bf058dc321bf18a26301e2325a2739",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 607,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4821,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3718,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5428
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

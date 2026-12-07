@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Puisi, bait yang diawali “The godly woman isn’t gay”\",\"severity\":\"minor\",\"source_quote\":\"The godly woman isn’t gay; she’s left that all behind.\",\"suggested_fix\":\"Perempuan saleh tidak suka berfoya-foya; semua itu telah ia tinggalkan.\",\"translation_quote\":\"Perempuan saleh tidak hidup berfoya-foya; semua itu telah ia tinggalkan.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 418,
+    "content_evidence_truncated": false,
+    "content_sha256": "9e61cf80dbc9aca8e66f8d2ca2748cecc78a6ed895092c15aae4bd01b5ddb0c2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 722,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 594,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3743,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2640,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4465
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

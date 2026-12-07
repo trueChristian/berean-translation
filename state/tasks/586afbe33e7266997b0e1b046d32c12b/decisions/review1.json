@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "آخری پیراگراف، دو جملے: مقصد اور تنقید کا موضوع",
+      "severity": "minor",
+      "source_quote": "My intent in articles like this one is not to criticize intellectualism itself, but rather to raise the awareness of the actual content of what is being intellectualized.",
+      "suggested_fix": "“عقل پسندی” کی جگہ “دانشورانہ رجحان” استعمال کریں: “اس جیسے مضامین میں میرا مقصد خود دانشورانہ رجحان پر تنقید کرنا نہیں، بلکہ اس بات پر توجہ دلانا ہے کہ جس چیز کو دانشورانہ بحث کا موضوع بنایا جا رہا ہے، اس کا اصل مضمون کیا ہے۔”",
+      "translation_quote": "اس جیسے مضامین میں میرا مقصد خود عقل پسندی پر تنقید کرنا نہیں، بلکہ اس بات پر توجہ دلانا ہے کہ جس چیز کو علمی بحث کا موضوع بنایا جا رہا ہے، اس کا اصل مضمون کیا ہے۔"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

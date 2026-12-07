@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4b7d40ac-9b70-42bd-a233-fcdd79fffab4",
+    "response_id": "chatcmpl-EsP7W3dhlR4gsJ9X50Pj9pqylXdVC",
+    "usage": {
+      "completion_tokens": 816,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 636,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3983,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2880,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4799
+    }
+  },
+  "received_at": "2026-12-07T09:55:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Siste avsnitt",
+        "severity": "major",
+        "source_quote": "Someone who had both a mat and a cot gave his to Bobbie.",
+        "suggested_fix": "En som hadde både et liggeunderlag og en feltseng, ga én av dem til Bobbie.",
+        "translation_quote": "En som hadde både et liggeunderlag og en feltseng, ga dem til Bobbie."
+      },
+      {
+        "location": "Avsnitt 4",
+        "severity": "minor",
+        "source_quote": "made his bed in the middle of the armory",
+        "suggested_fix": "redde opp sengen sin midt i våpenhallen",
+        "translation_quote": "redde opp sengen sin midt i våpenhallen"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Третий фрагмент стихотворения, первая строка",
+      "severity": "major",
+      "source_quote": "“No high and mighty work to do? Just me—for You?",
+      "suggested_fix": "«Не нужно совершать великих дел? Просто я — для Тебя?»",
+      "translation_quote": "«Не нужно совершать великих дел? Просто быть с Тобой?»"
+    },
+    {
+      "location": "Пятый фрагмент стихотворения, первая и последняя строки",
+      "severity": "major",
+      "source_quote": "“Amazing love, how can it be—that You want me?” … “That You want ME!”",
+      "suggested_fix": "Передайте мысль о том, что Бог хочет самого говорящего, а не нуждается в нём; например: «Как может быть, что Ты хочешь меня?» и «Что Ты хочешь именно меня!»",
+      "translation_quote": "«О, дивная любовь! Как может быть, что я нужен Тебе?» … «Я нужен ТЕБЕ!»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

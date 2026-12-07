@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 12, kutipan Mazmur 19:14\",\"severity\":\"major\",\"source_quote\":\"“O Lord, my strength, and my redeemer.”\",\"suggested_fix\":\"Ganti “gunung batuku” dengan “kekuatanku” agar kutipan mempertahankan makna teks sumber.\",\"translation_quote\":\"“ya Tuhan, gunung batuku dan penebusku.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 376,
+    "content_evidence_truncated": false,
+    "content_sha256": "6ba1ded3baf8e995ee8329e0d9cc80b2cc610d8556e6bbce2ceaf2835666f71a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 841,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 717,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5710,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4607,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6551
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

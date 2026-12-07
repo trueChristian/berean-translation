@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 16",
+      "severity": "major",
+      "source_quote": "THEN we are made partakers of Christ.",
+      "suggested_fix": "将“就成为基督的同伴”改为“就有份于基督”。",
+      "translation_quote": "就成为基督的同伴。"
+    },
+    {
+      "location": "Paragraph 23",
+      "severity": "major",
+      "source_quote": "and from the things which are written in this book.",
+      "suggested_fix": "将“和这书上所写的福分”改为“和这书上所写的一切”。",
+      "translation_quote": "和这书上所写的福分"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

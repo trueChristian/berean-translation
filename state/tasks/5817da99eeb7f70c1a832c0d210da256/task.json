@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "037a24e996d28457982957dc5defc88f93441f5a33d14561d99838d417d223b7",
   "base_metadata_sha256": "703f962760f4ced39595e872167aabc06c5550c58891f2c6d3a6aac123b756c7",
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -28,10 +27,31 @@
         },
         "total_tokens": 9167
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 517,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 485,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9521,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8418,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10038
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [],
+  "finished_at": "2026-12-07T09:56:03+00:00",
   "id": "5817da99eeb7f70c1a832c0d210da256",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "fra",
@@ -120,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/a1ab9fedbadf78769d32ec49918f408196f9966d9beaa40d5e370daba5d644d0.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +160,7 @@
     "total_reserved_usd": 0.09053,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "f6158bf1c87fc66657d71bd0a33204575faa769fd39561a3b491290821b928dd",
   "translation_model_actual": "gpt-6-luna"

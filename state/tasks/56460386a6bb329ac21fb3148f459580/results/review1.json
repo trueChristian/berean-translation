@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "15a058c8-18c7-97ec-85c8-a30b2c6af0e0",
+    "response_id": "chatcmpl-EsP6n6XndjyU4WH1e7ijaTC7Z5tWG",
+    "usage": {
+      "completion_tokens": 542,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 436,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3669,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2566,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4211
+    }
+  },
+  "received_at": "2026-12-07T09:56:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Se um pai se considera intercessor...”",
+        "severity": "minor",
+        "source_quote": "“availeth much”",
+        "suggested_fix": "Replace “possam muito” with a natural equivalent preserving the meaning, such as “tenham grande efeito”.",
+        "translation_quote": "“para que suas orações ‘possam muito’”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

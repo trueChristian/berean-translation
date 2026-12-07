@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "72c0d018-4843-4a5e-baa4-a4ef8b95307e",
+    "response_id": "chatcmpl-EsP6np1QtcAvAx15CGueIw1Z1bQ4V",
+    "usage": {
+      "completion_tokens": 589,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 429,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4381,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3278,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4970
+    }
+  },
+  "received_at": "2026-12-07T09:55:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, Absatz 4",
+        "severity": "major",
+        "source_quote": "“our sufficiency in Christ”",
+        "suggested_fix": "„unsere Genüge in Christus“",
+        "translation_quote": "„unsere Genügsamkeit in Christus“"
+      },
+      {
+        "location": "HTML, Zitat im Absatz 9",
+        "severity": "major",
+        "source_quote": "“If they be timid time servers, place seekers”",
+        "suggested_fix": "„Sind sie zaghaft und opportunistisch, suchen sie nach Stellung und Ansehen …“",
+        "translation_quote": "„Sind sie furchtsam und dienen nur der Zeit, suchen sie nach einer Stellung …“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

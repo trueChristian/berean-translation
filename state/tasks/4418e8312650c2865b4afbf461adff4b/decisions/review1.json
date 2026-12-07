@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "First paragraph",
+      "severity": "major",
+      "source_quote": "“All the cots and sleeping mats had been assigned”",
+      "suggested_fix": "Replace «κούνιες» with «ράντζα» (or «κρεβάτια») so the sentence refers to sleeping cots, not swings or baby cribs.",
+      "translation_quote": "«Όλες οι κούνιες και τα στρώματα ύπνου είχαν δοθεί»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

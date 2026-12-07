@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 7636
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1026,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 793,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7962,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6859,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8988
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article, opening paragraph",
+      "severity": "minor",
+      "source_quote": "I am “over-the-hill” being closer to 50-years-of-age than I am to 40.",
+      "suggested_fix": "Jag börjar bli till åren och är närmare 50 än 40.",
+      "translation_quote": "jag är ”över toppen” och närmare 50 år än 40."
+    },
+    {
+      "location": "Article, paragraph beginning “Låt oss inte peka på någon avlägsen…”",
+      "severity": "minor",
+      "source_quote": "…lift up the hands which hang down, and the feeble knees; -Hebrews 12:12",
+      "suggested_fix": "…lyft upp händerna som hänger ner och de svaga knäna. -Hebreerbrevet 12:12",
+      "translation_quote": "…räta upp händerna som hänger ner och knäna som är svaga. -Hebreerbrevet 12:12"
+    }
+  ],
+  "finished_at": "2026-12-07T09:55:50+00:00",
   "id": "3ae8d91b066797fa833ffbb3798214dd",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "swe",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f95ed20748566b1efee5997eac8a06bc76e5facfa4f4ef3f39e2fbc86af23ceb.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.089798,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "ea0865bebdbd42a30af5e925e660324ec251926204338bd9417ac5da073131e2",
   "translation_model_actual": "gpt-6-luna"

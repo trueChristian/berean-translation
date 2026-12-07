@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First paragraph\",\"severity\":\"minor\",\"source_quote\":\"the book with the widest range of opinions concerning it\",\"suggested_fix\":\"Pia ina cheo cha kuwa kitabu kinachozungumziwa kwa maoni mbalimbali zaidi.\",\"translation_quote\":\"kitabu kinachozua maoni mengi na tofauti zaidi\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 350,
+    "content_evidence_truncated": false,
+    "content_sha256": "e9d7489d64006e55dbace8cb2c9f78b763435224299d7f511eb401f0467e9f26",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 882,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 779,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5192,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4089,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6074
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

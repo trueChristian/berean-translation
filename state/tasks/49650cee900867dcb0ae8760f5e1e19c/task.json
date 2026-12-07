@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 3782
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 772,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 574,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4056,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2953,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4828
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, абзац 1",
+      "severity": "minor",
+      "source_quote": "different believers who have been comforted by the compassion of their brothers and sisters",
+      "suggested_fix": "которых утешило сострадание братьев и сестёр",
+      "translation_quote": "разных верующих, которых утешили сострадание братьев и сестёр"
+    },
+    {
+      "location": "HTML, абзац 9",
+      "severity": "minor",
+      "source_quote": "there was now a better reason to desire heaven since they had a loved one there",
+      "suggested_fix": "теперь у них появилась более веская причина желать небес, ведь там находится их близкий человек",
+      "translation_quote": "теперь у них появилась ещё одна веская причина желать небес, ведь там находится их близкий человек"
+    }
+  ],
+  "finished_at": "2026-12-07T09:55:57+00:00",
   "id": "49650cee900867dcb0ae8760f5e1e19c",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "rus",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/865502b083895385648fbefa9b9bdf75e2259130e2f3901d221aee596983263e.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.087509,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "63a3984160f9121dfe61bcbe3668c25a6a43feadb2fb6f420d1bb22945704b89",
   "translation_model_actual": "gpt-6-luna"

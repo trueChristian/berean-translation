@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraphe 3\",\"severity\":\"minor\",\"source_quote\":\"Felix Manz’s mother, the converted mistress of a Catholic priest\",\"suggested_fix\":\"J’ai imaginé la mère de Felix Manz, maîtresse convertie d’un prêtre catholique, criant depuis la rive…\",\"translation_quote\":\"la mère de Felix Manz, ancienne maîtresse d’un prêtre catholique convertie, criant depuis la rive\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 451,
+    "content_evidence_truncated": false,
+    "content_sha256": "6b60a5f7a9fabe446d52b8d8ea561e865cab7cde6fa4881d490526e3dae0d813",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 739,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 609,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3899,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2796,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4638
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

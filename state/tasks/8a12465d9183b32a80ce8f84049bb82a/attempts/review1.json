@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article biography, final paragraph\",\"severity\":\"minor\",\"source_quote\":\"This particular song was inspired one Sunday morning when she took her little brother downstairs at church to rock him to sleep, and started singing to him.\",\"suggested_fix\":\"Hierdie spesifieke lied is geïnspireer toe sy een Sondagoggend haar kleinboetie by die kerk ondertoe geneem het om hom aan die slaap te wieg en vir hom begin sing het.\",\"translation_quote\":\"Hierdie spesifieke lied is geïnspireer een Sondagoggend toe sy haar kleinboetie ondertoe geneem het by die kerk om hom aan die slaap te wieg, en vir hom begin sing het.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 686,
+    "content_evidence_truncated": false,
+    "content_sha256": "1ed6f9cb0dcc2cdc55fd8f558a45dfad20fdcf24f5f36e227f290e00be4f80e2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 640,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 464,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2641,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1538,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3281
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

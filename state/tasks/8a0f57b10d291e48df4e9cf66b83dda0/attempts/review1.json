@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"As I pondered this idea, my second thoughts were negative.\",\"suggested_fix\":\"כששקלתי שוב את הרעיון, עלו בי הסתייגויות.\",\"translation_quote\":\"כשחשבתי על הרעיון, מחשבותיי השניות היו שליליות.\"},{\"location\":\"HTML, paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"we discussed the best way to get the best response from you.\",\"suggested_fix\":\"דנו בדרך הטובה ביותר לקבל מכם את המענה הטוב ביותר.\",\"translation_quote\":\"דנו בדרך הטובה ביותר לקבל מכם את המענה הרב ביותר.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 744,
+    "content_evidence_truncated": false,
+    "content_sha256": "5515b272b7864acb0162c6891810dbf1015b264dc1b23c0c846ab78fc8f46ffb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 752,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 575,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3114,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2011,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3866
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

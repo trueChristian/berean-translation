@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph 9, final sentence",
+      "severity": "major",
+      "source_quote": "He knew best!",
+      "suggested_fix": "הוא ידע מהดีที่สุด!",
+      "translation_quote": "והוא ידע מה الأفضل!"
+    },
+    {
+      "location": "Article paragraph 10, opening sentence",
+      "severity": "major",
+      "source_quote": "I began reading the Bible",
+      "suggested_fix": "התחלתי לקרוא בכתבי הקודש",
+      "translation_quote": "התחלתי לקרוא בתנ״ך"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

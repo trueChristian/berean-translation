@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8d4e6b83-234a-4bf2-9c44-45ebd7cfd652",
+    "response_id": "chatcmpl-EsP7Br9EBdyWoNS3wILJW7JP2SMEB",
+    "usage": {
+      "completion_tokens": 909,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 680,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8204,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7101,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9113
+    }
+  },
+  "received_at": "2026-12-07T09:55:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац о словах Павла: «special ministry, wonderful privilege, special joy»",
+        "severity": "minor",
+        "source_quote": "“Just look back to the words he uses to describe his ‘duty’.”",
+        "suggested_fix": "«Вспомните, какими словами он описывает свой „долг“»",
+        "translation_quote": "«Вспомните, какими словами он описывает своё „долг“»"
+      },
+      {
+        "location": "Абзац, начинающийся «Какой вызов это стало для моего сердца!»",
+        "severity": "minor",
+        "source_quote": "“What a challenge this has been to my own heart!”",
+        "suggested_fix": "«Какой вызов это стало для моего сердца!» → «Какой вызов это стало для меня!» или «Как сильно это затронуло моё сердце!»",
+        "translation_quote": "«Какой вызов это стало для моего сердца!»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

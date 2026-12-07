@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 2456
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 874,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 686,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2761,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1658,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3635
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, second lyric stanza",
+      "severity": "major",
+      "source_quote": "“Devoted I would be, and serve Thee faithfully.”",
+      "suggested_fix": "Change the clause to “मैं तेरा भक्त बनूँ और विश्वासयोग्यता से तेरी सेवा करूँ।”",
+      "translation_quote": "“मैं तेरा भक्त होकर, तेरी विश्वासयोग्यता से सेवा करूँ।”"
+    },
+    {
+      "location": "HTML, biographical paragraph",
+      "severity": "minor",
+      "source_quote": "“with her parents and six of her siblings”",
+      "suggested_fix": "For natural Hindi, use “अपने माता-पिता और अपने छह भाई-बहनों के साथ।”",
+      "translation_quote": "“अपने माता-पिता और छह भाई-बहनों में से छह के साथ”"
+    }
+  ],
   "id": "3fe404e53081528ed00360db275798d3",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "hin",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ae4b018418380e11fe63ab6834a08d6b5613d7c56312e01aa238f7864df094ec.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.08632,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "0d4b85659637f97655f05e97fe63b02b9e68883a9bb11bfc3eb963c348d10b84",
   "translation_model_actual": "gpt-6-luna"

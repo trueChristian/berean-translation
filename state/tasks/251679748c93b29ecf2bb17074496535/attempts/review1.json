@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 5\",\"severity\":\"minor\",\"source_quote\":\"Little did I know that my twin brother was getting converted at the same time\",\"suggested_fix\":\"Ik had geen idee dat mijn tweelingbroer op hetzelfde moment tot bekering kwam\",\"translation_quote\":\"Ik wist nauwelijks dat mijn tweelingbroer op hetzelfde moment tot bekering kwam\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 403,
+    "content_evidence_truncated": false,
+    "content_sha256": "bc058efc7937d2b9bfc469b2cf03f6fff1869c99501b0669c6bddafccef926d3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1247,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1131,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8834,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7731,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10081
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

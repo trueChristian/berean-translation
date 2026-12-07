@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Image 4 alt text",
+      "severity": "minor",
+      "source_quote": "Board-game houses and coins scattered on paper money",
+      "suggested_fix": "Casette di un gioco da tavolo e monete sparse su banconote",
+      "translation_quote": "Case da gioco e monete sparse su banconote"
+    },
+    {
+      "location": "Paragraph beginning “E come i Romani...”",
+      "severity": "minor",
+      "source_quote": "self-realization and self-empowerment are the “power sins” of the individual",
+      "suggested_fix": "l’autorealizzazione e l’autodeterminazione sono i «peccati di potere» dell’individuo",
+      "translation_quote": "l’autorealizzazione e l’autonomia personale sono i «peccati di potere» dell’individuo"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

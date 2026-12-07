@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "50bf4099-1120-4af0-826c-460f3e4207a9",
+    "response_id": "chatcmpl-EsP7wipXtsbyKXsjBFm9RJQ6dSvjy",
+    "usage": {
+      "completion_tokens": 946,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 773,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3818,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2715,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4764
+    }
+  },
+  "received_at": "2026-12-07T09:56:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, quoted speech in the paragraph beginning “Are you not afraid”",
+        "severity": "minor",
+        "source_quote": "“This is not my work, nor is this our image.”",
+        "suggested_fix": "“Ini bukan karya-Ku, dan ini bukan gambar kami.”",
+        "translation_quote": "“Ini bukan karya-Ku, dan ini bukan gambar-Ku.”"
+      },
+      {
+        "location": "HTML, final paragraph",
+        "severity": "minor",
+        "source_quote": "“Since we are seeking the benefits of continency”",
+        "suggested_fix": "“Karena kita mencari manfaat dari hidup dalam kemurnian”",
+        "translation_quote": "“Karena kita mencari manfaat dari hidup mengendalikan diri”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

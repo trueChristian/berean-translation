@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Section “…Onze gebreken geneest”, paragraph beginning “Ons lichaam is voor het graf bestemd”",
+      "severity": "major",
+      "source_quote": "“The impotent man of 38 years at Bethesda”",
+      "suggested_fix": "Vervang “De verlamde man die al 38 jaar bij Bethesda lag” door “De man die al 38 jaar verlamd was en bij Bethesda lag”.",
+      "translation_quote": "“De verlamde man die al 38 jaar bij Bethesda lag”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

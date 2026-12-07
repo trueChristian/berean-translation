@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"Charity Gospel Tape Ministry & The Heartbeat of The Remnant\",\"suggested_fix\":\"Translate the descriptive title wording into Afrikaans while retaining any confirmed organization or publication names as names.\",\"translation_quote\":\"Charity Gospel Tape Ministry & The Heartbeat of The Remnant\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 410,
+    "content_evidence_truncated": false,
+    "content_sha256": "0bc4681ec2257bfc64d5c4df98be5e33d8ab58e88787bc9f172dbc0448595e42",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 567,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 469,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3117,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2014,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3684
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

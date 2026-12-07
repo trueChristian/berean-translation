@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph under “Indrukke van ’n Amerikaanse ambassade”",
+      "severity": "minor",
+      "source_quote": "“never in my life have I felt the powers of being a citizen like I did there”",
+      "suggested_fix": "“nog nooit in my lewe het ek die voorregte van burgerskap so sterk ervaar soos daar nie”",
+      "translation_quote": "“nog nooit in my lewe het ek die magte van burgerskap gevoel soos daar nie”"
+    },
+    {
+      "location": "Paragraph beginning “Maar, liewe medechristene”",
+      "severity": "minor",
+      "source_quote": "“Christ’s blood still atones for sin”",
+      "suggested_fix": "“Christus se bloed doen steeds versoening vir sonde”",
+      "translation_quote": "“versoen Christus se bloed steeds die sonde”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

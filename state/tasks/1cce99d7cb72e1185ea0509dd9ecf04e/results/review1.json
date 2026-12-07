@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c01d6970-6d16-41d7-99fd-b16cf02397fe",
+    "response_id": "chatcmpl-EsP6yhdPwizvyevucFQsHuAue2H80",
+    "usage": {
+      "completion_tokens": 644,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 504,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6519,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5416,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7163
+    }
+  },
+  "received_at": "2026-12-07T09:55:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 6",
+        "severity": "major",
+        "source_quote": "“the plain people have been known to be very frugal and thrifty with their money”",
+        "suggested_fix": "Replace “wabadhirifu sana katika matumizi ya fedha zao” with “wawekevu sana katika matumizi ya fedha zao” to convey being frugal and thrifty.",
+        "translation_quote": "“watu wasiofuata mitindo ya kisasa wamejulikana kuwa waangalifu na wabadhirifu sana katika matumizi ya fedha zao”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

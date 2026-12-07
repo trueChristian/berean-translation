@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, paragraph beginning “When I fall He lifts me up”\",\"severity\":\"major\",\"source_quote\":\"“When I’m lost He is my way.”\",\"suggested_fix\":\"Replace the mixed-language phrase with “Nikipotea yeye ndiye njia yangu.”\",\"translation_quote\":\"“Nik perdido huniongoza.”\"},{\"location\":\"Poem, paragraph beginning “While the eons of time pile themselves”\",\"severity\":\"major\",\"source_quote\":\"“Modern contemporaries have called Him names unfit to speak.”\",\"suggested_fix\":\"Use wording that refers to people in modern times, such as “Watu wa siku hizi wamemwita majina yasiyofaa kutajwa.”\",\"translation_quote\":\"“Watu wa kisasa walioishi wakati mmoja naye wamemwita majina yasiyofaa kutajwa.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 791,
+    "content_evidence_truncated": false,
+    "content_sha256": "9f1856fbe5ca396e737ec5189d8220729d594dbbd35582421f4b2d98790b94a2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1036,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 826,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7098,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5995,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8134
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

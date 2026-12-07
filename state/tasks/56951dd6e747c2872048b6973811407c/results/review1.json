@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1018b2a6-7769-427f-ae00-afbb1d8fc85a",
+    "response_id": "chatcmpl-EsP6nZLmYuWfVrHhVfEEcdlTWj9Ls",
+    "usage": {
+      "completion_tokens": 853,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 700,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6864,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5761,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7717
+    }
+  },
+  "received_at": "2026-12-07T09:56:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, poem, paragraph beginning “He is my mighty Messiah”",
+        "severity": "major",
+        "source_quote": "He is my mighty Messiah;",
+        "suggested_fix": "هو مسيّاي القدير؛",
+        "translation_quote": "هو مسيحيّ العظيم القدير؛"
+      },
+      {
+        "location": "Article, poem, paragraph beginning “His name is Jesus!”",
+        "severity": "minor",
+        "source_quote": "The Christ, the Anointed One of God!",
+        "suggested_fix": "المسيح، مسيح الله!",
+        "translation_quote": "المسيح، ممسوح الله!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "238b035d-7b85-4683-9bdd-6f1780e8cbd5",
+    "response_id": "chatcmpl-EsP6ptBAuqXOT2GDnbnpBIY7JHUoZ",
+    "usage": {
+      "completion_tokens": 806,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 649,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6246,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5143,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7052
+    }
+  },
+  "received_at": "2026-12-07T09:55:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "عنوان الكتيب المذكور في الفقرة التاسعة",
+        "severity": "major",
+        "source_quote": "Understanding and accepting Your Young Homosexual Child.",
+        "suggested_fix": "فهم طفلك المثلي الصغير وقبوله.",
+        "translation_quote": "فهم طفلك الشاب المثلي وقبوله."
+      },
+      {
+        "location": "الفقرة السادسة",
+        "severity": "minor",
+        "source_quote": "this book was obviously not referring to that day",
+        "suggested_fix": "من الواضح أن هذا الكتاب لا يتحدث عن ذلك اليوم",
+        "translation_quote": "لا يشير بوضوح إلى ذلك اليوم"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

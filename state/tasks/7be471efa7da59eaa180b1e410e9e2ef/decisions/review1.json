@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 6",
+      "severity": "major",
+      "source_quote": "IF I regard iniquity in my heart, THEN the Lord will not hear me.",
+      "suggested_fix": "SE eu acolher a iniquidade no meu coração, ENTÃO o Senhor não me ouvirá.",
+      "translation_quote": "SE eu contemplar a iniquidade no meu coração, ENTÃO o Senhor não me ouvirá."
+    },
+    {
+      "location": "HTML, paragraph 1",
+      "severity": "minor",
+      "source_quote": "a peculiar treasure unto me above all people",
+      "suggested_fix": "um tesouro especial para mim, acima de todos os povos",
+      "translation_quote": "um tesouro peculiar entre todos os povos"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

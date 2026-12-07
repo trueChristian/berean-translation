@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “God said to Adam”",
+      "severity": "major",
+      "source_quote": "“Do not,” but Adam did",
+      "suggested_fix": "Change “Moenie nie” to “Moenie” so the quoted command remains a negation.",
+      "translation_quote": "“Moenie nie,” maar Adam het dit wel gedoen"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

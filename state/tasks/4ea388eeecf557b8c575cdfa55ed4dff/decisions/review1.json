@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, párrafo 10",
+      "severity": "major",
+      "source_quote": "“and they are burned”",
+      "suggested_fix": "Sustituir “y los recogen y los echan al fuego” por “y se queman”, sin añadir acciones que no aparecen en el texto fuente.",
+      "translation_quote": "“y los recogen y los echan al fuego”"
+    },
+    {
+      "location": "HTML, párrafo 22",
+      "severity": "minor",
+      "source_quote": "“I will come in to him”",
+      "suggested_fix": "Cambiar “entraré en su casa” por “entraré y cenaré con él” para evitar añadir que la puerta da a su casa.",
+      "translation_quote": "“entraré en su casa y cenaré con él”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

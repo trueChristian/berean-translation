@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5de7adde-d6fc-4156-8272-e604927fd060",
+    "response_id": "chatcmpl-EsP7Giiy1NgUJUr0WbVK4PKMCqX3M",
+    "usage": {
+      "completion_tokens": 765,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 670,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3638,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2535,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4403
+    }
+  },
+  "received_at": "2026-12-07T09:56:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML table, Remnant Subscription Donations row",
+        "severity": "major",
+        "source_quote": "Remnant Subscription Donations",
+        "suggested_fix": "ریمیننٹ کے سبسکرپشن کے عطیات",
+        "translation_quote": "ریمیننٹ کی رکنیت کے عطیات"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

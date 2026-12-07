@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Romains 12:16, citation en italique dans l’avant-dernier paragraphe\",\"severity\":\"minor\",\"source_quote\":\"“Mind not high things, but condescend to men of low estate.”\",\"suggested_fix\":\"Pour rendre explicite la référence aux personnes, remplacer « laissez-vous attirer par ce qui est humble » par « associez-vous aux humbles » (ou une formulation équivalente).\",\"translation_quote\":\"« N’aspirez pas aux choses élevées, mais laissez-vous attirer par ce qui est humble. »\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 565,
+    "content_evidence_truncated": false,
+    "content_sha256": "2df35786cf33b77145f3481a3c530671264a312c3dc0ee9028073e1fea1c2062",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 908,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 754,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7867,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6764,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8775
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

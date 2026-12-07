@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fc333ea6-29f0-4606-a623-1dcc6aa3e0f4",
+    "response_id": "chatcmpl-EsP7dhgFE1T916KzwGeYplmb1ZByF",
+    "usage": {
+      "completion_tokens": 734,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 606,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4096,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2993,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4830
+    }
+  },
+  "received_at": "2026-12-07T09:56:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph",
+        "severity": "minor",
+        "source_quote": "A quiet hush fell on the National Guard armory in San Rafael that night.",
+        "suggested_fix": "Daardie nag het ’n stilte oor die Nasionale Garde se saal in San Rafael neergedaal.",
+        "translation_quote": "Daardie nag het ’n stille stilte oor die wapenkamer van die Nasionale Garde in San Rafael neergedaal."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

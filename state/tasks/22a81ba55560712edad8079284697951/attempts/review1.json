@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"正文第2段\",\"severity\":\"minor\",\"source_quote\":\"We found a place that would produce them for us at just a little more than what we have to pay.\",\"suggested_fix\":\"我们找到了一家愿意代为制作的地方，费用只比我们目前支付的费用略高一些。\",\"translation_quote\":\"我们找到了一家愿意代为制作的地方，费用只比我们自己制作稍高一些。\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 468,
+    "content_evidence_truncated": false,
+    "content_sha256": "3ab30c2c44e3e4862d62c34f831b797b0fd47e7914bf231333ef7969b9a6a0b6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 675,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 545,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3461,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2358,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4136
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

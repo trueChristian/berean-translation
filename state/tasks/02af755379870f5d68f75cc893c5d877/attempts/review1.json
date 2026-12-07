@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title; poem, stanza 2, line 1\",\"severity\":\"minor\",\"source_quote\":\"“Fellowship with me” / “He wants fellowship with me”\",\"suggested_fix\":\"Use a more idiomatic Hebrew expression for fellowship, such as „קשר קרוב איתי” in the title and „הוא רוצה בקשר קרוב איתי” in the poem.\",\"translation_quote\":\"„קרבה איתי” / „הוא רוצה בקרבה איתי”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 487,
+    "content_evidence_truncated": false,
+    "content_sha256": "fdcb1c755563b805f6561e748aa89ccd7cfb85eaad2be23d5423e968c3423e13",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 791,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 652,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2271,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1168,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3062
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

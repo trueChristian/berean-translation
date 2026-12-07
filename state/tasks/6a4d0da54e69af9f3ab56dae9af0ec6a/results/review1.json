@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ee579478-d2cf-478a-a183-9a71663de79b",
+    "response_id": "chatcmpl-EsP7IbqGKJ5ScIzcyRB5tlHL0WVwh",
+    "usage": {
+      "completion_tokens": 780,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 633,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5774,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4671,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6554
+    }
+  },
+  "received_at": "2026-12-07T09:56:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML body, pregnancy paragraph beginning “اپنے پورے حمل کے دوران”",
+        "severity": "minor",
+        "source_quote": "“My family very occasionally went to a church service”",
+        "suggested_fix": "میرا خاندان بہت کم کبھی کبھار بپتسمہ دینے والے یا میتھوڈسٹ کلیسیا کی عبادت میں جاتا تھا",
+        "translation_quote": "“میرا خاندان بہت کبھی کبھار بپتسمہ دینے والے یا میتھوڈسٹ کلیسیا کی عبادت میں جاتا تھا”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

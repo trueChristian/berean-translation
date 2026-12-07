@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 9391
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 901,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 680,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9745,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8642,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10646
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "major",
+      "source_quote": "“I’ve got two admissions for you.”",
+      "suggested_fix": "Replace with wording that clearly means two patients to admit, for example: ״יש לי שני מטופלים לאשפז בשבילך.״",
+      "translation_quote": "״יש לי שתי קבלות לאשפוז בשבילך.״"
+    },
+    {
+      "location": "Section “Rest Decreases Pain Levels,” paragraph 1",
+      "severity": "major",
+      "source_quote": "“At least 50 percent of people with insomnia also have chronic pain.”",
+      "suggested_fix": "Restore the lower-bound meaning: ״לפחות ל־50 אחוז מהאנשים הסובלים מנדודי שינה יש גם כאב כרוני.״",
+      "translation_quote": "״ל־50 אחוז מהאנשים הסובלים מנדודי שינה יש גם כאב כרוני.״"
+    }
+  ],
   "id": "84bf5b967111fafca26ef2f97168e393",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "heb",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/a1ab9fedbadf78769d32ec49918f408196f9966d9beaa40d5e370daba5d644d0.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.090536,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "f6158bf1c87fc66657d71bd0a33204575faa769fd39561a3b491290821b928dd",
   "translation_model_actual": "gpt-6-luna"

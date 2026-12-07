@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "425b8258-fa84-4c34-a594-17225a48d79c",
+    "response_id": "chatcmpl-EsP79oMyqgXbRAS2Pqmysk59wHhnU",
+    "usage": {
+      "completion_tokens": 980,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 771,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11566,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10463,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12546
+    }
+  },
+  "received_at": "2026-12-07T09:55:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац, начинающийся «Однако эта книга явно и намеренно неполна…»",
+        "severity": "major",
+        "source_quote": "“The former treatise have I made O Theophilus, of all that Jesus began both to do and teach until the day in which He was taken up,”",
+        "suggested_fix": "Заменить в цитате «о всём, что Иисус делал и чему учил от начала до того дня» на «о всём, что Иисус начал делать и чему учить до того дня»; сохранить имеющиеся теги и структуру.",
+        "translation_quote": "«Первую книгу написал я к тебе, Феофил, о всём, что Иисус делал и чему учил от начала до того дня, в который Он вознёсся»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

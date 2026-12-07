@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fd999439-78fb-4fc0-8a78-c90e28fb6949",
+    "response_id": "chatcmpl-EsP7kvkHuPr3R1HMiH6MHsBkcKsFn",
+    "usage": {
+      "completion_tokens": 1297,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1100,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3645,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2542,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4942
+    }
+  },
+  "received_at": "2026-12-07T09:55:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, párrafo 10",
+        "severity": "major",
+        "source_quote": "“and they are burned”",
+        "suggested_fix": "Sustituir “y los recogen y los echan al fuego” por “y se queman”, sin añadir acciones que no aparecen en el texto fuente.",
+        "translation_quote": "“y los recogen y los echan al fuego”"
+      },
+      {
+        "location": "HTML, párrafo 22",
+        "severity": "minor",
+        "source_quote": "“I will come in to him”",
+        "suggested_fix": "Cambiar “entraré en su casa” por “entraré y cenaré con él” para evitar añadir que la puerta da a su casa.",
+        "translation_quote": "“entraré en su casa y cenaré con él”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

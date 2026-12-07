@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1290df74-64c2-43a9-9c46-75ce9442a11d",
+    "response_id": "chatcmpl-EsP6oBqQbrCena3tLvOyJfvNVCa5Y",
+    "usage": {
+      "completion_tokens": 903,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 658,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15675,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14572,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16578
+    }
+  },
+  "received_at": "2026-12-07T09:56:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Today, you can have your choice…”",
+        "severity": "major",
+        "source_quote": "Or you can embrace Christianity as a way to bring psychological closure to sorry sinners.",
+        "suggested_fix": "Or μπορείς να αγκαλιάσεις τον χριστιανισμό ως έναν τρόπο να προσφέρεις ψυχολογική ολοκλήρωση σε δύσμοιρους αμαρτωλούς.",
+        "translation_quote": "Ή μπορείς να αγκαλιάσεις τον χριστιανισμό ως έναν τρόπο να προσφέρεις ψυχολογική λύτρωση σε δύσμοιρους αμαρτωλούς."
+      },
+      {
+        "location": "Paragraph under “Ο σταυρός και η εξουσία ...”",
+        "severity": "minor",
+        "source_quote": "In Mark 10, Jesus pointed out…",
+        "suggested_fix": "Στο Μάρκο 10, ο Ιησούς επισήμανε…",
+        "translation_quote": "Στο Μάρκος 10, ο Ιησούς επισήμανε…"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

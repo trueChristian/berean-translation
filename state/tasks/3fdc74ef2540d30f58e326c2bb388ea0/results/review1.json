@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6f348e37-f911-4e5e-a8c2-50197a7e96fb",
+    "response_id": "chatcmpl-EsP7fjmQ1octxpktWbVIn1MQAuob6",
+    "usage": {
+      "completion_tokens": 818,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 686,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12319,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11216,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13137
+    }
+  },
+  "received_at": "2026-12-07T09:55:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац о супружеской любви, цитата из Мал. 2",
+        "severity": "major",
+        "source_quote": "“And wherefore made he them one? That he might seek a godly seed.”",
+        "suggested_fix": "Заменить цитату на: «И для чего один? Он искал благочестивого потомства».",
+        "translation_quote": "«И для чего один? Он искал от Бога семя»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

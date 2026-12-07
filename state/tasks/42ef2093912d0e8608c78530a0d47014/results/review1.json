@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f568c0d2-de09-4816-b99e-73ab79214f19",
+    "response_id": "chatcmpl-EsP79bkOR8dt5b7r0Om9sBaMmwESB",
+    "usage": {
+      "completion_tokens": 646,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4530,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3427,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5176
+    }
+  },
+  "received_at": "2026-12-07T09:55:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 6, quotation beginning “God’s acquaintance”",
+        "severity": "major",
+        "source_quote": "“Much with God alone is the secret of knowing Him and of influence with Him.”",
+        "suggested_fix": "“Trascorrere molto tempo da soli con Dio è il segreto per conoscerlo e avere influenza presso di lui.”",
+        "translation_quote": "“Trascorrere molto tempo da soli con Dio è il segreto per conoscerlo e trovare favore presso di lui.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

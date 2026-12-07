@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph under “नए नियम ने विश्राम की आवश्यकता को नहीं बदला” (Hebrews 4:9-11)\",\"severity\":\"minor\",\"source_quote\":\"There remaineth therefore a rest to the people of God.\",\"suggested_fix\":\"इसलिए परमेश्वर के लोगों के लिए विश्राम बाकी है।\",\"translation_quote\":\"इसलिए परमेश्वर के लोगों के लिए सब्त का विश्राम बाकी है।\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 641,
+    "content_evidence_truncated": false,
+    "content_sha256": "e66e99df439a7fbbfa16859a68b3bfc7da49d2abe80bf3258d82ab48001592cd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 635,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10191,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9088,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10826
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

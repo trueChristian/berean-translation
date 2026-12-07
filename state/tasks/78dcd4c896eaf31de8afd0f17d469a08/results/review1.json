@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "990091bc-7833-410a-8897-666f761af7b8",
+    "response_id": "chatcmpl-EsP6oVHU0plNj42TAZ9TwiLBDJwT6",
+    "usage": {
+      "completion_tokens": 818,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 718,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3747,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2644,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4565
+    }
+  },
+  "received_at": "2026-12-07T09:56:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz 3",
+        "severity": "major",
+        "source_quote": "THEN he will turn and do you hurt",
+        "suggested_fix": "DANN wird er sich gegen euch wenden und euch Unheil zufügen",
+        "translation_quote": "DANN wird er sich abwenden und euch Unheil zufügen"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

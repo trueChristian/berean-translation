@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “The most dangerous of all the themes…”",
+      "severity": "major",
+      "source_quote": "“Oh may we save our children from this message from the devil”",
+      "suggested_fix": "“Oh, possa noi salvare i nostri figli da questo messaggio del diavolo”",
+      "translation_quote": "“Oh, possa salvarci Dio da questo messaggio del diavolo”"
+    },
+    {
+      "location": "Paragraph beginning “There are billboards…”",
+      "severity": "minor",
+      "source_quote": "“Worldly children across America solemnly take in this same message”",
+      "suggested_fix": "“I bambini del mondo secolare in tutta l’America assorbono solennemente lo stesso messaggio”",
+      "translation_quote": "“I bambini di tutto il mondo secolare in America assorbono solennemente lo stesso messaggio”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

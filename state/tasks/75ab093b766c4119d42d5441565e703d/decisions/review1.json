@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article body, biography paragraph",
+      "severity": "major",
+      "source_quote": "she took her little brother downstairs at church to rock him to sleep",
+      "suggested_fix": "Replace «ned i kjelleren i kirken» with «ned trappen i kirken» or another wording that conveys going downstairs without specifying a basement.",
+      "translation_quote": "hun tok med lillebroren sin ned i kjelleren i kirken for å vugge ham i søvn"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

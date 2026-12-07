@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, primer párrafo",
+      "severity": "major",
+      "source_quote": "“With rain pouring down and a temperature in the 40s”",
+      "suggested_fix": "Sustituir “la temperatura rondaba los 40 grados” por “la temperatura rondaba los 40 grados Fahrenheit” o “la temperatura estaba entre 4 y 9 °C” para conservar el contexto de frío.",
+      "translation_quote": "“Mientras caía una lluvia intensa y la temperatura rondaba los 40 grados”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

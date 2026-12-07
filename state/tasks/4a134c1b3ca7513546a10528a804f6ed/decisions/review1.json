@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Stanza 2, line 5",
+      "severity": "minor",
+      "source_quote": "They have no letters behind their name,",
+      "suggested_fix": "hinter ihrem Namen stehen keine akademischen Grade,",
+      "translation_quote": "hinter ihrem Namen stehen keine Titel,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

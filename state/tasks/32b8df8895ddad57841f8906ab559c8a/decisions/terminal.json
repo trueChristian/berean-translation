@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Dernier bloc de citation, Psaume 27:1 et 4",
+      "severity": "minor",
+      "source_quote": "“...to behold the beauty of the LORD, and to enquire in his temple.”",
+      "suggested_fix": "Remplacer « et pour visiter son temple » par « et pour le consulter dans son temple » afin de préserver l’idée de rechercher Dieu dans son temple.",
+      "translation_quote": "« ...pour contempler la beauté de l’Éternel et pour visiter son temple. »"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

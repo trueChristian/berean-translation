@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"Missions in Today’s World\",\"suggested_fix\":\"Missionsarbeit in der heutigen Welt\",\"translation_quote\":\"Mission in der heutigen Welt\"},{\"location\":\"Absatz 20\",\"severity\":\"minor\",\"source_quote\":\"look past their poverty and see what they really need\",\"suggested_fix\":\"über ihre Armut hinausblicken und erkennen, was sie wirklich brauchen\",\"translation_quote\":\"über ihre Armut hinwegsehen und erkennen, was sie wirklich brauchen\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 549,
+    "content_evidence_truncated": false,
+    "content_sha256": "799a30836b5b4ae3ccae9e7c8547236a150fbabedb53144ae2dca3ec8824bf72",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 817,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 678,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8967,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7864,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9784
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

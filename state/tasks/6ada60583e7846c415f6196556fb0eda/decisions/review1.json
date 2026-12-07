@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf 12, kutipan Mazmur 19:14",
+      "severity": "major",
+      "source_quote": "“O Lord, my strength, and my redeemer.”",
+      "suggested_fix": "Ganti “gunung batuku” dengan “kekuatanku” agar kutipan mempertahankan makna teks sumber.",
+      "translation_quote": "“ya Tuhan, gunung batuku dan penebusku.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

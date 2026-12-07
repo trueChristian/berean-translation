@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, paragraph beginning “Η κυριαρχία Του δεν θα έχει τέλος!”\",\"severity\":\"major\",\"source_quote\":\"“ALL POWER IS GIVEN UNTO ME IN HEAVEN AND EARTH!!!!”\",\"suggested_fix\":\"ΟΛΗ Η ΕΞΟΥΣΙΑ ΜΟΥ ΔΟΘΗΚΕ ΣΤΟΝ ΟΥΡΑΝΟ ΚΑΙ ΣΤΗ ΓΗ!!!!\",\"translation_quote\":\"“ΟΛΗ Η ΕΞΟΥΣΙΑ ΜΟΥ ΔΟΘΗΚΕ ΣΤΟΝ ΟΥΡΑΝΟ ΚΑΙ ΣΤΗ ΓΗ!!!!”\"},{\"location\":\"Poem, paragraph beginning “Ο κόσμος δεν μπορεί να Τον καταλάβει”\",\"severity\":\"major\",\"source_quote\":\"“He is the overseer of the overcomers;”\",\"suggested_fix\":\"“Είναι ο επόπτης όσων νικούν·”\",\"translation_quote\":\"“Είναι ο επίσκοπος των νικητών·”\"},{\"location\":\"Second blockquote, Proverbs 30:4\",\"severity\":\"minor\",\"source_quote\":\"“Who hath ascended up into heaven, or descended?”\",\"suggested_fix\":\"“Ποιος ανέβηκε στον ουρανό ή κατέβηκε;”\",\"translation_quote\":\"“Ποιος ανέβηκε στον ουρανό και κατέβηκε;”\"},{\"location\":\"First lyrics stanza\",\"severity\":\"minor\",\"source_quote\":\"“My gracious Master and my God”\",\"suggested_fix\":\"“Δέσποτά μου, γεμάτε χάρη, και Θεέ μου”\",\"translation_quote\":\"“Βοήθησέ με, ένδοξε Κύριε και Θεέ μου”\"},{\"location\":\"Publication note\",\"severity\":\"minor\",\"source_quote\":\"“(Adapted from an unknown author by Mark Brubaker)”\",\"suggested_fix\":\"“(Διασκευή έργου άγνωστου συγγραφέα από τον Mark Brubaker)”\",\"translation_quote\":\"“(Προσαρμογή από άγνωστο συγγραφέα από τον Mark Brubaker)”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1835,
+    "content_evidence_truncated": false,
+    "content_sha256": "898ee451eb2bbc4c224dd3ea2aed4ef64a75a0f0604eb403906fad65527f0de9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1261,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 785,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8000,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6897,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9261
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

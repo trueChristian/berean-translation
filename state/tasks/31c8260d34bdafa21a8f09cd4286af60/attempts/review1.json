@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, poem paragraph beginning “The godly woman isn’t gay”\",\"severity\":\"major\",\"source_quote\":\"The godly woman isn’t gay; she’s left that all behind. She’s pleasant and she’s cheerful, but she has a sober mind.\",\"suggested_fix\":\"האישה יראת האלוהים אינה קלילה בדעתה; היא השאירה זאת מאחוריה. היא נעימה ועליזה, אך מחשבתה שקולה.\",\"translation_quote\":\"האישה יראת האלוהים אינה הומוסקסואלית; היא השאירה זאת מאחוריה. היא נעימה ועליזה, אך מחשבתה שקולה.\"},{\"location\":\"HTML, poem paragraph beginning “She’s mindful, too, of Eden”\",\"severity\":\"major\",\"source_quote\":\"She’s mindful, too, of Eden, where the woman was deceived.\",\"suggested_fix\":\"היא גם זוכרת את עדן, שם האישה הולכה שולל.\",\"translation_quote\":\"היא גם זוכרת את עדן, שם האישה הותתה.\"}],\"findings_complete\":true,\"passed\":false,\"score\":86}",
+    "content_bytes": 1048,
+    "content_evidence_truncated": false,
+    "content_sha256": "bc8573fcb8ed218fe350bbd94b09363879651f1ae558dd4391c4fd71e4267326",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 864,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 608,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3758,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2655,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4622
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

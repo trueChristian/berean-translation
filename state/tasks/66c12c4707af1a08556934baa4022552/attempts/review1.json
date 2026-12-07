@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة الأولى\",\"severity\":\"major\",\"source_quote\":\"“I would like to challenge us to speak as the oracles of God.”\",\"suggested_fix\":\"أود أن أتحدانا جميعًا أن نتكلم بوصفنا ناطقين بأقوال الله.\",\"translation_quote\":\"«أود أن أتحدانا جميعًا أن نتكلم بوصفنا أقوال الله»\"},{\"location\":\"فقرة «التحدي»\",\"severity\":\"major\",\"source_quote\":\"“don’t use the world’s terminology of kids to demean our children.”\",\"suggested_fix\":\"لا تستخدموا لفظ «ماعز صغير» الذي يستعمله العالم على نحو ينتقص من قدر أولادنا.\",\"translation_quote\":\"«لا تستخدموا مصطلح العالم «أطفال» على نحو ينتقص من قدر أولادنا.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 899,
+    "content_evidence_truncated": false,
+    "content_sha256": "9a3d28456fb56bf0e34ed85dbb76698d0723b2181a76af75cd08fccdcde9bdba",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1100,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 891,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4367,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3264,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5467
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

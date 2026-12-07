@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML body, pregnancy paragraph beginning “اپنے پورے حمل کے دوران”\",\"severity\":\"minor\",\"source_quote\":\"“My family very occasionally went to a church service”\",\"suggested_fix\":\"میرا خاندان بہت کم کبھی کبھار بپتسمہ دینے والے یا میتھوڈسٹ کلیسیا کی عبادت میں جاتا تھا\",\"translation_quote\":\"“میرا خاندان بہت کبھی کبھار بپتسمہ دینے والے یا میتھوڈسٹ کلیسیا کی عبادت میں جاتا تھا”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 621,
+    "content_evidence_truncated": false,
+    "content_sha256": "1af08bc0c51e155a7b2ad0a685c76ba98815eebff01abab35012fe54603c0db3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 780,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 633,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5774,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4671,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6554
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "859b4fdc-ac05-44e0-97c4-93e5d3ddb627",
+    "response_id": "chatcmpl-EsP7WJdKdEj1D0t5xt9u85yhUshMh",
+    "usage": {
+      "completion_tokens": 584,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 453,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9770,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8667,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10354
+    }
+  },
+  "received_at": "2026-12-07T09:56:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Primo paragrafo",
+        "severity": "major",
+        "source_quote": "It couldn’t have been more than 15 minutes since I had dropped into bed from my last admission.",
+        "suggested_fix": "Non potevano essere passati più di 15 minuti da quando mi ero buttato a letto dopo aver seguito il mio ultimo ricovero.",
+        "translation_quote": "Non potevano essere passati più di 15 minuti da quando mi ero buttato a letto dopo il mio ultimo ricovero."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

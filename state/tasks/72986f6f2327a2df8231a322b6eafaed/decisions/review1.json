@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Primo paragrafo",
+      "severity": "major",
+      "source_quote": "It couldn’t have been more than 15 minutes since I had dropped into bed from my last admission.",
+      "suggested_fix": "Non potevano essere passati più di 15 minuti da quando mi ero buttato a letto dopo aver seguito il mio ultimo ricovero.",
+      "translation_quote": "Non potevano essere passati più di 15 minuti da quando mi ero buttato a letto dopo il mio ultimo ricovero."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

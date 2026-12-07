@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 4304
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 778,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 661,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4547,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3444,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5325
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Discipleship Ministries, third list item",
+      "severity": "minor",
+      "source_quote": "“so they can then continue discipling themselves”",
+      "suggested_fix": "“…ώστε στη συνέχεια να μπορούν οι ίδιοι να συνεχίσουν τη μαθητεία”",
+      "translation_quote": "“και στη συνέχεια να μπορούν να συνεχίσουν οι ίδιοι να μαθητεύουν άλλους”"
+    }
+  ],
+  "finished_at": "2026-12-07T09:55:33+00:00",
   "id": "081f96e2ccbd5582d84acc93de98dda2",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "ell",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ee6417a21ea475fd14a68fe3d89b66117ca33ad0b428610936cbc656504e558e.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.0872,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "d1c41e4976eb97182ba68b292bbe6d76729d6655510a09c0c08aaf13885bfde3",
   "translation_model_actual": "gpt-6-luna"

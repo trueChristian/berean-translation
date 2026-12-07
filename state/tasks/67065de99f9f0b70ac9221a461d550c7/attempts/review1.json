@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Letter to the editors, paragraph 3\",\"severity\":\"major\",\"source_quote\":\"my Father knew just the perfect time to send them my way.\",\"suggested_fix\":\"فقد عرف أبي السماوي تمامًا الوقت المناسب لإرسالها إليّ.\",\"translation_quote\":\"فقد عرف أبي تمامًا الوقت المناسب لإرسالها إليّ.\"},{\"location\":\"Letter to the editors, paragraph 3\",\"severity\":\"major\",\"source_quote\":\"Blessed by the God of heaven, for His word is sharper than a two-edged sword.\",\"suggested_fix\":\"لقد باركني إله السماء، فكلمته أمضى من سيف ذي حدّين.\",\"translation_quote\":\"مبارك الله الذي في السماء، فكلمته أمضى من سيف ذي حدّين.\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 835,
+    "content_evidence_truncated": false,
+    "content_sha256": "587d9f3efabfdfbafa66c42f2dc09b0025489be752b35827042047fc6093bfdb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 817,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 615,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3412,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2309,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4229
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

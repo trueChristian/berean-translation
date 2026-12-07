@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “At the Booth home…”; quotation following the Isaiah 28:9 blockquote",
+      "severity": "major",
+      "source_quote": "“Precept upon precept, line upon line, here a little, and there a little. Isaiah 29:10”",
+      "suggested_fix": "Preserve the printed reference number: change the citation to ישעיהו כ״ט:10.",
+      "translation_quote": "״כי צו לצו, צו לצו; קו לקו, קו לקו; זעיר שם, זעיר שם. ישעיהו כ״ח:10"
+    },
+    {
+      "location": "Paragraph beginning “When there is love at home…”; Malachi quotation",
+      "severity": "major",
+      "source_quote": "“And wherefore made he them one? That he might seek a godly seed.”",
+      "suggested_fix": "Translate the full question and purpose, for example: ״ולשם מה עשה אותם לאחד? כדי לבקש לו זרע ירא אלוהים.״",
+      "translation_quote": "״ולמה אחד? מבקש זרע אלוהים.״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4caa7a0e-f4cb-4d8c-bb2b-79a4540eaf22",
+    "response_id": "chatcmpl-EsP76I7szrbHaiGY5w29VXn638D5L",
+    "usage": {
+      "completion_tokens": 544,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10256,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9153,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10800
+    }
+  },
+  "received_at": "2026-12-07T09:55:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "بائبل کے حوالوں والا پیراگراف، خروج 16",
+        "severity": "major",
+        "source_quote": "“on Fridays, they were to gather extra since the next day was a day of rest”",
+        "suggested_fix": "”جمعے کے دن انہیں زیادہ من جمع کرنا ہوتا تھا“ کو ”آرام کے دن سے ایک دن پہلے انہیں زیادہ من جمع کرنا ہوتا تھا“ سے بدلیں۔",
+        "translation_quote": "”جمعے کے دن انہیں زیادہ من جمع کرنا ہوتا تھا“"
+      },
+      {
+        "location": "یوبیل کے سال والا پیراگراف",
+        "severity": "major",
+        "source_quote": "“every seven years the land was to lie fallow for the whole year”",
+        "suggested_fix": "”ہر ساتویں سال زمین پورا سال بے کاشت پڑی رہے“ کو ”ہر ساتویں سال زمین کو پورا سال بے کاشت چھوڑا جائے“ سے بدلیں۔",
+        "translation_quote": "”ہر ساتویں سال زمین پورا سال بے کاشت پڑی رہے“"
+      },
+      {
+        "location": "فرانسیسی انقلاب کے کیلنڈر والے پیراگراف",
+        "severity": "major",
+        "source_quote": "“Each month would have three weeks with one rest day in each of these ten-day weeks.”",
+        "suggested_fix": "”ہر مہینے میں تین ہفتے ہوتے، اور ان دس روزہ ہفتوں میں سے ہر ایک میں ایک آرام کا دن ہوتا“ کو ”ہر مہینے میں تین دس روزہ ہفتے ہوتے، اور ہر ہفتے میں ایک آرام کا دن ہوتا“ سے بدلیں۔",
+        "translation_quote": "”ہر مہینے میں تین ہفتے ہوتے، اور ان دس روزہ ہفتوں میں سے ہر ایک میں ایک آرام کا دن ہوتا“"
+      },
+      {
+        "location": "خدا پر توجہ مرکوز کریں، پہلا پیراگراف",
+        "severity": "major",
+        "source_quote": "“True rest grows, not out of medication or even multiple vacations, but out of a heart that is filled with peace.”",
+        "suggested_fix": "”حقیقی آرام دوا یا حتیٰ کہ بار بار چھٹیاں گزارنے سے نہیں، بلکہ ایسے دل سے حاصل ہوتا ہے جو اطمینان سے بھرا ہو“ کو ”حقیقی آرام دوا یا حتیٰ کہ متعدد چھٹیاں لینے سے نہیں، بلکہ اطمینان سے بھرے دل سے حاصل ہوتا ہے“ سے بدلیں۔",
+        "translation_quote": "”حقیقی آرام دوا یا حتیٰ کہ بار بار چھٹیاں گزارنے سے نہیں، بلکہ ایسے دل سے حاصل ہوتا ہے جو اطمینان سے بھرا ہو“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

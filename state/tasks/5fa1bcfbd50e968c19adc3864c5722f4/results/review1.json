@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d6fac8c4-6ddf-4afe-8d88-1c28b9e86895",
+    "response_id": "chatcmpl-EsP6ov6KUrPqjStmZs9ptwqbc2HAT",
+    "usage": {
+      "completion_tokens": 783,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 685,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2301,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1198,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3084
+    }
+  },
+  "received_at": "2026-12-07T09:56:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, fifth poem stanza, line 2",
+        "severity": "minor",
+        "source_quote": "I look into Your precious face;",
+        "suggested_fix": "मैं आपके अनमोल चेहरे की ओर देखता हूँ;",
+        "translation_quote": "मैं आपके अनमोल चेहरे में देखता हूँ;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

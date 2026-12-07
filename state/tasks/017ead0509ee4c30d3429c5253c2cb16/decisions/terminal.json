@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, second prose paragraph",
+      "severity": "minor",
+      "source_quote": "The letters never cease to slow down.",
+      "suggested_fix": "Rendre plus littéralement l’idée imprimée, par exemple : « Les lettres ne cessent jamais de ralentir. »",
+      "translation_quote": "Les lettres ne cessent d’arriver."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

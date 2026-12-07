@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph 1",
+      "severity": "major",
+      "source_quote": "“Mama, are you going to have dinner ready at 12:00?”",
+      "suggested_fix": "“মা, তুমি কি ১২:০০টায় খাবার তৈরি রাখবে?”",
+      "translation_quote": "“মা, তুমি কি ১২:০০টায় রাতের খাবার তৈরি রাখবে?”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 12245
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 991,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 629,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12598,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11495,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13589
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Travel with me…”; Genesis 3:6 quotation",
+      "severity": "major",
+      "source_quote": "“a tree to be desired to make one wise.”",
+      "suggested_fix": "Replace “mti wa kutamanika kwa maarifa” with “mti wa kutamanika ili kumfanya mtu awe na hekima.”",
+      "translation_quote": "“mti wa kutamanika kwa maarifa.”"
+    },
+    {
+      "location": "Process → Through purposeful study of the Word of God; 1 Peter 2:2",
+      "severity": "major",
+      "source_quote": "“desire the sincere milk of the word that ye may grow thereby.”",
+      "suggested_fix": "Translate the printed meaning without adding “salvation,” for example: “yatamanini maziwa safi ya neno, ili kwa hayo mpate kukua.”",
+      "translation_quote": "“yatamanini maziwa ya akili yasiyoghoshiwa, ili kwa hayo mpate kuukulia wokovu.”"
+    },
+    {
+      "location": "Final paragraph before the footnotes; 2 Peter 3:18",
+      "severity": "major",
+      "source_quote": "“But grow in grace, and in the knowledge of our Lord and Savior Jesus Christ.”",
+      "suggested_fix": "Replace “Akini mwongoke katika neema, na katika kumjua Bwana wetu na Mwokozi Yesu Kristo” with “Lakini kueni katika neema na katika kumjua Bwana wetu na Mwokozi Yesu Kristo.”",
+      "translation_quote": "“Akini mwongoke katika neema, na katika kumjua Bwana wetu na Mwokozi Yesu Kristo.”"
+    }
+  ],
   "id": "96d3844962b5768dcceb9dab0b0ec78b",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "swa",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ea04ba59d506eb4698a533fb758f54c0688bd5fca647f808ecf75dd43829ea25.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.09192,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "1c74030c470d93a57e401d9b28ae80c5e8a78a6595f0be1da71a4e9c1c609434",
   "translation_model_actual": "gpt-6-luna"

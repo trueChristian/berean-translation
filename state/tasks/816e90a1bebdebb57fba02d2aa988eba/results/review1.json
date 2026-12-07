@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "375a668a-7568-4a01-842e-a41b20ce556a",
+    "response_id": "chatcmpl-EsP6o5OAIWn4mDy1NUqWCgU3bxgQ4",
+    "usage": {
+      "completion_tokens": 597,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 415,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4206,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3103,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4803
+    }
+  },
+  "received_at": "2026-12-07T09:56:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "alt text, second image",
+        "severity": "minor",
+        "source_quote": "A pair of lace-up boots.",
+        "suggested_fix": "끈이 달린 장화 한 켤레.",
+        "translation_quote": "끈을 묶는 장화 한 켤레."
+      },
+      {
+        "location": "HTML, paragraph 7",
+        "severity": "minor",
+        "source_quote": "Armed with a washcloth, towel and the bowl of full warm soapy water",
+        "suggested_fix": "수건과 세숫수건, 따뜻한 비눗물을 가득 담은 그릇을 챙겨",
+        "translation_quote": "수건과 수건감, 따뜻한 비눗물을 가득 담은 그릇을 챙겨"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

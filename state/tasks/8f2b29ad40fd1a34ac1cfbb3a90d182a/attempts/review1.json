@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"La pobreza bendita, párrafo 1\",\"severity\":\"major\",\"source_quote\":\"In those days many of God’s people looked on like Pharisees at these bold and noisy soul winners.\",\"suggested_fix\":\"En aquellos días, muchos del pueblo de Dios los miraban como los fariseos [es decir, con actitud crítica], a estos audaces y ruidosos ganadores de almas.\",\"translation_quote\":\"En aquellos días, muchos del pueblo de Dios los observaban como fariseos, pues eran audaces y ruidosos ganadores de almas.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 567,
+    "content_evidence_truncated": false,
+    "content_sha256": "f7e57845ab4ff7045efd3ffa2e2e4ce7fad6130e52f6c2a35034254f451e2ff6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 662,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11732,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10629,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12394
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

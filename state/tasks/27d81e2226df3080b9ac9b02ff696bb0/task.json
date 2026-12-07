@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "bddc1d0326d970f50fafa3cdeb240d1c93a80486b9f1fb20a55eb81cd5d3ae8f",
   "base_metadata_sha256": "ffec553420160d1045693f7342af796a0168e04ef17f7b3b1e444388eee6ced2",
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 5432
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 817,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5738,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4635,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6555
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "第4段",
+      "severity": "major",
+      "source_quote": "“the spiritual and physical are inseparable” and “my spiritual walk and the propagation thereof happens as my hands touch the earthly”",
+      "suggested_fix": "将“属灵与属世并非彼此分开”改为“属灵与身体层面并非彼此分开”；将“我的双手接触世俗事务时发生的”改为“我的双手接触尘世事物时发生的”，以保留原文关于属灵与物质生活相连的意思。",
+      "translation_quote": "“属灵与属世并非彼此分开”以及“我的属灵生命及其传扬，都是在我的双手接触世俗事务时发生的”"
+    },
+    {
+      "location": "第13段",
+      "severity": "major",
+      "source_quote": "“those simple fishermen turned the world upside down with the gospel.”",
+      "suggested_fix": "将“那些平凡的渔夫借着福音使天下动荡”改为“那些平凡的渔夫借着福音翻转了世界”，避免把原文积极的深刻改变误译为引发动荡。",
+      "translation_quote": "“那些平凡的渔夫借着福音使天下动荡。”"
+    }
+  ],
   "id": "27d81e2226df3080b9ac9b02ff696bb0",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "cmn",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e8d61e05d1738da1a8823e462dfcc4038bd5eee78a74f9e2e916118375debb25.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.088315,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "9e4a61258447fcce60a821807a75b9fcdb015d33342d7861c1998270183f914c",
   "translation_model_actual": "gpt-6-luna"

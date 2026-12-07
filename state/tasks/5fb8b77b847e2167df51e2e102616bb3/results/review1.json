@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fc73d9c5-6e45-45f1-99b9-0bc07765ae5d",
+    "response_id": "chatcmpl-EsP6zltlDOn0QFiBUxAkr56dZlrID",
+    "usage": {
+      "completion_tokens": 822,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 564,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6705,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5602,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7527
+    }
+  },
+  "received_at": "2026-12-07T09:56:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "부흥 기도 사례 문단",
+        "severity": "major",
+        "source_quote": "“a half night of prayer was called”",
+        "suggested_fix": "“밤의 절반 동안 기도하는 모임이 열렸습니다.”",
+        "translation_quote": "“반나절 동안 기도하는 모임이 열렸습니다.”"
+      },
+      {
+        "location": "요시야 왕 문단",
+        "severity": "major",
+        "source_quote": "“When the King found out, he had it read outloud to him. He discovered how many ways they were breaking God’s Laws and repented.”",
+        "suggested_fix": "“왕은 그 사실을 알고 그 책을 자신에게 소리 내어 읽게 했습니다. 그는 그들이 하나님의 율법을 여러 면에서 어기고 있음을 깨닫고 회개했습니다.”",
+        "translation_quote": "“왕은 그 사실을 알게 되자 그 책을 소리 내어 읽게 했습니다. 그들은 하나님의 율법을 얼마나 여러 면에서 어기고 있었는지 왕이 깨닫고 회개했습니다.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

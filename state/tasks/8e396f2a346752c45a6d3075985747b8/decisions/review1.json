@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, second stanza, line 5",
+      "severity": "minor",
+      "source_quote": "They have no letters behind their name,",
+      "suggested_fix": "אין להם תארים אחרי שמם,",
+      "translation_quote": "אין אותיות אחרי שמם,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

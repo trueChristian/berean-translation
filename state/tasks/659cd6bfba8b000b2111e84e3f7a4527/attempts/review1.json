@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"आयत उद्धरण, पंक्ति 4\",\"severity\":\"major\",\"source_quote\":\"Line must be upon line, line upon line;\",\"suggested_fix\":\"“पंक्ति पर पंक्ति, पंक्ति पर पंक्ति;”\",\"translation_quote\":\"नियम पर नियम, नियम पर नियम;\"},{\"location\":\"“फुसफुसाहट से सावधान” अनुभाग\",\"severity\":\"minor\",\"source_quote\":\"Telling and keeping secrets is taboo for children.\",\"suggested_fix\":\"“बच्चों के लिए राज़ बताना और राज़ रखना वर्जित होना चाहिए।”\",\"translation_quote\":\"बच्चों के लिए बातें बताना और राज़ रखना वर्जित होना चाहिए।\"},{\"location\":\"संपादकीय हस्ताक्षर\",\"severity\":\"minor\",\"source_quote\":\"--The editors\",\"suggested_fix\":\"--संपादकगण\",\"translation_quote\":\"--संपादक\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1147,
+    "content_evidence_truncated": false,
+    "content_sha256": "255cc4083bdc60b3ccb67400bcb2d48bb3baa2a00f9a6fde724f3ee3c232876a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 926,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 697,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5057,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3954,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5983
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

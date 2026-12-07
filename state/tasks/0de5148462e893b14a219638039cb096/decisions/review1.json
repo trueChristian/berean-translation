@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Jüngerschaftsmodell, letzter Listenpunkt",
+      "severity": "major",
+      "source_quote": "“The meeting involves the home ministry or someone appointed from the home church”",
+      "suggested_fix": "Replace „der Gemeindedienst für die häusliche Seelsorge“ with „der Gemeindedienst der Heimatgemeinde“; for example: „An dem Treffen nimmt der Gemeindedienst der Heimatgemeinde oder jemand teil, der von der Heimatgemeinde bestimmt wurde …“",
+      "translation_quote": "„An dem Treffen nimmt der Gemeindedienst für die häusliche Seelsorge oder jemand teil, der von der Heimatgemeinde bestimmt wurde“"
+    },
+    {
+      "location": "Absatz 3",
+      "severity": "minor",
+      "source_quote": "“worked with their local zoning boards”",
+      "suggested_fix": "Replace „den örtlichen Bauämtern“ with „den örtlichen Bauplanungs- bzw. Flächennutzungsbehörden“ to retain the land-use/zoning function.",
+      "translation_quote": "„arbeiteten mit den örtlichen Bauämtern zusammen“"
+    },
+    {
+      "location": "Titel und Abschnitt",
+      "severity": "minor",
+      "source_quote": "“From The Editor”",
+      "suggested_fix": "Use „Vom Herausgeber“ for both the title and section.",
+      "translation_quote": "„Aus dem Herausgeber“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

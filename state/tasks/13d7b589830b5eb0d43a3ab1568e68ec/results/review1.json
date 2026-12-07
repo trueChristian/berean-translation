@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "208f6551-8ce8-4409-b7ed-03475dc713da",
+    "response_id": "chatcmpl-EsP7GbwDxD2eMaTQ5dNpxWjug45wP",
+    "usage": {
+      "completion_tokens": 743,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 635,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4898,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3795,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5641
+    }
+  },
+  "received_at": "2026-12-07T09:55:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz 8",
+        "severity": "major",
+        "source_quote": "Perhaps the brother has unconfessed sin in his life",
+        "suggested_fix": "Vielleicht hat der Bruder eine nicht bekannte Sünde in seinem Leben und fühlt sich unter seinen Brüdern nicht wohl.",
+        "translation_quote": "Vielleicht hat der Bruder eine unvergebene Sünde in seinem Leben"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

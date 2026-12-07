@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0e885c66-2a48-412d-b836-213a860f3d88",
+    "response_id": "chatcmpl-EsP7JC83OWIfJhLxDXtuCkWtkJlN1",
+    "usage": {
+      "completion_tokens": 834,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 704,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12475,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11372,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13309
+    }
+  },
+  "received_at": "2026-12-07T09:55:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문, ‘이 구절에서 우리는 변화…’ 문단",
+        "severity": "minor",
+        "source_quote": "our transformation (literally, our metamorphosis)",
+        "suggested_fix": "“변화(말 그대로 형태의 변화)”처럼 다듬어 ‘변태’가 일으킬 수 있는 부정적 오해를 피하십시오.",
+        "translation_quote": "변화(말 그대로 변태, 곧 형태의 변화)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

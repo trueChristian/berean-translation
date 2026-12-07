@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3ee16521-e763-4481-a0ed-a3c733ccf3d2",
+    "response_id": "chatcmpl-EsP6xo768EPhb7ik3A5zX62cC23eW",
+    "usage": {
+      "completion_tokens": 687,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3548,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2445,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4235
+    }
+  },
+  "received_at": "2026-12-07T09:55:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, second paragraph",
+        "severity": "major",
+        "source_quote": "We are committed to keep these ministries functioning on a freewill basis.",
+        "suggested_fix": "Vi er fast bestemt på å holde disse virksomhetene i gang gjennom frivillige bidrag.",
+        "translation_quote": "Vi er fast bestemt på å holde disse virksomhetene i gang på frivillig basis."
+      },
+      {
+        "location": "section",
+        "severity": "minor",
+        "source_quote": "Charity Gospel Tape Ministry & The Heartbeat of The Remnant",
+        "suggested_fix": "Kassettarbeidet for evangeliet som gave & The Remnants hjerteslag",
+        "translation_quote": "Kassettarbeidet med evangeliet som gave & The Remnants hjerteslag"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

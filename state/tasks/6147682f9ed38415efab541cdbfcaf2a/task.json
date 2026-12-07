@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 7354
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 900,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 621,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7625,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6522,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8525
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph under the fifth “REVIVAL IS . . .” heading (Scottish islands, 1953)",
+      "severity": "major",
+      "source_quote": "“a half night of prayer was called”",
+      "suggested_fix": "Replace «κηρύχθηκε μια ολονύκτια προσευχή που κράτησε μέχρι τα μεσάνυχτα» with «ορίστηκε μια προσευχή για μισή νύχτα»; the source describes a half-night prayer, not an all-night prayer lasting until midnight.",
+      "translation_quote": "«κηρύχθηκε μια ολονύκτια προσευχή που κράτησε μέχρι τα μεσάνυχτα»"
+    },
+    {
+      "location": "Paragraph beginning “Judgement day early.”",
+      "severity": "major",
+      "source_quote": "“The people will be convicted of sin”",
+      "suggested_fix": "Replace «Οι άνθρωποι θα καταδικαστούν για την αμαρτία τους» with «Οι άνθρωποι θα ελεγχθούν για την αμαρτία τους» to convey conviction of sin rather than condemnation.",
+      "translation_quote": "«Οι άνθρωποι θα καταδικαστούν για την αμαρτία τους»"
+    }
+  ],
   "id": "6147682f9ed38415efab541cdbfcaf2a",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "ell",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/af8ec00772ce937fa7120668055b939c0eeec910a4b609781f270d542179e05e.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.088474,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "5568f90fc205cceed8156e8b1acb073de79051175767d33179d5e1fb5412438a",
   "translation_model_actual": "gpt-6-luna"

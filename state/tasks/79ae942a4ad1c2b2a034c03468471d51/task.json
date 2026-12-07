@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 11898
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 950,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 716,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12252,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11149,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13202
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 8",
+      "severity": "major",
+      "source_quote": "“the unveiling of His eternal identity with, and procession from, the Godhead”",
+      "suggested_fix": "“ईश्वरत्व के साथ उनकी शाश्वत पहचान और उससे उनके निर्गमन का अनावरण” को “ईश्वरत्व के साथ उनकी शाश्वत पहचान और उससे उनके निस्सरण का अनावरण” करें।",
+      "translation_quote": "“ईश्वरत्व के साथ उनकी शाश्वत पहचान और उससे उनके निर्गमन का अनावरण है।”"
+    },
+    {
+      "location": "Paragraph 16",
+      "severity": "minor",
+      "source_quote": "“every age has its own test of orthodoxy or apostasy”",
+      "suggested_fix": "“हर युग में सही विश्वास या धर्मत्याग की अपनी कसौटी होती है”",
+      "translation_quote": "“हर युग में सनातन सिद्धांत के प्रति निष्ठा या धर्मत्याग की अपनी कसौटी होती है”"
+    }
+  ],
   "id": "79ae942a4ad1c2b2a034c03468471d51",
   "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
   "language": "hin",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/604cac110694c66eff0597cfb7dd7829637bd5b2f7cb62065aae810ccf152ada.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.091965,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "f0ff859e6dfbfe4d9344a7d7235b435137638176f63bb302d23ec8449c43e6e7",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "12428815-c6d4-4749-8c0c-991f2e20c3c4",
+    "response_id": "chatcmpl-EsP7LQpQxuQZbOJFW3x6bep98DTC2",
+    "usage": {
+      "completion_tokens": 874,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 686,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2761,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1658,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3635
+    }
+  },
+  "received_at": "2026-12-07T09:55:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, second lyric stanza",
+        "severity": "major",
+        "source_quote": "“Devoted I would be, and serve Thee faithfully.”",
+        "suggested_fix": "Change the clause to “मैं तेरा भक्त बनूँ और विश्वासयोग्यता से तेरी सेवा करूँ।”",
+        "translation_quote": "“मैं तेरा भक्त होकर, तेरी विश्वासयोग्यता से सेवा करूँ।”"
+      },
+      {
+        "location": "HTML, biographical paragraph",
+        "severity": "minor",
+        "source_quote": "“with her parents and six of her siblings”",
+        "suggested_fix": "For natural Hindi, use “अपने माता-पिता और अपने छह भाई-बहनों के साथ।”",
+        "translation_quote": "“अपने माता-पिता और छह भाई-बहनों में से छह के साथ”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

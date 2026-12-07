@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f106172f-d074-4f6c-94a3-af76eed7e5d0",
+    "response_id": "chatcmpl-EsP7fepaU7whFBcBNsKp2NkhZJQvy",
+    "usage": {
+      "completion_tokens": 1169,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1020,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9029,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7926,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10198
+    }
+  },
+  "received_at": "2026-12-07T09:56:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Heading before paragraph quoting John 21:18",
+        "severity": "major",
+        "source_quote": "…Humbles Our Pursuits",
+        "suggested_fix": "…מנמיכה את שאיפותינו",
+        "translation_quote": "…משפילה את שאיפותינו"
+      },
+      {
+        "location": "Paragraph beginning “...I have written unto you, young men”",
+        "severity": "major",
+        "source_quote": "ye have overcome the wicked one",
+        "suggested_fix": "וניצחתם את הרָשָׁע",
+        "translation_quote": "וניצחתם את הרע"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Second letter, paragraph beginning “The Home Histories”",
+      "severity": "major",
+      "source_quote": "“my Father knew just the perfect time to send them my way”",
+      "suggested_fix": "“میرے آسمانی باپ نے انہیں عین مناسب وقت پر میری راہ میں بھیجا”",
+      "translation_quote": "“میرے باپ نے انہیں عین مناسب وقت پر میری راہ میں بھیجا”"
+    },
+    {
+      "location": "Second letter, same paragraph",
+      "severity": "major",
+      "source_quote": "“Blessed by the God of heaven, for His word is sharper than a two-edged sword.”",
+      "suggested_fix": "“آسمان کے خدا سے برکت پائی ہے، کیونکہ اس کا کلام دو دھاری تلوار سے بھی زیادہ تیز ہے۔”",
+      "translation_quote": "“آسمان کے خدا کی حمد ہو، کیونکہ اس کا کلام دو دھاری تلوار سے بھی زیادہ تیز ہے۔”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

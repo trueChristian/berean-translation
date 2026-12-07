@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"复兴祷告事例段\",\"severity\":\"major\",\"source_quote\":\"“a half night of prayer was called”\",\"suggested_fix\":\"将“人们发起了一场通宵祷告会”改为“人们发起了一场半夜的祷告会”。\",\"translation_quote\":\"“人们发起了一场通宵祷告会。”\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 364,
+    "content_evidence_truncated": false,
+    "content_sha256": "926eb23289d16567ee63365e86f9458ec9d072809d7c479afc391018ff76dcc1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 671,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 547,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6162,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5059,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6833
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

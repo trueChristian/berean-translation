@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 6\",\"severity\":\"major\",\"source_quote\":\"during one of the frequent melees at the armory\",\"suggested_fix\":\"הותקף אחד מעמיתיי לעבודה ונחנק במהלך אחת הקטטות התכופות בנשקייה.\",\"translation_quote\":\"במהלך אחת התגרות התכופות בנשקייה\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 396,
+    "content_evidence_truncated": false,
+    "content_sha256": "92ee32886f524e35dd0bcd1ec5f94106256813358e046cf2b5bbb255956a946f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 880,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 767,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4058,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2955,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4938
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

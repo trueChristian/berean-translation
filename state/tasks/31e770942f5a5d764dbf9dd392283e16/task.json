@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 5323
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 816,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5677,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4574,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6493
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Matthieu 5:33-37, citation in the article",
+      "severity": "major",
+      "source_quote": "“by them of old time”",
+      "suggested_fix": "Remplacer « aux anciens » par une formulation qui signifie « par ceux des temps anciens », par exemple : « Vous avez encore entendu qu’il a été dit aux gens d’autrefois… »",
+      "translation_quote": "« Vous avez encore entendu qu’il a été dit aux anciens »"
+    },
+    {
+      "location": "Psaume 19:14, citation dans l’article",
+      "severity": "major",
+      "source_quote": "“O Lord, my strength, and my redeemer.”",
+      "suggested_fix": "Remplacer « mon rocher » par « ma force » afin de préserver le sens imprimé : « ô Éternel, ma force et mon rédempteur ».",
+      "translation_quote": "« ô Éternel, mon rocher et mon rédempteur ! »"
+    },
+    {
+      "location": "Matthieu 5:33-37, citation dans l’article",
+      "severity": "minor",
+      "source_quote": "“But I say unto you, Swear not at all”",
+      "suggested_fix": "Écrire « Mais moi, je vous dis de ne jurer en aucune manière » pour obtenir une tournure française correcte.",
+      "translation_quote": "« Mais moi, je vous dis de ne jurer du tout »"
+    }
+  ],
   "id": "31e770942f5a5d764dbf9dd392283e16",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "fra",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/18ab1c24a7987070593607fe1fdb9aa2ddd98004072ad5bfbd0f31edf85c0396.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.08833,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "8afa04ef4a021b10257da4f6f46a7f3f78d9505f116be277a77d85d115248447",
   "translation_model_actual": "gpt-6-luna"

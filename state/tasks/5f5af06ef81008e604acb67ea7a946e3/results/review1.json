@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4168575f-3ab2-417a-a59a-d5251517f824",
+    "response_id": "chatcmpl-EsP7Vx4m8R4Xx6SXdtiZ18gA4pJVN",
+    "usage": {
+      "completion_tokens": 735,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 600,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2671,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1568,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3406
+    }
+  },
+  "received_at": "2026-12-07T09:56:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "اللازمة، السطران الأول والثاني من المقطع؛ والمقطع بعد اللازمة الأخيرة",
+        "severity": "minor",
+        "source_quote": "“To be like Thee is my greatest desire.”",
+        "suggested_fix": "استبدال «أعظم رغباتي» بـ«أعظم رغبة لدي» في المواضع الثلاثة للحفاظ على صيغة المفرد.",
+        "translation_quote": "«أن أكون مثلك هو أعظم رغباتي»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

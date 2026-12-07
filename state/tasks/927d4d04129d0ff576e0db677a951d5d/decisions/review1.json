@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Second stanza, lines 7–8",
+      "severity": "minor",
+      "source_quote": "And they do not appear in earth’s halls of fame, / But they’re mentioned in heaven’s halls.",
+      "suggested_fix": "E non compaiono nelle sale della fama terrena, / Ma sono menzionati nelle sale del cielo.",
+      "translation_quote": "E non compaiono nei libri della fama terrena, / Ma sono ricordati nelle sale del cielo."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

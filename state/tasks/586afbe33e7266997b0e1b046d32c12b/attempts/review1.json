@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"آخری پیراگراف، دو جملے: مقصد اور تنقید کا موضوع\",\"severity\":\"minor\",\"source_quote\":\"My intent in articles like this one is not to criticize intellectualism itself, but rather to raise the awareness of the actual content of what is being intellectualized.\",\"suggested_fix\":\"“عقل پسندی” کی جگہ “دانشورانہ رجحان” استعمال کریں: “اس جیسے مضامین میں میرا مقصد خود دانشورانہ رجحان پر تنقید کرنا نہیں، بلکہ اس بات پر توجہ دلانا ہے کہ جس چیز کو دانشورانہ بحث کا موضوع بنایا جا رہا ہے، اس کا اصل مضمون کیا ہے۔”\",\"translation_quote\":\"اس جیسے مضامین میں میرا مقصد خود عقل پسندی پر تنقید کرنا نہیں، بلکہ اس بات پر توجہ دلانا ہے کہ جس چیز کو علمی بحث کا موضوع بنایا جا رہا ہے، اس کا اصل مضمون کیا ہے۔\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1117,
+    "content_evidence_truncated": false,
+    "content_sha256": "988be4f1ec529ebd8e2cfdf0bbda95328ce03dc3f3946b3d7f9cbaa8bc563e21",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 845,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 612,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3673,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2570,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4518
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

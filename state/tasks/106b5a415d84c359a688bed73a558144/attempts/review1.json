@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Abschnitt „Er benutzte nie die Rute zur Züchtigung“, Absatz 1\",\"severity\":\"minor\",\"source_quote\":\"He was full of love, full of wisdom and full of the Holy Ghost.\",\"suggested_fix\":\"Er war voller Liebe, voller Weisheit und voll des Heiligen Geistes.\",\"translation_quote\":\"Er war voller Liebe, voller Weisheit und voller Heiligen Geistes.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 420,
+    "content_evidence_truncated": false,
+    "content_sha256": "c78d782987eeb3a4c47ea7089cc4a682ac618b1cd11b7f1e78c0d56ce5a71f77",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 798,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 675,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8972,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7869,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9770
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

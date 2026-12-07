@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5ce7d355-1f3d-49d0-b797-265ae6377fd1",
+    "response_id": "chatcmpl-EsP6pXk6D0QUz7OINu99NnSDCnj8W",
+    "usage": {
+      "completion_tokens": 894,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 711,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3827,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2724,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4721
+    }
+  },
+  "received_at": "2026-12-07T09:56:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph beginning “Den varnande apostelns ord lyder”",
+        "severity": "minor",
+        "source_quote": "“with the unleavened bread of sincerity and truth.” But are sincerity and truth preserved",
+        "suggested_fix": "Ändra ”renhetens och sanningens osyrade bröd” till ”uppriktighetens och sanningens osyrade bröd” och ”bevaras renhet och sanning” till ”bevaras uppriktighet och sanning” för att återge ”sincerity”.",
+        "translation_quote": "“med renhetens och sanningens osyrade bröd.” Men bevaras renhet och sanning"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

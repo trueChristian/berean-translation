@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, second paragraph",
+      "severity": "major",
+      "source_quote": "We are committed to keep these ministries functioning on a freewill basis.",
+      "suggested_fix": "Vi er fast bestemt på å holde disse virksomhetene i gang gjennom frivillige bidrag.",
+      "translation_quote": "Vi er fast bestemt på å holde disse virksomhetene i gang på frivillig basis."
+    },
+    {
+      "location": "section",
+      "severity": "minor",
+      "source_quote": "Charity Gospel Tape Ministry & The Heartbeat of The Remnant",
+      "suggested_fix": "Kassettarbeidet for evangeliet som gave & The Remnants hjerteslag",
+      "translation_quote": "Kassettarbeidet med evangeliet som gave & The Remnants hjerteslag"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

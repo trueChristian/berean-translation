@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "פסקה מצוטטת המתחילה „מה שהכנסייה זקוקה לו כיום”",
+      "severity": "major",
+      "source_quote": "He does not anoint plans, but men—men of prayer.",
+      "suggested_fix": "החליפו את „היא אינה מושחתת תוכניות, אלא אנשים — אנשי תפילה” ב„היא אינה מעניקה את משיחתה לתוכניות, אלא לאנשים — לאנשי תפילה” כדי לשמר את המשמעות של הענקת משיחה ולא של השחתה.",
+      "translation_quote": "היא אינה מושחתת תוכניות, אלא אנשים — אנשי תפילה."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

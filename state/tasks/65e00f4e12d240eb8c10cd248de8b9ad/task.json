@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 5282
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1254,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 971,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5636,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4533,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6890
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article body, “Current Events”; “Beware of the Whisper”; “Traveling the Road to Heaven”",
+      "severity": "minor",
+      "source_quote": "“family devotions”; “your devotional time”; “a good vacation devotion”",
+      "suggested_fix": "Use wording that conveys family devotional or Bible-study time rather than a worship service, for example «οικογενειακή ώρα μελέτης και προσευχής» where appropriate.",
+      "translation_quote": "«οικογενειακές τους λατρευτικές συναντήσεις»; «ώρα της οικογενειακής σας λατρείας»; «μια καλή λατρευτική δραστηριότητα για τις διακοπές»"
+    },
+    {
+      "location": "Article body, “The Use of the Rod”",
+      "severity": "minor",
+      "source_quote": "“whatever you use to spank your children”",
+      "suggested_fix": "Use a more specific equivalent for spanking, such as «ό,τι χρησιμοποιείτε για να χτυπάτε τα παιδιά σας στον πισινό», to avoid the broader and harsher implication of «δέρνετε».",
+      "translation_quote": "«ό,τι χρησιμοποιείτε για να δέρνετε τα παιδιά σας»"
+    }
+  ],
+  "finished_at": "2026-12-07T09:56:07+00:00",
   "id": "65e00f4e12d240eb8c10cd248de8b9ad",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "ell",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/7889c6c03d59a5430f57a9a98ead256be8dbf0b97cf6a012b5165a66c58b50b4.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.087805,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "6523a5d1ce228d42e4cc6fb9cd305a784a27c2c4df0a6dcd931d2d4e4bc97277",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Нужды, третий пункт\",\"severity\":\"minor\",\"source_quote\":\"Ongoing finances to keep the Remnant magazine going\",\"suggested_fix\":\"Постоянное финансовое обеспечение для продолжения издания журнала «Пульс остатка»\",\"translation_quote\":\"Постоянное финансовое обеспечение для продолжения издания журнала «Остаток»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 542,
+    "content_evidence_truncated": false,
+    "content_sha256": "7476030600bad4f42d70d2af3e5ba542d3d0cb99b1428d3927890ea9f4fdb8e3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 523,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 412,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3991,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2888,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4514
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "aa2f8ade-a94b-4aea-b199-8e1a32ffa3b7",
+    "response_id": "chatcmpl-EsP788LrXcEkuGghp9xnBTTJsx8pI",
+    "usage": {
+      "completion_tokens": 1084,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 532,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4647,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3544,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5731
+    }
+  },
+  "received_at": "2026-12-07T09:55:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "عنوان، چیلنج والا پیراگراف، اور ابتدائی سوال (پہلا مضمون حصہ)",
+        "severity": "major",
+        "source_quote": "Title: “Children or Kids”; “don’t use the world’s terminology of kids to demean our children”; “Does God call children, or your child, a kid?”",
+        "suggested_fix": "عنوان اور ان مقامات پر انگریزی لفظ *kid/kids* کو اردو رسم الخط میں «کِڈ/کِڈز» کے طور پر برقرار رکھیں، مثلاً: «بچے یا کِڈز» اور «اپنے بچوں کو حقیر دکھانے کے لیے دنیا کی اصطلاح “کِڈز” استعمال نہ کریں»؛ سوال میں بھی پوچھیں کہ کیا خدا بچوں کو «کِڈز» کہتا ہے؟",
+        "translation_quote": "عنوان: «بچے یا بکری کے بچے»؛ «دنیا کی اصطلاح ’’بچے‘‘ استعمال نہ کریں»؛ «کیا خدا بچوں، یا آپ کے بچے، کو ’’بکری کا بچہ‘‘ کہتا ہے؟»"
+      },
+      {
+        "location": "لفظ kid کی تعریف سے لے کر مضمون کے آخری خلاصے تک، بالخصوص دونوں فہرستوں اور آخری دو پیراگراف میں",
+        "severity": "major",
+        "source_quote": "“Definition of kid”; “Kid is used in 43 verses. Kids is used in 11 verses”; “a kid is a goat used as payment for sin”; “when we call our children kids, we are speaking an inactive, useless word.”",
+        "suggested_fix": "انگریزی لفظ *kid/kids* کے زیرِ بحث استعمال کو ہر جگہ «کِڈ/کِڈز» لکھیں اور صرف لغوی تعریف کے مقام پر اس کا مطلب «بکری کا بچہ» بتائیں۔ آیات کی تعداد، تعریف، قربانی اور خوراک کے حوالے، اور نتیجے میں «کِڈز» کے لفظ کو واضح طور پر اسی اصطلاح کے طور پر برقرار رکھیں جسے بچوں کے لیے استعمال کرنے پر مضمون تنقید کرتا ہے۔",
+        "translation_quote": "«بکری کا بچہ» کی تعریف؛ «بکری کا بچہ ۴۳ آیات میں استعمال ہوا ہے»؛ «بکری کا بچہ ایک بکرا ہے جسے گناہ کی قیمت کے طور پر استعمال کیا جاتا ہے»؛ «جب ہم اپنے بچوں کو بکری کے بچے کہتے ہیں تو ہم ایک غیر فعال، بے فائدہ لفظ بول رہے ہوتے ہیں۔»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 78
+  }
+}

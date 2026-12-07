@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문 문단 “These words describe…”",
+      "severity": "major",
+      "source_quote": "They <u>can</u> receive it, or else God would not have told us to teach them even when they are very young.",
+      "suggested_fix": "아이들은 말씀을 받아들일 수 있습니다. 그렇지 않다면 하나님께서 아주 어릴 때부터 아이들을 가르치라고 우리에게 말씀하지 않으셨을 것입니다.",
+      "translation_quote": "하나님께서 아주 어릴 때부터 아이들을 가르치라고 우리에게 말씀하지 않으셨다면 아이들은 말씀을 받아들일 수 <u>없었을</u> 것입니다."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

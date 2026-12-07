@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 5740
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 501,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 358,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6094,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4991,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6595
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Модель ученичества, пункт о сопротивлении переменам",
+      "severity": "major",
+      "source_quote": "Therefore, the longer a person resists, the longer it takes for change to occur, both in the present and ongoing.",
+      "suggested_fix": "Поэтому чем дольше человек сопротивляется, тем больше времени требуется для перемен в его жизни — как сейчас, так и в дальнейшем.",
+      "translation_quote": "Поэтому чем дольше человек сопротивляется, тем дольше продолжаются перемены — как нынешние, так и последующие."
+    }
+  ],
   "id": "5d74491d4ce2ee3810a8cf4177f36045",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "rus",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4e00f310fe7d33fd2fac6530e0a7b6c5b5f3d5acd09919faebf96a343859b656.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.088735,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "479027c995ba1920d0863a8dfb0375cca9ce949a7e3214ae6f5a48058b8a3ce7",
   "translation_model_actual": "gpt-6-luna"

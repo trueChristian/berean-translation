@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 4731
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 796,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 590,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5085,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3982,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5881
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Premier paragraphe après la liste à puces",
+      "severity": "minor",
+      "source_quote": "Of utmost importance is your answer to the question, “What do you think of the Bible?”",
+      "suggested_fix": "Votre réponse à la question « Que pensez-vous de la Bible ? » est d’une importance capitale.",
+      "translation_quote": "La question « Que pensez-vous de la Bible ? » est d’une importance capitale pour votre réponse."
+    },
+    {
+      "location": "Paragraphe sur la clôture du canon",
+      "severity": "minor",
+      "source_quote": "The term “throughly furnished” simply means outfitted or fully equipped.",
+      "suggested_fix": "L’expression « accompli et propre à toute bonne œuvre » signifie simplement équipé ou pleinement équipé.",
+      "translation_quote": "L’expression « propre à toute bonne œuvre » signifie simplement équipé ou pleinement préparé."
+    }
+  ],
+  "finished_at": "2026-12-07T09:56:24+00:00",
   "id": "96bd2eca9228c4864bd5d0af30c7f8fa",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "fra",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/023977f9ddbf0fa12f25410d6adc548dd44914e91a662abdf317336f7158de1a.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.087759,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "adcd5972a0932e2399133889daa2a23d800ac0a46e83937764436c8bfa114f71",
   "translation_model_actual": "gpt-6-luna"

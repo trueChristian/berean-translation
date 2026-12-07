@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "83b47064-832b-495a-9f9c-ae1f9d9edea4",
+    "response_id": "chatcmpl-EsP7TzQERreJceEFRfixNwnJ5j5zN",
+    "usage": {
+      "completion_tokens": 916,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 792,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8796,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7693,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9712
+    }
+  },
+  "received_at": "2026-12-07T09:56:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 1",
+        "severity": "minor",
+        "source_quote": "My name, Lee, considering its surname use in China, Korea, and Vietnam",
+        "suggested_fix": "Mon nom, Lee, compte tenu de son usage comme nom de famille en Chine, en Corée et au Vietnam",
+        "translation_quote": "Mon prénom, Lee, compte tenu de son usage comme nom de famille en Chine, en Corée et au Vietnam"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

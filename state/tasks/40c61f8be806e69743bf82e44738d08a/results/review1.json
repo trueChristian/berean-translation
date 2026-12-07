@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "18a9d27d-37ad-4f5f-a241-0f06bbd6d5da",
+    "response_id": "chatcmpl-EsP6xQgRJKNfd6KNWrOnedZGPwl0O",
+    "usage": {
+      "completion_tokens": 771,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 657,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2844,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1741,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3615
+    }
+  },
+  "received_at": "2026-12-07T09:55:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Primer párrafo",
+        "severity": "major",
+        "source_quote": "“the spiritual people will soon discover that you are firing only a dud”",
+        "suggested_fix": "“pronto las personas espirituales descubrirán que solo está disparando un cartucho defectuoso”",
+        "translation_quote": "“pronto las personas espirituales descubrirán que solo está disparando pólvora”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

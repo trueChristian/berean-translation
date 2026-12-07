@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0072f122-b0f8-4bf8-927a-9e98538586fb",
+    "response_id": "chatcmpl-EsP7NRPkoFmyHCBeSESCvI1slFo9O",
+    "usage": {
+      "completion_tokens": 1188,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 772,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9522,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8419,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10710
+    }
+  },
+  "received_at": "2026-12-07T09:55:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph, sentence beginning «Αν δεν την καλύψει»",
+        "severity": "minor",
+        "source_quote": "“but rather a wish, a want, or a desire.”",
+        "suggested_fix": "Replace «ευχή, θέλω ή επιθυμία» with «ευχή ή επιθυμία» (or «κάτι που θέλει ή επιθυμεί κανείς»).",
+        "translation_quote": "«ευχή, θέλω ή επιθυμία»"
+      },
+      {
+        "location": "Paragraph beginning «Θα ήθελα να ενθαρρύνω»",
+        "severity": "minor",
+        "source_quote": "“As we realize that we are still learning our teaching will be much more effective, since the reality that we don’t ‘have it all together’ will be evident as we share.”",
+        "suggested_fix": "Remove the repeated «καθώς», for example: «Όταν συνειδητοποιούμε ότι ακόμη μαθαίνουμε, η διδασκαλία μας θα είναι πολύ πιο αποτελεσματική, αφού θα φαίνεται καθώς μοιραζόμαστε ότι δεν “τα έχουμε όλα λυμένα”.»",
+        "translation_quote": "«Όταν συνειδητοποιούμε ότι ακόμη μαθαίνουμε, η διδασκαλία μας θα είναι πολύ πιο αποτελεσματική, καθώς θα είναι φανερό, καθώς μοιραζόμαστε, ότι δεν “τα έχουμε όλα λυμένα”.»"
+      },
+      {
+        "location": "Paragraph beginning «Θα ήθελα να ενθαρρύνω», Scripture quotation",
+        "severity": "minor",
+        "source_quote": "“walk by faith, not by sight”",
+        "suggested_fix": "Use the idiomatic Greek expression «να περπατούμε με πίστη, όχι με βάση όσα βλέπουμε».",
+        "translation_quote": "«περπατούμε με πίστη, όχι με όραση»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

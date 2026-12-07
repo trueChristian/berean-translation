@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poème, strophe commençant « The godly woman isn’t gay »\",\"severity\":\"major\",\"source_quote\":\"“The godly woman isn’t gay; she’s left that all behind. / She’s pleasant and she’s cheerful, but she has a sober mind.”\",\"suggested_fix\":\"« La femme pieuse n’est pas homosexuelle ; elle a laissé cela derrière elle. / Elle est agréable et joyeuse, mais garde l’esprit sobre. »\",\"translation_quote\":\"« La femme pieuse n’est pas gaie ; elle a laissé tout cela derrière elle. / Elle est agréable et joyeuse, mais garde l’esprit sobre. »\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 641,
+    "content_evidence_truncated": false,
+    "content_sha256": "e4728dfff8b83c67ad784ee8580b4847dc0c7baa86cbeb6d6aa21fa98a7daceb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 707,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 531,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3711,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2608,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4418
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

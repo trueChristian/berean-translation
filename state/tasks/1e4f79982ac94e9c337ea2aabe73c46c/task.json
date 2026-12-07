@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "715d6e3c59c919204ffcc91bd9959888954c6b86f5c285375b138fe8866b49a5",
   "base_metadata_sha256": "564db18b05b25c18bf86ca9d6747bdeaabe7b745822e1e3a927ff1d7b6f2fd42",
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 9568
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 891,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 605,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9922,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8819,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10813
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "운동은 치유를 돕습니다, 첫 문단",
+      "severity": "minor",
+      "source_quote": "because it is healthy for our hearts, minds, and overall wellbeing.",
+      "suggested_fix": "심장과 정신, 전반적인 웰빙에 좋기 때문에 정기적으로 심혈관 운동을 하라고 권합니다.",
+      "translation_quote": "심장과 정신, 전반적인 웰빙에 건강에 도움이 되므로 정기적으로 심혈관 운동을 하라고 권합니다."
+    },
+    {
+      "location": "안식일 규례에 관한 문단",
+      "severity": "minor",
+      "source_quote": "Our efforts at keeping the Sabbath must include both rest and worship and it must be emphasized with the presence of God in our lives, without distraction.",
+      "suggested_fix": "안식일을 지키려는 우리의 노력에는 휴식과 예배가 모두 포함되어야 하며, 방해받지 않고 우리 삶에 임재하시는 하나님께 초점을 맞추어야 합니다.",
+      "translation_quote": "안식일을 지키려는 우리의 노력에는 휴식과 예배가 모두 포함되어야 하며, 방해받지 않고 우리 삶에 임재하시는 하나님을 강조해야 합니다."
+    }
+  ],
+  "finished_at": "2026-12-07T09:55:42+00:00",
   "id": "1e4f79982ac94e9c337ea2aabe73c46c",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "kor",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/a1ab9fedbadf78769d32ec49918f408196f9966d9beaa40d5e370daba5d644d0.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.090535,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "f6158bf1c87fc66657d71bd0a33204575faa769fd39561a3b491290821b928dd",
   "translation_model_actual": "gpt-6-luna"

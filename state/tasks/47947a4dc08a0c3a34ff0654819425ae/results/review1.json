@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "01960d21-55f6-4c31-9774-38a49566988f",
+    "response_id": "chatcmpl-EsP6n3lBnMBpxa9ZLBx3WcowbrKWK",
+    "usage": {
+      "completion_tokens": 1011,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 879,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13196,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12093,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14207
+    }
+  },
+  "received_at": "2026-12-07T09:55:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "“Start When They are Young” paragraph, sentence beginning “Awesome texts”",
+        "severity": "minor",
+        "source_quote": "“Awesome texts and Bible stories were given to the children”",
+        "suggested_fix": "“बच्चों को बाइबल के प्रभावशाली वचन और कहानियाँ सुनाई जाती थीं”",
+        "translation_quote": "“उन्हें अद्भुत धर्मशास्त्रीय लेख और बाइबल की कहानियाँ सुनाई जाती थीं”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

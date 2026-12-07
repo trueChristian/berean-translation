@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, paragraph 9, line 3\",\"severity\":\"major\",\"source_quote\":\"When she sits within her house, and when she walks along the way;\",\"suggested_fix\":\"Wanneer ze in haar huis zit en wanneer ze langs de weg loopt;\",\"translation_quote\":\"Wanneer ze thuis zit en wanneer ze onderweg zijn;\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 360,
+    "content_evidence_truncated": false,
+    "content_sha256": "3009defed3c610217738b222cd040406705fafec08b5e9775a06790e8aa6202d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 779,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 673,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3665,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2562,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4444
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

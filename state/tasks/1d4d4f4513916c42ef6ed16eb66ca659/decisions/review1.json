@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, opening paragraph: all three mentions of Autism",
+      "severity": "major",
+      "source_quote": "“Autism” / “a link between vaccines and Autism” / “a much lower rate of autism”",
+      "suggested_fix": "Replace each instance of “Ugonjwa wa Akili” with the established Kiswahili term “usonji” (or retain “autism” if that is the publication’s preferred term).",
+      "translation_quote": "“Ugonjwa wa Akili (Autism)” / “Ugonjwa wa Akili” / “ugonjwa wa akili”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Kwa kuwa Rubella imetokomezwa…”",
+      "severity": "major",
+      "source_quote": "“the Amish CRS children in 1991 show it is not impossible”",
+      "suggested_fix": "Change “wanaonyesha kwamba haiwezekani kabisa” to wording that conveys “wanaonyesha kwamba si jambo lisilowezekana” or “wanaonyesha kwamba bado inawezekana.”",
+      "translation_quote": "“watoto wa Waamishi wenye CRS mwaka 1991 wanaonyesha kwamba haiwezekani kabisa”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

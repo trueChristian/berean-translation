@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 16, second conditional",
+      "severity": "major",
+      "source_quote": "IF we hold the beginning of our confidence stedfast unto the end, THEN we are made partakers of Christ.",
+      "suggested_fix": "KAMA tutashikilia kwa uthabiti uhakika wetu wa kwanza mpaka mwisho, BASI tunakuwa washiriki wa Kristo.",
+      "translation_quote": "KAMA tutashikilia kwa uthabiti tumaini letu la kwanza mpaka mwisho, BASI tunakuwa washiriki wa Kristo."
+    },
+    {
+      "location": "Paragraph 21",
+      "severity": "minor",
+      "source_quote": "IF therefore thou shalt not watch",
+      "suggested_fix": "KAMA basi hutakuwa macho",
+      "translation_quote": "KAMA basi hutaangalia"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

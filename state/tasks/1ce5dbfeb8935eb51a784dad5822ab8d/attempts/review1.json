@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First stanza, lines 5–6\",\"severity\":\"minor\",\"source_quote\":\"They are not gifted in intellect, / Nor brilliant in pen or word;\",\"suggested_fix\":\"Hulle is nie begaafd met intellek nie, / en ook nie briljant met pen of woord nie;\",\"translation_quote\":\"Hulle is nie begaafd met intellek nie, / Nog briljant met pen of woord;\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 402,
+    "content_evidence_truncated": false,
+    "content_sha256": "5bda9c23bdd7c7468c792c08f48fd087918950bdb61dfacd12751560fe5f6827",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 905,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 776,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2051,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 948,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2956
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

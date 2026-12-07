@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b7e67149-a6ba-4549-b4c5-e31373b39a6a",
+    "response_id": "chatcmpl-EsP722tT8ovvQuagBJHOOs7ytWp1m",
+    "usage": {
+      "completion_tokens": 1021,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 868,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9591,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8488,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10612
+    }
+  },
+  "received_at": "2026-12-07T09:56:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “We are influenced by the people…”",
+        "severity": "minor",
+        "source_quote": "“Our counterparts seem to know whether we are seeking to exploit them or if we truly care for their wellbeing.”",
+        "suggested_fix": "“যাদের সঙ্গে আমরা লেনদেন করি, তারা বুঝতে পারে আমরা তাদের শোষণ করতে চাই, নাকি সত্যিই তাদের মঙ্গল চাই।”",
+        "translation_quote": "“আমরা তাদের শোষণ করতে চাই, নাকি সত্যিই তাদের মঙ্গল চাই—আমাদের প্রতিপক্ষরা তা বুঝতে পারে।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

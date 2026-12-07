@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ad946af0-6ace-4fbe-8f6c-48e01371f0d6",
+    "response_id": "chatcmpl-EsP6nUqkLuFZZISbii87be2IUnwqV",
+    "usage": {
+      "completion_tokens": 184,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3062,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1959,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3246
+    }
+  },
+  "received_at": "2026-12-07T09:56:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraf 3",
+        "severity": "major",
+        "source_quote": "Your name will become active when we receive correspondence from you. Your name will stay active the same way.",
+        "suggested_fix": "Ditt namn blir aktivt när vi får ett meddelande från dig. Ditt namn förblir aktivt på samma sätt.",
+        "translation_quote": "Ditt namn blir aktivt när vi får en försändelse från dig. Ditt namn förblir aktivt på samma sätt."
+      },
+      {
+        "location": "HTML, paragraf 4",
+        "severity": "minor",
+        "source_quote": "my second thoughts were negative",
+        "suggested_fix": "när jag tänkte igenom idén en andra gång var jag negativt inställd",
+        "translation_quote": "var mina eftertankar negativa"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

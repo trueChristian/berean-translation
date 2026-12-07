@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6b9e1ba6-a8ed-456c-91ec-dff48ce15418",
+    "response_id": "chatcmpl-EsP73rXpHdpDGmsN9rnSj04BrOhIJ",
+    "usage": {
+      "completion_tokens": 1146,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1024,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7032,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 8178
+    }
+  },
+  "received_at": "2026-12-07T09:56:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, paragraph beginning “The world can’t understand Him”",
+        "severity": "major",
+        "source_quote": "He is leader of legislators;<br>He is head of the heroes;",
+        "suggested_fix": "Han är lagstiftarnas ledare;<br>han är hjältarnas ledare;",
+        "translation_quote": "Han är ledarnas ledare;<br>han är hjältarnas huvud;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

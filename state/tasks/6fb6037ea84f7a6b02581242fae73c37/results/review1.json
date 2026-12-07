@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e0dcd27a-0c1d-4bda-8891-23e936931ac3",
+    "response_id": "chatcmpl-EsP80TcWJREbSmOMYRPd8xQkI9Env",
+    "usage": {
+      "completion_tokens": 744,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 621,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4435,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3332,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5179
+    }
+  },
+  "received_at": "2026-12-07T09:56:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf kutipan tentang tujuan seorang pelayan Tuhan",
+        "severity": "major",
+        "source_quote": "“If they be timid time servers, place seekers”",
+        "suggested_fix": "“Jika mereka adalah orang-orang yang penakut dan hanya mencari aman, pencari kedudukan,”",
+        "translation_quote": "“Jika mereka adalah orang-orang penakut yang hanya menghabiskan waktu, pencari kedudukan”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

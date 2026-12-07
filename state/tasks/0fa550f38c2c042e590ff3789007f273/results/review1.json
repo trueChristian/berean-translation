@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4b9368e1-aa97-4a3e-a16a-7a5f0f06b82e",
+    "response_id": "chatcmpl-EsP6lTopLetjVlc9ik0FbLuyN2Cto",
+    "usage": {
+      "completion_tokens": 720,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 605,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3447,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3444,
+        "cached_tokens": 0
+      },
+      "total_tokens": 4167
+    }
+  },
+  "received_at": "2026-12-07T09:55:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML opening paragraph",
+        "severity": "minor",
+        "source_quote": "“a free flow of edification, inspiration, and burden”",
+        "suggested_fix": "Replace «engasjement» with «byrdebæring» to preserve the sense of sharing spiritual burdens.",
+        "translation_quote": "“en fri strøm av oppbyggelse, inspirasjon og engasjement”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

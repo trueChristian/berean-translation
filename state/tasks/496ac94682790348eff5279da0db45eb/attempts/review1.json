@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph under “Een atheïstische jeugd in Zweden”\",\"severity\":\"major\",\"source_quote\":\"His science teacher’s voice still rang clearly in his head\",\"suggested_fix\":\"Vervang ‘natuurkundeleraar’ door ‘wetenschapsleraar’ om de bredere aanduiding uit de bron te behouden.\",\"translation_quote\":\"De stem van zijn natuurkundeleraar klonk nog helder in zijn hoofd\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 450,
+    "content_evidence_truncated": false,
+    "content_sha256": "19487b3217fdc87fc3318013af063cbaaf4b145a53b267ae557491487e8caa09",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 603,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 481,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3780,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2677,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4383
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

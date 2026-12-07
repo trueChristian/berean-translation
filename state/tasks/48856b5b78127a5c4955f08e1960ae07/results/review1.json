@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4be1bdce-986e-47b1-852c-1117948a476e",
+    "response_id": "chatcmpl-EsP7CKcW495XO3mbWBO6Jw061NSJU",
+    "usage": {
+      "completion_tokens": 756,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 638,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7712,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 8468
+    }
+  },
+  "received_at": "2026-12-07T09:55:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Parágrafo sobre os pedidos de visto na embaixada",
+        "severity": "minor",
+        "source_quote": "“explain to the hundreds who remain why they cannot be included”",
+        "suggested_fix": "“explicar às centenas de pessoas que ficam por que razão não podem ser incluídas”",
+        "translation_quote": "“explicar aos centenas que ficam por que razão não podem ser incluídos”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

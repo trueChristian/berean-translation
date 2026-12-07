@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem: “He is light, He is love, He is longevity”",
+      "severity": "minor",
+      "source_quote": "“He is longevity;”",
+      "suggested_fix": "“Dialah umur panjang;”",
+      "translation_quote": "“Dialah kehidupan abadi;”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

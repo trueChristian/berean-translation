@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 8\",\"severity\":\"major\",\"source_quote\":\"“the unveiling of His eternal identity with, and procession from, the Godhead”\",\"suggested_fix\":\"“ईश्वरत्व के साथ उनकी शाश्वत पहचान और उससे उनके निर्गमन का अनावरण” को “ईश्वरत्व के साथ उनकी शाश्वत पहचान और उससे उनके निस्सरण का अनावरण” करें।\",\"translation_quote\":\"“ईश्वरत्व के साथ उनकी शाश्वत पहचान और उससे उनके निर्गमन का अनावरण है।”\"},{\"location\":\"Paragraph 16\",\"severity\":\"minor\",\"source_quote\":\"“every age has its own test of orthodoxy or apostasy”\",\"suggested_fix\":\"“हर युग में सही विश्वास या धर्मत्याग की अपनी कसौटी होती है”\",\"translation_quote\":\"“हर युग में सनातन सिद्धांत के प्रति निष्ठा या धर्मत्याग की अपनी कसौटी होती है”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1340,
+    "content_evidence_truncated": false,
+    "content_sha256": "ffeddfbfc7b9b6a8a5f2d7f3db60dde85be228ca9817afa2b131271bf4c81922",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 950,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 716,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12252,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11149,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13202
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

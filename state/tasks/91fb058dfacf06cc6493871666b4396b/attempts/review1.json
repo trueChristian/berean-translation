@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 3\",\"severity\":\"major\",\"source_quote\":\"“sorcery, spell casting and necromancy”\",\"suggested_fix\":\"Replace “kupiga mayowe” with “kutupa/tumia miujiza ya uchawi” or another standard Kiswahili rendering of spell casting, preserving “kuwasiliana na wafu” for necromancy.\",\"translation_quote\":\"“uchawi, kupiga mayowe na kuwasiliana na wafu”\"},{\"location\":\"Paragraph 6\",\"severity\":\"major\",\"source_quote\":\"“subtly New Age”\",\"suggested_fix\":\"Use a rendering that identifies the New Age movement, such as “ya vuguvugu la New Age kwa njia ya hila,” rather than “Ulimwengu Mpya.”\",\"translation_quote\":\"“vya Ulimwengu Mpya kwa njia ya hila”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 753,
+    "content_evidence_truncated": false,
+    "content_sha256": "26b0be31115e5147516a61dee2558f9b27f9ce0145f718f80791cf9b068fa3e6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 633,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 421,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6559,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5456,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7192
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

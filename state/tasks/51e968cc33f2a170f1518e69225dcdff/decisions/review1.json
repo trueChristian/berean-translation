@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphs beginning “Apakah Allah menyebut…” and “Apa yang Allah firmankan…”; final paragraph before “Peran Gereja”",
+      "severity": "major",
+      "source_quote": "“Does God call children, or your child, a kid?”; “We might say kids, but we are speaking an inactive word”; “when we call our children kids, we are speaking an inactive, useless word.”",
+      "suggested_fix": "Use the English lexical term *kid/kids* in these claims rather than translating it as “bocah.” For example: “Apakah Allah menyebut anak-anak, atau anak Anda, dengan istilah *kid*?” and “Kita mungkin menyebut anak-anak kita *kids*, tetapi kita sedang mengucapkan kata yang tidak aktif dan tidak berguna.”",
+      "translation_quote": "“Apakah Allah menyebut anak-anak, atau anak Anda, dengan istilah ‘bocah’?”; “Kita mungkin mengatakan ‘bocah,’ tetapi kita mengucapkan kata yang tidak aktif”; “ketika kita menyebut anak-anak kita *kids*, kita mengucapkan kata yang tidak aktif dan tidak berguna.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "minor",
+      "source_quote": "“it is profound to think”",
+      "suggested_fix": "Change “dit is aangrypend om te dink” to “dit is diep treffend om te bedink” or “dit is diepgaande om oor na te dink.”",
+      "translation_quote": "“dit is aangrypend om te dink”"
+    },
+    {
+      "location": "Paragraph 11",
+      "severity": "minor",
+      "source_quote": "“our stock definition of ‘worship’”",
+      "suggested_fix": "Change “ons vaste definisie” to “ons gebruiklike definisie” or “ons standaarddefinisie.”",
+      "translation_quote": "“ons vaste definisie van ‘aanbidding’”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

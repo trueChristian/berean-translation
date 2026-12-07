@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "2문단",
+      "severity": "minor",
+      "source_quote": "“...refusing to compromise some aspect of truth.”",
+      "suggested_fix": "“진리의 어떤 측면을 타협하기를 거부했기 때문입니다.”",
+      "translation_quote": "“진리의 어떤 측면에서도 타협하기를 거부했기 때문에”"
+    },
+    {
+      "location": "3문단",
+      "severity": "minor",
+      "source_quote": "“Manz was ordered to be pulled into the water backwards, to be drowned to death.”",
+      "suggested_fix": "“그 뒤 만츠는 뒤로 끌려가 물에 빠져 죽도록 명령받았습니다.”",
+      "translation_quote": "“그 뒤 만츠는 등을 뒤로 한 채 물속으로 끌려 들어가 익사하라는 명령을 받았습니다.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

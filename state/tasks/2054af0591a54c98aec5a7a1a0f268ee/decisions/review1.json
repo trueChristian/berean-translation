@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning « Je ne pense pas que Friedmann affirme… »",
+      "severity": "major",
+      "source_quote": "“a ‘faith that labels obedience and good works as self-righteousness or legalism’”",
+      "suggested_fix": "Remplacer « autosatisfaction » par « propre justice » : « une “foi qui qualifie l’obéissance et les bonnes œuvres de propre justice ou de légalisme” »",
+      "translation_quote": "« une “foi qui qualifie l’obéissance et les bonnes œuvres d’autosatisfaction ou de légalisme” »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 3408
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 571,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 458,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3635,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2532,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4206
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Letter to the editors, paragraph 2",
+      "severity": "major",
+      "source_quote": "“my Father knew just the perfect time to send them my way”",
+      "suggested_fix": "“ঈশ্বর ঠিক উপযুক্ত সময়েই সেগুলো আমার কাছে পাঠিয়েছেন”",
+      "translation_quote": "“আমার পিতা ঠিক উপযুক্ত সময়েই সেগুলো আমার কাছে পাঠিয়েছেন”"
+    }
+  ],
   "id": "67dbc015cae6a06441d8f8a7647c6def",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "ben",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/8eba032b08fd7ef60d50b4ad2dc6adb2c3ef288aaeb2c01883cd15f7fa841e1f.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.08681,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "7de4cfa2fe6549f65e0ee3370d32bdd3f411f37b40819a2295285f322d5e0a73",
   "translation_model_actual": "gpt-6-luna"

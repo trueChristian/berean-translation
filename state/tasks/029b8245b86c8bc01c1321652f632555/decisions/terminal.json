@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Diktens första strof, fjärde raden",
+      "severity": "minor",
+      "source_quote": "No banners for them are unfurled.",
+      "suggested_fix": "Ingen fana hissas för dem.",
+      "translation_quote": "Ingen fana för dem man hissar."
+    },
+    {
+      "location": "Diktens andra strof, sjunde raden",
+      "severity": "minor",
+      "source_quote": "And they do not appear in earth’s halls of fame,",
+      "suggested_fix": "Och de syns inte i jordens berömmelsehallar,",
+      "translation_quote": "Och de syns inte i jordens berömmelsens salar,"
+    },
+    {
+      "location": "Diktens tredje strof, tredje raden",
+      "severity": "minor",
+      "source_quote": "Man’s fame and wealth will have all been cast",
+      "suggested_fix": "Människans berömmelse och rikedom kommer då att ha kastats",
+      "translation_quote": "Har människans berömmelse och rikedom kastats"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

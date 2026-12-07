@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, second lyric stanza",
+      "severity": "major",
+      "source_quote": "“Devoted I would be, and serve Thee faithfully.”",
+      "suggested_fix": "Change the clause to “मैं तेरा भक्त बनूँ और विश्वासयोग्यता से तेरी सेवा करूँ।”",
+      "translation_quote": "“मैं तेरा भक्त होकर, तेरी विश्वासयोग्यता से सेवा करूँ।”"
+    },
+    {
+      "location": "HTML, biographical paragraph",
+      "severity": "minor",
+      "source_quote": "“with her parents and six of her siblings”",
+      "suggested_fix": "For natural Hindi, use “अपने माता-पिता और अपने छह भाई-बहनों के साथ।”",
+      "translation_quote": "“अपने माता-पिता और छह भाई-बहनों में से छह के साथ”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

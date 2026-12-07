@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Matthieu 5:33-37, citation in the article\",\"severity\":\"major\",\"source_quote\":\"“by them of old time”\",\"suggested_fix\":\"Remplacer « aux anciens » par une formulation qui signifie « par ceux des temps anciens », par exemple : « Vous avez encore entendu qu’il a été dit aux gens d’autrefois… »\",\"translation_quote\":\"« Vous avez encore entendu qu’il a été dit aux anciens »\"},{\"location\":\"Psaume 19:14, citation dans l’article\",\"severity\":\"major\",\"source_quote\":\"“O Lord, my strength, and my redeemer.”\",\"suggested_fix\":\"Remplacer « mon rocher » par « ma force » afin de préserver le sens imprimé : « ô Éternel, ma force et mon rédempteur ».\",\"translation_quote\":\"« ô Éternel, mon rocher et mon rédempteur ! »\"},{\"location\":\"Matthieu 5:33-37, citation dans l’article\",\"severity\":\"minor\",\"source_quote\":\"“But I say unto you, Swear not at all”\",\"suggested_fix\":\"Écrire « Mais moi, je vous dis de ne jurer en aucune manière » pour obtenir une tournure française correcte.\",\"translation_quote\":\"« Mais moi, je vous dis de ne jurer du tout »\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1171,
+    "content_evidence_truncated": false,
+    "content_sha256": "c1c1109f625437ad6bab08bddf4acff22e71cc84f76f9a08b2f1632b022c0404",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 816,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5677,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4574,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6493
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 10\",\"severity\":\"minor\",\"source_quote\":\"Do whatever it takes to meet your obligations and to make satisfaction with the ones to whom you have committed.\",\"suggested_fix\":\"Fate tutto il necessario per adempiere ai vostri impegni e soddisfare le persone a cui vi siete impegnati.\",\"translation_quote\":\"Fate tutto il necessario per assolvere i vostri impegni e soddisfare coloro a cui vi siete impegnati.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 490,
+    "content_evidence_truncated": false,
+    "content_sha256": "48ab79cb1a0b84d957ee9325389b942de7233197da3da853235ef6d1e6b05b05",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 719,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 584,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5710,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4607,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6429
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

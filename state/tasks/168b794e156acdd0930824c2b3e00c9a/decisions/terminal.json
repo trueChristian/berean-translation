@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Έρχονται απρόσμενοι επισκέπτες για βραδινό!»",
+      "severity": "minor",
+      "source_quote": "A canned Dressing Mix (cooked/cut up chicken, potatoes, carrots, celery, 1 tsp. salt in a quart jar with water to fill...)",
+      "suggested_fix": "Consider rendering «Dressing Mix» as «μείγμα για γέμιση» rather than «μείγμα γέμισης σε κονσέρβα», which can sound like a commercially canned stuffing mix.",
+      "translation_quote": "Ένα μείγμα γέμισης σε κονσέρβα (μαγειρεμένο και κομμένο κοτόπουλο, πατάτες, καρότα, σέλινο...)"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

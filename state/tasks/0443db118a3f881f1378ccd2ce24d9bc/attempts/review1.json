@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, first paragraph\",\"severity\":\"minor\",\"source_quote\":\"the spiritual people will soon discover\",\"suggested_fix\":\"فسيدرك أهل الإيمان الراسخ قريبًا\",\"translation_quote\":\"فسيدرك أهل الروح قريبًا\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 322,
+    "content_evidence_truncated": false,
+    "content_sha256": "a9ffb0c0b0a4b0e4725020d543896e7fd82a88c8160182c7d99656d0a40cc1dc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 594,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2889,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1786,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3483
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

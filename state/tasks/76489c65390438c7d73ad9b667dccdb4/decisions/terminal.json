@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza beginning “The godly woman isn’t gay”",
+      "severity": "minor",
+      "source_quote": "“The godly woman isn’t gay; she’s left that all behind.”",
+      "suggested_fix": "Consider “धर्मपरायण स्त्री हल्की-फुल्की मौज-मस्ती में नहीं डूबी रहती; वह इसे पीछे छोड़ चुकी है।” to convey the older sense of “gay” without adding the idea of showing off.",
+      "translation_quote": "“धर्मपरायण स्त्री दिखावे की मौज-मस्ती में नहीं रहती; वह उसे पीछे छोड़ चुकी है।”"
+    },
+    {
+      "location": "Poem, stanza beginning “I always linger over these” and final stanza",
+      "severity": "minor",
+      "source_quote": "“They offer me direction …” / “I read these Scriptures often …”",
+      "suggested_fix": "Use “पवित्रशास्त्र” or another conventional Hindi term for Scripture here, for example: “मुझे इन पवित्रशास्त्रों को अक्सर पढ़ना है” and “मैं इन पवित्रशास्त्रों को अक्सर पढ़ती हूँ…”",
+      "translation_quote": "“इसलिए मुझे सीखना है कि धर्मशास्त्र क्या सिखाते हैं।” / “मैं इन धर्मशास्त्रों को अक्सर पढ़ती हूँ…”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fd8ba2d1-32be-4c5e-85d3-335a95f46af6",
+    "response_id": "chatcmpl-EsP7WUbeI4VEqyUx7JTjDlLmNsQyy",
+    "usage": {
+      "completion_tokens": 926,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 776,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3539,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2436,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4465
+    }
+  },
+  "received_at": "2026-12-07T09:55:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "כותרת המאמר המוזכרת בכותרת המשנה ובפסקה השלישית",
+        "severity": "minor",
+        "source_quote": "“The Lion, the Witch, and the Happy Meal.”",
+        "suggested_fix": "החליפו את ״ארוחת הילדים״ ב״ארוחת ה׳הפי מיל׳״ בשתי ההופעות, כדי לשמר את ההתייחסות לשם המותג Happy Meal.",
+        "translation_quote": "״האריה, המכשפה וארוחת הילדים״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

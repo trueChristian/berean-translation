@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, poem, paragraph beginning “Not so with this man” (Psalm 114:8)\",\"severity\":\"minor\",\"source_quote\":\"“He turned the rock into a standing water”\",\"suggested_fix\":\"“Ele transformou a rocha em água parada”\",\"translation_quote\":\"“Ele transformou a rocha em água estagnada”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 373,
+    "content_evidence_truncated": false,
+    "content_sha256": "b409b2fec6b810acc956fd69a9b640bdf8b42647fcc0a9bf2340ec9c9d7d26d7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 798,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 685,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6827,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5724,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7625
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

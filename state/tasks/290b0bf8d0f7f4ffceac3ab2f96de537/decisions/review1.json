@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Isaiah 58:3 quotation",
+      "severity": "major",
+      "source_quote": "“Wherefore have we afflicted our soul, and thou takest no knowledge?”",
+      "suggested_fix": "Replace the clause with a clear modern Hebrew rendering of “we have afflicted our soul,” such as “עִנִּינוּ את נפשנו”, and retain the question about God not taking notice.",
+      "translation_quote": "למה צמנו ולא ראית, עינינו נפשנו ולא תדע؟"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

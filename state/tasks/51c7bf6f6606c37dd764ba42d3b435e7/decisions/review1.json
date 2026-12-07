@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph under the second «النهضة الروحية هي...» heading",
+      "severity": "major",
+      "source_quote": "“Re” in front of a word always means “to do again, as in restore, and renew.”",
+      "suggested_fix": "استبدل الجملة التفسيرية بصياغة توضح أن السابقة الإنجليزية «re-» تعني «من جديد»، كما في كلمتي restore وrenew، من دون القول إن «إعادة» حرفان في بداية الكلمة.",
+      "translation_quote": "فالحرفان «إعادة» في بداية الكلمة يدلان دائمًا على «فعل الشيء من جديد»، كما في الاسترداد والتجديد."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

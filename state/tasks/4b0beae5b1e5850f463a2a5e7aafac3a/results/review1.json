@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cf499fc3-a1b6-4cfa-af41-079dd0252ddd",
+    "response_id": "chatcmpl-EsP7O4lqiaWQgtuhUtYdaNxAAWT1k",
+    "usage": {
+      "completion_tokens": 858,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 680,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2681,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1578,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3539
+    }
+  },
+  "received_at": "2026-12-07T09:55:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Ubeti wa 3, mstari wa 2",
+        "severity": "major",
+        "source_quote": "O draw me close to Thee ’til all see Christ in me",
+        "suggested_fix": "Ee, nivute karibu nawe mpaka wote wamwone Kristo ndani yangu",
+        "translation_quote": "Ee, nivute karibu Nami mpaka wote wamwone Kristo ndani yangu"
+      },
+      {
+        "location": "Ubeti wa 3, mstari wa 3",
+        "severity": "minor",
+        "source_quote": "My life I give, my all each day",
+        "suggested_fix": "Ninatoa maisha yangu, vyote vyangu kila siku",
+        "translation_quote": "nakutoa maisha yangu, vyote vyangu kila siku"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

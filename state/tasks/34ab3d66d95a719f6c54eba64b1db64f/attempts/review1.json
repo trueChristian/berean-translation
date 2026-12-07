@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문, ‘이 구절에서 우리는 변화…’ 문단\",\"severity\":\"minor\",\"source_quote\":\"our transformation (literally, our metamorphosis)\",\"suggested_fix\":\"“변화(말 그대로 형태의 변화)”처럼 다듬어 ‘변태’가 일으킬 수 있는 부정적 오해를 피하십시오.\",\"translation_quote\":\"변화(말 그대로 변태, 곧 형태의 변화)\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 449,
+    "content_evidence_truncated": false,
+    "content_sha256": "9c5a96d02dbf03d14827b3c26460a9c995855f3240427568062b17bacd38fc9d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 834,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 704,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12475,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11372,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13309
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

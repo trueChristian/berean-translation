@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "major",
+      "source_quote": "“sorcery, spell casting and necromancy”",
+      "suggested_fix": "Replace “kupiga mayowe” with “kutupa/tumia miujiza ya uchawi” or another standard Kiswahili rendering of spell casting, preserving “kuwasiliana na wafu” for necromancy.",
+      "translation_quote": "“uchawi, kupiga mayowe na kuwasiliana na wafu”"
+    },
+    {
+      "location": "Paragraph 6",
+      "severity": "major",
+      "source_quote": "“subtly New Age”",
+      "suggested_fix": "Use a rendering that identifies the New Age movement, such as “ya vuguvugu la New Age kwa njia ya hila,” rather than “Ulimwengu Mpya.”",
+      "translation_quote": "“vya Ulimwengu Mpya kwa njia ya hila”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

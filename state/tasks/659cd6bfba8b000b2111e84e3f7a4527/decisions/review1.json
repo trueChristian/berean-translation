@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "आयत उद्धरण, पंक्ति 4",
+      "severity": "major",
+      "source_quote": "Line must be upon line, line upon line;",
+      "suggested_fix": "“पंक्ति पर पंक्ति, पंक्ति पर पंक्ति;”",
+      "translation_quote": "नियम पर नियम, नियम पर नियम;"
+    },
+    {
+      "location": "“फुसफुसाहट से सावधान” अनुभाग",
+      "severity": "minor",
+      "source_quote": "Telling and keeping secrets is taboo for children.",
+      "suggested_fix": "“बच्चों के लिए राज़ बताना और राज़ रखना वर्जित होना चाहिए।”",
+      "translation_quote": "बच्चों के लिए बातें बताना और राज़ रखना वर्जित होना चाहिए।"
+    },
+    {
+      "location": "संपादकीय हस्ताक्षर",
+      "severity": "minor",
+      "source_quote": "--The editors",
+      "suggested_fix": "--संपादकगण",
+      "translation_quote": "--संपादक"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

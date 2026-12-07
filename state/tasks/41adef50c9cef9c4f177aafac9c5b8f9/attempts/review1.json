@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Lied, Strophe 2\",\"severity\":\"minor\",\"source_quote\":\"Thy likeness is my plea\",\"suggested_fix\":\"Herr, ich möchte Dir gleich sein; Dir ähnlich zu werden ist meine Bitte;\",\"translation_quote\":\"Deine Ähnlichkeit ist meine Bitte\"},{\"location\":\"Lied, Strophe 2\",\"severity\":\"minor\",\"source_quote\":\"Devoted I would be\",\"suggested_fix\":\"Ich möchte Dir ergeben sein und Dir treu dienen.\",\"translation_quote\":\"Ich möchte Dir ergeben sein und Dir treu dienen.\"},{\"location\":\"Lied, Strophe 2\",\"severity\":\"minor\",\"source_quote\":\"Thy likeness is my plea; Devoted I would be\",\"suggested_fix\":\"Herr, ich möchte Dir gleich sein; Dir ähnlich zu werden ist meine Bitte; ich möchte Dir ergeben sein und Dir treu dienen.\",\"translation_quote\":\"Herr, ich möchte Dir gleich sein; Deine Ähnlichkeit ist meine Bitte; Ich möchte Dir ergeben sein und Dir treu dienen.\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 928,
+    "content_evidence_truncated": false,
+    "content_sha256": "f227cc94b776fb67e1055b5a0bc916e262706837526c7212f11d3100f77bd51b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 612,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 377,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2605,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1502,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3217
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

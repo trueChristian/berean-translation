@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1861ee0e-40fe-4b48-9f7d-1ab0b812a6ba",
+    "response_id": "chatcmpl-EsP7Cf1L7yNhNtlsWR2JKQcLIOLSF",
+    "usage": {
+      "completion_tokens": 880,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 767,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4058,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2955,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4938
+    }
+  },
+  "received_at": "2026-12-07T09:56:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 6",
+        "severity": "major",
+        "source_quote": "during one of the frequent melees at the armory",
+        "suggested_fix": "הותקף אחד מעמיתיי לעבודה ונחנק במהלך אחת הקטטות התכופות בנשקייה.",
+        "translation_quote": "במהלך אחת התגרות התכופות בנשקייה"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

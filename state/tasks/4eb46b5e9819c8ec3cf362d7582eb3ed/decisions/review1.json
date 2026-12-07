@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Абзац 8",
+      "severity": "major",
+      "source_quote": "He would naturally be ashamed to lake the very virtues he thought necessary for his children.",
+      "suggested_fix": "Ему было бы естественно стыдно самому не обладать теми добродетелями, которые он считал необходимыми для своих детей.",
+      "translation_quote": "Ему было бы естественно стыдно самому лишать себя тех добродетелей, которые он считал необходимыми для своих детей."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

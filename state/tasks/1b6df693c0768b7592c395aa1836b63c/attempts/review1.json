@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문, “The Work of God” 단락\",\"severity\":\"minor\",\"source_quote\":\"“The children literally grew up on the edge of their seat, as they listened day by day to the stories of God’s present work.”\",\"suggested_fix\":\"“자녀들은 날마다 하나님의 현재 역사에 관한 이야기를 들으며 말 그대로 다음 이야기를 기대하며 자랐습니다.”\",\"translation_quote\":\"“자녀들은 날마다 하나님의 현재 역사에 관한 이야기를 들으며 말 그대로 마음을 졸이며 자랐습니다.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 617,
+    "content_evidence_truncated": false,
+    "content_sha256": "7bdfc0621e9a7ca3905fa0f391a60bdc81568eac447bf5f3486c865cd7d7d418",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 956,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 803,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13100,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11997,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14056
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

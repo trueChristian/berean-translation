@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "正文第2段",
+      "severity": "minor",
+      "source_quote": "We found a place that would produce them for us at just a little more than what we have to pay.",
+      "suggested_fix": "我们找到了一家愿意代为制作的地方，费用只比我们目前支付的费用略高一些。",
+      "translation_quote": "我们找到了一家愿意代为制作的地方，费用只比我们自己制作稍高一些。"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

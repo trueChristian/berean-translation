@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문, 문단 7",
+      "severity": "major",
+      "source_quote": "“the first anniversary with one partner gone”",
+      "suggested_fix": "“배우자 한쪽이 없는 상태로 처음 맞는 기념일”처럼, 원문에 없는 결혼기념일이라는 구체적 의미를 덧붙이지 않도록 수정하십시오.",
+      "translation_quote": "“한쪽 배우자를 잃은 뒤 처음 맞는 결혼기념일”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

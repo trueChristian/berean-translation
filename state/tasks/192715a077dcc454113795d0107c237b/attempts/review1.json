@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph 9, final sentence\",\"severity\":\"major\",\"source_quote\":\"He knew best!\",\"suggested_fix\":\"הוא ידע מהดีที่สุด!\",\"translation_quote\":\"והוא ידע מה الأفضل!\"},{\"location\":\"Article paragraph 10, opening sentence\",\"severity\":\"major\",\"source_quote\":\"I began reading the Bible\",\"suggested_fix\":\"התחלתי לקרוא בכתבי הקודש\",\"translation_quote\":\"התחלתי לקרוא בתנ״ך\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 522,
+    "content_evidence_truncated": false,
+    "content_sha256": "fc39fa41bd97d5ab217d9a3acabff1e5b7de2100628927a82dbf39388b8e8720",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 578,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 449,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5441,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4338,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6019
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Параграф о консервированной смеси для начинки\",\"severity\":\"major\",\"source_quote\":\"A canned Dressing Mix (cooked/cut up chicken, potatoes, carrots, celery, 1 tsp. salt in a quart jar with water to fill, then hot-water-bathed for three hours or pressure-canned for 90 minutes at 10 lbs. pressure)\",\"suggested_fix\":\"Исправить рецепт, сохранив смысл и способ консервирования: «Консервированную смесь для заправки (приготовленная и нарезанная курица, картофель, морковь, сельдерей и 1 ч. л. соли в литровой банке, наполненной водой; затем обработать в кипящей водяной бане три часа или в автоклаве для консервирования 90 минут при давлении 10 фунтов на квадратный дюйм)»\",\"translation_quote\":\"Из консервированной смеси для начинки (приготовленная и нарезанная курица, картофель, морковь, сельдерей, 1 ч. л. соли в литровой банке, наполненной водой, затем обработанная в кипящей водяной бане три часа или в автоклаве для консервирования 90 минут под давлением 10 фунтов на квадратный дюйм)\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1629,
+    "content_evidence_truncated": false,
+    "content_sha256": "95b57ea0abcdd0851c6f3b0775f3d36a21010391a7179e1d7f50b86beb0fca78",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 307,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8449,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7346,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8756
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

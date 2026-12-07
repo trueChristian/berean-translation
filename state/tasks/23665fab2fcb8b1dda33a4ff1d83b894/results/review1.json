@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a32670d0-11ce-4a2c-85e3-4b6d8e2c3bff",
+    "response_id": "chatcmpl-EsP7Ue5hDh9conKhv2Jgq1k4bwJGn",
+    "usage": {
+      "completion_tokens": 1094,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 943,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15322,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14219,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16416
+    }
+  },
+  "received_at": "2026-12-07T09:55:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "حل، پہلے پیراگراف",
+        "severity": "major",
+        "source_quote": "“It has easily saved millions of children from death (mainly through miscarriage)”",
+        "suggested_fix": "“اس نے لاکھوں بچوں کو موت (بنیادی طور پر حمل ضائع ہونے کے ذریعے) سے یقینی طور پر بچایا ہے۔”",
+        "translation_quote": "“اس نے لاکھوں بچوں کو موت (بنیادی طور پر اسقاطِ حمل کے ذریعے) اور عمر بھر کی معذوری سے یقینی طور پر بچایا ہے۔”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

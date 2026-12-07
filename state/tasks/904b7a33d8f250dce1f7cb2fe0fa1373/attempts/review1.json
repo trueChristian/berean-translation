@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “’n Pediater by die Wistar-instituut”\",\"severity\":\"major\",\"source_quote\":\"“a viral specimen taken from an Army recruit at Fort Dix by the Merck company”\",\"suggested_fix\":\"Change “wat van ’n weermagrekruteerder by Fort Dix verkry is” to “wat deur die Merck-maatskappy van ’n weermagrekrut by Fort Dix verkry is”.\" ,\"translation_quote\":\"“Die Merck-maatskappy, wat ook ’n entstof ontwikkel het, het vir hom ’n virale monster gestuur wat van ’n weermagrekruteerder by Fort Dix verkry is.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 617,
+    "content_evidence_truncated": false,
+    "content_sha256": "3221052e0e2041a1f9ffb9e9120b43a41982f76eb0aea89db8b414caaff246f0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 931,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 748,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14777,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13674,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15708
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

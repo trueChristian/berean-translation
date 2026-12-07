@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe sur l’épidémie de rubéole de 1991",
+      "severity": "major",
+      "source_quote": "“affecting 400 of our plain brothers and sisters in four states”",
+      "suggested_fix": "Remplacer « 400 de nos frères et sœurs mennonites traditionnels » par « 400 de nos frères et sœurs des communautés anabaptistes traditionnelles » (ou une formulation française qui conserve l’identité amish précisée dans le contexte).",
+      "translation_quote": "« a touché 400 de nos frères et sœurs mennonites traditionnels dans quatre États »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

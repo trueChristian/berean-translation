@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 6",
+      "severity": "major",
+      "source_quote": "IF I regard iniquity in my heart",
+      "suggested_fix": "Ändra till exempel till: \"OM jag ser med välvilja på orättfärdighet i mitt hjärta, SÅ lyssnar Herren inte till mig.\"",
+      "translation_quote": "OM jag har orättfärdighet i mitt hjärta"
+    },
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "minor",
+      "source_quote": "the voice of the LORD thy God",
+      "suggested_fix": "Ändra till: \"OM du lyssnar till Herren din Guds röst, SÅ ska alla dessa välsignelser komma över dig och nå dig.\"",
+      "translation_quote": "OM du lyssnar till Herren, din Guds, röst"
+    },
+    {
+      "location": "HTML, paragraph 18",
+      "severity": "minor",
+      "source_quote": "the blood of Jesus Christ his Son",
+      "suggested_fix": "Ändra till exempel till: \"hans Son Jesu Kristi blod\".",
+      "translation_quote": "hans Sons Jesu blod"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

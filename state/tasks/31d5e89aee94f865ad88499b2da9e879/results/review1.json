@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6f9e3937-bc3b-4b11-8197-a36fd45c0b29",
+    "response_id": "chatcmpl-EsP7mo2pWTwoaqC3s7UhhjRnXhXOh",
+    "usage": {
+      "completion_tokens": 1234,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1006,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7572,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6469,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8806
+    }
+  },
+  "received_at": "2026-12-07T09:55:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza beginning “His blood is my pardon”",
+        "severity": "major",
+        "source_quote": "His bond is my love",
+        "suggested_fix": "그분의 유대는 나의 사랑이고",
+        "translation_quote": "그분의 속박은 나의 사랑이고"
+      },
+      {
+        "location": "Poem, stanza beginning “His blood is my pardon”",
+        "severity": "minor",
+        "source_quote": "His burden is light.",
+        "suggested_fix": "그분의 짐은 가볍습니다.",
+        "translation_quote": "그분의 멍에는 가볍습니다."
+      },
+      {
+        "location": "Poem, stanza beginning “When I fall He lifts me up”",
+        "severity": "minor",
+        "source_quote": "When I have loss He provides for me;",
+        "suggested_fix": "내가 손실을 겪을 때 그분이 마련해 주시며;",
+        "translation_quote": "내가 잃으면 그분이 마련해 주시며;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

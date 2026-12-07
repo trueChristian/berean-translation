@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “En una mañana lluviosa…”\",\"severity\":\"major\",\"source_quote\":\"“two purple objects, each about an inch long”\",\"suggested_fix\":\"Replace «cada uno de unas pocas pulgadas de largo» with «cada uno de aproximadamente una pulgada de largo».\",\"translation_quote\":\"“dos objetos morados, cada uno de unas pocas pulgadas de largo”\"},{\"location\":\"Alt text, first image\",\"severity\":\"minor\",\"source_quote\":\"“A doctor writing on a clipboard”\",\"suggested_fix\":\"Replace «carpeta» with «portapapeles» to describe a clipboard.\",\"translation_quote\":\"“Un médico escribiendo en una carpeta”\"},{\"location\":\"HTML, paragraph beginning “Contamos con el Servicio Voluntario…”\",\"severity\":\"minor\",\"source_quote\":\"“in a tangible, sacrificial way”\",\"suggested_fix\":\"For more natural Spanish, replace «de manera concreta y sacrificial» with «de manera concreta y con espíritu de sacrificio».\",\"translation_quote\":\"“de manera concreta y sacrificial”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1075,
+    "content_evidence_truncated": false,
+    "content_sha256": "c4fd947407cb04f8b0c14e0c2f16ea9319f302ff2a1331731c5772e27345700b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1080,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 824,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13773,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12670,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14853
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

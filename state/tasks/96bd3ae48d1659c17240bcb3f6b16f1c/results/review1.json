@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "106bea8a-d95d-4587-97ff-93bcdeb6f47e",
+    "response_id": "chatcmpl-EsP79hxVYdy9IRFg8ictskQrzrJbn",
+    "usage": {
+      "completion_tokens": 848,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 747,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2033,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 930,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2881
+    }
+  },
+  "received_at": "2026-12-07T09:56:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 2, line 5",
+        "severity": "minor",
+        "source_quote": "They have no letters behind their name,",
+        "suggested_fix": "De har ingen akademiske grader eller titler etter navnet sitt,",
+        "translation_quote": "de har ingen titler etter navnet sitt,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

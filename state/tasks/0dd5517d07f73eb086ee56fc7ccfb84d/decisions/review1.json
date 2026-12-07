@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph under “Ett voodoo-samhälle i Haiti”",
+      "severity": "major",
+      "source_quote": "“The flames of the bonfire contrasted brightly with the darkness of the night.”",
+      "suggested_fix": "Replace “Lågornas sken från bålet stod i stark kontrast till nattens mörker.” with “Bålets lågor lyste starkt mot nattens mörker.”",
+      "translation_quote": "“Lågornas sken från bålet stod i stark kontrast till nattens mörker.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

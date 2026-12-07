@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, section “Geen compromissen”, paragraph after that heading\",\"severity\":\"minor\",\"source_quote\":\"“During the months of unkind treatment in prison, this quality carried the two of them through unimaginable suffering.”\",\"suggested_fix\":\"Vervang “hielden deze eigenschap hen beiden staande” door “hield deze eigenschap hen beiden staande”.\",\"translation_quote\":\"“Tijdens de maanden van onvriendelijke behandeling in de gevangenis hielden deze eigenschap hen beiden staande in onvoorstelbaar lijden.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 599,
+    "content_evidence_truncated": false,
+    "content_sha256": "a760619337f6d1101a5b34d8372d39d1738b72ef539cb47e817d99808c01988e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 656,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8867,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7764,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9523
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

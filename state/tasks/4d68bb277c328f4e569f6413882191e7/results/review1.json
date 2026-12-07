@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ce9ef7c5-9db3-4888-97da-fd134c65a74c",
+    "response_id": "chatcmpl-EsP7BGdhqp31pzhl1yP7JGtCIEKvY",
+    "usage": {
+      "completion_tokens": 559,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 442,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4641,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3538,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5200
+    }
+  },
+  "received_at": "2026-12-07T09:55:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Current Events, paragraph 1",
+        "severity": "major",
+        "source_quote": "Maybe some foolish boys have been out smashing mailboxes; teach on it.",
+        "suggested_fix": "Talvez alguns rapazes tolos tenham andado a quebrar caixas de correio; ensine sobre isso.",
+        "translation_quote": "Talvez alguns rapazes tolos tenham andado a partir caixas de correio; ensine sobre isso."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

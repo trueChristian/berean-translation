@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "17abf6d3-8877-4536-ae03-4e401db656fe",
+    "response_id": "chatcmpl-EsP6owQNDaDKStuGFVFfBRwqll0mr",
+    "usage": {
+      "completion_tokens": 693,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 597,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2003,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 900,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2696
+    }
+  },
+  "received_at": "2026-12-07T09:56:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, poem stanza 1, line 4",
+        "severity": "minor",
+        "source_quote": "“How the Saviour came to die!”",
+        "suggested_fix": "hoe de Heiland gekomen is om te sterven!”",
+        "translation_quote": "hoe de Heiland stierf!’"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

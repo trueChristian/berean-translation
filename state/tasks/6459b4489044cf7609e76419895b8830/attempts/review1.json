@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph under “Indrukke van ’n Amerikaanse ambassade”\",\"severity\":\"minor\",\"source_quote\":\"“never in my life have I felt the powers of being a citizen like I did there”\",\"suggested_fix\":\"“nog nooit in my lewe het ek die voorregte van burgerskap so sterk ervaar soos daar nie”\",\"translation_quote\":\"“nog nooit in my lewe het ek die magte van burgerskap gevoel soos daar nie”\"},{\"location\":\"Paragraph beginning “Maar, liewe medechristene”\",\"severity\":\"minor\",\"source_quote\":\"“Christ’s blood still atones for sin”\",\"suggested_fix\":\"“Christus se bloed doen steeds versoening vir sonde”\",\"translation_quote\":\"“versoen Christus se bloed steeds die sonde”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 765,
+    "content_evidence_truncated": false,
+    "content_sha256": "64c7214bd5da1908d5d7c39c178b2ae1d36226b48f407ccf7e5a4d213de7fca1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 910,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 712,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8337,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7234,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9247
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

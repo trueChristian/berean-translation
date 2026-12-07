@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "535d7f5a-f66c-40a4-b495-db65078867a6",
+    "response_id": "chatcmpl-EsP7BJtGrT0bhmJ1GV7yBaFKgBP3w",
+    "usage": {
+      "completion_tokens": 128,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4556,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3453,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4684
+    }
+  },
+  "received_at": "2026-12-07T09:55:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 2",
+        "severity": "major",
+        "source_quote": "“witnessing at work”",
+        "suggested_fix": "Vervang “by die werk van jou geloof te getuig” met “by die werk van jou geloof te getuig” only if the intended sense is witnessing to one’s faith; more directly, use “om by die werk van jou geloof te getuig” in this parenthetical.",
+        "translation_quote": "“by die werk van jou geloof te getuig”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

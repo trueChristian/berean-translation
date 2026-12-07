@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7f8ee860-ce3f-4e0f-b676-8e44bdbaadcc",
+    "response_id": "chatcmpl-EsP8Dr99dJciz3tfjoiewsx9B4zmm",
+    "usage": {
+      "completion_tokens": 804,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 674,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9409,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8306,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10213
+    }
+  },
+  "received_at": "2026-12-07T09:56:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph under heading “…اپنے والدین کی عزت کریں۔”",
+        "severity": "major",
+        "source_quote": "It is impossible to fulfill the first commandment with promise while owning a bad name.",
+        "suggested_fix": "«وعدے کے ساتھ پہلے حکم» کو پورا کرنا برا نام رکھتے ہوئے ناممکن ہے۔",
+        "translation_quote": "برا نام رکھتے ہوئے وعدے والی پہلی فرمانبرداری پوری کرنا ناممکن ہے۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

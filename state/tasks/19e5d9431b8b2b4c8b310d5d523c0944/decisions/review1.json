@@ -1,0 +1,56 @@
+{
+  "findings": [
+    {
+      "location": "অনুচ্ছেদ ১",
+      "severity": "minor",
+      "source_quote": "His dulled senses and his weakened reflexes",
+      "suggested_fix": "তার ভোঁতা হয়ে আসা ইন্দ্রিয় ও দুর্বল প্রতিক্রিয়াশক্তি",
+      "translation_quote": "তার অসাড় হয়ে আসা ইন্দ্রিয় ও দুর্বল প্রতিক্রিয়াশক্তি"
+    },
+    {
+      "location": "অনুচ্ছেদ ৫",
+      "severity": "minor",
+      "source_quote": "“going through the school of hard knocks”",
+      "suggested_fix": "“কঠিন অভিজ্ঞতার বিদ্যালয়ে পড়া”",
+      "translation_quote": "“দুর্ভোগের বিদ্যালয়ে পড়া”"
+    },
+    {
+      "location": "অনুচ্ছেদ ৬",
+      "severity": "minor",
+      "source_quote": "open our dull ears",
+      "suggested_fix": "আমাদের বধিরপ্রায় কান খুলে",
+      "translation_quote": "আমাদের অবশ কান খুলে"
+    },
+    {
+      "location": "অনুচ্ছেদ ৭",
+      "severity": "major",
+      "source_quote": "are brutish (12:1)",
+      "suggested_fix": "(12:1)-এর অংশটি এভাবে সংশোধন করুন: “পশুর মতো নির্বোধ হয়”",
+      "translation_quote": "পশুর মতো (12:1)"
+    },
+    {
+      "location": "অনুচ্ছেদ ৮",
+      "severity": "minor",
+      "source_quote": "all without which we helplessly drift away",
+      "suggested_fix": "যেগুলো ছাড়া আমরা অসহায়ভাবে ভেসে দূরে সরে যাই",
+      "translation_quote": "এগুলো না থাকলে আমরা অসহায়ভাবে ভেসে যাই"
+    },
+    {
+      "location": "অনুচ্ছেদ ৯",
+      "severity": "minor",
+      "source_quote": "coasting down the river of life on a boat called ‘Heaven-Bound’",
+      "suggested_fix": "‘স্বর্গগামী’ নামের নৌকায় জীবনের নদীতে অনায়াসে ভেসে চললেই",
+      "translation_quote": "‘স্বর্গগামী’ নামের নৌকায় জীবনের নদী বেয়ে অনায়াসে ভেসে গেলেই"
+    },
+    {
+      "location": "অনুচ্ছেদ ১০",
+      "severity": "minor",
+      "source_quote": "correct and incorrect",
+      "suggested_fix": "সঠিক ও ভুল",
+      "translation_quote": "শুদ্ধ ও অশুদ্ধ"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

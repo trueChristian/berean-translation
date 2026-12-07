@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7882cc9f-fd65-4728-b7e5-a66083b91430",
+    "response_id": "chatcmpl-EsP7cJTc7tCSoWFblBfm6Fafnml46",
+    "usage": {
+      "completion_tokens": 567,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 469,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3117,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2014,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3684
+    }
+  },
+  "received_at": "2026-12-07T09:55:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "Charity Gospel Tape Ministry & The Heartbeat of The Remnant",
+        "suggested_fix": "Translate the descriptive title wording into Afrikaans while retaining any confirmed organization or publication names as names.",
+        "translation_quote": "Charity Gospel Tape Ministry & The Heartbeat of The Remnant"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

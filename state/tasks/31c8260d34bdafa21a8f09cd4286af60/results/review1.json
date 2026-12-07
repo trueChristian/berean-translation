@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a4272a48-d3a4-469c-ade8-7b4dd04ae821",
+    "response_id": "chatcmpl-EsP7km8snr3cZuqnNEV0PpDJF02ot",
+    "usage": {
+      "completion_tokens": 864,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 608,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3758,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2655,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4622
+    }
+  },
+  "received_at": "2026-12-07T09:55:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, poem paragraph beginning “The godly woman isn’t gay”",
+        "severity": "major",
+        "source_quote": "The godly woman isn’t gay; she’s left that all behind. She’s pleasant and she’s cheerful, but she has a sober mind.",
+        "suggested_fix": "האישה יראת האלוהים אינה קלילה בדעתה; היא השאירה זאת מאחוריה. היא נעימה ועליזה, אך מחשבתה שקולה.",
+        "translation_quote": "האישה יראת האלוהים אינה הומוסקסואלית; היא השאירה זאת מאחוריה. היא נעימה ועליזה, אך מחשבתה שקולה."
+      },
+      {
+        "location": "HTML, poem paragraph beginning “She’s mindful, too, of Eden”",
+        "severity": "major",
+        "source_quote": "She’s mindful, too, of Eden, where the woman was deceived.",
+        "suggested_fix": "היא גם זוכרת את עדן, שם האישה הולכה שולל.",
+        "translation_quote": "היא גם זוכרת את עדן, שם האישה הותתה."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 86
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph 4",
+      "severity": "minor",
+      "source_quote": "“the whack of a cow’s tail”",
+      "suggested_fix": "Replace “får en kosvans i ansiktet” with “träffas av en kosvans” to avoid specifying that the tail hits the face.",
+      "translation_quote": "“får en kosvans i ansiktet”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “There are billboards”",
+      "severity": "major",
+      "source_quote": "“glamorize children who are disrespectful to parents”",
+      "suggested_fix": "«reklametavler som glamoriserer barn som er respektløse overfor foreldrene»",
+      "translation_quote": "«reklametavler som framstiller respektløse barn som attraktive overfor foreldrene»"
+    },
+    {
+      "location": "Paragraph beginning “Another common theme that runs parallel”",
+      "severity": "major",
+      "source_quote": "“the wisdom of their parents and older brethren in the church”",
+      "suggested_fix": "«visdommen hos foreldrene og eldre troende i menigheten»",
+      "translation_quote": "«visdom hos foreldrene og eldre søsken i menigheten»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

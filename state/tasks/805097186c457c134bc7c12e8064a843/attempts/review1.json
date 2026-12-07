@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 10\",\"severity\":\"minor\",\"source_quote\":\"“to make satisfaction with the ones to whom you have committed”\",\"suggested_fix\":\"Haz lo que sea necesario para cumplir tus obligaciones y satisfacer a quienes les has hecho compromisos.\",\"translation_quote\":\"“dejar satisfechos a quienes te has comprometido a servir”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 404,
+    "content_evidence_truncated": false,
+    "content_sha256": "5aad83b89f82256935b7071f51589def6516b24bd1ba819b7b57c74534003209",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 771,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 664,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5439,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4336,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6210
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

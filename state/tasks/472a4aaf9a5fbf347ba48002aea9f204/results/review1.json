@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e2715d93-78f4-4fea-bb4b-22473cf31ca1",
+    "response_id": "chatcmpl-EsP7f3XYR1hQoUrEOeiAe4AveDYVw",
+    "usage": {
+      "completion_tokens": 915,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 726,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2938,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1835,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3853
+    }
+  },
+  "received_at": "2026-12-07T09:55:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "minor",
+        "source_quote": "Thunder is not lightning. Powder may be necessary for a shot and thunder may follow lightning but the shot and lightning do the hitting.",
+        "suggested_fix": "Use “radi” for lightning to make the contrast and analogy clear: “Ngurumo si radi. Baruti inaweza kuhitajika ili kufyatua risasi na ngurumo inaweza kufuata radi, lakini risasi na radi ndivyo vinavyopiga.”",
+        "translation_quote": "Ngurumo si umeme. Baruti inaweza kuhitajika ili kufyatua risasi na ngurumo inaweza kufuata umeme, lakini risasi na umeme ndivyo vinavyopiga."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo que comienza «Vencer el mal con el bien…»",
+      "severity": "major",
+      "source_quote": "“The pursuit of pleasure and lieu of leisure will always disappoint its recipient”",
+      "suggested_fix": "Sustituir «La búsqueda del placer y la sustitución del ocio por el trabajo» por «La búsqueda del placer y el ocio»; eliminar la idea de sustituir el ocio por el trabajo, que no aparece en el original.",
+      "translation_quote": "“La búsqueda del placer y la sustitución del ocio por el trabajo siempre decepcionarán a quien las elija”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph, sentence beginning «Αν δεν την καλύψει»",
+      "severity": "minor",
+      "source_quote": "“but rather a wish, a want, or a desire.”",
+      "suggested_fix": "Replace «ευχή, θέλω ή επιθυμία» with «ευχή ή επιθυμία» (or «κάτι που θέλει ή επιθυμεί κανείς»).",
+      "translation_quote": "«ευχή, θέλω ή επιθυμία»"
+    },
+    {
+      "location": "Paragraph beginning «Θα ήθελα να ενθαρρύνω»",
+      "severity": "minor",
+      "source_quote": "“As we realize that we are still learning our teaching will be much more effective, since the reality that we don’t ‘have it all together’ will be evident as we share.”",
+      "suggested_fix": "Remove the repeated «καθώς», for example: «Όταν συνειδητοποιούμε ότι ακόμη μαθαίνουμε, η διδασκαλία μας θα είναι πολύ πιο αποτελεσματική, αφού θα φαίνεται καθώς μοιραζόμαστε ότι δεν “τα έχουμε όλα λυμένα”.»",
+      "translation_quote": "«Όταν συνειδητοποιούμε ότι ακόμη μαθαίνουμε, η διδασκαλία μας θα είναι πολύ πιο αποτελεσματική, καθώς θα είναι φανερό, καθώς μοιραζόμαστε, ότι δεν “τα έχουμε όλα λυμένα”.»"
+    },
+    {
+      "location": "Paragraph beginning «Θα ήθελα να ενθαρρύνω», Scripture quotation",
+      "severity": "minor",
+      "source_quote": "“walk by faith, not by sight”",
+      "suggested_fix": "Use the idiomatic Greek expression «να περπατούμε με πίστη, όχι με βάση όσα βλέπουμε».",
+      "translation_quote": "«περπατούμε με πίστη, όχι με όραση»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

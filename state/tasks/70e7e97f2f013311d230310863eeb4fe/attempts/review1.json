@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza beginning «حين تجتمع الكنيسة كلها»\",\"severity\":\"minor\",\"source_quote\":\"“The question forming in her mind she asks her husband later.”\",\"suggested_fix\":\"سألت زوجها لاحقًا السؤال الذي تكوّن في ذهنها.\",\"translation_quote\":\"«سألت زوجها لاحقًا عن السؤال الذي تكوّن في ذهنها.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 466,
+    "content_evidence_truncated": false,
+    "content_sha256": "fa870f9d5de5ec18d871f1dec202c7b76b345d450a848872c5a752892fba2199",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 575,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 461,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3745,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2642,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4320
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

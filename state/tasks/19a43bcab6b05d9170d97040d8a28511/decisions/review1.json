@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Doesn’t sound true?”",
+      "severity": "major",
+      "source_quote": "“you’d be a trillionaire, with $5,600,000,000,000”",
+      "suggested_fix": "Change «trillionær» to «billionær» (or «dollarmilliardær») so the Norwegian word matches the stated sum of 5.6 trillion dollars.",
+      "translation_quote": "«du ville vært trillionær, med 5 600 000 000 000 dollar»"
+    },
+    {
+      "location": "HTML, paragraph beginning “In this age of desensitization”",
+      "severity": "major",
+      "source_quote": "“In this age of desensitization, in which a small leaven leavens the whole lump”",
+      "suggested_fix": "Replace «avføling» with a natural rendering of «desensitization», such as «tilvenning» or «følelsesmessig avstumping», preserving the point that people become less sensitive to evil.",
+      "translation_quote": "«I denne tiden med avføling, der litt surdeig syrer hele deigen»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

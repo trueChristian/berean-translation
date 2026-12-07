@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, first paragraph",
+      "severity": "minor",
+      "source_quote": "I am “over-the-hill” being closer to 50-years-of-age than I am to 40.",
+      "suggested_fix": "Replace “já passei da meia-idade” with “já estou passando do auge” or another idiomatic rendering of “over-the-hill,” keeping the comparison with ages 50 and 40.",
+      "translation_quote": "já passei da meia-idade, estando mais perto dos 50 anos do que dos 40"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

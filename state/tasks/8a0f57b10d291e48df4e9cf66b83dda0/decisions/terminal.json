@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 4",
+      "severity": "minor",
+      "source_quote": "As I pondered this idea, my second thoughts were negative.",
+      "suggested_fix": "כששקלתי שוב את הרעיון, עלו בי הסתייגויות.",
+      "translation_quote": "כשחשבתי על הרעיון, מחשבותיי השניות היו שליליות."
+    },
+    {
+      "location": "HTML, paragraph 4",
+      "severity": "minor",
+      "source_quote": "we discussed the best way to get the best response from you.",
+      "suggested_fix": "דנו בדרך הטובה ביותר לקבל מכם את המענה הטוב ביותר.",
+      "translation_quote": "דנו בדרך הטובה ביותר לקבל מכם את המענה הרב ביותר."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

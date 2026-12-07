@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Keeping it simple”; quotation of Proverbs 15:17",
+      "severity": "minor",
+      "source_quote": "“a dinner of herbs”",
+      "suggested_fix": "Use “’n maaltyd van kruie” to retain the source’s reference to herbs.",
+      "translation_quote": "“’n Maaltyd van groente”"
+    },
+    {
+      "location": "Paragraph beginning “Don’t compare your meal”; sentence about serving",
+      "severity": "major",
+      "source_quote": "“Our Lord Jesus does not want us to be anxious or troubled with much serving.”",
+      "suggested_fix": "Replace “oor baie bediening” with wording that means being troubled by extensive meal-serving, such as “oor baie dienswerk aan tafel.”",
+      "translation_quote": "“Ons Here Jesus wil nie hê ons moet angstig of besorg wees oor baie bediening nie.”"
+    },
+    {
+      "location": "Paragraph beginning “God is the ultimate Giver”; quotation of Genesis 48:15",
+      "severity": "major",
+      "source_quote": "“the God which fed me all my life long unto this day”",
+      "suggested_fix": "Translate the printed wording as “die God wat my my hele lewe lank tot vandag toe gevoed het.”",
+      "translation_quote": "“die God wat my van my geboorte af tot vandag toe versorg het”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

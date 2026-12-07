@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b66ddf3e-e57c-46bb-bf4e-8a9c21f0ac34",
+    "response_id": "chatcmpl-EsP7hPNVSWGwRba2JwsttqgtPSKmR",
+    "usage": {
+      "completion_tokens": 783,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 612,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6037,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4934,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6820
+    }
+  },
+  "received_at": "2026-12-07T09:55:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Otro tema común, paralelo…»",
+        "severity": "minor",
+        "source_quote": "“impertinent, independent, sassy boys and girls are portrayed as good, and wholesome and submissive children are portrayed as wimpy and robot-like.”",
+        "suggested_fix": "Incluir también la idea de «wholesome», por ejemplo: «se presenta como buenos, íntegros y sumisos a los niños…»",
+        "translation_quote": "“se presenta como buenos a los niños y niñas insolentes, independientes y descarados, y como débiles y robóticos a los niños respetuosos y sumisos.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f162457f-7280-4d72-a2b4-95b8df36bac5",
+    "response_id": "chatcmpl-EsP7LP4OgY1fXGS9qF6YZDTauDYrd",
+    "usage": {
+      "completion_tokens": 553,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 399,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3338,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2235,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3891
+    }
+  },
+  "received_at": "2026-12-07T09:55:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, carta a los editores, párrafo 3",
+        "severity": "major",
+        "source_quote": "“Blessed by the God of heaven, for His word is sharper than a two-edged sword.”",
+        "suggested_fix": "Cambiar «Bendito sea el Dios del cielo» por «Bendecida por el Dios del cielo», para conservar que la autora ha sido bendecida por Dios, no que ella bendice a Dios.",
+        "translation_quote": "«Bendito sea el Dios del cielo, porque su palabra es más cortante que una espada de dos filos.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

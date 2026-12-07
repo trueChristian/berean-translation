@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Então a tua luz romperá”",
+      "severity": "major",
+      "source_quote": "“His Spirit will follow with signs and wonders confirming His Word and guarding us and His ministry with His glory.”",
+      "suggested_fix": "Reformule para deixar claro que é o Espírito de Deus que confirma a Palavra e guarda: “O Espírito dele virá em seguida, com sinais e maravilhas, confirmará a sua Palavra e nos guardará, a nós e ao seu ministério, com a sua glória.”",
+      "translation_quote": "“O Espírito dele virá em seguida, com sinais e maravilhas que confirmarão a sua Palavra e nos guardarão, bem como ao seu ministério, com a sua glória.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

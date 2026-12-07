@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "458cb7b5-1a3c-4a45-8f70-c608abdc975e",
+    "response_id": "chatcmpl-EsP83AfNz9OFxdBPfsEjC7iSzcOwj",
+    "usage": {
+      "completion_tokens": 719,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 584,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5710,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4607,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6429
+    }
+  },
+  "received_at": "2026-12-07T09:56:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 10",
+        "severity": "minor",
+        "source_quote": "Do whatever it takes to meet your obligations and to make satisfaction with the ones to whom you have committed.",
+        "suggested_fix": "Fate tutto il necessario per adempiere ai vostri impegni e soddisfare le persone a cui vi siete impegnati.",
+        "translation_quote": "Fate tutto il necessario per assolvere i vostri impegni e soddisfare coloro a cui vi siete impegnati."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

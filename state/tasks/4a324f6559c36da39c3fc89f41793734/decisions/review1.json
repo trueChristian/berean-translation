@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “The widow of Zarephath…”",
+      "severity": "major",
+      "source_quote": "The widow of Zarephath agreed to give her last handful of flour",
+      "suggested_fix": "Replace “یزرعیل کی بیوہ” with “صرفات کی بیوہ” (or another conventional Urdu form of Zarephath), preserving the reference to the widow of Zarephath.",
+      "translation_quote": "صرف یزرعیل کی بیوہ نے ایک اجنبی کو اپنا آخری مٹھی بھر آٹا"
+    },
+    {
+      "location": "Paragraph beginning “We see from these examples…”",
+      "severity": "major",
+      "source_quote": "when we give what we have with a willing heart",
+      "suggested_fix": "Replace “اپنا سب کچھ دیتے ہیں” with “جو کچھ ہمارے پاس ہے وہ آمادہ دل سے دیتے ہیں” to avoid saying that we must give everything.",
+      "translation_quote": "جب ہم آمادہ دل سے اپنا سب کچھ دیتے ہیں"
+    },
+    {
+      "location": "Paragraph beginning “But beware…”",
+      "severity": "minor",
+      "source_quote": "we cannot confuse our resignation to the smallness in our lives, with lethargy",
+      "suggested_fix": "Clarify that accepting the small scale of one’s circumstances or duties is not the same as spiritual lethargy; for example, “ہمیں اپنی زندگی کے چھوٹے کاموں کو قبول کرنے کو روحانی سستی نہیں سمجھنا چاہیے۔”",
+      "translation_quote": "ہمیں اپنی زندگی کی چھوٹی حیثیت کو قبول کرنے کو سستی نہیں سمجھنا چاہیے۔"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

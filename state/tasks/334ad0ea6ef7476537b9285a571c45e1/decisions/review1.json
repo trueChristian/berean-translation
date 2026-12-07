@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 12",
+      "severity": "major",
+      "source_quote": "the wisdom of their parents and older brethren in the church",
+      "suggested_fix": "Remplacer « de leurs parents et de leurs frères et sœurs plus âgés dans l’Église » par « de leurs parents et des membres plus âgés de l’Église » pour désigner les membres plus âgés de la communauté, et non des frères et sœurs plus âgés.",
+      "translation_quote": "la sagesse de leurs parents et de leurs frères et sœurs plus âgés dans l’Église"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

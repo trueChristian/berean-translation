@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문 2문단",
+      "severity": "major",
+      "source_quote": "The letters never cease to slow down.",
+      "suggested_fix": "편지들은 계속해서 줄어들고 있습니다.",
+      "translation_quote": "편지들이 줄어드는 법이 없습니다."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

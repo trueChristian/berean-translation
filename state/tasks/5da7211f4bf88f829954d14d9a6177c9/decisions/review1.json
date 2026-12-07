@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "title; HTML paragraph beginning “O desafio”; paragraph beginning “Assim, de acordo com a Palavra de Deus, quando chamamos...”",
+      "severity": "major",
+      "source_quote": "Title: “Children or Kids”; “don’t use the world’s terminology of kids to demean our children”; “when we call our children kids”",
+      "suggested_fix": "Preserve the English lexical item under discussion consistently, for example title “Crianças ou ‘kids’” and challenge “não use o termo ‘kids’ do mundo para depreciar nossas crianças”. Retain “kids” in the concluding sentence as well.",
+      "translation_quote": "Title: “Crianças ou moleques”; “não use a terminologia do mundo, que chama as crianças de ‘moleques’, para depreciá-las”; the concluding sentence instead says “quando chamamos nossos filhos de kids”."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

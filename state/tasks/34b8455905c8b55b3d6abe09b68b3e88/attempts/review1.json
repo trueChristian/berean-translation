@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, modèle de formation de disciples, deuxième puce\",\"severity\":\"major\",\"source_quote\":\"“The person is understood to be a normal human being that was either sinned against or they simply need to be converted”\",\"suggested_fix\":\"Remplacer « qui a soit subi un péché » par « contre qui quelqu’un a péché » ou « qui a été victime du péché d’autrui », par exemple : « La personne est considérée comme un être humain ordinaire contre qui quelqu’un a péché, ou qui a simplement besoin d’être converti… »\",\"translation_quote\":\"« La personne est considérée comme un être humain ordinaire qui a soit subi un péché, soit a simplement besoin d’être converti »\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 778,
+    "content_evidence_truncated": false,
+    "content_sha256": "35bd503a101a4a2265dac22b16e9111e474e527fe0dfb9509c45736726e11a98",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 894,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 702,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6176,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5073,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7070
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

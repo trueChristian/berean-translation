@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"הפסקה שמתחילה „אני מקווה שאולי המחשבות האלה”; ציטוט הפיוט\",\"severity\":\"major\",\"source_quote\":\"“Born of the spirit with life from above, into God’s family divine; Justified fully through Calvary’s love, Oh, what a standing is mine”\",\"suggested_fix\":\"לשמור על גוף ראשון יחיד לאורך הציטוט, למשל: „נולדתי ברוח, קיבלתי חיים ממרום, למשפחת אלוהים האלוהית; הוצדקתי בשלמות באהבת גולגולתא, הו, איזה מעמד נפלא יש לי”.\",\"translation_quote\":\"״נולדנו ברוח, קיבלנו חיים ממרום, למשפחת אלוהים האלוהית; הוצדקנו בשלמות באהבת גולגולתא, הו, איזה מעמד נפלא יש לי״\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 896,
+    "content_evidence_truncated": false,
+    "content_sha256": "7b933b2d5074c848b260604e9eefa1a8241698a749a4d386b0dbe66c86516b10",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1095,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 862,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8260,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7157,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9355
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

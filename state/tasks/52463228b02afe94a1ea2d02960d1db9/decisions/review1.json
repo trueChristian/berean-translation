@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Artikelns första stycke",
+      "severity": "major",
+      "source_quote": "“With rain pouring down and a temperature in the 40s”",
+      "suggested_fix": "Ändra till exempelvis: ”Regnet öste ner och temperaturen låg på omkring 4–9 °C” för att återge temperaturangivelsen i Fahrenheit korrekt.",
+      "translation_quote": "“Regnet öste ner och temperaturen låg på 40-talet”"
+    },
+    {
+      "location": "Första, tredje, fjärde, sjunde och sista stycket",
+      "severity": "major",
+      "source_quote": "“our gym-sized armory”; “The armory echoed with shouts”; “in the middle of the armory”; “From all over the armory”; “the National Guard armory in San Rafael”",
+      "suggested_fix": "Ersätt ”vapenförrådslokal(en)” med en term som återger lokalen som nationalgardets hall eller byggnad, exempelvis ”nationalgardets hall”, genomgående i dessa stycken.",
+      "translation_quote": "“vår vapenförrådslokal”; “Vapenförrådslokalen ekade”; “mitt i lokalen”; “i lokalen”; “nationalgardets vapenförråd”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

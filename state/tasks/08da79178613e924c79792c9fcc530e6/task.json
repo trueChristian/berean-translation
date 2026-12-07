@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 9902
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10256,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9153,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10800
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "بائبل کے حوالوں والا پیراگراف، خروج 16",
+      "severity": "major",
+      "source_quote": "“on Fridays, they were to gather extra since the next day was a day of rest”",
+      "suggested_fix": "”جمعے کے دن انہیں زیادہ من جمع کرنا ہوتا تھا“ کو ”آرام کے دن سے ایک دن پہلے انہیں زیادہ من جمع کرنا ہوتا تھا“ سے بدلیں۔",
+      "translation_quote": "”جمعے کے دن انہیں زیادہ من جمع کرنا ہوتا تھا“"
+    },
+    {
+      "location": "یوبیل کے سال والا پیراگراف",
+      "severity": "major",
+      "source_quote": "“every seven years the land was to lie fallow for the whole year”",
+      "suggested_fix": "”ہر ساتویں سال زمین پورا سال بے کاشت پڑی رہے“ کو ”ہر ساتویں سال زمین کو پورا سال بے کاشت چھوڑا جائے“ سے بدلیں۔",
+      "translation_quote": "”ہر ساتویں سال زمین پورا سال بے کاشت پڑی رہے“"
+    },
+    {
+      "location": "فرانسیسی انقلاب کے کیلنڈر والے پیراگراف",
+      "severity": "major",
+      "source_quote": "“Each month would have three weeks with one rest day in each of these ten-day weeks.”",
+      "suggested_fix": "”ہر مہینے میں تین ہفتے ہوتے، اور ان دس روزہ ہفتوں میں سے ہر ایک میں ایک آرام کا دن ہوتا“ کو ”ہر مہینے میں تین دس روزہ ہفتے ہوتے، اور ہر ہفتے میں ایک آرام کا دن ہوتا“ سے بدلیں۔",
+      "translation_quote": "”ہر مہینے میں تین ہفتے ہوتے، اور ان دس روزہ ہفتوں میں سے ہر ایک میں ایک آرام کا دن ہوتا“"
+    },
+    {
+      "location": "خدا پر توجہ مرکوز کریں، پہلا پیراگراف",
+      "severity": "major",
+      "source_quote": "“True rest grows, not out of medication or even multiple vacations, but out of a heart that is filled with peace.”",
+      "suggested_fix": "”حقیقی آرام دوا یا حتیٰ کہ بار بار چھٹیاں گزارنے سے نہیں، بلکہ ایسے دل سے حاصل ہوتا ہے جو اطمینان سے بھرا ہو“ کو ”حقیقی آرام دوا یا حتیٰ کہ متعدد چھٹیاں لینے سے نہیں، بلکہ اطمینان سے بھرے دل سے حاصل ہوتا ہے“ سے بدلیں۔",
+      "translation_quote": "”حقیقی آرام دوا یا حتیٰ کہ بار بار چھٹیاں گزارنے سے نہیں، بلکہ ایسے دل سے حاصل ہوتا ہے جو اطمینان سے بھرا ہو“"
+    }
+  ],
   "id": "08da79178613e924c79792c9fcc530e6",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "urd",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/a1ab9fedbadf78769d32ec49918f408196f9966d9beaa40d5e370daba5d644d0.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.090533,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "f6158bf1c87fc66657d71bd0a33204575faa769fd39561a3b491290821b928dd",
   "translation_model_actual": "gpt-6-luna"

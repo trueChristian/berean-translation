@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraphe 2\",\"severity\":\"major\",\"source_quote\":\"Leave self out of the pulpit but take Christ in.\",\"suggested_fix\":\"Ne faites pas de vous-même le centre de votre ministère en chaire, mais faites-y entrer le Christ.\",\"translation_quote\":\"Écartez-vous de la chaire, mais faites-y entrer le Christ.\"},{\"location\":\"HTML, paragraphe 1\",\"severity\":\"minor\",\"source_quote\":\"No matter how well you clothe a sermon with golden rhetoric and fine sentences\",\"suggested_fix\":\"Quelle que soit l’élégance avec laquelle vous parez un sermon d’une rhétorique dorée et de belles phrases\",\"translation_quote\":\"Aussi bien que vous habilliez un sermon d’une rhétorique dorée et de belles phrases\"},{\"location\":\"HTML, paragraphe 3\",\"severity\":\"minor\",\"source_quote\":\"Powder is not shot. ... Powder may be necessary for a shot\",\"suggested_fix\":\"La poudre n’est pas le projectile. ... La poudre peut être nécessaire pour tirer\",\"translation_quote\":\"La poudre n’est pas le coup de feu. ... La poudre peut être nécessaire au tir\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1112,
+    "content_evidence_truncated": false,
+    "content_sha256": "5138e5e5a1afd55708f4f110288590eb6be976426fcc33f560e051e82f6b6b14",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 708,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 437,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2911,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1808,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3619
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

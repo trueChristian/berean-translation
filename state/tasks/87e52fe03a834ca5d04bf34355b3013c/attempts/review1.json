@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, letter to the editors, paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"“my Father knew just the perfect time to send them my way”\",\"suggested_fix\":\"Vervang door: “mijn Vader wist precies wanneer Hij ze op mijn pad moest brengen.”\",\"translation_quote\":\"“mijn Vader wist precies op het juiste moment wanneer Hij ze me mijn kant op moest sturen”\"},{\"location\":\"HTML, opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"“a free flow of edification, inspiration, and burden”\",\"suggested_fix\":\"Gebruik bijvoorbeeld “opbouw, inspiratie en het delen van lasten” om ook het bedoelde begrip ‘burden’ weer te geven.\",\"translation_quote\":\"“een vrije uitwisseling van opbouw, inspiratie en betrokkenheid”\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 807,
+    "content_evidence_truncated": false,
+    "content_sha256": "6b6093acfb449c63b4f59a1202717194343ab350562a178f1d1daba61246d6e7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 694,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 500,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3368,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2265,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4062
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

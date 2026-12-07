@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 3",
+      "severity": "minor",
+      "source_quote": "Often lean and empty souls make noise to keep up a pretense.",
+      "suggested_fix": "Dikwels maak geestelik uitgeteerde en leë siele geraas om ’n skyn voor te hou.",
+      "translation_quote": "Dikwels maak maer en leë siele geraas om ’n skyn voor te hou."
+    },
+    {
+      "location": "HTML, paragraph 4",
+      "severity": "minor",
+      "source_quote": "Be sure if you ride hobbies that finally you will be riding alone.",
+      "suggested_fix": "Wees seker dat as jy op jou stokperdjies ry, jy uiteindelik alleen sal ry.",
+      "translation_quote": "Wees seker dat as jy stokperdjies ry, jy uiteindelik alleen sal ry."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

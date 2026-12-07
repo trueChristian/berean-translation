@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Псалом 110»",
+      "severity": "major",
+      "source_quote": "“Psalm 110 is perhaps the most referred-to scripture in the Old Testament.”",
+      "suggested_fix": "«Псалом 110, пожалуй, чаще всего цитируется из всех мест Писания Ветхого Завета.»",
+      "translation_quote": "«Псалом 110, пожалуй, чаще всего цитируется из всех псалмов Ветхого Завета.»"
+    },
+    {
+      "location": "HTML, абзац о Христе как Ветхом днями и абзац о возрасте",
+      "severity": "major",
+      "source_quote": "“white like wool, as white as snow” (Revelation 1:14)",
+      "suggested_fix": "В обоих местах заменить «белая волна» на «белая шерсть»; например: «волосы Его белы, как белая шерсть, как снег».",
+      "translation_quote": "«волосы Его белы, как белая волна, как снег» (Откровение 1:14); повтор: «волосы Его белы, как белая волна, как снег»"
+    },
+    {
+      "location": "HTML, последний абзац перед изображением",
+      "severity": "major",
+      "source_quote": "“a glorious church, not having spot, or wrinkle, or any such thing” (Ephesians 5:27)",
+      "suggested_fix": "Передать «wrinkle» отдельно, например: «славная Церковь, не имеющая пятна или морщины, или чего-либо подобного».",
+      "translation_quote": "«славная Церковь, не имеющая пятна, или порока, или чего-либо подобного»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

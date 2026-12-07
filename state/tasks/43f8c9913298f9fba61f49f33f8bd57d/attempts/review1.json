@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Isaiah 58:3, first quoted sentence\",\"severity\":\"minor\",\"source_quote\":\"and exact all your labours\",\"suggested_fix\":\"...и требуете от них всей положенной вам работы.\",\"translation_quote\":\"и заставляете трудиться всех работников ваших\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 389,
+    "content_evidence_truncated": false,
+    "content_sha256": "33cff8464e259c46d220c78d51307b4468cf4f2da6c7e507a8b97cee3aad9f38",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 824,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 727,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4028,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2925,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4852
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

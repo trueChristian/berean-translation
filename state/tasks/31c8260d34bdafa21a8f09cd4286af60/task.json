@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:57+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 3404
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 864,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 608,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3758,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2655,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4622
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, poem paragraph beginning “The godly woman isn’t gay”",
+      "severity": "major",
+      "source_quote": "The godly woman isn’t gay; she’s left that all behind. She’s pleasant and she’s cheerful, but she has a sober mind.",
+      "suggested_fix": "האישה יראת האלוהים אינה קלילה בדעתה; היא השאירה זאת מאחוריה. היא נעימה ועליזה, אך מחשבתה שקולה.",
+      "translation_quote": "האישה יראת האלוהים אינה הומוסקסואלית; היא השאירה זאת מאחוריה. היא נעימה ועליזה, אך מחשבתה שקולה."
+    },
+    {
+      "location": "HTML, poem paragraph beginning “She’s mindful, too, of Eden”",
+      "severity": "major",
+      "source_quote": "She’s mindful, too, of Eden, where the woman was deceived.",
+      "suggested_fix": "היא גם זוכרת את עדן, שם האישה הולכה שולל.",
+      "translation_quote": "היא גם זוכרת את עדן, שם האישה הותתה."
+    }
+  ],
   "id": "31c8260d34bdafa21a8f09cd4286af60",
   "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
   "language": "heb",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 86,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/505d89aeb06bc5c05629eff6e51aa6d5b4187a65dc5f091269daf4643724e56c.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.087008,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "b0f18c867c346c946b2f5e4c6d4dc86c907dcd357c55c0bf312a9e51d026b2fa",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8bea651d-7880-4281-9615-45df5539fff7",
+    "response_id": "chatcmpl-EsP7AuYwpWoC3NMslGeGN4ct4h0Do",
+    "usage": {
+      "completion_tokens": 891,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 605,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9922,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8819,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10813
+    }
+  },
+  "received_at": "2026-12-07T09:55:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "운동은 치유를 돕습니다, 첫 문단",
+        "severity": "minor",
+        "source_quote": "because it is healthy for our hearts, minds, and overall wellbeing.",
+        "suggested_fix": "심장과 정신, 전반적인 웰빙에 좋기 때문에 정기적으로 심혈관 운동을 하라고 권합니다.",
+        "translation_quote": "심장과 정신, 전반적인 웰빙에 건강에 도움이 되므로 정기적으로 심혈관 운동을 하라고 권합니다."
+      },
+      {
+        "location": "안식일 규례에 관한 문단",
+        "severity": "minor",
+        "source_quote": "Our efforts at keeping the Sabbath must include both rest and worship and it must be emphasized with the presence of God in our lives, without distraction.",
+        "suggested_fix": "안식일을 지키려는 우리의 노력에는 휴식과 예배가 모두 포함되어야 하며, 방해받지 않고 우리 삶에 임재하시는 하나님께 초점을 맞추어야 합니다.",
+        "translation_quote": "안식일을 지키려는 우리의 노력에는 휴식과 예배가 모두 포함되어야 하며, 방해받지 않고 우리 삶에 임재하시는 하나님을 강조해야 합니다."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

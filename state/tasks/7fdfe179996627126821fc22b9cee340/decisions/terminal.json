@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 2",
+      "severity": "minor",
+      "source_quote": "“rough nights”",
+      "suggested_fix": "“কঠিন রাতেও”",
+      "translation_quote": "“দুর্যোগপূর্ণ রাতেও”"
+    },
+    {
+      "location": "HTML paragraph 2",
+      "severity": "minor",
+      "source_quote": "“when the auditorium is crowded”",
+      "suggested_fix": "“মিলনায়তন ভিড়ে পূর্ণ থাকলেও”",
+      "translation_quote": "“মিলনায়তন উপচে পড়লে”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

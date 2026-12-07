@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, blockquote första stycket (Efesierbrevet 3:1–8)\",\"severity\":\"major\",\"source_quote\":\"“I, Paul, am a prisoner of Christ Jesus because of my continued preaching to you Gentiles.”\",\"suggested_fix\":\"Ändra till exempelvis: ”Jag, Paulus, är en fånge för Kristus Jesus på grund av att jag fortsätter att predika för er hedningar.”\",\"translation_quote\":\"“Jag, Paulus, är en fånge för Kristus Jesu skull eftersom jag fortsätter att predika för er hedningar.”\"},{\"location\":\"HTML, blockquote andra stycket (Efesierbrevet 2:19–20)\",\"severity\":\"major\",\"source_quote\":\"“You are citizens along with all of us as God’s holy people.”\",\"suggested_fix\":\"Ändra till exempelvis: ”Ni är medborgare tillsammans med oss alla, som tillhör Guds heliga folk.”\",\"translation_quote\":\"“Ni är medborgare tillsammans med oss alla som tillhör Guds heliga folk.”\"},{\"location\":\"HTML, stycket som börjar ”För att hjälpa er att se detta”\",\"severity\":\"major\",\"source_quote\":\"“We spent several days there in January working through the paperwork to get a passport, etc. for our little Abigail”\",\"suggested_fix\":\"Ändra ”ordna pappersarbetet för att få ett pass och annat åt vår lilla Abigail” till ”ordna pappersarbetet för att skaffa ett pass och så vidare åt vår lilla Abigail”.\" ,\"translation_quote\":\"“ordna pappersarbetet för att få ett pass och annat åt vår lilla Abigail”\"},{\"location\":\"HTML, stycket under rubriken ”Brådskande behov: villiga ambassadörer”\",\"severity\":\"major\",\"source_quote\":\"“though the Apostle of the Gentiles began his work almost 2000 years ago, that message of inclusion in God’s redemptive plan has yet to reach many thousands of anxious human souls.”\",\"suggested_fix\":\"Ändra till: ”trots att aposteln för hedningarna började sitt arbete för nästan 2 000 år sedan, har budskapet om att de omfattas av Guds frälsningsplan ännu inte nått många tusen oroliga människosjälar.”\",\"translation_quote\":\"“aposteln för hedningarna, trots att han började sitt arbete för nästan 2 000 år sedan, ännu inte har nått många tusen oroliga människosjälar med budskapet om att de omfattas av Guds frälsningsplan.”\"},{\"location\":\"HTML, sista stycket före namnteckningen\",\"severity\":\"major\",\"source_quote\":\"“May God bless and strengthen you!”\",\"suggested_fix\":\"Ändra ”Må Gud välsigna och styrka er!” till ”Må Gud välsigna och stärka er!”\",\"translation_quote\":\"“Må Gud välsigna och styrka er!”\"},{\"location\":\"HTML, namnteckning\",\"severity\":\"major\",\"source_quote\":\"“Undeserving yet privileged to serve,”\",\"suggested_fix\":\"Ändra till: ”Ov värdig men privilegierad att tjäna,” (utan mellanslag i ordet: ”Ov värdig” ska vara ”Ov värdig”)? Korrekt form: ”Ov ärdig” ska i stället vara ”Ovärdig men privilegierad att tjäna,”.\",\"translation_quote\":\"“OvÃ¤rdig men privilegierad att tjÃ¤na,”\"},{\"location\":\"HTML, bildbeskrivning för sista bilden\",\"severity\":\"minor\",\"source_quote\":\"“Daniel Kenaston and Matthew with a bicycle beside a round thatched building.”\",\"suggested_fix\":\"Korrigera teckenkodningen om den påverkar bildbeskrivningen; den visade svenska alt-texten är i övrigt korrekt.\",\"translation_quote\":\"“Daniel Kenaston och Matthew med en cykel bredvid en rund byggnad med halmtak.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 3442,
+    "content_evidence_truncated": false,
+    "content_sha256": "154386c719851d45b2265dbfc1680164fb49f16ce73a8bebc51b5ae049e3a5a1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 870,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8224,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7121,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9094
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

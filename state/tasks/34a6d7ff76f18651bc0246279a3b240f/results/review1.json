@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7611818f-e21d-4513-8887-991d3b019495",
+    "response_id": "chatcmpl-EsP6ync7LZ4X3CVgFUpuNwfSmySCG",
+    "usage": {
+      "completion_tokens": 735,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 576,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5332,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4229,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6067
+    }
+  },
+  "received_at": "2026-12-07T09:55:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Title; paragraphs 3 and 9, sound effect",
+        "severity": "minor",
+        "source_quote": "“Rumble, rumble, rattle ... kalunk.” / “Rumble, rumble, rattle ... Kalunk!”",
+        "suggested_fix": "Use a clearly sound-like transliteration, such as “कलुंक”, rather than “कलंक”, which is a Hindi word meaning stigma or blemish.",
+        "translation_quote": "“घर्र-घर्र, खड़खड़ ... कलंक” / “घर्र-घर्र, खड़खड़ ... कलंक!”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

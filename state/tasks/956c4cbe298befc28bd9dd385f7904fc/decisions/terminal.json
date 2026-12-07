@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, quoted speech in the paragraph beginning “Are you not afraid”",
+      "severity": "minor",
+      "source_quote": "“This is not my work, nor is this our image.”",
+      "suggested_fix": "“Ini bukan karya-Ku, dan ini bukan gambar kami.”",
+      "translation_quote": "“Ini bukan karya-Ku, dan ini bukan gambar-Ku.”"
+    },
+    {
+      "location": "HTML, final paragraph",
+      "severity": "minor",
+      "source_quote": "“Since we are seeking the benefits of continency”",
+      "suggested_fix": "“Karena kita mencari manfaat dari hidup dalam kemurnian”",
+      "translation_quote": "“Karena kita mencari manfaat dari hidup mengendalikan diri”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 3561
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 825,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 661,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3915,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2812,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4740
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "본문 8문단",
+      "severity": "minor",
+      "source_quote": "Let married women consider whether they are deceiving themselves concerning the solace of their husbands with the desire of pleasing them.",
+      "suggested_fix": "기혼 여성들은 남편을 기쁘게 하려는 마음으로 남편을 위한다고 여기면서 스스로를 속이고 있는 것은 아닌지 생각해 보아야 합니다.",
+      "translation_quote": "기혼 여성들은 남편을 기쁘게 하려는 마음으로 남편의 위안을 꾀한다며 스스로를 속이고 있는 것은 아닌지 생각해 보아야 합니다."
+    }
+  ],
+  "finished_at": "2026-12-07T09:56:16+00:00",
   "id": "80823c1085798eba7b52ed69a743bfdf",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "kor",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/dc5545f9e97d944b1874f16b08f22c43841d54d4f6ca99e939ec55d471621166.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.087179,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "70729e267834b60cc518dc958102ca8343fbcad82efe10cd3dc35e68bd31d24e",
   "translation_model_actual": "gpt-6-luna"

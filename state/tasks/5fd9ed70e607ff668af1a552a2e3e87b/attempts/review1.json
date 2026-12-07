@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body, opening paragraph\",\"severity\":\"major\",\"source_quote\":\"“into glorious union with Him”\",\"suggested_fix\":\"Replace «inn i et herlig fellesskap med ham» with «inn i en herlig forening med ham» to preserve the source’s meaning of union.\",\"translation_quote\":\"«inn i et herlig fellesskap med ham»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 396,
+    "content_evidence_truncated": false,
+    "content_sha256": "052e11e0a6026a263f51c32a6821f7bb3aa9779362fa72e4b8db5d8edf6bd35b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 977,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 861,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5335,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4232,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6312
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

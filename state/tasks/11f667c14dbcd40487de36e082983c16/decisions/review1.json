@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문, 베데스다의 병자 문단",
+      "severity": "major",
+      "source_quote": "The impotent man of 38 years at Bethesda",
+      "suggested_fix": "베데스다에서 38년 동안 앓아 온 병자는",
+      "translation_quote": "베데스다의 38년 된 병자는"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

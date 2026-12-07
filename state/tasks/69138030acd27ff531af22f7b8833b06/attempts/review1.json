@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Image alt text\",\"severity\":\"minor\",\"source_quote\":\"beneath rising flames\",\"suggested_fix\":\"Vervang “oplaaende” door “oplaaiende”.\",\"translation_quote\":\"onder oplaaende vlammen\"},{\"location\":\"Laatste alinea\",\"severity\":\"minor\",\"source_quote\":\"they will prevail with God\",\"suggested_fix\":\"Maak expliciet dat ze door volhardend gebed verhoring zullen vinden, bijvoorbeeld: “zullen ze door hun gebed bij God gehoor vinden”.\",\"translation_quote\":\"zullen ze bij God overwinnen\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 562,
+    "content_evidence_truncated": false,
+    "content_sha256": "fda80ac7ea5dd0ce9bf82b4eee8fe89c08b00c6c125e223c675c73c761100af1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 883,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 725,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6223,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5120,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7106
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "60cd5746-43b9-46a7-94f9-5601da08b053",
+    "response_id": "chatcmpl-EsP6ozllzlFdDvGIx77AC8NfqiG5m",
+    "usage": {
+      "completion_tokens": 688,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3718,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2615,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4406
+    }
+  },
+  "received_at": "2026-12-07T09:56:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 3",
+        "severity": "major",
+        "source_quote": "THEN he will turn and do you hurt",
+        "suggested_fix": "DAN sal Hy Hom teen julle keer en julle kwaad aandoen",
+        "translation_quote": "DAN sal Hy Hom omkeer en julle kwaad aandoen"
+      },
+      {
+        "location": "HTML paragraph 6",
+        "severity": "major",
+        "source_quote": "IF I regard iniquity in my heart, THEN the Lord will not hear me.",
+        "suggested_fix": "AS ek ongeregtigheid in my hart koester, DAN sal die Here my nie hoor nie.",
+        "translation_quote": "AS ek ongeregtigheid in my hart gekoester het, DAN sou die Here my nie gehoor het nie."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

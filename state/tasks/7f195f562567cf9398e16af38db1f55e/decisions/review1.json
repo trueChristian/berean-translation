@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Absatz „Ein christliches Zuhause in den USA“",
+      "severity": "minor",
+      "source_quote": "“regardless of their race or skin color”",
+      "suggested_fix": "„unabhängig von ihrer ethnischen Zugehörigkeit oder Hautfarbe“",
+      "translation_quote": "„unabhängig von ihrer Herkunft oder Hautfarbe“"
+    },
+    {
+      "location": "Absatz „Eine animistische Stammesfamilie in Brasilien“",
+      "severity": "minor",
+      "source_quote": "“before passing under it”",
+      "suggested_fix": "„bevor sie unter ihm hindurchgingen“",
+      "translation_quote": "„vor dem Vorbeigehen“"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

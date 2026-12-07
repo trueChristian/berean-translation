@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Brödtext, andra stycket\",\"severity\":\"major\",\"source_quote\":\"“We are committed to keep these ministries functioning on a freewill basis.”\",\"suggested_fix\":\"“Vi har åtagit oss att hålla dessa verksamheter igång med hjälp av frivilliga bidrag.”\",\"translation_quote\":\"“Vi har åtagit oss att driva dessa verksamheter på frivillig basis.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 432,
+    "content_evidence_truncated": false,
+    "content_sha256": "ad1bdc1ab3b67d9eba82f73bf54de7b407403a1bca0ee0f97d6625a544519baa",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 567,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 451,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3504,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2401,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4071
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Artikelns första stycke\",\"severity\":\"major\",\"source_quote\":\"“With rain pouring down and a temperature in the 40s”\",\"suggested_fix\":\"Ändra till exempelvis: ”Regnet öste ner och temperaturen låg på omkring 4–9 °C” för att återge temperaturangivelsen i Fahrenheit korrekt.\",\"translation_quote\":\"“Regnet öste ner och temperaturen låg på 40-talet”\"},{\"location\":\"Första, tredje, fjärde, sjunde och sista stycket\",\"severity\":\"major\",\"source_quote\":\"“our gym-sized armory”; “The armory echoed with shouts”; “in the middle of the armory”; “From all over the armory”; “the National Guard armory in San Rafael”\",\"suggested_fix\":\"Ersätt ”vapenförrådslokal(en)” med en term som återger lokalen som nationalgardets hall eller byggnad, exempelvis ”nationalgardets hall”, genomgående i dessa stycken.\",\"translation_quote\":\"“vår vapenförrådslokal”; “Vapenförrådslokalen ekade”; “mitt i lokalen”; “i lokalen”; “nationalgardets vapenförråd”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 1090,
+    "content_evidence_truncated": false,
+    "content_sha256": "cc3d4d181cf2320982a9ee0dc885b7f263d47926bae8d59d96bd439a0fc021b4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 901,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 610,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4017,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2914,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4918
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

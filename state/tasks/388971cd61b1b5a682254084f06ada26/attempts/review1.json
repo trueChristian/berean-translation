@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Image alt text\",\"severity\":\"minor\",\"source_quote\":\"Shannon Hamby holding her daughter.\",\"suggested_fix\":\"Shannon Hamby met haar dochter in haar armen.\",\"translation_quote\":\"Shannon Hamby met haar dochter op schoot.\"},{\"location\":\"Editor note, song quotation\",\"severity\":\"minor\",\"source_quote\":\"“amazing grace, ‘tis heaven below to feel the blood applied”\",\"suggested_fix\":\"Bijvoorbeeld: “wonderbare genade, het is de hemel hier beneden om te ervaren dat het bloed voor mij is aangebracht”.\",\"translation_quote\":\"“wonderbare genade, het is de hemel hier beneden om te voelen dat het bloed is toegepast”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 695,
+    "content_evidence_truncated": false,
+    "content_sha256": "79524f6e4b4464c2cfa34825149bad4ea2b2538d834bbee3e7284a748ce1d7d2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 909,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 731,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5229,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4126,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6138
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

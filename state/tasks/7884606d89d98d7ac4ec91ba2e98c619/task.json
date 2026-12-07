@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 1775
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 961,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 739,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2016,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 913,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2977
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Poem, stanza 1, final line",
+      "severity": "minor",
+      "source_quote": "How the Saviour came to die!",
+      "suggested_fix": "Hoe die Heiland gekom het om te sterf!”",
+      "translation_quote": "Hoe die Heiland gesterf het!”"
+    },
+    {
+      "location": "Poem, stanza 4, final line",
+      "severity": "minor",
+      "source_quote": "Lest Christ’s death for them be vain!",
+      "suggested_fix": "Sodat Christus se dood vir hulle nie tevergeefs sal wees nie!”",
+      "translation_quote": "Sodat Christus se dood vir hulle nie tevergeefs was nie!”"
+    },
+    {
+      "location": "Poem, stanza 6, final line",
+      "severity": "minor",
+      "source_quote": "I would my life in Thee lose!",
+      "suggested_fix": "Ek sou my lewe vir U aflê!”",
+      "translation_quote": "Sal ek my lewe in U verloor!”"
+    }
+  ],
+  "finished_at": "2026-12-07T09:56:13+00:00",
   "id": "7884606d89d98d7ac4ec91ba2e98c619",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "afr",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/20d69285d8196bb0b695d2c35dc6c7a93b2d5f35615e5b1edb4a7946bf451a06.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.086005,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "a34ba1a5c96b970227d656ac6534ac22719ad9fabccecb46eaf114af28cd9bc2",
   "translation_model_actual": "gpt-6-luna"

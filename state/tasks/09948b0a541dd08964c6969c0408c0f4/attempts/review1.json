@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraphe 4\",\"severity\":\"minor\",\"source_quote\":\"we will send them a sample issue\",\"suggested_fix\":\"remplacer « un numéro d’essai » par « un exemplaire de démonstration »\",\"translation_quote\":\"nous lui ferons parvenir un numéro d’essai\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 326,
+    "content_evidence_truncated": false,
+    "content_sha256": "66d7212d42c0728fc1fad0e69577136343e8df990fe55ca00de3eee749a4d093",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 427,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 332,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3036,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1933,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3463
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7e6a51e8-0086-423a-854c-b00bb442bbde",
+    "response_id": "chatcmpl-EsP6pTjf2vi8rAEoTGiHRqBQVf6dA",
+    "usage": {
+      "completion_tokens": 814,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 678,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10315,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9212,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11129
+    }
+  },
+  "received_at": "2026-12-07T09:56:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Rachel’s closing testimony, paragraph beginning “اس گواہی کو پڑھنے والے”",
+        "severity": "minor",
+        "source_quote": "I had to lay down a whole life of pride and confusion in repentance.",
+        "suggested_fix": "میں نے توبہ کرتے ہوئے اپنے تکبر اور الجھن سے بھری پوری زندگی ترک کرنا پڑی۔",
+        "translation_quote": "مجھے توبہ کرتے ہوئے اپنی تکبر اور الجھن سے بھری پوری زندگی ترک کرنا پڑی۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph 1\",\"severity\":\"major\",\"source_quote\":\"“Mama, are you going to have dinner ready at 12:00?”\",\"suggested_fix\":\"“মা, তুমি কি ১২:০০টায় খাবার তৈরি রাখবে?”\",\"translation_quote\":\"“মা, তুমি কি ১২:০০টায় রাতের খাবার তৈরি রাখবে?”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 462,
+    "content_evidence_truncated": false,
+    "content_sha256": "3b8d0e12941f3bd0cff43658e554551dac515a72ce350efca9c9e9dddf2baf7f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 936,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 817,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9101,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7998,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10037
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

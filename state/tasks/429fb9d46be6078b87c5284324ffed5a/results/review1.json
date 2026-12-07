@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3a99292f-a28b-4eee-a81a-916764e44ac7",
+    "response_id": "chatcmpl-EsP75VDzkvTgqQIlPELq5qwdrQWMT",
+    "usage": {
+      "completion_tokens": 576,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 484,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5010,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3907,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5586
+    }
+  },
+  "received_at": "2026-12-07T09:55:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Stycket som börjar ”Ibland kan vi tycka…”",
+        "severity": "major",
+        "source_quote": "We need to quit apologizing for God",
+        "suggested_fix": "Vi måste sluta ursäkta Gud",
+        "translation_quote": "Vi måste sluta be Gud om ursäkt"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

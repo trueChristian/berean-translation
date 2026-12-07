@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7d82e9fa-e58e-40f9-adb6-2af1b0b9a915",
+    "response_id": "chatcmpl-EsP7q2XX7N5fQ8YenuNUheFGvr0D6",
+    "usage": {
+      "completion_tokens": 1028,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 744,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4128,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3025,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5156
+    }
+  },
+  "received_at": "2026-12-07T09:56:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Usiku wa mwisho”",
+        "severity": "major",
+        "source_quote": "“a motley crew of makeshift barges—cram-packed with scant supplies and desperate people—had floated downstream to Holland.”",
+        "suggested_fix": "Replace “kundi la watu wa kila namna, katika mabahari ya muda yaliyotengenezwa kwa vifaa vya aina mbalimbali—yaliyojazwa kupita kiasi kwa mahitaji machache na watu waliokata tamaa—lilisafiri likielea kuteremka mto hadi Uholanzi” with “msafara wa majahazi ya muda yaliyotengenezwa kwa vifaa vilivyopatikana—yakiwa yamesongamana kwa vifaa vichache na watu waliokata tamaa—ulielea kuteremka mto hadi Uholanzi”.",
+        "translation_quote": "“kundi la watu wa kila namna, katika mabahari ya muda yaliyotengenezwa kwa vifaa vya aina mbalimbali—yaliyojazwa kupita kiasi kwa mahitaji machache na watu waliokata tamaa—lilisafiri likielea kuteremka mto hadi Uholanzi.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

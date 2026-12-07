@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1f671c87-9649-46f0-8daa-309694b2d3f8",
+    "response_id": "chatcmpl-EsP8Gpesn26MUptoBmFOW7U6DFedj",
+    "usage": {
+      "completion_tokens": 638,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2029,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 926,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2667
+    }
+  },
+  "received_at": "2026-12-07T09:56:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Second stanza, lines 7–8",
+        "severity": "minor",
+        "source_quote": "And they do not appear in earth’s halls of fame, / But they’re mentioned in heaven’s halls.",
+        "suggested_fix": "E non compaiono nelle sale della fama terrena, / Ma sono menzionati nelle sale del cielo.",
+        "translation_quote": "E non compaiono nei libri della fama terrena, / Ma sono ricordati nelle sale del cielo."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

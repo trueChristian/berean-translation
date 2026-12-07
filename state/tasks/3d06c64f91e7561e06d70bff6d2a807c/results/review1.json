@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f89959e9-40d0-4161-b7b9-afb1782c8339",
+    "response_id": "chatcmpl-EsP7WRDFIsUJxQNXxYDPRkt8GkBVF",
+    "usage": {
+      "completion_tokens": 620,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3697,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2594,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4317
+    }
+  },
+  "received_at": "2026-12-07T09:55:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 6",
+        "severity": "major",
+        "source_quote": "IF I regard iniquity in my heart, THEN the Lord will not hear me.",
+        "suggested_fix": "HVIS jeg gir rom for urett i hjertet, DA vil Herren ikke høre meg.",
+        "translation_quote": "HVIS jeg har urett i hjertet, DA vil Herren ikke høre meg."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

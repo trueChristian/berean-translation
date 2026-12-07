@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "84907e8e-5736-46a9-965e-87b22fd7afd2",
+    "response_id": "chatcmpl-EsP74QTS46rKl55pwMvj84pp3qKWK",
+    "usage": {
+      "completion_tokens": 771,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 651,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3724,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2621,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4495
+    }
+  },
+  "received_at": "2026-12-07T09:55:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, poem paragraph 11, first line",
+        "severity": "major",
+        "source_quote": "The godly woman isn’t gay; she’s left that all behind.",
+        "suggested_fix": "La donna devota non è omosessuale: ha lasciato tutto questo alle spalle.",
+        "translation_quote": "La donna devota non è più mondana: ha lasciato tutto questo alle spalle."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

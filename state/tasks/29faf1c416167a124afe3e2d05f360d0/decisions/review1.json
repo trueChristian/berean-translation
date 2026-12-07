@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “He is teacher of the creation”",
+      "severity": "major",
+      "source_quote": "He is teacher of the creation and the Creator of all He teaches.",
+      "suggested_fix": "Il est l’enseignant de la création et le Créateur de tout ce qu’il enseigne.",
+      "translation_quote": "Il est le maître de la création et le Créateur de tout ce qu’il enseigne."
+    },
+    {
+      "location": "Article, paragraph beginning “He came down from heaven”",
+      "severity": "major",
+      "source_quote": "Healed multitudes without medicine and without price;",
+      "suggested_fix": "Il a guéri des foules sans médicaments et gratuitement ;",
+      "translation_quote": "Il a guéri des foules sans médicaments et sans rien demander ;"
+    },
+    {
+      "location": "Article, paragraph beginning “Of His dominion there shall be no end!”",
+      "severity": "minor",
+      "source_quote": "He has the almighty claim: ALL POWER IS GIVEN UNTO ME IN HEAVEN AND EARTH!!!!",
+      "suggested_fix": "Il revendique en toute puissance : TOUT POUVOIR M’A ÉTÉ DONNÉ DANS LE CIEL ET SUR LA TERRE !!!!",
+      "translation_quote": "Il détient ce droit tout-puissant : TOUT POUVOIR M’A ÉTÉ DONNÉ DANS LE CIEL ET SUR LA TERRE !!!!"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

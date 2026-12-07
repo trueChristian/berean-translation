@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Siste avsnitt",
+      "severity": "major",
+      "source_quote": "Someone who had both a mat and a cot gave his to Bobbie.",
+      "suggested_fix": "En som hadde både et liggeunderlag og en feltseng, ga én av dem til Bobbie.",
+      "translation_quote": "En som hadde både et liggeunderlag og en feltseng, ga dem til Bobbie."
+    },
+    {
+      "location": "Avsnitt 4",
+      "severity": "minor",
+      "source_quote": "made his bed in the middle of the armory",
+      "suggested_fix": "redde opp sengen sin midt i våpenhallen",
+      "translation_quote": "redde opp sengen sin midt i våpenhallen"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

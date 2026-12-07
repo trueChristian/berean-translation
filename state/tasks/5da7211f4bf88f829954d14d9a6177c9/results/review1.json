@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c39cb601-bd59-4d29-b4d8-2060e9aff0d3",
+    "response_id": "chatcmpl-EsP7LxwrOlMGVdTD70ySQ6YTmYlUG",
+    "usage": {
+      "completion_tokens": 909,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 694,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4297,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3194,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5206
+    }
+  },
+  "received_at": "2026-12-07T09:56:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title; HTML paragraph beginning “O desafio”; paragraph beginning “Assim, de acordo com a Palavra de Deus, quando chamamos...”",
+        "severity": "major",
+        "source_quote": "Title: “Children or Kids”; “don’t use the world’s terminology of kids to demean our children”; “when we call our children kids”",
+        "suggested_fix": "Preserve the English lexical item under discussion consistently, for example title “Crianças ou ‘kids’” and challenge “não use o termo ‘kids’ do mundo para depreciar nossas crianças”. Retain “kids” in the concluding sentence as well.",
+        "translation_quote": "Title: “Crianças ou moleques”; “não use a terminologia do mundo, que chama as crianças de ‘moleques’, para depreciá-las”; the concluding sentence instead says “quando chamamos nossos filhos de kids”."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

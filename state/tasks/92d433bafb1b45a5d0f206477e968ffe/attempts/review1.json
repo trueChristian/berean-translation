@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"القصيدة، المقطع الأول، السطر الخامس\",\"severity\":\"minor\",\"source_quote\":\"They are not gifted in intellect,\",\"suggested_fix\":\"ليسوا ذوي مواهب فكرية،\",\"translation_quote\":\"ليسوا موهوبين في الذكاء،\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 344,
+    "content_evidence_truncated": false,
+    "content_sha256": "b79a15bf30b8deb66ddc6544ed5fde6cf28426d6bf8dbb0c0f90eb3bdfc88e57",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 695,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 597,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2044,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 941,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2739
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

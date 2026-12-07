@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Image alt text",
+      "severity": "minor",
+      "source_quote": "beneath rising flames",
+      "suggested_fix": "Vervang “oplaaende” door “oplaaiende”.",
+      "translation_quote": "onder oplaaende vlammen"
+    },
+    {
+      "location": "Laatste alinea",
+      "severity": "minor",
+      "source_quote": "they will prevail with God",
+      "suggested_fix": "Maak expliciet dat ze door volhardend gebed verhoring zullen vinden, bijvoorbeeld: “zullen ze door hun gebed bij God gehoor vinden”.",
+      "translation_quote": "zullen ze bij God overwinnen"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"I am “over-the-hill” being closer to 50-years-of-age than I am to 40.\",\"suggested_fix\":\"Jag börjar bli till åren och är närmare 50 än 40.\",\"translation_quote\":\"jag är ”över toppen” och närmare 50 år än 40.\"},{\"location\":\"Article, paragraph beginning “Låt oss inte peka på någon avlägsen…”\",\"severity\":\"minor\",\"source_quote\":\"…lift up the hands which hang down, and the feeble knees; -Hebrews 12:12\",\"suggested_fix\":\"…lyft upp händerna som hänger ner och de svaga knäna. -Hebreerbrevet 12:12\",\"translation_quote\":\"…räta upp händerna som hänger ner och knäna som är svaga. -Hebreerbrevet 12:12\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 776,
+    "content_evidence_truncated": false,
+    "content_sha256": "a600b73fb9fa0323cceb4e8f2fa1315b87b2ac2b06ab4adbcf19ff34a8996fde",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1026,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 793,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7962,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6859,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8988
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

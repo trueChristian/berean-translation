@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "তৃতীয় স্তবক, প্রথম পঙ্‌ক্তি",
+      "severity": "major",
+      "source_quote": "In a million years, when the world has passed,",
+      "suggested_fix": "প্রথম পঙ্‌ক্তিতে “লক্ষ” বদলে “দশ লক্ষ” করুন, যেমন: “দশ লক্ষ বছর পরে, যখন পৃথিবী বিলীন হবে,”",
+      "translation_quote": "লক্ষ বছর পরে, যখন পৃথিবী বিলীন হবে,"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e06e2046-42a5-474c-94d3-9e2646137dd7",
+    "response_id": "chatcmpl-EsP7ZLncEHDgVwDIgj0rvlBmTZLo5",
+    "usage": {
+      "completion_tokens": 991,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 736,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16239,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15136,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17230
+    }
+  },
+  "received_at": "2026-12-07T09:55:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "The last times, second paragraph",
+        "severity": "major",
+        "source_quote": "“Some who would be better classed as ‘Spiritualists’ also rebaptized and were therefore technically ‘Anabaptists.’”",
+        "suggested_fix": "Ändra ”döptes också om” till ”lät sig också döpas på nytt” så att det tydligt betyder att de döptes igen, inte att de bytte namn.",
+        "translation_quote": "”Några som snarare borde klassificeras som ’spiritualister’ döptes också om och var därför tekniskt sett ’anabaptister’.”"
+      },
+      {
+        "location": "Friedmann’s comments on Grebel’s words",
+        "severity": "minor",
+        "source_quote": "“a ‘walking in newness of life’”",
+        "suggested_fix": "Ändra ”ett ’vandrade i ett nytt liv’” till exempelvis ”ett ’vandrande i ett nytt liv’” för grammatisk svenska.",
+        "translation_quote": "”ett ’vandrade i ett nytt liv’”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

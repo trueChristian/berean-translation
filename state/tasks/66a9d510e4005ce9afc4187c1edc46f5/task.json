@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 3492
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 717,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 454,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3753,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2650,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4470
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «SE uno non rimane in me»",
+      "severity": "major",
+      "source_quote": "“and they are burned”",
+      "suggested_fix": "Replace «poi lo raccolgono e lo gettano nel fuoco, e brucia» with «e vengono bruciati», avoiding the added action of gathering and throwing the branches into the fire.",
+      "translation_quote": "«poi lo raccolgono e lo gettano nel fuoco, e brucia»"
+    },
+    {
+      "location": "HTML, final paragraph",
+      "severity": "major",
+      "source_quote": "“his part out of the book of life”",
+      "suggested_fix": "Replace «dall’albero della vita» with «dal libro della vita».",
+      "translation_quote": "«la sua parte dall’albero della vita»"
+    },
+    {
+      "location": "HTML, paragraph beginning «SE manteniamo salda fino alla fine»",
+      "severity": "minor",
+      "source_quote": "“the beginning of our confidence”",
+      "suggested_fix": "Replace «il fondamento della nostra fiducia» with «l’inizio della nostra fiducia».",
+      "translation_quote": "«il fondamento della nostra fiducia»"
+    }
+  ],
   "id": "66a9d510e4005ce9afc4187c1edc46f5",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "ita",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/38c61590860391fb2dab62999a525ba1b21ef82dd131ecd5a968c85a11a919d1.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.086965,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "34005d2fe074352ba2c33697f226cf46855f923126bbb7ca54231d9fa6b6671f",
   "translation_model_actual": "gpt-6-luna"

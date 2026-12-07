@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraaf onder “Die stralende geur van ’n godvresende moeder”",
+      "severity": "major",
+      "source_quote": "“Corrie ten Boom suffered with poor health throughout her mothering years and died when Corrie was but a youth.”",
+      "suggested_fix": "“Corrie en Betsie se moeder het gedurende haar jare as moeder swak gesondheid gehad en is oorlede toe Corrie nog maar ’n jong meisie was.”",
+      "translation_quote": "“Corrie ten Boom se gesondheid was swak gedurende haar jare as moeder, en sy is dood toe Corrie nog maar ’n jong meisie was.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 4\",\"severity\":\"major\",\"source_quote\":\"“although you may not be immodest among men, and are not unchaste with your seducing dyes”\",\"suggested_fix\":\"“embora talvez não seja imodesta diante dos homens nem impura com suas tinturas sedutoras”\",\"translation_quote\":\"“embora talvez não seja imodesta diante dos homens nem casta com suas tinturas sedutoras”\"},{\"location\":\"HTML, paragraph 7, final sentence of quoted speech\",\"severity\":\"major\",\"source_quote\":\"“As you are adorned in the fashion of your enemy, with him also you shall burn by and by.”\",\"suggested_fix\":\"“Como você se adorna à maneira de seu inimigo, também arderá com ele mais adiante.”\",\"translation_quote\":\"“Como você se adorna à maneira de sua inimiga, também arderá com ela mais adiante.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 881,
+    "content_evidence_truncated": false,
+    "content_sha256": "5c4fb17e2e536e2e1b969f2c220c4123c19bafa620641e4d4c1c4ea39c5346b7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 876,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 645,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3679,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2576,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4555
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

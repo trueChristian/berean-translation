@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, paragraph 9, line 3",
+      "severity": "major",
+      "source_quote": "When she sits within her house, and when she walks along the way;",
+      "suggested_fix": "Wanneer ze in haar huis zit en wanneer ze langs de weg loopt;",
+      "translation_quote": "Wanneer ze thuis zit en wanneer ze onderweg zijn;"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

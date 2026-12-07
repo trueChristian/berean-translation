@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article bio, opening sentence\",\"severity\":\"minor\",\"source_quote\":\"with her parents and six of her siblings\",\"suggested_fix\":\"اپنے والدین اور اپنے چھ بہن بھائیوں کے ساتھ\",\"translation_quote\":\"اپنے والدین اور چھ بہن بھائیوں میں سے چھ کے ساتھ\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 392,
+    "content_evidence_truncated": false,
+    "content_sha256": "071db2ddbd8ca5961c39413df907fd1de0ea50925d7c2b867aaa07731342b331",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 606,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2767,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1664,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3373
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"Charity Gospel Tape Ministry\",\"suggested_fix\":\"Charity Gospel Tape Ministry e Il battito di Remnant\",\"translation_quote\":\"Ministero di cassette del Vangelo\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 277,
+    "content_evidence_truncated": false,
+    "content_sha256": "01bf4ef1b63b4b3953a862fcf527e64174fc1fa0cd4c2c6d57f2dc2b07d47ca6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 711,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 627,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3123,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2020,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3834
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

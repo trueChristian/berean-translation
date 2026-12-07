@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "10edea95-7460-40cf-97c3-b97d911c8e05",
+    "response_id": "chatcmpl-EsP8DNlv9NDTLc0CDCMGt0sKCwfY2",
+    "usage": {
+      "completion_tokens": 691,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 561,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3841,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2738,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4532
+    }
+  },
+  "received_at": "2026-12-07T09:56:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Hoe bang sou hy wees”",
+        "severity": "minor",
+        "source_quote": "“Or of bringing his children up in pride and indulgence.”",
+        "suggested_fix": "Vervang “selfbevrediging” met “toegeeflikheid” om die betekenis van “indulgence” hier weer te gee.",
+        "translation_quote": "“Of om sy kinders in hoogmoed en selfbevrediging groot te maak.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "title; poem, stanza 2, line 1",
+      "severity": "minor",
+      "source_quote": "“Fellowship with me” / “He wants fellowship with me”",
+      "suggested_fix": "Use a more idiomatic Hebrew expression for fellowship, such as „קשר קרוב איתי” in the title and „הוא רוצה בקשר קרוב איתי” in the poem.",
+      "translation_quote": "„קרבה איתי” / „הוא רוצה בקרבה איתי”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

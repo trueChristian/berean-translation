@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Integrity is doing what is right…”",
+      "severity": "major",
+      "source_quote": "“God sees through our eyeservice and will not allow us to have a good name for long if we do not embrace integrity.”",
+      "suggested_fix": "Replace «υπηρεσία προς τους ανθρώπους» with «προσποιητή υπηρεσία που γίνεται μόνο για να μας βλέπουν οι άνθρωποι» to convey service performed for appearances or human approval.",
+      "translation_quote": "«ο Θεός βλέπει πίσω από την υπηρεσία προς τους ανθρώπους και δεν θα μας επιτρέψει να διατηρήσουμε για πολύ ένα καλό όνομα»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

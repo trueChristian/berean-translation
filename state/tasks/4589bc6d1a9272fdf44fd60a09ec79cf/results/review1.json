@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e7ec4cb9-16de-4ffd-ab7f-910f08fea5fc",
+    "response_id": "chatcmpl-EsP7QfWxyEKxoLPCMc360Yihl104V",
+    "usage": {
+      "completion_tokens": 875,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 749,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4628,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3525,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5503
+    }
+  },
+  "received_at": "2026-12-07T09:55:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph beginning “복음서에서 예수님은…”",
+        "severity": "minor",
+        "source_quote": "“we will give an account for every idle word”",
+        "suggested_fix": "“우리는 모든 무익한 말에 대해 책임을 지게 될 것이라고 선언하십니다.”",
+        "translation_quote": "“우리가 모든 무익한 말에 대해 해명하게 될 것이라고 선언하십니다.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

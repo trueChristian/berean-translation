@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "第二段，雅各书 1:19–20 引文",
+      "severity": "major",
+      "source_quote": "Wherefore my beloved brethren, let every man be swift to hear",
+      "suggested_fix": "将引文开头改为“所以，我亲爱的弟兄们，你们各人要快快地听”，删除源文没有的“这是你们所知道的”。",
+      "translation_quote": "我亲爱的弟兄们，这是你们所知道的：但你们各人要快快地听"
+    },
+    {
+      "location": "第八段，关于下周交付的承诺",
+      "severity": "major",
+      "source_quote": "“The first of next week I’ll get that to you,”",
+      "suggested_fix": "将“下周一开始我就把那个交给你”改为“下周初我就把那个交给你”，避免把“下周初”具体化为“下周一”。",
+      "translation_quote": "“下周一开始我就把那个交给你。”"
+    },
+    {
+      "location": "倒数第二段，路加福音 2:46–47 引文",
+      "severity": "major",
+      "source_quote": "And all that heard him were astonished at his understanding and answers.",
+      "suggested_fix": "补上“他的聪明和回答”，例如：“凡听见他的，都希奇他的聪明和回答。”",
+      "translation_quote": "他的应对使听见的人都希奇。"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

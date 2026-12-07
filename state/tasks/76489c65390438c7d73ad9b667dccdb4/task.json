@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:57+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 3728
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 951,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 650,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3924,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2821,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4875
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Poem, stanza beginning “The godly woman isn’t gay”",
+      "severity": "minor",
+      "source_quote": "“The godly woman isn’t gay; she’s left that all behind.”",
+      "suggested_fix": "Consider “धर्मपरायण स्त्री हल्की-फुल्की मौज-मस्ती में नहीं डूबी रहती; वह इसे पीछे छोड़ चुकी है।” to convey the older sense of “gay” without adding the idea of showing off.",
+      "translation_quote": "“धर्मपरायण स्त्री दिखावे की मौज-मस्ती में नहीं रहती; वह उसे पीछे छोड़ चुकी है।”"
+    },
+    {
+      "location": "Poem, stanza beginning “I always linger over these” and final stanza",
+      "severity": "minor",
+      "source_quote": "“They offer me direction …” / “I read these Scriptures often …”",
+      "suggested_fix": "Use “पवित्रशास्त्र” or another conventional Hindi term for Scripture here, for example: “मुझे इन पवित्रशास्त्रों को अक्सर पढ़ना है” and “मैं इन पवित्रशास्त्रों को अक्सर पढ़ती हूँ…”",
+      "translation_quote": "“इसलिए मुझे सीखना है कि धर्मशास्त्र क्या सिखाते हैं।” / “मैं इन धर्मशास्त्रों को अक्सर पढ़ती हूँ…”"
+    }
+  ],
+  "finished_at": "2026-12-07T09:56:13+00:00",
   "id": "76489c65390438c7d73ad9b667dccdb4",
   "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
   "language": "hin",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/505d89aeb06bc5c05629eff6e51aa6d5b4187a65dc5f091269daf4643724e56c.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.087,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "b0f18c867c346c946b2f5e4c6d4dc86c907dcd357c55c0bf312a9e51d026b2fa",
   "translation_model_actual": "gpt-6-luna"

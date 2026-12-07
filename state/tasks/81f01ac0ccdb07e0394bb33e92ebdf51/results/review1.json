@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9367f916-b4c8-46d4-a3fd-24ec38b749fc",
+    "response_id": "chatcmpl-EsP6pkt2TeOMLbPqpoDwVyIzYm51l",
+    "usage": {
+      "completion_tokens": 868,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 711,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9508,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8405,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10376
+    }
+  },
+  "received_at": "2026-12-07T09:56:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Первый абзац",
+        "severity": "minor",
+        "source_quote": "Yes, it was the Emergency Department again.",
+        "suggested_fix": "Да, это снова звонили из отделения неотложной помощи.",
+        "translation_quote": "Да, снова звонило отделение неотложной помощи."
+      },
+      {
+        "location": "Второй абзац",
+        "severity": "minor",
+        "source_quote": "“I’ve got two admissions for you.”",
+        "suggested_fix": "«У меня для тебя два пациента на госпитализацию».",
+        "translation_quote": "«У меня для тебя два пациента»."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

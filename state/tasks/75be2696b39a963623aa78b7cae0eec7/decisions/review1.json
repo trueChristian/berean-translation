@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “En una mañana lluviosa…”",
+      "severity": "major",
+      "source_quote": "“two purple objects, each about an inch long”",
+      "suggested_fix": "Replace «cada uno de unas pocas pulgadas de largo» with «cada uno de aproximadamente una pulgada de largo».",
+      "translation_quote": "“dos objetos morados, cada uno de unas pocas pulgadas de largo”"
+    },
+    {
+      "location": "Alt text, first image",
+      "severity": "minor",
+      "source_quote": "“A doctor writing on a clipboard”",
+      "suggested_fix": "Replace «carpeta» with «portapapeles» to describe a clipboard.",
+      "translation_quote": "“Un médico escribiendo en una carpeta”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Contamos con el Servicio Voluntario…”",
+      "severity": "minor",
+      "source_quote": "“in a tangible, sacrificial way”",
+      "suggested_fix": "For more natural Spanish, replace «de manera concreta y sacrificial» with «de manera concreta y con espíritu de sacrificio».",
+      "translation_quote": "“de manera concreta y sacrificial”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

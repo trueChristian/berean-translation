@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "HTML, second poem",
+      "severity": "minor",
+      "source_quote": "“He wants fellowship with me—”",
+      "suggested_fix": "Hij verlangt naar omgang met mij —",
+      "translation_quote": "Hij verlangt naar gemeenschap met mij —"
+    },
+    {
+      "location": "HTML, second poem",
+      "severity": "minor",
+      "source_quote": "“Rather, You’re pursuing me?”",
+      "suggested_fix": "maar dat U mij juist zoekt?",
+      "translation_quote": "maar dat U mij achternazit?"
+    },
+    {
+      "location": "HTML, fourth poem",
+      "severity": "minor",
+      "source_quote": "Sweet fellowship that has no end,",
+      "suggested_fix": "Een heerlijke omgang die nooit eindigt,",
+      "translation_quote": "Een zoete gemeenschap die nooit eindigt,"
+    },
+    {
+      "location": "HTML, fifth poem",
+      "severity": "minor",
+      "source_quote": "I look into Your precious face;",
+      "suggested_fix": "Ik kijk naar Uw kostbare gezicht;",
+      "translation_quote": "Ik kijk in Uw dierbare gezicht;"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

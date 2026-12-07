@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "46512f7d-8452-4a16-8aac-8fdccb6d1d06",
+    "response_id": "chatcmpl-EsP6woOKn3jQLHiDUoxEuYNWsMUSR",
+    "usage": {
+      "completion_tokens": 905,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 776,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2051,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 948,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2956
+    }
+  },
+  "received_at": "2026-12-07T09:55:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First stanza, lines 5–6",
+        "severity": "minor",
+        "source_quote": "They are not gifted in intellect, / Nor brilliant in pen or word;",
+        "suggested_fix": "Hulle is nie begaafd met intellek nie, / en ook nie briljant met pen of woord nie;",
+        "translation_quote": "Hulle is nie begaafd met intellek nie, / Nog briljant met pen of woord;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

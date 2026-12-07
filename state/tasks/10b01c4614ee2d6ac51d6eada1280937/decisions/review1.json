@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "عنوان الكتيب المذكور في الفقرة التاسعة",
+      "severity": "major",
+      "source_quote": "Understanding and accepting Your Young Homosexual Child.",
+      "suggested_fix": "فهم طفلك المثلي الصغير وقبوله.",
+      "translation_quote": "فهم طفلك الشاب المثلي وقبوله."
+    },
+    {
+      "location": "الفقرة السادسة",
+      "severity": "minor",
+      "source_quote": "this book was obviously not referring to that day",
+      "suggested_fix": "من الواضح أن هذا الكتاب لا يتحدث عن ذلك اليوم",
+      "translation_quote": "لا يشير بوضوح إلى ذلك اليوم"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

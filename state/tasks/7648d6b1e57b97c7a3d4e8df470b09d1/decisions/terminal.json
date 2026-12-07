@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문 4문단",
+      "severity": "minor",
+      "source_quote": "one giant 3” x 9” x 12” ice cube",
+      "suggested_fix": "가로·세로·높이의 방향을 지정하지 않고 “3×9×12인치 크기의 거대한 얼음 한 덩어리”로 옮기세요.",
+      "translation_quote": "가로 3인치, 세로 9인치, 높이 12인치짜리 거대한 얼음 한 덩어리"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

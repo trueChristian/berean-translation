@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 3",
+      "severity": "minor",
+      "source_quote": "Thunder is not lightning. Powder may be necessary for a shot and thunder may follow lightning but the shot and lightning do the hitting.",
+      "suggested_fix": "Use “radi” for lightning to make the contrast and analogy clear: “Ngurumo si radi. Baruti inaweza kuhitajika ili kufyatua risasi na ngurumo inaweza kufuata radi, lakini risasi na radi ndivyo vinavyopiga.”",
+      "translation_quote": "Ngurumo si umeme. Baruti inaweza kuhitajika ili kufyatua risasi na ngurumo inaweza kufuata umeme, lakini risasi na umeme ndivyo vinavyopiga."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

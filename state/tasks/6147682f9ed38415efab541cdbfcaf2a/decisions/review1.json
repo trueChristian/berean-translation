@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph under the fifth “REVIVAL IS . . .” heading (Scottish islands, 1953)",
+      "severity": "major",
+      "source_quote": "“a half night of prayer was called”",
+      "suggested_fix": "Replace «κηρύχθηκε μια ολονύκτια προσευχή που κράτησε μέχρι τα μεσάνυχτα» with «ορίστηκε μια προσευχή για μισή νύχτα»; the source describes a half-night prayer, not an all-night prayer lasting until midnight.",
+      "translation_quote": "«κηρύχθηκε μια ολονύκτια προσευχή που κράτησε μέχρι τα μεσάνυχτα»"
+    },
+    {
+      "location": "Paragraph beginning “Judgement day early.”",
+      "severity": "major",
+      "source_quote": "“The people will be convicted of sin”",
+      "suggested_fix": "Replace «Οι άνθρωποι θα καταδικαστούν για την αμαρτία τους» with «Οι άνθρωποι θα ελεγχθούν για την αμαρτία τους» to convey conviction of sin rather than condemnation.",
+      "translation_quote": "«Οι άνθρωποι θα καταδικαστούν για την αμαρτία τους»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

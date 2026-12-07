@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Conclusion, second paragraph\",\"severity\":\"minor\",\"source_quote\":\"“They watched God protect the New Testament that they had.”\",\"suggested_fix\":\"«они видели, как Бог оберегал имевшийся у них Новый Завет»\",\"translation_quote\":\"«они следили за тем, чтобы Бог сохранил имевшийся у них Новый Завет»\"},{\"location\":\"Заключение, первый абзац\",\"severity\":\"minor\",\"source_quote\":\"“Mr. and Mrs. ten Boon”\",\"suggested_fix\":\"«Господин и госпожа тен Бум»\",\"translation_quote\":\"«Господин и госпожа тен Бун»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 751,
+    "content_evidence_truncated": false,
+    "content_sha256": "cac01bc219601aeacc7c7ec560993a993cef1ba4407e1859205517209e55e6b7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 982,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 804,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9103,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8000,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10085
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

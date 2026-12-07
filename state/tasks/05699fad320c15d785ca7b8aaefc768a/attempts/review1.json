@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Párrafo sobre la Embajada de Estados Unidos y quienes solicitan viajar o emigrar\",\"severity\":\"minor\",\"source_quote\":\"“Though we may consider it a sad attraction”\",\"suggested_fix\":\"«Aunque quizá nos parezca un espectáculo triste»\",\"translation_quote\":\"«Aunque quizá nos parezca una atracción triste»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 391,
+    "content_evidence_truncated": false,
+    "content_sha256": "7a852238a17491c2d0a043afd208ee1d25afe233d79110d85673f27eab1d4a65",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 748,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 640,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7736,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6633,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8484
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

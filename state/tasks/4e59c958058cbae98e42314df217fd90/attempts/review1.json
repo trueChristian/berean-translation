@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body, paragraph 6\",\"severity\":\"minor\",\"source_quote\":\"“an Evangelical Billy Graham”\",\"suggested_fix\":\"Use “Billy Graham, Mprotestanti wa Kiinjili” to preserve the descriptor of his evangelical Christian affiliation.\",\"translation_quote\":\"“Billy Graham Mwinjilisti”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 364,
+    "content_evidence_truncated": false,
+    "content_sha256": "902faf9af36bdecdcd0b8edb7c63292d826f212cf38ae0644c7b11a75c67feae",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 610,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3510,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2407,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4120
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

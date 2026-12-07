@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2d1c778a-7145-49fd-898a-0de07112a8ca",
+    "response_id": "chatcmpl-EsP737HS7HfBVemMUk1S7JgqJfSLE",
+    "usage": {
+      "completion_tokens": 627,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5855,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4752,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6482
+    }
+  },
+  "received_at": "2026-12-07T09:55:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, Psalm 19:14 quotation",
+        "severity": "major",
+        "source_quote": "“O Lord, my strength, and my redeemer.”",
+        "suggested_fix": "Replace “my rots en my verlosser” with “my sterkte en my verlosser” to preserve the source’s printed meaning.",
+        "translation_quote": "“o Here, my rots en my verlosser.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

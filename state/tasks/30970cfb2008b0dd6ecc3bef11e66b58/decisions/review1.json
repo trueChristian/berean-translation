@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "כותרת המאמר המוזכרת בכותרת המשנה ובפסקה השלישית",
+      "severity": "minor",
+      "source_quote": "“The Lion, the Witch, and the Happy Meal.”",
+      "suggested_fix": "החליפו את ״ארוחת הילדים״ ב״ארוחת ה׳הפי מיל׳״ בשתי ההופעות, כדי לשמר את ההתייחסות לשם המותג Happy Meal.",
+      "translation_quote": "״האריה, המכשפה וארוחת הילדים״"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

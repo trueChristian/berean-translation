@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"正文第6段\",\"severity\":\"major\",\"source_quote\":\"one of my fellow workers had been attacked and choked\",\"suggested_fix\":\"就在几天前，我的一位同事在军械库里频繁发生的一次斗殴中遭人袭击并被掐住了脖子。\",\"translation_quote\":\"就在几天前，我的一位同事在军械库里频繁发生的一次斗殴中遭人袭击，险些被掐死。\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 457,
+    "content_evidence_truncated": false,
+    "content_sha256": "024b6ec2a514ce32c54dc2c808f875ac79e6fb4a4894a2a59b41cdf03da6f1b1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 580,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 440,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3954,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2851,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4534
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

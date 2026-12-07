@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ed081131-9fe7-438d-b154-52fe1eb245b8",
+    "response_id": "chatcmpl-EsP7G7hnejdslwu4j4PbCc19lsrFM",
+    "usage": {
+      "completion_tokens": 910,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 712,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8337,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7234,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9247
+    }
+  },
+  "received_at": "2026-12-07T09:56:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph under “Indrukke van ’n Amerikaanse ambassade”",
+        "severity": "minor",
+        "source_quote": "“never in my life have I felt the powers of being a citizen like I did there”",
+        "suggested_fix": "“nog nooit in my lewe het ek die voorregte van burgerskap so sterk ervaar soos daar nie”",
+        "translation_quote": "“nog nooit in my lewe het ek die magte van burgerskap gevoel soos daar nie”"
+      },
+      {
+        "location": "Paragraph beginning “Maar, liewe medechristene”",
+        "severity": "minor",
+        "source_quote": "“Christ’s blood still atones for sin”",
+        "suggested_fix": "“Christus se bloed doen steeds versoening vir sonde”",
+        "translation_quote": "“versoen Christus se bloed steeds die sonde”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

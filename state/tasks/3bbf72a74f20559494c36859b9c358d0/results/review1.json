@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dd6a642d-b961-4678-b7dd-c24d91c29a81",
+    "response_id": "chatcmpl-EsP6mUlglHXkErAmAZyRtPWWp2IRV",
+    "usage": {
+      "completion_tokens": 950,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 765,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7492,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6389,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8442
+    }
+  },
+  "received_at": "2026-12-07T09:55:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, paragraph beginning “He is unmoved…”",
+        "severity": "major",
+        "source_quote": "He was bruised and brought healing;",
+        "suggested_fix": "اسے زخمی کیا گیا اور وہ شفا لایا؛",
+        "translation_quote": "اسے مار پڑی اور شفا ملی؛"
+      },
+      {
+        "location": "Publication note",
+        "severity": "minor",
+        "source_quote": "(Adapted from an unknown author by Mark Brubaker)",
+        "suggested_fix": "(نامعلوم مصنف کی تحریر سے مارک بروبیکر کی اخذ کردہ و ترمیم شدہ تحریر)",
+        "translation_quote": "(نامعلوم مصنف کی تحریر سے مارک بروبیکر کی adaptation)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 1",
+      "severity": "minor",
+      "source_quote": "after his flaming court testimony",
+      "suggested_fix": "عدالت میں اپنی آتشیں گواہی دینے کے بعد",
+      "translation_quote": "عدالت میں اپنے شعلہ بیان بیان کے بعد"
+    },
+    {
+      "location": "Paragraph 3",
+      "severity": "minor",
+      "source_quote": "Felix Manz’s mother, the converted mistress of a Catholic priest",
+      "suggested_fix": "فیلکس مانز کی ماں کا تصور کیا، جو ایک کیتھولک پادری کی وہ رکھیل تھی جو مذہبی طور پر تبدیل ہو چکی تھی",
+      "translation_quote": "فیلکس مانز کی ماں کا تصور کیا، جو ایک کیتھولک پادری کی بدلی ہوئی رکھیل تھی"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

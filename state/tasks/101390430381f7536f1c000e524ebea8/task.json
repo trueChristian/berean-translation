@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 11289
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 980,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 771,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11566,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10463,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12546
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Абзац, начинающийся «Однако эта книга явно и намеренно неполна…»",
+      "severity": "major",
+      "source_quote": "“The former treatise have I made O Theophilus, of all that Jesus began both to do and teach until the day in which He was taken up,”",
+      "suggested_fix": "Заменить в цитате «о всём, что Иисус делал и чему учил от начала до того дня» на «о всём, что Иисус начал делать и чему учить до того дня»; сохранить имеющиеся теги и структуру.",
+      "translation_quote": "«Первую книгу написал я к тебе, Феофил, о всём, что Иисус делал и чему учил от начала до того дня, в который Он вознёсся»"
+    }
+  ],
   "id": "101390430381f7536f1c000e524ebea8",
   "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
   "language": "rus",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/604cac110694c66eff0597cfb7dd7829637bd5b2f7cb62065aae810ccf152ada.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.09196,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "f0ff859e6dfbfe4d9344a7d7235b435137638176f63bb302d23ec8449c43e6e7",
   "translation_model_actual": "gpt-6-luna"

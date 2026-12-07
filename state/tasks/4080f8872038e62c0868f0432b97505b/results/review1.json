@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "90e25946-4ca9-4c7a-a5d8-3fbf1059bd0e",
+    "response_id": "chatcmpl-EsP7hMRKi7Y8DczmEEztVGYEFfsf9",
+    "usage": {
+      "completion_tokens": 1048,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 640,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4521,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3418,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5569
+    }
+  },
+  "received_at": "2026-12-07T09:55:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Title; paragraphs 3, 7–8, 16, 19, 21, 24; first list and concluding paragraph",
+        "severity": "major",
+        "source_quote": "“Children or Kids”; “don’t use the world’s terminology of kids to demean our children”; “Does God call children, or your child, a kid?”",
+        "suggested_fix": "Preserve the English word being discussed, for example “kid/kids” (with a brief explanation that it is the English term for a child), rather than replacing it with the Kiswahili word for goat. Apply this consistently in the title, prose, and definitions so the article discusses the English term instead of appearing to tell readers not to call children goats.",
+        "translation_quote": "“Watoto au Mbuzi”; “msitumie istilahi za ulimwengu za kuwaita watoto wetu ‘mbuzi’”; “Je, Mungu huwaita watoto, au mtoto wako, mbuzi?”"
+      },
+      {
+        "location": "First paragraph",
+        "severity": "minor",
+        "source_quote": "“speak as the oracles of God”",
+        "suggested_fix": "Use wording that conveys speaking God’s utterances or words, rather than identifying the speakers as prophets; for example, “tuzungumze kama wasemaji wa maneno ya Mungu.”",
+        "translation_quote": "“tuzungumze kama manabii wa Mungu”"
+      },
+      {
+        "location": "Final paragraph",
+        "severity": "minor",
+        "source_quote": "“strive to be less friendly with the world”",
+        "suggested_fix": "Convey reduced friendliness or closeness toward the world, rather than having fewer friends; for example, “tujitahidi kuwa na urafiki mdogo zaidi na ulimwengu.”",
+        "translation_quote": "“tujizatiti kuwa marafiki wachache wa ulimwengu”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

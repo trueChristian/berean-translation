@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"「경건한 아버지가 만드는 분위기」 아래 첫 번째 항목\",\"severity\":\"major\",\"source_quote\":\"“a self-taught theologian, a lay preacher, teacher and an apologist well known for his ability to debate the scriptures.”\",\"suggested_fix\":\"그는 독학으로 신학을 익힌 신학자이자 평신도 설교자, 교사였으며, 성경을 두고 토론하는 능력으로 잘 알려진 변증가였습니다.\",\"translation_quote\":\"“독학으로 신학을 익힌 신학자이자 평신도 설교자, 교사였으며, 성경을 논박하는 능력으로 잘 알려진 변증가였습니다.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 690,
+    "content_evidence_truncated": false,
+    "content_sha256": "d1e0f857022c57514bcd333e363d3390c8c85547645a06b7d72cf5721d659b76",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 696,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9691,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8588,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10387
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

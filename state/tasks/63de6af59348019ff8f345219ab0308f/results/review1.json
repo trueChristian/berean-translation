@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "65f084c4-758e-4179-bcba-a8446f8e92a3",
+    "response_id": "chatcmpl-EsP7Xr3tlQ4hKWO2R8homkFor6i3e",
+    "usage": {
+      "completion_tokens": 683,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 555,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3407,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2304,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4090
+    }
+  },
+  "received_at": "2026-12-07T09:56:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Premier paragraphe",
+        "severity": "minor",
+        "source_quote": "“a free flow of edification, inspiration, and burden”",
+        "suggested_fix": "Remplacer « sujets de prière » par « préoccupations » ou une formulation qui conserve l’idée de fardeaux partagés sans la limiter à la prière.",
+        "translation_quote": "« un libre échange d’édification, d’inspiration et de sujets de prière »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

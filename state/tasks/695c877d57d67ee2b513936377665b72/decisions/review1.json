@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Today, you can have your choice…”",
+      "severity": "major",
+      "source_quote": "Or you can embrace Christianity as a way to bring psychological closure to sorry sinners.",
+      "suggested_fix": "Or μπορείς να αγκαλιάσεις τον χριστιανισμό ως έναν τρόπο να προσφέρεις ψυχολογική ολοκλήρωση σε δύσμοιρους αμαρτωλούς.",
+      "translation_quote": "Ή μπορείς να αγκαλιάσεις τον χριστιανισμό ως έναν τρόπο να προσφέρεις ψυχολογική λύτρωση σε δύσμοιρους αμαρτωλούς."
+    },
+    {
+      "location": "Paragraph under “Ο σταυρός και η εξουσία ...”",
+      "severity": "minor",
+      "source_quote": "In Mark 10, Jesus pointed out…",
+      "suggested_fix": "Στο Μάρκο 10, ο Ιησούς επισήμανε…",
+      "translation_quote": "Στο Μάρκος 10, ο Ιησούς επισήμανε…"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

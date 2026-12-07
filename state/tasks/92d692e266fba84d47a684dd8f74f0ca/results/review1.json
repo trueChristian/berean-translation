@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f261b30f-002e-4700-81fb-5d75d1c2e74f",
+    "response_id": "chatcmpl-EsP6ttyS5z21BxqhJeaHE89OA3P59",
+    "usage": {
+      "completion_tokens": 913,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 686,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2233,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1130,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3146
+    }
+  },
+  "received_at": "2026-12-07T09:56:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, second poem",
+        "severity": "minor",
+        "source_quote": "“He wants fellowship with me—”",
+        "suggested_fix": "Hij verlangt naar omgang met mij —",
+        "translation_quote": "Hij verlangt naar gemeenschap met mij —"
+      },
+      {
+        "location": "HTML, second poem",
+        "severity": "minor",
+        "source_quote": "“Rather, You’re pursuing me?”",
+        "suggested_fix": "maar dat U mij juist zoekt?",
+        "translation_quote": "maar dat U mij achternazit?"
+      },
+      {
+        "location": "HTML, fourth poem",
+        "severity": "minor",
+        "source_quote": "Sweet fellowship that has no end,",
+        "suggested_fix": "Een heerlijke omgang die nooit eindigt,",
+        "translation_quote": "Een zoete gemeenschap die nooit eindigt,"
+      },
+      {
+        "location": "HTML, fifth poem",
+        "severity": "minor",
+        "source_quote": "I look into Your precious face;",
+        "suggested_fix": "Ik kijk naar Uw kostbare gezicht;",
+        "translation_quote": "Ik kijk in Uw dierbare gezicht;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

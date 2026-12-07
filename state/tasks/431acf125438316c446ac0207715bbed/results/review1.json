@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2dddc40a-d178-4f0d-96b9-2840ce8d51d9",
+    "response_id": "chatcmpl-EsP79DfXVAE82BjxrmNQAzdYaTaHg",
+    "usage": {
+      "completion_tokens": 666,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 497,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3494,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2391,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4160
+    }
+  },
+  "received_at": "2026-12-07T09:55:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first paragraph",
+        "severity": "minor",
+        "source_quote": "“Keep them coming. Our desire is to foster a free flow of edification, inspiration and burden from us to you, and you to us.”",
+        "suggested_fix": "“Hou aan om hulle te stuur. Ons begeerte is om ’n vrye vloei van stigting, inspirasie en die deel van laste tussen ons en julle te bevorder.”",
+        "translation_quote": "“Hou dit aan stuur. Ons begeerte is om ’n vrye vloei van stigting, inspirasie en laste van ons na julle, en van julle na ons, te bevorder.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Абзац о словах Павла: «special ministry, wonderful privilege, special joy»",
+      "severity": "minor",
+      "source_quote": "“Just look back to the words he uses to describe his ‘duty’.”",
+      "suggested_fix": "«Вспомните, какими словами он описывает свой „долг“»",
+      "translation_quote": "«Вспомните, какими словами он описывает своё „долг“»"
+    },
+    {
+      "location": "Абзац, начинающийся «Какой вызов это стало для моего сердца!»",
+      "severity": "minor",
+      "source_quote": "“What a challenge this has been to my own heart!”",
+      "suggested_fix": "«Какой вызов это стало для моего сердца!» → «Какой вызов это стало для меня!» или «Как сильно это затронуло моё сердце!»",
+      "translation_quote": "«Какой вызов это стало для моего сердца!»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

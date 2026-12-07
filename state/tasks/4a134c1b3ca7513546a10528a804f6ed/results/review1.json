@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e8cab1bc-b607-44e7-9aa7-6c56c88bca96",
+    "response_id": "chatcmpl-EsP785DdUrcJEeIyQpeJRa4Sba23m",
+    "usage": {
+      "completion_tokens": 670,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 577,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2016,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 913,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2686
+    }
+  },
+  "received_at": "2026-12-07T09:55:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Stanza 2, line 5",
+        "severity": "minor",
+        "source_quote": "They have no letters behind their name,",
+        "suggested_fix": "hinter ihrem Namen stehen keine akademischen Grade,",
+        "translation_quote": "hinter ihrem Namen stehen keine Titel,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

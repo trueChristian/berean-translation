@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"تیسرا بند، پہلی سطر\",\"severity\":\"major\",\"source_quote\":\"In a million years, when the world has passed,\",\"suggested_fix\":\"ایک ملین برس بعد، جب دنیا گزر چکی ہوگی،\",\"translation_quote\":\"لاکھوں برس بعد، جب دنیا گزر چکی ہوگی،\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 378,
+    "content_evidence_truncated": false,
+    "content_sha256": "57605a43b1c7052be4cb5adca7c6e35d2f5e10fe19be7e1dae3d62bef2b67b95",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 528,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 428,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2096,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 993,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2624
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

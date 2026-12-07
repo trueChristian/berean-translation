@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:57+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 8873
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 603,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9227,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8124,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9830
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, final blockquote (Psalm 27:1&4)",
+      "severity": "minor",
+      "source_quote": "“and to enquire in his temple.”",
+      "suggested_fix": "“e para consultar no seu templo.”",
+      "translation_quote": "“e buscar orientação no seu templo.”"
+    }
+  ],
+  "finished_at": "2026-12-07T09:55:42+00:00",
   "id": "20907be136aed4244aa3ff1936fb8349",
   "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
   "language": "por",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/63135185a7577e1b431efc0d8cddeff438fba1d5e2ed8e7232f605b8d5a2f5a1.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.090623,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1659ae7a7e63d2363b2a1f855f9f15ba7913827558d414279f97364bc2ce3b4d",
   "translation_model_actual": "gpt-6-luna"

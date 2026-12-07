@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f5742cd0-387d-4aff-83af-727ec8797470",
+    "response_id": "chatcmpl-EsP7QWXIAzrSt2jjaVLvn9Z1GZhSl",
+    "usage": {
+      "completion_tokens": 481,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 398,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2043,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 940,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2524
+    }
+  },
+  "received_at": "2026-12-07T09:55:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poème, troisième strophe, dernier vers",
+        "severity": "minor",
+        "source_quote": "Will live for eternity.",
+        "suggested_fix": "vivront pour l’éternité.",
+        "translation_quote": "Vivre pour l’éternité continueront."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

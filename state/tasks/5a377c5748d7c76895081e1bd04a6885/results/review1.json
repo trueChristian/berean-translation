@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "756ce460-a3d6-4e78-b763-afb2c3bd1fe8",
+    "response_id": "chatcmpl-EsP7P0zNCtAndvCyqCNDkrQ2mUE4y",
+    "usage": {
+      "completion_tokens": 941,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 739,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8075,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6972,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9016
+    }
+  },
+  "received_at": "2026-12-07T09:56:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 6",
+        "severity": "minor",
+        "source_quote": "Are either of these two responses the way you would like to be “encouraged” or “comforted”?",
+        "suggested_fix": "Je, mojawapo ya majibu haya mawili ndiyo njia ambayo ungependa kutiwa “moyo” au “kufarijiwa”?",
+        "translation_quote": "Je, mojawapo ya majibu haya mawili ndiyo njia ambayo ungependa “kutia moyo” au “kufarijiwa”?"
+      },
+      {
+        "location": "Paragraph 9",
+        "severity": "minor",
+        "source_quote": "I’m sure this may not always be the case",
+        "suggested_fix": "Nina hakika kwamba huenda isiwe hivyo kila wakati",
+        "translation_quote": "Hakikisha kwamba huenda isiwe hivyo kila wakati"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

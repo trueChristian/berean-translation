@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph under the fifth “REVIVAL IS . . .” heading (Scottish islands, 1953)\",\"severity\":\"major\",\"source_quote\":\"“a half night of prayer was called”\",\"suggested_fix\":\"Replace «κηρύχθηκε μια ολονύκτια προσευχή που κράτησε μέχρι τα μεσάνυχτα» with «ορίστηκε μια προσευχή για μισή νύχτα»; the source describes a half-night prayer, not an all-night prayer lasting until midnight.\",\"translation_quote\":\"«κηρύχθηκε μια ολονύκτια προσευχή που κράτησε μέχρι τα μεσάνυχτα»\"},{\"location\":\"Paragraph beginning “Judgement day early.”\",\"severity\":\"major\",\"source_quote\":\"“The people will be convicted of sin”\",\"suggested_fix\":\"Replace «Οι άνθρωποι θα καταδικαστούν για την αμαρτία τους» with «Οι άνθρωποι θα ελεγχθούν για την αμαρτία τους» to convey conviction of sin rather than condemnation.\",\"translation_quote\":\"«Οι άνθρωποι θα καταδικαστούν για την αμαρτία τους»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1227,
+    "content_evidence_truncated": false,
+    "content_sha256": "d97c960f04740126150e7c2850254ca673fb13d86cbdb77b6c71edeb72fab6b8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 900,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 621,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7625,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6522,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8525
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

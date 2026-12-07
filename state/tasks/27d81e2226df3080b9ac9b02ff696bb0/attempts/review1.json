@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第4段\",\"severity\":\"major\",\"source_quote\":\"“the spiritual and physical are inseparable” and “my spiritual walk and the propagation thereof happens as my hands touch the earthly”\",\"suggested_fix\":\"将“属灵与属世并非彼此分开”改为“属灵与身体层面并非彼此分开”；将“我的双手接触世俗事务时发生的”改为“我的双手接触尘世事物时发生的”，以保留原文关于属灵与物质生活相连的意思。\",\"translation_quote\":\"“属灵与属世并非彼此分开”以及“我的属灵生命及其传扬，都是在我的双手接触世俗事务时发生的”\"},{\"location\":\"第13段\",\"severity\":\"major\",\"source_quote\":\"“those simple fishermen turned the world upside down with the gospel.”\",\"suggested_fix\":\"将“那些平凡的渔夫借着福音使天下动荡”改为“那些平凡的渔夫借着福音翻转了世界”，避免把原文积极的深刻改变误译为引发动荡。\",\"translation_quote\":\"“那些平凡的渔夫借着福音使天下动荡。”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1122,
+    "content_evidence_truncated": false,
+    "content_sha256": "741c4c1526adb2efa5ccf876ee29411c9805bf53e5da1f9ac4685604a08e2a4f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 817,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5738,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4635,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6555
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c8f185b3-d943-4c61-98c9-09f44ac67e50",
+    "response_id": "chatcmpl-EsP7z1ekmxJbx4CFBnvjJQzuPVUcH",
+    "usage": {
+      "completion_tokens": 838,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 642,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13281,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12178,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14119
+    }
+  },
+  "received_at": "2026-12-07T09:56:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Image 4 alt text",
+        "severity": "minor",
+        "source_quote": "Board-game houses and coins scattered on paper money",
+        "suggested_fix": "Casette di un gioco da tavolo e monete sparse su banconote",
+        "translation_quote": "Case da gioco e monete sparse su banconote"
+      },
+      {
+        "location": "Paragraph beginning “E come i Romani...”",
+        "severity": "minor",
+        "source_quote": "self-realization and self-empowerment are the “power sins” of the individual",
+        "suggested_fix": "l’autorealizzazione e l’autodeterminazione sono i «peccati di potere» dell’individuo",
+        "translation_quote": "l’autorealizzazione e l’autonomia personale sono i «peccati di potere» dell’individuo"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

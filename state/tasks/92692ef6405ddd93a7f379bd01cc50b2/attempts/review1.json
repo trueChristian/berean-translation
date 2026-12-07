@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Se un padre si considera intercessore”\",\"severity\":\"minor\",\"source_quote\":\"“availeth much”\",\"suggested_fix\":\"Sostituire «possano molto» con «abbiano grande efficacia» per rendere l’espressione idiomatica in italiano.\",\"translation_quote\":\"«affinché le sue preghiere “possano molto”»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 410,
+    "content_evidence_truncated": false,
+    "content_sha256": "6a98afcde6b697daec73497cbb83307508bcf2df28467bccfd54ab65e5655695",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 629,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3784,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2681,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4413
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

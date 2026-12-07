@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "67671f76-7021-442c-bf6d-45ca92a3e243",
+    "response_id": "chatcmpl-EsP6mO1hOBxfLKMpQleEIwXo9IuSJ",
+    "usage": {
+      "completion_tokens": 983,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 818,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3636,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2533,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4619
+    }
+  },
+  "received_at": "2026-12-07T09:55:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 16",
+        "severity": "major",
+        "source_quote": "THEN we are made partakers of Christ.",
+        "suggested_fix": "将“就成为基督的同伴”改为“就有份于基督”。",
+        "translation_quote": "就成为基督的同伴。"
+      },
+      {
+        "location": "Paragraph 23",
+        "severity": "major",
+        "source_quote": "and from the things which are written in this book.",
+        "suggested_fix": "将“和这书上所写的福分”改为“和这书上所写的一切”。",
+        "translation_quote": "和这书上所写的福分"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

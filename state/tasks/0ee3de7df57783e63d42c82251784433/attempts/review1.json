@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Abschnitt „Und dann ist da noch die Gnade ...“\",\"severity\":\"minor\",\"source_quote\":\"“the well-disposed favor of God toward the understanding sinner.”\",\"suggested_fix\":\"„das wohlwollende Wohlgefallen Gottes am verständigen Sünder“\",\"translation_quote\":\"„das wohlwollende Wohlgefallen Gottes am verständigen Sünder“\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 412,
+    "content_evidence_truncated": false,
+    "content_sha256": "a128a5ac9c9f31cd35761b13bdad5651e8a910db209f51a0ce214afc8188a2a7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1006,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 889,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15762,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14659,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16768
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

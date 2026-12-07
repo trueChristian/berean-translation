@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "df5fcfb0-d96c-4bda-8aba-e8d9cabddcb6",
+    "response_id": "chatcmpl-EsP7WDd1WneiZDAi0dokXrcZ5G45E",
+    "usage": {
+      "completion_tokens": 728,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 637,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9572,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8469,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10300
+    }
+  },
+  "received_at": "2026-12-07T09:55:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening epigraph and matching section heading",
+        "severity": "minor",
+        "source_quote": "Thou hast the dew of thy youth",
+        "suggested_fix": "تیری جوانی کی شبنم ہے",
+        "translation_quote": "تیرے جوانی کے شبنم ہے"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

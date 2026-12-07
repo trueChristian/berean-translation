@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d44c9729-7677-407a-9dfe-cbb851a81b81",
+    "response_id": "chatcmpl-EsP7FkcjDKvnGrWh4HanD0x0Hee1T",
+    "usage": {
+      "completion_tokens": 1006,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 889,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15762,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14659,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16768
+    }
+  },
+  "received_at": "2026-12-07T09:55:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Abschnitt „Und dann ist da noch die Gnade ...“",
+        "severity": "minor",
+        "source_quote": "“the well-disposed favor of God toward the understanding sinner.”",
+        "suggested_fix": "„das wohlwollende Wohlgefallen Gottes am verständigen Sünder“",
+        "translation_quote": "„das wohlwollende Wohlgefallen Gottes am verständigen Sünder“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, carta a los editores, párrafo 3",
+      "severity": "major",
+      "source_quote": "“Blessed by the God of heaven, for His word is sharper than a two-edged sword.”",
+      "suggested_fix": "Cambiar «Bendito sea el Dios del cielo» por «Bendecida por el Dios del cielo», para conservar que la autora ha sido bendecida por Dios, no que ella bendice a Dios.",
+      "translation_quote": "«Bendito sea el Dios del cielo, porque su palabra es más cortante que una espada de dos filos.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 8, Ephesians 4:14 quotation\",\"severity\":\"major\",\"source_quote\":\"“by the sleight of men, and cunning craftiness, whereby they lie in wait to deceive”\",\"suggested_fix\":\"Replace “kwa hila ya watu, na kwa ujanja wa kudanganya” with “kwa hila ya watu na kwa ujanja wa udanganyifu, ambao kwa hayo wanavizia ili kudanganya” so the idea of lying in wait is included.\",\"translation_quote\":\"“kwa hila ya watu, na kwa ujanja wa kudanganya”\"},{\"location\":\"Paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"“His dulled senses and his weakened reflexes”\",\"suggested_fix\":\"Use “Hisi zake zilizodhoofika na miitikio yake iliyopungua” to convey “senses” rather than feelings.\",\"translation_quote\":\"“Hisia zake zilizodhoofika na miitikio yake iliyopungua”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 858,
+    "content_evidence_truncated": false,
+    "content_sha256": "8f1641628959ef99577e43e2c2f455f74d3eb069b3571e208361bf1165f64fbf",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 916,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 677,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4472,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3369,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5388
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

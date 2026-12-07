@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "630447cc-7b12-4df9-9af8-45ba2ad1dae4",
+    "response_id": "chatcmpl-EsP6msWMwU9TW3oKpJxPe2crRnd5y",
+    "usage": {
+      "completion_tokens": 779,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 673,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3665,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2562,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4444
+    }
+  },
+  "received_at": "2026-12-07T09:55:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, paragraph 9, line 3",
+        "severity": "major",
+        "source_quote": "When she sits within her house, and when she walks along the way;",
+        "suggested_fix": "Wanneer ze in haar huis zit en wanneer ze langs de weg loopt;",
+        "translation_quote": "Wanneer ze thuis zit en wanneer ze onderweg zijn;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

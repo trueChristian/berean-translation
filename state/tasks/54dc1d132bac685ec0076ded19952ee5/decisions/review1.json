@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “כמה אנו מודות”",
+      "severity": "major",
+      "source_quote": "As wives, our goal in cooking should be to please our husbands.",
+      "suggested_fix": "כנשים, מטרתנו בבישול צריכה להיות לרצות את בעלינו.",
+      "translation_quote": "כמחוות, מטרתנו בבישול צריכה להיות לרצות את בעלינו."
+    },
+    {
+      "location": "HTML, paragraph beginning “בישול—אולי”",
+      "severity": "minor",
+      "source_quote": "the virtuous woman rises early to give meat to her household",
+      "suggested_fix": "האישה אשת החיל משכימה לתת מזון לבני ביתה",
+      "translation_quote": "האישה האשת חיל משכימה לתת מזון לבני ביתה"
+    },
+    {
+      "location": "HTML, paragraph beginning “אלוהים הוא הנותן העליון”",
+      "severity": "minor",
+      "source_quote": "so that your youth is renewed like the eagle’s",
+      "suggested_fix": "תתחדש כנשר נעוריכי",
+      "translation_quote": "תתחדש כנשר נעורייכי"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"after his flaming court testimony\",\"suggested_fix\":\"عدالت میں اپنی آتشیں گواہی دینے کے بعد\",\"translation_quote\":\"عدالت میں اپنے شعلہ بیان بیان کے بعد\"},{\"location\":\"Paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"Felix Manz’s mother, the converted mistress of a Catholic priest\",\"suggested_fix\":\"فیلکس مانز کی ماں کا تصور کیا، جو ایک کیتھولک پادری کی وہ رکھیل تھی جو مذہبی طور پر تبدیل ہو چکی تھی\",\"translation_quote\":\"فیلکس مانز کی ماں کا تصور کیا، جو ایک کیتھولک پادری کی بدلی ہوئی رکھیل تھی\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 820,
+    "content_evidence_truncated": false,
+    "content_sha256": "88d505d2d5bac19f2e33c08bea556136eb11d3dcd3d0302908f24d3ac7164831",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 769,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 575,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4257,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3154,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5026
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

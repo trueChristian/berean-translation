@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 7850
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 909,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 680,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8204,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7101,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9113
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Абзац о словах Павла: «special ministry, wonderful privilege, special joy»",
+      "severity": "minor",
+      "source_quote": "“Just look back to the words he uses to describe his ‘duty’.”",
+      "suggested_fix": "«Вспомните, какими словами он описывает свой „долг“»",
+      "translation_quote": "«Вспомните, какими словами он описывает своё „долг“»"
+    },
+    {
+      "location": "Абзац, начинающийся «Какой вызов это стало для моего сердца!»",
+      "severity": "minor",
+      "source_quote": "“What a challenge this has been to my own heart!”",
+      "suggested_fix": "«Какой вызов это стало для моего сердца!» → «Какой вызов это стало для меня!» или «Как сильно это затронуло моё сердце!»",
+      "translation_quote": "«Какой вызов это стало для моего сердца!»"
+    }
+  ],
+  "finished_at": "2026-12-07T09:55:58+00:00",
   "id": "4cdc2f2cf46c58c63cf119e2ad52279b",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "rus",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/124d56d738e461ce21d777acf2d1bc70a1442b9fc361c8059a0ac44b27c6ec38.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.08994,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1badd561a7dbe8aaeb4f0e95211eb59afc14321e8a44111b2360dd8fd69846cf",
   "translation_model_actual": "gpt-6-luna"

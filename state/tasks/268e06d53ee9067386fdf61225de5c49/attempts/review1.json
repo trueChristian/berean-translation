@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, Rachel’s account of the years of fear\",\"severity\":\"minor\",\"source_quote\":\"“not knowing the freedom of complete liberty in Jesus.”\",\"suggested_fix\":\"«не зная полной свободы во Иисусе»\",\"translation_quote\":\"«и я не знала свободы полной свободы во Иисусе»\"},{\"location\":\"HTML, Ben’s prayer for guidance\",\"severity\":\"minor\",\"source_quote\":\"“My way is not working.”\",\"suggested_fix\":\"«Мой путь не приносит результата»\",\"translation_quote\":\"«Мой путь не ведет меня к цели»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 686,
+    "content_evidence_truncated": false,
+    "content_sha256": "2622702c692424dfe5e1fdb44f49c05f594f2f3a0f13c2549a767655bdeda0e4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 836,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 672,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9663,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8560,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10499
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

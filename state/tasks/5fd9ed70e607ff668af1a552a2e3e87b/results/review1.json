@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "58a97c4f-e248-4725-9a27-2c970bab2120",
+    "response_id": "chatcmpl-EsP7Fa4d6UyiPEjbIJccBbnnN4duZ",
+    "usage": {
+      "completion_tokens": 977,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 861,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5335,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4232,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6312
+    }
+  },
+  "received_at": "2026-12-07T09:56:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, opening paragraph",
+        "severity": "major",
+        "source_quote": "“into glorious union with Him”",
+        "suggested_fix": "Replace «inn i et herlig fellesskap med ham» with «inn i en herlig forening med ham» to preserve the source’s meaning of union.",
+        "translation_quote": "«inn i et herlig fellesskap med ham»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

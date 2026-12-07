@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8defb635-ec0e-4ba3-ae16-492f6b1114ed",
+    "response_id": "chatcmpl-EsP7aqrjwdoP0Oo1fX9xNAvd7DI4i",
+    "usage": {
+      "completion_tokens": 610,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3510,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2407,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4120
+    }
+  },
+  "received_at": "2026-12-07T09:55:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, paragraph 6",
+        "severity": "minor",
+        "source_quote": "“an Evangelical Billy Graham”",
+        "suggested_fix": "Use “Billy Graham, Mprotestanti wa Kiinjili” to preserve the descriptor of his evangelical Christian affiliation.",
+        "translation_quote": "“Billy Graham Mwinjilisti”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

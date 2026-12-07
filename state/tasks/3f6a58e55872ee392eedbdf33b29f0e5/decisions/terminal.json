@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Gedicht, erste Strophe, Zeile 3",
+      "severity": "minor",
+      "source_quote": "A jealous God, He cannot have",
+      "suggested_fix": "Ein eifersüchtiger Gott kann keinen anderen auf Seinem Thron dulden.",
+      "translation_quote": "Ein eifersüchtiger Gott, kann Er keinen anderen auf Seinem Thron dulden."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

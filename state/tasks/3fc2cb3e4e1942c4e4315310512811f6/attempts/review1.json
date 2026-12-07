@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section “…Onze gebreken geneest”, paragraph beginning “Ons lichaam is voor het graf bestemd”\",\"severity\":\"major\",\"source_quote\":\"“The impotent man of 38 years at Bethesda”\",\"suggested_fix\":\"Vervang “De verlamde man die al 38 jaar bij Bethesda lag” door “De man die al 38 jaar verlamd was en bij Bethesda lag”.\",\"translation_quote\":\"“De verlamde man die al 38 jaar bij Bethesda lag”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 488,
+    "content_evidence_truncated": false,
+    "content_sha256": "dcba5e527ec74ee255884c2fc078087be0260ee9d5eecb2f16f2b8c7a3c1f136",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 751,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 608,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8911,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7808,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9662
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

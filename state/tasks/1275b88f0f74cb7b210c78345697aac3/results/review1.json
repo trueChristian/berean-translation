@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "11ed70c6-6db4-4a89-b0c5-5e3491518c20",
+    "response_id": "chatcmpl-EsP74brk7SjG79RytakVsAtfu3Oqk",
+    "usage": {
+      "completion_tokens": 859,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 595,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4036,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2933,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4895
+    }
+  },
+  "received_at": "2026-12-07T09:55:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 7, quoted rebuke",
+        "severity": "minor",
+        "source_quote": "rebuking you with the vigor of a Censor and Judge",
+        "suggested_fix": "सेंसर तथा न्यायाधीश के कठोर अधिकार से की जगह किसी ऐसे पदनाम का प्रयोग करें जो रोमन नैतिक अनुशासनाधिकारी (censor) का अर्थ स्पष्ट करे, जैसे “नैतिक अनुशासनाधिकारी और न्यायाधीश की कठोरता से”।",
+        "translation_quote": "सेंसर तथा न्यायाधीश के कठोर अधिकार से तुम्हें फटकारते हुए"
+      },
+      {
+        "location": "HTML paragraph 7, final sentence of the quoted rebuke",
+        "severity": "minor",
+        "source_quote": "with him also you shall burn by and by",
+        "suggested_fix": "“उसी के साथ तुम शीघ्र ही जलोगी” को “उसी के साथ तुम अंततः जलोगी” करें, ताकि by and by का अर्थ ‘अंततः’ रहे, ‘शीघ्र ही’ नहीं।",
+        "translation_quote": "उसी के साथ तुम शीघ्र ही जलोगी"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph, sentences 1 and 3\",\"severity\":\"major\",\"source_quote\":\"“my pager going off” / “the number on the pager”\",\"suggested_fix\":\"Replace “kipaja” with a term for a pager, such as “kipajeri” or “kifaa cha kuita,” in both places: “mlio wa kipajeri changu” and “nambari kwenye kipajeri.”\",\"translation_quote\":\"“mlio wa kipaja changu ulipolia” / “Niliangalia nambari kwenye kipaja.”\"},{\"location\":\"Heading before the paragraph beginning “Nimeyaacha haya hadi mwisho”\",\"severity\":\"minor\",\"source_quote\":\"“Focus on God”\",\"suggested_fix\":\"Use “Mkazie Mungu fikira” or “Kumwelekeza Mungu fikira” to express focusing attention on God.\",\"translation_quote\":\"“Mwelekeze Mungu”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 813,
+    "content_evidence_truncated": false,
+    "content_sha256": "9f856b1ea1ad3a798ce781089db632c13bea2a01d44288128ccb5987e3eef18e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 735,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10115,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9012,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10850
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

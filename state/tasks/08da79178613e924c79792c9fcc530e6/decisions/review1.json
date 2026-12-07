@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "بائبل کے حوالوں والا پیراگراف، خروج 16",
+      "severity": "major",
+      "source_quote": "“on Fridays, they were to gather extra since the next day was a day of rest”",
+      "suggested_fix": "”جمعے کے دن انہیں زیادہ من جمع کرنا ہوتا تھا“ کو ”آرام کے دن سے ایک دن پہلے انہیں زیادہ من جمع کرنا ہوتا تھا“ سے بدلیں۔",
+      "translation_quote": "”جمعے کے دن انہیں زیادہ من جمع کرنا ہوتا تھا“"
+    },
+    {
+      "location": "یوبیل کے سال والا پیراگراف",
+      "severity": "major",
+      "source_quote": "“every seven years the land was to lie fallow for the whole year”",
+      "suggested_fix": "”ہر ساتویں سال زمین پورا سال بے کاشت پڑی رہے“ کو ”ہر ساتویں سال زمین کو پورا سال بے کاشت چھوڑا جائے“ سے بدلیں۔",
+      "translation_quote": "”ہر ساتویں سال زمین پورا سال بے کاشت پڑی رہے“"
+    },
+    {
+      "location": "فرانسیسی انقلاب کے کیلنڈر والے پیراگراف",
+      "severity": "major",
+      "source_quote": "“Each month would have three weeks with one rest day in each of these ten-day weeks.”",
+      "suggested_fix": "”ہر مہینے میں تین ہفتے ہوتے، اور ان دس روزہ ہفتوں میں سے ہر ایک میں ایک آرام کا دن ہوتا“ کو ”ہر مہینے میں تین دس روزہ ہفتے ہوتے، اور ہر ہفتے میں ایک آرام کا دن ہوتا“ سے بدلیں۔",
+      "translation_quote": "”ہر مہینے میں تین ہفتے ہوتے، اور ان دس روزہ ہفتوں میں سے ہر ایک میں ایک آرام کا دن ہوتا“"
+    },
+    {
+      "location": "خدا پر توجہ مرکوز کریں، پہلا پیراگراف",
+      "severity": "major",
+      "source_quote": "“True rest grows, not out of medication or even multiple vacations, but out of a heart that is filled with peace.”",
+      "suggested_fix": "”حقیقی آرام دوا یا حتیٰ کہ بار بار چھٹیاں گزارنے سے نہیں، بلکہ ایسے دل سے حاصل ہوتا ہے جو اطمینان سے بھرا ہو“ کو ”حقیقی آرام دوا یا حتیٰ کہ متعدد چھٹیاں لینے سے نہیں، بلکہ اطمینان سے بھرے دل سے حاصل ہوتا ہے“ سے بدلیں۔",
+      "translation_quote": "”حقیقی آرام دوا یا حتیٰ کہ بار بار چھٹیاں گزارنے سے نہیں، بلکہ ایسے دل سے حاصل ہوتا ہے جو اطمینان سے بھرا ہو“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Title; paragraphs 3 and 9, sound effect",
+      "severity": "minor",
+      "source_quote": "“Rumble, rumble, rattle ... kalunk.” / “Rumble, rumble, rattle ... Kalunk!”",
+      "suggested_fix": "Use a clearly sound-like transliteration, such as “कलुंक”, rather than “कलंक”, which is a Hindi word meaning stigma or blemish.",
+      "translation_quote": "“घर्र-घर्र, खड़खड़ ... कलंक” / “घर्र-घर्र, खड़खड़ ... कलंक!”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

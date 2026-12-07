@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem paragraph 11, first line",
+      "severity": "major",
+      "source_quote": "The godly woman isn’t gay; she’s left that all behind.",
+      "suggested_fix": "La donna devota non è omosessuale: ha lasciato tutto questo alle spalle.",
+      "translation_quote": "La donna devota non è più mondana: ha lasciato tutto questo alle spalle."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

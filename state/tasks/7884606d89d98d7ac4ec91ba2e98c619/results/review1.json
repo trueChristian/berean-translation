@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ffc45d23-8638-454a-9e19-b712e1ea5f99",
+    "response_id": "chatcmpl-EsP6o0wnJNnXjtSDW3jowFJRuSoDh",
+    "usage": {
+      "completion_tokens": 961,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 739,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2016,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 913,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2977
+    }
+  },
+  "received_at": "2026-12-07T09:56:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 1, final line",
+        "severity": "minor",
+        "source_quote": "How the Saviour came to die!",
+        "suggested_fix": "Hoe die Heiland gekom het om te sterf!”",
+        "translation_quote": "Hoe die Heiland gesterf het!”"
+      },
+      {
+        "location": "Poem, stanza 4, final line",
+        "severity": "minor",
+        "source_quote": "Lest Christ’s death for them be vain!",
+        "suggested_fix": "Sodat Christus se dood vir hulle nie tevergeefs sal wees nie!”",
+        "translation_quote": "Sodat Christus se dood vir hulle nie tevergeefs was nie!”"
+      },
+      {
+        "location": "Poem, stanza 6, final line",
+        "severity": "minor",
+        "source_quote": "I would my life in Thee lose!",
+        "suggested_fix": "Ek sou my lewe vir U aflê!”",
+        "translation_quote": "Sal ek my lewe in U verloor!”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

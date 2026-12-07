@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 10\",\"severity\":\"minor\",\"source_quote\":\"A prudent Christian is a discerning person; one with keen insight and judgment\",\"suggested_fix\":\"المسيحي المتعقل إنسان ذو تمييز؛ ذو بصيرة نافذة وحكم سديد\",\"translation_quote\":\"المسيحي المتعقل إنسان مميّز؛ ذو بصيرة نافذة وحكم سديد\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 450,
+    "content_evidence_truncated": false,
+    "content_sha256": "8ab4d45ec292eb6d81541ffb65c70690be4c38fded18acbd88982bfca24f1ee6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 849,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 729,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4421,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3318,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5270
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

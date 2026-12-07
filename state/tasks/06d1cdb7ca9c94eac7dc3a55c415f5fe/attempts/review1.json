@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, stanza 6, line 4\",\"severity\":\"minor\",\"source_quote\":\"When he confides his inner thoughts, he finds them understood.\",\"suggested_fix\":\"När han anförtror henne sina innersta tankar märker han att hon förstår.\",\"translation_quote\":\"När han anförtro henne sina innersta tankar märker han att hon förstår.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 396,
+    "content_evidence_truncated": false,
+    "content_sha256": "a8d0791357e33df835f10eafe99e37a0b45643d7070d0d78e602d8aeb62943c1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 602,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 490,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3767,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2664,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4369
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

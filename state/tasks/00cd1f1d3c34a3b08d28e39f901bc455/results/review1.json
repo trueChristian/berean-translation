@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "699eb424-8f2a-4f46-a810-98b144d55623",
+    "response_id": "chatcmpl-EsP7kAakBPCctdUL2DN3pYIKw2jjT",
+    "usage": {
+      "completion_tokens": 969,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 571,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9092,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7989,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10061
+    }
+  },
+  "received_at": "2026-12-07T09:55:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Псалом 110»",
+        "severity": "major",
+        "source_quote": "“Psalm 110 is perhaps the most referred-to scripture in the Old Testament.”",
+        "suggested_fix": "«Псалом 110, пожалуй, чаще всего цитируется из всех мест Писания Ветхого Завета.»",
+        "translation_quote": "«Псалом 110, пожалуй, чаще всего цитируется из всех псалмов Ветхого Завета.»"
+      },
+      {
+        "location": "HTML, абзац о Христе как Ветхом днями и абзац о возрасте",
+        "severity": "major",
+        "source_quote": "“white like wool, as white as snow” (Revelation 1:14)",
+        "suggested_fix": "В обоих местах заменить «белая волна» на «белая шерсть»; например: «волосы Его белы, как белая шерсть, как снег».",
+        "translation_quote": "«волосы Его белы, как белая волна, как снег» (Откровение 1:14); повтор: «волосы Его белы, как белая волна, как снег»"
+      },
+      {
+        "location": "HTML, последний абзац перед изображением",
+        "severity": "major",
+        "source_quote": "“a glorious church, not having spot, or wrinkle, or any such thing” (Ephesians 5:27)",
+        "suggested_fix": "Передать «wrinkle» отдельно, например: «славная Церковь, не имеющая пятна или морщины, или чего-либо подобного».",
+        "translation_quote": "«славная Церковь, не имеющая пятна, или порока, или чего-либо подобного»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

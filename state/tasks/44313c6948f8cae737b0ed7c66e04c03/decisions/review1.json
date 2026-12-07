@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 5",
+      "severity": "minor",
+      "source_quote": "They were gathered together in Berne, Switzerland, where they were loaded onto their floating shanties",
+      "suggested_fix": "For clarity that these were vessels, change “choupanas flutuantes” to “barcaças improvisadas” (or another clear term for makeshift boats).",
+      "translation_quote": "Foram reunidos em Berna, na Suíça, onde os embarcaram em suas choupanas flutuantes"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 8, hypothetical consolation to parents",
+      "severity": "major",
+      "source_quote": "“Maybe the Lord knew that he/she would grow up to be an unbeliever, and so it’s His mercy to take them now.”",
+      "suggested_fix": "«ربما علم الرب أن هذا الطفل سيكبر ويصبح غير مؤمن، ولذلك فمن رحمته أن يأخذه الآن».",
+      "translation_quote": "«ربما علم الرب أنهما سيكبران ويصبحان غير مؤمنين، ولذلك فمن رحمته أن يأخذهما الآن»."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

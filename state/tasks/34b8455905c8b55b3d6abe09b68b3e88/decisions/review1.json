@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, modèle de formation de disciples, deuxième puce",
+      "severity": "major",
+      "source_quote": "“The person is understood to be a normal human being that was either sinned against or they simply need to be converted”",
+      "suggested_fix": "Remplacer « qui a soit subi un péché » par « contre qui quelqu’un a péché » ou « qui a été victime du péché d’autrui », par exemple : « La personne est considérée comme un être humain ordinaire contre qui quelqu’un a péché, ou qui a simplement besoin d’être converti… »",
+      "translation_quote": "« La personne est considérée comme un être humain ordinaire qui a soit subi un péché, soit a simplement besoin d’être converti »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

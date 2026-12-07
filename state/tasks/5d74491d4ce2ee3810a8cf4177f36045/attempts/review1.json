@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Модель ученичества, пункт о сопротивлении переменам\",\"severity\":\"major\",\"source_quote\":\"Therefore, the longer a person resists, the longer it takes for change to occur, both in the present and ongoing.\",\"suggested_fix\":\"Поэтому чем дольше человек сопротивляется, тем больше времени требуется для перемен в его жизни — как сейчас, так и в дальнейшем.\",\"translation_quote\":\"Поэтому чем дольше человек сопротивляется, тем дольше продолжаются перемены — как нынешние, так и последующие.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 809,
+    "content_evidence_truncated": false,
+    "content_sha256": "ed6ae3889cbe2d65e265dcd94dbb77263f600757a55bec5b9221ef3ea4029d46",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 501,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 358,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6094,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4991,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6595
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

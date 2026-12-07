@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e434e73d-d724-4b98-898d-dde75a971821",
+    "response_id": "chatcmpl-EsP7qovs4YraCWP9mDzFGApMtSHKX",
+    "usage": {
+      "completion_tokens": 616,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 450,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3685,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2582,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4301
+    }
+  },
+  "received_at": "2026-12-07T09:55:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, alinea 5",
+        "severity": "minor",
+        "source_quote": "nothing would be more likely to bless their children",
+        "suggested_fix": "Toch zou er waarschijnlijk niets zijn dat hun kinderen meer tot zegen zou zijn dan wanneer ouders zich als pleitbezorgers en voorbidders bij God voor hun kinderen zouden opstellen—en voortdurend voor hen bij de hemel zouden pleiten.",
+        "translation_quote": "Toch zou niets waarschijnlijker zijn om hun kinderen tot zegen te zijn dan wanneer ouders zich als pleitbezorgers en voorbidders bij God voor hun kinderen zouden opstellen—en voortdurend voor hen bij de hemel zouden pleiten."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

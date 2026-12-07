@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 8, Ephesians 4:14 quotation",
+      "severity": "major",
+      "source_quote": "“by the sleight of men, and cunning craftiness, whereby they lie in wait to deceive”",
+      "suggested_fix": "Replace “kwa hila ya watu, na kwa ujanja wa kudanganya” with “kwa hila ya watu na kwa ujanja wa udanganyifu, ambao kwa hayo wanavizia ili kudanganya” so the idea of lying in wait is included.",
+      "translation_quote": "“kwa hila ya watu, na kwa ujanja wa kudanganya”"
+    },
+    {
+      "location": "Paragraph 1",
+      "severity": "minor",
+      "source_quote": "“His dulled senses and his weakened reflexes”",
+      "suggested_fix": "Use “Hisi zake zilizodhoofika na miitikio yake iliyopungua” to convey “senses” rather than feelings.",
+      "translation_quote": "“Hisia zake zilizodhoofika na miitikio yake iliyopungua”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

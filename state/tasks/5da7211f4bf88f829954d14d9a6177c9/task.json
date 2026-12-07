@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 3943
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 909,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 694,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4297,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3194,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5206
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "title; HTML paragraph beginning “O desafio”; paragraph beginning “Assim, de acordo com a Palavra de Deus, quando chamamos...”",
+      "severity": "major",
+      "source_quote": "Title: “Children or Kids”; “don’t use the world’s terminology of kids to demean our children”; “when we call our children kids”",
+      "suggested_fix": "Preserve the English lexical item under discussion consistently, for example title “Crianças ou ‘kids’” and challenge “não use o termo ‘kids’ do mundo para depreciar nossas crianças”. Retain “kids” in the concluding sentence as well.",
+      "translation_quote": "Title: “Crianças ou moleques”; “não use a terminologia do mundo, que chama as crianças de ‘moleques’, para depreciá-las”; the concluding sentence instead says “quando chamamos nossos filhos de kids”."
+    }
+  ],
   "id": "5da7211f4bf88f829954d14d9a6177c9",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "por",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f9b336b6ff895b8618a4e293fd6bbdc859522c103a5a4545d3e37ba9f4b5dbe4.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.087146,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "fb2745811918ab42cec90adae5ccd0904e5d8ff368e99321e694fc06a9c356e3",
   "translation_model_actual": "gpt-6-luna"

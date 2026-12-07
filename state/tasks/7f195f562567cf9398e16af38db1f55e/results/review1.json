@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d044e92b-7b83-44e2-b13a-340d1c3fc1eb",
+    "response_id": "chatcmpl-EsP8NqMHVag79YZR8TufTyd5uOJ2S",
+    "usage": {
+      "completion_tokens": 538,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 379,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3783,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2680,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4321
+    }
+  },
+  "received_at": "2026-12-07T09:56:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz „Ein christliches Zuhause in den USA“",
+        "severity": "minor",
+        "source_quote": "“regardless of their race or skin color”",
+        "suggested_fix": "„unabhängig von ihrer ethnischen Zugehörigkeit oder Hautfarbe“",
+        "translation_quote": "„unabhängig von ihrer Herkunft oder Hautfarbe“"
+      },
+      {
+        "location": "Absatz „Eine animistische Stammesfamilie in Brasilien“",
+        "severity": "minor",
+        "source_quote": "“before passing under it”",
+        "suggested_fix": "„bevor sie unter ihm hindurchgingen“",
+        "translation_quote": "„vor dem Vorbeigehen“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

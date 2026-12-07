@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Usiku wa mwisho”\",\"severity\":\"major\",\"source_quote\":\"“a motley crew of makeshift barges—cram-packed with scant supplies and desperate people—had floated downstream to Holland.”\",\"suggested_fix\":\"Replace “kundi la watu wa kila namna, katika mabahari ya muda yaliyotengenezwa kwa vifaa vya aina mbalimbali—yaliyojazwa kupita kiasi kwa mahitaji machache na watu waliokata tamaa—lilisafiri likielea kuteremka mto hadi Uholanzi” with “msafara wa majahazi ya muda yaliyotengenezwa kwa vifaa vilivyopatikana—yakiwa yamesongamana kwa vifaa vichache na watu waliokata tamaa—ulielea kuteremka mto hadi Uholanzi”.\",\"translation_quote\":\"“kundi la watu wa kila namna, katika mabahari ya muda yaliyotengenezwa kwa vifaa vya aina mbalimbali—yaliyojazwa kupita kiasi kwa mahitaji machache na watu waliokata tamaa—lilisafiri likielea kuteremka mto hadi Uholanzi.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 990,
+    "content_evidence_truncated": false,
+    "content_sha256": "3d0ee8d3ff9c1e9bb682dde6b244ba261b02d9e5b83b5523ebb5effcc410432a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1028,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 744,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4128,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3025,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5156
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, third paragraph",
+      "severity": "major",
+      "source_quote": "Often lean and empty souls make noise to keep up a pretense.",
+      "suggested_fix": "Ofte lager magre og tomme sjeler støy for å opprettholde en fasade.",
+      "translation_quote": "Ofte lager fattige og tomme sjeler støy for å opprettholde en fasade."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

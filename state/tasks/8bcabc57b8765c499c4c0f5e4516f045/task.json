@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 3368
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 567,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 451,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3504,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2401,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4071
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Brödtext, andra stycket",
+      "severity": "major",
+      "source_quote": "“We are committed to keep these ministries functioning on a freewill basis.”",
+      "suggested_fix": "“Vi har åtagit oss att hålla dessa verksamheter igång med hjälp av frivilliga bidrag.”",
+      "translation_quote": "“Vi har åtagit oss att driva dessa verksamheter på frivillig basis.”"
+    }
+  ],
   "id": "8bcabc57b8765c499c4c0f5e4516f045",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "swe",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/46ccd8f2de6b73d4bd5df1af899199d785285a4f16a34fdefb94ff592eb82fc4.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.086739,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "3b22f1df92d91145dd2b51e97de36f1e5c079f7ee509dc4fe978d5db381967c3",
   "translation_model_actual": "gpt-6-luna"

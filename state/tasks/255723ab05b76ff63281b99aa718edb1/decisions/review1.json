@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 4",
+      "severity": "major",
+      "source_quote": "“although you may not be immodest among men, and are not unchaste with your seducing dyes”",
+      "suggested_fix": "“embora talvez não seja imodesta diante dos homens nem impura com suas tinturas sedutoras”",
+      "translation_quote": "“embora talvez não seja imodesta diante dos homens nem casta com suas tinturas sedutoras”"
+    },
+    {
+      "location": "HTML, paragraph 7, final sentence of quoted speech",
+      "severity": "major",
+      "source_quote": "“As you are adorned in the fashion of your enemy, with him also you shall burn by and by.”",
+      "suggested_fix": "“Como você se adorna à maneira de seu inimigo, também arderá com ele mais adiante.”",
+      "translation_quote": "“Como você se adorna à maneira de sua inimiga, também arderá com ela mais adiante.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

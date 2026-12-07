@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cc069d27-1ce6-4e74-b40a-1c6828f6aad2",
+    "response_id": "chatcmpl-EsP6rUlbzOQRpmRWQw7bRoiQ2Me7W",
+    "usage": {
+      "completion_tokens": 607,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 479,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4479,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3376,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5086
+    }
+  },
+  "received_at": "2026-12-07T09:56:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, citatet om predikantens mål",
+        "severity": "major",
+        "source_quote": "If they be timid time servers, place seekers",
+        "suggested_fix": "Ändra till exempelvis: ”Om de är räddhågsna opportunister som anpassar sig efter tidsandan, personer som söker positioner …”",
+        "translation_quote": "Om de är räddhågsna tidsutnyttjare, personer som söker positioner"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

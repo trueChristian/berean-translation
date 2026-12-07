@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "23dd98b7-c5c9-454f-95c6-57093fefe72c",
+    "response_id": "chatcmpl-EsP7jkC0Ie0cxLS0jM3QH2iGFqs5o",
+    "usage": {
+      "completion_tokens": 632,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 485,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4055,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2952,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4687
+    }
+  },
+  "received_at": "2026-12-07T09:55:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 8, hypothetical consolation to parents",
+        "severity": "major",
+        "source_quote": "“Maybe the Lord knew that he/she would grow up to be an unbeliever, and so it’s His mercy to take them now.”",
+        "suggested_fix": "«ربما علم الرب أن هذا الطفل سيكبر ويصبح غير مؤمن، ولذلك فمن رحمته أن يأخذه الآن».",
+        "translation_quote": "«ربما علم الرب أنهما سيكبران ويصبحان غير مؤمنين، ولذلك فمن رحمته أن يأخذهما الآن»."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

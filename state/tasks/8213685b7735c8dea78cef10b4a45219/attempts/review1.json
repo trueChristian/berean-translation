@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf tentang para pemohon di Kedutaan Besar Amerika\",\"severity\":\"minor\",\"source_quote\":\"“the multiplied lifetimes of hopes and dreams”\",\"suggested_fix\":\"“harapan dan impian yang telah menumpuk selama beberapa generasi”\",\"translation_quote\":\"“harapan dan impian yang terpendam selama banyak masa hidup”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 397,
+    "content_evidence_truncated": false,
+    "content_sha256": "8973dce4eba89087b8458487eeeacdf871d6fce03d1d8e5d47d91d6ecdd6dbce",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 845,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 732,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8138,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7035,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8983
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

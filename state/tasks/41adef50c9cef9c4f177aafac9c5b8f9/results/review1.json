@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2181862b-6c8c-475c-b385-a37daaa2e487",
+    "response_id": "chatcmpl-EsP7Xp7peS0DA8ZvLmuYoGNCgVnxG",
+    "usage": {
+      "completion_tokens": 612,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 377,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2605,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1502,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3217
+    }
+  },
+  "received_at": "2026-12-07T09:55:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lied, Strophe 2",
+        "severity": "minor",
+        "source_quote": "Thy likeness is my plea",
+        "suggested_fix": "Herr, ich möchte Dir gleich sein; Dir ähnlich zu werden ist meine Bitte;",
+        "translation_quote": "Deine Ähnlichkeit ist meine Bitte"
+      },
+      {
+        "location": "Lied, Strophe 2",
+        "severity": "minor",
+        "source_quote": "Devoted I would be",
+        "suggested_fix": "Ich möchte Dir ergeben sein und Dir treu dienen.",
+        "translation_quote": "Ich möchte Dir ergeben sein und Dir treu dienen."
+      },
+      {
+        "location": "Lied, Strophe 2",
+        "severity": "minor",
+        "source_quote": "Thy likeness is my plea; Devoted I would be",
+        "suggested_fix": "Herr, ich möchte Dir gleich sein; Dir ähnlich zu werden ist meine Bitte; ich möchte Dir ergeben sein und Dir treu dienen.",
+        "translation_quote": "Herr, ich möchte Dir gleich sein; Deine Ähnlichkeit ist meine Bitte; Ich möchte Dir ergeben sein und Dir treu dienen."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

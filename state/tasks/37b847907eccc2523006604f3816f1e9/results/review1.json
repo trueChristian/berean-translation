@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "97c2ccca-1f23-43df-b3d3-2fa12eedc443",
+    "response_id": "chatcmpl-EsP6mXt9DDzbin1l23b4L3fCEgV22",
+    "usage": {
+      "completion_tokens": 1125,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 742,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4822,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3719,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5947
+    }
+  },
+  "received_at": "2026-12-07T09:55:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening Scripture quotation, Isaiah 28:9–10",
+        "severity": "major",
+        "source_quote": "“Whom shall he teach knowledge? and whom shall he make to understand doctrine? ... For precept must be upon precept, precept upon precept”",
+        "suggested_fix": "Замените искажённые строки на перевод, сохраняющий смысл вопросов и наставления: «Кого учить знанию? Кого вразумлять учению? ... Ибо наставление должно быть за наставлением, наставление за наставлением»; сохраните остальные строки и структуру цитаты.",
+        "translation_quote": "«Кого учить ведению? и кого вразумлять проповеди? ... Ибо „повторять надо: „повторяй“, повторяй: „повторяй“»"
+      },
+      {
+        "location": "«Применение розги», предложения о благословениях порки и других видах наказания",
+        "severity": "major",
+        "source_quote": "“the blessings of getting a spanking”; “train the children to love and appreciate a spanking”; “when no one is getting one”; “what a spanking will do”",
+        "suggested_fix": "Замените «порка/порют» в этих местах на «шлепки/шлепают» (например, «благословениях, связанных со шлепками»), чтобы не передавать spanking как более суровую порку.",
+        "translation_quote": "«благословениях, связанных с поркой»; «научить детей любить и ценить порку»; «когда никого не порют»; «того, что даёт порка»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

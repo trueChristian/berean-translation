@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5a954e74-0544-40c6-befc-be9924f18dc8",
+    "response_id": "chatcmpl-EsP6ooLdxBEk0RAhbsoTDqfMy5PXx",
+    "usage": {
+      "completion_tokens": 626,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5403,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4300,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6029
+    }
+  },
+  "received_at": "2026-12-07T09:56:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पैराग्राफ 13",
+        "severity": "minor",
+        "source_quote": "“if we throw out all outward nonconformity to the world”",
+        "suggested_fix": "“यदि हम संसार के अनुरूप न होने के बाहरी रूपों को पूरी तरह त्याग देते हैं”",
+        "translation_quote": "“संसार से बाहरी असमानता को पूरी तरह त्यागकर”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

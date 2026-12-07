@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fabab4dd-79b2-44aa-bb3a-baceb1b51209",
+    "response_id": "chatcmpl-EsP7PvuPnL4NGpfsuLVyGe8ZVc49v",
+    "usage": {
+      "completion_tokens": 651,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7513,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6410,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8164
+    }
+  },
+  "received_at": "2026-12-07T09:56:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, first paragraph",
+        "severity": "minor",
+        "source_quote": "I am “over-the-hill” being closer to 50-years-of-age than I am to 40.",
+        "suggested_fix": "Replace “já passei da meia-idade” with “já estou passando do auge” or another idiomatic rendering of “over-the-hill,” keeping the comparison with ages 50 and 40.",
+        "translation_quote": "já passei da meia-idade, estando mais perto dos 50 anos do que dos 40"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

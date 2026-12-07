@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b87a184d-93dc-43e3-be3e-36702b88e56c",
+    "response_id": "chatcmpl-EsP7aSFCDxxakwhu1Gc9u8kPIbtI8",
+    "usage": {
+      "completion_tokens": 1047,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 886,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8777,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7674,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9824
+    }
+  },
+  "received_at": "2026-12-07T09:55:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo que comienza «Vencer el mal con el bien…»",
+        "severity": "major",
+        "source_quote": "“The pursuit of pleasure and lieu of leisure will always disappoint its recipient”",
+        "suggested_fix": "Sustituir «La búsqueda del placer y la sustitución del ocio por el trabajo» por «La búsqueda del placer y el ocio»; eliminar la idea de sustituir el ocio por el trabajo, que no aparece en el original.",
+        "translation_quote": "“La búsqueda del placer y la sustitución del ocio por el trabajo siempre decepcionarán a quien las elija”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9c3a8ee7-ef75-47d9-8084-ce78a06de609",
+    "response_id": "chatcmpl-EsP6wAw13y4g6DnTAEzFjeAK6Z5nK",
+    "usage": {
+      "completion_tokens": 978,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 619,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9368,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8265,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10346
+    }
+  },
+  "received_at": "2026-12-07T09:55:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Corrie and Betsie ten Boom…”",
+        "severity": "major",
+        "source_quote": "“during the German occupation of Holland during World War II”",
+        "suggested_fix": "Replace “wakati wa uvamizi wa Wajerumani nchini Uholanzi” with “wakati wa utawala wa Wajerumani nchini Uholanzi” to convey occupation rather than invasion.",
+        "translation_quote": "“wakati wa uvamizi wa Wajerumani nchini Uholanzi wakati wa Vita vya Pili vya Dunia”"
+      },
+      {
+        "location": "Conclusion list, item beginning “The memories of a solid, love-filled home…”",
+        "severity": "major",
+        "source_quote": "“The scenes came repeatedly to their minds, and they shared encouragement by them.”",
+        "suggested_fix": "Replace “Matukio hayo yaliwakumbuka tena na tena” with “Walikumbuka matukio hayo tena na tena”; retain the following clause about encouraging one another through those memories.",
+        "translation_quote": "“Matukio hayo yaliwakumbuka tena na tena, nao walitiana moyo kwa kuyakumbuka.”"
+      },
+      {
+        "location": "List item heading “He was a Man of Prayer,” paragraph opening",
+        "severity": "minor",
+        "source_quote": "“Casper ten Boom ‘walked with his God.’”",
+        "suggested_fix": "Correct the corrupted word to “alit歩embea” → “alitembea,” yielding “Casper ten Boom ‘alitembea na Mungu wake.’”",
+        "translation_quote": "“Casper ten Boom ‘alit歩embea na Mungu wake.’”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

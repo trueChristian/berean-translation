@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf tentang doa seorang ayah; kutipan Yakobus 5:16\",\"severity\":\"minor\",\"source_quote\":\"“the fervent prayer of a righteous man availeth much.”\",\"suggested_fix\":\"Pertahankan makna doa yang tekun atau sungguh-sungguh, misalnya: “Doa orang benar yang tekun sangat besar kuasanya.”\",\"translation_quote\":\"“doa orang benar, bila dengan yakin didoakan, sangat besar kuasanya.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 465,
+    "content_evidence_truncated": false,
+    "content_sha256": "fbfa0057b694f7b5c56c825675bfa91c4a3690b31b90091f4031d92e0df6ea28",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 611,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 475,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3776,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2673,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4387
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

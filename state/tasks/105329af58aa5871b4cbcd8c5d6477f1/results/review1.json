@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ae6cb877-572e-427e-a226-c19dc383a897",
+    "response_id": "chatcmpl-EsP7DLcwG7JVkZKWiLPbPI9h14jLL",
+    "usage": {
+      "completion_tokens": 523,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 412,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3991,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2888,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4514
+    }
+  },
+  "received_at": "2026-12-07T09:55:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Нужды, третий пункт",
+        "severity": "minor",
+        "source_quote": "Ongoing finances to keep the Remnant magazine going",
+        "suggested_fix": "Постоянное финансовое обеспечение для продолжения издания журнала «Пульс остатка»",
+        "translation_quote": "Постоянное финансовое обеспечение для продолжения издания журнала «Остаток»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

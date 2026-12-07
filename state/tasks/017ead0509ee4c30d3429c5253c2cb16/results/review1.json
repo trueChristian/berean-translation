@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1b011010-e042-42fc-931e-cb723b55acc3",
+    "response_id": "chatcmpl-EsP73QGu7pZMS8icDXNwGuMSycqkg",
+    "usage": {
+      "completion_tokens": 776,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 671,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3500,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2397,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4276
+    }
+  },
+  "received_at": "2026-12-07T09:55:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, second prose paragraph",
+        "severity": "minor",
+        "source_quote": "The letters never cease to slow down.",
+        "suggested_fix": "Rendre plus littéralement l’idée imprimée, par exemple : « Les lettres ne cessent jamais de ralentir. »",
+        "translation_quote": "Les lettres ne cessent d’arriver."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

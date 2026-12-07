@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"가사, 후렴 두 번째 행\",\"severity\":\"minor\",\"source_quote\":\"O take me and make me like Thee, blessed Lord\",\"suggested_fix\":\"저를 붙드시고 주님을 닮게 하소서, 복되신 주님\",\"translation_quote\":\"저를 취하여 주님을 닮게 하소서, 복되신 주님\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 358,
+    "content_evidence_truncated": false,
+    "content_sha256": "094718c7de6c5dd3ea3d97924d4624b7b86ed74ce84e78dec8f35fbb1656fde0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 624,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2773,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1670,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3397
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

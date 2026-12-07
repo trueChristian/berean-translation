@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a83ddd37-9452-4f1e-9985-1dac94a01ff1",
+    "response_id": "chatcmpl-EsP78UKibAfYNUJ0ZrBFUX5APehZA",
+    "usage": {
+      "completion_tokens": 786,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 656,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6290,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5187,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7076
+    }
+  },
+  "received_at": "2026-12-07T09:55:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Stycke 10",
+        "severity": "minor",
+        "source_quote": "while also maintaining a testimony for Jesus, the Hope of the world.",
+        "suggested_fix": "Vi vill njuta av de här stunderna tillsammans med våra barn, men samtidigt be och vara vaksamma och bevara vårt vittnesbörd om Jesus, världens hopp.",
+        "translation_quote": "men samtidigt be och vara vaksamma och även vittna om Jesus, världens hopp."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

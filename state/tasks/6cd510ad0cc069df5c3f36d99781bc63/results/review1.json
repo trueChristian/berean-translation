@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "de05380a-148f-4f4f-be77-0fb47c330ff3",
+    "response_id": "chatcmpl-EsP6xCAUgkBty4Op6tCt0C9oAIb4L",
+    "usage": {
+      "completion_tokens": 839,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 684,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4743,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3640,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5582
+    }
+  },
+  "received_at": "2026-12-07T09:56:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "پانچواں پیراگراف، امثال 15:10 کا اقتباس",
+        "severity": "minor",
+        "source_quote": "Correction is grievous unto him that forsaketh the way",
+        "suggested_fix": "<em>جو راہ کو ترک کرتا ہے، اس کے لیے سرزنش تکلیف دہ ہے۔ — امثال 15:10۔</em>",
+        "translation_quote": "<em>جو راہ کو ترک کرتا ہے، اس کے لیے تنبیہ سخت ہے۔ — امثال 15:10۔</em>"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

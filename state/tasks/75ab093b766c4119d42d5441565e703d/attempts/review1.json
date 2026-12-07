@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body, biography paragraph\",\"severity\":\"major\",\"source_quote\":\"she took her little brother downstairs at church to rock him to sleep\",\"suggested_fix\":\"Replace «ned i kjelleren i kirken» with «ned trappen i kirken» or another wording that conveys going downstairs without specifying a basement.\",\"translation_quote\":\"hun tok med lillebroren sin ned i kjelleren i kirken for å vugge ham i søvn\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 485,
+    "content_evidence_truncated": false,
+    "content_sha256": "89c5d93b2aded49444da2cfdf5415b73bf48e1d5bf35db2107fc6b829578a979",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 972,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 840,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2635,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1532,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3607
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

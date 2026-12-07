@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ad6106ff-45d3-49b6-8f8b-8a68b5146617",
+    "response_id": "chatcmpl-EsP6nwoPNBk3NnsxHgtxF4esx887Z",
+    "usage": {
+      "completion_tokens": 451,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 337,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9569,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8466,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10020
+    }
+  },
+  "received_at": "2026-12-07T09:56:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Kutipan Mazmur 27:1&4",
+        "severity": "major",
+        "source_quote": "“to behold the beauty of the LORD, and to enquire in his temple.”",
+        "suggested_fix": "“memandang keindahan TUHAN dan menyelidiki di bait-Nya.”",
+        "translation_quote": "“menyaksikan kemurahan TUHAN dan menikmati bait-Nya.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

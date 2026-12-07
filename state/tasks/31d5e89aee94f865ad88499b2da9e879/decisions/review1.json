@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza beginning “His blood is my pardon”",
+      "severity": "major",
+      "source_quote": "His bond is my love",
+      "suggested_fix": "그분의 유대는 나의 사랑이고",
+      "translation_quote": "그분의 속박은 나의 사랑이고"
+    },
+    {
+      "location": "Poem, stanza beginning “His blood is my pardon”",
+      "severity": "minor",
+      "source_quote": "His burden is light.",
+      "suggested_fix": "그분의 짐은 가볍습니다.",
+      "translation_quote": "그분의 멍에는 가볍습니다."
+    },
+    {
+      "location": "Poem, stanza beginning “When I fall He lifts me up”",
+      "severity": "minor",
+      "source_quote": "When I have loss He provides for me;",
+      "suggested_fix": "내가 손실을 겪을 때 그분이 마련해 주시며;",
+      "translation_quote": "내가 잃으면 그분이 마련해 주시며;"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

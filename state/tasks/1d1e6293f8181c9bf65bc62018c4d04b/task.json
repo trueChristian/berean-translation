@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 12132
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1026,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 766,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12486,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11383,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13512
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “At the Booth home…”; quotation following the Isaiah 28:9 blockquote",
+      "severity": "major",
+      "source_quote": "“Precept upon precept, line upon line, here a little, and there a little. Isaiah 29:10”",
+      "suggested_fix": "Preserve the printed reference number: change the citation to ישעיהו כ״ט:10.",
+      "translation_quote": "״כי צו לצו, צו לצו; קו לקו, קו לקו; זעיר שם, זעיר שם. ישעיהו כ״ח:10"
+    },
+    {
+      "location": "Paragraph beginning “When there is love at home…”; Malachi quotation",
+      "severity": "major",
+      "source_quote": "“And wherefore made he them one? That he might seek a godly seed.”",
+      "suggested_fix": "Translate the full question and purpose, for example: ״ולשם מה עשה אותם לאחד? כדי לבקש לו זרע ירא אלוהים.״",
+      "translation_quote": "״ולמה אחד? מבקש זרע אלוהים.״"
+    }
+  ],
   "id": "1d1e6293f8181c9bf65bc62018c4d04b",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "heb",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/15227c1cea8c113d2f690fc05b1289b3b292459145a0254666449c2aefdcc260.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.128762,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "eabf128174edb1cde594f0ab3b692d2a2976f5aa9855625a9eb9c377bd11d866",
   "translation_model_actual": "gpt-6-luna"

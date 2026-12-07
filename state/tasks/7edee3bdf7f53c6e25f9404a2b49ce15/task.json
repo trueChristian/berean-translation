@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 9055
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 804,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 674,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9409,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8306,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10213
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph under heading “…اپنے والدین کی عزت کریں۔”",
+      "severity": "major",
+      "source_quote": "It is impossible to fulfill the first commandment with promise while owning a bad name.",
+      "suggested_fix": "«وعدے کے ساتھ پہلے حکم» کو پورا کرنا برا نام رکھتے ہوئے ناممکن ہے۔",
+      "translation_quote": "برا نام رکھتے ہوئے وعدے والی پہلی فرمانبرداری پوری کرنا ناممکن ہے۔"
+    }
+  ],
   "id": "7edee3bdf7f53c6e25f9404a2b49ce15",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "urd",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/08e5ea080482bce9e38769ec7acf9a37b12934ad612b024834e157afe53debd6.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.090099,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "d43253e8b80b665225be05ec93b60db0263769d0ecddd5bd95a33ddfade61bc1",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “’n Pediater by die Wistar-instituut”",
+      "severity": "major",
+      "source_quote": "“a viral specimen taken from an Army recruit at Fort Dix by the Merck company”",
+      "suggested_fix": "Change “wat van ’n weermagrekruteerder by Fort Dix verkry is” to “wat deur die Merck-maatskappy van ’n weermagrekrut by Fort Dix verkry is”.",
+      "translation_quote": "“Die Merck-maatskappy, wat ook ’n entstof ontwikkel het, het vir hom ’n virale monster gestuur wat van ’n weermagrekruteerder by Fort Dix verkry is.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

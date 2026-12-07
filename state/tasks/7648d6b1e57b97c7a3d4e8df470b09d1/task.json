@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 4849
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 655,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5203,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4100,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5858
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "본문 4문단",
+      "severity": "minor",
+      "source_quote": "one giant 3” x 9” x 12” ice cube",
+      "suggested_fix": "가로·세로·높이의 방향을 지정하지 않고 “3×9×12인치 크기의 거대한 얼음 한 덩어리”로 옮기세요.",
+      "translation_quote": "가로 3인치, 세로 9인치, 높이 12인치짜리 거대한 얼음 한 덩어리"
+    }
+  ],
+  "finished_at": "2026-12-07T09:56:13+00:00",
   "id": "7648d6b1e57b97c7a3d4e8df470b09d1",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "kor",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/635adedda78dabe2d3ecc1e933dcee313fed07c5b41e3f9ab3c1c3b90cf96a8e.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.08781,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "748050cddde6f5f19522744f71eded6657e24c64567b4545bd48cca372413f5b",
   "translation_model_actual": "gpt-6-luna"

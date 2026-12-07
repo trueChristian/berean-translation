@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ec4d55e0-baee-4ce2-b92f-e32f13fd7b5f",
+    "response_id": "chatcmpl-EsP7c2TXXP2cvIgOgNPo39g6e0Opg",
+    "usage": {
+      "completion_tokens": 1029,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 826,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2945,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1842,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3974
+    }
+  },
+  "received_at": "2026-12-07T09:56:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "minor",
+        "source_quote": "Often lean and empty souls make noise to keep up a pretense.",
+        "suggested_fix": "Dikwels maak geestelik uitgeteerde en leë siele geraas om ’n skyn voor te hou.",
+        "translation_quote": "Dikwels maak maer en leë siele geraas om ’n skyn voor te hou."
+      },
+      {
+        "location": "HTML, paragraph 4",
+        "severity": "minor",
+        "source_quote": "Be sure if you ride hobbies that finally you will be riding alone.",
+        "suggested_fix": "Wees seker dat as jy op jou stokperdjies ry, jy uiteindelik alleen sal ry.",
+        "translation_quote": "Wees seker dat as jy stokperdjies ry, jy uiteindelik alleen sal ry."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

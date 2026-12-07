@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "第4段",
+      "severity": "major",
+      "source_quote": "“the spiritual and physical are inseparable” and “my spiritual walk and the propagation thereof happens as my hands touch the earthly”",
+      "suggested_fix": "将“属灵与属世并非彼此分开”改为“属灵与身体层面并非彼此分开”；将“我的双手接触世俗事务时发生的”改为“我的双手接触尘世事物时发生的”，以保留原文关于属灵与物质生活相连的意思。",
+      "translation_quote": "“属灵与属世并非彼此分开”以及“我的属灵生命及其传扬，都是在我的双手接触世俗事务时发生的”"
+    },
+    {
+      "location": "第13段",
+      "severity": "major",
+      "source_quote": "“those simple fishermen turned the world upside down with the gospel.”",
+      "suggested_fix": "将“那些平凡的渔夫借着福音使天下动荡”改为“那些平凡的渔夫借着福音翻转了世界”，避免把原文积极的深刻改变误译为引发动荡。",
+      "translation_quote": "“那些平凡的渔夫借着福音使天下动荡。”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "47e0536a-f02e-45a4-9de8-cfdd23d750e8",
+    "response_id": "chatcmpl-EsP7oBPjvsVEHjjwbsbLPzFjqf2Dm",
+    "usage": {
+      "completion_tokens": 882,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 779,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5192,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4089,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6074
+    }
+  },
+  "received_at": "2026-12-07T09:55:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First paragraph",
+        "severity": "minor",
+        "source_quote": "the book with the widest range of opinions concerning it",
+        "suggested_fix": "Pia ina cheo cha kuwa kitabu kinachozungumziwa kwa maoni mbalimbali zaidi.",
+        "translation_quote": "kitabu kinachozua maoni mengi na tofauti zaidi"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

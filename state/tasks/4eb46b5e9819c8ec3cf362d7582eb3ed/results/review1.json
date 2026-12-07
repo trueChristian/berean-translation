@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0f613787-7102-4afc-b5e9-6807208f16c2",
+    "response_id": "chatcmpl-EsP7PpEWPcPsyH7onr0r1LMHFmbKu",
+    "usage": {
+      "completion_tokens": 444,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 310,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3717,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2614,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4161
+    }
+  },
+  "received_at": "2026-12-07T09:55:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац 8",
+        "severity": "major",
+        "source_quote": "He would naturally be ashamed to lake the very virtues he thought necessary for his children.",
+        "suggested_fix": "Ему было бы естественно стыдно самому не обладать теми добродетелями, которые он считал необходимыми для своих детей.",
+        "translation_quote": "Ему было бы естественно стыдно самому лишать себя тех добродетелей, которые он считал необходимыми для своих детей."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

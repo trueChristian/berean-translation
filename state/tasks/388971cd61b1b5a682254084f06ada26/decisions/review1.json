@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Image alt text",
+      "severity": "minor",
+      "source_quote": "Shannon Hamby holding her daughter.",
+      "suggested_fix": "Shannon Hamby met haar dochter in haar armen.",
+      "translation_quote": "Shannon Hamby met haar dochter op schoot."
+    },
+    {
+      "location": "Editor note, song quotation",
+      "severity": "minor",
+      "source_quote": "“amazing grace, ‘tis heaven below to feel the blood applied”",
+      "suggested_fix": "Bijvoorbeeld: “wonderbare genade, het is de hemel hier beneden om te ervaren dat het bloed voor mij is aangebracht”.",
+      "translation_quote": "“wonderbare genade, het is de hemel hier beneden om te voelen dat het bloed is toegepast”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

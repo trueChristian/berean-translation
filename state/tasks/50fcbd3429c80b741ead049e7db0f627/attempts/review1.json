@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 6\",\"severity\":\"minor\",\"source_quote\":\"do unto others as we would have them do unto us\",\"suggested_fix\":\"„anderen so zu tun, wie wir möchten, dass sie uns behandeln“\",\"translation_quote\":\"anderen so zu tun, wie wir möchten, dass sie uns tun\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 335,
+    "content_evidence_truncated": false,
+    "content_sha256": "fb5c0e01945a496628d2f8a45c30ea661a9267d512d9d0b879e56e37be789f90",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 596,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 501,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7745,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6642,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8341
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

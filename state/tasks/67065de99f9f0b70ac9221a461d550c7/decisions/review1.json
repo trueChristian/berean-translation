@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Letter to the editors, paragraph 3",
+      "severity": "major",
+      "source_quote": "my Father knew just the perfect time to send them my way.",
+      "suggested_fix": "فقد عرف أبي السماوي تمامًا الوقت المناسب لإرسالها إليّ.",
+      "translation_quote": "فقد عرف أبي تمامًا الوقت المناسب لإرسالها إليّ."
+    },
+    {
+      "location": "Letter to the editors, paragraph 3",
+      "severity": "major",
+      "source_quote": "Blessed by the God of heaven, for His word is sharper than a two-edged sword.",
+      "suggested_fix": "لقد باركني إله السماء، فكلمته أمضى من سيف ذي حدّين.",
+      "translation_quote": "مبارك الله الذي في السماء، فكلمته أمضى من سيف ذي حدّين."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

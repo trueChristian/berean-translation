@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b603c9e6-270e-4e48-acca-9a4fec1b038d",
+    "response_id": "chatcmpl-EsP6mOpx5tITMyJoVaERuYv9Pqmhe",
+    "usage": {
+      "completion_tokens": 949,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 707,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4076,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2973,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5025
+    }
+  },
+  "received_at": "2026-12-07T09:55:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Isaia 58:4",
+        "severity": "major",
+        "source_quote": "“ye shall not fast as ye do this day, to make your voice to be heard on high.”",
+        "suggested_fix": "«non digiunate come fate oggi per far udire la vostra voce in alto»",
+        "translation_quote": "«non digiunate come fate oggi, se volete far udire la vostra voce in alto»"
+      },
+      {
+        "location": "Isaia 58:4",
+        "severity": "minor",
+        "source_quote": "“and exact all your labours.”",
+        "suggested_fix": "«e pretendete dai vostri lavoratori tutto il lavoro»",
+        "translation_quote": "«e opprimete tutti i vostri lavoratori»"
+      },
+      {
+        "location": "Isaia 58:5",
+        "severity": "minor",
+        "source_quote": "“to spread sackcloth and ashes under him”",
+        "suggested_fix": "«stendersi su un cilicio e sulla cenere»",
+        "translation_quote": "«stendersi su un sacco e della cenere»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

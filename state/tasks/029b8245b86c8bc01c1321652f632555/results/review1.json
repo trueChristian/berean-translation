@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "602e7dd9-bc05-4e95-9391-40297c8f93e9",
+    "response_id": "chatcmpl-EsP7cks6A3ph50aevO5unjAnITAeu",
+    "usage": {
+      "completion_tokens": 1113,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 881,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2028,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 925,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3141
+    }
+  },
+  "received_at": "2026-12-07T09:55:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Diktens första strof, fjärde raden",
+        "severity": "minor",
+        "source_quote": "No banners for them are unfurled.",
+        "suggested_fix": "Ingen fana hissas för dem.",
+        "translation_quote": "Ingen fana för dem man hissar."
+      },
+      {
+        "location": "Diktens andra strof, sjunde raden",
+        "severity": "minor",
+        "source_quote": "And they do not appear in earth’s halls of fame,",
+        "suggested_fix": "Och de syns inte i jordens berömmelsehallar,",
+        "translation_quote": "Och de syns inte i jordens berömmelsens salar,"
+      },
+      {
+        "location": "Diktens tredje strof, tredje raden",
+        "severity": "minor",
+        "source_quote": "Man’s fame and wealth will have all been cast",
+        "suggested_fix": "Människans berömmelse och rikedom kommer då att ha kastats",
+        "translation_quote": "Har människans berömmelse och rikedom kastats"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 95
+  }
+}

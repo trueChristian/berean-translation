@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第三段，提摩太前书 4:12 引文\",\"severity\":\"major\",\"source_quote\":\"“in word, in conversation, in charity, in spirit, in faith, in purity”\",\"suggested_fix\":\"在“爱心”与“信心”之间补入“灵性”，使引文完整：“在言语、行为、爱心、灵性、信心、清洁上……”\",\"translation_quote\":\"“在言语、行为、爱心、信心、清洁上”\"},{\"location\":\"“盼望”部分，奥斯卡·王尔德引文\",\"severity\":\"major\",\"source_quote\":\"“Most people exist, that is all.”\",\"suggested_fix\":\"将“只是活着”改为“只是存在”，以保留原句中“活着”与“仅仅存在”的对比。\",\"translation_quote\":\"“大多数人只是活着，仅此而已。”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 809,
+    "content_evidence_truncated": false,
+    "content_sha256": "75e6b7d801aea7272f495bf2fcdbdfc2d54f6870ca9aff6af11408d16a29953c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 884,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 646,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8987,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7884,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9871
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

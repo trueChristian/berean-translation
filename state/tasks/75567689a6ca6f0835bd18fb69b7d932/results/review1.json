@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a50729ff-221c-4965-80f7-a1d5d5e5e914",
+    "response_id": "chatcmpl-EsP8BSZLB7DiIdGyhBDwxShllw7pn",
+    "usage": {
+      "completion_tokens": 838,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 754,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3470,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2367,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4308
+    }
+  },
+  "received_at": "2026-12-07T09:56:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3",
+        "severity": "major",
+        "source_quote": "The letters never cease to slow down.",
+        "suggested_fix": "As cartas nunca deixam de abrandar.",
+        "translation_quote": "As cartas não param de chegar."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

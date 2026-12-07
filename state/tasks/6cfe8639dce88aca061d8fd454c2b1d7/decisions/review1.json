@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "First bullet under the list defining «kid»",
+      "severity": "major",
+      "source_quote": "Definition of kid (Strongs Concordance): Shaggy, he goat, by analogy a fawn, devil, satyr, hairy.",
+      "suggested_fix": "Preserve the English dictionary headword and clarify the Norwegian rendering, for example: «Definisjon av det engelske ordet <em>kid</em> (Strong’s konkordans; her oversatt med <em>unge</em>): raggete, geitebukk, i overført betydning et rådyrkalv, djevel, satyr, hårete.»",
+      "translation_quote": "Definisjon av <em>unge</em> (<em>Strong’s konkordans</em>): raggete, geitebukk, i overført betydning et rådyrkalv, djevel, satyr, hårete."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

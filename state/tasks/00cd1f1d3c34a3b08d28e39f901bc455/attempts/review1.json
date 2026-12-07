@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning «Псалом 110»\",\"severity\":\"major\",\"source_quote\":\"“Psalm 110 is perhaps the most referred-to scripture in the Old Testament.”\",\"suggested_fix\":\"«Псалом 110, пожалуй, чаще всего цитируется из всех мест Писания Ветхого Завета.»\",\"translation_quote\":\"«Псалом 110, пожалуй, чаще всего цитируется из всех псалмов Ветхого Завета.»\"},{\"location\":\"HTML, абзац о Христе как Ветхом днями и абзац о возрасте\",\"severity\":\"major\",\"source_quote\":\"“white like wool, as white as snow” (Revelation 1:14)\",\"suggested_fix\":\"В обоих местах заменить «белая волна» на «белая шерсть»; например: «волосы Его белы, как белая шерсть, как снег».\",\"translation_quote\":\"«волосы Его белы, как белая волна, как снег» (Откровение 1:14); повтор: «волосы Его белы, как белая волна, как снег»\"},{\"location\":\"HTML, последний абзац перед изображением\",\"severity\":\"major\",\"source_quote\":\"“a glorious church, not having spot, or wrinkle, or any such thing” (Ephesians 5:27)\",\"suggested_fix\":\"Передать «wrinkle» отдельно, например: «славная Церковь, не имеющая пятна или морщины, или чего-либо подобного».\",\"translation_quote\":\"«славная Церковь, не имеющая пятна, или порока, или чего-либо подобного»\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 1804,
+    "content_evidence_truncated": false,
+    "content_sha256": "cbbd794e9d28def1b187022c27042218a0c9bb96b60b5b4e38be5c2082e9446f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 969,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 571,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9092,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7989,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10061
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

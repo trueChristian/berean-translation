@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, section “Geen compromissen”, paragraph after that heading",
+      "severity": "minor",
+      "source_quote": "“During the months of unkind treatment in prison, this quality carried the two of them through unimaginable suffering.”",
+      "suggested_fix": "Vervang “hielden deze eigenschap hen beiden staande” door “hield deze eigenschap hen beiden staande”.",
+      "translation_quote": "“Tijdens de maanden van onvriendelijke behandeling in de gevangenis hielden deze eigenschap hen beiden staande in onvoorstelbaar lijden.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

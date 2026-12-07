@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "15af5c2b-a26e-4861-b472-200f395d5b30",
+    "response_id": "chatcmpl-EsP7E5lW7gMWK1s4gSfIgU715ErPV",
+    "usage": {
+      "completion_tokens": 633,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 421,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6559,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5456,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7192
+    }
+  },
+  "received_at": "2026-12-07T09:56:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3",
+        "severity": "major",
+        "source_quote": "“sorcery, spell casting and necromancy”",
+        "suggested_fix": "Replace “kupiga mayowe” with “kutupa/tumia miujiza ya uchawi” or another standard Kiswahili rendering of spell casting, preserving “kuwasiliana na wafu” for necromancy.",
+        "translation_quote": "“uchawi, kupiga mayowe na kuwasiliana na wafu”"
+      },
+      {
+        "location": "Paragraph 6",
+        "severity": "major",
+        "source_quote": "“subtly New Age”",
+        "suggested_fix": "Use a rendering that identifies the New Age movement, such as “ya vuguvugu la New Age kwa njia ya hila,” rather than “Ulimwengu Mpya.”",
+        "translation_quote": "“vya Ulimwengu Mpya kwa njia ya hila”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

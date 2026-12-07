@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe 4",
+      "severity": "minor",
+      "source_quote": "we will send them a sample issue",
+      "suggested_fix": "remplacer « un numéro d’essai » par « un exemplaire de démonstration »",
+      "translation_quote": "nous lui ferons parvenir un numéro d’essai"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

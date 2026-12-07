@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "First paragraph",
+      "severity": "major",
+      "source_quote": "“speak as the oracles of God”",
+      "suggested_fix": "«να μιλάμε ως εκπρόσωποι του Θεού»",
+      "translation_quote": "«να μιλάμε ως στόματα του Θεού»"
+    },
+    {
+      "location": "Title; paragraph beginning “The challenge”; paragraphs beginning “We, as God’s church” and “So, according to God’s Word”; corresponding uses throughout",
+      "severity": "major",
+      "source_quote": "“Children or Kids”; “don’t use the world’s terminology of kids to demean our children”; “Does God call children, or your child, a kid?”",
+      "suggested_fix": "Keep the English term *kid/kids* where the article discusses that specific English word, and clarify its child-related slang sense in Greek; for example, title: «Παιδιά ή “kids”». Avoid presenting «κατσικάκι» as the ordinary Greek equivalent for calling children “kids.”",
+      "translation_quote": "«Παιδιά ή κατσικάκια»; «την ορολογία του κόσμου, που αποκαλεί τα παιδιά μας “κατσικάκια”»; «Αποκαλεί ο Θεός τα παιδιά γενικά ή το δικό σας παιδί “κατσικάκι”;»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

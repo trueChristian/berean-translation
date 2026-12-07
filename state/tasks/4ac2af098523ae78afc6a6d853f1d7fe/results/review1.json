@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b3bbf751-74d5-4066-8d0f-83097832f6a5",
+    "response_id": "chatcmpl-EsP7ISrEnZM56wfsmlXjWFKPbAZyn",
+    "usage": {
+      "completion_tokens": 828,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 659,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9431,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8328,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10259
+    }
+  },
+  "received_at": "2026-12-07T09:55:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 2",
+        "severity": "major",
+        "source_quote": "“Football was a good example.”",
+        "suggested_fix": "“Amerikaanse voetbal was ’n goeie voorbeeld.”",
+        "translation_quote": "“Sokker was ’n goeie voorbeeld.”"
+      },
+      {
+        "location": "Article, paragraph 11",
+        "severity": "minor",
+        "source_quote": "“If only you would have repented and taken the road less traveled.”",
+        "suggested_fix": "“As jy jou tog maar bekeer en die minder bewandelde pad gekies het.”",
+        "translation_quote": "“As jy jou tog maar bekeer en die minder betrapte pad gekies het.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «SE uno non rimane in me»",
+      "severity": "major",
+      "source_quote": "“and they are burned”",
+      "suggested_fix": "Replace «poi lo raccolgono e lo gettano nel fuoco, e brucia» with «e vengono bruciati», avoiding the added action of gathering and throwing the branches into the fire.",
+      "translation_quote": "«poi lo raccolgono e lo gettano nel fuoco, e brucia»"
+    },
+    {
+      "location": "HTML, final paragraph",
+      "severity": "major",
+      "source_quote": "“his part out of the book of life”",
+      "suggested_fix": "Replace «dall’albero della vita» with «dal libro della vita».",
+      "translation_quote": "«la sua parte dall’albero della vita»"
+    },
+    {
+      "location": "HTML, paragraph beginning «SE manteniamo salda fino alla fine»",
+      "severity": "minor",
+      "source_quote": "“the beginning of our confidence”",
+      "suggested_fix": "Replace «il fondamento della nostra fiducia» with «l’inizio della nostra fiducia».",
+      "translation_quote": "«il fondamento della nostra fiducia»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

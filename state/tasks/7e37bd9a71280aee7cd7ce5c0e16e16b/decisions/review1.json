@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph under «… ære foreldrene våre.»",
+      "severity": "minor",
+      "source_quote": "“The black sheep will always bring shame to his parents.”",
+      "suggested_fix": "«Det svarte fåret vil alltid bringe skam over foreldrene sine.»",
+      "translation_quote": "«Den svarte fåren vil alltid bringe skam over foreldrene sine.»"
+    },
+    {
+      "location": "Paragraph under «… drive forretninger.»",
+      "severity": "minor",
+      "source_quote": "“Word of mouth is often the best advertisement that a business can have.”",
+      "suggested_fix": "«Omtale fra folk er ofte den beste reklamen en virksomhet kan få.»",
+      "translation_quote": "«Omtale fra fornøyde kunder er ofte den beste reklamen en virksomhet kan få.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

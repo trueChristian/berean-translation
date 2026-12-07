@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ad72ea13-a0ae-4822-84d9-a7cbafd1040c",
+    "response_id": "chatcmpl-EsP6pTnzm8DgK6ERYm2xYQJ7lY6HJ",
+    "usage": {
+      "completion_tokens": 567,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 451,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3504,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2401,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4071
+    }
+  },
+  "received_at": "2026-12-07T09:56:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Brödtext, andra stycket",
+        "severity": "major",
+        "source_quote": "“We are committed to keep these ministries functioning on a freewill basis.”",
+        "suggested_fix": "“Vi har åtagit oss att hålla dessa verksamheter igång med hjälp av frivilliga bidrag.”",
+        "translation_quote": "“Vi har åtagit oss att driva dessa verksamheter på frivillig basis.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

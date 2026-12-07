@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "The last times, second paragraph",
+      "severity": "major",
+      "source_quote": "“Some who would be better classed as ‘Spiritualists’ also rebaptized and were therefore technically ‘Anabaptists.’”",
+      "suggested_fix": "Ändra ”döptes också om” till ”lät sig också döpas på nytt” så att det tydligt betyder att de döptes igen, inte att de bytte namn.",
+      "translation_quote": "”Några som snarare borde klassificeras som ’spiritualister’ döptes också om och var därför tekniskt sett ’anabaptister’.”"
+    },
+    {
+      "location": "Friedmann’s comments on Grebel’s words",
+      "severity": "minor",
+      "source_quote": "“a ‘walking in newness of life’”",
+      "suggested_fix": "Ändra ”ett ’vandrade i ett nytt liv’” till exempelvis ”ett ’vandrande i ett nytt liv’” för grammatisk svenska.",
+      "translation_quote": "”ett ’vandrade i ett nytt liv’”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

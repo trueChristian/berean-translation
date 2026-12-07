@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Innledning, første avsnitt",
+      "severity": "major",
+      "source_quote": "“kingdom churches”",
+      "suggested_fix": "«rikets kirker»",
+      "translation_quote": "«rikekirker»"
+    },
+    {
+      "location": "To motstridende verdensordener, avsnittet om Gemeinde",
+      "severity": "major",
+      "source_quote": "“an attempt to translate the kingdom idea into practical forms of everyday living”",
+      "suggested_fix": "«et forsøk på å omsette tanken om Guds rike i praktiske former for hverdagslivet»",
+      "translation_quote": "«et forsøk på å omsette rikstanken i praktiske former for hverdagslivet»"
+    },
+    {
+      "location": "Nei, ikke perfekt, avsnitt 2",
+      "severity": "minor",
+      "source_quote": "“The Theology of Anabaptism is not overbearing.”",
+      "suggested_fix": "«The Theology of Anabaptism er ikke overveldende.»",
+      "translation_quote": "«The Theology of Anabaptism er ikke tungt tilgjengelig.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

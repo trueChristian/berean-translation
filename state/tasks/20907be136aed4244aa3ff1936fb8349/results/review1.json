@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5d9ea9a9-2543-4f90-ad77-a7e4abf1efa7",
+    "response_id": "chatcmpl-EsP7BVhTtzh5uFPdg0w7K4CXBSQrW",
+    "usage": {
+      "completion_tokens": 603,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9227,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8124,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9830
+    }
+  },
+  "received_at": "2026-12-07T09:55:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, final blockquote (Psalm 27:1&4)",
+        "severity": "minor",
+        "source_quote": "“and to enquire in his temple.”",
+        "suggested_fix": "“e para consultar no seu templo.”",
+        "translation_quote": "“e buscar orientação no seu templo.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

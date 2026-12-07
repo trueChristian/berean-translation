@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "125eeb5d-3565-4e08-920b-ed99e877597e",
+    "response_id": "chatcmpl-EsP75KHe2gZcAEKAokTIlRAJq4UBB",
+    "usage": {
+      "completion_tokens": 564,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 429,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4452,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3349,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5016
+    }
+  },
+  "received_at": "2026-12-07T09:56:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph under “Μια μουσουλμανική πόλη στο Ιράκ”",
+        "severity": "minor",
+        "source_quote": "calling devout Muslims to evening prayer",
+        "suggested_fix": "Αλλάξτε το «στην απογευματινή προσευχή» σε «στη βραδινή προσευχή».",
+        "translation_quote": "προσκαλώντας τους πιστούς μουσουλμάνους στην απογευματινή προσευχή"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

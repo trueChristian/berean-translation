@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza 2, line 5\",\"severity\":\"minor\",\"source_quote\":\"They have no letters behind their name,\",\"suggested_fix\":\"De har ingen akademiske grader eller titler etter navnet sitt,\",\"translation_quote\":\"de har ingen titler etter navnet sitt,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 320,
+    "content_evidence_truncated": false,
+    "content_sha256": "d965be70e08588bdf8ad64287de37540609da6bef9223b36eb0b2e552338f785",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 848,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 747,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2033,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 930,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2881
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

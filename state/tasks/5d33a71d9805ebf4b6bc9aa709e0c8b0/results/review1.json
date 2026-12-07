@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b3c96ab8-72f2-47b8-99f1-cfd8a7b1a80f",
+    "response_id": "chatcmpl-EsP7SyRf0kzUJovmeorxSB59YuunE",
+    "usage": {
+      "completion_tokens": 674,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 485,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6266,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5163,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6940
+    }
+  },
+  "received_at": "2026-12-07T09:56:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “There are billboards”",
+        "severity": "major",
+        "source_quote": "“glamorize children who are disrespectful to parents”",
+        "suggested_fix": "«reklametavler som glamoriserer barn som er respektløse overfor foreldrene»",
+        "translation_quote": "«reklametavler som framstiller respektløse barn som attraktive overfor foreldrene»"
+      },
+      {
+        "location": "Paragraph beginning “Another common theme that runs parallel”",
+        "severity": "major",
+        "source_quote": "“the wisdom of their parents and older brethren in the church”",
+        "suggested_fix": "«visdommen hos foreldrene og eldre troende i menigheten»",
+        "translation_quote": "«visdom hos foreldrene og eldre søsken i menigheten»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

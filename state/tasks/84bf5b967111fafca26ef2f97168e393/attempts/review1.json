@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2\",\"severity\":\"major\",\"source_quote\":\"“I’ve got two admissions for you.”\",\"suggested_fix\":\"Replace with wording that clearly means two patients to admit, for example: ״יש לי שני מטופלים לאשפז בשבילך.״\",\"translation_quote\":\"״יש לי שתי קבלות לאשפוז בשבילך.״\"},{\"location\":\"Section “Rest Decreases Pain Levels,” paragraph 1\",\"severity\":\"major\",\"source_quote\":\"“At least 50 percent of people with insomnia also have chronic pain.”\",\"suggested_fix\":\"Restore the lower-bound meaning: ״לפחות ל־50 אחוז מהאנשים הסובלים מנדודי שינה יש גם כאב כרוני.״\",\"translation_quote\":\"״ל־50 אחוז מהאנשים הסובלים מנדודי שינה יש גם כאב כרוני.״\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 870,
+    "content_evidence_truncated": false,
+    "content_sha256": "04f8bab5002c28b3070d1f4026c228819f53c49ef59ebc5d995433da270874e3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 901,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 680,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9745,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8642,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10646
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

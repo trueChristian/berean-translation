@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 7, quoted rebuke",
+      "severity": "minor",
+      "source_quote": "rebuking you with the vigor of a Censor and Judge",
+      "suggested_fix": "सेंसर तथा न्यायाधीश के कठोर अधिकार से की जगह किसी ऐसे पदनाम का प्रयोग करें जो रोमन नैतिक अनुशासनाधिकारी (censor) का अर्थ स्पष्ट करे, जैसे “नैतिक अनुशासनाधिकारी और न्यायाधीश की कठोरता से”।",
+      "translation_quote": "सेंसर तथा न्यायाधीश के कठोर अधिकार से तुम्हें फटकारते हुए"
+    },
+    {
+      "location": "HTML paragraph 7, final sentence of the quoted rebuke",
+      "severity": "minor",
+      "source_quote": "with him also you shall burn by and by",
+      "suggested_fix": "“उसी के साथ तुम शीघ्र ही जलोगी” को “उसी के साथ तुम अंततः जलोगी” करें, ताकि by and by का अर्थ ‘अंततः’ रहे, ‘शीघ्र ही’ नहीं।",
+      "translation_quote": "उसी के साथ तुम शीघ्र ही जलोगी"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

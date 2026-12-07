@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "第三节第一行",
+      "severity": "major",
+      "source_quote": "God has giv’n His Son so precious,",
+      "suggested_fix": "上帝赐下祂那宝贵的儿子，",
+      "translation_quote": "上帝赐下祂宝贵的独生子，"
+    },
+    {
+      "location": "第四节第四行",
+      "severity": "major",
+      "source_quote": "Lest Christ’s death for them be vain!",
+      "suggested_fix": "免得基督为他们受死成为徒然！",
+      "translation_quote": "免得基督为他们的死白白付出！"
+    },
+    {
+      "location": "第一节第四行",
+      "severity": "minor",
+      "source_quote": "How the Saviour came to die!",
+      "suggested_fix": "救主如何受死！",
+      "translation_quote": "救主如何为我们受死！"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

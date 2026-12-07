@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Heading, Muslim town in Iraq\",\"severity\":\"minor\",\"source_quote\":\"A Muslim town in Iraq\",\"suggested_fix\":\"Una localidad musulmana en Irak\",\"translation_quote\":\"Una ciudad musulmana en Irak\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 267,
+    "content_evidence_truncated": false,
+    "content_sha256": "18f3cdb159b59a994b715664090aed66ee7122f3e5513ca152c5a4d6ad4b57e2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 544,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 468,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3808,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2705,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4352
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

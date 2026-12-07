@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Conclusion, second paragraph",
+      "severity": "minor",
+      "source_quote": "“They watched God protect the New Testament that they had.”",
+      "suggested_fix": "«они видели, как Бог оберегал имевшийся у них Новый Завет»",
+      "translation_quote": "«они следили за тем, чтобы Бог сохранил имевшийся у них Новый Завет»"
+    },
+    {
+      "location": "Заключение, первый абзац",
+      "severity": "minor",
+      "source_quote": "“Mr. and Mrs. ten Boon”",
+      "suggested_fix": "«Господин и госпожа тен Бум»",
+      "translation_quote": "«Господин и госпожа тен Бун»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

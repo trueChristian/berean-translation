@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"poem, paragraph beginning “He is my mighty Messiah”\",\"severity\":\"minor\",\"source_quote\":\"“He is longevity;”\",\"suggested_fix\":\"“祂是长生不朽；”\",\"translation_quote\":\"“祂是永恒；”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 284,
+    "content_evidence_truncated": false,
+    "content_sha256": "0ea4d5b23d074f4d60e4de66a7b12a7b3ee828c053b6dc7e9d9fdada75bcb46f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 968,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 871,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7266,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6163,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8234
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

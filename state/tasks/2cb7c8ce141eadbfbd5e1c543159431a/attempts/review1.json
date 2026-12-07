@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraaf onder “Die stralende geur van ’n godvresende moeder”\",\"severity\":\"major\",\"source_quote\":\"“Corrie ten Boom suffered with poor health throughout her mothering years and died when Corrie was but a youth.”\",\"suggested_fix\":\"“Corrie en Betsie se moeder het gedurende haar jare as moeder swak gesondheid gehad en is oorlede toe Corrie nog maar ’n jong meisie was.”\",\"translation_quote\":\"“Corrie ten Boom se gesondheid was swak gedurende haar jare as moeder, en sy is dood toe Corrie nog maar ’n jong meisie was.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 619,
+    "content_evidence_truncated": false,
+    "content_sha256": "fa1ba45cbfba94de0fe413e890e91b2f8c2167ce219514dd93fdc0b3a4528e40",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 615,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 452,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9428,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8325,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10043
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

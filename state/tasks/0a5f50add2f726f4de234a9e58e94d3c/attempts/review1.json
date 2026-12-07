@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Testo della canzone, strofa 1\",\"severity\":\"minor\",\"source_quote\":\"“My heart, my will, I now resign”\",\"suggested_fix\":\"Sostituire con «ora affido a Te il mio cuore e la mia volontà» per rendere il senso di consegnare a Dio cuore e volontà, anziché rinunciarvi.\",\"translation_quote\":\"“ora rinuncio al mio cuore, alla mia volontà”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 421,
+    "content_evidence_truncated": false,
+    "content_sha256": "940fdc9a59448e81fba371e6030d21c18d0ddc96935fd80c9be53a33dcd7132a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 754,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 620,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2654,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1551,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3408
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

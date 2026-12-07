@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 3665
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1066,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 883,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3813,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2710,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4879
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 16, second conditional",
+      "severity": "major",
+      "source_quote": "IF we hold the beginning of our confidence stedfast unto the end, THEN we are made partakers of Christ.",
+      "suggested_fix": "KAMA tutashikilia kwa uthabiti uhakika wetu wa kwanza mpaka mwisho, BASI tunakuwa washiriki wa Kristo.",
+      "translation_quote": "KAMA tutashikilia kwa uthabiti tumaini letu la kwanza mpaka mwisho, BASI tunakuwa washiriki wa Kristo."
+    },
+    {
+      "location": "Paragraph 21",
+      "severity": "minor",
+      "source_quote": "IF therefore thou shalt not watch",
+      "suggested_fix": "KAMA basi hutakuwa macho",
+      "translation_quote": "KAMA basi hutaangalia"
+    }
+  ],
   "id": "0953116ef66f3d91469eaa6bd3a90b4b",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "swa",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 95,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/38c61590860391fb2dab62999a525ba1b21ef82dd131ecd5a968c85a11a919d1.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.086961,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "34005d2fe074352ba2c33697f226cf46855f923126bbb7ca54231d9fa6b6671f",
   "translation_model_actual": "gpt-6-luna"

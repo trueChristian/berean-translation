@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e47270d1-955a-4d43-8c53-5bfc8ee31815",
+    "response_id": "chatcmpl-EsP7ADhRPiWtTnNh9zkyfzKVnqJto",
+    "usage": {
+      "completion_tokens": 251,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3305,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2202,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3556
+    }
+  },
+  "received_at": "2026-12-07T09:56:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, parágrafo 1",
+        "severity": "major",
+        "source_quote": "“a free flow of edification, inspiration and burden from us to you, and you to us”",
+        "suggested_fix": "Substitua “preocupação” por “ônus” ou “fardo”, preservando a ideia de compartilhar cargas espirituais: “um fluxo livre de edificação, inspiração e fardo de nossa parte para vocês, e de vocês para nós” (ou formulação idiomática equivalente).",
+        "translation_quote": "“um fluxo livre de edificação, inspiração e preocupação de nossa parte para vocês, e de vocês para nós”"
+      },
+      {
+        "location": "HTML, parágrafo 5",
+        "severity": "major",
+        "source_quote": "“Jeroboam also articulated his faith with great finesse when he swayed the northern tribes away from Jehovah”",
+        "suggested_fix": "Traduza “Jehovah” como “Jeová” e mantenha a referência explícita: “quando desviou as tribos do norte de Jeová”.",
+        "translation_quote": "“quando desviou as tribos do norte do Senhor”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

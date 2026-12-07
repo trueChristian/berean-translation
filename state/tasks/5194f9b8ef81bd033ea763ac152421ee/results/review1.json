@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "43146337-6426-4a47-9ff0-af0bb44ea3e3",
+    "response_id": "chatcmpl-EsP70kEIXkuD920daJCv5kEI0Qtar",
+    "usage": {
+      "completion_tokens": 768,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 634,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6290,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5187,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7058
+    }
+  },
+  "received_at": "2026-12-07T09:56:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf bertema “anak laki-laki memang begitu”",
+        "severity": "minor",
+        "source_quote": "“wholesome and submissive children”",
+        "suggested_fix": "Ganti “anak-anak yang sehat, taat, dan suka menurut” dengan “anak-anak yang berperilaku baik dan patuh” agar makna moral “wholesome” tersampaikan.",
+        "translation_quote": "“anak-anak yang sehat, taat, dan suka menurut”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

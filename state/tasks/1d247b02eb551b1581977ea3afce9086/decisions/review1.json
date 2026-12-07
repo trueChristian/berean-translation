@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, Psalm 19:14 quotation",
+      "severity": "major",
+      "source_quote": "“O Lord, my strength, and my redeemer.”",
+      "suggested_fix": "Replace “my rots en my verlosser” with “my sterkte en my verlosser” to preserve the source’s printed meaning.",
+      "translation_quote": "“o Here, my rots en my verlosser.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

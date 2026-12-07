@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"첫 문단\",\"severity\":\"minor\",\"source_quote\":\"Our beloved Bible holds the record\",\"suggested_fix\":\"우리가 사랑하는 성경은\",\"translation_quote\":\"우리에게 사랑받는 성경은\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 270,
+    "content_evidence_truncated": false,
+    "content_sha256": "c00a55cfec9daf050f185ae5614458af79c1de2f59a4051a4f8e9cd06b430dec",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 567,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 490,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5271,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4168,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5838
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

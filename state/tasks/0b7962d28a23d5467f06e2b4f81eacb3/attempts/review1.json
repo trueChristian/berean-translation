@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"“the whack of a cow’s tail”\",\"suggested_fix\":\"Replace “får en kosvans i ansiktet” with “träffas av en kosvans” to avoid specifying that the tail hits the face.\",\"translation_quote\":\"“får en kosvans i ansiktet”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 366,
+    "content_evidence_truncated": false,
+    "content_sha256": "1b066ab30bf132089edd415ad38188a9f2130289047145c763a8bfbcfa6baf99",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 597,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 485,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4449,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3346,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5046
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

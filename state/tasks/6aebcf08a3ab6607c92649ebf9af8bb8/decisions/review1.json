@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "Poem, paragraph beginning “Η κυριαρχία Του δεν θα έχει τέλος!”",
+      "severity": "major",
+      "source_quote": "“ALL POWER IS GIVEN UNTO ME IN HEAVEN AND EARTH!!!!”",
+      "suggested_fix": "ΟΛΗ Η ΕΞΟΥΣΙΑ ΜΟΥ ΔΟΘΗΚΕ ΣΤΟΝ ΟΥΡΑΝΟ ΚΑΙ ΣΤΗ ΓΗ!!!!",
+      "translation_quote": "“ΟΛΗ Η ΕΞΟΥΣΙΑ ΜΟΥ ΔΟΘΗΚΕ ΣΤΟΝ ΟΥΡΑΝΟ ΚΑΙ ΣΤΗ ΓΗ!!!!”"
+    },
+    {
+      "location": "Poem, paragraph beginning “Ο κόσμος δεν μπορεί να Τον καταλάβει”",
+      "severity": "major",
+      "source_quote": "“He is the overseer of the overcomers;”",
+      "suggested_fix": "“Είναι ο επόπτης όσων νικούν·”",
+      "translation_quote": "“Είναι ο επίσκοπος των νικητών·”"
+    },
+    {
+      "location": "Second blockquote, Proverbs 30:4",
+      "severity": "minor",
+      "source_quote": "“Who hath ascended up into heaven, or descended?”",
+      "suggested_fix": "“Ποιος ανέβηκε στον ουρανό ή κατέβηκε;”",
+      "translation_quote": "“Ποιος ανέβηκε στον ουρανό και κατέβηκε;”"
+    },
+    {
+      "location": "First lyrics stanza",
+      "severity": "minor",
+      "source_quote": "“My gracious Master and my God”",
+      "suggested_fix": "“Δέσποτά μου, γεμάτε χάρη, και Θεέ μου”",
+      "translation_quote": "“Βοήθησέ με, ένδοξε Κύριε και Θεέ μου”"
+    },
+    {
+      "location": "Publication note",
+      "severity": "minor",
+      "source_quote": "“(Adapted from an unknown author by Mark Brubaker)”",
+      "suggested_fix": "“(Διασκευή έργου άγνωστου συγγραφέα από τον Mark Brubaker)”",
+      "translation_quote": "“(Προσαρμογή από άγνωστο συγγραφέα από τον Mark Brubaker)”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

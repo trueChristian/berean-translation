@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "פסקה 3",
+      "severity": "major",
+      "source_quote": "“when an accident stops us in our tracks”",
+      "suggested_fix": "החליפו את „כשצורך עוצר אותנו בדרכנו” ב„כש תאונה עוצרת אותנו בדרכנו” (בלי הרווח אחרי „כש”: „כשתאונה עוצרת אותנו בדרכנו”).",
+      "translation_quote": "„למשל כשצורך עוצר אותנו בדרכנו”"
+    },
+    {
+      "location": "פסקה 4",
+      "severity": "minor",
+      "source_quote": "“the whack of a cow’s tail”",
+      "suggested_fix": "תקנו ל„את הצלפת זנב הפרה”.",
+      "translation_quote": "„את הצלפה של זנב פרה”"
+    },
+    {
+      "location": "פסקה 9",
+      "severity": "minor",
+      "source_quote": "“whether there would be faith on the earth”",
+      "suggested_fix": "תקנו את ההתאם הדקדוקי ל„אם תימצא אמונה על פני הארץ”.",
+      "translation_quote": "„אם יימצא אמונה על פני הארץ”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

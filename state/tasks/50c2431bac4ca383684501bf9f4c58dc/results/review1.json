@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0794dbcd-ac48-44a0-9376-1ebfa99d829d",
+    "response_id": "chatcmpl-EsP6r2r1i5L0bzIgBCfo9S0d2tUxh",
+    "usage": {
+      "completion_tokens": 629,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4758,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3655,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5387
+    }
+  },
+  "received_at": "2026-12-07T09:56:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Title; also the opening paragraph’s quoted section name",
+        "severity": "minor",
+        "source_quote": "“Sharpened Words for Little Ones”",
+        "suggested_fix": "Use a Norwegian title that conveys the sense of words that instruct or sharpen, rather than words that are sharp or harsh; for example, «Oppbyggelige ord for de små».",
+        "translation_quote": "«Skarpe ord for de små»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

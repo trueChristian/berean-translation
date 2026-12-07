@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "alt text, second image",
+      "severity": "minor",
+      "source_quote": "A pair of lace-up boots.",
+      "suggested_fix": "끈이 달린 장화 한 켤레.",
+      "translation_quote": "끈을 묶는 장화 한 켤레."
+    },
+    {
+      "location": "HTML, paragraph 7",
+      "severity": "minor",
+      "source_quote": "Armed with a washcloth, towel and the bowl of full warm soapy water",
+      "suggested_fix": "수건과 세숫수건, 따뜻한 비눗물을 가득 담은 그릇을 챙겨",
+      "translation_quote": "수건과 수건감, 따뜻한 비눗물을 가득 담은 그릇을 챙겨"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

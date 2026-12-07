@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "630af26d-26cf-401c-8be6-d49f0b0bf188",
+    "response_id": "chatcmpl-EsP7olxySk6hrRTOAadxRynsGkxJZ",
+    "usage": {
+      "completion_tokens": 763,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 638,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9795,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8692,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10558
+    }
+  },
+  "received_at": "2026-12-07T09:56:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final block quotation, Salmo 27:1&4",
+        "severity": "major",
+        "source_quote": "“and to enquire in his temple.”",
+        "suggested_fix": "Replace «e meditare nel suo tempio» with «e cercare [il Signore] nel suo tempio» or another Italian rendering that preserves the sense of seeking/inquiring.",
+        "translation_quote": "«e meditare nel suo tempio»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

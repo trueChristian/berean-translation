@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph 2",
+      "severity": "major",
+      "source_quote": "“Football was a good example.”",
+      "suggested_fix": "“Amerikaanse voetbal was ’n goeie voorbeeld.”",
+      "translation_quote": "“Sokker was ’n goeie voorbeeld.”"
+    },
+    {
+      "location": "Article, paragraph 11",
+      "severity": "minor",
+      "source_quote": "“If only you would have repented and taken the road less traveled.”",
+      "suggested_fix": "“As jy jou tog maar bekeer en die minder bewandelde pad gekies het.”",
+      "translation_quote": "“As jy jou tog maar bekeer en die minder betrapte pad gekies het.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

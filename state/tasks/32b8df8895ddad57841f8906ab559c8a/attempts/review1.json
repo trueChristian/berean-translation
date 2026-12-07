@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Dernier bloc de citation, Psaume 27:1 et 4\",\"severity\":\"minor\",\"source_quote\":\"“...to behold the beauty of the LORD, and to enquire in his temple.”\",\"suggested_fix\":\"Remplacer « et pour visiter son temple » par « et pour le consulter dans son temple » afin de préserver l’idée de rechercher Dieu dans son temple.\",\"translation_quote\":\"« ...pour contempler la beauté de l’Éternel et pour visiter son temple. »\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 506,
+    "content_evidence_truncated": false,
+    "content_sha256": "858a5c322a8939dbb8db4415a3b821d3d0a2e948046216e5edbf80d977377af8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 768,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 627,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9762,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8659,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10530
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

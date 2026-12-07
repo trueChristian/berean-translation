@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraphe 2",
+      "severity": "major",
+      "source_quote": "Leave self out of the pulpit but take Christ in.",
+      "suggested_fix": "Ne faites pas de vous-même le centre de votre ministère en chaire, mais faites-y entrer le Christ.",
+      "translation_quote": "Écartez-vous de la chaire, mais faites-y entrer le Christ."
+    },
+    {
+      "location": "HTML, paragraphe 1",
+      "severity": "minor",
+      "source_quote": "No matter how well you clothe a sermon with golden rhetoric and fine sentences",
+      "suggested_fix": "Quelle que soit l’élégance avec laquelle vous parez un sermon d’une rhétorique dorée et de belles phrases",
+      "translation_quote": "Aussi bien que vous habilliez un sermon d’une rhétorique dorée et de belles phrases"
+    },
+    {
+      "location": "HTML, paragraphe 3",
+      "severity": "minor",
+      "source_quote": "Powder is not shot. ... Powder may be necessary for a shot",
+      "suggested_fix": "La poudre n’est pas le projectile. ... La poudre peut être nécessaire pour tirer",
+      "translation_quote": "La poudre n’est pas le coup de feu. ... La poudre peut être nécessaire au tir"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

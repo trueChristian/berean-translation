@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, stanza 6, line 4",
+      "severity": "minor",
+      "source_quote": "When he confides his inner thoughts, he finds them understood.",
+      "suggested_fix": "När han anförtror henne sina innersta tankar märker han att hon förstår.",
+      "translation_quote": "När han anförtro henne sina innersta tankar märker han att hon förstår."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

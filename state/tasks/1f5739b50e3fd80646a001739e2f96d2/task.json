@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 9199
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1188,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 772,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9522,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8419,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10710
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Final paragraph, sentence beginning «Αν δεν την καλύψει»",
+      "severity": "minor",
+      "source_quote": "“but rather a wish, a want, or a desire.”",
+      "suggested_fix": "Replace «ευχή, θέλω ή επιθυμία» with «ευχή ή επιθυμία» (or «κάτι που θέλει ή επιθυμεί κανείς»).",
+      "translation_quote": "«ευχή, θέλω ή επιθυμία»"
+    },
+    {
+      "location": "Paragraph beginning «Θα ήθελα να ενθαρρύνω»",
+      "severity": "minor",
+      "source_quote": "“As we realize that we are still learning our teaching will be much more effective, since the reality that we don’t ‘have it all together’ will be evident as we share.”",
+      "suggested_fix": "Remove the repeated «καθώς», for example: «Όταν συνειδητοποιούμε ότι ακόμη μαθαίνουμε, η διδασκαλία μας θα είναι πολύ πιο αποτελεσματική, αφού θα φαίνεται καθώς μοιραζόμαστε ότι δεν “τα έχουμε όλα λυμένα”.»",
+      "translation_quote": "«Όταν συνειδητοποιούμε ότι ακόμη μαθαίνουμε, η διδασκαλία μας θα είναι πολύ πιο αποτελεσματική, καθώς θα είναι φανερό, καθώς μοιραζόμαστε, ότι δεν “τα έχουμε όλα λυμένα”.»"
+    },
+    {
+      "location": "Paragraph beginning «Θα ήθελα να ενθαρρύνω», Scripture quotation",
+      "severity": "minor",
+      "source_quote": "“walk by faith, not by sight”",
+      "suggested_fix": "Use the idiomatic Greek expression «να περπατούμε με πίστη, όχι με βάση όσα βλέπουμε».",
+      "translation_quote": "«περπατούμε με πίστη, όχι με όραση»"
+    }
+  ],
+  "finished_at": "2026-12-07T09:55:42+00:00",
   "id": "1f5739b50e3fd80646a001739e2f96d2",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "ell",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f95ed20748566b1efee5997eac8a06bc76e5facfa4f4ef3f39e2fbc86af23ceb.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.089804,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "ea0865bebdbd42a30af5e925e660324ec251926204338bd9417ac5da073131e2",
   "translation_model_actual": "gpt-6-luna"

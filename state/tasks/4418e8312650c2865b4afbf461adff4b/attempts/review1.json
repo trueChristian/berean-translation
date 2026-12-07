@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First paragraph\",\"severity\":\"major\",\"source_quote\":\"“All the cots and sleeping mats had been assigned”\",\"suggested_fix\":\"Replace «κούνιες» with «ράντζα» (or «κρεβάτια») so the sentence refers to sleeping cots, not swings or baby cribs.\",\"translation_quote\":\"«Όλες οι κούνιες και τα στρώματα ύπνου είχαν δοθεί»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 464,
+    "content_evidence_truncated": false,
+    "content_sha256": "354013fbb316faa755b57c874ce7a56ec995fd2452974d059b53161f893c9a2e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 638,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4688,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3585,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5326
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

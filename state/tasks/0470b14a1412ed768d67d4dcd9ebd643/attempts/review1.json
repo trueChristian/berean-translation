@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"آخری اقتباس، جملہ «اگر خودی یا دنیا...»\",\"severity\":\"major\",\"source_quote\":\"if their denial be broken by any phase of self or the world\",\"suggested_fix\":\"اگر خود انکاری کی کوئی بھی صورت خودی یا دنیا کے کسی بھی پہلو سے ٹوٹ جائے\",\"translation_quote\":\"اگر خودی یا دنیا کی کوئی بھی صورت ان کی انکاری زندگی کو توڑ دے\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 526,
+    "content_evidence_truncated": false,
+    "content_sha256": "5393b063ff38837f8e9d0a2c07485a62d281525920483aa5e2fcc9f8c7100ba8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 551,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 429,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4654,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3551,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5205
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

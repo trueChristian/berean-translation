@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b2a7f113-20fa-4b12-b71b-952b9b1a3e91",
+    "response_id": "chatcmpl-EsP7tXEm9G5yvlOpyMls9N1EFJsVt",
+    "usage": {
+      "completion_tokens": 1041,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 765,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6159,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5056,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7200
+    }
+  },
+  "received_at": "2026-12-07T09:56:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "엘리자베스 엘리엇 인용문",
+        "severity": "minor",
+        "source_quote": "“Even in the plain soil, even in the dull dough, lies the possibility of transformation.”",
+        "suggested_fix": "“평범한 흙에도, 수수한 반죽에도 변화의 가능성이 놓여 있습니다.”처럼 ‘dull’의 뜻을 반영해 주세요.",
+        "translation_quote": "“평범한 흙에도, 질척한 반죽에도 변화의 가능성이 놓여 있습니다.”"
+      },
+      {
+        "location": "‘우리의 작은 노력을…’ 문단",
+        "severity": "minor",
+        "source_quote": "“God multiplies our small efforts into a showcase of His grace—a showcase meant for Him”",
+        "suggested_fix": "“하나님께서는 우리의 작은 노력을 그분의 은혜를 드러내는 본보기로 키우십니다. 이는 그분을 위한 것이며…”처럼 표현하면 의미가 더 분명합니다.",
+        "translation_quote": "“하나님께서는 우리의 작은 노력을 은혜를 드러내는 장면으로 바꾸십니다. 그것은 하나님을 위한 드러냄이며…”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

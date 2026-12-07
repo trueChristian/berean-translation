@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e3434cea-0f4b-4ce8-999e-29215638ab4f",
+    "response_id": "chatcmpl-EsP7D0dXDVUDl1YFVAbWsPGV1QKcD",
+    "usage": {
+      "completion_tokens": 765,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 660,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2068,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 965,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2833
+    }
+  },
+  "received_at": "2026-12-07T09:56:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "तीसरा पद, पहली पंक्ति",
+        "severity": "minor",
+        "source_quote": "In a million years, when the world has passed,",
+        "suggested_fix": "दस लाख वर्ष बाद, जब यह दुनिया मिट चुकी होगी,",
+        "translation_quote": "लाखों वर्ष बाद, जब यह दुनिया मिट चुकी होगी,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

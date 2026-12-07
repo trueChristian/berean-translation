@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph 8, Ephesians 4:14 quotation",
+      "severity": "minor",
+      "source_quote": "“tossed to and fro, and carried about with every wind of doctrine”",
+      "suggested_fix": "Restore the omitted image, for example: “zarandeados y llevados de un lado a otro por todo viento de doctrina”",
+      "translation_quote": "“llevados por doquiera de todo viento de doctrina”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

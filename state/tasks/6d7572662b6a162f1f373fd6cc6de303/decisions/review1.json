@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Heading before paragraph quoting John 21:18",
+      "severity": "major",
+      "source_quote": "…Humbles Our Pursuits",
+      "suggested_fix": "…מנמיכה את שאיפותינו",
+      "translation_quote": "…משפילה את שאיפותינו"
+    },
+    {
+      "location": "Paragraph beginning “...I have written unto you, young men”",
+      "severity": "major",
+      "source_quote": "ye have overcome the wicked one",
+      "suggested_fix": "וניצחתם את הרָשָׁע",
+      "translation_quote": "וניצחתם את הרע"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

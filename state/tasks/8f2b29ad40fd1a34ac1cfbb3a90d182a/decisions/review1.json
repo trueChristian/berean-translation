@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "La pobreza bendita, párrafo 1",
+      "severity": "major",
+      "source_quote": "In those days many of God’s people looked on like Pharisees at these bold and noisy soul winners.",
+      "suggested_fix": "En aquellos días, muchos del pueblo de Dios los miraban como los fariseos [es decir, con actitud crítica], a estos audaces y ruidosos ganadores de almas.",
+      "translation_quote": "En aquellos días, muchos del pueblo de Dios los observaban como fariseos, pues eran audaces y ruidosos ganadores de almas."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

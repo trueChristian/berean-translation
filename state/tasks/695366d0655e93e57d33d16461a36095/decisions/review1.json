@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, paragraph beginning “When I fall He lifts me up”",
+      "severity": "major",
+      "source_quote": "“When I’m lost He is my way.”",
+      "suggested_fix": "Replace the mixed-language phrase with “Nikipotea yeye ndiye njia yangu.”",
+      "translation_quote": "“Nik perdido huniongoza.”"
+    },
+    {
+      "location": "Poem, paragraph beginning “While the eons of time pile themselves”",
+      "severity": "major",
+      "source_quote": "“Modern contemporaries have called Him names unfit to speak.”",
+      "suggested_fix": "Use wording that refers to people in modern times, such as “Watu wa siku hizi wamemwita majina yasiyofaa kutajwa.”",
+      "translation_quote": "“Watu wa kisasa walioishi wakati mmoja naye wamemwita majina yasiyofaa kutajwa.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

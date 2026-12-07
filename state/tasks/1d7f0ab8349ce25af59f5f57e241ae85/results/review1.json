@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6deda179-200a-4605-8fbd-43f0551ebff4",
+    "response_id": "chatcmpl-EsP6mRWEwCjFtVqIqQYtBhbH7VxGs",
+    "usage": {
+      "completion_tokens": 730,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 599,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7907,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6804,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8637
+    }
+  },
+  "received_at": "2026-12-07T09:55:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph under “Geëerde ambassadeurs van de open deur in Jezus”",
+        "severity": "minor",
+        "source_quote": "“ambassadors from God’s kingdom to the world”",
+        "suggested_fix": "Vervang “ambassadeurs van Gods koninkrijk bij de wereld” door “ambassadeurs van Gods koninkrijk naar de wereld”.",
+        "translation_quote": "“ambassadeurs van Gods koninkrijk bij de wereld”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

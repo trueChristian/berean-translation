@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:57+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 5893
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 806,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 649,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6246,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5143,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7052
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "عنوان الكتيب المذكور في الفقرة التاسعة",
+      "severity": "major",
+      "source_quote": "Understanding and accepting Your Young Homosexual Child.",
+      "suggested_fix": "فهم طفلك المثلي الصغير وقبوله.",
+      "translation_quote": "فهم طفلك الشاب المثلي وقبوله."
+    },
+    {
+      "location": "الفقرة السادسة",
+      "severity": "minor",
+      "source_quote": "this book was obviously not referring to that day",
+      "suggested_fix": "من الواضح أن هذا الكتاب لا يتحدث عن ذلك اليوم",
+      "translation_quote": "لا يشير بوضوح إلى ذلك اليوم"
+    }
+  ],
   "id": "10b01c4614ee2d6ac51d6eada1280937",
   "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
   "language": "ara",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b8a97e3944a235840bbe6d58bef46e100ea399e340096d2fbe023b3cd533cd33.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.088745,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "44a2ce52d6d9b521e76bf75a33e44ef46f441b4126e6244276577714430203bb",
   "translation_model_actual": "gpt-6-luna"

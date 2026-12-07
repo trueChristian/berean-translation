@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c78fee67-74bf-401c-ba8d-fc80e18a2833",
+    "response_id": "chatcmpl-EsP798w4Lxxh2ogO4eX2suBls3wpz",
+    "usage": {
+      "completion_tokens": 762,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11892,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10789,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12654
+    }
+  },
+  "received_at": "2026-12-07T09:56:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "The problem, Ephesians 4:17–18 quotation",
+        "severity": "major",
+        "source_quote": "“because of the blindness of their heart.”",
+        "suggested_fix": "Replace „wegen der Verhärtung ihres Herzens“ with „wegen der Blindheit ihres Herzens“ to preserve the source quotation’s meaning.",
+        "translation_quote": "„wegen der Verhärtung ihres Herzens.“"
+      },
+      {
+        "location": "The process, first item, 2 Peter 1:3",
+        "severity": "major",
+        "source_quote": "“God has given us everything we need for life and godliness through the knowledge of Him.”",
+        "suggested_fix": "Translate the cited statement as „Gott hat uns alles, was wir zum Leben und zur Gottseligkeit brauchen, durch die Erkenntnis seiner Person geschenkt.“ Remove „der uns berufen hat“, which adds content not present in the source quotation.",
+        "translation_quote": "„Gott uns alles, was zum Leben und zur Gottseligkeit dient, durch die Erkenntnis dessen geschenkt hat, der uns berufen hat.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

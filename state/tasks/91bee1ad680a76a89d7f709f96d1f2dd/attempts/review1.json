@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First paragraph\",\"severity\":\"major\",\"source_quote\":\"“a free flow of edification, inspiration, and burden”\",\"suggested_fix\":\"Replace «ενδιαφέροντος» with «πνευματικού βάρους» to preserve the sense of shared spiritual burden.\",\"translation_quote\":\"«πνευματικής οικοδομής, έμπνευσης και ενδιαφέροντος»\"},{\"location\":\"Second letter, third paragraph\",\"severity\":\"major\",\"source_quote\":\"“Blessed by the God of heaven, for His word is sharper than a two-edged sword.”\",\"suggested_fix\":\"Render this as the speaker being blessed by God, for example: «Είμαι ευλογημένη από τον Θεό του ουρανού, γιατί ο λόγος Του είναι πιο κοφτερός κι από δίκοπο σπαθί.»\",\"translation_quote\":\"«Ευλογημένος ας είναι ο Θεός του ουρανού, γιατί ο λόγος Του είναι πιο κοφτερός κι από δίκοπο μαχαίρι.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1102,
+    "content_evidence_truncated": false,
+    "content_sha256": "c3d79a5cbfe93926f09763836e6ccdd2a64ea29ba5a7b9f487a886917b0a73f0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 760,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3839,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2736,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4599
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

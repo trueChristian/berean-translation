@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "37ea3863-1f24-41a9-9279-34665667d1a5",
+    "response_id": "chatcmpl-EsP6ntga9HcaajtUtq1LNZn2aW8Yf",
+    "usage": {
+      "completion_tokens": 729,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 490,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2282,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1179,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3011
+    }
+  },
+  "received_at": "2026-12-07T09:55:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Третий фрагмент стихотворения, первая строка",
+        "severity": "major",
+        "source_quote": "“No high and mighty work to do? Just me—for You?",
+        "suggested_fix": "«Не нужно совершать великих дел? Просто я — для Тебя?»",
+        "translation_quote": "«Не нужно совершать великих дел? Просто быть с Тобой?»"
+      },
+      {
+        "location": "Пятый фрагмент стихотворения, первая и последняя строки",
+        "severity": "major",
+        "source_quote": "“Amazing love, how can it be—that You want me?” … “That You want ME!”",
+        "suggested_fix": "Передайте мысль о том, что Бог хочет самого говорящего, а не нуждается в нём; например: «Как может быть, что Ты хочешь меня?» и «Что Ты хочешь именно меня!»",
+        "translation_quote": "«О, дивная любовь! Как может быть, что я нужен Тебе?» … «Я нужен ТЕБЕ!»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

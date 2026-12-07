@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "major",
+      "source_quote": "“Football was a good example.”",
+      "suggested_fix": "“Soka la Marekani lilikuwa mfano mzuri.”",
+      "translation_quote": "“Soka lilikuwa mfano mzuri.”"
+    },
+    {
+      "location": "Paragraph 2",
+      "severity": "major",
+      "source_quote": "“After high school I joined the Marine Corps.”",
+      "suggested_fix": "“Baada ya shule ya sekondari nilijiunga na Kikosi cha Wanamaji wa Marekani (Marine Corps).”",
+      "translation_quote": "“Baada ya shule ya sekondari nilijiunga na Jeshi la Wanamaji la Marekani.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

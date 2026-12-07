@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "29b3c4cb-0855-488c-9879-ba87e85f6bf8",
+    "response_id": "chatcmpl-EsP7PaM31rASHXm2T13mGtW109SeL",
+    "usage": {
+      "completion_tokens": 931,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 748,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14777,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13674,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15708
+    }
+  },
+  "received_at": "2026-12-07T09:56:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “’n Pediater by die Wistar-instituut”",
+        "severity": "major",
+        "source_quote": "“a viral specimen taken from an Army recruit at Fort Dix by the Merck company”",
+        "suggested_fix": "Change “wat van ’n weermagrekruteerder by Fort Dix verkry is” to “wat deur die Merck-maatskappy van ’n weermagrekrut by Fort Dix verkry is”.",
+        "translation_quote": "“Die Merck-maatskappy, wat ook ’n entstof ontwikkel het, het vir hom ’n virale monster gestuur wat van ’n weermagrekruteerder by Fort Dix verkry is.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

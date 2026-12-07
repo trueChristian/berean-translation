@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “The most dangerous of all the themes…”\",\"severity\":\"major\",\"source_quote\":\"“Oh may we save our children from this message from the devil”\",\"suggested_fix\":\"“Oh, possa noi salvare i nostri figli da questo messaggio del diavolo”\",\"translation_quote\":\"“Oh, possa salvarci Dio da questo messaggio del diavolo”\"},{\"location\":\"Paragraph beginning “There are billboards…”\",\"severity\":\"minor\",\"source_quote\":\"“Worldly children across America solemnly take in this same message”\",\"suggested_fix\":\"“I bambini del mondo secolare in tutta l’America assorbono solennemente lo stesso messaggio”\",\"translation_quote\":\"“I bambini di tutto il mondo secolare in America assorbono solennemente lo stesso messaggio”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 835,
+    "content_evidence_truncated": false,
+    "content_sha256": "9278caacaa5148aa18251f615eba7df1919842f6fefb21f392863e1cdeee49d3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 714,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6411,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5308,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7125
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

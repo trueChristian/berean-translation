@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article body, “Current Events”; “Beware of the Whisper”; “Traveling the Road to Heaven”",
+      "severity": "minor",
+      "source_quote": "“family devotions”; “your devotional time”; “a good vacation devotion”",
+      "suggested_fix": "Use wording that conveys family devotional or Bible-study time rather than a worship service, for example «οικογενειακή ώρα μελέτης και προσευχής» where appropriate.",
+      "translation_quote": "«οικογενειακές τους λατρευτικές συναντήσεις»; «ώρα της οικογενειακής σας λατρείας»; «μια καλή λατρευτική δραστηριότητα για τις διακοπές»"
+    },
+    {
+      "location": "Article body, “The Use of the Rod”",
+      "severity": "minor",
+      "source_quote": "“whatever you use to spank your children”",
+      "suggested_fix": "Use a more specific equivalent for spanking, such as «ό,τι χρησιμοποιείτε για να χτυπάτε τα παιδιά σας στον πισινό», to avoid the broader and harsher implication of «δέρνετε».",
+      "translation_quote": "«ό,τι χρησιμοποιείτε για να δέρνετε τα παιδιά σας»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3, Goliath’s quotation (1 Samuel 17:43)",
+      "severity": "major",
+      "source_quote": "“Am I a dog, that thou comest to me with staves…”",
+      "suggested_fix": "<em>…Μήπως είμαι σκύλος, ώστε έρχεσαι εναντίον μου με ραβδιά;… –1 Σαμουήλ 17:43.</em>",
+      "translation_quote": "<em>…Είμαι σκύλος, ώστε έρχεσαι εναντίον μου με ραβδιά;… –1 Σαμουήλ 17:43.</em>"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

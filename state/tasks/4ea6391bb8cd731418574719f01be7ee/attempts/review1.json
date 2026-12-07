@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragrafo che inizia «Non sembra vero?»\",\"severity\":\"minor\",\"source_quote\":\"“you’d be a trillionaire, with $5,600,000,000,000”\",\"suggested_fix\":\"Sostituire «sareste trilionari» con «sareste miliardari», mantenendo l’importo numerico riportato nella fonte.\",\"translation_quote\":\"«sareste trilionari, con 5.600.000.000.000 dollari»\"},{\"location\":\"Paragrafo sull’epidemia di rosolia del 1991\",\"severity\":\"minor\",\"source_quote\":\"“400 of our plain brothers and sisters in four states”\",\"suggested_fix\":\"Sostituire «400 dei nostri fratelli e sorelle semplici» con «400 dei nostri fratelli e sorelle Amish tradizionali».\",\"translation_quote\":\"«400 dei nostri fratelli e sorelle semplici in quattro Stati»\"},{\"location\":\"Introduzione all’elenco delle obiezioni\",\"severity\":\"minor\",\"source_quote\":\"“even some plain people”\",\"suggested_fix\":\"Sostituire «anche da alcune persone semplici» con «anche da alcuni membri delle comunità Amish tradizionali».\",\"translation_quote\":\"«anche da alcune persone semplici»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1119,
+    "content_evidence_truncated": false,
+    "content_sha256": "00f616ab785c3fe93e0b38450531045be21dba79967bf192d87c8e2862b281bb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1036,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 729,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14515,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13412,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15551
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

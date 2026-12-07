@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza 1, line 3\",\"severity\":\"major\",\"source_quote\":\"“The fathers are encouraged, and those alone in life,”\",\"suggested_fix\":\"“Se alienta a los padres y a quienes no tienen pareja,”\",\"translation_quote\":\"“Se alienta a los padres y a quienes viven solos,”\"},{\"location\":\"Poem, stanza 10, line 1\",\"severity\":\"major\",\"source_quote\":\"“The godly woman isn’t gay; she’s left that all behind.”\",\"suggested_fix\":\"“La mujer piadosa no lleva una vida frívola; ha dejado todo eso atrás.”\",\"translation_quote\":\"“La mujer piadosa no es alegre; ha dejado todo eso atrás.”\"},{\"location\":\"Poem, stanza 9, line 4\",\"severity\":\"major\",\"source_quote\":\"“And any help her hands can give is certain to be theirs.”\",\"suggested_fix\":\"“Y cualquier ayuda que sus manos puedan brindar, sin duda será para ellos.”\",\"translation_quote\":\"“y cualquier ayuda que puedan brindar sus manos es seguro que será para ellos.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 1018,
+    "content_evidence_truncated": false,
+    "content_sha256": "4622b9b68500cf5225878a25592e4169644528158edc5907ff707e609fd76ec2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 758,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 497,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3599,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2496,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4357
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

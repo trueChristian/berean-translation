@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a4e9169a-218c-4294-8730-875713ca9831",
+    "response_id": "chatcmpl-EsP7WSQR2itWSd1rLQwSYA5a6KF9H",
+    "usage": {
+      "completion_tokens": 610,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 503,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4157,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3054,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4767
+    }
+  },
+  "received_at": "2026-12-07T09:56:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 9",
+        "severity": "minor",
+        "source_quote": "there was now a better reason to desire heaven",
+        "suggested_fix": "Sostituire «un motivo in più per desiderare il cielo» con «un motivo ancora più forte per desiderare il cielo».",
+        "translation_quote": "ora avevano un motivo in più per desiderare il cielo"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

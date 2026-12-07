@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "“REVIVAL IS . . .” — prayer example, final two sentences",
+      "severity": "major",
+      "source_quote": "When they went outside about 2 A.M., the whole community was alive with the presence of God. People were carrying chairs to the church house, preparing to go to a meeting as if it was 10 A.M. Sunday morning.",
+      "suggested_fix": "Replace with: “রাত প্রায় ২টায় তারা বাইরে গেলে, সমগ্র জনপদ ঈশ্বরের উপস্থিতিতে জীবন্ত হয়ে উঠেছিল। লোকেরা গির্জাঘরে চেয়ার নিয়ে যাচ্ছিল, যেন রবিবার সকাল ১০টার সভায় যাওয়ার প্রস্তুতি নিচ্ছিল।”",
+      "translation_quote": "রাত প্রায় ২টায় তারা বাইরে গেলে, সমগ্র জনপদ ঈশ্বরের উপস্থিতিতে প্রাণবন্ত হয়ে উঠেছিল। লোকেরা গির্জায় নিয়ে যাওয়ার জন্য চেয়ার বহন করছিল, যেন রবিবার সকাল ১০টায় সভা হবে—এমন প্রস্তুতি নিচ্ছিল।"
+    },
+    {
+      "location": "“REVIVAL IS . . .” — salvation experience, first sentence",
+      "severity": "major",
+      "source_quote": "When God’s people bring their salvation experience up-to-date.",
+      "suggested_fix": "Replace with: “ঈশ্বরের প্রজারা যখন তাদের পরিত্রাণের অভিজ্ঞতাকে বর্তমান সময়ের সঙ্গে হালনাগাদ করেন।”",
+      "translation_quote": "ঈশ্বরের প্রজারা যখন তাদের পরিত্রাণের অভিজ্ঞতাকে বর্তমান সময়ের সঙ্গে মিলিয়ে নেন।"
+    },
+    {
+      "location": "“REVIVAL IS . . .” — returning to New Testament Christianity",
+      "severity": "major",
+      "source_quote": "A return to New Testament Christianity.",
+      "suggested_fix": "Replace “নতুন নিয়মের খ্রিষ্টধর্মে” with “নতুন নিয়মের যুগের খ্রিষ্টীয় বিশ্বাস ও অনুশীলনে” so the phrase refers to New Testament-era Christianity, not to Christianity in a legal contract.",
+      "translation_quote": "নতুন নিয়মের খ্রিষ্টধর্মে ফিরে যাওয়া।"
+    },
+    {
+      "location": "Paragraph beginning “I see a pattern in many of these revivals”",
+      "severity": "major",
+      "source_quote": "If a group of people will stay in this posture and travail in prayer, they will prevail with God, and revival will come.",
+      "suggested_fix": "Replace “তবে তারা ঈশ্বরের কাছে জয়ী হবে” with “তবে তারা ঈশ্বরের কাছে প্রার্থনায় নিবেদন করতে থাকবে এবং পুনরুজ্জীবন আসবে” to avoid implying victory over God.",
+      "translation_quote": "একদল মানুষ যদি এই অবস্থায় অবিচল থেকে যন্ত্রণাভরা প্রার্থনা করে, তবে তারা ঈশ্বরের কাছে জয়ী হবে, আর পুনরুজ্জীবন আসবে।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

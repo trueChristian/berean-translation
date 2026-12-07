@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final block quotation, Salmo 27:1&4",
+      "severity": "major",
+      "source_quote": "“and to enquire in his temple.”",
+      "suggested_fix": "Replace «e meditare nel suo tempio» with «e cercare [il Signore] nel suo tempio» or another Italian rendering that preserves the sense of seeking/inquiring.",
+      "translation_quote": "«e meditare nel suo tempio»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4c68ac64-9e91-4b15-aa02-7ad1f8383419",
+    "response_id": "chatcmpl-EsP6mh0yQVWfC0wdOGb9GZvXOAa8T",
+    "usage": {
+      "completion_tokens": 578,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 449,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5441,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4338,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6019
+    }
+  },
+  "received_at": "2026-12-07T09:55:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph 9, final sentence",
+        "severity": "major",
+        "source_quote": "He knew best!",
+        "suggested_fix": "הוא ידע מהดีที่สุด!",
+        "translation_quote": "והוא ידע מה الأفضل!"
+      },
+      {
+        "location": "Article paragraph 10, opening sentence",
+        "severity": "major",
+        "source_quote": "I began reading the Bible",
+        "suggested_fix": "התחלתי לקרוא בכתבי הקודש",
+        "translation_quote": "התחלתי לקרוא בתנ״ך"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

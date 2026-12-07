@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Första stycket\",\"severity\":\"minor\",\"source_quote\":\"“intercessory prayer is a great and necessary part of the Christian life”\",\"suggested_fix\":\"“förbön är en stor och nödvändig del av det kristna livet”\",\"translation_quote\":\"“förbön är en viktig och nödvändig del av det kristna livet”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 387,
+    "content_evidence_truncated": false,
+    "content_sha256": "a53e63575e6ceef18afb9dd24d2b4a535697a24891b801b033debe05cd1cef76",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 561,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 450,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3828,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2725,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4389
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

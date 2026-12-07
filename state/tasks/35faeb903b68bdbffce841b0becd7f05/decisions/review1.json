@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Isaia 58:4",
+      "severity": "major",
+      "source_quote": "“ye shall not fast as ye do this day, to make your voice to be heard on high.”",
+      "suggested_fix": "«non digiunate come fate oggi per far udire la vostra voce in alto»",
+      "translation_quote": "«non digiunate come fate oggi, se volete far udire la vostra voce in alto»"
+    },
+    {
+      "location": "Isaia 58:4",
+      "severity": "minor",
+      "source_quote": "“and exact all your labours.”",
+      "suggested_fix": "«e pretendete dai vostri lavoratori tutto il lavoro»",
+      "translation_quote": "«e opprimete tutti i vostri lavoratori»"
+    },
+    {
+      "location": "Isaia 58:5",
+      "severity": "minor",
+      "source_quote": "“to spread sackcloth and ashes under him”",
+      "suggested_fix": "«stendersi su un cilicio e sulla cenere»",
+      "translation_quote": "«stendersi su un sacco e della cenere»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

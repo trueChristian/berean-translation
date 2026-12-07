@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Rachel, paragraph beginning “As I grew older”",
+      "severity": "major",
+      "source_quote": "“I was warned to stay away from such people and their doctrines.”",
+      "suggested_fix": "«Jeg ble advart om å holde meg unna slike mennesker og læren deres.»",
+      "translation_quote": "«Jeg ble advart mot å holde meg unna slike mennesker og læren deres.»"
+    },
+    {
+      "location": "Final blockquote, Psalm 27:1&4",
+      "severity": "major",
+      "source_quote": "“One thing have I desired of the LORD, that will I seek after”",
+      "suggested_fix": "«Én ting har jeg bedt Herren om, og det vil jeg søke etter»",
+      "translation_quote": "«Én ting har jeg bedt Herren om, og det ønsker jeg»"
+    },
+    {
+      "location": "Rachel, paragraph beginning “I brought these questions and longings”",
+      "severity": "minor",
+      "source_quote": "“The testimony and witness of neighbors spoke to me.”",
+      "suggested_fix": "«Naboenes vitnesbyrd talte til meg.»",
+      "translation_quote": "«Vitnesbyrdet og troen til naboene talte til meg.»"
+    },
+    {
+      "location": "Rachel, paragraph beginning “That day Jesus set me free”",
+      "severity": "minor",
+      "source_quote": "“When people would give their testimonies of being free from bondage, I was always under conviction.”",
+      "suggested_fix": "«Når folk vitnet om at de var fri fra trelldom, kjente jeg meg alltid overbevist om at noe ikke stemte.»",
+      "translation_quote": "«Når folk vitnet om at de var fri fra trelldom, kjente jeg meg alltid rammet av skyld.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

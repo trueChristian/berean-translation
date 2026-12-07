@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:57+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 5972
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 786,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 656,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6290,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5187,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7076
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Stycke 10",
+      "severity": "minor",
+      "source_quote": "while also maintaining a testimony for Jesus, the Hope of the world.",
+      "suggested_fix": "Vi vill njuta av de här stunderna tillsammans med våra barn, men samtidigt be och vara vaksamma och bevara vårt vittnesbörd om Jesus, världens hopp.",
+      "translation_quote": "men samtidigt be och vara vaksamma och även vittna om Jesus, världens hopp."
+    }
+  ],
+  "finished_at": "2026-12-07T09:55:51+00:00",
   "id": "3b707ae5c485515b755abe70e931a964",
   "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
   "language": "swe",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b8a97e3944a235840bbe6d58bef46e100ea399e340096d2fbe023b3cd533cd33.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.08874,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "44a2ce52d6d9b521e76bf75a33e44ef46f441b4126e6244276577714430203bb",
   "translation_model_actual": "gpt-6-luna"

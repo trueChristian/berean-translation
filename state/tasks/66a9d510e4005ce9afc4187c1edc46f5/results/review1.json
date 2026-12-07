@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "311cf391-38b2-4962-8cce-2d3ae300d91a",
+    "response_id": "chatcmpl-EsP7KwzqYlwO0iJ7r1c54OGN2Z7VN",
+    "usage": {
+      "completion_tokens": 717,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 454,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3753,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2650,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4470
+    }
+  },
+  "received_at": "2026-12-07T09:56:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «SE uno non rimane in me»",
+        "severity": "major",
+        "source_quote": "“and they are burned”",
+        "suggested_fix": "Replace «poi lo raccolgono e lo gettano nel fuoco, e brucia» with «e vengono bruciati», avoiding the added action of gathering and throwing the branches into the fire.",
+        "translation_quote": "«poi lo raccolgono e lo gettano nel fuoco, e brucia»"
+      },
+      {
+        "location": "HTML, final paragraph",
+        "severity": "major",
+        "source_quote": "“his part out of the book of life”",
+        "suggested_fix": "Replace «dall’albero della vita» with «dal libro della vita».",
+        "translation_quote": "«la sua parte dall’albero della vita»"
+      },
+      {
+        "location": "HTML, paragraph beginning «SE manteniamo salda fino alla fine»",
+        "severity": "minor",
+        "source_quote": "“the beginning of our confidence”",
+        "suggested_fix": "Replace «il fondamento della nostra fiducia» with «l’inizio della nostra fiducia».",
+        "translation_quote": "«il fondamento della nostra fiducia»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Matthieu 5:33-37, citation in the article",
+      "severity": "major",
+      "source_quote": "“by them of old time”",
+      "suggested_fix": "Remplacer « aux anciens » par une formulation qui signifie « par ceux des temps anciens », par exemple : « Vous avez encore entendu qu’il a été dit aux gens d’autrefois… »",
+      "translation_quote": "« Vous avez encore entendu qu’il a été dit aux anciens »"
+    },
+    {
+      "location": "Psaume 19:14, citation dans l’article",
+      "severity": "major",
+      "source_quote": "“O Lord, my strength, and my redeemer.”",
+      "suggested_fix": "Remplacer « mon rocher » par « ma force » afin de préserver le sens imprimé : « ô Éternel, ma force et mon rédempteur ».",
+      "translation_quote": "« ô Éternel, mon rocher et mon rédempteur ! »"
+    },
+    {
+      "location": "Matthieu 5:33-37, citation dans l’article",
+      "severity": "minor",
+      "source_quote": "“But I say unto you, Swear not at all”",
+      "suggested_fix": "Écrire « Mais moi, je vous dis de ne jurer en aucune manière » pour obtenir une tournure française correcte.",
+      "translation_quote": "« Mais moi, je vous dis de ne jurer du tout »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

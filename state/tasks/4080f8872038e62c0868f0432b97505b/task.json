@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 4167
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1048,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 640,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4521,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3418,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5569
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Title; paragraphs 3, 7–8, 16, 19, 21, 24; first list and concluding paragraph",
+      "severity": "major",
+      "source_quote": "“Children or Kids”; “don’t use the world’s terminology of kids to demean our children”; “Does God call children, or your child, a kid?”",
+      "suggested_fix": "Preserve the English word being discussed, for example “kid/kids” (with a brief explanation that it is the English term for a child), rather than replacing it with the Kiswahili word for goat. Apply this consistently in the title, prose, and definitions so the article discusses the English term instead of appearing to tell readers not to call children goats.",
+      "translation_quote": "“Watoto au Mbuzi”; “msitumie istilahi za ulimwengu za kuwaita watoto wetu ‘mbuzi’”; “Je, Mungu huwaita watoto, au mtoto wako, mbuzi?”"
+    },
+    {
+      "location": "First paragraph",
+      "severity": "minor",
+      "source_quote": "“speak as the oracles of God”",
+      "suggested_fix": "Use wording that conveys speaking God’s utterances or words, rather than identifying the speakers as prophets; for example, “tuzungumze kama wasemaji wa maneno ya Mungu.”",
+      "translation_quote": "“tuzungumze kama manabii wa Mungu”"
+    },
+    {
+      "location": "Final paragraph",
+      "severity": "minor",
+      "source_quote": "“strive to be less friendly with the world”",
+      "suggested_fix": "Convey reduced friendliness or closeness toward the world, rather than having fewer friends; for example, “tujitahidi kuwa na urafiki mdogo zaidi na ulimwengu.”",
+      "translation_quote": "“tujizatiti kuwa marafiki wachache wa ulimwengu”"
+    }
+  ],
   "id": "4080f8872038e62c0868f0432b97505b",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "swa",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 89,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f9b336b6ff895b8618a4e293fd6bbdc859522c103a5a4545d3e37ba9f4b5dbe4.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.087125,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "fb2745811918ab42cec90adae5ccd0904e5d8ff368e99321e694fc06a9c356e3",
   "translation_model_actual": "gpt-6-luna"

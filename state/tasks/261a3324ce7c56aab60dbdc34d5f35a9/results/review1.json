@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f4aacde6-e667-4f05-b752-6729b968030b",
+    "response_id": "chatcmpl-EsP7kv3kiKuxva3JKoMoSdERw8G0E",
+    "usage": {
+      "completion_tokens": 1015,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 900,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6705,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5602,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7720
+    }
+  },
+  "received_at": "2026-12-07T09:55:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Note this example of revival praying”",
+        "severity": "major",
+        "source_quote": "“a half night of prayer was called”",
+        "suggested_fix": "شدید مخالفت کے دوران، رات کے آدھے حصے تک دعا کرنے کا اہتمام کیا گیا۔",
+        "translation_quote": "“آدھی رات تک دعا کرنے کا اہتمام کیا گیا”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

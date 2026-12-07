@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1897961c-1f4f-40d7-954d-9aec14e41d0a",
+    "response_id": "chatcmpl-EsP7PJe2tlhiB6bzNgizBx0RGSrWO",
+    "usage": {
+      "completion_tokens": 875,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 782,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2265,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1162,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3140
+    }
+  },
+  "received_at": "2026-12-07T09:56:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "FelloWSHIp WITH me",
+        "suggested_fix": "Use a title closer to the source, such as «In comunione con me».",
+        "translation_quote": "Desideri stare in comunione con me"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

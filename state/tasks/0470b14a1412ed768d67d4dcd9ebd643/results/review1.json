@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e5d40caa-e86d-4ee2-836e-9d7da4bed17a",
+    "response_id": "chatcmpl-EsP7GgSt2up2jWwa4LJH7apPwW5aD",
+    "usage": {
+      "completion_tokens": 551,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 429,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4654,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3551,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5205
+    }
+  },
+  "received_at": "2026-12-07T09:55:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "آخری اقتباس، جملہ «اگر خودی یا دنیا...»",
+        "severity": "major",
+        "source_quote": "if their denial be broken by any phase of self or the world",
+        "suggested_fix": "اگر خود انکاری کی کوئی بھی صورت خودی یا دنیا کے کسی بھی پہلو سے ٹوٹ جائے",
+        "translation_quote": "اگر خودی یا دنیا کی کوئی بھی صورت ان کی انکاری زندگی کو توڑ دے"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

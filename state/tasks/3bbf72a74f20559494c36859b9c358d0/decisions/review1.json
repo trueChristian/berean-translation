@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, paragraph beginning “He is unmoved…”",
+      "severity": "major",
+      "source_quote": "He was bruised and brought healing;",
+      "suggested_fix": "اسے زخمی کیا گیا اور وہ شفا لایا؛",
+      "translation_quote": "اسے مار پڑی اور شفا ملی؛"
+    },
+    {
+      "location": "Publication note",
+      "severity": "minor",
+      "source_quote": "(Adapted from an unknown author by Mark Brubaker)",
+      "suggested_fix": "(نامعلوم مصنف کی تحریر سے مارک بروبیکر کی اخذ کردہ و ترمیم شدہ تحریر)",
+      "translation_quote": "(نامعلوم مصنف کی تحریر سے مارک بروبیکر کی adaptation)"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

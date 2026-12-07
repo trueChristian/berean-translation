@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d66e5dcb-eaeb-47f9-8419-e65bb61a4aa0",
+    "response_id": "chatcmpl-EsP7uxWe0vuT6L2Zx5JzYvizawZpp",
+    "usage": {
+      "completion_tokens": 970,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 765,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3771,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2668,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4741
+    }
+  },
+  "received_at": "2026-12-07T09:56:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 5, quotation from the apostle",
+        "severity": "major",
+        "source_quote": "“that ye may be a new lump, as ye are unleavened”",
+        "suggested_fix": "Replace «поскольку вы пресны» with «ибо вы бесквасны» to preserve the meaning of being without leaven.",
+        "translation_quote": "«чтобы вам быть новым тестом, поскольку вы пресны»"
+      },
+      {
+        "location": "Paragraph 5, quotation from the apostle",
+        "severity": "minor",
+        "source_quote": "“with the unleavened bread of sincerity and truth”",
+        "suggested_fix": "Replace «с опресноками чистоты и истины» with «с опресноками искренности и истины».",
+        "translation_quote": "«но с опресноками чистоты и истины»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

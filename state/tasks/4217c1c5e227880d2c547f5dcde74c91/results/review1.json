@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "034688fa-f82f-462d-bfaa-3a819f47f162",
+    "response_id": "chatcmpl-EsP7QIoQ8MnKzFiOf2UYYyv9m5Ee0",
+    "usage": {
+      "completion_tokens": 1018,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 808,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6393,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5290,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7411
+    }
+  },
+  "received_at": "2026-12-07T09:55:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 6",
+        "severity": "major",
+        "source_quote": "“a detailed pornographic description involving perversion and fornication”",
+        "suggested_fix": "Replace “ניאוף” with “פריצות מינית” to convey fornication without narrowing it to adultery.",
+        "translation_quote": "“תיאור פורנוגרפי מפורט שכלל סטייה מינית וניאוף”"
+      },
+      {
+        "location": "Paragraph 14",
+        "severity": "major",
+        "source_quote": "“the silly old parents hardly know what happened”",
+        "suggested_fix": "Replace “ההורים הישנים והמטופשים” with “ההורים הזקנים והמטופשים” (or “ההורים המבוגרים והמטופשים”).",
+        "translation_quote": "“בעוד ההורים הישנים והמטופשים בקושי מבינים מה קרה”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

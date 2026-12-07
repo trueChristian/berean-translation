@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "第二段，括号内的例子",
+      "severity": "major",
+      "source_quote": "whether that be in witnessing at work",
+      "suggested_fix": "无论是在工作中作见证",
+      "translation_quote": "无论是在工作中为信仰作见证"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

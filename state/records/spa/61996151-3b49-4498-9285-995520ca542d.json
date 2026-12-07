@@ -19,13 +19,26 @@
       "event": "automatic_requested",
       "previous_task": "c0c33bd8bc91d06f570dfb8962d59376",
       "task": "2e1dcd530c9b4805da4dca60422c9fb3"
+    },
+    {
+      "archive": "state/publication-history/spa/61996151-3b49-4498-9285-995520ca542d/9b782bd84db00c66b9792767451cb08908c487b58ecc44c40f1e085f7ee584dc.json",
+      "at": "2026-12-07T09:55:46+00:00",
+      "event": "publication_replaced",
+      "previous_task": "c0c33bd8bc91d06f570dfb8962d59376",
+      "task": "2e1dcd530c9b4805da4dca60422c9fb3"
+    },
+    {
+      "at": "2026-12-07T09:55:46+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "2e1dcd530c9b4805da4dca60422c9fb3"
     }
   ],
   "language": "spa",
   "latest_task": "2e1dcd530c9b4805da4dca60422c9fb3",
   "published": {
     "html_path": "content/spa/articles/61996151-3b49-4498-9285-995520ca542d.html",
-    "html_sha256": "a5b5695522828108ecf515c213296e9563d0ff3ffff3cc57507cf55921f94b77",
+    "html_sha256": "15094fb5eedb478a57f62e6ff6e99a0d6090e91f803a181831595fcf3d03d83e",
     "human_review": null,
     "human_reviewed": false,
     "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
@@ -33,12 +46,12 @@
     "metadata_sha256": "12338a02d91248869d707082cb3f9dbe8b1676badd9eb094b6a77c8690a6cef7",
     "model": "gpt-6-luna",
     "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"es\" dir=\"ltr\" role=\"note\">\n  <p>Este artículo ha sido traducido mediante inteligencia artificial por OpenAI (modelo: gpt-6-luna) y aún no ha sido revisado por una persona. El original en inglés es la versión autorizada. Si existen dudas sobre el significado, consulte el original en inglés. <a href=\"/en/articles/61996151-3b49-4498-9285-995520ca542d/\" data-source-article-id=\"61996151-3b49-4498-9285-995520ca542d\" hreflang=\"en\">Original en inglés</a></p>\n</aside>",
-    "published_at": "2026-10-03T21:15:36+00:00",
+    "published_at": "2026-12-07T09:55:46+00:00",
     "quality_score": 100,
     "review_model": "gpt-6-luna",
-    "source_revision": "58e50fca41cc0b53c8992502bd95166581036945",
-    "source_snapshot": "state/sources/524d40c54ec6764637a5f253440ead3daccb8d3dce30013c3273f7254041ebde.json",
-    "task": "c0c33bd8bc91d06f570dfb8962d59376",
-    "translation_key": "4287665e0bb0dbf9abc51c5feff816370fd437e282ddae8b58eaace1a92e537a"
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/a1ab9fedbadf78769d32ec49918f408196f9966d9beaa40d5e370daba5d644d0.json",
+    "task": "2e1dcd530c9b4805da4dca60422c9fb3",
+    "translation_key": "f6158bf1c87fc66657d71bd0a33204575faa769fd39561a3b491290821b928dd"
   }
 }

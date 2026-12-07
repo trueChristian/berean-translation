@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 5, quotation from the apostle",
+      "severity": "major",
+      "source_quote": "“that ye may be a new lump, as ye are unleavened”",
+      "suggested_fix": "Replace «поскольку вы пресны» with «ибо вы бесквасны» to preserve the meaning of being without leaven.",
+      "translation_quote": "«чтобы вам быть новым тестом, поскольку вы пресны»"
+    },
+    {
+      "location": "Paragraph 5, quotation from the apostle",
+      "severity": "minor",
+      "source_quote": "“with the unleavened bread of sincerity and truth”",
+      "suggested_fix": "Replace «с опресноками чистоты и истины» with «с опресноками искренности и истины».",
+      "translation_quote": "«но с опресноками чистоты и истины»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

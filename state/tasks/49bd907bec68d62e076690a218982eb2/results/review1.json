@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e45e433f-c986-46b2-b34a-73bd8de0bd79",
+    "response_id": "chatcmpl-EsP758GwuEQamYwuO1Qm32Dn7iy6s",
+    "usage": {
+      "completion_tokens": 599,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 498,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6005,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4902,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6604
+    }
+  },
+  "received_at": "2026-12-07T09:55:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo 4",
+        "severity": "minor",
+        "source_quote": "“all the state-approved faith-based programs”",
+        "suggested_fix": "“Tampoco incluye todos los programas basados en la fe aprobados por el estado.”",
+        "translation_quote": "“Tampoco incluye todos los programas religiosos aprobados por el estado.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

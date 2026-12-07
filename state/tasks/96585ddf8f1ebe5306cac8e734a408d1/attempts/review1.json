@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문 2문단\",\"severity\":\"major\",\"source_quote\":\"The letters never cease to slow down.\",\"suggested_fix\":\"편지들은 계속해서 줄어들고 있습니다.\",\"translation_quote\":\"편지들이 줄어드는 법이 없습니다.\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 309,
+    "content_evidence_truncated": false,
+    "content_sha256": "3ea756be98bd16c43f9b3059ce725d29e2414da510853ddb30cef3cdf91ad489",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 597,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3598,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2495,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4195
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

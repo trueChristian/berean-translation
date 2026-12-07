@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b7e1cf73-defc-4821-9630-53a9d452859c",
+    "response_id": "chatcmpl-EsP6z3SiPvjuT1fFycUJFttqeWWaM",
+    "usage": {
+      "completion_tokens": 482,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 398,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2022,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 919,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2504
+    }
+  },
+  "received_at": "2026-12-07T09:56:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "major",
+        "source_quote": "Of Whom the World Was Not Worthy",
+        "suggested_fix": "Tentang Mereka yang Tidak Layak Dimiliki oleh Dunia",
+        "translation_quote": "Tentang Mereka yang Tidak Layak Dimiliki Dunia"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

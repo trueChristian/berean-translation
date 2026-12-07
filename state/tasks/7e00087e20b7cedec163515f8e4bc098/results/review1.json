@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "52425906-a2e9-4325-8675-ca65a0779c46",
+    "response_id": "chatcmpl-EsP7CXqfp89mA6a42dNJSvHV8tlqJ",
+    "usage": {
+      "completion_tokens": 634,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2281,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1178,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2915
+    }
+  },
+  "received_at": "2026-12-07T09:56:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "القصيدة، المقطع الثالث، السطر الأول",
+        "severity": "minor",
+        "source_quote": "No high and mighty work to do? Just me—for You?",
+        "suggested_fix": "أليس هناك عمل عظيم وسامٍ عليّ أن أؤديه؟ أنا فقط—من أجلك؟",
+        "translation_quote": "ألا عمل عظيمًا ساميًا عليّ أن أؤديه؟ أنا فقط—من أجلك؟"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

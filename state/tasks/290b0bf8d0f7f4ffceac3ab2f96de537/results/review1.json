@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e5d620ab-fb09-4976-a40b-2eb947249a4b",
+    "response_id": "chatcmpl-EsP7arfi4V64GxvwX3wtxIlesTmZd",
+    "usage": {
+      "completion_tokens": 1306,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1158,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3838,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2735,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5144
+    }
+  },
+  "received_at": "2026-12-07T09:55:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Isaiah 58:3 quotation",
+        "severity": "major",
+        "source_quote": "“Wherefore have we afflicted our soul, and thou takest no knowledge?”",
+        "suggested_fix": "Replace the clause with a clear modern Hebrew rendering of “we have afflicted our soul,” such as “עִנִּינוּ את נפשנו”, and retain the question about God not taking notice.",
+        "translation_quote": "למה צמנו ולא ראית, עינינו נפשנו ולא תדע؟"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

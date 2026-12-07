@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "516ba21f-092a-4f59-8dca-dcc1edcc2cad",
+    "response_id": "chatcmpl-EsP7A3xPkdn088FgVu5m2ie0jXA77",
+    "usage": {
+      "completion_tokens": 602,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7860,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6757,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8462
+    }
+  },
+  "received_at": "2026-12-07T09:55:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Avsnitt 6",
+        "severity": "minor",
+        "source_quote": "communicating with the golden rule as our guide",
+        "suggested_fix": "Formidler dette virkelig det den gylne regelen lærer oss",
+        "translation_quote": "Formidler dette virkelig det gylne regel lærer oss"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

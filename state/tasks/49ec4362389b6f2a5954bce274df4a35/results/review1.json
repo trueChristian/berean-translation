@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "79bb9c3a-d211-40cf-b358-63fd4cd0c931",
+    "response_id": "chatcmpl-EsP778lKaYqNIAEMUqYP9uTIfIvNd",
+    "usage": {
+      "completion_tokens": 1051,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 791,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5008,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3905,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6059
+    }
+  },
+  "received_at": "2026-12-07T09:55:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 10",
+        "severity": "major",
+        "source_quote": "IF ye do whatsoever I command you, THEN ye are my friends.",
+        "suggested_fix": "إِنْ فَعَلْتُمْ كُلَّ مَا أُوصِيكُمْ بِهِ، فَأَنْتُمْ أَصْدِقَائِي.",
+        "translation_quote": "إِنْ فَعَلْتُمْ كُلَّ مَا أُوصِيكُمْ بِهِ، فَأَنْتُمْ أَحِبَّائِي."
+      },
+      {
+        "location": "HTML paragraph 1",
+        "severity": "minor",
+        "source_quote": "THEN ye shall be a peculiar treasure unto me above all people.",
+        "suggested_fix": "فَتَكُونُونَ لِي كَنْزًا خَاصًّا مِنْ بَيْنِ جَمِيعِ الشُّعُوبِ.",
+        "translation_quote": "فَتَكُونُونَ لِي خَاصَّةً مِنْ بَيْنِ جَمِيعِ الشُّعُوبِ."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

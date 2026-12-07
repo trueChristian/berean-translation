@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, second stanza, line 5\",\"severity\":\"minor\",\"source_quote\":\"They have no letters behind their name,\",\"suggested_fix\":\"אין להם תארים אחרי שמם,\",\"translation_quote\":\"אין אותיות אחרי שמם,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 305,
+    "content_evidence_truncated": false,
+    "content_sha256": "ff5f4f4a807138218f7445eb15acb8d34e7235484736057523d32a4af73481ce",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 690,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 599,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2043,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 940,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2733
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

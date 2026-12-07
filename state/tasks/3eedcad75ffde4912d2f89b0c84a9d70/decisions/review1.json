@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article body, Hebrews 10:12–13 quotation",
+      "severity": "major",
+      "source_quote": "“till his enemies be made his footstool”",
+      "suggested_fix": "Replace “उसके बैरी उसके पाँवों के नीचे की पीढ़ी बनें” with “उसके बैरी उसके पाँवों की चौकी बनें” or an equivalent rendering of “footstool.”",
+      "translation_quote": "“उसके बैरी उसके पाँवों के नीचे की पीढ़ी बनें”"
+    },
+    {
+      "location": "Article body, paragraph beginning “There are many aspects of youth…”",
+      "severity": "minor",
+      "source_quote": "“the heathen young men of the land”",
+      "suggested_fix": "Translate “heathen” into Hindi, for example: “देश के मूर्तिपूजक युवा पुरुषों”.",
+      "translation_quote": "“देश के heathen युवा पुरुषों”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

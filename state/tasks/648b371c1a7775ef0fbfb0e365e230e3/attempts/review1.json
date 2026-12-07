@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening blockquote, Titus 2:4–5\",\"severity\":\"major\",\"source_quote\":\"“That they may teach the young women to be sober, to love their husbands, to love their children, To be discreet, chaste…”\",\"suggested_fix\":\"Restore the omitted sense of “to be sober” in verse 4, for example: “чтобы вразумляли молодых быть рассудительными, любить мужей и детей…”\",\"translation_quote\":\"“чтобы вразумляли молодых любить мужей, любить детей, быть целомудренными, чистыми…”\"},{\"location\":\"Opening blockquote, Titus 2:3\",\"severity\":\"major\",\"source_quote\":\"“that they be in behaviour as becometh holiness”\",\"suggested_fix\":\"Translate this as conduct becoming holiness, rather than clothing, for example: “чтобы в поведении они были достойны святости”.\",\"translation_quote\":\"“чтобы также и старицы одевались прилично святым”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1125,
+    "content_evidence_truncated": false,
+    "content_sha256": "0b06504559c676207577c5ff558c21f6afcbc7923ecb37bf413bd5a1e6dc5503",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 754,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7876,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6773,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8630
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

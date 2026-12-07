@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph beginning “복음서에서 예수님은…”\",\"severity\":\"minor\",\"source_quote\":\"“we will give an account for every idle word”\",\"suggested_fix\":\"“우리는 모든 무익한 말에 대해 책임을 지게 될 것이라고 선언하십니다.”\",\"translation_quote\":\"“우리가 모든 무익한 말에 대해 해명하게 될 것이라고 선언하십니다.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 469,
+    "content_evidence_truncated": false,
+    "content_sha256": "b878c3fc048a08c2e5eb8c9b985a228cdbb42949d08705149c7adc73ddbeade5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 875,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 749,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4628,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3525,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5503
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

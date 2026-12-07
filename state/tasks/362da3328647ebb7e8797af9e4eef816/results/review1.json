@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "896a534c-12d4-4c59-b1a5-a175389dce9f",
+    "response_id": "chatcmpl-EsP6qBq8mNIM2yk6GZlZALjDiso0U",
+    "usage": {
+      "completion_tokens": 803,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 702,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3737,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2634,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4540
+    }
+  },
+  "received_at": "2026-12-07T09:55:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第五段，使徒引文",
+        "severity": "minor",
+        "source_quote": "that ye may be a new lump",
+        "suggested_fix": "将“好使你们成为新团”改为“好使你们成为新的面团”。",
+        "translation_quote": "好使你们成为新团"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

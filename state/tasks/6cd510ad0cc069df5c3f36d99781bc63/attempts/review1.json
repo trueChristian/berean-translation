@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"پانچواں پیراگراف، امثال 15:10 کا اقتباس\",\"severity\":\"minor\",\"source_quote\":\"Correction is grievous unto him that forsaketh the way\",\"suggested_fix\":\"<em>جو راہ کو ترک کرتا ہے، اس کے لیے سرزنش تکلیف دہ ہے۔ — امثال 15:10۔</em>\",\"translation_quote\":\"<em>جو راہ کو ترک کرتا ہے، اس کے لیے تنبیہ سخت ہے۔ — امثال 15:10۔</em>\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 516,
+    "content_evidence_truncated": false,
+    "content_sha256": "5c21becf08fbc89ab97d91d0847c3065a59b85d63200a306bfa249049d8ad28f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 839,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 684,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4743,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3640,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5582
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML puisi, bait 6, baris 2\",\"severity\":\"minor\",\"source_quote\":\"Wheresoever Thou dost choose;\",\"suggested_fix\":\"Ke mana pun Engkau memilih;\",\"translation_quote\":\"Ke mana pun Engkau berkenan memilih;\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 278,
+    "content_evidence_truncated": false,
+    "content_sha256": "8b6f9bffa7f1bd6bffb0ea21ca1495ecc62a448a1d5414b5a752f638d46e6b2c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 541,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 451,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2057,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 954,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2598
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

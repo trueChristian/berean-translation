@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "正文第6段",
+      "severity": "major",
+      "source_quote": "one of my fellow workers had been attacked and choked",
+      "suggested_fix": "就在几天前，我的一位同事在军械库里频繁发生的一次斗殴中遭人袭击并被掐住了脖子。",
+      "translation_quote": "就在几天前，我的一位同事在军械库里频繁发生的一次斗殴中遭人袭击，险些被掐死。"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

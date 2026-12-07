@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문, 베데스다의 병자 문단\",\"severity\":\"major\",\"source_quote\":\"The impotent man of 38 years at Bethesda\",\"suggested_fix\":\"베데스다에서 38년 동안 앓아 온 병자는\",\"translation_quote\":\"베데스다의 38년 된 병자는\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 324,
+    "content_evidence_truncated": false,
+    "content_sha256": "a7d71a6aada0377a4559dcab88905aca9d693445b7db75e0abad98489b3bfdbf",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 894,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 788,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9628,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8525,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10522
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a6bc9ab5-1f12-4860-8efa-c859b86b88bf",
+    "response_id": "chatcmpl-EsP7EwFoFwyPIBTUZmbtg8BCJg6ae",
+    "usage": {
+      "completion_tokens": 1047,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 792,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8476,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7373,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9523
+    }
+  },
+  "received_at": "2026-12-07T09:56:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “כמה אנו מודות”",
+        "severity": "major",
+        "source_quote": "As wives, our goal in cooking should be to please our husbands.",
+        "suggested_fix": "כנשים, מטרתנו בבישול צריכה להיות לרצות את בעלינו.",
+        "translation_quote": "כמחוות, מטרתנו בבישול צריכה להיות לרצות את בעלינו."
+      },
+      {
+        "location": "HTML, paragraph beginning “בישול—אולי”",
+        "severity": "minor",
+        "source_quote": "the virtuous woman rises early to give meat to her household",
+        "suggested_fix": "האישה אשת החיל משכימה לתת מזון לבני ביתה",
+        "translation_quote": "האישה האשת חיל משכימה לתת מזון לבני ביתה"
+      },
+      {
+        "location": "HTML, paragraph beginning “אלוהים הוא הנותן העליון”",
+        "severity": "minor",
+        "source_quote": "so that your youth is renewed like the eagle’s",
+        "suggested_fix": "תתחדש כנשר נעוריכי",
+        "translation_quote": "תתחדש כנשר נעורייכי"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

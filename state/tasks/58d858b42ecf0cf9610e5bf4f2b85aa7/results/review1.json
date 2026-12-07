@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6d5819c5-e9ac-4062-b116-98db667f2b07",
+    "response_id": "chatcmpl-EsP6n6xdkzK7JH3ecWJkYruncsiuV",
+    "usage": {
+      "completion_tokens": 818,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 691,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3893,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2790,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4711
+    }
+  },
+  "received_at": "2026-12-07T09:56:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 3",
+        "severity": "major",
+        "source_quote": "Following that, Manz was ordered to be pulled into the water backwards, to be drowned to death.",
+        "suggested_fix": "Daarna werd bevolen Manz achterwaarts het water in te trekken, zodat hij verdronk.",
+        "translation_quote": "Daarna werd Manz bevolen achterwaarts het water in te trekken, om hem te verdrinken."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

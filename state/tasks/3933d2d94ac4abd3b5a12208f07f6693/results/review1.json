@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b99fdf31-5584-43d6-8e35-07646e7d34e6",
+    "response_id": "chatcmpl-EsP6zEAfOT9sY7KvNkEQZ1CouIEgY",
+    "usage": {
+      "completion_tokens": 541,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 451,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2057,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 954,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2598
+    }
+  },
+  "received_at": "2026-12-07T09:55:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML puisi, bait 6, baris 2",
+        "severity": "minor",
+        "source_quote": "Wheresoever Thou dost choose;",
+        "suggested_fix": "Ke mana pun Engkau memilih;",
+        "translation_quote": "Ke mana pun Engkau berkenan memilih;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

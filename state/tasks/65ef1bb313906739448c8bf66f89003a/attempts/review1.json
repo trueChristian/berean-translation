@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 8\",\"severity\":\"minor\",\"source_quote\":\"Speeding through red lights and hitting the brakes at green lights\",\"suggested_fix\":\"Passare a tutta velocità con il rosso e frenare al verde\",\"translation_quote\":\"Passare con il rosso e frenare al verde\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 332,
+    "content_evidence_truncated": false,
+    "content_sha256": "5a3bc6dbfdb2c0b47918f8dd6c4cb1a71fc78a205eaa1700b096c5bd567ec120",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 720,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 620,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4479,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3376,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5199
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

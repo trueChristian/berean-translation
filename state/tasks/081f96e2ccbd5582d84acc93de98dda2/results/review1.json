@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c7cf8c9f-8e47-4add-bd9d-9044fa6e238d",
+    "response_id": "chatcmpl-EsP6m1W7GjB4qvd1RKssTAimDlTyq",
+    "usage": {
+      "completion_tokens": 778,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 661,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4547,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3444,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5325
+    }
+  },
+  "received_at": "2026-12-07T09:55:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Discipleship Ministries, third list item",
+        "severity": "minor",
+        "source_quote": "“so they can then continue discipling themselves”",
+        "suggested_fix": "“…ώστε στη συνέχεια να μπορούν οι ίδιοι να συνεχίσουν τη μαθητεία”",
+        "translation_quote": "“και στη συνέχεια να μπορούν να συνεχίσουν οι ίδιοι να μαθητεύουν άλλους”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

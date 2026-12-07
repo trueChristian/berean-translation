@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 3\",\"severity\":\"major\",\"source_quote\":\"The letters never cease to slow down.\",\"suggested_fix\":\"As cartas nunca deixam de abrandar.\",\"translation_quote\":\"As cartas não param de chegar.\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 274,
+    "content_evidence_truncated": false,
+    "content_sha256": "bbcc6db203e09b76412a539661044efdee6f0c7aeb4d9adb1baa686aa0f971fc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 838,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 754,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3470,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2367,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4308
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

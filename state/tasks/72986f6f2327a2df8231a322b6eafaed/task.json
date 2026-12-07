@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "6296a98a450fc0c6644c1329846de17c9d48d37fdf9a3bd0d2a799e27239bc12",
   "base_metadata_sha256": "ba4c66e0baf56c996afdee678a48f35477875c4c87ad2fd05e7b38505d0a742d",
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 9416
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 584,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 453,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9770,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8667,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10354
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Primo paragrafo",
+      "severity": "major",
+      "source_quote": "It couldn’t have been more than 15 minutes since I had dropped into bed from my last admission.",
+      "suggested_fix": "Non potevano essere passati più di 15 minuti da quando mi ero buttato a letto dopo aver seguito il mio ultimo ricovero.",
+      "translation_quote": "Non potevano essere passati più di 15 minuti da quando mi ero buttato a letto dopo il mio ultimo ricovero."
+    }
+  ],
   "id": "72986f6f2327a2df8231a322b6eafaed",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "ita",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/a1ab9fedbadf78769d32ec49918f408196f9966d9beaa40d5e370daba5d644d0.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.090528,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "f6158bf1c87fc66657d71bd0a33204575faa769fd39561a3b491290821b928dd",
   "translation_model_actual": "gpt-6-luna"

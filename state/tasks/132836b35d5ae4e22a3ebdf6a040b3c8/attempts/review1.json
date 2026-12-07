@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2, Scripture quotation (James 1:19–20)\",\"severity\":\"major\",\"source_quote\":\"“slow to speak, slow to wrath”\",\"suggested_fix\":\"Replace “bali si mwepesi wa kusema; wala kukasirika” with “asiwe mwepesi wa kusema, wala wa kukasirika” to preserve both instructions to be slow to speak and slow to anger.\",\"translation_quote\":\"“bali si mwepesi wa kusema; wala kukasirika”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 472,
+    "content_evidence_truncated": false,
+    "content_sha256": "bd61268192723605362b71b7279c1c9370909989076ac1e61087f1d814ef138b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 837,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 691,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5921,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4818,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6758
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

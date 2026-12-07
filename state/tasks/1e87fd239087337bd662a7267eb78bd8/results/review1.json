@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2ca0b67c-774c-4411-a5a3-40fe9121ec06",
+    "response_id": "chatcmpl-EsP7ADD90Vw289iezCAo2AGpBWdIX",
+    "usage": {
+      "completion_tokens": 796,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 579,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4027,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2924,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4823
+    }
+  },
+  "received_at": "2026-12-07T09:55:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "첫 번째 본문 문단",
+        "severity": "minor",
+        "source_quote": "watching the Voodoo ball (a Satanic worship ceremony)",
+        "suggested_fix": "‘부두교 의식’이 무도회나 춤 행사라는 의미를 포함하도록, 예를 들어 ‘부두교 무도회(사탄 숭배 의식)’로 옮겨 주세요.",
+        "translation_quote": "부두교 의식(사탄 숭배 의식)을 지켜보며"
+      },
+      {
+        "location": "브라질의 정령 신앙 부족 가족 문단",
+        "severity": "minor",
+        "source_quote": "Eloa and her brother Quim",
+        "suggested_fix": "오빠라는 연령 관계를 특정하지 않도록 ‘엘로아와 남자 형제 킴’처럼 옮겨 주세요.",
+        "translation_quote": "엘로아와 오빠 킴"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"our gym-sized armory\",\"suggested_fix\":\"ghala letu la silaha lenye ukubwa wa ukumbi wa mazoezi\",\"translation_quote\":\"ghala letu la silaha lenye ukubwa wa ukumbi wa michezo\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 298,
+    "content_evidence_truncated": false,
+    "content_sha256": "40134d9a1084358c79682bdc004bffafc999387bb64b678914ac45b9a4c7bd67",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 761,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 660,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4171,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3068,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4932
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

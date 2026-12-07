@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a822b299-b5ca-4bab-b8fc-e554d8f00c9b",
+    "response_id": "chatcmpl-EsP7oPgeWEA7hJh0cKTVVEakSizxY",
+    "usage": {
+      "completion_tokens": 787,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 645,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3104,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2001,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3891
+    }
+  },
+  "received_at": "2026-12-07T09:56:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 2",
+        "severity": "minor",
+        "source_quote": "“rough nights”",
+        "suggested_fix": "“কঠিন রাতেও”",
+        "translation_quote": "“দুর্যোগপূর্ণ রাতেও”"
+      },
+      {
+        "location": "HTML paragraph 2",
+        "severity": "minor",
+        "source_quote": "“when the auditorium is crowded”",
+        "suggested_fix": "“মিলনায়তন ভিড়ে পূর্ণ থাকলেও”",
+        "translation_quote": "“মিলনায়তন উপচে পড়লে”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

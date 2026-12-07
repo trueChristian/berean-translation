@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 1",
+      "severity": "minor",
+      "source_quote": "My name, Lee, considering its surname use in China, Korea, and Vietnam",
+      "suggested_fix": "Mon nom, Lee, compte tenu de son usage comme nom de famille en Chine, en Corée et au Vietnam",
+      "translation_quote": "Mon prénom, Lee, compte tenu de son usage comme nom de famille en Chine, en Corée et au Vietnam"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

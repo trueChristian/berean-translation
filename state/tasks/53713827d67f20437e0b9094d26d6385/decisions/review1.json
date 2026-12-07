@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph, sentences 1 and 3",
+      "severity": "major",
+      "source_quote": "“my pager going off” / “the number on the pager”",
+      "suggested_fix": "Replace “kipaja” with a term for a pager, such as “kipajeri” or “kifaa cha kuita,” in both places: “mlio wa kipajeri changu” and “nambari kwenye kipajeri.”",
+      "translation_quote": "“mlio wa kipaja changu ulipolia” / “Niliangalia nambari kwenye kipaja.”"
+    },
+    {
+      "location": "Heading before the paragraph beginning “Nimeyaacha haya hadi mwisho”",
+      "severity": "minor",
+      "source_quote": "“Focus on God”",
+      "suggested_fix": "Use “Mkazie Mungu fikira” or “Kumwelekeza Mungu fikira” to express focusing attention on God.",
+      "translation_quote": "“Mwelekeze Mungu”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

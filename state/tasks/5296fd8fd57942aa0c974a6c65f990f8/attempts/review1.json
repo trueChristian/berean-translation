@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"פסקה מצוטטת המתחילה „מה שהכנסייה זקוקה לו כיום”\",\"severity\":\"major\",\"source_quote\":\"He does not anoint plans, but men—men of prayer.\",\"suggested_fix\":\"החליפו את „היא אינה מושחתת תוכניות, אלא אנשים — אנשי תפילה” ב„היא אינה מעניקה את משיחתה לתוכניות, אלא לאנשים — לאנשי תפילה” כדי לשמר את המשמעות של הענקת משיחה ולא של השחתה.\",\"translation_quote\":\"היא אינה מושחתת תוכניות, אלא אנשים — אנשי תפילה.\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 702,
+    "content_evidence_truncated": false,
+    "content_sha256": "9bd8f7d156315e37112ba78d4bbe5ecd488da5673cb01816427738de89c6c1bc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1158,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 985,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4488,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3385,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5646
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

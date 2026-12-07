@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 8568
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1137,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 941,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8922,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7819,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10059
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph under «… ære foreldrene våre.»",
+      "severity": "minor",
+      "source_quote": "“The black sheep will always bring shame to his parents.”",
+      "suggested_fix": "«Det svarte fåret vil alltid bringe skam over foreldrene sine.»",
+      "translation_quote": "«Den svarte fåren vil alltid bringe skam over foreldrene sine.»"
+    },
+    {
+      "location": "Paragraph under «… drive forretninger.»",
+      "severity": "minor",
+      "source_quote": "“Word of mouth is often the best advertisement that a business can have.”",
+      "suggested_fix": "«Omtale fra folk er ofte den beste reklamen en virksomhet kan få.»",
+      "translation_quote": "«Omtale fra fornøyde kunder er ofte den beste reklamen en virksomhet kan få.»"
+    }
+  ],
+  "finished_at": "2026-12-07T09:56:15+00:00",
   "id": "7e37bd9a71280aee7cd7ce5c0e16e16b",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "nob",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/08e5ea080482bce9e38769ec7acf9a37b12934ad612b024834e157afe53debd6.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.0901,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "d43253e8b80b665225be05ec93b60db0263769d0ecddd5bd95a33ddfade61bc1",
   "translation_model_actual": "gpt-6-luna"

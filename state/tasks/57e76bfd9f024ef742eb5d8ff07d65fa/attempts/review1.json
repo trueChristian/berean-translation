@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第三段，关于活跃名单的定义\",\"severity\":\"major\",\"source_quote\":\"Our active list will consist of the names of the people that we hear from—by letter, by phone, or by E-mail.\",\"suggested_fix\":\"我们的活跃名单将包括那些通过信件、电话或电子邮件与我们联系的人。\",\"translation_quote\":\"我们的活跃名单将包括我们能通过信件、电话或电子邮件联系到的人。\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 498,
+    "content_evidence_truncated": false,
+    "content_sha256": "e0bf3bfa0237ba6cb9866f695fc654807f1384e1b5d67639f391d132861f04d0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 572,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 444,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2991,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1888,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3563
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

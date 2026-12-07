@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "edfb9a7f-0b62-4ee6-810c-86b6e691aade",
+    "response_id": "chatcmpl-EsP6qRUAq60cx27BRjAd9YfQCtP8i",
+    "usage": {
+      "completion_tokens": 607,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4821,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3718,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5428
+    }
+  },
+  "received_at": "2026-12-07T09:55:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Jesaja-Zitat, zweite Zeile",
+        "severity": "minor",
+        "source_quote": "“and whom shall he make to understand doctrine?”",
+        "suggested_fix": "„Und wem will er die Lehre verständlich machen?“",
+        "translation_quote": "„Und wem will er die Botschaft verständlich machen?“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

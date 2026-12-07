@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"“a free flow of edification, inspiration, and burden”\",\"suggested_fix\":\"Replace «engasjement» with «byrdebæring» to preserve the sense of sharing spiritual burdens.\",\"translation_quote\":\"“en fri strøm av oppbyggelse, inspirasjon og engasjement”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 397,
+    "content_evidence_truncated": false,
+    "content_sha256": "9b8d7a6ae3b33af9353d7950b668ed85e7ad35e5aef50229a1e40da67e57fb96",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 720,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 605,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3447,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3444,
+        "cached_tokens": 0
+      },
+      "total_tokens": 4167
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

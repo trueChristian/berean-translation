@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "78a92920-54a9-404a-993e-af46755037f8",
+    "response_id": "chatcmpl-EsP7CxjcxdiQgf1q1jzLDU4aMd8uH",
+    "usage": {
+      "completion_tokens": 1026,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 793,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7962,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6859,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8988
+    }
+  },
+  "received_at": "2026-12-07T09:55:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, opening paragraph",
+        "severity": "minor",
+        "source_quote": "I am “over-the-hill” being closer to 50-years-of-age than I am to 40.",
+        "suggested_fix": "Jag börjar bli till åren och är närmare 50 än 40.",
+        "translation_quote": "jag är ”över toppen” och närmare 50 år än 40."
+      },
+      {
+        "location": "Article, paragraph beginning “Låt oss inte peka på någon avlägsen…”",
+        "severity": "minor",
+        "source_quote": "…lift up the hands which hang down, and the feeble knees; -Hebrews 12:12",
+        "suggested_fix": "…lyft upp händerna som hänger ner och de svaga knäna. -Hebreerbrevet 12:12",
+        "translation_quote": "…räta upp händerna som hänger ner och knäna som är svaga. -Hebreerbrevet 12:12"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

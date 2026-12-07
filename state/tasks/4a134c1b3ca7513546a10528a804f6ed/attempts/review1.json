@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Stanza 2, line 5\",\"severity\":\"minor\",\"source_quote\":\"They have no letters behind their name,\",\"suggested_fix\":\"hinter ihrem Namen stehen keine akademischen Grade,\",\"translation_quote\":\"hinter ihrem Namen stehen keine Titel,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 303,
+    "content_evidence_truncated": false,
+    "content_sha256": "800da5d598cfa6dceb76615b9519e54a4ff6e9a62bf7ef14c1b92d01f0915cae",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 670,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 577,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2016,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 913,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2686
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

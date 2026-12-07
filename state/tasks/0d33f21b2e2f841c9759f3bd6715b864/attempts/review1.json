@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"2문단\",\"severity\":\"minor\",\"source_quote\":\"“...refusing to compromise some aspect of truth.”\",\"suggested_fix\":\"“진리의 어떤 측면을 타협하기를 거부했기 때문입니다.”\",\"translation_quote\":\"“진리의 어떤 측면에서도 타협하기를 거부했기 때문에”\"},{\"location\":\"3문단\",\"severity\":\"minor\",\"source_quote\":\"“Manz was ordered to be pulled into the water backwards, to be drowned to death.”\",\"suggested_fix\":\"“그 뒤 만츠는 뒤로 끌려가 물에 빠져 죽도록 명령받았습니다.”\",\"translation_quote\":\"“그 뒤 만츠는 등을 뒤로 한 채 물속으로 끌려 들어가 익사하라는 명령을 받았습니다.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 766,
+    "content_evidence_truncated": false,
+    "content_sha256": "e8a4ff564cfc641e380d69019d5bf2439889261e83e0d585c15d8b507025db0a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 902,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 698,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4096,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2993,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4998
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

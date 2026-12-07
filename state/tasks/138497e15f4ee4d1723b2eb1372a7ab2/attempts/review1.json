@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"The last times, second paragraph\",\"severity\":\"major\",\"source_quote\":\"“Some who would be better classed as ‘Spiritualists’ also rebaptized and were therefore technically ‘Anabaptists.’”\",\"suggested_fix\":\"Ändra ”döptes också om” till ”lät sig också döpas på nytt” så att det tydligt betyder att de döptes igen, inte att de bytte namn.\",\"translation_quote\":\"”Några som snarare borde klassificeras som ’spiritualister’ döptes också om och var därför tekniskt sett ’anabaptister’.”\"},{\"location\":\"Friedmann’s comments on Grebel’s words\",\"severity\":\"minor\",\"source_quote\":\"“a ‘walking in newness of life’”\",\"suggested_fix\":\"Ändra ”ett ’vandrade i ett nytt liv’” till exempelvis ”ett ’vandrande i ett nytt liv’” för grammatisk svenska.\",\"translation_quote\":\"”ett ’vandrade i ett nytt liv’”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 947,
+    "content_evidence_truncated": false,
+    "content_sha256": "659046b25d2b3e65f50f53861a4c33070e5b02ecece768c8ceba20a9aa9039a2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 991,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 736,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16239,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15136,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17230
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

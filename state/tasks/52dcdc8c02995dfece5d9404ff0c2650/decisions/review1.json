@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "The problem, Ephesians 4:17–18 quotation",
+      "severity": "major",
+      "source_quote": "“because of the blindness of their heart.”",
+      "suggested_fix": "Replace „wegen der Verhärtung ihres Herzens“ with „wegen der Blindheit ihres Herzens“ to preserve the source quotation’s meaning.",
+      "translation_quote": "„wegen der Verhärtung ihres Herzens.“"
+    },
+    {
+      "location": "The process, first item, 2 Peter 1:3",
+      "severity": "major",
+      "source_quote": "“God has given us everything we need for life and godliness through the knowledge of Him.”",
+      "suggested_fix": "Translate the cited statement as „Gott hat uns alles, was wir zum Leben und zur Gottseligkeit brauchen, durch die Erkenntnis seiner Person geschenkt.“ Remove „der uns berufen hat“, which adds content not present in the source quotation.",
+      "translation_quote": "„Gott uns alles, was zum Leben und zur Gottseligkeit dient, durch die Erkenntnis dessen geschenkt hat, der uns berufen hat.“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

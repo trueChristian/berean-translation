@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first list, item 5",
+      "severity": "major",
+      "source_quote": "“The Remnant”, or any section of it.",
+      "suggested_fix": "Ett uppmuntrande eller rådgivande ord om <em>Remnant</em>, eller någon del av den.",
+      "translation_quote": "<em>Resterna</em>, eller någon del av den."
+    },
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "Precious Letters from Our Readers",
+      "suggested_fix": "Värdefulla brev från våra läsare",
+      "translation_quote": "Kära brev från våra läsare"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 6\",\"severity\":\"minor\",\"source_quote\":\"Are either of these two responses the way you would like to be “encouraged” or “comforted”?\",\"suggested_fix\":\"Je, mojawapo ya majibu haya mawili ndiyo njia ambayo ungependa kutiwa “moyo” au “kufarijiwa”?\",\"translation_quote\":\"Je, mojawapo ya majibu haya mawili ndiyo njia ambayo ungependa “kutia moyo” au “kufarijiwa”?\"},{\"location\":\"Paragraph 9\",\"severity\":\"minor\",\"source_quote\":\"I’m sure this may not always be the case\",\"suggested_fix\":\"Nina hakika kwamba huenda isiwe hivyo kila wakati\",\"translation_quote\":\"Hakikisha kwamba huenda isiwe hivyo kila wakati\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 714,
+    "content_evidence_truncated": false,
+    "content_sha256": "7d58098a51eec2c74408c4412de83e1db3e360b430d22bdba0626947ce21d1ae",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 941,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 739,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8075,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6972,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9016
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

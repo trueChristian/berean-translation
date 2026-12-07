@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraf 3",
+      "severity": "major",
+      "source_quote": "Your name will become active when we receive correspondence from you. Your name will stay active the same way.",
+      "suggested_fix": "Ditt namn blir aktivt när vi får ett meddelande från dig. Ditt namn förblir aktivt på samma sätt.",
+      "translation_quote": "Ditt namn blir aktivt när vi får en försändelse från dig. Ditt namn förblir aktivt på samma sätt."
+    },
+    {
+      "location": "HTML, paragraf 4",
+      "severity": "minor",
+      "source_quote": "my second thoughts were negative",
+      "suggested_fix": "när jag tänkte igenom idén en andra gång var jag negativt inställd",
+      "translation_quote": "var mina eftertankar negativa"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

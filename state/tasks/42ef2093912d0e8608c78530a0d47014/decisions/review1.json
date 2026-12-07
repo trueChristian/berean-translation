@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 6, quotation beginning “God’s acquaintance”",
+      "severity": "major",
+      "source_quote": "“Much with God alone is the secret of knowing Him and of influence with Him.”",
+      "suggested_fix": "“Trascorrere molto tempo da soli con Dio è il segreto per conoscerlo e avere influenza presso di lui.”",
+      "translation_quote": "“Trascorrere molto tempo da soli con Dio è il segreto per conoscerlo e trovare favore presso di lui.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

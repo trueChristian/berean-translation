@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "复兴祷告事例段",
+      "severity": "major",
+      "source_quote": "“a half night of prayer was called”",
+      "suggested_fix": "将“人们发起了一场通宵祷告会”改为“人们发起了一场半夜的祷告会”。",
+      "translation_quote": "“人们发起了一场通宵祷告会。”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

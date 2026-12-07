@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Quoted claim about the Pharisees\",\"severity\":\"minor\",\"source_quote\":\"“The Pharisees were Biblicists who followed the letter of the Law but did not know God.”\",\"suggested_fix\":\"“Die Fariseërs was Bybelgetroues wat die letter van die Wet gevolg het, maar God nie geken het nie.”\",\"translation_quote\":\"“Die Fariseërs was Bybelletterkundiges wat die letter van die Wet gevolg het, maar God nie geken het nie.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 499,
+    "content_evidence_truncated": false,
+    "content_sha256": "314111df5eb4f84d13c0bf2e23df7e40f6d80bdedada650055a832c19ea7a169",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 817,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 673,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5145,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4042,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5962
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

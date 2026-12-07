@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Третий фрагмент стихотворения, первая строка\",\"severity\":\"major\",\"source_quote\":\"“No high and mighty work to do? Just me—for You?\",\"suggested_fix\":\"«Не нужно совершать великих дел? Просто я — для Тебя?»\",\"translation_quote\":\"«Не нужно совершать великих дел? Просто быть с Тобой?»\"},{\"location\":\"Пятый фрагмент стихотворения, первая и последняя строки\",\"severity\":\"major\",\"source_quote\":\"“Amazing love, how can it be—that You want me?” … “That You want ME!”\",\"suggested_fix\":\"Передайте мысль о том, что Бог хочет самого говорящего, а не нуждается в нём; например: «Как может быть, что Ты хочешь меня?» и «Что Ты хочешь именно меня!»\",\"translation_quote\":\"«О, дивная любовь! Как может быть, что я нужен Тебе?» … «Я нужен ТЕБЕ!»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1173,
+    "content_evidence_truncated": false,
+    "content_sha256": "0f588f83395de054680b391e6962420a65a8ba5fa7abc524b1759699393ce2cb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 729,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 490,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2282,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1179,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3011
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문, ‘이 구절에서 우리는 변화…’ 문단",
+      "severity": "minor",
+      "source_quote": "our transformation (literally, our metamorphosis)",
+      "suggested_fix": "“변화(말 그대로 형태의 변화)”처럼 다듬어 ‘변태’가 일으킬 수 있는 부정적 오해를 피하십시오.",
+      "translation_quote": "변화(말 그대로 변태, 곧 형태의 변화)"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

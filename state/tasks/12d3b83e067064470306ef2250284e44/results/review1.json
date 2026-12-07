@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3b53dc8f-8ad1-4fff-8258-adcaaefea3d2",
+    "response_id": "chatcmpl-EsP77LmqOpw4ykRkrvzvYEzCQqeDM",
+    "usage": {
+      "completion_tokens": 711,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 562,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3434,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2331,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4145
+    }
+  },
+  "received_at": "2026-12-07T09:55:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph",
+        "severity": "major",
+        "source_quote": "“creedal” or doctrinal mental consent",
+        "suggested_fix": "«вероисповедальное» или доктринальное умственное согласие",
+        "translation_quote": "«символическое» или доктринальное умственное согласие"
+      },
+      {
+        "location": "Paragraph 3, quotation from the reader in Texas",
+        "severity": "minor",
+        "source_quote": "Thank you for your insight.",
+        "suggested_fix": "«Спасибо за ваши наблюдения»",
+        "translation_quote": "Спасибо за ваше понимание."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

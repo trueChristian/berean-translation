@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f95f52ea-0a01-4fa1-af7e-3950214f9a4e",
+    "response_id": "chatcmpl-EsP746LEfK2ReRXC0X8dhu0EDaM5m",
+    "usage": {
+      "completion_tokens": 962,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 729,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3611,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2508,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4573
+    }
+  },
+  "received_at": "2026-12-07T09:55:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Second letter, paragraph beginning “The Home Histories”",
+        "severity": "major",
+        "source_quote": "“my Father knew just the perfect time to send them my way”",
+        "suggested_fix": "“میرے آسمانی باپ نے انہیں عین مناسب وقت پر میری راہ میں بھیجا”",
+        "translation_quote": "“میرے باپ نے انہیں عین مناسب وقت پر میری راہ میں بھیجا”"
+      },
+      {
+        "location": "Second letter, same paragraph",
+        "severity": "major",
+        "source_quote": "“Blessed by the God of heaven, for His word is sharper than a two-edged sword.”",
+        "suggested_fix": "“آسمان کے خدا سے برکت پائی ہے، کیونکہ اس کا کلام دو دھاری تلوار سے بھی زیادہ تیز ہے۔”",
+        "translation_quote": "“آسمان کے خدا کی حمد ہو، کیونکہ اس کا کلام دو دھاری تلوار سے بھی زیادہ تیز ہے۔”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

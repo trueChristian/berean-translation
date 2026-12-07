@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "69a233ca-3817-48d4-8cb5-a10c2450a6d9",
+    "response_id": "chatcmpl-EsP6pUHzkGuo9mLl9b2CwjNSqcJhj",
+    "usage": {
+      "completion_tokens": 597,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3598,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2495,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4195
+    }
+  },
+  "received_at": "2026-12-07T09:56:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문 2문단",
+        "severity": "major",
+        "source_quote": "The letters never cease to slow down.",
+        "suggested_fix": "편지들은 계속해서 줄어들고 있습니다.",
+        "translation_quote": "편지들이 줄어드는 법이 없습니다."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

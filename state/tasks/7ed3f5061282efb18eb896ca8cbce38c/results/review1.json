@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f3796812-306b-4980-a77d-8f63fa3e4ff4",
+    "response_id": "chatcmpl-EsP7nH8uvOKbilR2qZUPouTt5Iijy",
+    "usage": {
+      "completion_tokens": 402,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 278,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13387,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12284,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13789
+    }
+  },
+  "received_at": "2026-12-07T09:56:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraaf wat begin “Net so verdedig ons ons geloof met Wysheid-argumente”",
+        "severity": "major",
+        "source_quote": "“...more on doctrinal accuracy and rational discussions than on true Christlikeness.”",
+        "suggested_fix": "Vervang “ware Christushovaardigheid” met “ware Christusgelykvormigheid”.",
+        "translation_quote": "“...meer ... op ware Christushovaardigheid.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

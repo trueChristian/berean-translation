@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "db31b5e9-d515-4727-afed-2d2aaa361d98",
+    "response_id": "chatcmpl-EsP72Wsr3FFNJm8hxbDTL5s3omdxE",
+    "usage": {
+      "completion_tokens": 821,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 710,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10112,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9009,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10933
+    }
+  },
+  "received_at": "2026-12-07T09:55:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Rachel, paragraph beginning “God in His great mercy saw…”",
+        "severity": "major",
+        "source_quote": "“The hour of my deliverance had come.”",
+        "suggested_fix": "“마침내 내가 속박에서 해방될 때가 왔다.”",
+        "translation_quote": "“마침내 내가 구원받을 때가 왔다.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

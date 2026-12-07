@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8a3acb65-31ae-4a07-8a43-4e9b17bdefbd",
+    "response_id": "chatcmpl-EsP76GYKOVeddc1uPJXEQDO71riQl",
+    "usage": {
+      "completion_tokens": 796,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 590,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5085,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3982,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5881
+    }
+  },
+  "received_at": "2026-12-07T09:56:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Premier paragraphe après la liste à puces",
+        "severity": "minor",
+        "source_quote": "Of utmost importance is your answer to the question, “What do you think of the Bible?”",
+        "suggested_fix": "Votre réponse à la question « Que pensez-vous de la Bible ? » est d’une importance capitale.",
+        "translation_quote": "La question « Que pensez-vous de la Bible ? » est d’une importance capitale pour votre réponse."
+      },
+      {
+        "location": "Paragraphe sur la clôture du canon",
+        "severity": "minor",
+        "source_quote": "The term “throughly furnished” simply means outfitted or fully equipped.",
+        "suggested_fix": "L’expression « accompli et propre à toute bonne œuvre » signifie simplement équipé ou pleinement équipé.",
+        "translation_quote": "L’expression « propre à toute bonne œuvre » signifie simplement équipé ou pleinement préparé."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

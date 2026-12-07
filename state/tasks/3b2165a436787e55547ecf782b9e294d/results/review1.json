@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "906e3a8c-def6-4291-ab6a-28cb64b5e018",
+    "response_id": "chatcmpl-EsP7OoOEXWeKa1fjT2qY5QeI2HXKI",
+    "usage": {
+      "completion_tokens": 1040,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 935,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12761,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11658,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13801
+    }
+  },
+  "received_at": "2026-12-07T09:55:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "The Foundation of an Army, paragraph 1",
+        "severity": "major",
+        "source_quote": "William Booth was burdened for godly homes",
+        "suggested_fix": "William Booth alikuwa na mzigo moyoni kuhusu nyumba zinazomcha Mungu",
+        "translation_quote": "William Booth aliwahurumia wale waliotaka nyumba za kimungu"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

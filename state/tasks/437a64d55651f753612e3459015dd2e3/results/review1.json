@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1a95f1b3-3dbf-4967-bb5d-b91494733442",
+    "response_id": "chatcmpl-EsP6nNKYJZh25q5n5I5BDhyucDO5u",
+    "usage": {
+      "completion_tokens": 755,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 623,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15646,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14543,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16401
+    }
+  },
+  "received_at": "2026-12-07T09:55:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo de soteriología, oración sobre la seguridad de la salvación",
+        "severity": "minor",
+        "source_quote": "Rather his assurance came from the fact that he was enabled to live out Christ’s commands.",
+        "suggested_fix": "Más bien, su seguridad provenía de que estaba capacitado para vivir los mandamientos de Cristo.",
+        "translation_quote": "Más bien, su seguridad provenía de que se le permitía vivir los mandamientos de Cristo."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

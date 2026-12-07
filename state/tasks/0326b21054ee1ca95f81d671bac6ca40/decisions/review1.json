@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "以赛亚书28:9-10 引文，第1行",
+      "severity": "major",
+      "source_quote": "and whom shall he make to understand doctrine?",
+      "suggested_fix": "将“要使谁明白传闻呢？”改为“要使谁明白教训呢？”",
+      "translation_quote": "要使谁明白传闻呢？"
+    },
+    {
+      "location": "以赛亚书28:9-10 引文，第2行",
+      "severity": "major",
+      "source_quote": "Them that are weaned from the milk, and drawn from the breasts.",
+      "suggested_fix": "将问句改为陈述句，例如：“是那些断了奶、离开乳房的人。”",
+      "translation_quote": "是那刚断奶离怀的婴孩吗？"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

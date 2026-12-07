@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 3149
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 756,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3450,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2347,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4206
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, primo paragrafo in grassetto",
+      "severity": "minor",
+      "source_quote": "“a free flow of edification, inspiration and burden from us to you, and you to us”",
+      "suggested_fix": "Sostituire «preoccupazioni» con «pesi» per conservare il senso di condivisione dei pesi: «un libero scambio di edificazione, ispirazione e pesi da noi a voi e da voi a noi»",
+      "translation_quote": "«un libero scambio di edificazione, ispirazione e preoccupazioni da noi a voi e da voi a noi»"
+    },
+    {
+      "location": "HTML, ultimo paragrafo",
+      "severity": "minor",
+      "source_quote": "“exists only in ‘creedal’ or doctrinal mental consent”",
+      "suggested_fix": "Riformulare come «esistono soltanto come assenso mentale a un credo o a una dottrina»",
+      "translation_quote": "«esistono soltanto come assenso mentale “credo” o dottrinale»"
+    }
+  ],
+  "finished_at": "2026-12-07T09:55:42+00:00",
   "id": "214eacf43d40975f679240b164417f92",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "ita",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/d0175e3ed6164e978cc5864e6a9c51854a361bf5edad66d52df099ddefc869b9.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.086954,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "7cc096aea0ed8b37933f2ec05333c076afc03b29dd980d56f28786d2be5a4167",
   "translation_model_actual": "gpt-6-luna"

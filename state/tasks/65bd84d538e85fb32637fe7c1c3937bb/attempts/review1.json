@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“it is profound to think”\",\"suggested_fix\":\"Change “dit is aangrypend om te dink” to “dit is diep treffend om te bedink” or “dit is diepgaande om oor na te dink.”\",\"translation_quote\":\"“dit is aangrypend om te dink”\"},{\"location\":\"Paragraph 11\",\"severity\":\"minor\",\"source_quote\":\"“our stock definition of ‘worship’”\",\"suggested_fix\":\"Change “ons vaste definisie” to “ons gebruiklike definisie” or “ons standaarddefinisie.”\",\"translation_quote\":\"“ons vaste definisie van ‘aanbidding’”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 659,
+    "content_evidence_truncated": false,
+    "content_sha256": "bda1e3c7328e37d7ca36f31b325b7605e59ce610da19eee2f40d58686134639b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 832,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 651,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4073,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2970,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4905
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ca734b24-6802-4214-93fe-c7f979cbb602",
+    "response_id": "chatcmpl-EsP6msd5a425kkcIMy1dJyeeZzhBa",
+    "usage": {
+      "completion_tokens": 916,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 677,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4472,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3369,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5388
+    }
+  },
+  "received_at": "2026-12-07T09:55:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 8, Ephesians 4:14 quotation",
+        "severity": "major",
+        "source_quote": "“by the sleight of men, and cunning craftiness, whereby they lie in wait to deceive”",
+        "suggested_fix": "Replace “kwa hila ya watu, na kwa ujanja wa kudanganya” with “kwa hila ya watu na kwa ujanja wa udanganyifu, ambao kwa hayo wanavizia ili kudanganya” so the idea of lying in wait is included.",
+        "translation_quote": "“kwa hila ya watu, na kwa ujanja wa kudanganya”"
+      },
+      {
+        "location": "Paragraph 1",
+        "severity": "minor",
+        "source_quote": "“His dulled senses and his weakened reflexes”",
+        "suggested_fix": "Use “Hisi zake zilizodhoofika na miitikio yake iliyopungua” to convey “senses” rather than feelings.",
+        "translation_quote": "“Hisia zake zilizodhoofika na miitikio yake iliyopungua”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Ubeti wa 3, mstari wa 2",
+      "severity": "major",
+      "source_quote": "O draw me close to Thee ’til all see Christ in me",
+      "suggested_fix": "Ee, nivute karibu nawe mpaka wote wamwone Kristo ndani yangu",
+      "translation_quote": "Ee, nivute karibu Nami mpaka wote wamwone Kristo ndani yangu"
+    },
+    {
+      "location": "Ubeti wa 3, mstari wa 3",
+      "severity": "minor",
+      "source_quote": "My life I give, my all each day",
+      "suggested_fix": "Ninatoa maisha yangu, vyote vyangu kila siku",
+      "translation_quote": "nakutoa maisha yangu, vyote vyangu kila siku"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body, prayer paragraph\",\"severity\":\"minor\",\"source_quote\":\"They have dispersed abroad and given to the poor.\",\"suggested_fix\":\"Sie haben reichlich ausgeteilt und den Armen gegeben.\",\"translation_quote\":\"Sie haben weit ausgeteilt und den Armen gegeben.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 339,
+    "content_evidence_truncated": false,
+    "content_sha256": "54225e9ffa08d9fab49b4c494d97970df13a0ab415faccbfe6e604d698f96d2f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 770,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 677,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3108,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2005,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3878
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

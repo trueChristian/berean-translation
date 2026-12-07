@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 15752
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 758,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 16106,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 15003,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16864
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Innledning, første avsnitt",
+      "severity": "major",
+      "source_quote": "“kingdom churches”",
+      "suggested_fix": "«rikets kirker»",
+      "translation_quote": "«rikekirker»"
+    },
+    {
+      "location": "To motstridende verdensordener, avsnittet om Gemeinde",
+      "severity": "major",
+      "source_quote": "“an attempt to translate the kingdom idea into practical forms of everyday living”",
+      "suggested_fix": "«et forsøk på å omsette tanken om Guds rike i praktiske former for hverdagslivet»",
+      "translation_quote": "«et forsøk på å omsette rikstanken i praktiske former for hverdagslivet»"
+    },
+    {
+      "location": "Nei, ikke perfekt, avsnitt 2",
+      "severity": "minor",
+      "source_quote": "“The Theology of Anabaptism is not overbearing.”",
+      "suggested_fix": "«The Theology of Anabaptism er ikke overveldende.»",
+      "translation_quote": "«The Theology of Anabaptism er ikke tungt tilgjengelig.»"
+    }
+  ],
   "id": "6966adf8f7d96b92bfe1c0d6fac7e80a",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "nob",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/1617634d5b9962080a51ad197e5cab5644af0fb60eed5bacefb3ccceeafd6618.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.131485,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "9462dc1f264545faaf35c6580b65ada04bcf4e684bdee1cd19712dc476c9c501",
   "translation_model_actual": "gpt-6-luna"

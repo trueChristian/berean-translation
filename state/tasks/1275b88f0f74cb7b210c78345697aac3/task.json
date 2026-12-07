@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 3682
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 859,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 595,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4036,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2933,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4895
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML paragraph 7, quoted rebuke",
+      "severity": "minor",
+      "source_quote": "rebuking you with the vigor of a Censor and Judge",
+      "suggested_fix": "सेंसर तथा न्यायाधीश के कठोर अधिकार से की जगह किसी ऐसे पदनाम का प्रयोग करें जो रोमन नैतिक अनुशासनाधिकारी (censor) का अर्थ स्पष्ट करे, जैसे “नैतिक अनुशासनाधिकारी और न्यायाधीश की कठोरता से”।",
+      "translation_quote": "सेंसर तथा न्यायाधीश के कठोर अधिकार से तुम्हें फटकारते हुए"
+    },
+    {
+      "location": "HTML paragraph 7, final sentence of the quoted rebuke",
+      "severity": "minor",
+      "source_quote": "with him also you shall burn by and by",
+      "suggested_fix": "“उसी के साथ तुम शीघ्र ही जलोगी” को “उसी के साथ तुम अंततः जलोगी” करें, ताकि by and by का अर्थ ‘अंततः’ रहे, ‘शीघ्र ही’ नहीं।",
+      "translation_quote": "उसी के साथ तुम शीघ्र ही जलोगी"
+    }
+  ],
+  "finished_at": "2026-12-07T09:55:38+00:00",
   "id": "1275b88f0f74cb7b210c78345697aac3",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "hin",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/dc5545f9e97d944b1874f16b08f22c43841d54d4f6ca99e939ec55d471621166.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.087174,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "70729e267834b60cc518dc958102ca8343fbcad82efe10cd3dc35e68bd31d24e",
   "translation_model_actual": "gpt-6-luna"

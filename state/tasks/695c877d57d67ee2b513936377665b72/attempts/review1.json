@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Today, you can have your choice…”\",\"severity\":\"major\",\"source_quote\":\"Or you can embrace Christianity as a way to bring psychological closure to sorry sinners.\",\"suggested_fix\":\"Or μπορείς να αγκαλιάσεις τον χριστιανισμό ως έναν τρόπο να προσφέρεις ψυχολογική ολοκλήρωση σε δύσμοιρους αμαρτωλούς.\",\"translation_quote\":\"Ή μπορείς να αγκαλιάσεις τον χριστιανισμό ως έναν τρόπο να προσφέρεις ψυχολογική λύτρωση σε δύσμοιρους αμαρτωλούς.\"},{\"location\":\"Paragraph under “Ο σταυρός και η εξουσία ...”\",\"severity\":\"minor\",\"source_quote\":\"In Mark 10, Jesus pointed out…\",\"suggested_fix\":\"Στο Μάρκο 10, ο Ιησούς επισήμανε…\",\"translation_quote\":\"Στο Μάρκος 10, ο Ιησούς επισήμανε…\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 1054,
+    "content_evidence_truncated": false,
+    "content_sha256": "a279bf3abb5d386d5dc38c6acb83ca80aa817b94a43e8b70b3b946734b97df69",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 903,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 658,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15675,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14572,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16578
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

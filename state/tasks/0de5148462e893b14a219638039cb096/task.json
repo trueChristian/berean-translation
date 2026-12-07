@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 5709
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 944,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 647,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6063,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4960,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7007
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Jüngerschaftsmodell, letzter Listenpunkt",
+      "severity": "major",
+      "source_quote": "“The meeting involves the home ministry or someone appointed from the home church”",
+      "suggested_fix": "Replace „der Gemeindedienst für die häusliche Seelsorge“ with „der Gemeindedienst der Heimatgemeinde“; for example: „An dem Treffen nimmt der Gemeindedienst der Heimatgemeinde oder jemand teil, der von der Heimatgemeinde bestimmt wurde …“",
+      "translation_quote": "„An dem Treffen nimmt der Gemeindedienst für die häusliche Seelsorge oder jemand teil, der von der Heimatgemeinde bestimmt wurde“"
+    },
+    {
+      "location": "Absatz 3",
+      "severity": "minor",
+      "source_quote": "“worked with their local zoning boards”",
+      "suggested_fix": "Replace „den örtlichen Bauämtern“ with „den örtlichen Bauplanungs- bzw. Flächennutzungsbehörden“ to retain the land-use/zoning function.",
+      "translation_quote": "„arbeiteten mit den örtlichen Bauämtern zusammen“"
+    },
+    {
+      "location": "Titel und Abschnitt",
+      "severity": "minor",
+      "source_quote": "“From The Editor”",
+      "suggested_fix": "Use „Vom Herausgeber“ for both the title and section.",
+      "translation_quote": "„Aus dem Herausgeber“"
+    }
+  ],
   "id": "0de5148462e893b14a219638039cb096",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "deu",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4e00f310fe7d33fd2fac6530e0a7b6c5b5f3d5acd09919faebf96a343859b656.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.088735,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "479027c995ba1920d0863a8dfb0375cca9ce949a7e3214ae6f5a48058b8a3ce7",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "major",
+      "source_quote": "“I’ve got two admissions for you.”",
+      "suggested_fix": "Replace with wording that clearly means two patients to admit, for example: ״יש לי שני מטופלים לאשפז בשבילך.״",
+      "translation_quote": "״יש לי שתי קבלות לאשפוז בשבילך.״"
+    },
+    {
+      "location": "Section “Rest Decreases Pain Levels,” paragraph 1",
+      "severity": "major",
+      "source_quote": "“At least 50 percent of people with insomnia also have chronic pain.”",
+      "suggested_fix": "Restore the lower-bound meaning: ״לפחות ל־50 אחוז מהאנשים הסובלים מנדודי שינה יש גם כאב כרוני.״",
+      "translation_quote": "״ל־50 אחוז מהאנשים הסובלים מנדודי שינה יש גם כאב כרוני.״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, Rachel’s account of the years of fear",
+      "severity": "minor",
+      "source_quote": "“not knowing the freedom of complete liberty in Jesus.”",
+      "suggested_fix": "«не зная полной свободы во Иисусе»",
+      "translation_quote": "«и я не знала свободы полной свободы во Иисусе»"
+    },
+    {
+      "location": "HTML, Ben’s prayer for guidance",
+      "severity": "minor",
+      "source_quote": "“My way is not working.”",
+      "suggested_fix": "«Мой путь не приносит результата»",
+      "translation_quote": "«Мой путь не ведет меня к цели»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

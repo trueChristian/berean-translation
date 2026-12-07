@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 12\",\"severity\":\"major\",\"source_quote\":\"the wisdom of their parents and older brethren in the church\",\"suggested_fix\":\"Remplacer « de leurs parents et de leurs frères et sœurs plus âgés dans l’Église » par « de leurs parents et des membres plus âgés de l’Église » pour désigner les membres plus âgés de la communauté, et non des frères et sœurs plus âgés.\",\"translation_quote\":\"la sagesse de leurs parents et de leurs frères et sœurs plus âgés dans l’Église\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 578,
+    "content_evidence_truncated": false,
+    "content_sha256": "a5df677b5037459d1a92b63d97f24075ed8fb9f258e83c647f74428ba1300592",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 658,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6256,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5153,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6914
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

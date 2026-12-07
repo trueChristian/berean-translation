@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, абзац 1",
+      "severity": "minor",
+      "source_quote": "different believers who have been comforted by the compassion of their brothers and sisters",
+      "suggested_fix": "которых утешило сострадание братьев и сестёр",
+      "translation_quote": "разных верующих, которых утешили сострадание братьев и сестёр"
+    },
+    {
+      "location": "HTML, абзац 9",
+      "severity": "minor",
+      "source_quote": "there was now a better reason to desire heaven since they had a loved one there",
+      "suggested_fix": "теперь у них появилась более веская причина желать небес, ведь там находится их близкий человек",
+      "translation_quote": "теперь у них появилась ещё одна веская причина желать небес, ведь там находится их близкий человек"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

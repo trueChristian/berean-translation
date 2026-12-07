@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "85f05fa1-551d-4131-a07b-edfe2d8d630f",
+    "response_id": "chatcmpl-EsP7Lwauy9HwcmRWjxnEFjtph7u4W",
+    "usage": {
+      "completion_tokens": 732,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 507,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3023,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1920,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3755
+    }
+  },
+  "received_at": "2026-12-07T09:55:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पैराग्राफ 3",
+        "severity": "major",
+        "source_quote": "Keep the faith even at the cost of losing your charge and everything else, even your life.",
+        "suggested_fix": "“अपना कार्यभार” को “अपना पद” से बदलें, ताकि वाक्य हो: “विश्वास पर डटे रहें, भले ही इसके लिए आपको अपना पद और बाकी सब कुछ, यहाँ तक कि अपना जीवन भी खोना पड़े।”",
+        "translation_quote": "विश्वास पर डटे रहें, भले ही इसके लिए आपको अपना कार्यभार और बाकी सब कुछ, यहाँ तक कि अपना जीवन भी खोना पड़े।"
+      },
+      {
+        "location": "चित्र का alt text",
+        "severity": "minor",
+        "source_quote": "A preacher addressing a seated congregation",
+        "suggested_fix": "“एक उपदेशक बैठे हुए श्रद्धालुओं को संबोधित करते हुए”",
+        "translation_quote": "एक उपदेशक बैठे हुए मण्डली-समूह को संबोधित करते हुए"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

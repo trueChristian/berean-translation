@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dc88a100-d628-4525-9771-29dc0c116520",
+    "response_id": "chatcmpl-EsP6pnojqbRCqxm2oTxbvxD3aBCHd",
+    "usage": {
+      "completion_tokens": 985,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 903,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2705,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1602,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3690
+    }
+  },
+  "received_at": "2026-12-07T09:56:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "section",
+        "severity": "minor",
+        "source_quote": "God’s People Keep Singing",
+        "suggested_fix": "עמו של אלוהים ממשיך לשיר",
+        "translation_quote": "עם אלוהים מוסיפים לשיר"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

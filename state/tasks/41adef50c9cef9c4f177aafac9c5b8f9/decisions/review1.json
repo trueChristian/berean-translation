@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Lied, Strophe 2",
+      "severity": "minor",
+      "source_quote": "Thy likeness is my plea",
+      "suggested_fix": "Herr, ich möchte Dir gleich sein; Dir ähnlich zu werden ist meine Bitte;",
+      "translation_quote": "Deine Ähnlichkeit ist meine Bitte"
+    },
+    {
+      "location": "Lied, Strophe 2",
+      "severity": "minor",
+      "source_quote": "Devoted I would be",
+      "suggested_fix": "Ich möchte Dir ergeben sein und Dir treu dienen.",
+      "translation_quote": "Ich möchte Dir ergeben sein und Dir treu dienen."
+    },
+    {
+      "location": "Lied, Strophe 2",
+      "severity": "minor",
+      "source_quote": "Thy likeness is my plea; Devoted I would be",
+      "suggested_fix": "Herr, ich möchte Dir gleich sein; Dir ähnlich zu werden ist meine Bitte; ich möchte Dir ergeben sein und Dir treu dienen.",
+      "translation_quote": "Herr, ich möchte Dir gleich sein; Deine Ähnlichkeit ist meine Bitte; Ich möchte Dir ergeben sein und Dir treu dienen."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

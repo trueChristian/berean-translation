@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Heading: “A Muslim town in Iraq”",
+      "severity": "minor",
+      "source_quote": "A <em>Muslim</em> town in Iraq",
+      "suggested_fix": "’n <em>Moslemse</em> dorpie in Irak",
+      "translation_quote": "’n <em>Muslim</em>-dorpie in Irak"
+    },
+    {
+      "location": "Paragraph beginning “Staffan was slowing walking home from school”",
+      "severity": "minor",
+      "source_quote": "a husband and wife were arguing loudly on the sidewalk",
+      "suggested_fix": "’n man en sy vrou het hard op die sypaadjie gestry",
+      "translation_quote": "’n man en vrou het hard op die sypaadjie gestry"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body, Hebrews 10:12–13 quotation\",\"severity\":\"major\",\"source_quote\":\"“till his enemies be made his footstool”\",\"suggested_fix\":\"Replace “उसके बैरी उसके पाँवों के नीचे की पीढ़ी बनें” with “उसके बैरी उसके पाँवों की चौकी बनें” or an equivalent rendering of “footstool.”\",\"translation_quote\":\"“उसके बैरी उसके पाँवों के नीचे की पीढ़ी बनें”\"} ,{\"location\":\"Article body, paragraph beginning “There are many aspects of youth…”\",\"severity\":\"minor\",\"source_quote\":\"“the heathen young men of the land”\",\"suggested_fix\":\"Translate “heathen” into Hindi, for example: “देश के मूर्तिपूजक युवा पुरुषों”.\",\"translation_quote\":\"“देश के heathen युवा पुरुषों”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1053,
+    "content_evidence_truncated": false,
+    "content_sha256": "e670aa87e1526bb831236241e8f1ce8cd873f8ce02b09da3f19104aa0db70d86",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 924,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 697,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9707,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8604,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10631
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

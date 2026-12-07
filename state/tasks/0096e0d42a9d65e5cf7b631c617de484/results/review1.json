@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e440da3c-d8b9-4cd6-b014-627ffd3e88d3",
+    "response_id": "chatcmpl-EsP7RWVk8XHeE3nLPIpaL8AVfyvzh",
+    "usage": {
+      "completion_tokens": 819,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 594,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10985,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9882,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11804
+    }
+  },
+  "received_at": "2026-12-07T09:55:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section «Η αγάπη ενός πατέρα», paragraph about bedtime rituals; section «Αφοσιωμένοι στη διακονία των αγίων», paragraph about the parents’ example",
+        "severity": "major",
+        "source_quote": "“Papa’s goodnight rituals”; “Papa and Mama addicted themselves to the ministry”",
+        "suggested_fix": "Replace «Παππούλη» with a Greek term for father (for example, «Μπαμπάς»): «οι τελετουργίες του Μπαμπά πριν από την καληνύχτα» and «Ο Μπαμπάς και η Μαμά αφοσιώθηκαν στη διακονία».",
+        "translation_quote": "«οι τελετουργίες του Παππούλη πριν από την καληνύχτα»; «Ο Παππούλης και η Μαμά αφοσιώθηκαν στη διακονία»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

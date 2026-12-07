@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Alinea 9\",\"severity\":\"minor\",\"source_quote\":\"“shake our heads in wonder”\",\"suggested_fix\":\"“ons hoofd vol verwondering schudden”\",\"translation_quote\":\"“ons hoofd verwonderd schudden”\"},{\"location\":\"Alinea 7\",\"severity\":\"minor\",\"source_quote\":\"“they experience seasons of lukewarmness”\",\"suggested_fix\":\"“maken ze perioden van lauwheid door”\",\"translation_quote\":\"“maken perioden van lauwhartigheid door”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 507,
+    "content_evidence_truncated": false,
+    "content_sha256": "1d375c2ac21a70c87e387af5c3753e12234ede2d0920401ff56b0086674c312e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 580,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 439,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4858,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3755,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5438
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

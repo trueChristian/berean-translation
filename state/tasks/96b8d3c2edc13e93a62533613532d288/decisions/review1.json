@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph under “Μια μουσουλμανική πόλη στο Ιράκ”",
+      "severity": "minor",
+      "source_quote": "calling devout Muslims to evening prayer",
+      "suggested_fix": "Αλλάξτε το «στην απογευματινή προσευχή» σε «στη βραδινή προσευχή».",
+      "translation_quote": "προσκαλώντας τους πιστούς μουσουλμάνους στην απογευματινή προσευχή"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

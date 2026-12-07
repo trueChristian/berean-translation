@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Quando pensate alle missioni”\",\"severity\":\"minor\",\"source_quote\":\"“Feeding the hungry,”\",\"suggested_fix\":\"«Sfama­re gli affamati»\",\"translation_quote\":\"«Sfamar gli affamati»\"},{\"location\":\"HTML, paragraph beginning “Il mio obiettivo qui”\",\"severity\":\"minor\",\"source_quote\":\"“men with a burden and a fear of God”\",\"suggested_fix\":\"«uomini unti, mossi da un profondo peso spirituale e dal timore di Dio»\",\"translation_quote\":\"«uomini unti, mossi da un profondo senso di responsabilità e dal timore di Dio»\"},{\"location\":\"HTML, paragraph beginning “Dopo aver vissuto qui ad Haiti”\",\"severity\":\"minor\",\"source_quote\":\"“things that make my heart sink”\",\"suggested_fix\":\"«cose che mi rattristano profondamente»\",\"translation_quote\":\"«cose che mi fanno sprofondare il cuore»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 912,
+    "content_evidence_truncated": false,
+    "content_sha256": "9be1cd43c117a3557f6fb537e78d7b396ab6ab1f044b025c6dafbac9c3df825b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 754,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9270,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8167,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10024
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

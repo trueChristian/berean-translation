@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 3\",\"severity\":\"major\",\"source_quote\":\"THEN he will turn and do you hurt\",\"suggested_fix\":\"DAN sal Hy Hom teen julle keer en julle kwaad aandoen\",\"translation_quote\":\"DAN sal Hy Hom omkeer en julle kwaad aandoen\"},{\"location\":\"HTML paragraph 6\",\"severity\":\"major\",\"source_quote\":\"IF I regard iniquity in my heart, THEN the Lord will not hear me.\",\"suggested_fix\":\"AS ek ongeregtigheid in my hart koester, DAN sal die Here my nie hoor nie.\",\"translation_quote\":\"AS ek ongeregtigheid in my hart gekoester het, DAN sou die Here my nie gehoor het nie.\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 642,
+    "content_evidence_truncated": false,
+    "content_sha256": "944976e9ab6db9120523bc6ea56236b06870706683470c42051173d3ff09f582",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 688,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3718,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2615,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4406
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

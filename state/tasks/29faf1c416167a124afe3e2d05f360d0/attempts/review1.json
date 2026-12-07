@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph beginning “He is teacher of the creation”\",\"severity\":\"major\",\"source_quote\":\"He is teacher of the creation and the Creator of all He teaches.\",\"suggested_fix\":\"Il est l’enseignant de la création et le Créateur de tout ce qu’il enseigne.\",\"translation_quote\":\"Il est le maître de la création et le Créateur de tout ce qu’il enseigne.\"},{\"location\":\"Article, paragraph beginning “He came down from heaven”\",\"severity\":\"major\",\"source_quote\":\"Healed multitudes without medicine and without price;\",\"suggested_fix\":\"Il a guéri des foules sans médicaments et gratuitement ;\",\"translation_quote\":\"Il a guéri des foules sans médicaments et sans rien demander ;\"},{\"location\":\"Article, paragraph beginning “Of His dominion there shall be no end!”\",\"severity\":\"minor\",\"source_quote\":\"He has the almighty claim: ALL POWER IS GIVEN UNTO ME IN HEAVEN AND EARTH!!!!\",\"suggested_fix\":\"Il revendique en toute puissance : TOUT POUVOIR M’A ÉTÉ DONNÉ DANS LE CIEL ET SUR LA TERRE !!!!\",\"translation_quote\":\"Il détient ce droit tout-puissant : TOUT POUVOIR M’A ÉTÉ DONNÉ DANS LE CIEL ET SUR LA TERRE !!!!\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1224,
+    "content_evidence_truncated": false,
+    "content_sha256": "f29230c4dbb0f8bc94dd9efdfea560064ec7dfbe8a079a51806d58b9729bceb9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 955,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 641,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7125,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6022,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8080
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

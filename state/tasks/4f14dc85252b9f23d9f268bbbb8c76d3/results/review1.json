@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c096d19a-490c-493b-a7e1-4bbf607b2a03",
+    "response_id": "chatcmpl-EsP6nKYbMVNhUw9qFXjCUHEIBQQM5",
+    "usage": {
+      "completion_tokens": 1095,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 862,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8260,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7157,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9355
+    }
+  },
+  "received_at": "2026-12-07T09:55:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "הפסקה שמתחילה „אני מקווה שאולי המחשבות האלה”; ציטוט הפיוט",
+        "severity": "major",
+        "source_quote": "“Born of the spirit with life from above, into God’s family divine; Justified fully through Calvary’s love, Oh, what a standing is mine”",
+        "suggested_fix": "לשמור על גוף ראשון יחיד לאורך הציטוט, למשל: „נולדתי ברוח, קיבלתי חיים ממרום, למשפחת אלוהים האלוהית; הוצדקתי בשלמות באהבת גולגולתא, הו, איזה מעמד נפלא יש לי”.",
+        "translation_quote": "״נולדנו ברוח, קיבלנו חיים ממרום, למשפחת אלוהים האלוהית; הוצדקנו בשלמות באהבת גולגולתא, הו, איזה מעמד נפלא יש לי״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

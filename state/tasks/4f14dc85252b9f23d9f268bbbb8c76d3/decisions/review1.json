@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "הפסקה שמתחילה „אני מקווה שאולי המחשבות האלה”; ציטוט הפיוט",
+      "severity": "major",
+      "source_quote": "“Born of the spirit with life from above, into God’s family divine; Justified fully through Calvary’s love, Oh, what a standing is mine”",
+      "suggested_fix": "לשמור על גוף ראשון יחיד לאורך הציטוט, למשל: „נולדתי ברוח, קיבלתי חיים ממרום, למשפחת אלוהים האלוהית; הוצדקתי בשלמות באהבת גולגולתא, הו, איזה מעמד נפלא יש לי”.",
+      "translation_quote": "״נולדנו ברוח, קיבלנו חיים ממרום, למשפחת אלוהים האלוהית; הוצדקנו בשלמות באהבת גולגולתא, הו, איזה מעמד נפלא יש לי״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

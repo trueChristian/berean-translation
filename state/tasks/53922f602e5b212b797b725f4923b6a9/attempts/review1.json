@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"तीसरा पद, पहली पंक्ति\",\"severity\":\"minor\",\"source_quote\":\"In a million years, when the world has passed,\",\"suggested_fix\":\"दस लाख वर्ष बाद, जब यह दुनिया मिट चुकी होगी,\",\"translation_quote\":\"लाखों वर्ष बाद, जब यह दुनिया मिट चुकी होगी,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 479,
+    "content_evidence_truncated": false,
+    "content_sha256": "b62664b77f2556d3d7d1af882054b06c6ebcb7c1563f99c0cdc7c60e61d63df2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 765,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 660,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2068,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 965,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2833
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

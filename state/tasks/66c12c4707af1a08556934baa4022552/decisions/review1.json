@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة الأولى",
+      "severity": "major",
+      "source_quote": "“I would like to challenge us to speak as the oracles of God.”",
+      "suggested_fix": "أود أن أتحدانا جميعًا أن نتكلم بوصفنا ناطقين بأقوال الله.",
+      "translation_quote": "«أود أن أتحدانا جميعًا أن نتكلم بوصفنا أقوال الله»"
+    },
+    {
+      "location": "فقرة «التحدي»",
+      "severity": "major",
+      "source_quote": "“don’t use the world’s terminology of kids to demean our children.”",
+      "suggested_fix": "لا تستخدموا لفظ «ماعز صغير» الذي يستعمله العالم على نحو ينتقص من قدر أولادنا.",
+      "translation_quote": "«لا تستخدموا مصطلح العالم «أطفال» على نحو ينتقص من قدر أولادنا.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

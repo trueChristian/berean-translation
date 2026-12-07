@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 8\",\"severity\":\"minor\",\"source_quote\":\"“serving” from a converted heart\",\"suggested_fix\":\"“melayani” dengan hati yang telah diubahkan\",\"translation_quote\":\"<em>melayani</em> dengan hati yang telah bertobat\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 301,
+    "content_evidence_truncated": false,
+    "content_sha256": "50e034393fb35b085df57457dbf5f6a7f3b1b38acc6d3da714b5eabb111c31d8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 593,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 501,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4957,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3854,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5550
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

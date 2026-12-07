@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8ab2fd02-9801-495e-a052-f94247a50f09",
+    "response_id": "chatcmpl-EsP7rHZ5CCwzKsRWcwK7EWBEsLZki",
+    "usage": {
+      "completion_tokens": 734,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 637,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3235,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2132,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3969
+    }
+  },
+  "received_at": "2026-12-07T09:56:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML table, disbursements: Mailing & Office Supplies",
+        "severity": "minor",
+        "source_quote": "Mailing & Office Supplies",
+        "suggested_fix": "ডাকযোগে প্রেরণ ও অফিস-সামগ্রী",
+        "translation_quote": "ডাক ও অফিস সরঞ্জাম"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

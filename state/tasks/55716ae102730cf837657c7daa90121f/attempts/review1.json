@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 2\",\"severity\":\"major\",\"source_quote\":\"“Preach to the people and never at them, especially those who are absent.”\",\"suggested_fix\":\"Replace the final clause with “ובייחוד אל תטיף נגדם” so the instruction remains to preach to people, not at them, including those who are absent.\",\"translation_quote\":\"“הטף אל האנשים, ולא נגדם, ובייחוד אל תטיף לאלה שאינם נוכחים.”\"},{\"location\":\"HTML, paragraph 4\",\"severity\":\"major\",\"source_quote\":\"“Be sure if you ride hobbies that finally you will be riding alone.”\",\"suggested_fix\":\"Use wording that conveys fixation on one’s favorite topics, for example: “היזהר: אם תיצמד לנושאים החביבים עליך, בסופו של דבר תישאר לבד.”\",\"translation_quote\":\"“היה בטוח שאם תדבק בתחביביך, בסופו של דבר תרכב לבד.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 1001,
+    "content_evidence_truncated": false,
+    "content_sha256": "a97a6739bd2067ccfc6b2b3ed2208ab6b37d2ff630c25ac78682014daddc6ced",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 882,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 637,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2925,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1822,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3807
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

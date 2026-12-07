@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Many sisters have received input…”",
+      "severity": "major",
+      "source_quote": "“a clear position on Biblical headship order”",
+      "suggested_fix": "Replace “l’ordine biblico della subordinazione” with “l’ordine biblico dell’autorità del capo” or another rendering that preserves the concept of headship rather than reducing it to subordination.",
+      "translation_quote": "“l’ordine biblico della subordinazione”"
+    },
+    {
+      "location": "Paragraph beginning “Many, many sisters find themselves…”",
+      "severity": "minor",
+      "source_quote": "“He will be a Father to the fatherless.”",
+      "suggested_fix": "Use “sarà un Padre per chi è senza padre” to preserve the broader meaning of “fatherless,” rather than specifying orphans.",
+      "translation_quote": "“egli sarà un Padre per gli orfani”"
+    },
+    {
+      "location": "Final paragraph, sentence beginning “To this I wish to say…”",
+      "severity": "minor",
+      "source_quote": "“if it is a true need then God will supply it in His time and in His way”",
+      "suggested_fix": "Replace “Dio lo provvederà” with a more idiomatic rendering, such as “Dio vi provvederà a suo tempo e a modo suo.”",
+      "translation_quote": "“Dio lo provvederà a suo tempo e a modo suo”"
+    },
+    {
+      "location": "Final paragraph, sentence beginning “If He does not supply it…”",
+      "severity": "minor",
+      "source_quote": "“a wish, a want, or a desire”",
+      "suggested_fix": "Replace “una pretesa” with “un desiderio” or another term that does not imply a demand or claim.",
+      "translation_quote": "“un desiderio, una pretesa o un’aspirazione”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

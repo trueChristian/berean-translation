@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, paragraph beginning “The world can’t understand Him”",
+      "severity": "major",
+      "source_quote": "He is leader of legislators;<br>He is head of the heroes;",
+      "suggested_fix": "Han är lagstiftarnas ledare;<br>han är hjältarnas ledare;",
+      "translation_quote": "Han är ledarnas ledare;<br>han är hjältarnas huvud;"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

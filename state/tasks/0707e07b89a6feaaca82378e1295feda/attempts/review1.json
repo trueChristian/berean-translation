@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Solution paragraph; final paragraph on medical ethics; figure caption\",\"severity\":\"major\",\"source_quote\":\"“tainted” vaccines; “Tainted Vaccines & Ethical Alternatives”\",\"suggested_fix\":\"Replace «μολυσμένα» with «ηθικά επιβαρυμένα» in the vaccine references, including the caption, to convey the source’s ethical—not microbiological—sense of “tainted.”\",\"translation_quote\":\"«μολυσμένα» εμβόλια; «μολυσμένα» εμβόλια και «ηθικές εναλλακτικές»; «μολυσμένες» εμβολιαστικές ουσίες\"},{\"location\":\"Paragraph beginning “Πρέπει οι Χριστιανοί…”\",\"severity\":\"major\",\"source_quote\":\"“we still get a ‘free ride’ (from Herd Immunity)”\",\"suggested_fix\":\"Replace «δωρεάν μετακίνηση» with «δωρεάν προστασία» or «δωρεάν όφελος», so the phrase refers to benefiting from herd immunity, not free transportation.\",\"translation_quote\":\"«δωρεάν μετακίνηση»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1149,
+    "content_evidence_truncated": false,
+    "content_sha256": "b5ad35dfdf67c64e4060115b223a502a368797d30bcebd422cd8a8506193670b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 986,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 712,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17134,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16031,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 18120
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

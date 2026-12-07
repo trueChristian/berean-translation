@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1380864e-7ab4-9249-811c-73f6083e42ec",
+    "response_id": "chatcmpl-EsP7KC0IJAfbhabfC3yFt3WkiczK3",
+    "usage": {
+      "completion_tokens": 83,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4360,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3257,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4443
+    }
+  },
+  "received_at": "2026-12-07T09:55:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第二段，括号内的例子",
+        "severity": "major",
+        "source_quote": "whether that be in witnessing at work",
+        "suggested_fix": "无论是在工作中作见证",
+        "translation_quote": "无论是在工作中为信仰作见证"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

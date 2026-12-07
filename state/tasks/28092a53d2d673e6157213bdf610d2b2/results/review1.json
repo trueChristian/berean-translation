@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "157588c1-d643-4701-baeb-5ae79d643949",
+    "response_id": "chatcmpl-EsP7XWs11Y7nC2Ia1RBB3H10u2dG1",
+    "usage": {
+      "completion_tokens": 1040,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 890,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9234,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8131,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10274
+    }
+  },
+  "received_at": "2026-12-07T09:55:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Romans 5:3–4 quotation",
+        "severity": "major",
+        "source_quote": "“tribulation worketh patience; And patience, experience; and experience, hope”",
+        "suggested_fix": "Translate the progression as “dhiki huleta saburi; na saburi, uzoefu; na uzoefu, tumaini” (or another clear rendering of experience/character), preserving the source’s distinct stages.",
+        "translation_quote": "“dhiki huleta saburi; na saburi, uthabiti; na uthabiti, tumaini”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

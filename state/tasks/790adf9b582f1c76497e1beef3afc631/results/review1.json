@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "acce9883-73e3-4f22-869b-507e0d7b0da8",
+    "response_id": "chatcmpl-EsP7QThxxaQyeoR5my2XBLZjrsynp",
+    "usage": {
+      "completion_tokens": 544,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 468,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3808,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2705,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4352
+    }
+  },
+  "received_at": "2026-12-07T09:56:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Heading, Muslim town in Iraq",
+        "severity": "minor",
+        "source_quote": "A Muslim town in Iraq",
+        "suggested_fix": "Una localidad musulmana en Irak",
+        "translation_quote": "Una ciudad musulmana en Irak"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9a3eee27-c00e-4ef9-9bd3-42916e7238b2",
+    "response_id": "chatcmpl-EsP7CvCsHHYSqsoNyaSbXoyDMkbxQ",
+    "usage": {
+      "completion_tokens": 951,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 677,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4403,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3300,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5354
+    }
+  },
+  "received_at": "2026-12-07T09:56:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphs beginning “Apakah Allah menyebut…” and “Apa yang Allah firmankan…”; final paragraph before “Peran Gereja”",
+        "severity": "major",
+        "source_quote": "“Does God call children, or your child, a kid?”; “We might say kids, but we are speaking an inactive word”; “when we call our children kids, we are speaking an inactive, useless word.”",
+        "suggested_fix": "Use the English lexical term *kid/kids* in these claims rather than translating it as “bocah.” For example: “Apakah Allah menyebut anak-anak, atau anak Anda, dengan istilah *kid*?” and “Kita mungkin menyebut anak-anak kita *kids*, tetapi kita sedang mengucapkan kata yang tidak aktif dan tidak berguna.”",
+        "translation_quote": "“Apakah Allah menyebut anak-anak, atau anak Anda, dengan istilah ‘bocah’?”; “Kita mungkin mengatakan ‘bocah,’ tetapi kita mengucapkan kata yang tidak aktif”; “ketika kita menyebut anak-anak kita *kids*, kita mengucapkan kata yang tidak aktif dan tidak berguna.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

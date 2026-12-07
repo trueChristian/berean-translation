@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Die beskerming, paragraaf 1\",\"severity\":\"major\",\"source_quote\":\"“the greatest safeguard against idolatry is to enjoy the Lord and rejoice in Him.”\",\"suggested_fix\":\"“die grootste beskerming teen afgodery is om die Here te geniet en ons in Hom te verbly.”\",\"translation_quote\":\"“die grootste beskerming teen afgodery is om die Here te geniet en Hom te verbly.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 452,
+    "content_evidence_truncated": false,
+    "content_sha256": "1fe45ec31660f162b9da5b6b851d8e6c77c572164819d0e5d88fdb6170b6c19e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 876,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 745,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13495,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12392,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14371
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

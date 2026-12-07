@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "91cba4e8d30640f5a472c78da85f0790",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 6709
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 606,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7063,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5960,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7669
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "“REVIVAL IS . . .” — prayer example, final two sentences",
+      "severity": "major",
+      "source_quote": "When they went outside about 2 A.M., the whole community was alive with the presence of God. People were carrying chairs to the church house, preparing to go to a meeting as if it was 10 A.M. Sunday morning.",
+      "suggested_fix": "Replace with: “রাত প্রায় ২টায় তারা বাইরে গেলে, সমগ্র জনপদ ঈশ্বরের উপস্থিতিতে জীবন্ত হয়ে উঠেছিল। লোকেরা গির্জাঘরে চেয়ার নিয়ে যাচ্ছিল, যেন রবিবার সকাল ১০টার সভায় যাওয়ার প্রস্তুতি নিচ্ছিল।”",
+      "translation_quote": "রাত প্রায় ২টায় তারা বাইরে গেলে, সমগ্র জনপদ ঈশ্বরের উপস্থিতিতে প্রাণবন্ত হয়ে উঠেছিল। লোকেরা গির্জায় নিয়ে যাওয়ার জন্য চেয়ার বহন করছিল, যেন রবিবার সকাল ১০টায় সভা হবে—এমন প্রস্তুতি নিচ্ছিল।"
+    },
+    {
+      "location": "“REVIVAL IS . . .” — salvation experience, first sentence",
+      "severity": "major",
+      "source_quote": "When God’s people bring their salvation experience up-to-date.",
+      "suggested_fix": "Replace with: “ঈশ্বরের প্রজারা যখন তাদের পরিত্রাণের অভিজ্ঞতাকে বর্তমান সময়ের সঙ্গে হালনাগাদ করেন।”",
+      "translation_quote": "ঈশ্বরের প্রজারা যখন তাদের পরিত্রাণের অভিজ্ঞতাকে বর্তমান সময়ের সঙ্গে মিলিয়ে নেন।"
+    },
+    {
+      "location": "“REVIVAL IS . . .” — returning to New Testament Christianity",
+      "severity": "major",
+      "source_quote": "A return to New Testament Christianity.",
+      "suggested_fix": "Replace “নতুন নিয়মের খ্রিষ্টধর্মে” with “নতুন নিয়মের যুগের খ্রিষ্টীয় বিশ্বাস ও অনুশীলনে” so the phrase refers to New Testament-era Christianity, not to Christianity in a legal contract.",
+      "translation_quote": "নতুন নিয়মের খ্রিষ্টধর্মে ফিরে যাওয়া।"
+    },
+    {
+      "location": "Paragraph beginning “I see a pattern in many of these revivals”",
+      "severity": "major",
+      "source_quote": "If a group of people will stay in this posture and travail in prayer, they will prevail with God, and revival will come.",
+      "suggested_fix": "Replace “তবে তারা ঈশ্বরের কাছে জয়ী হবে” with “তবে তারা ঈশ্বরের কাছে প্রার্থনায় নিবেদন করতে থাকবে এবং পুনরুজ্জীবন আসবে” to avoid implying victory over God.",
+      "translation_quote": "একদল মানুষ যদি এই অবস্থায় অবিচল থেকে যন্ত্রণাভরা প্রার্থনা করে, তবে তারা ঈশ্বরের কাছে জয়ী হবে, আর পুনরুজ্জীবন আসবে।"
+    }
+  ],
   "id": "028307df49f2e64a5cf2fd97f4cdd368",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "ben",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/af8ec00772ce937fa7120668055b939c0eeec910a4b609781f270d542179e05e.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.08847,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "5568f90fc205cceed8156e8b1acb073de79051175767d33179d5e1fb5412438a",
   "translation_model_actual": "gpt-6-luna"

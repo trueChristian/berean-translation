@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d6640008-76f8-4f7e-9914-a2d0bc8faa48",
+    "response_id": "chatcmpl-EsP6pKDI953hRwGH4XOZBgz9xEipK",
+    "usage": {
+      "completion_tokens": 690,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 599,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2043,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 940,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2733
+    }
+  },
+  "received_at": "2026-12-07T09:56:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, second stanza, line 5",
+        "severity": "minor",
+        "source_quote": "They have no letters behind their name,",
+        "suggested_fix": "אין להם תארים אחרי שמם,",
+        "translation_quote": "אין אותיות אחרי שמם,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

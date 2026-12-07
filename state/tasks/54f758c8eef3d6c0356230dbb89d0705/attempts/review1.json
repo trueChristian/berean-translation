@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Parágrafo que começa “Quando há amor no lar”\",\"severity\":\"major\",\"source_quote\":\"“And wherefore made he them one? That he might seek a godly seed.”\",\"suggested_fix\":\"“E por que os fez um? Para que ele buscasse uma descendência piedosa.”\",\"translation_quote\":\"“E por que os fez um? Para que buscassem uma descendência piedosa”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 427,
+    "content_evidence_truncated": false,
+    "content_sha256": "bc367312c32869912dee85d27bd40202eaba7f1bb22fc0086e84d579417aac1b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 774,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 649,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11617,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10514,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12391
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

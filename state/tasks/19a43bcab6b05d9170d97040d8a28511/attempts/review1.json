@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:55:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Doesn’t sound true?”\",\"severity\":\"major\",\"source_quote\":\"“you’d be a trillionaire, with $5,600,000,000,000”\",\"suggested_fix\":\"Change «trillionær» to «billionær» (or «dollarmilliardær») so the Norwegian word matches the stated sum of 5.6 trillion dollars.\",\"translation_quote\":\"«du ville vært trillionær, med 5 600 000 000 000 dollar»\"},{\"location\":\"HTML, paragraph beginning “In this age of desensitization”\",\"severity\":\"major\",\"source_quote\":\"“In this age of desensitization, in which a small leaven leavens the whole lump”\",\"suggested_fix\":\"Replace «avføling» with a natural rendering of «desensitization», such as «tilvenning» or «følelsesmessig avstumping», preserving the point that people become less sensitive to evil.\",\"translation_quote\":\"«I denne tiden med avføling, der litt surdeig syrer hele deigen»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 966,
+    "content_evidence_truncated": false,
+    "content_sha256": "110c56d52074fec24e320d092d414c5c6aca30f7e5f5042006e48d67fb074e46",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 994,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 724,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14231,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13128,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15225
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}
