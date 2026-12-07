@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML/metadata contract",
+      "severity": "critical",
+      "source_quote": "",
+      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[2]: source /article[1]/figure[1]/img[1] ('start', 'img', (('alt', '<translated>'), ('src', '/images/articles/a34a82e6-f649-44af-9469-966424ab3766-1.jpg'))); translation /article[1]/figure[1]/img[1] ('start', 'img', (('alt', '<translated>'), ('src', '/images/articles/a34a82e6-f649-44af-af9469-966424ab3766-1.jpg')))",
+      "translation_quote": ""
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[14]: source /article[1]/p[4]/strong[1] ('end', 'strong'); translation /article[1]/p[4]/strong[1]/strong[1] ('start', 'strong', ())",
+  "stage": "terminal"
+}

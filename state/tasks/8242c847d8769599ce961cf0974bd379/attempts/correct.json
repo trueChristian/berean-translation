@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T19:20:44+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"43153834-8298-4c82-b7f2-b003c96499da\\\">\\n  <figure><img src=\\\"/images/articles/43153834-8298-4c82-b7f2-b003c96499da-1.jpg\\\" alt=\\\"אישה מבוגרת יושבת לצד אם וילדים, כשאחד הילדים אוחז בספר\\\"></figure>\\n  <p><em>״חֲנֹךְ לַנַּעַר עַל פִּי דַרְכּוֹ״. משלי כ״ב:ו׳</em></p>\\n  <p>בחינוך, במובן המקובל כיום, אין הכוונה אלא להוראה או להעברת ידע אל התודעה; וחינוך טוב פירושו הזדמנות לרכוש כל מיני תחומי לימוד, מדע ומה שמכונה הישגים.</p>\\n  <p>אך לאמיתו של דבר, חינוך במובנו האמיתי והנעלה של המונח פירושו: ״הטמעת נטיות נכונות, טיפוח הלב, הכוונת המזג ועיצוב האופי״.</p>\\n  <p>החלק החשוב ביותר בחינוך הוא זה הנוגע להנחלת <strong>עקרונות של יראת אלוהים</strong> ולעיצוב <strong>הרגלים מוסריים</strong>.</p>\\n  <p>אתם מחנכים את ילדיכם <strong>באמצעות:</strong> הדוגמה שלכם, השיחות שלכם, הדברים שאתם אוהבים ושאינכם אוהבים, חיי הבית שלכם והתנהגותכם היומיומית — כל אלה, כל אלה יחנכו אותם!</p>\\n  <p>התחלתם לחנך את ילדיכם ברגע שבו היו מסוגלים לגבש רעיון. לחינוך הלא־מודע הזה יש השפעה מתמדת וחזקה יותר, והוא חשוב הרבה יותר מן החינוך הישיר והגלוי. חינוך זה נמשך בכל רגע ורגע. הוא נמשך כמו הזמן — אינכם יכולים לעצור אותו או לשנות את מהלכו.</p>\\n  <p>ייתכן שילדיכם <em>יקראו</em> ספרים רבים, אך <strong>הספר הראשון שהם קוראים</strong>, וזה שהם ממשיכים לקרוא, ובהשפעתו הוא עולה בהרבה על כל היתר — הוא הדוגמה של הוריהם והתנהגותם היומיומית.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"הספר הראשון שהם קוראים\"}",
+    "content_bytes": 2269,
+    "content_evidence_truncated": false,
+    "content_sha256": "dcb999bb0629efab61e3d91db34c3a0250429dbbf189b6a4798d67589a6a4052",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 719,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 135,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1990,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1987,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2709
+    }
+  },
+  "review_attempts": 0,
+  "stage": "correct",
+  "translation_attempts": 2
+}

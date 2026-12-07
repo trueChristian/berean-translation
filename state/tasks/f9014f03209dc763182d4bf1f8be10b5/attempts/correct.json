@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T19:20:52+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"67bceb61-cb79-40a3-851f-a9e4de0a2269\\\">\\n  <figure><img src=\\\"/images/articles/67bceb61-cb79-40a3-851f-a9e4de0a2269-1.jpg\\\" alt=\\\"Kondoo na wana-kondoo malishoni\\\"></figure>\\n  <p>“Mimi ndimi mchungaji mwema; <strong>ninawajua kondoo wangu.</strong>” Yohana 10:14</p>\\n  <p>Kristo anawajua kondoo wake <em>wote</em>. <em>Kuwajua</em> kwake kondoo wake ni <em>kuwapenda</em>. Hili ni jambo la kufariji sana.</p>\\n  <p>Anajua <strong>majina.</strong> ya kila mmoja wao. Yohana 10:3, “Huwaita kondoo wake mwenyewe kwa majina.”</p>\\n  <p>Anajua <strong>miguno</strong> na <strong>maombolezo</strong> yao yote. Zaburi 38:9, “Kuguna kwangu hakukufichika.”</p>\\n  <p>Kristo anajua kila <strong>chozi</strong> wanalomwaga. “Nimeyaona machozi yako!” 2 Wafalme 20:5. Huyatia machozi yao ndani ya chupa kama divai yenye thamani. Zaburi 56:8, “Unazihesabu huzuni zangu zote. Umekusanya machozi yangu yote katika chupa yako. Kila moja umeliandika katika kitabu chako.”</p>\\n  <p>Anajua <strong>mateso yao yote.</strong> “Nimeona jinsi Wamisri wanavyowatesa.” Kutoka 3:9. “Bwana aliona mateso makali ya kila mtu katika Israeli.” 2 Wafalme 14:26</p>\\n  <p>Kristo anajua <strong>matendo</strong> yao yote mema—matendo yao yote ya utauwa na ya upendo kwa wengine. “Nayajua yote unayoyafanya. Nimeona bidii yako na uvumilivu wako.” Ufunuo 2:2</p>\\n  <p>“Mimi ndimi mchungaji mwema; <strong>ninawajua kondoo wangu.</strong>” <strong>Hili ni faraja iliyoje!</strong></p>\\n  <p>“Ataweka <em>kondoo</em> upande wake wa kuume na <em>mbuzi</em> upande wake wa kushoto. Kisha Mfalme atawaambia wale walio upande wa kuume—Njoni, ninyi mliobarikiwa na Baba yangu, urithini Ufalme mliotayarishiwa tangu kuwekwa kwa msingi wa ulimwengu!” Mathayo 25:33-34</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Ninawajua Kondoo Wangu\"}",
+    "content_bytes": 1889,
+    "content_evidence_truncated": false,
+    "content_sha256": "03299d61a5772505bf4d1fa731a94c6a504d4c77c572e5899319946b10793960",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1107,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 401,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2231,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2228,
+        "cached_tokens": 0
+      },
+      "total_tokens": 3338
+    }
+  },
+  "review_attempts": 0,
+  "stage": "correct",
+  "translation_attempts": 2
+}

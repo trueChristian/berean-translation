@@ -7,6 +7,12 @@
       "event": "automatic_requested",
       "previous_task": null,
       "task": "abf0c31e0af05a10976bc01ecfbff92d"
+    },
+    {
+      "at": "2026-12-07T19:20:47+00:00",
+      "event": "not_ready",
+      "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[207]: source /article[1]/p[17]/em[1] ('start', 'em', ()); translation /article[1]/p[17]/u[2] ('start', 'u', ())",
+      "task": "abf0c31e0af05a10976bc01ecfbff92d"
     }
   ],
   "language": "nld",
