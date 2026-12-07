@@ -5,11 +5,54 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "3d0f23de4ca64d20970234e6fd9496a3",
   "campaign": "auto-10e706e50907b226ef7a9c1163cd5da994b0b5887c70f22fb96dc3711bc8da1b",
   "created_at": "2026-12-07T09:06:17+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 500,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 143,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9164,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8061,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9664
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "Dernier paragraphe, citation de Matthieu 10:28",
+      "severity": "major",
+      "source_quote": "And fear not them which kill the body, but are not able to kill the soul",
+      "suggested_fix": "Remplacer « et qui après n’ont rien davantage à faire » par « mais qui ne peuvent tuer l’âme », en conservant les balises et la référence.",
+      "translation_quote": "Et ne craignez point ceux qui tuent le corps, et qui après n’ont rien davantage à faire"
+    },
+    {
+      "location": "Paragraphe commençant par « Comme il est beau pour notre Seigneur »",
+      "severity": "minor",
+      "source_quote": "Let us not make Him ashamed to call us His sons and daughters.",
+      "suggested_fix": "Remplacer la phrase par « Ne Lui donnons pas honte de nous appeler Ses fils et Ses filles. »",
+      "translation_quote": "Ne le faisons pas honteux de nous appeler Ses fils et Ses filles."
+    },
+    {
+      "location": "Définition de « Peace »",
+      "severity": "minor",
+      "source_quote": "freedom from disturbance or agitation",
+      "suggested_fix": "Remplacer « liberté de perturbation ou d’agitation » par « absence de trouble ou d’agitation ».",
+      "translation_quote": "liberté de perturbation ou d’agitation"
+    }
+  ],
   "id": "8b099b63d90e734c470ae8e39f0c9e97",
   "issue_id": "377baa09-4d0f-5fa0-a5b2-d1e98807db01",
   "language": "fra",
@@ -98,11 +141,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/8318b57a6ada492a7c60f08b638ec3749b04818458e4f26c4da97c0bb96e2624.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +160,7 @@
     "total_reserved_usd": 0.763216,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "645f3b0dd9dba2fa145399753da1e466b9d79164115d769d8a631979fc803973",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

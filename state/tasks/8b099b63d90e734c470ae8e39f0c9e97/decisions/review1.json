@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Dernier paragraphe, citation de Matthieu 10:28",
+      "severity": "major",
+      "source_quote": "And fear not them which kill the body, but are not able to kill the soul",
+      "suggested_fix": "Remplacer « et qui après n’ont rien davantage à faire » par « mais qui ne peuvent tuer l’âme », en conservant les balises et la référence.",
+      "translation_quote": "Et ne craignez point ceux qui tuent le corps, et qui après n’ont rien davantage à faire"
+    },
+    {
+      "location": "Paragraphe commençant par « Comme il est beau pour notre Seigneur »",
+      "severity": "minor",
+      "source_quote": "Let us not make Him ashamed to call us His sons and daughters.",
+      "suggested_fix": "Remplacer la phrase par « Ne Lui donnons pas honte de nous appeler Ses fils et Ses filles. »",
+      "translation_quote": "Ne le faisons pas honteux de nous appeler Ses fils et Ses filles."
+    },
+    {
+      "location": "Définition de « Peace »",
+      "severity": "minor",
+      "source_quote": "freedom from disturbance or agitation",
+      "suggested_fix": "Remplacer « liberté de perturbation ou d’agitation » par « absence de trouble ou d’agitation ».",
+      "translation_quote": "liberté de perturbation ou d’agitation"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

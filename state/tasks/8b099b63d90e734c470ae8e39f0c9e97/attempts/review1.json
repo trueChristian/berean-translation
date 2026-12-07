@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T12:17:15+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"Dernier paragraphe, citation de Matthieu 10:28\",\n      \"severity\": \"major\",\n      \"source_quote\": \"And fear not them which kill the body, but are not able to kill the soul\",\n      \"suggested_fix\": \"Remplacer « et qui après n’ont rien davantage à faire » par « mais qui ne peuvent tuer l’âme », en conservant les balises et la référence.\",\n      \"translation_quote\": \"Et ne craignez point ceux qui tuent le corps, et qui après n’ont rien davantage à faire\"\n    },\n    {\n      \"location\": \"Paragraphe commençant par « Comme il est beau pour notre Seigneur »\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Let us not make Him ashamed to call us His sons and daughters.\",\n      \"suggested_fix\": \"Remplacer la phrase par « Ne Lui donnons pas honte de nous appeler Ses fils et Ses filles. »\",\n      \"translation_quote\": \"Ne le faisons pas honteux de nous appeler Ses fils et Ses filles.\"\n    },\n    {\n      \"location\": \"Définition de « Peace »\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"freedom from disturbance or agitation\",\n      \"suggested_fix\": \"Remplacer « liberté de perturbation ou d’agitation » par « absence de trouble ou d’agitation ».\",\n      \"translation_quote\": \"liberté de perturbation ou d’agitation\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1379,
+    "content_evidence_truncated": false,
+    "content_sha256": "38abe6d22cf8b0c147889f2658740ebfb511b92aae24c6134d1768f24721190e",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 500,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 143,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9164,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8061,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9664
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

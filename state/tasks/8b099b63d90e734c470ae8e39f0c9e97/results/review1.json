@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "6f8eaf96-473f-4109-b7a6-e579ed0de7ad",
+    "response_id": "chatcmpl-EsRvvcX0NZBeo4gxmvI4GHPi2Q6wE",
+    "usage": {
+      "completion_tokens": 500,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 143,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9164,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8061,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9664
+    }
+  },
+  "received_at": "2026-12-07T12:17:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Dernier paragraphe, citation de Matthieu 10:28",
+        "severity": "major",
+        "source_quote": "And fear not them which kill the body, but are not able to kill the soul",
+        "suggested_fix": "Remplacer « et qui après n’ont rien davantage à faire » par « mais qui ne peuvent tuer l’âme », en conservant les balises et la référence.",
+        "translation_quote": "Et ne craignez point ceux qui tuent le corps, et qui après n’ont rien davantage à faire"
+      },
+      {
+        "location": "Paragraphe commençant par « Comme il est beau pour notre Seigneur »",
+        "severity": "minor",
+        "source_quote": "Let us not make Him ashamed to call us His sons and daughters.",
+        "suggested_fix": "Remplacer la phrase par « Ne Lui donnons pas honte de nous appeler Ses fils et Ses filles. »",
+        "translation_quote": "Ne le faisons pas honteux de nous appeler Ses fils et Ses filles."
+      },
+      {
+        "location": "Définition de « Peace »",
+        "severity": "minor",
+        "source_quote": "freedom from disturbance or agitation",
+        "suggested_fix": "Remplacer « liberté de perturbation ou d’agitation » par « absence de trouble ou d’agitation ».",
+        "translation_quote": "liberté de perturbation ou d’agitation"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}
