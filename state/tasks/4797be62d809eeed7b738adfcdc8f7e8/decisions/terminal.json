@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "First stanza, fourth line",
+      "severity": "major",
+      "source_quote": "Another on His throne.",
+      "suggested_fix": "هو إله غيور، لا يقبل أن يجلس سواه على عرشه.",
+      "translation_quote": "لغيره عرشٌ إلى جانبه."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[8]: source /article[1]/p[1]/br[7] ('start', 'br', ()); translation /article[1]/p[1] ('end', 'p')",
+  "stage": "terminal"
+}

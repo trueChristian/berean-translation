@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:04:18+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"01e1bd6f-f251-4835-8729-2a052e4d514d\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/01e1bd6f-f251-4835-8729-2a052e4d514d-1.png\\\" alt=\\\"Noti za muziki na maneno ya wimbo ‘Kuwa Kama Wewe’ wa Karissa Hiebert\\\" loading=\\\"lazy\\\">\\n  </figure>\\n\\n  <ol class=\\\"lyrics\\\">\\n    <li>Bwana, ningependa kuwa kama Wewe, katika utakatifu Wako wote; ningependa kuwa Wako kabisa,<br>\\n    na kukupa kilicho changu. Ee, nijalie kufanya mapenzi Yako: si yangu, bali<br>\\n    Yako, yatimizwe; moyo wangu na mapenzi yangu, navikabidhi sasa; maisha yangu yawe Yako tu.</li>\\n    <li>Bwana, ningependa kuwa kama Wewe; kufanana nawe ndilo ombi langu; ningependa<br>\\n    kujitoa kwako na kukutumikia kwa uaminifu. Nijalie upendo wa kweli kiasi kwamba kwa ajili Yako<br>\\n    nitafanya kila jambo; Ee, washa mwali wa moto wangu wa kiroho; Ee, uwe Wewe tu tamanio langu.</li>\\n    <li>Bwana, ningependa kuwa kama Wewe, ili wote walio karibu waone utakatifu Wako na<br>\\n    upendo utokao juu mbinguni. Ee, nivute karibu nawe mpaka wote wamwone<br>\\n    Kristo ndani yangu; ninatoa maisha yangu, vyote vyangu kila siku; Ee Bwana mpendwa, unitumie, naomba.</li>\\n  </ol>\\n\\n  <div class=\\\"lyrics\\\">\\n    <p><strong>KIITIKIO</strong></p>\\n    <p>Kuwa kama Wewe ndilo tamanio langu kuu; Ee Bwana, niko hapa, naam, niko hapa! Ee<br>\\n    nichukue na unifanye kama Wewe, Bwana mwenye baraka; kuwa kama Wewe ndilo tamanio langu kuu.</p>\\n\\n    <p><em>Baada ya kiitikio cha mwisho</em></p>\\n    <p>Kuwa kama Wewe ndilo tamanio langu kuu. Amina!</p>\\n  </div>\\n\\n  <p><em>Wimbo huu hauna hakimiliki na uko huru kuchapishwa kwa utukufu wa Mungu.</em></p>\\n\\n  <p>Karissa Hiebert anaishi karibu na Lowe Farm, Manitoba, Kanada, pamoja na wazazi wake na ndugu zake sita. Anasaidia kazi za nyumbani na masomo ya nyumbani, hufundisha piano, na hufurahia muziki na uandishi. Wimbo huu ulihamasishwa Jumapili moja asubuhi alipomchukua mdogo wake wa kiume hadi ghorofa ya chini ya kanisa ili kumbembeleza alale, kisha akaanza kumwimbia. Maneno na muziki huo ni mwangwi wa tamanio la moyo wake, kuwa kama Kristo. Karissa husaidia kuchapisha gazeti la dada vijana katika Kristo, <em>All Glorious Within</em>. Taarifa kuhusu gazeti hilo inaweza kupatikana kwa kuandika kwa: All Glorious Within, Box 2, Lowe Farm, MB R0G 1E0. Tovuti: www.allgloriouswithin.org</p>\\n</article>\\n\",\"section\":\"Watu wa Mungu Wanaendelea Kuimba\",\"subtitle\":null,\"title\":\"Kuwa Kama Wewe\"}",
+    "content_bytes": 2460,
+    "content_evidence_truncated": false,
+    "content_sha256": "1209a0f4b00edbc1afa90d0030c1dd8cb01fabe3373ff642dae43dcec4b8e2f8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1064,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 243,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2521,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2518,
+        "cached_tokens": 0
+      },
+      "total_tokens": 3585
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:04:23+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"01e1bd6f-f251-4835-8729-2a052e4d514d\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/01e1bd6f-f251-4835-8729-2a052e4d514d-1.png\\\" alt=\\\"Noter og tekst til «To Be Like Thee» av Karissa Hiebert\\\" loading=\\\"lazy\\\">\\n  </figure>\\n\\n  <ol class=\\\"lyrics\\\">\\n    <li>Herre, jeg vil ligne deg, i all din renhet; jeg vil være helt og fullt<br>\\n    din og gi deg det som er mitt. Å, måtte jeg gjøre din vilje: Ikke min, men<br>\\n    din, fullbyrde; mitt hjerte, min vilje, overgir jeg nå; mitt liv skal bare være ditt.</li>\\n    <li>Herre, jeg vil ligne deg; din likhet er min bønn; jeg vil være<br>\\n    hengiven og tjene deg trofast. Gi meg en kjærlighet så sann at jeg ville<br>\\n    gjøre alt for deg; å, tenn flammen i min åndelige ild; å, vær du mitt eneste ønske.</li>\\n    <li>Herre, jeg vil ligne deg, så alle rundt meg kan se din hellighet og<br>\\n    kjærligheten som kommer ovenfra, fra himmelen. Å, dra meg nær til deg til alle ser<br>\\n    Kristus i meg; jeg gir deg mitt liv, alt jeg har, hver dag; å, bruk meg, kjære Herre, ber jeg.</li>\\n  </ol>\\n\\n  <div class=\\\"lyrics\\\">\\n    <p><strong>REFRENG</strong></p>\\n    <p>Å ligne deg er mitt største ønske; å Mester, her, å her er jeg! Å,<br>\\n    ta meg og gjør meg lik deg, velsignede Herre; å ligne deg er mitt største ønske.</p>\\n\\n    <p><em>Etter siste refreng</em></p>\\n    <p>Å ligne deg er mitt største ønske. Amen!</p>\\n  </div>\\n\\n  <p><em>Denne sangen er ikke opphavsrettsbeskyttet og kan fritt publiseres til Guds ære.</em></p>\\n\\n  <p>Karissa Hiebert bor nær Lowe Farm i Manitoba i Canada sammen med foreldrene sine og seks av søsknene sine. Hun hjelper til med husarbeid og hjemmeundervisning, underviser i piano og liker musikk og skriving. Denne sangen ble til en søndag morgen da hun tok med lillebroren sin ned trappen i kirken for å vugge ham i søvn, og begynte å synge for ham. Ordene og musikken gjenspeiler hennes hjertes ønske om å ligne Kristus. Karissa bidrar til å utgi et magasin for unge søstre i Kristus, <em>All Glorious Within</em>. Informasjon om magasinet kan fås ved å skrive til: All Glorious Within, Box 2, Lowe Farm, MB R0G 1E0. Nettsted: www.allgloriouswithin.org</p>\\n</article>\\n\",\"section\":\"Guds folk fortsetter å synge\",\"subtitle\":null,\"title\":\"Å ligne deg\"}",
+    "content_bytes": 2345,
+    "content_evidence_truncated": false,
+    "content_sha256": "5b1de5de3c69bc9f79f3edec982388a43fb6067d0a1a92a157bb76a3b39173da",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1041,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 276,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2429,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2426,
+        "cached_tokens": 0
+      },
+      "total_tokens": 3470
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:04:35+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"ba7f20c3-2e74-4b84-a54c-50d79e57354d\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/ba7f20c3-2e74-4b84-a54c-50d79e57354d-1.jpg\\\" alt=\\\"صليب فوق كرة أرضية.\\\">\\n  </figure>\\n  <figure>\\n    <img src=\\\"/images/articles/ba7f20c3-2e74-4b84-a54c-50d79e57354d-2.jpg\\\" alt=\\\"شريط كاسيت صوتي.\\\">\\n  </figure>\\n  <h2>صلاة من أجل جميع داعمينا</h2>\\n  <p>أبانا السماوي العزيز، أصلّي باسم يسوع من أجل جميع الإخوة والأخوات الأعزاء الذين يدعمون هذه الخدمة. لقد أعطوا يا رب. امنحهم بركات روحية، مكيالًا جيدًا مضغوطًا ومهزوزًا وفائضًا. أيها الآب، إنهم يعطون بفرح. امنحهم الوعد الذي كتبه بولس إلى أهل كورنثوس. اجعل كل نعمة تفيض عليهم، لكي يكون لهم دائمًا اكتفاء في كل شيء. وليفيضوا بالنعمة لكل عمل صالح. لقد وزّعوا بسخاء وأعطوا الفقراء. فليبقَ برّهم إلى الأبد، ولتزد ثمار البر في حياة كل واحد منهم.</p>\\n  <p>باسم يسوع المسيح،<br>المحرر</p>\\n  <table>\\n    <tbody>\\n      <tr><th>07/01/02 الرصيد الافتتاحي</th><td><strong>$1,123.35</strong></td></tr>\\n      <tr><th colspan=\\\"2\\\">الإيرادات</th></tr>\\n      <tr><td>تبرعات خدمة الأشرطة</td><td>$56,567.63</td></tr>\\n      <tr><td>تبرعات اشتراكات «البقية»</td><td>$9,487.28</td></tr>\\n      <tr><th>إجمالي الإيرادات</th><td><strong>$66,054.91</strong></td></tr>\\n      <tr><th colspan=\\\"2\\\">المصروفات</th></tr>\\n      <tr><td>UPS والبريد</td><td>$6,839.85</td></tr>\\n      <tr><td>الأشرطة والألبومات والملصقات</td><td>$28,999.48</td></tr>\\n      <tr><td>شراء المعدات والبرامج</td><td>$1,247.96</td></tr>\\n      <tr><td>صيانة المعدات وإصلاحها</td><td>$2,012.79</td></tr>\\n      <tr><td>مستلزمات البريد والمكتب</td><td>$1,543.64</td></tr>\\n      <tr><td>الإيجار والسكن والكهرباء</td><td>$3,837.50</td></tr>\\n      <tr><td>الهاتف</td><td>$1,359.85</td></tr>\\n      <tr><td>تطوير الموقع الإلكتروني وصيانته</td><td>$449.01</td></tr>\\n      <tr><td>متفرقات</td><td>$74.29</td></tr>\\n      <tr><td>نفقات الرواتب</td><td>$9,800.01</td></tr>\\n      <tr><td>الكتب والفهارس</td><td>$275.55</td></tr>\\n      <tr><td>نشر «البقية» وإرسالها بالبريد</td><td>$10,941.43</td></tr>\\n      <tr><th>إجمالي المصروفات</th><td><strong>$67,381.36</strong></td></tr>\\n      <tr><th>09/30/02 الرصيد الختامي</th><td><strong>-$203.10</strong></td></tr>\\n      <tr><th>الفرق</th><td><strong>-$1,326.45</strong></td></tr>\\n    </tbody>\\n  </table>\\n</article>\\n\",\"section\":null,\"subtitle\":\"التقرير المالي للفترة من يوليو إلى سبتمبر 2002\",\"title\":\"خدمة الأشرطة الإنجيلية الخيرية ونبض البقية\"}",
+    "content_bytes": 3248,
+    "content_evidence_truncated": false,
+    "content_sha256": "288a35149fe9270e5eb2d39df5558669fc40f355e42ebf033ccd0bccaa5f7b0a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1159,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 134,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2900,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2897,
+        "cached_tokens": 0
+      },
+      "total_tokens": 4059
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}
