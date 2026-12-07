@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f722a1b6-04d0-4aed-8bbc-77215c8792ea",
+    "response_id": "chatcmpl-EsYAzotuTpfF3eJwPdPNeWQA4jDPN",
+    "usage": {
+      "completion_tokens": 884,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 755,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9815,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8712,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10699
+    }
+  },
+  "received_at": "2026-12-07T23:46:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "अंतिम अनुच्छेद, 1 पतरस 4:1 का उद्धरण",
+        "severity": "major",
+        "source_quote": "“he that hath suffered in the flesh hath ceased from sin”",
+        "suggested_fix": "“जिसने शरीर में दुःख उठाया, उसने पाप करना छोड़ दिया”",
+        "translation_quote": "“जिसने शरीर में दुःख उठाया, उसने पाप से छुटकारा पाया”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

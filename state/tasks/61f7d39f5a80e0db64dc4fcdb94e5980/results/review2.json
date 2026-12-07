@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "956b0cbd-ffd3-4bd5-9bbd-ae06ffacfa56",
+    "response_id": "chatcmpl-EsYBN4ppYg8jgEUu3FwX1DQ1URfbW",
+    "usage": {
+      "completion_tokens": 938,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 747,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9069,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7966,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10007
+    }
+  },
+  "received_at": "2026-12-07T23:46:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Цитата, Притчи 16:27–28",
+        "severity": "major",
+        "source_quote": "“An ungodly man diggeth up evil: and in his lips there is as a burning fire. A froward man soweth strife”",
+        "suggested_fix": "Исправить первую часть цитаты, сохранив смысл: «Нечестивый выкапывает зло, и на устах его — как бы огонь палящий. Человек лукавый сеет раздоры…»",
+        "translation_quote": "«Человек коварный сеет ссору, и на устах его — как бы огонь палящий. Человек лукавый сеет раздор…»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

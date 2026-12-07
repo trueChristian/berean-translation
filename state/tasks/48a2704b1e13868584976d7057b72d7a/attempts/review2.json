@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T23:46:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph describing the repairman’s trip to the drilling rig\",\"severity\":\"minor\",\"source_quote\":\"“then took a helicopter offshore to a drilling rig”\",\"suggested_fix\":\"Change “kuslangs na ’n boorplatform” to “na ’n boorplatform ter see” to preserve that the rig was offshore.\",\"translation_quote\":\"“toe met ’n helikopter kuslangs na ’n boorplatform geneem is”\"},{\"location\":\"First image alt text\",\"severity\":\"minor\",\"source_quote\":\"“An airplane passing through a kitchen strainer”\",\"suggested_fix\":\"Replace “kombuisfilter” with “kombuisvergiettes” or “kombuissif” to identify the strainer accurately.\",\"translation_quote\":\"“’n Vliegtuig wat deur ’n kombuisfilter vlieg”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 799,
+    "content_evidence_truncated": false,
+    "content_sha256": "dc69c2bc68bb5ea6ff443853f476a8907ed1edf3b9e78d824d8c4766b7744fd6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 901,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 696,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16136,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 16133
+      },
+      "total_tokens": 17037
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

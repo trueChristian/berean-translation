@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cedcf44a815246c9906bb8544ff7f22a",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -48,18 +47,46 @@
         },
         "total_tokens": 3022
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 826,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 657,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2419,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1316,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3245
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[17]: source /article[1]/p[3]/strong[1] ('start', 'strong', ()); translation /article[1]/p[3] ('end', 'p')",
-      "translation_quote": ""
+      "location": "HTML paragraph 7",
+      "severity": "minor",
+      "source_quote": "“I have seen your hard work and your patient endurance.”",
+      "suggested_fix": "״ראיתי את עמלך ואת עמידתך האיתנה בסבלנות.״",
+      "translation_quote": "״ראיתי את עמלך ואת עמידתך האיתנה.״"
+    },
+    {
+      "location": "HTML paragraph 9",
+      "severity": "minor",
+      "source_quote": "“inherit the Kingdom prepared for you”",
+      "suggested_fix": "״קבלו בירושה את המלכות שהוכנה לכם״",
+      "translation_quote": "״רשו את המלכות שהוכנה לכם״"
     }
   ],
+  "finished_at": "2026-12-07T23:46:21+00:00",
   "id": "498c8b0bb4139cd0e37496d6d6428f89",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "heb",
@@ -148,9 +175,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/20b8331c02b53c4b71886a88c398196b45291232eecec0ddf7dea9e96564e422.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +195,7 @@
     "total_reserved_usd": 0.086169,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "fbc0091f2e5803c99340fb23dac146c309c3737dc2b6d50f5a32644d1875dee3",
   "translation_model_actual": "gpt-6-luna"

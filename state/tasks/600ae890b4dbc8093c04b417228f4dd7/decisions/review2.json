@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "source.html / translation.html, 3절 3행",
+      "severity": "minor",
+      "source_quote": "Our dwelling place shall always be Around Thy glorious throne,",
+      "suggested_fix": "우리의 거처는 언제나 주님의 영광스러운 보좌 주위에 있으리니,",
+      "translation_quote": "우리의 거처는 언제나 주님의 영광스러운 보좌 곁이 되리니,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cedcf44a815246c9906bb8544ff7f22a",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -48,18 +47,39 @@
         },
         "total_tokens": 8379
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 997,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 858,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5776,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4673,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6773
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[5]: source /article[1]/p[1]/em[1] ('start', 'em', ()); translation /article[1]/p[1] ('end', 'p')",
-      "translation_quote": ""
+      "location": "본문 9단락",
+      "severity": "minor",
+      "source_quote": "“Declension, inconsistency, formality, and backsliding”",
+      "suggested_fix": "“신앙의 쇠퇴와 일관성 없는 삶, 형식주의와 신앙의 퇴보”처럼 옮기면 원문의 뜻을 더 정확히 살릴 수 있습니다.",
+      "translation_quote": "“신앙의 쇠퇴와 불일치, 형식주의와 배교”"
     }
   ],
+  "finished_at": "2026-12-07T23:46:21+00:00",
   "id": "5fc4d1e9254e130f6ea9f505ac64fb09",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "kor",
@@ -148,9 +168,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/1b6857628be19174f73d00621260875736ba69aae651dc41d43ceb072306a655.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +188,7 @@
     "total_reserved_usd": 0.08805,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "4456fd1d607bdf844a5dfdb008457a1a25252d286d983ab951de468adb0676b9",
   "translation_model_actual": "gpt-6-luna"

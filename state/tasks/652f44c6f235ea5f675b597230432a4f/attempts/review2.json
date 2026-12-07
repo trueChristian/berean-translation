@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T23:46:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section 3, final paragraph, quotation from 1 Timothy 1:20\",\"severity\":\"minor\",\"source_quote\":\"“that they may learn not to blaspheme.”\",\"suggested_fix\":\"“যেন তারা ঈশ্বরনিন্দা না করতে শেখে।”\",\"translation_quote\":\"“যেন তারা নিন্দা করতে না শেখে।”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 440,
+    "content_evidence_truncated": false,
+    "content_sha256": "f31739a92762be1cb70997f61e4d9e9363a8b70ee9c7e46cd0ea8c130cd728f0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 583,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 476,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3670,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2567,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4253
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

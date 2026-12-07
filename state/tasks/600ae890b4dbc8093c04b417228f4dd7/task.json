@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cedcf44a815246c9906bb8544ff7f22a",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -48,18 +47,39 @@
         },
         "total_tokens": 2507
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 997,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 871,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2011,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 908,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3008
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[9]: source /article[1]/ol[1]/li[1] ('end', 'li'); translation /article[1]/ol[1]/li[1]/br[4] ('start', 'br', ())",
-      "translation_quote": ""
+      "location": "source.html / translation.html, 3절 3행",
+      "severity": "minor",
+      "source_quote": "Our dwelling place shall always be Around Thy glorious throne,",
+      "suggested_fix": "우리의 거처는 언제나 주님의 영광스러운 보좌 주위에 있으리니,",
+      "translation_quote": "우리의 거처는 언제나 주님의 영광스러운 보좌 곁이 되리니,"
     }
   ],
+  "finished_at": "2026-12-07T23:46:21+00:00",
   "id": "600ae890b4dbc8093c04b417228f4dd7",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "kor",
@@ -148,9 +168,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/c6c2a5113956046bba4253090370bdc5b49fea2acb28913593500b614b0a407d.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +188,7 @@
     "total_reserved_usd": 0.085993,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f8c01131370d193a9d8861638f71e5d078df46904b122954745179bae3abe31e",
   "translation_model_actual": "gpt-6-luna"

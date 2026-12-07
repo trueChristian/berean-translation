@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9ca284c2-9af1-46b2-b113-e114ee82104b",
+    "response_id": "chatcmpl-EsYOYu0cRa6bQtMSBGXEDihcUKaP9",
+    "usage": {
+      "completion_tokens": 678,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 508,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3470,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2367,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4148
+    }
+  },
+  "received_at": "2026-12-07T23:46:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, final paragraph of item 3; quoted phrase from 1 Timothy 1:20",
+        "severity": "major",
+        "source_quote": "“Of whom is Hymenaeus and Alexander; whom I have delivered unto Satan”",
+        "suggested_fix": "Replace «Именем которых Гименея и Александра я предал сатане» with «К ним относятся Гименей и Александр, которых я предал сатане» so the phrase says that Hymenaeus and Alexander are among those being referred to, not that the action was done in their names.",
+        "translation_quote": "«Именем которых Гименея и Александра я предал сатане»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

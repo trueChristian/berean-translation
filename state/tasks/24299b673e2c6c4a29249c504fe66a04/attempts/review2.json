@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T23:46:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"describe to a “T” the difference\",\"suggested_fix\":\"Consider the more idiomatic Afrikaans “die verskil ... tot in die fynste besonderhede beskryf.”\",\"translation_quote\":\"die verskil ... tot op ’n T beskryf\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 342,
+    "content_evidence_truncated": false,
+    "content_sha256": "45d87cc30c0c3a1a44b6249e536ff91279b571028219c3827e6519d8aeb79830",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 610,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2935,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1832,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3545
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

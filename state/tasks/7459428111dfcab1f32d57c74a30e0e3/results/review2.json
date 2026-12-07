@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0adf5ea3-4358-4f44-ab27-1cb28fc3fde2",
+    "response_id": "chatcmpl-EsYB8H9ua6fseLG4yhP9AsvyaFe8E",
+    "usage": {
+      "completion_tokens": 412,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 256,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1921,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 818,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2333
+    }
+  },
+  "received_at": "2026-12-07T23:46:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "A Prayer For Words Fitly Spoken",
+        "suggested_fix": "Una preghiera per parole pronunciate nel modo giusto",
+        "translation_quote": "Una preghiera per parole pronunciate con saggezza"
+      },
+      {
+        "location": "Image alt text",
+        "severity": "minor",
+        "source_quote": "Warm sunset sky behind silhouetted palm fronds",
+        "suggested_fix": "Cielo dai toni caldi al tramonto, dietro le sagome delle fronde di palma",
+        "translation_quote": "Cielo caldo al tramonto dietro le sagome delle fronde di palma"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "title",
+      "severity": "minor",
+      "source_quote": "A Prayer For Words Fitly Spoken",
+      "suggested_fix": "Una preghiera per parole pronunciate nel modo giusto",
+      "translation_quote": "Una preghiera per parole pronunciate con saggezza"
+    },
+    {
+      "location": "Image alt text",
+      "severity": "minor",
+      "source_quote": "Warm sunset sky behind silhouetted palm fronds",
+      "suggested_fix": "Cielo dai toni caldi al tramonto, dietro le sagome delle fronde di palma",
+      "translation_quote": "Cielo caldo al tramonto dietro le sagome delle fronde di palma"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

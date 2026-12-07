@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T23:46:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"첫 번째 문단\",\"severity\":\"minor\",\"source_quote\":\"Christ is our sacrificial lamb\",\"suggested_fix\":\"그리스도는 우리의 희생양이시고\",\"translation_quote\":\"그리스도는 우리의 희생 제물이시고\"},{\"location\":\"생물무기 단락 중 사탄의 무기에 비유하는 문장\",\"severity\":\"minor\",\"source_quote\":\"deceit and slow drifting\",\"suggested_fix\":\"속임수와 서서히 믿음에서 멀어지는 현상\",\"translation_quote\":\"속임수와 서서히 떠내려가는 현상\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 580,
+    "content_evidence_truncated": false,
+    "content_sha256": "9d0de59dff0ffb14ccf123c345507b2feb55b500544017959c29ae8bbc8c252c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 755,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 591,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9391,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8288,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10146
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

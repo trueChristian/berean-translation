@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T23:46:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Heading « Self-Consciousness » and following paragraph\",\"severity\":\"major\",\"source_quote\":\"“Self-Consciousness” … “Self-conscious people are insecure because they long for the praise of men.”\",\"suggested_fix\":\"Replace « …La gêne » with « …La peur du regard des autres » and revise the paragraph’s instances of « gênées » to express self-consciousness or fear of others’ judgment, rather than mere embarrassment.\",\"translation_quote\":\"« …La gêne » … « Les personnes gênées manquent d’assurance parce qu’elles recherchent les éloges des hommes. »\"},{\"location\":\"Final paragraph\",\"severity\":\"major\",\"source_quote\":\"“The swarthy fisherman (Peter) found it... applied it... lived it... and died it... upon a cross; upside-down.”\",\"suggested_fix\":\"Replace « le trouva… l’appliqua… le vécut… et mourut pour lui… sur une croix » with « le trouva… l’appliqua… le vécut… et mourut ainsi… sur une croix », preserving the sense that Peter lived out and died for his faith, not that he died for the balm.\",\"translation_quote\":\"« Le pêcheur basané (Pierre) le trouva… l’appliqua… le vécut… et mourut pour lui… sur une croix, la tête en bas. »\"},{\"location\":\"Heading « Self-Righteousness » and final paragraph\",\"severity\":\"major\",\"source_quote\":\"“Self-Righteousness” … “his self-righteous cloak”\",\"suggested_fix\":\"Replace « …L’autosatisfaction » with « …La propre justice » and use the same term for « manteau d’autosatisfaction » to retain the meaning of self-righteousness.\",\"translation_quote\":\"« …L’autosatisfaction » … « son manteau d’autosatisfaction »\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 1753,
+    "content_evidence_truncated": false,
+    "content_sha256": "eb41a6899135dbfddf62bd8795854d4fb16999dff64d9619674a44db833a16a2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1261,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 838,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9151,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8048,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10412
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

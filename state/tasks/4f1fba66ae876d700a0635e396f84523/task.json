@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cedcf44a815246c9906bb8544ff7f22a",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -48,18 +47,40 @@
         },
         "total_tokens": 23985
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 934,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 770,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15734,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14631,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16668
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[193]: source /article[1]/p[16]/sup[1] ('start', 'sup', ()); translation /article[1]/p[16]/em[1] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "Title and throughout article, including headings and paragraphs discussing the Matthew 5 and 19 passages",
+      "severity": "major",
+      "source_quote": "“The Exception Clause”; “the ‘exception clause’”",
+      "suggested_fix": "Replace “kipengele cha ubaguzi” throughout with a Kiswahili rendering that means “exception clause,” such as “kipengele cha isipokuwa,” adjusting the grammar where needed. “Ubaguzi” means discrimination and changes the central term used in the article’s argument.",
+      "translation_quote": "“Kipengele cha Ubaguzi”; “kipengele cha ubaguzi”"
     }
   ],
+  "finished_at": "2026-12-07T23:46:21+00:00",
   "id": "4f1fba66ae876d700a0635e396f84523",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "swa",
@@ -148,9 +169,11 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/1eec156372ded8ff81bbb05c944a69e380021b807cafb2a0dc923775741eb956.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +189,7 @@
     "total_reserved_usd": 0.130417,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "6c70b8d0778cd93088c9eab1020e8d22b8f8869d6d2539d7f71010345ef68755",
   "translation_model_actual": "gpt-6-luna"

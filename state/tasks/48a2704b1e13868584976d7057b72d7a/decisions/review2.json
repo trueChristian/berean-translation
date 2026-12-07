@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph describing the repairman’s trip to the drilling rig",
+      "severity": "minor",
+      "source_quote": "“then took a helicopter offshore to a drilling rig”",
+      "suggested_fix": "Change “kuslangs na ’n boorplatform” to “na ’n boorplatform ter see” to preserve that the rig was offshore.",
+      "translation_quote": "“toe met ’n helikopter kuslangs na ’n boorplatform geneem is”"
+    },
+    {
+      "location": "First image alt text",
+      "severity": "minor",
+      "source_quote": "“An airplane passing through a kitchen strainer”",
+      "suggested_fix": "Replace “kombuisfilter” with “kombuisvergiettes” or “kombuissif” to identify the strainer accurately.",
+      "translation_quote": "“’n Vliegtuig wat deur ’n kombuisfilter vlieg”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

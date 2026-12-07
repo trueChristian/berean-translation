@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T23:46:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Ujumbe huu wa ufalme…”\",\"severity\":\"major\",\"source_quote\":\"“only then (in the future sometime) will the Sermon on the Mount be lived out.”\",\"suggested_fix\":\"Replace “ndipo Mahubiri ya Mlimani yataishiwa” with “ndipo Mahubiri ya Mlimani yataishiwa kwa vitendo” or “ndipo watu wataishi kulingana na Mahubiri ya Mlimani,” preserving the meaning that its teachings will be put into practice.\",\"translation_quote\":\"“ndipo Mahubiri ya Mlimani yataishiwa.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 577,
+    "content_evidence_truncated": false,
+    "content_sha256": "a29ef4b1a8549f43c8ad45a562bfdb959711f89628a3ba1f6445fb460649d298",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1000,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 837,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5022,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3919,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6022
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

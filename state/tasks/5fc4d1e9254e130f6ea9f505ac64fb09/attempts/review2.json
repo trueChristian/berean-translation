@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T23:46:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문 9단락\",\"severity\":\"minor\",\"source_quote\":\"“Declension, inconsistency, formality, and backsliding”\",\"suggested_fix\":\"“신앙의 쇠퇴와 일관성 없는 삶, 형식주의와 신앙의 퇴보”처럼 옮기면 원문의 뜻을 더 정확히 살릴 수 있습니다.\",\"translation_quote\":\"“신앙의 쇠퇴와 불일치, 형식주의와 배교”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 443,
+    "content_evidence_truncated": false,
+    "content_sha256": "11fec744b667699dfcf582f4d10a6bcf0961553128e540db4d09331bf8d8b6ab",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 997,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 858,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5776,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4673,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6773
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

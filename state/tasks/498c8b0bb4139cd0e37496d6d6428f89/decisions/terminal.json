@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 7",
+      "severity": "minor",
+      "source_quote": "“I have seen your hard work and your patient endurance.”",
+      "suggested_fix": "״ראיתי את עמלך ואת עמידתך האיתנה בסבלנות.״",
+      "translation_quote": "״ראיתי את עמלך ואת עמידתך האיתנה.״"
+    },
+    {
+      "location": "HTML paragraph 9",
+      "severity": "minor",
+      "source_quote": "“inherit the Kingdom prepared for you”",
+      "suggested_fix": "״קבלו בירושה את המלכות שהוכנה לכם״",
+      "translation_quote": "״רשו את המלכות שהוכנה לכם״"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

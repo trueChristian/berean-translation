@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e45df1db-de99-4aa7-b85f-a9c8ca57d53b",
+    "response_id": "chatcmpl-EsYBLs7cpbBfhJxiozj0IwLTgtCV7",
+    "usage": {
+      "completion_tokens": 844,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 664,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3666,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2563,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4510
+    }
+  },
+  "received_at": "2026-12-07T23:46:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "अंतिम अनुच्छेद, पौलुस के पत्रों का उद्धरण",
+        "severity": "major",
+        "source_quote": "“Of whom is Hymenaeus and Alexander; whom I have delivered unto Satan, that they may learn not to blaspheme.”",
+        "suggested_fix": "“जिनमें हिमिनयुस और सिकन्दर भी हैं, जिन्हें मैंने शैतान के हाथ में सौंप दिया है, ताकि वे परमेश्वर की निन्दा न करना सीखें।”",
+        "translation_quote": "“जिनमें से हिमिनयुस और सिकन्दर हैं, जिन्हें मैंने शैतान के हाथ में सौंप दिया है, कि वे निन्दा करना न सीखें।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "58f6d992-c8c0-4d13-b4dc-b7fbc2f49f9c",
+    "response_id": "chatcmpl-EsYB9d0wtyCudclCXSxydE4FhVSnG",
+    "usage": {
+      "completion_tokens": 222,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9101,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7998,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9323
+    }
+  },
+  "received_at": "2026-12-07T23:46:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 7, kutipan Matius 10:1",
+        "severity": "major",
+        "source_quote": "“to heal all manner of sickness and all manner of disease”",
+        "suggested_fix": "Ubah bagian kutipan menjadi “menyembuhkan segala macam penyakit dan segala macam kelemahan” hanya jika dimaksudkan untuk menerjemahkan *disease*; untuk mempertahankan makna sumber secara tepat, gunakan “menyembuhkan segala macam penyakit dan segala macam penyakit”.",
+        "translation_quote": "“menyembuhkan segala macam penyakit dan segala macam kelemahan”"
+      },
+      {
+        "location": "Paragraf 24, kutipan 1 Korintus 11:3",
+        "severity": "major",
+        "source_quote": "“the head of every man is Christ”",
+        "suggested_fix": "Perbaiki kutipan menjadi “kepala setiap laki-laki adalah Kristus”.",
+        "translation_quote": "“Kristus adalah kepala dari setiap laki-laki”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

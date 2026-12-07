@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4396ac37-be94-4ffc-aed1-cd1226b7ea41",
+    "response_id": "chatcmpl-EsYhwOxkTZQyleWDFLC0BFuCiKcam",
+    "usage": {
+      "completion_tokens": 793,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 621,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3276,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2173,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4069
+    }
+  },
+  "received_at": "2026-12-07T23:46:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Παράγραφος 5",
+        "severity": "minor",
+        "source_quote": "We have spent our daily lives and Sunday morning services telling each other what Christ means to us",
+        "suggested_fix": "Έχουμε περάσει την καθημερινότητά μας και τις πρωινές κυριακάτικες ακολουθίες λέγοντας ο ένας στον άλλον τι σημαίνει για εμάς ο Χριστός",
+        "translation_quote": "Περνάμε τις καθημερινές μας στιγμές και τις πρωινές κυριακάτικες ακολουθίες λέγοντας ο ένας στον άλλον τι σημαίνει για εμάς ο Χριστός"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

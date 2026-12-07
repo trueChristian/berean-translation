@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cedcf44a815246c9906bb8544ff7f22a",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -48,18 +47,46 @@
         },
         "total_tokens": 2345
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 412,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 256,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1921,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 818,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2333
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[24]: source /article[1]/div[1]/p[1]/br[19] ('start', 'br', ()); translation /article[1]/div[1]/p[1] ('end', 'p')",
-      "translation_quote": ""
+      "location": "title",
+      "severity": "minor",
+      "source_quote": "A Prayer For Words Fitly Spoken",
+      "suggested_fix": "Una preghiera per parole pronunciate nel modo giusto",
+      "translation_quote": "Una preghiera per parole pronunciate con saggezza"
+    },
+    {
+      "location": "Image alt text",
+      "severity": "minor",
+      "source_quote": "Warm sunset sky behind silhouetted palm fronds",
+      "suggested_fix": "Cielo dai toni caldi al tramonto, dietro le sagome delle fronde di palma",
+      "translation_quote": "Cielo caldo al tramonto dietro le sagome delle fronde di palma"
     }
   ],
+  "finished_at": "2026-12-07T23:46:22+00:00",
   "id": "7459428111dfcab1f32d57c74a30e0e3",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "ita",
@@ -148,9 +175,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3262fcf06bc4c75a1aa06a58107038a46b1e9d327b88f7920cc25c7cd54e7d64.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +195,7 @@
     "total_reserved_usd": 0.085934,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "8f44a1ff7dcfadb658f68e6df1a559932ac33a3f7dc953135ba7a9c105b34c0f",
   "translation_model_actual": "gpt-6-luna"

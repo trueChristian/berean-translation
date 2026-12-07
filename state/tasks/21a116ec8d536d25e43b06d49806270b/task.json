@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cedcf44a815246c9906bb8544ff7f22a",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 4182
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 278,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2946,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1843,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3224
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[42]: source /article[1]/p[7]/em[6] ('start', 'em', ()); translation /article[1]/p[7] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Paragrafu ya 5",
+      "severity": "major",
+      "source_quote": "“We have spent our daily lives and Sunday morning services telling each other what Christ means to us”",
+      "suggested_fix": "“Tumetumia maisha yetu ya kila siku na ibada za Jumapili asubuhi kuwaambiana kile ambacho Kristo anamaanisha kwetu”",
+      "translation_quote": "“Tumetumia siku zetu za kawaida na ibada za Jumapili asubuhi kuwaeleza wengine kile ambacho Kristo anamaanisha kwetu”"
+    },
+    {
+      "location": "Paragrafu ya 6",
+      "severity": "major",
+      "source_quote": "“I am always left to wonder if God is more pleased with getting that racket with a contemporary hymn than not getting anything from us.”",
+      "suggested_fix": "“Sikuzote hubaki nikijiuliza kama Mungu anapendezwa zaidi kupokea kelele hizo pamoja na wimbo wa tenzi wa kisasa kuliko kutopokea chochote kutoka kwetu.”",
+      "translation_quote": "“Sikuzote hubaki nikijiuliza kama Mungu anapendezwa zaidi kusikia kelele hizo pamoja na tenzi za kisasa kuliko kutopokea chochote kutoka kwetu.”"
     }
   ],
+  "finished_at": "2026-12-07T23:46:19+00:00",
   "id": "21a116ec8d536d25e43b06d49806270b",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "swa",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/422e537c2f0de418e92322af2dd9886da6df009db770243062c8d517f4e42586.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.08654,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "3313efd8d677d4cad3a1ec05e684e2880613fb51193f0810f0c9d2b1eb7b9b2e",
   "translation_model_actual": "gpt-6-luna"

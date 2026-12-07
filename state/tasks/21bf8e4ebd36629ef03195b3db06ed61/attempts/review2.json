@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T23:46:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"المتن، الفقرة 5\",\"severity\":\"major\",\"source_quote\":\"the almost profaning gaze of others\",\"suggested_fix\":\"تلك التي تنفر أشد النفور من أنظار الآخرين، الأنظار التي تكاد تكون مدنِّسة.\",\"translation_quote\":\"الأشد نفورًا من أنظار الآخرين، تلك النظرات التي تكاد تكون تدنيسًا.\"},{\"location\":\"المتن، الفقرة 9\",\"severity\":\"major\",\"source_quote\":\"“Away from God’s presence,” He will “take His Holy Spirit from us.”\",\"suggested_fix\":\"«إن ابتعدنا عن محضر الله»، فسوف «ينزع روحه القدوس منا».\",\"translation_quote\":\"«إن ابتعدنا عن محضر الله»، فسوف «ينزع منا روحه القدوس».\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 877,
+    "content_evidence_truncated": false,
+    "content_sha256": "cc616e2cd41a2416ab7bed1d5f653d07c3e5ed04a39949f79b45f832d474c2bf",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 194,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5504,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4401,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5698
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

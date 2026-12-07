@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1d5f8758-360f-4fb8-8a64-7157e6b28ff5",
+    "response_id": "chatcmpl-EsYBXBtbmL0JGWvFsvElUw0xZEfDW",
+    "usage": {
+      "completion_tokens": 997,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 871,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2011,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 908,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3008
+    }
+  },
+  "received_at": "2026-12-07T23:46:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "source.html / translation.html, 3절 3행",
+        "severity": "minor",
+        "source_quote": "Our dwelling place shall always be Around Thy glorious throne,",
+        "suggested_fix": "우리의 거처는 언제나 주님의 영광스러운 보좌 주위에 있으리니,",
+        "translation_quote": "우리의 거처는 언제나 주님의 영광스러운 보좌 곁이 되리니,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

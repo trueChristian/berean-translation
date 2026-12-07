@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T23:46:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 7\",\"severity\":\"minor\",\"source_quote\":\"“I have seen your hard work and your patient endurance.”\",\"suggested_fix\":\"״ראיתי את עמלך ואת עמידתך האיתנה בסבלנות.״\",\"translation_quote\":\"״ראיתי את עמלך ואת עמידתך האיתנה.״\"},{\"location\":\"HTML paragraph 9\",\"severity\":\"minor\",\"source_quote\":\"“inherit the Kingdom prepared for you”\",\"suggested_fix\":\"״קבלו בירושה את המלכות שהוכנה לכם״\",\"translation_quote\":\"״רשו את המלכות שהוכנה לכם״\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 638,
+    "content_evidence_truncated": false,
+    "content_sha256": "f71ab16b74f85811dd09ef92c2a5174a71e3ebb1854f70872408704c38dc1ac5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 826,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 657,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2419,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1316,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3245
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "minor",
+      "source_quote": "describe to a “T” the difference",
+      "suggested_fix": "Consider the more idiomatic Afrikaans “die verskil ... tot in die fynste besonderhede beskryf.”",
+      "translation_quote": "die verskil ... tot op ’n T beskryf"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

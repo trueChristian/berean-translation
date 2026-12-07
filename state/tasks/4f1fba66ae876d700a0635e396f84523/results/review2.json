@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0c5fe542-be3c-4799-96f2-73418012d748",
+    "response_id": "chatcmpl-EsYAisTLxz3XJI0ItjDtYBcT2laiW",
+    "usage": {
+      "completion_tokens": 934,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 770,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15734,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14631,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16668
+    }
+  },
+  "received_at": "2026-12-07T23:46:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Title and throughout article, including headings and paragraphs discussing the Matthew 5 and 19 passages",
+        "severity": "major",
+        "source_quote": "“The Exception Clause”; “the ‘exception clause’”",
+        "suggested_fix": "Replace “kipengele cha ubaguzi” throughout with a Kiswahili rendering that means “exception clause,” such as “kipengele cha isipokuwa,” adjusting the grammar where needed. “Ubaguzi” means discrimination and changes the central term used in the article’s argument.",
+        "translation_quote": "“Kipengele cha Ubaguzi”; “kipengele cha ubaguzi”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

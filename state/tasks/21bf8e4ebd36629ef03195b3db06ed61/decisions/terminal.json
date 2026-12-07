@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "المتن، الفقرة 5",
+      "severity": "major",
+      "source_quote": "the almost profaning gaze of others",
+      "suggested_fix": "تلك التي تنفر أشد النفور من أنظار الآخرين، الأنظار التي تكاد تكون مدنِّسة.",
+      "translation_quote": "الأشد نفورًا من أنظار الآخرين، تلك النظرات التي تكاد تكون تدنيسًا."
+    },
+    {
+      "location": "المتن، الفقرة 9",
+      "severity": "major",
+      "source_quote": "“Away from God’s presence,” He will “take His Holy Spirit from us.”",
+      "suggested_fix": "«إن ابتعدنا عن محضر الله»، فسوف «ينزع روحه القدوس منا».",
+      "translation_quote": "«إن ابتعدنا عن محضر الله»، فسوف «ينزع منا روحه القدوس»."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T23:46:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Schwerpunkt der Lektion, Absatz 2\",\"severity\":\"major\",\"source_quote\":\"“emotions are not retained when a person is converted.”\",\"suggested_fix\":\"„dass Gefühle bei der Bekehrung nicht beibehalten werden.“\",\"translation_quote\":\"„dass Gefühle nicht verschwinden, wenn ein Mensch bekehrt wird.“\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 384,
+    "content_evidence_truncated": false,
+    "content_sha256": "2402a46fc9a5f057568ea174925d421767fa3288e4b01ac9b883b6286c82ab0d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 618,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10388,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9285,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11006
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

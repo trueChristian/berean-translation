@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "अंतिम अनुच्छेद, पौलुस के पत्रों का उद्धरण",
+      "severity": "major",
+      "source_quote": "“Of whom is Hymenaeus and Alexander; whom I have delivered unto Satan, that they may learn not to blaspheme.”",
+      "suggested_fix": "“जिनमें हिमिनयुस और सिकन्दर भी हैं, जिन्हें मैंने शैतान के हाथ में सौंप दिया है, ताकि वे परमेश्वर की निन्दा न करना सीखें।”",
+      "translation_quote": "“जिनमें से हिमिनयुस और सिकन्दर हैं, जिन्हें मैंने शैतान के हाथ में सौंप दिया है, कि वे निन्दा करना न सीखें।”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

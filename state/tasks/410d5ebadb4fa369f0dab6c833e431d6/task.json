@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cedcf44a815246c9906bb8544ff7f22a",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -48,18 +47,40 @@
         },
         "total_tokens": 4770
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 678,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 508,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3470,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2367,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4148
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[19]: source /article[1]/ol[1]/li[1]/p[2]/em[1]/strong[1] ('start', 'strong', ()); translation /article[1]/ol[1]/li[1]/p[2]/em[1] ('end', 'em')",
-      "translation_quote": ""
+      "location": "HTML, final paragraph of item 3; quoted phrase from 1 Timothy 1:20",
+      "severity": "major",
+      "source_quote": "“Of whom is Hymenaeus and Alexander; whom I have delivered unto Satan”",
+      "suggested_fix": "Replace «Именем которых Гименея и Александра я предал сатане» with «К ним относятся Гименей и Александр, которых я предал сатане» so the phrase says that Hymenaeus and Alexander are among those being referred to, not that the action was done in their names.",
+      "translation_quote": "«Именем которых Гименея и Александра я предал сатане»"
     }
   ],
+  "finished_at": "2026-12-07T23:46:20+00:00",
   "id": "410d5ebadb4fa369f0dab6c833e431d6",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "rus",
@@ -148,9 +169,11 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/80b8f77cae54140c736c251eceb134a102970f9346b56bd873f45079720a760b.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +189,7 @@
     "total_reserved_usd": 0.086854,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "5ff673ad3e30d9986b337a7252b00f795fc66f93b86f6e06061cd2217e41ab09",
   "translation_model_actual": "gpt-6-luna"

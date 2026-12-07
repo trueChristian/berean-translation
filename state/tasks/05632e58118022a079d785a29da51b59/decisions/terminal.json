@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "أفسس 2:8-9, اقتباس 1 بطرس 3:21",
+      "severity": "major",
+      "source_quote": "“the answer of a good conscience toward God”",
+      "suggested_fix": "Replace «سؤال ضمير صالح عن الله» with «جواب ضمير صالح أمام الله» to preserve the source’s meaning.",
+      "translation_quote": "«سؤال ضمير صالح عن الله»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

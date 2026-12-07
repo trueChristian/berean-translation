@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf 7, kutipan Matius 10:1",
+      "severity": "major",
+      "source_quote": "“to heal all manner of sickness and all manner of disease”",
+      "suggested_fix": "Ubah bagian kutipan menjadi “menyembuhkan segala macam penyakit dan segala macam kelemahan” hanya jika dimaksudkan untuk menerjemahkan *disease*; untuk mempertahankan makna sumber secara tepat, gunakan “menyembuhkan segala macam penyakit dan segala macam penyakit”.",
+      "translation_quote": "“menyembuhkan segala macam penyakit dan segala macam kelemahan”"
+    },
+    {
+      "location": "Paragraf 24, kutipan 1 Korintus 11:3",
+      "severity": "major",
+      "source_quote": "“the head of every man is Christ”",
+      "suggested_fix": "Perbaiki kutipan menjadi “kepala setiap laki-laki adalah Kristus”.",
+      "translation_quote": "“Kristus adalah kepala dari setiap laki-laki”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

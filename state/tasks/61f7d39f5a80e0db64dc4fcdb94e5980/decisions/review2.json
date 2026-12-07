@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Цитата, Притчи 16:27–28",
+      "severity": "major",
+      "source_quote": "“An ungodly man diggeth up evil: and in his lips there is as a burning fire. A froward man soweth strife”",
+      "suggested_fix": "Исправить первую часть цитаты, сохранив смысл: «Нечестивый выкапывает зло, и на устах его — как бы огонь палящий. Человек лукавый сеет раздоры…»",
+      "translation_quote": "«Человек коварный сеет ссору, и на устах его — как бы огонь палящий. Человек лукавый сеет раздор…»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T23:46:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragrafu ya 5\",\"severity\":\"major\",\"source_quote\":\"“We have spent our daily lives and Sunday morning services telling each other what Christ means to us”\",\"suggested_fix\":\"“Tumetumia maisha yetu ya kila siku na ibada za Jumapili asubuhi kuwaambiana kile ambacho Kristo anamaanisha kwetu”\",\"translation_quote\":\"“Tumetumia siku zetu za kawaida na ibada za Jumapili asubuhi kuwaeleza wengine kile ambacho Kristo anamaanisha kwetu”\"},{\"location\":\"Paragrafu ya 6\",\"severity\":\"major\",\"source_quote\":\"“I am always left to wonder if God is more pleased with getting that racket with a contemporary hymn than not getting anything from us.”\",\"suggested_fix\":\"“Sikuzote hubaki nikijiuliza kama Mungu anapendezwa zaidi kupokea kelele hizo pamoja na wimbo wa tenzi wa kisasa kuliko kutopokea chochote kutoka kwetu.”\",\"translation_quote\":\"“Sikuzote hubaki nikijiuliza kama Mungu anapendezwa zaidi kusikia kelele hizo pamoja na tenzi za kisasa kuliko kutopokea chochote kutoka kwetu.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 1074,
+    "content_evidence_truncated": false,
+    "content_sha256": "39994a3c1a0fbaaba0f2a6063a9e4d7a27d517e44e6165170ccb916fceb61b6c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 278,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2946,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1843,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3224
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, list item 2, first quoted paragraph",
+      "severity": "minor",
+      "source_quote": "“all God’s people are to either participate in war or at least give their support when the government calls them.”",
+      "suggested_fix": "«alle Guds folk enten skal delta i krig eller i det minste støtte dem når myndighetene kaller dem inn.»",
+      "translation_quote": "«alle Guds folk enten skal delta i krig eller i det minste støtte den når myndighetene kaller dem inn.»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

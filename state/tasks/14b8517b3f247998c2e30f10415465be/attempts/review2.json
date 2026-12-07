@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T23:46:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, list item 2, first quoted paragraph\",\"severity\":\"minor\",\"source_quote\":\"“all God’s people are to either participate in war or at least give their support when the government calls them.”\",\"suggested_fix\":\"«alle Guds folk enten skal delta i krig eller i det minste støtte dem når myndighetene kaller dem inn.»\",\"translation_quote\":\"«alle Guds folk enten skal delta i krig eller i det minste støtte den når myndighetene kaller dem inn.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 534,
+    "content_evidence_truncated": false,
+    "content_sha256": "e8cb771472cea5abffa2293f2dd9545d136b9b4c5c32a4b2dc18a68d0a80c1f9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 749,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 605,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3430,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2327,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4179
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

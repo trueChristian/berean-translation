@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Ujumbe huu wa ufalme…”",
+      "severity": "major",
+      "source_quote": "“only then (in the future sometime) will the Sermon on the Mount be lived out.”",
+      "suggested_fix": "Replace “ndipo Mahubiri ya Mlimani yataishiwa” with “ndipo Mahubiri ya Mlimani yataishiwa kwa vitendo” or “ndipo watu wataishi kulingana na Mahubiri ya Mlimani,” preserving the meaning that its teachings will be put into practice.",
+      "translation_quote": "“ndipo Mahubiri ya Mlimani yataishiwa.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

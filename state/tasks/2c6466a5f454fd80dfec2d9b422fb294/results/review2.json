@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "67d21e80-af5d-4ebb-b9e6-f0a5c16c85d2",
+    "response_id": "chatcmpl-EsYAvhahRew5vIaif8fgW4JESbMoR",
+    "usage": {
+      "completion_tokens": 755,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 591,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9391,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8288,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10146
+    }
+  },
+  "received_at": "2026-12-07T23:46:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "첫 번째 문단",
+        "severity": "minor",
+        "source_quote": "Christ is our sacrificial lamb",
+        "suggested_fix": "그리스도는 우리의 희생양이시고",
+        "translation_quote": "그리스도는 우리의 희생 제물이시고"
+      },
+      {
+        "location": "생물무기 단락 중 사탄의 무기에 비유하는 문장",
+        "severity": "minor",
+        "source_quote": "deceit and slow drifting",
+        "suggested_fix": "속임수와 서서히 믿음에서 멀어지는 현상",
+        "translation_quote": "속임수와 서서히 떠내려가는 현상"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

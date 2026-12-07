@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T23:46:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Lead paragraph\",\"severity\":\"minor\",\"source_quote\":\"“blessings and outpourings of revival that God poured out on the church”\",\"suggested_fix\":\"Replace «الفيضانات الروحية للنهضة» with «فيضات النهضة» or «فيضانات الإحياء الروحي» to convey the source’s metaphor without adding a separate claim of spirituality.\",\"translation_quote\":\"«البركات الاستثنائية والفيضانات الروحية للنهضة»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 563,
+    "content_evidence_truncated": false,
+    "content_sha256": "db60633603ab2abfc04c551b2e3dcdcb17f8f29a9a6ec1e399925df172eb596a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1053,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 918,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9332,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8229,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10385
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}
