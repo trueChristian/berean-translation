@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "translation.html，第9段，马可福音12:30引文",
+      "severity": "minor",
+      "source_quote": "…with all thy soul, and with all thy mind, and with all thy strength…",
+      "suggested_fix": "将引文中的“……尽心、尽性、尽意、尽力……”改为“……尽性、尽意、尽力……”，保留现有标签和经文出处。",
+      "translation_quote": "……尽心、尽性、尽意、尽力……"
+    },
+    {
+      "location": "translation.html，第19段，诗篇78:29-31之前的论述",
+      "severity": "major",
+      "source_quote": "then we must have the desires that God has, since His desires will change our life",
+      "suggested_fix": "将“就必须有神所赐的渴望”改为“就必须怀有与神相同的渴望”。",
+      "translation_quote": "就必须有神所赐的渴望，因为祂的渴望会改变我们的生命"
+    },
+    {
+      "location": "translation.html，第19段，诗篇78:29-31引文",
+      "severity": "major",
+      "source_quote": "and smote down the chosen men of Israel",
+      "suggested_fix": "将“打倒以色列的少年人”改为“击倒以色列中被选中的人”，以保留原文的身份描述，而非改为年龄描述。",
+      "translation_quote": "打倒以色列的少年人"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}
