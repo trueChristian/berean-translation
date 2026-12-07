@@ -1,0 +1,142 @@
+{
+  "article_id": "1d9ba623-0908-45a5-b73e-3e9fc4472486",
+  "automatic_previous_task": "f31b2bee67ae020648680f06e352422b",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-0f0a130aa3cca599150d834b20ca86089b620c0e27e57abbdf88d69bc75b2a59",
+  "created_at": "2026-12-07T15:07:09+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "जागृति की प्रार्थना का 1953 का उदाहरण",
+      "severity": "major",
+      "source_quote": "“a half night of prayer was called. Duncan Campbell called on a local blacksmith to pray about midnight.”",
+      "suggested_fix": "“आधी रात की प्रार्थना सभा रखी गई। डंकन कैंपबेल ने आधी रात के आसपास एक स्थानीय लोहार से प्रार्थना करने को कहा।”",
+      "translation_quote": "“आधी रात तक चलने वाली प्रार्थना सभा रखी गई। डंकन कैंपबेल ने आधी रात के आसपास एक स्थानीय लोहार से प्रार्थना करने को कहा।”"
+    },
+    {
+      "location": "“REVIVAL IS . . .” के बाद का अनुच्छेद—परमेश्वर और उद्धार",
+      "severity": "major",
+      "source_quote": "“David said in the Psalms, ‘God is become my salvation.’”",
+      "suggested_fix": "“दाऊद ने भजनों में कहा, ‘परमेश्वर मेरा उद्धार बना है।’”",
+      "translation_quote": "“दाऊद ने भजनों में कहा, ‘परमेश्वर मेरा उद्धार हो गया है।’”"
+    },
+    {
+      "location": "अंतिम अनुच्छेद—प्रार्थना में लगे रहने का परिणाम",
+      "severity": "major",
+      "source_quote": "“they will prevail with God, and revival will come.”",
+      "suggested_fix": "“वे परमेश्वर से विनती करके उसे राज़ी करेंगे, और जागृति आएगी।”",
+      "translation_quote": "“वे परमेश्वर से विजय पाएँगे और जागृति आएगी।”"
+    }
+  ],
+  "id": "ddff665fcd1db33089b2afdd653eab39",
+  "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
+  "language": "hin",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/af8ec00772ce937fa7120668055b939c0eeec910a4b609781f270d542179e05e.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.219839,
+      "review2": 0.36609
+    },
+    "total_reserved_usd": 0.585929,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "5568f90fc205cceed8156e8b1acb073de79051175767d33179d5e1fb5412438a",
+  "translation_model_actual": "gpt-6-luna"
+}
