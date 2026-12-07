@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c51ad91d5612434d9bdbc8e53af2b6b8",
   "campaign": "auto-10e706e50907b226ef7a9c1163cd5da994b0b5887c70f22fb96dc3711bc8da1b",
   "created_at": "2026-12-07T09:06:17+00:00",
   "events": [
@@ -48,32 +47,31 @@
         },
         "total_tokens": 13590
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 58,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 26,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8974,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7871,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9032
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Dernier paragraphe, citation de Matthieu 10:28",
-      "severity": "major",
-      "source_quote": "And fear not them which kill the body, but are not able to kill the soul",
-      "suggested_fix": "Remplacer « et qui après n’ont rien davantage à faire » par « mais qui ne peuvent tuer l’âme », en conservant les balises et la référence.",
-      "translation_quote": "Et ne craignez point ceux qui tuent le corps, et qui après n’ont rien davantage à faire"
-    },
-    {
-      "location": "Paragraphe commençant par « Comme il est beau pour notre Seigneur »",
-      "severity": "minor",
-      "source_quote": "Let us not make Him ashamed to call us His sons and daughters.",
-      "suggested_fix": "Remplacer la phrase par « Ne Lui donnons pas honte de nous appeler Ses fils et Ses filles. »",
-      "translation_quote": "Ne le faisons pas honteux de nous appeler Ses fils et Ses filles."
-    },
-    {
-      "location": "Définition de « Peace »",
-      "severity": "minor",
-      "source_quote": "freedom from disturbance or agitation",
-      "suggested_fix": "Remplacer « liberté de perturbation ou d’agitation » par « absence de trouble ou d’agitation ».",
-      "translation_quote": "liberté de perturbation ou d’agitation"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T12:46:11+00:00",
   "id": "8b099b63d90e734c470ae8e39f0c9e97",
   "issue_id": "377baa09-4d0f-5fa0-a5b2-d1e98807db01",
   "language": "fra",
@@ -162,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -181,7 +179,7 @@
     "total_reserved_usd": 0.763216,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "645f3b0dd9dba2fa145399753da1e466b9d79164115d769d8a631979fc803973",
   "translation_model_actual": "gpt-6.1-sol"
