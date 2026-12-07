@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a34e4a03-5552-445b-901b-3677d01f019f",
+    "response_id": "chatcmpl-EsPCqeKRgZb2rHPLu4YfShoDCYlaz",
+    "usage": {
+      "completion_tokens": 867,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 712,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4239,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3136,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5106
+    }
+  },
+  "received_at": "2026-12-07T09:57:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Isaiah 58:3, first quotation and parenthetical explanation",
+        "severity": "minor",
+        "source_quote": "Behold, in the day of your fast ye find pleasure, and exact all your labours.",
+        "suggested_fix": "보라, 너희가 금식하는 날에도 너희의 쾌락을 찾고 너희의 모든 노동을 강요하는도다.",
+        "translation_quote": "보라, 너희가 금식하는 날에도 너희의 쾌락을 찾고 너희의 모든 일을 시키는도다."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

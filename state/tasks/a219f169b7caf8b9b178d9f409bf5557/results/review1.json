@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "828e2380-ad51-476b-bd03-dfaeec8ee605",
+    "response_id": "chatcmpl-EsPCpdZVwbLGdzZ86fqMUzv6utGHQ",
+    "usage": {
+      "completion_tokens": 889,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 678,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4228,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3125,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5117
+    }
+  },
+  "received_at": "2026-12-07T09:56:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第8段，弗 4:14 引文",
+        "severity": "major",
+        "source_quote": "tossed to and fro, and carried about with every wind of doctrine, by the sleight of men, and cunning craftiness, whereby they lie in wait to deceive",
+        "suggested_fix": "将引文改为：<em>被各样教训的风吹得飘来飘去，随从人的诡计和欺骗的狡猾手段；他们伺机要欺骗人。——以弗所书4:14</em>",
+        "translation_quote": "被一切异教之风摇动，飘来飘去，就随从各样的异端，中了人的诡计和欺骗的法术。——以弗所书4:14"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

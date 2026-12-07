@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 10, Matthew 16:26 quotation",
+      "severity": "major",
+      "source_quote": "“and lose his own soul?”",
+      "suggested_fix": "Replace «а душе своей повредит?» with «а душе своей повредит» only if preserving that wording’s sense; to match the source more directly, use «и погубит душу свою?»",
+      "translation_quote": "«а душе своей повредит?»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

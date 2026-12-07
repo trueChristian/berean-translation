@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Lirik, bait pertama",
+      "severity": "major",
+      "source_quote": "“Selfish ends shall claim no right / From the battle’s post to take us”",
+      "suggested_fix": "“Kepentingan diri tak berhak / menarik kita dari pos pertempuran”",
+      "translation_quote": "“Kepentingan diri takkan menahan / Kita meninggalkan pos pertempuran”"
+    },
+    {
+      "location": "Lirik, bait pertama",
+      "severity": "minor",
+      "source_quote": "“For triumphant God will make us.”",
+      "suggested_fix": "“Sebab Allah akan menjadikan kita pemenang.”",
+      "translation_quote": "“Sebab Allah yang menang akan menguatkan.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

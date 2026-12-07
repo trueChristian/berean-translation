@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Самая опасная и наиболее распространенная…”",
+      "severity": "minor",
+      "source_quote": "“the redemption of a living Savior”",
+      "suggested_fix": "Replace «увидеть искупление у живого Спасителя» with «увидеть искупление, которое дает живой Спаситель» for a clearer expression of the source meaning.",
+      "translation_quote": "«увидеть искупление у живого Спасителя»"
+    },
+    {
+      "location": "Paragraph beginning “Другая распространенная тема…”",
+      "severity": "minor",
+      "source_quote": "“wholesome and submissive children”",
+      "suggested_fix": "Add the omitted idea of wholesome children, e.g. «добрых, благонравных и послушных детей».",
+      "translation_quote": "«добрых, послушных и покорных детей»"
+    },
+    {
+      "location": "Paragraph beginning “Еще одна популярная, но небиблейская тема…”",
+      "severity": "minor",
+      "source_quote": "“(Bambi, Jungle Book and many more modern books and stories)”",
+      "suggested_fix": "Keep the full book titles inside the emphasis tags, e.g. «(<em>«Бэмби», «Книга джунглей»</em> и множество более современных книг и историй)».",
+      "translation_quote": "«(<em>«Бэмби», «Книга джунглей</em>» и множество более современных книг и историй)»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

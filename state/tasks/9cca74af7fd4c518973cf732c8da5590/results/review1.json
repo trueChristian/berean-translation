@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c76b713f-b592-4286-bbbd-0b08f44820a7",
+    "response_id": "chatcmpl-EsPD2x0mGLDxASsp2LsA588VorsI9",
+    "usage": {
+      "completion_tokens": 910,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 702,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3729,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2626,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4639
+    }
+  },
+  "received_at": "2026-12-07T09:56:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第7节诗行2",
+        "severity": "minor",
+        "source_quote": "She knows it’s not her place to teach, as others have believed,",
+        "suggested_fix": "她知道，正如有些人所认为的那样，教导并非她的本分，",
+        "translation_quote": "她知道，自己不应像有些人所相信的那样教导，"
+      },
+      {
+        "location": "第11节诗行1",
+        "severity": "minor",
+        "source_quote": "The godly woman isn’t gay; she’s left that all behind.",
+        "suggested_fix": "敬虔的妇人不再轻浮嬉闹；她已将那些抛在身后。",
+        "translation_quote": "敬虔的妇人不再追逐享乐；她已将那些抛在身后。"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza 3, line 3\",\"severity\":\"major\",\"source_quote\":\"Is ever growing in the faith she’s chosen to profess,\",\"suggested_fix\":\"Она постоянно возрастает в вере, которую исповедует,\",\"translation_quote\":\"Все возрастает в вере, которую исповедует,\"},{\"location\":\"Titus 2:3–5 quotation\",\"severity\":\"major\",\"source_quote\":\"keepers at home\",\"suggested_fix\":\"Use wording that conveys that the women are to keep/manage the home, for example: «хранительницами дома».\",\"translation_quote\":\"заботливыми по дому\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 705,
+    "content_evidence_truncated": false,
+    "content_sha256": "2bade7abbdd5ed34f40e8e685cfa2478f8152a8ec0f304bb47285307de81ceda",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1177,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1006,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3637,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2534,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4814
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

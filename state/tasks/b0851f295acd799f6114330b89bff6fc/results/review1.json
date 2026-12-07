@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c3c11cd5-df76-4959-9a48-6db9daaa8a63",
+    "response_id": "chatcmpl-EsPCuKj8EUc9IFYLnTd9emp1B7eDk",
+    "usage": {
+      "completion_tokens": 860,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 722,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5751,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4648,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6611
+    }
+  },
+  "received_at": "2026-12-07T09:56:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4",
+        "severity": "major",
+        "source_quote": "as they see me struggle through the same things they do, along with my resulting responses.",
+        "suggested_fix": "Replace «وأرى استجاباتي الناتجة عنها» with «ويرون استجاباتي الناتجة عنها» so it is clear that unbelievers see the writer's responses.",
+        "translation_quote": "إذ يراني أتعثر في الأمور نفسها التي يتعثر فيها، وأرى استجاباتي الناتجة عنها."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

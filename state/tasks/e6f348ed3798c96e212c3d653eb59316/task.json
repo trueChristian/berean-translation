@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:57+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 2859
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 533,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 425,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3098,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1995,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3631
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "祷告段落",
+      "severity": "minor",
+      "source_quote": "Let them abound with grace to every good work.",
+      "suggested_fix": "将句末改为“并使他们在各样善事上都满有恩典。”，以保留“恩典”这一含义。",
+      "translation_quote": "并能多行各样善事"
+    }
+  ],
+  "finished_at": "2026-12-07T09:57:16+00:00",
   "id": "e6f348ed3798c96e212c3d653eb59316",
   "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
   "language": "cmn",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/2ac82974e624b135f888d703d59f2b746e3109c8367b69ee4a50acff6830bc06.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.086458,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "3560eb45c62f5dffc86be1d1141cd00d847d70b137732715ce289cc597f91c92",
   "translation_model_actual": "gpt-6-luna"

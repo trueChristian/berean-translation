@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة الثالثة، ثم الفقرتان الرابعة والخامسة\",\"severity\":\"major\",\"source_quote\":\"“the conservative Anabaptists”; “the Plain People”; “a plain community”\",\"suggested_fix\":\"استخدم تسمية عربية دقيقة للأنابابتست المحافظين، ومصطلحًا ثابتًا يدل على جماعة «الناس البسطاء» بوصفها جماعة دينية وثقافية، لا مجرد أناس أو مجتمعات بسيطة. مثلًا: «الأنابابتست المحافظون» و«جماعة الناس البسطاء» حيث يلائم السياق.\",\"translation_quote\":\"«المعمدانيون الأنابابتستيون المحافظون»؛ «عامة الناس البسطاء»؛ «أبناء المجتمعات البسيطة»؛ «مجتمع بسيط»\"},{\"location\":\"نموذج التلمذة، البند الثاني\",\"severity\":\"major\",\"source_quote\":\"“they simply need to be converted or have their mind renewed according to the Truth of God’s Word.”\",\"suggested_fix\":\"استبدل «أن يتوب» بتعبير يفيد أن الشخص يحتاج إلى أن يُهتدى أو يصير مؤمنًا، مع إبقاء الخيار الآخر المتعلق بتجديد الذهن.\",\"translation_quote\":\"«يحتاج ببساطة إلى أن يتوب أو أن يتجدد ذهنه وفقًا لحق كلمة الله»\"},{\"location\":\"نموذج التلمذة، البند الأخير\",\"severity\":\"major\",\"source_quote\":\"“The meeting involves the home ministry or someone appointed from the home church”\",\"suggested_fix\":\"ترجم «home ministry» بوصفه خدمة أو فريق الخدمة في الكنيسة المحلية، لا خادمًا للرعاية في المنزل؛ مثلًا: «يشترك في الاجتماع فريق الخدمة في الكنيسة المحلية أو شخص تعيّنه الكنيسة».\",\"translation_quote\":\"«يشترك في الاجتماع خادم الرعاية في المنزل أو شخص تعيّنه الكنيسة المحلية»\"}],\"findings_complete\":true,\"passed\":false,\"score\":87}",
+    "content_bytes": 2185,
+    "content_evidence_truncated": false,
+    "content_sha256": "219f954ce1eb8575e44e605b462565c6d5de3f5dd8c9cf473518cb3aea33beba",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 893,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 454,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6138,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5035,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7031
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

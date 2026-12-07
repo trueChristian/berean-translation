@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Here a word of caution would be in order”",
+      "severity": "major",
+      "source_quote": "“which God’s Word tells us is the responsibility of us husbands and of the church leaders”",
+      "suggested_fix": "Replace “আমাদের স্বামীদের এবং গির্জার নেতাদের” with “আমাদের—স্বামীদের—এবং গির্জার নেতাদের” so the responsibility is attributed to husbands and church leaders, not to the women’s husbands.",
+      "translation_quote": "“এর দায়িত্ব আমাদের স্বামীদের এবং গির্জার নেতাদের”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

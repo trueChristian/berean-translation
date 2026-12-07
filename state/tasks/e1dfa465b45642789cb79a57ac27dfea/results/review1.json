@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "14609ac7-a615-4963-9deb-3f56f700c09d",
+    "response_id": "chatcmpl-EsPDBi9Bqid96nElor1bgbJqUf1xY",
+    "usage": {
+      "completion_tokens": 752,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 641,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4323,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3220,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5075
+    }
+  },
+  "received_at": "2026-12-07T09:57:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "major",
+        "source_quote": "“speak as the oracles of God”",
+        "suggested_fix": "Replace “woordvoerders van God” with wording that conveys speaking God’s words, for example “spreken als iemand die Gods woorden spreekt.”",
+        "translation_quote": "“te spreken als de woordvoerders van God”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

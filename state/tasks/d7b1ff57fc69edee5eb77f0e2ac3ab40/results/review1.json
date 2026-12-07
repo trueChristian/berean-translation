@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "40d52f21-04f9-4365-9b5d-93d6bd6e25dd",
+    "response_id": "chatcmpl-EsPCqulnbK20z4tghNffwTOOl3ogE",
+    "usage": {
+      "completion_tokens": 645,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 549,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1998,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 895,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2643
+    }
+  },
+  "received_at": "2026-12-07T09:57:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Third stanza, third line",
+        "severity": "minor",
+        "source_quote": "Along with all that makes it yours—",
+        "suggested_fix": "সঙ্গে যা কিছু এই জীবনকে তোমার করে তোলে—",
+        "translation_quote": "সঙ্গে যা কিছু তাকে তোমার করে তোলে—"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

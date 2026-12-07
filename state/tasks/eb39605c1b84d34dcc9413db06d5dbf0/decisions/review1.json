@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "पहला उद्धरण, इफिसियों 3:1-8",
+      "severity": "major",
+      "source_quote": "now he has revealed it by his Holy Spirit through the apostles and prophets",
+      "suggested_fix": "पर अब उसने इसे पवित्र आत्मा के द्वारा प्रेरितों और भविष्यद्वक्ताओं के माध्यम से प्रकट किया है।",
+      "translation_quote": "पर अब उसने इसे पवित्र आत्मा के द्वारा प्रेरितों और भविष्यद्वक्ताओं पर प्रकट किया है।"
+    },
+    {
+      "location": "दूसरा उद्धरण, इफिसियों 2:19-20",
+      "severity": "major",
+      "source_quote": "You are citizens along with all of us as God’s holy people.",
+      "suggested_fix": "तुम परमेश्वर के सभी पवित्र लोगों के साथ सहनागरिक हो।",
+      "translation_quote": "तुम हम सबके साथ परमेश्वर के पवित्र लोगों के नागरिक हो।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

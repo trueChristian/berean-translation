@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"major\",\"source_quote\":\"Cyprian, to the Unmarried Sisters\",\"suggested_fix\":\"سیپریان، غیر شادی شدہ بہنوں کے نام\",\"translation_quote\":\"قبرص، غیر شادی شدہ بہنوں کے نام\"},{\"location\":\"paragraph 7\",\"severity\":\"major\",\"source_quote\":\"rebuking you with the vigor of a Censor and Judge\",\"suggested_fix\":\"سخت گیر سنسر اور منصف کے طور پر تمہیں ملامت کرے\",\"translation_quote\":\"سنسر اور منصف کے جلال و جبر کے ساتھ تمہیں خارج کرتے ہوئے ملامت کرے\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 673,
+    "content_evidence_truncated": false,
+    "content_sha256": "54c4646dc83f9c3434b03db0684645879ccf713ff0d6bbfe509746dda98ca203",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 821,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 649,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4018,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2915,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4839
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

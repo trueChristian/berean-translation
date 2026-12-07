@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"পরিত্রাণতত্ত্বের আলোচনা, কনরাড গ্রেবেলের উদ্ধৃতির আগে\",\"severity\":\"major\",\"source_quote\":\"If he had power to obey Christ, then he was certain that Christ lived within.\",\"suggested_fix\":\"খ্রিস্টের আদেশ পালন করার শক্তি থাকলে, সে নিশ্চিত হতো যে খ্রিস্ট তার মধ্যে বাস করেন।\",\"translation_quote\":\"খ্রিস্টের বাধ্য হওয়ার শক্তি থাকলে, সে নিশ্চিত হতো যে খ্রিস্ট তার মধ্যে বাস করেন।\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 818,
+    "content_evidence_truncated": false,
+    "content_sha256": "7fb733720a9584a02d06962aa794a7cecb95d6f820e808444dff2a0901377ee9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 983,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 836,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17954,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16851,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 18937
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

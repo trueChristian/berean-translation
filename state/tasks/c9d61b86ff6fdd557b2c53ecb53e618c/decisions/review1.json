@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Main article, paragraph beginning “Så fullkomlig är Guds planering”",
+      "severity": "major",
+      "source_quote": "“I gave myself to Him, body, mind and soul”",
+      "suggested_fix": "Ändra till: “Jag överlämnade mig åt honom, kropp, sinne och själ”",
+      "translation_quote": "“Jag överlämnade mig åt honom, kropp, själ och ande”"
+    },
+    {
+      "location": "Editor’s note, first paragraph",
+      "severity": "minor",
+      "source_quote": "“‘amazing grace, ‘tis heaven below to feel the blood applied’”",
+      "suggested_fix": "Översätt så att den teologiska innebörden framgår naturligt, till exempel: “Underbar nåd – det är himmel här nere att känna hur blodet har verkat.”",
+      "translation_quote": "“Underbar nåd, det är himmel här nere att känna blodet applicerat.”"
+    },
+    {
+      "location": "Main article, paragraph beginning “Under hela graviditeten”",
+      "severity": "minor",
+      "source_quote": "“I still didn’t feel ‘clean’ and ‘pure’ enough.”",
+      "suggested_fix": "Ersätt det engelskpåverkade “pur” med “ren”, till exempel: “Ändå kände jag mig fortfarande inte tillräckligt ‘ren’ och ‘renhjärtad’.”",
+      "translation_quote": "“Ändå kände jag mig fortfarande inte tillräckligt ‘ren’ och ‘pur’.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

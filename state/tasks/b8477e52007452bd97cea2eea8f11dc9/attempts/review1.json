@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"satanic looking creatures\",\"suggested_fix\":\"شیطانی شکل کی مخلوقات\",\"translation_quote\":\"شیطانی شکل کے مخلوقات\"},{\"location\":\"Article, paragraph 7\",\"severity\":\"minor\",\"source_quote\":\"Oh what a tragedy for a child\",\"suggested_fix\":\"افسوس، بچے کے لیے یہ کتنا بڑا المیہ ہے\",\"translation_quote\":\"افسوس، بچے کے لیے یہ کتنی بڑی المیہ بات ہے\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 569,
+    "content_evidence_truncated": false,
+    "content_sha256": "5dd16ed10dbc9ba12a8587378c818a1f99483e2a6bb0602e2b45fb6064182315",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 562,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 422,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6821,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5718,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7383
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

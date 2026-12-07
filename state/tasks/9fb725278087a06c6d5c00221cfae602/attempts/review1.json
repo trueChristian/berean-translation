@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"图片说明文字，第3张图片的替代文本\",\"severity\":\"minor\",\"source_quote\":\"Daniel Kenaston and Matthew with a bicycle beside a round thatched building.\",\"suggested_fix\":\"丹尼尔·凯纳斯顿和马太站在一辆自行车旁，身后是一座圆形茅草建筑。\",\"translation_quote\":\"丹尼尔·凯纳斯顿和马太骑着自行车，身旁是一座圆形茅草建筑。\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 465,
+    "content_evidence_truncated": false,
+    "content_sha256": "c271664f8e7320fcd4592f042b1f392cd870c2ef63f3bec356fcb50884cb1938",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 796,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 655,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7920,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6817,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8716
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

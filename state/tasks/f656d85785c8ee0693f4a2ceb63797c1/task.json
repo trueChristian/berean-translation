@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 8646
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1241,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 966,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8958,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7855,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10199
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Our behavior must match our belief,” final quotation",
+      "severity": "major",
+      "source_quote": "“We don’t speak great things … we live them. - Justin Martyr and Let another man praise thee, and not thine own mouth; a stranger, and not thine own lips. -Proverbs 27:2”",
+      "suggested_fix": "Separate the attribution from the following proverb so it cannot read as “Justin Martyr and another man” praising the reader. For example: “איננו מדברים על מעשים גדולים... אנחנו חיים אותם. -יוסטינוס מרטיר; וְיְהַלֶּלְךָ זָר וְלֹא פִיךָ, נָכְרִי וְלֹא שְׂפָתֶיךָ. -משלי 27:2”",
+      "translation_quote": "“איננו מדברים על מעשים גדולים... אנחנו חיים אותם. -יוסטינוס מרטיר ואיש אחר יהללך ולא פיך, זר ולא שפתיך. -משלי 27:2”"
+    }
+  ],
   "id": "f656d85785c8ee0693f4a2ceb63797c1",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "heb",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/08e5ea080482bce9e38769ec7acf9a37b12934ad612b024834e157afe53debd6.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.090104,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "d43253e8b80b665225be05ec93b60db0263769d0ecddd5bd95a33ddfade61bc1",
   "translation_model_actual": "gpt-6-luna"

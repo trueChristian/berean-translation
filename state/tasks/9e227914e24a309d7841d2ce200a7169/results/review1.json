@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "31fbbf4e-8f8a-4b68-b0a1-b003b2199b93",
+    "response_id": "chatcmpl-EsPCszvc9sFvmYbOcLWyZNAAcYEx8",
+    "usage": {
+      "completion_tokens": 933,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 770,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15158,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14055,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16091
+    }
+  },
+  "received_at": "2026-12-07T09:56:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «Δεν θα συμφωνούσαμε με όλα όσα υποστήριζε ο Στρατός της Σωτηρίας»",
+        "severity": "minor",
+        "source_quote": "“and God the Holy Ghost also agreed by bearing witness to the work.”",
+        "suggested_fix": "«και συμφώνησε επίσης ο Θεός, το Άγιο Πνεύμα, δίνοντας μαρτυρία για το έργο.»",
+        "translation_quote": "«και συμφώνησε επίσης ο Θεός το Άγιο Πνεύμα, δίνοντας μαρτυρία για το έργο.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

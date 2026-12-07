@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article body, paragraph beginning “Er komt onverwacht bezoek eten!”",
+      "severity": "minor",
+      "source_quote": "A canned Dressing Mix (cooked/cut up chicken, potatoes, carrots, celery, 1 tsp. salt in a quart jar with water to fill...)",
+      "suggested_fix": "Vervang “ingeblikte dressingmix” door een aanduiding die duidelijk maakt dat het om de ingemaakte kip-groentemix met de genoemde ingrediënten gaat, bijvoorbeeld “een ingemaakte kip-groentemix”.",
+      "translation_quote": "Met een pot ingeblikte dressingmix (gekookte, in stukjes gesneden kip, aardappelen, wortels, selderij, 1 theelepel zout in een pot van een quart...)"
+    },
+    {
+      "location": "Article body, paragraph beginning “Er komt onverwacht bezoek eten!”",
+      "severity": "minor",
+      "source_quote": "Place bread slices close together in an oiled 9x13 cake pan.",
+      "suggested_fix": "Vervang “cakevorm van 9x13” door “rechthoekige ovenschaal van 9×13”.",
+      "translation_quote": "leg sneetjes brood dicht tegen elkaar aan in een ingevette cakevorm van 9x13."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

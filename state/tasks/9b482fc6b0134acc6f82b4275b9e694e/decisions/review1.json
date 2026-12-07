@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 1",
+      "severity": "minor",
+      "source_quote": "A big thank you to each one for any way in which you have helped support this work.",
+      "suggested_fix": "Hartelijk dank aan ieder van u voor de manier waarop u dit werk hebt gesteund.",
+      "translation_quote": "Hartelijk dank aan ieder van u voor elke manier waarop u dit werk hebt geholpen ondersteunen."
+    },
+    {
+      "location": "Discipleship Ministries, first subitem",
+      "severity": "minor",
+      "source_quote": "Sharing a series of meetings in different communities on how churches can disciple their own",
+      "suggested_fix": "Een reeks bijeenkomsten organiseren in verschillende gemeenschappen over hoe kerken hun eigen leden tot discipelen kunnen maken",
+      "translation_quote": "Een reeks bijeenkomsten delen in verschillende gemeenschappen over hoe kerken hun eigen leden tot discipelen kunnen maken"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

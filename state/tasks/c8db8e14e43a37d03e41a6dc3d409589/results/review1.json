@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "525e0b29-0dc7-403d-9f50-4938d7cc97e9",
+    "response_id": "chatcmpl-EsPDMXArcvFCY4Nso2UsCF4sB49Qc",
+    "usage": {
+      "completion_tokens": 887,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 742,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12845,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11742,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13732
+    }
+  },
+  "received_at": "2026-12-07T09:57:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «لقد أثبت نهج المسيح صحته مرارًا على مر التاريخ»",
+        "severity": "major",
+        "source_quote": "The Anabaptists, meeting in the Martyrs’ Synod",
+        "suggested_fix": "استبدل «فالمعمدانيون» بـ«فأتباع حركة تجديد المعمودية» لتمييز الأنابابتست عن المعمدانيين.",
+        "translation_quote": "فالمعمدانيون، الذين اجتمعوا في مجمع الشهداء"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

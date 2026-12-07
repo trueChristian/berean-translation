@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f6cd0335-a4d1-48c1-9719-4bc7630e331d",
+    "response_id": "chatcmpl-EsPCqu4zUuKkFqVOfc0HRRtK3Y12T",
+    "usage": {
+      "completion_tokens": 783,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 565,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4024,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2921,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4807
+    }
+  },
+  "received_at": "2026-12-07T09:57:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 5",
+        "severity": "minor",
+        "source_quote": "Looking reflectively at myself, I wondered if I am really a lot different.",
+        "suggested_fix": "Размышляя о себе, я спросил себя, действительно ли я так уж отличаюсь от этих людей.",
+        "translation_quote": "Размышляя о себе, я спросил себя, действительно ли я так уж отличаюсь от него."
+      },
+      {
+        "location": "Paragraph 9",
+        "severity": "minor",
+        "source_quote": "I left Europe looking for a reality in my life as clear as the waters of the Limmat River",
+        "suggested_fix": "Я уезжал из Европы, стремясь обрести в своей жизни подлинность, столь же ясную, как воды Лиммата",
+        "translation_quote": "Я уезжал из Европы, стремясь обрести в своей жизни такую же ясность, как воды Лиммата"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c687aa51-4421-432e-b4bb-35dd990778f4",
+    "response_id": "chatcmpl-EsPD0BRdkkDGmRVizvTOyOjnZ3hHn",
+    "usage": {
+      "completion_tokens": 856,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 715,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5819,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4716,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6675
+    }
+  },
+  "received_at": "2026-12-07T09:57:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2",
+        "severity": "minor",
+        "source_quote": "when it was low, the bail would trigger the mechanism to manufacture more cubes",
+        "suggested_fix": "Όταν η στάθμη του πάγου ήταν χαμηλή, ο μοχλός ενεργοποιούσε τον μηχανισμό για να παραχθούν κι άλλα.",
+        "translation_quote": "όταν άδειαζε, ο μοχλός ενεργοποιούσε τον μηχανισμό για να παραχθούν κι άλλα"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

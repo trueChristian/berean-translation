@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html > figure[1] img alt",
+      "severity": "minor",
+      "source_quote": "A cross above a globe.",
+      "suggested_fix": "دنیا کے کرّے کے اوپر ایک صلیب۔",
+      "translation_quote": "دنیا کے نقشے کے اوپر ایک صلیب۔"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

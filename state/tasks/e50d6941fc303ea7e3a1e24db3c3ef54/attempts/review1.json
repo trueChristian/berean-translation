@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 8\",\"severity\":\"minor\",\"source_quote\":\"Again, we do not know the mind of God, so we have no idea whether this is true\",\"suggested_fix\":\"Vi kjenner heller ikke Guds sinn, så vi aner ikke om dette er sant\",\"translation_quote\":\"Vi kjenner igjen ikke Guds sinn, så vi aner ikke om dette er sant\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 381,
+    "content_evidence_truncated": false,
+    "content_sha256": "627713fba900103540402ede5674c059b7416561722ffc561cadc590cb072843",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 622,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4194,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3091,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4816
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "37ae8d5f-5c84-435a-9fdc-13bce0a6837b",
+    "response_id": "chatcmpl-EsPCpric07gBxRpqW8uUvvJQkiF0F",
+    "usage": {
+      "completion_tokens": 531,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 435,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2974,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1871,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3505
+    }
+  },
+  "received_at": "2026-12-07T09:56:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, quarto parágrafo",
+        "severity": "minor",
+        "source_quote": "As I pondered this idea, my second thoughts were negative.",
+        "suggested_fix": "Ao refletir sobre essa ideia, comecei a ter reservas.",
+        "translation_quote": "Ao refletir sobre essa ideia, tive uma segunda opinião desfavorável."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

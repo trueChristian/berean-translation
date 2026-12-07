@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "01306635-f12a-4033-a67f-5eb2f8d34c66",
+    "response_id": "chatcmpl-EsPCrlqcnHhikjfPSrMQyr7jeXGQY",
+    "usage": {
+      "completion_tokens": 628,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 455,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3032,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1929,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3660
+    }
+  },
+  "received_at": "2026-12-07T09:56:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz 4, Empfehlung einer befreundeten Person",
+        "severity": "minor",
+        "source_quote": "“a friend whom you feel would be blessed by The Remnant. Please send us their name and address … (If they respond…)”",
+        "suggested_fix": "Geschlechtsneutral formulieren, z. B.: „eine befreundete Person, von der Sie meinen, dass <em>The Remnant</em> ihr zum Segen sein könnte. Bitte schicken Sie uns deren Namen und Adresse … (Wenn diese Person antwortet …)“",
+        "translation_quote": "„einen Freund nennen können … Bitte schicken Sie uns seinen Namen und seine Adresse … (Wenn er antwortet …)“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

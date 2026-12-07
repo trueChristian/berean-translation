@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first paragraph",
+      "severity": "minor",
+      "source_quote": "“where Dirk Willems turned and saved his captors”",
+      "suggested_fix": "Ändra ”fångvaktare” till ”fångare” för att återge att han räddade dem som hade tillfångatagit honom.",
+      "translation_quote": "“där Dirk Willems vände om och räddade sina fångvaktare”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

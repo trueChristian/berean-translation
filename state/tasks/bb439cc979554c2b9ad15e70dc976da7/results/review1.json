@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "23b9f5c1-a705-4ac0-857a-09c7d9834914",
+    "response_id": "chatcmpl-EsPCp25RWcWO2Csq1YaghPjOJsgZT",
+    "usage": {
+      "completion_tokens": 771,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4465,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3362,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5236
+    }
+  },
+  "received_at": "2026-12-07T09:56:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph, Matthew 10:16 quotation",
+        "severity": "major",
+        "source_quote": "be ye therefore wise as serpents, and harmless as doves",
+        "suggested_fix": "<em>Kyk, Ek stuur julle soos skape tussen wolwe in; wees dus wys soos slange en onskuldig soos duiwe -Matteus 10:16.</em>",
+        "translation_quote": "wees dus versigtig soos slange en opreg soos duiwe"
+      },
+      {
+        "location": "Paragraph 8, Ephesians 4:14 quotation",
+        "severity": "major",
+        "source_quote": "by the sleight of men, and cunning craftiness, whereby they lie in wait to deceive",
+        "suggested_fix": "<em>heen en weer geslinger en heen en weer gedryf deur elke wind van lering, deur die kullery van mense en slinkse listigheid waarmee hulle op die loer lê om te mislei; -Efesiërs 4:14.</em>",
+        "translation_quote": "deur die bedrieëry van mense, deur sluheid en listigheid om deur hulle dwaling mislei te word"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

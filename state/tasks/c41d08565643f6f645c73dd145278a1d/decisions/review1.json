@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Second body paragraph",
+      "severity": "major",
+      "source_quote": "The letters never cease to slow down.",
+      "suggested_fix": "Translate the printed wording faithfully, for example: «Οι επιστολές δεν σταματούν ποτέ να επιβραδύνονται.»",
+      "translation_quote": "Οι επιστολές δεν σταματούν ποτέ να έρχονται."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

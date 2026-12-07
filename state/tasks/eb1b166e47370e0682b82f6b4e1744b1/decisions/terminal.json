@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 8",
+      "severity": "minor",
+      "source_quote": "Perhaps he is merely performing in his flesh, rather than serving from a converted heart.",
+      "suggested_fix": "شاید وہ بدلے ہوئے دل سے <em>خدمت</em> کرنے کے بجائے محض اپنی گناہ آلود فطرت کے مطابق کام کر رہا ہو۔",
+      "translation_quote": "شاید وہ بدلی ہوئی دل سے <em>خدمت</em> کرنے کے بجائے محض اپنی جسمانی قوت سے کام کر رہا ہو۔"
+    },
+    {
+      "location": "Paragraph 8",
+      "severity": "minor",
+      "source_quote": "from a converted heart",
+      "suggested_fix": "بدلے ہوئے دل سے",
+      "translation_quote": "بدلی ہوئی دل سے"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

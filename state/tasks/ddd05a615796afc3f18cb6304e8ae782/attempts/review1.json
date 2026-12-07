@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening Bible quotation (Proverbs 22:1)\",\"severity\":\"minor\",\"source_quote\":\"A good name is rather to be chosen than great riches.\",\"suggested_fix\":\"’n Goeie naam is verkieslik bo groot rykdom.\",\"translation_quote\":\"’n Goeie naam is verkiesliker as groot rykdom.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 345,
+    "content_evidence_truncated": false,
+    "content_sha256": "1644fb244ab37730d3922084f5c40a7a878177e7ed90e494bb45da03311ca5c8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 904,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 790,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9205,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8102,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10109
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

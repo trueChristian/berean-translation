@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"첫째 연, 7행\",\"severity\":\"minor\",\"source_quote\":\"But their faces the light of the Lord reflect\",\"suggested_fix\":\"그러나 그들의 얼굴은 주님의 빛을 드러내고\",\"translation_quote\":\"그러나 그들의 얼굴에는 주님의 빛이 비치고\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 338,
+    "content_evidence_truncated": false,
+    "content_sha256": "21a97140a2ff886104f174d3a91755a6814fefc0bc6b8a59c24a7311d4881acb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 610,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2065,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 962,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2675
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

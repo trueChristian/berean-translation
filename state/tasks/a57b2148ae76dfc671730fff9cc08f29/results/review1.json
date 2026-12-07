@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0959fc12-64ad-48ac-b52c-b9fde4e646a1",
+    "response_id": "chatcmpl-EsPCrrXvnEDaqRbdFqIsamn7CfodL",
+    "usage": {
+      "completion_tokens": 851,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 679,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11484,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10381,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12335
+    }
+  },
+  "received_at": "2026-12-07T09:56:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph under «Η ανάπαυση μειώνει τη φλεγμονή»",
+        "severity": "major",
+        "source_quote": "Blood pressure and heart conditions also benefit when a person gets adequate amounts of restorative sleep.",
+        "suggested_fix": "Η αρτηριακή πίεση ρυθμίζεται καλύτερα και η καρδιακή υγεία ωφελείται επίσης όταν κάποιος κοιμάται επαρκώς και αποκαταστατικά.",
+        "translation_quote": "Η αρτηριακή πίεση και οι καρδιακές παθήσεις ωφελούνται επίσης όταν κάποιος κοιμάται επαρκώς και αποκαταστατικά."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

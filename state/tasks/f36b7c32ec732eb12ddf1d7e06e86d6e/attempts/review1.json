@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"पहला अनुच्छेद\",\"severity\":\"minor\",\"source_quote\":\"“giving The Remnant a new heart”\",\"suggested_fix\":\"“The Remnant” को नया जीवन देने पर ध्यान केंद्रित किए\",\"translation_quote\":\"“The Remnant” को नया रूप देने पर ध्यान केंद्रित किए\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 465,
+    "content_evidence_truncated": false,
+    "content_sha256": "09bd5bbed8b30be8e37dfd8a02609fa91d2ab53a7bece761d0cb38d0ecc1d5db",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 462,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 367,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3159,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2056,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3621
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

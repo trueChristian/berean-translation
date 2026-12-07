@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Consideren este ejemplo…”",
+      "severity": "major",
+      "source_quote": "“a half night of prayer was called”",
+      "suggested_fix": "Replace “se convocó una noche de oración hasta la medianoche” with “se convocó una sesión de oración que duró media noche” to preserve that the prayer lasted half the night, rather than continuing until midnight.",
+      "translation_quote": "“se convocó una noche de oración hasta la medianoche”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

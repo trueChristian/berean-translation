@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 5, quoted passage from 1 Corinthians 1:27–29\",\"severity\":\"major\",\"source_quote\":\"“And base things of the world, and things which are despised, hath God chosen, yea, and things which are not, to bring to nought things that are”\",\"suggested_fix\":\"Restore the distinct idea of “base things” and translate “things that are” as things that exist. For example: ״וְאֶת הַדְּבָרִים הַשְּׁפָלִים שֶׁבָּעוֹלָם וְאֶת הַדְּבָרִים הַנִּבְזִים בָּחַר אֱלֹהִים, וְגַם אֶת הַדְּבָרִים שֶׁאֵינָם, כְּדֵי לְבַטֵּל אֶת הַדְּבָרִים הַקַּיָּמִים״.\",\"translation_quote\":\"״וְאֶת הַדְּבָרִים הַנִּבְזִים שֶׁבָּעוֹלָם וְאֶת הַדְּבָרִים הַנֶּחְשָׁבִים לְלֹא כְּלוּם בָּחַר אֱלֹהִים, כְּדֵי לְבַטֵּל אֶת הַדְּבָרִים הַנֶּחְשָׁבִים לִדְבָרִים״\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1120,
+    "content_evidence_truncated": false,
+    "content_sha256": "846658d9c98938308ca843a4cdb7886623ec639beb107330c7add15a0999299d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1175,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 748,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6219,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5116,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7394
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

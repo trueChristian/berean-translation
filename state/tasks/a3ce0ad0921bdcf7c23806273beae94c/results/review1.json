@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a15c10f5-323d-45a2-b77d-25653b26432f",
+    "response_id": "chatcmpl-EsPCp6bQHsP8lLL0eNQUcPbEkHeYL",
+    "usage": {
+      "completion_tokens": 1006,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 809,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6496,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5393,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7502
+    }
+  },
+  "received_at": "2026-12-07T09:56:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf definisi “When we become willing…”",
+        "severity": "minor",
+        "source_quote": "“get thoroughly right with God, and completely right with our fellow men”",
+        "suggested_fix": "“bersedia membereskan hidup kita di hadapan Allah, dan sepenuhnya membereskan hubungan kita dengan sesama manusia”",
+        "translation_quote": "“bersedia sungguh-sungguh berdamai dengan Allah, dan sepenuhnya berdamai dengan sesama manusia”"
+      },
+      {
+        "location": "Paragraf penutup, kalimat tentang doa yang tekun",
+        "severity": "minor",
+        "source_quote": "“they will prevail with God”",
+        "suggested_fix": "“mereka akan memperoleh kemenangan dalam doa di hadapan Allah”",
+        "translation_quote": "“mereka akan menang bersama Allah”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

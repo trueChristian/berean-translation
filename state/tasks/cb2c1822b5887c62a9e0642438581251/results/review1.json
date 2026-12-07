@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2b58c8be-c155-495e-87f0-812b43f31f65",
+    "response_id": "chatcmpl-EsPCpPgDCoGrQ6FWeQueYyWNa9fND",
+    "usage": {
+      "completion_tokens": 886,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 592,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6676,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5573,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7562
+    }
+  },
+  "received_at": "2026-12-07T09:57:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "شاگردی کا طریقۂ کار، مشاورت کے طریقے سے تقابل، چوتھا نکتہ",
+        "severity": "minor",
+        "source_quote": "requiring many intense hours over many weeks or months",
+        "suggested_fix": "مسئلے کو ایک بڑا معاملہ سمجھا جاتا ہے جس کے لیے کئی ہفتوں یا مہینوں تک بہت سی طویل اور شدید نوعیت کی نشستوں کی ضرورت ہوتی ہے",
+        "translation_quote": "مسئلے کو ایک بڑا معاملہ سمجھا جاتا ہے جس کے لیے کئی ہفتوں یا مہینوں تک بہت سے طویل اور شدید نوعیت کے نشستوں کی ضرورت ہوتی ہے"
+      },
+      {
+        "location": "شاگردی کے طریقے کے فوائد والا پیراگراف",
+        "severity": "minor",
+        "source_quote": "We, as a church, have continued to see the blessings and benefits of “helping” hurting people in this way",
+        "suggested_fix": "ایک کلیسیا کی حیثیت سے ہم نے اس طرح مشکلات سے دوچار لوگوں کی ”مدد“ کرنے کی برکتیں اور فوائد مسلسل دیکھے ہیں",
+        "translation_quote": "ایک کلیسیا کی حیثیت سے ہم نے اس طرح مشکلات سے دوچار لوگوں کی ”مدد“ کرنے کے برکات اور فوائد دیکھنا جاری رکھا ہے"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

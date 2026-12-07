@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragrafo sotto “Una città musulmana in Iraq”\",\"severity\":\"minor\",\"source_quote\":\"“the quiet summer evening”\",\"suggested_fix\":\"Sostituire «il quieto tramonto estivo» con «la tranquilla sera d’estate».\",\"translation_quote\":\"«il quieto tramonto estivo»\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 353,
+    "content_evidence_truncated": false,
+    "content_sha256": "bacc47193213168f925ea9f19ff8a405ff081b5e5110efd7deb5088a98a35c73",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 485,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 380,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3883,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2780,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4368
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

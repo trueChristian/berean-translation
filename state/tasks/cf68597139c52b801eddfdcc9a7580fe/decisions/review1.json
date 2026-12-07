@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “Gud är den yttersta givaren av vårt dagliga bröd”",
+      "severity": "major",
+      "source_quote": "the God which fed me all my life long unto this day -Genesis 48:15.",
+      "suggested_fix": "Ändra till exempel till: <em>Gud ... den Gud som har försörjt mig hela mitt liv intill denna dag -Första Moseboken 48:15.</em>",
+      "translation_quote": "den Gud som har fött mig hela mitt liv intill denna dag -Första Moseboken 48:15."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

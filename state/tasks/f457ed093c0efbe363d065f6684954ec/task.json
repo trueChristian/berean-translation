@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 3187
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 732,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 511,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3541,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2438,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4273
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "पत्र 2, बहनों के लेखों वाला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "“my Father knew just the perfect time to send them my way.”",
+      "suggested_fix": "“मेरे स्वर्गीय पिता ने उन्हें ठीक सही समय पर मेरी ओर भेजा।”",
+      "translation_quote": "“मेरे पिता ने उन्हें ठीक सही समय पर मेरी ओर भेजा।”"
+    },
+    {
+      "location": "पत्र 2, बहनों के लेखों वाला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "“Blessed by the God of heaven, for His word is sharper than a two-edged sword.”",
+      "suggested_fix": "“स्वर्ग के परमेश्वर से धन्य हैं, क्योंकि उनका वचन दोधारी तलवार से भी अधिक पैना है।”",
+      "translation_quote": "“स्वर्ग के परमेश्वर का धन्यवाद, क्योंकि उनका वचन दोधारी तलवार से भी अधिक पैना है।”"
+    }
+  ],
   "id": "f457ed093c0efbe363d065f6684954ec",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "hin",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/8eba032b08fd7ef60d50b4ad2dc6adb2c3ef288aaeb2c01883cd15f7fa841e1f.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.086806,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "7de4cfa2fe6549f65e0ee3370d32bdd3f411f37b40819a2295285f322d5e0a73",
   "translation_model_actual": "gpt-6-luna"

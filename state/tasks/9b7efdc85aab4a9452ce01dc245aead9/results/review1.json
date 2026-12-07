@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b47b49dd-5c53-41d3-a62b-8cc56024f09d",
+    "response_id": "chatcmpl-EsPCoOnkVfbzGuQ9olBRmxQA9RaBn",
+    "usage": {
+      "completion_tokens": 676,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 557,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3918,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2815,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4594
+    }
+  },
+  "received_at": "2026-12-07T09:56:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz 3",
+        "severity": "major",
+        "source_quote": "“Felix Manz’s mother, the converted mistress of a Catholic priest”",
+        "suggested_fix": "„Felix Manz’ Mutter, die bekehrte Geliebte eines katholischen Priesters“",
+        "translation_quote": "„Felix Manz’ Mutter, die zum katholischen Priester bekehrt worden war“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

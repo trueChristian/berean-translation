@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 6142
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1006,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 809,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6496,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5393,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7502
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraf definisi “When we become willing…”",
+      "severity": "minor",
+      "source_quote": "“get thoroughly right with God, and completely right with our fellow men”",
+      "suggested_fix": "“bersedia membereskan hidup kita di hadapan Allah, dan sepenuhnya membereskan hubungan kita dengan sesama manusia”",
+      "translation_quote": "“bersedia sungguh-sungguh berdamai dengan Allah, dan sepenuhnya berdamai dengan sesama manusia”"
+    },
+    {
+      "location": "Paragraf penutup, kalimat tentang doa yang tekun",
+      "severity": "minor",
+      "source_quote": "“they will prevail with God”",
+      "suggested_fix": "“mereka akan memperoleh kemenangan dalam doa di hadapan Allah”",
+      "translation_quote": "“mereka akan menang bersama Allah”"
+    }
+  ],
+  "finished_at": "2026-12-07T09:56:51+00:00",
   "id": "a3ce0ad0921bdcf7c23806273beae94c",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "ind",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/af8ec00772ce937fa7120668055b939c0eeec910a4b609781f270d542179e05e.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.088465,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "5568f90fc205cceed8156e8b1acb073de79051175767d33179d5e1fb5412438a",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Voetnoot 6\",\"severity\":\"minor\",\"source_quote\":\"KJV translates the Greek word <em>stigma</em> as “marks.”\",\"suggested_fix\":\"De KJV vertaalt het Griekse woord <em>stigma</em> als „merktekens”.\",\"translation_quote\":\"De KJV vertaalt het Griekse woord <em>stigma</em> als „littekens”.\"},{\"location\":\"Alinea onder ‘Binnengaan’\",\"severity\":\"minor\",\"source_quote\":\"Thousands of Law-, Wisdom-, or Power-preoccupied thinkers are “born again” evangelicals\",\"suggested_fix\":\"Duizenden denkers die in beslag worden genomen door Wet, Wijsheid of Macht zijn „wedergeboren” evangelicalen\",\"translation_quote\":\"Duizenden denkers die in beslag worden genomen door Wet, Wijsheid of Macht zijn „wedergeboren” evangelicals\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 809,
+    "content_evidence_truncated": false,
+    "content_sha256": "1f8ffbbe03d83f76a70e959ce5ac0fd67506184f2f3ceefcab9fdd8edbe27b85",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 849,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 613,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12872,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11769,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13721
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

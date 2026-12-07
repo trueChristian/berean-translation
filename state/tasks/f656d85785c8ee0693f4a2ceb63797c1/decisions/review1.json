@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Our behavior must match our belief,” final quotation",
+      "severity": "major",
+      "source_quote": "“We don’t speak great things … we live them. - Justin Martyr and Let another man praise thee, and not thine own mouth; a stranger, and not thine own lips. -Proverbs 27:2”",
+      "suggested_fix": "Separate the attribution from the following proverb so it cannot read as “Justin Martyr and another man” praising the reader. For example: “איננו מדברים על מעשים גדולים... אנחנו חיים אותם. -יוסטינוס מרטיר; וְיְהַלֶּלְךָ זָר וְלֹא פִיךָ, נָכְרִי וְלֹא שְׂפָתֶיךָ. -משלי 27:2”",
+      "translation_quote": "“איננו מדברים על מעשים גדולים... אנחנו חיים אותם. -יוסטינוס מרטיר ואיש אחר יהללך ולא פיך, זר ולא שפתיך. -משלי 27:2”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

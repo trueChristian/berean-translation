@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "101b5f75-ba73-4042-b5ae-e42ae94ed29a",
+    "response_id": "chatcmpl-EsPDe6sWcRBrNJqf2Ctwb49DffKxL",
+    "usage": {
+      "completion_tokens": 642,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 502,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9137,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8034,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9779
+    }
+  },
+  "received_at": "2026-12-07T09:56:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Men ungdomar är inte menade att föraktas”",
+        "severity": "major",
+        "source_quote": "“in word, in conversation, in charity, in spirit, in faith, in purity”",
+        "suggested_fix": "Återge även den utelämnade delen, exempelvis: ”i ord och gärning, i kärlek, i ande, i tro och renhet”.",
+        "translation_quote": "“i ord och gärning, i kärlek, tro och renhet”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

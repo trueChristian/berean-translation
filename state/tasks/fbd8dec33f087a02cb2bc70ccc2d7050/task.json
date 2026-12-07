@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "76f0d8cf936cf84c410b97573f2ba6ba062d1229d87da56f3e802f972640daa1",
   "base_metadata_sha256": "95e21607f1713553f423d351c3f852c0f5fac52cafc7e75f74da598f1c9061f2",
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 5544
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 769,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 653,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5898,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4795,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6667
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragrafo sulla vedova di Sarepta",
+      "severity": "major",
+      "source_quote": "“that little bit of flour was all she had to give him”",
+      "suggested_fix": "“quel poco di farina era tutto ciò che aveva da dare a suo figlio”",
+      "translation_quote": "“quel poco di farina era tutto ciò che aveva da dargli”"
+    }
+  ],
   "id": "fbd8dec33f087a02cb2bc70ccc2d7050",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "ita",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e8d61e05d1738da1a8823e462dfcc4038bd5eee78a74f9e2e916118375debb25.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.088303,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "9e4a61258447fcce60a821807a75b9fcdb015d33342d7861c1998270183f914c",
   "translation_model_actual": "gpt-6-luna"

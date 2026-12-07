@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"הפסקה האחרונה\",\"severity\":\"minor\",\"source_quote\":\"raise the standard of Christ\",\"suggested_fix\":\"להעלות על נס את אמות המידה של המשיח\",\"translation_quote\":\"להרים את רף המשיח\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 306,
+    "content_evidence_truncated": false,
+    "content_sha256": "8057a68bf689df03f0f6763c526e21c58db7ba8afa3f61a0e0484f2eafdbe0a0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 970,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 881,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9285,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8182,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10255
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

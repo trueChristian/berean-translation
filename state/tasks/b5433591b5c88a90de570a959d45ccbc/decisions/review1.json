@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Like I said above”",
+      "severity": "minor",
+      "source_quote": "“this or that is worth me, my time, my money, my life.”",
+      "suggested_fix": "Reformule para expressar que a pessoa considera algo digno de lhe dedicar a si mesma, seu tempo, seu dinheiro e sua vida; por exemplo: “isto ou aquilo merece que eu lhe dedique a mim mesmo, meu tempo, meu dinheiro, minha vida.”",
+      "translation_quote": "“isto ou aquilo merece a mim, meu tempo, meu dinheiro, minha vida.”"
+    },
+    {
+      "location": "HTML, paragraph beginning “That was life”",
+      "severity": "minor",
+      "source_quote": "“7th-inning stretches”",
+      "suggested_fix": "Traduza o ordinal para português e mantenha o elemento sup em português: “pausas para alongamento na 7<sup>ª</sup> entrada”.",
+      "translation_quote": "“pausas para alongamento na 7<sup>th</sup> entrada”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

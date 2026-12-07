@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b166497f-a360-40b6-ab6d-26a759062b1c",
+    "response_id": "chatcmpl-EsPCqeW0C4kJzLlBfBE9XzaN3FV6B",
+    "usage": {
+      "completion_tokens": 638,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4820,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3717,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5458
+    }
+  },
+  "received_at": "2026-12-07T09:57:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, párrafos 3 y 9",
+        "severity": "minor",
+        "source_quote": "“rumble, rumble, rattle ... kalunk”",
+        "suggested_fix": "Para mantener el efecto sonoro en español y ser coherente con el título, traducir en ambas apariciones como «retumba, retumba, traquetea... ¡clanc!»",
+        "translation_quote": "«rumble, rumble, rattle ... kalunk»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz 6, erster Satz des Rezeptvorschlags\",\"severity\":\"minor\",\"source_quote\":\"A canned Dressing Mix (cooked/cut up chicken, potatoes, carrots, celery, 1 tsp. salt in a quart jar with water to fill...)\",\"suggested_fix\":\"Eine Dose mit eingekochtem Hähnchen-Gemüse-Mix (gekochtes, zerkleinertes Hähnchenfleisch, Kartoffeln, Karotten, Sellerie und 1 TL Salz ...)\",\"translation_quote\":\"Aus einer Dose mit eingekochter Dressing-Mischung (gekochtes, zerkleinertes Hähnchenfleisch, Kartoffeln, Karotten, Sellerie und 1 TL Salz ...)\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 608,
+    "content_evidence_truncated": false,
+    "content_sha256": "b3ce4baeb0551124c91cb8d2cb29772c9e4c54b3a3a4bd7298a323561a95a586",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 970,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 779,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8300,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7197,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9270
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

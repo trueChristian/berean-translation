@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 9235
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1083,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 735,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9589,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8486,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10672
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article body, Hebrews 4:9–11 quotation; repeated in the later Hebrews 4:11 quotation",
+      "severity": "major",
+      "source_quote": "“lest any man fall after the same example of unbelief”",
+      "suggested_fix": "Replace «så ingen faller fra ved å følge det samme eksempelet på vantro» with «så ingen faller ved å følge det samme eksempelet på vantro» in both quotations.",
+      "translation_quote": "«så ingen faller fra ved å følge det samme eksempelet på vantro»"
+    },
+    {
+      "location": "Article body, John 14:27 quotation",
+      "severity": "minor",
+      "source_quote": "“Let not your heart be troubled, neither let it be afraid.”",
+      "suggested_fix": "Translate the final clause as «La ikke hjertet bli grepet av uro eller frykt.»",
+      "translation_quote": "«La ikke hjertet bli grepet av angst og motløshet»"
+    },
+    {
+      "location": "Article body, paragraph beginning “There have been several studies that looked at function…”",
+      "severity": "minor",
+      "source_quote": "“Probably the fact that inflammation levels are higher when we don’t rest, increases the risks of infection.”",
+      "suggested_fix": "For clearer Norwegian, write «Den økte betennelsen når vi ikke hviler, øker sannsynligvis risikoen for infeksjon.»",
+      "translation_quote": "«Sannsynligvis øker den høyere betennelsen når vi ikke hviler, risikoen for infeksjoner.»"
+    }
+  ],
   "id": "ee61f52044e7f735ce8ae5a110716875",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "nob",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/a1ab9fedbadf78769d32ec49918f408196f9966d9beaa40d5e370daba5d644d0.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.090535,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "f6158bf1c87fc66657d71bd0a33204575faa769fd39561a3b491290821b928dd",
   "translation_model_actual": "gpt-6-luna"

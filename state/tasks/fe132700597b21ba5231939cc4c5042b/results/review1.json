@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9c532a9f-0a94-4bf4-a5dc-8d7a1b797ed6",
+    "response_id": "chatcmpl-EsPDBWC1tmQcMEgMIb7SZxESQdz55",
+    "usage": {
+      "completion_tokens": 997,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 756,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4205,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3102,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5202
+    }
+  },
+  "received_at": "2026-12-07T09:57:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पहला अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "With rain pouring down and a temperature in the 40s",
+        "suggested_fix": "तापमान को 40 डिग्री के आसपास बताने के बजाय 40 से 49 डिग्री फ़ारेनहाइट के बीच बताएं, जैसे: “तापमान 40 के दशक में था।”",
+        "translation_quote": "मूसलाधार बारिश हो रही थी और तापमान 40 डिग्री फ़ारेनहाइट के आसपास था।"
+      },
+      {
+        "location": "सातवाँ अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "Armed with a washcloth, towel and the bowl of full warm soapy water",
+        "suggested_fix": "“कपड़ा” को अधिक विशिष्ट “धोने का कपड़ा” या “वॉशक्लॉथ” करें।",
+        "translation_quote": "कपड़ा, तौलिया और गर्म साबुन-पानी से भरा कटोरा लेकर"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

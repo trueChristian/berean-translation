@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "100cd739-878e-4bf5-a490-00f8b2bf5900",
+    "response_id": "chatcmpl-EsPCpPTBJMZAya6g0JwL1eNmJgU5Z",
+    "usage": {
+      "completion_tokens": 1049,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 864,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6947,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5844,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7996
+    }
+  },
+  "received_at": "2026-12-07T09:56:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, final line before the Isaiah quotation",
+        "severity": "major",
+        "source_quote": "At the Name of Jesus every knee shall bow and every tongue shall confess!",
+        "suggested_fix": "לשמו של ישוע תכרע כל ברך וכל לשון תתוודה!",
+        "translation_quote": "לשמו של ישוע תכרע כל ברך וכל לשון תודה!"
+      },
+      {
+        "location": "Poem, stanza beginning “His blood is my pardon”",
+        "severity": "minor",
+        "source_quote": "His bond is my love, and His burden is light.",
+        "suggested_fix": "קשרו הוא אהבתי, ועולו קל.",
+        "translation_quote": "עולו הוא אהבתי, ועולו קל."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e24cf1aa-cd9c-4116-b4f2-4f8b40cbb66f",
+    "response_id": "chatcmpl-EsPCxqlazBtj7ZVxjFpaLq2mAhnyx",
+    "usage": {
+      "completion_tokens": 651,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5224,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4121,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5875
+    }
+  },
+  "received_at": "2026-12-07T09:57:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title; paragraphs 3 and 9",
+        "severity": "minor",
+        "source_quote": "“Rumble, rumble, rattle ... kalunk”",
+        "suggested_fix": "Use a more natural Kiswahili rendering that conveys both the rumbling and rattling sounds, such as “Mbungurumo, mbungurumo, mtikisiko ... kalunk,” consistently in the title and quoted passages.",
+        "translation_quote": "“Ngurumo, Ngurumo, mlio wa kutikisika ... kalunk”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4\",\"severity\":\"major\",\"source_quote\":\"as they see me struggle through the same things they do, along with my resulting responses.\",\"suggested_fix\":\"Replace «وأرى استجاباتي الناتجة عنها» with «ويرون استجاباتي الناتجة عنها» so it is clear that unbelievers see the writer's responses.\",\"translation_quote\":\"إذ يراني أتعثر في الأمور نفسها التي يتعثر فيها، وأرى استجاباتي الناتجة عنها.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 587,
+    "content_evidence_truncated": false,
+    "content_sha256": "96d9cdae322290fb78416b86422d7a454e381daa7dd81cc4e766d271bd8bb3a8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 860,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 722,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5751,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4648,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6611
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

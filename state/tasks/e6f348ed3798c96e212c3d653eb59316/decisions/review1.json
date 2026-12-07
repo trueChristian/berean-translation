@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "祷告段落",
+      "severity": "minor",
+      "source_quote": "Let them abound with grace to every good work.",
+      "suggested_fix": "将句末改为“并使他们在各样善事上都满有恩典。”，以保留“恩典”这一含义。",
+      "translation_quote": "并能多行各样善事"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

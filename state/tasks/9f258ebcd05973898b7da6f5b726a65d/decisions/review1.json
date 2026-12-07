@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 8",
+      "severity": "minor",
+      "source_quote": "“Just when you think you can count on them to be zealous for the Lord”",
+      "suggested_fix": "Replace ״שיקנאו לאדון״ with ״שיתלהבו למען האדון״ or another clear Hebrew expression for being zealous for the Lord.",
+      "translation_quote": "״בדיוק כשנדמה שאפשר לסמוך עליהם שיקנאו לאדון״"
+    },
+    {
+      "location": "Paragraph 9",
+      "severity": "minor",
+      "source_quote": "“serving from a converted heart”",
+      "suggested_fix": "Use wording that conveys spiritual conversion, such as ״לשרת מתוך לב שעבר שינוי רוחני״.",
+      "translation_quote": "״לשרת מתוך לב שהשתנה״"
+    },
+    {
+      "location": "Paragraph 6",
+      "severity": "minor",
+      "source_quote": "“visitation”",
+      "suggested_fix": "Use a general term for visitation, such as ״ביקורים״, rather than specifying visits to the sick.",
+      "translation_quote": "״ביקורי חולים״"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

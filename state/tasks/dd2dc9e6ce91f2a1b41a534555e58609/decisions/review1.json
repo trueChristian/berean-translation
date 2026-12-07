@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Avsnitt under «Hedrede ambassadører for den åpne døren i Jesus»",
+      "severity": "major",
+      "source_quote": "“as he writes to his Gentile audience”",
+      "suggested_fix": "Erstatt «sitt hedenske publikum» med «sitt publikum av hedninger» (eller «sitt hedningepublikum»).",
+      "translation_quote": "«når han skriver til sitt hedenske publikum»"
+    },
+    {
+      "location": "Avsnitt som begynner «Men kjære medkristne»",
+      "severity": "minor",
+      "source_quote": "“Should not these, for whom the way was opened to freedom and full citizenship by the same blood that purchased us, be informed of this marvelous gift”",
+      "suggested_fix": "Rett den grammatiske konstruksjonen, for eksempel: «Burde ikke disse få vite om denne vidunderlige gaven – de som den samme blodet som løste oss ut, åpnet veien til frihet og fullt borgerskap for?»",
+      "translation_quote": "«Burde ikke disse, som den samme blodet som løste oss ut, åpnet veien til frihet og fullt borgerskap for, få vite om denne vidunderlige gaven»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

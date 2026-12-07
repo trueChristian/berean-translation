@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Título",
+      "severity": "major",
+      "source_quote": "Children or Kids",
+      "suggested_fix": "¿Niños o «kids»?",
+      "translation_quote": "¿Niños o cabritos?"
+    },
+    {
+      "location": "Párrafo que comienza «El desafío»",
+      "severity": "major",
+      "source_quote": "“don’t use the world’s terminology of kids to demean our children.”",
+      "suggested_fix": "El desafío: <strong>no usemos el término coloquial inglés «kids» para menospreciar a nuestros hijos.</strong>",
+      "translation_quote": "<strong>no usemos la terminología mundana de «niños» para menospreciar a nuestros hijos.</strong>"
+    },
+    {
+      "location": "Párrafo que comienza «Nosotros, como iglesia de Dios»",
+      "severity": "major",
+      "source_quote": "“Does God call children, or your child, a kid?”",
+      "suggested_fix": "¿Llama Dios «kids» a los niños, o a tu hijo?",
+      "translation_quote": "¿Llama Dios «niños» a los hijos, o a tu hijo?"
+    },
+    {
+      "location": "Párrafo que comienza «Lo que Dios dijo (creó)»",
+      "severity": "major",
+      "source_quote": "“We might say kids, but we are speaking an inactive word and we see an unfruitful result.”",
+      "suggested_fix": "Podríamos decir «kids», pero estaríamos pronunciando una palabra inactiva y veríamos un resultado infructuoso.",
+      "translation_quote": "Podríamos decir «niños», pero estamos pronunciando una palabra inactiva y vemos un resultado infructuoso."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 12519
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 849,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 613,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12872,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11769,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13721
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Voetnoot 6",
+      "severity": "minor",
+      "source_quote": "KJV translates the Greek word <em>stigma</em> as “marks.”",
+      "suggested_fix": "De KJV vertaalt het Griekse woord <em>stigma</em> als „merktekens”.",
+      "translation_quote": "De KJV vertaalt het Griekse woord <em>stigma</em> als „littekens”."
+    },
+    {
+      "location": "Alinea onder ‘Binnengaan’",
+      "severity": "minor",
+      "source_quote": "Thousands of Law-, Wisdom-, or Power-preoccupied thinkers are “born again” evangelicals",
+      "suggested_fix": "Duizenden denkers die in beslag worden genomen door Wet, Wijsheid of Macht zijn „wedergeboren” evangelicalen",
+      "translation_quote": "Duizenden denkers die in beslag worden genomen door Wet, Wijsheid of Macht zijn „wedergeboren” evangelicals"
+    }
+  ],
+  "finished_at": "2026-12-07T09:56:48+00:00",
   "id": "9ec1de78c84d9512fd77911fd54758ea",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "nld",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/27a4b7fc3f419c962ed855e6113d98eafc2a5cde76b2ae448d7f472204fcbdc4.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.128558,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "8d13aa0edf3405186b0d51dc9a396bb29db6af28f660fc5ebbfbd41d908d6577",
   "translation_model_actual": "gpt-6-luna"

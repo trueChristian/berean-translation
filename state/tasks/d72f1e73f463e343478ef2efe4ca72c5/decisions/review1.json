@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning „Ich kann keine Schriftstelle finden …“",
+      "severity": "major",
+      "source_quote": "“we are saved by the foolishness of Bible preaching.”",
+      "suggested_fix": "„… sondern durch die Torheit der Bibelverkündigung gerettet werden.“",
+      "translation_quote": "„… sondern durch die Torheit der Verkündigung des Evangeliums gerettet werden.“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

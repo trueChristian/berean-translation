@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "187118a3-b99b-457f-88d4-049a7e98a896",
+    "response_id": "chatcmpl-EsPCpEH1J0yfzO6nPPC0yXK0IniKM",
+    "usage": {
+      "completion_tokens": 798,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 703,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3362,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2259,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4160
+    }
+  },
+  "received_at": "2026-12-07T09:56:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "图片替代文本（alt）",
+        "severity": "minor",
+        "source_quote": "A mailbox bearing the magazine name and address",
+        "suggested_fix": "一个印有杂志名称和地址的信箱",
+        "translation_quote": "一个印有杂志名称和地址的邮箱"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

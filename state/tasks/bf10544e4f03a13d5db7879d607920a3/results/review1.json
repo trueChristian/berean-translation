@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6f31bd9e-c79e-4866-923e-45465000d8ae",
+    "response_id": "chatcmpl-EsPCqPFQKRhzzmtsa58KCEjcDJNTR",
+    "usage": {
+      "completion_tokens": 528,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 374,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3404,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2301,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3932
+    }
+  },
+  "received_at": "2026-12-07T09:57:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Первый абзац",
+        "severity": "minor",
+        "source_quote": "“edification, inspiration, and burden”",
+        "suggested_fix": "«назидание, вдохновение и разделение бремени»",
+        "translation_quote": "«назидание, вдохновение и забота»"
+      },
+      {
+        "location": "Письмо читателя, второй абзац",
+        "severity": "minor",
+        "source_quote": "left to itself by the “church.”",
+        "suggested_fix": "«церковь» в значительной мере оставила без внимания",
+        "translation_quote": "церковь в значительной мере оставила без внимания"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

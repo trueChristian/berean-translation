@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "59563658-4d44-4bf2-bf92-5c16e073e062",
+    "response_id": "chatcmpl-EsPCqDlVZwEQsBOJCjVcdMqGU80tk",
+    "usage": {
+      "completion_tokens": 923,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 658,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7986,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6883,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8909
+    }
+  },
+  "received_at": "2026-12-07T09:57:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "blockquote, first quotation",
+        "severity": "major",
+        "source_quote": "“now he has revealed it by his Holy Spirit through the apostles and prophets”",
+        "suggested_fix": "غيّر «لكنه كشفها الآن بروحه القدوس للرسل والأنبياء» إلى «لكنه كشفها الآن بروحه القدوس على يد الرسل والأنبياء» لتوضيح أنهم وسيلة الإعلان.",
+        "translation_quote": "«لكنه كشفها الآن بروحه القدوس للرسل والأنبياء»"
+      },
+      {
+        "location": "Paragraph beginning «والسفارة الأمريكية أيضًا هي المكان»",
+        "severity": "minor",
+        "source_quote": "“the multiplied lifetimes of hopes and dreams of the thousands who throng her doors”",
+        "suggested_fix": "استبدل «آلاف السنين من أعمار الناس» بتعبير ينقل تراكم الآمال والأحلام عبر أعمار أعداد هائلة من الناس، مثل «آمال وأحلام أجيال من آلاف الأشخاص».",
+        "translation_quote": "«ملتقى آمال وأحلام آلاف السنين من أعمار الناس الذين يحتشدون عند أبوابها»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

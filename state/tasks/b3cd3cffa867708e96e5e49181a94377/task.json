@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 12774
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 896,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 788,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13102,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11999,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13998
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Texte alternatif de l’image 4",
+      "severity": "minor",
+      "source_quote": "Board-game houses and coins scattered on paper money",
+      "suggested_fix": "Maisons de jeu de société et pièces éparpillées sur des billets de banque",
+      "translation_quote": "Maisons de jeu et pièces éparpillées sur des billets de banque"
+    }
+  ],
+  "finished_at": "2026-12-07T09:56:56+00:00",
   "id": "b3cd3cffa867708e96e5e49181a94377",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "fra",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/27a4b7fc3f419c962ed855e6113d98eafc2a5cde76b2ae448d7f472204fcbdc4.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.128566,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "8d13aa0edf3405186b0d51dc9a396bb29db6af28f660fc5ebbfbd41d908d6577",
   "translation_model_actual": "gpt-6-luna"

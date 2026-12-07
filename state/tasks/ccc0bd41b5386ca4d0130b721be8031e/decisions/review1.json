@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4",
+      "severity": "major",
+      "source_quote": "“And do you think you can commit such a wicked boldness without impunity”",
+      "suggested_fix": "Replace „בלי להיענש” with „ולחמוק מעונש” so the question challenges her to think she can escape punishment.",
+      "translation_quote": "„ואת חושבת שאת יכולה לבצע מעשה נועז ונפשע כזה בלי להיענש”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

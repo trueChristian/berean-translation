@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "abe5cf89-c5bc-492b-b937-0f2cb5c84790",
+    "response_id": "chatcmpl-EsPCqtWOvSBj7kLLknNdDYHvB1Qfd",
+    "usage": {
+      "completion_tokens": 512,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 433,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1897,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 794,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2409
+    }
+  },
+  "received_at": "2026-12-07T09:57:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Strofe 1, laatste regel",
+        "severity": "minor",
+        "source_quote": "As no one else could do.",
+        "suggested_fix": "zoals niemand anders dat zou kunnen.",
+        "translation_quote": "zoals niemand anders dat kan."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Gedicht, Strophe 1, Zeile 2\",\"severity\":\"minor\",\"source_quote\":\"Asking, pleading—Hear their cry?!\",\"suggested_fix\":\"bitten, flehen – hört ihren Schrei?!\",\"translation_quote\":\"bitten, flehen – hört ihr Klagen?!\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 297,
+    "content_evidence_truncated": false,
+    "content_sha256": "ead6e628c92e995b25eab2efe8a46c888b42477980fe3b3083a44cfc7e20ce4e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 802,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 701,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2000,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 897,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2802
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

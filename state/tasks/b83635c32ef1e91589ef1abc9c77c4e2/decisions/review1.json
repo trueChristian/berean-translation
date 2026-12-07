@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article HTML, paragraph 4",
+      "severity": "major",
+      "source_quote": "“her husband was an unsupportive alcoholic”",
+      "suggested_fix": "“o marido era alcoólatra e não lhe dava apoio”",
+      "translation_quote": "“o marido, alcoólatra e sem apoio”"
+    },
+    {
+      "location": "Article HTML, section “A solução,” first paragraph",
+      "severity": "major",
+      "source_quote": "“The Rubella vaccine has proven to be effective, easily evidenced by its elimination where it has been used.”",
+      "suggested_fix": "“A vacina contra a rubéola mostrou-se eficaz, como demonstra facilmente a eliminação da rubéola nos lugares em que foi usada.”",
+      "translation_quote": "“A vacina contra a rubéola mostrou-se eficaz, como demonstra facilmente sua eliminação nos lugares em que foi usada.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Rachel, paragraph beginning “Mungu kwa rehema Zake kuu…”",
+      "severity": "major",
+      "source_quote": "I renounced them and asked God to break these chains in my life. In the name of Jesus, they were broken that night.",
+      "suggested_fix": "Replace “Niliyakanusha” with “Niliyakanusha na kuzikataa” or, more naturally in context, “Niliachana navyo na kumwomba Mungu avunje minyororo hii maishani mwangu.”",
+      "translation_quote": "Niliyakanusha na kumwomba Mungu avunje minyororo hii maishani mwangu."
+    },
+    {
+      "location": "Ben, final paragraph before the Psalm quotation",
+      "severity": "major",
+      "source_quote": "Now, these many months later, I still marvel and am awestruck at what God has done and is still doing.",
+      "suggested_fix": "Replace “miezi hii mingi baadaye” with “miezi mingi baadaye” to convey elapsed time rather than “these many months.”",
+      "translation_quote": "Sasa, miezi hii mingi baadaye, bado nastaajabu na kushangazwa na yale ambayo Mungu amefanya na ambayo bado anafanya."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "पत्र 2, बहनों के लेखों वाला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "“my Father knew just the perfect time to send them my way.”",
+      "suggested_fix": "“मेरे स्वर्गीय पिता ने उन्हें ठीक सही समय पर मेरी ओर भेजा।”",
+      "translation_quote": "“मेरे पिता ने उन्हें ठीक सही समय पर मेरी ओर भेजा।”"
+    },
+    {
+      "location": "पत्र 2, बहनों के लेखों वाला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "“Blessed by the God of heaven, for His word is sharper than a two-edged sword.”",
+      "suggested_fix": "“स्वर्ग के परमेश्वर से धन्य हैं, क्योंकि उनका वचन दोधारी तलवार से भी अधिक पैना है।”",
+      "translation_quote": "“स्वर्ग के परमेश्वर का धन्यवाद, क्योंकि उनका वचन दोधारी तलवार से भी अधिक पैना है।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

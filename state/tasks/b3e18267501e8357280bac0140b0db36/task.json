@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 5215
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1143,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 776,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5568,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4465,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6711
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Introduction, third paragraph",
+      "severity": "major",
+      "source_quote": "“until that heart was purified by faith, through repentance”",
+      "suggested_fix": "Replace “mpaka moyo huo utakase kwa imani” with “mpaka moyo huo usafishwe kwa imani, kwa njia ya toba” to preserve the passive sense that God purifies the heart.",
+      "translation_quote": "“mpaka moyo huo utakase kwa imani, kwa njia ya toba”"
+    },
+    {
+      "location": "Editor’s note, first paragraph; song quotation",
+      "severity": "major",
+      "source_quote": "“‘amazing grace, ‘tis heaven below to feel the blood applied’”",
+      "suggested_fix": "Render the quoted image as “neema ya ajabu, ni kama mbingu hapa chini kuhisi damu ikitumiwa kwa ajili yetu” so that “the blood applied” conveys the blood’s application for the believer, rather than simply being used.",
+      "translation_quote": "“neema ya ajabu, ni kama mbingu hapa chini kuhisi damu ikitumika”"
+    },
+    {
+      "location": "Article body, paragraph beginning “Mipango ya Mungu...”",
+      "severity": "major",
+      "source_quote": "“still, I was only fit for the pits of hell”",
+      "suggested_fix": "Replace “bado nilistahili tu kuangamizwa kuzimu” with “bado nilistahili tu kuzimu” or “bado nilistahili tu kutupwa kuzimu” to preserve the source’s meaning of being fit for hell, without adding destruction.",
+      "translation_quote": "“bado nilistahili tu kuangamizwa kuzimu”"
+    }
+  ],
   "id": "b3e18267501e8357280bac0140b0db36",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "swa",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 89,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/236ea4d898b81f5af888ab665805f41b5369c5ec31847efebf024f37986e1011.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.08805,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "ecd74c2eb37b2cc44b6b3b67a100f0dcc8c845ef9fdfa2e5d6d0ec815b013efe",
   "translation_model_actual": "gpt-6-luna"

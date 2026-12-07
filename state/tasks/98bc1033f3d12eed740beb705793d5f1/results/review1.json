@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cb7b9d29-3aa6-4dbd-b942-98f73b754aaa",
+    "response_id": "chatcmpl-EsPCqR7PNW9hOeUACsVQC4XvRDbfy",
+    "usage": {
+      "completion_tokens": 965,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 847,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14275,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13172,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15240
+    }
+  },
+  "received_at": "2026-12-07T09:56:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, list item 6 heading",
+        "severity": "major",
+        "source_quote": "The abortion that resulted in WI-38 happened 56 years ago",
+        "suggested_fix": "Ändra till: \"Abortensom ledde till WI-38 skedde för 56 år sedan\"",
+        "translation_quote": "Aborterna som ledde till WI-38 skedde för 56 år sedan"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

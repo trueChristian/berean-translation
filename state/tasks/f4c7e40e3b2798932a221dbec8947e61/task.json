@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 4398
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 894,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 734,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4673,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3570,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5567
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, sección «El uso de la vara», tres apariciones",
+      "severity": "minor",
+      "source_quote": "“the blessings of getting a spanking”; “love and appreciate a spanking”; “what a spanking will do”",
+      "suggested_fix": "Para conservar el sentido de castigo corporal sin sugerir una paliza, sustituir «una zurra» en esas tres apariciones por «un azote» o una expresión equivalente.",
+      "translation_quote": "«las bendiciones de recibir una zurra»; «querer y apreciar una zurra»; «lo que consigue una zurra»"
+    }
+  ],
+  "finished_at": "2026-12-07T09:57:20+00:00",
   "id": "f4c7e40e3b2798932a221dbec8947e61",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "spa",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/7889c6c03d59a5430f57a9a98ead256be8dbf0b97cf6a012b5165a66c58b50b4.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.08781,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "6523a5d1ce228d42e4cc6fb9cd305a784a27c2c4df0a6dcd931d2d4e4bc97277",
   "translation_model_actual": "gpt-6-luna"

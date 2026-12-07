@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Bagian “Pola”, kutipan Roma 8:6",
+      "severity": "major",
+      "source_quote": "“For to be carnally minded is death; but to be spiritually minded is life and peace.”",
+      "suggested_fix": "Terjemahkan kutipan dengan mempertahankan gagasan tentang pikiran: “Karena berpikiran daging adalah maut, tetapi berpikiran Roh adalah hidup dan damai sejahtera.”",
+      "translation_quote": "“Karena keinginan daging adalah maut, tetapi keinginan Roh adalah hidup dan damai sejahtera.”"
+    },
+    {
+      "location": "Bagian “Pola”, kutipan Yesaya 55:6-9",
+      "severity": "major",
+      "source_quote": "“For my thoughts are not your thoughts ... my thoughts than your thoughts.”",
+      "suggested_fix": "Ganti “rancangan-Ku” dengan “pikiran-Ku” pada kedua bagian yang digarisbawahi, agar kutipan tetap menyatakan perbedaan pikiran Allah dan manusia seperti dalam sumber.",
+      "translation_quote": "“Sebab rancangan-Ku bukanlah rancanganmu” ... “rancangan-Ku dari rancanganmu.”"
+    },
+    {
+      "location": "Bagian “Pola”, kutipan Amsal 23:7",
+      "severity": "major",
+      "source_quote": "“as he thinketh in his heart, so is he.”",
+      "suggested_fix": "Terjemahkan makna kutipan sesuai sumber, misalnya: “seperti yang dipikirkannya dalam hati, demikianlah ia.”",
+      "translation_quote": "“seperti orang yang membuat perhitungan dalam dirinya sendiri demikianlah ia.”"
+    },
+    {
+      "location": "Bagian “Proses”, poin 2, penjelasan 1 Petrus 1:13",
+      "severity": "major",
+      "source_quote": "“be sober ...” ... “the word ‘sober’ means ‘to be in control of one’s mind; to have clear thinking.’”",
+      "suggested_fix": "Terjemahkan kutipan dan penjelasannya dengan istilah yang menyatakan kewaspadaan dan kejernihan pikiran, bukan sekadar berjaga-jaga; misalnya, “berpikiran jernih” untuk “be sober,” lalu sesuaikan penjelasan kata tersebut.",
+      "translation_quote": "“berjaga-jagalah ...” ... “Kata ini tidak berarti sedih, muram, atau serius. Dalam Perjanjian Baru, kata ‘berjaga-jaga’ berarti ‘mengendalikan pikiran; berpikir dengan jernih.’”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

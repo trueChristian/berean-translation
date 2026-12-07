@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem stanza beginning “His blood is my pardon”",
+      "severity": "minor",
+      "source_quote": "“His bond is my love, and His burden is light.”",
+      "suggested_fix": "“Il suo vincolo è il mio amore e il suo peso è leggero.”",
+      "translation_quote": "“il suo vincolo è il mio amore e il suo giogo è leggero.”"
+    },
+    {
+      "location": "HTML, poem stanza beginning “He is my mighty Messiah”",
+      "severity": "minor",
+      "source_quote": "“He is longevity;”",
+      "suggested_fix": "“è longevità;”",
+      "translation_quote": "“è vita eterna;”"
+    },
+    {
+      "location": "HTML, lyrics following “The song writer says:”",
+      "severity": "minor",
+      "source_quote": "“My gracious Master and my God”",
+      "suggested_fix": "“O mio benevolo Maestro e mio Dio,”",
+      "translation_quote": "“O mio grazioso Maestro e mio Dio,”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

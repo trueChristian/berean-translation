@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0743d507-281e-4ab8-8c90-d321c6b443e7",
+    "response_id": "chatcmpl-EsPCtdZOOH1Ll30WJ0HwiuQ8d4ZWV",
+    "usage": {
+      "completion_tokens": 542,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 430,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3792,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2689,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4334
+    }
+  },
+  "received_at": "2026-12-07T09:56:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph under “En muslimsk by i Irak”",
+        "severity": "major",
+        "source_quote": "Five times a day he dropped what he was doing to pray",
+        "suggested_fix": "Fem ganger om dagen avbrøt han det han holdt på med for å be",
+        "translation_quote": "Fem ganger om dagen slappet han det han holdt på med for å be"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 95
+  }
+}

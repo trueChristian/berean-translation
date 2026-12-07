@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, first paragraph\",\"severity\":\"minor\",\"source_quote\":\"“where Dirk Willems turned and saved his captors”\",\"suggested_fix\":\"Ändra ”fångvaktare” till ”fångare” för att återge att han räddade dem som hade tillfångatagit honom.\",\"translation_quote\":\"“där Dirk Willems vände om och räddade sina fångvaktare”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 412,
+    "content_evidence_truncated": false,
+    "content_sha256": "3f74307ddc85c05ed5f1afcbbfefa52febc9dd5176e8b130c92773570b8144bb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 602,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 479,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3958,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2855,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4560
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "歌词副歌，第2行",
+      "severity": "major",
+      "source_quote": "O take me and make me like Thee, blessed Lord",
+      "suggested_fix": "哦，求你取用我，使我成为像你一样，蒙福的主；",
+      "translation_quote": "哦，求你接纳我，使我像你，蒙福的主；"
+    },
+    {
+      "location": "文章末段，歌曲创作缘由",
+      "severity": "major",
+      "source_quote": "This particular song was inspired one Sunday morning when she took her little brother downstairs at church to rock him to sleep, and started singing to him.",
+      "suggested_fix": "这首歌的灵感来自一个星期日早晨：她在教会把弟弟带到楼下哄他入睡时，开始唱歌给他听。",
+      "translation_quote": "这首歌是在一个星期日早晨创作的：她在教会把弟弟带到楼下，哄他入睡时，开始唱歌给他听。"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

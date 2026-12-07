@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 7706
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 960,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 824,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8023,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6920,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8983
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article paragraph beginning “Children enjoy being involved with cooking too”",
+      "severity": "major",
+      "source_quote": "“plenty of butter, honey, cinnamon and raw sugar”",
+      "suggested_fix": "Replace “açúcar mascavo” with “açúcar bruto” or “açúcar cristal” to distinguish the raw sugar in this recipe from the brown sugar mentioned later.",
+      "translation_quote": "“bastante manteiga, mel, canela e açúcar mascavo”"
+    }
+  ],
   "id": "af623909831712f046a826ff1f79b626",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "por",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ae0fad914433702d1ee0275861984ad3af78e482265257e2deb9106c42eaaf1a.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.089833,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "f1923d1718996b749217ab7f0f038641262db2636c05d0082a7c8ac5094325fd",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8bb27ac7-7c92-4cfa-8f31-c4b27bf003f7",
+    "response_id": "chatcmpl-EsPCr0rnppXZEYmRzBNFyEQqJUFX9",
+    "usage": {
+      "completion_tokens": 603,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 503,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3871,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2768,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4474
+    }
+  },
+  "received_at": "2026-12-07T09:57:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Questions to think about, item 3",
+        "severity": "minor",
+        "source_quote": "What could be done to help the children learn about God?",
+        "suggested_fix": "Que pourrait-on faire pour aider les enfants à en apprendre davantage sur Dieu ?",
+        "translation_quote": "Que pourrait-on faire pour aider les enfants à découvrir Dieu ?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

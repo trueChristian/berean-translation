@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 5",
+      "severity": "minor",
+      "source_quote": "Looking reflectively at myself, I wondered if I am really a lot different.",
+      "suggested_fix": "Размышляя о себе, я спросил себя, действительно ли я так уж отличаюсь от этих людей.",
+      "translation_quote": "Размышляя о себе, я спросил себя, действительно ли я так уж отличаюсь от него."
+    },
+    {
+      "location": "Paragraph 9",
+      "severity": "minor",
+      "source_quote": "I left Europe looking for a reality in my life as clear as the waters of the Limmat River",
+      "suggested_fix": "Я уезжал из Европы, стремясь обрести в своей жизни подлинность, столь же ясную, как воды Лиммата",
+      "translation_quote": "Я уезжал из Европы, стремясь обрести в своей жизни такую же ясность, как воды Лиммата"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

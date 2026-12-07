@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Nosso corpo está destinado à sepultura”",
+      "severity": "major",
+      "source_quote": "The impotent man of 38 years at Bethesda",
+      "suggested_fix": "O homem enfermo havia 38 anos em Betesda",
+      "translation_quote": "O homem paralítico havia 38 anos em Betesda"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

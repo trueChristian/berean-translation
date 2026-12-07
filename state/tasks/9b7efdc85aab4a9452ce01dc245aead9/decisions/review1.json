@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Absatz 3",
+      "severity": "major",
+      "source_quote": "“Felix Manz’s mother, the converted mistress of a Catholic priest”",
+      "suggested_fix": "„Felix Manz’ Mutter, die bekehrte Geliebte eines katholischen Priesters“",
+      "translation_quote": "„Felix Manz’ Mutter, die zum katholischen Priester bekehrt worden war“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "daaacf89-9c3c-44f4-adaa-fef11d5587fd",
+    "response_id": "chatcmpl-EsPDQzv9f4NCOXljMTvhF4C4etANU",
+    "usage": {
+      "completion_tokens": 619,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 394,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4096,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2993,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4715
+    }
+  },
+  "received_at": "2026-12-07T09:57:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphe 7",
+        "severity": "major",
+        "source_quote": "especially on occasions such as the birthday of the deceased person, or the first anniversary with one partner gone.",
+        "suggested_fix": "notamment à des occasions comme l’anniversaire de la personne décédée ou le premier anniversaire passé sans l’un des conjoints.",
+        "translation_quote": "notamment à des occasions comme l’anniversaire de la personne décédée ou le premier anniversaire de mariage vécu sans l’un des conjoints."
+      },
+      {
+        "location": "Paragraphe 4",
+        "severity": "minor",
+        "source_quote": "Many people found that a simple question seemed impossible to answer",
+        "suggested_fix": "Beaucoup ont constaté qu’il leur semblait impossible de répondre à une simple question, tant leur esprit était paralysé par le choc.",
+        "translation_quote": "Beaucoup ont constaté qu’une simple question leur semblait impossible à laquelle répondre, tant leur esprit était paralysé par le choc."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

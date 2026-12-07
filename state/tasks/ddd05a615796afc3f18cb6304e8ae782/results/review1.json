@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "25d119f1-b8a1-4423-b81a-f121f5cfbdd9",
+    "response_id": "chatcmpl-EsPD6Q7CJ9fgDX9iLW73spRj5MOxZ",
+    "usage": {
+      "completion_tokens": 904,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 790,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9205,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8102,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10109
+    }
+  },
+  "received_at": "2026-12-07T09:57:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening Bible quotation (Proverbs 22:1)",
+        "severity": "minor",
+        "source_quote": "A good name is rather to be chosen than great riches.",
+        "suggested_fix": "’n Goeie naam is verkieslik bo groot rykdom.",
+        "translation_quote": "’n Goeie naam is verkiesliker as groot rykdom."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

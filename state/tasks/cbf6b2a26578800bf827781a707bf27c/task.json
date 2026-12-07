@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 11918
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 709,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12272,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11169,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12981
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "فقرة «ابدأوا وهم صغار»، اقتباس إشعياء 29:10",
+      "severity": "major",
+      "source_quote": "“Precept upon precept, line upon line, here a little, and there a little. Isaiah 29:10”",
+      "suggested_fix": "استبدل صياغة الاقتباس بما يحفظ اختلاف العبارتين وتتابعهما، مثل: «وصية على وصية، سطرًا على سطر، هنا قليلًا وهناك قليلًا. إشعياء 29:10»؛ مع إبقاء رقم المرجع كما في المصدر.",
+      "translation_quote": "«وصية على وصية، وصية على وصية، فرض على فرض، فرض على فرض، هنا قليلًا وهناك قليلًا. إشعياء 29:10"
+    }
+  ],
   "id": "cbf6b2a26578800bf827781a707bf27c",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "ara",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/15227c1cea8c113d2f690fc05b1289b3b292459145a0254666449c2aefdcc260.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.128755,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "eabf128174edb1cde594f0ab3b692d2a2976f5aa9855625a9eb9c377bd11d866",
   "translation_model_actual": "gpt-6-luna"

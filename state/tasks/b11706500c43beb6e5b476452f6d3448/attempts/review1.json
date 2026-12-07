@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"reach the truths of your sermon as early as possible\",\"suggested_fix\":\"جتنا جلد ممکن ہو اپنے وعظ کی سچائیوں تک پہنچیں۔\",\"translation_quote\":\"جتنا جلد ممکن ہو اپنے واعظ کے حقائق تک پہنچیں\"},{\"location\":\"HTML paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"empty vessels may ring louder than one filled\",\"suggested_fix\":\"خالی برتن بھرے ہوئے برتن سے زیادہ گونج سکتے ہیں۔\",\"translation_quote\":\"خالی برتن بھری ہوئی چیز سے زیادہ گونج سکتے ہیں\"},{\"location\":\"HTML paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"the highest calling that mortal man can receive this side of heaven\",\"suggested_fix\":\"وعظ کرنے کی دعوت وہ بلند ترین بلاوا ہے جو کسی فانی انسان کو آسمان سے پہلے اس دنیا میں مل سکتا ہے۔\",\"translation_quote\":\"وعظ کرنے کی دعوت وہ بلند ترین بلاوا ہے جو ایک فانی انسان کو اس جانبِ آسمان پر مل سکتا ہے۔\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1227,
+    "content_evidence_truncated": false,
+    "content_sha256": "d9d52438ae186fc033cf5ec7726bfa863b4dc08f8998d67c6029b16371424e14",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 818,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 557,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3039,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1936,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3857
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

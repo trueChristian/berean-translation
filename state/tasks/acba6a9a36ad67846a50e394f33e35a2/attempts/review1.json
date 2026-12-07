@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph 8, Ephesians 4:14 quotation\",\"severity\":\"major\",\"source_quote\":\"“tossed to and fro, and carried about with every wind of doctrine, by the sleight of men, and cunning craftiness, whereby they lie in wait to deceive”\",\"suggested_fix\":\"Replace the quotation with: « ballottés et emportés à tout vent de doctrine par la tromperie des hommes, par leur ruse et leurs artifices, par lesquels ils cherchent à nous tromper »\",\"translation_quote\":\"« flottant à tout vent de doctrine, par la tromperie des hommes, par leur ruse dans les moyens de séduction »\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 661,
+    "content_evidence_truncated": false,
+    "content_sha256": "1fe79ca93bb83c8c983df3ba00554c58e66fe8cf5e06f391233898302fb1f96f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 591,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 416,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4357,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3254,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4948
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

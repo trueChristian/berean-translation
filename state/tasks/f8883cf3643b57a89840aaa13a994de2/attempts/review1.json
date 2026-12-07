@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац с примером молитвы на Шотландских островах\",\"severity\":\"major\",\"source_quote\":\"“a half night of prayer was called”\",\"suggested_fix\":\"Заменить на «была созвана молитва на пол-ночи»; не добавлять указание, что молитва должна была продолжаться до полуночи.\",\"translation_quote\":\"«был объявлен ночной молитвенный сход, который должен был продолжаться до полуночи»\"},{\"location\":\"Абзац о первой любви к Богу\",\"severity\":\"major\",\"source_quote\":\"“if we have lost our way with Him”\",\"suggested_fix\":\"Заменить на «если мы отошли от Него» или «если мы сбились с пути в отношениях с Ним», чтобы не создавать смысл, будто Бог сбился с пути вместе с нами.\",\"translation_quote\":\"«если сбились с пути вместе с Ним»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1177,
+    "content_evidence_truncated": false,
+    "content_sha256": "bba500499b08bd34350c60357b1f2a8d0128049b0511585695a38a1785ce0340",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 891,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 657,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6468,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5365,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7359
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

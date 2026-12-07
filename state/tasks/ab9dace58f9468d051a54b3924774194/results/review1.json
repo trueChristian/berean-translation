@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "135814da-e2f4-4e66-b28f-e644a45ff119",
+    "response_id": "chatcmpl-EsPCp0uhwml5PPDtYVB8rUfewCvz1",
+    "usage": {
+      "completion_tokens": 1139,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 879,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9019,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7916,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10158
+    }
+  },
+  "received_at": "2026-12-07T09:56:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphe 2, titre de l’ouvrage",
+        "severity": "major",
+        "source_quote": "“The Hiding Place.”",
+        "suggested_fix": "Remplacer par le titre français publié de l’ouvrage : « Dieu en enfer ».",
+        "translation_quote": "« La Maison des cachettes. »"
+      },
+      {
+        "location": "Intertitre « Addicted to the Ministry of the Saints »",
+        "severity": "minor",
+        "source_quote": "“Addicted to the Ministry of the Saints”",
+        "suggested_fix": "Employer une formulation qui exprime le service rendu aux autres, par exemple : « Dévoués au service des autres ».",
+        "translation_quote": "« Passionnés par le service des saints »"
+      },
+      {
+        "location": "Paragraphe 2 sous « Le parfum rayonnant d’une mère pieuse »",
+        "severity": "minor",
+        "source_quote": "“graced all who came under her influence”",
+        "suggested_fix": "Remplacer « subissaient son influence » par « étaient touchés par son influence ».",
+        "translation_quote": "« embellissait la vie de tous ceux qui subissaient son influence »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphs 3–6: references to “Plain People” and “plain community”",
+      "severity": "major",
+      "source_quote": "“the views and needs of the Plain People”; “the plain people”; “in a plain community, by the plain community, and for the plain community”",
+      "suggested_fix": "Use a term that identifies the Plain People as a cultural community rather than describing them as simple, for example «det tradisjonelle anabaptistiske miljøet» where appropriate; render «plain community» as «et tradisjonelt anabaptistisk samfunn». Apply consistently to each occurrence.",
+      "translation_quote": "«de enkle folkene»; «et enkelt samfunn»; «det enkle samfunnet»"
+    },
+    {
+      "location": "Disippelgjøringsmodellen, bullet beginning “The meeting involves the home ministry”",
+      "severity": "major",
+      "source_quote": "“The meeting involves the home ministry or someone appointed from the home church”",
+      "suggested_fix": "Replace «menighetens hjemmetjeneste» with wording for a ministry within the person's home congregation, such as «menighetens egen tjeneste», so it is not confused with home-care services.",
+      "translation_quote": "«Møtet inkluderer menighetens hjemmetjeneste eller en person utpekt av hjemmemenigheten»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

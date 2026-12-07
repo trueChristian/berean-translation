@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe 7",
+      "severity": "major",
+      "source_quote": "especially on occasions such as the birthday of the deceased person, or the first anniversary with one partner gone.",
+      "suggested_fix": "notamment à des occasions comme l’anniversaire de la personne décédée ou le premier anniversaire passé sans l’un des conjoints.",
+      "translation_quote": "notamment à des occasions comme l’anniversaire de la personne décédée ou le premier anniversaire de mariage vécu sans l’un des conjoints."
+    },
+    {
+      "location": "Paragraphe 4",
+      "severity": "minor",
+      "source_quote": "Many people found that a simple question seemed impossible to answer",
+      "suggested_fix": "Beaucoup ont constaté qu’il leur semblait impossible de répondre à une simple question, tant leur esprit était paralysé par le choc.",
+      "translation_quote": "Beaucoup ont constaté qu’une simple question leur semblait impossible à laquelle répondre, tant leur esprit était paralysé par le choc."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

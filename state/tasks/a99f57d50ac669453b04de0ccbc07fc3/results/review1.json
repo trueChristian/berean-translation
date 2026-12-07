@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "94cdc93c-8ddc-4d49-8990-459f31a8bacd",
+    "response_id": "chatcmpl-EsPD0CnPAhBb8ixCOWsdFtk7TiDcD",
+    "usage": {
+      "completion_tokens": 898,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 714,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3670,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2567,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4568
+    }
+  },
+  "received_at": "2026-12-07T09:56:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, párrafo 2",
+        "severity": "minor",
+        "source_quote": "“the juices of herbs and shellfish”",
+        "suggested_fix": "Use «los jugos de las hierbas y los mariscos» to cover the broader meaning of “shellfish.”",
+        "translation_quote": "“los jugos de las hierbas y los moluscos”"
+      },
+      {
+        "location": "HTML, párrafo 8",
+        "severity": "minor",
+        "source_quote": "“they make them partners in the association of guilty consent”",
+        "suggested_fix": "For a more idiomatic rendering, use «los hacen cómplices de ese consentimiento culpable».",
+        "translation_quote": "“los hacen partícipes de su asociación de consentimiento culpable”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

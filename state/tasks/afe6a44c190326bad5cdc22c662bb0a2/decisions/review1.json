@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Cyprian exhorts…”",
+      "severity": "major",
+      "source_quote": "“John Mark Weaver exhorts us to not go beyond the Bible”",
+      "suggested_fix": "Replace תנ״ך with כתבי הקודש so the phrase refers to the Christian Bible, including the New Testament.",
+      "translation_quote": "„ג'ון מארק ויבר מפציר בנו שלא לחרוג מן התנ״ך“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "405a139a-c45b-40f7-a4b0-020f7ccbf637",
+    "response_id": "chatcmpl-EsPCqdqplmGh8xtH3vSEIVKsdaZIS",
+    "usage": {
+      "completion_tokens": 1047,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 875,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6060,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4957,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7107
+    }
+  },
+  "received_at": "2026-12-07T09:57:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Model Pemuridan, second bullet list item 3",
+        "severity": "major",
+        "source_quote": "each one recognizing that they are made of the same stuff (Psa 103:14) and passions (Jam 5:17).",
+        "suggested_fix": "... masing-masing menyadari bahwa mereka memiliki kodrat manusia yang sama (Mazmur 103:14) dan pergumulan yang sama (Yakobus 5:17).",
+        "translation_quote": "masing-masing menyadari bahwa mereka dibentuk dari bahan yang sama (Mazmur 103:14) dan memiliki hawa nafsu yang sama (Yakobus 5:17)."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

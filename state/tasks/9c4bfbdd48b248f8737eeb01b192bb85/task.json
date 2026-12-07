@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 7305
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1120,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 846,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7635,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6532,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8755
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Final paragraph, John 5:44 quotation",
+      "severity": "minor",
+      "source_quote": "the honour that cometh from God only",
+      "suggested_fix": "¿Cómo pueden creer ustedes, que reciben honra los unos de los otros y no buscan la honra que viene solo de Dios?",
+      "translation_quote": "la honra que viene del único Dios"
+    },
+    {
+      "location": "Paragraph beginning «Por último, volvamos…», Romans 12:16 quotation",
+      "severity": "minor",
+      "source_quote": "condescend to men of low estate",
+      "suggested_fix": "No aspiren a las cosas altas, sino relaciónense con las personas humildes. No sean sabios en su propia opinión.",
+      "translation_quote": "condesciendan a las humildes"
+    },
+    {
+      "location": "Paragraph beginning «Por último, volvamos…», sentence beginning «Comparemos»",
+      "severity": "minor",
+      "source_quote": "Let’s always compare what we share with the clear teachings of God’s Word.",
+      "suggested_fix": "Comparemos siempre lo que compartimos con las claras enseñanzas de la Palabra de Dios.",
+      "translation_quote": "Compare­mos siempre lo que compartimos con las claras enseñanzas de la Palabra de Dios."
+    }
+  ],
+  "finished_at": "2026-12-07T09:56:47+00:00",
   "id": "9c4bfbdd48b248f8737eeb01b192bb85",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "spa",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f95ed20748566b1efee5997eac8a06bc76e5facfa4f4ef3f39e2fbc86af23ceb.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.08981,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "ea0865bebdbd42a30af5e925e660324ec251926204338bd9417ac5da073131e2",
   "translation_model_actual": "gpt-6-luna"

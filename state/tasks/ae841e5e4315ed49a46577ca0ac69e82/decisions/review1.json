@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph under “مصاحبة أهل التقوى”",
+      "severity": "major",
+      "source_quote": "“a companion of fools shall be destroyed.”",
+      "suggested_fix": "Replace “ورفيق الجهال يضر” with “ورفيق الجهال يهلك” to preserve the source’s assertion that the companion will be destroyed.",
+      "translation_quote": "“ورفيق الجهال يضر.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

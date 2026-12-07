@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "160e3e01-5196-4267-960d-c8401ed7ad8b",
+    "response_id": "chatcmpl-EsPCqyp8QaPkMFqKJcPcCkigoT1Ei",
+    "usage": {
+      "completion_tokens": 812,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 684,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5125,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4022,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5937
+    }
+  },
+  "received_at": "2026-12-07T09:57:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "major",
+        "source_quote": "“God’s command to teach our children”",
+        "suggested_fix": "Replace “ঈশ্বরের সন্তানদের শিক্ষা দেওয়ার আদেশটি” with “আমাদের সন্তানদের শিক্ষা দেওয়ার ঈশ্বরের আদেশটি” to preserve that the children are the parents’ children.",
+        "translation_quote": "“ঈশ্বরের সন্তানদের শিক্ষা দেওয়ার আদেশটি”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

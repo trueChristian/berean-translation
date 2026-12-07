@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "27791baf-a1ec-4358-89db-5084dfb7f386",
+    "response_id": "chatcmpl-EsPD0e14GisaNDGwzmT0vOOJ5nst9",
+    "usage": {
+      "completion_tokens": 1147,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1024,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8889,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7786,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10036
+    }
+  },
+  "received_at": "2026-12-07T09:56:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph under “مصاحبة أهل التقوى”",
+        "severity": "major",
+        "source_quote": "“a companion of fools shall be destroyed.”",
+        "suggested_fix": "Replace “ورفيق الجهال يضر” with “ورفيق الجهال يهلك” to preserve the source’s assertion that the companion will be destroyed.",
+        "translation_quote": "“ورفيق الجهال يضر.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

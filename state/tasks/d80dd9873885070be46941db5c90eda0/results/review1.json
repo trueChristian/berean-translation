@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8af0deb9-021c-47fa-81d1-c50b75a5bbfc",
+    "response_id": "chatcmpl-EsPCsmfuQLeBChqsydsZdGjy8YjIf",
+    "usage": {
+      "completion_tokens": 696,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3399,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2296,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4095
+    }
+  },
+  "received_at": "2026-12-07T09:57:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphe 5, citation de 1 Corinthiens 1:26-27",
+        "severity": "minor",
+        "source_quote": "“For ye see your calling, brethren, how that not many wise men after the flesh, not many mighty, not many noble, are called”",
+        "suggested_fix": "Rendre explicitement l’idée d’être appelé, par exemple : « considérez votre appel, frères : parmi vous, peu de sages selon les critères humains, peu de puissants et peu de nobles sont appelés ».",
+        "translation_quote": "« En effet, frères, considérez votre appel : il n’y a parmi vous ni beaucoup de sages selon les critères humains, ni beaucoup de puissants, ni beaucoup de nobles. »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

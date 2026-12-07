@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "47d7ad28-a83c-46ac-a3b7-c76901446caf",
+    "response_id": "chatcmpl-EsPCwK3txEeSQMEjSJQlMDb5RpAuP",
+    "usage": {
+      "completion_tokens": 819,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 612,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13704,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12601,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14523
+    }
+  },
+  "received_at": "2026-12-07T09:56:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article HTML, paragraph 4",
+        "severity": "major",
+        "source_quote": "“her husband was an unsupportive alcoholic”",
+        "suggested_fix": "“o marido era alcoólatra e não lhe dava apoio”",
+        "translation_quote": "“o marido, alcoólatra e sem apoio”"
+      },
+      {
+        "location": "Article HTML, section “A solução,” first paragraph",
+        "severity": "major",
+        "source_quote": "“The Rubella vaccine has proven to be effective, easily evidenced by its elimination where it has been used.”",
+        "suggested_fix": "“A vacina contra a rubéola mostrou-se eficaz, como demonstra facilmente a eliminação da rubéola nos lugares em que foi usada.”",
+        "translation_quote": "“A vacina contra a rubéola mostrou-se eficaz, como demonstra facilmente sua eliminação nos lugares em que foi usada.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

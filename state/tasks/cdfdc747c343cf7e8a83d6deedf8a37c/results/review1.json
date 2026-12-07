@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "18029b21-3b3f-4700-b15e-fb843ce2ba2a",
+    "response_id": "chatcmpl-EsPCrlPpEWGs27KdPkw5P5kvfPNIc",
+    "usage": {
+      "completion_tokens": 619,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3879,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2776,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4498
+    }
+  },
+  "received_at": "2026-12-07T09:57:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 1",
+        "severity": "major",
+        "source_quote": "“the juices of herbs and shellfish”",
+        "suggested_fix": "Replace “samaki wa magamba” with “samakigamba” or another standard Kiswahili term for shellfish.",
+        "translation_quote": "“majimaji ya mitishamba na samaki wa magamba”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

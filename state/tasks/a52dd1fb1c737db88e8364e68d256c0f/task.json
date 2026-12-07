@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 15755
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 914,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 566,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 16109,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 15006,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 17023
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "المقدمة، الفقرة الثالثة",
+      "severity": "major",
+      "source_quote": "We do not worship Anabaptists nor Anabaptism",
+      "suggested_fix": "نحن لا نعبد الأنابابتيين ولا الأنابابتية",
+      "translation_quote": "نحن لا نعبد الأنابابتية ولا الأنابابتية"
+    },
+    {
+      "location": "عن المؤلف، الاقتباس البارز",
+      "severity": "minor",
+      "source_quote": "Is the Gospel to be understood through Paul, or is Paul to be understood through the Gospel?",
+      "suggested_fix": "أَيُفهم الإنجيل من خلال بولس، أم يُفهم بولس من خلال الإنجيل؟",
+      "translation_quote": "أ意ُفهم الإنجيل من خلال بولس، أم يُفهم بولس من خلال الإنجيل؟"
+    },
+    {
+      "location": "المقدمة، الفقرة الخاصة بملاءمة الكتاب",
+      "severity": "minor",
+      "source_quote": "your typical 16-year-old daughter",
+      "suggested_fix": "ابنتك العادية ذات الستة عشر عامًا",
+      "translation_quote": "ابنتك المعتادة، ذات الستة عشر عامًا"
+    },
+    {
+      "location": "لا، ليس مثاليًا، الفقرة الثانية",
+      "severity": "minor",
+      "source_quote": "The Theology of Anabaptism is not overbearing.",
+      "suggested_fix": "كتاب <em>لاهوت الأنابابتية</em> ليس مُرهِقًا أو مُثقلًا على القارئ.",
+      "translation_quote": "كتاب <em>لاهوت الأنابابتية</em> ليس عسيرًا."
+    }
+  ],
   "id": "a52dd1fb1c737db88e8364e68d256c0f",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "ara",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/1617634d5b9962080a51ad197e5cab5644af0fb60eed5bacefb3ccceeafd6618.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.131481,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "9462dc1f264545faaf35c6580b65ada04bcf4e684bdee1cd19712dc476c9c501",
   "translation_model_actual": "gpt-6-luna"

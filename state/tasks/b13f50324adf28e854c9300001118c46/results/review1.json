@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bd29ec10-59c6-4d66-b0f0-02a8350bcac8",
+    "response_id": "chatcmpl-EsPCuRRuZsL9AMnycdP0jV6vE20O3",
+    "usage": {
+      "completion_tokens": 875,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 660,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3291,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2188,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4166
+    }
+  },
+  "received_at": "2026-12-07T09:56:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first paragraph",
+        "severity": "minor",
+        "source_quote": "“edification, inspiration and burden from us to you, and you to us”",
+        "suggested_fix": "Change «preocupaciones» to «cargas» to preserve the sense of shared spiritual burden: «edificación, inspiración y cargas entre ustedes y nosotros, y entre nosotros y ustedes»",
+        "translation_quote": "“edificación, inspiración y preocupaciones entre ustedes y nosotros, y entre nosotros y ustedes”"
+      },
+      {
+        "location": "HTML, paragraph beginning “Aprecio sinceramente”",
+        "severity": "minor",
+        "source_quote": "“Jeroboam also articulated his faith with great finesse”",
+        "suggested_fix": "Replace «con gran sutileza» with «con gran destreza» or another phrase conveying skillful articulation.",
+        "translation_quote": "“Jeroboam también expresó su fe con gran sutileza”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0dbf5d3e-3614-4e6b-b375-22d1172023c8",
+    "response_id": "chatcmpl-EsPCq8fsh014kxIEHQQnQ8CSnLPcI",
+    "usage": {
+      "completion_tokens": 877,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 780,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9067,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7964,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9944
+    }
+  },
+  "received_at": "2026-12-07T09:57:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Heading “...Heals Our Infirmities”",
+        "severity": "major",
+        "source_quote": "…Heals Our Infirmities",
+        "suggested_fix": "<h2>…Helbreder våre svakheter</h2>",
+        "translation_quote": "…Legen våre svakheter"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"图片替代文本（alt）\",\"severity\":\"minor\",\"source_quote\":\"A mailbox bearing the magazine name and address\",\"suggested_fix\":\"一个印有杂志名称和地址的信箱\",\"translation_quote\":\"一个印有杂志名称和地址的邮箱\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 317,
+    "content_evidence_truncated": false,
+    "content_sha256": "d450f914c931985516e4fd6109f5bb3d39109018d218c9be1ee34f5b08979efb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 798,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 703,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3362,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2259,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4160
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

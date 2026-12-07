@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d860555e-562b-474c-802f-363d9909fab1",
+    "response_id": "chatcmpl-EsPCpD0lBOcTod5K8BYVj9fMy0tCg",
+    "usage": {
+      "completion_tokens": 725,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4454,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3351,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5179
+    }
+  },
+  "received_at": "2026-12-07T09:57:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац, начинающийся «Книга начинается…»",
+        "severity": "major",
+        "source_quote": "The book starts with a cry for the desperate need for godly, praying men.",
+        "suggested_fix": "Книга начинается с призыва, подчёркивающего острую необходимость в благочестивых людях молитвы.",
+        "translation_quote": "Книга начинается с призыва, обращённого к отчаянно нуждающимся в благочестивых людях молитвы."
+      },
+      {
+        "location": "Цитата о цели служителя, предложение 3",
+        "severity": "major",
+        "source_quote": "If they be timid time servers, place seekers",
+        "suggested_fix": "Если же они малодушны, приспосабливаются к духу времени и ищут положения",
+        "translation_quote": "Если же они робки, стремятся лишь переждать время или добиться положения"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

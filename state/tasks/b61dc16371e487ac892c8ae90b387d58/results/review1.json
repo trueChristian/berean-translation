@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8b92ce51-1c0a-4d62-b36b-9c53c402e1d2",
+    "response_id": "chatcmpl-EsPCwNlboaSxQBQUHQaRDUhRphAxv",
+    "usage": {
+      "completion_tokens": 964,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 840,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9171,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8068,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10135
+    }
+  },
+  "received_at": "2026-12-07T09:56:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 10, Matthew 16:26 quotation",
+        "severity": "major",
+        "source_quote": "“and lose his own soul?”",
+        "suggested_fix": "Replace «а душе своей повредит?» with «а душе своей повредит» only if preserving that wording’s sense; to match the source more directly, use «и погубит душу свою?»",
+        "translation_quote": "«а душе своей повредит?»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "blockquote, first quotation (Ephesians 3:1–8)",
+      "severity": "major",
+      "source_quote": "“now he has revealed it by his Holy Spirit through the apostles and prophets.”",
+      "suggested_fix": "ঈশ্বর পূর্ববর্তী প্রজন্মগুলোর কাছে এই অনুগ্রহ প্রকাশ করেননি, কিন্তু এখন তাঁর পবিত্র আত্মার মাধ্যমে প্রেরিত ও ভাববাদীদের দ্বারা তা প্রকাশ করেছেন।",
+      "translation_quote": "“কিন্তু এখন তাঁর পবিত্র আত্মার মাধ্যমে প্রেরিত ও ভাববাদীদের কাছে তা প্রকাশ করেছেন।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

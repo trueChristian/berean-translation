@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d786064c-dd66-439e-82af-31d16adfe399",
+    "response_id": "chatcmpl-EsPCq1zftEaBnHRHWV3rrVruVrxwd",
+    "usage": {
+      "completion_tokens": 1004,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 774,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3891,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2788,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4895
+    }
+  },
+  "received_at": "2026-12-07T09:57:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 5",
+        "severity": "major",
+        "source_quote": "“At this very spot a motley crew of makeshift barges—cram-packed with scant supplies and desperate people—had floated downstream to Holland.”",
+        "suggested_fix": "Ganti “sekumpulan rakit seadanya yang beraneka rupa” dengan “rombongan tongkang seadanya yang beraneka rupa” agar jenis perahu sesuai dengan sumber.",
+        "translation_quote": "“sekumpulan rakit seadanya yang beraneka rupa—penuh sesak dengan sedikit bekal dan orang-orang yang putus asa—mengapung mengikuti arus ke hilir menuju Belanda.”"
+      },
+      {
+        "location": "Judul dan bagian",
+        "severity": "minor",
+        "source_quote": "“From the Editor”",
+        "suggested_fix": "Gunakan “Dari Redaksi” untuk padanan judul dan bagian yang lebih idiomatis dalam Bahasa Indonesia.",
+        "translation_quote": "“Dari Editor”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

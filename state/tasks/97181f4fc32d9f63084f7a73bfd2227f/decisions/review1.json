@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph under “En muslimsk by i Irak”",
+      "severity": "major",
+      "source_quote": "Five times a day he dropped what he was doing to pray",
+      "suggested_fix": "Fem ganger om dagen avbrøt han det han holdt på med for å be",
+      "translation_quote": "Fem ganger om dagen slappet han det han holdt på med for å be"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

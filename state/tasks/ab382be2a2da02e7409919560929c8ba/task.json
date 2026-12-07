@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 6142
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 872,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 641,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6496,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5393,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7368
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "पहला अनुच्छेद, दूसरा वाक्य",
+      "severity": "major",
+      "source_quote": "“This is one of the burdens we, as a board and as a church have”",
+      "suggested_fix": "“एक बोर्ड और एक कलीसिया के रूप में हमारी चिंताओं में से एक यह है—”",
+      "translation_quote": "“एक मंडली और एक कलीसिया के रूप में हमारी चिंताओं में से एक यह है—”"
+    },
+    {
+      "location": "शिष्यता मॉडल, अंतिम बुलेट",
+      "severity": "major",
+      "source_quote": "“The meeting involves the home ministry or someone appointed from the home church”",
+      "suggested_fix": "“बैठक में गृह-कलीसिया की सेवकाई से कोई व्यक्ति या गृह-कलीसिया द्वारा नियुक्त कोई व्यक्ति शामिल होता है”",
+      "translation_quote": "“बैठक में घरेलू सेवा-कार्य या गृह-कलीसिया द्वारा नियुक्त कोई व्यक्ति शामिल होता है”"
+    }
+  ],
   "id": "ab382be2a2da02e7409919560929c8ba",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "hin",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4e00f310fe7d33fd2fac6530e0a7b6c5b5f3d5acd09919faebf96a343859b656.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.088739,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "479027c995ba1920d0863a8dfb0375cca9ce949a7e3214ae6f5a48058b8a3ce7",
   "translation_model_actual": "gpt-6-luna"

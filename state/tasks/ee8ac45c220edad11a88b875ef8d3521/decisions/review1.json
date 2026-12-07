@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, второй абзац: предложение о письмах",
+      "severity": "major",
+      "source_quote": "The letters never cease to slow down.",
+      "suggested_fix": "Письма продолжают поступать всё медленнее.",
+      "translation_quote": "Письма всё продолжают приходить."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

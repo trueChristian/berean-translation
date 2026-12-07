@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Isaiah 58:3, first parenthetical Scripture quotation",
+      "severity": "major",
+      "source_quote": "“and exact all your labours”",
+      "suggested_fix": "<em>Siehe, am Tag eures Fastens geht ihr euren Vergnügungen nach und fordert eure ganze Arbeit ein.</em>",
+      "translation_quote": "„… und treibt alle eure Arbeiter an.“"
+    },
+    {
+      "location": "Isaiah 58:14, Scripture quotation",
+      "severity": "minor",
+      "source_quote": "“and 1 will cause thee to ride upon the high places of the earth”",
+      "suggested_fix": "<em>Dann wirst du deine Wonne am HERRN haben, und ich werde dich über die Höhen der Erde fahren lassen …</em>",
+      "translation_quote": "„Dann wirst du deine Wonne am HERRN haben, und 1 werde dich über die Höhen der Erde fahren lassen …“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 5562
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 761,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 509,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5916,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4813,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6677
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “I början av sin verksamhet”",
+      "severity": "minor",
+      "source_quote": "Jesus chose only twelve men to disciple, instead of the crowds.",
+      "suggested_fix": "Byt ”att undervisa” mot ”att göra till lärjungar”, till exempel: ”I början av sin verksamhet valde Jesus ut endast tolv män att göra till lärjungar, i stället för folkmassorna.”",
+      "translation_quote": "I början av sin verksamhet valde Jesus ut endast tolv män att undervisa, i stället för folkmassorna."
+    },
+    {
+      "location": "Paragraph beginning “Men se upp”",
+      "severity": "minor",
+      "source_quote": "we cannot confuse our resignation to the smallness in our lives, with lethargy.",
+      "suggested_fix": "Ändra ”vår acceptans av det lilla i våra liv” till ”vår resignation inför det lilla i våra liv” för att bättre återge resignation.",
+      "translation_quote": "vi får inte förväxla vår acceptans av det lilla i våra liv med andlig slöhet."
+    }
+  ],
+  "finished_at": "2026-12-07T09:57:01+00:00",
   "id": "bfbe3d4b59117838cc71733febcd8c3a",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "swe",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e8d61e05d1738da1a8823e462dfcc4038bd5eee78a74f9e2e916118375debb25.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.088303,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "9e4a61258447fcce60a821807a75b9fcdb015d33342d7861c1998270183f914c",
   "translation_model_actual": "gpt-6-luna"

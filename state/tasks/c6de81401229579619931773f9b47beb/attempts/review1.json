@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Bijbelcitaat, Jesaja 28:9\",\"severity\":\"minor\",\"source_quote\":\"“whom shall he make to understand doctrine?”\",\"suggested_fix\":\"Vervang “inzicht in de boodschap” door “inzicht in de leer”.\",\"translation_quote\":\"“Wie wil Hij inzicht in de boodschap geven?”\"},{\"location\":\"Het gebruik van de roede, alinea 1\",\"severity\":\"minor\",\"source_quote\":\"“the misery of needing to be free from it”\",\"suggested_fix\":\"Vervang “de ellende van de behoefte eraan te ontkomen” door “de ellende van de noodzaak om ervan bevrijd te worden”.\",\"translation_quote\":\"“de ellende van de behoefte eraan te ontkomen”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 697,
+    "content_evidence_truncated": false,
+    "content_sha256": "217fc3e5e14c7b77c69b83848aa7ae20622571c7b0f9b089373629397e7a88e9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 779,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 584,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4712,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3609,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5491
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

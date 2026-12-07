@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 4308
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 621,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 465,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4662,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3559,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5283
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "दूसरा अनुच्छेद—यशायाह 3:12 का उद्धरण",
+      "severity": "major",
+      "source_quote": "“As for my people, children are their oppressors, and women rule over them.”",
+      "suggested_fix": "“मेरी प्रजा के बच्चों पर अत्याचार होता है, और स्त्रियाँ उन पर शासन करती हैं।” (या ऐसा अनुवाद रखें जिसमें बच्चे ही अत्याचारी हों।)",
+      "translation_quote": "“मेरी प्रजा के बच्चों पर उनके शासक अत्याचार करते हैं, और स्त्रियाँ उन पर शासन करती हैं।”"
+    }
+  ],
   "id": "ed43715c6d2c83bbda2cd616bdc10f57",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "hin",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f9b336b6ff895b8618a4e293fd6bbdc859522c103a5a4545d3e37ba9f4b5dbe4.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.087133,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "fb2745811918ab42cec90adae5ccd0904e5d8ff368e99321e694fc06a9c356e3",
   "translation_model_actual": "gpt-6-luna"

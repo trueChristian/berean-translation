@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Stanza 4, final line",
+      "severity": "minor",
+      "source_quote": "Lest Christ’s death for them be vain!",
+      "suggested_fix": "פן יהיה מותו של המשיח למענם לשווא!",
+      "translation_quote": "פן תהיה מותו של המשיח למענם לשווא!"
+    },
+    {
+      "location": "Stanza 6, final line",
+      "severity": "minor",
+      "source_quote": "I would my life in Thee lose!",
+      "suggested_fix": "אמסור לך את חיי!",
+      "translation_quote": "הייתי מוכן לאבד את חיי בך!"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

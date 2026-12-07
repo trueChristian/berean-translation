@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, stanza beginning «The godly woman isn’t gay»",
+      "severity": "major",
+      "source_quote": "“The godly woman isn’t gay; she’s left that all behind.”",
+      "suggested_fix": "«Den gudfryktige kvinnen er ikke homofil; det har hun lagt bak seg.»",
+      "translation_quote": "«Den gudfryktige kvinnen lever ikke et utsvevende liv; det har hun lagt bak seg.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

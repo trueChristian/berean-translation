@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Introduction, paragraph 2; also paragraphs using “Evangelicalism”/“Evangelical” throughout (including “The <em>Gemeinde</em>,” “Thy yard sale betrayeth thee,” and the conclusion)",
+      "severity": "major",
+      "source_quote": "“Anabaptism” and “Evangelicalism” or “Protestantism.”",
+      "suggested_fix": "Use a consistent Kiswahili term for the Evangelical movement, such as “Uinjili wa Kiinjili,” rather than “Uinjilisti,” which ordinarily denotes evangelism. Apply the corresponding form to references to Evangelicals throughout.",
+      "translation_quote": "“Uanabaptisti” na “Uinjilisti” au “Uprotestanti.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

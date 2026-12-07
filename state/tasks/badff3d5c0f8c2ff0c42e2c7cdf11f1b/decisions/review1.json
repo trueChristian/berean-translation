@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Travel with me…”",
+      "severity": "major",
+      "source_quote": "Eve saw that it was “a tree to be desired to make one wise.”",
+      "suggested_fix": "Replace the quoted phrase with «شجرة مرغوبة لتصييرها حكيمة» or another rendering that preserves the meaning that the tree was desired because it could make one wise.",
+      "translation_quote": "حواء رأت أنها «شجرة شهية للنظر، وجيدة للأكل، وأنها بهجة للعيون، وأن الشجرة شهية للنظر»."
+    },
+    {
+      "location": "HTML, final blockquote",
+      "severity": "major",
+      "source_quote": "“He is crucified to the world, and the world to him; he lives, yet not he, but Christ lives in him.”",
+      "suggested_fix": "Translate the full thought, for example: «إنه مصلوب للعالم، والعالم مصلوب له؛ يحيا، لا هو، بل المسيح يحيا فيه».",
+      "translation_quote": "«إنه مصلوب للعالم، والعالم له؛ يحيا، لا بل المسيح يحيا فيه»."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

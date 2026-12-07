@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf 5",
+      "severity": "major",
+      "source_quote": "“At this very spot a motley crew of makeshift barges—cram-packed with scant supplies and desperate people—had floated downstream to Holland.”",
+      "suggested_fix": "Ganti “sekumpulan rakit seadanya yang beraneka rupa” dengan “rombongan tongkang seadanya yang beraneka rupa” agar jenis perahu sesuai dengan sumber.",
+      "translation_quote": "“sekumpulan rakit seadanya yang beraneka rupa—penuh sesak dengan sedikit bekal dan orang-orang yang putus asa—mengapung mengikuti arus ke hilir menuju Belanda.”"
+    },
+    {
+      "location": "Judul dan bagian",
+      "severity": "minor",
+      "source_quote": "“From the Editor”",
+      "suggested_fix": "Gunakan “Dari Redaksi” untuk padanan judul dan bagian yang lebih idiomatis dalam Bahasa Indonesia.",
+      "translation_quote": "“Dari Editor”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

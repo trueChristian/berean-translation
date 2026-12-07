@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "31baa129-9a8a-4c37-91a5-b934b1d207bd",
+    "response_id": "chatcmpl-EsPCzQvEw0aa0NcG4nq1VKrYq2oWx",
+    "usage": {
+      "completion_tokens": 769,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 653,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5898,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4795,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6667
+    }
+  },
+  "received_at": "2026-12-07T09:57:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragrafo sulla vedova di Sarepta",
+        "severity": "major",
+        "source_quote": "“that little bit of flour was all she had to give him”",
+        "suggested_fix": "“quel poco di farina era tutto ciò che aveva da dare a suo figlio”",
+        "translation_quote": "“quel poco di farina era tutto ciò che aveva da dargli”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph under “No Compromise”\",\"severity\":\"minor\",\"source_quote\":\"They chose to serve God rather than the “powers that be.”\",\"suggested_fix\":\"انہوں نے ’’وقت کی مقتدر قوتوں‘‘ کے بجائے خدا کی خدمت کرنے کا انتخاب کیا۔\",\"translation_quote\":\"انہوں نے ’’وقت کے حاکموں‘‘ کے بجائے خدا کی خدمت کرنے کا انتخاب کیا۔\"},{\"location\":\"Paragraph about Corrie and Betsie’s imprisonment\",\"severity\":\"minor\",\"source_quote\":\"The experiential knowledge of God, received in the home from their godly father, sustained them through many impossible circumstances.\",\"suggested_fix\":\"خدا کی ذاتی معرفت، جو انہیں گھر میں اپنے خدا ترس والد سے ملی تھی، ناممکن حالات میں بھی ان کا سہارا بنی۔\",\"translation_quote\":\"خدا کا تجرباتی علم، جو انہیں گھر میں اپنے خدا ترس والد سے ملا تھا، ناممکن حالات میں بھی ان کا سہارا بنا۔\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1163,
+    "content_evidence_truncated": false,
+    "content_sha256": "bf7d87a9ac1eb31de391b511f3dd5082e9f85805cace6595c03d4852d4026ef8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1100,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 863,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9652,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8549,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10752
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

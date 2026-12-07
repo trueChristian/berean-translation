@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "471b8154543578293604372c329dccf95c92d49f0a00769fca0f111fbd889bf4",
   "base_metadata_sha256": "29be3ecb2117191200bc86866e82c6a085c2d1948beee11c7092b4cfc59150dc",
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 5552
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 747,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 626,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5906,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4803,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6653
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "“my spiritual walk and the propagation thereof happens as my hands touch the earthly”",
+      "suggested_fix": "Replace “die voortsetting daarvan” with “die verspreiding daarvan” to retain the sense of propagation.",
+      "translation_quote": "“my geestelike wandel en die voortsetting daarvan plaasvind wanneer my hande met die aardse besig is”"
+    }
+  ],
+  "finished_at": "2026-12-07T09:56:49+00:00",
   "id": "9fc6f4a62432545f9259938cf4d816ff",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "afr",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e8d61e05d1738da1a8823e462dfcc4038bd5eee78a74f9e2e916118375debb25.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.088304,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "9e4a61258447fcce60a821807a75b9fcdb015d33342d7861c1998270183f914c",
   "translation_model_actual": "gpt-6-luna"

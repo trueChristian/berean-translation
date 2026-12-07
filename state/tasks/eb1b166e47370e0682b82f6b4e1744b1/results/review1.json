@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2f31e96a-29c1-49df-ab54-2c92250d01ab",
+    "response_id": "chatcmpl-EsPCr9Bv6ZbarcSp5Dj74mmidBakJ",
+    "usage": {
+      "completion_tokens": 815,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 630,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5353,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4250,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6168
+    }
+  },
+  "received_at": "2026-12-07T09:57:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 8",
+        "severity": "minor",
+        "source_quote": "Perhaps he is merely performing in his flesh, rather than serving from a converted heart.",
+        "suggested_fix": "شاید وہ بدلے ہوئے دل سے <em>خدمت</em> کرنے کے بجائے محض اپنی گناہ آلود فطرت کے مطابق کام کر رہا ہو۔",
+        "translation_quote": "شاید وہ بدلی ہوئی دل سے <em>خدمت</em> کرنے کے بجائے محض اپنی جسمانی قوت سے کام کر رہا ہو۔"
+      },
+      {
+        "location": "Paragraph 8",
+        "severity": "minor",
+        "source_quote": "from a converted heart",
+        "suggested_fix": "بدلے ہوئے دل سے",
+        "translation_quote": "بدلی ہوئی دل سے"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

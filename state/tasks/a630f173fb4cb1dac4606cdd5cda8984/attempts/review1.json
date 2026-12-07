@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body, paragraph beginning “All throughout my pregnancy”\",\"severity\":\"major\",\"source_quote\":\"“My family very occasionally went to a church service at a Baptist, or Methodist church, and professed to be Christians”\",\"suggested_fix\":\"Replace “en voorgegee dat hulle Christene was” with “en bely het dat hulle Christene was” so the translation says they professed to be Christians without implying they were pretending.\",\"translation_quote\":\"“My gesin het baie selde ’n diens in ’n Baptiste- of Metodistekerk bygewoon en voorgegee dat hulle Christene was”\"},{\"location\":\"Article body, paragraph beginning “I began reading the Bible”\",\"severity\":\"minor\",\"source_quote\":\"“And how sobering it was to read John Chapter 15 for the first time”\",\"suggested_fix\":\"Replace “hoe ontnugterend was dit” with “hoe ernstig stemmend was dit” or another natural rendering that conveys the solemn, sobering effect.\",\"translation_quote\":\"“En hoe ontnugterend was dit om Johannes hoofstuk 15 vir die eerste keer te lees”\"},{\"location\":\"Editor note, first paragraph, song lyric quotation\",\"severity\":\"minor\",\"source_quote\":\"“‘tis heaven below to feel the blood applied”\",\"suggested_fix\":\"Render “heaven below” as heaven experienced here on earth, for example: “wonderlike genade—dit is hemel op aarde om te voel dat die bloed toegepas is.”\",\"translation_quote\":\"“’n voorsmaak van die hemel is om te voel dat die bloed toegepas is”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1561,
+    "content_evidence_truncated": false,
+    "content_sha256": "d59da74b62e8d2cd2f7b6ddf46524c45bea0d30fc2af4822e806ab2442f1df17",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1160,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 789,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5479,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4376,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6639
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8c5af057-ea7c-9926-8bee-8dca147e0e4e",
+    "response_id": "chatcmpl-EsPCphqpTBCqdSgWch99G4y5OjOFJ",
+    "usage": {
+      "completion_tokens": 722,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 610,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14041,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12938,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14763
+    }
+  },
+  "received_at": "2026-12-07T09:57:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, “Enter In” section, paragraph beginning “But cross-kingdom Christianity is far narrower.”",
+        "severity": "minor",
+        "source_quote": "“few there be that find it.”",
+        "suggested_fix": "”بہت کم لوگ اسے پاتے ہیں۔“",
+        "translation_quote": "”ایسے ہیں جو اُسے پاتے ہیں۔“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

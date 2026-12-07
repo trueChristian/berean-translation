@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"intercessory prayer is a great and necessary part of the Christian life\",\"suggested_fix\":\"Από τις Γραφές γίνεται πολύ σαφές ότι η προσευχή μεσιτείας είναι σημαντικό και αναγκαίο μέρος της χριστιανικής ζωής.\",\"translation_quote\":\"η προσευχή για τους άλλους είναι σημαντικό και αναγκαίο μέρος της χριστιανικής ζωής\"},{\"location\":\"Paragraph beginning “Υποθέτω, βέβαια”\",\"severity\":\"minor\",\"source_quote\":\"a regular method of recommending their particular needs and necessities unto God\",\"suggested_fix\":\"ένας τακτικός τρόπος να εμπιστεύονται στον Θεό τις ιδιαίτερες ανάγκες τους\",\"translation_quote\":\"ένας τακτικός τρόπος να εμπιστεύονται στον Θεό τις ιδιαίτερες ανάγκες και ελλείψεις τους\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1146,
+    "content_evidence_truncated": false,
+    "content_sha256": "6f53cb71522d533a2d29939e4a09e62000b250232e6f9fd1e6638536f59057a8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 853,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 619,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4332,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3229,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5185
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

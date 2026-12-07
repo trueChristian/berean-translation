@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph 7\",\"severity\":\"major\",\"source_quote\":\"“When that village and those people were taken from us in a whirl of government issues and misunderstandings”\",\"suggested_fix\":\"“Kijiji kile na watu wale tuliponyang’anywa katikati ya msukosuko wa masuala ya serikali na kutoelewana”\",\"translation_quote\":\"“Kijiji kile na watu wale walipoondolewa kwetu katika vurugu za masuala ya serikali na kutoelewana”\"},{\"location\":\"Article paragraph 11\",\"severity\":\"major\",\"source_quote\":\"“we cannot confuse our resignation to the smallness in our lives, with lethargy”\",\"suggested_fix\":\"“hatupaswi kuchanganya kukubali hali ya udogo wa mambo katika maisha yetu na uzembe”\",\"translation_quote\":\"“hatupaswi kuchanganya kukubali udogo wa mambo katika maisha yetu na uzembe”\"},{\"location\":\"Article paragraph 15\",\"severity\":\"minor\",\"source_quote\":\"“In the end, His small band of men deserted Him.”\",\"suggested_fix\":\"“Mwishowe, kikundi Chake kidogo cha wanaume kilimwacha.”\",\"translation_quote\":\"“Mwishowe, kikundi Chake kidogo cha wanaume kilimwacha.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1160,
+    "content_evidence_truncated": false,
+    "content_sha256": "a2f69af2fd69bf95707854d4ae37d7097c6aaf7760b143b86a6f24650adfcff6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 297,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6049,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4946,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6346
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

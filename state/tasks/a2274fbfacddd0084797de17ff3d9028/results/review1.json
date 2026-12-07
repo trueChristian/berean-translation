@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9397057c-83a4-42a3-87f6-b94b4e64c0e7",
+    "response_id": "chatcmpl-EsPCsBz1eAiQM202mU8La88Ct1sNK",
+    "usage": {
+      "completion_tokens": 938,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 817,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3711,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2608,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4649
+    }
+  },
+  "received_at": "2026-12-07T09:56:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 6",
+        "severity": "major",
+        "source_quote": "IF I regard iniquity in my heart, THEN the Lord will not hear me.",
+        "suggested_fix": "אִם אטפח חטא בלבי, אז אדוני לא ישמע לי.",
+        "translation_quote": "אִם אראה עוול בלבי, אז אדוני לא ישמע לי."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

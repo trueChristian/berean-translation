@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph under “A Buddhist setting in Cambodia”",
+      "severity": "minor",
+      "source_quote": "“similar in size to a large bird feeder”",
+      "suggested_fix": "Replace the parenthetical with: (جس کا سائز پرندوں کے دانے ڈالنے والے ایک بڑے برتن جتنا تھا)",
+      "translation_quote": "(جس کا سائز ایک بڑے پرندوں کے دانے دانے سے ملتا جلتا تھا)"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

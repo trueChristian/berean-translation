@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe 5, citation de 1 Corinthiens 1:26-27",
+      "severity": "minor",
+      "source_quote": "“For ye see your calling, brethren, how that not many wise men after the flesh, not many mighty, not many noble, are called”",
+      "suggested_fix": "Rendre explicitement l’idée d’être appelé, par exemple : « considérez votre appel, frères : parmi vous, peu de sages selon les critères humains, peu de puissants et peu de nobles sont appelés ».",
+      "translation_quote": "« En effet, frères, considérez votre appel : il n’y a parmi vous ni beaucoup de sages selon les critères humains, ni beaucoup de puissants, ni beaucoup de nobles. »"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

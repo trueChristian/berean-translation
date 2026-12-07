@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f75221b8-ea9c-4b3c-84ac-a258d8cba8d6",
+    "response_id": "chatcmpl-EsPCtmPW5GdMIpE94u4XPDl3IqLqN",
+    "usage": {
+      "completion_tokens": 713,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 559,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4296,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3193,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5009
+    }
+  },
+  "received_at": "2026-12-07T09:57:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 4",
+        "severity": "major",
+        "source_quote": "because the mind was frozen by shock",
+        "suggested_fix": "because mshtuko ulikuwa umeigandisha akili",
+        "translation_quote": "kwa sababu mshtuko ulikuwa umeifanya akili isigande"
+      },
+      {
+        "location": "HTML, paragraph 10",
+        "severity": "minor",
+        "source_quote": "Who was sent to bind up the brokenhearted",
+        "suggested_fix": "ambaye alitumwa kuwaponya waliovunjika moyo",
+        "translation_quote": "ambaye alitumwa kuwafunga waliovunjika moyo"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

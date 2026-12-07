@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "486d3dd3-d91a-41e4-8a8a-f8a8d2fb5baa",
+    "response_id": "chatcmpl-EsPCrFk2bXT4IAbpwhXMpDKI9d6zU",
+    "usage": {
+      "completion_tokens": 1040,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 833,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11818,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10715,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12858
+    }
+  },
+  "received_at": "2026-12-07T09:56:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Τελικό παράθεμα, Ψαλμός 27:1, 4",
+        "severity": "major",
+        "source_quote": "“the LORD is the strength of my life; of whom shall I be afraid? ... and to enquire in his temple.”",
+        "suggested_fix": "Απόδωσε το χωρίο πιστά, για παράδειγμα: «Ο Κύριος είναι η δύναμη της ζωής μου· από ποιον να φοβηθώ; ... και να αναζητώ τον Κύριο στον ναό Του.»",
+        "translation_quote": "«Ο Κύριος είναι το οχύρωμα της ζωής μου· από ποιον να δειλιάσω; ... και να αναζητώ την καθοδήγησή Του στον ναό Του.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

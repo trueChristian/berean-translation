@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"正文“十字架与财富”部分，富有的少年官引文\",\"severity\":\"major\",\"source_quote\":\"“Go thy way, sell whatsoever thou hast, and give to the poor, and thou shalt have treasure in heaven: and come, take up the cross and follow me.”\",\"suggested_fix\":\"在“你还要来跟从我”前补入“背起十字架”，使引文完整对应原文。\",\"translation_quote\":\"“你去变卖你所有的，分给穷人，就必有财宝在天上；你还要来跟从我。”\"},{\"location\":\"正文“十字架与权柄”部分，约翰福音 18:36 引文末句\",\"severity\":\"minor\",\"source_quote\":\"“but now is my kingdom not from hence.”\",\"suggested_fix\":\"将末句改为“只是我的国不从这世界来”，以保留原文“不是从这里来”的意思。\",\"translation_quote\":\"“只是我的国不属这世界。”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 919,
+    "content_evidence_truncated": false,
+    "content_sha256": "8e337a5068dd711b2c550aaf69f8e36766974ae6ba840b7ee9d7bd9e3d05c90b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 982,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 721,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12911,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11808,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13893
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

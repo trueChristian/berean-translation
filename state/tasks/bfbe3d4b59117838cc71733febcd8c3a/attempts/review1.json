@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “I början av sin verksamhet”\",\"severity\":\"minor\",\"source_quote\":\"Jesus chose only twelve men to disciple, instead of the crowds.\",\"suggested_fix\":\"Byt ”att undervisa” mot ”att göra till lärjungar”, till exempel: ”I början av sin verksamhet valde Jesus ut endast tolv män att göra till lärjungar, i stället för folkmassorna.”\",\"translation_quote\":\"I början av sin verksamhet valde Jesus ut endast tolv män att undervisa, i stället för folkmassorna.\"},{\"location\":\"Paragraph beginning “Men se upp”\",\"severity\":\"minor\",\"source_quote\":\"we cannot confuse our resignation to the smallness in our lives, with lethargy.\",\"suggested_fix\":\"Ändra ”vår acceptans av det lilla i våra liv” till ”vår resignation inför det lilla i våra liv” för att bättre återge resignation.\",\"translation_quote\":\"vi får inte förväxla vår acceptans av det lilla i våra liv med andlig slöhet.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1016,
+    "content_evidence_truncated": false,
+    "content_sha256": "b72072f0ac10fed8df72607b3233a39720da05e7f8380987fc1ef9a73c4c5401",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 761,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 509,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5916,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4813,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6677
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

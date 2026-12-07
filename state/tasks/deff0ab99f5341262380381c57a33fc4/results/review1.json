@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cd90824d-f1e6-4c54-9e31-15dab95e6307",
+    "response_id": "chatcmpl-EsPDA81NkGpVMqkzPtAGbi2vrhxy8",
+    "usage": {
+      "completion_tokens": 1014,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 901,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2904,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1801,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3918
+    }
+  },
+  "received_at": "2026-12-07T09:57:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article HTML, lyrics, stanza 2",
+        "severity": "minor",
+        "source_quote": "Thy likeness is my plea",
+        "suggested_fix": "Κύριε, θέλω να σου μοιάσω· σε παρακαλώ να με κάνεις σαν κι εσένα·",
+        "translation_quote": "λαχταρώ να γίνω σαν κι εσένα"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

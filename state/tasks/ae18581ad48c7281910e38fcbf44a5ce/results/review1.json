@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b088a606-d86a-478d-bd7b-7f006abb202e",
+    "response_id": "chatcmpl-EsPCpjQtyc4Mmc0pD8KK4bSAdld0D",
+    "usage": {
+      "completion_tokens": 970,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 881,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9285,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8182,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10255
+    }
+  },
+  "received_at": "2026-12-07T09:56:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "הפסקה האחרונה",
+        "severity": "minor",
+        "source_quote": "raise the standard of Christ",
+        "suggested_fix": "להעלות על נס את אמות המידה של המשיח",
+        "translation_quote": "להרים את רף המשיח"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 1852
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 739,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 581,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2058,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 955,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2797
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, final stanza, line 4",
+      "severity": "minor",
+      "source_quote": "I would my life in Thee lose!",
+      "suggested_fix": "Ningeyatoa maisha yangu kwa ajili Yako!",
+      "translation_quote": "Ningetoa maisha yangu ndani Yako!"
+    },
+    {
+      "location": "HTML, final stanza, line 3",
+      "severity": "minor",
+      "source_quote": "Just to bring more souls to Jesus,",
+      "suggested_fix": "Ili tu kuwaleta roho nyingi zaidi kwa Yesu,",
+      "translation_quote": "Ili tu kuwaleta watu wengi zaidi kwa Yesu,"
+    }
+  ],
+  "finished_at": "2026-12-07T09:56:47+00:00",
   "id": "9b66f84e0ade3adbf4a804437428c31d",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "swa",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/20d69285d8196bb0b695d2c35dc6c7a93b2d5f35615e5b1edb4a7946bf451a06.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.086,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "a34ba1a5c96b970227d656ac6534ac22719ad9fabccecb46eaf114af28cd9bc2",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "23adef39-2e3b-4b7b-b7ea-1647c91a95c3",
+    "response_id": "chatcmpl-EsPDLI5r8Un18bEeURks7OZbbHbzA",
+    "usage": {
+      "completion_tokens": 942,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 656,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6358,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5255,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7300
+    }
+  },
+  "received_at": "2026-12-07T09:56:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphs 3–6",
+        "severity": "major",
+        "source_quote": "“the views and needs of the Plain People”; “the plain people”; “in a plain community, by the plain community, and for the plain community”",
+        "suggested_fix": "Use wording that identifies the Plain People as a community, not as people who are simple—for example, “die tradisionele Anabaptistegemeenskap” where appropriate. Apply consistently in paragraphs 3–6.",
+        "translation_quote": "“die eenvoudige mense”; “die eenvoudige mense”; “’n eenvoudige gemeenskap”"
+      },
+      {
+        "location": "Paragraph 7",
+        "severity": "minor",
+        "source_quote": "“a local church fellowship experiences”",
+        "suggested_fix": "Replace “kerkfellowship” with “kerkgemeenskap” or another natural Afrikaans equivalent.",
+        "translation_quote": "“’n plaaslike kerkfellowship ervaar”"
+      },
+      {
+        "location": "Discipleship Model list, second item",
+        "severity": "minor",
+        "source_quote": "“was either sinned against”",
+        "suggested_fix": "Use wording that explicitly conveys that another person sinned against them, such as “teen wie daar gesondig is”.",
+        "translation_quote": "“óf veronreg is”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

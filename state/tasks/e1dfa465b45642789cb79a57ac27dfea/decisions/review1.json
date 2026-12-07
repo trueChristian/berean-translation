@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "major",
+      "source_quote": "“speak as the oracles of God”",
+      "suggested_fix": "Replace “woordvoerders van God” with wording that conveys speaking God’s words, for example “spreken als iemand die Gods woorden spreekt.”",
+      "translation_quote": "“te spreken als de woordvoerders van God”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

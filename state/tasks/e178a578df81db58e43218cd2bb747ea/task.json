@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 3700
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 726,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 552,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3989,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2886,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4715
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, Isaiah 58:6 quotation",
+      "severity": "major",
+      "source_quote": "“To loose the bands of wickedness, to undo the heavy burdens, and to let the oppressed go free, and that ye break every yoke?”",
+      "suggested_fix": "<em>Er ikke dette den fasten jeg har valgt: å løse ondskapens lenker, lette de tunge byrdene, sette de undertrykte fri og bryte hvert åk?</em>",
+      "translation_quote": "“å løse ondskapens lenker, sprenge åkets bånd, sette de undertrykte fri og bryte hvert åk”"
+    }
+  ],
   "id": "e178a578df81db58e43218cd2bb747ea",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "nob",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/16fbb62bbb2c6c5755ec397e8bf45757a4a3c4a5ec865d039c070d49591267bc.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.087155,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "8799ffb3a5f63d78fb3925be49e23b89dc2dd9ca2077e4d37d71d31f0e2bcbeb",
   "translation_model_actual": "gpt-6-luna"

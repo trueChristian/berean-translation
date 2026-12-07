@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "221e0514-d8fa-4ac2-8278-2b4f9bff9d2b",
+    "response_id": "chatcmpl-EsPDtSN7iCdPxVO2i37Vrz4D3dgQU",
+    "usage": {
+      "completion_tokens": 621,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 465,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4662,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3559,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5283
+    }
+  },
+  "received_at": "2026-12-07T09:57:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "दूसरा अनुच्छेद—यशायाह 3:12 का उद्धरण",
+        "severity": "major",
+        "source_quote": "“As for my people, children are their oppressors, and women rule over them.”",
+        "suggested_fix": "“मेरी प्रजा के बच्चों पर अत्याचार होता है, और स्त्रियाँ उन पर शासन करती हैं।” (या ऐसा अनुवाद रखें जिसमें बच्चे ही अत्याचारी हों।)",
+        "translation_quote": "“मेरी प्रजा के बच्चों पर उनके शासक अत्याचार करते हैं, और स्त्रियाँ उन पर शासन करती हैं।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

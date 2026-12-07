@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"My wife and I have been married now for twenty plus years\",\"suggested_fix\":\"मेरी पत्नी और मैं अब बीस से अधिक वर्षों से विवाहित हैं\",\"translation_quote\":\"मेरी पत्नी और मेरी शादी को अब बीस से अधिक वर्ष हो चुके हैं\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 520,
+    "content_evidence_truncated": false,
+    "content_sha256": "be6f765def7b31878339cff82890287614e877684061a87235992ba924ab2776",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 864,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 758,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8373,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7270,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9237
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

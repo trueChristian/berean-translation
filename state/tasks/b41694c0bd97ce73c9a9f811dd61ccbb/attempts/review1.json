@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paroles, 1er couplet\",\"severity\":\"minor\",\"source_quote\":\"Not mine, but Thine, fulfill\",\"suggested_fix\":\"non la mienne, mais que la tienne s’accomplisse\",\"translation_quote\":\"non la mienne, mais la tienne, accomplir\"},{\"location\":\"HTML, paroles, 2e couplet\",\"severity\":\"minor\",\"source_quote\":\"Thy likeness is my plea\",\"suggested_fix\":\"je t’implore de me rendre semblable à toi\",\"translation_quote\":\"je désire te ressembler\"},{\"location\":\"HTML, dernier paragraphe biographique\",\"severity\":\"minor\",\"source_quote\":\"when she took her little brother downstairs at church to rock him to sleep\",\"suggested_fix\":\"alors qu’elle avait emmené son petit frère à l’étage inférieur de l’église pour le bercer jusqu’à ce qu’il s’endorme\",\"translation_quote\":\"alors qu’elle était descendue à l’église avec son petit frère pour le bercer jusqu’à ce qu’il s’endorme\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 972,
+    "content_evidence_truncated": false,
+    "content_sha256": "1cb41975d126903f90fbdcf20fc664d572aed8fadf3b09aff91cc494941772c4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 674,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 424,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2633,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1530,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3307
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

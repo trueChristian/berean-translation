@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, final stanza, line 4",
+      "severity": "minor",
+      "source_quote": "I would my life in Thee lose!",
+      "suggested_fix": "Ningeyatoa maisha yangu kwa ajili Yako!",
+      "translation_quote": "Ningetoa maisha yangu ndani Yako!"
+    },
+    {
+      "location": "HTML, final stanza, line 3",
+      "severity": "minor",
+      "source_quote": "Just to bring more souls to Jesus,",
+      "suggested_fix": "Ili tu kuwaleta roho nyingi zaidi kwa Yesu,",
+      "translation_quote": "Ili tu kuwaleta watu wengi zaidi kwa Yesu,"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "图片替代文本（alt）",
+      "severity": "minor",
+      "source_quote": "A mailbox bearing the magazine name and address",
+      "suggested_fix": "一个印有杂志名称和地址的信箱",
+      "translation_quote": "一个印有杂志名称和地址的邮箱"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

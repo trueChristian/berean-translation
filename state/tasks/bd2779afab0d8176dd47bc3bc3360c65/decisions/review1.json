@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Parágrafo 1; parágrafos 3–7; parágrafo final",
+      "severity": "major",
+      "source_quote": "“our gym-sized armory”; “The armory echoed”; “at the armory”; “National Guard armory”",
+      "suggested_fix": "Substitua “arsenal” nesses contextos por uma expressão que identifique o espaço como instalação/salão da Guarda Nacional, por exemplo “ginásio da Guarda Nacional” ou “salão da Guarda Nacional”, conforme o contexto.",
+      "translation_quote": "“nosso arsenal do tamanho de um ginásio”; “O arsenal ecoava”; “no arsenal”; “arsenal da Guarda Nacional”"
+    },
+    {
+      "location": "Parágrafo 1",
+      "severity": "major",
+      "source_quote": "“With rain pouring down and a temperature in the 40s”",
+      "suggested_fix": "Especifique a unidade de temperatura para preservar o sentido de frio do original: “com chuva torrencial e temperatura na casa dos 40 graus Fahrenheit”.",
+      "translation_quote": "“Com a chuva caindo torrencialmente e a temperatura na casa dos 40 graus”"
+    },
+    {
+      "location": "Parágrafo 8",
+      "severity": "minor",
+      "source_quote": "“rolled up his pant legs”",
+      "suggested_fix": "Corrija a grafia para “arregacei as pernas da calça dele”.",
+      "translation_quote": "“arregaçei as pernas da calça dele”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

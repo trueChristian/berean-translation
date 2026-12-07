@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Texte alternatif de l’image 4\",\"severity\":\"minor\",\"source_quote\":\"Board-game houses and coins scattered on paper money\",\"suggested_fix\":\"Maisons de jeu de société et pièces éparpillées sur des billets de banque\",\"translation_quote\":\"Maisons de jeu et pièces éparpillées sur des billets de banque\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 385,
+    "content_evidence_truncated": false,
+    "content_sha256": "b101c1c3590c08d6a516c52625a3d0d9fedc740d1c12e4d3b49484222008e6db",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 896,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 788,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13102,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11999,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13998
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

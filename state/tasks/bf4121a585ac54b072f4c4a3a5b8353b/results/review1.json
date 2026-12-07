@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d26ae7f5-1eac-42e7-8e8e-2f77fa19b496",
+    "response_id": "chatcmpl-EsPCuTfONPWnRVphb4sKQJRJDnx2v",
+    "usage": {
+      "completion_tokens": 587,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 490,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3475,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2372,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4062
+    }
+  },
+  "received_at": "2026-12-07T09:57:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Second letter, paragraph 2",
+        "severity": "minor",
+        "source_quote": "Our whole family has greatly been enjoying it from cover to cover.",
+        "suggested_fix": "Ons hele gesin geniet dit baie, van voor tot agter.",
+        "translation_quote": "Ons hele gesin geniet dit van voor tot agter baie."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

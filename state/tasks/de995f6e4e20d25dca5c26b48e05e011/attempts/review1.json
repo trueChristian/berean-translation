@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML blockquote, Ephesians 3:1–8 paraphrase\",\"severity\":\"major\",\"source_quote\":\"“now he has revealed it by his Holy Spirit through the apostles and prophets”\",\"suggested_fix\":\"Replace “agli apostoli e ai profeti” with “attraverso gli apostoli e i profeti” to preserve that God revealed the favor through them.\",\"translation_quote\":\"“ora lo ha rivelato per mezzo del suo Santo Spirito agli apostoli e ai profeti”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 510,
+    "content_evidence_truncated": false,
+    "content_sha256": "c1e282910c50d236bcbccc95772a42e8a395fbf7b579194969669509b0439f61",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 649,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8199,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7096,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8848
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

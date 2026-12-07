@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 6758
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 991,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 761,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7069,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5966,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8060
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, poem stanza beginning “His blood is my pardon”",
+      "severity": "minor",
+      "source_quote": "“His bond is my love, and His burden is light.”",
+      "suggested_fix": "“Il suo vincolo è il mio amore e il suo peso è leggero.”",
+      "translation_quote": "“il suo vincolo è il mio amore e il suo giogo è leggero.”"
+    },
+    {
+      "location": "HTML, poem stanza beginning “He is my mighty Messiah”",
+      "severity": "minor",
+      "source_quote": "“He is longevity;”",
+      "suggested_fix": "“è longevità;”",
+      "translation_quote": "“è vita eterna;”"
+    },
+    {
+      "location": "HTML, lyrics following “The song writer says:”",
+      "severity": "minor",
+      "source_quote": "“My gracious Master and my God”",
+      "suggested_fix": "“O mio benevolo Maestro e mio Dio,”",
+      "translation_quote": "“O mio grazioso Maestro e mio Dio,”"
+    }
+  ],
+  "finished_at": "2026-12-07T09:57:04+00:00",
   "id": "c65acc004be845c48ba07b232a71728b",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "ita",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/22f753878d502b9a2a706f94632bac2a9272c4b615914626d7447390147e648e.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.08856,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "33619142dc02a371b861a1064e3ced67f4af2f2c9ce8b3131781edbb824ff4e8",
   "translation_model_actual": "gpt-6-luna"

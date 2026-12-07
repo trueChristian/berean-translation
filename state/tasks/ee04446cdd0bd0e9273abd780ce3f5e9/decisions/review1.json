@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "正文“十字架与财富”部分，富有的少年官引文",
+      "severity": "major",
+      "source_quote": "“Go thy way, sell whatsoever thou hast, and give to the poor, and thou shalt have treasure in heaven: and come, take up the cross and follow me.”",
+      "suggested_fix": "在“你还要来跟从我”前补入“背起十字架”，使引文完整对应原文。",
+      "translation_quote": "“你去变卖你所有的，分给穷人，就必有财宝在天上；你还要来跟从我。”"
+    },
+    {
+      "location": "正文“十字架与权柄”部分，约翰福音 18:36 引文末句",
+      "severity": "minor",
+      "source_quote": "“but now is my kingdom not from hence.”",
+      "suggested_fix": "将末句改为“只是我的国不从这世界来”，以保留原文“不是从这里来”的意思。",
+      "translation_quote": "“只是我的国不属这世界。”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3ab7fcc5-f716-4fd4-83d3-915baf894b1e",
+    "response_id": "chatcmpl-EsPCqfQOmyeV99f6hqtjeWS9d3xKA",
+    "usage": {
+      "completion_tokens": 558,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 457,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2018,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 915,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2576
+    }
+  },
+  "received_at": "2026-12-07T09:57:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poema, primera estrofa, segundo verso",
+        "severity": "minor",
+        "source_quote": "Asking, pleading—Hear their cry?!",
+        "suggested_fix": "preguntan, suplican: ¡escuchad su clamor!",
+        "translation_quote": "preguntan, suplican: ¿oiréis su clamor?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

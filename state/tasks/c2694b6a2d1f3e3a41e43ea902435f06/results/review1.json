@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c67d5dea-252a-4ef2-b87a-a0bda780dd38",
+    "response_id": "chatcmpl-EsPCxM4GYFpXesMYLktlEUxTMuDGz",
+    "usage": {
+      "completion_tokens": 868,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4331,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3228,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5199
+    }
+  },
+  "received_at": "2026-12-07T09:57:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Título",
+        "severity": "major",
+        "source_quote": "Children or Kids",
+        "suggested_fix": "¿Niños o «kids»?",
+        "translation_quote": "¿Niños o cabritos?"
+      },
+      {
+        "location": "Párrafo que comienza «El desafío»",
+        "severity": "major",
+        "source_quote": "“don’t use the world’s terminology of kids to demean our children.”",
+        "suggested_fix": "El desafío: <strong>no usemos el término coloquial inglés «kids» para menospreciar a nuestros hijos.</strong>",
+        "translation_quote": "<strong>no usemos la terminología mundana de «niños» para menospreciar a nuestros hijos.</strong>"
+      },
+      {
+        "location": "Párrafo que comienza «Nosotros, como iglesia de Dios»",
+        "severity": "major",
+        "source_quote": "“Does God call children, or your child, a kid?”",
+        "suggested_fix": "¿Llama Dios «kids» a los niños, o a tu hijo?",
+        "translation_quote": "¿Llama Dios «niños» a los hijos, o a tu hijo?"
+      },
+      {
+        "location": "Párrafo que comienza «Lo que Dios dijo (creó)»",
+        "severity": "major",
+        "source_quote": "“We might say kids, but we are speaking an inactive word and we see an unfruitful result.”",
+        "suggested_fix": "Podríamos decir «kids», pero estaríamos pronunciando una palabra inactiva y veríamos un resultado infructuoso.",
+        "translation_quote": "Podríamos decir «niños», pero estamos pronunciando una palabra inactiva y vemos un resultado infructuoso."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 83
+  }
+}

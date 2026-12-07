@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Home-canned soups…”",
+      "severity": "major",
+      "source_quote": "“Breakfast egg casseroles, or breakfast burritos wrapped in foil”",
+      "suggested_fix": "“Milo ya mayai iliyookwa kwenye sinia kwa kifungua kinywa, au burrito za kifungua kinywa zilizofungwa kwa karatasi ya alumini”",
+      "translation_quote": "“Mikate ya mayai ya kifungua kinywa, au burrito za kifungua kinywa zilizofungwa kwa karatasi ya alumini”"
+    },
+    {
+      "location": "Paragraph beginning “God is the ultimate Giver…”; quotation from Psalm 103:5",
+      "severity": "major",
+      "source_quote": "“Who satisfieth thy mouth with good things; so that thy youth is renewed like the eagle’s”",
+      "suggested_fix": "“Akishibishaye kinywa chako kwa mema, ujana wako hufanywa upya kama wa tai”",
+      "translation_quote": "“Akushibishaye mema uzee wako, ujana wako ukafanywa upya kama tai”"
+    },
+    {
+      "location": "Paragraph beginning “Children enjoy being involved…”",
+      "severity": "minor",
+      "source_quote": "“our five-year-old son”",
+      "suggested_fix": "“mwana wetu wa miaka mitano”",
+      "translation_quote": "“mwan wetu wa miaka mitano”"
+    },
+    {
+      "location": "Paragraph beginning “Eating is such a basic thing.”",
+      "severity": "minor",
+      "source_quote": "“all its variety of tastes, colors and textures”",
+      "suggested_fix": "“aina zake mbalimbali za ladha, rangi na maumbo”",
+      "translation_quote": "“aina zake zote za ladha, rangi na maumbile”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

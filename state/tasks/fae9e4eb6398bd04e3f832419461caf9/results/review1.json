@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2ebfa4fb-8207-4258-9c74-f27d50d1913a",
+    "response_id": "chatcmpl-EsPCqLGZHbcoSb6VhL0jqRq1AANez",
+    "usage": {
+      "completion_tokens": 1090,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 681,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12112,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11009,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13202
+    }
+  },
+  "received_at": "2026-12-07T09:57:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Romerne 12:1–2-sitatet",
+        "severity": "major",
+        "source_quote": "“which is your reasonable service”",
+        "suggested_fix": "Oversett «reasonable service» med en formulering som bevarer betydningen av en rimelig/fornuftig tjeneste eller gudsdyrkelse, for eksempel «det er deres rimelige gudstjeneste».",
+        "translation_quote": "«Det skal være deres åndelige gudstjeneste.»"
+      },
+      {
+        "location": "Efeserne 4:17–18-sitatet",
+        "severity": "major",
+        "source_quote": "“through the ignorance that is in them, because of the blindness of their heart”",
+        "suggested_fix": "Bevar både uvitenheten og hjertets blindhet, for eksempel: «på grunn av uvitenheten som er i dem, og fordi hjertet deres er blindet».",
+        "translation_quote": "«fordi de er uvitende og har harde hjerter.»"
+      },
+      {
+        "location": "Avslutningsverset, 2. Pet. 3:18",
+        "severity": "major",
+        "source_quote": "“To him be glory both now and forever. Amen.”",
+        "suggested_fix": "Endre til «Ham være ære både nå og i all evighet. Amen.»",
+        "translation_quote": "«Ham tilhører æren, nå både og til evig tid. Amen.»"
+      },
+      {
+        "location": "1. Peter 1:13-sitatet og forklaringen",
+        "severity": "minor",
+        "source_quote": "“Gird up the loins of your mind”",
+        "suggested_fix": "Bruk en idiomatisk formulering, for eksempel «Gjør sinnet klart til innsats», og tilpass forklaringen om kapper tilsvarende.",
+        "translation_quote": "«Bind opp om livet på sinnet»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

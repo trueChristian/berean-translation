@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 4",
+      "severity": "major",
+      "source_quote": "because the mind was frozen by shock",
+      "suggested_fix": "because mshtuko ulikuwa umeigandisha akili",
+      "translation_quote": "kwa sababu mshtuko ulikuwa umeifanya akili isigande"
+    },
+    {
+      "location": "HTML, paragraph 10",
+      "severity": "minor",
+      "source_quote": "Who was sent to bind up the brokenhearted",
+      "suggested_fix": "ambaye alitumwa kuwaponya waliovunjika moyo",
+      "translation_quote": "ambaye alitumwa kuwafunga waliovunjika moyo"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

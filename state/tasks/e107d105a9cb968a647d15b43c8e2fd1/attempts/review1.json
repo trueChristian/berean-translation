@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4, opening word\",\"severity\":\"minor\",\"source_quote\":\"In the center of this issue\",\"suggested_fix\":\"KatIk[a] in the center → Katik[a] (use standard capitalization: “Katik[a]” is unnecessary; write “Katikati”)\",\"translation_quote\":\"KatIka sehemu ya katikati ya toleo hili\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 368,
+    "content_evidence_truncated": false,
+    "content_sha256": "e82e19c2df3f74203a9a4e8a3af05d3325adbbab179e2cc25873de915b6b9f6c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 378,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 269,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3137,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2034,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3515
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

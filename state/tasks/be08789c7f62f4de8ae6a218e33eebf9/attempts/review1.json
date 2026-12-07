@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"पहला अनुच्छेद\",\"severity\":\"minor\",\"source_quote\":\"Most sincere Christians agree to this.\",\"suggested_fix\":\"अधिकांश ईमानदार मसीही इस बात से सहमत हैं।\",\"translation_quote\":\"अधिकांश सच्चे मसीही इस बात से सहमत हैं।\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 446,
+    "content_evidence_truncated": false,
+    "content_sha256": "475046d44ad7e2374e20fcfaf6b7ec03a5ebc3ccd1a2d5c8ae2dd5c93b8dfd2b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 608,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9581,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8478,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10189
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

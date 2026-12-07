@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 3, line 3",
+      "severity": "major",
+      "source_quote": "Is ever growing in the faith she’s chosen to profess,",
+      "suggested_fix": "Она постоянно возрастает в вере, которую исповедует,",
+      "translation_quote": "Все возрастает в вере, которую исповедует,"
+    },
+    {
+      "location": "Titus 2:3–5 quotation",
+      "severity": "major",
+      "source_quote": "keepers at home",
+      "suggested_fix": "Use wording that conveys that the women are to keep/manage the home, for example: «хранительницами дома».",
+      "translation_quote": "заботливыми по дому"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "minor",
+      "source_quote": "when it was low, the bail would trigger the mechanism to manufacture more cubes",
+      "suggested_fix": "Όταν η στάθμη του πάγου ήταν χαμηλή, ο μοχλός ενεργοποιούσε τον μηχανισμό για να παραχθούν κι άλλα.",
+      "translation_quote": "όταν άδειαζε, ο μοχλός ενεργοποιούσε τον μηχανισμό για να παραχθούν κι άλλα"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

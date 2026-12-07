@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening quotation, Isaiah 28:9–10, second line\",\"severity\":\"minor\",\"source_quote\":\"Them that are weaned from the milk, and drawn from the breasts.\",\"suggested_fix\":\"المفطومين عن اللبن، والمفطومين عن الثديين.\",\"translation_quote\":\"أَمِنَ الْمَفْطُومِينَ عَنِ اللَّبَنِ، الْمَفْطُومِينَ عَنِ الثُّدِيِّ؟\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 484,
+    "content_evidence_truncated": false,
+    "content_sha256": "1970fb712b6a5dabd5355db5d95869b0da6ddd48b03045e98bdc154f784c9dd0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1105,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 962,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4917,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3814,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6022
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

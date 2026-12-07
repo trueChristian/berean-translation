@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML: paragraphs 3–6; the references to “plain people” in the descriptions of the centers and community",
+      "severity": "major",
+      "source_quote": "“the views and needs of the Plain People”; “centers that are specifically geared towards the plain people”; “in a plain community, by the plain community, and for the plain community”; “the plain people have been known”",
+      "suggested_fix": "Replace “eenvoudige gelovigen” and “gemeenschap van eenvoudige gelovigen” in these references with wording that identifies the Plain People as a distinct plain-dressing Anabaptist community, such as “traditionele anabaptistische gemeenschap(pen)”.",
+      "translation_quote": "“de eenvoudige gelovigen”; “centra die specifiek op de eenvoudige gelovigen zijn gericht”; “een gemeenschap van eenvoudige gelovigen”; “de eenvoudige gelovigen staan bekend”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

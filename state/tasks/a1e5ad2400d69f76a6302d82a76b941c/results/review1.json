@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dec9a441-5249-4a29-9336-3b648a161d2c",
+    "response_id": "chatcmpl-EsPCpkFS7Z4yGpAnP8za4LA4lXgVT",
+    "usage": {
+      "completion_tokens": 947,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 734,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4378,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3275,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5325
+    }
+  },
+  "received_at": "2026-12-07T09:56:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "major",
+        "source_quote": "“the youth of the world are being exploited and targeted”",
+        "suggested_fix": "“världens unga utnyttjas och utsätts för angrepp”",
+        "translation_quote": "“världens unga utnyttjas och utsätts för måltavlor”"
+      },
+      {
+        "location": "Psalm 33:9 quotation",
+        "severity": "major",
+        "source_quote": "“he commanded, and it stood fast.”",
+        "suggested_fix": "“han befallde, och det stod fast.”",
+        "translation_quote": "“han befallde, och det stod där.”"
+      },
+      {
+        "location": "First image alt text",
+        "severity": "minor",
+        "source_quote": "“A smooth-coated goat.”",
+        "suggested_fix": "“En släthårig get.”",
+        "translation_quote": "“En korthårig get.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

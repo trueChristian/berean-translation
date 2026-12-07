@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bf712928-d0b8-4b17-a4ff-5f64d625bf51",
+    "response_id": "chatcmpl-EsPCqyNxxo6QUZSz6avjiGBByo8p4",
+    "usage": {
+      "completion_tokens": 1103,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 794,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7823,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6720,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8926
+    }
+  },
+  "received_at": "2026-12-07T09:57:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening quotation, Titus 2:1–5",
+        "severity": "major",
+        "source_quote": "“not false accusers”",
+        "suggested_fix": "Replace «غير مفترسات» with «غير واشيات» or «غير مفتريات» to convey false accusation, not predatory behavior.",
+        "translation_quote": "«غير مفترسات»"
+      },
+      {
+        "location": "Opening quotation, Titus 2:1–5",
+        "severity": "major",
+        "source_quote": "“That they may teach the young women to be sober, to love their husbands, to love their children, To be discreet”",
+        "suggested_fix": "Restore the omitted instruction to be sober before the instructions to love their husbands and children; retain a separate rendering of “to be discreet” afterward.",
+        "translation_quote": "«لكي ينصحن الحدثات أن يكن محبات لرجالهن وأولادهن، متعقلات»"
+      },
+      {
+        "location": "Paragraph 6",
+        "severity": "major",
+        "source_quote": "“do unto others as we would have them do unto us”",
+        "suggested_fix": "Replace «افعلوا بالآخرين ما تريدون أن يفعله الآخرون بكم» with «عاملوا الآخرين كما تريدون أن يعاملوكم».",
+        "translation_quote": "«افعلوا بالآخرين ما تريدون أن يفعله الآخرون بكم»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

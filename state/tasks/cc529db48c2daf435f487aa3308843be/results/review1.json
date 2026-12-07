@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c42457a2-8495-4798-9dcd-19df4885fa92",
+    "response_id": "chatcmpl-EsPCqK5Th2fP96QxtNCW22sEmsEh3",
+    "usage": {
+      "completion_tokens": 1123,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 739,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8750,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7647,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9873
+    }
+  },
+  "received_at": "2026-12-07T09:57:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Home-canned soups…”",
+        "severity": "major",
+        "source_quote": "“Breakfast egg casseroles, or breakfast burritos wrapped in foil”",
+        "suggested_fix": "“Milo ya mayai iliyookwa kwenye sinia kwa kifungua kinywa, au burrito za kifungua kinywa zilizofungwa kwa karatasi ya alumini”",
+        "translation_quote": "“Mikate ya mayai ya kifungua kinywa, au burrito za kifungua kinywa zilizofungwa kwa karatasi ya alumini”"
+      },
+      {
+        "location": "Paragraph beginning “God is the ultimate Giver…”; quotation from Psalm 103:5",
+        "severity": "major",
+        "source_quote": "“Who satisfieth thy mouth with good things; so that thy youth is renewed like the eagle’s”",
+        "suggested_fix": "“Akishibishaye kinywa chako kwa mema, ujana wako hufanywa upya kama wa tai”",
+        "translation_quote": "“Akushibishaye mema uzee wako, ujana wako ukafanywa upya kama tai”"
+      },
+      {
+        "location": "Paragraph beginning “Children enjoy being involved…”",
+        "severity": "minor",
+        "source_quote": "“our five-year-old son”",
+        "suggested_fix": "“mwana wetu wa miaka mitano”",
+        "translation_quote": "“mwan wetu wa miaka mitano”"
+      },
+      {
+        "location": "Paragraph beginning “Eating is such a basic thing.”",
+        "severity": "minor",
+        "source_quote": "“all its variety of tastes, colors and textures”",
+        "suggested_fix": "“aina zake mbalimbali za ladha, rangi na maumbo”",
+        "translation_quote": "“aina zake zote za ladha, rangi na maumbile”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

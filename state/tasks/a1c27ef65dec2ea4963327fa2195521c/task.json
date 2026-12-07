@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 2678
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 628,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 455,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3032,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1929,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3660
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Absatz 4, Empfehlung einer befreundeten Person",
+      "severity": "minor",
+      "source_quote": "“a friend whom you feel would be blessed by The Remnant. Please send us their name and address … (If they respond…)”",
+      "suggested_fix": "Geschlechtsneutral formulieren, z. B.: „eine befreundete Person, von der Sie meinen, dass <em>The Remnant</em> ihr zum Segen sein könnte. Bitte schicken Sie uns deren Namen und Adresse … (Wenn diese Person antwortet …)“",
+      "translation_quote": "„einen Freund nennen können … Bitte schicken Sie uns seinen Namen und seine Adresse … (Wenn er antwortet …)“"
+    }
+  ],
+  "finished_at": "2026-12-07T09:56:50+00:00",
   "id": "a1c27ef65dec2ea4963327fa2195521c",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "deu",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/53e24a654cebdb26b5098ad2e6c5b0c588e4341cf604338dfb95b9c85e546768.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.086699,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "92147dd2fb426b15ab5692db512bd7f75b00192654a93b67646fda461b8edc96",
   "translation_model_actual": "gpt-6-luna"

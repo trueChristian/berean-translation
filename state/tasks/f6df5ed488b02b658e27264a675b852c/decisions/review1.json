@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article body, paragraph beginning «بعد بضعة أسابيع، اكتشفنا أنني حامل»",
+      "severity": "major",
+      "source_quote": "I think what helped to bring us close together again was when my doctor told me that my baby would be born with Downs Syndrome.",
+      "suggested_fix": "وأظن أن ما ساعد على تقريبنا من جديد هو أن طبيبي أخبرني أن طفلي سيولد مصابًا بمتلازمة داون.",
+      "translation_quote": "وأظن أن ما ساعد على تقريبنا من جديد هو إخباري طبيبي أن طفلي سيولد مصابًا بمتلازمة داون."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

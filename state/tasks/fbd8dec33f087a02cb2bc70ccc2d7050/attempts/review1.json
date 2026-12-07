@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragrafo sulla vedova di Sarepta\",\"severity\":\"major\",\"source_quote\":\"“that little bit of flour was all she had to give him”\",\"suggested_fix\":\"“quel poco di farina era tutto ciò che aveva da dare a suo figlio”\",\"translation_quote\":\"“quel poco di farina era tutto ciò che aveva da dargli”\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 382,
+    "content_evidence_truncated": false,
+    "content_sha256": "596ad8cc039a4108c0fc22d3d637db80e8755a9b53b933a9f33525a344365b7e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 769,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 653,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5898,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4795,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6667
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

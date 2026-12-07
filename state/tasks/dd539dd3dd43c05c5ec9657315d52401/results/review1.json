@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "71e592d3-9d6b-4064-942a-bc76516e20ac",
+    "response_id": "chatcmpl-EsPCqGH2wCJzFyA9En33xaAThYF9R",
+    "usage": {
+      "completion_tokens": 750,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 637,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8682,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7579,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9432
+    }
+  },
+  "received_at": "2026-12-07T09:57:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Slotgedicht, regel 2",
+        "severity": "minor",
+        "source_quote": "So, it’s yours to use and cherish for as long as you may live.",
+        "suggested_fix": "Dus is hij van jou om te gebruiken en te koesteren zolang je leeft.",
+        "translation_quote": "Dus is hij van jou om te koesteren zolang je leven mag."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

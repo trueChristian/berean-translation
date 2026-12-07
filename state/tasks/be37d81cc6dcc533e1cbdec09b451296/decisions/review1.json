@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "פסקה 2",
+      "severity": "major",
+      "source_quote": "Corrie tells their story in the book she wrote, The Hiding Place.",
+      "suggested_fix": "קורי מספרת את סיפורן בספר שכתבה, <em>מקום המחבוא</em>.",
+      "translation_quote": "קורי מספרת את סיפורן בספר שכתבה, <em>מקום המסתור</em>."
+    },
+    {
+      "location": "פסקה 12, הכותרת",
+      "severity": "major",
+      "source_quote": "Addicted to the Ministry of the Saints",
+      "suggested_fix": "מכורים לשירות הקדושים",
+      "translation_quote": "מסורים לשירות הקדושים"
+    },
+    {
+      "location": "פסקה 12",
+      "severity": "major",
+      "source_quote": "Papa and Mama addicted themselves to the ministry, though they were not “in the ministry.”",
+      "suggested_fix": "אבא ואמא היו מכורים לשירות, אף שלא עסקו ב״שירות דתי״.",
+      "translation_quote": "אבא ואמא הקדישו את עצמם לשירות, אף שלא עסקו ב״שירות דתי״."
+    },
+    {
+      "location": "פסקה 13",
+      "severity": "major",
+      "source_quote": "Mr. and Mrs. ten Boon dug deep down to the rock",
+      "suggested_fix": "מר וגברת טן בום חפרו עמוק עד הסלע",
+      "translation_quote": "מר וגברת טן בום חפרו עמוק עד הסלע"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "90157914-b372-48cc-a361-78ea89b1cfaa",
+    "response_id": "chatcmpl-EsPCtFoCwvR2gH1aWonOy82XjzrfU",
+    "usage": {
+      "completion_tokens": 781,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 626,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8834,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7731,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9615
+    }
+  },
+  "received_at": "2026-12-07T09:56:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "blockquote, first quotation (Ephesians 3:1–8)",
+        "severity": "major",
+        "source_quote": "“now he has revealed it by his Holy Spirit through the apostles and prophets.”",
+        "suggested_fix": "ঈশ্বর পূর্ববর্তী প্রজন্মগুলোর কাছে এই অনুগ্রহ প্রকাশ করেননি, কিন্তু এখন তাঁর পবিত্র আত্মার মাধ্যমে প্রেরিত ও ভাববাদীদের দ্বারা তা প্রকাশ করেছেন।",
+        "translation_quote": "“কিন্তু এখন তাঁর পবিত্র আত্মার মাধ্যমে প্রেরিত ও ভাববাদীদের কাছে তা প্রকাশ করেছেন।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

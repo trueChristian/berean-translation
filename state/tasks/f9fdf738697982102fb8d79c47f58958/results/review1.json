@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "418ea266-bd14-4336-a52a-f38fc5885dc9",
+    "response_id": "chatcmpl-EsPCqcAMq1jXXtIwNFaoDY7vY5UTc",
+    "usage": {
+      "completion_tokens": 1044,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 910,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3817,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2714,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4861
+    }
+  },
+  "received_at": "2026-12-07T09:57:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац 10",
+        "severity": "major",
+        "source_quote": "“and they are burned.”",
+        "suggested_fix": "Удалить добавленное пояснение и оставить: «и засохнет; и будут сожжены» — либо сохранить имеющийся перевод заключительной части без промежуточных деталей.",
+        "translation_quote": "«и засохнет; и такие ветви собирают и бросают в огонь, и они сгорают»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

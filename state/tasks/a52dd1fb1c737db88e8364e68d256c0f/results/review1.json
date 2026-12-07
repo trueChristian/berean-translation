@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b729c267-3c78-48ba-9133-d0b1ae953e07",
+    "response_id": "chatcmpl-EsPCsiG3WGIUPp68QCgAMGMikbVbT",
+    "usage": {
+      "completion_tokens": 914,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 566,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16109,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15006,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17023
+    }
+  },
+  "received_at": "2026-12-07T09:56:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "المقدمة، الفقرة الثالثة",
+        "severity": "major",
+        "source_quote": "We do not worship Anabaptists nor Anabaptism",
+        "suggested_fix": "نحن لا نعبد الأنابابتيين ولا الأنابابتية",
+        "translation_quote": "نحن لا نعبد الأنابابتية ولا الأنابابتية"
+      },
+      {
+        "location": "عن المؤلف، الاقتباس البارز",
+        "severity": "minor",
+        "source_quote": "Is the Gospel to be understood through Paul, or is Paul to be understood through the Gospel?",
+        "suggested_fix": "أَيُفهم الإنجيل من خلال بولس، أم يُفهم بولس من خلال الإنجيل؟",
+        "translation_quote": "أ意ُفهم الإنجيل من خلال بولس، أم يُفهم بولس من خلال الإنجيل؟"
+      },
+      {
+        "location": "المقدمة، الفقرة الخاصة بملاءمة الكتاب",
+        "severity": "minor",
+        "source_quote": "your typical 16-year-old daughter",
+        "suggested_fix": "ابنتك العادية ذات الستة عشر عامًا",
+        "translation_quote": "ابنتك المعتادة، ذات الستة عشر عامًا"
+      },
+      {
+        "location": "لا، ليس مثاليًا، الفقرة الثانية",
+        "severity": "minor",
+        "source_quote": "The Theology of Anabaptism is not overbearing.",
+        "suggested_fix": "كتاب <em>لاهوت الأنابابتية</em> ليس مُرهِقًا أو مُثقلًا على القارئ.",
+        "translation_quote": "كتاب <em>لاهوت الأنابابتية</em> ليس عسيرًا."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

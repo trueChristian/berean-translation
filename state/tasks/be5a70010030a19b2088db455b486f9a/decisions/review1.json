@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Two opposing world orders, quotation attributed to Menno Simons",
+      "severity": "major",
+      "source_quote": "“it serves those that harm it”",
+      "suggested_fix": "Vervang ‘dient degenen die het kwaad doen’ door ‘dient degenen die het kwaad berokkenen’ (of ‘die haar kwaad doen’), zodat duidelijk blijft dat het geloof degenen dient die het geloof kwaad berokkenen.",
+      "translation_quote": "‘dient degenen die het kwaad doen’"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

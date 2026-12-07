@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "157018a5-44ad-474a-9244-d57b11ac913d",
+    "response_id": "chatcmpl-EsPDABddYhBArEPQ0KonxdbYWvISe",
+    "usage": {
+      "completion_tokens": 1054,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 902,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12332,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11229,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13386
+    }
+  },
+  "received_at": "2026-12-07T09:57:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Avsnittet ”Välsignad fattigdom”",
+        "severity": "major",
+        "source_quote": "In those days many of God’s people looked on like Pharisees at these bold and noisy soul winners.",
+        "suggested_fix": "På den tiden såg många av Guds folk på dessa djärva och högljudda själavinnare med fariséernas blick.",
+        "translation_quote": "På den tiden betraktade många av Guds folk dessa djärva och högljudda själavinnare som fariséer."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

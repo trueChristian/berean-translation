@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4748eb97-9d20-460b-885e-abb10ed736c1",
+    "response_id": "chatcmpl-EsPD4G2gmLT3wi4ww6Bmkz06q0dU4",
+    "usage": {
+      "completion_tokens": 498,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 384,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2878,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1775,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3376
+    }
+  },
+  "received_at": "2026-12-07T09:57:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第4段",
+        "severity": "minor",
+        "source_quote": "Be sure if you ride hobbies that finally you will be riding alone.",
+        "suggested_fix": "要记住，如果你总是固执地讲自己偏爱的主题，最终就会独自前行。",
+        "translation_quote": "要记住，如果你沉迷于自己的嗜好，最终就会独自前行。"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

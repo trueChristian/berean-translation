@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Slotgedicht, regel 2\",\"severity\":\"minor\",\"source_quote\":\"So, it’s yours to use and cherish for as long as you may live.\",\"suggested_fix\":\"Dus is hij van jou om te gebruiken en te koesteren zolang je leeft.\",\"translation_quote\":\"Dus is hij van jou om te koesteren zolang je leven mag.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 365,
+    "content_evidence_truncated": false,
+    "content_sha256": "9702adb4f4416cf791f074a1b0cbae8ace619562aec61b99f455b073dd4aed3c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 750,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 637,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8682,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7579,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9432
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

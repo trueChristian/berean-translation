@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Первый абзац",
+      "severity": "minor",
+      "source_quote": "“edification, inspiration, and burden”",
+      "suggested_fix": "«назидание, вдохновение и разделение бремени»",
+      "translation_quote": "«назидание, вдохновение и забота»"
+    },
+    {
+      "location": "Письмо читателя, второй абзац",
+      "severity": "minor",
+      "source_quote": "left to itself by the “church.”",
+      "suggested_fix": "«церковь» в значительной мере оставила без внимания",
+      "translation_quote": "церковь в значительной мере оставила без внимания"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

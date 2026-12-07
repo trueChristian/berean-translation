@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第8段，弗 4:14 引文\",\"severity\":\"major\",\"source_quote\":\"tossed to and fro, and carried about with every wind of doctrine, by the sleight of men, and cunning craftiness, whereby they lie in wait to deceive\",\"suggested_fix\":\"将引文改为：<em>被各样教训的风吹得飘来飘去，随从人的诡计和欺骗的狡猾手段；他们伺机要欺骗人。——以弗所书4:14</em>\",\"translation_quote\":\"被一切异教之风摇动，飘来飘去，就随从各样的异端，中了人的诡计和欺骗的法术。——以弗所书4:14\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 629,
+    "content_evidence_truncated": false,
+    "content_sha256": "35b7fc3e9e7c2d39f01591fcd5458ad50e53adace8036c4563e0027af8fdf745",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 889,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 678,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4228,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3125,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5117
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

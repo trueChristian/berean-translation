@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "73a42cae-f4d9-43d5-8026-4324c44c903d",
+    "response_id": "chatcmpl-EsPCqSpSVHU6Yn1nm33687vKBTvA7",
+    "usage": {
+      "completion_tokens": 629,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 497,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3501,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2398,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4130
+    }
+  },
+  "received_at": "2026-12-07T09:57:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Title; second paragraph",
+        "severity": "minor",
+        "source_quote": "From the Editor’s Desk; “take the job of editor”",
+        "suggested_fix": "Use «Από το γραφείο του συντάκτη» in the title and «να αναλάβουμε τη θέση του συντάκτη» in the paragraph to distinguish the editor from the publisher.",
+        "translation_quote": "Από το γραφείο του εκδότη; «να αναλάβουμε τη θέση του εκδότη»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

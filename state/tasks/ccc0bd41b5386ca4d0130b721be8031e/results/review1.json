@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "15d906fb-4a17-4c29-9091-e80cf1410c5b",
+    "response_id": "chatcmpl-EsPCqrWk8Ut0HAmAp8wwtyRkMx9UW",
+    "usage": {
+      "completion_tokens": 976,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 846,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3820,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2717,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4796
+    }
+  },
+  "received_at": "2026-12-07T09:57:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4",
+        "severity": "major",
+        "source_quote": "“And do you think you can commit such a wicked boldness without impunity”",
+        "suggested_fix": "Replace „בלי להיענש” with „ולחמוק מעונש” so the question challenges her to think she can escape punishment.",
+        "translation_quote": "„ואת חושבת שאת יכולה לבצע מעשה נועז ונפשע כזה בלי להיענש”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

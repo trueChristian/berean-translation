@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2eebcf90-a6fa-47f8-971f-28dbbc80b6e8",
+    "response_id": "chatcmpl-EsPCpZHx9QmGl3lOD4y7VbKMdXUFa",
+    "usage": {
+      "completion_tokens": 747,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 626,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5906,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4803,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6653
+    }
+  },
+  "received_at": "2026-12-07T09:56:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4",
+        "severity": "minor",
+        "source_quote": "“my spiritual walk and the propagation thereof happens as my hands touch the earthly”",
+        "suggested_fix": "Replace “die voortsetting daarvan” with “die verspreiding daarvan” to retain the sense of propagation.",
+        "translation_quote": "“my geestelike wandel en die voortsetting daarvan plaasvind wanneer my hande met die aardse besig is”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

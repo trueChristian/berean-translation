@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "871accd9-df3a-4313-98e4-e63e744caa3b",
+    "response_id": "chatcmpl-EsPCq8KrULjc5Qw0nmDEQL1uxZ2Tq",
+    "usage": {
+      "completion_tokens": 909,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 706,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3905,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2802,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4814
+    }
+  },
+  "received_at": "2026-12-07T09:57:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 7",
+        "severity": "minor",
+        "source_quote": "“a container of lemon-scented dishwashing liquid”",
+        "suggested_fix": "Replace “eine Flasche Zitronen-Spülmittel” with “einen Behälter mit zitronenduftendem Spülmittel” to avoid specifying a bottle.",
+        "translation_quote": "“eine Flasche Zitronen-Spülmittel”"
+      },
+      {
+        "location": "Article, paragraph 8",
+        "severity": "minor",
+        "source_quote": "“the scent of the lemon bubbles in the bowl”",
+        "suggested_fix": "Replace “der Duft der Zitronenblasen in der Schüssel” with “der Zitronenduft des Schaums in der Schüssel” for idiomatic German.",
+        "translation_quote": "“der Duft der Zitronenblasen in der Schüssel”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

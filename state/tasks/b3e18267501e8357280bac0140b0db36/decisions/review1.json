@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Introduction, third paragraph",
+      "severity": "major",
+      "source_quote": "“until that heart was purified by faith, through repentance”",
+      "suggested_fix": "Replace “mpaka moyo huo utakase kwa imani” with “mpaka moyo huo usafishwe kwa imani, kwa njia ya toba” to preserve the passive sense that God purifies the heart.",
+      "translation_quote": "“mpaka moyo huo utakase kwa imani, kwa njia ya toba”"
+    },
+    {
+      "location": "Editor’s note, first paragraph; song quotation",
+      "severity": "major",
+      "source_quote": "“‘amazing grace, ‘tis heaven below to feel the blood applied’”",
+      "suggested_fix": "Render the quoted image as “neema ya ajabu, ni kama mbingu hapa chini kuhisi damu ikitumiwa kwa ajili yetu” so that “the blood applied” conveys the blood’s application for the believer, rather than simply being used.",
+      "translation_quote": "“neema ya ajabu, ni kama mbingu hapa chini kuhisi damu ikitumika”"
+    },
+    {
+      "location": "Article body, paragraph beginning “Mipango ya Mungu...”",
+      "severity": "major",
+      "source_quote": "“still, I was only fit for the pits of hell”",
+      "suggested_fix": "Replace “bado nilistahili tu kuangamizwa kuzimu” with “bado nilistahili tu kuzimu” or “bado nilistahili tu kutupwa kuzimu” to preserve the source’s meaning of being fit for hell, without adding destruction.",
+      "translation_quote": "“bado nilistahili tu kuangamizwa kuzimu”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

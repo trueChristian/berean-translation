@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"when it was low, the bail would trigger the mechanism to manufacture more cubes\",\"suggested_fix\":\"Όταν η στάθμη του πάγου ήταν χαμηλή, ο μοχλός ενεργοποιούσε τον μηχανισμό για να παραχθούν κι άλλα.\",\"translation_quote\":\"όταν άδειαζε, ο μοχλός ενεργοποιούσε τον μηχανισμό για να παραχθούν κι άλλα\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 567,
+    "content_evidence_truncated": false,
+    "content_sha256": "4f988a7438794a44b76d1096566af5f74198fb76334e45688bd9eae8bbfab7e8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 856,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 715,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5819,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4716,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6675
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

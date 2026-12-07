@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "major",
+      "source_quote": "“God’s command to teach our children”",
+      "suggested_fix": "Replace “ঈশ্বরের সন্তানদের শিক্ষা দেওয়ার আদেশটি” with “আমাদের সন্তানদের শিক্ষা দেওয়ার ঈশ্বরের আদেশটি” to preserve that the children are the parents’ children.",
+      "translation_quote": "“ঈশ্বরের সন্তানদের শিক্ষা দেওয়ার আদেশটি”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

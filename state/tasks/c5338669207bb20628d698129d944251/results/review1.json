@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cf88b8c5-3f03-45a9-bde4-6e1ca0d6598c",
+    "response_id": "chatcmpl-EsPCzLLwnu8vfUl2GCLJpIO0b7TyV",
+    "usage": {
+      "completion_tokens": 900,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 756,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4666,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3563,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5566
+    }
+  },
+  "received_at": "2026-12-07T09:57:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "अंतिम अनुच्छेद, मत्ती 10:16 का उद्धरण",
+        "severity": "minor",
+        "source_quote": "“be ye therefore wise as serpents, and harmless as doves”",
+        "suggested_fix": "…इसलिए साँपों के समान बुद्धिमान और कबूतरों के समान निष्कपट बनो -मत्ती 10:16।",
+        "translation_quote": "“इसलिए साँपों के समान बुद्धिमान और कबूतरों के समान भोले बनो”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

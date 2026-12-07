@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "11ec1a7c-2d0a-4662-ad29-41464db82b4f",
+    "response_id": "chatcmpl-EsPCwArb3LWhpKqY99JbFBlDH7LTO",
+    "usage": {
+      "completion_tokens": 906,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 793,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12325,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11222,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13231
+    }
+  },
+  "received_at": "2026-12-07T09:57:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Living in sin...”",
+        "severity": "major",
+        "source_quote": "“When we repent of our sins and give ourselves to God”",
+        "suggested_fix": "“Wanneer ons ons van ons sondes bekeer en onsself aan God gee”",
+        "translation_quote": "“Wanneer ons ons sondes bely en onsself aan God gee”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

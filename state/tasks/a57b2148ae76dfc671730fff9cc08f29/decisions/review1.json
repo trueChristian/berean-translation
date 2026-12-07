@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph under «Η ανάπαυση μειώνει τη φλεγμονή»",
+      "severity": "major",
+      "source_quote": "Blood pressure and heart conditions also benefit when a person gets adequate amounts of restorative sleep.",
+      "suggested_fix": "Η αρτηριακή πίεση ρυθμίζεται καλύτερα και η καρδιακή υγεία ωφελείται επίσης όταν κάποιος κοιμάται επαρκώς και αποκαταστατικά.",
+      "translation_quote": "Η αρτηριακή πίεση και οι καρδιακές παθήσεις ωφελούνται επίσης όταν κάποιος κοιμάται επαρκώς και αποκαταστατικά."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

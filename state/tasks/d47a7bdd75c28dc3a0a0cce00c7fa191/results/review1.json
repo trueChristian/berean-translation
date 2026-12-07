@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "04430e8a-b3a5-4c41-8786-8cbe43cf50a5",
+    "response_id": "chatcmpl-EsPDDxQum092y72q789aMx8BPWBoF",
+    "usage": {
+      "completion_tokens": 485,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 380,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3883,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2780,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4368
+    }
+  },
+  "received_at": "2026-12-07T09:57:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragrafo sotto “Una città musulmana in Iraq”",
+        "severity": "minor",
+        "source_quote": "“the quiet summer evening”",
+        "suggested_fix": "Sostituire «il quieto tramonto estivo» con «la tranquilla sera d’estate».",
+        "translation_quote": "«il quieto tramonto estivo»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

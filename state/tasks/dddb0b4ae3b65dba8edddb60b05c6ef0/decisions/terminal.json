@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem paragraph 1, line 3",
+      "severity": "minor",
+      "source_quote": "The fathers are encouraged",
+      "suggested_fix": "Παρηγορεί τους πατέρες → Ενθαρρύνει τους πατέρες",
+      "translation_quote": "Παρηγορεί τους πατέρες"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

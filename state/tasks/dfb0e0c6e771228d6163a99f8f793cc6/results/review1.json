@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "aa663f0f-3e00-4d60-a0d1-106828ad222c",
+    "response_id": "chatcmpl-EsPDNwjyaoaKenM0uI3papnA9YfnE",
+    "usage": {
+      "completion_tokens": 1025,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 897,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9534,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8431,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10559
+    }
+  },
+  "received_at": "2026-12-07T09:57:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Rachel, paragraph beginning “God in His great mercy…”",
+        "severity": "major",
+        "source_quote": "“I had been taken to a pow wow doctor a few times in my childhood.”",
+        "suggested_fix": "«أُخذتُ إلى طبيب بواو عدة مرات في طفولتي.»",
+        "translation_quote": "«فقد اصطحبني أهلي إلى طبيب بواو عدة مرات في طفولتي.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

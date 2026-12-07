@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening quotation, Titus 2:1–5\",\"severity\":\"major\",\"source_quote\":\"“not false accusers”\",\"suggested_fix\":\"Replace «غير مفترسات» with «غير واشيات» or «غير مفتريات» to convey false accusation, not predatory behavior.\",\"translation_quote\":\"«غير مفترسات»\"},{\"location\":\"Opening quotation, Titus 2:1–5\",\"severity\":\"major\",\"source_quote\":\"“That they may teach the young women to be sober, to love their husbands, to love their children, To be discreet”\",\"suggested_fix\":\"Restore the omitted instruction to be sober before the instructions to love their husbands and children; retain a separate rendering of “to be discreet” afterward.\",\"translation_quote\":\"«لكي ينصحن الحدثات أن يكن محبات لرجالهن وأولادهن، متعقلات»\"},{\"location\":\"Paragraph 6\",\"severity\":\"major\",\"source_quote\":\"“do unto others as we would have them do unto us”\",\"suggested_fix\":\"Replace «افعلوا بالآخرين ما تريدون أن يفعله الآخرون بكم» with «عاملوا الآخرين كما تريدون أن يعاملوكم».\",\"translation_quote\":\"«افعلوا بالآخرين ما تريدون أن يفعله الآخرون بكم»\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 1328,
+    "content_evidence_truncated": false,
+    "content_sha256": "9141e72b749ddc73c12385ac7d6c678247cef002b18f50c3af7fcf6631f2f01a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1103,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 794,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7823,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6720,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8926
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

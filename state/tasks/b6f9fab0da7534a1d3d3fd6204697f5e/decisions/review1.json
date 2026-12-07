@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Το πιο επικίνδυνο από όλα τα θέματα…»",
+      "severity": "major",
+      "source_quote": "“which keeps them from seeing the redemption of a living Savior”",
+      "suggested_fix": "«που τα εμποδίζει να δουν τη λύτρωση που προσφέρει ένας ζωντανός Σωτήρας»",
+      "translation_quote": "«που τα εμποδίζει να δουν τη λύτρωση από έναν ζωντανό Σωτήρα»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

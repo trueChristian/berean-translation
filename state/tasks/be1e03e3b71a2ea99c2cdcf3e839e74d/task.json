@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 10854
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 842,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 738,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11181,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10078,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12023
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 10",
+      "severity": "minor",
+      "source_quote": "Perhaps they are sharing an Americanized Jesus.",
+      "suggested_fix": "Ίσως παρουσιάζουν έναν αμερικανοποιημένο Ιησού.",
+      "translation_quote": "Ίσως παρουσιάζουν έναν εξ αμερικανισμένο Ιησού."
+    }
+  ],
+  "finished_at": "2026-12-07T09:57:00+00:00",
   "id": "be1e03e3b71a2ea99c2cdcf3e839e74d",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "ell",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/c5f1e77753a26c2def7c1948f358ad8775081fa7074a1a7ef4ac5d38c4b0ef5b.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.090545,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1ac3ee8dedbbf6b9a96ab08020eed3e7ea977699aec0644e69142b36108d446c",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first paragraph",
+      "severity": "minor",
+      "source_quote": "“edification, inspiration and burden from us to you, and you to us”",
+      "suggested_fix": "Change «preocupaciones» to «cargas» to preserve the sense of shared spiritual burden: «edificación, inspiración y cargas entre ustedes y nosotros, y entre nosotros y ustedes»",
+      "translation_quote": "“edificación, inspiración y preocupaciones entre ustedes y nosotros, y entre nosotros y ustedes”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Aprecio sinceramente”",
+      "severity": "minor",
+      "source_quote": "“Jeroboam also articulated his faith with great finesse”",
+      "suggested_fix": "Replace «con gran sutileza» with «con gran destreza» or another phrase conveying skillful articulation.",
+      "translation_quote": "“Jeroboam también expresó su fe con gran sutileza”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

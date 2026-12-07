@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 11878
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1223,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 669,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12232,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11129,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13455
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Bagian “Pola”, kutipan Roma 8:6",
+      "severity": "major",
+      "source_quote": "“For to be carnally minded is death; but to be spiritually minded is life and peace.”",
+      "suggested_fix": "Terjemahkan kutipan dengan mempertahankan gagasan tentang pikiran: “Karena berpikiran daging adalah maut, tetapi berpikiran Roh adalah hidup dan damai sejahtera.”",
+      "translation_quote": "“Karena keinginan daging adalah maut, tetapi keinginan Roh adalah hidup dan damai sejahtera.”"
+    },
+    {
+      "location": "Bagian “Pola”, kutipan Yesaya 55:6-9",
+      "severity": "major",
+      "source_quote": "“For my thoughts are not your thoughts ... my thoughts than your thoughts.”",
+      "suggested_fix": "Ganti “rancangan-Ku” dengan “pikiran-Ku” pada kedua bagian yang digarisbawahi, agar kutipan tetap menyatakan perbedaan pikiran Allah dan manusia seperti dalam sumber.",
+      "translation_quote": "“Sebab rancangan-Ku bukanlah rancanganmu” ... “rancangan-Ku dari rancanganmu.”"
+    },
+    {
+      "location": "Bagian “Pola”, kutipan Amsal 23:7",
+      "severity": "major",
+      "source_quote": "“as he thinketh in his heart, so is he.”",
+      "suggested_fix": "Terjemahkan makna kutipan sesuai sumber, misalnya: “seperti yang dipikirkannya dalam hati, demikianlah ia.”",
+      "translation_quote": "“seperti orang yang membuat perhitungan dalam dirinya sendiri demikianlah ia.”"
+    },
+    {
+      "location": "Bagian “Proses”, poin 2, penjelasan 1 Petrus 1:13",
+      "severity": "major",
+      "source_quote": "“be sober ...” ... “the word ‘sober’ means ‘to be in control of one’s mind; to have clear thinking.’”",
+      "suggested_fix": "Terjemahkan kutipan dan penjelasannya dengan istilah yang menyatakan kewaspadaan dan kejernihan pikiran, bukan sekadar berjaga-jaga; misalnya, “berpikiran jernih” untuk “be sober,” lalu sesuaikan penjelasan kata tersebut.",
+      "translation_quote": "“berjaga-jagalah ...” ... “Kata ini tidak berarti sedih, muram, atau serius. Dalam Perjanjian Baru, kata ‘berjaga-jaga’ berarti ‘mengendalikan pikiran; berpikir dengan jernih.’”"
+    }
+  ],
   "id": "ba5cb5ca88816cefacf5e974027e71ae",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "ind",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ea04ba59d506eb4698a533fb758f54c0688bd5fca647f808ecf75dd43829ea25.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.091925,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "1c74030c470d93a57e401d9b28ae80c5e8a78a6595f0be1da71a4e9c1c609434",
   "translation_model_actual": "gpt-6-luna"

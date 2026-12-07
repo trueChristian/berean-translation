@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 3; paragraph 4; paragraph 5\",\"severity\":\"major\",\"source_quote\":\"“the conservative Anabaptists”; “the Plain People”; “a plain community”\",\"suggested_fix\":\"Use a term that identifies the plain Anabaptist community rather than ordinary people, for example, “보수적인 재세례파 공동체” or “평범파 재세례파 공동체,” as appropriate to the publication’s established terminology. Apply it consistently to the occurrences in these paragraphs.\",\"translation_quote\":\"“보수적인 재세례파들”; “평범한 사람들”; “평범한 사람들의 공동체”\"},{\"location\":\"Discipleship Model list, final bullet\",\"severity\":\"major\",\"source_quote\":\"“the home ministry or someone appointed from the home church”\",\"suggested_fix\":\"Translate “home church” as the person’s own/local congregation, not a house church; render “home ministry” in a way that identifies the corresponding ministry or minister of that congregation.\",\"translation_quote\":\"“가정 사역자나 가정 교회에서 지명한 사람”\"},{\"location\":\"Discipleship Model list, third bullet\",\"severity\":\"minor\",\"source_quote\":\"“they are made of the same stuff … and passions”\",\"suggested_fix\":\"Replace “정욕” with a neutral rendering of “passions,” such as “같은 성정과 감정을 지닌 사람임을 인정합니다.”\",\"translation_quote\":\"“같은 성정(시편 103:14)과 정욕(야고보서 5:17)을 지닌 사람”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 1559,
+    "content_evidence_truncated": false,
+    "content_sha256": "26500ca85ea79771cc9953f4a0d8ddcce33a030ada31249d00229ae7596b0282",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 975,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 603,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6329,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5226,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7304
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

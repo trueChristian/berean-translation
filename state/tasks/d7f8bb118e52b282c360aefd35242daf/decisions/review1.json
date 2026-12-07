@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Ποίημα, 4η στροφή, 1ος στίχος",
+      "severity": "major",
+      "source_quote": "Lord, behold the fields of harvest",
+      "suggested_fix": "«Κύριε, κοίταξε τους αγρούς που είναι έτοιμοι για θερισμό,",
+      "translation_quote": "«Κύριε, κοίταξε τους θερισμένους αγρούς,"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0bf32bc0-d918-49be-825a-3baa7f1af2bf",
+    "response_id": "chatcmpl-EsPCqUmZXXRTmaAaPphuSeASPY6pV",
+    "usage": {
+      "completion_tokens": 880,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 735,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4994,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3891,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5874
+    }
+  },
+  "received_at": "2026-12-07T09:57:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة التي تبدأ «إننا نتعلم عن الله...»",
+        "severity": "major",
+        "source_quote": "“through faith in it and obedience to it, we know God.”",
+        "suggested_fix": "استبدل «بل نعرف الله بالإيمان به وطاعته» بـ «بل نعرف الله من خلال الإيمان بالكلمة وطاعتها» لتوضيح أن الإيمان والطاعة متعلقان بالكتاب، كما في المصدر.",
+        "translation_quote": "«بل نعرف الله بالإيمان به وطاعته»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

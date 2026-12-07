@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"Charity Gospel Tape Ministry\",\"suggested_fix\":\"Ministerio benéfico de cintas de contenido evangélico\",\"translation_quote\":\"Ministerio benéfico de casetes de música góspel\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 297,
+    "content_evidence_truncated": false,
+    "content_sha256": "a79bf90cca95b0e8b1e44ae9a3a8c36df15b48c0a10879244a11b68df19a7506",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 853,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 763,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3089,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1986,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3942
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

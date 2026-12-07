@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7d2b0b1e-8553-4fb4-9597-84f3fabc04d1",
+    "response_id": "chatcmpl-EsPCqksu2vawVIkngeTsTRGvyjjSj",
+    "usage": {
+      "completion_tokens": 661,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 457,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3696,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2593,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4357
+    }
+  },
+  "received_at": "2026-12-07T09:57:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, poem stanza beginning „Die gottesfürchtige Frau ist nicht fröhlich“",
+        "severity": "major",
+        "source_quote": "“The godly woman isn’t gay; she’s left that all behind. / She’s pleasant and she’s cheerful, but she has a sober mind.”",
+        "suggested_fix": "Translate “gay” here with a sense such as „ausgelassen“ or „unbeschwert“, not „fröhlich“, so the contrast with being pleasant and cheerful remains clear; for example: „Die gottesfürchtige Frau ist nicht ausgelassen; das hat sie alles hinter sich gelassen.“",
+        "translation_quote": "„Die gottesfürchtige Frau ist nicht fröhlich; das hat sie alles hinter sich gelassen. / Sie ist freundlich und heiter, doch sie ist besonnen.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

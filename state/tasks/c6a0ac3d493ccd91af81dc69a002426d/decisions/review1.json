@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Introduction, paragraph 4",
+      "severity": "major",
+      "source_quote": "The few times of going to a nominal church service, was enough to bring her under conviction",
+      "suggested_fix": "Οι λίγες φορές που πήγε σε λειτουργία μιας κατ’ όνομα χριστιανικής εκκλησίας ήταν αρκετές για να την κάνουν να συναισθανθεί την αμαρτία της, χάρη στη λειτουργία της συνείδησης.",
+      "translation_quote": "Οι λίγες φορές που πήγε σε λειτουργία μιας κατ’ όνομα χριστιανικής εκκλησίας ήταν αρκετές για να την φέρουν υπό έλεγχο, χάρη στη λειτουργία της συνείδησης."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

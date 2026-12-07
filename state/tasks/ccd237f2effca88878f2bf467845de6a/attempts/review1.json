@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 4, kalimat tentang kartu balasan\",\"severity\":\"major\",\"source_quote\":\"It was suggested to give you a self-addressed card with a stamp on it.\",\"suggested_fix\":\"Ada usul agar kami memberi Anda kartu berperangko yang beralamat kepada kami.\",\"translation_quote\":\"Ada usul agar kami memberi Anda kartu berperangko yang sudah mencantumkan alamat tujuan.\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 436,
+    "content_evidence_truncated": false,
+    "content_sha256": "107dae7bfa172cbab95d5a5f88fbc44fba0a5ab2ef9bdd226cbe784294d3c05f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 113,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3057,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1954,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3170
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9fc50214-c527-4759-b359-af8a96f8a93f",
+    "response_id": "chatcmpl-EsPCqOmZW4VUlragp60bzufx9CLCp",
+    "usage": {
+      "completion_tokens": 690,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8025,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6922,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8715
+    }
+  },
+  "received_at": "2026-12-07T09:57:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz beginnend „Doch liebe Mitchristen“",
+        "severity": "major",
+        "source_quote": "„those, for whom the way was opened to freedom and full citizenship by the same blood that purchased us“",
+        "suggested_fix": "„Sollten nicht diejenigen, denen derselbe Weg zur Freiheit und zur vollen Bürgerschaft durch das Blut geöffnet wurde, das auch uns erkauft hat, von dieser wunderbaren Gabe erfahren, damit sie wenigstens die Gelegenheit haben, sie anzunehmen oder abzulehnen?“",
+        "translation_quote": "„Sollten nicht diejenigen, denen derselbe Weg zur Freiheit und zur vollen Bürgerschaft geöffnet wurde, den auch unser Blut erkauft hat, von dieser wunderbaren Gabe erfahren“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

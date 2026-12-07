@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph 1",
+      "severity": "major",
+      "source_quote": "“the juices of herbs and shellfish”",
+      "suggested_fix": "Replace “samaki wa magamba” with “samakigamba” or another standard Kiswahili term for shellfish.",
+      "translation_quote": "“majimaji ya mitishamba na samaki wa magamba”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

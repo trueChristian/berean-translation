@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 1",
+      "severity": "minor",
+      "source_quote": "My wife and I have been married now for twenty plus years",
+      "suggested_fix": "मेरी पत्नी और मैं अब बीस से अधिक वर्षों से विवाहित हैं",
+      "translation_quote": "मेरी पत्नी और मेरी शादी को अब बीस से अधिक वर्ष हो चुके हैं"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

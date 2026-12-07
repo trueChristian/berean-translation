@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Последний абзац",
+      "severity": "major",
+      "source_quote": "Someone who had both a mat and a cot gave his to Bobbie.",
+      "suggested_fix": "Кто-то, у кого были и коврик, и раскладушка, отдал Бобби один из них.",
+      "translation_quote": "Кто-то, у кого были и коврик, и раскладушка, отдал их Бобби."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة التي تبدأ «إننا نتعلم عن الله...»",
+      "severity": "major",
+      "source_quote": "“through faith in it and obedience to it, we know God.”",
+      "suggested_fix": "استبدل «بل نعرف الله بالإيمان به وطاعته» بـ «بل نعرف الله من خلال الإيمان بالكلمة وطاعتها» لتوضيح أن الإيمان والطاعة متعلقان بالكتاب، كما في المصدر.",
+      "translation_quote": "«بل نعرف الله بالإيمان به وطاعته»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

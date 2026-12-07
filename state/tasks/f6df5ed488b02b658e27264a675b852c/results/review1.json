@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9237f7f8-f743-49a3-b1ab-72a697d1ee06",
+    "response_id": "chatcmpl-EsPCrAWPA4yS9gGXfyQ1zpzEmTr95",
+    "usage": {
+      "completion_tokens": 608,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 445,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5337,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4234,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5945
+    }
+  },
+  "received_at": "2026-12-07T09:57:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, paragraph beginning «بعد بضعة أسابيع، اكتشفنا أنني حامل»",
+        "severity": "major",
+        "source_quote": "I think what helped to bring us close together again was when my doctor told me that my baby would be born with Downs Syndrome.",
+        "suggested_fix": "وأظن أن ما ساعد على تقريبنا من جديد هو أن طبيبي أخبرني أن طفلي سيولد مصابًا بمتلازمة داون.",
+        "translation_quote": "وأظن أن ما ساعد على تقريبنا من جديد هو إخباري طبيبي أن طفلي سيولد مصابًا بمتلازمة داون."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

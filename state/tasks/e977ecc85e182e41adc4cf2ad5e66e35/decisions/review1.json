@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Stycket om bönen på de skotska öarna 1953",
+      "severity": "major",
+      "source_quote": "“When they went outside about 2 A.M., the whole community was alive with the presence of God.”",
+      "suggested_fix": "Ändra till exempelvis: ”När de gick ut omkring klockan 2 genomsyrades hela samhället av Guds närvaro.”",
+      "translation_quote": "”När de gick ut omkring klockan 2 gick hela samhället för fullt av Guds närvaro.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

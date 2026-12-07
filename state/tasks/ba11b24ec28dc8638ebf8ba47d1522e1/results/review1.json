@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "860325de-4aeb-4c97-915d-26b25beefc69",
+    "response_id": "chatcmpl-EsPCpNf9IudIB7S861c51iPmzApXt",
+    "usage": {
+      "completion_tokens": 576,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 421,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3980,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2877,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4556
+    }
+  },
+  "received_at": "2026-12-07T09:56:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Elenco “Ministeri di discepolato”, terzo elemento",
+        "severity": "major",
+        "source_quote": "“for us to give them hands-on discipleship so they can then continue discipling themselves”",
+        "suggested_fix": "Replace “affinché possano poi continuare a discepolare da sé” with “affinché possano poi continuare a fare discepolato nelle proprie chiese” to convey that the leaders can continue discipling people in their churches.",
+        "translation_quote": "“affinché possano poi continuare a discepolare da sé”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

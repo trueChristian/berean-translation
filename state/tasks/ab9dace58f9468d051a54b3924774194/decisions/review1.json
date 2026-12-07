@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe 2, titre de l’ouvrage",
+      "severity": "major",
+      "source_quote": "“The Hiding Place.”",
+      "suggested_fix": "Remplacer par le titre français publié de l’ouvrage : « Dieu en enfer ».",
+      "translation_quote": "« La Maison des cachettes. »"
+    },
+    {
+      "location": "Intertitre « Addicted to the Ministry of the Saints »",
+      "severity": "minor",
+      "source_quote": "“Addicted to the Ministry of the Saints”",
+      "suggested_fix": "Employer une formulation qui exprime le service rendu aux autres, par exemple : « Dévoués au service des autres ».",
+      "translation_quote": "« Passionnés par le service des saints »"
+    },
+    {
+      "location": "Paragraphe 2 sous « Le parfum rayonnant d’une mère pieuse »",
+      "severity": "minor",
+      "source_quote": "“graced all who came under her influence”",
+      "suggested_fix": "Remplacer « subissaient son influence » par « étaient touchés par son influence ».",
+      "translation_quote": "« embellissait la vie de tous ceux qui subissaient son influence »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

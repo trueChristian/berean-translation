@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "67271893-297e-4866-b9e3-ca46b30123a7",
+    "response_id": "chatcmpl-EsPCwNnER7bw2GQxh2hY1B7qHLWEe",
+    "usage": {
+      "completion_tokens": 820,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 658,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8439,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7336,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9259
+    }
+  },
+  "received_at": "2026-12-07T09:57:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph beginning “Gud är den yttersta givaren av vårt dagliga bröd”",
+        "severity": "major",
+        "source_quote": "the God which fed me all my life long unto this day -Genesis 48:15.",
+        "suggested_fix": "Ändra till exempel till: <em>Gud ... den Gud som har försörjt mig hela mitt liv intill denna dag -Första Moseboken 48:15.</em>",
+        "translation_quote": "den Gud som har fött mig hela mitt liv intill denna dag -Första Moseboken 48:15."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

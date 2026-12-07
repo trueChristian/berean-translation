@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "727169a8-52c2-424c-bad5-82e8fa948d6b",
+    "response_id": "chatcmpl-EsPDctbDZeiIM6m3MskfG0kWutuv2",
+    "usage": {
+      "completion_tokens": 705,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 603,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6856,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5753,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7561
+    }
+  },
+  "received_at": "2026-12-07T09:57:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Proverbios 30:4, primera pregunta",
+        "severity": "major",
+        "source_quote": "“Who hath ascended up into heaven, or descended?”",
+        "suggested_fix": "¿Quién subió al cielo o descendió?",
+        "translation_quote": "«¿Quién subió al cielo y descendió?»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

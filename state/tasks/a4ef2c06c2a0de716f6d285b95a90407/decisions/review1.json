@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "القسم «كان رجلاً يعرف كتابه المقدس»، الجملة الثانية",
+      "severity": "major",
+      "source_quote": "“He was a self-taught theologian, a lay preacher, teacher and an apologist”",
+      "suggested_fix": "استبدل «واعظاً علمانياً» بـ«واعظاً من عامة المؤمنين» أو «واعظاً غير كاهن»؛ فالمقصود واعظ غير مُرسَم، لا واعظ علماني.",
+      "translation_quote": "«وكان لاهوتياً عصامياً، وواعظاً علمانياً، ومعلماً، ومدافعاً عن الإيمان»"
+    },
+    {
+      "location": "القسم «كان رجل أعمال مسيحياً»، الجملة الأولى",
+      "severity": "minor",
+      "source_quote": "“His watchmaker shop”",
+      "suggested_fix": "استبدل «متجره لصناعة الساعات» بـ«متجره لإصلاح الساعات».",
+      "translation_quote": "«كان يفتتح متجره لصناعة الساعات كل يوم»"
+    },
+    {
+      "location": "القسم «كان رجل صلاة»، الجملة الأخيرة",
+      "severity": "minor",
+      "source_quote": "“Like a child, he moved in and out of prayer while talking on important subjects.”",
+      "suggested_fix": "أعد صياغة العبارة لتفيد أنه كان ينتقل من الحديث إلى الصلاة ويعود إلى الحديث، مثل: «وكان، كالطفل، ينتقل بين الصلاة والحديث في أمور مهمة».",
+      "translation_quote": "«وكان، كالطفل، ينتقل من الصلاة إليها بينما يتحدث في أمور مهمة»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

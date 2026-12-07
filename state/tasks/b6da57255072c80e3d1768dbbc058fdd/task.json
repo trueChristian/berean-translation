@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 6067
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 690,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 477,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6421,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5318,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7111
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Legg merke til dette eksempelet”",
+      "severity": "minor",
+      "source_quote": "“a half night of prayer was called”",
+      "suggested_fix": "Endre «en bønnemøte» til «et bønnemøte».",
+      "translation_quote": "«ble det innkalt til en bønnemøte som skulle vare halve natten»"
+    },
+    {
+      "location": "Paragraph beginning “Det er vanskelig å definere ordet vekkelse”",
+      "severity": "minor",
+      "source_quote": "“When you have lost your first love relationship with God”",
+      "suggested_fix": "Bruk «Når du har mistet din første kjærlighet til Gud» for å unngå at «første kjærlighetsforhold» forstås som det første romantiske forholdet.",
+      "translation_quote": "«Når du har mistet ditt første kjærlighetsforhold til Gud»"
+    }
+  ],
+  "finished_at": "2026-12-07T09:56:58+00:00",
   "id": "b6da57255072c80e3d1768dbbc058fdd",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "nob",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/af8ec00772ce937fa7120668055b939c0eeec910a4b609781f270d542179e05e.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.088474,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "5568f90fc205cceed8156e8b1acb073de79051175767d33179d5e1fb5412438a",
   "translation_model_actual": "gpt-6-luna"

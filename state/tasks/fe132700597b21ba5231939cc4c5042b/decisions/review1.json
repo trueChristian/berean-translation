@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "पहला अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "With rain pouring down and a temperature in the 40s",
+      "suggested_fix": "तापमान को 40 डिग्री के आसपास बताने के बजाय 40 से 49 डिग्री फ़ारेनहाइट के बीच बताएं, जैसे: “तापमान 40 के दशक में था।”",
+      "translation_quote": "मूसलाधार बारिश हो रही थी और तापमान 40 डिग्री फ़ारेनहाइट के आसपास था।"
+    },
+    {
+      "location": "सातवाँ अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "Armed with a washcloth, towel and the bowl of full warm soapy water",
+      "suggested_fix": "“कपड़ा” को अधिक विशिष्ट “धोने का कपड़ा” या “वॉशक्लॉथ” करें।",
+      "translation_quote": "कपड़ा, तौलिया और गर्म साबुन-पानी से भरा कटोरा लेकर"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

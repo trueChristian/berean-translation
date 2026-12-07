@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 17633
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 983,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 836,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 17954,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 16851,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 18937
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "পরিত্রাণতত্ত্বের আলোচনা, কনরাড গ্রেবেলের উদ্ধৃতির আগে",
+      "severity": "major",
+      "source_quote": "If he had power to obey Christ, then he was certain that Christ lived within.",
+      "suggested_fix": "খ্রিস্টের আদেশ পালন করার শক্তি থাকলে, সে নিশ্চিত হতো যে খ্রিস্ট তার মধ্যে বাস করেন।",
+      "translation_quote": "খ্রিস্টের বাধ্য হওয়ার শক্তি থাকলে, সে নিশ্চিত হতো যে খ্রিস্ট তার মধ্যে বাস করেন।"
+    }
+  ],
   "id": "bfe00a414af717b43b2647c93201a2ee",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "ben",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/1617634d5b9962080a51ad197e5cab5644af0fb60eed5bacefb3ccceeafd6618.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.131481,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "9462dc1f264545faaf35c6580b65ada04bcf4e684bdee1cd19712dc476c9c501",
   "translation_model_actual": "gpt-6-luna"

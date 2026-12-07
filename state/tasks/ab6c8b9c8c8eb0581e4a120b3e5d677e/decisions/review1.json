@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragrafo sotto «La sapienza è giustificata dai suoi figli»",
+      "severity": "major",
+      "source_quote": "Jesus simply said, “Wisdom is justified of her children.”",
+      "suggested_fix": "Replace «La sapienza è giustificata dalle sue opere» with «La sapienza è giustificata dai suoi figli».",
+      "translation_quote": "Gesù disse semplicemente: «La sapienza è giustificata dalle sue opere»."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

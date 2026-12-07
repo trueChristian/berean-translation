@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "702767b7-0940-491e-909e-a968a948e9c5",
+    "response_id": "chatcmpl-EsPCvKkyJzVyKF9xhHgt9U4dS2Lh3",
+    "usage": {
+      "completion_tokens": 1223,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 669,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12232,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11129,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13455
+    }
+  },
+  "received_at": "2026-12-07T09:56:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Bagian “Pola”, kutipan Roma 8:6",
+        "severity": "major",
+        "source_quote": "“For to be carnally minded is death; but to be spiritually minded is life and peace.”",
+        "suggested_fix": "Terjemahkan kutipan dengan mempertahankan gagasan tentang pikiran: “Karena berpikiran daging adalah maut, tetapi berpikiran Roh adalah hidup dan damai sejahtera.”",
+        "translation_quote": "“Karena keinginan daging adalah maut, tetapi keinginan Roh adalah hidup dan damai sejahtera.”"
+      },
+      {
+        "location": "Bagian “Pola”, kutipan Yesaya 55:6-9",
+        "severity": "major",
+        "source_quote": "“For my thoughts are not your thoughts ... my thoughts than your thoughts.”",
+        "suggested_fix": "Ganti “rancangan-Ku” dengan “pikiran-Ku” pada kedua bagian yang digarisbawahi, agar kutipan tetap menyatakan perbedaan pikiran Allah dan manusia seperti dalam sumber.",
+        "translation_quote": "“Sebab rancangan-Ku bukanlah rancanganmu” ... “rancangan-Ku dari rancanganmu.”"
+      },
+      {
+        "location": "Bagian “Pola”, kutipan Amsal 23:7",
+        "severity": "major",
+        "source_quote": "“as he thinketh in his heart, so is he.”",
+        "suggested_fix": "Terjemahkan makna kutipan sesuai sumber, misalnya: “seperti yang dipikirkannya dalam hati, demikianlah ia.”",
+        "translation_quote": "“seperti orang yang membuat perhitungan dalam dirinya sendiri demikianlah ia.”"
+      },
+      {
+        "location": "Bagian “Proses”, poin 2, penjelasan 1 Petrus 1:13",
+        "severity": "major",
+        "source_quote": "“be sober ...” ... “the word ‘sober’ means ‘to be in control of one’s mind; to have clear thinking.’”",
+        "suggested_fix": "Terjemahkan kutipan dan penjelasannya dengan istilah yang menyatakan kewaspadaan dan kejernihan pikiran, bukan sekadar berjaga-jaga; misalnya, “berpikiran jernih” untuk “be sober,” lalu sesuaikan penjelasan kata tersebut.",
+        "translation_quote": "“berjaga-jagalah ...” ... “Kata ini tidak berarti sedih, muram, atau serius. Dalam Perjanjian Baru, kata ‘berjaga-jaga’ berarti ‘mengendalikan pikiran; berpikir dengan jernih.’”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

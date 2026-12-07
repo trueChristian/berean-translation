@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "da2fd8a9-4925-471b-8bc3-5b57c448e2a3",
+    "response_id": "chatcmpl-EsPCtGo2FRD2ifCUMVfSKXuxH1pNn",
+    "usage": {
+      "completion_tokens": 755,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7348,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6245,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8103
+    }
+  },
+  "received_at": "2026-12-07T09:57:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "कविता, “The ark who saves us”",
+        "severity": "minor",
+        "source_quote": "“The ark who saves us;”",
+        "suggested_fix": "“वह जहाज़ है जो हमें बचाता है;” को “वह जहाज़/सन्दूक है जो हमें बचाता है;” में संशोधित करें, ताकि बाइबिल के जहाज़/सन्दूक के रूपक का संकेत बना रहे।",
+        "translation_quote": "“वह जहाज़ है जो हमें बचाता है;”"
+      },
+      {
+        "location": "अंतिम उद्धरण, यशायाह 45:22",
+        "severity": "minor",
+        "source_quote": "“all the ends of the earth”",
+        "suggested_fix": "“पृथ्वी के सब दूर-दूर के लोगों” के स्थान पर “पृथ्वी के दूर-दूर के छोरों के सब लोगों” लिखें, ताकि ‘पृथ्वी के छोर’ का भाव स्पष्ट रहे।",
+        "translation_quote": "“पृथ्वी के सब दूर-दूर के लोगों!”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

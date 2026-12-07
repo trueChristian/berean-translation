@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "245d9325-1b57-4f27-8b54-087cc4d1745e",
+    "response_id": "chatcmpl-EsPCqbdZPeLub5rUpDEWh46WezKKu",
+    "usage": {
+      "completion_tokens": 1143,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 776,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5568,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4465,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6711
+    }
+  },
+  "received_at": "2026-12-07T09:56:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Introduction, third paragraph",
+        "severity": "major",
+        "source_quote": "“until that heart was purified by faith, through repentance”",
+        "suggested_fix": "Replace “mpaka moyo huo utakase kwa imani” with “mpaka moyo huo usafishwe kwa imani, kwa njia ya toba” to preserve the passive sense that God purifies the heart.",
+        "translation_quote": "“mpaka moyo huo utakase kwa imani, kwa njia ya toba”"
+      },
+      {
+        "location": "Editor’s note, first paragraph; song quotation",
+        "severity": "major",
+        "source_quote": "“‘amazing grace, ‘tis heaven below to feel the blood applied’”",
+        "suggested_fix": "Render the quoted image as “neema ya ajabu, ni kama mbingu hapa chini kuhisi damu ikitumiwa kwa ajili yetu” so that “the blood applied” conveys the blood’s application for the believer, rather than simply being used.",
+        "translation_quote": "“neema ya ajabu, ni kama mbingu hapa chini kuhisi damu ikitumika”"
+      },
+      {
+        "location": "Article body, paragraph beginning “Mipango ya Mungu...”",
+        "severity": "major",
+        "source_quote": "“still, I was only fit for the pits of hell”",
+        "suggested_fix": "Replace “bado nilistahili tu kuangamizwa kuzimu” with “bado nilistahili tu kuzimu” or “bado nilistahili tu kutupwa kuzimu” to preserve the source’s meaning of being fit for hell, without adding destruction.",
+        "translation_quote": "“bado nilistahili tu kuangamizwa kuzimu”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

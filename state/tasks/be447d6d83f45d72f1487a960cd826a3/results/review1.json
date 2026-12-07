@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "742862ff-40b8-44d5-89c3-210dcce56f7e",
+    "response_id": "chatcmpl-EsPCspRC0zutuSogpbEyHXYUKnJSf",
+    "usage": {
+      "completion_tokens": 857,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 680,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3754,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2651,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4611
+    }
+  },
+  "received_at": "2026-12-07T09:57:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Second Scripture quotation, Proverbs 31:10-11",
+        "severity": "major",
+        "source_quote": "for her price is far above rubies.",
+        "suggested_fix": "Replace “korale” with “robyne”: “Haar waarde is baie hoër as robyne.”",
+        "translation_quote": "Haar waarde is baie hoër as korale."
+      },
+      {
+        "location": "Second poem stanza, line 1",
+        "severity": "minor",
+        "source_quote": "they speak to my estate.",
+        "suggested_fix": "Use a more idiomatic expression for the speaker’s circumstances, such as “hulle spreek tot my omstandighede.”",
+        "translation_quote": "hulle spreek tot my staat."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

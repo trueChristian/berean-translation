@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "intercessory prayer is a great and necessary part of the Christian life",
+      "suggested_fix": "Από τις Γραφές γίνεται πολύ σαφές ότι η προσευχή μεσιτείας είναι σημαντικό και αναγκαίο μέρος της χριστιανικής ζωής.",
+      "translation_quote": "η προσευχή για τους άλλους είναι σημαντικό και αναγκαίο μέρος της χριστιανικής ζωής"
+    },
+    {
+      "location": "Paragraph beginning “Υποθέτω, βέβαια”",
+      "severity": "minor",
+      "source_quote": "a regular method of recommending their particular needs and necessities unto God",
+      "suggested_fix": "ένας τακτικός τρόπος να εμπιστεύονται στον Θεό τις ιδιαίτερες ανάγκες τους",
+      "translation_quote": "ένας τακτικός τρόπος να εμπιστεύονται στον Θεό τις ιδιαίτερες ανάγκες και ελλείψεις τους"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

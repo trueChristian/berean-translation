@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 6",
+      "severity": "major",
+      "source_quote": "IF I regard iniquity in my heart, THEN the Lord will not hear me.",
+      "suggested_fix": "אִם אטפח חטא בלבי, אז אדוני לא ישמע לי.",
+      "translation_quote": "אִם אראה עוול בלבי, אז אדוני לא ישמע לי."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

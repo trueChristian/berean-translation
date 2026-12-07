@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Isaiah 58:3, first parenthetical Scripture quotation\",\"severity\":\"major\",\"source_quote\":\"“and exact all your labours”\",\"suggested_fix\":\"<em>Siehe, am Tag eures Fastens geht ihr euren Vergnügungen nach und fordert eure ganze Arbeit ein.</em>\",\"translation_quote\":\"„… und treibt alle eure Arbeiter an.“\"},{\"location\":\"Isaiah 58:14, Scripture quotation\",\"severity\":\"minor\",\"source_quote\":\"“and 1 will cause thee to ride upon the high places of the earth”\",\"suggested_fix\":\"<em>Dann wirst du deine Wonne am HERRN haben, und ich werde dich über die Höhen der Erde fahren lassen …</em>\",\"translation_quote\":\"„Dann wirst du deine Wonne am HERRN haben, und 1 werde dich über die Höhen der Erde fahren lassen …“\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 810,
+    "content_evidence_truncated": false,
+    "content_sha256": "dad15c3f1b5e642f12dab3979212c894d09494c33a1a5ca1e7670a6659f0dd9c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 818,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 596,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3989,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2886,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4807
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

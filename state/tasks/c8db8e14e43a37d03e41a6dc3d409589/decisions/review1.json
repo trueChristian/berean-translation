@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «لقد أثبت نهج المسيح صحته مرارًا على مر التاريخ»",
+      "severity": "major",
+      "source_quote": "The Anabaptists, meeting in the Martyrs’ Synod",
+      "suggested_fix": "استبدل «فالمعمدانيون» بـ«فأتباع حركة تجديد المعمودية» لتمييز الأنابابتست عن المعمدانيين.",
+      "translation_quote": "فالمعمدانيون، الذين اجتمعوا في مجمع الشهداء"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

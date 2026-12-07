@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, Isaiah 58:6 quotation",
+      "severity": "major",
+      "source_quote": "“To loose the bands of wickedness, to undo the heavy burdens, and to let the oppressed go free, and that ye break every yoke?”",
+      "suggested_fix": "<em>Er ikke dette den fasten jeg har valgt: å løse ondskapens lenker, lette de tunge byrdene, sette de undertrykte fri og bryte hvert åk?</em>",
+      "translation_quote": "“å løse ondskapens lenker, sprenge åkets bånd, sette de undertrykte fri og bryte hvert åk”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

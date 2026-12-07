@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 3876
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 978,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 688,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4230,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3127,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5208
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "शीर्षक के बाद पहला अनुच्छेद; छठे अनुच्छेद की टिप्पणी; सब्त के बारे में अंतिम उद्धरण के बाद की टिप्पणी",
+      "severity": "major",
+      "source_quote": "“Do we really want revival?”; “how to have revival”; “Then we will see revival!!”",
+      "suggested_fix": "इन तीनों जगह “पुनरुत्थान” को “आत्मिक जागृति” से बदलें। उदाहरण: “क्या हम सचमुच आत्मिक जागृति चाहते हैं?” और “तब हम आत्मिक जागृति देखेंगे!!”",
+      "translation_quote": "“क्या हम सचमुच पुनरुत्थान चाहते हैं?”; “पुनरुत्थान कैसे हो सकता है”; “तब हम पुनरुत्थान देखेंगे!!”"
+    },
+    {
+      "location": "छठे अनुच्छेद की टिप्पणी",
+      "severity": "minor",
+      "source_quote": "“He said whatever we do to others we have done it to him.”",
+      "suggested_fix": "“उसने कहा कि हम दूसरों के साथ जो कुछ करते हैं, वही उसके साथ करते हैं।”",
+      "translation_quote": "“उसने कहा कि हम दूसरों के साथ जो कुछ करते हैं, वह उसी के साथ किया है।”"
+    }
+  ],
   "id": "9be3b1a48f061bf6f4a52edc9b56f0d5",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "hin",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/16fbb62bbb2c6c5755ec397e8bf45757a4a3c4a5ec865d039c070d49591267bc.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.08715,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "8799ffb3a5f63d78fb3925be49e23b89dc2dd9ca2077e4d37d71d31f0e2bcbeb",
   "translation_model_actual": "gpt-6-luna"

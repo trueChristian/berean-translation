@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final paragraph, John 5:44 quotation\",\"severity\":\"minor\",\"source_quote\":\"the honour that cometh from God only\",\"suggested_fix\":\"¿Cómo pueden creer ustedes, que reciben honra los unos de los otros y no buscan la honra que viene solo de Dios?\",\"translation_quote\":\"la honra que viene del único Dios\"},{\"location\":\"Paragraph beginning «Por último, volvamos…», Romans 12:16 quotation\",\"severity\":\"minor\",\"source_quote\":\"condescend to men of low estate\",\"suggested_fix\":\"No aspiren a las cosas altas, sino relaciónense con las personas humildes. No sean sabios en su propia opinión.\",\"translation_quote\":\"condesciendan a las humildes\"},{\"location\":\"Paragraph beginning «Por último, volvamos…», sentence beginning «Comparemos»\",\"severity\":\"minor\",\"source_quote\":\"Let’s always compare what we share with the clear teachings of God’s Word.\",\"suggested_fix\":\"Comparemos siempre lo que compartimos con las claras enseñanzas de la Palabra de Dios.\",\"translation_quote\":\"Compare­mos siempre lo que compartimos con las claras enseñanzas de la Palabra de Dios.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1150,
+    "content_evidence_truncated": false,
+    "content_sha256": "e0ebdfd9e25f7fd192fdabc0d859b5b9cbaf9f39c6a1c988399e8cf1bca532cc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1120,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 846,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7635,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6532,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8755
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

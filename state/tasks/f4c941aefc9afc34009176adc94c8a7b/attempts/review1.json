@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"Children or Kids\",\"suggested_fix\":\"ילדים או Kids\",\"translation_quote\":\"ילדים או ילדי־עזים\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 234,
+    "content_evidence_truncated": false,
+    "content_sha256": "31ba55badb874b3d0dbe28bc770c064e4759d503b859df44f3c40da95dfb6385",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 714,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 639,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4482,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3379,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5196
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

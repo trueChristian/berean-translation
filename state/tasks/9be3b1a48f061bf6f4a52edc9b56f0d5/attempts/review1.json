@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"शीर्षक के बाद पहला अनुच्छेद; छठे अनुच्छेद की टिप्पणी; सब्त के बारे में अंतिम उद्धरण के बाद की टिप्पणी\",\"severity\":\"major\",\"source_quote\":\"“Do we really want revival?”; “how to have revival”; “Then we will see revival!!”\",\"suggested_fix\":\"इन तीनों जगह “पुनरुत्थान” को “आत्मिक जागृति” से बदलें। उदाहरण: “क्या हम सचमुच आत्मिक जागृति चाहते हैं?” और “तब हम आत्मिक जागृति देखेंगे!!”\",\"translation_quote\":\"“क्या हम सचमुच पुनरुत्थान चाहते हैं?”; “पुनरुत्थान कैसे हो सकता है”; “तब हम पुनरुत्थान देखेंगे!!”\"},{\"location\":\"छठे अनुच्छेद की टिप्पणी\",\"severity\":\"minor\",\"source_quote\":\"“He said whatever we do to others we have done it to him.”\",\"suggested_fix\":\"“उसने कहा कि हम दूसरों के साथ जो कुछ करते हैं, वही उसके साथ करते हैं।”\",\"translation_quote\":\"“उसने कहा कि हम दूसरों के साथ जो कुछ करते हैं, वह उसी के साथ किया है।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1705,
+    "content_evidence_truncated": false,
+    "content_sha256": "447833831692573dad2d819a6dd9d79dcea2746e9373f454294e75fd9cfae552",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 978,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 688,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4230,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3127,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5208
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

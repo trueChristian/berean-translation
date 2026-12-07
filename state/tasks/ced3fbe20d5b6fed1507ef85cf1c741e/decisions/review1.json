@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Strofe 1, laatste regel",
+      "severity": "minor",
+      "source_quote": "As no one else could do.",
+      "suggested_fix": "zoals niemand anders dat zou kunnen.",
+      "translation_quote": "zoals niemand anders dat kan."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

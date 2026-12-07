@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ea8a24fe-641f-4b54-9def-28a9c9fadb53",
+    "response_id": "chatcmpl-EsPCxWamqhHiwce5EQj1CC9VmLo8n",
+    "usage": {
+      "completion_tokens": 1100,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 863,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9652,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8549,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10752
+    }
+  },
+  "received_at": "2026-12-07T09:57:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph under “No Compromise”",
+        "severity": "minor",
+        "source_quote": "They chose to serve God rather than the “powers that be.”",
+        "suggested_fix": "انہوں نے ’’وقت کی مقتدر قوتوں‘‘ کے بجائے خدا کی خدمت کرنے کا انتخاب کیا۔",
+        "translation_quote": "انہوں نے ’’وقت کے حاکموں‘‘ کے بجائے خدا کی خدمت کرنے کا انتخاب کیا۔"
+      },
+      {
+        "location": "Paragraph about Corrie and Betsie’s imprisonment",
+        "severity": "minor",
+        "source_quote": "The experiential knowledge of God, received in the home from their godly father, sustained them through many impossible circumstances.",
+        "suggested_fix": "خدا کی ذاتی معرفت، جو انہیں گھر میں اپنے خدا ترس والد سے ملی تھی، ناممکن حالات میں بھی ان کا سہارا بنی۔",
+        "translation_quote": "خدا کا تجرباتی علم، جو انہیں گھر میں اپنے خدا ترس والد سے ملا تھا، ناممکن حالات میں بھی ان کا سہارا بنا۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

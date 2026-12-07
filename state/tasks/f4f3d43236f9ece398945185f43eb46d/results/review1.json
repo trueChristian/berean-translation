@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "eb54ef4c-f51e-4b12-a26f-e0cfed2ab3f9",
+    "response_id": "chatcmpl-EsPDDXAhdkr9vPrWTNV7tvDosAmFs",
+    "usage": {
+      "completion_tokens": 274,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9934,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8831,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10208
+    }
+  },
+  "received_at": "2026-12-07T09:57:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Rachel, paragraph beginning “Mungu kwa rehema Zake kuu…”",
+        "severity": "major",
+        "source_quote": "I renounced them and asked God to break these chains in my life. In the name of Jesus, they were broken that night.",
+        "suggested_fix": "Replace “Niliyakanusha” with “Niliyakanusha na kuzikataa” or, more naturally in context, “Niliachana navyo na kumwomba Mungu avunje minyororo hii maishani mwangu.”",
+        "translation_quote": "Niliyakanusha na kumwomba Mungu avunje minyororo hii maishani mwangu."
+      },
+      {
+        "location": "Ben, final paragraph before the Psalm quotation",
+        "severity": "major",
+        "source_quote": "Now, these many months later, I still marvel and am awestruck at what God has done and is still doing.",
+        "suggested_fix": "Replace “miezi hii mingi baadaye” with “miezi mingi baadaye” to convey elapsed time rather than “these many months.”",
+        "translation_quote": "Sasa, miezi hii mingi baadaye, bado nastaajabu na kushangazwa na yale ambayo Mungu amefanya na ambayo bado anafanya."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

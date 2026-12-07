@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4e1de86f-9ed0-46be-883b-5cac0c1ff4f0",
+    "response_id": "chatcmpl-EsPDPuNPqrkwxvmScSCRRfnx4BCyx",
+    "usage": {
+      "completion_tokens": 962,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 669,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8190,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7087,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9152
+    }
+  },
+  "received_at": "2026-12-07T09:57:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Avsnitt under «Hedrede ambassadører for den åpne døren i Jesus»",
+        "severity": "major",
+        "source_quote": "“as he writes to his Gentile audience”",
+        "suggested_fix": "Erstatt «sitt hedenske publikum» med «sitt publikum av hedninger» (eller «sitt hedningepublikum»).",
+        "translation_quote": "«når han skriver til sitt hedenske publikum»"
+      },
+      {
+        "location": "Avsnitt som begynner «Men kjære medkristne»",
+        "severity": "minor",
+        "source_quote": "“Should not these, for whom the way was opened to freedom and full citizenship by the same blood that purchased us, be informed of this marvelous gift”",
+        "suggested_fix": "Rett den grammatiske konstruksjonen, for eksempel: «Burde ikke disse få vite om denne vidunderlige gaven – de som den samme blodet som løste oss ut, åpnet veien til frihet og fullt borgerskap for?»",
+        "translation_quote": "«Burde ikke disse, som den samme blodet som løste oss ut, åpnet veien til frihet og fullt borgerskap for, få vite om denne vidunderlige gaven»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

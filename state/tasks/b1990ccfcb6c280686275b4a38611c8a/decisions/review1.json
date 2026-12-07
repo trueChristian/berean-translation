@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Isaiah 58:8 quotation",
+      "severity": "minor",
+      "source_quote": "the glory of the LORD shall be thy rereward.",
+      "suggested_fix": "সদাপ্রভুর মহিমা তোমার পশ্চাদ্ভাগের রক্ষাকবচ হবে।",
+      "translation_quote": "সদাপ্রভুর মহিমা তোমার পশ্চাতে থাকবে।"
+    },
+    {
+      "location": "Closing prayer",
+      "severity": "minor",
+      "source_quote": "visit us with His presence.",
+      "suggested_fix": "তাঁর উপস্থিতি নিয়ে আমাদের কাছে আসেন।",
+      "translation_quote": "তাঁর উপস্থিতি দিয়ে আমাদের পরিদর্শন করেন।"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

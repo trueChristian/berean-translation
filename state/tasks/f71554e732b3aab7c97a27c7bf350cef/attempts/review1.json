@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"“occasioned a bloody massacre, leaving Jacob as a stench in the land”\",\"suggested_fix\":\"Replace “lasciando Giacobbe come un fetore nel paese” with “rendendo Giacobbe detestato nel paese” to convey the idiom’s sense that the events made Jacob odious to the people of the land.\",\"translation_quote\":\"“provocò un massacro sanguinoso, lasciando Giacobbe come un fetore nel paese”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 528,
+    "content_evidence_truncated": false,
+    "content_sha256": "aa286a20b1f45ac21c4ce68c16161da7a2a781d5595859e21a3123fcc52e109f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 950,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 795,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9150,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8047,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10100
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

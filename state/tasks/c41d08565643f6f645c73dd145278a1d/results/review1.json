@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7d3572ff-2d9c-4c88-b30b-f5207631f1f6",
+    "response_id": "chatcmpl-EsPCuhiJbd1RiZlWCwGOFiLLazq3f",
+    "usage": {
+      "completion_tokens": 681,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 573,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3784,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2681,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4465
+    }
+  },
+  "received_at": "2026-12-07T09:57:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Second body paragraph",
+        "severity": "major",
+        "source_quote": "The letters never cease to slow down.",
+        "suggested_fix": "Translate the printed wording faithfully, for example: «Οι επιστολές δεν σταματούν ποτέ να επιβραδύνονται.»",
+        "translation_quote": "Οι επιστολές δεν σταματούν ποτέ να έρχονται."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

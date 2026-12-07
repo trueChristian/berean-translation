@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "815851e5-855e-4173-b565-99c9eb79977d",
+    "response_id": "chatcmpl-EsPCx4Joz2c3nC9xrZB0FYsLzQcCn",
+    "usage": {
+      "completion_tokens": 726,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 614,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6486,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5383,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7212
+    }
+  },
+  "received_at": "2026-12-07T09:57:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Let op hierdie voorbeeld van gebed tydens die herlewing”",
+        "severity": "minor",
+        "source_quote": "“a half night of prayer was called”",
+        "suggested_fix": "“is ’n halwe nag van gebed gereël”",
+        "translation_quote": "“is ’n halwe nag van gebed uitgeroep”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

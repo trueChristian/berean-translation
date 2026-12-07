@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d900285a-cde7-4f2f-ac67-adcbcbf2c6dd",
+    "response_id": "chatcmpl-EsPCtobHSMQAzjAjlnaw8z1HsprWk",
+    "usage": {
+      "completion_tokens": 949,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 725,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6018,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4915,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6967
+    }
+  },
+  "received_at": "2026-12-07T09:56:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML: paragraphs 3–6; the references to “plain people” in the descriptions of the centers and community",
+        "severity": "major",
+        "source_quote": "“the views and needs of the Plain People”; “centers that are specifically geared towards the plain people”; “in a plain community, by the plain community, and for the plain community”; “the plain people have been known”",
+        "suggested_fix": "Replace “eenvoudige gelovigen” and “gemeenschap van eenvoudige gelovigen” in these references with wording that identifies the Plain People as a distinct plain-dressing Anabaptist community, such as “traditionele anabaptistische gemeenschap(pen)”.",
+        "translation_quote": "“de eenvoudige gelovigen”; “centra die specifiek op de eenvoudige gelovigen zijn gericht”; “een gemeenschap van eenvoudige gelovigen”; “de eenvoudige gelovigen staan bekend”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

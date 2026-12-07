@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 8, quoted example\",\"severity\":\"minor\",\"source_quote\":\"“and so it’s His mercy to take them now.”\",\"suggested_fix\":\"“en daarom is dit sy barmhartigheid om hulle nou weg te neem.”\",\"translation_quote\":\"“en daarom is dit uit genade dat Hy hulle nou wegneem.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 358,
+    "content_evidence_truncated": false,
+    "content_sha256": "f405e08bf8895cc6a7105232feca29bd9731f366f9cf55ae043d29fb04d68f06",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 786,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 676,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4278,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3175,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5064
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

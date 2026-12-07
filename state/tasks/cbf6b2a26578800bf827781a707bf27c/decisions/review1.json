@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "فقرة «ابدأوا وهم صغار»، اقتباس إشعياء 29:10",
+      "severity": "major",
+      "source_quote": "“Precept upon precept, line upon line, here a little, and there a little. Isaiah 29:10”",
+      "suggested_fix": "استبدل صياغة الاقتباس بما يحفظ اختلاف العبارتين وتتابعهما، مثل: «وصية على وصية، سطرًا على سطر، هنا قليلًا وهناك قليلًا. إشعياء 29:10»؛ مع إبقاء رقم المرجع كما في المصدر.",
+      "translation_quote": "«وصية على وصية، وصية على وصية، فرض على فرض، فرض على فرض، هنا قليلًا وهناك قليلًا. إشعياء 29:10"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

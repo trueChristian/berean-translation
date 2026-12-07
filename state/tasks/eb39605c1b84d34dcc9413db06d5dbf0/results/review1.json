@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "161dbf3b-350e-4826-b3ea-33b14f9d800c",
+    "response_id": "chatcmpl-EsPCqh80smWWmoqCOg35IpupJskTQ",
+    "usage": {
+      "completion_tokens": 717,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 495,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8598,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7495,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9315
+    }
+  },
+  "received_at": "2026-12-07T09:57:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पहला उद्धरण, इफिसियों 3:1-8",
+        "severity": "major",
+        "source_quote": "now he has revealed it by his Holy Spirit through the apostles and prophets",
+        "suggested_fix": "पर अब उसने इसे पवित्र आत्मा के द्वारा प्रेरितों और भविष्यद्वक्ताओं के माध्यम से प्रकट किया है।",
+        "translation_quote": "पर अब उसने इसे पवित्र आत्मा के द्वारा प्रेरितों और भविष्यद्वक्ताओं पर प्रकट किया है।"
+      },
+      {
+        "location": "दूसरा उद्धरण, इफिसियों 2:19-20",
+        "severity": "major",
+        "source_quote": "You are citizens along with all of us as God’s holy people.",
+        "suggested_fix": "तुम परमेश्वर के सभी पवित्र लोगों के साथ सहनागरिक हो।",
+        "translation_quote": "तुम हम सबके साथ परमेश्वर के पवित्र लोगों के नागरिक हो।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 8855
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 326,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9209,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8106,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9535
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "פסקה 2",
+      "severity": "major",
+      "source_quote": "Corrie tells their story in the book she wrote, The Hiding Place.",
+      "suggested_fix": "קורי מספרת את סיפורן בספר שכתבה, <em>מקום המחבוא</em>.",
+      "translation_quote": "קורי מספרת את סיפורן בספר שכתבה, <em>מקום המסתור</em>."
+    },
+    {
+      "location": "פסקה 12, הכותרת",
+      "severity": "major",
+      "source_quote": "Addicted to the Ministry of the Saints",
+      "suggested_fix": "מכורים לשירות הקדושים",
+      "translation_quote": "מסורים לשירות הקדושים"
+    },
+    {
+      "location": "פסקה 12",
+      "severity": "major",
+      "source_quote": "Papa and Mama addicted themselves to the ministry, though they were not “in the ministry.”",
+      "suggested_fix": "אבא ואמא היו מכורים לשירות, אף שלא עסקו ב״שירות דתי״.",
+      "translation_quote": "אבא ואמא הקדישו את עצמם לשירות, אף שלא עסקו ב״שירות דתי״."
+    },
+    {
+      "location": "פסקה 13",
+      "severity": "major",
+      "source_quote": "Mr. and Mrs. ten Boon dug deep down to the rock",
+      "suggested_fix": "מר וגברת טן בום חפרו עמוק עד הסלע",
+      "translation_quote": "מר וגברת טן בום חפרו עמוק עד הסלע"
+    }
+  ],
   "id": "be37d81cc6dcc533e1cbdec09b451296",
   "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
   "language": "heb",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/dc3e98dd5ff9b12e939b0a7429076a1c6292ec6de5d74acdbc62dfd987224b8d.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.090455,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "ad125961bc54c8616ff9da5f9e2941f416c72cbd8c7d143eafd0a8115592e1d2",
   "translation_model_actual": "gpt-6-luna"

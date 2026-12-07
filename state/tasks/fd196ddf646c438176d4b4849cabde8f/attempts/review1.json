@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body, Hebrews quotations (paragraphs beginning “O livro bíblico de Hebreus...” and “Receio que muitas pessoas...”): both occurrences\",\"severity\":\"major\",\"source_quote\":\"“lest any man fall after the same example of unbelief” — Hebrews 4:11\",\"suggested_fix\":\"In both quotations, replace “no mesmo exemplo de desobediência” with “no mesmo exemplo de incredulidade” to preserve the source’s meaning.\",\"translation_quote\":\"“para que ninguém caia no mesmo exemplo de desobediência — Hebreus 4:9-11” and “para que ninguém caia no mesmo exemplo de desobediência — Hebreus 4:11”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 700,
+    "content_evidence_truncated": false,
+    "content_sha256": "cf68e5c9fcbe494775c3c19f2f87601777fa4432d5f36abd89ccd1800b94ff34",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 694,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9196,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8093,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9890
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

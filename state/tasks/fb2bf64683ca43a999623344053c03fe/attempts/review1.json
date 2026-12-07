@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 2\",\"severity\":\"major\",\"source_quote\":\"A hard scolding rarely ever brings the anointing of God’s spirit upon a meeting.\",\"suggested_fix\":\"En hård utskällning för nästan aldrig med sig Guds Andes smörjelse över ett möte.\",\"translation_quote\":\"En hård utskällning för aldrig nästan Guds Andes smörjelse över ett möte.\"},{\"location\":\"HTML, paragraph 2\",\"severity\":\"major\",\"source_quote\":\"Preach to the people and never at them, especially those who are absent.\",\"suggested_fix\":\"Predika till människorna, aldrig mot dem, särskilt inte mot dem som är frånvarande.\",\"translation_quote\":\"Predika för människorna, aldrig åt dem, särskilt inte åt dem som är frånvarande.\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 785,
+    "content_evidence_truncated": false,
+    "content_sha256": "54ef1d480cd34065d01059cf36aedefa94eb2f8e3d949e18ee33580f6d9c00c6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 774,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 568,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2940,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1837,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3714
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz 12\",\"severity\":\"minor\",\"source_quote\":\"children who are not following God’s order and plan for them\",\"suggested_fix\":\"Kinder, die Gottes Ordnung und seinem Plan nicht folgen\",\"translation_quote\":\"Kinder, die Gottes Ordnung und Plan für sie nicht folgen\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 342,
+    "content_evidence_truncated": false,
+    "content_sha256": "95c4b6a4317adc37289394676cfd76916f75f035dbce44b26bee56e892f2a2d1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 753,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 658,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6143,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5040,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6896
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 5327
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 904,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 649,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5637,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4534,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6541
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Абзац 9",
+      "severity": "minor",
+      "source_quote": "“on time” is considered being late and 10 minutes early is considered “on time.”",
+      "suggested_fix": "(Однажды мне сказали, что в футбольной команде приходить «вовремя» — значит опоздать, а прийти за 10 минут до начала — значит прийти «вовремя».)",
+      "translation_quote": "«вовремя» означает «опоздал», а «вовремя» — это прийти на 10 минут раньше."
+    },
+    {
+      "location": "Абзац 11",
+      "severity": "minor",
+      "source_quote": "I can easily “shoot from the hip” and assume we can get everything done in record time",
+      "suggested_fix": "Я легко могу действовать с ходу и предположить, что мы успеем сделать всё в рекордные сроки",
+      "translation_quote": "Я легко могу действовать «сгоряча» и предположить, что мы успеем сделать все в рекордные сроки"
+    }
+  ],
+  "finished_at": "2026-12-07T09:57:14+00:00",
   "id": "dfe8970ceffdfd5ee960f4c1d5ffd911",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "rus",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/18ab1c24a7987070593607fe1fdb9aa2ddd98004072ad5bfbd0f31edf85c0396.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.088328,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "8afa04ef4a021b10257da4f6f46a7f3f78d9505f116be277a77d85d115248447",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 2367
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 516,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 411,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2594,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1491,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3110
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "REFREIN, beide regels met de refreinzin",
+      "severity": "minor",
+      "source_quote": "To be like Thee is my greatest desire.",
+      "suggested_fix": "Vervang „Zoals U zijn is mijn grootste verlangen” door „Op U lijken is mijn grootste verlangen” in beide gevallen.",
+      "translation_quote": "Zoals U zijn is mijn grootste verlangen"
+    }
+  ],
+  "finished_at": "2026-12-07T09:57:24+00:00",
   "id": "fd2631391e78868bcf08a8ae8c02ef4c",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "nld",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ae4b018418380e11fe63ab6834a08d6b5613d7c56312e01aa238f7864df094ec.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.086315,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "0d4b85659637f97655f05e97fe63b02b9e68883a9bb11bfc3eb963c348d10b84",
   "translation_model_actual": "gpt-6-luna"

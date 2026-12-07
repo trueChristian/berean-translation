@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Δεν θα συμφωνούσαμε με όλα όσα υποστήριζε ο Στρατός της Σωτηρίας»",
+      "severity": "minor",
+      "source_quote": "“and God the Holy Ghost also agreed by bearing witness to the work.”",
+      "suggested_fix": "«και συμφώνησε επίσης ο Θεός, το Άγιο Πνεύμα, δίνοντας μαρτυρία για το έργο.»",
+      "translation_quote": "«και συμφώνησε επίσης ο Θεός το Άγιο Πνεύμα, δίνοντας μαρτυρία για το έργο.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

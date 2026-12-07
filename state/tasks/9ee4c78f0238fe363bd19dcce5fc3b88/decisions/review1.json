@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Enkele dagen eerder”",
+      "severity": "major",
+      "source_quote": "“The baby was a girl, 20cm (approximately 8 in) long, 16-17 weeks in gestation.”",
+      "suggested_fix": "Vervang “16 à 17 weken oud” door “een zwangerschapsduur van 16 à 17 weken” (bijvoorbeeld: “De baby was een meisje, 20 cm lang en had een zwangerschapsduur van 16 à 17 weken.”).",
+      "translation_quote": "“De baby was een meisje, 20 cm lang en 16 à 17 weken oud.”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Tijdens dezelfde epidemie”",
+      "severity": "major",
+      "source_quote": "“He chose fetus #27, a 14-week gestation boy”",
+      "suggested_fix": "Vervang “een jongen van 14 weken oud” door “een jongen met een zwangerschapsduur van 14 weken” of “een foetus van 14 weken”.",
+      "translation_quote": "“Hij koos foetus nr. 27: een jongen van 14 weken oud”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

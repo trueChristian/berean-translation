@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9f6de776-48a3-95e5-b7a1-21abf00eed1f",
+    "response_id": "chatcmpl-EsPCpVR9DBeusJpqM4FyM7i4KoasB",
+    "usage": {
+      "completion_tokens": 960,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 824,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8023,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6920,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8983
+    }
+  },
+  "received_at": "2026-12-07T09:56:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph beginning “Children enjoy being involved with cooking too”",
+        "severity": "major",
+        "source_quote": "“plenty of butter, honey, cinnamon and raw sugar”",
+        "suggested_fix": "Replace “açúcar mascavo” with “açúcar bruto” or “açúcar cristal” to distinguish the raw sugar in this recipe from the brown sugar mentioned later.",
+        "translation_quote": "“bastante manteiga, mel, canela e açúcar mascavo”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

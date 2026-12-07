@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paroles, 1er couplet",
+      "severity": "minor",
+      "source_quote": "Not mine, but Thine, fulfill",
+      "suggested_fix": "non la mienne, mais que la tienne s’accomplisse",
+      "translation_quote": "non la mienne, mais la tienne, accomplir"
+    },
+    {
+      "location": "HTML, paroles, 2e couplet",
+      "severity": "minor",
+      "source_quote": "Thy likeness is my plea",
+      "suggested_fix": "je t’implore de me rendre semblable à toi",
+      "translation_quote": "je désire te ressembler"
+    },
+    {
+      "location": "HTML, dernier paragraphe biographique",
+      "severity": "minor",
+      "source_quote": "when she took her little brother downstairs at church to rock him to sleep",
+      "suggested_fix": "alors qu’elle avait emmené son petit frère à l’étage inférieur de l’église pour le bercer jusqu’à ce qu’il s’endorme",
+      "translation_quote": "alors qu’elle était descendue à l’église avec son petit frère pour le bercer jusqu’à ce qu’il s’endorme"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

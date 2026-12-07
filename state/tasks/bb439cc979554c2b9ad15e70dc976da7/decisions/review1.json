@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph, Matthew 10:16 quotation",
+      "severity": "major",
+      "source_quote": "be ye therefore wise as serpents, and harmless as doves",
+      "suggested_fix": "<em>Kyk, Ek stuur julle soos skape tussen wolwe in; wees dus wys soos slange en onskuldig soos duiwe -Matteus 10:16.</em>",
+      "translation_quote": "wees dus versigtig soos slange en opreg soos duiwe"
+    },
+    {
+      "location": "Paragraph 8, Ephesians 4:14 quotation",
+      "severity": "major",
+      "source_quote": "by the sleight of men, and cunning craftiness, whereby they lie in wait to deceive",
+      "suggested_fix": "<em>heen en weer geslinger en heen en weer gedryf deur elke wind van lering, deur die kullery van mense en slinkse listigheid waarmee hulle op die loer lê om te mislei; -Efesiërs 4:14.</em>",
+      "translation_quote": "deur die bedrieëry van mense, deur sluheid en listigheid om deur hulle dwaling mislei te word"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

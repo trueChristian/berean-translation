@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9ff65e11-9c0d-493b-9846-bbb0e2c7f764",
+    "response_id": "chatcmpl-EsPCyUakcRNdX8pZPmNv1N3Czfc1E",
+    "usage": {
+      "completion_tokens": 1086,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 730,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8988,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7885,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10074
+    }
+  },
+  "received_at": "2026-12-07T09:56:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "القسم «كان رجلاً يعرف كتابه المقدس»، الجملة الثانية",
+        "severity": "major",
+        "source_quote": "“He was a self-taught theologian, a lay preacher, teacher and an apologist”",
+        "suggested_fix": "استبدل «واعظاً علمانياً» بـ«واعظاً من عامة المؤمنين» أو «واعظاً غير كاهن»؛ فالمقصود واعظ غير مُرسَم، لا واعظ علماني.",
+        "translation_quote": "«وكان لاهوتياً عصامياً، وواعظاً علمانياً، ومعلماً، ومدافعاً عن الإيمان»"
+      },
+      {
+        "location": "القسم «كان رجل أعمال مسيحياً»، الجملة الأولى",
+        "severity": "minor",
+        "source_quote": "“His watchmaker shop”",
+        "suggested_fix": "استبدل «متجره لصناعة الساعات» بـ«متجره لإصلاح الساعات».",
+        "translation_quote": "«كان يفتتح متجره لصناعة الساعات كل يوم»"
+      },
+      {
+        "location": "القسم «كان رجل صلاة»، الجملة الأخيرة",
+        "severity": "minor",
+        "source_quote": "“Like a child, he moved in and out of prayer while talking on important subjects.”",
+        "suggested_fix": "أعد صياغة العبارة لتفيد أنه كان ينتقل من الحديث إلى الصلاة ويعود إلى الحديث، مثل: «وكان، كالطفل، ينتقل بين الصلاة والحديث في أمور مهمة».",
+        "translation_quote": "«وكان، كالطفل، ينتقل من الصلاة إليها بينما يتحدث في أمور مهمة»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

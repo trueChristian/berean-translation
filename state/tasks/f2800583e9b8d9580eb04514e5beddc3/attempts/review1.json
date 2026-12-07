@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Introduction, paragraph 2; also paragraphs using “Evangelicalism”/“Evangelical” throughout (including “The <em>Gemeinde</em>,” “Thy yard sale betrayeth thee,” and the conclusion)\",\"severity\":\"major\",\"source_quote\":\"“Anabaptism” and “Evangelicalism” or “Protestantism.”\",\"suggested_fix\":\"Use a consistent Kiswahili term for the Evangelical movement, such as “Uinjili wa Kiinjili,” rather than “Uinjilisti,” which ordinarily denotes evangelism. Apply the corresponding form to references to Evangelicals throughout.\",\"translation_quote\":\"“Uanabaptisti” na “Uinjilisti” au “Uprotestanti.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 714,
+    "content_evidence_truncated": false,
+    "content_sha256": "2b49237b5cce70c069f3b135fe9bb53f9b3d54126abb3b8765f4f02c95f97b75",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1091,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 895,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16833,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15730,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17924
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

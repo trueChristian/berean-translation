@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"A big thank you to each one for any way in which you have helped support this work.\",\"suggested_fix\":\"Hartelijk dank aan ieder van u voor de manier waarop u dit werk hebt gesteund.\",\"translation_quote\":\"Hartelijk dank aan ieder van u voor elke manier waarop u dit werk hebt geholpen ondersteunen.\"},{\"location\":\"Discipleship Ministries, first subitem\",\"severity\":\"minor\",\"source_quote\":\"Sharing a series of meetings in different communities on how churches can disciple their own\",\"suggested_fix\":\"Een reeks bijeenkomsten organiseren in verschillende gemeenschappen over hoe kerken hun eigen leden tot discipelen kunnen maken\",\"translation_quote\":\"Een reeks bijeenkomsten delen in verschillende gemeenschappen over hoe kerken hun eigen leden tot discipelen kunnen maken\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 897,
+    "content_evidence_truncated": false,
+    "content_sha256": "f44e7b3564db1310683dafedd5bb90d3fb722291e9f3296fb9b0b17e6413ffa0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 555,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 360,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3824,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2721,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4379
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

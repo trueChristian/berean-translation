@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0c6af9ce-27fe-44e1-b1d8-92287ca8409e",
+    "response_id": "chatcmpl-EsPCpmgy2h2hyZCVTS8IyDucEmGfQ",
+    "usage": {
+      "completion_tokens": 673,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 544,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13880,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12777,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14553
+    }
+  },
+  "received_at": "2026-12-07T09:56:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, numbered response 3, paragraph beginning “Dalam kasus bayi yang menjadi asal WI-38”",
+        "severity": "major",
+        "source_quote": "“a family member who had authorized the death of that individual”",
+        "suggested_fix": "Ganti dengan: “anggota keluarga yang telah menyetujui kematian orang tersebut”",
+        "translation_quote": "“anggota keluarga yang kematiannya telah disetujui oleh anggota keluarga tersebut”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

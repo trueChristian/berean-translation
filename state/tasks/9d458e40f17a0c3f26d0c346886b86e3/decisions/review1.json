@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphs 3–6",
+      "severity": "major",
+      "source_quote": "“the views and needs of the Plain People”; “the plain people”; “in a plain community, by the plain community, and for the plain community”",
+      "suggested_fix": "Use wording that identifies the Plain People as a community, not as people who are simple—for example, “die tradisionele Anabaptistegemeenskap” where appropriate. Apply consistently in paragraphs 3–6.",
+      "translation_quote": "“die eenvoudige mense”; “die eenvoudige mense”; “’n eenvoudige gemeenskap”"
+    },
+    {
+      "location": "Paragraph 7",
+      "severity": "minor",
+      "source_quote": "“a local church fellowship experiences”",
+      "suggested_fix": "Replace “kerkfellowship” with “kerkgemeenskap” or another natural Afrikaans equivalent.",
+      "translation_quote": "“’n plaaslike kerkfellowship ervaar”"
+    },
+    {
+      "location": "Discipleship Model list, second item",
+      "severity": "minor",
+      "source_quote": "“was either sinned against”",
+      "suggested_fix": "Use wording that explicitly conveys that another person sinned against them, such as “teen wie daar gesondig is”.",
+      "translation_quote": "“óf veronreg is”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

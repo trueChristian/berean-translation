@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 12390
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 948,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 702,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12744,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11641,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13692
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Like I said above”",
+      "severity": "minor",
+      "source_quote": "“this or that is worth me, my time, my money, my life.”",
+      "suggested_fix": "Reformule para expressar que a pessoa considera algo digno de lhe dedicar a si mesma, seu tempo, seu dinheiro e sua vida; por exemplo: “isto ou aquilo merece que eu lhe dedique a mim mesmo, meu tempo, meu dinheiro, minha vida.”",
+      "translation_quote": "“isto ou aquilo merece a mim, meu tempo, meu dinheiro, minha vida.”"
+    },
+    {
+      "location": "HTML, paragraph beginning “That was life”",
+      "severity": "minor",
+      "source_quote": "“7th-inning stretches”",
+      "suggested_fix": "Traduza o ordinal para português e mantenha o elemento sup em português: “pausas para alongamento na 7<sup>ª</sup> entrada”.",
+      "translation_quote": "“pausas para alongamento na 7<sup>th</sup> entrada”"
+    }
+  ],
+  "finished_at": "2026-12-07T09:56:57+00:00",
   "id": "b5433591b5c88a90de570a959d45ccbc",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "por",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ff301e3a39b42d9b0bf9205a9413ac7962b0dfb803d8b87b364fc28a86c8d606.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.128699,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "79157557c6e2bf3578fed7ba9286fb16f91e26394b83e43db75ff18c6c40e6cb",
   "translation_model_actual": "gpt-6-luna"

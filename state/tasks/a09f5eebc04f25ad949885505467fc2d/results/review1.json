@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "94160b4e-9111-454c-a385-babcd3c742ff",
+    "response_id": "chatcmpl-EsPCpExQ1SKhhOcq8DEJFD4vTzMYd",
+    "usage": {
+      "completion_tokens": 599,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 488,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4457,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3354,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5056
+    }
+  },
+  "received_at": "2026-12-07T09:56:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Dernière citation, deuxième phrase",
+        "severity": "minor",
+        "source_quote": "“If they be timid time servers, place seekers”",
+        "suggested_fix": "« S’ils sont timorés, s’ils temporisent et recherchent les honneurs »",
+        "translation_quote": "« S’ils sont timorés et soucieux de leur propre intérêt, en quête de position »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

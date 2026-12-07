@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph 8\",\"severity\":\"major\",\"source_quote\":\"Let married women consider whether they are deceiving themselves concerning the solace of their husbands with the desire of pleasing them.\",\"suggested_fix\":\"Replace “zich beroepen op hun troost” with wording that conveys that they deceive themselves about pleasing their husbands, for example: “Laten getrouwde vrouwen overwegen of zij zichzelf misleiden met de gedachte dat zij hun echtgenoten behagen.”\",\"translation_quote\":\"Laten getrouwde vrouwen overwegen of zij zichzelf bedriegen wanneer zij, met het verlangen hun echtgenoten te behagen, zich beroepen op hun troost.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 719,
+    "content_evidence_truncated": false,
+    "content_sha256": "c1bad421d83cde09111d28e65c0e8733021bbf15ec9b3c74896f37eab1e6de2d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 913,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 740,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3732,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2629,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4645
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

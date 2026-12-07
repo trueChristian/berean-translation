@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Rachel, paragraph beginning “I still have a long way to go”\",\"severity\":\"minor\",\"source_quote\":\"I have Jesus, full and free.\",\"suggested_fix\":\"यीशु मुझे पूरी तरह और स्वतंत्र रूप से मिला है।\",\"translation_quote\":\"यीशु मेरा है—पूरी तरह और स्वतंत्र रूप से।\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 479,
+    "content_evidence_truncated": false,
+    "content_sha256": "1e7ebd51e1bb25e018742b4da4dc239bdedc248345684cce8837e10e4a693388",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 884,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 777,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10193,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9090,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11077
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

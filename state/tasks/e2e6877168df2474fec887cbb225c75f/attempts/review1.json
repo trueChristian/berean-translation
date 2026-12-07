@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html > figure[1] img alt\",\"severity\":\"minor\",\"source_quote\":\"A cross above a globe.\",\"suggested_fix\":\"دنیا کے کرّے کے اوپر ایک صلیب۔\",\"translation_quote\":\"دنیا کے نقشے کے اوپر ایک صلیب۔\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 313,
+    "content_evidence_truncated": false,
+    "content_sha256": "9cdf8ae005133ca934e80300e3cc831ae4628bf6bc81b61ede2c2107100b732d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 477,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 386,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3184,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2081,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3661
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

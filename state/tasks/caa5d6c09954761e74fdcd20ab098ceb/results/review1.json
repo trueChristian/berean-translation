@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "38b457d7-eeab-411a-b943-8089fd59a46d",
+    "response_id": "chatcmpl-EsPCq1gMDpnKeovjBcHvIoXQkidbl",
+    "usage": {
+      "completion_tokens": 632,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3829,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2726,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4461
+    }
+  },
+  "received_at": "2026-12-07T09:57:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 7",
+        "severity": "minor",
+        "source_quote": "“rebuking you with the vigor of a Censor and Judge”",
+        "suggested_fix": "Use “sensoor” for the Roman official: “jou met die gesag van ’n sensoor en regter sal berispe”",
+        "translation_quote": "“jou met die krag van ’n sensor en regter sal berispe”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

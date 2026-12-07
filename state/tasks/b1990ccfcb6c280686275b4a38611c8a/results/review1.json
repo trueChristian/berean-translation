@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e3db5b36-908c-4ff8-81c2-b41195d8d16a",
+    "response_id": "chatcmpl-EsPCp4D7BAfHrdFcsmduTbAw22lLP",
+    "usage": {
+      "completion_tokens": 897,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 730,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4292,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3189,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5189
+    }
+  },
+  "received_at": "2026-12-07T09:56:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Isaiah 58:8 quotation",
+        "severity": "minor",
+        "source_quote": "the glory of the LORD shall be thy rereward.",
+        "suggested_fix": "সদাপ্রভুর মহিমা তোমার পশ্চাদ্ভাগের রক্ষাকবচ হবে।",
+        "translation_quote": "সদাপ্রভুর মহিমা তোমার পশ্চাতে থাকবে।"
+      },
+      {
+        "location": "Closing prayer",
+        "severity": "minor",
+        "source_quote": "visit us with His presence.",
+        "suggested_fix": "তাঁর উপস্থিতি নিয়ে আমাদের কাছে আসেন।",
+        "translation_quote": "তাঁর উপস্থিতি দিয়ে আমাদের পরিদর্শন করেন।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

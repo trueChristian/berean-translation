@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "95a03ec8-5a27-4882-ace3-fc576bc5c03a",
+    "response_id": "chatcmpl-EsPCqS5dfCdvbElbYUeyYNzXnvoa2",
+    "usage": {
+      "completion_tokens": 659,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5096,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3993,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5755
+    }
+  },
+  "received_at": "2026-12-07T09:56:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Заключительная цитата, Ис. 66:2",
+        "severity": "minor",
+        "source_quote": "“To this man will I look, even to him that is poor and of a contrite spirit”",
+        "suggested_fix": "«На такого Я призрю: на бедного и сокрушённого духом и на трепещущего пред словом Моим».",
+        "translation_quote": "«На такого Я призрю: на смиренного и сокрушённого духом и на трепещущего пред словом Моим»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

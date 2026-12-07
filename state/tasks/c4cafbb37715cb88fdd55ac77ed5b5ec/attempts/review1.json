@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 5\",\"severity\":\"major\",\"source_quote\":\"“At this very spot a motley crew of makeshift barges—cram-packed with scant supplies and desperate people—had floated downstream to Holland.”\",\"suggested_fix\":\"Ganti “sekumpulan rakit seadanya yang beraneka rupa” dengan “rombongan tongkang seadanya yang beraneka rupa” agar jenis perahu sesuai dengan sumber.\",\"translation_quote\":\"“sekumpulan rakit seadanya yang beraneka rupa—penuh sesak dengan sedikit bekal dan orang-orang yang putus asa—mengapung mengikuti arus ke hilir menuju Belanda.”\"},{\"location\":\"Judul dan bagian\",\"severity\":\"minor\",\"source_quote\":\"“From the Editor”\",\"suggested_fix\":\"Gunakan “Dari Redaksi” untuk padanan judul dan bagian yang lebih idiomatis dalam Bahasa Indonesia.\",\"translation_quote\":\"“Dari Editor”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 894,
+    "content_evidence_truncated": false,
+    "content_sha256": "af1fef1a3d34ae445ae31f15c47818033e0166db3da0b66a4cd4e3870aec42df",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1004,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 774,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3891,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2788,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4895
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

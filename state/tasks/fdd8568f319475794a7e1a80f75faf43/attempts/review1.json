@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Párrafo 4\",\"severity\":\"major\",\"source_quote\":\"It was suggested to give you a self-addressed card with a stamp on it.\",\"suggested_fix\":\"Se propuso enviarles una tarjeta con su propia dirección y un sello.\",\"translation_quote\":\"Se propuso enviarles una tarjeta con nuestra dirección y un sello.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 376,
+    "content_evidence_truncated": false,
+    "content_sha256": "340841761a634d7b876a0df658ec66b2dd997710d369fe6a73cc89b4fd7ece04",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 96,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2968,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1865,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3064
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

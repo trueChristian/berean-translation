@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, numbered response 3, paragraph beginning “Dalam kasus bayi yang menjadi asal WI-38”",
+      "severity": "major",
+      "source_quote": "“a family member who had authorized the death of that individual”",
+      "suggested_fix": "Ganti dengan: “anggota keluarga yang telah menyetujui kematian orang tersebut”",
+      "translation_quote": "“anggota keluarga yang kematiannya telah disetujui oleh anggota keluarga tersebut”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

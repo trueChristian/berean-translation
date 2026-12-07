@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf kutipan Ibrani 4:9–11, bagian “Perjanjian Baru Tidak Mengubah Kebutuhan untuk Beristirahat”\",\"severity\":\"major\",\"source_quote\":\"“There remaineth therefore a rest to the people of God.”\",\"suggested_fix\":\"Ubah menjadi “Jadi masih tersedia suatu perhentian bagi umat Allah.” Hapus tambahan “hari ketujuh” agar kutipan tidak menambahkan keterangan yang tidak ada dalam sumber.\",\"translation_quote\":\"“Jadi masih tersedia suatu hari perhentian, hari ketujuh, bagi umat Allah.”\"},{\"location\":\"Kutipan Ibrani 4:9–11 pada bagian “Perjanjian Baru Tidak Mengubah Kebutuhan untuk Beristirahat” dan kutipan ulang Ibrani 4:11 di bagian “Berfokuslah kepada Allah”\",\"severity\":\"major\",\"source_quote\":\"“lest any man fall after the same example of unbelief” (Ibrani 4:11)\",\"suggested_fix\":\"Pada kedua kutipan, ganti “mengikuti contoh ketidaktaatan itu” dengan “mengikuti contoh ketidakpercayaan itu” agar makna “unbelief” tetap terjaga.\",\"translation_quote\":\"“supaya jangan seorang pun jatuh karena mengikuti contoh ketidaktaatan itu”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1158,
+    "content_evidence_truncated": false,
+    "content_sha256": "4449e0344be5eb99e0f356e191db2eacb5b66e33ba9dab8002667dd26e386282",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 755,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 444,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9560,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8457,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10315
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

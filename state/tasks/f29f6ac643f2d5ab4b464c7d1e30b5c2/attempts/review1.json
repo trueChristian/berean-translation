@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraphs 3–6: references to “Plain People” and “plain community”\",\"severity\":\"major\",\"source_quote\":\"“the views and needs of the Plain People”; “the plain people”; “in a plain community, by the plain community, and for the plain community”\",\"suggested_fix\":\"Use a term that identifies the Plain People as a cultural community rather than describing them as simple, for example «det tradisjonelle anabaptistiske miljøet» where appropriate; render «plain community» as «et tradisjonelt anabaptistisk samfunn». Apply consistently to each occurrence.\",\"translation_quote\":\"«de enkle folkene»; «et enkelt samfunn»; «det enkle samfunnet»\"},{\"location\":\"Disippelgjøringsmodellen, bullet beginning “The meeting involves the home ministry”\",\"severity\":\"major\",\"source_quote\":\"“The meeting involves the home ministry or someone appointed from the home church”\",\"suggested_fix\":\"Replace «menighetens hjemmetjeneste» with wording for a ministry within the person's home congregation, such as «menighetens egen tjeneste», so it is not confused with home-care services.\",\"translation_quote\":\"«Møtet inkluderer menighetens hjemmetjeneste eller en person utpekt av hjemmemenigheten»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1300,
+    "content_evidence_truncated": false,
+    "content_sha256": "38510a89958eb459d35a5a796bb15d1be97fa1d558151aed32b3304319701a79",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 942,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 631,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6250,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5147,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7192
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

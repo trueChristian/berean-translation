@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Prayer paragraph\",\"severity\":\"minor\",\"source_quote\":\"“a good measure, pressed down, shaken together and running over”\",\"suggested_fix\":\"«ένα καλό μέτρο, γεμάτο, συμπιεσμένο, ανακινημένο και ξεχειλισμένο»\",\"translation_quote\":\"«καλό μέτρο, πατημένο, κουνημένο και ξεχειλισμένο»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 460,
+    "content_evidence_truncated": false,
+    "content_sha256": "0b70c1bada7ad8e100e12c8d8c829ba844c97f0fe2ebf8b99e13921f119eda4d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 565,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 450,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3306,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2203,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3871
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

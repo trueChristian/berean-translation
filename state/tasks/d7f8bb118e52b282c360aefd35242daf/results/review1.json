@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "092ad932-1b3c-4aeb-be36-380b67b9b458",
+    "response_id": "chatcmpl-EsPCq0vUkegltQsBAzLtcPVX6zpjc",
+    "usage": {
+      "completion_tokens": 623,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 501,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2164,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1061,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2787
+    }
+  },
+  "received_at": "2026-12-07T09:57:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Ποίημα, 4η στροφή, 1ος στίχος",
+        "severity": "major",
+        "source_quote": "Lord, behold the fields of harvest",
+        "suggested_fix": "«Κύριε, κοίταξε τους αγρούς που είναι έτοιμοι για θερισμό,",
+        "translation_quote": "«Κύριε, κοίταξε τους θερισμένους αγρούς,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

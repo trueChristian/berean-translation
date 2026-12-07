@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 3716
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 639,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 474,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4005,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2902,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4644
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph under “Familia ya kikabila yenye imani…”",
+      "severity": "minor",
+      "source_quote": "Thus, in fear they worshipped the tree.",
+      "suggested_fix": "Hivyo, waliabudu mti huo kwa hofu.",
+      "translation_quote": "Hivyo, waliu worshipu mti huo kwa hofu."
+    },
+    {
+      "location": "Paragraph under “Utoto wa wasioamini Mungu…”",
+      "severity": "minor",
+      "source_quote": "Staffan mused with a troubled sigh.",
+      "suggested_fix": "Staffan aliwaza huku akitoa pumzi ya huzuni.",
+      "translation_quote": "Staffan aliwaza huku akihema kwa huzuni."
+    }
+  ],
+  "finished_at": "2026-12-07T09:56:55+00:00",
   "id": "afd6fd33809153a7228296dc32bb0295",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "swa",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3470b093aeabf947cc38f8a349283e28fa3c032e9f113d4da915c1d19bb708b4.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.087044,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "f3c90a68946382b7a90a1fefdda9b528340d3cc530322657e80a44aac25bcc25",
   "translation_model_actual": "gpt-6-luna"

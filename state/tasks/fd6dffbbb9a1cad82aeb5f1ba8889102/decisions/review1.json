@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "कविता, “The ark who saves us”",
+      "severity": "minor",
+      "source_quote": "“The ark who saves us;”",
+      "suggested_fix": "“वह जहाज़ है जो हमें बचाता है;” को “वह जहाज़/सन्दूक है जो हमें बचाता है;” में संशोधित करें, ताकि बाइबिल के जहाज़/सन्दूक के रूपक का संकेत बना रहे।",
+      "translation_quote": "“वह जहाज़ है जो हमें बचाता है;”"
+    },
+    {
+      "location": "अंतिम उद्धरण, यशायाह 45:22",
+      "severity": "minor",
+      "source_quote": "“all the ends of the earth”",
+      "suggested_fix": "“पृथ्वी के सब दूर-दूर के लोगों” के स्थान पर “पृथ्वी के दूर-दूर के छोरों के सब लोगों” लिखें, ताकि ‘पृथ्वी के छोर’ का भाव स्पष्ट रहे।",
+      "translation_quote": "“पृथ्वी के सब दूर-दूर के लोगों!”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "दूसरा अनुच्छेद—यशायाह 3:12 का उद्धरण",
+      "severity": "major",
+      "source_quote": "“As for my people, children are their oppressors, and women rule over them.”",
+      "suggested_fix": "“मेरी प्रजा के बच्चों पर अत्याचार होता है, और स्त्रियाँ उन पर शासन करती हैं।” (या ऐसा अनुवाद रखें जिसमें बच्चे ही अत्याचारी हों।)",
+      "translation_quote": "“मेरी प्रजा के बच्चों पर उनके शासक अत्याचार करते हैं, और स्त्रियाँ उन पर शासन करती हैं।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

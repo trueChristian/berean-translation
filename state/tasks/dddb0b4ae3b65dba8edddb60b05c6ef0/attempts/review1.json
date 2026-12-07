@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, poem paragraph 1, line 3\",\"severity\":\"minor\",\"source_quote\":\"The fathers are encouraged\",\"suggested_fix\":\"Παρηγορεί τους πατέρες → Ενθαρρύνει τους πατέρες\",\"translation_quote\":\"Παρηγορεί τους πατέρες\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 348,
+    "content_evidence_truncated": false,
+    "content_sha256": "6f381d5dd48c844b98958f8b1638637897bed14eae9fd2aebc7a401ba1f380dc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 607,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4175,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3072,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4782
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

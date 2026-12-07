@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "저자에 관하여…; 두 번째 문단",
+      "severity": "minor",
+      "source_quote": "“For source materials, a professor loaned him three early Hutterite codices.”",
+      "suggested_fix": "“자료를 위해 한 교수가 초기 후터파 문서 세 권을 그에게 빌려주었습니다.”",
+      "translation_quote": "“자료를 구하기 위해 한 교수가 초기 후터파 문서고 세 권을 그에게 빌려주었습니다.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

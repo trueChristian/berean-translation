@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ec3d2d96-aaf6-4033-b9b3-8c668c68c37d",
+    "response_id": "chatcmpl-EsPDe3rLuILUSfHYeAjMoyjcDiypu",
+    "usage": {
+      "completion_tokens": 862,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 505,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3774,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2671,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4636
+    }
+  },
+  "received_at": "2026-12-07T09:57:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, poem paragraph beginning “The love her husband feels for her”",
+        "severity": "major",
+        "source_quote": "In her his heart may safely trust; she does him only good;",
+        "suggested_fix": "Moyo wa mumewe unaweza kumtumaini salama; humtendea mema tu;",
+        "translation_quote": "Moyo wake unaweza kumtumaini salama; humtendea mema tu;"
+      },
+      {
+        "location": "HTML, poem paragraph beginning “The godly woman isn’t gay”",
+        "severity": "major",
+        "source_quote": "The godly woman isn’t gay; she’s left that all behind.",
+        "suggested_fix": "Mwanamke mcha Mungu si mpenda anasa za ulimwengu; ameyaacha yote hayo nyuma.",
+        "translation_quote": "Mwanamke mcha Mungu si mtu wa anasa; ameyaacha yote hayo nyuma."
+      },
+      {
+        "location": "HTML, poem paragraph beginning “The godly woman isn’t gay”",
+        "severity": "minor",
+        "source_quote": "Her singular adornment is the good that she has done.",
+        "suggested_fix": "Pambo lake pekee ni mema aliyoyatenda.",
+        "translation_quote": "Pamabano lake pekee ni mema aliyoyatenda."
+      },
+      {
+        "location": "HTML, final poem paragraph",
+        "severity": "major",
+        "source_quote": "I read these Scriptures often and I ponder on them long.",
+        "suggested_fix": "Nasoma Maandiko haya mara nyingi na kuyatafakari kwa muda mrefu.",
+        "translation_quote": "Husoma Maandiko haya mara nyingi na kuyatafakari kwa muda mrefu."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

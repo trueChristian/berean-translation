@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "शीर्षक के बाद पहला अनुच्छेद; छठे अनुच्छेद की टिप्पणी; सब्त के बारे में अंतिम उद्धरण के बाद की टिप्पणी",
+      "severity": "major",
+      "source_quote": "“Do we really want revival?”; “how to have revival”; “Then we will see revival!!”",
+      "suggested_fix": "इन तीनों जगह “पुनरुत्थान” को “आत्मिक जागृति” से बदलें। उदाहरण: “क्या हम सचमुच आत्मिक जागृति चाहते हैं?” और “तब हम आत्मिक जागृति देखेंगे!!”",
+      "translation_quote": "“क्या हम सचमुच पुनरुत्थान चाहते हैं?”; “पुनरुत्थान कैसे हो सकता है”; “तब हम पुनरुत्थान देखेंगे!!”"
+    },
+    {
+      "location": "छठे अनुच्छेद की टिप्पणी",
+      "severity": "minor",
+      "source_quote": "“He said whatever we do to others we have done it to him.”",
+      "suggested_fix": "“उसने कहा कि हम दूसरों के साथ जो कुछ करते हैं, वही उसके साथ करते हैं।”",
+      "translation_quote": "“उसने कहा कि हम दूसरों के साथ जो कुछ करते हैं, वह उसी के साथ किया है।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

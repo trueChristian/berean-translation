@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Travel with me…”\",\"severity\":\"major\",\"source_quote\":\"Eve saw that it was “a tree to be desired to make one wise.”\",\"suggested_fix\":\"Replace the quoted phrase with «شجرة مرغوبة لتصييرها حكيمة» or another rendering that preserves the meaning that the tree was desired because it could make one wise.\",\"translation_quote\":\"حواء رأت أنها «شجرة شهية للنظر، وجيدة للأكل، وأنها بهجة للعيون، وأن الشجرة شهية للنظر».\"},{\"location\":\"HTML, final blockquote\",\"severity\":\"major\",\"source_quote\":\"“He is crucified to the world, and the world to him; he lives, yet not he, but Christ lives in him.”\",\"suggested_fix\":\"Translate the full thought, for example: «إنه مصلوب للعالم، والعالم مصلوب له؛ يحيا، لا هو، بل المسيح يحيا فيه».\",\"translation_quote\":\"«إنه مصلوب للعالم، والعالم له؛ يحيا، لا بل المسيح يحيا فيه».\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1120,
+    "content_evidence_truncated": false,
+    "content_sha256": "47293f9b6388cbde5b131ac773409df5ae02b5f4e6444d95157fb024b6e8a2ed",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 882,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 612,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11774,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10671,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12656
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

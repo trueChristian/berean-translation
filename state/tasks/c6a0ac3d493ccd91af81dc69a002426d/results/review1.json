@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5eee8c56-e371-436d-9e6f-22ad03e1daf9",
+    "response_id": "chatcmpl-EsPCp3gVs5U6TRxmhzEdtXDh72kNC",
+    "usage": {
+      "completion_tokens": 693,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6278,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5175,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6971
+    }
+  },
+  "received_at": "2026-12-07T09:57:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Introduction, paragraph 4",
+        "severity": "major",
+        "source_quote": "The few times of going to a nominal church service, was enough to bring her under conviction",
+        "suggested_fix": "Οι λίγες φορές που πήγε σε λειτουργία μιας κατ’ όνομα χριστιανικής εκκλησίας ήταν αρκετές για να την κάνουν να συναισθανθεί την αμαρτία της, χάρη στη λειτουργία της συνείδησης.",
+        "translation_quote": "Οι λίγες φορές που πήγε σε λειτουργία μιας κατ’ όνομα χριστιανικής εκκλησίας ήταν αρκετές για να την φέρουν υπό έλεγχο, χάρη στη λειτουργία της συνείδησης."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

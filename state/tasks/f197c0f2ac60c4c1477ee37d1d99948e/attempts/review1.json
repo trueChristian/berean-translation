@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Primo paragrafo\",\"severity\":\"minor\",\"source_quote\":\"“where Dirk Willems turned and saved his captors”\",\"suggested_fix\":\"Sostituire «i suoi inseguitori» con «i suoi carcerieri» per conservare il riferimento ai suoi captors.\",\"translation_quote\":\"“dove Dirk Willems si voltò e salvò i suoi inseguitori”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 394,
+    "content_evidence_truncated": false,
+    "content_sha256": "cbc96a0476adb601626a0ded52cdc6e6eb890fdd9e00b53ed2d44d93d8e10a6c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 826,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 704,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3986,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2883,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4812
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

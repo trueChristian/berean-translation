@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة الثالثة، ثم الفقرتان الرابعة والخامسة",
+      "severity": "major",
+      "source_quote": "“the conservative Anabaptists”; “the Plain People”; “a plain community”",
+      "suggested_fix": "استخدم تسمية عربية دقيقة للأنابابتست المحافظين، ومصطلحًا ثابتًا يدل على جماعة «الناس البسطاء» بوصفها جماعة دينية وثقافية، لا مجرد أناس أو مجتمعات بسيطة. مثلًا: «الأنابابتست المحافظون» و«جماعة الناس البسطاء» حيث يلائم السياق.",
+      "translation_quote": "«المعمدانيون الأنابابتستيون المحافظون»؛ «عامة الناس البسطاء»؛ «أبناء المجتمعات البسيطة»؛ «مجتمع بسيط»"
+    },
+    {
+      "location": "نموذج التلمذة، البند الثاني",
+      "severity": "major",
+      "source_quote": "“they simply need to be converted or have their mind renewed according to the Truth of God’s Word.”",
+      "suggested_fix": "استبدل «أن يتوب» بتعبير يفيد أن الشخص يحتاج إلى أن يُهتدى أو يصير مؤمنًا، مع إبقاء الخيار الآخر المتعلق بتجديد الذهن.",
+      "translation_quote": "«يحتاج ببساطة إلى أن يتوب أو أن يتجدد ذهنه وفقًا لحق كلمة الله»"
+    },
+    {
+      "location": "نموذج التلمذة، البند الأخير",
+      "severity": "major",
+      "source_quote": "“The meeting involves the home ministry or someone appointed from the home church”",
+      "suggested_fix": "ترجم «home ministry» بوصفه خدمة أو فريق الخدمة في الكنيسة المحلية، لا خادمًا للرعاية في المنزل؛ مثلًا: «يشترك في الاجتماع فريق الخدمة في الكنيسة المحلية أو شخص تعيّنه الكنيسة».",
+      "translation_quote": "«يشترك في الاجتماع خادم الرعاية في المنزل أو شخص تعيّنه الكنيسة المحلية»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

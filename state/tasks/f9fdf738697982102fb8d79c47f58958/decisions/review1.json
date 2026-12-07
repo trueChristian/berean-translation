@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Абзац 10",
+      "severity": "major",
+      "source_quote": "“and they are burned.”",
+      "suggested_fix": "Удалить добавленное пояснение и оставить: «и засохнет; и будут сожжены» — либо сохранить имеющийся перевод заключительной части без промежуточных деталей.",
+      "translation_quote": "«и засохнет; и такие ветви собирают и бросают в огонь, и они сгорают»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

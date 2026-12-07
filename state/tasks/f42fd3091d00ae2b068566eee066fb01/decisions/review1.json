@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "title; paragraphs 3 and 9",
+      "severity": "minor",
+      "source_quote": "“Rumble, rumble, rattle ... kalunk”",
+      "suggested_fix": "Use a more natural Kiswahili rendering that conveys both the rumbling and rattling sounds, such as “Mbungurumo, mbungurumo, mtikisiko ... kalunk,” consistently in the title and quoted passages.",
+      "translation_quote": "“Ngurumo, Ngurumo, mlio wa kutikisika ... kalunk”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

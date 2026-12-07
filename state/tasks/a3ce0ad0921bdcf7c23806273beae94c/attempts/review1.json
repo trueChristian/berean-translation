@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf definisi “When we become willing…”\",\"severity\":\"minor\",\"source_quote\":\"“get thoroughly right with God, and completely right with our fellow men”\",\"suggested_fix\":\"“bersedia membereskan hidup kita di hadapan Allah, dan sepenuhnya membereskan hubungan kita dengan sesama manusia”\",\"translation_quote\":\"“bersedia sungguh-sungguh berdamai dengan Allah, dan sepenuhnya berdamai dengan sesama manusia”\"},{\"location\":\"Paragraf penutup, kalimat tentang doa yang tekun\",\"severity\":\"minor\",\"source_quote\":\"“they will prevail with God”\",\"suggested_fix\":\"“mereka akan memperoleh kemenangan dalam doa di hadapan Allah”\",\"translation_quote\":\"“mereka akan menang bersama Allah”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 781,
+    "content_evidence_truncated": false,
+    "content_sha256": "6b7de8333cb96eb0bbee00ce7af36a48ace96caf49c86337799485968c22b7f2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1006,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 809,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6496,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5393,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7502
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

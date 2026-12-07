@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, sección «El uso de la vara», tres apariciones\",\"severity\":\"minor\",\"source_quote\":\"“the blessings of getting a spanking”; “love and appreciate a spanking”; “what a spanking will do”\",\"suggested_fix\":\"Para conservar el sentido de castigo corporal sin sugerir una paliza, sustituir «una zurra» en esas tres apariciones por «un azote» o una expresión equivalente.\",\"translation_quote\":\"«las bendiciones de recibir una zurra»; «querer y apreciar una zurra»; «lo que consigue una zurra»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 592,
+    "content_evidence_truncated": false,
+    "content_sha256": "9fb05a12a747f2731b0499c78e93e040802cb3b76fac95828b3738a26baf86a5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 894,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 734,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4673,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3570,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5567
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

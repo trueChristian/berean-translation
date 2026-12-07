@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 5, quoted text (Proverbs 15:10)\",\"severity\":\"major\",\"source_quote\":\"Correction is grievous unto him that forsaketh the way\",\"suggested_fix\":\"<em>Строгое наказание ожидает оставляющего путь. — Притчи 15:10.</em>\",\"translation_quote\":\"Тяжело тому, кто оставляет путь: он не приемлет обличения. — Притчи 15:10.\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 500,
+    "content_evidence_truncated": false,
+    "content_sha256": "134ea0fe675331211c52d93a3b4219ac537a8ed2ef8d500d258b9d76b804f960",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 684,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 545,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4342,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3239,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5026
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

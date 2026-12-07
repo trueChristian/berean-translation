@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ca2abc61-19e3-4cb4-8da9-3805ba262d4b",
+    "response_id": "chatcmpl-EsPCoZCiBctWqLsgP5neWE6ZRA9wA",
+    "usage": {
+      "completion_tokens": 1043,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 770,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13887,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12784,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14930
+    }
+  },
+  "received_at": "2026-12-07T09:56:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Enkele dagen eerder”",
+        "severity": "major",
+        "source_quote": "“The baby was a girl, 20cm (approximately 8 in) long, 16-17 weeks in gestation.”",
+        "suggested_fix": "Vervang “16 à 17 weken oud” door “een zwangerschapsduur van 16 à 17 weken” (bijvoorbeeld: “De baby was een meisje, 20 cm lang en had een zwangerschapsduur van 16 à 17 weken.”).",
+        "translation_quote": "“De baby was een meisje, 20 cm lang en 16 à 17 weken oud.”"
+      },
+      {
+        "location": "HTML, paragraph beginning “Tijdens dezelfde epidemie”",
+        "severity": "major",
+        "source_quote": "“He chose fetus #27, a 14-week gestation boy”",
+        "suggested_fix": "Vervang “een jongen van 14 weken oud” door “een jongen met een zwangerschapsduur van 14 weken” of “een foetus van 14 weken”.",
+        "translation_quote": "“Hij koos foetus nr. 27: een jongen van 14 weken oud”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

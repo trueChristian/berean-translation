@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2b293083-337c-4c88-82b4-9ddce1e8cb32",
+    "response_id": "chatcmpl-EsPD7Tj7psuGUibn4ImeyczZIYLZ3",
+    "usage": {
+      "completion_tokens": 724,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 597,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4312,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3209,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5036
+    }
+  },
+  "received_at": "2026-12-07T09:57:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "پہلا پیراگراف",
+        "severity": "minor",
+        "source_quote": "the Marin County shelter for the homeless",
+        "suggested_fix": "کیلیفورنیا کے شہر سان رافیل میں بے گھر لوگوں کے لیے مارین کاؤنٹی کی پناہ گاہ",
+        "translation_quote": "کیلیفورنیا کے شہر سان رافیل میں بے گھر لوگوں کے لیے مارین کاؤنٹی کے پناہ گاہ"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

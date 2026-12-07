@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2f555e6b-0b32-469e-bfc9-edad2171fc5b",
+    "response_id": "chatcmpl-EsPCqicQhcgyWQ9kdnuge7Ry2eX8F",
+    "usage": {
+      "completion_tokens": 842,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 738,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11181,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10078,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12023
+    }
+  },
+  "received_at": "2026-12-07T09:57:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 10",
+        "severity": "minor",
+        "source_quote": "Perhaps they are sharing an Americanized Jesus.",
+        "suggested_fix": "Ίσως παρουσιάζουν έναν αμερικανοποιημένο Ιησού.",
+        "translation_quote": "Ίσως παρουσιάζουν έναν εξ αμερικανισμένο Ιησού."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

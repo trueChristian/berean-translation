@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning „Ich kann keine Schriftstelle finden …“\",\"severity\":\"major\",\"source_quote\":\"“we are saved by the foolishness of Bible preaching.”\",\"suggested_fix\":\"„… sondern durch die Torheit der Bibelverkündigung gerettet werden.“\",\"translation_quote\":\"„… sondern durch die Torheit der Verkündigung des Evangeliums gerettet werden.“\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 443,
+    "content_evidence_truncated": false,
+    "content_sha256": "dfaa05ecc66a2d2c055bc57c8b24bcf8df3d3439f6489fa0f4da6d6c6c95c93d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 676,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 559,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5050,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3947,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5726
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

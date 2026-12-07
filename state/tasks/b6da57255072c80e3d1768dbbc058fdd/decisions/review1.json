@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Legg merke til dette eksempelet”",
+      "severity": "minor",
+      "source_quote": "“a half night of prayer was called”",
+      "suggested_fix": "Endre «en bønnemøte» til «et bønnemøte».",
+      "translation_quote": "«ble det innkalt til en bønnemøte som skulle vare halve natten»"
+    },
+    {
+      "location": "Paragraph beginning “Det er vanskelig å definere ordet vekkelse”",
+      "severity": "minor",
+      "source_quote": "“When you have lost your first love relationship with God”",
+      "suggested_fix": "Bruk «Når du har mistet din første kjærlighet til Gud» for å unngå at «første kjærlighetsforhold» forstås som det første romantiske forholdet.",
+      "translation_quote": "«Når du har mistet ditt første kjærlighetsforhold til Gud»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

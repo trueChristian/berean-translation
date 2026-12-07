@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Isaiah 58:3, first quotation and parenthetical explanation\",\"severity\":\"minor\",\"source_quote\":\"Behold, in the day of your fast ye find pleasure, and exact all your labours.\",\"suggested_fix\":\"보라, 너희가 금식하는 날에도 너희의 쾌락을 찾고 너희의 모든 노동을 강요하는도다.\",\"translation_quote\":\"보라, 너희가 금식하는 날에도 너희의 쾌락을 찾고 너희의 모든 일을 시키는도다.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 516,
+    "content_evidence_truncated": false,
+    "content_sha256": "7073a5f3c6318722493e1e39b76164f3f195124e8321e531bb3f3b0cc4b3a21d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 867,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 712,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4239,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3136,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5106
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c31a0b38-3092-4fab-b1d4-52484b43d842",
+    "response_id": "chatcmpl-EsPCq0rAfevsBPtS3D3D3JUqm7H5E",
+    "usage": {
+      "completion_tokens": 913,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 664,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5033,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3930,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5946
+    }
+  },
+  "received_at": "2026-12-07T09:57:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Det finns väl många orsaker”",
+        "severity": "minor",
+        "source_quote": "“the accountability that comes with being part of a body”",
+        "suggested_fix": "“det ansvar att stå till svars som följer med att vara en del av Kristi kropp”",
+        "translation_quote": "“det ansvar som följer med att vara en del av en gemenskap”"
+      },
+      {
+        "location": "HTML, paragraph beginning “Det finns väl många orsaker”",
+        "severity": "minor",
+        "source_quote": "“serving from a converted heart”",
+        "suggested_fix": "“tjäna utifrån ett förvandlat hjärta”",
+        "translation_quote": "“tjäna utifrån ett omvänt hjärta”"
+      },
+      {
+        "location": "HTML, paragraph beginning “Ibland i nattens stillhet”",
+        "severity": "minor",
+        "source_quote": "“There goes the ice maker again!”",
+        "suggested_fix": "“Nu sätter ismaskinen igång igen!”",
+        "translation_quote": "“Nu går ismaskinen igen!”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

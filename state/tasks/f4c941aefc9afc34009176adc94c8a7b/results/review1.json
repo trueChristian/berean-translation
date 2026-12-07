@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7e0f2c04-6d41-4bb7-b6e4-3536d183c52b",
+    "response_id": "chatcmpl-EsPCqQsLH4wfNAgEk2JrQN8t5lb98",
+    "usage": {
+      "completion_tokens": 714,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 639,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4482,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3379,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5196
+    }
+  },
+  "received_at": "2026-12-07T09:57:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "Children or Kids",
+        "suggested_fix": "ילדים או Kids",
+        "translation_quote": "ילדים או ילדי־עזים"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

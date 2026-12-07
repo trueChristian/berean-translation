@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "75bb402d-f716-44e8-b932-46b738d2b76d",
+    "response_id": "chatcmpl-EsPDDn43SWTwOHdhXOhEH72fjCoFx",
+    "usage": {
+      "completion_tokens": 844,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 667,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12230,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11127,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13074
+    }
+  },
+  "received_at": "2026-12-07T09:57:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lirik, bait pertama",
+        "severity": "major",
+        "source_quote": "“Selfish ends shall claim no right / From the battle’s post to take us”",
+        "suggested_fix": "“Kepentingan diri tak berhak / menarik kita dari pos pertempuran”",
+        "translation_quote": "“Kepentingan diri takkan menahan / Kita meninggalkan pos pertempuran”"
+      },
+      {
+        "location": "Lirik, bait pertama",
+        "severity": "minor",
+        "source_quote": "“For triumphant God will make us.”",
+        "suggested_fix": "“Sebab Allah akan menjadikan kita pemenang.”",
+        "translation_quote": "“Sebab Allah yang menang akan menguatkan.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

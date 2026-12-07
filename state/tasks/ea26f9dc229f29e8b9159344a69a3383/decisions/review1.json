@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Alinea 1",
+      "severity": "major",
+      "source_quote": "With rain pouring down and a temperature in the 40s",
+      "suggested_fix": "Terwijl de regen met bakken uit de lucht kwam en de temperatuur rond de 5 à 10 graden lag",
+      "translation_quote": "Terwijl de regen met bakken uit de lucht kwam en de temperatuur in de veertig graden lag"
+    },
+    {
+      "location": "Alinea 5",
+      "severity": "major",
+      "source_quote": "he weighed over 200 pounds",
+      "suggested_fix": "hij woog ruim 90 kilo",
+      "translation_quote": "hij woog ruim 200 pond"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

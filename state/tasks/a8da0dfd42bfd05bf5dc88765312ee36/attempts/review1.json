@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"Are we doers of The Word or just hearers only?\",\"suggested_fix\":\"Είμαστε τηρητές του Λόγου ή μόνο ακροατές;\",\"translation_quote\":\"Είμαστε εκτελεστές του Λόγου ή μόνο ακροατές;\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 382,
+    "content_evidence_truncated": false,
+    "content_sha256": "6fa67e08ba0af37970493bce51b968dd09f089410e92b2b9b7eedd9cd77a930e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 858,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 748,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4527,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3424,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5385
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

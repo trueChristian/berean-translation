@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph beginning “Children enjoy being involved with cooking too”",
+      "severity": "major",
+      "source_quote": "“plenty of butter, honey, cinnamon and raw sugar”",
+      "suggested_fix": "Replace “açúcar mascavo” with “açúcar bruto” or “açúcar cristal” to distinguish the raw sugar in this recipe from the brown sugar mentioned later.",
+      "translation_quote": "“bastante manteiga, mel, canela e açúcar mascavo”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

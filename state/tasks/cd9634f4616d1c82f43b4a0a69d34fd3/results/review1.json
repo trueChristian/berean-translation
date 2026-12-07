@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "30cc8e63-56ee-4735-88d2-aa579ff5551c",
+    "response_id": "chatcmpl-EsPCtN9iEwZEMmyKwEdhJfOFE3Jy7",
+    "usage": {
+      "completion_tokens": 678,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5880,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4777,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6558
+    }
+  },
+  "received_at": "2026-12-07T09:57:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "门徒训练模式，第3项",
+        "severity": "minor",
+        "source_quote": "each one recognizing that they are made of the same stuff (Psa 103:14) and passions (Jam 5:17).",
+        "suggested_fix": "将“情感”改为“性情”，例如：“每个人都承认自己与别人有同样的本性（诗篇103:14）和性情（雅各书5:17）。”",
+        "translation_quote": "每个人都承认自己与别人有同样的本性（诗篇103:14）和情感（雅各书5:17）。"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

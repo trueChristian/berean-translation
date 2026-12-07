@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 5\",\"severity\":\"major\",\"source_quote\":\"IF my people, shall humble themselves, and pray, and seek my face, and turn from their wicked ways; THEN will I hear from heaven\",\"suggested_fix\":\"حذف کریں: «جو میرے نام سے کہلاتے ہیں،»؛ یہ بات ماخذ کے اس اقتباس میں موجود نہیں۔\",\"translation_quote\":\"اگر میرے لوگ، جو میرے نام سے کہلاتے ہیں، اپنے آپ کو فروتن کریں، دعا کریں، میرے دیدار کے طالب ہوں اور اپنی بُری راہوں سے باز آئیں، تو میں آسمان سے سنوں گا\"} ,{\"location\":\"HTML, paragraph 18\",\"severity\":\"minor\",\"source_quote\":\"the blood of Jesus Christ his Son cleanseth us from all sin\",\"suggested_fix\":\"«اُس کے بیٹے یسوع مسیح کا خون» لکھیں تاکہ ماخذ میں موجود «Christ» بھی منتقل ہو۔\",\"translation_quote\":\"اُس کے بیٹے یسوع کا خون ہمیں ہر گناہ سے پاک کرتا ہے\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1121,
+    "content_evidence_truncated": false,
+    "content_sha256": "46154efa772ef3348aa2dbb51405374a66490368c7cf0aec35b0e54af1f41c2f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 973,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 712,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3925,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2822,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4898
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

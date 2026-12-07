@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "major",
+      "source_quote": "“the youth of the world are being exploited and targeted”",
+      "suggested_fix": "“världens unga utnyttjas och utsätts för angrepp”",
+      "translation_quote": "“världens unga utnyttjas och utsätts för måltavlor”"
+    },
+    {
+      "location": "Psalm 33:9 quotation",
+      "severity": "major",
+      "source_quote": "“he commanded, and it stood fast.”",
+      "suggested_fix": "“han befallde, och det stod fast.”",
+      "translation_quote": "“han befallde, och det stod där.”"
+    },
+    {
+      "location": "First image alt text",
+      "severity": "minor",
+      "source_quote": "“A smooth-coated goat.”",
+      "suggested_fix": "“En släthårig get.”",
+      "translation_quote": "“En korthårig get.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

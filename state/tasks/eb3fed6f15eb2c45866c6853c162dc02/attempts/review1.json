@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"প্রথম অনুচ্ছেদ\",\"severity\":\"minor\",\"source_quote\":\"“Dirk Willems turned and saved his captors”\",\"suggested_fix\":\"“ডির্ক উইলেমস ঘুরে দাঁড়িয়ে তাঁর বন্দিকারীদের বাঁচিয়েছিলেন”\",\"translation_quote\":\"“ডির্ক উইলেমস ঘুরে দাঁড়িয়ে তাঁর বন্দিকারীদের একজনকে বাঁচিয়েছিলেন”\"},{\"location\":\"তৃতীয় অনুচ্ছেদ\",\"severity\":\"minor\",\"source_quote\":\"“Manz was ordered to be pulled into the water backwards”\",\"suggested_fix\":\"“মান্‌জকে পেছন দিকে টেনে পানিতে নিয়ে ডুবিয়ে মারার আদেশ দেওয়া হয়”\",\"translation_quote\":\"“মান্‌জকে উপুড় করে পানিতে টেনে নিয়ে ডুবিয়ে মারার আদেশ দেওয়া হয়”\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 1173,
+    "content_evidence_truncated": false,
+    "content_sha256": "ada3d32464b7da9a2cac4ccc9f0b9eaecfabaea112eafa89365755fb51467695",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 873,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 656,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4297,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3194,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5170
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

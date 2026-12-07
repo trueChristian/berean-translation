@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cf433218-a691-4a8c-a761-e7a9f8555fea",
+    "response_id": "chatcmpl-EsPCt5w9WULgfo75DemWOax6CFiVK",
+    "usage": {
+      "completion_tokens": 730,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 623,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7599,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6496,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8329
+    }
+  },
+  "received_at": "2026-12-07T09:57:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraaf 4",
+        "severity": "major",
+        "source_quote": "“He will be a Father to the fatherless.”",
+        "suggested_fix": "Vervang “een Vader zal zijn voor wezen” door “een Vader zal zijn voor vaderlozen”.",
+        "translation_quote": "“dat Hij een Vader zal zijn voor wezen.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article prayer, first paragraph",
+      "severity": "major",
+      "source_quote": "“They have dispersed abroad and given to the poor.”",
+      "suggested_fix": "Replace «لقد بدّدوا وأعطوا الفقراء» with «لقد وزّعوا بسخاء وأعطوا الفقراء» to convey charitable distribution without implying waste.",
+      "translation_quote": "«لقد بدّدوا وأعطوا الفقراء»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

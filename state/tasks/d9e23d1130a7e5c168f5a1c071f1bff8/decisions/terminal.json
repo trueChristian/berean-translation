@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph 7",
+      "severity": "minor",
+      "source_quote": "“a container of lemon-scented dishwashing liquid”",
+      "suggested_fix": "Replace “eine Flasche Zitronen-Spülmittel” with “einen Behälter mit zitronenduftendem Spülmittel” to avoid specifying a bottle.",
+      "translation_quote": "“eine Flasche Zitronen-Spülmittel”"
+    },
+    {
+      "location": "Article, paragraph 8",
+      "severity": "minor",
+      "source_quote": "“the scent of the lemon bubbles in the bowl”",
+      "suggested_fix": "Replace “der Duft der Zitronenblasen in der Schüssel” with “der Zitronenduft des Schaums in der Schüssel” for idiomatic German.",
+      "translation_quote": "“der Duft der Zitronenblasen in der Schüssel”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

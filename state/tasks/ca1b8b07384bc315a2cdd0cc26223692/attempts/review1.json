@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Second image alt text\",\"severity\":\"minor\",\"source_quote\":\"A group of smiling children outdoors\",\"suggested_fix\":\"বাইরে হাসিমুখে থাকা একদল শিশু\",\"translation_quote\":\"বাইরে হাসিমুখে দাঁড়িয়ে থাকা একদল শিশু\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 402,
+    "content_evidence_truncated": false,
+    "content_sha256": "0d30b36e2dc88a79307c88fb1a5f9635141624933942bce4d5e72970dcf2e0f4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 527,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 437,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4078,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2975,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4605
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

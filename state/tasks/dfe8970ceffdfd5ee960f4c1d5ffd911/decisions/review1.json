@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Абзац 9",
+      "severity": "minor",
+      "source_quote": "“on time” is considered being late and 10 minutes early is considered “on time.”",
+      "suggested_fix": "(Однажды мне сказали, что в футбольной команде приходить «вовремя» — значит опоздать, а прийти за 10 минут до начала — значит прийти «вовремя».)",
+      "translation_quote": "«вовремя» означает «опоздал», а «вовремя» — это прийти на 10 минут раньше."
+    },
+    {
+      "location": "Абзац 11",
+      "severity": "minor",
+      "source_quote": "I can easily “shoot from the hip” and assume we can get everything done in record time",
+      "suggested_fix": "Я легко могу действовать с ходу и предположить, что мы успеем сделать всё в рекордные сроки",
+      "translation_quote": "Я легко могу действовать «сгоряча» и предположить, что мы успеем сделать все в рекордные сроки"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

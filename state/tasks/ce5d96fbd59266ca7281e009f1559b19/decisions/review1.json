@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 8, quoted example",
+      "severity": "minor",
+      "source_quote": "“and so it’s His mercy to take them now.”",
+      "suggested_fix": "“en daarom is dit sy barmhartigheid om hulle nou weg te neem.”",
+      "translation_quote": "“en daarom is dit uit genade dat Hy hulle nou wegneem.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

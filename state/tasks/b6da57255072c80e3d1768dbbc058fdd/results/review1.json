@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "642f3372-67a7-4918-9f1b-9914d80cd5d3",
+    "response_id": "chatcmpl-EsPD2SKRcza1Y2MUz0TFFEz8IxA7R",
+    "usage": {
+      "completion_tokens": 690,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 477,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6421,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5318,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7111
+    }
+  },
+  "received_at": "2026-12-07T09:56:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Legg merke til dette eksempelet”",
+        "severity": "minor",
+        "source_quote": "“a half night of prayer was called”",
+        "suggested_fix": "Endre «en bønnemøte» til «et bønnemøte».",
+        "translation_quote": "«ble det innkalt til en bønnemøte som skulle vare halve natten»"
+      },
+      {
+        "location": "Paragraph beginning “Det er vanskelig å definere ordet vekkelse”",
+        "severity": "minor",
+        "source_quote": "“When you have lost your first love relationship with God”",
+        "suggested_fix": "Bruk «Når du har mistet din første kjærlighet til Gud» for å unngå at «første kjærlighetsforhold» forstås som det første romantiske forholdet.",
+        "translation_quote": "«Når du har mistet ditt første kjærlighetsforhold til Gud»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

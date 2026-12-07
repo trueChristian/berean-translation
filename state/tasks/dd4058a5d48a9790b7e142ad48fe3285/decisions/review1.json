@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Proverbios 30:4, primera pregunta",
+      "severity": "major",
+      "source_quote": "“Who hath ascended up into heaven, or descended?”",
+      "suggested_fix": "¿Quién subió al cielo o descendió?",
+      "translation_quote": "«¿Quién subió al cielo y descendió?»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

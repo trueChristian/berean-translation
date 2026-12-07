@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"पहला अनुच्छेद, दूसरा वाक्य\",\"severity\":\"major\",\"source_quote\":\"“This is one of the burdens we, as a board and as a church have”\",\"suggested_fix\":\"“एक बोर्ड और एक कलीसिया के रूप में हमारी चिंताओं में से एक यह है—”\",\"translation_quote\":\"“एक मंडली और एक कलीसिया के रूप में हमारी चिंताओं में से एक यह है—”\"},{\"location\":\"शिष्यता मॉडल, अंतिम बुलेट\",\"severity\":\"major\",\"source_quote\":\"“The meeting involves the home ministry or someone appointed from the home church”\",\"suggested_fix\":\"“बैठक में गृह-कलीसिया की सेवकाई से कोई व्यक्ति या गृह-कलीसिया द्वारा नियुक्त कोई व्यक्ति शामिल होता है”\",\"translation_quote\":\"“बैठक में घरेलू सेवा-कार्य या गृह-कलीसिया द्वारा नियुक्त कोई व्यक्ति शामिल होता है”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1380,
+    "content_evidence_truncated": false,
+    "content_sha256": "ef861fb819248f5179f8ccf40602baeef83c2e94567324a758b0491322b283c7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 872,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 641,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6496,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5393,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7368
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 3470
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 555,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 360,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3824,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2721,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4379
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 1",
+      "severity": "minor",
+      "source_quote": "A big thank you to each one for any way in which you have helped support this work.",
+      "suggested_fix": "Hartelijk dank aan ieder van u voor de manier waarop u dit werk hebt gesteund.",
+      "translation_quote": "Hartelijk dank aan ieder van u voor elke manier waarop u dit werk hebt geholpen ondersteunen."
+    },
+    {
+      "location": "Discipleship Ministries, first subitem",
+      "severity": "minor",
+      "source_quote": "Sharing a series of meetings in different communities on how churches can disciple their own",
+      "suggested_fix": "Een reeks bijeenkomsten organiseren in verschillende gemeenschappen over hoe kerken hun eigen leden tot discipelen kunnen maken",
+      "translation_quote": "Een reeks bijeenkomsten delen in verschillende gemeenschappen over hoe kerken hun eigen leden tot discipelen kunnen maken"
+    }
+  ],
+  "finished_at": "2026-12-07T09:56:47+00:00",
   "id": "9b482fc6b0134acc6f82b4275b9e694e",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "nld",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ee6417a21ea475fd14a68fe3d89b66117ca33ad0b428610936cbc656504e558e.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.087193,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "d1c41e4976eb97182ba68b292bbe6d76729d6655510a09c0c08aaf13885bfde3",
   "translation_model_actual": "gpt-6-luna"

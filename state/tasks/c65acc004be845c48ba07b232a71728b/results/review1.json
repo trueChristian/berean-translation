@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bf73ec81-3976-4101-aaee-7cd336c7d526",
+    "response_id": "chatcmpl-EsPD1HoP7Z8V61zVj3LSckOhHCaeh",
+    "usage": {
+      "completion_tokens": 991,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 761,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7069,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5966,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8060
+    }
+  },
+  "received_at": "2026-12-07T09:57:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, poem stanza beginning “His blood is my pardon”",
+        "severity": "minor",
+        "source_quote": "“His bond is my love, and His burden is light.”",
+        "suggested_fix": "“Il suo vincolo è il mio amore e il suo peso è leggero.”",
+        "translation_quote": "“il suo vincolo è il mio amore e il suo giogo è leggero.”"
+      },
+      {
+        "location": "HTML, poem stanza beginning “He is my mighty Messiah”",
+        "severity": "minor",
+        "source_quote": "“He is longevity;”",
+        "suggested_fix": "“è longevità;”",
+        "translation_quote": "“è vita eterna;”"
+      },
+      {
+        "location": "HTML, lyrics following “The song writer says:”",
+        "severity": "minor",
+        "source_quote": "“My gracious Master and my God”",
+        "suggested_fix": "“O mio benevolo Maestro e mio Dio,”",
+        "translation_quote": "“O mio grazioso Maestro e mio Dio,”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

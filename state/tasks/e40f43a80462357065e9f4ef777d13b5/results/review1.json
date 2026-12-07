@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "12a1859c-cd9f-4431-8324-3858ae096804",
+    "response_id": "chatcmpl-EsPCqLhbTK4nTV4C2u28MEzpZLo7R",
+    "usage": {
+      "completion_tokens": 751,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 650,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2020,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 917,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2771
+    }
+  },
+  "received_at": "2026-12-07T09:57:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 5, line 2",
+        "severity": "minor",
+        "source_quote": "How they tug upon my heart!",
+        "suggested_fix": "så djupt de griper tag i mitt hjärta!",
+        "translation_quote": "så de drar i mitt hjärta!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

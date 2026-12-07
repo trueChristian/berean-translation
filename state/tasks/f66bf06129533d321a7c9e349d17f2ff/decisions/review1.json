@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3; paragraph beginning «Så takknemlige vi er»",
+      "severity": "minor",
+      "source_quote": "“Our husbands and children may also have suggestions.” / “How thankful we are for our husbands”",
+      "suggested_fix": "Use «ektemennene våre» for «husbands», for example «Ektemennene våre og barna kan også komme med forslag» and «Så takknemlige vi er for ektemennene våre».",
+      "translation_quote": "«Mennene våre og barna kan også komme med forslag.» / «Så takknemlige vi er for mennene våre»"
+    },
+    {
+      "location": "Paragraph beginning «Vi har alle opplevd matlagingskatastrofer»",
+      "severity": "minor",
+      "source_quote": "“a glass bowl dropping on a tile floor”",
+      "suggested_fix": "Change «i et flislagt gulv» to «på et flislagt gulv» or «på flisgulvet».",
+      "translation_quote": "«en glassbolle faller i et flislagt gulv»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 7",
+      "severity": "minor",
+      "source_quote": "“the first anniversary with one partner gone”",
+      "suggested_fix": "“o primeiro aniversário desde a perda de um dos cônjuges”",
+      "translation_quote": "“o primeiro aniversário de casamento sem um dos cônjuges”"
+    },
+    {
+      "location": "Paragraph 9",
+      "severity": "minor",
+      "source_quote": "“there was now a better reason to desire heaven”",
+      "suggested_fix": "“havia agora um motivo ainda melhor para desejar o céu”",
+      "translation_quote": "“agora havia mais um motivo para desejar o céu”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

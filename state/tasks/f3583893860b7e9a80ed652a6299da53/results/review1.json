@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3df7f81e-d350-44ba-b1e4-304c1eec4bd8",
+    "response_id": "chatcmpl-EsPCqQ13M4bYejhem2ZBhWDHlBnfb",
+    "usage": {
+      "completion_tokens": 749,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 625,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3114,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2011,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3863
+    }
+  },
+  "received_at": "2026-12-07T09:57:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article prayer, first paragraph",
+        "severity": "major",
+        "source_quote": "“They have dispersed abroad and given to the poor.”",
+        "suggested_fix": "Replace «لقد بدّدوا وأعطوا الفقراء» with «لقد وزّعوا بسخاء وأعطوا الفقراء» to convey charitable distribution without implying waste.",
+        "translation_quote": "«لقد بدّدوا وأعطوا الفقراء»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

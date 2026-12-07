@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 11758
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1090,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 681,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12112,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11009,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13202
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Romerne 12:1–2-sitatet",
+      "severity": "major",
+      "source_quote": "“which is your reasonable service”",
+      "suggested_fix": "Oversett «reasonable service» med en formulering som bevarer betydningen av en rimelig/fornuftig tjeneste eller gudsdyrkelse, for eksempel «det er deres rimelige gudstjeneste».",
+      "translation_quote": "«Det skal være deres åndelige gudstjeneste.»"
+    },
+    {
+      "location": "Efeserne 4:17–18-sitatet",
+      "severity": "major",
+      "source_quote": "“through the ignorance that is in them, because of the blindness of their heart”",
+      "suggested_fix": "Bevar både uvitenheten og hjertets blindhet, for eksempel: «på grunn av uvitenheten som er i dem, og fordi hjertet deres er blindet».",
+      "translation_quote": "«fordi de er uvitende og har harde hjerter.»"
+    },
+    {
+      "location": "Avslutningsverset, 2. Pet. 3:18",
+      "severity": "major",
+      "source_quote": "“To him be glory both now and forever. Amen.”",
+      "suggested_fix": "Endre til «Ham være ære både nå og i all evighet. Amen.»",
+      "translation_quote": "«Ham tilhører æren, nå både og til evig tid. Amen.»"
+    },
+    {
+      "location": "1. Peter 1:13-sitatet og forklaringen",
+      "severity": "minor",
+      "source_quote": "“Gird up the loins of your mind”",
+      "suggested_fix": "Bruk en idiomatisk formulering, for eksempel «Gjør sinnet klart til innsats», og tilpass forklaringen om kapper tilsvarende.",
+      "translation_quote": "«Bind opp om livet på sinnet»"
+    }
+  ],
   "id": "fae9e4eb6398bd04e3f832419461caf9",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "nob",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 89,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ea04ba59d506eb4698a533fb758f54c0688bd5fca647f808ecf75dd43829ea25.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.091934,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "1c74030c470d93a57e401d9b28ae80c5e8a78a6595f0be1da71a4e9c1c609434",
   "translation_model_actual": "gpt-6-luna"

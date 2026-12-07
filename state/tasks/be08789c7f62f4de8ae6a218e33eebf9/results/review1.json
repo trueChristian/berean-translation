@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "46bd75f5-db5e-4917-98cb-3a1c4f630872",
+    "response_id": "chatcmpl-EsPCs7SaNXZtcJuA2uHfjTfzNrj13",
+    "usage": {
+      "completion_tokens": 608,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9581,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8478,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10189
+    }
+  },
+  "received_at": "2026-12-07T09:57:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पहला अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "Most sincere Christians agree to this.",
+        "suggested_fix": "अधिकांश ईमानदार मसीही इस बात से सहमत हैं।",
+        "translation_quote": "अधिकांश सच्चे मसीही इस बात से सहमत हैं।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Абзац, начинающийся «Книга начинается…»",
+      "severity": "major",
+      "source_quote": "The book starts with a cry for the desperate need for godly, praying men.",
+      "suggested_fix": "Книга начинается с призыва, подчёркивающего острую необходимость в благочестивых людях молитвы.",
+      "translation_quote": "Книга начинается с призыва, обращённого к отчаянно нуждающимся в благочестивых людях молитвы."
+    },
+    {
+      "location": "Цитата о цели служителя, предложение 3",
+      "severity": "major",
+      "source_quote": "If they be timid time servers, place seekers",
+      "suggested_fix": "Если же они малодушны, приспосабливаются к духу времени и ищут положения",
+      "translation_quote": "Если же они робки, стремятся лишь переждать время или добиться положения"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

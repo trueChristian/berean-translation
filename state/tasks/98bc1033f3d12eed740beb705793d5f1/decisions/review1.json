@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, list item 6 heading",
+      "severity": "major",
+      "source_quote": "The abortion that resulted in WI-38 happened 56 years ago",
+      "suggested_fix": "Ändra till: \"Abortensom ledde till WI-38 skedde för 56 år sedan\"",
+      "translation_quote": "Aborterna som ledde till WI-38 skedde för 56 år sedan"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

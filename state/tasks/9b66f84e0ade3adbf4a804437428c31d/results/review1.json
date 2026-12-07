@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "78de7e41-a37e-446b-bed6-917e08b0d21d",
+    "response_id": "chatcmpl-EsPCp8fXgzlibCCOjdYcANHoS69EC",
+    "usage": {
+      "completion_tokens": 739,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 581,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2058,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 955,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2797
+    }
+  },
+  "received_at": "2026-12-07T09:56:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, final stanza, line 4",
+        "severity": "minor",
+        "source_quote": "I would my life in Thee lose!",
+        "suggested_fix": "Ningeyatoa maisha yangu kwa ajili Yako!",
+        "translation_quote": "Ningetoa maisha yangu ndani Yako!"
+      },
+      {
+        "location": "HTML, final stanza, line 3",
+        "severity": "minor",
+        "source_quote": "Just to bring more souls to Jesus,",
+        "suggested_fix": "Ili tu kuwaleta roho nyingi zaidi kwa Yesu,",
+        "translation_quote": "Ili tu kuwaleta watu wengi zaidi kwa Yesu,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

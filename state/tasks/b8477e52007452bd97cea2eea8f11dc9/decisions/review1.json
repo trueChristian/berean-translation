@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph 3",
+      "severity": "minor",
+      "source_quote": "satanic looking creatures",
+      "suggested_fix": "شیطانی شکل کی مخلوقات",
+      "translation_quote": "شیطانی شکل کے مخلوقات"
+    },
+    {
+      "location": "Article, paragraph 7",
+      "severity": "minor",
+      "source_quote": "Oh what a tragedy for a child",
+      "suggested_fix": "افسوس، بچے کے لیے یہ کتنا بڑا المیہ ہے",
+      "translation_quote": "افسوس، بچے کے لیے یہ کتنی بڑی المیہ بات ہے"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

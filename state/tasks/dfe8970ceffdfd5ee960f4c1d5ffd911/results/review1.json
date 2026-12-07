@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "eb4bfc7a-59c3-42f1-b314-ed3bced2ace3",
+    "response_id": "chatcmpl-EsPCqqordWLUM9zvhvO7F0ZWhLEg6",
+    "usage": {
+      "completion_tokens": 904,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 649,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5637,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4534,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6541
+    }
+  },
+  "received_at": "2026-12-07T09:57:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац 9",
+        "severity": "minor",
+        "source_quote": "“on time” is considered being late and 10 minutes early is considered “on time.”",
+        "suggested_fix": "(Однажды мне сказали, что в футбольной команде приходить «вовремя» — значит опоздать, а прийти за 10 минут до начала — значит прийти «вовремя».)",
+        "translation_quote": "«вовремя» означает «опоздал», а «вовремя» — это прийти на 10 минут раньше."
+      },
+      {
+        "location": "Абзац 11",
+        "severity": "minor",
+        "source_quote": "I can easily “shoot from the hip” and assume we can get everything done in record time",
+        "suggested_fix": "Я легко могу действовать с ходу и предположить, что мы успеем сделать всё в рекордные сроки",
+        "translation_quote": "Я легко могу действовать «сгоряча» и предположить, что мы успеем сделать все в рекордные сроки"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

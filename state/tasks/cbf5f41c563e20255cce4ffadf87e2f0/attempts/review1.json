@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第三节，第1、5行\",\"severity\":\"major\",\"source_quote\":\"“No high and mighty work to do? Just me—for You? ... Here’s me—for You!”\",\"suggested_fix\":\"将“只要我为祢而活？”改为“只要把我献给祢？”；将“看哪，我属于祢！”改为“我在这里，献给祢！”\",\"translation_quote\":\"“不必成就什么伟大崇高的事？只要我为祢而活？……看哪，我属于祢！”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 508,
+    "content_evidence_truncated": false,
+    "content_sha256": "72a9f91a3e34695b68a316676c5b73908dac378136c3cf8df5d13b9fb58c7447",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 646,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 489,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2320,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1217,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2966
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

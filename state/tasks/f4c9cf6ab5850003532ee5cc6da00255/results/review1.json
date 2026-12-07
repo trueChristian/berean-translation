@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4feb4992-a0aa-4cd3-bbce-0d8a646932d9",
+    "response_id": "chatcmpl-EsPDLCD1nYlGwFDQtLFq3UQhD4czr",
+    "usage": {
+      "completion_tokens": 821,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 682,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16835,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15732,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17656
+    }
+  },
+  "received_at": "2026-12-07T09:57:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "저자에 관하여…; 두 번째 문단",
+        "severity": "minor",
+        "source_quote": "“For source materials, a professor loaned him three early Hutterite codices.”",
+        "suggested_fix": "“자료를 위해 한 교수가 초기 후터파 문서 세 권을 그에게 빌려주었습니다.”",
+        "translation_quote": "“자료를 구하기 위해 한 교수가 초기 후터파 문서고 세 권을 그에게 빌려주었습니다.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

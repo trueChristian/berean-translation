@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "The process → By actively controlling our thought life → 1 Peter 1:13",
+      "severity": "major",
+      "source_quote": "“Gird up the loins of your mind, be sober ...” ... Peter is basically saying that we should be actively controlling our thought life; be focused and think clearly.",
+      "suggested_fix": "Заменить «бодрствуя» на «трезвитесь» в цитате и далее: «Кстати, обратите внимание: он также повелевает нам быть трезвыми. Это слово не означает быть печальным, хмурым или серьёзным. В Новом Завете слово „трезвый“ означает „владеть своим умом; мыслить ясно“. Иными словами, Пётр говорит, что мы должны активно контролировать свои мысли, сосредоточиваться и мыслить ясно».",
+      "translation_quote": "«Препояшьте чресла ума вашего, бодрствуя…» ... «он также повелевает нам бодрствовать. Это слово не означает быть печальным, хмурым или серьёзным. В Новом Завете слово „бодрствовать“ означает „владеть своим умом; мыслить ясно“»."
+    },
+    {
+      "location": "The problem → Genesis 3:6 quotation",
+      "severity": "minor",
+      "source_quote": "“a tree to be desired to make one wise.”",
+      "suggested_fix": "Заменить «дерево, дающее знание» на «дерево, желанное для приобретения мудрости».",
+      "translation_quote": "«дерево, дающее знание»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

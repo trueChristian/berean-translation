@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Third stanza, third line",
+      "severity": "minor",
+      "source_quote": "Along with all that makes it yours—",
+      "suggested_fix": "সঙ্গে যা কিছু এই জীবনকে তোমার করে তোলে—",
+      "translation_quote": "সঙ্গে যা কিছু তাকে তোমার করে তোলে—"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

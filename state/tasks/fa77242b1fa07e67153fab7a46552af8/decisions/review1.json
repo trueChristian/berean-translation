@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph under “No Compromise”",
+      "severity": "minor",
+      "source_quote": "They chose to serve God rather than the “powers that be.”",
+      "suggested_fix": "انہوں نے ’’وقت کی مقتدر قوتوں‘‘ کے بجائے خدا کی خدمت کرنے کا انتخاب کیا۔",
+      "translation_quote": "انہوں نے ’’وقت کے حاکموں‘‘ کے بجائے خدا کی خدمت کرنے کا انتخاب کیا۔"
+    },
+    {
+      "location": "Paragraph about Corrie and Betsie’s imprisonment",
+      "severity": "minor",
+      "source_quote": "The experiential knowledge of God, received in the home from their godly father, sustained them through many impossible circumstances.",
+      "suggested_fix": "خدا کی ذاتی معرفت، جو انہیں گھر میں اپنے خدا ترس والد سے ملی تھی، ناممکن حالات میں بھی ان کا سہارا بنی۔",
+      "translation_quote": "خدا کا تجرباتی علم، جو انہیں گھر میں اپنے خدا ترس والد سے ملا تھا، ناممکن حالات میں بھی ان کا سہارا بنا۔"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

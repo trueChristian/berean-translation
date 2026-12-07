@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5d301d4e-d83c-482d-9130-0a996f717181",
+    "response_id": "chatcmpl-EsPDaJqOrNu4d6pItdPCbrM0yvh69",
+    "usage": {
+      "completion_tokens": 949,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 729,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4016,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2913,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4965
+    }
+  },
+  "received_at": "2026-12-07T09:57:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 5, quotation of 1 Corinthians 1:26–27",
+        "severity": "major",
+        "source_quote": "“not many wise men after the flesh, not many mighty, not many noble, are called: But God hath chosen the foolish things of the world”",
+        "suggested_fix": "Revise the Greek to preserve both the explicit idea of being called and the meaning “foolish things,” for example: «ότι δεν καλούνται πολλοί σοφοί κατά σάρκα, ούτε πολλοί δυνατοί, ούτε πολλοί ευγενείς· αλλά ο Θεός διάλεξε τα ανόητα του κόσμου»",
+        "translation_quote": "«ότι δεν είναι πολλοί σοφοί κατά σάρκα, ούτε πολλοί δυνατοί, ούτε πολλοί ευγενείς· αλλά ο Θεός διάλεξε τα μωρά του κόσμου»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

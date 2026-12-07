@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, второй абзац: предложение о письмах\",\"severity\":\"major\",\"source_quote\":\"The letters never cease to slow down.\",\"suggested_fix\":\"Письма продолжают поступать всё медленнее.\",\"translation_quote\":\"Письма всё продолжают приходить.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 407,
+    "content_evidence_truncated": false,
+    "content_sha256": "edda1c5d716b68d42e225aa03a2795571f1d6c6c1b2b05766e015bd9fc97f77a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 740,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 643,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3562,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2459,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4302
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

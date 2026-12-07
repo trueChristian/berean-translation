@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a3ac5fe2-720b-4148-8cb6-9d95b459bb7e",
+    "response_id": "chatcmpl-EsPCpu8zhby9ivbVQFJ3bZoSXRNFT",
+    "usage": {
+      "completion_tokens": 713,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5258,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4155,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5971
+    }
+  },
+  "received_at": "2026-12-07T09:56:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Introduction, first paragraph",
+        "severity": "minor",
+        "source_quote": "“God’s many folded grace working in our many folded lives”",
+        "suggested_fix": "“kasih karunia Allah yang berlimpah bekerja dalam kehidupan kami yang beraneka ragam”",
+        "translation_quote": "“kasih karunia Allah yang berlipat ganda, yang bekerja dalam kehidupan kami yang berliku-liku”"
+      },
+      {
+        "location": "Editor’s note, first paragraph",
+        "severity": "minor",
+        "source_quote": "“amazing grace, ‘tis heaven below to feel the blood applied”",
+        "suggested_fix": "“sungguh ajaib kasih karunia; merasakan darah yang tercurah itu bagaikan surga di dunia”",
+        "translation_quote": "“sungguh ajaib kasih karunia, surga terasa di bawah saat darah itu diterapkan”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

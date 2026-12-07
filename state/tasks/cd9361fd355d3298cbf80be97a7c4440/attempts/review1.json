@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Puisi “Nama Baik”, baris 6\",\"severity\":\"minor\",\"source_quote\":\"“When he got it from his father, there was no dishonor there”\",\"suggested_fix\":\"“Saat ayahmu menerimanya dari ayahnya, tak ada noda kehormatan padanya;”\",\"translation_quote\":\"“Saat ayahmu menerimanya dari ayahnya, tak ada noda yang tercandang;”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 403,
+    "content_evidence_truncated": false,
+    "content_sha256": "68576973584e2c1a9af183a13de154597dfaaff009bfed35dfddfe1397458c09",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 873,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 743,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8870,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7767,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9743
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

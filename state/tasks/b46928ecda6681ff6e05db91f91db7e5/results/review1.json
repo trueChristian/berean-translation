@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "51a1d846-ebb7-42e3-ad12-9a7c3f823ebd",
+    "response_id": "chatcmpl-EsPCwUm7zh56zNsqKS6DM9d9hT8FJ",
+    "usage": {
+      "completion_tokens": 776,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 641,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6157,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5054,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6933
+    }
+  },
+  "received_at": "2026-12-07T09:56:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Consideren este ejemplo…”",
+        "severity": "major",
+        "source_quote": "“a half night of prayer was called”",
+        "suggested_fix": "Replace “se convocó una noche de oración hasta la medianoche” with “se convocó una sesión de oración que duró media noche” to preserve that the prayer lasted half the night, rather than continuing until midnight.",
+        "translation_quote": "“se convocó una noche de oración hasta la medianoche”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

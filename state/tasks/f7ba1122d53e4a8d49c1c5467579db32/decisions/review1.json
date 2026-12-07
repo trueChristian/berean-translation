@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "blockquote, first quotation",
+      "severity": "major",
+      "source_quote": "“now he has revealed it by his Holy Spirit through the apostles and prophets”",
+      "suggested_fix": "غيّر «لكنه كشفها الآن بروحه القدوس للرسل والأنبياء» إلى «لكنه كشفها الآن بروحه القدوس على يد الرسل والأنبياء» لتوضيح أنهم وسيلة الإعلان.",
+      "translation_quote": "«لكنه كشفها الآن بروحه القدوس للرسل والأنبياء»"
+    },
+    {
+      "location": "Paragraph beginning «والسفارة الأمريكية أيضًا هي المكان»",
+      "severity": "minor",
+      "source_quote": "“the multiplied lifetimes of hopes and dreams of the thousands who throng her doors”",
+      "suggested_fix": "استبدل «آلاف السنين من أعمار الناس» بتعبير ينقل تراكم الآمال والأحلام عبر أعمار أعداد هائلة من الناس، مثل «آمال وأحلام أجيال من آلاف الأشخاص».",
+      "translation_quote": "«ملتقى آمال وأحلام آلاف السنين من أعمار الناس الذين يحتشدون عند أبوابها»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "图片说明文字，第3张图片的替代文本",
+      "severity": "minor",
+      "source_quote": "Daniel Kenaston and Matthew with a bicycle beside a round thatched building.",
+      "suggested_fix": "丹尼尔·凯纳斯顿和马太站在一辆自行车旁，身后是一座圆形茅草建筑。",
+      "translation_quote": "丹尼尔·凯纳斯顿和马太骑着自行车，身旁是一座圆形茅草建筑。"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

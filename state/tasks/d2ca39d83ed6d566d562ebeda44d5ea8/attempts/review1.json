@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 4\",\"severity\":\"major\",\"source_quote\":\"because the mind was frozen by shock\",\"suggested_fix\":\"because mshtuko ulikuwa umeigandisha akili\",\"translation_quote\":\"kwa sababu mshtuko ulikuwa umeifanya akili isigande\"},{\"location\":\"HTML, paragraph 10\",\"severity\":\"minor\",\"source_quote\":\"Who was sent to bind up the brokenhearted\",\"suggested_fix\":\"ambaye alitumwa kuwaponya waliovunjika moyo\",\"translation_quote\":\"ambaye alitumwa kuwafunga waliovunjika moyo\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 546,
+    "content_evidence_truncated": false,
+    "content_sha256": "801dc4b7e2884baa1015fab336ede66c57bb5e882055f8a81225bcdaf0b01e5a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 713,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 559,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4296,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3193,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5009
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1a1f365d-a341-400f-bea1-40a44b077d50",
+    "response_id": "chatcmpl-EsPCq9YbUmLmIkI9hOvYKyH547vfE",
+    "usage": {
+      "completion_tokens": 1058,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 725,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6310,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5207,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7368
+    }
+  },
+  "received_at": "2026-12-07T09:57:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Самая опасная и наиболее распространенная…”",
+        "severity": "minor",
+        "source_quote": "“the redemption of a living Savior”",
+        "suggested_fix": "Replace «увидеть искупление у живого Спасителя» with «увидеть искупление, которое дает живой Спаситель» for a clearer expression of the source meaning.",
+        "translation_quote": "«увидеть искупление у живого Спасителя»"
+      },
+      {
+        "location": "Paragraph beginning “Другая распространенная тема…”",
+        "severity": "minor",
+        "source_quote": "“wholesome and submissive children”",
+        "suggested_fix": "Add the omitted idea of wholesome children, e.g. «добрых, благонравных и послушных детей».",
+        "translation_quote": "«добрых, послушных и покорных детей»"
+      },
+      {
+        "location": "Paragraph beginning “Еще одна популярная, но небиблейская тема…”",
+        "severity": "minor",
+        "source_quote": "“(Bambi, Jungle Book and many more modern books and stories)”",
+        "suggested_fix": "Keep the full book titles inside the emphasis tags, e.g. «(<em>«Бэмби», «Книга джунглей»</em> и множество более современных книг и историй)».",
+        "translation_quote": "«(<em>«Бэмби», «Книга джунглей</em>» и множество более современных книг и историй)»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

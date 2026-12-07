@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f774782f-8a17-40c5-aea8-411f05de670d",
+    "response_id": "chatcmpl-EsPDAfY15mjATtIsDTJcWgIFYjVA0",
+    "usage": {
+      "completion_tokens": 769,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 610,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8583,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7480,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9352
+    }
+  },
+  "received_at": "2026-12-07T09:57:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Here a word of caution would be in order”",
+        "severity": "major",
+        "source_quote": "“which God’s Word tells us is the responsibility of us husbands and of the church leaders”",
+        "suggested_fix": "Replace “আমাদের স্বামীদের এবং গির্জার নেতাদের” with “আমাদের—স্বামীদের—এবং গির্জার নেতাদের” so the responsibility is attributed to husbands and church leaders, not to the women’s husbands.",
+        "translation_quote": "“এর দায়িত্ব আমাদের স্বামীদের এবং গির্জার নেতাদের”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

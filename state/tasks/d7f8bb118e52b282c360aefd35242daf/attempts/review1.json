@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:57:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Ποίημα, 4η στροφή, 1ος στίχος\",\"severity\":\"major\",\"source_quote\":\"Lord, behold the fields of harvest\",\"suggested_fix\":\"«Κύριε, κοίταξε τους αγρούς που είναι έτοιμοι για θερισμό,\",\"translation_quote\":\"«Κύριε, κοίταξε τους θερισμένους αγρούς,\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 424,
+    "content_evidence_truncated": false,
+    "content_sha256": "1c61006d8dc5c59eb8d6a5d715a6319421b4d6e74457f6478c4b6ac6bd4aab3b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 623,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 501,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2164,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1061,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2787
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

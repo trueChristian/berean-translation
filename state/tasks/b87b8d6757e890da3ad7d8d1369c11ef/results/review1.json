@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "95a41738-8a13-47e5-b3a8-2fa324c432c7",
+    "response_id": "chatcmpl-EsPDNiKmr3HttCgnqOU3YOGwBxALn",
+    "usage": {
+      "completion_tokens": 548,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 450,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3637,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2534,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4185
+    }
+  },
+  "received_at": "2026-12-07T09:56:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo 9",
+        "severity": "minor",
+        "source_quote": "his prayers will “availeth much.”",
+        "suggested_fix": "Replace «puedan mucho» with «sean muy eficaces» for natural Spanish while preserving the meaning.",
+        "translation_quote": "para que sus oraciones «puedan mucho»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

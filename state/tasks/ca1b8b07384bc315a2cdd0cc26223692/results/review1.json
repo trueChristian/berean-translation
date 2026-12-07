@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d012d55d-d27a-43dd-9ecb-cebaa76786d3",
+    "response_id": "chatcmpl-EsPCszlBD8m2vNA5qNCDNQAPyugU1",
+    "usage": {
+      "completion_tokens": 527,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 437,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4078,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2975,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4605
+    }
+  },
+  "received_at": "2026-12-07T09:57:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Second image alt text",
+        "severity": "minor",
+        "source_quote": "A group of smiling children outdoors",
+        "suggested_fix": "বাইরে হাসিমুখে থাকা একদল শিশু",
+        "translation_quote": "বাইরে হাসিমুখে দাঁড়িয়ে থাকা একদল শিশু"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

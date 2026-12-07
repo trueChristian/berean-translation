@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 8\",\"severity\":\"minor\",\"source_quote\":\"“Just when you think you can count on them to be zealous for the Lord”\",\"suggested_fix\":\"Replace ״שיקנאו לאדון״ with ״שיתלהבו למען האדון״ or another clear Hebrew expression for being zealous for the Lord.\",\"translation_quote\":\"״בדיוק כשנדמה שאפשר לסמוך עליהם שיקנאו לאדון״\"},{\"location\":\"Paragraph 9\",\"severity\":\"minor\",\"source_quote\":\"“serving from a converted heart”\",\"suggested_fix\":\"Use wording that conveys spiritual conversion, such as ״לשרת מתוך לב שעבר שינוי רוחני״.\",\"translation_quote\":\"״לשרת מתוך לב שהשתנה״\"},{\"location\":\"Paragraph 6\",\"severity\":\"minor\",\"source_quote\":\"“visitation”\",\"suggested_fix\":\"Use a general term for visitation, such as ״ביקורים״, rather than specifying visits to the sick.\",\"translation_quote\":\"״ביקורי חולים״\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1022,
+    "content_evidence_truncated": false,
+    "content_sha256": "766ead4d181ae3b28592a8d96a09c86239f4aafc6ff8f3b0d9f09c49679801e1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1090,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 834,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5033,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3930,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6123
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

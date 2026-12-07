@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "11c2bfbb-1e0e-4654-b340-7728ad3a322d",
+    "response_id": "chatcmpl-EsPCrEEYHDmsrjjmG38OCfpC6U68e",
+    "usage": {
+      "completion_tokens": 1110,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1005,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8738,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7635,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9848
+    }
+  },
+  "received_at": "2026-12-07T09:56:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Nosso corpo está destinado à sepultura”",
+        "severity": "major",
+        "source_quote": "The impotent man of 38 years at Bethesda",
+        "suggested_fix": "O homem enfermo havia 38 anos em Betesda",
+        "translation_quote": "O homem paralítico havia 38 anos em Betesda"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

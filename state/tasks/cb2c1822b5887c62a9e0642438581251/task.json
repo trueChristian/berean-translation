@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "e16e3a6c4bef4817bcdce93d60728bd8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 6359
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 886,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 592,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6676,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5573,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7562
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "شاگردی کا طریقۂ کار، مشاورت کے طریقے سے تقابل، چوتھا نکتہ",
+      "severity": "minor",
+      "source_quote": "requiring many intense hours over many weeks or months",
+      "suggested_fix": "مسئلے کو ایک بڑا معاملہ سمجھا جاتا ہے جس کے لیے کئی ہفتوں یا مہینوں تک بہت سی طویل اور شدید نوعیت کی نشستوں کی ضرورت ہوتی ہے",
+      "translation_quote": "مسئلے کو ایک بڑا معاملہ سمجھا جاتا ہے جس کے لیے کئی ہفتوں یا مہینوں تک بہت سے طویل اور شدید نوعیت کے نشستوں کی ضرورت ہوتی ہے"
+    },
+    {
+      "location": "شاگردی کے طریقے کے فوائد والا پیراگراف",
+      "severity": "minor",
+      "source_quote": "We, as a church, have continued to see the blessings and benefits of “helping” hurting people in this way",
+      "suggested_fix": "ایک کلیسیا کی حیثیت سے ہم نے اس طرح مشکلات سے دوچار لوگوں کی ”مدد“ کرنے کی برکتیں اور فوائد مسلسل دیکھے ہیں",
+      "translation_quote": "ایک کلیسیا کی حیثیت سے ہم نے اس طرح مشکلات سے دوچار لوگوں کی ”مدد“ کرنے کے برکات اور فوائد دیکھنا جاری رکھا ہے"
+    }
+  ],
+  "finished_at": "2026-12-07T09:57:06+00:00",
   "id": "cb2c1822b5887c62a9e0642438581251",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "urd",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4e00f310fe7d33fd2fac6530e0a7b6c5b5f3d5acd09919faebf96a343859b656.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.08874,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "479027c995ba1920d0863a8dfb0375cca9ce949a7e3214ae6f5a48058b8a3ce7",
   "translation_model_actual": "gpt-6-luna"

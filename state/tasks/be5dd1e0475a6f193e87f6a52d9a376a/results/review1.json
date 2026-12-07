@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7368b11a-c0ed-4525-8162-31aa2449ed5b",
+    "response_id": "chatcmpl-EsPCp8IudF7PW3OGUjkLpZaXCuqUY",
+    "usage": {
+      "completion_tokens": 777,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 681,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3734,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2631,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4511
+    }
+  },
+  "received_at": "2026-12-07T09:57:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning « MON FILS »",
+        "severity": "minor",
+        "source_quote": "Yea, IF thou criest after knowledge",
+        "suggested_fix": "Oui, SI tu réclames la connaissance à grands cris",
+        "translation_quote": "Oui, SI tu appelles la connaissance"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

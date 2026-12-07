@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "07cd57c4-c2f0-44fc-a7c6-553faee3c8b9",
+    "response_id": "chatcmpl-EsPDE8Jmfh3CA1eUb1IptUViAs3ia",
+    "usage": {
+      "completion_tokens": 811,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 697,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4576,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3473,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5387
+    }
+  },
+  "received_at": "2026-12-07T09:57:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, second quotation in the paragraph about modern innovations",
+        "severity": "minor",
+        "source_quote": "He does not anoint plans, but men—men of prayer.",
+        "suggested_fix": "Hawapaki mipango mafuta, bali watu—watu wa maombi.",
+        "translation_quote": "Hatiii mipango mafuta, bali watu—watu wa maombi."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

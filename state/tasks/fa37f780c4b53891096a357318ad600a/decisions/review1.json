@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "पाँचवाँ अनुच्छेद",
+      "severity": "major",
+      "source_quote": "“a Jewish Einstein, a Pagan Aristotle, or an Evangelical Billy Graham”",
+      "suggested_fix": "“कोई यहूदी आइंस्टीन, मूर्तिपूजक अरस्तू या इवेंजेलिकल बिली ग्राहम”",
+      "translation_quote": "“कोई यहूदी आइंस्टीन, विधर्मी अरस्तू या इवेंजेलिकल बिली ग्राहम”"
+    },
+    {
+      "location": "छठा अनुच्छेद",
+      "severity": "major",
+      "source_quote": "“considerably contributed to world-wide ecumenism, particularly linking arms with the Roman Catholic Church”",
+      "suggested_fix": "“विश्वव्यापी ईसाई एकतावाद में काफ़ी योगदान दिया—विशेषकर रोमन कैथोलिक चर्च के साथ हाथ मिलाकर”",
+      "translation_quote": "“विश्वव्यापी धर्म-सामंजस्य में काफ़ी योगदान दिया—विशेषकर रोमन कैथोलिक चर्च के साथ हाथ मिलाकर”"
+    },
+    {
+      "location": "छठा अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "“faith and salvation that exists only in ‘creedal’ or doctrinal mental consent”",
+      "suggested_fix": "“ऐसे विश्वास और उद्धार के खतरों पर ज़ोर देना चाहता हूँ जो केवल ‘आस्था-विधानगत’ या सैद्धांतिक मानसिक सहमति में ही मौजूद हों।”",
+      "translation_quote": "“ऐसे विश्वास और उद्धार के खतरों पर ज़ोर देना चाहता हूँ जो केवल ‘पंथ-संबंधी’ या सैद्धांतिक मानसिक सहमति में ही मौजूद हों।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8efbe5dc-9d02-40a1-b03d-ec6c541684d7",
+    "response_id": "chatcmpl-EsPCqhbMmeuV2YbEHSADAgkXAcqce",
+    "usage": {
+      "completion_tokens": 844,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 654,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5889,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4786,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6733
+    }
+  },
+  "received_at": "2026-12-07T09:57:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Sakarja 4:10-sitatet",
+        "severity": "major",
+        "source_quote": "“For who hath despised the day of small things…”",
+        "suggested_fix": "<em>For hvem har foraktet dagen med små ting … – Sakarja 4:10.</em>",
+        "translation_quote": "«For hvem har foraktet den dagen da det begynte i det små … – Sakarja 4:10.»"
+      },
+      {
+        "location": "Fotnote 5",
+        "severity": "minor",
+        "source_quote": "Luke 6:13-16, John 19",
+        "suggested_fix": "Lukas 6:13-16, Johannes 19",
+        "translation_quote": "Luke 6:13-16, John 19"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"“my spiritual walk and the propagation thereof happens as my hands touch the earthly”\",\"suggested_fix\":\"Replace “die voortsetting daarvan” with “die verspreiding daarvan” to retain the sense of propagation.\",\"translation_quote\":\"“my geestelike wandel en die voortsetting daarvan plaasvind wanneer my hande met die aardse besig is”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 474,
+    "content_evidence_truncated": false,
+    "content_sha256": "76e36486f455a693577382ad4f0bc46583373145eac6b363149c7d43def1e68c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 747,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 626,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5906,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4803,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6653
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

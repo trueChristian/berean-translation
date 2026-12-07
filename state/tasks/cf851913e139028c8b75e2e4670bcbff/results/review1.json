@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1d612df0-31be-451e-8ff4-02980d3813f9",
+    "response_id": "chatcmpl-EsPCqJQPuAW3ZIjbzfR2HsJTgqWhD",
+    "usage": {
+      "completion_tokens": 591,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 437,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3385,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2282,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3976
+    }
+  },
+  "received_at": "2026-12-07T09:57:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Brief der Schwester, Absatz 2",
+        "severity": "major",
+        "source_quote": "“my Father knew just the perfect time to send them my way”",
+        "suggested_fix": "„mein himmlischer Vater wusste genau, wann er sie mir schicken sollte“",
+        "translation_quote": "„mein Vater wusste genau, wann er sie mir schicken sollte“"
+      },
+      {
+        "location": "Brief von Delight Sporre, Absatz 2",
+        "severity": "minor",
+        "source_quote": "“the sharpened words”",
+        "suggested_fix": "„die geschärften Worte“",
+        "translation_quote": "„die scharfzüngigen Worte“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T09:56:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «Το πιο επικίνδυνο από όλα τα θέματα…»\",\"severity\":\"major\",\"source_quote\":\"“which keeps them from seeing the redemption of a living Savior”\",\"suggested_fix\":\"«που τα εμποδίζει να δουν τη λύτρωση που προσφέρει ένας ζωντανός Σωτήρας»\",\"translation_quote\":\"«που τα εμποδίζει να δουν τη λύτρωση από έναν ζωντανό Σωτήρα»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 566,
+    "content_evidence_truncated": false,
+    "content_sha256": "7f04cad999b2fa1fa6ad33d3f9e634e65b6610c3482ace135522a420ef903e16",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 859,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 719,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7546,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 8405
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

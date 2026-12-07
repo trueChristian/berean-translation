@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "30df57e3-9bdd-4be3-bc07-24efbe904cf2",
+    "response_id": "chatcmpl-EsPDDPDNp7jTwMYRLwxUQRVNqfA3z",
+    "usage": {
+      "completion_tokens": 893,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 454,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6138,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5035,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7031
+    }
+  },
+  "received_at": "2026-12-07T09:57:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة الثالثة، ثم الفقرتان الرابعة والخامسة",
+        "severity": "major",
+        "source_quote": "“the conservative Anabaptists”; “the Plain People”; “a plain community”",
+        "suggested_fix": "استخدم تسمية عربية دقيقة للأنابابتست المحافظين، ومصطلحًا ثابتًا يدل على جماعة «الناس البسطاء» بوصفها جماعة دينية وثقافية، لا مجرد أناس أو مجتمعات بسيطة. مثلًا: «الأنابابتست المحافظون» و«جماعة الناس البسطاء» حيث يلائم السياق.",
+        "translation_quote": "«المعمدانيون الأنابابتستيون المحافظون»؛ «عامة الناس البسطاء»؛ «أبناء المجتمعات البسيطة»؛ «مجتمع بسيط»"
+      },
+      {
+        "location": "نموذج التلمذة، البند الثاني",
+        "severity": "major",
+        "source_quote": "“they simply need to be converted or have their mind renewed according to the Truth of God’s Word.”",
+        "suggested_fix": "استبدل «أن يتوب» بتعبير يفيد أن الشخص يحتاج إلى أن يُهتدى أو يصير مؤمنًا، مع إبقاء الخيار الآخر المتعلق بتجديد الذهن.",
+        "translation_quote": "«يحتاج ببساطة إلى أن يتوب أو أن يتجدد ذهنه وفقًا لحق كلمة الله»"
+      },
+      {
+        "location": "نموذج التلمذة، البند الأخير",
+        "severity": "major",
+        "source_quote": "“The meeting involves the home ministry or someone appointed from the home church”",
+        "suggested_fix": "ترجم «home ministry» بوصفه خدمة أو فريق الخدمة في الكنيسة المحلية، لا خادمًا للرعاية في المنزل؛ مثلًا: «يشترك في الاجتماع فريق الخدمة في الكنيسة المحلية أو شخص تعيّنه الكنيسة».",
+        "translation_quote": "«يشترك في الاجتماع خادم الرعاية في المنزل أو شخص تعيّنه الكنيسة المحلية»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 87
+  }
+}

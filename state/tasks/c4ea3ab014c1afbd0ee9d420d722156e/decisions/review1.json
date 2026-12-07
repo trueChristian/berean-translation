@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph 2",
+      "severity": "minor",
+      "source_quote": "which quite possibly involved the serving of food",
+      "suggested_fix": "which a peut-être impliqué de leur servir à manger",
+      "translation_quote": "ce qui impliquait très probablement de leur servir à manger"
+    },
+    {
+      "location": "Article, paragraph 13, quotation of Psalm 145:15",
+      "severity": "minor",
+      "source_quote": "The eyes of all wait upon Thee",
+      "suggested_fix": "Les yeux de tous se tournent vers toi",
+      "translation_quote": "Les yeux de tous espèrent en toi"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}
