@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "90bd1017-dcf9-438f-ae3b-05c51766f6d3",
+    "response_id": "chatcmpl-EsUaf5kqvVpV7c4fAXagPnVBnVmps",
+    "usage": {
+      "completion_tokens": 732,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 577,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8589,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7486,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9321
+    }
+  },
+  "received_at": "2026-12-07T18:31:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "প্রথম অনুচ্ছেদ",
+        "severity": "minor",
+        "source_quote": "“over-the-hill” being closer to 50-years-of-age than I am to 40",
+        "suggested_fix": "বয়স পঞ্চাশের কাছাকাছি—চল্লিশের চেয়ে পঞ্চাশের কাছাকাছি হওয়ায় নিজেকে বয়সের ভারে ন্যুব্জ মনে হয়",
+        "translation_quote": "আমার বয়স পঞ্চাশের কাছাকাছি—চল্লিশের চেয়ে পঞ্চাশের কাছেই বেশি"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

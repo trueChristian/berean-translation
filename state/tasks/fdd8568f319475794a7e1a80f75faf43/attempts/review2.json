@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, fourth paragraph\",\"severity\":\"minor\",\"source_quote\":\"As I pondered this idea, my second thoughts were negative.\",\"suggested_fix\":\"Al reflexionar sobre esta idea, empecé a tener reservas.\",\"translation_quote\":\"Al reflexionar sobre esta idea, mis segundas reflexiones fueron negativas.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 370,
+    "content_evidence_truncated": false,
+    "content_sha256": "267e926c2d902a1f6a4fa7fd157fab29f6bb6cc5d0645763152f0eaa08d2ca88",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 515,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 417,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2970,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1867,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3485
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

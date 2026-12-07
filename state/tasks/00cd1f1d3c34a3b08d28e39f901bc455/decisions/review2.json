@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Но Христос не призывал нас…»",
+      "severity": "minor",
+      "source_quote": "“a wistful longing for the ‘DO’ of our youth”",
+      "suggested_fix": "Replace «с тоской тосковать по» with a non-redundant phrasing, for example: «или с сожалением вспоминать энергию юности».",
+      "translation_quote": "«или с тоской тосковать по „энергии“ юности»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 8845
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 826,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 654,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6304,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5201,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7130
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Absatz zum Gebet auf den schottischen Inseln 1953",
-      "severity": "major",
-      "source_quote": "“the whole community was alive with the presence of God.”",
-      "suggested_fix": "„der ganze Ort war von der Gegenwart Gottes erfüllt.“",
-      "translation_quote": "„war die ganze Gemeinde von der Gegenwart Gottes erfüllt.“"
+      "location": "Gebet auf den schottischen Inseln, 1953",
+      "severity": "minor",
+      "source_quote": "“a half night of prayer was called”",
+      "suggested_fix": "„wurde zu einem Gebet für einen halben Tag aufgerufen“",
+      "translation_quote": "„wurde eine Gebetsnacht bis nach Mitternacht einberufen“"
+    },
+    {
+      "location": "Definition „Eine Heimsuchung Gottes“",
+      "severity": "minor",
+      "source_quote": "“A visitation of God among His people.”",
+      "suggested_fix": "„Eine Heimsuchung Gottes unter seinem Volk.“",
+      "translation_quote": "„Ein Heimsuchung Gottes unter seinem Volk.“"
     }
   ],
+  "finished_at": "2026-12-07T18:30:46+00:00",
   "id": "0e2364bfbb91608cdf03466f826cd1b8",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "deu",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.088465,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "5568f90fc205cceed8156e8b1acb073de79051175767d33179d5e1fb5412438a",
   "translation_model_actual": "gpt-6-luna"

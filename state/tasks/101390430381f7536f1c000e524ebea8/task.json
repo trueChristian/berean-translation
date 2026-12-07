@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 17392
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 840,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 674,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11563,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10460,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12403
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Абзац, начинающийся «Однако эта книга явно и намеренно неполна…»",
-      "severity": "major",
-      "source_quote": "“The former treatise have I made O Theophilus, of all that Jesus began both to do and teach until the day in which He was taken up,”",
-      "suggested_fix": "Заменить в цитате «о всём, что Иисус делал и чему учил от начала до того дня» на «о всём, что Иисус начал делать и чему учить до того дня»; сохранить имеющиеся теги и структуру.",
-      "translation_quote": "«Первую книгу написал я к тебе, Феофил, о всём, что Иисус делал и чему учил от начала до того дня, в который Он вознёсся»"
+      "location": "Абзац о повторных излияниях Духа; предложение «Во многих отношениях…»",
+      "severity": "minor",
+      "source_quote": "“Many of them are scarcely less wonderful in some aspects than that earliest enduement.”",
+      "suggested_fix": "Заменить на «Во многих отношениях они не менее удивительны, чем самое первое облечéние силой» или грамматически исправить падеж: «чем самое первое облечéние силой».",
+      "translation_quote": "«Во многих отношениях они не менее удивительны, чем самое первое облечения силой.»"
     }
   ],
+  "finished_at": "2026-12-07T18:30:46+00:00",
   "id": "101390430381f7536f1c000e524ebea8",
   "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
   "language": "rus",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.09196,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f0ff859e6dfbfe4d9344a7d7235b435137638176f63bb302d23ec8449c43e6e7",
   "translation_model_actual": "gpt-6-luna"

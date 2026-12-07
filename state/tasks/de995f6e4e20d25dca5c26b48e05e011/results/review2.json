@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d5d3e640-5992-41bf-9664-54689327c451",
+    "response_id": "chatcmpl-EsUcEABXWiITX9OG8SvA0Hh2xDUxR",
+    "usage": {
+      "completion_tokens": 307,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8200,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7097,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8507
+    }
+  },
+  "received_at": "2026-12-07T18:31:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, citazione iniziale, Efesini 3:1-8",
+        "severity": "major",
+        "source_quote": "“I, Paul, am a prisoner of Christ Jesus because of my continued preaching to you Gentiles.”",
+        "suggested_fix": "Replace “a causa della mia continua predicazione a voi Gentili” with “a causa della mia predicazione a voi Gentili” (or “per il fatto che predico a voi Gentili”), preserving the source’s meaning without adding a claim of continual preaching.",
+        "translation_quote": "“a causa della mia continua predicazione a voi Gentili”"
+      },
+      {
+        "location": "HTML, paragrafo che inizia «Spero che queste riflessioni»",
+        "severity": "major",
+        "source_quote": "“‘Born of the spirit with life from above, into God’s family divine; Justified fully through Calvary’s love, Oh, what a standing is mine’!”",
+        "suggested_fix": "Rendi il verso finale come “oh, quale posizione occupo!” o altra formulazione che esprima lo status privilegiato del parlante, non la sua condizione in senso generico.",
+        "translation_quote": "“Nati dallo Spirito, con vita dall’alto, nella divina famiglia di Dio; pienamente giustificati dall’amore del Calvario, oh, quale condizione è la mia”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

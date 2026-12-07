@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 8885
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 776,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 647,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6177,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5074,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6953
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, modèle de formation de disciples, deuxième puce",
+      "location": "Modèle de formation de disciples, dernière puce",
       "severity": "major",
-      "source_quote": "“The person is understood to be a normal human being that was either sinned against or they simply need to be converted”",
-      "suggested_fix": "Remplacer « qui a soit subi un péché » par « contre qui quelqu’un a péché » ou « qui a été victime du péché d’autrui », par exemple : « La personne est considérée comme un être humain ordinaire contre qui quelqu’un a péché, ou qui a simplement besoin d’être converti… »",
-      "translation_quote": "« La personne est considérée comme un être humain ordinaire qui a soit subi un péché, soit a simplement besoin d’être converti »"
+      "source_quote": "The meeting involves the home ministry or someone appointed from the home church",
+      "suggested_fix": "La rencontre inclut un responsable du ministère de l’Église locale ou une personne désignée par l’Église d’origine",
+      "translation_quote": "La rencontre inclut le responsable du ministère auprès des familles ou une personne désignée par l’Église d’origine"
     }
   ],
+  "finished_at": "2026-12-07T18:30:51+00:00",
   "id": "34b8455905c8b55b3d6abe09b68b3e88",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "fra",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.08874,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "479027c995ba1920d0863a8dfb0375cca9ce949a7e3214ae6f5a48058b8a3ce7",
   "translation_model_actual": "gpt-6-luna"

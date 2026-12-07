@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6fade578-7f47-44dc-95c7-03286b820142",
+    "response_id": "chatcmpl-EsUc5CdbDYM548ldUqpse3GbqGmWE",
+    "usage": {
+      "completion_tokens": 948,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 768,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6461,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5358,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7409
+    }
+  },
+  "received_at": "2026-12-07T18:31:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Заключительный абзац",
+        "severity": "minor",
+        "source_quote": "“If a group of people will stay in this posture and travail in prayer, they will prevail with God, and revival will come.”",
+        "suggested_fix": "Заменить «они одержат верх в молитве к Богу» на «они добьются ответа от Бога, и придёт пробуждение» — либо на другой естественный вариант, передающий смысл «prevail with God».",
+        "translation_quote": "«Если группа людей сохранит такую позицию и будет подвизаться в молитве, они одержат верх в молитве к Богу, и придёт пробуждение»."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragrafo «La forza dell’amore coniugale», citazione di Malachia 2\",\"severity\":\"minor\",\"source_quote\":\"“That he might seek a godly seed.”\",\"suggested_fix\":\"Sostituire «Perché cercava una discendenza pia» con «affinché cercasse una discendenza pia» per conservare il senso di finalità della frase.\",\"translation_quote\":\"«Perché cercava una discendenza pia»\"},{\"location\":\"Paragrafo «La sapienza è giustificata dai suoi figli», proverbio americano\",\"severity\":\"minor\",\"source_quote\":\"“The proof is in the pudding.”\",\"suggested_fix\":\"Per rendere idiomaticamente il significato del proverbio, sostituire «La prova è nel budino» con «La prova sta nei risultati».\",\"translation_quote\":\"«La prova è nel budino»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 816,
+    "content_evidence_truncated": false,
+    "content_sha256": "26a11fd2cd7fd2164ad34dbd821b2127b9a6b3f68245b21ddd2264d94bf7a08f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1070,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 846,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12402,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11299,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13472
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

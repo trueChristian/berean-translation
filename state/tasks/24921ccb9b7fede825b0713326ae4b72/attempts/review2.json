@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final signature\",\"severity\":\"major\",\"source_quote\":\"Undeserving yet privileged to serve,\",\"suggested_fix\":\"Ov\\u001e4rdig men privilegierad att tj\\u001e4na,\",\"translation_quote\":\"Ov\\u0000e4rdig men privilegierad att tj\\u0000e4na,\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 309,
+    "content_evidence_truncated": false,
+    "content_sha256": "c043d929f6a9ca9a1ca9af9aabec3b40728ac5e9febd035ee92f1463c21f0253",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 619,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8227,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7124,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8846
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

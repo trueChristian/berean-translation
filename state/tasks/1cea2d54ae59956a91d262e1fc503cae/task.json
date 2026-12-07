@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:57+00:00",
   "events": [
@@ -68,32 +67,47 @@
         },
         "total_tokens": 4922
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 881,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 652,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3601,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2498,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4482
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Poem, stanza 1, line 3",
+      "location": "Poem, stanza beginning “When all the church assembles”",
       "severity": "major",
-      "source_quote": "“The fathers are encouraged, and those alone in life,”",
-      "suggested_fix": "“Se alienta a los padres y a quienes no tienen pareja,”",
-      "translation_quote": "“Se alienta a los padres y a quienes viven solos,”"
+      "source_quote": "“The question forming in her mind she asks her husband later.”",
+      "suggested_fix": "Replace the last line with: “más tarde le hace a su esposo la pregunta que se formó en su mente.”",
+      "translation_quote": "“más tarde le pregunta a su esposo lo que se le ha ocurrido.”"
     },
     {
-      "location": "Poem, stanza 10, line 1",
+      "location": "Proverbs 31:10-11 quotation",
       "severity": "major",
-      "source_quote": "“The godly woman isn’t gay; she’s left that all behind.”",
-      "suggested_fix": "“La mujer piadosa no lleva una vida frívola; ha dejado todo eso atrás.”",
-      "translation_quote": "“La mujer piadosa no es alegre; ha dejado todo eso atrás.”"
-    },
-    {
-      "location": "Poem, stanza 9, line 4",
-      "severity": "major",
-      "source_quote": "“And any help her hands can give is certain to be theirs.”",
-      "suggested_fix": "“Y cualquier ayuda que sus manos puedan brindar, sin duda será para ellos.”",
-      "translation_quote": "“y cualquier ayuda que puedan brindar sus manos es seguro que será para ellos.”"
+      "source_quote": "“The heart of her husband doth safely trust in her, so that he shall have no need of spoil.”",
+      "suggested_fix": "Revise the final clause to preserve the printed meaning, for example: “El corazón de su esposo confía en ella, y no necesitará despojos.”",
+      "translation_quote": "“El corazón de su esposo confía en ella, y no le faltará ganancia.”"
     }
   ],
+  "finished_at": "2026-12-07T18:30:48+00:00",
   "id": "1cea2d54ae59956a91d262e1fc503cae",
   "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
   "language": "spa",
@@ -182,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +216,7 @@
     "total_reserved_usd": 0.08701,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "b0f18c867c346c946b2f5e4c6d4dc86c907dcd357c55c0bf312a9e51d026b2fa",
   "translation_model_actual": "gpt-6-luna"

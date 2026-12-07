@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf 1",
+      "severity": "minor",
+      "source_quote": "We bless and praise God our Father",
+      "suggested_fix": "Kami memuliakan dan memuji Allah, Bapa kami",
+      "translation_quote": "Kami memberkati dan memuji Allah, Bapa kami"
+    },
+    {
+      "location": "Paragraf 4",
+      "severity": "minor",
+      "source_quote": "As I pondered this idea, my second thoughts were negative.",
+      "suggested_fix": "Setelah saya pikirkan kembali, saya justru merasa keberatan.",
+      "translation_quote": "Saat saya mempertimbangkan gagasan ini, pikiran kedua saya justru negatif."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -68,32 +67,54 @@
         },
         "total_tokens": 8822
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 455,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6058,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4955,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6513
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Article paragraph 7",
+      "location": "Article paragraph 4",
       "severity": "major",
-      "source_quote": "“When that village and those people were taken from us in a whirl of government issues and misunderstandings”",
-      "suggested_fix": "“Kijiji kile na watu wale tuliponyang’anywa katikati ya msukosuko wa masuala ya serikali na kutoelewana”",
-      "translation_quote": "“Kijiji kile na watu wale walipoondolewa kwetu katika vurugu za masuala ya serikali na kutoelewana”"
+      "source_quote": "“It is He who designed that my spiritual walk and the propagation thereof happens as my hands touch the earthly.”",
+      "suggested_fix": "Replace “kueneza kwake” with wording that conveys the spreading/propagation of the spiritual walk, for example: “Yeye ndiye aliyepanga kwamba kutembea kwangu kiroho na kuenezwa kwake hutokea mikono yangu inapogusa mambo ya duniani.”",
+      "translation_quote": "“Yeye ndiye aliyepanga kwamba kutembea kwangu kiroho na kueneza kwake hutokea mikono yangu inapogusa mambo ya duniani.”"
     },
     {
-      "location": "Article paragraph 11",
+      "location": "Article paragraph 4",
       "severity": "major",
-      "source_quote": "“we cannot confuse our resignation to the smallness in our lives, with lethargy”",
-      "suggested_fix": "“hatupaswi kuchanganya kukubali hali ya udogo wa mambo katika maisha yetu na uzembe”",
-      "translation_quote": "“hatupaswi kuchanganya kukubali udogo wa mambo katika maisha yetu na uzembe”"
+      "source_quote": "“It’s the only way I can touch the hearts of my children and live out a practical gospel for them to imitate.”",
+      "suggested_fix": "Revise “kuwawekea mfano wa injili inayotekelezwa kwa vitendo” to state that the speaker lives out the practical gospel for the children to imitate, e.g. “kuishi injili inayotekelezwa kwa vitendo ili waige mfano huo.”",
+      "translation_quote": "“Ndiyo njia pekee ninayoweza kugusa mioyo ya watoto wangu na kuwawekea mfano wa injili inayotekelezwa kwa vitendo.”"
     },
     {
-      "location": "Article paragraph 15",
-      "severity": "minor",
-      "source_quote": "“In the end, His small band of men deserted Him.”",
-      "suggested_fix": "“Mwishowe, kikundi Chake kidogo cha wanaume kilimwacha.”",
-      "translation_quote": "“Mwishowe, kikundi Chake kidogo cha wanaume kilimwacha.”"
+      "location": "Article paragraph 10",
+      "severity": "major",
+      "source_quote": "“Sometimes it will happen sub-consciously, sometimes it happens if we decide to reach out instead of taking a nap or something else enjoyable”",
+      "suggested_fix": "Make clear that “sometimes” the impact occurs subconsciously, for example: “Wakati mwingine jambo hilo litatokea bila sisi kujitambua; wakati mwingine hutokea tunapoamua kuwafikia wengine badala ya kulala kidogo au kufanya jambo lingine la kufurahisha.”",
+      "translation_quote": "“Wakati mwingine jambo hilo litatokea bila sisi kujitambua; wakati mwingine hutokea tunapoamua kuwafikia wengine badala ya kulala kidogo au kufanya jambo lingine la kufurahisha.”"
     }
   ],
+  "finished_at": "2026-12-07T18:31:07+00:00",
   "id": "977c22aeafbcda29213fa4119ff79c19",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "swa",
@@ -182,7 +203,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +223,7 @@
     "total_reserved_usd": 0.088299,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "9e4a61258447fcce60a821807a75b9fcdb015d33342d7861c1998270183f914c",
   "translation_model_actual": "gpt-6-luna"

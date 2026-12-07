@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, second paragraph; sentence beginning “The letters never cease…”\",\"severity\":\"minor\",\"source_quote\":\"The letters never cease to slow down.\",\"suggested_fix\":\"Breven fortsätter att komma i oförminskad takt.\",\"translation_quote\":\"Breven upphör aldrig att sakta in.\"},{\"location\":\"Section metadata\",\"severity\":\"minor\",\"source_quote\":\"Charity Gospel Tape Ministry & The Heartbeat of The Remnant\",\"suggested_fix\":\"Gospel Tape Ministry för välgörenhet & Remnants hjärtslag\",\"translation_quote\":\"Välgörenhet: Gospel Tape Ministry & Remnants hjärtslag\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 643,
+    "content_evidence_truncated": false,
+    "content_sha256": "cc63dc5a4b01a140bc2d6220280ea4b3934f630e0e5864738a4be858d0660a82",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 826,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 657,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3508,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2405,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4334
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

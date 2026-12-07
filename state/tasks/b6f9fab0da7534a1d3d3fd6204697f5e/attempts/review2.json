@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Άρθρο, παράγραφος που αρχίζει «Σκέφτομαι τις δραστηριότητες…»\",\"severity\":\"minor\",\"source_quote\":\"“songs, jingles and sayings”\",\"suggested_fix\":\"Αντικαταστήστε το «jingles» με «διαφημιστικά τραγουδάκια» ή άλλη σύγχρονη ελληνική απόδοση.\",\"translation_quote\":\"«τα τραγούδια, τα jingles και τις φράσεις»\"},{\"location\":\"Άρθρο, παράγραφος που αρχίζει «Η καρδιά μου βάρυνε…»\",\"severity\":\"minor\",\"source_quote\":\"“subtly New Age”\",\"suggested_fix\":\"Αποδώστε το ως «με διακριτικά στοιχεία της Νέας Εποχής» ή «που προωθούσαν διακριτικά ιδέες της Νέας Εποχής».\",\"translation_quote\":\"«διακριτικά της Νέας Εποχής»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1005,
+    "content_evidence_truncated": false,
+    "content_sha256": "3b8369b8476f96f44286fa5c4737938ba379727658f2141a0ed0bd951269586c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 941,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 700,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7542,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6439,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8483
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

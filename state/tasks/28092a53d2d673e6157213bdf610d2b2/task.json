@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "1bc6e1ead4030a9fd12c2851396332f48ef756ad1165daa299832281252e5fd4",
   "base_metadata_sha256": "a635a5ecc1ca06e29173d61b513a831c271ed855476aa71321f8864395eb1001",
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 13584
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1063,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 915,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9232,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8129,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10295
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Romans 5:3–4 quotation",
+      "location": "Paragraph beginning “Our bodies are destined for the grave”",
       "severity": "major",
-      "source_quote": "“tribulation worketh patience; And patience, experience; and experience, hope”",
-      "suggested_fix": "Translate the progression as “dhiki huleta saburi; na saburi, uzoefu; na uzoefu, tumaini” (or another clear rendering of experience/character), preserving the source’s distinct stages.",
-      "translation_quote": "“dhiki huleta saburi; na saburi, uthabiti; na uthabiti, tumaini”"
+      "source_quote": "“The impotent man of 38 years at Bethesda”",
+      "suggested_fix": "Replace “Mtu aliyepooza kwa miaka 38 kule Bethzatha” with “Mtu aliyekuwa mgonjwa kwa miaka 38 kule Bethzatha” to avoid specifying paralysis; the passage says he had been infirm for 38 years.",
+      "translation_quote": "“Mtu aliyepooza kwa miaka 38 kule Bethzatha”"
     }
   ],
+  "finished_at": "2026-12-07T18:30:49+00:00",
   "id": "28092a53d2d673e6157213bdf610d2b2",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "swa",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.09013,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "a610be10aab1b53dce136eb21fab0dfa8b33bab993b8f8ef7f85268290048522",
   "translation_model_actual": "gpt-6-luna"

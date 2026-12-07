@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5d722428-4e79-4e54-bc5a-896d6bac819b",
+    "response_id": "chatcmpl-EsUcZ7SIMaVNm4zLUV3orW8oORAF0",
+    "usage": {
+      "completion_tokens": 829,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12234,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11131,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13063
+    }
+  },
+  "received_at": "2026-12-07T18:31:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Proses, butir pertama, 2 Korintus 3:18",
+        "severity": "major",
+        "source_quote": "“with open face beholding as in a glass the glory of the Lord”",
+        "suggested_fix": "Terjemahkan kutipan agar menyatakan bahwa kita memandang kemuliaan Tuhan seperti dalam cermin, bukan mencerminkannya. Lalu sesuaikan penjelasan “Perhatikan kata ‘mencerminkan’” menjadi penjelasan tentang kata yang berarti “memandang” atau “menatap,” sehingga argumen tentang menatap Firman tetap sesuai dengan kutipan.",
+        "translation_quote": "“Dan kita semua mencerminkan kemuliaan Tuhan dengan muka yang tidak berselubung.” Perhatikan kata “mencerminkan.” Itu bukan berarti sekilas memandang. Tidak, artinya menatap lekat-lekat."
+      },
+      {
+        "location": "Kutipan panjang sebelum penutup",
+        "severity": "major",
+        "source_quote": "“He is crucified to the world, and the world to him”",
+        "suggested_fix": "Ganti “Ia telah disalibkan bagi dunia, dan dunia baginya” dengan “Ia telah mati terhadap dunia, dan dunia telah mati baginya” agar maknanya adalah keterpisahan dari dunia, bukan disalibkan demi dunia.",
+        "translation_quote": "“Ia telah disalibkan bagi dunia, dan dunia baginya”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

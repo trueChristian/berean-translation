@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Quote about time spent in prayer\",\"severity\":\"minor\",\"source_quote\":\"He yields to the persistency of a faith that knows Him.\",\"suggested_fix\":\"Ia menanggapi kegigihan iman yang mengenal-Nya.\",\"translation_quote\":\"Ia berkenan kepada kegigihan iman yang mengenal-Nya.\"},{\"location\":\"Quote about the goal of the minister\",\"severity\":\"minor\",\"source_quote\":\"with all the abandon of a perfect, self-emptying faith\",\"suggested_fix\":\"dengan segenap penyerahan diri yang lahir dari iman yang sempurna dan mengosongkan diri\",\"translation_quote\":\"dengan penyerahan diri sepenuhnya dari iman yang sempurna\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 674,
+    "content_evidence_truncated": false,
+    "content_sha256": "9f2856718fb8d663e83b00b3700244916fa6de0fbcb9e56bcdbd710484678e18",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 753,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 572,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4433,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3330,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5186
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

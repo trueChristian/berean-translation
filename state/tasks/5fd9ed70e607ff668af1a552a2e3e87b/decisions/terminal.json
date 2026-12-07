@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article body, paragraph beginning «Hvor fullkommen er ikke Guds planlegging»",
+      "severity": "major",
+      "source_quote": "By the end of the song, I was on my knees, crying and begging the Lord to help me.",
+      "suggested_fix": "Da sangen var slutt, var jeg på kne, gråt og tryglet Herren om hjelp.",
+      "translation_quote": "Da sangen var slutt, lå jeg på kne, gråt og tryglet Herren om hjelp."
+    },
+    {
+      "location": "Editor note, final sentence",
+      "severity": "major",
+      "source_quote": "Let us all examine ourselves as Paul admonishes us to do in II Corinthians.",
+      "suggested_fix": "La oss alle prøve oss selv, slik Paulus formaner oss til i 2. Korinterbrev.",
+      "translation_quote": "La oss alle prøve oss selv, slik Paulus formaner oss til i II Korinterbrev."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

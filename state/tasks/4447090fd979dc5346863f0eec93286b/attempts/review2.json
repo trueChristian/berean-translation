@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Image alt text\",\"severity\":\"minor\",\"source_quote\":\"“Three men bow together in prayer beneath rising flames.”\",\"suggested_fix\":\"三个人在升腾的火焰下方一同俯身祷告。\",\"translation_quote\":\"“三个人一同俯身祷告，身后火焰升腾。”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 345,
+    "content_evidence_truncated": false,
+    "content_sha256": "a67613b25b0b0fb625f9f9128e607bae515402fc859a2fa15709bfeadd8a2a56",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 619,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6161,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5058,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6780
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

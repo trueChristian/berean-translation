@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:57+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 8983
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 576,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 538,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6269,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5166,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6845
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph beginning “There are billboards”",
-      "severity": "major",
-      "source_quote": "“glamorize children who are disrespectful to parents”",
-      "suggested_fix": "«reklametavler som glamoriserer barn som er respektløse overfor foreldrene»",
-      "translation_quote": "«reklametavler som framstiller respektløse barn som attraktive overfor foreldrene»"
-    },
-    {
-      "location": "Paragraph beginning “Another common theme that runs parallel”",
-      "severity": "major",
-      "source_quote": "“the wisdom of their parents and older brethren in the church”",
-      "suggested_fix": "«visdommen hos foreldrene og eldre troende i menigheten»",
-      "translation_quote": "«visdom hos foreldrene og eldre søsken i menigheten»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T18:30:59+00:00",
   "id": "5d33a71d9805ebf4b6bc9aa709e0c8b0",
   "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
   "language": "nob",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.088749,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "44a2ce52d6d9b521e76bf75a33e44ef46f441b4126e6244276577714430203bb",
   "translation_model_actual": "gpt-6-luna"

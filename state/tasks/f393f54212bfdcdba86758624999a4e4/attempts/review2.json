@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Model Pemuridan, butir kedua\",\"severity\":\"major\",\"source_quote\":\"“either sinned against or they simply need to be converted”\",\"suggested_fix\":\"“yang mungkin telah dirugikan oleh orang lain, atau yang hanya perlu menjadi percaya atau pikirannya diperbarui sesuai Kebenaran Firman Allah.”\",\"translation_quote\":\"“mungkin telah diperlakukan berdosa oleh orang lain, atau yang hanya perlu bertobat”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 486,
+    "content_evidence_truncated": false,
+    "content_sha256": "76cd6776320c63dc60ab8a7dc6b7f676539acc57ca0ced5d030ea54a65764688",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 816,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 684,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6059,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4956,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6875
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

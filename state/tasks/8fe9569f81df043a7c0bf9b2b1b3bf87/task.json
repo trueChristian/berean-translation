@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 16564
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 935,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 896,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10627,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 10624
+        },
+        "total_tokens": 11562
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph beginning “Integrity is doing what is right…”",
-      "severity": "major",
-      "source_quote": "“God sees through our eyeservice and will not allow us to have a good name for long if we do not embrace integrity.”",
-      "suggested_fix": "Replace «υπηρεσία προς τους ανθρώπους» with «προσποιητή υπηρεσία που γίνεται μόνο για να μας βλέπουν οι άνθρωποι» to convey service performed for appearances or human approval.",
-      "translation_quote": "«ο Θεός βλέπει πίσω από την υπηρεσία προς τους ανθρώπους και δεν θα μας επιτρέψει να διατηρήσουμε για πολύ ένα καλό όνομα»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T18:31:06+00:00",
   "id": "8fe9569f81df043a7c0bf9b2b1b3bf87",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "ell",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.0901,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "d43253e8b80b665225be05ec93b60db0263769d0ecddd5bd95a33ddfade61bc1",
   "translation_model_actual": "gpt-6-luna"

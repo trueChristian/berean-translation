@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Closing Scripture quotation, 2 Peter 3:18",
+      "severity": "major",
+      "source_quote": "To him be glory both now and forever.",
+      "suggested_fix": "Replace „Ihm sei die Herrlichkeit, sowohl jetzt als auch bis zum Tag der Ewigkeit!“ with „Ihm sei die Herrlichkeit, sowohl jetzt als auch in Ewigkeit!“",
+      "translation_quote": "Ihm sei die Herrlichkeit, sowohl jetzt als auch bis zum Tag der Ewigkeit!"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

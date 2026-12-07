@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 14049
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 487,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 369,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9367,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8264,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9854
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph beginning “Corrie and Betsie ten Boom…”",
+      "location": "HTML, “Alikuwa Mtu wa Maombi” paragraph",
       "severity": "major",
-      "source_quote": "“during the German occupation of Holland during World War II”",
-      "suggested_fix": "Replace “wakati wa uvamizi wa Wajerumani nchini Uholanzi” with “wakati wa utawala wa Wajerumani nchini Uholanzi” to convey occupation rather than invasion.",
-      "translation_quote": "“wakati wa uvamizi wa Wajerumani nchini Uholanzi wakati wa Vita vya Pili vya Dunia”"
-    },
-    {
-      "location": "Conclusion list, item beginning “The memories of a solid, love-filled home…”",
-      "severity": "major",
-      "source_quote": "“The scenes came repeatedly to their minds, and they shared encouragement by them.”",
-      "suggested_fix": "Replace “Matukio hayo yaliwakumbuka tena na tena” with “Walikumbuka matukio hayo tena na tena”; retain the following clause about encouraging one another through those memories.",
-      "translation_quote": "“Matukio hayo yaliwakumbuka tena na tena, nao walitiana moyo kwa kuyakumbuka.”"
-    },
-    {
-      "location": "List item heading “He was a Man of Prayer,” paragraph opening",
-      "severity": "minor",
-      "source_quote": "“Casper ten Boom ‘walked with his God.’”",
-      "suggested_fix": "Correct the corrupted word to “alit歩embea” → “alitembea,” yielding “Casper ten Boom ‘alitembea na Mungu wake.’”",
-      "translation_quote": "“Casper ten Boom ‘alit歩embea na Mungu wake.’”"
+      "source_quote": "I have already stated that Casper ten Boom “walked with his God.”",
+      "suggested_fix": "Tayari nimesema kwamba Casper ten Boom “alit歩embea na Mungu wake.”",
+      "translation_quote": "Tayari nimesema kwamba Casper ten Boom “alit歩embea na Mungu wake.”"
     }
   ],
+  "finished_at": "2026-12-07T18:30:55+00:00",
   "id": "45fd0d71264cf71cbebf6abe8003282a",
   "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
   "language": "swa",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.090443,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "ad125961bc54c8616ff9da5f9e2941f416c72cbd8c7d143eafd0a8115592e1d2",
   "translation_model_actual": "gpt-6-luna"

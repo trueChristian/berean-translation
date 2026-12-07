@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "28182646-e989-4ab3-8c29-378a92a44c76",
+    "response_id": "chatcmpl-EsUatNLF4XYE8ZxfO7XdD7SIwDbjN",
+    "usage": {
+      "completion_tokens": 1168,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 990,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8195,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7092,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9363
+    }
+  },
+  "received_at": "2026-12-07T18:31:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «Den amerikanske ambassaden er også stedet …»",
+        "severity": "minor",
+        "source_quote": "“The embassy becomes the gathering point for the multiplied lifetimes of hopes and dreams of the thousands who throng her doors”",
+        "suggested_fix": "Replace «samlingspunktet for de tusenvis av menneskenes håp og drømmer» with «samlingspunktet for håpene og drømmene til de tusenvis av menneskene» to correct the possessive construction.",
+        "translation_quote": "«Ambassaden blir samlingspunktet for de tusenvis av menneskenes håp og drømmer»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

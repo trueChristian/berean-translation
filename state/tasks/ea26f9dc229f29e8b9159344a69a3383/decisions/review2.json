@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Second image alt text",
+      "severity": "minor",
+      "source_quote": "A pair of lace-up boots.",
+      "suggested_fix": "Een paar veterlaarzen.",
+      "translation_quote": "Een paar veterschoenen."
+    },
+    {
+      "location": "Paragraph 8",
+      "severity": "minor",
+      "source_quote": "The stench would have been overwhelming if it had not been for the scent of the lemon bubbles in the bowl.",
+      "suggested_fix": "De stank zou overweldigend zijn geweest als de citroengeur van het sop in de kom er niet was geweest.",
+      "translation_quote": "De stank zou overweldigend zijn geweest als de geur van de citroenbellen in de kom er niet was geweest."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 6359
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 612,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 574,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4641,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3538,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5253
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Current Events, paragraph 1",
-      "severity": "major",
-      "source_quote": "Maybe some foolish boys have been out smashing mailboxes; teach on it.",
-      "suggested_fix": "Talvez alguns rapazes tolos tenham andado a quebrar caixas de correio; ensine sobre isso.",
-      "translation_quote": "Talvez alguns rapazes tolos tenham andado a partir caixas de correio; ensine sobre isso."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T18:30:56+00:00",
   "id": "4d68bb277c328f4e569f6413882191e7",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "por",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.087815,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "6523a5d1ce228d42e4cc6fb9cd305a784a27c2c4df0a6dcd931d2d4e4bc97277",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c520b019-1733-4151-bdff-d1fe363c84fb",
+    "response_id": "chatcmpl-EsUaeCxr8T0o96sWM70qmUximiGnn",
+    "usage": {
+      "completion_tokens": 1222,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 940,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7098,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5995,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8320
+    }
+  },
+  "received_at": "2026-12-07T18:31:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article poem, paragraph beginning “Hakuna haja ya makumbusho”",
+        "severity": "major",
+        "source_quote": "“There is no need of monuments to keep His name alive! Or books! Or museums! Or statues!”",
+        "suggested_fix": "Replace the first “makumbusho” with a Kiswahili term for monuments, such as “minara ya kumbukumbu,” and retain “majumba ya makumbusho” for museums: “Hakuna haja ya minara ya kumbukumbu ya kudumisha jina lake! Wala vitabu! Wala majumba ya makumbusho! Wala sanamu!”",
+        "translation_quote": "“Hakuna haja ya makumbusho ya kudumisha jina lake! Wala vitabu! Wala majumba ya makumbusho! Wala sanamu!”"
+      },
+      {
+        "location": "Article poem, paragraph beginning “Damu yake ndiyo msamaha wangu”",
+        "severity": "minor",
+        "source_quote": "“His bond is my love”",
+        "suggested_fix": "Use wording that conveys a bond or tie rather than imprisonment, for example “Ufungamano wake ni upendo wangu.”",
+        "translation_quote": "“Kifungo chake ni upendo wangu”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

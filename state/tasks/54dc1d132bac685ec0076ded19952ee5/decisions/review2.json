@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 6, pizza-like meal instructions",
+      "severity": "minor",
+      "source_quote": "“then broil for several minutes until onions and peppers are tender.”",
+      "suggested_fix": "Replace \"לצלייה תחתונה\" with \"לצלייה בחום עליון\" to convey broiling from above.",
+      "translation_quote": "“ואז העבירו לצלייה תחתונה למשך כמה דקות”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

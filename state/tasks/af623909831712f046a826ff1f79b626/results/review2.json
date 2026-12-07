@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fc3daa8f-ab6b-43e7-a4b1-933dea716dd5",
+    "response_id": "chatcmpl-EsV0ajDUVsRWIJP63X3YZpWRmJy46",
+    "usage": {
+      "completion_tokens": 923,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 832,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8022,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 8019
+      },
+      "total_tokens": 8945
+    }
+  },
+  "received_at": "2026-12-07T18:31:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Parágrafo sobre preparar refeições para congelar",
+        "severity": "minor",
+        "source_quote": "Breakfast egg casseroles",
+        "suggested_fix": "Caçarolas de ovos para o café da manhã",
+        "translation_quote": "Tortas de ovos para o café da manhã"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

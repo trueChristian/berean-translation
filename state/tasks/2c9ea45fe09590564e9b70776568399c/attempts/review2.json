@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة الأخيرة\",\"severity\":\"minor\",\"source_quote\":\"always seek to have the mind of Christ\",\"suggested_fix\":\"واسعَ دائمًا إلى أن يكون لك فكر المسيح\",\"translation_quote\":\"واسعَ دائمًا إلى أن تكون لك فكر المسيح\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 362,
+    "content_evidence_truncated": false,
+    "content_sha256": "33f029a7022b2e2d5dc39d6d1d5670309e4baadf1e8b1e4bf30309021a1f668d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 687,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 590,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4053,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2950,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4740
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

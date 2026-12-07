@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0b417850-72f9-9085-9f7b-485f413b9d42",
+    "response_id": "chatcmpl-EsUeOvvTNRdO2wlciAP5cAjf3R0rS",
+    "usage": {
+      "completion_tokens": 773,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6502,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5399,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7275
+    }
+  },
+  "received_at": "2026-12-07T18:31:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "शिष्यता मॉडल, बिंदु 2",
+        "severity": "major",
+        "source_quote": "“either sinned against or they simply need to be converted”",
+        "suggested_fix": "“जिसके विरुद्ध या तो पाप किया गया है, या जिसे बस मन फिराने अथवा परमेश्वर के वचन के सत्य के अनुसार अपना मन नया करने की ज़रूरत है।”",
+        "translation_quote": "“जिसके विरुद्ध या तो पाप किया गया है, या जिसे बस नया जन्म पाने अथवा परमेश्वर के वचन के सत्य के अनुसार अपना मन नया करने की ज़रूरत है।”"
+      },
+      {
+        "location": "शिष्यता मॉडल, बिंदु 4",
+        "severity": "major",
+        "source_quote": "“requiring the work of the Holy Spirit to convict, enlighten, and change”",
+        "suggested_fix": "“जिसमें पाप का बोध कराने, समझ देने और परिवर्तन लाने के लिए पवित्र आत्मा का कार्य आवश्यक है”",
+        "translation_quote": "“जिसमें दोषी ठहराने, समझ देने और परिवर्तन लाने के लिए पवित्र आत्मा का कार्य आवश्यक है”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

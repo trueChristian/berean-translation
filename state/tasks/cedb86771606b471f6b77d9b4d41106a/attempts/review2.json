@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац 5\",\"severity\":\"minor\",\"source_quote\":\"our sufficiency in Christ\",\"suggested_fix\":\"«наша достаточность во Христе»\",\"translation_quote\":\"наша полнота во Христе\"},{\"location\":\"Абзац 9\",\"severity\":\"minor\",\"source_quote\":\"the challenges he presents\",\"suggested_fix\":\"«над предложенными автором непростыми вопросами»\",\"translation_quote\":\"в предлагаемые автором испытания\"},{\"location\":\"Цитата в абзаце 7\",\"severity\":\"minor\",\"source_quote\":\"spent many whole nights in prayer\",\"suggested_fix\":\"«проводил целые ночи в молитве»\",\"translation_quote\":\"проводил в молитве многие целые ночи\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 863,
+    "content_evidence_truncated": false,
+    "content_sha256": "cfcf885e2aefe2f8b09ca1a3bf55919e2ec91de793bd14c5147b7cb46a95695d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 839,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 645,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4458,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3355,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5297
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

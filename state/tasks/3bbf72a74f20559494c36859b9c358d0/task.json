@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -68,25 +67,75 @@
         },
         "total_tokens": 10941
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Poem, paragraph beginning “He is unmoved…”",
-      "severity": "major",
-      "source_quote": "He was bruised and brought healing;",
-      "suggested_fix": "اسے زخمی کیا گیا اور وہ شفا لایا؛",
-      "translation_quote": "اسے مار پڑی اور شفا ملی؛"
     },
     {
-      "location": "Publication note",
-      "severity": "minor",
-      "source_quote": "(Adapted from an unknown author by Mark Brubaker)",
-      "suggested_fix": "(نامعلوم مصنف کی تحریر سے مارک بروبیکر کی اخذ کردہ و ترمیم شدہ تحریر)",
-      "translation_quote": "(نامعلوم مصنف کی تحریر سے مارک بروبیکر کی adaptation)"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 519,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7505,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6402,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8024
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "شعر، وہ کون ہے؟ آغاز",
+      "severity": "major",
+      "source_quote": "“... all the city was moved, saying, Who is this?”",
+      "suggested_fix": "”... سارا شہر یہ کہتے ہوئے ہل اٹھا، یہ کون ہے؟“",
+      "translation_quote": "”... سارا شہر یہ کہتے ہوئے ہل اٹھا، یہ کون ہے؟“"
+    },
+    {
+      "location": "نظم، ’اس کا نام؟‘ کے بعد، آخری جملہ",
+      "severity": "major",
+      "source_quote": "He is the fountain filled with blood!",
+      "suggested_fix": "وہ خون سے بھرا ہوا چشمہ ہے!",
+      "translation_quote": "وہ خون سے بھرا ہوا چشمہ ہے!"
+    },
+    {
+      "location": "نظم، ’جب میں ٹوٹ جاتا ہوں‘ کے بعد کی سطر",
+      "severity": "major",
+      "source_quote": "When I’m persecuted He heals me;",
+      "suggested_fix": "جب مجھ پر ظلم ہوتا ہے تو وہ مجھے شفا دیتا ہے؛",
+      "translation_quote": "جب مجھ پر ظلم ہوتا ہے تو وہ مجھے شفا دیتا ہے؛"
+    },
+    {
+      "location": "نظم، ’وہ ہر چیز، ہر جگہ‘ والا پیراگراف",
+      "severity": "major",
+      "source_quote": "He is everything, everywhere, every time, and in every way!",
+      "suggested_fix": "وہ ہر چیز، ہر جگہ، ہر وقت اور ہر لحاظ سے سب کچھ ہے!",
+      "translation_quote": "وہ ہر چیز، ہر جگہ، ہر وقت اور ہر لحاظ سے سب کچھ ہے!"
+    },
+    {
+      "location": "آخری اقتباس، یسعیاہ 45:22-23",
+      "severity": "major",
+      "source_quote": "for I am God, and there is none else.",
+      "suggested_fix": "کیونکہ میں خدا ہوں اور میرے سوا کوئی نہیں۔",
+      "translation_quote": "کیونکہ خدا میں ہوں اور میرے سوا کوئی نہیں۔"
+    },
+    {
+      "location": "آخری اقتباس، یسعیاہ 45:22-23",
+      "severity": "major",
+      "source_quote": "I have sworn by myself, the word is gone out of my mouth in righteousness, and shall not return,",
+      "suggested_fix": "میں نے اپنی ذات کی قسم کھائی ہے؛ میرے منہ سے راستبازی کا کلام نکلا ہے اور واپس نہ آئے گا،",
+      "translation_quote": "میں نے اپنی ذات کی قسم کھائی ہے، میرے منہ سے راستبازی کا کلام نکلا ہے اور واپس نہ آئے گا کہ"
+    }
+  ],
+  "finished_at": "2026-12-07T18:30:52+00:00",
   "id": "3bbf72a74f20559494c36859b9c358d0",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "urd",
@@ -175,7 +224,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 85,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +244,7 @@
     "total_reserved_usd": 0.088565,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "33619142dc02a371b861a1064e3ced67f4af2f2c9ce8b3131781edbb824ff4e8",
   "translation_model_actual": "gpt-6-luna"

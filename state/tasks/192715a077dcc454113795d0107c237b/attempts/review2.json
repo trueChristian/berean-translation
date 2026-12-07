@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Introduction, paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"“the testimonies of God’s many folded grace working in our many folded lives”\",\"suggested_fix\":\"Consider a more idiomatic Hebrew rendering that preserves the sense of grace in its many forms at work in varied lives, such as: ״עדויות על חסדו הרב־גוני של אלוהים הפועל בחיינו המגוונים״.\",\"translation_quote\":\"״העדויות על חסדו הרב־קפלי של אלוהים הפועל בחיינו הרבים־קפלים״\"},{\"location\":\"Introduction, paragraph 4; article paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"“The few times of going to a nominal church service” / “went to a church service at a Baptist, or Methodist church”\",\"suggested_fix\":\"Replace ״תפילה בכנסייה״ with ״טקס בכנסייה״ or ״שירות בכנסייה״ in both places, to convey attendance at a church service rather than specifically prayer.\",\"translation_quote\":\"״הפעמים המעטות שבהן הלכה לתפילה בכנסייה נומינלית״ / ״משפחתי הלכה לעיתים רחוקות מאוד לתפילה בכנסייה בפטיסטית או מתודיסטית״\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1296,
+    "content_evidence_truncated": false,
+    "content_sha256": "52d45ef6899c1f43115104c4bc173f3c304da6ed0e30b91d37956c7cbe461dc9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 967,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 659,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5444,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4341,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6411
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

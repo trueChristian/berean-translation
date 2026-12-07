@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -68,32 +67,46 @@
         },
         "total_tokens": 11385
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1124,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 961,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7821,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6718,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8945
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Opening quotation, Titus 2:1–5",
-      "severity": "major",
-      "source_quote": "“not false accusers”",
-      "suggested_fix": "Replace «غير مفترسات» with «غير واشيات» or «غير مفتريات» to convey false accusation, not predatory behavior.",
-      "translation_quote": "«غير مفترسات»"
+      "location": "الفقرة الأولى",
+      "severity": "minor",
+      "source_quote": "I felt a bit hen-pecked at times",
+      "suggested_fix": "شعرت أحيانًا بأن النساء يلححن عليّ أو يسيطرن عليّ",
+      "translation_quote": "شعرت ... أحيانًا بشيء من مضايقة النساء لي"
     },
     {
-      "location": "Opening quotation, Titus 2:1–5",
-      "severity": "major",
-      "source_quote": "“That they may teach the young women to be sober, to love their husbands, to love their children, To be discreet”",
-      "suggested_fix": "Restore the omitted instruction to be sober before the instructions to love their husbands and children; retain a separate rendering of “to be discreet” afterward.",
-      "translation_quote": "«لكي ينصحن الحدثات أن يكن محبات لرجالهن وأولادهن، متعقلات»"
-    },
-    {
-      "location": "Paragraph 6",
-      "severity": "major",
-      "source_quote": "“do unto others as we would have them do unto us”",
-      "suggested_fix": "Replace «افعلوا بالآخرين ما تريدون أن يفعله الآخرون بكم» with «عاملوا الآخرين كما تريدون أن يعاملوكم».",
-      "translation_quote": "«افعلوا بالآخرين ما تريدون أن يفعله الآخرون بكم»"
+      "location": "الفقرة الأخيرة",
+      "severity": "minor",
+      "source_quote": "a wish, a want, or a desire",
+      "suggested_fix": "بل أمنية أو رغبة أو تطلّع",
+      "translation_quote": "أمنية أو رغبة أو مشيئة"
     }
   ],
+  "finished_at": "2026-12-07T18:31:19+00:00",
   "id": "f2a4b9dbeba36342493f8d9a8eddbf7d",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "ara",
@@ -182,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +215,7 @@
     "total_reserved_usd": 0.089803,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "ea0865bebdbd42a30af5e925e660324ec251926204338bd9417ac5da073131e2",
   "translation_model_actual": "gpt-6-luna"

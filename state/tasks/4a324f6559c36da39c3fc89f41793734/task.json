@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -68,32 +67,46 @@
         },
         "total_tokens": 9238
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 701,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6247,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5144,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6948
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning “The widow of Zarephath…”",
-      "severity": "major",
-      "source_quote": "The widow of Zarephath agreed to give her last handful of flour",
-      "suggested_fix": "Replace “یزرعیل کی بیوہ” with “صرفات کی بیوہ” (or another conventional Urdu form of Zarephath), preserving the reference to the widow of Zarephath.",
-      "translation_quote": "صرف یزرعیل کی بیوہ نے ایک اجنبی کو اپنا آخری مٹھی بھر آٹا"
-    },
-    {
-      "location": "Paragraph beginning “We see from these examples…”",
-      "severity": "major",
-      "source_quote": "when we give what we have with a willing heart",
-      "suggested_fix": "Replace “اپنا سب کچھ دیتے ہیں” with “جو کچھ ہمارے پاس ہے وہ آمادہ دل سے دیتے ہیں” to avoid saying that we must give everything.",
-      "translation_quote": "جب ہم آمادہ دل سے اپنا سب کچھ دیتے ہیں"
-    },
-    {
-      "location": "Paragraph beginning “But beware…”",
+      "location": "تیسرے پیراگراف؛ پانچویں جماعت کے طالب علم کا ذکر",
       "severity": "minor",
-      "source_quote": "we cannot confuse our resignation to the smallness in our lives, with lethargy",
-      "suggested_fix": "Clarify that accepting the small scale of one’s circumstances or duties is not the same as spiritual lethargy; for example, “ہمیں اپنی زندگی کے چھوٹے کاموں کو قبول کرنے کو روحانی سستی نہیں سمجھنا چاہیے۔”",
-      "translation_quote": "ہمیں اپنی زندگی کی چھوٹی حیثیت کو قبول کرنے کو سستی نہیں سمجھنا چاہیے۔"
+      "source_quote": "Our fifth grader needs help with multiplying fractions.",
+      "suggested_fix": "ہماری پانچویں جماعت میں پڑھنے والے بچے کو کسر کے ضرب کے سوالوں میں مدد چاہیے۔",
+      "translation_quote": "ہماری پانچویں جماعت میں پڑھنے والی بچی کو کسر کے ضرب کے سوالوں میں مدد چاہیے۔"
+    },
+    {
+      "location": "تصویر کا alt متن",
+      "severity": "minor",
+      "source_quote": "A sliced loaf of bread on a wooden board",
+      "suggested_fix": "لکڑی کے تختے پر کٹی ہوئی روٹی",
+      "translation_quote": "لکڑی کے تختے پر کٹی ہوئی روٹی کی ایک ڈبل روٹی"
     }
   ],
+  "finished_at": "2026-12-07T18:30:56+00:00",
   "id": "4a324f6559c36da39c3fc89f41793734",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "urd",
@@ -182,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +215,7 @@
     "total_reserved_usd": 0.088308,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9e4a61258447fcce60a821807a75b9fcdb015d33342d7861c1998270183f914c",
   "translation_model_actual": "gpt-6-luna"

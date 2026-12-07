@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7865ffe1-6c8d-485c-adb9-19727c4425d7",
+    "response_id": "chatcmpl-EsUd9wY7bTlf8ssULtZupusWbyNjH",
+    "usage": {
+      "completion_tokens": 650,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 532,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5709,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4606,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6359
+    }
+  },
+  "received_at": "2026-12-07T18:31:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 8",
+        "severity": "minor",
+        "source_quote": "Many times, we can easily find ourselves on the verge of lying by saying things like",
+        "suggested_fix": "Sering kali, kita bisa saja mendapati diri hampir berbohong dengan mengatakan hal-hal seperti",
+        "translation_quote": "Sering kali, kita bisa saja tanpa sadar hampir berbohong dengan mengatakan hal-hal seperti"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

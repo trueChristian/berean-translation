@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 24129
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 957,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 856,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 16109,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 15006,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 17066
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Innledning, første avsnitt",
-      "severity": "major",
-      "source_quote": "“kingdom churches”",
-      "suggested_fix": "«rikets kirker»",
-      "translation_quote": "«rikekirker»"
-    },
-    {
-      "location": "To motstridende verdensordener, avsnittet om Gemeinde",
-      "severity": "major",
-      "source_quote": "“an attempt to translate the kingdom idea into practical forms of everyday living”",
-      "suggested_fix": "«et forsøk på å omsette tanken om Guds rike i praktiske former for hverdagslivet»",
-      "translation_quote": "«et forsøk på å omsette rikstanken i praktiske former for hverdagslivet»"
-    },
-    {
-      "location": "Nei, ikke perfekt, avsnitt 2",
+      "location": "«Thy yard sale betrayeth thee», opening paragraph",
       "severity": "minor",
-      "source_quote": "“The Theology of Anabaptism is not overbearing.”",
-      "suggested_fix": "«The Theology of Anabaptism er ikke overveldende.»",
-      "translation_quote": "«The Theology of Anabaptism er ikke tungt tilgjengelig.»"
+      "source_quote": "“other smaller ‘Plain’ communities”",
+      "suggested_fix": "«andre, mindre plain-folk-samfunn»",
+      "translation_quote": "«andre, mindre ‘enkle’ samfunn»"
     }
   ],
+  "finished_at": "2026-12-07T18:31:01+00:00",
   "id": "6966adf8f7d96b92bfe1c0d6fac7e80a",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "nob",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.131485,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9462dc1f264545faaf35c6580b65ada04bcf4e684bdee1cd19712dc476c9c501",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "“And then there is grace ...” paragraph",
+      "severity": "major",
+      "source_quote": "“the Church dispensed through the Sacraments”",
+      "suggested_fix": "Replace “ধর্মসংস্কারের মাধ্যমে” with “পবিত্র ধর্মীয় আচারগুলোর মাধ্যমে” to convey “through the Sacraments.”",
+      "translation_quote": "“যা গির্জা ধর্মসংস্কারের মাধ্যমে বিতরণ করত”"
+    },
+    {
+      "location": "“And then there is grace ...” paragraph",
+      "severity": "major",
+      "source_quote": "“the well-disposed favor of God toward the understanding sinner”",
+      "suggested_fix": "Replace “অনুতপ্ত মানুষের প্রতি” with wording such as “বোধসম্পন্ন পাপীর প্রতি” so the translation does not change “understanding” to “repentant.”",
+      "translation_quote": "“অনুতপ্ত মানুষের প্রতি ঈশ্বরের সদয় অনুকম্পা”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

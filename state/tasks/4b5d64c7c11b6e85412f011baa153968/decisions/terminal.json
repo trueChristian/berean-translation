@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Rachel section, paragraph beginning “I still have a long way to go”",
+      "severity": "minor",
+      "source_quote": "I know deliverance is real.",
+      "suggested_fix": "“해방이 실제임을 안다.”",
+      "translation_quote": "구원이 실제임을 안다."
+    },
+    {
+      "location": "Final blockquote, Psalm 27:1&4",
+      "severity": "minor",
+      "source_quote": "to behold the beauty of the LORD, and to enquire in his temple.",
+      "suggested_fix": "“여호와의 아름다움을 바라보고 그의 성전에서 간구하는 것이라.”",
+      "translation_quote": "여호와의 아름다움을 바라보고 그의 성전에서 사모하는 것이라."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

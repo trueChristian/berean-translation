@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 9245
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 601,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 497,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6396,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5293,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6997
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraphs 3–6",
-      "severity": "major",
-      "source_quote": "“the views and needs of the Plain People”; “the plain people”; “in a plain community, by the plain community, and for the plain community”",
-      "suggested_fix": "Use wording that identifies the Plain People as a community, not as people who are simple—for example, “die tradisionele Anabaptistegemeenskap” where appropriate. Apply consistently in paragraphs 3–6.",
-      "translation_quote": "“die eenvoudige mense”; “die eenvoudige mense”; “’n eenvoudige gemeenskap”"
-    },
-    {
-      "location": "Paragraph 7",
+      "location": "Paragraph 5",
       "severity": "minor",
-      "source_quote": "“a local church fellowship experiences”",
-      "suggested_fix": "Replace “kerkfellowship” with “kerkgemeenskap” or another natural Afrikaans equivalent.",
-      "translation_quote": "“’n plaaslike kerkfellowship ervaar”"
-    },
-    {
-      "location": "Discipleship Model list, second item",
-      "severity": "minor",
-      "source_quote": "“was either sinned against”",
-      "suggested_fix": "Use wording that explicitly conveys that another person sinned against them, such as “teen wie daar gesondig is”.",
-      "translation_quote": "“óf veronreg is”"
+      "source_quote": "“very frugal and thrifty with their money”",
+      "suggested_fix": "Consider “baie spaarsaam en verstandig met hulle geld” to avoid the potentially negative implication of “suinig.”",
+      "translation_quote": "“baie spaarsaam en suinig met hulle geld”"
     }
   ],
+  "finished_at": "2026-12-07T18:31:07+00:00",
   "id": "9d458e40f17a0c3f26d0c346886b86e3",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "afr",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.088738,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "479027c995ba1920d0863a8dfb0375cca9ce949a7e3214ae6f5a48058b8a3ce7",
   "translation_model_actual": "gpt-6-luna"

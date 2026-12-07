@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:57+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 6143
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 498,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 466,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4487,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3384,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4985
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, citatet om predikantens mål",
-      "severity": "major",
-      "source_quote": "If they be timid time servers, place seekers",
-      "suggested_fix": "Ändra till exempelvis: ”Om de är räddhågsna opportunister som anpassar sig efter tidsandan, personer som söker positioner …”",
-      "translation_quote": "Om de är räddhågsna tidsutnyttjare, personer som söker positioner"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T18:30:57+00:00",
   "id": "50b35639e089ac04670edb640a7ad547",
   "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
   "language": "swe",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.087594,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "95aad3d14337a7d39dfce61cbeb1cf71458da2a2acc6c129723d33ef6fa70ee3",
   "translation_model_actual": "gpt-6-luna"

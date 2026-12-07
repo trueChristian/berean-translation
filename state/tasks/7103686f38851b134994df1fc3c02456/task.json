@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 13638
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 870,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 832,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9099,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7996,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9969
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Article, paragraph 1",
-      "severity": "major",
-      "source_quote": "“Mama, are you going to have dinner ready at 12:00?”",
-      "suggested_fix": "“মা, তুমি কি ১২:০০টায় খাবার তৈরি রাখবে?”",
-      "translation_quote": "“মা, তুমি কি ১২:০০টায় রাতের খাবার তৈরি রাখবে?”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T18:31:02+00:00",
   "id": "7103686f38851b134994df1fc3c02456",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "ben",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.08982,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f1923d1718996b749217ab7f0f038641262db2636c05d0082a7c8ac5094325fd",
   "translation_model_actual": "gpt-6-luna"

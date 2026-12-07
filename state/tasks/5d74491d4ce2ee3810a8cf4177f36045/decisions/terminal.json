@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Абзацы 3–6 и пункты списка «Модель ученичества»; все упоминания plain people / plain community",
+      "severity": "major",
+      "source_quote": "“the needs of the Plain People”; “in a plain community, by the plain community, and for the plain community”",
+      "suggested_fix": "Вместо «простые люди» и «община простых людей» последовательно использовать обозначение общины простого уклада, например «люди из общин простого уклада» и «в общине простого уклада, самой этой общиной и для этой общины».",
+      "translation_quote": "«взгляды и нужды простых людей»; «в общине простых людей, самой этой общиной и для этой общины»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

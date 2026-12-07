@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 5318
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 908,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 760,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3898,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 3895
+        },
+        "total_tokens": 4806
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Isaiah 58:3 quotation",
+      "location": "Article, Isaiah 58:3–4",
       "severity": "major",
-      "source_quote": "“Wherefore have we afflicted our soul, and thou takest no knowledge?”",
-      "suggested_fix": "Replace the clause with a clear modern Hebrew rendering of “we have afflicted our soul,” such as “עִנִּינוּ את נפשנו”, and retain the question about God not taking notice.",
-      "translation_quote": "למה צמנו ולא ראית, עינינו נפשנו ולא תדע؟"
+      "source_quote": "“Behold, in the day of your fast ye find pleasure, and exact all your labours.”",
+      "suggested_fix": "Replace “ותובעים את כל מה שמגיע לכם” with wording that conveys exacting or exploiting labor from others, for example: “ומכבידים על כל עובדיכם.”",
+      "translation_quote": "“הנה, ביום צום שלכם אתם עושים כרצונכם ותובעים את כל מה שמגיע לכם.”"
     }
   ],
+  "finished_at": "2026-12-07T18:30:49+00:00",
   "id": "290b0bf8d0f7f4ffceac3ab2f96de537",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "heb",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.087155,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "8799ffb3a5f63d78fb3925be49e23b89dc2dd9ca2077e4d37d71d31f0e2bcbeb",
   "translation_model_actual": "gpt-6-luna"

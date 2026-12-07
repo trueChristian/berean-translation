@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 5341
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 743,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 630,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3893,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2790,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4636
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Article, paragraph 3",
-      "severity": "major",
-      "source_quote": "Following that, Manz was ordered to be pulled into the water backwards, to be drowned to death.",
-      "suggested_fix": "Daarna werd bevolen Manz achterwaarts het water in te trekken, zodat hij verdronk.",
-      "translation_quote": "Daarna werd Manz bevolen achterwaarts het water in te trekken, om hem te verdrinken."
+      "location": "Article, paragraph beginning “Searching reflectively into the hearts…”",
+      "severity": "minor",
+      "source_quote": "Searching reflectively into the hearts of these men",
+      "suggested_fix": "Terwijl ik me bedachtzaam in de harten van deze mannen probeerde te verplaatsen",
+      "translation_quote": "Terwijl ik me verdiepend in de harten van deze mannen zocht"
     }
   ],
+  "finished_at": "2026-12-07T18:30:59+00:00",
   "id": "58d858b42ecf0cf9610e5bf4f2b85aa7",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "nld",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.087169,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "4c2680e0bfe23d1fd62d96ed770e472ec4490ca14972dfc120a77834506c2c1e",
   "translation_model_actual": "gpt-6-luna"

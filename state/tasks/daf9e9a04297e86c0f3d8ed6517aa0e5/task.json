@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 18319
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 917,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 804,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12326,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11223,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13243
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning “Living in sin...”",
-      "severity": "major",
-      "source_quote": "“When we repent of our sins and give ourselves to God”",
-      "suggested_fix": "“Wanneer ons ons van ons sondes bekeer en onsself aan God gee”",
-      "translation_quote": "“Wanneer ons ons sondes bely en onsself aan God gee”"
+      "location": "Paragraph beginning “As believers”",
+      "severity": "minor",
+      "source_quote": "“whether we’ve been saved for a week or for thirty years”",
+      "suggested_fix": "“of ons nou al ’n week of al dertig jaar gered is”",
+      "translation_quote": "“of ons nou ’n week of dertig jaar gelede gered is”"
     }
   ],
+  "finished_at": "2026-12-07T18:31:17+00:00",
   "id": "daf9e9a04297e86c0f3d8ed6517aa0e5",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "afr",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.091925,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1c74030c470d93a57e401d9b28ae80c5e8a78a6595f0be1da71a4e9c1c609434",
   "translation_model_actual": "gpt-6-luna"

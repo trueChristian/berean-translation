@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,18 +67,68 @@
         },
         "total_tokens": 8648
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 644,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5923,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4820,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6567
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph 2, Scripture quotation (James 1:19–20)",
+      "location": "Aya ya 8",
       "severity": "major",
-      "source_quote": "“slow to speak, slow to wrath”",
-      "suggested_fix": "Replace “bali si mwepesi wa kusema; wala kukasirika” with “asiwe mwepesi wa kusema, wala wa kukasirika” to preserve both instructions to be slow to speak and slow to anger.",
-      "translation_quote": "“bali si mwepesi wa kusema; wala kukasirika”"
+      "source_quote": "“I’ll be there at six o’clock” ... “I’ll plan to be there at 6 o’clock Lord willing”",
+      "suggested_fix": "Tumia “saa sita” katika mifano yote miwili ili kuhifadhi saa iliyochapishwa bila kuibadilisha kuwa saa 6 kwa mfumo mwingine wa saa.",
+      "translation_quote": "“Nitakuwa hapo saa 6” ... “Nitapanga kuwa hapo saa 6, Mungu akipenda”"
+    },
+    {
+      "location": "Aya ya 12",
+      "severity": "major",
+      "source_quote": "“I can easily ‘shoot from the hip’ and assume we can get everything done in record time”",
+      "suggested_fix": "Badili “kufanya maamuzi bila kufikiri sana” kuwa “kutenda bila kupanga mapema” au msemo mwingine wa Kiswahili unaowasilisha kutenda/kukadiria bila maandalizi.",
+      "translation_quote": "“Ninaweza kwa urahisi kufanya maamuzi bila kufikiri sana na kudhani tunaweza kumaliza kila kitu kwa muda mfupi sana”"
+    },
+    {
+      "location": "Aya ya 12",
+      "severity": "major",
+      "source_quote": "“I would work late hours and even quite a few all-nighters.”",
+      "suggested_fix": "Badili “hadi usiku wa manane” kuwa “hadi usiku wa kuchelewa” ili kuonyesha saa za kazi za usiku, na hifadhi pia kwamba alifanya kazi usiku kucha mara kadhaa.",
+      "translation_quote": "“nilifanya kazi hadi usiku wa manane na hata mara kadhaa usiku kucha.”"
+    },
+    {
+      "location": "Aya ya 13",
+      "severity": "major",
+      "source_quote": "“Bali maneno yenu yawe, Yea, yea; Nay nay: for whatsoever is more than these cometh of evil.”",
+      "suggested_fix": "Tafsiri “Yea, yea; Nay, nay” kama “Ndiyo, ndiyo; Hapana, hapana” (au jozi nyingine ya ndiyo/hapana), badala ya “Siyo,” ambayo humaanisha siyo/si hivyo.",
+      "translation_quote": "“Bali maneno yenu yawe Ndiyo, ndiyo; Siyo, siyo; na lolote lililo zaidi ya hayo hutoka kwa yule mwovu.”"
+    },
+    {
+      "location": "Aya ya 14",
+      "severity": "major",
+      "source_quote": "“And Samuel grew, and the Lord was with him, and did let none of his words fall to the ground”",
+      "suggested_fix": "Rekebisha “wala hakuliacha neno lake lolote lianguke chini” ili ieleze kwamba Bwana hakuruhusu neno la Samweli lipotee/kushindwa kutimia; kwa sasa Kiswahili kinasema Samweli hakuliacha neno lake lianguke.",
+      "translation_quote": "“Samweli akakua, naye Bwana alikuwa pamoja naye, wala hakuliacha neno lake lolote lianguke chini.”"
     }
   ],
+  "finished_at": "2026-12-07T18:30:47+00:00",
   "id": "132836b35d5ae4e22a3ebdf6a040b3c8",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "swa",
@@ -168,7 +217,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 89,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +237,7 @@
     "total_reserved_usd": 0.088324,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "8afa04ef4a021b10257da4f6f46a7f3f78d9505f116be277a77d85d115248447",
   "translation_model_actual": "gpt-6-luna"

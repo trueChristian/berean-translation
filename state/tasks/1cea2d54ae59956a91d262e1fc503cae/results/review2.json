@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7d2d3870-c32a-4ee5-a35e-c4d171452cba",
+    "response_id": "chatcmpl-EsUb26b1s8N9fQRUBzvhTK5lgL9a9",
+    "usage": {
+      "completion_tokens": 881,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 652,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3601,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2498,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4482
+    }
+  },
+  "received_at": "2026-12-07T18:30:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza beginning “When all the church assembles”",
+        "severity": "major",
+        "source_quote": "“The question forming in her mind she asks her husband later.”",
+        "suggested_fix": "Replace the last line with: “más tarde le hace a su esposo la pregunta que se formó en su mente.”",
+        "translation_quote": "“más tarde le pregunta a su esposo lo que se le ha ocurrido.”"
+      },
+      {
+        "location": "Proverbs 31:10-11 quotation",
+        "severity": "major",
+        "source_quote": "“The heart of her husband doth safely trust in her, so that he shall have no need of spoil.”",
+        "suggested_fix": "Revise the final clause to preserve the printed meaning, for example: “El corazón de su esposo confía en ella, y no necesitará despojos.”",
+        "translation_quote": "“El corazón de su esposo confía en ella, y no le faltará ganancia.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

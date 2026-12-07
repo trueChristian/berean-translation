@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"پہلا جواب، نکتہ 1\",\"severity\":\"minor\",\"source_quote\":\"“due to the power of exponential growth”\",\"suggested_fix\":\"اسے «تیز رفتار مرکب افزائش کی قوت کے باعث» سے بدلیں۔\",\"translation_quote\":\"«نمو کے تیز رفتار قوتِ نمو کے باعث»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 390,
+    "content_evidence_truncated": false,
+    "content_sha256": "7db5ce3844c5cc8cf8a141f98476bbfcb1b6eee82d60f7280d35f93c1996880c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 976,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 865,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15323,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14220,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16299
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

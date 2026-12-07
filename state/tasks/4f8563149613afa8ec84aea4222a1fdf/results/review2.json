@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7e8bb5a5-2d88-4fde-aaac-63188be96021",
+    "response_id": "chatcmpl-EsUeYX5ZLu2xK0VTP1B1USL79nrSk",
+    "usage": {
+      "completion_tokens": 212,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4374,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3271,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4586
+    }
+  },
+  "received_at": "2026-12-07T18:30:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, Absatz 2",
+        "severity": "major",
+        "source_quote": "“whether that be in witnessing at work”",
+        "suggested_fix": "„sei es, indem er am Arbeitsplatz Zeugnis gibt“",
+        "translation_quote": "„sei es, indem er am Arbeitsplatz Zeugnis ablegt“"
+      },
+      {
+        "location": "HTML, Absatz 4",
+        "severity": "major",
+        "source_quote": "“the church was already selling out to modern innovations”",
+        "suggested_fix": "„dass die Kirche bereits vor modernen Neuerungen kapitulierte“",
+        "translation_quote": "„dass die Kirche sich bereits den modernen Neuerungen verkaufte“"
+      },
+      {
+        "location": "HTML, Absatz 7",
+        "severity": "major",
+        "source_quote": "“timid time servers, place seekers”",
+        "suggested_fix": "„ängstliche Opportunisten und nach Ämtern Strebende“",
+        "translation_quote": "„zaghaft und opportunistisch und auf Stellungssuche“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

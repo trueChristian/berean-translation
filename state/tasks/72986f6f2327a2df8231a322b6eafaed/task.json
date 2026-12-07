@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "6296a98a450fc0c6644c1329846de17c9d48d37fdf9a3bd0d2a799e27239bc12",
   "base_metadata_sha256": "ba4c66e0baf56c996afdee678a48f35477875c4c87ad2fd05e7b38505d0a742d",
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 14306
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 141,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9773,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8670,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9914
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Primo paragrafo",
+      "location": "HTML, paragrafo sul Nuovo Testamento e la pace",
       "severity": "major",
-      "source_quote": "It couldn’t have been more than 15 minutes since I had dropped into bed from my last admission.",
-      "suggested_fix": "Non potevano essere passati più di 15 minuti da quando mi ero buttato a letto dopo aver seguito il mio ultimo ricovero.",
-      "translation_quote": "Non potevano essere passati più di 15 minuti da quando mi ero buttato a letto dopo il mio ultimo ricovero."
+      "source_quote": "True biblical peace is intrinsically intertwined with the concept of peace, even in the midst of a chaotic world.",
+      "suggested_fix": "La vera pace biblica è intrinsecamente intrecciata con il concetto di riposo, anche in mezzo a un mondo caotico.",
+      "translation_quote": "La vera pace biblica è intrinsecamente intrecciata con il concetto di pace, anche in mezzo a un mondo caotico."
     }
   ],
+  "finished_at": "2026-12-07T18:31:02+00:00",
   "id": "72986f6f2327a2df8231a322b6eafaed",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "ita",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 96,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.090528,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "f6158bf1c87fc66657d71bd0a33204575faa769fd39561a3b491290821b928dd",
   "translation_model_actual": "gpt-6-luna"

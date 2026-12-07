@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Lyrics, first stanza",
+      "severity": "major",
+      "source_quote": "“Selfish ends shall claim no right / From the battle’s post to take us”",
+      "suggested_fix": "“Malengo ya ubinafsi yasitutoe / Kwenye nafasi yetu vitani”",
+      "translation_quote": "“Malengo ya ubinafsi yasitudai / Tujiondoe kwenye uwanja wa vita”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

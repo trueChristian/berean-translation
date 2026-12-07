@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "First paragraph",
+      "severity": "major",
+      "source_quote": "“I would like to challenge us to speak as the oracles of God.”",
+      "suggested_fix": "«θα ήθελα να μας προτρέψω να μιλάμε μεταφέροντας τα λόγια του Θεού.»",
+      "translation_quote": "«θα ήθελα να μας προτρέψω να μιλάμε ως εκπρόσωποι του Θεού.»"
+    },
+    {
+      "location": "Paragraph beginning “Στα Ευαγγέλια…”",
+      "severity": "minor",
+      "source_quote": "“The Greek renders idle as: inactive, lazy, useless.”",
+      "suggested_fix": "«Η ελληνική λέξη που αποδίδεται ως <em>idle</em> σημαίνει: ανενεργή, τεμπέλικη, άχρηστη.»",
+      "translation_quote": "«Στα ελληνικά, η λέξη <em>ανώφελη</em> αποδίδεται με τις έννοιες: ανενεργή, τεμπέλικη, άχρηστη.»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

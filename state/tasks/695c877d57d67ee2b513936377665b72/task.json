@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 24742
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 872,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 834,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15676,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14573,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16548
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph beginning “Today, you can have your choice…”",
-      "severity": "major",
-      "source_quote": "Or you can embrace Christianity as a way to bring psychological closure to sorry sinners.",
-      "suggested_fix": "Or μπορείς να αγκαλιάσεις τον χριστιανισμό ως έναν τρόπο να προσφέρεις ψυχολογική ολοκλήρωση σε δύσμοιρους αμαρτωλούς.",
-      "translation_quote": "Ή μπορείς να αγκαλιάσεις τον χριστιανισμό ως έναν τρόπο να προσφέρεις ψυχολογική λύτρωση σε δύσμοιρους αμαρτωλούς."
-    },
-    {
-      "location": "Paragraph under “Ο σταυρός και η εξουσία ...”",
-      "severity": "minor",
-      "source_quote": "In Mark 10, Jesus pointed out…",
-      "suggested_fix": "Στο Μάρκο 10, ο Ιησούς επισήμανε…",
-      "translation_quote": "Στο Μάρκος 10, ο Ιησούς επισήμανε…"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T18:31:01+00:00",
   "id": "695c877d57d67ee2b513936377665b72",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "ell",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 96,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.128569,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "8d13aa0edf3405186b0d51dc9a396bb29db6af28f660fc5ebbfbd41d908d6577",
   "translation_model_actual": "gpt-6-luna"

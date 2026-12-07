@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 5, quotation from Proverbs 15:10",
+      "severity": "major",
+      "source_quote": "“Correction is grievous unto him that forsaketh the way”",
+      "suggested_fix": "Replace the quotation with wording that conveys that correction is painful or severe for the person who abandons the way, for example: «Обличение тягостно для оставляющего путь. — Притчи 15:10.»",
+      "translation_quote": "«Строгое наказание ожидает оставляющего путь.»"
+    },
+    {
+      "location": "HTML, paragraph 8, quotation from Ephesians 4:14",
+      "severity": "major",
+      "source_quote": "“by the sleight of men, and cunning craftiness, whereby they lie in wait to deceive”",
+      "suggested_fix": "Add the omitted idea that people lie in wait to deceive, for example: «по лукавству людей, по хитрому искусству, с которым они подстерегают, чтобы обмануть».",
+      "translation_quote": "«по лукавству людей, по хитрому искусству обольщения»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

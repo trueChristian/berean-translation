@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «Cuando hay amor en el hogar»\",\"severity\":\"major\",\"source_quote\":\"“That he might seek a godly seed.”\",\"suggested_fix\":\"«¿Y por qué los hizo uno? Para que buscara una descendencia piadosa».\",\"translation_quote\":\"«¿Y por qué uno? Porque buscaba una descendencia para Dios».\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 386,
+    "content_evidence_truncated": false,
+    "content_sha256": "b9e6087b0d3df3a04e4b1c39d7f646b18475a49c8f84f3f3287d3f4dcf8ea087",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 932,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 816,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11735,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10632,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12667
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

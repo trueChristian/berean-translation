@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"पहला अनुच्छेद\",\"severity\":\"minor\",\"source_quote\":\"“I had an anger problem.”\",\"suggested_fix\":\"“मुझे गुस्से की समस्या थी।”\",\"translation_quote\":\"“मुझे बहुत गुस्सा आता है।”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 368,
+    "content_evidence_truncated": false,
+    "content_sha256": "e612914b30e83f4155af988cb82789ba4ee529ccbb13d160fa90adc798d8d13c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 849,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 757,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9749,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8646,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10598
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:57+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 4965
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 885,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 704,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3654,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2551,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4539
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Poem, stanza 3, line 3",
-      "severity": "major",
-      "source_quote": "Is ever growing in the faith she’s chosen to profess,",
-      "suggested_fix": "Она постоянно возрастает в вере, которую исповедует,",
-      "translation_quote": "Все возрастает в вере, которую исповедует,"
+      "location": "Poem, stanza 6, line 1",
+      "severity": "minor",
+      "source_quote": "The love her husband feels for her is easy to reflect,",
+      "suggested_fix": "Любовь мужа к ней ей легко ответить взаимностью,",
+      "translation_quote": "Любовь, которую питает к ней муж, легко отразить,"
     },
     {
-      "location": "Titus 2:3–5 quotation",
-      "severity": "major",
-      "source_quote": "keepers at home",
-      "suggested_fix": "Use wording that conveys that the women are to keep/manage the home, for example: «хранительницами дома».",
-      "translation_quote": "заботливыми по дому"
+      "location": "Poem, stanza 9, line 1",
+      "severity": "minor",
+      "source_quote": "Still, there is a congregation where her voice is often heard,",
+      "suggested_fix": "И всё же есть община, где её голос часто звучит,",
+      "translation_quote": "И всё же есть собрание, где её голос часто звучит,"
     }
   ],
+  "finished_at": "2026-12-07T18:31:13+00:00",
   "id": "c1198fc7d2db7e1590cd87cfa44dbace",
   "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
   "language": "rus",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.086999,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b0f18c867c346c946b2f5e4c6d4dc86c907dcd357c55c0bf312a9e51d026b2fa",
   "translation_model_actual": "gpt-6-luna"

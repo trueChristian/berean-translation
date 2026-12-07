@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "032b463f-66fe-4666-9ffc-d92b8563bcfd",
+    "response_id": "chatcmpl-EsUbo35c8STJ0Qt0Oosx8b0FEHi15",
+    "usage": {
+      "completion_tokens": 879,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 671,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5338,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4235,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6217
+    }
+  },
+  "received_at": "2026-12-07T18:31:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "ملاحظة المحررين، الفقرة الأولى",
+        "severity": "minor",
+        "source_quote": "“amazing grace, ‘tis heaven below to feel the blood applied”",
+        "suggested_fix": "«ما أروع النعمة؛ إنها سماء على الأرض أن نشعر بفاعلية دم المسيح فينا»",
+        "translation_quote": "«ما أروع النعمة؛ إنها سماء على الأرض أن نشعر بأن الدم قد طُبّق علينا»"
+      },
+      {
+        "location": "ملاحظة المحررين، الفقرة الثانية",
+        "severity": "minor",
+        "source_quote": "“To help support her family she takes in sewing.”",
+        "suggested_fix": "«وللمساعدة في إعالة أسرتها، تعمل في الخياطة.»",
+        "translation_quote": "«وللمساعدة في إعالة أسرتها، تستقبل أعمال الخياطة.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

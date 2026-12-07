@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,25 +67,53 @@
         },
         "total_tokens": 12739
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 909,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 687,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8570,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7467,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9479
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning «لا تقارني وجبتك»",
-      "severity": "major",
-      "source_quote": "“She hath done what she could,”",
-      "suggested_fix": "استبدلي «عملت ما عندها» بـ«فعلت ما استطاعت» لنقل معنى أنها فعلت ما كان في وسعها.",
-      "translation_quote": "«عملت ما عندها»"
+      "location": "Article, paragraph beginning «كلنا مررنا بكوارث الطبخ»",
+      "severity": "minor",
+      "source_quote": "Maybe something happens that God uses to humble us.",
+      "suggested_fix": "ربما يحدث شيء يستخدمه الله ليعلّمنا التواضع.",
+      "translation_quote": "ربما يحدث شيء يستخدمه الله ليتضعنا."
     },
     {
-      "location": "Paragraph beginning «الله هو واهب خبزنا اليومي»",
-      "severity": "major",
-      "source_quote": "“the God which fed me all my life long unto this day”",
-      "suggested_fix": "استبدلي «الإله الذي رعاني منذ كنت إلى هذا اليوم» بـ«الإله الذي أطعمني طوال حياتي إلى هذا اليوم» للحفاظ على معنى الإطعام الوارد في النص.",
-      "translation_quote": "«الإله الذي رعاني منذ كنت إلى هذا اليوم»"
+      "location": "Article, paragraph beginning «الله هو واهب خبزنا اليومي»",
+      "severity": "minor",
+      "source_quote": "There are some of us who have food allergies",
+      "suggested_fix": "بعضنا لديه حساسية من أطعمة معينة",
+      "translation_quote": "بعضنا لديه حساسيات تجاه أطعمة معينة"
+    },
+    {
+      "location": "Subtitle",
+      "severity": "minor",
+      "source_quote": "Gleanings from an inspirational sister’s meeting",
+      "suggested_fix": "مختارات من لقاء ملهم للأخوات",
+      "translation_quote": "مختارات من لقاء أخت ملهمة"
     }
   ],
+  "finished_at": "2026-12-07T18:30:52+00:00",
   "id": "38a1fe55f5b01e11cd602796bb0815f1",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "ara",
@@ -175,7 +202,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +222,7 @@
     "total_reserved_usd": 0.08982,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f1923d1718996b749217ab7f0f038641262db2636c05d0082a7c8ac5094325fd",
   "translation_model_actual": "gpt-6-luna"

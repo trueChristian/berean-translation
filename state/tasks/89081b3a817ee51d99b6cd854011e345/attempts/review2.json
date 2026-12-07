@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац 5\",\"severity\":\"minor\",\"source_quote\":\"what is true is changed into a lie\",\"suggested_fix\":\"«истинное превращается в ложь»\",\"translation_quote\":\"истинное превращается во ложь\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 317,
+    "content_evidence_truncated": false,
+    "content_sha256": "f6f04a02bce675da50d819e7a9d3011c6b6d5cc56621184457a41504c1c651fc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 753,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 663,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3774,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2671,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4527
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Second image alt text\",\"severity\":\"minor\",\"source_quote\":\"A pair of lace-up boots.\",\"suggested_fix\":\"Een paar veterlaarzen.\",\"translation_quote\":\"Een paar veterschoenen.\"},{\"location\":\"Paragraph 8\",\"severity\":\"minor\",\"source_quote\":\"The stench would have been overwhelming if it had not been for the scent of the lemon bubbles in the bowl.\",\"suggested_fix\":\"De stank zou overweldigend zijn geweest als de citroengeur van het sop in de kom er niet was geweest.\",\"translation_quote\":\"De stank zou overweldigend zijn geweest als de geur van de citroenbellen in de kom er niet was geweest.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 665,
+    "content_evidence_truncated": false,
+    "content_sha256": "1417c4ff6af0aaf23576a3746a06474bcd53e364796c87568eb8aaa7b259f126",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 809,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 633,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3929,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2826,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4738
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

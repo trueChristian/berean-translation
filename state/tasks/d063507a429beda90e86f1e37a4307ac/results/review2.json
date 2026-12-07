@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "70de2c4b-2fd9-4ae2-8df6-a48b7aad3459",
+    "response_id": "chatcmpl-EsUaoaeldmWCHstfz3z4f9iZPsB5H",
+    "usage": {
+      "completion_tokens": 1006,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 865,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8027,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6924,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9033
+    }
+  },
+  "received_at": "2026-12-07T18:31:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz unter „Geehrte Botschafter der offenen Tür in Jesus“",
+        "severity": "major",
+        "source_quote": "“make immediate citizenship available to everyone who was waiting at the embassy at that time”",
+        "suggested_fix": "„allen, die damals vor der Botschaft warteten, sofort die Staatsbürgerschaft zu gewähren“",
+        "translation_quote": "„allen, die sich gerade in der Botschaft aufhielten, sofort die Staatsbürgerschaft zu gewähren“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

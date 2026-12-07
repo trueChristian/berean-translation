@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Kutipan Mazmur 27:1\",\"severity\":\"minor\",\"source_quote\":\"“the LORD is the strength of my life”\",\"suggested_fix\":\"Ganti “TUHAN adalah benteng hidupku” menjadi “TUHAN adalah kekuatan hidupku”.\",\"translation_quote\":\"“TUHAN adalah benteng hidupku”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 338,
+    "content_evidence_truncated": false,
+    "content_sha256": "e94f496e481f62d91ff3c4a6c42d430d6f348cc3d35d7de23cbd3721957ab16d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 693,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 585,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9573,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 9570
+      },
+      "total_tokens": 10266
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

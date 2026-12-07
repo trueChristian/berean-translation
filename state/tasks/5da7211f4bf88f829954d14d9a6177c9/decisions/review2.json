@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, list item defining the word from which “kid” derives",
+      "severity": "minor",
+      "source_quote": "“The word that kid comes from means: to storm”",
+      "suggested_fix": "Replace “atacar como uma tempestade” with “enfurecer-se como uma tempestade” or another rendering that does not add the idea of attacking.",
+      "translation_quote": "“A palavra da qual kid deriva significa: atacar como uma tempestade”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

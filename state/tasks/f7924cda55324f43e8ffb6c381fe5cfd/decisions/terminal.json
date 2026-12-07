@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Noi, come chiesa di Dio...”",
+      "severity": "major",
+      "source_quote": "“Does God care? He’s not just everyone. What does the Word of God say?”",
+      "suggested_fix": "«A Dio importa? Lui non è uno qualunque. Che cosa dice la Parola di Dio?»",
+      "translation_quote": "«A Dio importa? Non è semplicemente “tutti”. Che cosa dice la Parola di Dio?»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

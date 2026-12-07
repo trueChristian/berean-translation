@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "52a13b6a-3abc-42f0-b110-f94ca17fbb05",
+    "response_id": "chatcmpl-EsUiZMCCbI41EVlU7vjexQWbpnIzy",
+    "usage": {
+      "completion_tokens": 972,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 830,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10789,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9686,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11761
+    }
+  },
+  "received_at": "2026-12-07T18:30:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Τα σώματά μας προορίζονται…”",
+        "severity": "major",
+        "source_quote": "“The impotent man of 38 years at Bethesda”",
+        "suggested_fix": "«Ο άνθρωπος στη Βηθεσδά, που ήταν παράλυτος επί 38 χρόνια, μπορούσε μόνο να εκφράσει ένα απελπισμένο παράπονο…»",
+        "translation_quote": "«Ο παράλυτος άνδρας των 38 ετών στη Βηθεσδά»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

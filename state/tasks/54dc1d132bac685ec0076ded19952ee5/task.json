@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 12525
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 964,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 843,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8475,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7372,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9439
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph beginning “כמה אנו מודות”",
-      "severity": "major",
-      "source_quote": "As wives, our goal in cooking should be to please our husbands.",
-      "suggested_fix": "כנשים, מטרתנו בבישול צריכה להיות לרצות את בעלינו.",
-      "translation_quote": "כמחוות, מטרתנו בבישול צריכה להיות לרצות את בעלינו."
-    },
-    {
-      "location": "HTML, paragraph beginning “בישול—אולי”",
+      "location": "Paragraph 6, pizza-like meal instructions",
       "severity": "minor",
-      "source_quote": "the virtuous woman rises early to give meat to her household",
-      "suggested_fix": "האישה אשת החיל משכימה לתת מזון לבני ביתה",
-      "translation_quote": "האישה האשת חיל משכימה לתת מזון לבני ביתה"
-    },
-    {
-      "location": "HTML, paragraph beginning “אלוהים הוא הנותן העליון”",
-      "severity": "minor",
-      "source_quote": "so that your youth is renewed like the eagle’s",
-      "suggested_fix": "תתחדש כנשר נעוריכי",
-      "translation_quote": "תתחדש כנשר נעורייכי"
+      "source_quote": "“then broil for several minutes until onions and peppers are tender.”",
+      "suggested_fix": "Replace \"לצלייה תחתונה\" with \"לצלייה בחום עליון\" to convey broiling from above.",
+      "translation_quote": "“ואז העבירו לצלייה תחתונה למשך כמה דקות”"
     }
   ],
+  "finished_at": "2026-12-07T18:30:58+00:00",
   "id": "54dc1d132bac685ec0076ded19952ee5",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "heb",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.089824,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f1923d1718996b749217ab7f0f038641262db2636c05d0082a7c8ac5094325fd",
   "translation_model_actual": "gpt-6-luna"

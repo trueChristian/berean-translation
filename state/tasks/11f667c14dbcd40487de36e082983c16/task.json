@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "d7f76847b8ca968f57ad069b3267fbcab9d7bb320bd15b8eb1d8f45d4df2b8b9",
   "base_metadata_sha256": "abed1765e2334f8d79f798fcb909c62a13dc095d2e252d24463ffae84ea58779",
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 14332
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 975,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 777,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9632,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8529,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10607
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "본문, 베데스다의 병자 문단",
+      "location": "본문, 그리스도께서 지상에서 하신 일을 설명하는 문단",
       "severity": "major",
-      "source_quote": "The impotent man of 38 years at Bethesda",
-      "suggested_fix": "베데스다에서 38년 동안 앓아 온 병자는",
-      "translation_quote": "베데스다의 38년 된 병자는"
+      "source_quote": "Christ labored …not for the meat which perisheth, but for that meat which endureth unto everlasting life… –John 6:27",
+      "suggested_fix": "그리스도께서는 <em>…썩을 양식이 아니라 영생하도록 있는 양식을 위하여 일하셨으며… –요한복음 6:27</em>라고 하셨으며",
+      "translation_quote": "그리스도께서는 <em>…썩을 양식을 위하여 일하지 말고 영생하도록 있는 양식을 위하여 하라… –요한복음 6:27</em>고 하셨으며"
     }
   ],
+  "finished_at": "2026-12-07T18:30:46+00:00",
   "id": "11f667c14dbcd40487de36e082983c16",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "kor",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.090144,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "a610be10aab1b53dce136eb21fab0dfa8b33bab993b8f8ef7f85268290048522",
   "translation_model_actual": "gpt-6-luna"

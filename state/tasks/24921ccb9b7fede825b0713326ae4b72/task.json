@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,60 +67,40 @@
         },
         "total_tokens": 12916
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 619,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8227,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7124,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8846
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, blockquote första stycket (Efesierbrevet 3:1–8)",
+      "location": "Final signature",
       "severity": "major",
-      "source_quote": "“I, Paul, am a prisoner of Christ Jesus because of my continued preaching to you Gentiles.”",
-      "suggested_fix": "Ändra till exempelvis: ”Jag, Paulus, är en fånge för Kristus Jesus på grund av att jag fortsätter att predika för er hedningar.”",
-      "translation_quote": "“Jag, Paulus, är en fånge för Kristus Jesu skull eftersom jag fortsätter att predika för er hedningar.”"
-    },
-    {
-      "location": "HTML, blockquote andra stycket (Efesierbrevet 2:19–20)",
-      "severity": "major",
-      "source_quote": "“You are citizens along with all of us as God’s holy people.”",
-      "suggested_fix": "Ändra till exempelvis: ”Ni är medborgare tillsammans med oss alla, som tillhör Guds heliga folk.”",
-      "translation_quote": "“Ni är medborgare tillsammans med oss alla som tillhör Guds heliga folk.”"
-    },
-    {
-      "location": "HTML, stycket som börjar ”För att hjälpa er att se detta”",
-      "severity": "major",
-      "source_quote": "“We spent several days there in January working through the paperwork to get a passport, etc. for our little Abigail”",
-      "suggested_fix": "Ändra ”ordna pappersarbetet för att få ett pass och annat åt vår lilla Abigail” till ”ordna pappersarbetet för att skaffa ett pass och så vidare åt vår lilla Abigail”.",
-      "translation_quote": "“ordna pappersarbetet för att få ett pass och annat åt vår lilla Abigail”"
-    },
-    {
-      "location": "HTML, stycket under rubriken ”Brådskande behov: villiga ambassadörer”",
-      "severity": "major",
-      "source_quote": "“though the Apostle of the Gentiles began his work almost 2000 years ago, that message of inclusion in God’s redemptive plan has yet to reach many thousands of anxious human souls.”",
-      "suggested_fix": "Ändra till: ”trots att aposteln för hedningarna började sitt arbete för nästan 2 000 år sedan, har budskapet om att de omfattas av Guds frälsningsplan ännu inte nått många tusen oroliga människosjälar.”",
-      "translation_quote": "“aposteln för hedningarna, trots att han började sitt arbete för nästan 2 000 år sedan, ännu inte har nått många tusen oroliga människosjälar med budskapet om att de omfattas av Guds frälsningsplan.”"
-    },
-    {
-      "location": "HTML, sista stycket före namnteckningen",
-      "severity": "major",
-      "source_quote": "“May God bless and strengthen you!”",
-      "suggested_fix": "Ändra ”Må Gud välsigna och styrka er!” till ”Må Gud välsigna och stärka er!”",
-      "translation_quote": "“Må Gud välsigna och styrka er!”"
-    },
-    {
-      "location": "HTML, namnteckning",
-      "severity": "major",
-      "source_quote": "“Undeserving yet privileged to serve,”",
-      "suggested_fix": "Ändra till: ”Ov värdig men privilegierad att tjäna,” (utan mellanslag i ordet: ”Ov värdig” ska vara ”Ov värdig”)? Korrekt form: ”Ov ärdig” ska i stället vara ”Ovärdig men privilegierad att tjäna,”.",
-      "translation_quote": "“OvÃ¤rdig men privilegierad att tjÃ¤na,”"
-    },
-    {
-      "location": "HTML, bildbeskrivning för sista bilden",
-      "severity": "minor",
-      "source_quote": "“Daniel Kenaston and Matthew with a bicycle beside a round thatched building.”",
-      "suggested_fix": "Korrigera teckenkodningen om den påverkar bildbeskrivningen; den visade svenska alt-texten är i övrigt korrekt.",
-      "translation_quote": "“Daniel Kenaston och Matthew med en cykel bredvid en rund byggnad med halmtak.”"
+      "source_quote": "Undeserving yet privileged to serve,",
+      "suggested_fix": "Ov\u001e4rdig men privilegierad att tj\u001e4na,",
+      "translation_quote": "Ov\u0000e4rdig men privilegierad att tj\u0000e4na,"
     }
   ],
+  "finished_at": "2026-12-07T18:30:48+00:00",
   "id": "24921ccb9b7fede825b0713326ae4b72",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "swe",
@@ -210,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -230,7 +209,7 @@
     "total_reserved_usd": 0.08994,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "1badd561a7dbe8aaeb4f0e95211eb59afc14321e8a44111b2360dd8fd69846cf",
   "translation_model_actual": "gpt-6-luna"

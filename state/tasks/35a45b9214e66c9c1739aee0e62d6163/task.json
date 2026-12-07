@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 5003
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 842,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 649,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3640,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2537,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4482
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph 16",
-      "severity": "major",
-      "source_quote": "THEN we are made partakers of Christ.",
-      "suggested_fix": "将“就成为基督的同伴”改为“就有份于基督”。",
-      "translation_quote": "就成为基督的同伴。"
+      "location": "第一段",
+      "severity": "minor",
+      "source_quote": "a peculiar treasure unto me above all people",
+      "suggested_fix": "你们若实在听从我的声音，遵守我的约，就要成为我在万民之上的珍宝。",
+      "translation_quote": "你们若实在听从我的声音，遵守我的约，就要在万民中作属我的珍宝。"
     },
     {
-      "location": "Paragraph 23",
-      "severity": "major",
-      "source_quote": "and from the things which are written in this book.",
-      "suggested_fix": "将“和这书上所写的福分”改为“和这书上所写的一切”。",
-      "translation_quote": "和这书上所写的福分"
+      "location": "第七段",
+      "severity": "minor",
+      "source_quote": "THEN shalt thou understand the fear of the LORD",
+      "suggested_fix": "你就明白敬畏耶和华，也必得以认识神。",
+      "translation_quote": "你就明白敬畏耶和华的道，也必得以认识神。"
     }
   ],
+  "finished_at": "2026-12-07T18:30:51+00:00",
   "id": "35a45b9214e66c9c1739aee0e62d6163",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "cmn",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.08698,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "34005d2fe074352ba2c33697f226cf46855f923126bbb7ca54231d9fa6b6671f",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,18 +67,53 @@
         },
         "total_tokens": 12364
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1100,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 750,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8440,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7337,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9540
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Article, paragraph beginning “Gud är den yttersta givaren av vårt dagliga bröd”",
-      "severity": "major",
-      "source_quote": "the God which fed me all my life long unto this day -Genesis 48:15.",
-      "suggested_fix": "Ändra till exempel till: <em>Gud ... den Gud som har försörjt mig hela mitt liv intill denna dag -Första Moseboken 48:15.</em>",
-      "translation_quote": "den Gud som har fött mig hela mitt liv intill denna dag -Första Moseboken 48:15."
+      "location": "Article paragraph 6, canned recipe",
+      "severity": "minor",
+      "source_quote": "A canned Dressing Mix (cooked/cut up chicken, potatoes, carrots, celery, 1 tsp. salt in a quart jar with water to fill...",
+      "suggested_fix": "En konserverad blandning av kyckling, potatis, morötter och selleri (1 tsk salt i en litersburk, fylld med vatten...)",
+      "translation_quote": "En konserverad dressingblandning (tillagad och uppskuren kyckling, potatis, morötter, selleri, 1 tsk salt i en liters burk som fylls med vatten..."
+    },
+    {
+      "location": "Article paragraph 7, bean recipe",
+      "severity": "minor",
+      "source_quote": "Soak navy beans, kidney beans, black-eyed peas...",
+      "suggested_fix": "Blötlägg små vita bönor, kidneybönor, svartögda ärtor...",
+      "translation_quote": "Blötlägg navybönor, kidneybönor, svartögda ärtor..."
+    },
+    {
+      "location": "Article paragraph 4",
+      "severity": "minor",
+      "source_quote": "Maybe you’re getting ready for a new baby or just feel a need to cook ahead.",
+      "suggested_fix": "Kanske förbereder du dig inför att en ny bebis ska komma, eller känner bara att du behöver laga mat i förväg.",
+      "translation_quote": "Kanske väntar du barn eller känner bara att du behöver laga mat i förväg."
     }
   ],
+  "finished_at": "2026-12-07T18:31:16+00:00",
   "id": "cf68597139c52b801eddfdcc9a7580fe",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "swe",
@@ -168,7 +202,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +222,7 @@
     "total_reserved_usd": 0.089815,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f1923d1718996b749217ab7f0f038641262db2636c05d0082a7c8ac5094325fd",
   "translation_model_actual": "gpt-6-luna"

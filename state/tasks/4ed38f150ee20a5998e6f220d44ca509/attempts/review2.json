@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, fourth stanza, final line\",\"severity\":\"major\",\"source_quote\":\"Lest Christ’s death for them be vain!\",\"suggested_fix\":\"کہیں مسیح کی موت ان کے لیے بے سود ثابت نہ ہو جائے!\",\"translation_quote\":\"کہیں مسیح کی موت ان کے لیے بے سود ثابت نہ ہو!“\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 398,
+    "content_evidence_truncated": false,
+    "content_sha256": "901125a53f23aa79d20dafed66dd5ed1f6176c29e09339290ff94808df24cf39",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 606,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 505,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2104,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1001,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2710
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

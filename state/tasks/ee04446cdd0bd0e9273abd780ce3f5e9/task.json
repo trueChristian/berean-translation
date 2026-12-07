@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 19331
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "正文“十字架与财富”部分，富有的少年官引文",
-      "severity": "major",
-      "source_quote": "“Go thy way, sell whatsoever thou hast, and give to the poor, and thou shalt have treasure in heaven: and come, take up the cross and follow me.”",
-      "suggested_fix": "在“你还要来跟从我”前补入“背起十字架”，使引文完整对应原文。",
-      "translation_quote": "“你去变卖你所有的，分给穷人，就必有财宝在天上；你还要来跟从我。”"
     },
     {
-      "location": "正文“十字架与权柄”部分，约翰福音 18:36 引文末句",
-      "severity": "minor",
-      "source_quote": "“but now is my kingdom not from hence.”",
-      "suggested_fix": "将末句改为“只是我的国不从这世界来”，以保留原文“不是从这里来”的意思。",
-      "translation_quote": "“只是我的国不属这世界。”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1142,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 955,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12914,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11811,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14056
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "标题及全文中“dynamic”相关表述，尤其是“ A New Dynamic”标题和“fourth dynamic”段落",
+      "severity": "major",
+      "source_quote": "“The Cross Dynamic”; “It was time for a new dynamic”; “The fourth dynamic stands alone”",
+      "suggested_fix": "标题可译为“十字架的运行模式”或“十字架的独特作用”；全文将表示文章核心概念的“dynamic”酌情译为“模式”或“运作方式”，以区别于“Power”（权力）。",
+      "translation_quote": "“十字架的力量”；“是时候出现一种新的力量”；“第四种力量独一无二”"
+    }
+  ],
+  "finished_at": "2026-12-07T18:31:19+00:00",
   "id": "ee04446cdd0bd0e9273abd780ce3f5e9",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "cmn",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.12858,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "8d13aa0edf3405186b0d51dc9a396bb29db6af28f660fc5ebbfbd41d908d6577",
   "translation_model_actual": "gpt-6-luna"

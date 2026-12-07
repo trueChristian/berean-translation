@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -68,39 +67,31 @@
         },
         "total_tokens": 5615
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 714,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 676,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3943,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2840,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4657
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph beginning “Zie, op de dag van uw vasten”",
-      "severity": "major",
-      "source_quote": "“ye shall not fast as ye do this day, to make your voice to be heard on high.”",
-      "suggested_fix": "Vertaal dit als een waarschuwing tegen vasten zoals zij dat die dag doen om gehoord te worden, bijvoorbeeld: “U moet niet vasten zoals u vandaag doet om uw stem in den hoge te laten horen.”",
-      "translation_quote": "“U moet niet vasten zoals u vandaag doet, als u wilt dat uw stem in den hoge gehoord wordt.”"
-    },
-    {
-      "location": "HTML, parenthetical after the verse about loosening the bands of wickedness",
-      "severity": "major",
-      "source_quote": "“He said whatever we do to others we have done it to him.”",
-      "suggested_fix": "Vervang “voor anderen” door “anderen aandoen”, bijvoorbeeld: “Hij zei dat alles wat we anderen aandoen, we Hem hebben aangedaan.”",
-      "translation_quote": "“Hij zei dat alles wat we voor anderen doen, we voor Hem hebben gedaan.”"
-    },
-    {
-      "location": "HTML, paragraph beginning “En als je jezelf inzet”",
-      "severity": "minor",
-      "source_quote": "“and thy darkness be as the noonday”",
-      "suggested_fix": "Maak duidelijk dat de duisternis als het middaglicht zal zijn, bijvoorbeeld: “en je duisternis zal zijn als het middaglicht.”",
-      "translation_quote": "“en zal je donker zijn als de middag”"
-    },
-    {
-      "location": "HTML, openings paragraph",
-      "severity": "minor",
-      "source_quote": "“boast about what we don’t do when we fast”",
-      "suggested_fix": "Gebruik “opscheppen” in plaats van “scheppen er ... over op”.",
-      "translation_quote": "“scheppen we er alleen maar over op wat we niet doen wanneer we vasten?”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T18:31:00+00:00",
   "id": "5f352f36b74c75ca415622c2a64355be",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "nld",
@@ -189,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +200,7 @@
     "total_reserved_usd": 0.087145,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "8799ffb3a5f63d78fb3925be49e23b89dc2dd9ca2077e4d37d71d31f0e2bcbeb",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d37108eb-537c-4154-9eaf-452f4a9f1832",
+    "response_id": "chatcmpl-EsV05eLcZiqtMUa9mcOFqcm8AdXVY",
+    "usage": {
+      "completion_tokens": 1055,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 801,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4342,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 4339
+      },
+      "total_tokens": 5397
+    }
+  },
+  "received_at": "2026-12-07T18:31:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Title; paragraphs beginning “The challenge” and “So, according to the Word of God”; final paragraph before “The Church’s Role”; related list entries defining *kid* and *kids*",
+        "severity": "major",
+        "source_quote": "“The challenge—don’t use the world’s terminology of kids to demean our children.” / “So, according to the Word of God … a kid is a goat used as payment for sin” / “when we call our children kids”",
+        "suggested_fix": "Preserve the English term the argument is about instead of substituting Norwegian «unge(r)». For example, use «Barn eller “kids”» in the title and retain *kid/kids* in the claims about the word’s meaning and usage; where helpful, explain that the article is discussing the English word.",
+        "translation_quote": "Title: “Barn eller unger”; “ikke bruk verdens uttrykk «unger»”; “en unge er en geit som brukes som betaling for synd”; “når vi kaller barna våre unger”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

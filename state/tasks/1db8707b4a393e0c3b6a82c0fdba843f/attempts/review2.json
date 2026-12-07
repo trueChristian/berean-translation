@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Strophe 11, premier vers\",\"severity\":\"major\",\"source_quote\":\"The godly woman isn’t gay; she’s left that all behind.\",\"suggested_fix\":\"La femme pieuse n’est pas frivole ; elle a laissé toute légèreté derrière elle.\",\"translation_quote\":\"La femme pieuse n’est pas homosexuelle ; elle a laissé tout cela derrière elle.\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 411,
+    "content_evidence_truncated": false,
+    "content_sha256": "b792de26d79f0f8407f544c9a9d97dc3404245a39ad389a6ea8b708fc05fd108",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 605,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 494,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3711,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2608,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4316
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "24f18e0b-1599-4c38-ae9f-5a4e879b6b60",
+    "response_id": "chatcmpl-EsUctqRpU953A2idpWQRFYmSmAm2v",
+    "usage": {
+      "completion_tokens": 791,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 659,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4655,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3552,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5446
+    }
+  },
+  "received_at": "2026-12-07T18:30:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final quoted paragraph, “timid time servers”",
+        "severity": "minor",
+        "source_quote": "If they be timid time servers, place seekers...",
+        "suggested_fix": "Replace “ڈرپوک وقت گزارنے والے” with “ڈرپوک، وقت کے مفاد پرست” to convey the self-serving sense of “time servers.”",
+        "translation_quote": "اگر وہ ڈرپوک وقت گزارنے والے، عہدے کے متلاشی ہوں"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

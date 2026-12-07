@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2832888d-9a4d-40d1-b4b2-f094f0a8ba14",
+    "response_id": "chatcmpl-EsUdxZa2EjVXlpWT8zstwW6Yj7ps2",
+    "usage": {
+      "completion_tokens": 608,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 420,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3279,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2176,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3887
+    }
+  },
+  "received_at": "2026-12-07T18:31:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 1",
+        "severity": "minor",
+        "source_quote": "We bless and praise God our Father",
+        "suggested_fix": "ہم اپنے باپ خدا کو مبارک کہتے اور اُس کی حمد کرتے ہیں",
+        "translation_quote": "ہم اپنے باپ خدا کی برکت بیان کرتے اور اُس کی حمد کرتے ہیں"
+      },
+      {
+        "location": "HTML paragraph 2",
+        "severity": "minor",
+        "source_quote": "we do not want to carry the cost of publication and mailing to those who let it lay",
+        "suggested_fix": "ہم اُن لوگوں کے لیے اشاعت اور ڈاک کے اخراجات برداشت نہیں کرنا چاہتے جو اسے پڑا رہنے دیتے ہیں",
+        "translation_quote": "ہم اُن لوگوں کو اشاعت اور ڈاک کے اخراجات ادا نہیں کرنا چاہتے جو اسے پڑا رہنے دیتے ہیں"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

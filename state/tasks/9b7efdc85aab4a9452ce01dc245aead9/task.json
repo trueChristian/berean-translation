@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -68,18 +67,54 @@
         },
         "total_tokens": 5225
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 933,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 691,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3929,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2826,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4862
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
+    {
+      "location": "Absatz 6",
+      "severity": "major",
+      "source_quote": "It was because they refused to compromise the truth.",
+      "suggested_fix": "Weil sie sich weigerten, bei der Wahrheit Kompromisse einzugehen.",
+      "translation_quote": "Weil sie sich weigerten, die Wahrheit zu kompromittieren."
+    },
     {
       "location": "Absatz 3",
       "severity": "major",
-      "source_quote": "“Felix Manz’s mother, the converted mistress of a Catholic priest”",
-      "suggested_fix": "„Felix Manz’ Mutter, die bekehrte Geliebte eines katholischen Priesters“",
-      "translation_quote": "„Felix Manz’ Mutter, die zum katholischen Priester bekehrt worden war“"
+      "source_quote": "I imagined Felix Manz’s mother, the converted mistress of a Catholic priest",
+      "suggested_fix": "Ich stellte mir Felix Manz’ Mutter vor, die bekehrte Geliebte eines katholischen Priesters,",
+      "translation_quote": "Ich stellte mir Felix Manz’ Mutter vor, die Geliebte eines katholischen Priesters, die zum Täuferglauben übergetreten war,"
+    },
+    {
+      "location": "Absatz 1",
+      "severity": "minor",
+      "source_quote": "all very soul searching.",
+      "suggested_fix": "… all das war sehr nachdenklich stimmend.",
+      "translation_quote": "all das ging tief unter die Haut."
     }
   ],
+  "finished_at": "2026-12-07T18:31:07+00:00",
   "id": "9b7efdc85aab4a9452ce01dc245aead9",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "deu",
@@ -168,7 +203,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +223,7 @@
     "total_reserved_usd": 0.08717,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "4c2680e0bfe23d1fd62d96ed770e472ec4490ca14972dfc120a77834506c2c1e",
   "translation_model_actual": "gpt-6-luna"

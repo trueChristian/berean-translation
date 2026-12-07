@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "37cc83bc-d0ea-4780-b97d-b8f36ef23ac6",
+    "response_id": "chatcmpl-EsVAIUPPdbP8ImkZDwO93p53lRbwl",
+    "usage": {
+      "completion_tokens": 730,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 509,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4120,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3017,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4850
+    }
+  },
+  "received_at": "2026-12-07T18:31:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3",
+        "severity": "minor",
+        "source_quote": "“the Limmat River distressingly clear as glass”",
+        "suggested_fix": "“mto Limmat ukiwa safi mno kama kioo kiasi cha kunitia wasiwasi”",
+        "translation_quote": "“mto Limmat ukiwa safi mno kama kioo”"
+      },
+      {
+        "location": "Paragraph 5",
+        "severity": "minor",
+        "source_quote": "“a motley crew of makeshift barges—cram-packed with scant supplies and desperate people”",
+        "suggested_fix": "“msururu wa majahazi ya muda ya kila namna—yakiwa yamejaa watu waliokata tamaa na mahitaji machache”",
+        "translation_quote": "“msururu wa majahazi ya muda yaliyotengenezwa kwa vifaa vilivyopatikana—yakiwa yamesongamana kwa vifaa vichache na watu waliokata tamaa”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

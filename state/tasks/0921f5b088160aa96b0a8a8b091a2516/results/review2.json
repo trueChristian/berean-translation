@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "33449b9b-e786-495a-8e1d-e278ee013113",
+    "response_id": "chatcmpl-EsUdYLR2kDUg2bauilVJfUrikqYh0",
+    "usage": {
+      "completion_tokens": 757,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 672,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3550,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2447,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4307
+    }
+  },
+  "received_at": "2026-12-07T18:30:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "section",
+        "severity": "minor",
+        "source_quote": "Charity Gospel Tape Ministry",
+        "suggested_fix": "Veldedig evangelisk kassettarbeid",
+        "translation_quote": "Kassettarbeidet for evangeliet som gave"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

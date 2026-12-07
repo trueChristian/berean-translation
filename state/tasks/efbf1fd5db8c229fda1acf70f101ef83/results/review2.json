@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "20e48ede-78d3-4583-af06-0211ce97a51f",
+    "response_id": "chatcmpl-EsUbA9M6vYrkmYpFRZYbysUKUolZO",
+    "usage": {
+      "completion_tokens": 826,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 653,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3695,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2592,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4521
+    }
+  },
+  "received_at": "2026-12-07T18:31:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem paragraph beginning “Still, there is a congregation…”; third line",
+        "severity": "major",
+        "source_quote": "When she sits within her house, and when she walks along the way;",
+        "suggested_fix": "wenn sie in ihrem Haus sitzt und wenn sie unterwegs ist;",
+        "translation_quote": "wenn sie im Haus sitzt und wenn sie unterwegs sind;"
+      },
+      {
+        "location": "Poem paragraph beginning “The love her husband feels for her…”; third line",
+        "severity": "minor",
+        "source_quote": "In her his heart may safely trust;",
+        "suggested_fix": "Sein Herz kann ihr sicher vertrauen;",
+        "translation_quote": "Ihr kann sein Herz sicher vertrauen;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

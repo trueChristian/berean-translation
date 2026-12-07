@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, fourth paragraph\",\"severity\":\"minor\",\"source_quote\":\"Rehashed sermons will not fill the bill for a spiritual church.\",\"suggested_fix\":\"Byt ut ”Omarbetade predikningar” mot ”Återanvända predikningar” för att tydligare återge att predikningarna återanvänds.\",\"translation_quote\":\"Omarbetade predikningar räcker inte för en andlig församling.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 442,
+    "content_evidence_truncated": false,
+    "content_sha256": "9dca3c0f43e419f82482dbef110a62c9368e49455c251cfbf6a96bcf5e586502",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 546,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 421,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2942,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 2939
+      },
+      "total_tokens": 3488
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

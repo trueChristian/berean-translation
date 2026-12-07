@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 13289
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8991,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7888,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9535
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "القسم «كان رجلاً يعرف كتابه المقدس»، الجملة الثانية",
-      "severity": "major",
-      "source_quote": "“He was a self-taught theologian, a lay preacher, teacher and an apologist”",
-      "suggested_fix": "استبدل «واعظاً علمانياً» بـ«واعظاً من عامة المؤمنين» أو «واعظاً غير كاهن»؛ فالمقصود واعظ غير مُرسَم، لا واعظ علماني.",
-      "translation_quote": "«وكان لاهوتياً عصامياً، وواعظاً علمانياً، ومعلماً، ومدافعاً عن الإيمان»"
-    },
-    {
-      "location": "القسم «كان رجل أعمال مسيحياً»، الجملة الأولى",
-      "severity": "minor",
-      "source_quote": "“His watchmaker shop”",
-      "suggested_fix": "استبدل «متجره لصناعة الساعات» بـ«متجره لإصلاح الساعات».",
-      "translation_quote": "«كان يفتتح متجره لصناعة الساعات كل يوم»"
-    },
-    {
-      "location": "القسم «كان رجل صلاة»، الجملة الأخيرة",
-      "severity": "minor",
-      "source_quote": "“Like a child, he moved in and out of prayer while talking on important subjects.”",
-      "suggested_fix": "أعد صياغة العبارة لتفيد أنه كان ينتقل من الحديث إلى الصلاة ويعود إلى الحديث، مثل: «وكان، كالطفل، ينتقل بين الصلاة والحديث في أمور مهمة».",
-      "translation_quote": "«وكان، كالطفل، ينتقل من الصلاة إليها بينما يتحدث في أمور مهمة»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T18:31:08+00:00",
   "id": "a4ef2c06c2a0de716f6d285b95a90407",
   "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
   "language": "ara",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.09045,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "ad125961bc54c8616ff9da5f9e2941f416c72cbd8c7d143eafd0a8115592e1d2",
   "translation_model_actual": "gpt-6-luna"

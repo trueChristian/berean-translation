@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"正文第2段\",\"severity\":\"minor\",\"source_quote\":\"“people called them an icebox”\",\"suggested_fix\":\"将“冰柜”改为“冰箱”或“旧式冰箱”，以避免把旧式冰箱误解为冷冻柜。\",\"translation_quote\":\"“人们把它们叫作冰柜”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 341,
+    "content_evidence_truncated": false,
+    "content_sha256": "e84274cd9be87c48b9244064f223f938fde539e5362695af322495acc853b256",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 556,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 448,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4832,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3729,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5388
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

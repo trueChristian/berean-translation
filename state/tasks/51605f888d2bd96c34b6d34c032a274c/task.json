@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 3936
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 26,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3064,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1961,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3090
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraf 3",
-      "severity": "major",
-      "source_quote": "Your name will become active when we receive correspondence from you. Your name will stay active the same way.",
-      "suggested_fix": "Ditt namn blir aktivt när vi får ett meddelande från dig. Ditt namn förblir aktivt på samma sätt.",
-      "translation_quote": "Ditt namn blir aktivt när vi får en försändelse från dig. Ditt namn förblir aktivt på samma sätt."
-    },
-    {
-      "location": "HTML, paragraf 4",
-      "severity": "minor",
-      "source_quote": "my second thoughts were negative",
-      "suggested_fix": "när jag tänkte igenom idén en andra gång var jag negativt inställd",
-      "translation_quote": "var mina eftertankar negativa"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T18:30:57+00:00",
   "id": "51605f888d2bd96c34b6d34c032a274c",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "swe",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.0867,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "92147dd2fb426b15ab5692db512bd7f75b00192654a93b67646fda461b8edc96",
   "translation_model_actual": "gpt-6-luna"

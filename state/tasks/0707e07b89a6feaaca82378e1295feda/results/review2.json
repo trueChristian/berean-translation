@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "58b445e5-b7c4-47ed-993a-e0da9ae0fcd8",
+    "response_id": "chatcmpl-EsUcuFA2W2Fg1WXk8mnOgTMSSYoeY",
+    "usage": {
+      "completion_tokens": 809,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 669,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17141,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16038,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17950
+    }
+  },
+  "received_at": "2026-12-07T18:30:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final figure caption",
+        "severity": "minor",
+        "source_quote": "Vaccine Table showing Tainted Vaccines & Ethical Alternatives",
+        "suggested_fix": "Πίνακας εμβολίων με τα «ηθικά επιβαρυμένα εμβόλια και τις ηθικές εναλλακτικές»",
+        "translation_quote": "Πίνακας εμβολίων με τις «ηθικά επιβαρυμένα εμβόλια & ηθικές εναλλακτικές»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

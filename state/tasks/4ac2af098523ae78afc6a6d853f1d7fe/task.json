@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 13940
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 926,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 705,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9431,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8328,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10357
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Article, paragraph 2",
-      "severity": "major",
-      "source_quote": "“Football was a good example.”",
-      "suggested_fix": "“Amerikaanse voetbal was ’n goeie voorbeeld.”",
-      "translation_quote": "“Sokker was ’n goeie voorbeeld.”"
+      "location": "Paragraph 5",
+      "severity": "minor",
+      "source_quote": "“After many severe car accidents, drunken fights, jail terms...”",
+      "suggested_fix": "Replace “dronkenskapgevegte” with “gevegte terwyl ek dronk was” to convey that the fights occurred while he was drunk.",
+      "translation_quote": "“Ná baie ernstige motorongelukke, dronkenskapgevegte, tronkstrawwe...”"
     },
     {
-      "location": "Article, paragraph 11",
+      "location": "Paragraph 13",
       "severity": "minor",
-      "source_quote": "“If only you would have repented and taken the road less traveled.”",
-      "suggested_fix": "“As jy jou tog maar bekeer en die minder bewandelde pad gekies het.”",
-      "translation_quote": "“As jy jou tog maar bekeer en die minder betrapte pad gekies het.”"
+      "source_quote": "“However, I have yet to see someone come wanting to be discipled.”",
+      "suggested_fix": "Use “Tog het ek nog nie iemand sien kom wat gedissipel wil word nie” to preserve the sense of someone wanting to receive discipleship.",
+      "translation_quote": "“Tog het ek nog nie iemand gesien wat kom omdat hy ’n dissipel wil word nie.”"
     }
   ],
+  "finished_at": "2026-12-07T18:30:56+00:00",
   "id": "4ac2af098523ae78afc6a6d853f1d7fe",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "afr",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.09054,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1ac3ee8dedbbf6b9a96ab08020eed3e7ea977699aec0644e69142b36108d446c",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraphe 7",
+      "severity": "major",
+      "source_quote": "“especially on occasions such as the birthday of the deceased person, or the first anniversary with one partner gone”",
+      "suggested_fix": "Remplacer « le premier anniversaire de la perte d’un conjoint » par « le premier anniversaire de mariage célébré sans l’un des conjoints », afin de conserver l’idée de l’anniversaire de mariage vécu après le décès.",
+      "translation_quote": "« notamment à des occasions comme l’anniversaire de la personne décédée ou le premier anniversaire de la perte d’un conjoint »"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

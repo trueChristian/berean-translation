@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza beginning «Den gudfryktige kvinnen er ikke homofil»",
+      "severity": "major",
+      "source_quote": "The godly woman isn’t gay; she’s left that all behind. She’s pleasant and she’s cheerful, but she has a sober mind.",
+      "suggested_fix": "Den gudfryktige kvinnen er ikke lettsindig; det har hun lagt bak seg. Hun er vennlig og glad, men har et sindig sinn.",
+      "translation_quote": "Den gudfryktige kvinnen er ikke homofil; det har hun lagt bak seg. Hun er vennlig og glad, men har et sindig sinn."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

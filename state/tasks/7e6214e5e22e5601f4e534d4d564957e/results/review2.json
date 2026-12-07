@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f98dd5a5-266f-4857-83f5-36d57b4d4d77",
+    "response_id": "chatcmpl-EsUar73GRUMhDOMloKFgUqkAE8dDq",
+    "usage": {
+      "completion_tokens": 902,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 783,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3721,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2618,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4623
+    }
+  },
+  "received_at": "2026-12-07T18:31:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4",
+        "severity": "major",
+        "source_quote": "“For although you may not be immodest among men”",
+        "suggested_fix": "Replace «قد لا تكونين محتشمة بين الناس» with «قد تكونين محتشمة بين الناس» to preserve the source’s negation.",
+        "translation_quote": "«فمع أنك قد لا تكونين محتشمة بين الناس»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 6364
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 723,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 685,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4376,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3273,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5099
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Opening paragraph",
-      "severity": "major",
-      "source_quote": "“the youth of the world are being exploited and targeted”",
-      "suggested_fix": "“världens unga utnyttjas och utsätts för angrepp”",
-      "translation_quote": "“världens unga utnyttjas och utsätts för måltavlor”"
-    },
-    {
-      "location": "Psalm 33:9 quotation",
-      "severity": "major",
-      "source_quote": "“he commanded, and it stood fast.”",
-      "suggested_fix": "“han befallde, och det stod fast.”",
-      "translation_quote": "“han befallde, och det stod där.”"
-    },
-    {
-      "location": "First image alt text",
-      "severity": "minor",
-      "source_quote": "“A smooth-coated goat.”",
-      "suggested_fix": "“En släthårig get.”",
-      "translation_quote": "“En korthårig get.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T18:31:07+00:00",
   "id": "a1e5ad2400d69f76a6302d82a76b941c",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "swe",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.087129,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "fb2745811918ab42cec90adae5ccd0904e5d8ff368e99321e694fc06a9c356e3",
   "translation_model_actual": "gpt-6-luna"

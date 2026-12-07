@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "abee1de4-5fb2-49e0-a566-fb1301a61805",
+    "response_id": "chatcmpl-EsUeDCr1UGzC9Fomn74rFp3KKCj1u",
+    "usage": {
+      "completion_tokens": 556,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 448,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4832,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3729,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5388
+    }
+  },
+  "received_at": "2026-12-07T18:31:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "正文第2段",
+        "severity": "minor",
+        "source_quote": "“people called them an icebox”",
+        "suggested_fix": "将“冰柜”改为“冰箱”或“旧式冰箱”，以避免把旧式冰箱误解为冷冻柜。",
+        "translation_quote": "“人们把它们叫作冰柜”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

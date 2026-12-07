@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "54138de6-3f73-47ee-9504-3b82a5e07446",
+    "response_id": "chatcmpl-EsUafVycf223j87gDRBlsRrizwf7r",
+    "usage": {
+      "completion_tokens": 116,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6461,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5358,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6577
+    }
+  },
+  "received_at": "2026-12-07T18:31:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Stycket som börjar ”Jag ser ett mönster …”, slutet",
+        "severity": "major",
+        "source_quote": "“they will prevail with God, and revival will come.”",
+        "suggested_fix": "Ändra till exempelvis: ”kommer de att få sin bön besvarad av Gud, och väckelsen kommer.”",
+        "translation_quote": "”kommer de att vinna gehör hos Gud, och väckelsen kommer.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

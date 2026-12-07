@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,39 +67,39 @@
         },
         "total_tokens": 6150
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 803,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 642,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4329,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3226,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5132
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Título",
-      "severity": "major",
-      "source_quote": "Children or Kids",
-      "suggested_fix": "¿Niños o «kids»?",
-      "translation_quote": "¿Niños o cabritos?"
-    },
-    {
-      "location": "Párrafo que comienza «El desafío»",
-      "severity": "major",
-      "source_quote": "“don’t use the world’s terminology of kids to demean our children.”",
-      "suggested_fix": "El desafío: <strong>no usemos el término coloquial inglés «kids» para menospreciar a nuestros hijos.</strong>",
-      "translation_quote": "<strong>no usemos la terminología mundana de «niños» para menospreciar a nuestros hijos.</strong>"
-    },
-    {
-      "location": "Párrafo que comienza «Nosotros, como iglesia de Dios»",
-      "severity": "major",
-      "source_quote": "“Does God call children, or your child, a kid?”",
-      "suggested_fix": "¿Llama Dios «kids» a los niños, o a tu hijo?",
-      "translation_quote": "¿Llama Dios «niños» a los hijos, o a tu hijo?"
-    },
-    {
-      "location": "Párrafo que comienza «Lo que Dios dijo (creó)»",
-      "severity": "major",
-      "source_quote": "“We might say kids, but we are speaking an inactive word and we see an unfruitful result.”",
-      "suggested_fix": "Podríamos decir «kids», pero estaríamos pronunciando una palabra inactiva y veríamos un resultado infructuoso.",
-      "translation_quote": "Podríamos decir «niños», pero estamos pronunciando una palabra inactiva y vemos un resultado infructuoso."
+      "location": "Lista sobre «Child»; segundo punto y párrafo que empieza «Así que, según la Palabra de Dios…»",
+      "severity": "minor",
+      "source_quote": "“A boy or girl from the age of infancy to adolescence.” / “the age of infancy to adolescence”",
+      "suggested_fix": "En ambos lugares, sustituir «desde la lactancia hasta la adolescencia» por «desde la primera infancia hasta la adolescencia».",
+      "translation_quote": "«Un niño o niña desde la lactancia hasta la adolescencia» / «alguien desde la lactancia hasta la adolescencia»"
     }
   ],
+  "finished_at": "2026-12-07T18:31:13+00:00",
   "id": "c2694b6a2d1f3e3a41e43ea902435f06",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "spa",
@@ -189,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 83,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +208,7 @@
     "total_reserved_usd": 0.08714,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "fb2745811918ab42cec90adae5ccd0904e5d8ff368e99321e694fc06a9c356e3",
   "translation_model_actual": "gpt-6-luna"

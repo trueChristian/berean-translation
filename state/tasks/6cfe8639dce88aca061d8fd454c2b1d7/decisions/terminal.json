@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Title; paragraphs beginning “The challenge” and “So, according to the Word of God”; final paragraph before “The Church’s Role”; related list entries defining *kid* and *kids*",
+      "severity": "major",
+      "source_quote": "“The challenge—don’t use the world’s terminology of kids to demean our children.” / “So, according to the Word of God … a kid is a goat used as payment for sin” / “when we call our children kids”",
+      "suggested_fix": "Preserve the English term the argument is about instead of substituting Norwegian «unge(r)». For example, use «Barn eller “kids”» in the title and retain *kid/kids* in the claims about the word’s meaning and usage; where helpful, explain that the article is discussing the English word.",
+      "translation_quote": "Title: “Barn eller unger”; “ikke bruk verdens uttrykk «unger»”; “en unge er en geit som brukes som betaling for synd”; “når vi kaller barna våre unger”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "53b2fa35-4e1f-49f2-abcd-27a6f2e353b8",
+    "response_id": "chatcmpl-EsUgaLm7b8VanmRsbIfC7e9zgpe6J",
+    "usage": {
+      "completion_tokens": 459,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8835,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7732,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9294
+    }
+  },
+  "received_at": "2026-12-07T18:31:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "উদ্ধৃত ইফিষীয় ৩:১–৮, প্রথম অনুচ্ছেদ",
+        "severity": "major",
+        "source_quote": "“By God’s grace and mighty power, I have been given the wonderful privilege of serving him through spreading this Good News.”",
+        "suggested_fix": "“ঈশ্বরের অনুগ্রহ ও পরাক্রমী শক্তিতে, এই সুসমাচার প্রচারের মাধ্যমে তাঁর সেবা করার অপূর্ব সুযোগ আমাকে দেওয়া হয়েছে।”",
+        "translation_quote": "“ঈশ্বরের অনুগ্রহ ও পরাক্রমী শক্তিতে, এই সুসমাচার প্রচারের মাধ্যমে তাঁর সেবা করার অপূর্ব সুযোগ আমাকে দেওয়া হয়েছে।”"
+      },
+      {
+        "location": "অনুচ্ছেদ: “এই বিষয়টি আমার নিজের হৃদয়ের জন্য কী বড় এক চ্যালেঞ্জ!”",
+        "severity": "major",
+        "source_quote": "“At times it is a duty, but it is only a duty when we do not grasp the honor that it is!”",
+        "suggested_fix": "“কখনো এটি কর্তব্য, কিন্তু এর মধ্যে যে সম্মান রয়েছে তা আমরা উপলব্ধি না করলেই কেবল এটি কর্তব্য বলে মনে হয়!”",
+        "translation_quote": "“কখনো এটি কর্তব্য, কিন্তু তা কেবল তখনই কর্তব্য বলে মনে হয়, যখন এর মধ্যে যে সম্মান রয়েছে তা আমরা উপলব্ধি করি না!”"
+      },
+      {
+        "location": "অনুচ্ছেদ: “আমার আশা, হয়তো এই ভাবনাগুলো...”",
+        "severity": "major",
+        "source_quote": "“Then, with our hearts full of praise and awe at what we have received, let us go out as the love slaves of this our dear master...”",
+        "suggested_fix": "“এরপর, আমরা যা পেয়েছি তার জন্য প্রশংসা ও বিস্ময়ে হৃদয় পরিপূর্ণ করে, আমাদের এই প্রিয় প্রভুর প্রেমের দাস হিসেবে বেরিয়ে পড়ি...”",
+        "translation_quote": "“এরপর, আমরা যা পেয়েছি তার জন্য প্রশংসা ও বিস্ময়ে হৃদয় পরিপূর্ণ করে, আমাদের এই প্রিয় প্রভুর প্রেমের দাস হিসেবে বেরিয়ে পড়ি...”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

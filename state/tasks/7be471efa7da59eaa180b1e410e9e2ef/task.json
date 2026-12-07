@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 4718
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 594,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 556,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3632,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2529,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4226
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph 6",
-      "severity": "major",
-      "source_quote": "IF I regard iniquity in my heart, THEN the Lord will not hear me.",
-      "suggested_fix": "SE eu acolher a iniquidade no meu coração, ENTÃO o Senhor não me ouvirá.",
-      "translation_quote": "SE eu contemplar a iniquidade no meu coração, ENTÃO o Senhor não me ouvirá."
-    },
-    {
-      "location": "HTML, paragraph 1",
-      "severity": "minor",
-      "source_quote": "a peculiar treasure unto me above all people",
-      "suggested_fix": "um tesouro especial para mim, acima de todos os povos",
-      "translation_quote": "um tesouro peculiar entre todos os povos"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T18:31:04+00:00",
   "id": "7be471efa7da59eaa180b1e410e9e2ef",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "por",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.086984,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "34005d2fe074352ba2c33697f226cf46855f923126bbb7ca54231d9fa6b6671f",
   "translation_model_actual": "gpt-6-luna"

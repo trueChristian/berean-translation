@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 5\",\"severity\":\"minor\",\"source_quote\":\"“After many severe car accidents, drunken fights, jail terms...”\",\"suggested_fix\":\"Replace “dronkenskapgevegte” with “gevegte terwyl ek dronk was” to convey that the fights occurred while he was drunk.\",\"translation_quote\":\"“Ná baie ernstige motorongelukke, dronkenskapgevegte, tronkstrawwe...”\"},{\"location\":\"Paragraph 13\",\"severity\":\"minor\",\"source_quote\":\"“However, I have yet to see someone come wanting to be discipled.”\",\"suggested_fix\":\"Use “Tog het ek nog nie iemand sien kom wat gedissipel wil word nie” to preserve the sense of someone wanting to receive discipleship.\",\"translation_quote\":\"“Tog het ek nog nie iemand gesien wat kom omdat hy ’n dissipel wil word nie.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 837,
+    "content_evidence_truncated": false,
+    "content_sha256": "b6b8bb58c71f9ba952f099b42b81a376778f49564d92bc056a5692520cd5702a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 926,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 705,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9431,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8328,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10357
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,25 +67,53 @@
         },
         "total_tokens": 5553
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 813,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3844,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2741,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4657
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "First paragraph",
-      "severity": "major",
-      "source_quote": "“a free flow of edification, inspiration, and burden”",
-      "suggested_fix": "Replace «ενδιαφέροντος» with «πνευματικού βάρους» to preserve the sense of shared spiritual burden.",
-      "translation_quote": "«πνευματικής οικοδομής, έμπνευσης και ενδιαφέροντος»"
+      "location": "Introductory list, first item",
+      "severity": "minor",
+      "source_quote": "A meaningful lesson in family devotions",
+      "suggested_fix": "Ένα ουσιαστικό μάθημα από την οικογενειακή μελέτη και λατρεία, που μπορείτε να μεταδώσετε και σε άλλους πατέρες.",
+      "translation_quote": "Ένα ουσιαστικό μάθημα από την οικογενειακή λατρεία"
     },
     {
-      "location": "Second letter, third paragraph",
-      "severity": "major",
-      "source_quote": "“Blessed by the God of heaven, for His word is sharper than a two-edged sword.”",
-      "suggested_fix": "Render this as the speaker being blessed by God, for example: «Είμαι ευλογημένη από τον Θεό του ουρανού, γιατί ο λόγος Του είναι πιο κοφτερός κι από δίκοπο σπαθί.»",
-      "translation_quote": "«Ευλογημένος ας είναι ο Θεός του ουρανού, γιατί ο λόγος Του είναι πιο κοφτερός κι από δίκοπο μαχαίρι.»"
+      "location": "Second letter, paragraph beginning “The Home Histories”",
+      "severity": "minor",
+      "source_quote": "His word is sharper than a two-edged sword.",
+      "suggested_fix": "ο λόγος Του είναι πιο κοφτερός κι από δίκοπο σπαθί.",
+      "translation_quote": "ο λόγος Του είναι πιο κοφτερός κι από δίκοπο μαχαίρι."
+    },
+    {
+      "location": "Third letter, final paragraph",
+      "severity": "minor",
+      "source_quote": "I would especially love to have a print of it to hang in my living room.",
+      "suggested_fix": "θα ήθελα ιδιαίτερα να έχω μια εκτύπωση της φωτογραφίας για να την κρεμάσω στο σαλόνι μου.",
+      "translation_quote": "θα ήθελα ιδιαίτερα να έχω ένα αντίτυπό της για να το κρεμάσω στο σαλόνι μου."
     }
   ],
+  "finished_at": "2026-12-07T18:31:06+00:00",
   "id": "91bee1ad680a76a89d7f709f96d1f2dd",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "ell",
@@ -175,7 +202,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +222,7 @@
     "total_reserved_usd": 0.08681,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7de4cfa2fe6549f65e0ee3370d32bdd3f411f37b40819a2295285f322d5e0a73",
   "translation_model_actual": "gpt-6-luna"

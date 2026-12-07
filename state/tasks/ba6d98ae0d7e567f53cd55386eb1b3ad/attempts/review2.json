@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, poem, line citing Psalm 114:4\",\"severity\":\"minor\",\"source_quote\":\"“the little hills like lambs!”\",\"suggested_fix\":\"Replace “ככבשים” with “כטלאים” to retain the specific image of lambs.\",\"translation_quote\":\"“והגבעות הקטנות ככבשים!”\"},{\"location\":\"HTML, poem, line citing Psalm 114:8\",\"severity\":\"minor\",\"source_quote\":\"“He turned the rock into a standing water”\",\"suggested_fix\":\"Replace “אגם מים” with “מקווה מים” to convey a body of standing water without specifying a lake.\",\"translation_quote\":\"“הוא הפך את הסלע לאגם מים”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 707,
+    "content_evidence_truncated": false,
+    "content_sha256": "870de6c21593c5952062f48a7bf18452f465fe9b128f8230436a66b2f70e6228",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 876,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 690,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6948,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5845,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7824
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

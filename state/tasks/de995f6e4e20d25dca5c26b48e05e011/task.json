@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,18 +67,47 @@
         },
         "total_tokens": 12042
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 307,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8200,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7097,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8507
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML blockquote, Ephesians 3:1–8 paraphrase",
+      "location": "HTML, citazione iniziale, Efesini 3:1-8",
       "severity": "major",
-      "source_quote": "“now he has revealed it by his Holy Spirit through the apostles and prophets”",
-      "suggested_fix": "Replace “agli apostoli e ai profeti” with “attraverso gli apostoli e i profeti” to preserve that God revealed the favor through them.",
-      "translation_quote": "“ora lo ha rivelato per mezzo del suo Santo Spirito agli apostoli e ai profeti”"
+      "source_quote": "“I, Paul, am a prisoner of Christ Jesus because of my continued preaching to you Gentiles.”",
+      "suggested_fix": "Replace “a causa della mia continua predicazione a voi Gentili” with “a causa della mia predicazione a voi Gentili” (or “per il fatto che predico a voi Gentili”), preserving the source’s meaning without adding a claim of continual preaching.",
+      "translation_quote": "“a causa della mia continua predicazione a voi Gentili”"
+    },
+    {
+      "location": "HTML, paragrafo che inizia «Spero che queste riflessioni»",
+      "severity": "major",
+      "source_quote": "“‘Born of the spirit with life from above, into God’s family divine; Justified fully through Calvary’s love, Oh, what a standing is mine’!”",
+      "suggested_fix": "Rendi il verso finale come “oh, quale posizione occupo!” o altra formulazione che esprima lo status privilegiato del parlante, non la sua condizione in senso generico.",
+      "translation_quote": "“Nati dallo Spirito, con vita dall’alto, nella divina famiglia di Dio; pienamente giustificati dall’amore del Calvario, oh, quale condizione è la mia”"
     }
   ],
+  "finished_at": "2026-12-07T18:31:17+00:00",
   "id": "de995f6e4e20d25dca5c26b48e05e011",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "ita",
@@ -168,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +216,7 @@
     "total_reserved_usd": 0.08994,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "1badd561a7dbe8aaeb4f0e95211eb59afc14321e8a44111b2360dd8fd69846cf",
   "translation_model_actual": "gpt-6-luna"

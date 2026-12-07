@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "087802fc-efcf-47d8-886f-c652c934389e",
+    "response_id": "chatcmpl-EsUfnY6YB6N5Uf7KXfmTo1EQUb7oX",
+    "usage": {
+      "completion_tokens": 1308,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1136,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5013,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3910,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6321
+    }
+  },
+  "received_at": "2026-12-07T18:30:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 14",
+        "severity": "minor",
+        "source_quote": "he will present you holy and unblameable and unreproveable in his sight.",
+        "suggested_fix": "... وَيُقَدِّمَكُمْ قِدِّيسِينَ وَبِلَا لَوْمٍ وَلَا مَلَامَةٍ أَمَامَهُ.",
+        "translation_quote": "فَإِنَّهُ سَيُقَدِّمُكُمْ قِدِّيسِينَ وَبِلَا لَوْمٍ وَلَا شَكْوَى أَمَامَهُ."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

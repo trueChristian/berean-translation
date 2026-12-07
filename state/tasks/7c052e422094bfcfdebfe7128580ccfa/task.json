@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 6025
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 730,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 509,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4120,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3017,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4850
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph beginning “Usiku wa mwisho”",
-      "severity": "major",
-      "source_quote": "“a motley crew of makeshift barges—cram-packed with scant supplies and desperate people—had floated downstream to Holland.”",
-      "suggested_fix": "Replace “kundi la watu wa kila namna, katika mabahari ya muda yaliyotengenezwa kwa vifaa vya aina mbalimbali—yaliyojazwa kupita kiasi kwa mahitaji machache na watu waliokata tamaa—lilisafiri likielea kuteremka mto hadi Uholanzi” with “msafara wa majahazi ya muda yaliyotengenezwa kwa vifaa vilivyopatikana—yakiwa yamesongamana kwa vifaa vichache na watu waliokata tamaa—ulielea kuteremka mto hadi Uholanzi”.",
-      "translation_quote": "“kundi la watu wa kila namna, katika mabahari ya muda yaliyotengenezwa kwa vifaa vya aina mbalimbali—yaliyojazwa kupita kiasi kwa mahitaji machache na watu waliokata tamaa—lilisafiri likielea kuteremka mto hadi Uholanzi.”"
+      "location": "Paragraph 3",
+      "severity": "minor",
+      "source_quote": "“the Limmat River distressingly clear as glass”",
+      "suggested_fix": "“mto Limmat ukiwa safi mno kama kioo kiasi cha kunitia wasiwasi”",
+      "translation_quote": "“mto Limmat ukiwa safi mno kama kioo”"
+    },
+    {
+      "location": "Paragraph 5",
+      "severity": "minor",
+      "source_quote": "“a motley crew of makeshift barges—cram-packed with scant supplies and desperate people”",
+      "suggested_fix": "“msururu wa majahazi ya muda ya kila namna—yakiwa yamejaa watu waliokata tamaa na mahitaji machache”",
+      "translation_quote": "“msururu wa majahazi ya muda yaliyotengenezwa kwa vifaa vilivyopatikana—yakiwa yamesongamana kwa vifaa vichache na watu waliokata tamaa”"
     }
   ],
+  "finished_at": "2026-12-07T18:31:04+00:00",
   "id": "7c052e422094bfcfdebfe7128580ccfa",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "swa",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.087166,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "4c2680e0bfe23d1fd62d96ed770e472ec4490ca14972dfc120a77834506c2c1e",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 11723
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1006,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 865,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8027,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6924,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9033
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Absatz beginnend „Doch liebe Mitchristen“",
+      "location": "Absatz unter „Geehrte Botschafter der offenen Tür in Jesus“",
       "severity": "major",
-      "source_quote": "„those, for whom the way was opened to freedom and full citizenship by the same blood that purchased us“",
-      "suggested_fix": "„Sollten nicht diejenigen, denen derselbe Weg zur Freiheit und zur vollen Bürgerschaft durch das Blut geöffnet wurde, das auch uns erkauft hat, von dieser wunderbaren Gabe erfahren, damit sie wenigstens die Gelegenheit haben, sie anzunehmen oder abzulehnen?“",
-      "translation_quote": "„Sollten nicht diejenigen, denen derselbe Weg zur Freiheit und zur vollen Bürgerschaft geöffnet wurde, den auch unser Blut erkauft hat, von dieser wunderbaren Gabe erfahren“"
+      "source_quote": "“make immediate citizenship available to everyone who was waiting at the embassy at that time”",
+      "suggested_fix": "„allen, die damals vor der Botschaft warteten, sofort die Staatsbürgerschaft zu gewähren“",
+      "translation_quote": "„allen, die sich gerade in der Botschaft aufhielten, sofort die Staatsbürgerschaft zu gewähren“"
     }
   ],
+  "finished_at": "2026-12-07T18:31:16+00:00",
   "id": "d063507a429beda90e86f1e37a4307ac",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "deu",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.089939,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "1badd561a7dbe8aaeb4f0e95211eb59afc14321e8a44111b2360dd8fd69846cf",
   "translation_model_actual": "gpt-6-luna"

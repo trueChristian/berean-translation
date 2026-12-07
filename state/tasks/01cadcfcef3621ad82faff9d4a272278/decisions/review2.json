@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Primer párrafo",
+      "severity": "minor",
+      "source_quote": "Many foolish young people have sown to the wind and reaped the havoc thereof.",
+      "suggested_fix": "Muchos jóvenes insensatos han sembrado al viento y cosechado sus estragos.",
+      "translation_quote": "Muchos jóvenes insensatos han sembrado viento y cosechado el caos que este trae."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"The cross and the world section\",\"severity\":\"major\",\"source_quote\":\"“the lust of the flesh, the lust of the eyes, and the pride of life”\",\"suggested_fix\":\"“die begeerte van die vlees en die begeerte van die oë en die hoogmoed van die lewe”\",\"translation_quote\":\"“die begeerte van die vlees en die begeerte van die oë en die grootsheid van die lewe”\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 443,
+    "content_evidence_truncated": false,
+    "content_sha256": "8f6e40758e2c72907bd6c069f069097bdf26aac63897e19c19d825d1a6adb05c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 749,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 617,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13388,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12285,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14137
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

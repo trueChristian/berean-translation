@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Editor’s note, hymn quotation",
+      "severity": "minor",
+      "source_quote": "“amazing grace, ‘tis heaven below to feel the blood applied”",
+      "suggested_fix": "«Θαυμαστή χάρη· είναι σαν τον ουρανό εδώ κάτω να νιώθεις την εφαρμογή του αίματος»",
+      "translation_quote": "«Θαυμαστή χάρη, είναι σαν ουρανός εδώ κάτω να νιώθεις πως το αίμα εφαρμόστηκε»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "94ce5100-f419-47a6-a9ab-b9fc4140b68a",
+    "response_id": "chatcmpl-EsUbpQ13zA8AypF6IDfeN9sUrmzy0",
+    "usage": {
+      "completion_tokens": 783,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 652,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4286,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3183,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5069
+    }
+  },
+  "received_at": "2026-12-07T18:30:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, list item defining the word from which “kid” derives",
+        "severity": "minor",
+        "source_quote": "“The word that kid comes from means: to storm”",
+        "suggested_fix": "Replace “atacar como uma tempestade” with “enfurecer-se como uma tempestade” or another rendering that does not add the idea of attacking.",
+        "translation_quote": "“A palavra da qual kid deriva significa: atacar como uma tempestade”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

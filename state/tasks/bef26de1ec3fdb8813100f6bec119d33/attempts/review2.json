@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Isaiah 58:13\",\"severity\":\"major\",\"source_quote\":\"“and shalt honour him”\",\"suggested_fix\":\"Ändere „und ihn ehrst“ zu „und den HERRN ehrst“, damit deutlich bleibt, dass Gott geehrt wird.\",\"translation_quote\":\"„den heiligen Tag des HERRN ehrwürdig, und ihn ehrst“\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 359,
+    "content_evidence_truncated": false,
+    "content_sha256": "62e387e54c4325103fa42d4decb31f555d86a3e0d677a2d76b4132dd9a847672",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 884,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 768,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3986,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3983,
+        "cached_tokens": 0
+      },
+      "total_tokens": 4870
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

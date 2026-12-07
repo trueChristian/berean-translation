@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -68,39 +67,47 @@
         },
         "total_tokens": 11834
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1019,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 740,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8001,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6898,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9020
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph beginning “Many sisters have received input…”",
+      "location": "Final paragraph, sentence beginning “If He does not supply it”",
       "severity": "major",
-      "source_quote": "“a clear position on Biblical headship order”",
-      "suggested_fix": "Replace “l’ordine biblico della subordinazione” with “l’ordine biblico dell’autorità del capo” or another rendering that preserves the concept of headship rather than reducing it to subordination.",
-      "translation_quote": "“l’ordine biblico della subordinazione”"
+      "source_quote": "“If He does not supply it, then it’s really not a true need, but rather a wish, a want, or a desire.”",
+      "suggested_fix": "Replace “un desiderio, un bisogno o un’aspirazione” with “un desiderio, una volontà o un’aspirazione” so the list does not reintroduce the idea of a need.",
+      "translation_quote": "“Se non lo provvede, allora non è davvero un bisogno reale, ma un desiderio, un bisogno o un’aspirazione.”"
     },
     {
-      "location": "Paragraph beginning “Many, many sisters find themselves…”",
+      "location": "Paragraph beginning “Let’s not point to some distant future time”",
       "severity": "minor",
-      "source_quote": "“He will be a Father to the fatherless.”",
-      "suggested_fix": "Use “sarà un Padre per chi è senza padre” to preserve the broader meaning of “fatherless,” rather than specifying orphans.",
-      "translation_quote": "“egli sarà un Padre per gli orfani”"
-    },
-    {
-      "location": "Final paragraph, sentence beginning “To this I wish to say…”",
-      "severity": "minor",
-      "source_quote": "“if it is a true need then God will supply it in His time and in His way”",
-      "suggested_fix": "Replace “Dio lo provvederà” with a more idiomatic rendering, such as “Dio vi provvederà a suo tempo e a modo suo.”",
-      "translation_quote": "“Dio lo provvederà a suo tempo e a modo suo”"
-    },
-    {
-      "location": "Final paragraph, sentence beginning “If He does not supply it…”",
-      "severity": "minor",
-      "source_quote": "“a wish, a want, or a desire”",
-      "suggested_fix": "Replace “una pretesa” with “un desiderio” or another term that does not imply a demand or claim.",
-      "translation_quote": "“un desiderio, una pretesa o un’aspirazione”"
+      "source_quote": "“a time of life that we can look forward to, either with dread, or with anticipation”",
+      "suggested_fix": "Render the contrast as “un momento futuro da attendere con timore oppure con trepidazione positiva” or otherwise preserve the positive sense of “anticipation.”",
+      "translation_quote": "“un momento lontano della vita a cui guardare con timore o con trepidazione”"
     }
   ],
+  "finished_at": "2026-12-07T18:30:55+00:00",
   "id": "439daa7d7dd63244573f55ab4ac8d8f5",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "ita",
@@ -189,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +216,7 @@
     "total_reserved_usd": 0.089798,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "ea0865bebdbd42a30af5e925e660324ec251926204338bd9417ac5da073131e2",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 4922
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 645,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 607,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3616,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2513,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4261
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Second letter, paragraph beginning “The Home Histories”",
-      "severity": "major",
-      "source_quote": "“my Father knew just the perfect time to send them my way”",
-      "suggested_fix": "“میرے آسمانی باپ نے انہیں عین مناسب وقت پر میری راہ میں بھیجا”",
-      "translation_quote": "“میرے باپ نے انہیں عین مناسب وقت پر میری راہ میں بھیجا”"
-    },
-    {
-      "location": "Second letter, same paragraph",
-      "severity": "major",
-      "source_quote": "“Blessed by the God of heaven, for His word is sharper than a two-edged sword.”",
-      "suggested_fix": "“آسمان کے خدا سے برکت پائی ہے، کیونکہ اس کا کلام دو دھاری تلوار سے بھی زیادہ تیز ہے۔”",
-      "translation_quote": "“آسمان کے خدا کی حمد ہو، کیونکہ اس کا کلام دو دھاری تلوار سے بھی زیادہ تیز ہے۔”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T18:30:52+00:00",
   "id": "3a8425d5b712e6f6a5cc302ddea5a5c2",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "urd",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.086809,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7de4cfa2fe6549f65e0ee3370d32bdd3f411f37b40819a2295285f322d5e0a73",
   "translation_model_actual": "gpt-6-luna"

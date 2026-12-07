@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,18 +67,47 @@
         },
         "total_tokens": 5866
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 813,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 548,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4337,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3234,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5150
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph 5, quoted text (Proverbs 15:10)",
+      "location": "HTML, paragraph 5, quotation from Proverbs 15:10",
       "severity": "major",
-      "source_quote": "Correction is grievous unto him that forsaketh the way",
-      "suggested_fix": "<em>Строгое наказание ожидает оставляющего путь. — Притчи 15:10.</em>",
-      "translation_quote": "Тяжело тому, кто оставляет путь: он не приемлет обличения. — Притчи 15:10."
+      "source_quote": "“Correction is grievous unto him that forsaketh the way”",
+      "suggested_fix": "Replace the quotation with wording that conveys that correction is painful or severe for the person who abandons the way, for example: «Обличение тягостно для оставляющего путь. — Притчи 15:10.»",
+      "translation_quote": "«Строгое наказание ожидает оставляющего путь.»"
+    },
+    {
+      "location": "HTML, paragraph 8, quotation from Ephesians 4:14",
+      "severity": "major",
+      "source_quote": "“by the sleight of men, and cunning craftiness, whereby they lie in wait to deceive”",
+      "suggested_fix": "Add the omitted idea that people lie in wait to deceive, for example: «по лукавству людей, по хитрому искусству, с которым они подстерегают, чтобы обмануть».",
+      "translation_quote": "«по лукавству людей, по хитрому искусству обольщения»"
     }
   ],
+  "finished_at": "2026-12-07T18:31:16+00:00",
   "id": "d1c4576b84b1ded4a271e9b357ebe01d",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "rus",
@@ -168,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +216,7 @@
     "total_reserved_usd": 0.087546,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "7af9a12f936b0314df0d788da5adc067810f4939ce53cf11a21c4b81b550db4f",
   "translation_model_actual": "gpt-6-luna"

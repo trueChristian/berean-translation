@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -68,18 +67,54 @@
         },
         "total_tokens": 6841
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 777,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 493,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4897,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3794,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5674
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Absatz 8",
+      "location": "Paragraph 8",
       "severity": "major",
-      "source_quote": "Perhaps the brother has unconfessed sin in his life",
-      "suggested_fix": "Vielleicht hat der Bruder eine nicht bekannte Sünde in seinem Leben und fühlt sich unter seinen Brüdern nicht wohl.",
-      "translation_quote": "Vielleicht hat der Bruder eine unvergebene Sünde in seinem Leben"
+      "source_quote": "“Perhaps the brother has unconfessed sin in his life”",
+      "suggested_fix": "„Vielleicht hat der Bruder eine nicht bekannte Sünde in seinem Leben“ → „Vielleicht hat der Bruder eine un bekannte Sünde in seinem Leben“",
+      "translation_quote": "„Vielleicht hat der Bruder eine nicht bekannte Sünde in seinem Leben“"
+    },
+    {
+      "location": "Paragraph 8",
+      "severity": "major",
+      "source_quote": "“Perhaps he is merely performing in his flesh, rather than serving from a converted heart.”",
+      "suggested_fix": "„Vielleicht spielt er auch nur mit seiner eigenen Kraft etwas vor“ → „Vielleicht handelt er auch nur aus dem Fleisch heraus, statt aus einem bekehrten Herzen heraus zu dienen.“",
+      "translation_quote": "„Vielleicht spielt er auch nur mit seiner eigenen Kraft etwas vor, statt aus einem bekehrten Herzen heraus zu dienen.“"
+    },
+    {
+      "location": "Paragraph 10",
+      "severity": "major",
+      "source_quote": "“But with human souls, it is a much different matter.”",
+      "suggested_fix": "„Bei Menschenleben ist das aber etwas ganz anderes.“ → „Bei Menschenseelen ist das aber etwas ganz anderes.“",
+      "translation_quote": "„Bei Menschenleben ist das aber etwas ganz anderes.“"
     }
   ],
+  "finished_at": "2026-12-07T18:30:47+00:00",
   "id": "13d7b589830b5eb0d43a3ab1568e68ec",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "deu",
@@ -168,7 +203,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +223,7 @@
     "total_reserved_usd": 0.0878,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "748050cddde6f5f19522744f71eded6657e24c64567b4545bd48cca372413f5b",
   "translation_model_actual": "gpt-6-luna"

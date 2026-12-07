@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article poem, paragraph beginning “Hakuna haja ya makumbusho”",
+      "severity": "major",
+      "source_quote": "“There is no need of monuments to keep His name alive! Or books! Or museums! Or statues!”",
+      "suggested_fix": "Replace the first “makumbusho” with a Kiswahili term for monuments, such as “minara ya kumbukumbu,” and retain “majumba ya makumbusho” for museums: “Hakuna haja ya minara ya kumbukumbu ya kudumisha jina lake! Wala vitabu! Wala majumba ya makumbusho! Wala sanamu!”",
+      "translation_quote": "“Hakuna haja ya makumbusho ya kudumisha jina lake! Wala vitabu! Wala majumba ya makumbusho! Wala sanamu!”"
+    },
+    {
+      "location": "Article poem, paragraph beginning “Damu yake ndiyo msamaha wangu”",
+      "severity": "minor",
+      "source_quote": "“His bond is my love”",
+      "suggested_fix": "Use wording that conveys a bond or tie rather than imprisonment, for example “Ufungamano wake ni upendo wangu.”",
+      "translation_quote": "“Kifungo chake ni upendo wangu”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

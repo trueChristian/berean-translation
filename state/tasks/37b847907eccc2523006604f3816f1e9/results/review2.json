@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ac21c98f-7856-4344-b53f-45cd4b17c815",
+    "response_id": "chatcmpl-EsUbuoyR4MIN2geDW1LqpFdXEJaU5",
+    "usage": {
+      "completion_tokens": 927,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 763,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4823,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3720,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5750
+    }
+  },
+  "received_at": "2026-12-07T18:30:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Первый абзац обращения; разделы «Текущие события» и «Остерегайтесь шёпота»",
+        "severity": "minor",
+        "source_quote": "“family devotions” / “devotional time”",
+        "suggested_fix": "В этих контекстах заменить «семейных богослужений» на «семейных духовных занятий» или другой естественный вариант, не подразумевающий церковное богослужение.",
+        "translation_quote": "«во время семейных богослужений»; «начните семейное богослужение шёпотом»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

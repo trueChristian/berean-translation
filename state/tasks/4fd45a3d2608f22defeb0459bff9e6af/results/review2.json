@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f246dbbd-b367-933f-80dc-40a49e74e192",
+    "response_id": "chatcmpl-EsUeALeQbgfBDtEl3CrsmErd2x8eo",
+    "usage": {
+      "completion_tokens": 267,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2282,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1179,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2549
+    }
+  },
+  "received_at": "2026-12-07T18:30:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem stanza 1, line 1",
+        "severity": "major",
+        "source_quote": "He created me for Him—then bore my sin.",
+        "suggested_fix": "Он создал меня для Себя — и понёс мой грех.",
+        "translation_quote": "Он создал меня для Себя — и понёс мой грех."
+      },
+      {
+        "location": "Poem stanza 1, line 5",
+        "severity": "minor",
+        "source_quote": "Cleansed from all sin.",
+        "suggested_fix": "Очищенным от всякого греха.",
+        "translation_quote": "Очищенным от всякого греха."
+      },
+      {
+        "location": "Poem stanza 3, line 1",
+        "severity": "minor",
+        "source_quote": "No high and mighty work to do? Just me—for You?",
+        "suggested_fix": "Не нужно совершать великих дел? Просто я — для Тебя?",
+        "translation_quote": "Не нужно совершать великих дел? Просто я — для Тебя?"
+      },
+      {
+        "location": "Title",
+        "severity": "minor",
+        "source_quote": "FelloWSHIp WITH me",
+        "suggested_fix": "Общение со МНОЙ",
+        "translation_quote": "Общение со МНОЙ"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

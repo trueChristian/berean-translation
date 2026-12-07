@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d5f218ae-6561-4fff-8284-51bf684e8a17",
+    "response_id": "chatcmpl-EsUc3IcZrUvHqwSBQ5L2PHET7gvPC",
+    "usage": {
+      "completion_tokens": 833,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 727,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2169,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1066,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3002
+    }
+  },
+  "received_at": "2026-12-07T18:31:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, final stanza, final line",
+        "severity": "major",
+        "source_quote": "“I would my life in Thee lose!”",
+        "suggested_fix": "«θα ήμουν πρόθυμος να χάσω τη ζωή μου για Σένα!»",
+        "translation_quote": "«θα έχανα τη ζωή μου μέσα σε Σένα!»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

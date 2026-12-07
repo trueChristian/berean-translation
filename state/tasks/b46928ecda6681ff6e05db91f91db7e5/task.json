@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 8751
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 707,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 670,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6158,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5055,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6865
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph beginning “Consideren este ejemplo…”",
-      "severity": "major",
-      "source_quote": "“a half night of prayer was called”",
-      "suggested_fix": "Replace “se convocó una noche de oración hasta la medianoche” with “se convocó una sesión de oración que duró media noche” to preserve that the prayer lasted half the night, rather than continuing until midnight.",
-      "translation_quote": "“se convocó una noche de oración hasta la medianoche”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T18:31:10+00:00",
   "id": "b46928ecda6681ff6e05db91f91db7e5",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "spa",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.088479,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "5568f90fc205cceed8156e8b1acb073de79051175767d33179d5e1fb5412438a",
   "translation_model_actual": "gpt-6-luna"

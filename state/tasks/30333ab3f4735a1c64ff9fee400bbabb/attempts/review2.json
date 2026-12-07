@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"Preparing hamburger patties ahead of time\",\"suggested_fix\":\"Replace “maalvleisko patties” with “maalvleiskoekies”.\",\"translation_quote\":\"As jy maalvleisko patties vooruit voorberei\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 316,
+    "content_evidence_truncated": false,
+    "content_sha256": "d0608c4819907a7d0a40206d568024bebcd224f8ee3b54dc8b6e203fa0bef178",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 872,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 774,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8507,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7404,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9379
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

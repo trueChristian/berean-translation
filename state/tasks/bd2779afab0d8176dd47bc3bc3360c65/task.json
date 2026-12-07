@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:57+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 5371
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 883,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 736,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3909,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2806,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4792
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Parágrafo 1; parágrafos 3–7; parágrafo final",
+      "location": "Paragraphs 1 and 12",
       "severity": "major",
-      "source_quote": "“our gym-sized armory”; “The armory echoed”; “at the armory”; “National Guard armory”",
-      "suggested_fix": "Substitua “arsenal” nesses contextos por uma expressão que identifique o espaço como instalação/salão da Guarda Nacional, por exemplo “ginásio da Guarda Nacional” ou “salão da Guarda Nacional”, conforme o contexto.",
-      "translation_quote": "“nosso arsenal do tamanho de um ginásio”; “O arsenal ecoava”; “no arsenal”; “arsenal da Guarda Nacional”"
-    },
-    {
-      "location": "Parágrafo 1",
-      "severity": "major",
-      "source_quote": "“With rain pouring down and a temperature in the 40s”",
-      "suggested_fix": "Especifique a unidade de temperatura para preservar o sentido de frio do original: “com chuva torrencial e temperatura na casa dos 40 graus Fahrenheit”.",
-      "translation_quote": "“Com a chuva caindo torrencialmente e a temperatura na casa dos 40 graus”"
-    },
-    {
-      "location": "Parágrafo 8",
-      "severity": "minor",
-      "source_quote": "“rolled up his pant legs”",
-      "suggested_fix": "Corrija a grafia para “arregacei as pernas da calça dele”.",
-      "translation_quote": "“arregaçei as pernas da calça dele”"
+      "source_quote": "“our gym-sized armory” / “The National Guard armory in San Rafael”",
+      "suggested_fix": "Preserve the venue identity, for example: “nosso pavilhão da Guarda Nacional, do tamanho de um ginásio” and “o pavilhão da Guarda Nacional em San Rafael”.",
+      "translation_quote": "“nosso salão do tamanho de um ginásio” / “o salão da Guarda Nacional em San Rafael”"
     }
   ],
+  "finished_at": "2026-12-07T18:31:12+00:00",
   "id": "bd2779afab0d8176dd47bc3bc3360c65",
   "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
   "language": "por",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.087159,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "2d0f8b10371f0a0a443cd914792ae61a1899e6b46f16a2782a8a8f665d1f4688",
   "translation_model_actual": "gpt-6-luna"

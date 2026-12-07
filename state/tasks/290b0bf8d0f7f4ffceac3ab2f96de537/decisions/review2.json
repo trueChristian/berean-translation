@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, Isaiah 58:3–4",
+      "severity": "major",
+      "source_quote": "“Behold, in the day of your fast ye find pleasure, and exact all your labours.”",
+      "suggested_fix": "Replace “ותובעים את כל מה שמגיע לכם” with wording that conveys exacting or exploiting labor from others, for example: “ומכבידים על כל עובדיכם.”",
+      "translation_quote": "“הנה, ביום צום שלכם אתם עושים כרצונכם ותובעים את כל מה שמגיע לכם.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

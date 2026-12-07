@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 5196
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 745,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 623,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3664,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2561,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4409
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "पाँचवाँ अनुच्छेद",
+      "location": "Article, paragraph 4, quoted letter",
       "severity": "major",
-      "source_quote": "“a Jewish Einstein, a Pagan Aristotle, or an Evangelical Billy Graham”",
-      "suggested_fix": "“कोई यहूदी आइंस्टीन, मूर्तिपूजक अरस्तू या इवेंजेलिकल बिली ग्राहम”",
-      "translation_quote": "“कोई यहूदी आइंस्टीन, विधर्मी अरस्तू या इवेंजेलिकल बिली ग्राहम”"
-    },
-    {
-      "location": "छठा अनुच्छेद",
-      "severity": "major",
-      "source_quote": "“considerably contributed to world-wide ecumenism, particularly linking arms with the Roman Catholic Church”",
-      "suggested_fix": "“विश्वव्यापी ईसाई एकतावाद में काफ़ी योगदान दिया—विशेषकर रोमन कैथोलिक चर्च के साथ हाथ मिलाकर”",
-      "translation_quote": "“विश्वव्यापी धर्म-सामंजस्य में काफ़ी योगदान दिया—विशेषकर रोमन कैथोलिक चर्च के साथ हाथ मिलाकर”"
-    },
-    {
-      "location": "छठा अनुच्छेद",
-      "severity": "minor",
-      "source_quote": "“faith and salvation that exists only in ‘creedal’ or doctrinal mental consent”",
-      "suggested_fix": "“ऐसे विश्वास और उद्धार के खतरों पर ज़ोर देना चाहता हूँ जो केवल ‘आस्था-विधानगत’ या सैद्धांतिक मानसिक सहमति में ही मौजूद हों।”",
-      "translation_quote": "“ऐसे विश्वास और उद्धार के खतरों पर ज़ोर देना चाहता हूँ जो केवल ‘पंथ-संबंधी’ या सैद्धांतिक मानसिक सहमति में ही मौजूद हों।”"
+      "source_quote": "“some people are simply too learned to be evangelized.”",
+      "suggested_fix": "“कुछ लोग बस इतने विद्वान हैं कि उन्हें सुसमाचार ग्रहण नहीं कराया जा सकता।”",
+      "translation_quote": "“कुछ लोग बस इतने विद्वान हैं कि उनका सुसमाचार प्रचार नहीं किया जा सकता।”"
     }
   ],
+  "finished_at": "2026-12-07T18:31:21+00:00",
   "id": "fa37f780c4b53891096a357318ad600a",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "hin",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.086958,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "7cc096aea0ed8b37933f2ec05333c076afc03b29dd980d56f28786d2be5a4167",
   "translation_model_actual": "gpt-6-luna"

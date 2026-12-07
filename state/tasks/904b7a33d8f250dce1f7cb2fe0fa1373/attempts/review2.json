@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body, numbered point 3, final sentence of the paragraph\",\"severity\":\"minor\",\"source_quote\":\"“even if the government had the authority to do so?”\",\"suggested_fix\":\"Replace “even al was” with “selfs al was” so the sentence reads “selfs al was die regering daartoe gemagtig?”\",\"translation_quote\":\"“even al was die regering daartoe gemagtig?”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 447,
+    "content_evidence_truncated": false,
+    "content_sha256": "f3f7e5fdd12b64a85cd76d6e6e5f673fc5c8f1e4777fbea232d6d5e9f5d51924",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 958,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 832,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14783,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13680,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15741
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

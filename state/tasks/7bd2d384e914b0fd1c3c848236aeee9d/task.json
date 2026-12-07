@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -68,18 +67,53 @@
         },
         "total_tokens": 10147
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 964,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 748,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7035,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5932,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7999
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Poem, paragraph beginning “The world can’t understand Him”",
-      "severity": "major",
-      "source_quote": "He is leader of legislators;<br>He is head of the heroes;",
-      "suggested_fix": "Han är lagstiftarnas ledare;<br>han är hjältarnas ledare;",
-      "translation_quote": "Han är ledarnas ledare;<br>han är hjältarnas huvud;"
+      "location": "Poem, paragraph beginning “Han är orsaken till historien”",
+      "severity": "minor",
+      "source_quote": "In fact, it is His-story!",
+      "suggested_fix": "Ja, det är hans historia!",
+      "translation_quote": "Ja, det är hans historia!"
+    },
+    {
+      "location": "Poem, paragraph beginning “Hans egna lärjungar”",
+      "severity": "minor",
+      "source_quote": "as if His name was but a passing fancy.",
+      "suggested_fix": "som om hans namn bara vore en övergående nyck.",
+      "translation_quote": "som om hans namn bara vore en övergående förälskelse."
+    },
+    {
+      "location": "Poem, paragraph beginning “Hans blod är min förlåtelse”",
+      "severity": "minor",
+      "source_quote": "His bond is my love",
+      "suggested_fix": "Hans band till mig är kärlek",
+      "translation_quote": "hans band är min kärlek"
     }
   ],
+  "finished_at": "2026-12-07T18:31:03+00:00",
   "id": "7bd2d384e914b0fd1c3c848236aeee9d",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "swe",
@@ -168,7 +202,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +222,7 @@
     "total_reserved_usd": 0.08856,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "33619142dc02a371b861a1064e3ced67f4af2f2c9ce8b3131781edbb824ff4e8",
   "translation_model_actual": "gpt-6-luna"

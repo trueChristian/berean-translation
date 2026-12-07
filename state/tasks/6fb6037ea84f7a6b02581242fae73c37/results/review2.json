@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "82c052fc-caf6-4174-99e2-90e7f65202a0",
+    "response_id": "chatcmpl-EsVFyO9pRgshJzXUKvYHCWnUfmaZv",
+    "usage": {
+      "completion_tokens": 753,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 572,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4433,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3330,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5186
+    }
+  },
+  "received_at": "2026-12-07T18:31:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Quote about time spent in prayer",
+        "severity": "minor",
+        "source_quote": "He yields to the persistency of a faith that knows Him.",
+        "suggested_fix": "Ia menanggapi kegigihan iman yang mengenal-Nya.",
+        "translation_quote": "Ia berkenan kepada kegigihan iman yang mengenal-Nya."
+      },
+      {
+        "location": "Quote about the goal of the minister",
+        "severity": "minor",
+        "source_quote": "with all the abandon of a perfect, self-emptying faith",
+        "suggested_fix": "dengan segenap penyerahan diri yang lahir dari iman yang sempurna dan mengosongkan diri",
+        "translation_quote": "dengan penyerahan diri sepenuhnya dari iman yang sempurna"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

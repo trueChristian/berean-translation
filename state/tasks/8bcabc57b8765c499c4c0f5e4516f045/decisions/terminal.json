@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, second paragraph; sentence beginning “The letters never cease…”",
+      "severity": "minor",
+      "source_quote": "The letters never cease to slow down.",
+      "suggested_fix": "Breven fortsätter att komma i oförminskad takt.",
+      "translation_quote": "Breven upphör aldrig att sakta in."
+    },
+    {
+      "location": "Section metadata",
+      "severity": "minor",
+      "source_quote": "Charity Gospel Tape Ministry & The Heartbeat of The Remnant",
+      "suggested_fix": "Gospel Tape Ministry för välgörenhet & Remnants hjärtslag",
+      "translation_quote": "Välgörenhet: Gospel Tape Ministry & Remnants hjärtslag"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

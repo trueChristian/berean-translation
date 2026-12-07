@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Rachel, paragraph beginning „Im Laufe der Zeit rang ich …“",
+      "severity": "minor",
+      "source_quote": "“I could not understand why all this was happening to me because I knew I was a Christian.”",
+      "suggested_fix": "Replace „die Freiheit völliger Freiheit in Jesus“ with „die völlige Freiheit in Jesus“ to avoid the duplicated sense of “freedom.”",
+      "translation_quote": "„So ging es etwa zwölf weitere Jahre lang, ohne dass ich die Freiheit völliger Freiheit in Jesus kannte.“"
+    },
+    {
+      "location": "Rachel, paragraph beginning „Im Laufe der Zeit rang ich …“",
+      "severity": "minor",
+      "source_quote": "“plead the blood of Jesus and rebuke Satan away”",
+      "suggested_fix": "Use „Satan zurechtweisen und vertreiben“ (or an equally clear rendering of rebuking Satan to drive him away) instead of „Satan zu widerstehen.“",
+      "translation_quote": "„das Blut Jesu anzurufen und Satan zu widerstehen“"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

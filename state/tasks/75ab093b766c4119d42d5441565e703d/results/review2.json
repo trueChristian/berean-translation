@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "112ee3cd-9e24-4617-b6c1-12f8d23176ac",
+    "response_id": "chatcmpl-EsUaf0UkVacskR09oB5P5lsenyfLJ",
+    "usage": {
+      "completion_tokens": 638,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2633,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1530,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3271
+    }
+  },
+  "received_at": "2026-12-07T18:31:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Første vers, linje 1–2",
+        "severity": "major",
+        "source_quote": "“Not mine, but Thine, fulfill”",
+        "suggested_fix": "Erstatt den uklare formuleringen med «La ikke min vilje, men din, skje» slik at bønnen om at Guds vilje skal skje kommer tydelig fram.",
+        "translation_quote": "«Ikke min, men din, fullbyrde»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "135c1d2f-6b20-4ad9-9180-7d384f58aa6c",
+    "response_id": "chatcmpl-EsUatnt17oMeRUYQd0zSKvQqXDwHG",
+    "usage": {
+      "completion_tokens": 858,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 661,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3814,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2711,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4672
+    }
+  },
+  "received_at": "2026-12-07T18:31:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 5, Scripture quotation",
+        "severity": "minor",
+        "source_quote": "“with the unleavened bread of sincerity and truth.”",
+        "suggested_fix": "Replace „במצות התמימות והאמת” with „במצות הכנות והאמת” to convey “sincerity” more precisely.",
+        "translation_quote": "„במצות התמימות והאמת.”"
+      },
+      {
+        "location": "HTML, paragraph 8",
+        "severity": "minor",
+        "source_quote": "“Virgins—to whom this address is intended to appeal—”",
+        "suggested_fix": "Change „שאליהן פונה הדברים האלה” to „שאליהן הדברים האלה פונים”.",
+        "translation_quote": "„אשר לבתולות — שאליהן פונה הדברים האלה —”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

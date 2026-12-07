@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:57+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 13935
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 693,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 585,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9573,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 9570
+        },
+        "total_tokens": 10266
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Kutipan Mazmur 27:1&4",
-      "severity": "major",
-      "source_quote": "“to behold the beauty of the LORD, and to enquire in his temple.”",
-      "suggested_fix": "“memandang keindahan TUHAN dan menyelidiki di bait-Nya.”",
-      "translation_quote": "“menyaksikan kemurahan TUHAN dan menikmati bait-Nya.”"
+      "location": "Kutipan Mazmur 27:1",
+      "severity": "minor",
+      "source_quote": "“the LORD is the strength of my life”",
+      "suggested_fix": "Ganti “TUHAN adalah benteng hidupku” menjadi “TUHAN adalah kekuatan hidupku”.",
+      "translation_quote": "“TUHAN adalah benteng hidupku”"
     }
   ],
+  "finished_at": "2026-12-07T18:30:57+00:00",
   "id": "506a978260c396ac684ad391c4702ff5",
   "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
   "language": "ind",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.090604,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1659ae7a7e63d2363b2a1f855f9f15ba7913827558d414279f97364bc2ce3b4d",
   "translation_model_actual": "gpt-6-luna"

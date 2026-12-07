@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "be087d50-a358-45bd-b621-784f262a8bf1",
+    "response_id": "chatcmpl-EsUazpPVj8bmaqxtTzggjcoRtNbmS",
+    "usage": {
+      "completion_tokens": 1142,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 955,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12914,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11811,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14056
+    }
+  },
+  "received_at": "2026-12-07T18:31:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "标题及全文中“dynamic”相关表述，尤其是“ A New Dynamic”标题和“fourth dynamic”段落",
+        "severity": "major",
+        "source_quote": "“The Cross Dynamic”; “It was time for a new dynamic”; “The fourth dynamic stands alone”",
+        "suggested_fix": "标题可译为“十字架的运行模式”或“十字架的独特作用”；全文将表示文章核心概念的“dynamic”酌情译为“模式”或“运作方式”，以区别于“Power”（权力）。",
+        "translation_quote": "“十字架的力量”；“是时候出现一种新的力量”；“第四种力量独一无二”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

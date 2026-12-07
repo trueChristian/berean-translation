@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الاقتباس، المزمور 33:9\",\"severity\":\"major\",\"source_quote\":\"“He spake and it was done, he commanded, and it stood fast.”\",\"suggested_fix\":\"«قال فكان، وأمر فثبت.»\",\"translation_quote\":\"«لأنه قال فكان، هو أمر فصار.»\"},{\"location\":\"الاقتباس، الأمثال 18:21\",\"severity\":\"major\",\"source_quote\":\"“Death and life are in the power of the tongue: and they that love it will eat the fruit thereof.”\",\"suggested_fix\":\"«الموت والحياة في سلطان اللسان، ومن يحبّه يأكل ثمره.»\",\"translation_quote\":\"«الموت والحياة في يد اللسان، وأحباؤه يأكلون ثمره.»\"},{\"location\":\"قائمة تعريف Child، البند الأول\",\"severity\":\"minor\",\"source_quote\":\"“become pregnant”\",\"suggested_fix\":\"استبدل «يحمل» بـ«يحمل» مع توضيح معنى الحمل هنا: «يحمل جنينًا» أو «يصبح حاملًا».\",\"translation_quote\":\"«يحمل»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1102,
+    "content_evidence_truncated": false,
+    "content_sha256": "7d58363bc428419affb67859a87257c4af963ae7001ad4c977440cbd8321402b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 916,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 639,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4356,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3253,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5272
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

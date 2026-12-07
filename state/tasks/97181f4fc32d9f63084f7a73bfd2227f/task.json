@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 5065
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 511,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 394,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3793,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2690,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4304
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph under “En muslimsk by i Irak”",
-      "severity": "major",
-      "source_quote": "Five times a day he dropped what he was doing to pray",
-      "suggested_fix": "Fem ganger om dagen avbrøt han det han holdt på med for å be",
-      "translation_quote": "Fem ganger om dagen slappet han det han holdt på med for å be"
+      "location": "First paragraph, Haiti",
+      "severity": "minor",
+      "source_quote": "watching the Voodoo ball (a Satanic worship ceremony)",
+      "suggested_fix": "«… så på voodoo-seremonien (en satanisk gudsdyrkelsesseremoni).»",
+      "translation_quote": "«… så på voodoo-ballet (en satanisk gudstjenesteseremoni).»"
     }
   ],
+  "finished_at": "2026-12-07T18:31:06+00:00",
   "id": "97181f4fc32d9f63084f7a73bfd2227f",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "nob",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 95,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.087055,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f3c90a68946382b7a90a1fefdda9b528340d3cc530322657e80a44aac25bcc25",
   "translation_model_actual": "gpt-6-luna"

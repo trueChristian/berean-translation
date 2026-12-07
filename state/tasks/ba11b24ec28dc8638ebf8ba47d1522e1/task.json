@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 5519
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 619,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 581,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3981,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2878,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4600
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Elenco “Ministeri di discepolato”, terzo elemento",
-      "severity": "major",
-      "source_quote": "“for us to give them hands-on discipleship so they can then continue discipling themselves”",
-      "suggested_fix": "Replace “affinché possano poi continuare a discepolare da sé” with “affinché possano poi continuare a fare discepolato nelle proprie chiese” to convey that the leaders can continue discipling people in their churches.",
-      "translation_quote": "“affinché possano poi continuare a discepolare da sé”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T18:31:11+00:00",
   "id": "ba11b24ec28dc8638ebf8ba47d1522e1",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "ita",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.087194,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "d1c41e4976eb97182ba68b292bbe6d76729d6655510a09c0c08aaf13885bfde3",
   "translation_model_actual": "gpt-6-luna"

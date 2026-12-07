@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3fb4f9e1-ffee-483f-abca-e253fe6cfe06",
+    "response_id": "chatcmpl-EsV6JjhiLsNSfAAepyJfLUsyZK6CW",
+    "usage": {
+      "completion_tokens": 1120,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 865,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4885,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 4882
+      },
+      "total_tokens": 6005
+    }
+  },
+  "received_at": "2026-12-07T18:31:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First paragraph",
+        "severity": "major",
+        "source_quote": "“I would like to challenge us to speak as the oracles of God.”",
+        "suggested_fix": "«θα ήθελα να μας προτρέψω να μιλάμε μεταφέροντας τα λόγια του Θεού.»",
+        "translation_quote": "«θα ήθελα να μας προτρέψω να μιλάμε ως εκπρόσωποι του Θεού.»"
+      },
+      {
+        "location": "Paragraph beginning “Στα Ευαγγέλια…”",
+        "severity": "minor",
+        "source_quote": "“The Greek renders idle as: inactive, lazy, useless.”",
+        "suggested_fix": "«Η ελληνική λέξη που αποδίδεται ως <em>idle</em> σημαίνει: ανενεργή, τεμπέλικη, άχρηστη.»",
+        "translation_quote": "«Στα ελληνικά, η λέξη <em>ανώφελη</em> αποδίδεται με τις έννοιες: ανενεργή, τεμπέλικη, άχρηστη.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

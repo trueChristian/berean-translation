@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final article paragraph, sentence beginning “Ninaamini kwamba kama...”",
+      "severity": "major",
+      "source_quote": "“we would be able to look past their poverty and see what they really need”",
+      "suggested_fix": "Replace “tungeweza kupuuza umaskini wao” with “tungeweza kutazama zaidi ya umaskini wao” so the sentence means looking beyond poverty to recognize their deeper need, not disregarding poverty.",
+      "translation_quote": "“tungeweza kupuuza umaskini wao na kuona wanachohitaji kwa kweli”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

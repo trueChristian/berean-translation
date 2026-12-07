@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning «كلنا مررنا بكوارث الطبخ»",
+      "severity": "minor",
+      "source_quote": "Maybe something happens that God uses to humble us.",
+      "suggested_fix": "ربما يحدث شيء يستخدمه الله ليعلّمنا التواضع.",
+      "translation_quote": "ربما يحدث شيء يستخدمه الله ليتضعنا."
+    },
+    {
+      "location": "Article, paragraph beginning «الله هو واهب خبزنا اليومي»",
+      "severity": "minor",
+      "source_quote": "There are some of us who have food allergies",
+      "suggested_fix": "بعضنا لديه حساسية من أطعمة معينة",
+      "translation_quote": "بعضنا لديه حساسيات تجاه أطعمة معينة"
+    },
+    {
+      "location": "Subtitle",
+      "severity": "minor",
+      "source_quote": "Gleanings from an inspirational sister’s meeting",
+      "suggested_fix": "مختارات من لقاء ملهم للأخوات",
+      "translation_quote": "مختارات من لقاء أخت ملهمة"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

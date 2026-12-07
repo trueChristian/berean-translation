@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Editor’s note, first paragraph",
+      "severity": "major",
+      "source_quote": "“amazing grace, ‘tis heaven below to feel the blood applied”",
+      "suggested_fix": "Replace “känna hur blodet har verkat” with wording that preserves the sense of Christ’s blood being applied to the believer, for example: “att känna att blodet har blivit tillämpat på en”.",
+      "translation_quote": "“Underbar nåd – det är himmel här nere att känna hur blodet har verkat.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

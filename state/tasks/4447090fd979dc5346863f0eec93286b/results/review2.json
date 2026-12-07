@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f4b4aefc-1972-40c1-9adb-f75299c35896",
+    "response_id": "chatcmpl-EsUdthsssJd67bCnFDkPqCrNN9Hcw",
+    "usage": {
+      "completion_tokens": 619,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6161,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5058,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6780
+    }
+  },
+  "received_at": "2026-12-07T18:30:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Image alt text",
+        "severity": "minor",
+        "source_quote": "“Three men bow together in prayer beneath rising flames.”",
+        "suggested_fix": "三个人在升腾的火焰下方一同俯身祷告。",
+        "translation_quote": "“三个人一同俯身祷告，身后火焰升腾。”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

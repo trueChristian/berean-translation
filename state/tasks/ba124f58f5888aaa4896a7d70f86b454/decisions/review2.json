@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph beginning «Μια μέρα συνέβη αυτό που φοβόμουν περισσότερο»",
+      "severity": "minor",
+      "source_quote": "“They knew we were in the process of buying property and wanted to do their part and make some money.”",
+      "suggested_fix": "«Ήξεραν ότι βρισκόμασταν στη διαδικασία αγοράς ενός οικοπέδου και ήθελαν να συνεισφέρουν κι εκείνοι και να βγάλουν κάποια χρήματα.»",
+      "translation_quote": "«Ήξεραν ότι βρισκόμασταν στη διαδικασία αγοράς ενός οικοπέδου και ήθελαν να κάνουν το δικό τους μέρος και να βγάλουν κάποια χρήματα.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

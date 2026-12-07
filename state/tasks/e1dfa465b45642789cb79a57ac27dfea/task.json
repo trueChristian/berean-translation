@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 5976
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 746,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 639,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4317,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3214,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5063
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Opening paragraph",
-      "severity": "major",
+      "location": "Eerste alinea",
+      "severity": "minor",
       "source_quote": "“speak as the oracles of God”",
-      "suggested_fix": "Replace “woordvoerders van God” with wording that conveys speaking God’s words, for example “spreken als iemand die Gods woorden spreekt.”",
-      "translation_quote": "“te spreken als de woordvoerders van God”"
+      "suggested_fix": "Overweeg “spreken als Gods woordvoerders” om ook de rol van Gods orakels/woordvoerders weer te geven.",
+      "translation_quote": "“Gods woorden te spreken”"
     }
   ],
+  "finished_at": "2026-12-07T18:31:17+00:00",
   "id": "e1dfa465b45642789cb79a57ac27dfea",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "nld",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.087129,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "fb2745811918ab42cec90adae5ccd0904e5d8ff368e99321e694fc06a9c356e3",
   "translation_model_actual": "gpt-6-luna"

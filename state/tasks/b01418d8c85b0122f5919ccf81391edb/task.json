@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,18 +67,54 @@
         },
         "total_tokens": 13173
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 459,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8835,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7732,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9294
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "blockquote, first quotation (Ephesians 3:1–8)",
+      "location": "উদ্ধৃত ইফিষীয় ৩:১–৮, প্রথম অনুচ্ছেদ",
       "severity": "major",
-      "source_quote": "“now he has revealed it by his Holy Spirit through the apostles and prophets.”",
-      "suggested_fix": "ঈশ্বর পূর্ববর্তী প্রজন্মগুলোর কাছে এই অনুগ্রহ প্রকাশ করেননি, কিন্তু এখন তাঁর পবিত্র আত্মার মাধ্যমে প্রেরিত ও ভাববাদীদের দ্বারা তা প্রকাশ করেছেন।",
-      "translation_quote": "“কিন্তু এখন তাঁর পবিত্র আত্মার মাধ্যমে প্রেরিত ও ভাববাদীদের কাছে তা প্রকাশ করেছেন।”"
+      "source_quote": "“By God’s grace and mighty power, I have been given the wonderful privilege of serving him through spreading this Good News.”",
+      "suggested_fix": "“ঈশ্বরের অনুগ্রহ ও পরাক্রমী শক্তিতে, এই সুসমাচার প্রচারের মাধ্যমে তাঁর সেবা করার অপূর্ব সুযোগ আমাকে দেওয়া হয়েছে।”",
+      "translation_quote": "“ঈশ্বরের অনুগ্রহ ও পরাক্রমী শক্তিতে, এই সুসমাচার প্রচারের মাধ্যমে তাঁর সেবা করার অপূর্ব সুযোগ আমাকে দেওয়া হয়েছে।”"
+    },
+    {
+      "location": "অনুচ্ছেদ: “এই বিষয়টি আমার নিজের হৃদয়ের জন্য কী বড় এক চ্যালেঞ্জ!”",
+      "severity": "major",
+      "source_quote": "“At times it is a duty, but it is only a duty when we do not grasp the honor that it is!”",
+      "suggested_fix": "“কখনো এটি কর্তব্য, কিন্তু এর মধ্যে যে সম্মান রয়েছে তা আমরা উপলব্ধি না করলেই কেবল এটি কর্তব্য বলে মনে হয়!”",
+      "translation_quote": "“কখনো এটি কর্তব্য, কিন্তু তা কেবল তখনই কর্তব্য বলে মনে হয়, যখন এর মধ্যে যে সম্মান রয়েছে তা আমরা উপলব্ধি করি না!”"
+    },
+    {
+      "location": "অনুচ্ছেদ: “আমার আশা, হয়তো এই ভাবনাগুলো...”",
+      "severity": "major",
+      "source_quote": "“Then, with our hearts full of praise and awe at what we have received, let us go out as the love slaves of this our dear master...”",
+      "suggested_fix": "“এরপর, আমরা যা পেয়েছি তার জন্য প্রশংসা ও বিস্ময়ে হৃদয় পরিপূর্ণ করে, আমাদের এই প্রিয় প্রভুর প্রেমের দাস হিসেবে বেরিয়ে পড়ি...”",
+      "translation_quote": "“এরপর, আমরা যা পেয়েছি তার জন্য প্রশংসা ও বিস্ময়ে হৃদয় পরিপূর্ণ করে, আমাদের এই প্রিয় প্রভুর প্রেমের দাস হিসেবে বেরিয়ে পড়ি...”"
     }
   ],
+  "finished_at": "2026-12-07T18:31:10+00:00",
   "id": "b01418d8c85b0122f5919ccf81391edb",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "ben",
@@ -168,7 +203,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +223,7 @@
     "total_reserved_usd": 0.089945,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "1badd561a7dbe8aaeb4f0e95211eb59afc14321e8a44111b2360dd8fd69846cf",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Rachel section, paragraph beginning “I still have a long way to go”\",\"severity\":\"minor\",\"source_quote\":\"I know deliverance is real.\",\"suggested_fix\":\"“해방이 실제임을 안다.”\",\"translation_quote\":\"구원이 실제임을 안다.\"},{\"location\":\"Final blockquote, Psalm 27:1&4\",\"severity\":\"minor\",\"source_quote\":\"to behold the beauty of the LORD, and to enquire in his temple.\",\"suggested_fix\":\"“여호와의 아름다움을 바라보고 그의 성전에서 간구하는 것이라.”\",\"translation_quote\":\"여호와의 아름다움을 바라보고 그의 성전에서 사모하는 것이라.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 687,
+    "content_evidence_truncated": false,
+    "content_sha256": "4c078183197c54f6e7b6ab2fad2ea385f546adf1412c96287ab3cf29d1a7ca77",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1075,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 893,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10114,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9011,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11189
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

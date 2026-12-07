@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 5, quotation from Proverbs 15:10\",\"severity\":\"major\",\"source_quote\":\"“Correction is grievous unto him that forsaketh the way”\",\"suggested_fix\":\"Replace the quotation with wording that conveys that correction is painful or severe for the person who abandons the way, for example: «Обличение тягостно для оставляющего путь. — Притчи 15:10.»\",\"translation_quote\":\"«Строгое наказание ожидает оставляющего путь.»\"},{\"location\":\"HTML, paragraph 8, quotation from Ephesians 4:14\",\"severity\":\"major\",\"source_quote\":\"“by the sleight of men, and cunning craftiness, whereby they lie in wait to deceive”\",\"suggested_fix\":\"Add the omitted idea that people lie in wait to deceive, for example: «по лукавству людей, по хитрому искусству, с которым они подстерегают, чтобы обмануть».\",\"translation_quote\":\"«по лукавству людей, по хитрому искусству обольщения»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1154,
+    "content_evidence_truncated": false,
+    "content_sha256": "db70f9b38a06b58f421f989b55ed79490d4022fb69133fea796b7e9e4ef8caa3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 813,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 548,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4337,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3234,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5150
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

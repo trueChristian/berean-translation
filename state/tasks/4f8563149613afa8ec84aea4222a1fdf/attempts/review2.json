@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, Absatz 2\",\"severity\":\"major\",\"source_quote\":\"“whether that be in witnessing at work”\",\"suggested_fix\":\"„sei es, indem er am Arbeitsplatz Zeugnis gibt“\",\"translation_quote\":\"„sei es, indem er am Arbeitsplatz Zeugnis ablegt“\"},{\"location\":\"HTML, Absatz 4\",\"severity\":\"major\",\"source_quote\":\"“the church was already selling out to modern innovations”\",\"suggested_fix\":\"„dass die Kirche bereits vor modernen Neuerungen kapitulierte“\",\"translation_quote\":\"„dass die Kirche sich bereits den modernen Neuerungen verkaufte“\"},{\"location\":\"HTML, Absatz 7\",\"severity\":\"major\",\"source_quote\":\"“timid time servers, place seekers”\",\"suggested_fix\":\"„ängstliche Opportunisten und nach Ämtern Strebende“\",\"translation_quote\":\"„zaghaft und opportunistisch und auf Stellungssuche“\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 888,
+    "content_evidence_truncated": false,
+    "content_sha256": "ff6da9006f88d288c63e93171357d98ac2e29823ed0e89c7421882ab93955800",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 212,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4374,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3271,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4586
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

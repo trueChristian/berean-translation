@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"The problem, paragraph beginning “Bli med meg i tankene”\",\"severity\":\"minor\",\"source_quote\":\"Eve saw that it was “a tree to be desired to make one wise.”\",\"suggested_fix\":\"For a closer rendering of the printed quotation, use: «et tre som var ønskelig for å gjøre en vis».\",\"translation_quote\":\"Eva så at det var «et tre som var godt å spise av og en lyst for øyet, et tre som var godt å få innsikt av».\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 502,
+    "content_evidence_truncated": false,
+    "content_sha256": "6313db93d1f5dfbf88a406a8b526fc26aa99653844fb26f1fc555b382e688d97",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1036,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 889,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12099,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10996,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13135
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

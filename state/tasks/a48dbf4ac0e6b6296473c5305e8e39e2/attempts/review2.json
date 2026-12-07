@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Romans 5:3–4 quotation\",\"severity\":\"minor\",\"source_quote\":\"“tribulation worketh patience; And patience, experience; and experience, hope”\",\"suggested_fix\":\"Replace “uthållighet, uthålligheten fasthet och fastheten hopp” with “uthållighet, uthålligheten beprövadhet och beprövadheten hopp” to preserve the source’s progression from endurance to tested experience and then hope.\",\"translation_quote\":\"“lidandet ger uthållighet, uthålligheten fasthet och fastheten hopp”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 575,
+    "content_evidence_truncated": false,
+    "content_sha256": "efe7d8be5819c7e05fdc34e69062cb498bd4a822326829bf3b1e89a22cd2ea6f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 952,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 797,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9146,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8043,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10098
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

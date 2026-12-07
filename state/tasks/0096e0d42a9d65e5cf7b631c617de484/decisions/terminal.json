@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph",
+      "severity": "major",
+      "source_quote": "Blessed are the children whose parents lay a firm foundation in the home.",
+      "suggested_fix": "Μακάρια είναι τα παιδιά των οποίων οι γονείς θέτουν γερό θεμέλιο στο σπίτι.",
+      "translation_quote": "Μακάριοι είναι οι γονείς που θέτουν γερό θεμέλιο στο σπίτι, για τα παιδιά τους."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

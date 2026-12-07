@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 14516
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 810,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 772,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9710,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8607,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10520
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Article body, Hebrews 10:12–13 quotation",
-      "severity": "major",
-      "source_quote": "“till his enemies be made his footstool”",
-      "suggested_fix": "Replace “उसके बैरी उसके पाँवों के नीचे की पीढ़ी बनें” with “उसके बैरी उसके पाँवों की चौकी बनें” or an equivalent rendering of “footstool.”",
-      "translation_quote": "“उसके बैरी उसके पाँवों के नीचे की पीढ़ी बनें”"
-    },
-    {
-      "location": "Article body, paragraph beginning “There are many aspects of youth…”",
-      "severity": "minor",
-      "source_quote": "“the heathen young men of the land”",
-      "suggested_fix": "Translate “heathen” into Hindi, for example: “देश के मूर्तिपूजक युवा पुरुषों”.",
-      "translation_quote": "“देश के heathen युवा पुरुषों”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T18:30:53+00:00",
   "id": "3eedcad75ffde4912d2f89b0c84a9d70",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "hin",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.090139,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "a610be10aab1b53dce136eb21fab0dfa8b33bab993b8f8ef7f85268290048522",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 4956
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 724,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 686,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3706,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2603,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4430
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph 6",
-      "severity": "major",
-      "source_quote": "IF I regard iniquity in my heart",
-      "suggested_fix": "Ändra till exempel till: \"OM jag ser med välvilja på orättfärdighet i mitt hjärta, SÅ lyssnar Herren inte till mig.\"",
-      "translation_quote": "OM jag har orättfärdighet i mitt hjärta"
-    },
-    {
-      "location": "HTML, paragraph 2",
-      "severity": "minor",
-      "source_quote": "the voice of the LORD thy God",
-      "suggested_fix": "Ändra till: \"OM du lyssnar till Herren din Guds röst, SÅ ska alla dessa välsignelser komma över dig och nå dig.\"",
-      "translation_quote": "OM du lyssnar till Herren, din Guds, röst"
-    },
-    {
-      "location": "HTML, paragraph 18",
-      "severity": "minor",
-      "source_quote": "the blood of Jesus Christ his Son",
-      "suggested_fix": "Ändra till exempel till: \"hans Son Jesu Kristi blod\".",
-      "translation_quote": "hans Sons Jesu blod"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T18:31:03+00:00",
   "id": "7a68bce500672d2809e182bd45ac0883",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "swe",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.086965,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "34005d2fe074352ba2c33697f226cf46855f923126bbb7ca54231d9fa6b6671f",
   "translation_model_actual": "gpt-6-luna"

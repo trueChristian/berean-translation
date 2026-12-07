@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First image alt text\",\"severity\":\"minor\",\"source_quote\":\"A shaggy goat.\",\"suggested_fix\":\"Mbuzi mwenye manyoya marefu na yaliyovurugika.\",\"translation_quote\":\"Mbuzi mwenye manyoya marefu na machafu.\"},{\"location\":\"Glossary list, Greek definition of Child\",\"severity\":\"minor\",\"source_quote\":\"half grown boy or girl, immature.\",\"suggested_fix\":\"mvulana au msichana aliyekua kiasi lakini ambaye bado hajakomaa.\",\"translation_quote\":\"mvulana au msichana aliyekua nusu, ambaye bado hajakomaa.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 567,
+    "content_evidence_truncated": false,
+    "content_sha256": "2caecbc8cc37bbd00e79476e3d26331ea70d58519d8222973509a547656012aa",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 872,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 710,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4507,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3404,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5379
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

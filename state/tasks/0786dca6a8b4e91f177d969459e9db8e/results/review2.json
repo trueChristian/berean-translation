@@ -1,0 +1,87 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "191a6c23-9de9-4c0d-84fa-5f73841513aa",
+    "response_id": "chatcmpl-EsUdBYqFizMOzMTzCvzx16p7Plkmf",
+    "usage": {
+      "completion_tokens": 1114,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8989,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7886,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10103
+    }
+  },
+  "received_at": "2026-12-07T18:30:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第1段，浪子故事",
+        "severity": "major",
+        "source_quote": "It was a the younger prodigal brother that asked for an early draw on his inheritance then went and wasted it on riotous living.",
+        "suggested_fix": "曾有一个年幼的浪子弟弟，要求提前分得自己的产业，随后便去过放荡的生活，把产业挥霍一空。",
+        "translation_quote": "曾有一个年幼的浪子弟弟，要求提前分得自己的产业，随后便去放荡度日，把产业挥霍一空。"
+      },
+      {
+        "location": "第1段，底拿的后果",
+        "severity": "major",
+        "source_quote": "There, she was exposed to the heathen young men of the land and occasioned a bloody massacre, leaving Jacob as a stench in the land.",
+        "suggested_fix": "在那里，她接触了当地的异教青年，后来引发了一场血腥屠杀，使雅各在当地成为众人厌恶的对象。",
+        "translation_quote": "在那里，她接触了当地的异教青年，酿成了一场血腥屠杀，使雅各在那地成为臭名。"
+      },
+      {
+        "location": "第3段，约瑟的经文引用",
+        "severity": "major",
+        "source_quote": "Joseph, of sterling character, was sent by God into Egypt at the age of 17 to preserve life (–see Genesis 45:5).",
+        "suggested_fix": "……约瑟在十七岁时被卖到埃及，后来神差遣他先来，为要保全性命（——见创世记 45:5）。",
+        "translation_quote": "品格高尚的约瑟，在十七岁时受神差遣到埃及，为要保全性命（——见创世记 45:5）。"
+      },
+      {
+        "location": "第3段，大卫与歌利亚",
+        "severity": "major",
+        "source_quote": "…Am I a dog, that thou comest to me with staves… –1 Samuel 17:43.",
+        "suggested_fix": "……你拿着杖到我这里来，我岂是狗呢？……——撒母耳记上 17:43。",
+        "translation_quote": "……你拿着杖到我这里来，我岂是狗呢？……——撒母耳记上 17:43。"
+      },
+      {
+        "location": "第8段，所谓“DO”",
+        "severity": "major",
+        "source_quote": "Christ has not called us to foster a fondness for the past nor a wistful longing for the “DO” of our youth.",
+        "suggested_fix": "但基督并没有呼召我们沉溺于过去，也没有呼召我们怅然怀念青春时那种“行动力”。",
+        "translation_quote": "但基督并没有呼召我们沉溺于过去，也没有呼召我们怅然怀念青春时“干劲十足”的日子。"
+      },
+      {
+        "location": "第14段，毕士大池边的人",
+        "severity": "major",
+        "source_quote": "The impotent man of 38 years at Bethesda could only utter a hopeless complaint when Christ asked him, …Wilt thou be made whole? –John 5:6.",
+        "suggested_fix": "毕士大池边那个病了三十八年、不能行动的人，在基督问他“你要痊愈吗？”（——约翰福音 5:6）时，只能说出绝望的怨言。",
+        "translation_quote": "毕士大池边那个病了三十八年、不能行动的人，在基督问他你要痊愈吗？——约翰福音 5:6。时，只能说出绝望的怨言。"
+      },
+      {
+        "location": "第15段，约翰福音 21:18 引文",
+        "severity": "major",
+        "source_quote": "When thou wast young, thou girdedst thyself, and walkedst whither thou wouldest: but when thou shalt be old, thou shalt stretch forth thy hands, and another shall gird thee, and carry thee whither thou wouldest not.",
+        "suggested_fix": "我实实在在地告诉你，你年轻的时候，自己束上带子，随意往来；但年老的时候，你要伸出手来，别人要把你束上，带你到不愿意去的地方。",
+        "translation_quote": "我实实在在地告诉你，你年少的时候，自己束上带子，随意往来；但年老的时候，你要伸出手来，别人要把你束上，带你到不愿意去的地方。"
+      },
+      {
+        "location": "第17段，耶利米哀歌 3:27-29 引文",
+        "severity": "major",
+        "source_quote": "It is good for a man that he bear the yoke in his youth … He putteth his mouth in the dust; if so be there may be hope.",
+        "suggested_fix": "人在幼年负轭，这原是好的……他当口贴尘埃，或者有指望。",
+        "translation_quote": "人在幼年负轭，这原是好的……他当口贴尘埃，或者有指望。"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph beginning “Searching reflectively into the hearts…”\",\"severity\":\"minor\",\"source_quote\":\"Searching reflectively into the hearts of these men\",\"suggested_fix\":\"Terwijl ik me bedachtzaam in de harten van deze mannen probeerde te verplaatsen\",\"translation_quote\":\"Terwijl ik me verdiepend in de harten van deze mannen zocht\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 424,
+    "content_evidence_truncated": false,
+    "content_sha256": "8bf5706ce5522b50f1f055bf015e622653659996ba0923d6372c8683d88c4c68",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 743,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 630,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3893,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2790,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4636
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

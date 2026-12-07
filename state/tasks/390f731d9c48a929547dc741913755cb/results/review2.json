@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "16200373-f54c-467a-8aca-a675b28b27c6",
+    "response_id": "chatcmpl-EsUedCI977JGcrTeVYdTw8MxXx0nf",
+    "usage": {
+      "completion_tokens": 865,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 627,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9459,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8356,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10324
+    }
+  },
+  "received_at": "2026-12-07T18:30:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Rachel, paragraph beginning „Im Laufe der Zeit rang ich …“",
+        "severity": "minor",
+        "source_quote": "“I could not understand why all this was happening to me because I knew I was a Christian.”",
+        "suggested_fix": "Replace „die Freiheit völliger Freiheit in Jesus“ with „die völlige Freiheit in Jesus“ to avoid the duplicated sense of “freedom.”",
+        "translation_quote": "„So ging es etwa zwölf weitere Jahre lang, ohne dass ich die Freiheit völliger Freiheit in Jesus kannte.“"
+      },
+      {
+        "location": "Rachel, paragraph beginning „Im Laufe der Zeit rang ich …“",
+        "severity": "minor",
+        "source_quote": "“plead the blood of Jesus and rebuke Satan away”",
+        "suggested_fix": "Use „Satan zurechtweisen und vertreiben“ (or an equally clear rendering of rebuking Satan to drive him away) instead of „Satan zu widerstehen.“",
+        "translation_quote": "„das Blut Jesu anzurufen und Satan zu widerstehen“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

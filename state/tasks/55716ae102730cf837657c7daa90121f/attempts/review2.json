@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"“you are firing only a dud”\",\"suggested_fix\":\"Replace “יורה רק אבק שרפה” with “יורה רק קליע סרק” to preserve the source’s image of a dud rather than gunpowder.\",\"translation_quote\":\"“אתה יורה רק אבק שרפה”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 392,
+    "content_evidence_truncated": false,
+    "content_sha256": "94043e02bec8c8ac57f70cfae971e543083e4bb303a46b52e0eabf88e09f5c32",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 578,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 468,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2936,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1833,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3514
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

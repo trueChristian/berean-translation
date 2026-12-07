@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3c51ba08-868e-4b3a-8fb1-fc02832ec4f7",
+    "response_id": "chatcmpl-EsUaez5jsfY7uuDVEGC3oFpolOgSS",
+    "usage": {
+      "completion_tokens": 814,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 664,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13713,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12610,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14527
+    }
+  },
+  "received_at": "2026-12-07T18:31:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Solution paragraph; concluding paragraph; image caption",
+        "severity": "major",
+        "source_quote": "“tainted” vaccines; “tainted vaccines”; “Tainted Vaccines & Ethical Alternatives”",
+        "suggested_fix": "Use wording that conveys ethical taint rather than physical contamination, such as “vacinas eticamente comprometidas” / “Vacinas eticamente comprometidas e alternativas éticas,” in these locations.",
+        "translation_quote": "“vacinas ‘contaminadas’”; “vacinas contaminadas”; “Vacinas contaminadas e alternativas éticas”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

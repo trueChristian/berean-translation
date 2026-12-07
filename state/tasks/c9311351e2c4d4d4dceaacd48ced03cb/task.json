@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 5606
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraphe 7",
-      "severity": "major",
-      "source_quote": "especially on occasions such as the birthday of the deceased person, or the first anniversary with one partner gone.",
-      "suggested_fix": "notamment à des occasions comme l’anniversaire de la personne décédée ou le premier anniversaire passé sans l’un des conjoints.",
-      "translation_quote": "notamment à des occasions comme l’anniversaire de la personne décédée ou le premier anniversaire de mariage vécu sans l’un des conjoints."
     },
     {
-      "location": "Paragraphe 4",
-      "severity": "minor",
-      "source_quote": "Many people found that a simple question seemed impossible to answer",
-      "suggested_fix": "Beaucoup ont constaté qu’il leur semblait impossible de répondre à une simple question, tant leur esprit était paralysé par le choc.",
-      "translation_quote": "Beaucoup ont constaté qu’une simple question leur semblait impossible à laquelle répondre, tant leur esprit était paralysé par le choc."
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 676,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 518,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4094,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2991,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4770
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "HTML, paragraphe 7",
+      "severity": "major",
+      "source_quote": "“especially on occasions such as the birthday of the deceased person, or the first anniversary with one partner gone”",
+      "suggested_fix": "Remplacer « le premier anniversaire de la perte d’un conjoint » par « le premier anniversaire de mariage célébré sans l’un des conjoints », afin de conserver l’idée de l’anniversaire de mariage vécu après le décès.",
+      "translation_quote": "« notamment à des occasions comme l’anniversaire de la personne décédée ou le premier anniversaire de la perte d’un conjoint »"
+    }
+  ],
+  "finished_at": "2026-12-07T18:31:14+00:00",
   "id": "c9311351e2c4d4d4dceaacd48ced03cb",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "fra",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.087514,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "63a3984160f9121dfe61bcbe3668c25a6a43feadb2fb6f420d1bb22945704b89",
   "translation_model_actual": "gpt-6-luna"

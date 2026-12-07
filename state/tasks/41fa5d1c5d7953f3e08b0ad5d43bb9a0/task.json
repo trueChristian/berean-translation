@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:57+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 6568
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 118,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4556,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3453,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4674
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Article, paragraph 2",
+      "location": "Paragraph 2",
       "severity": "major",
-      "source_quote": "“witnessing at work”",
-      "suggested_fix": "Vervang “by die werk van jou geloof te getuig” met “by die werk van jou geloof te getuig” only if the intended sense is witnessing to one’s faith; more directly, use “om by die werk van jou geloof te getuig” in this parenthetical.",
+      "source_quote": "“whether that be in witnessing at work”",
+      "suggested_fix": "Vervang “by die werk van jou geloof te getuig” met “by die werk van jou geloof te getuig” — actually no change; for the intended meaning, use “by die werk van jou geloof te getuig”",
       "translation_quote": "“by die werk van jou geloof te getuig”"
     }
   ],
+  "finished_at": "2026-12-07T18:30:54+00:00",
   "id": "41fa5d1c5d7953f3e08b0ad5d43bb9a0",
   "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
   "language": "afr",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.087595,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "95aad3d14337a7d39dfce61cbeb1cf71458da2a2acc6c129723d33ef6fa70ee3",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 8176
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 699,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5665,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4562,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6364
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "editor-note, final paragraph",
-      "severity": "major",
-      "source_quote": "<em>--The editors</em>",
-      "suggested_fix": "<em>--संपादकगण</em>",
-      "translation_quote": "<em>--संपादक</em>"
+      "location": "Article body, paragraph beginning “All throughout my pregnancy”",
+      "severity": "minor",
+      "source_quote": "“My family very occasionally went to a church service at a Baptist, or Methodist church”",
+      "suggested_fix": "“मेरा परिवार बहुत कम कभी बैपटिस्ट या मेथोडिस्ट चर्च की सभा में जाता था”",
+      "translation_quote": "“मेरा परिवार बहुत कभी-कभार बैपटिस्ट या मेथोडिस्ट चर्च की सभा में जाता था”"
+    },
+    {
+      "location": "Editor’s note, first paragraph",
+      "severity": "minor",
+      "source_quote": "“and realize how serious it is!”",
+      "suggested_fix": "“और यह समझना कि यह कितना गंभीर है!”",
+      "translation_quote": "“यह समझना कितना गंभीर था कि यह बात कितनी महत्वपूर्ण है!”"
     }
   ],
+  "finished_at": "2026-12-07T18:31:12+00:00",
   "id": "bab4d606df6fbe237402c77868011eba",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "hin",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.088059,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "ecd74c2eb37b2cc44b6b3b67a100f0dcc8c845ef9fdfa2e5d6d0ec815b013efe",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 5461
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Isaiah 58:3, first parenthetical Scripture quotation",
-      "severity": "major",
-      "source_quote": "“and exact all your labours”",
-      "suggested_fix": "<em>Siehe, am Tag eures Fastens geht ihr euren Vergnügungen nach und fordert eure ganze Arbeit ein.</em>",
-      "translation_quote": "„… und treibt alle eure Arbeiter an.“"
     },
     {
-      "location": "Isaiah 58:14, Scripture quotation",
-      "severity": "minor",
-      "source_quote": "“and 1 will cause thee to ride upon the high places of the earth”",
-      "suggested_fix": "<em>Dann wirst du deine Wonne am HERRN haben, und ich werde dich über die Höhen der Erde fahren lassen …</em>",
-      "translation_quote": "„Dann wirst du deine Wonne am HERRN haben, und 1 werde dich über die Höhen der Erde fahren lassen …“"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 884,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 768,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3986,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3983,
+          "cached_tokens": 0
+        },
+        "total_tokens": 4870
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Isaiah 58:13",
+      "severity": "major",
+      "source_quote": "“and shalt honour him”",
+      "suggested_fix": "Ändere „und ihn ehrst“ zu „und den HERRN ehrst“, damit deutlich bleibt, dass Gott geehrt wird.",
+      "translation_quote": "„den heiligen Tag des HERRN ehrwürdig, und ihn ehrst“"
+    }
+  ],
+  "finished_at": "2026-12-07T18:31:13+00:00",
   "id": "bef26de1ec3fdb8813100f6bec119d33",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "deu",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.087145,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "8799ffb3a5f63d78fb3925be49e23b89dc2dd9ca2077e4d37d71d31f0e2bcbeb",
   "translation_model_actual": "gpt-6-luna"

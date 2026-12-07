@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article body, numbered point 3, final sentence of the paragraph",
+      "severity": "minor",
+      "source_quote": "“even if the government had the authority to do so?”",
+      "suggested_fix": "Replace “even al was” with “selfs al was” so the sentence reads “selfs al was die regering daartoe gemagtig?”",
+      "translation_quote": "“even al was die regering daartoe gemagtig?”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

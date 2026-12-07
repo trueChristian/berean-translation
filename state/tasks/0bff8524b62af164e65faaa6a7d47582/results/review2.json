@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bf5a1cca-4512-4244-9d9c-d8fe1dac2f73",
+    "response_id": "chatcmpl-EsV5Tm3o3lKM5RDmQ3VumJlkOyyFi",
+    "usage": {
+      "completion_tokens": 678,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2905,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 2902
+      },
+      "total_tokens": 3583
+    }
+  },
+  "received_at": "2026-12-07T18:30:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2",
+        "severity": "minor",
+        "source_quote": "“on the rainy days and rough nights”",
+        "suggested_fix": "“på regnværsdager og vanskelige netter”",
+        "translation_quote": "“på regnværsdager og urolige kvelder”"
+      },
+      {
+        "location": "Paragraph 4",
+        "severity": "minor",
+        "source_quote": "“Many a good preacher has bowed to the dollar mark.”",
+        "suggested_fix": "“Mange gode forkynnere har bøyd seg for dollartegnet.”",
+        "translation_quote": "“Mange en god forkynner har bøyd seg for dollartegnet.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

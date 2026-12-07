@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Modèle de formation de disciples, dernière puce",
+      "severity": "major",
+      "source_quote": "The meeting involves the home ministry or someone appointed from the home church",
+      "suggested_fix": "La rencontre inclut un responsable du ministère de l’Église locale ou une personne désignée par l’Église d’origine",
+      "translation_quote": "La rencontre inclut le responsable du ministère auprès des familles ou une personne désignée par l’Église d’origine"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

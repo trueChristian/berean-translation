@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Τα σώματά μας προορίζονται…”",
+      "severity": "major",
+      "source_quote": "“The impotent man of 38 years at Bethesda”",
+      "suggested_fix": "«Ο άνθρωπος στη Βηθεσδά, που ήταν παράλυτος επί 38 χρόνια, μπορούσε μόνο να εκφράσει ένα απελπισμένο παράπονο…»",
+      "translation_quote": "«Ο παράλυτος άνδρας των 38 ετών στη Βηθεσδά»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

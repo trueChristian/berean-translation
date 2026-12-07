@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph\",\"severity\":\"major\",\"source_quote\":\"“It couldn’t have been more than 15 minutes since I had dropped into bed from my last admission.”\",\"suggested_fix\":\"Replace «אחרי האשפוז האחרון שלי» with «אחרי קבלת החולה האחרון» or «אחרי האשפוז האחרון שקיבלתי», so it is clear the doctor has just finished admitting a patient, not that he was hospitalized.\",\"translation_quote\":\"«לא ייתכן שעברו יותר מ־15 דקות מאז שנפלתי למיטה אחרי האשפוז האחרון שלי.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 666,
+    "content_evidence_truncated": false,
+    "content_sha256": "8149b30f70b016af2c9991a93b66898da0fd074d7478e434fc26880688160db7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 664,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 508,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9745,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 9742
+      },
+      "total_tokens": 10409
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

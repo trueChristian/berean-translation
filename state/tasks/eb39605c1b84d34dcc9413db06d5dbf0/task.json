@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 12776
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 698,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 660,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8601,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7498,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9299
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "पहला उद्धरण, इफिसियों 3:1-8",
-      "severity": "major",
-      "source_quote": "now he has revealed it by his Holy Spirit through the apostles and prophets",
-      "suggested_fix": "पर अब उसने इसे पवित्र आत्मा के द्वारा प्रेरितों और भविष्यद्वक्ताओं के माध्यम से प्रकट किया है।",
-      "translation_quote": "पर अब उसने इसे पवित्र आत्मा के द्वारा प्रेरितों और भविष्यद्वक्ताओं पर प्रकट किया है।"
-    },
-    {
-      "location": "दूसरा उद्धरण, इफिसियों 2:19-20",
-      "severity": "major",
-      "source_quote": "You are citizens along with all of us as God’s holy people.",
-      "suggested_fix": "तुम परमेश्वर के सभी पवित्र लोगों के साथ सहनागरिक हो।",
-      "translation_quote": "तुम हम सबके साथ परमेश्वर के पवित्र लोगों के नागरिक हो।"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T18:31:18+00:00",
   "id": "eb39605c1b84d34dcc9413db06d5dbf0",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "hin",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.089943,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1badd561a7dbe8aaeb4f0e95211eb59afc14321e8a44111b2360dd8fd69846cf",
   "translation_model_actual": "gpt-6-luna"

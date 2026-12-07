@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 5178
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 902,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 783,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3721,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2618,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4623
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph 8",
+      "location": "Paragraph 4",
       "severity": "major",
-      "source_quote": "lest by living together they should pollute the rest with their contagion",
-      "suggested_fix": "Replace «بعداوهنّ» with «بعدوى ما يحملنه» to preserve the source’s meaning of contagion.",
-      "translation_quote": "لئلا يلوّثن الأخريات بعداوهنّ إن عشن معهنّ"
+      "source_quote": "“For although you may not be immodest among men”",
+      "suggested_fix": "Replace «قد لا تكونين محتشمة بين الناس» with «قد تكونين محتشمة بين الناس» to preserve the source’s negation.",
+      "translation_quote": "«فمع أنك قد لا تكونين محتشمة بين الناس»"
     }
   ],
+  "finished_at": "2026-12-07T18:31:04+00:00",
   "id": "7e6214e5e22e5601f4e534d4d564957e",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "ara",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.087175,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "70729e267834b60cc518dc958102ca8343fbcad82efe10cd3dc35e68bd31d24e",
   "translation_model_actual": "gpt-6-luna"

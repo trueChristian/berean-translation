@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "44588ed0-dd16-4a89-a89b-9ac0d06ae496",
+    "response_id": "chatcmpl-EsUafZ3HWGow2Ap13BUuqhSwjsB9s",
+    "usage": {
+      "completion_tokens": 800,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 661,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5127,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4024,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5927
+    }
+  },
+  "received_at": "2026-12-07T18:31:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "The Use of the Rod, paragraph",
+        "severity": "minor",
+        "source_quote": "“List some of them, such as strong words, standing in the corner, etc.”",
+        "suggested_fix": "Replace “জোরে কথা বলা” with “কড়া কথা বলা” to convey “strong words” rather than loud speech.",
+        "translation_quote": "“সেগুলোর কয়েকটি উল্লেখ করুন, যেমন কড়া কথা বলা, কোণে দাঁড় করিয়ে রাখা ইত্যাদি।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

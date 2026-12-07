@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -68,18 +67,47 @@
         },
         "total_tokens": 27802
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1177,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 952,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 17954,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 16851,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 19131
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "পরিত্রাণতত্ত্বের আলোচনা, কনরাড গ্রেবেলের উদ্ধৃতির আগে",
+      "location": "“And then there is grace ...” paragraph",
       "severity": "major",
-      "source_quote": "If he had power to obey Christ, then he was certain that Christ lived within.",
-      "suggested_fix": "খ্রিস্টের আদেশ পালন করার শক্তি থাকলে, সে নিশ্চিত হতো যে খ্রিস্ট তার মধ্যে বাস করেন।",
-      "translation_quote": "খ্রিস্টের বাধ্য হওয়ার শক্তি থাকলে, সে নিশ্চিত হতো যে খ্রিস্ট তার মধ্যে বাস করেন।"
+      "source_quote": "“the Church dispensed through the Sacraments”",
+      "suggested_fix": "Replace “ধর্মসংস্কারের মাধ্যমে” with “পবিত্র ধর্মীয় আচারগুলোর মাধ্যমে” to convey “through the Sacraments.”",
+      "translation_quote": "“যা গির্জা ধর্মসংস্কারের মাধ্যমে বিতরণ করত”"
+    },
+    {
+      "location": "“And then there is grace ...” paragraph",
+      "severity": "major",
+      "source_quote": "“the well-disposed favor of God toward the understanding sinner”",
+      "suggested_fix": "Replace “অনুতপ্ত মানুষের প্রতি” with wording such as “বোধসম্পন্ন পাপীর প্রতি” so the translation does not change “understanding” to “repentant.”",
+      "translation_quote": "“অনুতপ্ত মানুষের প্রতি ঈশ্বরের সদয় অনুকম্পা”"
     }
   ],
+  "finished_at": "2026-12-07T18:31:13+00:00",
   "id": "bfe00a414af717b43b2647c93201a2ee",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "ben",
@@ -168,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +216,7 @@
     "total_reserved_usd": 0.131481,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "9462dc1f264545faaf35c6580b65ada04bcf4e684bdee1cd19712dc476c9c501",
   "translation_model_actual": "gpt-6-luna"

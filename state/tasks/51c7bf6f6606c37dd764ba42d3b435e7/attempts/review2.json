@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final paragraph\",\"severity\":\"minor\",\"source_quote\":\"they will prevail with God\",\"suggested_fix\":\"... وإذا ثابرت جماعة من الناس على هذا الحال وجاهدت في الصلاة، ظفرت باستجابة الله، وستأتي النهضة الروحية.\",\"translation_quote\":\"غلبت عند الله\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 411,
+    "content_evidence_truncated": false,
+    "content_sha256": "d60abc2623c378081cb39dad20870f599c0adcb08974cdba06f4158df3ef0823",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 826,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 724,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6287,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5184,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7113
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

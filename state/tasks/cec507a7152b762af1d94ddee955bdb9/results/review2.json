@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "14119dfb-0f11-4bc1-8fae-9a4b24d2892f",
+    "response_id": "chatcmpl-EsV2smLBFfKGoOHlncRkXO6Bw1KV0",
+    "usage": {
+      "completion_tokens": 617,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2639,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 2636
+      },
+      "total_tokens": 3256
+    }
+  },
+  "received_at": "2026-12-07T18:31:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "歌词第3节",
+        "severity": "minor",
+        "source_quote": "“Thy holiness and love that comes from heav’n above”",
+        "suggested_fix": "“使周围的人都能看见你的圣洁，以及从天而来的慈爱”",
+        "translation_quote": "“看见你那从天而来的圣洁与慈爱”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

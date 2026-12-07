@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة الأولى\",\"severity\":\"minor\",\"source_quote\":\"I felt a bit hen-pecked at times\",\"suggested_fix\":\"شعرت أحيانًا بأن النساء يلححن عليّ أو يسيطرن عليّ\",\"translation_quote\":\"شعرت ... أحيانًا بشيء من مضايقة النساء لي\"},{\"location\":\"الفقرة الأخيرة\",\"severity\":\"minor\",\"source_quote\":\"a wish, a want, or a desire\",\"suggested_fix\":\"بل أمنية أو رغبة أو تطلّع\",\"translation_quote\":\"أمنية أو رغبة أو مشيئة\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 612,
+    "content_evidence_truncated": false,
+    "content_sha256": "1601344883ef68bcf285812659a8cf27c3dfe0bfc2093ec49fdf71e48bd62b30",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1124,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 961,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7821,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6718,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8945
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

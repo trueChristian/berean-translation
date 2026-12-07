@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Ben, paragraph beginning “As God poured grace…”\",\"severity\":\"major\",\"source_quote\":\"“As God poured grace in my life, I found brokenness repeatedly.”\",\"suggested_fix\":\"Replace “nilivunjika moyo tena na tena” with “nilijikuta katika hali ya kuvunjika tena na tena” to convey spiritual brokenness rather than discouragement.\",\"translation_quote\":\"“Mungu alipomimina neema maishani mwangu, nilivunjika moyo tena na tena.”\"},{\"location\":\"Rachel, paragraph beginning “I still have a long way to go…”\",\"severity\":\"minor\",\"source_quote\":\"“I have Jesus, full and free.”\",\"suggested_fix\":\"Replace “Ninaye Yesu, kikamilifu na bila malipo” with “Ninaye Yesu kikamilifu na kwa uhuru” to avoid the unintended sense of Jesus being provided free of charge.\",\"translation_quote\":\"“Ninaye Yesu, kikamilifu na bila malipo.”\"},{\"location\":\"Final quotation, Psalm 27:1&4\",\"severity\":\"major\",\"source_quote\":\"“One thing have I desired of the LORD, that will I seek after”\",\"suggested_fix\":\"Replace “Neno moja nimeliomba kwa Bwana” with “Jambo moja nimeliomba kwa Bwana” to preserve the meaning “one thing.”\",\"translation_quote\":\"“Neno moja nimeliomba kwa Bwana, nalo ndilo nitakalolitafuta”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1312,
+    "content_evidence_truncated": false,
+    "content_sha256": "982d331056eb8a362b0515b1a73995906ee530539263ad39df826ec979848f82",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 979,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 640,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9939,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8836,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10918
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

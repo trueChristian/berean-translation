@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph 4, quoted letter",
+      "severity": "major",
+      "source_quote": "“some people are simply too learned to be evangelized.”",
+      "suggested_fix": "“कुछ लोग बस इतने विद्वान हैं कि उन्हें सुसमाचार ग्रहण नहीं कराया जा सकता।”",
+      "translation_quote": "“कुछ लोग बस इतने विद्वान हैं कि उनका सुसमाचार प्रचार नहीं किया जा सकता।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

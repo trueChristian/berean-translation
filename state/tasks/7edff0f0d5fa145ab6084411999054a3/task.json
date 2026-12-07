@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 4518
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 454,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 422,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3444,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2341,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3898
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, first list, item 5",
-      "severity": "major",
-      "source_quote": "“The Remnant”, or any section of it.",
-      "suggested_fix": "Ett uppmuntrande eller rådgivande ord om <em>Remnant</em>, eller någon del av den.",
-      "translation_quote": "<em>Resterna</em>, eller någon del av den."
-    },
-    {
-      "location": "Title",
-      "severity": "minor",
-      "source_quote": "Precious Letters from Our Readers",
-      "suggested_fix": "Värdefulla brev från våra läsare",
-      "translation_quote": "Kära brev från våra läsare"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T18:31:04+00:00",
   "id": "7edff0f0d5fa145ab6084411999054a3",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "swe",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.086804,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7de4cfa2fe6549f65e0ee3370d32bdd3f411f37b40819a2295285f322d5e0a73",
   "translation_model_actual": "gpt-6-luna"

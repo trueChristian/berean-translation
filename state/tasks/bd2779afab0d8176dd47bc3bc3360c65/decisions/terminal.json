@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphs 1 and 12",
+      "severity": "major",
+      "source_quote": "“our gym-sized armory” / “The National Guard armory in San Rafael”",
+      "suggested_fix": "Preserve the venue identity, for example: “nosso pavilhão da Guarda Nacional, do tamanho de um ginásio” and “o pavilhão da Guarda Nacional em San Rafael”.",
+      "translation_quote": "“nosso salão do tamanho de um ginásio” / “o salão da Guarda Nacional em San Rafael”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

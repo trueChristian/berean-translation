@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 18657
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1116,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 890,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12488,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11385,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13604
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning “At the Booth home…”; quotation following the Isaiah 28:9 blockquote",
-      "severity": "major",
-      "source_quote": "“Precept upon precept, line upon line, here a little, and there a little. Isaiah 29:10”",
-      "suggested_fix": "Preserve the printed reference number: change the citation to ישעיהו כ״ט:10.",
-      "translation_quote": "״כי צו לצו, צו לצו; קו לקו, קו לקו; זעיר שם, זעיר שם. ישעיהו כ״ח:10"
+      "location": "פסקה תחת הכותרת ״האווירה השלטת״",
+      "severity": "minor",
+      "source_quote": "“their house was on fire continually, burning with an atmosphere of the spirit”",
+      "suggested_fix": "Replace ״באווירת רוח הקודש״ with ״באווירה רוחנית״ to avoid making the source’s less specific wording explicitly refer to the Holy Spirit.",
+      "translation_quote": "״ביתם בער ללא הרף, באווירת רוח הקודש״"
     },
     {
-      "location": "Paragraph beginning “When there is love at home…”; Malachi quotation",
-      "severity": "major",
-      "source_quote": "“And wherefore made he them one? That he might seek a godly seed.”",
-      "suggested_fix": "Translate the full question and purpose, for example: ״ולשם מה עשה אותם לאחד? כדי לבקש לו זרע ירא אלוהים.״",
-      "translation_quote": "״ולמה אחד? מבקש זרע אלוהים.״"
+      "location": "פסקה תחת הכותרת ״האווירה השלטת״",
+      "severity": "minor",
+      "source_quote": "“This holy fragrance is so important in a Christian home.”",
+      "suggested_fix": "Replace ״הריחוח הקדוש״ with the more idiomatic Hebrew ״הניחוח הקדוש״.",
+      "translation_quote": "״הריחוח הקדוש הזה חשוב כל כך בבית נוצרי״"
     }
   ],
+  "finished_at": "2026-12-07T18:30:48+00:00",
   "id": "1d1e6293f8181c9bf65bc62018c4d04b",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "heb",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.128762,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "eabf128174edb1cde594f0ab3b692d2a2976f5aa9855625a9eb9c377bd11d866",
   "translation_model_actual": "gpt-6-luna"

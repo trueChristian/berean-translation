@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "a17017802affc3d322e26d817188b6e19649821dd0510da35d375939572c690d",
   "base_metadata_sha256": "879bc1033b975dec93f83cd34087e07aca2cbf04735be5f743414f9de9e24ef9",
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 15191
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 456,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 424,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10118,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9015,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10574
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Opening paragraph, sentences 1 and 3",
-      "severity": "major",
-      "source_quote": "“my pager going off” / “the number on the pager”",
-      "suggested_fix": "Replace “kipaja” with a term for a pager, such as “kipajeri” or “kifaa cha kuita,” in both places: “mlio wa kipajeri changu” and “nambari kwenye kipajeri.”",
-      "translation_quote": "“mlio wa kipaja changu ulipolia” / “Niliangalia nambari kwenye kipaja.”"
-    },
-    {
-      "location": "Heading before the paragraph beginning “Nimeyaacha haya hadi mwisho”",
-      "severity": "minor",
-      "source_quote": "“Focus on God”",
-      "suggested_fix": "Use “Mkazie Mungu fikira” or “Kumwelekeza Mungu fikira” to express focusing attention on God.",
-      "translation_quote": "“Mwelekeze Mungu”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T18:30:58+00:00",
   "id": "53713827d67f20437e0b9094d26d6385",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "swa",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.090524,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f6158bf1c87fc66657d71bd0a33204575faa769fd39561a3b491290821b928dd",
   "translation_model_actual": "gpt-6-luna"

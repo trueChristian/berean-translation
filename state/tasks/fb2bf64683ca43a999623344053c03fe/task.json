@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 3822
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 546,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 421,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2942,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 2939
+        },
+        "total_tokens": 3488
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph 2",
-      "severity": "major",
-      "source_quote": "A hard scolding rarely ever brings the anointing of God’s spirit upon a meeting.",
-      "suggested_fix": "En hård utskällning för nästan aldrig med sig Guds Andes smörjelse över ett möte.",
-      "translation_quote": "En hård utskällning för aldrig nästan Guds Andes smörjelse över ett möte."
-    },
-    {
-      "location": "HTML, paragraph 2",
-      "severity": "major",
-      "source_quote": "Preach to the people and never at them, especially those who are absent.",
-      "suggested_fix": "Predika till människorna, aldrig mot dem, särskilt inte mot dem som är frånvarande.",
-      "translation_quote": "Predika för människorna, aldrig åt dem, särskilt inte åt dem som är frånvarande."
+      "location": "HTML, fourth paragraph",
+      "severity": "minor",
+      "source_quote": "Rehashed sermons will not fill the bill for a spiritual church.",
+      "suggested_fix": "Byt ut ”Omarbetade predikningar” mot ”Återanvända predikningar” för att tydligare återge att predikningarna återanvänds.",
+      "translation_quote": "Omarbetade predikningar räcker inte för en andlig församling."
     }
   ],
+  "finished_at": "2026-12-07T18:31:21+00:00",
   "id": "fb2bf64683ca43a999623344053c03fe",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "swe",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.086609,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9194211363e0e101f8cc2b62d999c1f1df47ba2fa2298a89edb1e2705a4d5ae3",
   "translation_model_actual": "gpt-6-luna"

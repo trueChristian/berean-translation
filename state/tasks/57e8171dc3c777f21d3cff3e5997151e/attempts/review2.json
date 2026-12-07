@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第一节诗歌，第4行\",\"severity\":\"minor\",\"source_quote\":\"“How the Saviour came to die!”\",\"suggested_fix\":\"“救主如何降世受死！”\",\"translation_quote\":\"“救主如何受死！”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 278,
+    "content_evidence_truncated": false,
+    "content_sha256": "f281ae47f1754178dfee53cdc780da9e1659956728e8951332a558435ef6213c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 726,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 635,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2073,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 970,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2799
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

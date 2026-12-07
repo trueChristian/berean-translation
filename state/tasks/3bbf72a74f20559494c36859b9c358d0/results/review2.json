@@ -1,0 +1,73 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7f03391c-ec48-41f6-9298-56b9fc4e2493",
+    "response_id": "chatcmpl-EsUfNzAQPzunu3VpsSIYxOoTfCjVz",
+    "usage": {
+      "completion_tokens": 519,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7505,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6402,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8024
+    }
+  },
+  "received_at": "2026-12-07T18:30:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "شعر، وہ کون ہے؟ آغاز",
+        "severity": "major",
+        "source_quote": "“... all the city was moved, saying, Who is this?”",
+        "suggested_fix": "”... سارا شہر یہ کہتے ہوئے ہل اٹھا، یہ کون ہے؟“",
+        "translation_quote": "”... سارا شہر یہ کہتے ہوئے ہل اٹھا، یہ کون ہے؟“"
+      },
+      {
+        "location": "نظم، ’اس کا نام؟‘ کے بعد، آخری جملہ",
+        "severity": "major",
+        "source_quote": "He is the fountain filled with blood!",
+        "suggested_fix": "وہ خون سے بھرا ہوا چشمہ ہے!",
+        "translation_quote": "وہ خون سے بھرا ہوا چشمہ ہے!"
+      },
+      {
+        "location": "نظم، ’جب میں ٹوٹ جاتا ہوں‘ کے بعد کی سطر",
+        "severity": "major",
+        "source_quote": "When I’m persecuted He heals me;",
+        "suggested_fix": "جب مجھ پر ظلم ہوتا ہے تو وہ مجھے شفا دیتا ہے؛",
+        "translation_quote": "جب مجھ پر ظلم ہوتا ہے تو وہ مجھے شفا دیتا ہے؛"
+      },
+      {
+        "location": "نظم، ’وہ ہر چیز، ہر جگہ‘ والا پیراگراف",
+        "severity": "major",
+        "source_quote": "He is everything, everywhere, every time, and in every way!",
+        "suggested_fix": "وہ ہر چیز، ہر جگہ، ہر وقت اور ہر لحاظ سے سب کچھ ہے!",
+        "translation_quote": "وہ ہر چیز، ہر جگہ، ہر وقت اور ہر لحاظ سے سب کچھ ہے!"
+      },
+      {
+        "location": "آخری اقتباس، یسعیاہ 45:22-23",
+        "severity": "major",
+        "source_quote": "for I am God, and there is none else.",
+        "suggested_fix": "کیونکہ میں خدا ہوں اور میرے سوا کوئی نہیں۔",
+        "translation_quote": "کیونکہ خدا میں ہوں اور میرے سوا کوئی نہیں۔"
+      },
+      {
+        "location": "آخری اقتباس، یسعیاہ 45:22-23",
+        "severity": "major",
+        "source_quote": "I have sworn by myself, the word is gone out of my mouth in righteousness, and shall not return,",
+        "suggested_fix": "میں نے اپنی ذات کی قسم کھائی ہے؛ میرے منہ سے راستبازی کا کلام نکلا ہے اور واپس نہ آئے گا،",
+        "translation_quote": "میں نے اپنی ذات کی قسم کھائی ہے، میرے منہ سے راستبازی کا کلام نکلا ہے اور واپس نہ آئے گا کہ"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 85
+  }
+}

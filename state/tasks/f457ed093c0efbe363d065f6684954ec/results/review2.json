@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8add6ee8-b0e9-4fc7-8ad4-76308c73611d",
+    "response_id": "chatcmpl-EsUbduSmkBptW0NHopRjc5v7xa3IU",
+    "usage": {
+      "completion_tokens": 654,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3545,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2442,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4199
+    }
+  },
+  "received_at": "2026-12-07T18:31:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पत्र: संपादकों को, अनुच्छेद 3",
+        "severity": "major",
+        "source_quote": "“my Father knew just the perfect time to send them my way”",
+        "suggested_fix": "“मेरे स्वर्गीय पिता ने” को “मेरे पिता परमेश्वर ने” करें, ताकि यह स्पष्ट रहे कि लेखिका परमेश्वर की बात कर रही हैं, किसी दिवंगत पिता की नहीं।",
+        "translation_quote": "“मेरे स्वर्गीय पिता ने उन्हें ठीक सही समय पर मेरी ओर भेजा।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "48e8cd03-2cec-4adc-be36-c937f2fc9db7",
+    "response_id": "chatcmpl-EsUfYDZGpRWYCZARXb03BIpvtK0zA",
+    "usage": {
+      "completion_tokens": 829,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 696,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11885,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10782,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12714
+    }
+  },
+  "received_at": "2026-12-07T18:30:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Closing Scripture quotation, 2 Peter 3:18",
+        "severity": "major",
+        "source_quote": "To him be glory both now and forever.",
+        "suggested_fix": "Replace „Ihm sei die Herrlichkeit, sowohl jetzt als auch bis zum Tag der Ewigkeit!“ with „Ihm sei die Herrlichkeit, sowohl jetzt als auch in Ewigkeit!“",
+        "translation_quote": "Ihm sei die Herrlichkeit, sowohl jetzt als auch bis zum Tag der Ewigkeit!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

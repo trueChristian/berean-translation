@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "“the hardness of a slippery floor”",
+      "suggested_fix": "Replace “הקושי של רצפה חלקה” with “קשיחותה של רצפה חלקה” to convey the floor’s hardness rather than its difficulty.",
+      "translation_quote": "“את הקושי של רצפה חלקה”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

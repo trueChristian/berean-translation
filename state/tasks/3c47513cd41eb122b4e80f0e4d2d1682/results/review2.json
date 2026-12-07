@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b5b2e3cf-aaac-4a3e-ac59-c9e6d4871f70",
+    "response_id": "chatcmpl-EsV3RPlr2nS4HPyqHUwR1UUXF4G3M",
+    "usage": {
+      "completion_tokens": 1002,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 892,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14317,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 14314
+      },
+      "total_tokens": 15319
+    }
+  },
+  "received_at": "2026-12-07T18:30:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article HTML, paragraph 20, analogy about young people and birth control",
+        "severity": "minor",
+        "source_quote": "Young people are going to be promiscuous anyway",
+        "suggested_fix": "« Les jeunes auront de toute façon des relations sexuelles avec plusieurs partenaires »",
+        "translation_quote": "les jeunes auront de toute façon des relations sexuelles précoces et multiples"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

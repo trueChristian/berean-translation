@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Stycket som börjar ”Jag ser ett mönster …”, slutet",
+      "severity": "major",
+      "source_quote": "“they will prevail with God, and revival will come.”",
+      "suggested_fix": "Ändra till exempelvis: ”kommer de att få sin bön besvarad av Gud, och väckelsen kommer.”",
+      "translation_quote": "”kommer de att vinna gehör hos Gud, och väckelsen kommer.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

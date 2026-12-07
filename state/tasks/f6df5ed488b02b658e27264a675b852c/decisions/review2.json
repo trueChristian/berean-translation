@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "ملاحظة المحررين، الفقرة الأولى",
+      "severity": "minor",
+      "source_quote": "“amazing grace, ‘tis heaven below to feel the blood applied”",
+      "suggested_fix": "«ما أروع النعمة؛ إنها سماء على الأرض أن نشعر بفاعلية دم المسيح فينا»",
+      "translation_quote": "«ما أروع النعمة؛ إنها سماء على الأرض أن نشعر بأن الدم قد طُبّق علينا»"
+    },
+    {
+      "location": "ملاحظة المحررين، الفقرة الثانية",
+      "severity": "minor",
+      "source_quote": "“To help support her family she takes in sewing.”",
+      "suggested_fix": "«وللمساعدة في إعالة أسرتها، تعمل في الخياطة.»",
+      "translation_quote": "«وللمساعدة في إعالة أسرتها، تستقبل أعمال الخياطة.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

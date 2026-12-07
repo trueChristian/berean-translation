@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"major\",\"source_quote\":\"Of Whom the World Was Not Worthy\",\"suggested_fix\":\"Tentang Mereka yang Tidak Layak bagi Dunia\",\"translation_quote\":\"Tentang Mereka yang Tidak Layak bagi Dunia\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 281,
+    "content_evidence_truncated": false,
+    "content_sha256": "4ea1449778f60842a7130f6a8968b23e8e5781d8741dd9f83119e4c14ca3f9b8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 413,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 332,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2023,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 920,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2436
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

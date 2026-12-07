@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "de5f10b9-b023-4e4f-9ab3-5b0c2e3354e0",
+    "response_id": "chatcmpl-EsUdXeTaGCQB66FmLsrk2dKWa1ll9",
+    "usage": {
+      "completion_tokens": 1011,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 814,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8738,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7635,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9749
+    }
+  },
+  "received_at": "2026-12-07T18:31:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Parágrafo iniciado por “Na verdade, Deus geralmente escolhe...”",
+        "severity": "minor",
+        "source_quote": "“God generally chooses the youth as the instruments of His propagation.”",
+        "suggested_fix": "“Deus geralmente escolhe os jovens como instrumentos para propagar sua obra.”",
+        "translation_quote": "“Deus geralmente escolhe os jovens como instrumentos de sua propagação.”"
+      },
+      {
+        "location": "Parágrafo iniciado por “Às vezes, perguntamo-nos...”",
+        "severity": "minor",
+        "source_quote": "“Anyone with any age on their bones can testify to a poor experience…”",
+        "suggested_fix": "“Qualquer pessoa que já tenha vivido algum tempo pode testemunhar uma experiência ruim…”",
+        "translation_quote": "“Qualquer pessoa com certa idade no corpo pode testemunhar uma experiência ruim…”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

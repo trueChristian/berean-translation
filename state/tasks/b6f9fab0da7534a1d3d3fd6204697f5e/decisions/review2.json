@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Άρθρο, παράγραφος που αρχίζει «Σκέφτομαι τις δραστηριότητες…»",
+      "severity": "minor",
+      "source_quote": "“songs, jingles and sayings”",
+      "suggested_fix": "Αντικαταστήστε το «jingles» με «διαφημιστικά τραγουδάκια» ή άλλη σύγχρονη ελληνική απόδοση.",
+      "translation_quote": "«τα τραγούδια, τα jingles και τις φράσεις»"
+    },
+    {
+      "location": "Άρθρο, παράγραφος που αρχίζει «Η καρδιά μου βάρυνε…»",
+      "severity": "minor",
+      "source_quote": "“subtly New Age”",
+      "suggested_fix": "Αποδώστε το ως «με διακριτικά στοιχεία της Νέας Εποχής» ή «που προωθούσαν διακριτικά ιδέες της Νέας Εποχής».",
+      "translation_quote": "«διακριτικά της Νέας Εποχής»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Первый абзац обращения; разделы «Текущие события» и «Остерегайтесь шёпота»\",\"severity\":\"minor\",\"source_quote\":\"“family devotions” / “devotional time”\",\"suggested_fix\":\"В этих контекстах заменить «семейных богослужений» на «семейных духовных занятий» или другой естественный вариант, не подразумевающий церковное богослужение.\",\"translation_quote\":\"«во время семейных богослужений»; «начните семейное богослужение шёпотом»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 777,
+    "content_evidence_truncated": false,
+    "content_sha256": "1500d9b575a4ee5e268ad89bdc37b953b4749b54f9101764a8658c3ad2c2fce6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 927,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 763,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4823,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3720,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5750
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

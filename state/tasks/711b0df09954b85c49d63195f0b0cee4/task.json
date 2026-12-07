@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,25 +67,47 @@
         },
         "total_tokens": 7251
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1120,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 865,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4885,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 4882
+        },
+        "total_tokens": 6005
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
       "location": "First paragraph",
       "severity": "major",
-      "source_quote": "“speak as the oracles of God”",
-      "suggested_fix": "«να μιλάμε ως εκπρόσωποι του Θεού»",
-      "translation_quote": "«να μιλάμε ως στόματα του Θεού»"
+      "source_quote": "“I would like to challenge us to speak as the oracles of God.”",
+      "suggested_fix": "«θα ήθελα να μας προτρέψω να μιλάμε μεταφέροντας τα λόγια του Θεού.»",
+      "translation_quote": "«θα ήθελα να μας προτρέψω να μιλάμε ως εκπρόσωποι του Θεού.»"
     },
     {
-      "location": "Title; paragraph beginning “The challenge”; paragraphs beginning “We, as God’s church” and “So, according to God’s Word”; corresponding uses throughout",
-      "severity": "major",
-      "source_quote": "“Children or Kids”; “don’t use the world’s terminology of kids to demean our children”; “Does God call children, or your child, a kid?”",
-      "suggested_fix": "Keep the English term *kid/kids* where the article discusses that specific English word, and clarify its child-related slang sense in Greek; for example, title: «Παιδιά ή “kids”». Avoid presenting «κατσικάκι» as the ordinary Greek equivalent for calling children “kids.”",
-      "translation_quote": "«Παιδιά ή κατσικάκια»; «την ορολογία του κόσμου, που αποκαλεί τα παιδιά μας “κατσικάκια”»; «Αποκαλεί ο Θεός τα παιδιά γενικά ή το δικό σας παιδί “κατσικάκι”;»"
+      "location": "Paragraph beginning “Στα Ευαγγέλια…”",
+      "severity": "minor",
+      "source_quote": "“The Greek renders idle as: inactive, lazy, useless.”",
+      "suggested_fix": "«Η ελληνική λέξη που αποδίδεται ως <em>idle</em> σημαίνει: ανενεργή, τεμπέλικη, άχρηστη.»",
+      "translation_quote": "«Στα ελληνικά, η λέξη <em>ανώφελη</em> αποδίδεται με τις έννοιες: ανενεργή, τεμπέλικη, άχρηστη.»"
     }
   ],
+  "finished_at": "2026-12-07T18:31:02+00:00",
   "id": "711b0df09954b85c49d63195f0b0cee4",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "ell",
@@ -175,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +216,7 @@
     "total_reserved_usd": 0.087135,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "fb2745811918ab42cec90adae5ccd0904e5d8ff368e99321e694fc06a9c356e3",
   "translation_model_actual": "gpt-6-luna"

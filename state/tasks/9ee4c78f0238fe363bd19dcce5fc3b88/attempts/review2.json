@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph; paragraph introducing the responses; 1991 outbreak paragraph\",\"severity\":\"major\",\"source_quote\":\"“the Amish tend to have a much lower rate of autism”; “even some plain people”; “400 of our plain brothers and sisters”\",\"suggested_fix\":\"Use a Dutch rendering that preserves “plain people” as the name for the plain Anabaptist community, rather than translating it as “simple people.” For example: “de Amish-gemeenschappen” in these contexts.\",\"translation_quote\":\"“de Amish doorgaans veel minder autisme hebben”; “ook van sommige eenvoudige mensen”; “400 van onze eenvoudige broeders en zusters”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 729,
+    "content_evidence_truncated": false,
+    "content_sha256": "fd1bc1e4016001a9d8aa28e2731e3c99e913c5e08b84f7c669dcb66cd470f320",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1069,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 896,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13898,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12795,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14967
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9ca02790-f30f-41ff-ad37-ceeec943d6d7",
+    "response_id": "chatcmpl-EsUc2sRxtwtAci8CINlRWkOzdnc2W",
+    "usage": {
+      "completion_tokens": 668,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9205,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8102,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9873
+    }
+  },
+  "received_at": "2026-12-07T18:31:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "החלק „ניחוחה הקורן של אם יראת אלוהים”, הפסקה השנייה",
+        "severity": "major",
+        "source_quote": "Corrie ten Boom suffered with poor health throughout her mothering years and died when Corrie was but a youth.",
+        "suggested_fix": "אמה של קורי טן בום סבלה מבריאות לקויה לאורך שנות אימהותה ומתה כשקורי הייתה עדיין צעירה.",
+        "translation_quote": "קורי טן בום סבלה מבריאות לקויה לאורך שנות אימהותה, ומתה כשקורי הייתה עדיין צעירה."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML article, paragraph beginning «عندما نعيش في الخطية»",
+      "severity": "minor",
+      "source_quote": "“the old connections are torn down and that ‘material’ is used to build the new bridge!”",
+      "suggested_fix": "والجانب الرائع هو أنه عندما تبدأ الخلايا العصبية في تكوين مسارات جديدة في أذهاننا، تُهدم الروابط القديمة وتُستخدم تلك «المادة» لبناء الجسر الجديد!",
+      "translation_quote": "«تُهدم الروابط القديمة ويُستخدم ذلك “المواد” لبناء الجسر الجديد!»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

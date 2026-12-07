@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "b95697170b9957f95bedbcd91dd58557e78c6c84078a039beb0392313b79ad50",
   "base_metadata_sha256": "0636b2d38153c3faef4bfe5d3a3b5a18406d1d8558bb4a64721650c008ebd328",
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -68,25 +67,89 @@
         },
         "total_tokens": 13157
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "第三段，提摩太前书 4:12 引文",
-      "severity": "major",
-      "source_quote": "“in word, in conversation, in charity, in spirit, in faith, in purity”",
-      "suggested_fix": "在“爱心”与“信心”之间补入“灵性”，使引文完整：“在言语、行为、爱心、灵性、信心、清洁上……”",
-      "translation_quote": "“在言语、行为、爱心、信心、清洁上”"
     },
     {
-      "location": "“盼望”部分，奥斯卡·王尔德引文",
-      "severity": "major",
-      "source_quote": "“Most people exist, that is all.”",
-      "suggested_fix": "将“只是活着”改为“只是存在”，以保留原句中“活着”与“仅仅存在”的对比。",
-      "translation_quote": "“大多数人只是活着，仅此而已。”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1114,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8989,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7886,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10103
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "第1段，浪子故事",
+      "severity": "major",
+      "source_quote": "It was a the younger prodigal brother that asked for an early draw on his inheritance then went and wasted it on riotous living.",
+      "suggested_fix": "曾有一个年幼的浪子弟弟，要求提前分得自己的产业，随后便去过放荡的生活，把产业挥霍一空。",
+      "translation_quote": "曾有一个年幼的浪子弟弟，要求提前分得自己的产业，随后便去放荡度日，把产业挥霍一空。"
+    },
+    {
+      "location": "第1段，底拿的后果",
+      "severity": "major",
+      "source_quote": "There, she was exposed to the heathen young men of the land and occasioned a bloody massacre, leaving Jacob as a stench in the land.",
+      "suggested_fix": "在那里，她接触了当地的异教青年，后来引发了一场血腥屠杀，使雅各在当地成为众人厌恶的对象。",
+      "translation_quote": "在那里，她接触了当地的异教青年，酿成了一场血腥屠杀，使雅各在那地成为臭名。"
+    },
+    {
+      "location": "第3段，约瑟的经文引用",
+      "severity": "major",
+      "source_quote": "Joseph, of sterling character, was sent by God into Egypt at the age of 17 to preserve life (–see Genesis 45:5).",
+      "suggested_fix": "……约瑟在十七岁时被卖到埃及，后来神差遣他先来，为要保全性命（——见创世记 45:5）。",
+      "translation_quote": "品格高尚的约瑟，在十七岁时受神差遣到埃及，为要保全性命（——见创世记 45:5）。"
+    },
+    {
+      "location": "第3段，大卫与歌利亚",
+      "severity": "major",
+      "source_quote": "…Am I a dog, that thou comest to me with staves… –1 Samuel 17:43.",
+      "suggested_fix": "……你拿着杖到我这里来，我岂是狗呢？……——撒母耳记上 17:43。",
+      "translation_quote": "……你拿着杖到我这里来，我岂是狗呢？……——撒母耳记上 17:43。"
+    },
+    {
+      "location": "第8段，所谓“DO”",
+      "severity": "major",
+      "source_quote": "Christ has not called us to foster a fondness for the past nor a wistful longing for the “DO” of our youth.",
+      "suggested_fix": "但基督并没有呼召我们沉溺于过去，也没有呼召我们怅然怀念青春时那种“行动力”。",
+      "translation_quote": "但基督并没有呼召我们沉溺于过去，也没有呼召我们怅然怀念青春时“干劲十足”的日子。"
+    },
+    {
+      "location": "第14段，毕士大池边的人",
+      "severity": "major",
+      "source_quote": "The impotent man of 38 years at Bethesda could only utter a hopeless complaint when Christ asked him, …Wilt thou be made whole? –John 5:6.",
+      "suggested_fix": "毕士大池边那个病了三十八年、不能行动的人，在基督问他“你要痊愈吗？”（——约翰福音 5:6）时，只能说出绝望的怨言。",
+      "translation_quote": "毕士大池边那个病了三十八年、不能行动的人，在基督问他你要痊愈吗？——约翰福音 5:6。时，只能说出绝望的怨言。"
+    },
+    {
+      "location": "第15段，约翰福音 21:18 引文",
+      "severity": "major",
+      "source_quote": "When thou wast young, thou girdedst thyself, and walkedst whither thou wouldest: but when thou shalt be old, thou shalt stretch forth thy hands, and another shall gird thee, and carry thee whither thou wouldest not.",
+      "suggested_fix": "我实实在在地告诉你，你年轻的时候，自己束上带子，随意往来；但年老的时候，你要伸出手来，别人要把你束上，带你到不愿意去的地方。",
+      "translation_quote": "我实实在在地告诉你，你年少的时候，自己束上带子，随意往来；但年老的时候，你要伸出手来，别人要把你束上，带你到不愿意去的地方。"
+    },
+    {
+      "location": "第17段，耶利米哀歌 3:27-29 引文",
+      "severity": "major",
+      "source_quote": "It is good for a man that he bear the yoke in his youth … He putteth his mouth in the dust; if so be there may be hope.",
+      "suggested_fix": "人在幼年负轭，这原是好的……他当口贴尘埃，或者有指望。",
+      "translation_quote": "人在幼年负轭，这原是好的……他当口贴尘埃，或者有指望。"
+    }
+  ],
+  "finished_at": "2026-12-07T18:30:45+00:00",
   "id": "0786dca6a8b4e91f177d969459e9db8e",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "cmn",
@@ -175,7 +238,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +258,7 @@
     "total_reserved_usd": 0.090149,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "a610be10aab1b53dce136eb21fab0dfa8b33bab993b8f8ef7f85268290048522",
   "translation_model_actual": "gpt-6-luna"

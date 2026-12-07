@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "正文第2段",
+      "severity": "minor",
+      "source_quote": "“people called them an icebox”",
+      "suggested_fix": "将“冰柜”改为“冰箱”或“旧式冰箱”，以避免把旧式冰箱误解为冷冻柜。",
+      "translation_quote": "“人们把它们叫作冰柜”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

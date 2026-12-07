@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0c29daef-7ee0-4ac3-bb09-24ce747d4c76",
+    "response_id": "chatcmpl-EsUk0Q7d66wVsDIZDiws7Wy5u24zP",
+    "usage": {
+      "completion_tokens": 1177,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 952,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17954,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16851,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 19131
+    }
+  },
+  "received_at": "2026-12-07T18:31:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "“And then there is grace ...” paragraph",
+        "severity": "major",
+        "source_quote": "“the Church dispensed through the Sacraments”",
+        "suggested_fix": "Replace “ধর্মসংস্কারের মাধ্যমে” with “পবিত্র ধর্মীয় আচারগুলোর মাধ্যমে” to convey “through the Sacraments.”",
+        "translation_quote": "“যা গির্জা ধর্মসংস্কারের মাধ্যমে বিতরণ করত”"
+      },
+      {
+        "location": "“And then there is grace ...” paragraph",
+        "severity": "major",
+        "source_quote": "“the well-disposed favor of God toward the understanding sinner”",
+        "suggested_fix": "Replace “অনুতপ্ত মানুষের প্রতি” with wording such as “বোধসম্পন্ন পাপীর প্রতি” so the translation does not change “understanding” to “repentant.”",
+        "translation_quote": "“অনুতপ্ত মানুষের প্রতি ঈশ্বরের সদয় অনুকম্পা”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

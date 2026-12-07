@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第一段\",\"severity\":\"minor\",\"source_quote\":\"a peculiar treasure unto me above all people\",\"suggested_fix\":\"你们若实在听从我的声音，遵守我的约，就要成为我在万民之上的珍宝。\",\"translation_quote\":\"你们若实在听从我的声音，遵守我的约，就要在万民中作属我的珍宝。\"},{\"location\":\"第七段\",\"severity\":\"minor\",\"source_quote\":\"THEN shalt thou understand the fear of the LORD\",\"suggested_fix\":\"你就明白敬畏耶和华，也必得以认识神。\",\"translation_quote\":\"你就明白敬畏耶和华的道，也必得以认识神。\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 666,
+    "content_evidence_truncated": false,
+    "content_sha256": "429d49e338eb5902e2b67dd781ce762273df034cb3e912a610a71cf279a6488c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 842,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 649,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3640,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2537,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4482
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

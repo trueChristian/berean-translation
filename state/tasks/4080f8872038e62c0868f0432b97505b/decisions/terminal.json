@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "First image alt text",
+      "severity": "minor",
+      "source_quote": "A shaggy goat.",
+      "suggested_fix": "Mbuzi mwenye manyoya marefu na yaliyovurugika.",
+      "translation_quote": "Mbuzi mwenye manyoya marefu na machafu."
+    },
+    {
+      "location": "Glossary list, Greek definition of Child",
+      "severity": "minor",
+      "source_quote": "half grown boy or girl, immature.",
+      "suggested_fix": "mvulana au msichana aliyekua kiasi lakini ambaye bado hajakomaa.",
+      "translation_quote": "mvulana au msichana aliyekua nusu, ambaye bado hajakomaa."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

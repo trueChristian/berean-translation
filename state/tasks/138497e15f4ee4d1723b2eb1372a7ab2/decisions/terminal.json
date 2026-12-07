@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Heading: “Thy yard sale betrayeth thee”; paragraphs beginning “Having lived in both Holmes County” and “And not only yard sales”",
+      "severity": "minor",
+      "source_quote": "“yard sales”",
+      "suggested_fix": "Use a Swedish term for the second-hand sales described here, such as “gårdsloppisar” or “garageförsäljningar”, consistently in the heading and paragraphs.",
+      "translation_quote": "“gårdsförsäljning” / “gårdsförsäljningar”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

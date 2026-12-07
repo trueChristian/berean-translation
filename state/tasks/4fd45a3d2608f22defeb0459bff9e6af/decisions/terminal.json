@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Poem stanza 1, line 1",
+      "severity": "major",
+      "source_quote": "He created me for Him—then bore my sin.",
+      "suggested_fix": "Он создал меня для Себя — и понёс мой грех.",
+      "translation_quote": "Он создал меня для Себя — и понёс мой грех."
+    },
+    {
+      "location": "Poem stanza 1, line 5",
+      "severity": "minor",
+      "source_quote": "Cleansed from all sin.",
+      "suggested_fix": "Очищенным от всякого греха.",
+      "translation_quote": "Очищенным от всякого греха."
+    },
+    {
+      "location": "Poem stanza 3, line 1",
+      "severity": "minor",
+      "source_quote": "No high and mighty work to do? Just me—for You?",
+      "suggested_fix": "Не нужно совершать великих дел? Просто я — для Тебя?",
+      "translation_quote": "Не нужно совершать великих дел? Просто я — для Тебя?"
+    },
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "FelloWSHIp WITH me",
+      "suggested_fix": "Общение со МНОЙ",
+      "translation_quote": "Общение со МНОЙ"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

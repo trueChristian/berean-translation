@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Editor’s note, hymn quotation\",\"severity\":\"minor\",\"source_quote\":\"“amazing grace, ‘tis heaven below to feel the blood applied”\",\"suggested_fix\":\"«Θαυμαστή χάρη· είναι σαν τον ουρανό εδώ κάτω να νιώθεις την εφαρμογή του αίματος»\",\"translation_quote\":\"«Θαυμαστή χάρη, είναι σαν ουρανός εδώ κάτω να νιώθεις πως το αίμα εφαρμόστηκε»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 550,
+    "content_evidence_truncated": false,
+    "content_sha256": "381b35981ca8578207e25bb70d3e936e26f0de28f2777c6564d36d980301d0dd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 633,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 503,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6284,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5181,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6917
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

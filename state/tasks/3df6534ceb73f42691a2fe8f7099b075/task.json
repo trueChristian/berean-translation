@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:57+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 5843
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 736,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4356,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3253,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5092
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "第二段，括号内的例子",
-      "severity": "major",
-      "source_quote": "whether that be in witnessing at work",
-      "suggested_fix": "无论是在工作中作见证",
-      "translation_quote": "无论是在工作中为信仰作见证"
+      "location": "第六段引文",
+      "severity": "minor",
+      "source_quote": "Much with God alone is the secret of knowing Him and of influence with Him.",
+      "suggested_fix": "常常独自与上帝同在，是认识祂、并在祂面前发挥影响力的秘诀。",
+      "translation_quote": "常常独自与上帝同在，是认识祂、并在祂面前蒙恩的秘诀。"
+    },
+    {
+      "location": "第七段引文",
+      "severity": "minor",
+      "source_quote": "if they be timid time servers, place seekers, if they be men pleasers or men fearers",
+      "suggested_fix": "倘若他们胆怯、随波逐流，追逐地位，讨好人或惧怕人",
+      "translation_quote": "倘若他们胆怯，只顾眼前；倘若他们追逐地位，讨人喜欢或惧怕人"
     }
   ],
+  "finished_at": "2026-12-07T18:30:53+00:00",
   "id": "3df6534ceb73f42691a2fe8f7099b075",
   "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
   "language": "cmn",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.087609,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "95aad3d14337a7d39dfce61cbeb1cf71458da2a2acc6c129723d33ef6fa70ee3",
   "translation_model_actual": "gpt-6-luna"

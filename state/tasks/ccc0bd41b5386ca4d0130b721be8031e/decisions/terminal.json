@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 5, Scripture quotation",
+      "severity": "minor",
+      "source_quote": "“with the unleavened bread of sincerity and truth.”",
+      "suggested_fix": "Replace „במצות התמימות והאמת” with „במצות הכנות והאמת” to convey “sincerity” more precisely.",
+      "translation_quote": "„במצות התמימות והאמת.”"
+    },
+    {
+      "location": "HTML, paragraph 8",
+      "severity": "minor",
+      "source_quote": "“Virgins—to whom this address is intended to appeal—”",
+      "suggested_fix": "Change „שאליהן פונה הדברים האלה” to „שאליהן הדברים האלה פונים”.",
+      "translation_quote": "„אשר לבתולות — שאליהן פונה הדברים האלה —”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

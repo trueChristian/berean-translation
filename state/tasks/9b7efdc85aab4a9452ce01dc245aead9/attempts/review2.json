@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz 6\",\"severity\":\"major\",\"source_quote\":\"It was because they refused to compromise the truth.\",\"suggested_fix\":\"Weil sie sich weigerten, bei der Wahrheit Kompromisse einzugehen.\",\"translation_quote\":\"Weil sie sich weigerten, die Wahrheit zu kompromittieren.\"},{\"location\":\"Absatz 3\",\"severity\":\"major\",\"source_quote\":\"I imagined Felix Manz’s mother, the converted mistress of a Catholic priest\",\"suggested_fix\":\"Ich stellte mir Felix Manz’ Mutter vor, die bekehrte Geliebte eines katholischen Priesters,\",\"translation_quote\":\"Ich stellte mir Felix Manz’ Mutter vor, die Geliebte eines katholischen Priesters, die zum Täuferglauben übergetreten war,\"},{\"location\":\"Absatz 1\",\"severity\":\"minor\",\"source_quote\":\"all very soul searching.\",\"suggested_fix\":\"… all das war sehr nachdenklich stimmend.\",\"translation_quote\":\"all das ging tief unter die Haut.\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 944,
+    "content_evidence_truncated": false,
+    "content_sha256": "2e094a70b9822e01fda885fc3bfa2be37d59a5a8625cea5050a9d448b8c58c4f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 933,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 691,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3929,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2826,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4862
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 7566
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1308,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1136,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5013,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3910,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6321
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML paragraph 10",
-      "severity": "major",
-      "source_quote": "IF ye do whatsoever I command you, THEN ye are my friends.",
-      "suggested_fix": "إِنْ فَعَلْتُمْ كُلَّ مَا أُوصِيكُمْ بِهِ، فَأَنْتُمْ أَصْدِقَائِي.",
-      "translation_quote": "إِنْ فَعَلْتُمْ كُلَّ مَا أُوصِيكُمْ بِهِ، فَأَنْتُمْ أَحِبَّائِي."
-    },
-    {
-      "location": "HTML paragraph 1",
+      "location": "Paragraph 14",
       "severity": "minor",
-      "source_quote": "THEN ye shall be a peculiar treasure unto me above all people.",
-      "suggested_fix": "فَتَكُونُونَ لِي كَنْزًا خَاصًّا مِنْ بَيْنِ جَمِيعِ الشُّعُوبِ.",
-      "translation_quote": "فَتَكُونُونَ لِي خَاصَّةً مِنْ بَيْنِ جَمِيعِ الشُّعُوبِ."
+      "source_quote": "he will present you holy and unblameable and unreproveable in his sight.",
+      "suggested_fix": "... وَيُقَدِّمَكُمْ قِدِّيسِينَ وَبِلَا لَوْمٍ وَلَا مَلَامَةٍ أَمَامَهُ.",
+      "translation_quote": "فَإِنَّهُ سَيُقَدِّمُكُمْ قِدِّيسِينَ وَبِلَا لَوْمٍ وَلَا شَكْوَى أَمَامَهُ."
     }
   ],
+  "finished_at": "2026-12-07T18:30:55+00:00",
   "id": "49ec4362389b6f2a5954bce274df4a35",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "ara",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 96,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.08697,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "34005d2fe074352ba2c33697f226cf46855f923126bbb7ca54231d9fa6b6671f",
   "translation_model_actual": "gpt-6-luna"

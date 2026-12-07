@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, second paragraph",
+      "severity": "minor",
+      "source_quote": "A hard scolding rarely ever brings the anointing of God’s spirit upon a meeting.",
+      "suggested_fix": "Change “परमेश्वर के आत्मा” to “परमेश्वर की आत्मा”: “कड़ी फटकार से किसी सभा पर परमेश्वर की आत्मा का अभिषेक शायद ही कभी आता है।”",
+      "translation_quote": "कड़ी फटकार से किसी सभा पर परमेश्वर के आत्मा का अभिषेक शायद ही कभी आता है।"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

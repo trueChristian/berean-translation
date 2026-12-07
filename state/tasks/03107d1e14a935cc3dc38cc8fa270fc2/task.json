@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 5402
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 455,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 423,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3916,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 3913
+        },
+        "total_tokens": 4371
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph beginning “Então a tua luz romperá”",
-      "severity": "major",
-      "source_quote": "“His Spirit will follow with signs and wonders confirming His Word and guarding us and His ministry with His glory.”",
-      "suggested_fix": "Reformule para deixar claro que é o Espírito de Deus que confirma a Palavra e guarda: “O Espírito dele virá em seguida, com sinais e maravilhas, confirmará a sua Palavra e nos guardará, a nós e ao seu ministério, com a sua glória.”",
-      "translation_quote": "“O Espírito dele virá em seguida, com sinais e maravilhas que confirmarão a sua Palavra e nos guardarão, bem como ao seu ministério, com a sua glória.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T18:30:44+00:00",
   "id": "03107d1e14a935cc3dc38cc8fa270fc2",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "por",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.087165,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "8799ffb3a5f63d78fb3925be49e23b89dc2dd9ca2077e4d37d71d31f0e2bcbeb",
   "translation_model_actual": "gpt-6-luna"

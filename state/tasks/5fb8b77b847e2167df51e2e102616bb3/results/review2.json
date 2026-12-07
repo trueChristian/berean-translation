@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0d78e40a-09d3-4185-8555-c8d9b81c7125",
+    "response_id": "chatcmpl-EsUchli2ie6ifgMiCqXcGz9B7DKLs",
+    "usage": {
+      "completion_tokens": 886,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 750,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6705,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5602,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7591
+    }
+  },
+  "received_at": "2026-12-07T18:31:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문: “When you have lost your first love…” 문단",
+        "severity": "minor",
+        "source_quote": "“if we have lost our way with Him”",
+        "suggested_fix": "“하나님과의 관계에서 길을 잃었다면”으로 수정해 하나님과 함께 길을 잃었다는 뜻으로 읽히지 않도록 해 주세요.",
+        "translation_quote": "“하나님께서는 우리가 그분과 함께 길을 잃었다면”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

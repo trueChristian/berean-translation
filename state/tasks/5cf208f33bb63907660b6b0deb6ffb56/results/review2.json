@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6a194659-a1d2-46a9-8cd3-c54983ac4b9e",
+    "response_id": "chatcmpl-EsUaxuZbH9c24ryAnf2ygRWjB9vqm",
+    "usage": {
+      "completion_tokens": 756,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 620,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3307,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2204,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4063
+    }
+  },
+  "received_at": "2026-12-07T18:30:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, primeiro parágrafo",
+        "severity": "minor",
+        "source_quote": "“a free flow of edification, inspiration and burden from us to you, and you to us”",
+        "suggested_fix": "“um fluxo livre de edificação, inspiração e partilha de preocupações de nossa parte para vocês, e de vocês para nós”",
+        "translation_quote": "“um fluxo livre de edificação, inspiração e fardo de nossa parte para vocês, e de vocês para nós”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“a free flow of edification, inspiration, and burden”",
+      "suggested_fix": "Consider «تدفّقًا حرًّا للبنيان والإلهام والأعباء» to preserve the sense of burdens or concerns rather than general interest.",
+      "translation_quote": "«تدفق حرّ للبنيان والإلهام والاهتمام»"
+    },
+    {
+      "location": "Final letter, list of magazine features",
+      "severity": "minor",
+      "source_quote": "“the sharpened words”",
+      "suggested_fix": "Consider «الكلمات المشحوذة» or «الكلمات الحادّة» to convey “sharpened” rather than “polished.”",
+      "translation_quote": "«الكلمات المصقولة»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

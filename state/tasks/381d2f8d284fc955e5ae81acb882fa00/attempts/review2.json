@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, “The Glowing Fragrance of a Godly Mother” section, second paragraph\",\"severity\":\"major\",\"source_quote\":\"Corrie ten Boom suffered with poor health throughout her mothering years and died when Corrie was but a youth.\",\"suggested_fix\":\"코리 텐 붐의 어머니는 어머니로 지내는 내내 건강이 좋지 않았고, 코리가 아직 어릴 때 세상을 떠났습니다.\",\"translation_quote\":\"코리 텐 붐은 어머니로 지낸 세월 내내 건강이 좋지 않았고, 코리가 아직 어릴 때 세상을 떠났습니다.\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 624,
+    "content_evidence_truncated": false,
+    "content_sha256": "20f6b41f299b86c1f8560ac52d4752bdc714274cc8784befa47b54ba049a965a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 676,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9693,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8590,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10369
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

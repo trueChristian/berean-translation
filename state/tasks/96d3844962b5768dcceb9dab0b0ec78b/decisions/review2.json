@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "The privilege, paragraph 1",
+      "severity": "minor",
+      "source_quote": "actively pursue conformity to the image of Christ",
+      "suggested_fix": "Replace “kujitahidi kikamilifu kufanana” with “kujibidiisha kikamilifu ili kufanywa tufanane” to express pursuing conformity more clearly.",
+      "translation_quote": "kujitahidi kikamilifu kufanana na mfano wa Kristo"
+    },
+    {
+      "location": "The process, item 1, 2 Corinthians 3:18",
+      "severity": "major",
+      "source_quote": "beholding as in a glass the glory of the Lord",
+      "suggested_fix": "Translate the quotation as “tukitazama kama katika kioo utukufu wa Bwana,” preserving the source’s image of beholding/looking at the Lord’s glory in a mirror.",
+      "translation_quote": "tukiurudisha utukufu wa Bwana kama katika kioo"
+    },
+    {
+      "location": "The process, item 1, 2 Corinthians 3:18 explanation",
+      "severity": "major",
+      "source_quote": "the Word is a mirror which reflects God",
+      "suggested_fix": "Replace “Neno ni kioo kinachomwonyesha Mungu” with “Neno ni kioo kinachoakisi Mungu” to preserve the explicit idea of reflecting.",
+      "translation_quote": "Neno ni kioo kinachomwonyesha Mungu"
+    },
+    {
+      "location": "The pattern, paragraph on ants and time",
+      "severity": "minor",
+      "source_quote": "There are a lot of ants. Many times I’ve seen lines of busy ants at work.",
+      "suggested_fix": "Consider “mchwa wengi” and “mistari ya mchwa wenye shughuli nyingi” rather than “misafara,” which shifts the image from lines to processions.",
+      "translation_quote": "kuna mchwa wengi. Mara nyingi nimeona misafara ya mchwa walio na shughuli nyingi."
+    },
+    {
+      "location": "The process, item 3, Ephesians 4:22-24",
+      "severity": "minor",
+      "source_quote": "replacing the old with the new",
+      "suggested_fix": "Use “kuvua ya kale na kuvaa mapya” to retain the source’s paired image of putting off and putting on.",
+      "translation_quote": "kuondoa ya kale na kuweka mapya"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -68,46 +67,40 @@
         },
         "total_tokens": 12240
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 819,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 625,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8004,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6901,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8823
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Poem, paragraph beginning “Η κυριαρχία Του δεν θα έχει τέλος!”",
+      "location": "Poem, paragraph beginning “Of His dominion there shall be no end!”",
       "severity": "major",
-      "source_quote": "“ALL POWER IS GIVEN UNTO ME IN HEAVEN AND EARTH!!!!”",
-      "suggested_fix": "ΟΛΗ Η ΕΞΟΥΣΙΑ ΜΟΥ ΔΟΘΗΚΕ ΣΤΟΝ ΟΥΡΑΝΟ ΚΑΙ ΣΤΗ ΓΗ!!!!",
-      "translation_quote": "“ΟΛΗ Η ΕΞΟΥΣΙΑ ΜΟΥ ΔΟΘΗΚΕ ΣΤΟΝ ΟΥΡΑΝΟ ΚΑΙ ΣΤΗ ΓΗ!!!!”"
-    },
-    {
-      "location": "Poem, paragraph beginning “Ο κόσμος δεν μπορεί να Τον καταλάβει”",
-      "severity": "major",
-      "source_quote": "“He is the overseer of the overcomers;”",
-      "suggested_fix": "“Είναι ο επόπτης όσων νικούν·”",
-      "translation_quote": "“Είναι ο επίσκοπος των νικητών·”"
-    },
-    {
-      "location": "Second blockquote, Proverbs 30:4",
-      "severity": "minor",
-      "source_quote": "“Who hath ascended up into heaven, or descended?”",
-      "suggested_fix": "“Ποιος ανέβηκε στον ουρανό ή κατέβηκε;”",
-      "translation_quote": "“Ποιος ανέβηκε στον ουρανό και κατέβηκε;”"
-    },
-    {
-      "location": "First lyrics stanza",
-      "severity": "minor",
-      "source_quote": "“My gracious Master and my God”",
-      "suggested_fix": "“Δέσποτά μου, γεμάτε χάρη, και Θεέ μου”",
-      "translation_quote": "“Βοήθησέ με, ένδοξε Κύριε και Θεέ μου”"
-    },
-    {
-      "location": "Publication note",
-      "severity": "minor",
-      "source_quote": "“(Adapted from an unknown author by Mark Brubaker)”",
-      "suggested_fix": "“(Διασκευή έργου άγνωστου συγγραφέα από τον Mark Brubaker)”",
-      "translation_quote": "“(Προσαρμογή από άγνωστο συγγραφέα από τον Mark Brubaker)”"
+      "source_quote": "He has the almighty claim: ALL POWER IS GIVEN UNTO ME IN HEAVEN AND EARTH!!!!",
+      "suggested_fix": "Έχει την παντοδύναμη αξίωση: ΜΟΥ ΕΧΕΙ ΔΟΘΕΙ ΟΛΗ Η ΕΞΟΥΣΙΑ ΣΤΟΝ ΟΥΡΑΝΟ ΚΑΙ ΣΤΗ ΓΗ!!!!",
+      "translation_quote": "Έχει την παντοδύναμη αξίωση: ΟΛΗ Η ΕΞΟΥΣΙΑ ΜΟΥ ΔΟΘΗΚΕ ΣΤΟΝ ΟΥΡΑΝΟ ΚΑΙ ΣΤΗ ΓΗ!!!!"
     }
   ],
+  "finished_at": "2026-12-07T18:31:01+00:00",
   "id": "6aebcf08a3ab6607c92649ebf9af8bb8",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "ell",
@@ -196,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -216,7 +209,7 @@
     "total_reserved_usd": 0.088568,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "33619142dc02a371b861a1064e3ced67f4af2f2c9ce8b3131781edbb824ff4e8",
   "translation_model_actual": "gpt-6-luna"

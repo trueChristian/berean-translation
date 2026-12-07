@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraphs 10 and 14; publication title in both occurrences\",\"severity\":\"major\",\"source_quote\":\"“The Heartbeat of the Remnant”\",\"suggested_fix\":\"Use a Hebrew rendering of the theological collective sense of “the Remnant,” such as „פעימת לבה של השארית“, in both occurrences.\",\"translation_quote\":\"„פעימת לבם של השרידים“\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 456,
+    "content_evidence_truncated": false,
+    "content_sha256": "10abab504f05fd87bea8fae78b80a1744370972d7abdcaba654c7c88438c870a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 940,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 820,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4067,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2964,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5007
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

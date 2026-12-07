@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3cbe0f6c-9953-49aa-88e5-1801da6fa224",
+    "response_id": "chatcmpl-EsUpWVum8rnikMFpaDBfGnRweFXaO",
+    "usage": {
+      "completion_tokens": 673,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 500,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9683,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8580,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10356
+    }
+  },
+  "received_at": "2026-12-07T18:31:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph beginning “Den bibliska Hebreerbrevet…”",
+        "severity": "minor",
+        "source_quote": "The biblical book of Hebrews also speaks of the importance of rest",
+        "suggested_fix": "Det bibliska Hebreerbrevet talar också om vikten av vila",
+        "translation_quote": "Den bibliska Hebreerbrevet talar också om vikten av vila"
+      },
+      {
+        "location": "Article, paragraph beginning “Vila gör också många andra saker.”",
+        "severity": "minor",
+        "source_quote": "There are many other things that rest does.",
+        "suggested_fix": "Vila har också många andra positiva effekter.",
+        "translation_quote": "Vila gör också många andra saker."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

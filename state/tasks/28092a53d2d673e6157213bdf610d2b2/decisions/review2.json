@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Our bodies are destined for the grave”",
+      "severity": "major",
+      "source_quote": "“The impotent man of 38 years at Bethesda”",
+      "suggested_fix": "Replace “Mtu aliyepooza kwa miaka 38 kule Bethzatha” with “Mtu aliyekuwa mgonjwa kwa miaka 38 kule Bethzatha” to avoid specifying paralysis; the passage says he had been infirm for 38 years.",
+      "translation_quote": "“Mtu aliyepooza kwa miaka 38 kule Bethzatha”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

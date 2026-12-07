@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 11750
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 697,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 550,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7989,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6886,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8686
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "blockquote, first quotation",
-      "severity": "major",
-      "source_quote": "“now he has revealed it by his Holy Spirit through the apostles and prophets”",
-      "suggested_fix": "غيّر «لكنه كشفها الآن بروحه القدوس للرسل والأنبياء» إلى «لكنه كشفها الآن بروحه القدوس على يد الرسل والأنبياء» لتوضيح أنهم وسيلة الإعلان.",
-      "translation_quote": "«لكنه كشفها الآن بروحه القدوس للرسل والأنبياء»"
-    },
-    {
-      "location": "Paragraph beginning «والسفارة الأمريكية أيضًا هي المكان»",
+      "location": "الصورة التوضيحية الأخيرة، التسمية التوضيحية",
       "severity": "minor",
-      "source_quote": "“the multiplied lifetimes of hopes and dreams of the thousands who throng her doors”",
-      "suggested_fix": "استبدل «آلاف السنين من أعمار الناس» بتعبير ينقل تراكم الآمال والأحلام عبر أعمار أعداد هائلة من الناس، مثل «آمال وأحلام أجيال من آلاف الأشخاص».",
-      "translation_quote": "«ملتقى آمال وأحلام آلاف السنين من أعمار الناس الذين يحتشدون عند أبوابها»"
+      "source_quote": "Daniel Kenaston and Matthew (the translator/language teacher), prepared for gospel-spreading!",
+      "suggested_fix": "دانيال كيناستون وماثيو (المترجم/معلم اللغة)، مستعدّان لنشر الإنجيل!",
+      "translation_quote": "دانيال كيناستون وماثيو (المترجم/معلم اللغة)، استعدا لنشر الإنجيل!"
     }
   ],
+  "finished_at": "2026-12-07T18:31:20+00:00",
   "id": "f7ba1122d53e4a8d49c1c5467579db32",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "ara",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.089945,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1badd561a7dbe8aaeb4f0e95211eb59afc14321e8a44111b2360dd8fd69846cf",
   "translation_model_actual": "gpt-6-luna"

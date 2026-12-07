@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d3058fdd-d7b6-4bca-9901-ff84348d6334",
+    "response_id": "chatcmpl-EsV1hXiu1R2D2bEwbwVoeTJb75o5O",
+    "usage": {
+      "completion_tokens": 697,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3415,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 3412
+      },
+      "total_tokens": 4112
+    }
+  },
+  "received_at": "2026-12-07T18:31:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "minor",
+        "source_quote": "“a free flow of edification, inspiration, and burden”",
+        "suggested_fix": "Consider «تدفّقًا حرًّا للبنيان والإلهام والأعباء» to preserve the sense of burdens or concerns rather than general interest.",
+        "translation_quote": "«تدفق حرّ للبنيان والإلهام والاهتمام»"
+      },
+      {
+        "location": "Final letter, list of magazine features",
+        "severity": "minor",
+        "source_quote": "“the sharpened words”",
+        "suggested_fix": "Consider «الكلمات المشحوذة» or «الكلمات الحادّة» to convey “sharpened” rather than “polished.”",
+        "translation_quote": "«الكلمات المصقولة»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

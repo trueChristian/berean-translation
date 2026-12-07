@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "524d250b-771b-4449-852b-70429daf7300",
+    "response_id": "chatcmpl-EsUc4pOSgb2fMkN3z5OeteswF8HgG",
+    "usage": {
+      "completion_tokens": 713,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 421,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3780,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2677,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4493
+    }
+  },
+  "received_at": "2026-12-07T18:31:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, poem paragraph 6, line 1",
+        "severity": "major",
+        "source_quote": "“The love her husband feels for her is easy to reflect”",
+        "suggested_fix": "Ni rahisi kwake kuurudisha upendo ambao mumewe anamhisi.",
+        "translation_quote": "“Ni rahisi kuona upendo ambao mume wake anamhisi”"
+      },
+      {
+        "location": "HTML, poem paragraph 11, line 1",
+        "severity": "major",
+        "source_quote": "“The godly woman isn’t gay; she’s left that all behind.”",
+        "suggested_fix": "Mwanamke mcha Mungu si mcheshi kupita kiasi; ameliacha hilo nyuma.",
+        "translation_quote": "“Mwanamke mcha Mungu si mpenda anasa za ulimwengu; ameyaacha yote hayo nyuma.”"
+      },
+      {
+        "location": "HTML, final blockquote, verse 1",
+        "severity": "major",
+        "source_quote": "“Who can find a virtuous woman? for her price is far above rubies.”",
+        "suggested_fix": "Nani awezaye kumpata mwanamke mwema? Thamani yake ni kuu kuliko marubi.",
+        "translation_quote": "“Nani awezaye kumpata mwanamke mwema? Thamani yake ni kuu kuliko marijani.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

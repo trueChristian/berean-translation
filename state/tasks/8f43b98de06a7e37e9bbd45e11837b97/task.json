@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:57+00:00",
   "events": [
@@ -68,39 +67,40 @@
         },
         "total_tokens": 14557
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 993,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 836,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9633,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8530,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10626
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Rachel, paragraph beginning “As I grew older”",
+      "location": "Ben’s account of repentance after losing his first love; Rachel’s counseling session; Rachel’s concluding testimony",
       "severity": "major",
-      "source_quote": "“I was warned to stay away from such people and their doctrines.”",
-      "suggested_fix": "«Jeg ble advart om å holde meg unna slike mennesker og læren deres.»",
-      "translation_quote": "«Jeg ble advart mot å holde meg unna slike mennesker og læren deres.»"
-    },
-    {
-      "location": "Final blockquote, Psalm 27:1&4",
-      "severity": "major",
-      "source_quote": "“One thing have I desired of the LORD, that will I seek after”",
-      "suggested_fix": "«Én ting har jeg bedt Herren om, og det vil jeg søke etter»",
-      "translation_quote": "«Én ting har jeg bedt Herren om, og det ønsker jeg»"
-    },
-    {
-      "location": "Rachel, paragraph beginning “I brought these questions and longings”",
-      "severity": "minor",
-      "source_quote": "“The testimony and witness of neighbors spoke to me.”",
-      "suggested_fix": "«Naboenes vitnesbyrd talte til meg.»",
-      "translation_quote": "«Vitnesbyrdet og troen til naboene talte til meg.»"
-    },
-    {
-      "location": "Rachel, paragraph beginning “That day Jesus set me free”",
-      "severity": "minor",
-      "source_quote": "“When people would give their testimonies of being free from bondage, I was always under conviction.”",
-      "suggested_fix": "«Når folk vitnet om at de var fri fra trelldom, kjente jeg meg alltid overbevist om at noe ikke stemte.»",
-      "translation_quote": "«Når folk vitnet om at de var fri fra trelldom, kjente jeg meg alltid rammet av skyld.»"
+      "source_quote": "“As I repented of this”; “I repented and confessed my pride”; “in repentance”",
+      "suggested_fix": "Use wording that conveys repentance/turning back to God, such as «vendte om» or «vendte om i anger», in these three places.",
+      "translation_quote": "«Da jeg angret på dette»; «Under samtalen angret jeg og bekjente»; «i anger»"
     }
   ],
+  "finished_at": "2026-12-07T18:31:05+00:00",
   "id": "8f43b98de06a7e37e9bbd45e11837b97",
   "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
   "language": "nob",
@@ -189,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +209,7 @@
     "total_reserved_usd": 0.090613,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "1659ae7a7e63d2363b2a1f855f9f15ba7913827558d414279f97364bc2ce3b4d",
   "translation_model_actual": "gpt-6-luna"

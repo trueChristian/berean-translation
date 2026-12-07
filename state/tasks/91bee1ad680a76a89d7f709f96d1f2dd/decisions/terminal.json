@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Introductory list, first item",
+      "severity": "minor",
+      "source_quote": "A meaningful lesson in family devotions",
+      "suggested_fix": "Ένα ουσιαστικό μάθημα από την οικογενειακή μελέτη και λατρεία, που μπορείτε να μεταδώσετε και σε άλλους πατέρες.",
+      "translation_quote": "Ένα ουσιαστικό μάθημα από την οικογενειακή λατρεία"
+    },
+    {
+      "location": "Second letter, paragraph beginning “The Home Histories”",
+      "severity": "minor",
+      "source_quote": "His word is sharper than a two-edged sword.",
+      "suggested_fix": "ο λόγος Του είναι πιο κοφτερός κι από δίκοπο σπαθί.",
+      "translation_quote": "ο λόγος Του είναι πιο κοφτερός κι από δίκοπο μαχαίρι."
+    },
+    {
+      "location": "Third letter, final paragraph",
+      "severity": "minor",
+      "source_quote": "I would especially love to have a print of it to hang in my living room.",
+      "suggested_fix": "θα ήθελα ιδιαίτερα να έχω μια εκτύπωση της φωτογραφίας για να την κρεμάσω στο σαλόνι μου.",
+      "translation_quote": "θα ήθελα ιδιαίτερα να έχω ένα αντίτυπό της για να το κρεμάσω στο σαλόνι μου."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

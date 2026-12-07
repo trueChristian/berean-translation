@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:57+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 6127
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 753,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 572,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4433,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3330,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5186
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraf kutipan tentang tujuan seorang pelayan Tuhan",
-      "severity": "major",
-      "source_quote": "“If they be timid time servers, place seekers”",
-      "suggested_fix": "“Jika mereka adalah orang-orang yang penakut dan hanya mencari aman, pencari kedudukan,”",
-      "translation_quote": "“Jika mereka adalah orang-orang penakut yang hanya menghabiskan waktu, pencari kedudukan”"
+      "location": "Quote about time spent in prayer",
+      "severity": "minor",
+      "source_quote": "He yields to the persistency of a faith that knows Him.",
+      "suggested_fix": "Ia menanggapi kegigihan iman yang mengenal-Nya.",
+      "translation_quote": "Ia berkenan kepada kegigihan iman yang mengenal-Nya."
+    },
+    {
+      "location": "Quote about the goal of the minister",
+      "severity": "minor",
+      "source_quote": "with all the abandon of a perfect, self-emptying faith",
+      "suggested_fix": "dengan segenap penyerahan diri yang lahir dari iman yang sempurna dan mengosongkan diri",
+      "translation_quote": "dengan penyerahan diri sepenuhnya dari iman yang sempurna"
     }
   ],
+  "finished_at": "2026-12-07T18:31:02+00:00",
   "id": "6fb6037ea84f7a6b02581242fae73c37",
   "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
   "language": "ind",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.087594,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "95aad3d14337a7d39dfce61cbeb1cf71458da2a2acc6c129723d33ef6fa70ee3",
   "translation_model_actual": "gpt-6-luna"

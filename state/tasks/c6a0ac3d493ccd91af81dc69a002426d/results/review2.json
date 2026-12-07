@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "94da5d84-8a92-46bf-a08c-08b3d19a4bf3",
+    "response_id": "chatcmpl-EsUfcH0WuLCuTyJ5krz0kFsGVpb7K",
+    "usage": {
+      "completion_tokens": 633,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 503,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6284,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5181,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6917
+    }
+  },
+  "received_at": "2026-12-07T18:31:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Editor’s note, hymn quotation",
+        "severity": "minor",
+        "source_quote": "“amazing grace, ‘tis heaven below to feel the blood applied”",
+        "suggested_fix": "«Θαυμαστή χάρη· είναι σαν τον ουρανό εδώ κάτω να νιώθεις την εφαρμογή του αίματος»",
+        "translation_quote": "«Θαυμαστή χάρη, είναι σαν ουρανός εδώ κάτω να νιώθεις πως το αίμα εφαρμόστηκε»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

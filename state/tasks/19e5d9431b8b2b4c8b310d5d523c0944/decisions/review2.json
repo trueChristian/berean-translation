@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "শেষ অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "“that which is right and wrong, correct and incorrect, truth and deception”",
+      "suggested_fix": "“যা সঠিক ও ভুল, যা যথাযথ ও অনুচিত, এবং সত্য ও প্রতারণা”—এভাবে সমান্তরাল জোড়াগুলো আলাদা করে দিন।",
+      "translation_quote": "“যা সঠিক ও ভুল, সঠিক ও ভুল, সত্য ও প্রতারণা”"
+    },
+    {
+      "location": "নবম অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "“applies it in the most edifying way”",
+      "suggested_fix": "“সবচেয়ে বেশি আত্মিক উন্নতি সাধন করে এমনভাবে প্রয়োগ করেন”",
+      "translation_quote": "“সবচেয়ে আত্মিক উন্নতিসাধক উপায়ে প্রয়োগ করেন”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

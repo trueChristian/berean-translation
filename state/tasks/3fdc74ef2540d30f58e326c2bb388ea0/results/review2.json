@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9af3dd8b-07b5-4346-9e01-2ddc7ef00d37",
+    "response_id": "chatcmpl-EsV3dZKwk5f4lCxAFtNvOdeqH9TV2",
+    "usage": {
+      "completion_tokens": 872,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 740,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12325,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 12322
+      },
+      "total_tokens": 13197
+    }
+  },
+  "received_at": "2026-12-07T18:30:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац о супружеской любви, цитата из Мал. 2",
+        "severity": "major",
+        "source_quote": "“And wherefore made he them one? That he might seek a godly seed.”",
+        "suggested_fix": "«И для чего Он сделал их одним? Чтобы взыскать благочестивое потомство».",
+        "translation_quote": "«И для чего Он сделал их одним? Он искал благочестивого потомства»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

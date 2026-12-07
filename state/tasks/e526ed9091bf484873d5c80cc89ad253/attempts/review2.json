@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Löfteslistan, punkt 6\",\"severity\":\"minor\",\"source_quote\":\"“I promise to allow my child to go wherever God should send him, and willing that he or she should be despised...”\",\"suggested_fix\":\"Jag lovar att låta mitt barn gå vart Gud än sänder det, och att vara villig att det blir föraktat, hatat, förbannat, slaget, fängslat och dödat för Kristi skull.\",\"translation_quote\":\"“Jag lovar att låta mitt barn gå vart Gud än sänder det, och är villig att han eller hon blir föraktad...”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 585,
+    "content_evidence_truncated": false,
+    "content_sha256": "38212cb305ec823c1c7c35fff24c357632f549288b36a33d68ca2f55bfe2b318",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 941,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 767,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12333,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11230,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13274
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 9540
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 869,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 720,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6523,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5420,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7392
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph 6",
+      "location": "Paragraph 5",
       "severity": "major",
-      "source_quote": "“the plain people have been known to be very frugal and thrifty with their money”",
-      "suggested_fix": "Replace “wabadhirifu sana katika matumizi ya fedha zao” with “wawekevu sana katika matumizi ya fedha zao” to convey being frugal and thrifty.",
-      "translation_quote": "“watu wasiofuata mitindo ya kisasa wamejulikana kuwa waangalifu na wabadhirifu sana katika matumizi ya fedha zao”"
+      "source_quote": "“in” a plain community, “by” the plain community, and “for” the plain community",
+      "suggested_fix": "“katika” jamii ya watu wasiofuata mitindo ya kisasa, “iliyojengwa na” jamii hiyo, na “kwa ajili ya” jamii hiyo",
+      "translation_quote": "“katika” jamii ya watu wasiofuata mitindo ya kisasa, “na” jamii hiyo, na “kwa ajili ya” jamii hiyo"
     }
   ],
+  "finished_at": "2026-12-07T18:30:47+00:00",
   "id": "1cce99d7cb72e1185ea0509dd9ecf04e",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "swa",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.088733,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "479027c995ba1920d0863a8dfb0375cca9ce949a7e3214ae6f5a48058b8a3ce7",
   "translation_model_actual": "gpt-6-luna"

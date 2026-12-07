@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 14331
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph 2",
-      "severity": "major",
-      "source_quote": "“I’ve got two admissions for you.”",
-      "suggested_fix": "Replace with wording that clearly means two patients to admit, for example: ״יש לי שני מטופלים לאשפז בשבילך.״",
-      "translation_quote": "״יש לי שתי קבלות לאשפוז בשבילך.״"
     },
     {
-      "location": "Section “Rest Decreases Pain Levels,” paragraph 1",
-      "severity": "major",
-      "source_quote": "“At least 50 percent of people with insomnia also have chronic pain.”",
-      "suggested_fix": "Restore the lower-bound meaning: ״לפחות ל־50 אחוז מהאנשים הסובלים מנדודי שינה יש גם כאב כרוני.״",
-      "translation_quote": "״ל־50 אחוז מהאנשים הסובלים מנדודי שינה יש גם כאב כרוני.״"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 664,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 508,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9745,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 9742
+        },
+        "total_tokens": 10409
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "major",
+      "source_quote": "“It couldn’t have been more than 15 minutes since I had dropped into bed from my last admission.”",
+      "suggested_fix": "Replace «אחרי האשפוז האחרון שלי» with «אחרי קבלת החולה האחרון» or «אחרי האשפוז האחרון שקיבלתי», so it is clear the doctor has just finished admitting a patient, not that he was hospitalized.",
+      "translation_quote": "«לא ייתכן שעברו יותר מ־15 דקות מאז שנפלתי למיטה אחרי האשפוז האחרון שלי.»"
+    }
+  ],
+  "finished_at": "2026-12-07T18:31:04+00:00",
   "id": "84bf5b967111fafca26ef2f97168e393",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "heb",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.090536,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "f6158bf1c87fc66657d71bd0a33204575faa769fd39561a3b491290821b928dd",
   "translation_model_actual": "gpt-6-luna"

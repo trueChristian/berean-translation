@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph; paragraph introducing the responses; 1991 outbreak paragraph",
+      "severity": "major",
+      "source_quote": "“the Amish tend to have a much lower rate of autism”; “even some plain people”; “400 of our plain brothers and sisters”",
+      "suggested_fix": "Use a Dutch rendering that preserves “plain people” as the name for the plain Anabaptist community, rather than translating it as “simple people.” For example: “de Amish-gemeenschappen” in these contexts.",
+      "translation_quote": "“de Amish doorgaans veel minder autisme hebben”; “ook van sommige eenvoudige mensen”; “400 van onze eenvoudige broeders en zusters”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

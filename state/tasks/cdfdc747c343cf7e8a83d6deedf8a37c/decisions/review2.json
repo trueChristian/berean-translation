@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 1",
+      "severity": "minor",
+      "source_quote": "“sheep scarlet or purple”",
+      "suggested_fix": "Replace “nyekundu sana” with “nyekundu ya kutokeza” or another standard rendering of “scarlet.”",
+      "translation_quote": "“kondoo kuwa nyekundu sana au zambarau”"
+    },
+    {
+      "location": "HTML paragraph 4",
+      "severity": "minor",
+      "source_quote": "“are not unchaste with your seducing dyes”",
+      "suggested_fix": "Use wording that conveys sexual unchastity, such as “wala hutendi uasherati kwa rangi zako za kutongoza.”",
+      "translation_quote": "“wala hujifanyi mchafu kwa rangi zako za kutongoza”"
+    },
+    {
+      "location": "HTML paragraph 7, quoted speech",
+      "severity": "minor",
+      "source_quote": "“You have polluted your skin with a false makeup”",
+      "suggested_fix": "Replace “mwili wako” with “ngozi yako” to preserve the source’s specific reference to skin.",
+      "translation_quote": "“Umeutia unajisi mwili wako kwa vipodozi vya uongo”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

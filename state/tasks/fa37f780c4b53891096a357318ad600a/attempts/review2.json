@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph 4, quoted letter\",\"severity\":\"major\",\"source_quote\":\"“some people are simply too learned to be evangelized.”\",\"suggested_fix\":\"“कुछ लोग बस इतने विद्वान हैं कि उन्हें सुसमाचार ग्रहण नहीं कराया जा सकता।”\",\"translation_quote\":\"“कुछ लोग बस इतने विद्वान हैं कि उनका सुसमाचार प्रचार नहीं किया जा सकता।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 640,
+    "content_evidence_truncated": false,
+    "content_sha256": "39644b2386f7f8846d62ad21dc29df6744c9178e9471878d1f157875cc249397",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 745,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 623,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3664,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2561,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4409
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

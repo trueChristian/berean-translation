@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Eerste alinea\",\"severity\":\"minor\",\"source_quote\":\"“speak as the oracles of God”\",\"suggested_fix\":\"Overweeg “spreken als Gods woordvoerders” om ook de rol van Gods orakels/woordvoerders weer te geven.\",\"translation_quote\":\"“Gods woorden te spreken”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 339,
+    "content_evidence_truncated": false,
+    "content_sha256": "7ece02eb44ba0b695d4991976937e79c3774692dd6a811761c2b1de5efc168da",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 746,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 639,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4317,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3214,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5063
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 13178
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 899,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 756,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8961,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7858,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9860
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph beginning “Our behavior must match our belief,” final quotation",
+      "location": "Paragraph beginning “...let actions speak louder than words,” quotation of Proverbs 20:6",
       "severity": "major",
-      "source_quote": "“We don’t speak great things … we live them. - Justin Martyr and Let another man praise thee, and not thine own mouth; a stranger, and not thine own lips. -Proverbs 27:2”",
-      "suggested_fix": "Separate the attribution from the following proverb so it cannot read as “Justin Martyr and another man” praising the reader. For example: “איננו מדברים על מעשים גדולים... אנחנו חיים אותם. -יוסטינוס מרטיר; וְיְהַלֶּלְךָ זָר וְלֹא פִיךָ, נָכְרִי וְלֹא שְׂפָתֶיךָ. -משלי 27:2”",
-      "translation_quote": "“איננו מדברים על מעשים גדולים... אנחנו חיים אותם. -יוסטינוס מרטיר ואיש אחר יהללך ולא פיך, זר ולא שפתיך. -משלי 27:2”"
+      "source_quote": "Most men will proclaim every one his own goodness: but a faithful man who can find?",
+      "suggested_fix": "Replace the quotation with: «רוב האנשים יכריזו כל אחד על טובתו שלו; אך איש נאמן, מי ימצא?»",
+      "translation_quote": "רוב אדם יקרא איש חסדו, ואיש אמונים מי ימצא?"
     }
   ],
+  "finished_at": "2026-12-07T18:31:20+00:00",
   "id": "f656d85785c8ee0693f4a2ceb63797c1",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "heb",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.090104,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "d43253e8b80b665225be05ec93b60db0263769d0ecddd5bd95a33ddfade61bc1",
   "translation_model_actual": "gpt-6-luna"

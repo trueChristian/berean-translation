@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «Det nye testamentet gir …»\",\"severity\":\"minor\",\"source_quote\":\"“The New Testament gives a couple of more reasons to work.”\",\"suggested_fix\":\"«Det nye testamentet gir et par grunner til å arbeide.»\",\"translation_quote\":\"«Det nye testamentet gir et par grunner til å arbeide til.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 393,
+    "content_evidence_truncated": false,
+    "content_sha256": "805e5244ec69480d14038e85ee9d51dc35ff811f098156c84fee56ec1160c33b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 609,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 502,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9589,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8486,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10198
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 4913
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 591,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 553,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3636,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2533,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4227
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, párrafo 10",
-      "severity": "major",
-      "source_quote": "“and they are burned”",
-      "suggested_fix": "Sustituir “y los recogen y los echan al fuego” por “y se queman”, sin añadir acciones que no aparecen en el texto fuente.",
-      "translation_quote": "“y los recogen y los echan al fuego”"
-    },
-    {
-      "location": "HTML, párrafo 22",
-      "severity": "minor",
-      "source_quote": "“I will come in to him”",
-      "suggested_fix": "Cambiar “entraré en su casa” por “entraré y cenaré con él” para evitar añadir que la puerta da a su casa.",
-      "translation_quote": "“entraré en su casa y cenaré con él”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T18:30:56+00:00",
   "id": "4ea388eeecf557b8c575cdfa55ed4dff",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "spa",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.086979,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "34005d2fe074352ba2c33697f226cf46855f923126bbb7ca54231d9fa6b6671f",
   "translation_model_actual": "gpt-6-luna"

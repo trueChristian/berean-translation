@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Poem, paragraph beginning “Han är orsaken till historien”",
+      "severity": "minor",
+      "source_quote": "In fact, it is His-story!",
+      "suggested_fix": "Ja, det är hans historia!",
+      "translation_quote": "Ja, det är hans historia!"
+    },
+    {
+      "location": "Poem, paragraph beginning “Hans egna lärjungar”",
+      "severity": "minor",
+      "source_quote": "as if His name was but a passing fancy.",
+      "suggested_fix": "som om hans namn bara vore en övergående nyck.",
+      "translation_quote": "som om hans namn bara vore en övergående förälskelse."
+    },
+    {
+      "location": "Poem, paragraph beginning “Hans blod är min förlåtelse”",
+      "severity": "minor",
+      "source_quote": "His bond is my love",
+      "suggested_fix": "Hans band till mig är kärlek",
+      "translation_quote": "hans band är min kärlek"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

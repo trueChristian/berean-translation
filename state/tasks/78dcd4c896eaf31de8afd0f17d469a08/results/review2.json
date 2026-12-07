@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "160162d7-407b-4217-88a1-4c9032e11fb1",
+    "response_id": "chatcmpl-EsUadEC0BqpoR4LIDDLEy1OfggMcv",
+    "usage": {
+      "completion_tokens": 797,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 673,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3748,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2645,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4545
+    }
+  },
+  "received_at": "2026-12-07T18:31:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “IF we hold fast the confidence”",
+        "severity": "minor",
+        "source_quote": "“the rejoicing of the hope”",
+        "suggested_fix": "Replace “den freudigen Ruhm der Hoffnung” with “das freudige Rühmen der Hoffnung” to convey the sense of rejoicing/boasting in hope.",
+        "translation_quote": "“den freudigen Ruhm der Hoffnung”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

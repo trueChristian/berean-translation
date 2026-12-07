@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d3eae33e-79cc-40e3-81e1-0911395763b8",
+    "response_id": "chatcmpl-EsUadF1uOZ6o06Euk4RZMW3h7s32v",
+    "usage": {
+      "completion_tokens": 701,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6247,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5144,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6948
+    }
+  },
+  "received_at": "2026-12-07T18:30:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "تیسرے پیراگراف؛ پانچویں جماعت کے طالب علم کا ذکر",
+        "severity": "minor",
+        "source_quote": "Our fifth grader needs help with multiplying fractions.",
+        "suggested_fix": "ہماری پانچویں جماعت میں پڑھنے والے بچے کو کسر کے ضرب کے سوالوں میں مدد چاہیے۔",
+        "translation_quote": "ہماری پانچویں جماعت میں پڑھنے والی بچی کو کسر کے ضرب کے سوالوں میں مدد چاہیے۔"
+      },
+      {
+        "location": "تصویر کا alt متن",
+        "severity": "minor",
+        "source_quote": "A sliced loaf of bread on a wooden board",
+        "suggested_fix": "لکڑی کے تختے پر کٹی ہوئی روٹی",
+        "translation_quote": "لکڑی کے تختے پر کٹی ہوئی روٹی کی ایک ڈبل روٹی"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

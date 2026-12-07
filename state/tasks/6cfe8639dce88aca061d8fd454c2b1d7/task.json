@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 6181
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1055,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 801,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4342,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 4339
+        },
+        "total_tokens": 5397
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "First bullet under the list defining «kid»",
+      "location": "Title; paragraphs beginning “The challenge” and “So, according to the Word of God”; final paragraph before “The Church’s Role”; related list entries defining *kid* and *kids*",
       "severity": "major",
-      "source_quote": "Definition of kid (Strongs Concordance): Shaggy, he goat, by analogy a fawn, devil, satyr, hairy.",
-      "suggested_fix": "Preserve the English dictionary headword and clarify the Norwegian rendering, for example: «Definisjon av det engelske ordet <em>kid</em> (Strong’s konkordans; her oversatt med <em>unge</em>): raggete, geitebukk, i overført betydning et rådyrkalv, djevel, satyr, hårete.»",
-      "translation_quote": "Definisjon av <em>unge</em> (<em>Strong’s konkordans</em>): raggete, geitebukk, i overført betydning et rådyrkalv, djevel, satyr, hårete."
+      "source_quote": "“The challenge—don’t use the world’s terminology of kids to demean our children.” / “So, according to the Word of God … a kid is a goat used as payment for sin” / “when we call our children kids”",
+      "suggested_fix": "Preserve the English term the argument is about instead of substituting Norwegian «unge(r)». For example, use «Barn eller “kids”» in the title and retain *kid/kids* in the claims about the word’s meaning and usage; where helpful, explain that the article is discussing the English word.",
+      "translation_quote": "Title: “Barn eller unger”; “ikke bruk verdens uttrykk «unger»”; “en unge er en geit som brukes som betaling for synd”; “når vi kaller barna våre unger”"
     }
   ],
+  "finished_at": "2026-12-07T18:31:02+00:00",
   "id": "6cfe8639dce88aca061d8fd454c2b1d7",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "nob",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.087138,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "fb2745811918ab42cec90adae5ccd0904e5d8ff368e99321e694fc06a9c356e3",
   "translation_model_actual": "gpt-6-luna"

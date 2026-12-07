@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 20239
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Article HTML, paragraph 4",
-      "severity": "major",
-      "source_quote": "“her husband was an unsupportive alcoholic”",
-      "suggested_fix": "“o marido era alcoólatra e não lhe dava apoio”",
-      "translation_quote": "“o marido, alcoólatra e sem apoio”"
     },
     {
-      "location": "Article HTML, section “A solução,” first paragraph",
-      "severity": "major",
-      "source_quote": "“The Rubella vaccine has proven to be effective, easily evidenced by its elimination where it has been used.”",
-      "suggested_fix": "“A vacina contra a rubéola mostrou-se eficaz, como demonstra facilmente a eliminação da rubéola nos lugares em que foi usada.”",
-      "translation_quote": "“A vacina contra a rubéola mostrou-se eficaz, como demonstra facilmente sua eliminação nos lugares em que foi usada.”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 814,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 664,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13713,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12610,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14527
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Solution paragraph; concluding paragraph; image caption",
+      "severity": "major",
+      "source_quote": "“tainted” vaccines; “tainted vaccines”; “Tainted Vaccines & Ethical Alternatives”",
+      "suggested_fix": "Use wording that conveys ethical taint rather than physical contamination, such as “vacinas eticamente comprometidas” / “Vacinas eticamente comprometidas e alternativas éticas,” in these locations.",
+      "translation_quote": "“vacinas ‘contaminadas’”; “vacinas contaminadas”; “Vacinas contaminadas e alternativas éticas”"
+    }
+  ],
+  "finished_at": "2026-12-07T18:31:11+00:00",
   "id": "b83635c32ef1e91589ef1abc9c77c4e2",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "por",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.129892,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "8270e0450d3bd3ae15e5053cbecc0915d8548ab5471c9b860c702d325c1193f4",
   "translation_model_actual": "gpt-6-luna"

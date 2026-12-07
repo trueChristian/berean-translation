@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 13461
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 958,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 817,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9092,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7989,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10050
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph beginning «Псалом 110»",
-      "severity": "major",
-      "source_quote": "“Psalm 110 is perhaps the most referred-to scripture in the Old Testament.”",
-      "suggested_fix": "«Псалом 110, пожалуй, чаще всего цитируется из всех мест Писания Ветхого Завета.»",
-      "translation_quote": "«Псалом 110, пожалуй, чаще всего цитируется из всех псалмов Ветхого Завета.»"
-    },
-    {
-      "location": "HTML, абзац о Христе как Ветхом днями и абзац о возрасте",
-      "severity": "major",
-      "source_quote": "“white like wool, as white as snow” (Revelation 1:14)",
-      "suggested_fix": "В обоих местах заменить «белая волна» на «белая шерсть»; например: «волосы Его белы, как белая шерсть, как снег».",
-      "translation_quote": "«волосы Его белы, как белая волна, как снег» (Откровение 1:14); повтор: «волосы Его белы, как белая волна, как снег»"
-    },
-    {
-      "location": "HTML, последний абзац перед изображением",
-      "severity": "major",
-      "source_quote": "“a glorious church, not having spot, or wrinkle, or any such thing” (Ephesians 5:27)",
-      "suggested_fix": "Передать «wrinkle» отдельно, например: «славная Церковь, не имеющая пятна или морщины, или чего-либо подобного».",
-      "translation_quote": "«славная Церковь, не имеющая пятна, или порока, или чего-либо подобного»"
+      "location": "HTML, paragraph beginning «Но Христос не призывал нас…»",
+      "severity": "minor",
+      "source_quote": "“a wistful longing for the ‘DO’ of our youth”",
+      "suggested_fix": "Replace «с тоской тосковать по» with a non-redundant phrasing, for example: «или с сожалением вспоминать энергию юности».",
+      "translation_quote": "«или с тоской тосковать по „энергии“ юности»"
     }
   ],
+  "finished_at": "2026-12-07T18:30:44+00:00",
   "id": "00cd1f1d3c34a3b08d28e39f901bc455",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "rus",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.090135,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "a610be10aab1b53dce136eb21fab0dfa8b33bab993b8f8ef7f85268290048522",
   "translation_model_actual": "gpt-6-luna"

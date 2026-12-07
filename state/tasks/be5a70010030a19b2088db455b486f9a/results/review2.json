@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f556a75a-0b6b-408a-85b6-71a15e0a2738",
+    "response_id": "chatcmpl-EsUci8bQgiuHNsvy5mGReriZZgB5v",
+    "usage": {
+      "completion_tokens": 1086,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 901,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15758,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14655,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16844
+    }
+  },
+  "received_at": "2026-12-07T18:31:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Finding a nonexistent theology, paragraph beginning “The Anabaptists didn’t write any theology.”",
+        "severity": "major",
+        "source_quote": "“theology deals by and large with man’s ideas about God and relationship to man, or with man’s grasp of his relationship with God.”",
+        "suggested_fix": "‘theologie houdt zich grotendeels bezig met de ideeën van de mens over God en over zijn verhouding tot zijn medemens, of met het begrip dat de mens heeft van zijn verhouding tot God’",
+        "translation_quote": "‘theologie zich grotendeels bezighoudt met de ideeën van de mens over God en diens verhouding tot de mens, of met het begrip dat de mens heeft van zijn verhouding tot God’"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

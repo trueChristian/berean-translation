@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, list item defining the word from which “kid” derives\",\"severity\":\"minor\",\"source_quote\":\"“The word that kid comes from means: to storm”\",\"suggested_fix\":\"Replace “atacar como uma tempestade” with “enfurecer-se como uma tempestade” or another rendering that does not add the idea of attacking.\",\"translation_quote\":\"“A palavra da qual kid deriva significa: atacar como uma tempestade”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 489,
+    "content_evidence_truncated": false,
+    "content_sha256": "8810cd303257ffd5377019544802152c09cd4f60dbd0d429f23db11ca58dd07d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 783,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 652,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4286,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3183,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5069
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

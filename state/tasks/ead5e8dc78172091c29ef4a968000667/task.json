@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 18282
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 689,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 651,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12271,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11168,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12960
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "The process → By actively controlling our thought life → 1 Peter 1:13",
-      "severity": "major",
-      "source_quote": "“Gird up the loins of your mind, be sober ...” ... Peter is basically saying that we should be actively controlling our thought life; be focused and think clearly.",
-      "suggested_fix": "Заменить «бодрствуя» на «трезвитесь» в цитате и далее: «Кстати, обратите внимание: он также повелевает нам быть трезвыми. Это слово не означает быть печальным, хмурым или серьёзным. В Новом Завете слово „трезвый“ означает „владеть своим умом; мыслить ясно“. Иными словами, Пётр говорит, что мы должны активно контролировать свои мысли, сосредоточиваться и мыслить ясно».",
-      "translation_quote": "«Препояшьте чресла ума вашего, бодрствуя…» ... «он также повелевает нам бодрствовать. Это слово не означает быть печальным, хмурым или серьёзным. В Новом Завете слово „бодрствовать“ означает „владеть своим умом; мыслить ясно“»."
-    },
-    {
-      "location": "The problem → Genesis 3:6 quotation",
-      "severity": "minor",
-      "source_quote": "“a tree to be desired to make one wise.”",
-      "suggested_fix": "Заменить «дерево, дающее знание» на «дерево, желанное для приобретения мудрости».",
-      "translation_quote": "«дерево, дающее знание»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T18:31:18+00:00",
   "id": "ead5e8dc78172091c29ef4a968000667",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "rus",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.091925,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1c74030c470d93a57e401d9b28ae80c5e8a78a6595f0be1da71a4e9c1c609434",
   "translation_model_actual": "gpt-6-luna"

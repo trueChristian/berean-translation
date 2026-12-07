@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "प्रारंभिक उद्धरण, यशायाह 28:9-10",
+      "severity": "major",
+      "source_quote": "“Them that are weaned from the milk, and drawn from the breasts.”",
+      "suggested_fix": "“उन्हें, जो दूध छुड़ाए हुए हैं और स्तन से अलग किए गए हैं।”",
+      "translation_quote": "“क्या उनको जो दूध छुड़ाए हुए हैं, और स्तन से अलग किए गए हैं?”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

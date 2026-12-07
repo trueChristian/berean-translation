@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Gebet auf den schottischen Inseln, 1953\",\"severity\":\"minor\",\"source_quote\":\"“a half night of prayer was called”\",\"suggested_fix\":\"„wurde zu einem Gebet für einen halben Tag aufgerufen“\",\"translation_quote\":\"„wurde eine Gebetsnacht bis nach Mitternacht einberufen“\"},{\"location\":\"Definition „Eine Heimsuchung Gottes“\",\"severity\":\"minor\",\"source_quote\":\"“A visitation of God among His people.”\",\"suggested_fix\":\"„Eine Heimsuchung Gottes unter seinem Volk.“\",\"translation_quote\":\"„Ein Heimsuchung Gottes unter seinem Volk.“\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 629,
+    "content_evidence_truncated": false,
+    "content_sha256": "c6c478026f4a62db20b5810c915aabbd4157b5e786d10da90002a02ef4e1200e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 826,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 654,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6304,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5201,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7130
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

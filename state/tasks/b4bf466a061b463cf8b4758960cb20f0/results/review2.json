@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fb8cf3e5-fad2-4168-8f73-08d94cec627c",
+    "response_id": "chatcmpl-EsUhSObq6bfpFJehA0cJ8OwmmYClR",
+    "usage": {
+      "completion_tokens": 713,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 595,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2837,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1734,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3550
+    }
+  },
+  "received_at": "2026-12-07T18:31:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, second paragraph",
+        "severity": "minor",
+        "source_quote": "Preach to the people and never at them, especially those who are absent.",
+        "suggested_fix": "Pregue para as pessoas, sem se dirigir a elas de forma agressiva, especialmente às que estão ausentes.",
+        "translation_quote": "Pregue para as pessoas, nunca contra elas, especialmente contra as que estão ausentes."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

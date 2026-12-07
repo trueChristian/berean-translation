@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Modèle de formation de disciples, dernière puce\",\"severity\":\"major\",\"source_quote\":\"The meeting involves the home ministry or someone appointed from the home church\",\"suggested_fix\":\"La rencontre inclut un responsable du ministère de l’Église locale ou une personne désignée par l’Église d’origine\",\"translation_quote\":\"La rencontre inclut le responsable du ministère auprès des familles ou une personne désignée par l’Église d’origine\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 538,
+    "content_evidence_truncated": false,
+    "content_sha256": "1f0953abc5b57ddbc799e1647f563a32b82e3f2407418b31b653d926e15ac702",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 776,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 647,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6177,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5074,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6953
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Section “...U hebt de dauw van uw jeugd,” paragraph beginning “Maar Christus heeft ons niet geroepen”",
+      "severity": "minor",
+      "source_quote": "“a wistful longing for the ‘DO’ of our youth”",
+      "suggested_fix": "Use a natural Dutch rendering that retains the source’s quoted “DO” reference, for example “met weemoed terug te verlangen naar de ‘DO’ van onze jeugd.”",
+      "translation_quote": "“met weemoed terug te verlangen naar de ‘DOEN’-tijd van onze jeugd”"
+    },
+    {
+      "location": "Paragraph immediately before heading “…Onze gebreken geneest”",
+      "severity": "minor",
+      "source_quote": "“The rest shall be brightly effected with a hope that…”",
+      "suggested_fix": "Replace the unnatural “helder worden beïnvloed” with a more idiomatic rendering such as “De rest zal stralend worden gekenmerkt door een hoop die…”",
+      "translation_quote": "“De rest zal helder worden beïnvloed door een hoop die…”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

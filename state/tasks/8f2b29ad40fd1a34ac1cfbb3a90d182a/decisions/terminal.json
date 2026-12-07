@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Cuando hay amor en el hogar»",
+      "severity": "major",
+      "source_quote": "“That he might seek a godly seed.”",
+      "suggested_fix": "«¿Y por qué los hizo uno? Para que buscara una descendencia piadosa».",
+      "translation_quote": "«¿Y por qué uno? Porque buscaba una descendencia para Dios»."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

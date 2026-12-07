@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 8719
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 110,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6066,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4963,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6176
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Jüngerschaftsmodell, letzter Listenpunkt",
+      "location": "HTML, letzter Abschnitt „Die flache Erde“",
       "severity": "major",
-      "source_quote": "“The meeting involves the home ministry or someone appointed from the home church”",
-      "suggested_fix": "Replace „der Gemeindedienst für die häusliche Seelsorge“ with „der Gemeindedienst der Heimatgemeinde“; for example: „An dem Treffen nimmt der Gemeindedienst der Heimatgemeinde oder jemand teil, der von der Heimatgemeinde bestimmt wurde …“",
-      "translation_quote": "„An dem Treffen nimmt der Gemeindedienst für die häusliche Seelsorge oder jemand teil, der von der Heimatgemeinde bestimmt wurde“"
-    },
-    {
-      "location": "Absatz 3",
-      "severity": "minor",
-      "source_quote": "“worked with their local zoning boards”",
-      "suggested_fix": "Replace „den örtlichen Bauämtern“ with „den örtlichen Bauplanungs- bzw. Flächennutzungsbehörden“ to retain the land-use/zoning function.",
-      "translation_quote": "„arbeiteten mit den örtlichen Bauämtern zusammen“"
-    },
-    {
-      "location": "Titel und Abschnitt",
-      "severity": "minor",
-      "source_quote": "“From The Editor”",
-      "suggested_fix": "Use „Vom Herausgeber“ for both the title and section.",
-      "translation_quote": "„Aus dem Herausgeber“"
+      "source_quote": "“when we saw this article published in the Nature Friend magazine”",
+      "suggested_fix": "„Als wir daher sahen, dass dieser Artikel in der Zeitschrift Nature Friend veröffentlicht worden war, …“",
+      "translation_quote": "„Als wir daher diesen Artikel in der Zeitschrift Nature Friend veröffentlicht sahen“"
     }
   ],
+  "finished_at": "2026-12-07T18:30:46+00:00",
   "id": "0de5148462e893b14a219638039cb096",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "deu",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.088735,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "479027c995ba1920d0863a8dfb0375cca9ce949a7e3214ae6f5a48058b8a3ce7",
   "translation_model_actual": "gpt-6-luna"

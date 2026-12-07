@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Абзац о повторных излияниях Духа; предложение «Во многих отношениях…»",
+      "severity": "minor",
+      "source_quote": "“Many of them are scarcely less wonderful in some aspects than that earliest enduement.”",
+      "suggested_fix": "Заменить на «Во многих отношениях они не менее удивительны, чем самое первое облечéние силой» или грамматически исправить падеж: «чем самое первое облечéние силой».",
+      "translation_quote": "«Во многих отношениях они не менее удивительны, чем самое первое облечения силой.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

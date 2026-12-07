@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7076b762-9e1a-4bd4-93c2-5406eb2ad054",
+    "response_id": "chatcmpl-EsUbwkhRJTBhQ12wrnkaUgBh0W6Ep",
+    "usage": {
+      "completion_tokens": 697,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 550,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7989,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6886,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8686
+    }
+  },
+  "received_at": "2026-12-07T18:31:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الصورة التوضيحية الأخيرة، التسمية التوضيحية",
+        "severity": "minor",
+        "source_quote": "Daniel Kenaston and Matthew (the translator/language teacher), prepared for gospel-spreading!",
+        "suggested_fix": "دانيال كيناستون وماثيو (المترجم/معلم اللغة)، مستعدّان لنشر الإنجيل!",
+        "translation_quote": "دانيال كيناستون وماثيو (المترجم/معلم اللغة)، استعدا لنشر الإنجيل!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

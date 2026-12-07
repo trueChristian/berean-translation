@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body, paragraph beginning «Hvor fullkommen er ikke Guds planlegging»\",\"severity\":\"major\",\"source_quote\":\"By the end of the song, I was on my knees, crying and begging the Lord to help me.\",\"suggested_fix\":\"Da sangen var slutt, var jeg på kne, gråt og tryglet Herren om hjelp.\",\"translation_quote\":\"Da sangen var slutt, lå jeg på kne, gråt og tryglet Herren om hjelp.\"},{\"location\":\"Editor note, final sentence\",\"severity\":\"major\",\"source_quote\":\"Let us all examine ourselves as Paul admonishes us to do in II Corinthians.\",\"suggested_fix\":\"La oss alle prøve oss selv, slik Paulus formaner oss til i 2. Korinterbrev.\",\"translation_quote\":\"La oss alle prøve oss selv, slik Paulus formaner oss til i II Korinterbrev.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 811,
+    "content_evidence_truncated": false,
+    "content_sha256": "a1b5b31c8cf3b3478d1e7fbffe7eb0f13295c48242b7222be3e90db43e5e11e0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 204,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5345,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4242,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5549
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

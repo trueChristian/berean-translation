@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "50e6a024-b165-4145-ad0f-9413ef10a56a",
+    "response_id": "chatcmpl-EsV1YjH80HnzGT5tLHwQsXZROtPhi",
+    "usage": {
+      "completion_tokens": 908,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 760,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3898,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 3895
+      },
+      "total_tokens": 4806
+    }
+  },
+  "received_at": "2026-12-07T18:30:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, Isaiah 58:3–4",
+        "severity": "major",
+        "source_quote": "“Behold, in the day of your fast ye find pleasure, and exact all your labours.”",
+        "suggested_fix": "Replace “ותובעים את כל מה שמגיע לכם” with wording that conveys exacting or exploiting labor from others, for example: “ומכבידים על כל עובדיכם.”",
+        "translation_quote": "“הנה, ביום צום שלכם אתם עושים כרצונכם ותובעים את כל מה שמגיע לכם.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

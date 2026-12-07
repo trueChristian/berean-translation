@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2\",\"severity\":\"major\",\"source_quote\":\"“whether that be in witnessing at work”\",\"suggested_fix\":\"Vervang “by die werk van jou geloof te getuig” met “by die werk van jou geloof te getuig” — actually no change; for the intended meaning, use “by die werk van jou geloof te getuig”\",\"translation_quote\":\"“by die werk van jou geloof te getuig”\"}],\"findings_complete\":true,\"passed\":false,\"score\":97}",
+    "content_bytes": 450,
+    "content_evidence_truncated": false,
+    "content_sha256": "4be3932cf40c87dbd4d45370e075794cbcad6eaa2e67323793cf447d6079c734",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 118,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4556,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3453,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4674
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

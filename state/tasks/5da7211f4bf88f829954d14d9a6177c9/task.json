@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 5935
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 783,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 652,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4286,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3183,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5069
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "title; HTML paragraph beginning “O desafio”; paragraph beginning “Assim, de acordo com a Palavra de Deus, quando chamamos...”",
-      "severity": "major",
-      "source_quote": "Title: “Children or Kids”; “don’t use the world’s terminology of kids to demean our children”; “when we call our children kids”",
-      "suggested_fix": "Preserve the English lexical item under discussion consistently, for example title “Crianças ou ‘kids’” and challenge “não use o termo ‘kids’ do mundo para depreciar nossas crianças”. Retain “kids” in the concluding sentence as well.",
-      "translation_quote": "Title: “Crianças ou moleques”; “não use a terminologia do mundo, que chama as crianças de ‘moleques’, para depreciá-las”; the concluding sentence instead says “quando chamamos nossos filhos de kids”."
+      "location": "HTML, list item defining the word from which “kid” derives",
+      "severity": "minor",
+      "source_quote": "“The word that kid comes from means: to storm”",
+      "suggested_fix": "Replace “atacar como uma tempestade” with “enfurecer-se como uma tempestade” or another rendering that does not add the idea of attacking.",
+      "translation_quote": "“A palavra da qual kid deriva significa: atacar como uma tempestade”"
     }
   ],
+  "finished_at": "2026-12-07T18:30:59+00:00",
   "id": "5da7211f4bf88f829954d14d9a6177c9",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "por",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.087146,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "fb2745811918ab42cec90adae5ccd0904e5d8ff368e99321e694fc06a9c356e3",
   "translation_model_actual": "gpt-6-luna"

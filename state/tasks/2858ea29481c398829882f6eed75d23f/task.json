@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 3786
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 624,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2907,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1804,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3531
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph 2",
-      "severity": "major",
-      "source_quote": "A hard scolding rarely ever brings the anointing of God’s spirit upon a meeting.",
-      "suggested_fix": "Un rimprovero severo raramente porta l’unzione dello Spirito di Dio su una riunione.",
-      "translation_quote": "Un rimprovero severo raramente attira lo Spirito di Dio su una riunione."
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "“the highest calling that mortal man can receive this side of heaven”",
+      "suggested_fix": "Replace “da questa parte del cielo” with “in questa vita” to convey the idiomatic meaning in natural Italian.",
+      "translation_quote": "“la più alta vocazione che un mortale possa ricevere da questa parte del cielo”"
     }
   ],
+  "finished_at": "2026-12-07T18:30:49+00:00",
   "id": "2858ea29481c398829882f6eed75d23f",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "ita",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.086609,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9194211363e0e101f8cc2b62d999c1f1df47ba2fa2298a89edb1e2705a4d5ae3",
   "translation_model_actual": "gpt-6-luna"

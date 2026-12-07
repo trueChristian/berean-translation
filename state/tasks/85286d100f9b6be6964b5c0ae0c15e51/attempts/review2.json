@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final article paragraph, sentence beginning “Ninaamini kwamba kama...”\",\"severity\":\"major\",\"source_quote\":\"“we would be able to look past their poverty and see what they really need”\",\"suggested_fix\":\"Replace “tungeweza kupuuza umaskini wao” with “tungeweza kutazama zaidi ya umaskini wao” so the sentence means looking beyond poverty to recognize their deeper need, not disregarding poverty.\",\"translation_quote\":\"“tungeweza kupuuza umaskini wao na kuona wanachohitaji kwa kweli”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 581,
+    "content_evidence_truncated": false,
+    "content_sha256": "d915c48c87b01875572be5b96be4fdbc0fb555e363751968c24bc2532c0c34bd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 781,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 627,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9511,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8408,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10292
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"تیسرے پیراگراف؛ پانچویں جماعت کے طالب علم کا ذکر\",\"severity\":\"minor\",\"source_quote\":\"Our fifth grader needs help with multiplying fractions.\",\"suggested_fix\":\"ہماری پانچویں جماعت میں پڑھنے والے بچے کو کسر کے ضرب کے سوالوں میں مدد چاہیے۔\",\"translation_quote\":\"ہماری پانچویں جماعت میں پڑھنے والی بچی کو کسر کے ضرب کے سوالوں میں مدد چاہیے۔\"},{\"location\":\"تصویر کا alt متن\",\"severity\":\"minor\",\"source_quote\":\"A sliced loaf of bread on a wooden board\",\"suggested_fix\":\"لکڑی کے تختے پر کٹی ہوئی روٹی\",\"translation_quote\":\"لکڑی کے تختے پر کٹی ہوئی روٹی کی ایک ڈبل روٹی\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 873,
+    "content_evidence_truncated": false,
+    "content_sha256": "05d2a090066825e732756921653d735e57f3c9f1f8b8c215c53fe8e536e2444e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 701,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6247,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5144,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6948
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

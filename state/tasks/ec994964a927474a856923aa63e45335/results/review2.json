@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bad7ed58-bd12-4a77-89db-3df2e93f5dbf",
+    "response_id": "chatcmpl-EsUakZ9SAOrqD8jtgvwJMR1FMM9ZX",
+    "usage": {
+      "completion_tokens": 1153,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1024,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9068,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7965,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10221
+    }
+  },
+  "received_at": "2026-12-07T18:31:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph beginning “Kristus har ikke kalt oss til …”",
+        "severity": "minor",
+        "source_quote": "“a wistful longing for the ‘DO’ of our youth”",
+        "suggested_fix": "Consider preserving the source’s youth-and-dew image, for example «en vemodig lengsel etter ungdommens dugg».",
+        "translation_quote": "“lengte vemodig etter ungdommens «fres» og energi”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

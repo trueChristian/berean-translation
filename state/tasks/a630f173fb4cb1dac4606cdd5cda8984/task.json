@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 8094
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 654,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 616,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5476,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4373,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6130
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Article body, paragraph beginning “All throughout my pregnancy”",
-      "severity": "major",
-      "source_quote": "“My family very occasionally went to a church service at a Baptist, or Methodist church, and professed to be Christians”",
-      "suggested_fix": "Replace “en voorgegee dat hulle Christene was” with “en bely het dat hulle Christene was” so the translation says they professed to be Christians without implying they were pretending.",
-      "translation_quote": "“My gesin het baie selde ’n diens in ’n Baptiste- of Metodistekerk bygewoon en voorgegee dat hulle Christene was”"
-    },
-    {
-      "location": "Article body, paragraph beginning “I began reading the Bible”",
-      "severity": "minor",
-      "source_quote": "“And how sobering it was to read John Chapter 15 for the first time”",
-      "suggested_fix": "Replace “hoe ontnugterend was dit” with “hoe ernstig stemmend was dit” or another natural rendering that conveys the solemn, sobering effect.",
-      "translation_quote": "“En hoe ontnugterend was dit om Johannes hoofstuk 15 vir die eerste keer te lees”"
-    },
-    {
-      "location": "Editor note, first paragraph, song lyric quotation",
-      "severity": "minor",
-      "source_quote": "“‘tis heaven below to feel the blood applied”",
-      "suggested_fix": "Render “heaven below” as heaven experienced here on earth, for example: “wonderlike genade—dit is hemel op aarde om te voel dat die bloed toegepas is.”",
-      "translation_quote": "“’n voorsmaak van die hemel is om te voel dat die bloed toegepas is”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T18:31:09+00:00",
   "id": "a630f173fb4cb1dac4606cdd5cda8984",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "afr",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.088055,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "ecd74c2eb37b2cc44b6b3b67a100f0dcc8c845ef9fdfa2e5d6d0ec815b013efe",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Lista sobre «Child»; segundo punto y párrafo que empieza «Así que, según la Palabra de Dios…»",
+      "severity": "minor",
+      "source_quote": "“A boy or girl from the age of infancy to adolescence.” / “the age of infancy to adolescence”",
+      "suggested_fix": "En ambos lugares, sustituir «desde la lactancia hasta la adolescencia» por «desde la primera infancia hasta la adolescencia».",
+      "translation_quote": "«Un niño o niña desde la lactancia hasta la adolescencia» / «alguien desde la lactancia hasta la adolescencia»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

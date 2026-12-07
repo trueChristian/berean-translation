@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraphs 1, 3, 5–10, and 12",
+      "severity": "major",
+      "source_quote": "“our gym-sized armory”; “the National Guard armory in San Rafael”",
+      "suggested_fix": "Replace «оружейная» throughout with a term for the National Guard building or facility, such as «арсенал» or «здание арсенала», adjusting the surrounding phrases as needed (for example, «в помещении арсенала»).",
+      "translation_quote": "«наша оружейная, размером со спортзал»; «в оружейной Национальной гвардии»"
+    },
+    {
+      "location": "HTML, paragraph 3",
+      "severity": "major",
+      "source_quote": "“found we hadn’t saved her a mat as usual”",
+      "suggested_fix": "Move «как обычно» so it clearly describes the usual practice of saving her a mat: «обнаружила, что мы не оставили для неё коврик, как обычно»",
+      "translation_quote": "«обнаружила, что мы, как обычно, не оставили для неё коврик»"
+    },
+    {
+      "location": "HTML, final paragraph",
+      "severity": "minor",
+      "source_quote": "“Someone who had both a mat and a cot gave his to Bobbie.”",
+      "suggested_fix": "Avoid specifying which item was given, since the source does not say: «Один человек, у которого были и спальный коврик, и раскладушка, отдал Бобби одну из них»",
+      "translation_quote": "«Один человек, у которого были и спальный коврик, и раскладушка, отдал Бобби раскладушку»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

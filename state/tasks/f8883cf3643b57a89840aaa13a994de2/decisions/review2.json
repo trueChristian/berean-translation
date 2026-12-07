@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Заключительный абзац",
+      "severity": "minor",
+      "source_quote": "“If a group of people will stay in this posture and travail in prayer, they will prevail with God, and revival will come.”",
+      "suggested_fix": "Заменить «они одержат верх в молитве к Богу» на «они добьются ответа от Бога, и придёт пробуждение» — либо на другой естественный вариант, передающий смысл «prevail with God».",
+      "translation_quote": "«Если группа людей сохранит такую позицию и будет подвизаться в молитве, они одержат верх в молитве к Богу, и придёт пробуждение»."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

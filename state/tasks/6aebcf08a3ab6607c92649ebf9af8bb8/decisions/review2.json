@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, paragraph beginning “Of His dominion there shall be no end!”",
+      "severity": "major",
+      "source_quote": "He has the almighty claim: ALL POWER IS GIVEN UNTO ME IN HEAVEN AND EARTH!!!!",
+      "suggested_fix": "Έχει την παντοδύναμη αξίωση: ΜΟΥ ΕΧΕΙ ΔΟΘΕΙ ΟΛΗ Η ΕΞΟΥΣΙΑ ΣΤΟΝ ΟΥΡΑΝΟ ΚΑΙ ΣΤΗ ΓΗ!!!!",
+      "translation_quote": "Έχει την παντοδύναμη αξίωση: ΟΛΗ Η ΕΞΟΥΣΙΑ ΜΟΥ ΔΟΘΗΚΕ ΣΤΟΝ ΟΥΡΑΝΟ ΚΑΙ ΣΤΗ ΓΗ!!!!"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

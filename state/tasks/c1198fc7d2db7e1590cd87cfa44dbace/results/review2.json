@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "070c2900-5b7c-42a9-aaec-35d19cf0a30e",
+    "response_id": "chatcmpl-EsUdDk8QTbpxwP1rZUPnQtwXYvSre",
+    "usage": {
+      "completion_tokens": 885,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 704,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3654,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2551,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4539
+    }
+  },
+  "received_at": "2026-12-07T18:31:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 6, line 1",
+        "severity": "minor",
+        "source_quote": "The love her husband feels for her is easy to reflect,",
+        "suggested_fix": "Любовь мужа к ней ей легко ответить взаимностью,",
+        "translation_quote": "Любовь, которую питает к ней муж, легко отразить,"
+      },
+      {
+        "location": "Poem, stanza 9, line 1",
+        "severity": "minor",
+        "source_quote": "Still, there is a congregation where her voice is often heard,",
+        "suggested_fix": "И всё же есть община, где её голос часто звучит,",
+        "translation_quote": "И всё же есть собрание, где её голос часто звучит,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

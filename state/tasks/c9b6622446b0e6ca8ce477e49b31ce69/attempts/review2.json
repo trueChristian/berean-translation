@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문 3문단\",\"severity\":\"major\",\"source_quote\":\"“the views and needs of the Plain People”\",\"suggested_fix\":\"“평범한 사람들(Plain People)의 관점과 필요”처럼 옮기고, 원문에 없는 공동체의 정체성을 덧붙이지 마십시오.\",\"translation_quote\":\"“아미시와 메노나이트 등 보수적인 재세례파 공동체의 관점과 필요”\"},{\"location\":\"본문 3~6문단\",\"severity\":\"major\",\"source_quote\":\"“the conservative Anabaptists” (3문단); “the plain people” (4~6문단)\",\"suggested_fix\":\"원문의 구별을 보존하여 3문단은 “보수적인 재세례파”로, 4~6문단의 “plain people”은 “평범한 사람들(Plain People)” 또는 문맥에 맞는 번역으로 옮기십시오.\",\"translation_quote\":\"3문단: “보수적인 재세례파 공동체”; 4~6문단: “보수적인 재세례파 공동체” 또는 “보수적인 재세례파 공동체 사람들”\"},{\"location\":\"제자훈련 모델 목록 3번째 항목\",\"severity\":\"major\",\"source_quote\":\"“each one recognizing that they are made of the same stuff (Psa 103:14) and passions (Jam 5:17)”\",\"suggested_fix\":\"“각자 자신도 같은 연약한 인간이며(시편 103:14), 같은 정욕을 지닌 사람임을(야고보서 5:17) 인정합니다”처럼 두 인용의 뜻을 살려 고치십시오.\",\"translation_quote\":\"“각자 자신도 같은 성정(시편 103:14)과 열정(야고보서 5:17)을 지닌 사람임을 인정합니다.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 1568,
+    "content_evidence_truncated": false,
+    "content_sha256": "cdd801ba086b6abf53e2275b68be566e26da894ea6fef6758dcd0b6da2fc7ac2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1304,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 860,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6363,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5260,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7667
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

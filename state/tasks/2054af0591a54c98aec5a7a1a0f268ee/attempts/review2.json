@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraphe sur la justification et la grâce à bon marché\",\"severity\":\"minor\",\"source_quote\":\"“sin boldly ... but believe and rejoice in Christ more boldly still.”\",\"suggested_fix\":\"« Pèche hardiment... mais crois et réjouis-toi dans le Christ avec encore plus d’audace. »\",\"translation_quote\":\"« Péche hardiment... mais crois et réjouis-toi dans le Christ avec encore plus d’audace. »\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 483,
+    "content_evidence_truncated": false,
+    "content_sha256": "f0e80ffd7f336ae8a75698a9448363ffd88e99c36e3d248c959a015c2a60851c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1015,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 879,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15957,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14854,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16972
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

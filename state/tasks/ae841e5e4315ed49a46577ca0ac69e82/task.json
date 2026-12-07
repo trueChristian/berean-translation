@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 12950
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 937,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 899,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8889,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7786,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9826
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML paragraph under “مصاحبة أهل التقوى”",
-      "severity": "major",
-      "source_quote": "“a companion of fools shall be destroyed.”",
-      "suggested_fix": "Replace “ورفيق الجهال يضر” with “ورفيق الجهال يهلك” to preserve the source’s assertion that the companion will be destroyed.",
-      "translation_quote": "“ورفيق الجهال يضر.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T18:31:10+00:00",
   "id": "ae841e5e4315ed49a46577ca0ac69e82",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "ara",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.090099,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "d43253e8b80b665225be05ec93b60db0263769d0ecddd5bd95a33ddfade61bc1",
   "translation_model_actual": "gpt-6-luna"

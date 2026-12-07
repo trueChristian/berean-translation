@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c0240366-e72e-4170-83d2-9f4ea63d3d64",
+    "response_id": "chatcmpl-EsUdOhDHlbC3GtHfGQzV8CnQmRFxi",
+    "usage": {
+      "completion_tokens": 849,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 730,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13497,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12394,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14346
+    }
+  },
+  "received_at": "2026-12-07T18:30:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Fleeing idolatry, paragraph beginning “In 1 Corinthians 10:14”",
+        "severity": "major",
+        "source_quote": "“usurped the place of God in the heart”",
+        "suggested_fix": "Ons het almal “toegelaat dat iets God se plek in ons hart inneem”",
+        "translation_quote": "“God se plek in die hart ingeneem”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,60 +67,46 @@
         },
         "total_tokens": 7092
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 881,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 667,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4698,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3595,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5579
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "অনুচ্ছেদ ১",
+      "location": "শেষ অনুচ্ছেদ",
       "severity": "minor",
-      "source_quote": "His dulled senses and his weakened reflexes",
-      "suggested_fix": "তার ভোঁতা হয়ে আসা ইন্দ্রিয় ও দুর্বল প্রতিক্রিয়াশক্তি",
-      "translation_quote": "তার অসাড় হয়ে আসা ইন্দ্রিয় ও দুর্বল প্রতিক্রিয়াশক্তি"
+      "source_quote": "“that which is right and wrong, correct and incorrect, truth and deception”",
+      "suggested_fix": "“যা সঠিক ও ভুল, যা যথাযথ ও অনুচিত, এবং সত্য ও প্রতারণা”—এভাবে সমান্তরাল জোড়াগুলো আলাদা করে দিন।",
+      "translation_quote": "“যা সঠিক ও ভুল, সঠিক ও ভুল, সত্য ও প্রতারণা”"
     },
     {
-      "location": "অনুচ্ছেদ ৫",
+      "location": "নবম অনুচ্ছেদ",
       "severity": "minor",
-      "source_quote": "“going through the school of hard knocks”",
-      "suggested_fix": "“কঠিন অভিজ্ঞতার বিদ্যালয়ে পড়া”",
-      "translation_quote": "“দুর্ভোগের বিদ্যালয়ে পড়া”"
-    },
-    {
-      "location": "অনুচ্ছেদ ৬",
-      "severity": "minor",
-      "source_quote": "open our dull ears",
-      "suggested_fix": "আমাদের বধিরপ্রায় কান খুলে",
-      "translation_quote": "আমাদের অবশ কান খুলে"
-    },
-    {
-      "location": "অনুচ্ছেদ ৭",
-      "severity": "major",
-      "source_quote": "are brutish (12:1)",
-      "suggested_fix": "(12:1)-এর অংশটি এভাবে সংশোধন করুন: “পশুর মতো নির্বোধ হয়”",
-      "translation_quote": "পশুর মতো (12:1)"
-    },
-    {
-      "location": "অনুচ্ছেদ ৮",
-      "severity": "minor",
-      "source_quote": "all without which we helplessly drift away",
-      "suggested_fix": "যেগুলো ছাড়া আমরা অসহায়ভাবে ভেসে দূরে সরে যাই",
-      "translation_quote": "এগুলো না থাকলে আমরা অসহায়ভাবে ভেসে যাই"
-    },
-    {
-      "location": "অনুচ্ছেদ ৯",
-      "severity": "minor",
-      "source_quote": "coasting down the river of life on a boat called ‘Heaven-Bound’",
-      "suggested_fix": "‘স্বর্গগামী’ নামের নৌকায় জীবনের নদীতে অনায়াসে ভেসে চললেই",
-      "translation_quote": "‘স্বর্গগামী’ নামের নৌকায় জীবনের নদী বেয়ে অনায়াসে ভেসে গেলেই"
-    },
-    {
-      "location": "অনুচ্ছেদ ১০",
-      "severity": "minor",
-      "source_quote": "correct and incorrect",
-      "suggested_fix": "সঠিক ও ভুল",
-      "translation_quote": "শুদ্ধ ও অশুদ্ধ"
+      "source_quote": "“applies it in the most edifying way”",
+      "suggested_fix": "“সবচেয়ে বেশি আত্মিক উন্নতি সাধন করে এমনভাবে প্রয়োগ করেন”",
+      "translation_quote": "“সবচেয়ে আত্মিক উন্নতিসাধক উপায়ে প্রয়োগ করেন”"
     }
   ],
+  "finished_at": "2026-12-07T18:30:47+00:00",
   "id": "19e5d9431b8b2b4c8b310d5d523c0944",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "ben",
@@ -210,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -230,7 +215,7 @@
     "total_reserved_usd": 0.087553,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7af9a12f936b0314df0d788da5adc067810f4939ce53cf11a21c4b81b550db4f",
   "translation_model_actual": "gpt-6-luna"

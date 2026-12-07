@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Our bodies are destined for the grave”\",\"severity\":\"major\",\"source_quote\":\"“The impotent man of 38 years at Bethesda”\",\"suggested_fix\":\"Replace “Mtu aliyepooza kwa miaka 38 kule Bethzatha” with “Mtu aliyekuwa mgonjwa kwa miaka 38 kule Bethzatha” to avoid specifying paralysis; the passage says he had been infirm for 38 years.\",\"translation_quote\":\"“Mtu aliyepooza kwa miaka 38 kule Bethzatha”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 515,
+    "content_evidence_truncated": false,
+    "content_sha256": "c747ac9266b7bb00ff7952589c6b45352fb6d2e88e59298701ba9d4df7ebfe14",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1063,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 915,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9232,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8129,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10295
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

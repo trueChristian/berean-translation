@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragrafo «La forza dell’amore coniugale», citazione di Malachia 2",
+      "severity": "minor",
+      "source_quote": "“That he might seek a godly seed.”",
+      "suggested_fix": "Sostituire «Perché cercava una discendenza pia» con «affinché cercasse una discendenza pia» per conservare il senso di finalità della frase.",
+      "translation_quote": "«Perché cercava una discendenza pia»"
+    },
+    {
+      "location": "Paragrafo «La sapienza è giustificata dai suoi figli», proverbio americano",
+      "severity": "minor",
+      "source_quote": "“The proof is in the pudding.”",
+      "suggested_fix": "Per rendere idiomaticamente il significato del proverbio, sostituire «La prova è nel budino» con «La prova sta nei risultati».",
+      "translation_quote": "«La prova è nel budino»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 4788
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 697,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 511,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3415,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 3412
+        },
+        "total_tokens": 4112
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Letter to the editors, paragraph 3",
-      "severity": "major",
-      "source_quote": "my Father knew just the perfect time to send them my way.",
-      "suggested_fix": "فقد عرف أبي السماوي تمامًا الوقت المناسب لإرسالها إليّ.",
-      "translation_quote": "فقد عرف أبي تمامًا الوقت المناسب لإرسالها إليّ."
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“a free flow of edification, inspiration, and burden”",
+      "suggested_fix": "Consider «تدفّقًا حرًّا للبنيان والإلهام والأعباء» to preserve the sense of burdens or concerns rather than general interest.",
+      "translation_quote": "«تدفق حرّ للبنيان والإلهام والاهتمام»"
     },
     {
-      "location": "Letter to the editors, paragraph 3",
-      "severity": "major",
-      "source_quote": "Blessed by the God of heaven, for His word is sharper than a two-edged sword.",
-      "suggested_fix": "لقد باركني إله السماء، فكلمته أمضى من سيف ذي حدّين.",
-      "translation_quote": "مبارك الله الذي في السماء، فكلمته أمضى من سيف ذي حدّين."
+      "location": "Final letter, list of magazine features",
+      "severity": "minor",
+      "source_quote": "“the sharpened words”",
+      "suggested_fix": "Consider «الكلمات المشحوذة» or «الكلمات الحادّة» to convey “sharpened” rather than “polished.”",
+      "translation_quote": "«الكلمات المصقولة»"
     }
   ],
+  "finished_at": "2026-12-07T18:31:01+00:00",
   "id": "67065de99f9f0b70ac9221a461d550c7",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "ara",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.086809,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7de4cfa2fe6549f65e0ee3370d32bdd3f411f37b40819a2295285f322d5e0a73",
   "translation_model_actual": "gpt-6-luna"

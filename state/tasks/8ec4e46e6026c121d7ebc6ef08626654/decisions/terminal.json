@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 1",
+      "severity": "minor",
+      "source_quote": "We bless and praise God our Father",
+      "suggested_fix": "ہم اپنے باپ خدا کو مبارک کہتے اور اُس کی حمد کرتے ہیں",
+      "translation_quote": "ہم اپنے باپ خدا کی برکت بیان کرتے اور اُس کی حمد کرتے ہیں"
+    },
+    {
+      "location": "HTML paragraph 2",
+      "severity": "minor",
+      "source_quote": "we do not want to carry the cost of publication and mailing to those who let it lay",
+      "suggested_fix": "ہم اُن لوگوں کے لیے اشاعت اور ڈاک کے اخراجات برداشت نہیں کرنا چاہتے جو اسے پڑا رہنے دیتے ہیں",
+      "translation_quote": "ہم اُن لوگوں کو اشاعت اور ڈاک کے اخراجات ادا نہیں کرنا چاہتے جو اسے پڑا رہنے دیتے ہیں"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

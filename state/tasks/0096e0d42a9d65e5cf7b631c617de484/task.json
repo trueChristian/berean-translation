@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 17252
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 607,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 486,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10986,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9883,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11593
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Section «Η αγάπη ενός πατέρα», paragraph about bedtime rituals; section «Αφοσιωμένοι στη διακονία των αγίων», paragraph about the parents’ example",
+      "location": "Final paragraph",
       "severity": "major",
-      "source_quote": "“Papa’s goodnight rituals”; “Papa and Mama addicted themselves to the ministry”",
-      "suggested_fix": "Replace «Παππούλη» with a Greek term for father (for example, «Μπαμπάς»): «οι τελετουργίες του Μπαμπά πριν από την καληνύχτα» and «Ο Μπαμπάς και η Μαμά αφοσιώθηκαν στη διακονία».",
-      "translation_quote": "«οι τελετουργίες του Παππούλη πριν από την καληνύχτα»; «Ο Παππούλης και η Μαμά αφοσιώθηκαν στη διακονία»"
+      "source_quote": "Blessed are the children whose parents lay a firm foundation in the home.",
+      "suggested_fix": "Μακάρια είναι τα παιδιά των οποίων οι γονείς θέτουν γερό θεμέλιο στο σπίτι.",
+      "translation_quote": "Μακάριοι είναι οι γονείς που θέτουν γερό θεμέλιο στο σπίτι, για τα παιδιά τους."
     }
   ],
+  "finished_at": "2026-12-07T18:30:44+00:00",
   "id": "0096e0d42a9d65e5cf7b631c617de484",
   "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
   "language": "ell",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.090453,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "ad125961bc54c8616ff9da5f9e2941f416c72cbd8c7d143eafd0a8115592e1d2",
   "translation_model_actual": "gpt-6-luna"

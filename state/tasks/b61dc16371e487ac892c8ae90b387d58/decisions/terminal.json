@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, абзац 2",
+      "severity": "major",
+      "source_quote": "As soon as I hit my teens I began going down the road of drugs and alcohol.",
+      "suggested_fix": "Едва я вступил в подростковый возраст, как начал идти по пути наркотиков и алкоголя.",
+      "translation_quote": "Едва мне исполнилось тринадцать, как я начал идти по пути наркотиков и алкоголя."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

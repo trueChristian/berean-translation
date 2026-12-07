@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0d44a674-8cb2-451d-827b-873a7aadf2e3",
+    "response_id": "chatcmpl-EsUc7f9mMjEhgpEnaV3EAoAPhDMDo",
+    "usage": {
+      "completion_tokens": 619,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8227,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7124,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8846
+    }
+  },
+  "received_at": "2026-12-07T18:30:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final signature",
+        "severity": "major",
+        "source_quote": "Undeserving yet privileged to serve,",
+        "suggested_fix": "Ov\u001e4rdig men privilegierad att tj\u001e4na,",
+        "translation_quote": "Ov\u0000e4rdig men privilegierad att tj\u0000e4na,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

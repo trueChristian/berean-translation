@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "major",
+      "source_quote": "“It couldn’t have been more than 15 minutes since I had dropped into bed from my last admission.”",
+      "suggested_fix": "Replace «אחרי האשפוז האחרון שלי» with «אחרי קבלת החולה האחרון» or «אחרי האשפוז האחרון שקיבלתי», so it is clear the doctor has just finished admitting a patient, not that he was hospitalized.",
+      "translation_quote": "«לא ייתכן שעברו יותר מ־15 דקות מאז שנפלתי למיטה אחרי האשפוז האחרון שלי.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5a22eede-ca41-4f20-9a14-0d502e97156e",
+    "response_id": "chatcmpl-EsUarzeF568ZOSJ1NUfQBREuKu8QS",
+    "usage": {
+      "completion_tokens": 734,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 575,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11762,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10659,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12496
+    }
+  },
+  "received_at": "2026-12-07T18:31:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML article, paragraph beginning «عندما نعيش في الخطية»",
+        "severity": "minor",
+        "source_quote": "“the old connections are torn down and that ‘material’ is used to build the new bridge!”",
+        "suggested_fix": "والجانب الرائع هو أنه عندما تبدأ الخلايا العصبية في تكوين مسارات جديدة في أذهاننا، تُهدم الروابط القديمة وتُستخدم تلك «المادة» لبناء الجسر الجديد!",
+        "translation_quote": "«تُهدم الروابط القديمة ويُستخدم ذلك “المواد” لبناء الجسر الجديد!»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

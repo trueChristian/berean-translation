@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Introductory list, first item\",\"severity\":\"minor\",\"source_quote\":\"A meaningful lesson in family devotions\",\"suggested_fix\":\"Ένα ουσιαστικό μάθημα από την οικογενειακή μελέτη και λατρεία, που μπορείτε να μεταδώσετε και σε άλλους πατέρες.\",\"translation_quote\":\"Ένα ουσιαστικό μάθημα από την οικογενειακή λατρεία\"},{\"location\":\"Second letter, paragraph beginning “The Home Histories”\",\"severity\":\"minor\",\"source_quote\":\"His word is sharper than a two-edged sword.\",\"suggested_fix\":\"ο λόγος Του είναι πιο κοφτερός κι από δίκοπο σπαθί.\",\"translation_quote\":\"ο λόγος Του είναι πιο κοφτερός κι από δίκοπο μαχαίρι.\"},{\"location\":\"Third letter, final paragraph\",\"severity\":\"minor\",\"source_quote\":\"I would especially love to have a print of it to hang in my living room.\",\"suggested_fix\":\"θα ήθελα ιδιαίτερα να έχω μια εκτύπωση της φωτογραφίας για να την κρεμάσω στο σαλόνι μου.\",\"translation_quote\":\"θα ήθελα ιδιαίτερα να έχω ένα αντίτυπό της για να το κρεμάσω στο σαλόνι μου.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1407,
+    "content_evidence_truncated": false,
+    "content_sha256": "38374805a0d0cb6db07d23729db3839416c5f59c102faf91457fbe8e9f57ec43",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 813,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3844,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2741,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4657
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

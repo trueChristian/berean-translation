@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body, paragraph beginning “Προσέξτε αυτό το παράδειγμα…”\",\"severity\":\"minor\",\"source_quote\":\"“a half night of prayer was called”\",\"suggested_fix\":\"Replace «ορίστηκε μια προσευχή για μισή νύχτα» with «ανακοινώθηκε μια ολονύκτια προσευχή που θα διαρκούσε τη μισή νύχτα» or, more concisely, «οργανώθηκε προσευχή για μισή νύχτα».\",\"translation_quote\":\"«ορίστηκε μια προσευχή για μισή νύχτα»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 665,
+    "content_evidence_truncated": false,
+    "content_sha256": "b90ae09d673e16dfdf2d32d9714447ec3369729ecef397d7179b7791b4ce2f25",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 981,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 802,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7615,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6512,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8596
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Последний абзац, предложение о всемирном экуменизме\",\"severity\":\"minor\",\"source_quote\":\"particularly linking arms with the Roman Catholic Church\",\"suggested_fix\":\"в частности, тесно сотрудничая с Римско-католической церковью\",\"translation_quote\":\"в частности сближению с Римско-католической церковью\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 523,
+    "content_evidence_truncated": false,
+    "content_sha256": "300b4d6010278f7a100e44a76e265be4e1eb6d97aba15e55b29e0b352a5f8310",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 623,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3437,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2334,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4060
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

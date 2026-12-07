@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a3d3f098-b76f-4740-b5c7-9e7c491dd8ae",
+    "response_id": "chatcmpl-EsVAyp18MJsboCt4aVaAJei9YmkMF",
+    "usage": {
+      "completion_tokens": 819,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 625,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8004,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6901,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8823
+    }
+  },
+  "received_at": "2026-12-07T18:31:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, paragraph beginning “Of His dominion there shall be no end!”",
+        "severity": "major",
+        "source_quote": "He has the almighty claim: ALL POWER IS GIVEN UNTO ME IN HEAVEN AND EARTH!!!!",
+        "suggested_fix": "Έχει την παντοδύναμη αξίωση: ΜΟΥ ΕΧΕΙ ΔΟΘΕΙ ΟΛΗ Η ΕΞΟΥΣΙΑ ΣΤΟΝ ΟΥΡΑΝΟ ΚΑΙ ΣΤΗ ΓΗ!!!!",
+        "translation_quote": "Έχει την παντοδύναμη αξίωση: ΟΛΗ Η ΕΞΟΥΣΙΑ ΜΟΥ ΔΟΘΗΚΕ ΣΤΟΝ ΟΥΡΑΝΟ ΚΑΙ ΣΤΗ ΓΗ!!!!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

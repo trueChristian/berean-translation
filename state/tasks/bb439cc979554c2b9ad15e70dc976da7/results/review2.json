@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cf5b4248-d25c-4500-9dfe-08ef31f4b183",
+    "response_id": "chatcmpl-EsUb4L8rcaqTViM1MVAsJfp6w8GFa",
+    "usage": {
+      "completion_tokens": 775,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 675,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4466,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3363,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5241
+    }
+  },
+  "received_at": "2026-12-07T18:31:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 7",
+        "severity": "minor",
+        "source_quote": "are brutish (12:1)",
+        "suggested_fix": "Consider “is dom” or “is redeloos” to retain the force of “brutish.”",
+        "translation_quote": "onverstandig is (12:1)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

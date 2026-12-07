@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 6692
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 460,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 428,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4657,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3554,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5117
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "दूसरा अनुच्छेद—यशायाह 3:12 का उद्धरण",
-      "severity": "major",
-      "source_quote": "“As for my people, children are their oppressors, and women rule over them.”",
-      "suggested_fix": "“मेरी प्रजा के बच्चों पर अत्याचार होता है, और स्त्रियाँ उन पर शासन करती हैं।” (या ऐसा अनुवाद रखें जिसमें बच्चे ही अत्याचारी हों।)",
-      "translation_quote": "“मेरी प्रजा के बच्चों पर उनके शासक अत्याचार करते हैं, और स्त्रियाँ उन पर शासन करती हैं।”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T18:31:18+00:00",
   "id": "ed43715c6d2c83bbda2cd616bdc10f57",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "hin",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.087133,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "fb2745811918ab42cec90adae5ccd0904e5d8ff368e99321e694fc06a9c356e3",
   "translation_model_actual": "gpt-6-luna"

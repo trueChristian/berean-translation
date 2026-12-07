@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Image alt text",
+      "severity": "minor",
+      "source_quote": "“Three men bow together in prayer beneath rising flames.”",
+      "suggested_fix": "三个人在升腾的火焰下方一同俯身祷告。",
+      "translation_quote": "“三个人一同俯身祷告，身后火焰升腾。”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

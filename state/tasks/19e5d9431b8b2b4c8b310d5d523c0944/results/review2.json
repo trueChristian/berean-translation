@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ccd1a0f6-d0dc-4ee2-85ab-d98f5b57c274",
+    "response_id": "chatcmpl-EsUc5qd3RxitUUF79J8qsSKWCxJJO",
+    "usage": {
+      "completion_tokens": 881,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 667,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4698,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3595,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5579
+    }
+  },
+  "received_at": "2026-12-07T18:30:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "শেষ অনুচ্ছেদ",
+        "severity": "minor",
+        "source_quote": "“that which is right and wrong, correct and incorrect, truth and deception”",
+        "suggested_fix": "“যা সঠিক ও ভুল, যা যথাযথ ও অনুচিত, এবং সত্য ও প্রতারণা”—এভাবে সমান্তরাল জোড়াগুলো আলাদা করে দিন।",
+        "translation_quote": "“যা সঠিক ও ভুল, সঠিক ও ভুল, সত্য ও প্রতারণা”"
+      },
+      {
+        "location": "নবম অনুচ্ছেদ",
+        "severity": "minor",
+        "source_quote": "“applies it in the most edifying way”",
+        "suggested_fix": "“সবচেয়ে বেশি আত্মিক উন্নতি সাধন করে এমনভাবে প্রয়োগ করেন”",
+        "translation_quote": "“সবচেয়ে আত্মিক উন্নতিসাধক উপায়ে প্রয়োগ করেন”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

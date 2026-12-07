@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -68,25 +67,68 @@
         },
         "total_tokens": 22884
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, opening paragraph: all three mentions of Autism",
-      "severity": "major",
-      "source_quote": "“Autism” / “a link between vaccines and Autism” / “a much lower rate of autism”",
-      "suggested_fix": "Replace each instance of “Ugonjwa wa Akili” with the established Kiswahili term “usonji” (or retain “autism” if that is the publication’s preferred term).",
-      "translation_quote": "“Ugonjwa wa Akili (Autism)” / “Ugonjwa wa Akili” / “ugonjwa wa akili”"
     },
     {
-      "location": "HTML, paragraph beginning “Kwa kuwa Rubella imetokomezwa…”",
-      "severity": "major",
-      "source_quote": "“the Amish CRS children in 1991 show it is not impossible”",
-      "suggested_fix": "Change “wanaonyesha kwamba haiwezekani kabisa” to wording that conveys “wanaonyesha kwamba si jambo lisilowezekana” or “wanaonyesha kwamba bado inawezekana.”",
-      "translation_quote": "“watoto wa Waamishi wenye CRS mwaka 1991 wanaonyesha kwamba haiwezekani kabisa”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1771,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1172,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15045,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13942,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16816
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Paragraph 3 of the numbered objections",
+      "severity": "major",
+      "source_quote": "“The mother was also contacted for a book on the subject”",
+      "suggested_fix": "“Mama huyo pia aliwasiliana naye kwa ajili ya kitabu kuhusu mada hii” → “Mama huyo pia aliwasiliana naye kwa ajili ya kitabu kuhusu mada hii” is not correct for the source; use “Mama huyo pia alifuatwa/aliwasiliana naye kwa ajili ya kitabu kuhusu mada hii” only if the intended meaning is that she initiated contact. To preserve the source’s passive attribution, write: “Pia, mwandishi wa kitabu kuhusu mada hii aliwasiliana na mama huyo.”",
+      "translation_quote": "“Mama huyo pia aliwasiliana naye kwa ajili ya kitabu kuhusu mada hii”"
+    },
+    {
+      "location": "Paragraph 3 of the numbered objections",
+      "severity": "major",
+      "source_quote": "“the baby that resulted in WI-38”",
+      "suggested_fix": "Replace “Katika kisa cha mtoto aliyezaa WI-38” with “Katika kisa cha mtoto ambaye tishu zake zilitumiwa kutengeneza WI-38”.",
+      "translation_quote": "“Katika kisa cha mtoto aliyezaa WI-38”"
+    },
+    {
+      "location": "Paragraph describing the MMR vaccine",
+      "severity": "minor",
+      "source_quote": "“the ‘R’ is for Rubella, with the MM meaning that it also contains the Mumps and Measles vaccines as well”",
+      "suggested_fix": "Replace “chanjo za Mumps na Measles” with “chanjo za mabusha na surua”.",
+      "translation_quote": "“MM ikimaanisha kwamba pia ina chanjo za Mumps na Measles”"
+    },
+    {
+      "location": "Paragraph describing the first article’s research conclusion",
+      "severity": "minor",
+      "source_quote": "“the need to stay above reproach when doing such research”",
+      "suggested_fix": "Replace “umuhimu wa kuepuka lawama” with “umuhimu wa kuhakikisha utafiti huo hauna dosari zinazoweza kulaumiwa”.",
+      "translation_quote": "“umuhimu wa kuepuka lawama tunapofanya utafiti wa aina hiyo”"
+    },
+    {
+      "location": "Paragraph 4 of the numbered objections",
+      "severity": "minor",
+      "source_quote": "“children miscarried as a result of trauma (versus infection)”",
+      "suggested_fix": "Replace “baada ya mimba kuharibika kutokana na ajali” with “baada ya mimba kuharibika kutokana na jeraha au tukio la kutisha, badala ya maambukizi”.",
+      "translation_quote": "“baada ya mimba kuharibika kutokana na ajali (badala ya maambukizi)”"
+    }
+  ],
+  "finished_at": "2026-12-07T18:30:48+00:00",
   "id": "1d4d4f4513916c42ef6ed16eb66ca659",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "swa",
@@ -175,7 +217,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +237,7 @@
     "total_reserved_usd": 0.129864,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "8270e0450d3bd3ae15e5053cbecc0915d8548ab5471c9b860c702d325c1193f4",
   "translation_model_actual": "gpt-6-luna"

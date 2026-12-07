@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "minor",
+      "source_quote": "“on the rainy days and rough nights”",
+      "suggested_fix": "“på regnværsdager og vanskelige netter”",
+      "translation_quote": "“på regnværsdager og urolige kvelder”"
+    },
+    {
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "“Many a good preacher has bowed to the dollar mark.”",
+      "suggested_fix": "“Mange gode forkynnere har bøyd seg for dollartegnet.”",
+      "translation_quote": "“Mange en god forkynner har bøyd seg for dollartegnet.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

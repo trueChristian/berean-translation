@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "الاقتباس، المزمور 33:9",
+      "severity": "major",
+      "source_quote": "“He spake and it was done, he commanded, and it stood fast.”",
+      "suggested_fix": "«قال فكان، وأمر فثبت.»",
+      "translation_quote": "«لأنه قال فكان، هو أمر فصار.»"
+    },
+    {
+      "location": "الاقتباس، الأمثال 18:21",
+      "severity": "major",
+      "source_quote": "“Death and life are in the power of the tongue: and they that love it will eat the fruit thereof.”",
+      "suggested_fix": "«الموت والحياة في سلطان اللسان، ومن يحبّه يأكل ثمره.»",
+      "translation_quote": "«الموت والحياة في يد اللسان، وأحباؤه يأكلون ثمره.»"
+    },
+    {
+      "location": "قائمة تعريف Child، البند الأول",
+      "severity": "minor",
+      "source_quote": "“become pregnant”",
+      "suggested_fix": "استبدل «يحمل» بـ«يحمل» مع توضيح معنى الحمل هنا: «يحمل جنينًا» أو «يصبح حاملًا».",
+      "translation_quote": "«يحمل»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

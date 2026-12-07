@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"A hard scolding rarely ever brings the anointing of God’s spirit upon a meeting.\",\"suggested_fix\":\"« De sévères réprimandes attirent rarement l’onction de l’Esprit de Dieu sur une réunion. »\",\"translation_quote\":\"Un sermon de réprimandes sévères attire rarement l’onction de l’Esprit de Dieu sur une réunion.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 462,
+    "content_evidence_truncated": false,
+    "content_sha256": "7dcc4883897d95f95865221407dbfd298244674098c4dca0997d5b68d9cb998f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 747,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 618,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2916,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1813,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3663
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

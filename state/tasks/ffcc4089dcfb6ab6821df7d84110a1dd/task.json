@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 12980
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 732,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 577,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8589,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7486,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9321
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning “Here a word of caution would be in order”",
-      "severity": "major",
-      "source_quote": "“which God’s Word tells us is the responsibility of us husbands and of the church leaders”",
-      "suggested_fix": "Replace “আমাদের স্বামীদের এবং গির্জার নেতাদের” with “আমাদের—স্বামীদের—এবং গির্জার নেতাদের” so the responsibility is attributed to husbands and church leaders, not to the women’s husbands.",
-      "translation_quote": "“এর দায়িত্ব আমাদের স্বামীদের এবং গির্জার নেতাদের”"
+      "location": "প্রথম অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "“over-the-hill” being closer to 50-years-of-age than I am to 40",
+      "suggested_fix": "বয়স পঞ্চাশের কাছাকাছি—চল্লিশের চেয়ে পঞ্চাশের কাছাকাছি হওয়ায় নিজেকে বয়সের ভারে ন্যুব্জ মনে হয়",
+      "translation_quote": "আমার বয়স পঞ্চাশের কাছাকাছি—চল্লিশের চেয়ে পঞ্চাশের কাছেই বেশি"
     }
   ],
+  "finished_at": "2026-12-07T18:31:22+00:00",
   "id": "ffcc4089dcfb6ab6821df7d84110a1dd",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "ben",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.089804,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "ea0865bebdbd42a30af5e925e660324ec251926204338bd9417ac5da073131e2",
   "translation_model_actual": "gpt-6-luna"

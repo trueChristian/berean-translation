@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b723bfb3-892a-4452-a115-e75e93a94321",
+    "response_id": "chatcmpl-EsUfGOqGbwjfH1l8r9I0nhTh2Bcfx",
+    "usage": {
+      "completion_tokens": 836,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 689,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3894,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2791,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4730
+    }
+  },
+  "received_at": "2026-12-07T18:31:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Saya meninggalkan Eropa”",
+        "severity": "minor",
+        "source_quote": "I left Europe looking for a reality in my life as clear as the waters of the Limmat River",
+        "suggested_fix": "Saya meninggalkan Eropa dengan kerinduan akan kehidupan yang nyata dalam diri saya, sejernih air Sungai Limmat dan setia seperti para martir yang mati di sana.",
+        "translation_quote": "Saya meninggalkan Eropa dengan mencari kenyataan dalam hidup saya yang sejernih air Sungai Limmat"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

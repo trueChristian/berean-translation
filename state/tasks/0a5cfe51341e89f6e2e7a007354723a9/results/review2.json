@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4360ba35-f0ae-44d7-81bd-b03f87221527",
+    "response_id": "chatcmpl-EsV6vfqcdfFfbbrKfpdmeYCkZvdxi",
+    "usage": {
+      "completion_tokens": 530,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 388,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6259,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 6256
+      },
+      "total_tokens": 6789
+    }
+  },
+  "received_at": "2026-12-07T18:30:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3",
+        "severity": "major",
+        "source_quote": "the waiting lists of folks “needing” the services of these facilities kept growing until it didn’t seem right to make them wait so long",
+        "suggested_fix": "...finché non parve più giusto farli aspettare così a lungo...",
+        "translation_quote": "le liste d’attesa di coloro che «avevano bisogno» dei servizi di queste strutture continuavano ad allungarsi, finché non sembrò giusto farli aspettare così a lungo"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

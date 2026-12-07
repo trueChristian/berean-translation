@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 5790
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 809,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 698,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4076,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2973,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4885
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Isaia 58:4",
+      "location": "Isaia 58:13",
       "severity": "major",
-      "source_quote": "“ye shall not fast as ye do this day, to make your voice to be heard on high.”",
-      "suggested_fix": "«non digiunate come fate oggi per far udire la vostra voce in alto»",
-      "translation_quote": "«non digiunate come fate oggi, se volete far udire la vostra voce in alto»"
-    },
-    {
-      "location": "Isaia 58:4",
-      "severity": "minor",
-      "source_quote": "“and exact all your labours.”",
-      "suggested_fix": "«e pretendete dai vostri lavoratori tutto il lavoro»",
-      "translation_quote": "«e opprimete tutti i vostri lavoratori»"
-    },
-    {
-      "location": "Isaia 58:5",
-      "severity": "minor",
-      "source_quote": "“to spread sackcloth and ashes under him”",
-      "suggested_fix": "«stendersi su un cilicio e sulla cenere»",
-      "translation_quote": "«stendersi su un sacco e della cenere»"
+      "source_quote": "“and shalt honour him”",
+      "suggested_fix": "Sostituire «e lo onorerai» con «e onorerai il Signore» per rendere esplicito che il riferimento è a Dio.",
+      "translation_quote": "“e lo onorerai”"
     }
   ],
+  "finished_at": "2026-12-07T18:30:51+00:00",
   "id": "35faeb903b68bdbffce841b0becd7f05",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "ita",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.087146,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "8799ffb3a5f63d78fb3925be49e23b89dc2dd9ca2077e4d37d71d31f0e2bcbeb",
   "translation_model_actual": "gpt-6-luna"

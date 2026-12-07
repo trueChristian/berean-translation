@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First paragraph\",\"severity\":\"major\",\"source_quote\":\"“I would like to challenge us to speak as the oracles of God.”\",\"suggested_fix\":\"«θα ήθελα να μας προτρέψω να μιλάμε μεταφέροντας τα λόγια του Θεού.»\",\"translation_quote\":\"«θα ήθελα να μας προτρέψω να μιλάμε ως εκπρόσωποι του Θεού.»\"},{\"location\":\"Paragraph beginning “Στα Ευαγγέλια…”\",\"severity\":\"minor\",\"source_quote\":\"“The Greek renders idle as: inactive, lazy, useless.”\",\"suggested_fix\":\"«Η ελληνική λέξη που αποδίδεται ως <em>idle</em> σημαίνει: ανενεργή, τεμπέλικη, άχρηστη.»\",\"translation_quote\":\"«Στα ελληνικά, η λέξη <em>ανώφελη</em> αποδίδεται με τις έννοιες: ανενεργή, τεμπέλικη, άχρηστη.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 998,
+    "content_evidence_truncated": false,
+    "content_sha256": "be6f8f04dfe741535d427df96a102d3062e5d79b1f9c77f461938cbaf9f41172",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1120,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 865,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4885,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 4882
+      },
+      "total_tokens": 6005
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

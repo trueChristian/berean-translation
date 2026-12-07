@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 14672
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 676,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9693,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8590,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10369
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "「경건한 아버지가 만드는 분위기」 아래 첫 번째 항목",
+      "location": "HTML, “The Glowing Fragrance of a Godly Mother” section, second paragraph",
       "severity": "major",
-      "source_quote": "“a self-taught theologian, a lay preacher, teacher and an apologist well known for his ability to debate the scriptures.”",
-      "suggested_fix": "그는 독학으로 신학을 익힌 신학자이자 평신도 설교자, 교사였으며, 성경을 두고 토론하는 능력으로 잘 알려진 변증가였습니다.",
-      "translation_quote": "“독학으로 신학을 익힌 신학자이자 평신도 설교자, 교사였으며, 성경을 논박하는 능력으로 잘 알려진 변증가였습니다.”"
+      "source_quote": "Corrie ten Boom suffered with poor health throughout her mothering years and died when Corrie was but a youth.",
+      "suggested_fix": "코리 텐 붐의 어머니는 어머니로 지내는 내내 건강이 좋지 않았고, 코리가 아직 어릴 때 세상을 떠났습니다.",
+      "translation_quote": "코리 텐 붐은 어머니로 지낸 세월 내내 건강이 좋지 않았고, 코리가 아직 어릴 때 세상을 떠났습니다."
     }
   ],
+  "finished_at": "2026-12-07T18:30:52+00:00",
   "id": "381d2f8d284fc955e5ae81acb882fa00",
   "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
   "language": "kor",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.090455,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "ad125961bc54c8616ff9da5f9e2941f416c72cbd8c7d143eafd0a8115592e1d2",
   "translation_model_actual": "gpt-6-luna"

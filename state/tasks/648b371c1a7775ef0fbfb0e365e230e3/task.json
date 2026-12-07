@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -68,25 +67,47 @@
         },
         "total_tokens": 11670
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Opening blockquote, Titus 2:4–5",
-      "severity": "major",
-      "source_quote": "“That they may teach the young women to be sober, to love their husbands, to love their children, To be discreet, chaste…”",
-      "suggested_fix": "Restore the omitted sense of “to be sober” in verse 4, for example: “чтобы вразумляли молодых быть рассудительными, любить мужей и детей…”",
-      "translation_quote": "“чтобы вразумляли молодых любить мужей, любить детей, быть целомудренными, чистыми…”"
     },
     {
-      "location": "Opening blockquote, Titus 2:3",
-      "severity": "major",
-      "source_quote": "“that they be in behaviour as becometh holiness”",
-      "suggested_fix": "Translate this as conduct becoming holiness, rather than clothing, for example: “чтобы в поведении они были достойны святости”.",
-      "translation_quote": "“чтобы также и старицы одевались прилично святым”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1290,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1024,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7880,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6777,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9170
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "HTML, paragraph 1",
+      "severity": "major",
+      "source_quote": "I am “over-the-hill” being closer to 50-years-of-age than I am to 40.",
+      "suggested_fix": "Replace «перевалил через полтинник» with «уже не молод — мне ближе к пятидесяти, чем к сорока» to preserve the source’s age without asserting that he is over 50.",
+      "translation_quote": "я уже «перевалил через полтинник» — мне ближе к пятидесяти, чем к сорока."
+    },
+    {
+      "location": "HTML, paragraph 1",
+      "severity": "minor",
+      "source_quote": "I felt a bit hen-pecked at times when I was the only man in a house with five “ladies.”",
+      "suggested_fix": "Use wording that conveys feeling nagged or dominated by the women, such as «порой чувствовал себя немного притесняемым», rather than feeling depressed.",
+      "translation_quote": "я порой чувствовал себя немного подавленным, будучи единственным мужчиной в доме, полном пяти «дам»."
+    }
+  ],
+  "finished_at": "2026-12-07T18:31:00+00:00",
   "id": "648b371c1a7775ef0fbfb0e365e230e3",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "rus",
@@ -175,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +216,7 @@
     "total_reserved_usd": 0.089798,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "ea0865bebdbd42a30af5e925e660324ec251926204338bd9417ac5da073131e2",
   "translation_model_actual": "gpt-6-luna"

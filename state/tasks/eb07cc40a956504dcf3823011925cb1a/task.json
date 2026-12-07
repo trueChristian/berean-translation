@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 9218
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 762,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6337,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5234,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7099
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraphs 3–6; also paragraph 4",
+      "location": "Stycke 3–6: återkommande översättning av “Plain People” och “plain community”",
       "severity": "major",
-      "source_quote": "“the conservative Anabaptists”; “the Plain People”; “the plain people”; “a plain community”",
-      "suggested_fix": "Use wording that identifies the religious-cultural community rather than describing its members as simple-minded—for example, use “konservativa anabaptister” where the source says “conservative Anabaptists”, and a consistent contextual term such as “de traditionella anabaptistiska grupperna” for “the Plain People/plain people” and “en traditionell anabaptistisk gemenskap” for “a plain community”.",
-      "translation_quote": "“konservativa anabaptister”; “de enkla människorna”; “de enkla människorna”; “en enkel gemenskap”"
+      "source_quote": "“the views and needs of the Plain People”; “specifically geared towards the plain people”; “in a plain community, by the plain community, and for the plain community”",
+      "suggested_fix": "Översätt uttrycken konsekvent med en formulering som bevarar hänvisningen till de enkelt klädda anabaptisterna, till exempel ”de enkelt klädda anabaptisternas synsätt och behov”, ”inriktade på de enkelt klädda anabaptisterna” och ”i, av och för en gemenskap av enkelt klädda anabaptister”.",
+      "translation_quote": "“de traditionella anabaptistiska gruppernas synsätt och behov”; “inriktade på de traditionella anabaptistiska grupperna”; “i, av och för den traditionella anabaptistiska gemenskapen”"
     }
   ],
+  "finished_at": "2026-12-07T18:31:18+00:00",
   "id": "eb07cc40a956504dcf3823011925cb1a",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "swe",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.088735,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "479027c995ba1920d0863a8dfb0375cca9ce949a7e3214ae6f5a48058b8a3ce7",
   "translation_model_actual": "gpt-6-luna"

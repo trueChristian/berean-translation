@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e2625547-eb2e-49eb-97e3-dd74c3fe8a88",
+    "response_id": "chatcmpl-EsUdcSCPDR8U9RHuRs7fTAtm8yOKy",
+    "usage": {
+      "completion_tokens": 807,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 713,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6022,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4919,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6829
+    }
+  },
+  "received_at": "2026-12-07T18:31:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Alinea 3",
+        "severity": "minor",
+        "source_quote": "“the Psychologists and licensed counselors”",
+        "suggested_fix": "“psychologen en erkende hulpverleners”",
+        "translation_quote": "“psychologen en gediplomeerde hulpverleners”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

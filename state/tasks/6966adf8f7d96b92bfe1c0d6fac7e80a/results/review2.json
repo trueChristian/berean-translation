@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b2e05b83-7919-4ce9-b003-f6ca74aae6b2",
+    "response_id": "chatcmpl-EsVAoE5brLS0y6PzScEwOSrxGTgnr",
+    "usage": {
+      "completion_tokens": 957,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 856,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16109,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15006,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17066
+    }
+  },
+  "received_at": "2026-12-07T18:31:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "«Thy yard sale betrayeth thee», opening paragraph",
+        "severity": "minor",
+        "source_quote": "“other smaller ‘Plain’ communities”",
+        "suggested_fix": "«andre, mindre plain-folk-samfunn»",
+        "translation_quote": "«andre, mindre ‘enkle’ samfunn»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

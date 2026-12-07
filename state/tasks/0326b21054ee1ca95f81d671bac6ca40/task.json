@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 6297
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4646,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3543,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5190
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "以赛亚书28:9-10 引文，第1行",
-      "severity": "major",
-      "source_quote": "and whom shall he make to understand doctrine?",
-      "suggested_fix": "将“要使谁明白传闻呢？”改为“要使谁明白教训呢？”",
-      "translation_quote": "要使谁明白传闻呢？"
-    },
-    {
-      "location": "以赛亚书28:9-10 引文，第2行",
-      "severity": "major",
-      "source_quote": "Them that are weaned from the milk, and drawn from the breasts.",
-      "suggested_fix": "将问句改为陈述句，例如：“是那些断了奶、离开乳房的人。”",
-      "translation_quote": "是那刚断奶离怀的婴孩吗？"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T18:30:45+00:00",
   "id": "0326b21054ee1ca95f81d671bac6ca40",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "cmn",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.08781,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "6523a5d1ce228d42e4cc6fb9cd305a784a27c2c4df0a6dcd931d2d4e4bc97277",
   "translation_model_actual": "gpt-6-luna"

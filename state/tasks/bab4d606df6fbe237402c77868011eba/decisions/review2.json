@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article body, paragraph beginning “All throughout my pregnancy”",
+      "severity": "minor",
+      "source_quote": "“My family very occasionally went to a church service at a Baptist, or Methodist church”",
+      "suggested_fix": "“मेरा परिवार बहुत कम कभी बैपटिस्ट या मेथोडिस्ट चर्च की सभा में जाता था”",
+      "translation_quote": "“मेरा परिवार बहुत कभी-कभार बैपटिस्ट या मेथोडिस्ट चर्च की सभा में जाता था”"
+    },
+    {
+      "location": "Editor’s note, first paragraph",
+      "severity": "minor",
+      "source_quote": "“and realize how serious it is!”",
+      "suggested_fix": "“और यह समझना कि यह कितना गंभीर है!”",
+      "translation_quote": "“यह समझना कितना गंभीर था कि यह बात कितनी महत्वपूर्ण है!”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

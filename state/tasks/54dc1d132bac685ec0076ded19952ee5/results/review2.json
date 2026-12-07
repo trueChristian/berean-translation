@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "30de5d51-ef78-47b2-ad84-d269f4ecc889",
+    "response_id": "chatcmpl-EsUjLPeKiw1F1IN6jn0bV1it4qECS",
+    "usage": {
+      "completion_tokens": 964,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 843,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8475,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7372,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9439
+    }
+  },
+  "received_at": "2026-12-07T18:30:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 6, pizza-like meal instructions",
+        "severity": "minor",
+        "source_quote": "“then broil for several minutes until onions and peppers are tender.”",
+        "suggested_fix": "Replace \"לצלייה תחתונה\" with \"לצלייה בחום עליון\" to convey broiling from above.",
+        "translation_quote": "“ואז העבירו לצלייה תחתונה למשך כמה דקות”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

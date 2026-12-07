@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza beginning “The godly woman isn’t gay”",
+      "severity": "major",
+      "source_quote": "“The godly woman isn’t gay; she’s left that all behind. She’s pleasant and she’s cheerful, but she has a sober mind.”",
+      "suggested_fix": "Replace “non è omosessuale: ha lasciato tutto questo alle spalle” with wording conveying that she is not frivolous or giddy, for example: “non è spensierata né frivola: ha lasciato tutto questo alle spalle.”",
+      "translation_quote": "“La donna devota non è omosessuale: ha lasciato tutto questo alle spalle. È piacevole e allegra, ma ha una mente sobria.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

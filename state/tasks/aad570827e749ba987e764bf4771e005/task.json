@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 8624
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 807,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 713,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6022,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4919,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6829
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML: paragraphs 3–6; the references to “plain people” in the descriptions of the centers and community",
-      "severity": "major",
-      "source_quote": "“the views and needs of the Plain People”; “centers that are specifically geared towards the plain people”; “in a plain community, by the plain community, and for the plain community”; “the plain people have been known”",
-      "suggested_fix": "Replace “eenvoudige gelovigen” and “gemeenschap van eenvoudige gelovigen” in these references with wording that identifies the Plain People as a distinct plain-dressing Anabaptist community, such as “traditionele anabaptistische gemeenschap(pen)”.",
-      "translation_quote": "“de eenvoudige gelovigen”; “centra die specifiek op de eenvoudige gelovigen zijn gericht”; “een gemeenschap van eenvoudige gelovigen”; “de eenvoudige gelovigen staan bekend”"
+      "location": "Alinea 3",
+      "severity": "minor",
+      "source_quote": "“the Psychologists and licensed counselors”",
+      "suggested_fix": "“psychologen en erkende hulpverleners”",
+      "translation_quote": "“psychologen en gediplomeerde hulpverleners”"
     }
   ],
+  "finished_at": "2026-12-07T18:31:09+00:00",
   "id": "aad570827e749ba987e764bf4771e005",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "nld",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.088735,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "479027c995ba1920d0863a8dfb0375cca9ce949a7e3214ae6f5a48058b8a3ce7",
   "translation_model_actual": "gpt-6-luna"

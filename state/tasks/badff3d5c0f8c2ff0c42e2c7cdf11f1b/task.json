@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 17278
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 734,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 575,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11762,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10659,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12496
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph beginning “Travel with me…”",
-      "severity": "major",
-      "source_quote": "Eve saw that it was “a tree to be desired to make one wise.”",
-      "suggested_fix": "Replace the quoted phrase with «شجرة مرغوبة لتصييرها حكيمة» or another rendering that preserves the meaning that the tree was desired because it could make one wise.",
-      "translation_quote": "حواء رأت أنها «شجرة شهية للنظر، وجيدة للأكل، وأنها بهجة للعيون، وأن الشجرة شهية للنظر»."
-    },
-    {
-      "location": "HTML, final blockquote",
-      "severity": "major",
-      "source_quote": "“He is crucified to the world, and the world to him; he lives, yet not he, but Christ lives in him.”",
-      "suggested_fix": "Translate the full thought, for example: «إنه مصلوب للعالم، والعالم مصلوب له؛ يحيا، لا هو، بل المسيح يحيا فيه».",
-      "translation_quote": "«إنه مصلوب للعالم، والعالم له؛ يحيا، لا بل المسيح يحيا فيه»."
+      "location": "HTML article, paragraph beginning «عندما نعيش في الخطية»",
+      "severity": "minor",
+      "source_quote": "“the old connections are torn down and that ‘material’ is used to build the new bridge!”",
+      "suggested_fix": "والجانب الرائع هو أنه عندما تبدأ الخلايا العصبية في تكوين مسارات جديدة في أذهاننا، تُهدم الروابط القديمة وتُستخدم تلك «المادة» لبناء الجسر الجديد!",
+      "translation_quote": "«تُهدم الروابط القديمة ويُستخدم ذلك “المواد” لبناء الجسر الجديد!»"
     }
   ],
+  "finished_at": "2026-12-07T18:31:12+00:00",
   "id": "badff3d5c0f8c2ff0c42e2c7cdf11f1b",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "ara",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.09193,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1c74030c470d93a57e401d9b28ae80c5e8a78a6595f0be1da71a4e9c1c609434",
   "translation_model_actual": "gpt-6-luna"

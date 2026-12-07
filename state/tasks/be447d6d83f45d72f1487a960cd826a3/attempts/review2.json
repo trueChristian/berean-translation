@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza beginning “Wanneer jare se getroue arbeid”\",\"severity\":\"minor\",\"source_quote\":\"And verily, I say to you, she’ll have a rich reward.\",\"suggested_fix\":\"En waarlik, ek sê vir jou, sy sal ’n ryke beloning ontvang.\",\"translation_quote\":\"En waarlik, Ek sê vir jou, sy sal ’n ryke beloning ontvang.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 396,
+    "content_evidence_truncated": false,
+    "content_sha256": "8d9105508a3b4ea2495f6234ca4419c02c331ba6c49f3621001fd1b01d3d3e0d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1150,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1024,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3758,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2655,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4908
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

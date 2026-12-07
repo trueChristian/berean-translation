@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 11756
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 981,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 802,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7615,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6512,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8596
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph under the fifth “REVIVAL IS . . .” heading (Scottish islands, 1953)",
-      "severity": "major",
+      "location": "Article body, paragraph beginning “Προσέξτε αυτό το παράδειγμα…”",
+      "severity": "minor",
       "source_quote": "“a half night of prayer was called”",
-      "suggested_fix": "Replace «κηρύχθηκε μια ολονύκτια προσευχή που κράτησε μέχρι τα μεσάνυχτα» with «ορίστηκε μια προσευχή για μισή νύχτα»; the source describes a half-night prayer, not an all-night prayer lasting until midnight.",
-      "translation_quote": "«κηρύχθηκε μια ολονύκτια προσευχή που κράτησε μέχρι τα μεσάνυχτα»"
-    },
-    {
-      "location": "Paragraph beginning “Judgement day early.”",
-      "severity": "major",
-      "source_quote": "“The people will be convicted of sin”",
-      "suggested_fix": "Replace «Οι άνθρωποι θα καταδικαστούν για την αμαρτία τους» with «Οι άνθρωποι θα ελεγχθούν για την αμαρτία τους» to convey conviction of sin rather than condemnation.",
-      "translation_quote": "«Οι άνθρωποι θα καταδικαστούν για την αμαρτία τους»"
+      "suggested_fix": "Replace «ορίστηκε μια προσευχή για μισή νύχτα» with «ανακοινώθηκε μια ολονύκτια προσευχή που θα διαρκούσε τη μισή νύχτα» or, more concisely, «οργανώθηκε προσευχή για μισή νύχτα».",
+      "translation_quote": "«ορίστηκε μια προσευχή για μισή νύχτα»"
     }
   ],
+  "finished_at": "2026-12-07T18:31:00+00:00",
   "id": "6147682f9ed38415efab541cdbfcaf2a",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "ell",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.088474,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "5568f90fc205cceed8156e8b1acb073de79051175767d33179d5e1fb5412438a",
   "translation_model_actual": "gpt-6-luna"

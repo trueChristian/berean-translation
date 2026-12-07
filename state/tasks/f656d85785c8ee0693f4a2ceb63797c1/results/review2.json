@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9c304815-cc71-407a-9fcf-8f5e571a0a08",
+    "response_id": "chatcmpl-EsUbnPX5533Hkf2DhEXfMwKR2FiOA",
+    "usage": {
+      "completion_tokens": 899,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 756,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8961,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7858,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9860
+    }
+  },
+  "received_at": "2026-12-07T18:31:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “...let actions speak louder than words,” quotation of Proverbs 20:6",
+        "severity": "major",
+        "source_quote": "Most men will proclaim every one his own goodness: but a faithful man who can find?",
+        "suggested_fix": "Replace the quotation with: «רוב האנשים יכריזו כל אחד על טובתו שלו; אך איש נאמן, מי ימצא?»",
+        "translation_quote": "רוב אדם יקרא איש חסדו, ואיש אמונים מי ימצא?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

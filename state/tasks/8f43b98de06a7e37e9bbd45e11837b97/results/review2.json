@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "db8fa40b-f663-406b-b069-56874ec84086",
+    "response_id": "chatcmpl-EsUljI7HzNWpajcq0wjkdYY1mOcVu",
+    "usage": {
+      "completion_tokens": 993,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 836,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9633,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8530,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10626
+    }
+  },
+  "received_at": "2026-12-07T18:31:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Ben’s account of repentance after losing his first love; Rachel’s counseling session; Rachel’s concluding testimony",
+        "severity": "major",
+        "source_quote": "“As I repented of this”; “I repented and confessed my pride”; “in repentance”",
+        "suggested_fix": "Use wording that conveys repentance/turning back to God, such as «vendte om» or «vendte om i anger», in these three places.",
+        "translation_quote": "«Da jeg angret på dette»; «Under samtalen angret jeg og bekjente»; «i anger»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, quotation beginning “The preacher must throw himself”",
+      "severity": "minor",
+      "source_quote": "“with all the abandon of a perfect, self-emptying faith and a self-consuming zeal”",
+      "suggested_fix": "Replace “con tutto l’abbandono di una fede perfetta, che rinuncia a se stessa, e con uno zelo che consuma ogni cosa” with “con tutta la dedizione di una fede perfetta, che rinuncia a se stessa, e con uno zelo totalizzante” to avoid the awkward literal rendering and the implication that the zeal consumes everything.",
+      "translation_quote": "“con tutto l’abbandono di una fede perfetta, che rinuncia a se stessa, e con uno zelo che consuma ogni cosa”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

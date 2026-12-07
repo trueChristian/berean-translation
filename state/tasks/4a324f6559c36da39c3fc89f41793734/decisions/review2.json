@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "تیسرے پیراگراف؛ پانچویں جماعت کے طالب علم کا ذکر",
+      "severity": "minor",
+      "source_quote": "Our fifth grader needs help with multiplying fractions.",
+      "suggested_fix": "ہماری پانچویں جماعت میں پڑھنے والے بچے کو کسر کے ضرب کے سوالوں میں مدد چاہیے۔",
+      "translation_quote": "ہماری پانچویں جماعت میں پڑھنے والی بچی کو کسر کے ضرب کے سوالوں میں مدد چاہیے۔"
+    },
+    {
+      "location": "تصویر کا alt متن",
+      "severity": "minor",
+      "source_quote": "A sliced loaf of bread on a wooden board",
+      "suggested_fix": "لکڑی کے تختے پر کٹی ہوئی روٹی",
+      "translation_quote": "لکڑی کے تختے پر کٹی ہوئی روٹی کی ایک ڈبل روٹی"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

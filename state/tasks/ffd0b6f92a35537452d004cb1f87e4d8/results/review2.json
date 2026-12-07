@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a41a9842-906d-41ce-80f7-8672cccdd56b",
+    "response_id": "chatcmpl-EsUatzagvHsfxNBdH7d4uvUYgWR62",
+    "usage": {
+      "completion_tokens": 833,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 693,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4016,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2913,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4849
+    }
+  },
+  "received_at": "2026-12-07T18:31:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 7; repeated in paragraph 8",
+        "severity": "minor",
+        "source_quote": "“Are you not afraid, I entreat you” / “Are not these, I beg” (the speaker is Cyprian).",
+        "suggested_fix": "Change both first-person verbs from feminine to masculine: “میں تم سے التجا کرتا ہوں” and “میں التجا کرتا ہوں”.",
+        "translation_quote": "“میں تم سے التجا کرتی ہوں” / “میں التجا کرتی ہوں”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

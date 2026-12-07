@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "63144032-1af6-453c-9ad4-9476b99c9467",
+    "response_id": "chatcmpl-EsUmB4Pjo7Df57qbYiuMohWe7zwuB",
+    "usage": {
+      "completion_tokens": 958,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 832,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14783,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13680,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15741
+    }
+  },
+  "received_at": "2026-12-07T18:31:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, numbered point 3, final sentence of the paragraph",
+        "severity": "minor",
+        "source_quote": "“even if the government had the authority to do so?”",
+        "suggested_fix": "Replace “even al was” with “selfs al was” so the sentence reads “selfs al was die regering daartoe gemagtig?”",
+        "translation_quote": "“even al was die regering daartoe gemagtig?”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

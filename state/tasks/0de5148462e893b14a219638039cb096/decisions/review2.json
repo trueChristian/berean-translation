@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, letzter Abschnitt „Die flache Erde“",
+      "severity": "major",
+      "source_quote": "“when we saw this article published in the Nature Friend magazine”",
+      "suggested_fix": "„Als wir daher sahen, dass dieser Artikel in der Zeitschrift Nature Friend veröffentlicht worden war, …“",
+      "translation_quote": "„Als wir daher diesen Artikel in der Zeitschrift Nature Friend veröffentlicht sahen“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

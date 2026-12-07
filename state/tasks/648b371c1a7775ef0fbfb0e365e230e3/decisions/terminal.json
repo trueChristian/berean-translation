@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 1",
+      "severity": "major",
+      "source_quote": "I am “over-the-hill” being closer to 50-years-of-age than I am to 40.",
+      "suggested_fix": "Replace «перевалил через полтинник» with «уже не молод — мне ближе к пятидесяти, чем к сорока» to preserve the source’s age without asserting that he is over 50.",
+      "translation_quote": "я уже «перевалил через полтинник» — мне ближе к пятидесяти, чем к сорока."
+    },
+    {
+      "location": "HTML, paragraph 1",
+      "severity": "minor",
+      "source_quote": "I felt a bit hen-pecked at times when I was the only man in a house with five “ladies.”",
+      "suggested_fix": "Use wording that conveys feeling nagged or dominated by the women, such as «порой чувствовал себя немного притесняемым», rather than feeling depressed.",
+      "translation_quote": "я порой чувствовал себя немного подавленным, будучи единственным мужчиной в доме, полном пяти «дам»."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

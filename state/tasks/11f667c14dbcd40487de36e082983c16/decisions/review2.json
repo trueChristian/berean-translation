@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문, 그리스도께서 지상에서 하신 일을 설명하는 문단",
+      "severity": "major",
+      "source_quote": "Christ labored …not for the meat which perisheth, but for that meat which endureth unto everlasting life… –John 6:27",
+      "suggested_fix": "그리스도께서는 <em>…썩을 양식이 아니라 영생하도록 있는 양식을 위하여 일하셨으며… –요한복음 6:27</em>라고 하셨으며",
+      "translation_quote": "그리스도께서는 <em>…썩을 양식을 위하여 일하지 말고 영생하도록 있는 양식을 위하여 하라… –요한복음 6:27</em>고 하셨으며"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

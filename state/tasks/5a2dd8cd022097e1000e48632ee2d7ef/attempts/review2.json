@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第7、9段\",\"severity\":\"minor\",\"source_quote\":\"“Armed with a washcloth” / “Then I went to work with the lemon soap and washcloth.”\",\"suggested_fix\":\"将两处“洗布”改为“擦洗用的毛巾”或“浴巾”，例如：“我拿上擦洗用的毛巾……”和“接着我拿起柠檬香味的洗洁精和擦洗用的毛巾开始干活。”\",\"translation_quote\":\"“我拿上毛巾和洗布” / “接着我拿起柠檬香皂和洗布开始干活。”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 552,
+    "content_evidence_truncated": false,
+    "content_sha256": "102a81849ac786934498e087a52e3daed38a8f1cc8aa3e3df000e8cf7b4701b8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 635,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 456,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3956,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2853,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4591
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

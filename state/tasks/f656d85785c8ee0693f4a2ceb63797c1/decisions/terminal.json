@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “...let actions speak louder than words,” quotation of Proverbs 20:6",
+      "severity": "major",
+      "source_quote": "Most men will proclaim every one his own goodness: but a faithful man who can find?",
+      "suggested_fix": "Replace the quotation with: «רוב האנשים יכריזו כל אחד על טובתו שלו; אך איש נאמן, מי ימצא?»",
+      "translation_quote": "רוב אדם יקרא איש חסדו, ואיש אמונים מי ימצא?"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

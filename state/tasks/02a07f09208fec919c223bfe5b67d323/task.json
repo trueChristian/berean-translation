@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 7051
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 825,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 665,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4639,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3536,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5464
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "عنوان، چیلنج والا پیراگراف، اور ابتدائی سوال (پہلا مضمون حصہ)",
-      "severity": "major",
-      "source_quote": "Title: “Children or Kids”; “don’t use the world’s terminology of kids to demean our children”; “Does God call children, or your child, a kid?”",
-      "suggested_fix": "عنوان اور ان مقامات پر انگریزی لفظ *kid/kids* کو اردو رسم الخط میں «کِڈ/کِڈز» کے طور پر برقرار رکھیں، مثلاً: «بچے یا کِڈز» اور «اپنے بچوں کو حقیر دکھانے کے لیے دنیا کی اصطلاح “کِڈز” استعمال نہ کریں»؛ سوال میں بھی پوچھیں کہ کیا خدا بچوں کو «کِڈز» کہتا ہے؟",
-      "translation_quote": "عنوان: «بچے یا بکری کے بچے»؛ «دنیا کی اصطلاح ’’بچے‘‘ استعمال نہ کریں»؛ «کیا خدا بچوں، یا آپ کے بچے، کو ’’بکری کا بچہ‘‘ کہتا ہے؟»"
+      "location": "First image alt text",
+      "severity": "minor",
+      "source_quote": "A shaggy goat.",
+      "suggested_fix": "ایک جھبرے بالوں والی بکری۔",
+      "translation_quote": "بکھرے بالوں والی ایک بکری۔"
     },
     {
-      "location": "لفظ kid کی تعریف سے لے کر مضمون کے آخری خلاصے تک، بالخصوص دونوں فہرستوں اور آخری دو پیراگراف میں",
-      "severity": "major",
-      "source_quote": "“Definition of kid”; “Kid is used in 43 verses. Kids is used in 11 verses”; “a kid is a goat used as payment for sin”; “when we call our children kids, we are speaking an inactive, useless word.”",
-      "suggested_fix": "انگریزی لفظ *kid/kids* کے زیرِ بحث استعمال کو ہر جگہ «کِڈ/کِڈز» لکھیں اور صرف لغوی تعریف کے مقام پر اس کا مطلب «بکری کا بچہ» بتائیں۔ آیات کی تعداد، تعریف، قربانی اور خوراک کے حوالے، اور نتیجے میں «کِڈز» کے لفظ کو واضح طور پر اسی اصطلاح کے طور پر برقرار رکھیں جسے بچوں کے لیے استعمال کرنے پر مضمون تنقید کرتا ہے۔",
-      "translation_quote": "«بکری کا بچہ» کی تعریف؛ «بکری کا بچہ ۴۳ آیات میں استعمال ہوا ہے»؛ «بکری کا بچہ ایک بکرا ہے جسے گناہ کی قیمت کے طور پر استعمال کیا جاتا ہے»؛ «جب ہم اپنے بچوں کو بکری کے بچے کہتے ہیں تو ہم ایک غیر فعال، بے فائدہ لفظ بول رہے ہوتے ہیں۔»"
+      "location": "Definition of Child, first list item",
+      "severity": "minor",
+      "source_quote": "A boy or girl from the age of infancy to adolescence.",
+      "suggested_fix": "شیرخوارگی سے سنِ بلوغ تک کا لڑکا یا لڑکی۔",
+      "translation_quote": "شیرخوارگی سے لڑکپن تک کا لڑکا یا لڑکی۔"
     }
   ],
+  "finished_at": "2026-12-07T18:30:44+00:00",
   "id": "02a07f09208fec919c223bfe5b67d323",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "urd",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 78,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.087135,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "fb2745811918ab42cec90adae5ccd0904e5d8ff368e99321e694fc06a9c356e3",
   "translation_model_actual": "gpt-6-luna"

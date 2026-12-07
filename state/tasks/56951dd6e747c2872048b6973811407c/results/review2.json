@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6a935f4e-88ba-4942-a633-ef43f7670f0a",
+    "response_id": "chatcmpl-EsUadHupKWGIf1KS3rLpjWSPlcSRV",
+    "usage": {
+      "completion_tokens": 1189,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1067,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6862,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5759,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8051
+    }
+  },
+  "received_at": "2026-12-07T18:30:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final poem, paragraph beginning «هو مسيّاي القدير»",
+        "severity": "minor",
+        "source_quote": "His name is Jesus! The Christ, the Anointed One of God!",
+        "suggested_fix": "اسمه يسوع! المسيح، المختار والممسوح من الله!",
+        "translation_quote": "اسمه يسوع! المسيح، مسيح الله!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

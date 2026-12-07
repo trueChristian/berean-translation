@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1715dc53-a1d6-462a-a1f0-f6910ee8abfd",
+    "response_id": "chatcmpl-EsVEcR9SmqdAtaDkPQc4LXT3yjmXD",
+    "usage": {
+      "completion_tokens": 590,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 477,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10248,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9145,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10838
+    }
+  },
+  "received_at": "2026-12-07T18:30:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "آرام کے لیے تیاری درکار ہے، منّ کے بارے میں پیراگراف",
+        "severity": "minor",
+        "source_quote": "However, on Fridays, they were to gather extra",
+        "suggested_fix": "تاہم، جمعہ کے دن انہیں اضافی من جمع کرنا تھا",
+        "translation_quote": "تاہم، آرام کے دن سے ایک دن پہلے انہیں زیادہ من جمع کرنا ہوتا تھا"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

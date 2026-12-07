@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 4055
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 643,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 487,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3059,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1956,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3702
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraf 4, kalimat tentang kartu balasan",
-      "severity": "major",
-      "source_quote": "It was suggested to give you a self-addressed card with a stamp on it.",
-      "suggested_fix": "Ada usul agar kami memberi Anda kartu berperangko yang beralamat kepada kami.",
-      "translation_quote": "Ada usul agar kami memberi Anda kartu berperangko yang sudah mencantumkan alamat tujuan."
+      "location": "Paragraf 1",
+      "severity": "minor",
+      "source_quote": "We bless and praise God our Father",
+      "suggested_fix": "Kami memuliakan dan memuji Allah, Bapa kami",
+      "translation_quote": "Kami memberkati dan memuji Allah, Bapa kami"
+    },
+    {
+      "location": "Paragraf 4",
+      "severity": "minor",
+      "source_quote": "As I pondered this idea, my second thoughts were negative.",
+      "suggested_fix": "Setelah saya pikirkan kembali, saya justru merasa keberatan.",
+      "translation_quote": "Saat saya mempertimbangkan gagasan ini, pikiran kedua saya justru negatif."
     }
   ],
+  "finished_at": "2026-12-07T18:31:15+00:00",
   "id": "ccd237f2effca88878f2bf467845de6a",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "ind",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.086699,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "92147dd2fb426b15ab5692db512bd7f75b00192654a93b67646fda461b8edc96",
   "translation_model_actual": "gpt-6-luna"

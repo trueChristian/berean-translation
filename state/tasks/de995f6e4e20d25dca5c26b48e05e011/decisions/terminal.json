@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, citazione iniziale, Efesini 3:1-8",
+      "severity": "major",
+      "source_quote": "“I, Paul, am a prisoner of Christ Jesus because of my continued preaching to you Gentiles.”",
+      "suggested_fix": "Replace “a causa della mia continua predicazione a voi Gentili” with “a causa della mia predicazione a voi Gentili” (or “per il fatto che predico a voi Gentili”), preserving the source’s meaning without adding a claim of continual preaching.",
+      "translation_quote": "“a causa della mia continua predicazione a voi Gentili”"
+    },
+    {
+      "location": "HTML, paragrafo che inizia «Spero che queste riflessioni»",
+      "severity": "major",
+      "source_quote": "“‘Born of the spirit with life from above, into God’s family divine; Justified fully through Calvary’s love, Oh, what a standing is mine’!”",
+      "suggested_fix": "Rendi il verso finale come “oh, quale posizione occupo!” o altra formulazione che esprima lo status privilegiato del parlante, non la sua condizione in senso generico.",
+      "translation_quote": "“Nati dallo Spirito, con vita dall’alto, nella divina famiglia di Dio; pienamente giustificati dall’amore del Calvario, oh, quale condizione è la mia”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

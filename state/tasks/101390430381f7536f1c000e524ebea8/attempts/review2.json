@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац о повторных излияниях Духа; предложение «Во многих отношениях…»\",\"severity\":\"minor\",\"source_quote\":\"“Many of them are scarcely less wonderful in some aspects than that earliest enduement.”\",\"suggested_fix\":\"Заменить на «Во многих отношениях они не менее удивительны, чем самое первое облечéние силой» или грамматически исправить падеж: «чем самое первое облечéние силой».\",\"translation_quote\":\"«Во многих отношениях они не менее удивительны, чем самое первое облечения силой.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 835,
+    "content_evidence_truncated": false,
+    "content_sha256": "ec1c402ba71f0d0479b4db97fad56130f8289ab5f50fd7108dd233c325d74590",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 840,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 674,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11563,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10460,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12403
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

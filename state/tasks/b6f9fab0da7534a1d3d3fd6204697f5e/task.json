@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:57+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 11631
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 941,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 700,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7542,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6439,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8483
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning «Το πιο επικίνδυνο από όλα τα θέματα…»",
-      "severity": "major",
-      "source_quote": "“which keeps them from seeing the redemption of a living Savior”",
-      "suggested_fix": "«που τα εμποδίζει να δουν τη λύτρωση που προσφέρει ένας ζωντανός Σωτήρας»",
-      "translation_quote": "«που τα εμποδίζει να δουν τη λύτρωση από έναν ζωντανό Σωτήρα»"
+      "location": "Άρθρο, παράγραφος που αρχίζει «Σκέφτομαι τις δραστηριότητες…»",
+      "severity": "minor",
+      "source_quote": "“songs, jingles and sayings”",
+      "suggested_fix": "Αντικαταστήστε το «jingles» με «διαφημιστικά τραγουδάκια» ή άλλη σύγχρονη ελληνική απόδοση.",
+      "translation_quote": "«τα τραγούδια, τα jingles και τις φράσεις»"
+    },
+    {
+      "location": "Άρθρο, παράγραφος που αρχίζει «Η καρδιά μου βάρυνε…»",
+      "severity": "minor",
+      "source_quote": "“subtly New Age”",
+      "suggested_fix": "Αποδώστε το ως «με διακριτικά στοιχεία της Νέας Εποχής» ή «που προωθούσαν διακριτικά ιδέες της Νέας Εποχής».",
+      "translation_quote": "«διακριτικά της Νέας Εποχής»"
     }
   ],
+  "finished_at": "2026-12-07T18:31:11+00:00",
   "id": "b6f9fab0da7534a1d3d3fd6204697f5e",
   "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
   "language": "ell",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.088749,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "44a2ce52d6d9b521e76bf75a33e44ef46f441b4126e6244276577714430203bb",
   "translation_model_actual": "gpt-6-luna"

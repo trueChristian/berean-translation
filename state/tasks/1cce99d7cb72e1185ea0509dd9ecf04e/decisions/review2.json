@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 5",
+      "severity": "major",
+      "source_quote": "“in” a plain community, “by” the plain community, and “for” the plain community",
+      "suggested_fix": "“katika” jamii ya watu wasiofuata mitindo ya kisasa, “iliyojengwa na” jamii hiyo, na “kwa ajili ya” jamii hiyo",
+      "translation_quote": "“katika” jamii ya watu wasiofuata mitindo ya kisasa, “na” jamii hiyo, na “kwa ajili ya” jamii hiyo"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

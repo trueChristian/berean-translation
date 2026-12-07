@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf 1",
+      "severity": "minor",
+      "source_quote": "You may not be a big preacher but you have just as big a Gospel to preach as any preacher who ever lived.",
+      "suggested_fix": "Mungkin Anda bukan pengkhotbah besar, tetapi Injil yang harus Anda khotbahkan sama agungnya dengan Injil yang pernah dikhotbahkan oleh pengkhotbah mana pun.",
+      "translation_quote": "Mungkin Anda bukan pengkhotbah besar, tetapi Injil yang harus Anda khotbahkan sama agungnya dengan Injil yang pernah dikhotbahkan oleh pengkhotbah mana pun."
+    },
+    {
+      "location": "Paragraf 3",
+      "severity": "minor",
+      "source_quote": "Often lean and empty souls make noise to keep up a pretense.",
+      "suggested_fix": "Jiwa-jiwa yang kering dan kosong sering membuat keributan untuk mempertahankan kepura-puraan.",
+      "translation_quote": "Jiwa-jiwa yang kurus dan kosong sering membuat keributan untuk mempertahankan kepura-puraan."
+    },
+    {
+      "location": "Paragraf 5",
+      "severity": "minor",
+      "source_quote": "No matter whose hands have been laid on you",
+      "suggested_fix": "Siapa pun yang telah menumpangkan tangan atas Anda",
+      "translation_quote": "Siapa pun yang telah menumpangkan tangan atas Anda"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

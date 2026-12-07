@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "874cf967-f664-4726-97b6-4e261b9b87d4",
+    "response_id": "chatcmpl-EsVItbYyXdpqFCUwnMMHwBbCUUDQx",
+    "usage": {
+      "completion_tokens": 774,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 627,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5384,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4281,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6158
+    }
+  },
+  "received_at": "2026-12-07T18:31:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Editor’s note, first paragraph",
+        "severity": "major",
+        "source_quote": "“amazing grace, ‘tis heaven below to feel the blood applied”",
+        "suggested_fix": "Replace “känna hur blodet har verkat” with wording that preserves the sense of Christ’s blood being applied to the believer, for example: “att känna att blodet har blivit tillämpat på en”.",
+        "translation_quote": "“Underbar nåd – det är himmel här nere att känna hur blodet har verkat.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

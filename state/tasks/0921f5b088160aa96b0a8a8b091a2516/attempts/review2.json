@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"section\",\"severity\":\"minor\",\"source_quote\":\"Charity Gospel Tape Ministry\",\"suggested_fix\":\"Veldedig evangelisk kassettarbeid\",\"translation_quote\":\"Kassettarbeidet for evangeliet som gave\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 266,
+    "content_evidence_truncated": false,
+    "content_sha256": "397cc6770ae939b60dd84aa93ed21fb8151198ecf6d2abfe650c2328204b154f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 757,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 672,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3550,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2447,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4307
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

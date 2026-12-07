@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “The psalmist, describing the Messiah”",
+      "severity": "minor",
+      "source_quote": "“the dewdrops, like tears, stand in the eyes of the flowers”",
+      "suggested_fix": "Replace “קרעים” with “דמעות” to preserve the comparison to tears: “טיפות הטל עומדות כדמעות בעיני הפרחים”",
+      "translation_quote": "“טיפות הטל עומדות כקרעים בעיני הפרחים”"
+    },
+    {
+      "location": "HTML, paragraph beginning “The rest shall be brightly effected”",
+      "severity": "minor",
+      "source_quote": "“The rest shall be brightly effected with a hope that…”",
+      "suggested_fix": "Use more idiomatic Hebrew, for example: “כל השאר יוארו בתקווה ש…”",
+      "translation_quote": "“השאר יושפעו באורח מזהיר מתקווה אשר…”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

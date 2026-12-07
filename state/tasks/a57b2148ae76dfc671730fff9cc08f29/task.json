@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "a26de8d9e20f907986b450bf634b12ac66ebeae93a6f477d5f84eb6700c3fd93",
   "base_metadata_sha256": "a7418e07d50512706b40e41f3fa96ccae5704465ace59db242a798367de223f7",
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 17925
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 527,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 495,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11485,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10382,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12012
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML paragraph under «Η ανάπαυση μειώνει τη φλεγμονή»",
-      "severity": "major",
-      "source_quote": "Blood pressure and heart conditions also benefit when a person gets adequate amounts of restorative sleep.",
-      "suggested_fix": "Η αρτηριακή πίεση ρυθμίζεται καλύτερα και η καρδιακή υγεία ωφελείται επίσης όταν κάποιος κοιμάται επαρκώς και αποκαταστατικά.",
-      "translation_quote": "Η αρτηριακή πίεση και οι καρδιακές παθήσεις ωφελούνται επίσης όταν κάποιος κοιμάται επαρκώς και αποκαταστατικά."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T18:31:09+00:00",
   "id": "a57b2148ae76dfc671730fff9cc08f29",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "ell",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.090534,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f6158bf1c87fc66657d71bd0a33204575faa769fd39561a3b491290821b928dd",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e828eefc-f395-4ccf-853f-e8c282926364",
+    "response_id": "chatcmpl-EsV5Ekdrf1Ujx5iNAgnUzHblhEFqi",
+    "usage": {
+      "completion_tokens": 733,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 621,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4395,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 4392
+      },
+      "total_tokens": 5128
+    }
+  },
+  "received_at": "2026-12-07T18:30:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4",
+        "severity": "minor",
+        "source_quote": "“the hardness of a slippery floor”",
+        "suggested_fix": "Replace “הקושי של רצפה חלקה” with “קשיחותה של רצפה חלקה” to convey the floor’s hardness rather than its difficulty.",
+        "translation_quote": "“את הקושי של רצפה חלקה”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

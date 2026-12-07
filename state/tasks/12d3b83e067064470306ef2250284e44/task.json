@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 4515
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 623,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3437,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2334,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4060
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Final paragraph",
-      "severity": "major",
-      "source_quote": "“creedal” or doctrinal mental consent",
-      "suggested_fix": "«вероисповедальное» или доктринальное умственное согласие",
-      "translation_quote": "«символическое» или доктринальное умственное согласие"
-    },
-    {
-      "location": "Paragraph 3, quotation from the reader in Texas",
+      "location": "Последний абзац, предложение о всемирном экуменизме",
       "severity": "minor",
-      "source_quote": "Thank you for your insight.",
-      "suggested_fix": "«Спасибо за ваши наблюдения»",
-      "translation_quote": "Спасибо за ваше понимание."
+      "source_quote": "particularly linking arms with the Roman Catholic Church",
+      "suggested_fix": "в частности, тесно сотрудничая с Римско-католической церковью",
+      "translation_quote": "в частности сближению с Римско-католической церковью"
     }
   ],
+  "finished_at": "2026-12-07T18:30:47+00:00",
   "id": "12d3b83e067064470306ef2250284e44",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "rus",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.086954,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7cc096aea0ed8b37933f2ec05333c076afc03b29dd980d56f28786d2be5a4167",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 13085
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1059,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 843,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9034,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7931,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10093
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Heading before paragraph quoting John 21:18",
-      "severity": "major",
-      "source_quote": "…Humbles Our Pursuits",
-      "suggested_fix": "…מנמיכה את שאיפותינו",
-      "translation_quote": "…משפילה את שאיפותינו"
+      "location": "HTML, paragraph beginning “The psalmist, describing the Messiah”",
+      "severity": "minor",
+      "source_quote": "“the dewdrops, like tears, stand in the eyes of the flowers”",
+      "suggested_fix": "Replace “קרעים” with “דמעות” to preserve the comparison to tears: “טיפות הטל עומדות כדמעות בעיני הפרחים”",
+      "translation_quote": "“טיפות הטל עומדות כקרעים בעיני הפרחים”"
     },
     {
-      "location": "Paragraph beginning “...I have written unto you, young men”",
-      "severity": "major",
-      "source_quote": "ye have overcome the wicked one",
-      "suggested_fix": "וניצחתם את הרָשָׁע",
-      "translation_quote": "וניצחתם את הרע"
+      "location": "HTML, paragraph beginning “The rest shall be brightly effected”",
+      "severity": "minor",
+      "source_quote": "“The rest shall be brightly effected with a hope that…”",
+      "suggested_fix": "Use more idiomatic Hebrew, for example: “כל השאר יוארו בתקווה ש…”",
+      "translation_quote": "“השאר יושפעו באורח מזהיר מתקווה אשר…”"
     }
   ],
+  "finished_at": "2026-12-07T18:31:02+00:00",
   "id": "6d7572662b6a162f1f373fd6cc6de303",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "heb",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.090145,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "a610be10aab1b53dce136eb21fab0dfa8b33bab993b8f8ef7f85268290048522",
   "translation_model_actual": "gpt-6-luna"

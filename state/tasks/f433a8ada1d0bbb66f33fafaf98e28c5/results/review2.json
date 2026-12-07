@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0aa82e5c-7bcb-4775-817b-466627a0bcbc",
+    "response_id": "chatcmpl-EsUbbMLTodAh6FDuXgyfrYLlxudQQ",
+    "usage": {
+      "completion_tokens": 768,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4018,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2915,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4786
+    }
+  },
+  "received_at": "2026-12-07T18:31:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, opening paragraph",
+        "severity": "minor",
+        "source_quote": "“a free flow of edification, inspiration and burden from us to you, and you to us”",
+        "suggested_fix": "Consider rendering “burden” more directly as «φορτίου» to retain the sense of a shared spiritual burden, rather than «προβληματισμών» (concerns/reflections).",
+        "translation_quote": "«την ελεύθερη ανταλλαγή οικοδομής, έμπνευσης και προβληματισμών»"
+      },
+      {
+        "location": "HTML, paragraph beginning “As a matter of apology”",
+        "severity": "minor",
+        "source_quote": "“As a matter of apology, allow me to say that it really was not my intent to dismiss or discredit…”",
+        "suggested_fix": "Use an apology-oriented expression, such as «Ζητώντας συγγνώμη, επιτρέψτε μου να πω…», rather than presenting this as merely a clarification.",
+        "translation_quote": "«Ως διευκρίνιση, επιτρέψτε μου να πω…»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

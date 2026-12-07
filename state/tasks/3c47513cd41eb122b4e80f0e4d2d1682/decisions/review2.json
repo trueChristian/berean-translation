@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article HTML, paragraph 20, analogy about young people and birth control",
+      "severity": "minor",
+      "source_quote": "Young people are going to be promiscuous anyway",
+      "suggested_fix": "« Les jeunes auront de toute façon des relations sexuelles avec plusieurs partenaires »",
+      "translation_quote": "les jeunes auront de toute façon des relations sexuelles précoces et multiples"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

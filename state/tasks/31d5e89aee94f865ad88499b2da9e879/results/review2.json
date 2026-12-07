@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6ffbdd0a-20eb-4281-bd30-b0cf0386c582",
+    "response_id": "chatcmpl-EsUawqk4OMePLbRxn4doinlj7qTsr",
+    "usage": {
+      "completion_tokens": 1124,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1023,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7576,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6473,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8700
+    }
+  },
+  "received_at": "2026-12-07T18:30:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "시의 연속 구절, “He is light, He is love, He is longevity”",
+        "severity": "minor",
+        "source_quote": "He is longevity;",
+        "suggested_fix": "그분은 영원한 생명이시며;",
+        "translation_quote": "장수이시며;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

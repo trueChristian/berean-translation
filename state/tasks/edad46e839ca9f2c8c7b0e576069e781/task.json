@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 3688
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2879,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1776,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3423
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph 3",
-      "severity": "major",
-      "source_quote": "Keep the faith even at the cost of losing your charge and everything else",
-      "suggested_fix": "Bewahre den Glauben, selbst wenn es dich dein Amt und alles andere kostet",
-      "translation_quote": "Bewahre den Glauben, selbst wenn es dich deine Gemeinde und alles andere kostet"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T18:31:19+00:00",
   "id": "edad46e839ca9f2c8c7b0e576069e781",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "deu",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.086608,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9194211363e0e101f8cc2b62d999c1f1df47ba2fa2298a89edb1e2705a4d5ae3",
   "translation_model_actual": "gpt-6-luna"

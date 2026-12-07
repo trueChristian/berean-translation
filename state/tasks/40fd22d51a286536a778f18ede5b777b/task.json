@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 3985
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 747,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 618,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2916,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1813,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3663
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraphe 2",
-      "severity": "major",
-      "source_quote": "Leave self out of the pulpit but take Christ in.",
-      "suggested_fix": "Ne faites pas de vous-même le centre de votre ministère en chaire, mais faites-y entrer le Christ.",
-      "translation_quote": "Écartez-vous de la chaire, mais faites-y entrer le Christ."
-    },
-    {
-      "location": "HTML, paragraphe 1",
+      "location": "HTML, paragraph 2",
       "severity": "minor",
-      "source_quote": "No matter how well you clothe a sermon with golden rhetoric and fine sentences",
-      "suggested_fix": "Quelle que soit l’élégance avec laquelle vous parez un sermon d’une rhétorique dorée et de belles phrases",
-      "translation_quote": "Aussi bien que vous habilliez un sermon d’une rhétorique dorée et de belles phrases"
-    },
-    {
-      "location": "HTML, paragraphe 3",
-      "severity": "minor",
-      "source_quote": "Powder is not shot. ... Powder may be necessary for a shot",
-      "suggested_fix": "La poudre n’est pas le projectile. ... La poudre peut être nécessaire pour tirer",
-      "translation_quote": "La poudre n’est pas le coup de feu. ... La poudre peut être nécessaire au tir"
+      "source_quote": "A hard scolding rarely ever brings the anointing of God’s spirit upon a meeting.",
+      "suggested_fix": "« De sévères réprimandes attirent rarement l’onction de l’Esprit de Dieu sur une réunion. »",
+      "translation_quote": "Un sermon de réprimandes sévères attire rarement l’onction de l’Esprit de Dieu sur une réunion."
     }
   ],
+  "finished_at": "2026-12-07T18:30:54+00:00",
   "id": "40fd22d51a286536a778f18ede5b777b",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "fra",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.086613,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9194211363e0e101f8cc2b62d999c1f1df47ba2fa2298a89edb1e2705a4d5ae3",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 14202
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 673,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 500,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9683,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8580,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10356
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Article body, Hebrews 4:9–11 quotation; repeated in the final section under “Fokusera på Gud”",
-      "severity": "major",
-      "source_quote": "“lest any man fall after the same example of unbelief”",
-      "suggested_fix": "In both quoted passages, replace “olydnad” with “otro” to preserve the source’s meaning of unbelief.",
-      "translation_quote": "“så att ingen faller och följer samma exempel på olydnad”"
+      "location": "Article, paragraph beginning “Den bibliska Hebreerbrevet…”",
+      "severity": "minor",
+      "source_quote": "The biblical book of Hebrews also speaks of the importance of rest",
+      "suggested_fix": "Det bibliska Hebreerbrevet talar också om vikten av vila",
+      "translation_quote": "Den bibliska Hebreerbrevet talar också om vikten av vila"
+    },
+    {
+      "location": "Article, paragraph beginning “Vila gör också många andra saker.”",
+      "severity": "minor",
+      "source_quote": "There are many other things that rest does.",
+      "suggested_fix": "Vila har också många andra positiva effekter.",
+      "translation_quote": "Vila gör också många andra saker."
     }
   ],
+  "finished_at": "2026-12-07T18:31:14+00:00",
   "id": "c9e47d7651aa4c59ad8f8108e2283bec",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "swe",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.090528,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f6158bf1c87fc66657d71bd0a33204575faa769fd39561a3b491290821b928dd",
   "translation_model_actual": "gpt-6-luna"

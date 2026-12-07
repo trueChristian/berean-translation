@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"प्रारंभिक उद्धरण, यशायाह 28:9-10\",\"severity\":\"major\",\"source_quote\":\"“Them that are weaned from the milk, and drawn from the breasts.”\",\"suggested_fix\":\"“उन्हें, जो दूध छुड़ाए हुए हैं और स्तन से अलग किए गए हैं।”\",\"translation_quote\":\"“क्या उनको जो दूध छुड़ाए हुए हैं, और स्तन से अलग किए गए हैं?”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 604,
+    "content_evidence_truncated": false,
+    "content_sha256": "113dd1c2b2d16724a53294baf9e115a8c272e99e46928c55c9cb2bba4916f861",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 710,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 577,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5067,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3964,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5777
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

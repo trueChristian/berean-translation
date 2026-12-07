@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “IF we hold fast the confidence”",
+      "severity": "minor",
+      "source_quote": "“the rejoicing of the hope”",
+      "suggested_fix": "Replace “den freudigen Ruhm der Hoffnung” with “das freudige Rühmen der Hoffnung” to convey the sense of rejoicing/boasting in hope.",
+      "translation_quote": "“den freudigen Ruhm der Hoffnung”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

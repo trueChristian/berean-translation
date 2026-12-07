@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph citing Ps. 114:8",
+      "severity": "minor",
+      "source_quote": "“the flint into a fountain of waters”",
+      "suggested_fix": "Replace « le roc » with « le silex » to preserve the specific image: « le silex en source jaillissante ».",
+      "translation_quote": "« le roc en source jaillissante »"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

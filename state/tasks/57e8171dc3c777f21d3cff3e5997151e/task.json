@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 2575
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 726,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 635,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2073,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 970,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2799
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "第三节第一行",
-      "severity": "major",
-      "source_quote": "God has giv’n His Son so precious,",
-      "suggested_fix": "上帝赐下祂那宝贵的儿子，",
-      "translation_quote": "上帝赐下祂宝贵的独生子，"
-    },
-    {
-      "location": "第四节第四行",
-      "severity": "major",
-      "source_quote": "Lest Christ’s death for them be vain!",
-      "suggested_fix": "免得基督为他们受死成为徒然！",
-      "translation_quote": "免得基督为他们的死白白付出！"
-    },
-    {
-      "location": "第一节第四行",
+      "location": "第一节诗歌，第4行",
       "severity": "minor",
-      "source_quote": "How the Saviour came to die!",
-      "suggested_fix": "救主如何受死！",
-      "translation_quote": "救主如何为我们受死！"
+      "source_quote": "“How the Saviour came to die!”",
+      "suggested_fix": "“救主如何降世受死！”",
+      "translation_quote": "“救主如何受死！”"
     }
   ],
+  "finished_at": "2026-12-07T18:30:59+00:00",
   "id": "57e8171dc3c777f21d3cff3e5997151e",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "cmn",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.086019,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "a34ba1a5c96b970227d656ac6534ac22719ad9fabccecb46eaf114af28cd9bc2",
   "translation_model_actual": "gpt-6-luna"

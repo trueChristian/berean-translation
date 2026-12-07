@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c196b41b-4b82-4db5-b0ca-e2f7d06f0bb5",
+    "response_id": "chatcmpl-EsUcBpnDP1o4NVUumSrqOsvFudYmT",
+    "usage": {
+      "completion_tokens": 1006,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 817,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11814,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10711,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12820
+    }
+  },
+  "received_at": "2026-12-07T18:31:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph beginning «Μια μέρα συνέβη αυτό που φοβόμουν περισσότερο»",
+        "severity": "minor",
+        "source_quote": "“They knew we were in the process of buying property and wanted to do their part and make some money.”",
+        "suggested_fix": "«Ήξεραν ότι βρισκόμασταν στη διαδικασία αγοράς ενός οικοπέδου και ήθελαν να συνεισφέρουν κι εκείνοι και να βγάλουν κάποια χρήματα.»",
+        "translation_quote": "«Ήξεραν ότι βρισκόμασταν στη διαδικασία αγοράς ενός οικοπέδου και ήθελαν να κάνουν το δικό τους μέρος και να βγάλουν κάποια χρήματα.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

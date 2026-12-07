@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem, line citing Psalm 114:4",
+      "severity": "minor",
+      "source_quote": "“the little hills like lambs!”",
+      "suggested_fix": "Replace “ככבשים” with “כטלאים” to retain the specific image of lambs.",
+      "translation_quote": "“והגבעות הקטנות ככבשים!”"
+    },
+    {
+      "location": "HTML, poem, line citing Psalm 114:8",
+      "severity": "minor",
+      "source_quote": "“He turned the rock into a standing water”",
+      "suggested_fix": "Replace “אגם מים” with “מקווה מים” to convey a body of standing water without specifying a lake.",
+      "translation_quote": "“הוא הפך את הסלע לאגם מים”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

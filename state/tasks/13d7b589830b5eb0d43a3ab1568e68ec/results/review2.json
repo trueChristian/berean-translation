@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "82c68035-e330-4d06-99de-20c78fb298b3",
+    "response_id": "chatcmpl-EsUg0IzP2Il0kCyRcotoGhL8N0UOE",
+    "usage": {
+      "completion_tokens": 777,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 493,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4897,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3794,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5674
+    }
+  },
+  "received_at": "2026-12-07T18:30:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 8",
+        "severity": "major",
+        "source_quote": "“Perhaps the brother has unconfessed sin in his life”",
+        "suggested_fix": "„Vielleicht hat der Bruder eine nicht bekannte Sünde in seinem Leben“ → „Vielleicht hat der Bruder eine un bekannte Sünde in seinem Leben“",
+        "translation_quote": "„Vielleicht hat der Bruder eine nicht bekannte Sünde in seinem Leben“"
+      },
+      {
+        "location": "Paragraph 8",
+        "severity": "major",
+        "source_quote": "“Perhaps he is merely performing in his flesh, rather than serving from a converted heart.”",
+        "suggested_fix": "„Vielleicht spielt er auch nur mit seiner eigenen Kraft etwas vor“ → „Vielleicht handelt er auch nur aus dem Fleisch heraus, statt aus einem bekehrten Herzen heraus zu dienen.“",
+        "translation_quote": "„Vielleicht spielt er auch nur mit seiner eigenen Kraft etwas vor, statt aus einem bekehrten Herzen heraus zu dienen.“"
+      },
+      {
+        "location": "Paragraph 10",
+        "severity": "major",
+        "source_quote": "“But with human souls, it is a much different matter.”",
+        "suggested_fix": "„Bei Menschenleben ist das aber etwas ganz anderes.“ → „Bei Menschenseelen ist das aber etwas ganz anderes.“",
+        "translation_quote": "„Bei Menschenleben ist das aber etwas ganz anderes.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

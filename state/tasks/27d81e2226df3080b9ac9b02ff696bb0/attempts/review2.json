@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第5段，哥林多前书1:27-29引文\",\"severity\":\"major\",\"source_quote\":\"“the weak things of the world to confound the things which are mighty; And base things of the world, and things which are despised, hath God chosen, yea, and things which are not, to bring to nought things that are”\",\"suggested_fix\":\"将相关部分改为：“上帝拣选了世上软弱的，为要使强大的事物羞愧；上帝也拣选了世上卑贱的、被人藐视的，以及那些不存在的，为要使那些存在的归于无有。”\",\"translation_quote\":\"“上帝拣选了世上软弱的，为要使强壮的人羞愧。上帝也拣选了世上卑贱的、被人藐视的，以及那些算不得什么的，为要废掉那些自以为有的”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 822,
+    "content_evidence_truncated": false,
+    "content_sha256": "04e48914885c6a73f46cdac029a5f61425c9d9af0dd02d7769e4bd52e71b9b87",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 740,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 496,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5743,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4640,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6483
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

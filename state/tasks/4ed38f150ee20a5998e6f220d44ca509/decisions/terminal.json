@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, fourth stanza, final line",
+      "severity": "major",
+      "source_quote": "Lest Christ’s death for them be vain!",
+      "suggested_fix": "کہیں مسیح کی موت ان کے لیے بے سود ثابت نہ ہو جائے!",
+      "translation_quote": "کہیں مسیح کی موت ان کے لیے بے سود ثابت نہ ہو!“"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

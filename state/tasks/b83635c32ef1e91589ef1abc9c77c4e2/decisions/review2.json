@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Solution paragraph; concluding paragraph; image caption",
+      "severity": "major",
+      "source_quote": "“tainted” vaccines; “tainted vaccines”; “Tainted Vaccines & Ethical Alternatives”",
+      "suggested_fix": "Use wording that conveys ethical taint rather than physical contamination, such as “vacinas eticamente comprometidas” / “Vacinas eticamente comprometidas e alternativas éticas,” in these locations.",
+      "translation_quote": "“vacinas ‘contaminadas’”; “vacinas contaminadas”; “Vacinas contaminadas e alternativas éticas”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

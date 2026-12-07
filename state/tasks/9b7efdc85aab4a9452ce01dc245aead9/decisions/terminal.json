@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Absatz 6",
+      "severity": "major",
+      "source_quote": "It was because they refused to compromise the truth.",
+      "suggested_fix": "Weil sie sich weigerten, bei der Wahrheit Kompromisse einzugehen.",
+      "translation_quote": "Weil sie sich weigerten, die Wahrheit zu kompromittieren."
+    },
+    {
+      "location": "Absatz 3",
+      "severity": "major",
+      "source_quote": "I imagined Felix Manz’s mother, the converted mistress of a Catholic priest",
+      "suggested_fix": "Ich stellte mir Felix Manz’ Mutter vor, die bekehrte Geliebte eines katholischen Priesters,",
+      "translation_quote": "Ich stellte mir Felix Manz’ Mutter vor, die Geliebte eines katholischen Priesters, die zum Täuferglauben übergetreten war,"
+    },
+    {
+      "location": "Absatz 1",
+      "severity": "minor",
+      "source_quote": "all very soul searching.",
+      "suggested_fix": "… all das war sehr nachdenklich stimmend.",
+      "translation_quote": "all das ging tief unter die Haut."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

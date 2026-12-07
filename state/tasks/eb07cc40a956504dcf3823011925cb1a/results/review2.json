@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8ffe1933-5c8b-4b8a-a40c-a6f541992c91",
+    "response_id": "chatcmpl-EsUaf2XAzFqp5q2U40tljgk1CTGXT",
+    "usage": {
+      "completion_tokens": 762,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6337,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5234,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7099
+    }
+  },
+  "received_at": "2026-12-07T18:31:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Stycke 3–6: återkommande översättning av “Plain People” och “plain community”",
+        "severity": "major",
+        "source_quote": "“the views and needs of the Plain People”; “specifically geared towards the plain people”; “in a plain community, by the plain community, and for the plain community”",
+        "suggested_fix": "Översätt uttrycken konsekvent med en formulering som bevarar hänvisningen till de enkelt klädda anabaptisterna, till exempel ”de enkelt klädda anabaptisternas synsätt och behov”, ”inriktade på de enkelt klädda anabaptisterna” och ”i, av och för en gemenskap av enkelt klädda anabaptister”.",
+        "translation_quote": "“de traditionella anabaptistiska gruppernas synsätt och behov”; “inriktade på de traditionella anabaptistiska grupperna”; “i, av och för den traditionella anabaptistiska gemenskapen”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

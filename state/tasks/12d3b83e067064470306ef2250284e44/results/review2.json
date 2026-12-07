@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5308c900-aec9-4749-a74f-f2a41802742c",
+    "response_id": "chatcmpl-EsUjMlpf05R2dd500Y88pG3AztfBu",
+    "usage": {
+      "completion_tokens": 623,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3437,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2334,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4060
+    }
+  },
+  "received_at": "2026-12-07T18:30:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Последний абзац, предложение о всемирном экуменизме",
+        "severity": "minor",
+        "source_quote": "particularly linking arms with the Roman Catholic Church",
+        "suggested_fix": "в частности, тесно сотрудничая с Римско-католической церковью",
+        "translation_quote": "в частности сближению с Римско-католической церковью"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

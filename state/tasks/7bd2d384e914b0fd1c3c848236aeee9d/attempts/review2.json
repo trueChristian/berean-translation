@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, paragraph beginning “Han är orsaken till historien”\",\"severity\":\"minor\",\"source_quote\":\"In fact, it is His-story!\",\"suggested_fix\":\"Ja, det är hans historia!\",\"translation_quote\":\"Ja, det är hans historia!\"},{\"location\":\"Poem, paragraph beginning “Hans egna lärjungar”\",\"severity\":\"minor\",\"source_quote\":\"as if His name was but a passing fancy.\",\"suggested_fix\":\"som om hans namn bara vore en övergående nyck.\",\"translation_quote\":\"som om hans namn bara vore en övergående förälskelse.\"},{\"location\":\"Poem, paragraph beginning “Hans blod är min förlåtelse”\",\"severity\":\"minor\",\"source_quote\":\"His bond is my love\",\"suggested_fix\":\"Hans band till mig är kärlek\",\"translation_quote\":\"hans band är min kärlek\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 820,
+    "content_evidence_truncated": false,
+    "content_sha256": "9e00c6460c88c72cc9e05519a54b336512e03a2f31253f7b8989ca37c1cc6f5b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 964,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 748,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7035,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5932,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7999
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e3b3deda-ec8d-4d26-8937-2dbd4e906747",
+    "response_id": "chatcmpl-EsUad3SGKyZXEm65m2zOGlg86uQ7Y",
+    "usage": {
+      "completion_tokens": 687,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 590,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4053,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2950,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4740
+    }
+  },
+  "received_at": "2026-12-07T18:30:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة الأخيرة",
+        "severity": "minor",
+        "source_quote": "always seek to have the mind of Christ",
+        "suggested_fix": "واسعَ دائمًا إلى أن يكون لك فكر المسيح",
+        "translation_quote": "واسعَ دائمًا إلى أن تكون لك فكر المسيح"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

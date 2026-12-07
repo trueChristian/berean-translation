@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article HTML, paragraph under “Hy was ’n man van gebed”\",\"severity\":\"minor\",\"source_quote\":\"“his prayer life is the crowning proof”\",\"suggested_fix\":\"Vervang “sy gebedslewe is die kroongetuie” met “sy gebedslewe is die kroonbewys”.\",\"translation_quote\":\"“sy gebedslewe is die kroongetuie”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 390,
+    "content_evidence_truncated": false,
+    "content_sha256": "e50c77370e27991d2c703a43ef287d79e18ab5d5461deb3fec57c552bb308521",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 780,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 656,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9430,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8327,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10210
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

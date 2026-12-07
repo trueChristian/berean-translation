@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 14608
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 849,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 757,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9749,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8646,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10598
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph 4",
-      "severity": "major",
-      "source_quote": "“I later read that as few as thirteen of those pills could kill a person”",
-      "suggested_fix": "“बाद में मैंने पढ़ा कि उन गोलियों में से केवल तेरह भी किसी इंसान को मार सकती थीं”",
-      "translation_quote": "“बाद में मैंने पढ़ा कि उनमें से कम से कम तेरह गोलियाँ किसी इंसान को मार सकती थीं”"
-    },
-    {
-      "location": "Paragraph 5",
-      "severity": "major",
-      "source_quote": "“if he could change me, change who I was”",
-      "suggested_fix": "“अगर वह मुझे बदल सकता है, मेरे स्वभाव को बदल सकता है”",
-      "translation_quote": "“अगर वह मुझे बदल सकता है, मुझे वैसा बना सकता है जैसा मैं हूँ”"
+      "location": "पहला अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "“I had an anger problem.”",
+      "suggested_fix": "“मुझे गुस्से की समस्या थी।”",
+      "translation_quote": "“मुझे बहुत गुस्सा आता है।”"
     }
   ],
+  "finished_at": "2026-12-07T18:31:02+00:00",
   "id": "6c6426a7818951c8f145f2a8df502de1",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "hin",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.090544,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1ac3ee8dedbbf6b9a96ab08020eed3e7ea977699aec0644e69142b36108d446c",
   "translation_model_actual": "gpt-6-luna"

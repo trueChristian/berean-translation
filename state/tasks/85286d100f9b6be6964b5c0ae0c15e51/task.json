@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 14096
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph 2",
-      "severity": "major",
-      "source_quote": "“Football was a good example.”",
-      "suggested_fix": "“Soka la Marekani lilikuwa mfano mzuri.”",
-      "translation_quote": "“Soka lilikuwa mfano mzuri.”"
     },
     {
-      "location": "Paragraph 2",
-      "severity": "major",
-      "source_quote": "“After high school I joined the Marine Corps.”",
-      "suggested_fix": "“Baada ya shule ya sekondari nilijiunga na Kikosi cha Wanamaji wa Marekani (Marine Corps).”",
-      "translation_quote": "“Baada ya shule ya sekondari nilijiunga na Jeshi la Wanamaji la Marekani.”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 781,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 627,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9511,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8408,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10292
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Final article paragraph, sentence beginning “Ninaamini kwamba kama...”",
+      "severity": "major",
+      "source_quote": "“we would be able to look past their poverty and see what they really need”",
+      "suggested_fix": "Replace “tungeweza kupuuza umaskini wao” with “tungeweza kutazama zaidi ya umaskini wao” so the sentence means looking beyond poverty to recognize their deeper need, not disregarding poverty.",
+      "translation_quote": "“tungeweza kupuuza umaskini wao na kuona wanachohitaji kwa kweli”"
+    }
+  ],
+  "finished_at": "2026-12-07T18:31:04+00:00",
   "id": "85286d100f9b6be6964b5c0ae0c15e51",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "swa",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.090535,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "1ac3ee8dedbbf6b9a96ab08020eed3e7ea977699aec0644e69142b36108d446c",
   "translation_model_actual": "gpt-6-luna"

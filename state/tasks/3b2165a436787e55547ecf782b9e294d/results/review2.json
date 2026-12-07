@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0fa0faa5-3447-4d15-a881-f5d26f4a7394",
+    "response_id": "chatcmpl-EsUfHtDPs01aYMBKm4OgBXkIOrQT9",
+    "usage": {
+      "completion_tokens": 735,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 612,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12756,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11653,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13491
+    }
+  },
+  "received_at": "2026-12-07T18:30:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lyrics, first stanza",
+        "severity": "major",
+        "source_quote": "“Selfish ends shall claim no right / From the battle’s post to take us”",
+        "suggested_fix": "“Malengo ya ubinafsi yasitutoe / Kwenye nafasi yetu vitani”",
+        "translation_quote": "“Malengo ya ubinafsi yasitudai / Tujiondoe kwenye uwanja wa vita”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

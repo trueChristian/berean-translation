@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 22256
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 958,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 832,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14783,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13680,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 15741
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning “’n Pediater by die Wistar-instituut”",
-      "severity": "major",
-      "source_quote": "“a viral specimen taken from an Army recruit at Fort Dix by the Merck company”",
-      "suggested_fix": "Change “wat van ’n weermagrekruteerder by Fort Dix verkry is” to “wat deur die Merck-maatskappy van ’n weermagrekrut by Fort Dix verkry is”.",
-      "translation_quote": "“Die Merck-maatskappy, wat ook ’n entstof ontwikkel het, het vir hom ’n virale monster gestuur wat van ’n weermagrekruteerder by Fort Dix verkry is.”"
+      "location": "Article body, numbered point 3, final sentence of the paragraph",
+      "severity": "minor",
+      "source_quote": "“even if the government had the authority to do so?”",
+      "suggested_fix": "Replace “even al was” with “selfs al was” so the sentence reads “selfs al was die regering daartoe gemagtig?”",
+      "translation_quote": "“even al was die regering daartoe gemagtig?”"
     }
   ],
+  "finished_at": "2026-12-07T18:31:06+00:00",
   "id": "904b7a33d8f250dce1f7cb2fe0fa1373",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "afr",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.129871,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "8270e0450d3bd3ae15e5053cbecc0915d8548ab5471c9b860c702d325c1193f4",
   "translation_model_actual": "gpt-6-luna"

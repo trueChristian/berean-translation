@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Heading “Addicted to the Ministry of the Saints”\",\"severity\":\"minor\",\"source_quote\":\"Addicted to the Ministry of the Saints\",\"suggested_fix\":\"Dévoués au service des saints\",\"translation_quote\":\"Dévoués au service des autres\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 311,
+    "content_evidence_truncated": false,
+    "content_sha256": "8aedf3e475be06d912c7228e594bd0bab5f432edb333fa930764f6a022986cfd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 598,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9012,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7909,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9610
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

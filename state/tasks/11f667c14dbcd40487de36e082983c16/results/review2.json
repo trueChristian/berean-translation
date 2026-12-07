@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "090c2c0f-8c8d-4ae2-b829-2483f1727d53",
+    "response_id": "chatcmpl-EsVBrVWK4sRBWHqTkwnveu6yJZ09N",
+    "usage": {
+      "completion_tokens": 975,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 777,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9632,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8529,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10607
+    }
+  },
+  "received_at": "2026-12-07T18:30:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문, 그리스도께서 지상에서 하신 일을 설명하는 문단",
+        "severity": "major",
+        "source_quote": "Christ labored …not for the meat which perisheth, but for that meat which endureth unto everlasting life… –John 6:27",
+        "suggested_fix": "그리스도께서는 <em>…썩을 양식이 아니라 영생하도록 있는 양식을 위하여 일하셨으며… –요한복음 6:27</em>라고 하셨으며",
+        "translation_quote": "그리스도께서는 <em>…썩을 양식을 위하여 일하지 말고 영생하도록 있는 양식을 위하여 하라… –요한복음 6:27</em>고 하셨으며"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

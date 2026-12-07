@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, párrafos sobre el brote amish de 1991 y las objeciones a las vacunas",
+      "severity": "minor",
+      "source_quote": "“400 of our plain brothers and sisters”; “even some plain people”",
+      "suggested_fix": "Use una expresión que refleje la referencia a la comunidad anabaptista de vida sencilla, por ejemplo «nuestros hermanos y hermanas amish» y «algunas personas de estas comunidades», según el contexto.",
+      "translation_quote": "“400 de nuestros hermanos y hermanas sencillos”; “algunas personas sencillas”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

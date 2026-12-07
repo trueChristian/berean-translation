@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Lista sobre «Child»; segundo punto y párrafo que empieza «Así que, según la Palabra de Dios…»\",\"severity\":\"minor\",\"source_quote\":\"“A boy or girl from the age of infancy to adolescence.” / “the age of infancy to adolescence”\",\"suggested_fix\":\"En ambos lugares, sustituir «desde la lactancia hasta la adolescencia» por «desde la primera infancia hasta la adolescencia».\",\"translation_quote\":\"«Un niño o niña desde la lactancia hasta la adolescencia» / «alguien desde la lactancia hasta la adolescencia»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 607,
+    "content_evidence_truncated": false,
+    "content_sha256": "70d8f34e20b9b30c0f39359f525d672b33b9f74526c7d262a82590a0d146322f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 803,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 642,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4329,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3226,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5132
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

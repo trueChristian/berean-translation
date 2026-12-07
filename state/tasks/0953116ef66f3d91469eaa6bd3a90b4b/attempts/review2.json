@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 6\",\"severity\":\"major\",\"source_quote\":\"IF I regard iniquity in my heart, THEN the Lord will not hear me.\",\"suggested_fix\":\"KAMA nikiyathamini maovu moyoni mwangu, BASI Bwana hatanisikia.\",\"translation_quote\":\"KAMA nikiangalia uovu moyoni mwangu, BASI Bwana hatanisikia.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 359,
+    "content_evidence_truncated": false,
+    "content_sha256": "7a39de5122eb2f1bfda69b7d4fdfd876a6842c73ad6c23b14ff2662e03591ca0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 778,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 658,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3813,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2710,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4591
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

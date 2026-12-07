@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:57+00:00",
   "events": [
@@ -68,18 +67,47 @@
         },
         "total_tokens": 5150
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 826,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 653,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3695,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2592,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4521
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, poem stanza beginning „Die gottesfürchtige Frau ist nicht fröhlich“",
+      "location": "Poem paragraph beginning “Still, there is a congregation…”; third line",
       "severity": "major",
-      "source_quote": "“The godly woman isn’t gay; she’s left that all behind. / She’s pleasant and she’s cheerful, but she has a sober mind.”",
-      "suggested_fix": "Translate “gay” here with a sense such as „ausgelassen“ or „unbeschwert“, not „fröhlich“, so the contrast with being pleasant and cheerful remains clear; for example: „Die gottesfürchtige Frau ist nicht ausgelassen; das hat sie alles hinter sich gelassen.“",
-      "translation_quote": "„Die gottesfürchtige Frau ist nicht fröhlich; das hat sie alles hinter sich gelassen. / Sie ist freundlich und heiter, doch sie ist besonnen.“"
+      "source_quote": "When she sits within her house, and when she walks along the way;",
+      "suggested_fix": "wenn sie in ihrem Haus sitzt und wenn sie unterwegs ist;",
+      "translation_quote": "wenn sie im Haus sitzt und wenn sie unterwegs sind;"
+    },
+    {
+      "location": "Poem paragraph beginning “The love her husband feels for her…”; third line",
+      "severity": "minor",
+      "source_quote": "In her his heart may safely trust;",
+      "suggested_fix": "Sein Herz kann ihr sicher vertrauen;",
+      "translation_quote": "Ihr kann sein Herz sicher vertrauen;"
     }
   ],
+  "finished_at": "2026-12-07T18:31:19+00:00",
   "id": "efbf1fd5db8c229fda1acf70f101ef83",
   "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
   "language": "deu",
@@ -168,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +216,7 @@
     "total_reserved_usd": 0.086998,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "b0f18c867c346c946b2f5e4c6d4dc86c907dcd357c55c0bf312a9e51d026b2fa",
   "translation_model_actual": "gpt-6-luna"

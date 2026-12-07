@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph 4",
+      "severity": "major",
+      "source_quote": "“It is He who designed that my spiritual walk and the propagation thereof happens as my hands touch the earthly.”",
+      "suggested_fix": "Replace “kueneza kwake” with wording that conveys the spreading/propagation of the spiritual walk, for example: “Yeye ndiye aliyepanga kwamba kutembea kwangu kiroho na kuenezwa kwake hutokea mikono yangu inapogusa mambo ya duniani.”",
+      "translation_quote": "“Yeye ndiye aliyepanga kwamba kutembea kwangu kiroho na kueneza kwake hutokea mikono yangu inapogusa mambo ya duniani.”"
+    },
+    {
+      "location": "Article paragraph 4",
+      "severity": "major",
+      "source_quote": "“It’s the only way I can touch the hearts of my children and live out a practical gospel for them to imitate.”",
+      "suggested_fix": "Revise “kuwawekea mfano wa injili inayotekelezwa kwa vitendo” to state that the speaker lives out the practical gospel for the children to imitate, e.g. “kuishi injili inayotekelezwa kwa vitendo ili waige mfano huo.”",
+      "translation_quote": "“Ndiyo njia pekee ninayoweza kugusa mioyo ya watoto wangu na kuwawekea mfano wa injili inayotekelezwa kwa vitendo.”"
+    },
+    {
+      "location": "Article paragraph 10",
+      "severity": "major",
+      "source_quote": "“Sometimes it will happen sub-consciously, sometimes it happens if we decide to reach out instead of taking a nap or something else enjoyable”",
+      "suggested_fix": "Make clear that “sometimes” the impact occurs subconsciously, for example: “Wakati mwingine jambo hilo litatokea bila sisi kujitambua; wakati mwingine hutokea tunapoamua kuwafikia wengine badala ya kulala kidogo au kufanya jambo lingine la kufurahisha.”",
+      "translation_quote": "“Wakati mwingine jambo hilo litatokea bila sisi kujitambua; wakati mwingine hutokea tunapoamua kuwafikia wengine badala ya kulala kidogo au kufanya jambo lingine la kufurahisha.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

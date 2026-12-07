@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:57+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 5523
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 434,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 402,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4044,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2941,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4478
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph 11",
-      "severity": "major",
-      "source_quote": "“render his children incapable of those virtues”",
-      "suggested_fix": "“अपने बच्चों को उन सद्गुणों को अपनाने में असमर्थ न बना दे”",
-      "translation_quote": "“वह अपने बच्चों को उन सद्गुणों के अयोग्य न बना दे”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T18:30:45+00:00",
   "id": "08d7143cdfe0bc8e720ddbfac9978c2b",
   "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
   "language": "hin",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 96,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.087229,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "2075d58813f6f25ae7f76949c48b3a80c3f64f22c8b1477eb54f4927809a8596",
   "translation_model_actual": "gpt-6-luna"

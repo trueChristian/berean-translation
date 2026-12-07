@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"“I felt a bit hen-pecked at times when I was the only man in a house with five ‘ladies.’”\",\"suggested_fix\":\"Replace “me vroeger soms een beetje door vrouwen omringd voelde” with “me vroeger soms een beetje door de vrouwen op de huid gezeten voelde” to preserve the sense of being nagged or dominated.\",\"translation_quote\":\"“Ik kan u verzekeren dat ik me vroeger soms een beetje door vrouwen omringd voelde, als enige man in een huis met vijf ‘dames’.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 611,
+    "content_evidence_truncated": false,
+    "content_sha256": "bc29cdf177fa341dc8228fc8e18fb32929468dec4e6a93039570e86cd6a7a00c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 903,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 739,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7601,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6498,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8504
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

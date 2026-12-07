@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Абзац 5",
+      "severity": "minor",
+      "source_quote": "what is true is changed into a lie",
+      "suggested_fix": "«истинное превращается в ложь»",
+      "translation_quote": "истинное превращается во ложь"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

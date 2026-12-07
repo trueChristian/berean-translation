@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, final stanza, final line",
+      "severity": "major",
+      "source_quote": "“I would my life in Thee lose!”",
+      "suggested_fix": "«θα ήμουν πρόθυμος να χάσω τη ζωή μου για Σένα!»",
+      "translation_quote": "«θα έχανα τη ζωή μου μέσα σε Σένα!»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

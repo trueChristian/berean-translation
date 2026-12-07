@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 4, line 2",
+      "severity": "minor",
+      "source_quote": "She rises while it yet is night and gives herself to prayer.",
+      "suggested_fix": "היא קמה בעוד לילה ומקדישה את עצמה לתפילה.",
+      "translation_quote": "היא קמה בעוד לילה ומתפללת."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

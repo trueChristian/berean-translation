@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 13392
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 598,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9012,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7909,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9610
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraphe 2, titre de l’ouvrage",
-      "severity": "major",
-      "source_quote": "“The Hiding Place.”",
-      "suggested_fix": "Remplacer par le titre français publié de l’ouvrage : « Dieu en enfer ».",
-      "translation_quote": "« La Maison des cachettes. »"
-    },
-    {
-      "location": "Intertitre « Addicted to the Ministry of the Saints »",
+      "location": "Heading “Addicted to the Ministry of the Saints”",
       "severity": "minor",
-      "source_quote": "“Addicted to the Ministry of the Saints”",
-      "suggested_fix": "Employer une formulation qui exprime le service rendu aux autres, par exemple : « Dévoués au service des autres ».",
-      "translation_quote": "« Passionnés par le service des saints »"
-    },
-    {
-      "location": "Paragraphe 2 sous « Le parfum rayonnant d’une mère pieuse »",
-      "severity": "minor",
-      "source_quote": "“graced all who came under her influence”",
-      "suggested_fix": "Remplacer « subissaient son influence » par « étaient touchés par son influence ».",
-      "translation_quote": "« embellissait la vie de tous ceux qui subissaient son influence »"
+      "source_quote": "Addicted to the Ministry of the Saints",
+      "suggested_fix": "Dévoués au service des saints",
+      "translation_quote": "Dévoués au service des autres"
     }
   ],
+  "finished_at": "2026-12-07T18:31:09+00:00",
   "id": "ab9dace58f9468d051a54b3924774194",
   "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
   "language": "fra",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.09045,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "ad125961bc54c8616ff9da5f9e2941f416c72cbd8c7d143eafd0a8115592e1d2",
   "translation_model_actual": "gpt-6-luna"

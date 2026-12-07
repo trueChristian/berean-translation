@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “SE uno non rimane in me”\",\"severity\":\"major\",\"source_quote\":\"“and is withered; and they are burned.”\",\"suggested_fix\":\"Remove the added action and retain only the source’s wording, for example: “e si secca; ed è bruciato.”\",\"translation_quote\":\"“e si secca; poi lo raccolgono e lo gettano nel fuoco, e viene bruciato.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 445,
+    "content_evidence_truncated": false,
+    "content_sha256": "a3d6dd663ee1b40d0d8fa3f80140730240aee1ab164eb505ebfc42ab5c610c78",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 642,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3754,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2651,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4396
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

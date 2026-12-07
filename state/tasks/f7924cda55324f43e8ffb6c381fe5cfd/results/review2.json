@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "622b542a-cb4f-4b4b-8f8b-dee7c8cb6ff1",
+    "response_id": "chatcmpl-EsUbumeEUbKsQQ2461aCLGwAKTbTj",
+    "usage": {
+      "completion_tokens": 748,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 616,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4400,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3297,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5148
+    }
+  },
+  "received_at": "2026-12-07T18:31:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Noi, come chiesa di Dio...”",
+        "severity": "major",
+        "source_quote": "“Does God care? He’s not just everyone. What does the Word of God say?”",
+        "suggested_fix": "«A Dio importa? Lui non è uno qualunque. Che cosa dice la Parola di Dio?»",
+        "translation_quote": "«A Dio importa? Non è semplicemente “tutti”. Che cosa dice la Parola di Dio?»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

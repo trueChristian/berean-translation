@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -68,39 +67,47 @@
         },
         "total_tokens": 18622
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 829,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12234,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11131,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13063
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Bagian “Pola”, kutipan Roma 8:6",
+      "location": "Proses, butir pertama, 2 Korintus 3:18",
       "severity": "major",
-      "source_quote": "“For to be carnally minded is death; but to be spiritually minded is life and peace.”",
-      "suggested_fix": "Terjemahkan kutipan dengan mempertahankan gagasan tentang pikiran: “Karena berpikiran daging adalah maut, tetapi berpikiran Roh adalah hidup dan damai sejahtera.”",
-      "translation_quote": "“Karena keinginan daging adalah maut, tetapi keinginan Roh adalah hidup dan damai sejahtera.”"
+      "source_quote": "“with open face beholding as in a glass the glory of the Lord”",
+      "suggested_fix": "Terjemahkan kutipan agar menyatakan bahwa kita memandang kemuliaan Tuhan seperti dalam cermin, bukan mencerminkannya. Lalu sesuaikan penjelasan “Perhatikan kata ‘mencerminkan’” menjadi penjelasan tentang kata yang berarti “memandang” atau “menatap,” sehingga argumen tentang menatap Firman tetap sesuai dengan kutipan.",
+      "translation_quote": "“Dan kita semua mencerminkan kemuliaan Tuhan dengan muka yang tidak berselubung.” Perhatikan kata “mencerminkan.” Itu bukan berarti sekilas memandang. Tidak, artinya menatap lekat-lekat."
     },
     {
-      "location": "Bagian “Pola”, kutipan Yesaya 55:6-9",
+      "location": "Kutipan panjang sebelum penutup",
       "severity": "major",
-      "source_quote": "“For my thoughts are not your thoughts ... my thoughts than your thoughts.”",
-      "suggested_fix": "Ganti “rancangan-Ku” dengan “pikiran-Ku” pada kedua bagian yang digarisbawahi, agar kutipan tetap menyatakan perbedaan pikiran Allah dan manusia seperti dalam sumber.",
-      "translation_quote": "“Sebab rancangan-Ku bukanlah rancanganmu” ... “rancangan-Ku dari rancanganmu.”"
-    },
-    {
-      "location": "Bagian “Pola”, kutipan Amsal 23:7",
-      "severity": "major",
-      "source_quote": "“as he thinketh in his heart, so is he.”",
-      "suggested_fix": "Terjemahkan makna kutipan sesuai sumber, misalnya: “seperti yang dipikirkannya dalam hati, demikianlah ia.”",
-      "translation_quote": "“seperti orang yang membuat perhitungan dalam dirinya sendiri demikianlah ia.”"
-    },
-    {
-      "location": "Bagian “Proses”, poin 2, penjelasan 1 Petrus 1:13",
-      "severity": "major",
-      "source_quote": "“be sober ...” ... “the word ‘sober’ means ‘to be in control of one’s mind; to have clear thinking.’”",
-      "suggested_fix": "Terjemahkan kutipan dan penjelasannya dengan istilah yang menyatakan kewaspadaan dan kejernihan pikiran, bukan sekadar berjaga-jaga; misalnya, “berpikiran jernih” untuk “be sober,” lalu sesuaikan penjelasan kata tersebut.",
-      "translation_quote": "“berjaga-jagalah ...” ... “Kata ini tidak berarti sedih, muram, atau serius. Dalam Perjanjian Baru, kata ‘berjaga-jaga’ berarti ‘mengendalikan pikiran; berpikir dengan jernih.’”"
+      "source_quote": "“He is crucified to the world, and the world to him”",
+      "suggested_fix": "Ganti “Ia telah disalibkan bagi dunia, dan dunia baginya” dengan “Ia telah mati terhadap dunia, dan dunia telah mati baginya” agar maknanya adalah keterpisahan dari dunia, bukan disalibkan demi dunia.",
+      "translation_quote": "“Ia telah disalibkan bagi dunia, dan dunia baginya”"
     }
   ],
+  "finished_at": "2026-12-07T18:31:11+00:00",
   "id": "ba5cb5ca88816cefacf5e974027e71ae",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "ind",
@@ -189,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +216,7 @@
     "total_reserved_usd": 0.091925,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "1c74030c470d93a57e401d9b28ae80c5e8a78a6595f0be1da71a4e9c1c609434",
   "translation_model_actual": "gpt-6-luna"

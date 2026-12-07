@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 5\",\"severity\":\"minor\",\"source_quote\":\"My husband wasn’t with us or he would have done this, as he is very dedicated to us in these areas.\",\"suggested_fix\":\"Mume wangu hakuwa pamoja nasi; la sivyo, yeye ndiye angefanya hivyo, kwa kuwa amejitolea sana kwa ajili yetu katika mambo haya.\",\"translation_quote\":\"Mume wangu hakuwa pamoja nasi; la sivyo, yeye ndiye angefanya hivyo, kwa kuwa amejitolea sana kutulinda katika mambo haya.\"},{\"location\":\"Paragraph 7\",\"severity\":\"minor\",\"source_quote\":\"But there were also many other less dramatic dangers in that room.\",\"suggested_fix\":\"Lakini pia kulikuwa na hatari nyingine nyingi zisizo za kushangaza sana katika chumba hicho.\",\"translation_quote\":\"Lakini pia kulikuwa na hatari nyingine nyingi zisizo za kutisha sana katika chumba hicho.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 873,
+    "content_evidence_truncated": false,
+    "content_sha256": "edbc938b6648c3da395390272431e0d8040fe9623b00b2836189ae0b3a3905c1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1062,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 834,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6568,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5465,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7630
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

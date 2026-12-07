@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8936bcc9-8a46-4bd3-9f7a-b211f9a007ca",
+    "response_id": "chatcmpl-EsUcNMlYaGJCBdXFMhSQSgRokX9kI",
+    "usage": {
+      "completion_tokens": 1116,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 890,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12488,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11385,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13604
+    }
+  },
+  "received_at": "2026-12-07T18:30:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פסקה תחת הכותרת ״האווירה השלטת״",
+        "severity": "minor",
+        "source_quote": "“their house was on fire continually, burning with an atmosphere of the spirit”",
+        "suggested_fix": "Replace ״באווירת רוח הקודש״ with ״באווירה רוחנית״ to avoid making the source’s less specific wording explicitly refer to the Holy Spirit.",
+        "translation_quote": "״ביתם בער ללא הרף, באווירת רוח הקודש״"
+      },
+      {
+        "location": "פסקה תחת הכותרת ״האווירה השלטת״",
+        "severity": "minor",
+        "source_quote": "“This holy fragrance is so important in a Christian home.”",
+        "suggested_fix": "Replace ״הריחוח הקדוש״ with the more idiomatic Hebrew ״הניחוח הקדוש״.",
+        "translation_quote": "״הריחוח הקדוש הזה חשוב כל כך בבית נוצרי״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

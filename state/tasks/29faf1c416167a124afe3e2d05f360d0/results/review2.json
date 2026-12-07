@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e53a2d7b-9434-4d50-a5ee-ec94bc62ce00",
+    "response_id": "chatcmpl-EsUbMSq9BYntvagxpABcLWkHRnIUs",
+    "usage": {
+      "completion_tokens": 869,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 754,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7122,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6019,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7991
+    }
+  },
+  "received_at": "2026-12-07T18:30:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph citing Ps. 114:8",
+        "severity": "minor",
+        "source_quote": "“the flint into a fountain of waters”",
+        "suggested_fix": "Replace « le roc » with « le silex » to preserve the specific image: « le silex en source jaillissante ».",
+        "translation_quote": "« le roc en source jaillissante »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

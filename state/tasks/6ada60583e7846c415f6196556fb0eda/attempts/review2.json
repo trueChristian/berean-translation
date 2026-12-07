@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 8\",\"severity\":\"minor\",\"source_quote\":\"Many times, we can easily find ourselves on the verge of lying by saying things like\",\"suggested_fix\":\"Sering kali, kita bisa saja mendapati diri hampir berbohong dengan mengatakan hal-hal seperti\",\"translation_quote\":\"Sering kali, kita bisa saja tanpa sadar hampir berbohong dengan mengatakan hal-hal seperti\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 436,
+    "content_evidence_truncated": false,
+    "content_sha256": "c71b10e9ee69f9a32829776d4d17bd04154dfaee4cc6c564a0f1cd9957f8f68c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 650,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 532,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5709,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4606,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6359
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

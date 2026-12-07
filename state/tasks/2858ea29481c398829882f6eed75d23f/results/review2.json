@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "da0dd4f5-5189-4643-8faf-9da7e4e5994f",
+    "response_id": "chatcmpl-EsUacpoZuseKan4Wx93yAYUytewF0",
+    "usage": {
+      "completion_tokens": 624,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2907,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1804,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3531
+    }
+  },
+  "received_at": "2026-12-07T18:30:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4",
+        "severity": "minor",
+        "source_quote": "“the highest calling that mortal man can receive this side of heaven”",
+        "suggested_fix": "Replace “da questa parte del cielo” with “in questa vita” to convey the idiomatic meaning in natural Italian.",
+        "translation_quote": "“la più alta vocazione che un mortale possa ricevere da questa parte del cielo”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 7921
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 774,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 627,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5384,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4281,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6158
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Main article, paragraph beginning “Så fullkomlig är Guds planering”",
-      "severity": "major",
-      "source_quote": "“I gave myself to Him, body, mind and soul”",
-      "suggested_fix": "Ändra till: “Jag överlämnade mig åt honom, kropp, sinne och själ”",
-      "translation_quote": "“Jag överlämnade mig åt honom, kropp, själ och ande”"
-    },
-    {
       "location": "Editor’s note, first paragraph",
-      "severity": "minor",
-      "source_quote": "“‘amazing grace, ‘tis heaven below to feel the blood applied’”",
-      "suggested_fix": "Översätt så att den teologiska innebörden framgår naturligt, till exempel: “Underbar nåd – det är himmel här nere att känna hur blodet har verkat.”",
-      "translation_quote": "“Underbar nåd, det är himmel här nere att känna blodet applicerat.”"
-    },
-    {
-      "location": "Main article, paragraph beginning “Under hela graviditeten”",
-      "severity": "minor",
-      "source_quote": "“I still didn’t feel ‘clean’ and ‘pure’ enough.”",
-      "suggested_fix": "Ersätt det engelskpåverkade “pur” med “ren”, till exempel: “Ändå kände jag mig fortfarande inte tillräckligt ‘ren’ och ‘renhjärtad’.”",
-      "translation_quote": "“Ändå kände jag mig fortfarande inte tillräckligt ‘ren’ och ‘pur’.”"
+      "severity": "major",
+      "source_quote": "“amazing grace, ‘tis heaven below to feel the blood applied”",
+      "suggested_fix": "Replace “känna hur blodet har verkat” with wording that preserves the sense of Christ’s blood being applied to the believer, for example: “att känna att blodet har blivit tillämpat på en”.",
+      "translation_quote": "“Underbar nåd – det är himmel här nere att känna hur blodet har verkat.”"
     }
   ],
+  "finished_at": "2026-12-07T18:31:14+00:00",
   "id": "c9d61b86ff6fdd557b2c53ecb53e618c",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "swe",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.088055,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "ecd74c2eb37b2cc44b6b3b67a100f0dcc8c845ef9fdfa2e5d6d0ec815b013efe",
   "translation_model_actual": "gpt-6-luna"

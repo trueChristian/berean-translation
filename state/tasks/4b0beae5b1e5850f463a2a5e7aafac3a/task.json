@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 3585
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 542,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 510,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2680,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1577,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3222
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Ubeti wa 3, mstari wa 2",
-      "severity": "major",
-      "source_quote": "O draw me close to Thee ’til all see Christ in me",
-      "suggested_fix": "Ee, nivute karibu nawe mpaka wote wamwone Kristo ndani yangu",
-      "translation_quote": "Ee, nivute karibu Nami mpaka wote wamwone Kristo ndani yangu"
-    },
-    {
-      "location": "Ubeti wa 3, mstari wa 3",
-      "severity": "minor",
-      "source_quote": "My life I give, my all each day",
-      "suggested_fix": "Ninatoa maisha yangu, vyote vyangu kila siku",
-      "translation_quote": "nakutoa maisha yangu, vyote vyangu kila siku"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T18:30:56+00:00",
   "id": "4b0beae5b1e5850f463a2a5e7aafac3a",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "swa",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.086314,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "0d4b85659637f97655f05e97fe63b02b9e68883a9bb11bfc3eb963c348d10b84",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7191305d-e353-4a5d-9774-0912fdeeb4a3",
+    "response_id": "chatcmpl-EsUc4Oi7eux2ror9DNarJf378GO2r",
+    "usage": {
+      "completion_tokens": 903,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 774,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9171,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8068,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10074
+    }
+  },
+  "received_at": "2026-12-07T18:31:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, абзац 2",
+        "severity": "major",
+        "source_quote": "As soon as I hit my teens I began going down the road of drugs and alcohol.",
+        "suggested_fix": "Едва я вступил в подростковый возраст, как начал идти по пути наркотиков и алкоголя.",
+        "translation_quote": "Едва мне исполнилось тринадцать, как я начал идти по пути наркотиков и алкоголя."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

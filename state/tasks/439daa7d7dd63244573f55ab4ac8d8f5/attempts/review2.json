@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final paragraph, sentence beginning “If He does not supply it”\",\"severity\":\"major\",\"source_quote\":\"“If He does not supply it, then it’s really not a true need, but rather a wish, a want, or a desire.”\",\"suggested_fix\":\"Replace “un desiderio, un bisogno o un’aspirazione” with “un desiderio, una volontà o un’aspirazione” so the list does not reintroduce the idea of a need.\",\"translation_quote\":\"“Se non lo provvede, allora non è davvero un bisogno reale, ma un desiderio, un bisogno o un’aspirazione.”\"},{\"location\":\"Paragraph beginning “Let’s not point to some distant future time”\",\"severity\":\"minor\",\"source_quote\":\"“a time of life that we can look forward to, either with dread, or with anticipation”\",\"suggested_fix\":\"Render the contrast as “un momento futuro da attendere con timore oppure con trepidazione positiva” or otherwise preserve the positive sense of “anticipation.”\",\"translation_quote\":\"“un momento lontano della vita a cui guardare con timore o con trepidazione”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1115,
+    "content_evidence_truncated": false,
+    "content_sha256": "1af04b074b52343cef9ddbff1ec4c120fe43a3f777857d315ef754a91c9fafb4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1019,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 740,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8001,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6898,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9020
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

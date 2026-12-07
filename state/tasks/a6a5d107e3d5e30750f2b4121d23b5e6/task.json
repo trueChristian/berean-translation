@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "975f2bd541ac6a271896aad40c15b416f9cfb402992e18d86960cd91637da092",
   "base_metadata_sha256": "2db9775e4d60bfd5a69e10168218d0b4c3ff6d9e813c55e6446df1f2d2ced2d8",
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 12614
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1011,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 814,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8738,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7635,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9749
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph beginning “Nosso corpo está destinado à sepultura”",
-      "severity": "major",
-      "source_quote": "The impotent man of 38 years at Bethesda",
-      "suggested_fix": "O homem enfermo havia 38 anos em Betesda",
-      "translation_quote": "O homem paralítico havia 38 anos em Betesda"
+      "location": "Parágrafo iniciado por “Na verdade, Deus geralmente escolhe...”",
+      "severity": "minor",
+      "source_quote": "“God generally chooses the youth as the instruments of His propagation.”",
+      "suggested_fix": "“Deus geralmente escolhe os jovens como instrumentos para propagar sua obra.”",
+      "translation_quote": "“Deus geralmente escolhe os jovens como instrumentos de sua propagação.”"
+    },
+    {
+      "location": "Parágrafo iniciado por “Às vezes, perguntamo-nos...”",
+      "severity": "minor",
+      "source_quote": "“Anyone with any age on their bones can testify to a poor experience…”",
+      "suggested_fix": "“Qualquer pessoa que já tenha vivido algum tempo pode testemunhar uma experiência ruim…”",
+      "translation_quote": "“Qualquer pessoa com certa idade no corpo pode testemunhar uma experiência ruim…”"
     }
   ],
+  "finished_at": "2026-12-07T18:31:09+00:00",
   "id": "a6a5d107e3d5e30750f2b4121d23b5e6",
   "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
   "language": "por",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.090153,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "a610be10aab1b53dce136eb21fab0dfa8b33bab993b8f8ef7f85268290048522",
   "translation_model_actual": "gpt-6-luna"

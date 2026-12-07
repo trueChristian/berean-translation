@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, Absatz 2",
+      "severity": "major",
+      "source_quote": "“whether that be in witnessing at work”",
+      "suggested_fix": "„sei es, indem er am Arbeitsplatz Zeugnis gibt“",
+      "translation_quote": "„sei es, indem er am Arbeitsplatz Zeugnis ablegt“"
+    },
+    {
+      "location": "HTML, Absatz 4",
+      "severity": "major",
+      "source_quote": "“the church was already selling out to modern innovations”",
+      "suggested_fix": "„dass die Kirche bereits vor modernen Neuerungen kapitulierte“",
+      "translation_quote": "„dass die Kirche sich bereits den modernen Neuerungen verkaufte“"
+    },
+    {
+      "location": "HTML, Absatz 7",
+      "severity": "major",
+      "source_quote": "“timid time servers, place seekers”",
+      "suggested_fix": "„ängstliche Opportunisten und nach Ämtern Strebende“",
+      "translation_quote": "„zaghaft und opportunistisch und auf Stellungssuche“"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

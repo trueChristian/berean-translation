@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article body, paragraph beginning “Προσέξτε αυτό το παράδειγμα…”",
+      "severity": "minor",
+      "source_quote": "“a half night of prayer was called”",
+      "suggested_fix": "Replace «ορίστηκε μια προσευχή για μισή νύχτα» with «ανακοινώθηκε μια ολονύκτια προσευχή που θα διαρκούσε τη μισή νύχτα» or, more concisely, «οργανώθηκε προσευχή για μισή νύχτα».",
+      "translation_quote": "«ορίστηκε μια προσευχή για μισή νύχτα»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

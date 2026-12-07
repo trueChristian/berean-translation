@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:31:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “The psalmist, describing the Messiah”\",\"severity\":\"minor\",\"source_quote\":\"“the dewdrops, like tears, stand in the eyes of the flowers”\",\"suggested_fix\":\"Replace “קרעים” with “דמעות” to preserve the comparison to tears: “טיפות הטל עומדות כדמעות בעיני הפרחים”\",\"translation_quote\":\"“טיפות הטל עומדות כקרעים בעיני הפרחים”\"},{\"location\":\"HTML, paragraph beginning “The rest shall be brightly effected”\",\"severity\":\"minor\",\"source_quote\":\"“The rest shall be brightly effected with a hope that…”\",\"suggested_fix\":\"Use more idiomatic Hebrew, for example: “כל השאר יוארו בתקווה ש…”\",\"translation_quote\":\"“השאר יושפעו באורח מזהיר מתקווה אשר…”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 905,
+    "content_evidence_truncated": false,
+    "content_sha256": "080d41ba60a46637192c92003e62c6cf04954622208c98af4711ddaf7f54c35b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1059,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 843,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9034,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7931,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10093
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

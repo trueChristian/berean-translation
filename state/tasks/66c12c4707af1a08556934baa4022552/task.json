@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:54+00:00",
   "events": [
@@ -68,25 +67,54 @@
         },
         "total_tokens": 6190
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "الفقرة الأولى",
-      "severity": "major",
-      "source_quote": "“I would like to challenge us to speak as the oracles of God.”",
-      "suggested_fix": "أود أن أتحدانا جميعًا أن نتكلم بوصفنا ناطقين بأقوال الله.",
-      "translation_quote": "«أود أن أتحدانا جميعًا أن نتكلم بوصفنا أقوال الله»"
     },
     {
-      "location": "فقرة «التحدي»",
-      "severity": "major",
-      "source_quote": "“don’t use the world’s terminology of kids to demean our children.”",
-      "suggested_fix": "لا تستخدموا لفظ «ماعز صغير» الذي يستعمله العالم على نحو ينتقص من قدر أولادنا.",
-      "translation_quote": "«لا تستخدموا مصطلح العالم «أطفال» على نحو ينتقص من قدر أولادنا.»"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 916,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 639,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4356,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3253,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5272
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "الاقتباس، المزمور 33:9",
+      "severity": "major",
+      "source_quote": "“He spake and it was done, he commanded, and it stood fast.”",
+      "suggested_fix": "«قال فكان، وأمر فثبت.»",
+      "translation_quote": "«لأنه قال فكان، هو أمر فصار.»"
+    },
+    {
+      "location": "الاقتباس، الأمثال 18:21",
+      "severity": "major",
+      "source_quote": "“Death and life are in the power of the tongue: and they that love it will eat the fruit thereof.”",
+      "suggested_fix": "«الموت والحياة في سلطان اللسان، ومن يحبّه يأكل ثمره.»",
+      "translation_quote": "«الموت والحياة في يد اللسان، وأحباؤه يأكلون ثمره.»"
+    },
+    {
+      "location": "قائمة تعريف Child، البند الأول",
+      "severity": "minor",
+      "source_quote": "“become pregnant”",
+      "suggested_fix": "استبدل «يحمل» بـ«يحمل» مع توضيح معنى الحمل هنا: «يحمل جنينًا» أو «يصبح حاملًا».",
+      "translation_quote": "«يحمل»"
+    }
+  ],
+  "finished_at": "2026-12-07T18:31:01+00:00",
   "id": "66c12c4707af1a08556934baa4022552",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "ara",
@@ -195,7 +223,7 @@
     "total_reserved_usd": 0.087134,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "fb2745811918ab42cec90adae5ccd0904e5d8ff368e99321e694fc06a9c356e3",
   "translation_model_actual": "gpt-6-luna"

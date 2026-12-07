@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4",
+      "severity": "major",
+      "source_quote": "“For although you may not be immodest among men”",
+      "suggested_fix": "Replace «قد لا تكونين محتشمة بين الناس» with «قد تكونين محتشمة بين الناس» to preserve the source’s negation.",
+      "translation_quote": "«فمع أنك قد لا تكونين محتشمة بين الناس»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

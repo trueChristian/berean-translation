@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ced69862-8fd3-4651-8861-1779c2c91011",
+    "response_id": "chatcmpl-EsUad9DRBvcbM1K9kDwZTFfv4m2xx",
+    "usage": {
+      "completion_tokens": 786,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 678,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3758,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2655,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4544
+    }
+  },
+  "received_at": "2026-12-07T18:30:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 4, line 2",
+        "severity": "minor",
+        "source_quote": "She rises while it yet is night and gives herself to prayer.",
+        "suggested_fix": "היא קמה בעוד לילה ומקדישה את עצמה לתפילה.",
+        "translation_quote": "היא קמה בעוד לילה ומתפללת."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "89e1aaaf-6d0c-4eba-9b93-8979d0c24cd0",
+    "response_id": "chatcmpl-EsUeJIqf4xRN2jEGd3mPo0sXZPupG",
+    "usage": {
+      "completion_tokens": 141,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9773,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8670,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9914
+    }
+  },
+  "received_at": "2026-12-07T18:31:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragrafo sul Nuovo Testamento e la pace",
+        "severity": "major",
+        "source_quote": "True biblical peace is intrinsically intertwined with the concept of peace, even in the midst of a chaotic world.",
+        "suggested_fix": "La vera pace biblica è intrinsecamente intrecciata con il concetto di riposo, anche in mezzo a un mondo caotico.",
+        "translation_quote": "La vera pace biblica è intrinsecamente intrecciata con il concetto di pace, anche in mezzo a un mondo caotico."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

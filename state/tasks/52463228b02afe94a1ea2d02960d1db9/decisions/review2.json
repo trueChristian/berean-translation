@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 5",
+      "severity": "major",
+      "source_quote": "“he weighed over 200 pounds, deadweight”",
+      "suggested_fix": "Replace “över 200 pund” with “över 90 kilo” to preserve the source’s weight in a Swedish metric unit.",
+      "translation_quote": "“han vägde över 200 pund och var helt lealös”"
+    },
+    {
+      "location": "Final paragraph",
+      "severity": "minor",
+      "source_quote": "“The National Guard armory in San Rafael”",
+      "suggested_fix": "Change “nationalgardets hall” to “nationalgardets vapenförråd” to retain the specific setting.",
+      "translation_quote": "“nationalgardets hall i San Rafael”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

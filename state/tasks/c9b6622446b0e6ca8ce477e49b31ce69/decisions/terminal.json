@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "본문 3문단",
+      "severity": "major",
+      "source_quote": "“the views and needs of the Plain People”",
+      "suggested_fix": "“평범한 사람들(Plain People)의 관점과 필요”처럼 옮기고, 원문에 없는 공동체의 정체성을 덧붙이지 마십시오.",
+      "translation_quote": "“아미시와 메노나이트 등 보수적인 재세례파 공동체의 관점과 필요”"
+    },
+    {
+      "location": "본문 3~6문단",
+      "severity": "major",
+      "source_quote": "“the conservative Anabaptists” (3문단); “the plain people” (4~6문단)",
+      "suggested_fix": "원문의 구별을 보존하여 3문단은 “보수적인 재세례파”로, 4~6문단의 “plain people”은 “평범한 사람들(Plain People)” 또는 문맥에 맞는 번역으로 옮기십시오.",
+      "translation_quote": "3문단: “보수적인 재세례파 공동체”; 4~6문단: “보수적인 재세례파 공동체” 또는 “보수적인 재세례파 공동체 사람들”"
+    },
+    {
+      "location": "제자훈련 모델 목록 3번째 항목",
+      "severity": "major",
+      "source_quote": "“each one recognizing that they are made of the same stuff (Psa 103:14) and passions (Jam 5:17)”",
+      "suggested_fix": "“각자 자신도 같은 연약한 인간이며(시편 103:14), 같은 정욕을 지닌 사람임을(야고보서 5:17) 인정합니다”처럼 두 인용의 뜻을 살려 고치십시오.",
+      "translation_quote": "“각자 자신도 같은 성정(시편 103:14)과 열정(야고보서 5:17)을 지닌 사람임을 인정합니다.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

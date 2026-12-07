@@ -1,0 +1,87 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "994c1031-e9ff-49c5-b33b-985c8bc5cf16",
+    "response_id": "chatcmpl-EsUaiu06UvGkmC022noGOmdJchwbt",
+    "usage": {
+      "completion_tokens": 751,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12265,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11162,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13016
+    }
+  },
+  "received_at": "2026-12-07T18:31:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "المتن، «رؤية متوازنة للملكوت»",
+        "severity": "major",
+        "source_quote": "They were to win souls, and to raise your children.",
+        "suggested_fix": "كانا مدعوين إلى ربح النفوس وتربية أولادهما.",
+        "translation_quote": "أن يربحا النفوس، وأن يربيا أولادهما."
+      },
+      {
+        "location": "المتن، «التعليم في البيت»",
+        "severity": "major",
+        "source_quote": "The cities were filling up with people, and with that came many evil influences.",
+        "suggested_fix": "وكانت المدن تمتلئ بالسكان، ومع ذلك جاءت تأثيرات شريرة كثيرة.",
+        "translation_quote": "وكانت المدن تمتلئ بالسكان، ومع ذلك جاءت تأثيرات شريرة كثيرة."
+      },
+      {
+        "location": "المتن، «عمل الله»",
+        "severity": "major",
+        "source_quote": "The children literally grew up on the edge of their seat, as they listened day by day to the stories of God’s present work.",
+        "suggested_fix": "نشأ الأولاد حرفيًا على أطراف مقاعدهم، وهم يصغون يومًا بعد يوم إلى قصص عمل الله الجاري.",
+        "translation_quote": "لقد نشأ الأولاد حرفيًا على أحرّ من الجمر، وهم يصغون يومًا بعد يوم إلى قصص عمل الله الجاري."
+      },
+      {
+        "location": "المتن، «الحب الزوجي»",
+        "severity": "major",
+        "source_quote": "They loved each other deeply, extravagantly, and at times fanatically.",
+        "suggested_fix": "أحبا بعضهما بعمق وبإفراط، وبشكل يكاد يكون هوسيًا أحيانًا.",
+        "translation_quote": "فقد أحبا بعضهما بعمق وسخاء، وبشكل مفرط أحيانًا."
+      },
+      {
+        "location": "المتن، «الحب الزوجي»",
+        "severity": "major",
+        "source_quote": "If our marriages are hurting, let us heal them at all cost.",
+        "suggested_fix": "إذا كانت زيجاتنا تعاني، فلنعمل على إصلاحها مهما كلف الأمر.",
+        "translation_quote": "إذا كانت زيجاتنا تتألم، فلنشفها مهما كلف الأمر."
+      },
+      {
+        "location": "المتن، «تكريس حاسم»، قائمة الوعود، البند السادس",
+        "severity": "major",
+        "source_quote": "I promise to allow my child to go wherever God should send him, and willing that he or she should be despised, hated, cursed, beaten, imprisoned, and killed for Christ’s sake.",
+        "suggested_fix": "أعد بأن أسمح لطفلي بالذهاب إلى أي مكان يرسله الله إليه، وأن أقبل أن يُحتقر أو يُكره أو يُلعن أو يُضرب أو يُسجن أو يُقتل من أجل المسيح.",
+        "translation_quote": "أعد بأن أسمح لطفلي بالذهاب إلى أي مكان يرسله الله إليه، وأن أكون مستعدًا لأن يُحتقر أو يُكره أو يُلعن أو يُضرب أو يُسجن أو يُقتل من أجل المسيح، سواء كان ذكرًا أم أنثى."
+      },
+      {
+        "location": "العنوان الفرعي",
+        "severity": "minor",
+        "source_quote": "A HOUSE ON FIRE",
+        "suggested_fix": "بَيْتٌ مُشْتَعِلٌ",
+        "translation_quote": "بَيْتٌ مُتَّقِدٌ"
+      },
+      {
+        "location": "العنوان",
+        "severity": "minor",
+        "source_quote": "William & Catherine Booth’s Home Life",
+        "suggested_fix": "الحياة الأسرية لويليام وكاثرين بوث",
+        "translation_quote": "الحياة الأسرية لويليام وكاثرين بوث"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 82
+  }
+}

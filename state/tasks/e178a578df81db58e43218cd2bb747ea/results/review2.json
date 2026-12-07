@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "70fbb6dd-19cf-4eb6-8fd5-8b6fd1fd837e",
+    "response_id": "chatcmpl-EsUbh8JNwJ9YERhbZWoi74vgR47Qj",
+    "usage": {
+      "completion_tokens": 751,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 587,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3989,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2886,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4740
+    }
+  },
+  "received_at": "2026-12-07T18:31:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Isaiah 58:13, final clause of the Sabbath passage",
+        "severity": "major",
+        "source_quote": "“and call the sabbath a delight, the holy of the Lord, honourable; and shalt honour him”",
+        "suggested_fix": "Change «ærer den» to «ærer ham», preserving the reference to God: «… og ærer ham ved ikke å følge dine egne veier …»",
+        "translation_quote": "«… men kaller sabbaten en fryd, Herrens hellige dag, ærverdig, og ærer den ved ikke å følge dine egne veier …»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

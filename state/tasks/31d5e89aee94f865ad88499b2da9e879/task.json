@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 11305
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1124,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1023,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7576,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6473,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8700
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Poem, stanza beginning “His blood is my pardon”",
-      "severity": "major",
-      "source_quote": "His bond is my love",
-      "suggested_fix": "그분의 유대는 나의 사랑이고",
-      "translation_quote": "그분의 속박은 나의 사랑이고"
-    },
-    {
-      "location": "Poem, stanza beginning “His blood is my pardon”",
+      "location": "시의 연속 구절, “He is light, He is love, He is longevity”",
       "severity": "minor",
-      "source_quote": "His burden is light.",
-      "suggested_fix": "그분의 짐은 가볍습니다.",
-      "translation_quote": "그분의 멍에는 가볍습니다."
-    },
-    {
-      "location": "Poem, stanza beginning “When I fall He lifts me up”",
-      "severity": "minor",
-      "source_quote": "When I have loss He provides for me;",
-      "suggested_fix": "내가 손실을 겪을 때 그분이 마련해 주시며;",
-      "translation_quote": "내가 잃으면 그분이 마련해 주시며;"
+      "source_quote": "He is longevity;",
+      "suggested_fix": "그분은 영원한 생명이시며;",
+      "translation_quote": "장수이시며;"
     }
   ],
+  "finished_at": "2026-12-07T18:30:51+00:00",
   "id": "31d5e89aee94f865ad88499b2da9e879",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "kor",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.08857,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "33619142dc02a371b861a1064e3ced67f4af2f2c9ce8b3131781edbb824ff4e8",
   "translation_model_actual": "gpt-6-luna"

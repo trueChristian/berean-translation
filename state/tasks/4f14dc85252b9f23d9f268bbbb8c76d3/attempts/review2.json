@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"פסקה המתחילה „אבל אחיי ואחיותיי הנוצרים היקרים”\",\"severity\":\"minor\",\"source_quote\":\"“let us hasten the gospel message on its way”\",\"suggested_fix\":\"החליפו את „נזרז את דרכה של בשורת הבשורה” ב„נזרז את הבשורה בדרכה”.\",\"translation_quote\":\"„הבה נזרז את דרכה של בשורת הבשורה”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 484,
+    "content_evidence_truncated": false,
+    "content_sha256": "45cfe45fca9ca563ce03b83ebbc61f1f7290fbf6eb4fe55e9e411ee8740a4b7b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1009,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 871,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8260,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7157,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9269
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

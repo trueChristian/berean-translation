@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0f7d6d6b-d765-4c9e-8fb0-1cb618374e75",
+    "response_id": "chatcmpl-EsUbLr7S3LoLTVRYsL8gRHiI7Dw0D",
+    "usage": {
+      "completion_tokens": 842,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 649,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3640,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2537,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4482
+    }
+  },
+  "received_at": "2026-12-07T18:30:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第一段",
+        "severity": "minor",
+        "source_quote": "a peculiar treasure unto me above all people",
+        "suggested_fix": "你们若实在听从我的声音，遵守我的约，就要成为我在万民之上的珍宝。",
+        "translation_quote": "你们若实在听从我的声音，遵守我的约，就要在万民中作属我的珍宝。"
+      },
+      {
+        "location": "第七段",
+        "severity": "minor",
+        "source_quote": "THEN shalt thou understand the fear of the LORD",
+        "suggested_fix": "你就明白敬畏耶和华，也必得以认识神。",
+        "translation_quote": "你就明白敬畏耶和华的道，也必得以认识神。"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 5",
+      "severity": "minor",
+      "source_quote": "My husband wasn’t with us or he would have done this, as he is very dedicated to us in these areas.",
+      "suggested_fix": "Mume wangu hakuwa pamoja nasi; la sivyo, yeye ndiye angefanya hivyo, kwa kuwa amejitolea sana kwa ajili yetu katika mambo haya.",
+      "translation_quote": "Mume wangu hakuwa pamoja nasi; la sivyo, yeye ndiye angefanya hivyo, kwa kuwa amejitolea sana kutulinda katika mambo haya."
+    },
+    {
+      "location": "Paragraph 7",
+      "severity": "minor",
+      "source_quote": "But there were also many other less dramatic dangers in that room.",
+      "suggested_fix": "Lakini pia kulikuwa na hatari nyingine nyingi zisizo za kushangaza sana katika chumba hicho.",
+      "translation_quote": "Lakini pia kulikuwa na hatari nyingine nyingi zisizo za kutisha sana katika chumba hicho."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

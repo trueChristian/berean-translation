@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, poem paragraph beginning “The godly woman isn’t gay”\",\"severity\":\"major\",\"source_quote\":\"The godly woman isn’t gay; she’s left that all behind. She’s pleasant and she’s cheerful, but she has a sober mind.\",\"suggested_fix\":\"A mulher piedosa não é frívola; deixou isso tudo para trás. É amável e alegre, mas tem uma mente sóbria.\",\"translation_quote\":\"A mulher piedosa não é homossexual; deixou isso tudo para trás. É amável e alegre, mas tem uma mente sóbria.\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 572,
+    "content_evidence_truncated": false,
+    "content_sha256": "f12ab15a3118b03cd644fb5a42a0dd05069981d18f557001ee6797c30b1aeeca",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 615,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 461,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3610,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2507,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4225
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "第一段",
+      "severity": "minor",
+      "source_quote": "a peculiar treasure unto me above all people",
+      "suggested_fix": "你们若实在听从我的声音，遵守我的约，就要成为我在万民之上的珍宝。",
+      "translation_quote": "你们若实在听从我的声音，遵守我的约，就要在万民中作属我的珍宝。"
+    },
+    {
+      "location": "第七段",
+      "severity": "minor",
+      "source_quote": "THEN shalt thou understand the fear of the LORD",
+      "suggested_fix": "你就明白敬畏耶和华，也必得以认识神。",
+      "translation_quote": "你就明白敬畏耶和华的道，也必得以认识神。"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

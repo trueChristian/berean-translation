@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ecec0f50-dec2-44ac-8ac4-d04412117df7",
+    "response_id": "chatcmpl-EsUhjQKC7PjQS4Z7pfjf2NqNTfaNQ",
+    "usage": {
+      "completion_tokens": 1103,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 959,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16243,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15140,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17346
+    }
+  },
+  "received_at": "2026-12-07T18:30:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Heading: “Thy yard sale betrayeth thee”; paragraphs beginning “Having lived in both Holmes County” and “And not only yard sales”",
+        "severity": "minor",
+        "source_quote": "“yard sales”",
+        "suggested_fix": "Use a Swedish term for the second-hand sales described here, such as “gårdsloppisar” or “garageförsäljningar”, consistently in the heading and paragraphs.",
+        "translation_quote": "“gårdsförsäljning” / “gårdsförsäljningar”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

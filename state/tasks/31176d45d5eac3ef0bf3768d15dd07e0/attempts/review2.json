@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:30:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 1\",\"severity\":\"minor\",\"source_quote\":\"You may not be a big preacher but you have just as big a Gospel to preach as any preacher who ever lived.\",\"suggested_fix\":\"Mungkin Anda bukan pengkhotbah besar, tetapi Injil yang harus Anda khotbahkan sama agungnya dengan Injil yang pernah dikhotbahkan oleh pengkhotbah mana pun.\",\"translation_quote\":\"Mungkin Anda bukan pengkhotbah besar, tetapi Injil yang harus Anda khotbahkan sama agungnya dengan Injil yang pernah dikhotbahkan oleh pengkhotbah mana pun.\"},{\"location\":\"Paragraf 3\",\"severity\":\"minor\",\"source_quote\":\"Often lean and empty souls make noise to keep up a pretense.\",\"suggested_fix\":\"Jiwa-jiwa yang kering dan kosong sering membuat keributan untuk mempertahankan kepura-puraan.\",\"translation_quote\":\"Jiwa-jiwa yang kurus dan kosong sering membuat keributan untuk mempertahankan kepura-puraan.\"},{\"location\":\"Paragraf 5\",\"severity\":\"minor\",\"source_quote\":\"No matter whose hands have been laid on you\",\"suggested_fix\":\"Siapa pun yang telah menumpangkan tangan atas Anda\",\"translation_quote\":\"Siapa pun yang telah menumpangkan tangan atas Anda\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1184,
+    "content_evidence_truncated": false,
+    "content_sha256": "30c1914958a9a8d3388fac380c745e93b0e800932e662f907199e711a5febb25",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 300,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2908,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 2905
+      },
+      "total_tokens": 3208
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

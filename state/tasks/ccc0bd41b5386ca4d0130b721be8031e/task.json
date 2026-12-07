@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 5080
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 858,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 661,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3814,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2711,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4672
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph 4",
-      "severity": "major",
-      "source_quote": "“And do you think you can commit such a wicked boldness without impunity”",
-      "suggested_fix": "Replace „בלי להיענש” with „ולחמוק מעונש” so the question challenges her to think she can escape punishment.",
-      "translation_quote": "„ואת חושבת שאת יכולה לבצע מעשה נועז ונפשע כזה בלי להיענש”"
+      "location": "HTML, paragraph 5, Scripture quotation",
+      "severity": "minor",
+      "source_quote": "“with the unleavened bread of sincerity and truth.”",
+      "suggested_fix": "Replace „במצות התמימות והאמת” with „במצות הכנות והאמת” to convey “sincerity” more precisely.",
+      "translation_quote": "„במצות התמימות והאמת.”"
+    },
+    {
+      "location": "HTML, paragraph 8",
+      "severity": "minor",
+      "source_quote": "“Virgins—to whom this address is intended to appeal—”",
+      "suggested_fix": "Change „שאליהן פונה הדברים האלה” to „שאליהן הדברים האלה פונים”.",
+      "translation_quote": "„אשר לבתולות — שאליהן פונה הדברים האלה —”"
     }
   ],
+  "finished_at": "2026-12-07T18:31:15+00:00",
   "id": "ccc0bd41b5386ca4d0130b721be8031e",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "heb",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.08718,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "70729e267834b60cc518dc958102ca8343fbcad82efe10cd3dc35e68bd31d24e",
   "translation_model_actual": "gpt-6-luna"

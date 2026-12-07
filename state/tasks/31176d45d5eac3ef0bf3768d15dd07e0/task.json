@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c413d72219124fd69ad35eb2fef1cc86",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -68,18 +67,53 @@
         },
         "total_tokens": 3786
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 300,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2908,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 2905
+        },
+        "total_tokens": 3208
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
+      "location": "Paragraf 1",
+      "severity": "minor",
+      "source_quote": "You may not be a big preacher but you have just as big a Gospel to preach as any preacher who ever lived.",
+      "suggested_fix": "Mungkin Anda bukan pengkhotbah besar, tetapi Injil yang harus Anda khotbahkan sama agungnya dengan Injil yang pernah dikhotbahkan oleh pengkhotbah mana pun.",
+      "translation_quote": "Mungkin Anda bukan pengkhotbah besar, tetapi Injil yang harus Anda khotbahkan sama agungnya dengan Injil yang pernah dikhotbahkan oleh pengkhotbah mana pun."
+    },
+    {
       "location": "Paragraf 3",
-      "severity": "major",
-      "source_quote": "Keep the faith even at the cost of losing your charge and everything else, even your life.",
-      "suggested_fix": "Pertahankan iman, sekalipun harus kehilangan tugas pelayanan Anda dan segala sesuatu yang lain, bahkan nyawa Anda.",
-      "translation_quote": "Pertahankan iman, sekalipun harus kehilangan jemaat yang Anda layani dan segala sesuatu yang lain, bahkan nyawa Anda."
+      "severity": "minor",
+      "source_quote": "Often lean and empty souls make noise to keep up a pretense.",
+      "suggested_fix": "Jiwa-jiwa yang kering dan kosong sering membuat keributan untuk mempertahankan kepura-puraan.",
+      "translation_quote": "Jiwa-jiwa yang kurus dan kosong sering membuat keributan untuk mempertahankan kepura-puraan."
+    },
+    {
+      "location": "Paragraf 5",
+      "severity": "minor",
+      "source_quote": "No matter whose hands have been laid on you",
+      "suggested_fix": "Siapa pun yang telah menumpangkan tangan atas Anda",
+      "translation_quote": "Siapa pun yang telah menumpangkan tangan atas Anda"
     }
   ],
+  "finished_at": "2026-12-07T18:30:50+00:00",
   "id": "31176d45d5eac3ef0bf3768d15dd07e0",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "ind",
@@ -168,7 +202,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +222,7 @@
     "total_reserved_usd": 0.086609,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9194211363e0e101f8cc2b62d999c1f1df47ba2fa2298a89edb1e2705a4d5ae3",
   "translation_model_actual": "gpt-6-luna"
