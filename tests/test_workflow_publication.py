@@ -69,7 +69,7 @@ class WorkflowPublicationTests(unittest.TestCase):
         self.assertNotIn('always()', condition)
         self.assertNotIn('continue-on-error', handoff)
         self.assertEqual(handoff['timeout-minutes'], '10')
-        # A job dependency covers the worker's required post-collection validation.
+        # Collection validates inside tick; maintenance retains a separate step.
         self.assertIn('Validate the resulting runtime records', self.steps)
         self.assertNotIn('continue-on-error', self.worker)
         self.assertNotIn('AI — Collect and continue',
@@ -111,7 +111,8 @@ class WorkflowPublicationTests(unittest.TestCase):
                         names.index('Validate the resulting runtime records'))
         validation = self.steps['Validate the resulting runtime records']
         self.assertEqual(validation['run'], '.venv/bin/python -m berean_translation validate')
-        self.assertNotIn('if', validation)
+        self.assertEqual(validation['if'],
+                         "github.event_name == 'workflow_dispatch' && inputs.operation != 'collect'")
         self.assertNotIn('continue-on-error', validation)
         evidence = self.steps['Retain recovery evidence after a failed checkpoint']
         self.assertEqual(evidence['if'], 'failure()')

@@ -1,6 +1,7 @@
 from __future__ import annotations
 import contextlib
 import io
+import json
 import os
 import tempfile
 import unittest
@@ -9,7 +10,7 @@ from unittest.mock import Mock, patch
 from berean_translation import cli
 from berean_translation.collector import collect_window
 from berean_translation.common import ContractError
-from berean_translation.validation import validate_repository
+from berean_translation.validation import validate_publications, validate_repository
 from support import setup, queue, REPO_ROOT
 
 
@@ -51,6 +52,45 @@ class CollectorWindowTests(unittest.TestCase):
         self.assertEqual(validate_repository(self.config)['ready'],2)
         self.assertEqual(self.state.campaigns()[0]['status'],'finished')
 
+    def test_polling_checkpoints_export_publications_before_one_final_report(self):
+        queue(self.state)
+        previous_report = self.state.path('STATUS.md').read_bytes()
+        published_at_checkpoints = []
+        original_checkpoint = self.git.checkpoint
+
+        def verify_checkpoint(message):
+            original_checkpoint(message)
+            published_at_checkpoints.append(len(validate_publications(self.config)['articles']))
+            if message != 'runtime: update source discovery and translation publication index':
+                self.assertEqual(self.state.path('STATUS.md').read_bytes(), previous_report)
+
+        with patch.object(self.git, 'checkpoint', side_effect=verify_checkpoint), \
+                patch.object(self.engine, 'finalize', wraps=self.engine.finalize) as finalizer, \
+                patch.object(self.engine.state, 'derive', wraps=self.engine.state.derive) as reports:
+            result = self.run_window(FakeClock(self.provider.complete_all), wait_seconds=600)
+
+        self.assertEqual(result['ticks'], 3)
+        self.assertEqual(result['translations_published'], 2)
+        self.assertIn(2, published_at_checkpoints)
+        finalizer.assert_called_once()
+        reports.assert_called_once()
+        self.assertNotEqual(self.state.path('STATUS.md').read_bytes(), previous_report)
+        self.assertEqual(validate_repository(self.config)['ready'], 2)
+
+    def test_deferred_finalization_leaves_completed_report_until_caller_finalizes(self):
+        queue(self.state)
+        previous_report = self.state.path('STATUS.md').read_bytes()
+        with patch.object(self.engine, 'finalize', wraps=self.engine.finalize) as finalizer:
+            result = self.run_window(FakeClock(self.provider.complete_all),
+                                     wait_seconds=600, finalize=False)
+            finalizer.assert_not_called()
+        self.assertEqual(result['translations_published'], 2)
+        self.assertEqual(len(validate_publications(self.config)['articles']), 2)
+        self.assertEqual(self.state.path('STATUS.md').read_bytes(), previous_report)
+        self.engine.finalize()
+        self.assertNotEqual(self.state.path('STATUS.md').read_bytes(), previous_report)
+        self.assertEqual(self.state.campaigns()[0]['status'], 'finished')
+
     def test_slow_batch_stops_at_budget_without_duplicate_submission(self):
         queue(self.state)
         clock = FakeClock()
@@ -84,12 +124,14 @@ class CollectorWindowTests(unittest.TestCase):
         for wait_seconds in (180, 0):
             with self.subTest(wait_seconds=wait_seconds):
                 self.state.write('state/last-collection.json', previous)
+                self.state.derive(self.config)
+                previous_report = self.state.path('STATUS.md').read_bytes()
 
                 def check_tick(**kwargs):
                     result = original_tick(**kwargs)
                     self.assertEqual(self.state.read('state/last-collection.json'), previous)
                     self.assertIn('newly published: 22', self.state.path('STATUS.md').read_text())
-                    self.assertIn('Generated: 2026-10-09T09:34:31Z', self.state.path('STATUS.md').read_text())
+                    self.assertEqual(self.state.path('STATUS.md').read_bytes(), previous_report)
                     return result
 
                 clock = FakeClock()
@@ -97,6 +139,8 @@ class CollectorWindowTests(unittest.TestCase):
                         patch('berean_translation.cli.GitStore', return_value=self.git), \
                         patch('berean_translation.cli.Engine', return_value=self.engine), \
                         patch.object(self.engine, 'tick', side_effect=check_tick), \
+                        patch.object(self.engine, 'finalize', wraps=self.engine.finalize) as finalizer, \
+                        patch('berean_translation.cli.validate_repository', wraps=validate_repository) as validation, \
                         patch('berean_translation.engine.now', return_value='2026-10-09T09:34:31Z'), \
                         patch('berean_translation.cli.now', return_value='2026-10-09T09:40:00Z'), \
                         patch('berean_translation.cli.collect_window', side_effect=lambda engine, **kwargs:
@@ -104,6 +148,8 @@ class CollectorWindowTests(unittest.TestCase):
                         contextlib.redirect_stdout(io.StringIO()):
                     status = cli.main(['--root', str(self.state.root), 'tick', '--wait-seconds', str(wait_seconds)])
                 self.assertEqual(status, 0)
+                finalizer.assert_called_once()
+                validation.assert_called_once()
                 completed = self.state.read('state/last-collection.json')
                 self.assertEqual(completed['newly_published'], 0)
                 self.assertEqual(completed['collection']['ticks'], 3 if wait_seconds else 1)
@@ -119,15 +165,47 @@ class CollectorWindowTests(unittest.TestCase):
         with patch.dict(os.environ, {}, clear=True), \
                 patch('berean_translation.cli.GitStore', return_value=self.git), \
                 patch('berean_translation.cli.Engine', return_value=self.engine), \
+                patch.object(self.engine, 'finalize', wraps=self.engine.finalize) as finalizer, \
+                patch('berean_translation.cli.validate_repository', wraps=validate_repository) as validation, \
                 patch('berean_translation.engine.now', return_value='2026-10-09T09:34:31Z'), \
                 contextlib.redirect_stdout(io.StringIO()):
             status = cli.main(['--root', str(self.state.root), 'tick', '--discover-only'])
         self.assertEqual(status, 0)
+        finalizer.assert_called_once()
+        validation.assert_called_once()
         self.assertEqual(self.state.read('state/last-collection.json'), previous)
         self.assertEqual(self.state.read('state/discovery-status.json')['status'], 'complete')
         self.assertIn('newly published: 22', self.state.path('STATUS.md').read_text())
         self.assertIn('Generated: 2026-10-09T09:34:31Z', self.state.path('STATUS.md').read_text())
         self.assertEqual(self.provider.create_calls, 0)
+
+    def test_cli_phase_diagnostics_leave_machine_readable_json_on_stdout(self):
+        output, diagnostics = io.StringIO(), io.StringIO()
+        with patch.dict(os.environ, {}, clear=True), \
+                patch('berean_translation.cli.GitStore', return_value=self.git), \
+                patch('berean_translation.cli.Engine', return_value=self.engine), \
+                contextlib.redirect_stdout(output), contextlib.redirect_stderr(diagnostics):
+            status = cli.main(['--root', str(self.state.root), 'tick'])
+        self.assertEqual(status, 0)
+        self.assertEqual(json.loads(output.getvalue())['collection']['ticks'], 1)
+        for label in ('result collection', 'final reporting and checkpoint', 'repository validation'):
+            self.assertIn(f'{label} started', diagnostics.getvalue())
+            self.assertIn(f'{label} completed in ', diagnostics.getvalue())
+
+    def test_cli_failed_final_validation_remains_a_failed_command(self):
+        output, diagnostics = io.StringIO(), io.StringIO()
+        with patch.dict(os.environ, {}, clear=True), \
+                patch('berean_translation.cli.GitStore', return_value=self.git), \
+                patch('berean_translation.cli.Engine', return_value=self.engine), \
+                patch('berean_translation.cli.validate_repository',
+                      side_effect=ContractError('fixture validation rejected changed history')) as validation, \
+                contextlib.redirect_stdout(output), contextlib.redirect_stderr(diagnostics):
+            status = cli.main(['--root', str(self.state.root), 'tick'])
+        self.assertEqual(status, 1)
+        validation.assert_called_once()
+        self.assertEqual(output.getvalue(), '')
+        self.assertIn('fixture validation rejected changed history', diagnostics.getvalue())
+        self.assertNotIn('repository validation completed', diagnostics.getvalue())
 
     def test_collection_only_reuses_source_and_reports_real_stage_progress(self):
         queue(self.state)
@@ -191,10 +269,37 @@ class CollectorWindowTests(unittest.TestCase):
         self.assertEqual(result['ticks'],1)
         self.assertEqual(clock.sleeps,[60])
 
+    def test_initial_inventory_time_counts_before_starting_new_paid_work(self):
+        queue(self.state)
+        self.engine.discover()
+        clock = FakeClock()
+        read_tasks = self.engine.state.tasks
+        initial_inventory = True
+
+        def slow_first_inventory():
+            nonlocal initial_inventory
+            tasks = read_tasks()
+            if initial_inventory:
+                clock.seconds += 180
+                initial_inventory = False
+            return tasks
+
+        with patch.object(self.engine.state, 'tasks', side_effect=slow_first_inventory):
+            result = self.run_window(clock, wait_seconds=180, discover_source=False)
+        self.assertEqual(result['stop_reason'], 'wait_budget_exhausted')
+        self.assertEqual(clock.sleeps, [])
+        self.assertEqual(self.provider.create_calls, 0)
+        self.assertEqual(self.state.tasks(), [])
+        resumed = self.run_window(FakeClock(self.provider.complete_all),
+                                  wait_seconds=600, discover_source=False)
+        self.assertEqual(resumed['translations_published'], 2)
+        self.assertEqual(validate_repository(self.config)['ready'], 2)
+
     def test_invalid_bounds_fail_before_any_work(self):
         self.engine.tick = Mock()
         for args in ({'wait_seconds':-1},{'wait_seconds':901},{'wait_seconds':True},
-                     {'poll_seconds':0},{'poll_seconds':29},{'poll_seconds':301}):
+                     {'poll_seconds':0},{'poll_seconds':29},{'poll_seconds':301},
+                     {'finalize': None}):
             with self.subTest(args=args), self.assertRaises(ContractError):
                 self.run_window(FakeClock(),**args)
         self.engine.tick.assert_not_called()

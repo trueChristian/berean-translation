@@ -44,7 +44,8 @@ class PlainWorkflowTests(unittest.TestCase):
         commands = '\n'.join(step.get('run', '')
                              for step in discovery['jobs']['discover']['steps'])
         self.assertIn('tick --discover-only --publish', commands)
-        self.assertIn('berean_translation validate', commands)
+        # tick performs its final repository validation before returning success.
+        self.assertNotIn('berean_translation validate', commands)
 
     def test_discovery_explicitly_hands_off_after_validation_and_releasing_writer(self):
         discovery = workflow('ai-discover.yml')
