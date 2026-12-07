@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "a93f64401c864fca831e3d6e3ba10da2",
   "campaign": "auto-0868c1a99702d6c0593506a0e75c8c6bb4aca00c2da8253dff86fa41ffda5bb0",
   "created_at": "2026-12-07T10:54:55+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 2710
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 770,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 644,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3015,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3012,
+          "cached_tokens": 0
+        },
+        "total_tokens": 3785
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article, paragraph 4",
+      "severity": "minor",
+      "source_quote": "“in a lowly stable” / “the lowly town of Nazareth”",
+      "suggested_fix": "Use wording such as «en enkel stall» and «den beskjedne byen Nasaret» to convey humble/lowly rather than economically poor.",
+      "translation_quote": "«i en fattig stall» / «den fattige byen Nasaret»"
+    }
+  ],
+  "finished_at": "2026-12-07T12:12:58+00:00",
   "id": "7016de8c2d5c0953868cb4390e32fef2",
   "issue_id": "04a01f9c-a7aa-5c96-91a0-e3fdca6d3612",
   "language": "nob",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/54aa53bb4c055175ec7a295ed5fbd8a0bd6242037624e1c1d570c35032ded523.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.086638,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "0afc0b6bee66dd315455ddd780526dd699416793c745bb2e10085b05dad8c9fc",
   "translation_model_actual": "gpt-6-luna"

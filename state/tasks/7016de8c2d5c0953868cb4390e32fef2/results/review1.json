@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0dbf6ec1-a9e6-40be-8c07-6e56beffcf22",
+    "response_id": "chatcmpl-EsRqc19nI4YEfrtdixErHos0t6sJ2",
+    "usage": {
+      "completion_tokens": 770,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 644,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3015,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3012,
+        "cached_tokens": 0
+      },
+      "total_tokens": 3785
+    }
+  },
+  "received_at": "2026-12-07T12:12:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 4",
+        "severity": "minor",
+        "source_quote": "“in a lowly stable” / “the lowly town of Nazareth”",
+        "suggested_fix": "Use wording such as «en enkel stall» and «den beskjedne byen Nasaret» to convey humble/lowly rather than economically poor.",
+        "translation_quote": "«i en fattig stall» / «den fattige byen Nasaret»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}
