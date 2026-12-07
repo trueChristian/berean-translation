@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8236cdd1b5348c7ba95c471f5ef5e8c",
   "campaign": "auto-01f096620566df41022e533e022f2d2f5396c2d0db32e02f5fd5fd8e79dbc348",
   "created_at": "2026-12-07T10:24:06+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 9593
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 996,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 873,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9915,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9912,
+          "cached_tokens": 0
+        },
+        "total_tokens": 10911
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning «بذلت نفسها حتى آخر رمق»",
+      "severity": "minor",
+      "source_quote": "“Today I have again the privilege of being occupied with my Father’s business.”",
+      "suggested_fix": "«اليوم أيضاً أتمتع بامتياز الانشغال بعمل أبي السماوي»",
+      "translation_quote": "«اليوم أيضاً أتمتع بامتياز الانشغال بأعمال أبي»"
+    }
+  ],
+  "finished_at": "2026-12-07T11:30:39+00:00",
   "id": "5d0302e552ac4d0119f322ef03d81898",
   "issue_id": "0d097077-9f48-4ce1-8074-252258d59d01",
   "language": "ara",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/7342d7d253ad51837485f8b754522497297ae30817403973f42940fef7344b39.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.09053,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "385aeb5b4a7bcbf512c0d5b8310c2fd8f5f85b86d43d077caf80670ee93c6738",
   "translation_model_actual": "gpt-6-luna"
