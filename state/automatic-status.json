@@ -1,20 +1,20 @@
 {
-  "allocated_usd": 2438.296479,
+  "allocated_usd": 2438.211106,
   "approved_total_usd": null,
   "budget_enforcement": "none",
   "counts": {
-    "active": 1145,
-    "held_without_publication": 0,
-    "published": 5844,
-    "queued": 16371,
+    "active": 895,
+    "held_without_publication": 51,
+    "published": 5845,
+    "queued": 16569,
     "unstarted": 0
   },
-  "generated_at": "2026-12-07T19:04:29+00:00",
+  "generated_at": "2026-12-07T19:22:21+00:00",
   "pending_requests": 0,
   "replacement_counts": {
-    "active": 9,
+    "active": 6,
     "held": 135,
-    "queued": 209
+    "queued": 212
   },
   "spending_policy": "owner-2026-10-29-provider-managed-spending",
   "target_pairs": 23360
