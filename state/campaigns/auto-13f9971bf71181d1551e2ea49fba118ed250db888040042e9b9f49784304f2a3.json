@@ -65920,8 +65920,8 @@
   "status": "active",
   "task_counts": {
     "complete": 521,
-    "not_ready": 73,
-    "queued": 406
+    "in_batch": 406,
+    "not_ready": 73
   },
   "tasks": [
     "cd2292ca84066d9493990f141923e318",
