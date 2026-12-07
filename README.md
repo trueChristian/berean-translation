@@ -122,7 +122,7 @@ Use **AI — Collect and continue**, operation **cancel**, with a campaign ID to
 
 For **submission_unknown**, collection reconciles the persisted unique submission key with provider batches. Only after confirming that the provider created no matching batch should an owner choose **resolve-absent** with the internal batch ID and explicit confirmation. Slow processing alone does not establish absence.
 
-Checkpoint pushes are never forced. A failed durable checkpoint blocks the next external side effect, and failed Actions runs retain recovery artifacts. Disjoint Git changes can rebase; same-file conflicts require resolution without overwriting concurrent work.
+Checkpoint pushes are never forced. A failed push is reconciled against a fresh remote read: if the commit already arrived, processing can continue; if remote `main` is unchanged, the same checkpoint receives bounded retries with backoff. Disjoint Git changes can rebase; same-file conflicts and concurrent runtime changes stop the writer. Git errors identify the checkpoint and retain a bounded, credential-redacted transport diagnostic. A checkpoint that still cannot be confirmed blocks the next external side effect, and failed Actions runs retain recovery artifacts.
 
 ## Export and development
 

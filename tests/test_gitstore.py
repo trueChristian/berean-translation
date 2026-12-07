@@ -1,11 +1,14 @@
 """Real local Git repositories exercise non-force checkpoint conflict handling."""
 from __future__ import annotations
+import contextlib
+import io
 import subprocess
 import json
 import os
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import call, patch
 from berean_translation.common import ContractError, digest, json_hash
 from berean_translation.gitstore import GitStore
 
@@ -25,6 +28,9 @@ class GitStoreTests(unittest.TestCase):
         self.run_git(self.remote,'symbolic-ref','HEAD','refs/heads/main')
         self.run_git(self.root,'clone',str(self.remote),str(self.other)); self.configure(self.other)
         self.store = GitStore(self.worker,publish=True)
+        self.sleep = self.enterContext(patch('berean_translation.gitstore.time.sleep'))
+        self.diagnostics = io.StringIO()
+        self.enterContext(contextlib.redirect_stderr(self.diagnostics))
 
     def run_git(self,root,*args):
         return subprocess.run(['git','-C',str(root),*args],check=True,capture_output=True,text=True).stdout.strip()
@@ -35,6 +41,19 @@ class GitStoreTests(unittest.TestCase):
 
     def commit(self,root,message):
         self.run_git(root,'add','-A'); self.run_git(root,'commit','-m',message)
+
+    def stage_runtime_change(self):
+        (self.worker/'state').mkdir(exist_ok=True)
+        (self.worker/'state/source.json').write_text('{"worker":true}')
+        return self.run_git(self.remote, 'rev-parse', 'main')
+
+    def reject(self, args, detail='remote: HTTP 503 Service Unavailable'):
+        return subprocess.CompletedProcess(args, 1, stdout='', stderr=detail)
+
+    def assert_non_force_pushes(self, commands):
+        pushes = [args for args in commands if args[0] == 'push']
+        self.assertTrue(pushes)
+        self.assertTrue(all(args == ('push', 'origin', 'HEAD:refs/heads/main') for args in pushes))
 
     def test_first_checkpoint_handles_absent_content_directory(self):
         (self.worker/'state').mkdir(); (self.worker/'state/source.json').write_text('{}')
@@ -162,6 +181,315 @@ class GitStoreTests(unittest.TestCase):
         (self.worker/'state').mkdir(); (self.worker/'state/source.json').write_text('{}')
         with self.assertRaisesRegex(ContractError,'fresh checkout'):
             self.store.checkpoint('old worker state')
+
+    def test_transient_unchanged_remote_retries_the_identical_checkpoint(self):
+        self.stage_runtime_change()
+        original_git = self.store.git
+        heads, commands = [], []
+
+        def transient(*args, **kwargs):
+            commands.append(args)
+            if args[0] == 'push':
+                heads.append(self.run_git(self.worker, 'rev-parse', 'HEAD'))
+                if len(heads) == 1:
+                    return self.reject(args)
+            return original_git(*args, **kwargs)
+
+        self.store.git = transient
+        self.store.checkpoint('runtime: retain prepared input before submission')
+        self.assertEqual(len(heads), 2)
+        self.assertEqual(heads[0], heads[1])
+        self.assertEqual(self.run_git(self.remote, 'rev-parse', 'main'), heads[0])
+        self.assertEqual(self.run_git(self.remote, 'rev-list', '--count', 'main'), '2')
+        self.assertEqual(self.sleep.call_args_list, [call(1)])
+        self.assertIn('HTTP 503 Service Unavailable', self.diagnostics.getvalue())
+        self.assertIn('runtime: retain prepared input before submission', self.diagnostics.getvalue())
+        self.assertIn(heads[0], self.diagnostics.getvalue())
+        self.assert_non_force_pushes(commands)
+
+    def test_lost_push_acknowledgement_is_confirmed_without_another_push(self):
+        self.stage_runtime_change()
+        original_git = self.store.git
+        commands = []
+
+        def lost_acknowledgement(*args, **kwargs):
+            commands.append(args)
+            result = original_git(*args, **kwargs)
+            if args[0] == 'push':
+                self.assertEqual(result.returncode, 0)
+                return self.reject(args, 'fatal: the remote disconnected after receiving the pack')
+            return result
+
+        self.store.git = lost_acknowledgement
+        self.store.checkpoint('runtime: retain provider identity')
+        self.assertEqual(sum(args[0] == 'push' for args in commands), 1)
+        self.assertEqual(self.run_git(self.worker, 'rev-parse', 'HEAD'),
+                         self.run_git(self.remote, 'rev-parse', 'main'))
+        self.sleep.assert_not_called()
+        self.assert_non_force_pushes(commands)
+
+    def test_failed_fetch_never_confirms_a_stale_tracking_ref(self):
+        self.stage_runtime_change()
+        original_git = self.store.git
+        pushes = 0
+        commands = []
+
+        def disconnected(*args, **kwargs):
+            nonlocal pushes
+            commands.append(args)
+            if args[0] == 'push':
+                pushes += 1
+                if pushes == 1:
+                    # A cached tracking ref is not evidence of the server's
+                    # actual state when the following fetch cannot complete.
+                    head = self.run_git(self.worker, 'rev-parse', 'HEAD')
+                    self.run_git(self.worker, 'update-ref', 'refs/remotes/origin/main', head)
+                    return self.reject(args)
+            if args[0] == 'fetch' and pushes == 1:
+                return self.reject(args, 'fatal: Could not resolve host: fixture.invalid')
+            if args == ('rev-parse', 'origin/main') and pushes == 1:
+                self.fail('A failed fetch must not use the cached tracking ref')
+            return original_git(*args, **kwargs)
+
+        self.store.git = disconnected
+        self.store.checkpoint('runtime: retain checkpoint through a transport outage')
+        self.assertEqual(pushes, 2)
+        self.assertEqual(self.run_git(self.worker, 'rev-parse', 'HEAD'),
+                         self.run_git(self.remote, 'rev-parse', 'main'))
+        self.assertIn('Could not resolve host', self.diagnostics.getvalue())
+        self.assertEqual(self.sleep.call_args_list, [call(1)])
+        self.assert_non_force_pushes(commands)
+
+    def test_persistent_push_rejection_retains_commit_and_sanitized_actual_reason(self):
+        remote_before = self.stage_runtime_change()
+        original_git = self.store.git
+        commands = []
+        secrets = ('fixture-env-token', 'fixture-api-key', 'fixture-password', 'url-pass@word',
+                   'query-token', 'query-api-key', 'query-signature', 'encoded-basic-secret',
+                   'bearer-secret', 'standalone-basic-secret', 'github_pat_fixture_token')
+        detail = ('remote: GH013: repository rule rejected this update\r\n'
+                  'fatal: request to https://user:url-pass@word@fixture.invalid/repo?access_token=query-token'
+                  '&api_key=query-api-key&X-Amz-Signature=query-signature failed\n'
+                  'Authorization: Basic encoded-basic-secret\n'
+                  'Proxy-Authorization: Bearer bearer-secret\n'
+                  'debug Basic standalone-basic-secret\n'
+                  'fixture-\x1b[31menv-token\x1b[0m fixture-api-key fixture-password github_pat_fixture_token\n'
+                  '\x1b[31mServer diagnostic\x1b[0m\x00' + 'x' * 3000 +
+                  '\nfatal: final server rejection detail')
+
+        def rejected(*args, **kwargs):
+            commands.append(args)
+            if args[0] == 'push':
+                return subprocess.CompletedProcess(args, 1, stdout='hook declined the update', stderr=detail)
+            return original_git(*args, **kwargs)
+
+        self.store.git = rejected
+        with patch.dict(os.environ, {'GH_TOKEN': secrets[0], 'OPENAI_API_KEY': secrets[1],
+                                     'FIXTURE_PASSWORD': secrets[2]}), \
+                self.assertRaises(ContractError) as raised:
+            self.store.checkpoint('runtime: checkpoint fixture-env-token')
+        message = str(raised.exception)
+        combined = message + self.diagnostics.getvalue()
+        for secret in secrets:
+            self.assertNotIn(secret, combined)
+        self.assertIn('GH013: repository rule rejected this update', message)
+        self.assertIn('fatal: final server rejection detail', message)
+        self.assertIn('hook declined the update', message)
+        self.assertNotIn('word@fixture.invalid', combined)
+        self.assertIn('failed after 4 attempts', message)
+        self.assertIn('runtime: checkpoint [REDACTED]', message)
+        self.assertIn('[truncated]', message)
+        self.assertNotIn('\n', message)
+        self.assertNotRegex(message, r'[\x00-\x1f\x7f-\x9f]')
+        self.assertLess(len(message), 2400)
+        self.assertLess(max(map(len, self.diagnostics.getvalue().splitlines())), 2400)
+        head = self.run_git(self.worker, 'rev-parse', 'HEAD')
+        self.assertIn(head, message)
+        self.assertEqual(self.run_git(self.remote, 'rev-parse', 'main'), remote_before)
+        self.assertNotEqual(head, remote_before)
+        self.assertEqual(self.run_git(self.worker, 'rev-list', '--count', 'HEAD'), '2')
+        self.assertEqual(sum(args[0] == 'push' for args in commands), 4)
+        self.assertEqual(self.sleep.call_args_list, [call(1), call(2), call(4)])
+        self.assert_non_force_pushes(commands)
+
+    def test_exhausted_fetch_failures_retain_both_transport_diagnostics(self):
+        remote_before = self.stage_runtime_change()
+        original_git = self.store.git
+        commands = []
+
+        def offline(*args, **kwargs):
+            commands.append(args)
+            if args[0] == 'push':
+                return self.reject(args, 'remote: HTTP 502 Bad Gateway')
+            if args[0] == 'fetch':
+                return self.reject(args, 'fatal: unable to reach fixture.invalid')
+            if args == ('rev-parse', 'origin/main'):
+                self.fail('Unconfirmed remote refs must not guide recovery')
+            return original_git(*args, **kwargs)
+
+        self.store.git = offline
+        with self.assertRaises(ContractError) as raised:
+            self.store.checkpoint('runtime: preserve failed checkpoint')
+        message = str(raised.exception)
+        self.assertIn('HTTP 502 Bad Gateway', message)
+        self.assertIn('unable to reach fixture.invalid', message)
+        self.assertIn('git fetch exited 1', message)
+        self.assertEqual(sum(args[0] == 'push' for args in commands), 4)
+        self.assertEqual(sum(args[0] == 'fetch' for args in commands), 4)
+        self.assertEqual(self.run_git(self.remote, 'rev-parse', 'main'), remote_before)
+        self.assertNotEqual(self.run_git(self.worker, 'rev-parse', 'HEAD'), remote_before)
+        self.assert_non_force_pushes(commands)
+
+    def test_disjoint_enqueue_arriving_between_retries_is_preserved(self):
+        self.stage_runtime_change()
+        original_git = self.store.git
+        commands = []
+
+        def transient(*args, **kwargs):
+            commands.append(args)
+            if args[0] == 'push' and sum(item[0] == 'push' for item in commands) == 1:
+                return self.reject(args)
+            return original_git(*args, **kwargs)
+
+        def enqueue_during_retry(delay):
+            if self.sleep.call_count == 1:
+                (self.other/'state/queue').mkdir(parents=True)
+                (self.other/'state/queue/new-request.json').write_text('{}')
+                self.commit(self.other, 'enqueue while checkpoint is waiting')
+                self.run_git(self.other, 'push')
+
+        self.store.git = transient
+        self.sleep.side_effect = enqueue_during_retry
+        self.store.checkpoint('runtime: preserve disjoint enqueue')
+        self.assertEqual(sum(args[0] == 'push' for args in commands), 3)
+        self.assertEqual(self.run_git(self.remote, 'show', 'main:state/queue/new-request.json'), '{}')
+        self.assertEqual(self.run_git(self.remote, 'show', 'main:state/source.json'), '{"worker":true}')
+        self.assert_non_force_pushes(commands)
+
+    def assert_concurrent_change_stops_retry(self, relative, reason):
+        self.stage_runtime_change()
+        original_git = self.store.git
+        commands = []
+
+        def transient(*args, **kwargs):
+            commands.append(args)
+            if args[0] == 'push' and sum(item[0] == 'push' for item in commands) == 1:
+                return self.reject(args)
+            return original_git(*args, **kwargs)
+
+        def edit_during_retry(delay):
+            path = self.other/relative
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text('{"human":true}')
+            self.commit(self.other, 'concurrent owner change')
+            self.run_git(self.other, 'push')
+
+        self.store.git = transient
+        self.sleep.side_effect = edit_during_retry
+        with self.assertRaisesRegex(ContractError, reason):
+            self.store.checkpoint('runtime: old worker must stop')
+        self.assertEqual(sum(args[0] == 'push' for args in commands), 2)
+        self.assertEqual(self.run_git(self.remote, 'show', 'main:' + relative), '{"human":true}')
+        self.assert_non_force_pushes(commands)
+
+    def test_same_file_change_between_retries_still_stops_publication(self):
+        self.assert_concurrent_change_stops_retry('state/source.json', 'same managed files')
+
+    def test_runtime_change_between_retries_still_requires_fresh_worker(self):
+        self.assert_concurrent_change_stops_retry('config/runtime.json', 'fresh checkout')
+
+    def test_divergent_remote_history_is_not_overwritten(self):
+        self.stage_runtime_change()
+        divergent = self.run_git(self.remote, '-c', 'user.name=fixture', '-c',
+            'user.email=fixture@example.test', 'commit-tree', 'main^{tree}', '-m',
+            'independent owner history')
+        self.run_git(self.remote, 'update-ref', 'refs/heads/main', divergent)
+        original_git = self.store.git
+        commands = []
+
+        def tracked(*args, **kwargs):
+            commands.append(args)
+            return original_git(*args, **kwargs)
+
+        self.store.git = tracked
+        with self.assertRaisesRegex(ContractError, 'history diverged'):
+            self.store.checkpoint('runtime: retain checkpoint on divergent main')
+        self.assertEqual(self.run_git(self.remote, 'rev-parse', 'main'), divergent)
+        self.assertEqual(sum(args[0] == 'push' for args in commands), 1)
+        self.assertEqual((self.worker/'state/source.json').read_text(), '{"worker":true}')
+        self.sleep.assert_not_called()
+        self.assert_non_force_pushes(commands)
+
+    def test_no_new_diff_does_not_publish_existing_local_history(self):
+        remote_before = self.stage_runtime_change()
+        self.commit(self.worker, 'unpublished history requires separate review')
+        original_git = self.store.git
+
+        def refuse_push(*args, **kwargs):
+            if args[0] == 'push':
+                self.fail('An empty checkpoint must not publish arbitrary existing local history')
+            return original_git(*args, **kwargs)
+
+        self.store.git = refuse_push
+        self.store.checkpoint('runtime: no new state to checkpoint')
+        self.assertEqual(self.run_git(self.remote, 'rev-parse', 'main'), remote_before)
+        self.assertNotEqual(self.run_git(self.worker, 'rev-parse', 'HEAD'), remote_before)
+
+    def test_runtime_change_after_lost_ack_requires_fresh_worker_before_fast_forward(self):
+        self.stage_runtime_change()
+        original_git = self.store.git
+        commands, checkpoint_heads = [], []
+
+        def lost_ack_with_new_configuration(*args, **kwargs):
+            commands.append(args)
+            result = original_git(*args, **kwargs)
+            if args[0] == 'push':
+                self.assertEqual(result.returncode, 0)
+                checkpoint_heads.append(self.run_git(self.worker, 'rev-parse', 'HEAD'))
+                self.run_git(self.other, 'pull', '--ff-only')
+                (self.other/'config').mkdir()
+                (self.other/'config/runtime.json').write_text('{"owner_changed_runtime":true}')
+                self.commit(self.other, 'change runtime after checkpoint reached origin')
+                self.run_git(self.other, 'push')
+                return self.reject(args, 'fatal: lost acknowledgement after push')
+            return result
+
+        self.store.git = lost_ack_with_new_configuration
+        with self.assertRaisesRegex(ContractError, 'fresh checkout'):
+            self.store.checkpoint('runtime: checkpoint before owner configuration update')
+        self.assertEqual(sum(args[0] == 'push' for args in commands), 1)
+        self.assertEqual(self.run_git(self.worker, 'rev-parse', 'HEAD'), checkpoint_heads[0])
+        self.assertFalse((self.worker/'config/runtime.json').exists())
+        self.assertEqual(self.run_git(self.remote, 'show', 'main:config/runtime.json'),
+                         '{"owner_changed_runtime":true}')
+        self.assertEqual(self.run_git(self.remote, 'show', 'main:state/source.json'), '{"worker":true}')
+        self.assert_non_force_pushes(commands)
+
+    def test_lost_ack_followed_by_disjoint_enqueue_fast_forwards_without_repush(self):
+        self.stage_runtime_change()
+        original_git = self.store.git
+        commands = []
+
+        def lost_ack_with_enqueue(*args, **kwargs):
+            commands.append(args)
+            result = original_git(*args, **kwargs)
+            if args[0] == 'push':
+                self.assertEqual(result.returncode, 0)
+                self.run_git(self.other, 'pull', '--ff-only')
+                (self.other/'state/queue').mkdir()
+                (self.other/'state/queue/new-request.json').write_text('{}')
+                self.commit(self.other, 'enqueue after checkpoint reached origin')
+                self.run_git(self.other, 'push')
+                return self.reject(args, 'fatal: lost acknowledgement after push')
+            return result
+
+        self.store.git = lost_ack_with_enqueue
+        self.store.checkpoint('runtime: checkpoint before disjoint enqueue')
+        self.assertEqual(sum(args[0] == 'push' for args in commands), 1)
+        self.assertEqual(self.run_git(self.worker, 'rev-parse', 'HEAD'),
+                         self.run_git(self.remote, 'rev-parse', 'main'))
+        self.assertEqual((self.worker/'state/queue/new-request.json').read_text(), '{}')
+        self.assert_non_force_pushes(commands)
 
     def test_non_main_checkpoint_is_refused(self):
         self.run_git(self.worker,'switch','-c','feature')

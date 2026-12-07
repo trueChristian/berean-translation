@@ -7,12 +7,59 @@ from __future__ import annotations
 import os
 import re
 import subprocess
+import sys
+import time
 from pathlib import Path
 from .common import ContractError, loads, digest, json_hash, read_regular_bytes
 
 MANAGED = ('state', 'content', 'index.json', 'STATUS.md', 'RECOVERY.json')
 BOT_IDENTITY = ('-c', 'user.name=github-actions[bot]', '-c',
                 'user.email=41898282+github-actions[bot]@users.noreply.github.com')
+PUSH_ATTEMPTS = 4
+PUSH_RETRY_DELAYS = (1, 2, 4)
+
+
+def _diagnostic_text(value: str, limit: int = 1800) -> str:
+    """Keep actionable Git errors on one line without exposing credentials."""
+    text = str(value or '')
+    # Remove formatting before matching credentials, including values split by
+    # color escapes. Redacting first would reveal the reassembled value below.
+    text = re.sub(r'\x1b\[[0-?]*[ -/]*[@-~]', '', text)
+    credentials = {value for name, value in os.environ.items() if value and
+                   re.search(r'TOKEN|PASSWORD|PASSWD|SECRET|CREDENTIAL|API_?KEY|AUTHORIZATION', name, re.I)}
+    for credential in sorted(credentials, key=len, reverse=True):
+        text = text.replace(credential, '[REDACTED]')
+    text = re.sub(r'(?i)([a-z][a-z0-9+.-]*://)[^\s/?#]+@', r'\1[REDACTED]@', text)
+    text = re.sub(r'(?im)\b((?:proxy-)?authorization)\s*[:=]\s*[^\r\n]*', r'\1: [REDACTED]', text)
+    text = re.sub(r'(?i)\b(?:basic|bearer)\s+[^\s,\'"\]]+', '[REDACTED]', text)
+    text = re.sub(r'(?i)([?&](?:[^=\s&#]*(?:token|auth|password|passwd|secret|credential|signature)'
+                  r'[^=\s&#]*|api[_-]?key|key)=)[^&#\s\'"\]]+', r'\1[REDACTED]', text)
+    text = re.sub(r'\b(?:gh[pousr]_[A-Za-z0-9_]+|github_pat_[A-Za-z0-9_]+)\b', '[REDACTED]', text)
+    text = re.sub(r'[\x00-\x1f\x7f-\x9f]', ' ', text)
+    text = ' '.join(text.split())
+    if len(text) <= limit:
+        return text
+    # Git's final fatal/rejection line often follows lengthy progress output.
+    marker = ' [truncated] '
+    kept = (limit - len(marker)) // 2
+    return text[:kept] + marker + text[-kept:]
+
+
+def _git_diagnostic(operation: str, result: subprocess.CompletedProcess) -> str:
+    output = '\n'.join(value for value in (result.stderr, result.stdout) if value)
+    detail = _diagnostic_text(output) or 'Git returned no diagnostic output'
+    return f'git {operation} exited {result.returncode}: {detail}'
+
+
+def _checkpoint_failure(message: str, head: str, reason: str, *diagnostics) -> ContractError:
+    context = f'Checkpoint "{_diagnostic_text(message, 240)}" at local commit {_diagnostic_text(head, 64)}'
+    detail = '; '.join(_git_diagnostic(operation, result) for operation, result in diagnostics)
+    return ContractError(f'{reason} {context}. {detail}')
+
+
+def _runtime_changed(paths) -> bool:
+    return any(path.startswith(('berean_translation/', 'config/', 'prompts/', '.github/'))
+               or path in ('requirements.txt', 'pyproject.toml') for path in paths)
 
 
 class NoHumanEditEvidence(ContractError):
@@ -82,34 +129,68 @@ class GitStore:
         self.git(*BOT_IDENTITY, 'commit', '-m', message)
         own = set(self.git('diff-tree','--no-commit-id','--name-only','-r','HEAD').stdout.splitlines())
         parent = self.git('rev-parse','HEAD^').stdout.strip()
-        for _ in range(4):
+        for attempt in range(PUSH_ATTEMPTS):
+            head = self.git('rev-parse','HEAD').stdout.strip()
             pushed = self.git('push','origin','HEAD:refs/heads/main', check=False)
             if pushed.returncode == 0:
                 return
-            self.git('fetch','origin','main')
-            remote = self.git('rev-parse','origin/main').stdout.strip()
-            head = self.git('rev-parse','HEAD').stdout.strip()
-            if remote == head:
-                return  # The push succeeded but its acknowledgement was lost.
-            if self.git('merge-base','--is-ancestor',head,remote,check=False).returncode == 0:
-                self.git('merge','--ff-only','origin/main')
-                return
-            if remote == parent:
-                raise ContractError('Git push rejected; state is preserved locally. Check Actions contents:write and main rules.')
-            if self.git('merge-base','--is-ancestor',parent,remote,check=False).returncode:
-                raise ContractError('Remote main history diverged; refusing to overwrite it')
-            theirs = set(self.git('diff','--name-only',parent,remote).stdout.splitlines())
-            if own & theirs:
-                raise ContractError('Concurrent edits touched the same managed files; refusing automatic overwrite')
-            if any(p.startswith(('berean_translation/','config/','prompts/','.github/')) or
-                   p in ('requirements.txt','pyproject.toml') for p in theirs):
-                raise ContractError('Runtime code/configuration changed concurrently; resume on a fresh checkout')
-            result = self.git(*BOT_IDENTITY, 'rebase', '--onto', remote, parent, check=False)
-            if result.returncode:
-                self.git('rebase','--abort',check=False)
-                raise ContractError('Checkpoint rebase conflict; no force push was attempted')
-            parent = remote
-        raise ContractError('Main kept advancing; no external API side effect may proceed without a durable checkpoint')
+            print(str(_checkpoint_failure(message, head,
+                f'Checkpoint push attempt {attempt + 1}/{PUSH_ATTEMPTS} failed.',
+                ('push', pushed))), file=sys.stderr, flush=True)
+            fetched = self.git('fetch','origin','main', check=False)
+            diagnostics = [('push', pushed)]
+            if fetched.returncode:
+                # origin/main is stale after a failed fetch. Retrying the same
+                # non-force push is safe; an unseen advance can only reject it.
+                diagnostics.append(('fetch', fetched))
+                reason = 'Could not refresh remote main after the failed checkpoint push.'
+                print(_git_diagnostic('fetch', fetched), file=sys.stderr, flush=True)
+            else:
+                remote = self.git('rev-parse','origin/main').stdout.strip()
+                if remote == head:
+                    return  # The push succeeded but its acknowledgement was lost.
+                if self.git('merge-base','--is-ancestor',head,remote,check=False).returncode == 0:
+                    theirs = set(self.git('diff','--name-only',head,remote).stdout.splitlines())
+                    if _runtime_changed(theirs):
+                        raise _checkpoint_failure(message, head,
+                            'Runtime code/configuration changed concurrently; resume on a fresh checkout.',
+                            *diagnostics)
+                    self.git('merge','--ff-only','origin/main')
+                    return
+                if remote == parent:
+                    # A server rejection or interrupted transport can leave the
+                    # remote unchanged. Retry this exact commit, without another
+                    # checkpoint or any provider side effect.
+                    reason = 'Remote main is unchanged after the failed checkpoint push.'
+                else:
+                    if self.git('merge-base','--is-ancestor',parent,remote,check=False).returncode:
+                        raise _checkpoint_failure(message, head,
+                            'Remote main history diverged; refusing to overwrite it.', *diagnostics)
+                    theirs = set(self.git('diff','--name-only',parent,remote).stdout.splitlines())
+                    if own & theirs:
+                        raise _checkpoint_failure(message, head,
+                            'Concurrent edits touched the same managed files; refusing automatic overwrite.',
+                            *diagnostics)
+                    if _runtime_changed(theirs):
+                        raise _checkpoint_failure(message, head,
+                            'Runtime code/configuration changed concurrently; resume on a fresh checkout.',
+                            *diagnostics)
+                    result = self.git(*BOT_IDENTITY, 'rebase', '--onto', remote, parent, check=False)
+                    if result.returncode:
+                        self.git('rebase','--abort',check=False)
+                        raise _checkpoint_failure(message, head,
+                            'Checkpoint rebase conflict; no force push was attempted.',
+                            *diagnostics, ('rebase', result))
+                    parent = remote
+                    reason = 'Remote main advanced; the disjoint checkpoint was rebased safely.'
+            if attempt + 1 == PUSH_ATTEMPTS:
+                head = self.git('rev-parse','HEAD').stdout.strip()
+                raise _checkpoint_failure(message, head,
+                    f'{reason} Checkpoint publication failed after {PUSH_ATTEMPTS} attempts; '
+                    'local state is retained and no further provider side effect may proceed.', *diagnostics)
+            delay = PUSH_RETRY_DELAYS[attempt]
+            print(f'Retrying the non-force checkpoint push in {delay}s.', file=sys.stderr, flush=True)
+            time.sleep(delay)
 
     def require_published_checkpoint(self) -> None:
         """Read-only confirmation for terminal abort retries with no new diff.
