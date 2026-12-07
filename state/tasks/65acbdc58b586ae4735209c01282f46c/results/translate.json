@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cb0ebc6e-0fc5-4c4e-9264-111cc6185634",
+    "response_id": "chatcmpl-EsVAFON6FI2Cj3zhfo9dTW1374xM4",
+    "usage": {
+      "completion_tokens": 606,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 172,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1185,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1182,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1791
+    }
+  },
+  "received_at": "2026-12-07T15:58:33+00:00",
+  "result": {
+    "html": "<article data-article-id=\"4fa4c74d-d2b0-433f-8108-15ed3ef8a9db\">\n  <div class=\"poem\">\n    <p><strong>Seigneur, troublez-nous,</strong> lorsque<br>\n    nous sommes trop satisfaits de nous-mêmes ;<br>\n    Lorsque nos rêves se sont réalisés<br>\n    Parce que nous avons rêvé trop peu ;<br>\n    Lorsque nous sommes arrivés sains et saufs<br>\n    Parce que nous avons navigué trop près du rivage.<br>\n    Seigneur, troublez-nous, lorsque<br>\n    L’abondance des biens que nous possédons<br>\n    Nous a fait perdre notre soif<br>\n    Des eaux de la vie ;<br>\n    Après être tombés amoureux de la vie,<br>\n    Nous avons cessé de rêver à l’éternité ;<br>\n    Et dans nos efforts pour bâtir une terre nouvelle,<br>\n    Nous avons laissé s’assombrir notre vision<br>\n    Du nouveau ciel.<br>\n    Seigneur, troublez-nous, afin que nous osions davantage,<br>\n    Que nous nous aventurions sur des mers plus vastes<br>\n    Où les tempêtes révéleront votre maîtrise ;<br>\n    Là où, perdant la terre de vue,<br>\n    Nous trouverons les étoiles.</p>\n\n    <p>Nous Vous demandons de repousser<br>\n    Les horizons de nos espérances ;<br>\n    Et de nous lancer vers l’avenir<br>\n    Avec force, courage, espérance et amour.</p>\n  </div>\n\n  <p class=\"byline\">~Sir Frances Drake 1577</p>\n</article>\n",
+    "section": null,
+    "subtitle": null,
+    "title": "Seigneur, troublez-nous"
+  }
+}
