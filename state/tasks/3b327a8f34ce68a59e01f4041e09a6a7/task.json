@@ -5,11 +5,96 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "51bd85a3ba6d4c3facb4cf9c6f442a9b",
   "campaign": "auto-29e2346692a1a3df68e0de9962aaf58f3c639491faf4da5fb8d9f5330393a051",
   "created_at": "2026-12-07T08:31:16+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1462,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 111,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8224,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8221,
+          "cached_tokens": 0
+        },
+        "total_tokens": 9686
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, παράγραφος για τη θαυματουργική διατροφή του Ηλία",
+      "severity": "major",
+      "source_quote": "through God’s provision of flour and oil to a widow, with whom he lived",
+      "suggested_fix": "Αντικαταστήστε το «με την προσφορά αλευριού και λαδιού από τη χήρα με την οποία ζούσε» με «χάρη στο αλεύρι και το λάδι που προμήθευε ο Θεός στη χήρα με την οποία ζούσε».",
+      "translation_quote": "με την προσφορά αλευριού και λαδιού από τη χήρα με την οποία ζούσε"
+    },
+    {
+      "location": "html, παράθεμα 2 Τιμόθεον 4:9-11",
+      "severity": "major",
+      "source_quote": "Do thy diligence to come shortly unto me ... Crescens to Galatia, Titus unto Dalmatia. Only Luke is with me. Take Mark, and bring him with thee…",
+      "suggested_fix": "Αντικαταστήστε το κείμενο μέσα στο υπάρχον <em> με: «Κάνε ό,τι μπορείς για να έρθεις σύντομα κοντά μου· γιατί ο Δημάς με εγκατέλειψε, επειδή αγάπησε τον παρόντα κόσμο, και έφυγε για τη Θεσσαλονίκη· ο Κρήσκης πήγε στη Γαλατία και ο Τίτος στη Δαλματία. Μόνο ο Λουκάς είναι μαζί μου. Πάρε τον Μάρκο και φέρ’ τον μαζί σου… – 2 Τιμόθεον 4:9-11.»",
+      "translation_quote": "Πρόσευξομαι δε, σύντομα έλα πρός με ... ο Κρέσκης εις την Γαλατίαν, ο Τίτος εις την Δαλματίαν. Μόνος μ' είναι ο Λουκάς. Πάρε τον Μάρκον και φέρε τον μετά σε"
+    },
+    {
+      "location": "html, παράγραφος που αρχίζει «Φοβάμαι ότι πολλοί σήμερα»",
+      "severity": "major",
+      "source_quote": "it hinders many of the “one-anothering” Bible passages from being followed",
+      "suggested_fix": "Αντικαταστήστε το «που μας καλούν να “σώζουμε ο ένας τον άλλον”» με «που μας καλούν να φροντίζουμε ο ένας τον άλλον».",
+      "translation_quote": "εμποδίζει πολλά από τα βιβλικά χωρία που μας καλούν να «σώζουμε ο ένας τον άλλον» να εφαρμόζονται"
+    },
+    {
+      "location": "html, πρώτη παράγραφος",
+      "severity": "minor",
+      "source_quote": "people seem to value rugged individualism",
+      "suggested_fix": "Αντικαταστήστε το «την ανθεκτική ατομικότητα» με «τον ατομικισμό που βασίζεται στην απόλυτη αυτάρκεια».",
+      "translation_quote": "φαίνεται πως πολλοί εκτιμούν την ανθεκτική ατομικότητα"
+    },
+    {
+      "location": "html, πρώτη παράγραφος της ενότητας για τον Ηλία",
+      "severity": "minor",
+      "source_quote": "the biblical book of I Kings",
+      "suggested_fix": "Αντικαταστήστε το «το βιβλίο των Βασιλέων» με «το βιβλίο Α΄ Βασιλέων», ώστε να προσδιορίζεται το ίδιο βιβλίο με τις παραπομπές που ακολουθούν.",
+      "translation_quote": "το βιβλίο των Βασιλέων"
+    },
+    {
+      "location": "html, παράθεμα 1 Βασιλέων 19:10",
+      "severity": "minor",
+      "source_quote": "I have been very jealous for the LORD God of hosts",
+      "suggested_fix": "Αντικαταστήστε το «Ήμουν υπερβολικά ζήλος για τον Κύριο, τον Θεό των δυνάμεων» με «Έδειξα μεγάλο ζήλο για τον Κύριο, τον Θεό των δυνάμεων».",
+      "translation_quote": "Ήμουν υπερβολικά ζήλος για τον Κύριο, τον Θεό των δυνάμεων"
+    },
+    {
+      "location": "html, πρώτη παράγραφος της ενότητας «Το αντίθετο της απομόνωσης»",
+      "severity": "minor",
+      "source_quote": "a Christian connotation",
+      "suggested_fix": "Αντικαταστήστε το «με χριστιανική συνδημία» με «με χριστιανική χροιά».",
+      "translation_quote": "με χριστιανική συνδημία"
+    },
+    {
+      "location": "html, figure/img/@alt",
+      "severity": "minor",
+      "source_quote": "above a misty landscape",
+      "suggested_fix": "Αντικαταστήστε το «πάνω από έναν ομιχλώδη τοπίο» με «πάνω από ένα ομιχλώδες τοπίο», διατηρώντας το υπόλοιπο χαρακτηριστικό alt και όλα τα άλλα χαρακτηριστικά της εικόνας.",
+      "translation_quote": "πάνω από έναν ομιχλώδη τοπίο"
+    },
+    {
+      "location": "section",
+      "severity": "minor",
+      "source_quote": "A Word From A Doctor",
+      "suggested_fix": "Αποδώστε τον τίτλο της στήλης ως «Λίγα λόγια από έναν γιατρό».",
+      "translation_quote": "Μια Λέξη από Έναν Γιατρό"
+    }
+  ],
   "id": "3b327a8f34ce68a59e01f4041e09a6a7",
   "issue_id": "0fc3e612-5622-5b7c-987c-9dca3404fcb5",
   "language": "ell",
@@ -98,11 +183,13 @@
     }
   },
   "protected": false,
+  "quality_score": 87,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/59ce8c968d768b658069049f4a1a3e07549e5e1e1925fbea530450e323a86220.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +202,7 @@
     "total_reserved_usd": 0.762607,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "ac1550aa6190c351e44ee2dfa7e315442d61cbcd47e9044576f72bbc92b99432",
   "translation_model_actual": "gpt-5-mini-2025-08-07"

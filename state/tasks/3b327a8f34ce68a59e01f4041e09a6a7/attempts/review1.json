@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T16:37:21+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, παράγραφος για τη θαυματουργική διατροφή του Ηλία\",\n      \"severity\": \"major\",\n      \"source_quote\": \"through God’s provision of flour and oil to a widow, with whom he lived\",\n      \"suggested_fix\": \"Αντικαταστήστε το «με την προσφορά αλευριού και λαδιού από τη χήρα με την οποία ζούσε» με «χάρη στο αλεύρι και το λάδι που προμήθευε ο Θεός στη χήρα με την οποία ζούσε».\",\n      \"translation_quote\": \"με την προσφορά αλευριού και λαδιού από τη χήρα με την οποία ζούσε\"\n    },\n    {\n      \"location\": \"html, παράθεμα 2 Τιμόθεον 4:9-11\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Do thy diligence to come shortly unto me ... Crescens to Galatia, Titus unto Dalmatia. Only Luke is with me. Take Mark, and bring him with thee…\",\n      \"suggested_fix\": \"Αντικαταστήστε το κείμενο μέσα στο υπάρχον <em> με: «Κάνε ό,τι μπορείς για να έρθεις σύντομα κοντά μου· γιατί ο Δημάς με εγκατέλειψε, επειδή αγάπησε τον παρόντα κόσμο, και έφυγε για τη Θεσσαλονίκη· ο Κρήσκης πήγε στη Γαλατία και ο Τίτος στη Δαλματία. Μόνο ο Λουκάς είναι μαζί μου. Πάρε τον Μάρκο και φέρ’ τον μαζί σου… – 2 Τιμόθεον 4:9-11.»\",\n      \"translation_quote\": \"Πρόσευξομαι δε, σύντομα έλα πρός με ... ο Κρέσκης εις την Γαλατίαν, ο Τίτος εις την Δαλματίαν. Μόνος μ' είναι ο Λουκάς. Πάρε τον Μάρκον και φέρε τον μετά σε\"\n    },\n    {\n      \"location\": \"html, παράγραφος που αρχίζει «Φοβάμαι ότι πολλοί σήμερα»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"it hinders many of the “one-anothering” Bible passages from being followed\",\n      \"suggested_fix\": \"Αντικαταστήστε το «που μας καλούν να “σώζουμε ο ένας τον άλλον”» με «που μας καλούν να φροντίζουμε ο ένας τον άλλον».\",\n      \"translation_quote\": \"εμποδίζει πολλά από τα βιβλικά χωρία που μας καλούν να «σώζουμε ο ένας τον άλλον» να εφαρμόζονται\"\n    },\n    {\n      \"location\": \"html, πρώτη παράγραφος\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"people seem to value rugged individualism\",\n      \"suggested_fix\": \"Αντικαταστήστε το «την ανθεκτική ατομικότητα» με «τον ατομικισμό που βασίζεται στην απόλυτη αυτάρκεια».\",\n      \"translation_quote\": \"φαίνεται πως πολλοί εκτιμούν την ανθεκτική ατομικότητα\"\n    },\n    {\n      \"location\": \"html, πρώτη παράγραφος της ενότητας για τον Ηλία\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"the biblical book of I Kings\",\n      \"suggested_fix\": \"Αντικαταστήστε το «το βιβλίο των Βασιλέων» με «το βιβλίο Α΄ Βασιλέων», ώστε να προσδιορίζεται το ίδιο βιβλίο με τις παραπομπές που ακολουθούν.\",\n      \"translation_quote\": \"το βιβλίο των Βασιλέων\"\n    },\n    {\n      \"location\": \"html, παράθεμα 1 Βασιλέων 19:10\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"I have been very jealous for the LORD God of hosts\",\n      \"suggested_fix\": \"Αντικαταστήστε το «Ήμουν υπερβολικά ζήλος για τον Κύριο, τον Θεό των δυνάμεων» με «Έδειξα μεγάλο ζήλο για τον Κύριο, τον Θεό των δυνάμεων».\",\n      \"translation_quote\": \"Ήμουν υπερβολικά ζήλος για τον Κύριο, τον Θεό των δυνάμεων\"\n    },\n    {\n      \"location\": \"html, πρώτη παράγραφος της ενότητας «Το αντίθετο της απομόνωσης»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"a Christian connotation\",\n      \"suggested_fix\": \"Αντικαταστήστε το «με χριστιανική συνδημία» με «με χριστιανική χροιά».\",\n      \"translation_quote\": \"με χριστιανική συνδημία\"\n    },\n    {\n      \"location\": \"html, figure/img/@alt\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"above a misty landscape\",\n      \"suggested_fix\": \"Αντικαταστήστε το «πάνω από έναν ομιχλώδη τοπίο» με «πάνω από ένα ομιχλώδες τοπίο», διατηρώντας το υπόλοιπο χαρακτηριστικό alt και όλα τα άλλα χαρακτηριστικά της εικόνας.\",\n      \"translation_quote\": \"πάνω από έναν ομιχλώδη τοπίο\"\n    },\n    {\n      \"location\": \"section\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"A Word From A Doctor\",\n      \"suggested_fix\": \"Αποδώστε τον τίτλο της στήλης ως «Λίγα λόγια από έναν γιατρό».\",\n      \"translation_quote\": \"Μια Λέξη από Έναν Γιατρό\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 87\n}",
+    "content_bytes": 5780,
+    "content_evidence_truncated": false,
+    "content_sha256": "839d36f45047a8b369699a079c480671115997004055c62537354c1585b5853f",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1462,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 111,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8224,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8221,
+        "cached_tokens": 0
+      },
+      "total_tokens": 9686
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}
