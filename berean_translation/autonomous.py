@@ -104,11 +104,16 @@ def legacy_allocations(state, campaigns=None, requests=None):
             and not spending.external(c)]
 
 
-def initialize(engine):
+def _ensure_authority(engine):
+    """Create missing audit authority without revalidating the whole archive.
+
+    Enqueue only writes immutable selections. Full historical validation belongs
+    to admission and submission, before either creates tasks or paid work.
+    """
     state = engine.state
     spending.record(engine)
     if state.read(AUTHORITY_PATH) is not None:
-        return ledger(state)
+        return
     baseline = legacy_allocations(state)
     authority = {'version': 2, 'authorization': spending.POLICY_ID,
         'approved_total_usd': None,
@@ -120,7 +125,11 @@ def initialize(engine):
     authority['sha256'] = json_hash(authority)
     state.write(AUTHORITY_PATH, authority)
     engine.checkpoint('runtime: record automatic cost history without a spending limit')
-    return ledger(state)
+
+
+def initialize(engine):
+    _ensure_authority(engine)
+    return ledger(engine.state)
 
 
 def frozen(campaign):
@@ -201,6 +210,11 @@ def ledger(state):
             or authority['legacy_recovery_allocations'] != legacy_allocations(state, inventory, requests)):
         raise ContractError('Automatic authority or historical allocation baseline changed')
     settlements = validated_settlements(state, campaigns)
+    # Historical campaigns can reference the same settled credit many times.
+    # Convert its validated amount once for this coherent ledger snapshot; each
+    # reference still checks the evidence hash and earlier allocation below.
+    settlement_releases = {identity: money(event['released_usd'])
+                           for identity, event in settlements.items()}
     total = sum((money(c['allocation_usd']) for c in authority['legacy_recovery_allocations']), money(0))
     gross = total
     by_id = {c['id']: c for c in campaigns}
@@ -216,7 +230,7 @@ def ledger(state):
             if (not event or event['sha256'] != sha256
                     or by_id[identity]['automatic_allocation_index'] >= index):
                 raise ContractError('Automatic admission uses an invalid or future settlement credit')
-            credit_total += money(event['released_usd'])
+            credit_total += settlement_releases[identity]
         total = gross - credit_total
         if (campaign['automatic_allocation_index'] != index
                 or money(campaign['automatic_allocation_before_usd']) != total
@@ -228,7 +242,7 @@ def ledger(state):
             raise ContractError('Automatic permanent allocation or complete-stage reservation changed')
         total += allocation
         gross += allocation
-    released = sum((money(event['released_usd']) for event in settlements.values()), money(0))
+    released = sum(settlement_releases.values(), money(0))
     committed = gross - released
     return {'allocated_usd': committed, 'gross_allocated_usd': gross, 'released_usd': released,
             'count': len(campaigns), 'authority': authority, 'settlements': settlements}
@@ -346,10 +360,12 @@ def pending_covers(config, source, request, language, article):
     return article['issue_id'] in {aliases.get(value) for value in selected}
 
 
-def enqueue(engine):
-    if not enabled(engine.config):
+def enqueue(engine, *, continue_work=None):
+    if not enabled(engine.config) or continue_work is not None and not continue_work():
         return []
-    initialize(engine)
+    _ensure_authority(engine)
+    if continue_work is not None and not continue_work():
+        return []
     state, config = engine.state, engine.config
     settings = policy(config)
     tasks = state.tasks()
@@ -389,8 +405,12 @@ def enqueue(engine):
     room = None if maximum is None else max(0, maximum - active - pending_slots)
     page = settings['page_size']
     capacity = page if room is None else room if page is None else min(room, page)
-    if capacity == 0:
+    if capacity == 0 or continue_work is not None and not continue_work():
         return []
+    # Selection and its immutable queue checkpoint form one resumable unit.
+    # Once the coherent scan starts, retain its exact selected pairs even when
+    # the work window expires. Admission and paid submission check their own
+    # boundaries; an expired window must not discard already selected work.
     records = {(r['language'], r['article_id']): r for r in state.records()}
     fresh, recoveries = deque(), deque()
     for article in sorted(source.get('articles', {}).values(), key=lambda a: (a['issue_id'], a['sequence'], a['id'])):

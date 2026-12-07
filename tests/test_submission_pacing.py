@@ -111,6 +111,28 @@ class SubmissionPacingTests(unittest.TestCase):
             self.state.save_batch(batch)
         return batch
 
+    @contextmanager
+    def one_collection_unit(self):
+        """Spend one simulated minute on the first batch operation, not on checks.
+
+        A prepared submission, remote result retrieval, or uncertain-submission
+        reconciliation uses the whole window. The selected operation can finish,
+        but another batch cannot start. Checking the deadline costs no time.
+        """
+        elapsed = [0]
+
+        def timed(operation):
+            def run(*args, **kwargs):
+                result = operation(*args, **kwargs)
+                elapsed[0] += 60
+                return result
+            return run
+
+        with patch.object(self.provider, 'retrieve', side_effect=timed(self.provider.retrieve)), \
+                patch.object(self.engine, 'submit', side_effect=timed(self.engine.submit)):
+            yield lambda: elapsed[0] < 60
+        self.assertEqual(elapsed[0], 60)
+
     def test_quality_contract_models_and_attempt_limits_remain_unchanged(self):
         fields = ('quality_threshold', 'upgrade_quality_threshold', 'max_translation_attempts',
                   'default_model', 'default_review_model', 'automatic_recovery',
@@ -321,9 +343,8 @@ class SubmissionPacingTests(unittest.TestCase):
         self.state.save_batch(blocked)
         self.enable()
         self.provider.complete_all()
-        visits = iter((True, False))
-        with self.clock(2):
-            self.engine.collect(continue_work=lambda: next(visits, False))
+        with self.clock(2), self.one_collection_unit() as continue_work:
+            self.engine.collect(continue_work=continue_work)
         publication = self.state.record('afr', A)['published']
         self.assertIsNotNone(publication)
         self.assertEqual(publication['quality_score'], 97)
@@ -349,12 +370,24 @@ class SubmissionPacingTests(unittest.TestCase):
             self.engine.prepare()
         self.enable()
         self.provider.raise_create = None
-        visits = iter((True, True, False))
-        with self.clock(2):
-            self.engine.collect(continue_work=lambda: next(visits, False))
+        with self.clock(2), self.one_collection_unit() as continue_work:
+            self.engine.collect(continue_work=continue_work)
         self.assertEqual(self.batch('uncertain')['status'], 'submitted')
         self.assertEqual(self.batch('blocked')['status'], 'prepared')
         self.assertEqual(self.provider.create_calls, 1)
+
+    def test_expired_collection_does_not_scan_history_or_contact_provider(self):
+        self.accept()
+        with self.clock():
+            self.engine.prepare()
+        original_batch = self.batch()
+        with patch.object(self.engine.state, 'tasks', side_effect=AssertionError('expired history scan')), \
+                patch.object(self.provider, 'retrieve', side_effect=AssertionError('expired provider read')), \
+                patch.object(self.provider, 'find', side_effect=AssertionError('expired reconciliation')):
+            self.assertEqual(self.engine.collect(continue_work=lambda: False), 0)
+        self.assertEqual(self.batch(), original_batch)
+        self.assertEqual(self.provider.create_calls, 1)
+        self.assertEqual(self.provider.upload_calls, 1)
 
     def test_scheduler_waits_for_spacing_then_recognizes_queued_review(self):
         self.accept()
