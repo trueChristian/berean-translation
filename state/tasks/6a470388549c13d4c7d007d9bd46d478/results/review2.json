@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "c91ad7ba-319d-42a9-9b68-c6870ece2adf",
+    "response_id": "chatcmpl-EsXOyJQwXR0akhknejBBoG0Uked8Q",
+    "usage": {
+      "completion_tokens": 196,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 81,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9889,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9886,
+        "cached_tokens": 0
+      },
+      "total_tokens": 10085
+    }
+  },
+  "received_at": "2026-12-07T18:08:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html: ১ পিতর 3:3-6 উদ্ধৃতি",
+        "severity": "minor",
+        "source_quote": "the hidden man of the heart",
+        "suggested_fix": "“হৃদয়ের গোপন অন্তঃসত্তা” বদলে “হৃদয়ের গুপ্ত অন্তঃপুরুষ” লিখুন।",
+        "translation_quote": "হৃদয়ের গোপন অন্তঃসত্তা"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "253e48f0d32e46368262ab45bc01be20",
   "campaign": "auto-33b8f9bc4414a0e85bf6df8913329df0dbe1d727f39ec1756c185a6ea07c16c1",
   "created_at": "2026-12-07T09:08:40+00:00",
   "events": [
@@ -48,123 +47,39 @@
         },
         "total_tokens": 17608
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 196,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 81,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9889,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9886,
+          "cached_tokens": 0
+        },
+        "total_tokens": 10085
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "html: Scripture quotations at Psalm 19:7, Proverbs 9:10, and 2 Timothy 2:4-22",
-      "severity": "major",
-      "source_quote": "The law of the LORD is perfect, converting the soul…; The fear of the LORD is the beginning of wisdom; No man that warreth entangleth himself with the affairs of this life ... out of a pure heart",
-      "suggested_fix": "বিদ্যমান em ও strong ট্যাগ রেখে উদ্ধৃতিগুলি অনুবাদ করুন: “সদাপ্রভুর ব্যবস্থা সিদ্ধ, তা প্রাণকে পরিবর্তিত করে… –গীতসংহিতা 19:7”; “সদাপ্রভুর ভয়ই প্রজ্ঞার আরম্ভ” [বিভ্রান্তি নয়] “… –হিতোপদেশ 9:10”; “যে যুদ্ধ করে, সে এই জীবনের বিষয়গুলিতে নিজেকে জড়ায় না, যেন যিনি তাকে সৈনিক হিসেবে বেছে নিয়েছেন তাঁকে সন্তুষ্ট করতে পারে। কিন্তু অপবিত্র ও অসার বকবকানি এড়িয়ে চলো, কারণ তা আরও অধার্মিকতার দিকে নিয়ে যাবে। যৌবনের কামনা থেকেও পালাও; বরং যারা শুদ্ধ হৃদয়ে প্রভুকে ডাকে, তাদের সঙ্গে ধার্মিকতা, বিশ্বাস, প্রেম ও শান্তির অনুসরণ করো –২ তীমথিয় 2:4-22।”",
-      "translation_quote": "The law of the LORD is perfect, converting the soul… –Psalm 19:7.; The fear of the LORD is the beginning of wisdom … –Proverbs 9:10; No man that warreth entangleth himself ... –2 Timothy 2:4-22."
-    },
-    {
-      "location": "html: Scripture quotations at 1 Timothy 2:9-10, Titus 2:11-12, and Isaiah 61:10",
-      "severity": "major",
-      "source_quote": "In like manner also, that women adorn themselves in modest apparel ... with good works; For the grace of God that bringeth salvation hath appeared to all men ...; I will greatly rejoice in the LORD ...",
-      "suggested_fix": "প্রতিটি বিদ্যমান em ট্যাগের মধ্যে সংশ্লিষ্ট বাংলা অনুবাদ দিন: “একইভাবে নারীরাও যেন শালীন পোশাকে, লজ্জাশীলতা ও সংযমের সঙ্গে নিজেদের সজ্জিত করেন; বেণী-করা চুল, সোনা, মুক্তা বা দামি পোশাকে নয়, বরং ঈশ্বরভক্তির দাবিদার নারীদের উপযোগী সৎকর্মে –১ তীমথিয় 2:9-10।” “কারণ পরিত্রাণদায়ক ঈশ্বরের অনুগ্রহ সকল মানুষের কাছে প্রকাশিত হয়েছে। তা আমাদের শিক্ষা দেয়, যেন অধার্মিকতা ও জাগতিক কামনা অস্বীকার করে আমরা বর্তমান জগতে সংযত, ধার্মিক ও ঈশ্বরভক্ত জীবনযাপন করি –তীত 2:11-12।” “আমি সদাপ্রভুতে অত্যন্ত আনন্দ করব, আমার প্রাণ আমার ঈশ্বরে উল্লসিত হবে; কারণ তিনি আমাকে পরিত্রাণের বস্ত্র পরিয়েছেন, ধার্মিকতার পরিচ্ছদে ঢেকেছেন, যেমন বর অলঙ্কারে নিজেকে সজ্জিত করে এবং কনে তার রত্নে নিজেকে সাজায় –যিশাইয় 61:10।”",
-      "translation_quote": "In like manner also, that women adorn themselves ... –1 Timothy 2:9-10.; For the grace of God that bringeth salvation ... –Titus 2:11-12.; I will greatly rejoice in the LORD ... –Isaiah 61:10."
-    },
-    {
-      "location": "html: Scripture quotations at Revelation 21:2-3, Galatians 6:7, Matthew 10:28, and John 14:6-7",
-      "severity": "major",
-      "source_quote": "And I John saw the holy city, new Jerusalem ...; Be not deceived; God is not mocked ...; And fear not them which kill the body ...; Jesus saith unto him, I am the way, the truth, and the life ...",
-      "suggested_fix": "বিদ্যমান HTML কাঠামো রেখে অনুবাদ করুন: “আর আমি, যোহন, দেখলাম পবিত্র নগরী, নতুন যিরূশালেম, স্বর্গ থেকে ঈশ্বরের কাছ হতে নেমে আসছে, স্বামীর জন্য সজ্জিত কনের মতো প্রস্তুত হয়ে। আর স্বর্গ থেকে এক উচ্চ রব শুনলাম, যা বলছে, দেখো, মানুষের সঙ্গে ঈশ্বরের আবাস; তিনি তাদের সঙ্গে বাস করবেন, তারা তাঁর প্রজা হবে, আর ঈশ্বর নিজে তাদের সঙ্গে থাকবেন ও তাদের ঈশ্বর হবেন। –প্রকাশিত বাক্য 21:2-3।” “প্রতারিত হোয়ো না; ঈশ্বরকে উপহাস করা যায় না; কারণ মানুষ যা বোনে, তা-ই কাটবে –গালাতীয় 6:7।” “যারা দেহ হত্যা করে কিন্তু আত্মা হত্যা করতে পারে না, তাদের ভয় কোরো না; বরং যিনি আত্মা ও দেহ উভয়ই নরকে ধ্বংস করতে পারেন, তাঁকেই ভয় করো –মথি 10:28।” “যিশু তাকে বললেন, আমিই পথ, সত্য ও জীবন; আমার মাধ্যমে ছাড়া কেউ পিতার কাছে আসে না। তোমরা যদি আমাকে জানতে, তবে আমার পিতাকেও জানতে; এখন থেকে তোমরা তাঁকে জানো এবং তাঁকে দেখেছ” –“যোহন 14:6-7।”",
-      "translation_quote": "And I John saw the holy city ... –Revelation 21:2-3.; Be not deceived; God is not mocked ... –Galatians 6:7.; And fear not them which kill the body ... –Matthew 10:28.; Jesus saith unto him, I am the way ... –John 14:6-7."
-    },
-    {
-      "location": "html: paragraph beginning “We live in a time”",
-      "severity": "major",
-      "source_quote": "If we are entangled with the affairs of this life ... We cannot serve two masters.",
-      "suggested_fix": "“জীবনের কেলেযে বিষয়গুলোর” বদলে “এই জীবনের বিষয়গুলোর” এবং “আমরা দুইজন প্রভুকে Serve করতে পারি না” বদলে “আমরা দুজন প্রভুর সেবা করতে পারি না” লিখুন।",
-      "translation_quote": "যদি আমরা জীবনের কেলেযে বিষয়গুলোর মধ্যে জড়িয়ে পড়ি ... আমরা দুইজন প্রভুকে Serve করতে পারি না।"
-    },
-    {
-      "location": "html: 1 Peter 3:3-6 quotation",
-      "severity": "major",
-      "source_quote": "the hidden man of the heart ... the holy women also ... Even as Sara obeyed Abraham ... whose daughters ye are",
-      "suggested_fix": "সংশ্লিষ্ট অংশগুলি করুন: “হৃদয়ের গোপন অন্তঃসত্তা”, “পবিত্র নারীরাও”, “যেমন সারা আব্রাহামের বাধ্য ছিলেন, তাঁকে প্রভু বলতেন; তোমরা তাঁরই কন্যা, যতক্ষণ সৎকর্ম করো এবং কোনো আতঙ্কে ভীত না হও”।",
-      "translation_quote": "অন্তরীণ মানুষ ... ঈশ্বরবিশ্বাসী নারীরাও ... যেমন সারা আব্রাহামকে রাজি ছিল ... তোমরা তেমন কন্যাসন্তান"
-    },
-    {
-      "location": "html: paragraph beginning “How beautiful it is”",
-      "severity": "major",
-      "source_quote": "How beautiful it is to our Lord ... have a broken spirit ... Let us not make Him ashamed to call us His sons and daughters.",
-      "suggested_fix": "প্রথম বাক্য করুন “আমরা যখন নতুন জন্ম লাভ করি, ভগ্নচিত্ত হই এবং নম্র ও শান্ত হয়ে উঠি, তখন তা আমাদের প্রভুর কাছে কতই না সুন্দর!” শেষ বাক্য করুন “আসুন, আমরা এমন কিছু না করি যাতে তিনি আমাদের নিজের পুত্র-কন্যা বলতে লজ্জিত হন।”",
-      "translation_quote": "কতই না সুন্দর যখন আমরা পুনর্জন্ম পাই, মন ভাঙা পাই ... আসুন আমরা তাঁকে লজ্জিত না করে যিনি আমাদের পুত্র ও কন্যা বলার যোগ্য।"
-    },
-    {
-      "location": "html: paragraph before Psalm 19:7",
-      "severity": "major",
-      "source_quote": "God is not the author of confusion",
-      "suggested_fix": "“ঈশ্বর বিভ্রান্তির সৃষ্টিকর্তা নন” লিখুন।",
-      "translation_quote": "ঈশ্বর বিভ্রান্তির সাক্ষর নয়"
-    },
-    {
-      "location": "html: Babblings definition",
-      "severity": "major",
-      "source_quote": "Babblings: foolish talk.",
-      "suggested_fix": "“বকবকানি: মূর্খতাপূর্ণ কথাবার্তা।” লিখুন।",
-      "translation_quote": "Babblings: অমূর্খ কথাবার্তা।"
-    },
-    {
-      "location": "html: paragraph beginning “What is the reality of our faith?”",
-      "severity": "major",
-      "source_quote": "shun ungodliness because it will lead to more ungodliness",
-      "suggested_fix": "“অধার্মিকতা এড়াও, কারণ তা আরও অধার্মিকতার দিকে নিয়ে যাবে” লিখুন।",
-      "translation_quote": "অনৈক্যতা এড়াও কারণ তা অধিক অনৈক্যতার দিকে নিয়ে যাবে"
-    },
-    {
-      "location": "html: Charity definition",
-      "severity": "major",
-      "source_quote": "benevolence; goodwill; that disposition of the heart which inclines men to think favorably of their fellow men",
-      "suggested_fix": "সংশ্লিষ্ট অংশ করুন “পরোপকারিতা; সদিচ্ছা; হৃদয়ের সেই প্রবণতা যা মানুষকে অন্যদের সম্বন্ধে সদ্ভাব পোষণ করতে”।",
-      "translation_quote": "কৃপা; সদাশয়তা; হৃদয়ের সেই প্রবৃত্তি যা মানুষকে তাদের প্রতিবেশীর প্রহরে সহানুভূতিশীলভাবে ভাবতে"
-    },
-    {
-      "location": "html: paragraph ending with the leaven illustration",
-      "severity": "major",
-      "source_quote": "A little leaven leaveneth the whole lump.",
-      "suggested_fix": "“সামান্য খামির গোটা ময়দার তালকে ফুলিয়ে তোলে।” লিখুন।",
-      "translation_quote": "সামান্য খামির গোটা খামিরকে ফুলিয়ে দেয়।"
-    },
-    {
-      "location": "html: paragraph beginning “The ornaments of modesty”",
-      "severity": "major",
-      "source_quote": "modesty ... quietness ... the god of this world",
-      "suggested_fix": "“লজ্জা” বদলে “শালীনতা”, “ক্ষান্ততা” বদলে “শান্তভাব” এবং “এই জগতের আলৌকিক দেবতার” বদলে “এই জগতের দেবতার” লিখুন।",
-      "translation_quote": "লজ্জা ... ক্ষান্ততা ... এই জগতের আলৌকিক দেবতার"
-    },
-    {
-      "location": "html: paragraph following Galatians 6:7",
-      "severity": "major",
-      "source_quote": "not just for the unconverted ... dirty and unkempt ... ribbons, bows, frills, lace",
-      "suggested_fix": "সংশ্লিষ্ট অংশগুলি করুন “কেবল অরূপান্তরিতদের জন্য নয়”, “নোংরা ও অপরিপাটি”, এবং “ফিতা, ফিতার ফুল, কুচি, লেস”।",
-      "translation_quote": "কেবল অনরূপ নয় ... নোংরা বা অনুপযুক্ত ... রিবন, ফিতো, ঝরনা, লেইস"
-    },
-    {
-      "location": "html: definitions and citations retaining English labels",
+      "location": "translation.html: ১ পিতর 3:3-6 উদ্ধৃতি",
       "severity": "minor",
-      "source_quote": "Adorn; Plaiting; Apparel; Ornament; Meek; Quiet; Subjection; Afraid; Amazement; Entangleth; Shun; Profane; Vain; Flee; Lusts; Righteousness; Faith; Charity; Peace; Pure; Shamefacedness; Sobriety; Matthew 5:8; 1 Peter 3:3-6; see Hebrews 11:17 and Genesis 22:13",
-      "suggested_fix": "সংজ্ঞার শিরোশব্দগুলি যথাক্রমে করুন: “সজ্জিত করা; বেণী করা; পোশাক; অলঙ্কার; নম্র; শান্ত; অধীনতা; ভীত; বিস্ময়; জড়িয়ে ফেলা; এড়িয়ে চলা; অপবিত্র; অসার; পালানো; কামনা; ধার্মিকতা; বিশ্বাস; প্রেম; শান্তি; শুদ্ধ; লজ্জাশীলতা; সংযম”। উদ্ধৃতির পরিচয়গুলি করুন “মথি 5:8”, “১ পিতর 3:3-6”, এবং “দেখুন ইব্রীয় 11:17 ও আদিপুস্তক 22:13”; সংখ্যা ও অবস্থান অক্ষুণ্ণ রাখুন।",
-      "translation_quote": "Adorn; Plaiting; Apparel; Ornament; Meek; Quiet; Subjection; Afraid; Amazement; Entangleth; Shun; Profane; Vain; Flee; Lusts; Righteousness; Faith; Charity; Peace; Pure; Shamefacedness; Sobriety; Matthew 5:8; 1 Peter 3:3-6; see Hebrews 11:17 and Genesis 22:13"
-    },
-    {
-      "location": "html: Adorn and Plaiting definitions; sentence after Shamefacedness definition",
-      "severity": "minor",
-      "source_quote": "to embellish by anything external or adventitious; folding, doubling, braiding; not giddiness or sensuality",
-      "suggested_fix": "অস্বচ্ছ অংশগুলি যথাক্রমে করুন “বাহ্যিক বা অতিরিক্ত কোনো কিছুর দ্বারা অলংকৃত করা”, “ভাঁজ করা, দ্বিগুণ করা, বেণী করা”, এবং “চপলতা বা কামুকতা দিয়ে নয়”।",
-      "translation_quote": "বাহ্যিক কোনো কিছুর দ্বারা পারিপার্শ্বিকভাবে সজসজ করা; ভাঁজ করা, দ্বিগুণ করা, চুল বোনা বা বেইলি করা; ছল ছটাও বা কামুকতায় নয়"
-    },
-    {
-      "location": "html: opening greeting and paragraph beginning “We live in a time”",
-      "severity": "minor",
-      "source_quote": "Jesus’ name; but rather to work for Him and His Kingdom",
-      "suggested_fix": "“ইশুর” বদলে “যিশুর” লিখুন; দ্বিতীয় অংশ করুন “বরং আমরা যেন তাঁর ও তাঁর রাজ্যের জন্য কাজ করি, তা-ই তিনি চান”।",
-      "translation_quote": "ইশুর নামে; বরং আমাদেরকে তাঁর এবং তাঁর রাজ্যের জন্য কাজ করতে চান"
+      "source_quote": "the hidden man of the heart",
+      "suggested_fix": "“হৃদয়ের গোপন অন্তঃসত্তা” বদলে “হৃদয়ের গুপ্ত অন্তঃপুরুষ” লিখুন।",
+      "translation_quote": "হৃদয়ের গোপন অন্তঃসত্তা"
     }
   ],
+  "finished_at": "2026-12-07T18:08:36+00:00",
   "id": "6a470388549c13d4c7d007d9bd46d478",
   "issue_id": "377baa09-4d0f-5fa0-a5b2-d1e98807db01",
   "language": "ben",
@@ -253,7 +168,7 @@
     }
   },
   "protected": false,
-  "quality_score": 53,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -272,7 +187,7 @@
     "total_reserved_usd": 0.795669,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "645f3b0dd9dba2fa145399753da1e466b9d79164115d769d8a631979fc803973",
   "translation_model_actual": "gpt-6.1-sol"
