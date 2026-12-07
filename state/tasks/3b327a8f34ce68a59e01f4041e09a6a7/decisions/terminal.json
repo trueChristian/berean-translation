@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — παράγραφος που αρχίζει «Η ελληνική λέξη»",
+      "severity": "minor",
+      "source_quote": "The Greek word translated fellowship in the New Testament is “Koinonia”",
+      "suggested_fix": "Αντικαταστήστε το «Η ελληνική λέξη που στην Καινή Διαθήκη αποδίδεται στα αγγλικά ως <em>αδελφική κοινωνία</em> είναι «κοινωνία»» με το «Η λέξη της Καινής Διαθήκης που δηλώνει την <em>αδελφική κοινωνία</em> είναι «κοινωνία»».",
+      "translation_quote": "Η ελληνική λέξη που στην Καινή Διαθήκη αποδίδεται στα αγγλικά ως <em>αδελφική κοινωνία</em> είναι «κοινωνία»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}
