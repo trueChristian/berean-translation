@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f216ee2072014303a75ffb5390dd01eb",
   "campaign": "auto-2390b27afa9edcce0e6a6643551f86755de0fe098f5f3d2950d63eeb00da62a3",
   "created_at": "2026-12-04T07:55:43+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 8536
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 619,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 497,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8891,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7788,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9510
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Kisha kitabu kinaendelea…”; quoted account of parents’ response",
+      "severity": "minor",
+      "source_quote": "“We are not friends when I am done spanking.”",
+      "suggested_fix": "Replace “Tunakuwa maadui baada ya kumchapa.” with “Hatuwi marafiki ninapomaliza kumchapa.”",
+      "translation_quote": "“Tunakuwa maadui baada ya kumchapa.”"
+    }
+  ],
+  "finished_at": "2026-12-07T15:25:07+00:00",
   "id": "ffbc0cb7ed3bdc5644dfd1fa8de50725",
   "issue_id": "14962b7b-2d94-5b43-a4c6-bbb78f074d1a",
   "language": "swa",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/472a699a4e84fccadc987ccf322e65a6edc4c6cf6fc0eb3890e2d694249f493a.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.090165,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "6920c856fa2a513b12f21cd4dcd109e9324f88124aabd26e3d963bd6ad2bdda8",
   "translation_model_actual": "gpt-6-luna"

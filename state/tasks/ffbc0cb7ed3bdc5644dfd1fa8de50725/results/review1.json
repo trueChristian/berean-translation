@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5ebd0b9f-de11-43f4-a51c-2bc8560f8894",
+    "response_id": "chatcmpl-EsUpCc6KwwOnkDZB6na0RClwnc9SO",
+    "usage": {
+      "completion_tokens": 619,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 497,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8891,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7788,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9510
+    }
+  },
+  "received_at": "2026-12-07T15:25:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Kisha kitabu kinaendelea…”; quoted account of parents’ response",
+        "severity": "minor",
+        "source_quote": "“We are not friends when I am done spanking.”",
+        "suggested_fix": "Replace “Tunakuwa maadui baada ya kumchapa.” with “Hatuwi marafiki ninapomaliza kumchapa.”",
+        "translation_quote": "“Tunakuwa maadui baada ya kumchapa.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}
