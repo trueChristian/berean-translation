@@ -13,9 +13,16 @@
       "event": "not_ready",
       "reason": "Missing, ambiguous, or truncated model response",
       "task": "a4de076eba76d172f24ea2c268a88e9f"
+    },
+    {
+      "at": "2026-12-07T08:26:36+00:00",
+      "campaign": "auto-abed163205a8e6929b418e16eb189243c7da7cd3ed042475e83b1c815a6a5a9a",
+      "event": "automatic_requested",
+      "previous_task": "a4de076eba76d172f24ea2c268a88e9f",
+      "task": "3db04079e5d08a574102575eebb911b8"
     }
   ],
   "language": "deu",
-  "latest_task": "a4de076eba76d172f24ea2c268a88e9f",
+  "latest_task": "3db04079e5d08a574102575eebb911b8",
   "published": null
 }
