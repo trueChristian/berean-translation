@@ -1,0 +1,56 @@
+{
+  "allocation_usd": 0.762607,
+  "authority_sha256": "f7a93a27a83b2a7a3e100376763e7eda0b31fd0cd4cced006b91038ff21f26cc",
+  "batches": [
+    {
+      "attempts": [
+        {
+          "evidence_sha256": "69911c9b851b2f217d7fdc532c31139ec744d7eb1837a756cdefb14063d333e0",
+          "priced_usage_usd": 0.01758925,
+          "stage": "review1",
+          "task": "3b327a8f34ce68a59e01f4041e09a6a7"
+        }
+      ],
+      "batch": "51bd85a3ba6d4c3facb4cf9c6f442a9b",
+      "payload_sha256": "b05d906f82d6b86448e2ae2a89878d00c5feb24c74e8cc7c2bba14bc9fe9c693",
+      "remote_id": "batch_6b16dfdd67248190b57ce82a85c77827",
+      "remote_status": "completed"
+    },
+    {
+      "attempts": [
+        {
+          "evidence_sha256": "a408ff720cf10a36766fc9dc244813c4202e568c69b1c9a6860ead65d46d22c8",
+          "priced_usage_usd": 0.0342905,
+          "stage": "correct",
+          "task": "3b327a8f34ce68a59e01f4041e09a6a7"
+        }
+      ],
+      "batch": "84e4fdb5947b40f3bfeb06ef9ed638f3",
+      "payload_sha256": "3a5232f6de6603ac51b43ec70ce66393d0d23e5f5e59ce3c662357149c96f0de",
+      "remote_id": "batch_6b16e125dde481908fa9d6ca895bdd23",
+      "remote_status": "completed"
+    },
+    {
+      "attempts": [
+        {
+          "evidence_sha256": "d111927f3f734c424c4fb34b258025cfca2e60d62f4b7895aa61ad4a8913c4a1",
+          "priced_usage_usd": 0.01186675,
+          "stage": "review2",
+          "task": "3b327a8f34ce68a59e01f4041e09a6a7"
+        }
+      ],
+      "batch": "a2e9da03e6874ec5bef216726273103a",
+      "payload_sha256": "d9d7fec55af55c3c2c6d2ccb4664ae5944965532ec0ba6ce9cfccf4f003b629e",
+      "remote_id": "batch_6b16e3c6b0848190af26d4597b39455a",
+      "remote_status": "completed"
+    }
+  ],
+  "campaign": "auto-29e2346692a1a3df68e0de9962aaf58f3c639491faf4da5fb8d9f5330393a051",
+  "provider_reported_usage_priced_usd": 0.063747,
+  "released_usd": 0.69886,
+  "sha256": "cfda469c760a931634b97c1cb61f78fcbd78c0d5dffd25e62cfc9948ffe1798f",
+  "tasks": {
+    "3b327a8f34ce68a59e01f4041e09a6a7": "e17630274a585aeff33ea3caefe98fe359f1f9f0e9d9d75fe4b790f6312cfe7c"
+  },
+  "version": 1
+}
