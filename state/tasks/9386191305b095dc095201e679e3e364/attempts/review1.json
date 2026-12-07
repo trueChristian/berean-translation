@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T14:26:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poema, segunda estrofe, linhas finais\",\"severity\":\"minor\",\"source_quote\":\"“And to push into the future / In strength, courage, hope, and love.”\",\"suggested_fix\":\"“E que nos impulsiones para o futuro / Com força, coragem, esperança e amor.”\",\"translation_quote\":\"“E que avancemos para o futuro / Com força, coragem, esperança e amor.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 429,
+    "content_evidence_truncated": false,
+    "content_sha256": "9bbf1b7700b73c2597f811bc4932af2245573b9e7264d84bec4dc38ff72f95cb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 499,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 381,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1948,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1945,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2447
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}
