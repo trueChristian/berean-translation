@@ -1,0 +1,196 @@
+{
+  "findings": [
+    {
+      "location": "html، الفقرة الثانية",
+      "severity": "major",
+      "source_quote": "beyond the normal loss of a friend ... hopelessly shattered in a ruinous heap",
+      "suggested_fix": "استبدل «يتجاوز فقدان صديق عادي» بـ«يتجاوز الألم المعتاد لفقدان صديق»، و«تحطمت hopelessly في كومة هائلة» بـ«تحطمت بلا رجاء وصارت كومة من الحطام».",
+      "translation_quote": "يتجاوز فقدان صديق عادي ... تحطمت hopelessly في كومة هائلة"
+    },
+    {
+      "location": "html، فقرة أزمة الإيمان",
+      "severity": "major",
+      "source_quote": "the sun of God's blessedness has been eclipsed",
+      "suggested_fix": "استبدل العبارة بـ«شمس بركة الله قد احتجبت».",
+      "translation_quote": "شمس بركة الله قد كُفِئَت"
+    },
+    {
+      "location": "html، اقتباس إرميا 15:18",
+      "severity": "major",
+      "source_quote": "Why is my pain perpetual, and my wound incurable, which refuseth to be healed?",
+      "suggested_fix": "استبدل بداية الاقتباس بـ«لماذا وجعي دائم، وجرحي لا يُشفى ويرفض الالتئام؟».",
+      "translation_quote": "لِمَ أَبْقَى وَجَعِي دَائِمًا، وَجُرْحِي مُؤَبَّدٌ، لاَ يَشْفَعُ؟"
+    },
+    {
+      "location": "html، اقتباس 2 كورنثوس 1:8-9 والعبارة التالية له",
+      "severity": "major",
+      "source_quote": "we were pressed out of measure, above strength ... preachers and penitents",
+      "suggested_fix": "استبدل «أَنَّنَا فُرِضْنَا عَلَيْنَا أَكْثَرَ مِنِ الطَّاقَةِ» بـ«أننا تعرضنا لضغط شديد يفوق طاقتنا»، و«الوعاظ والمذنبين» بـ«الوعاظ والتائبين».",
+      "translation_quote": "أَنَّنَا فُرِضْنَا عَلَيْنَا أَكْثَرَ مِنِ الطَّاقَةِ ... الوعاظ والمذنبين"
+    },
+    {
+      "location": "html، فقرة موسى تحت «جهل الآخرين»",
+      "severity": "major",
+      "source_quote": "–Acts 7:25",
+      "suggested_fix": "صحح اسم السفر إلى «أعمال الرسل 7:25» مع إبقاء المرجع في موضعه.",
+      "translation_quote": "–أَعْمَالُ الْأَيَّامِ 7:25"
+    },
+    {
+      "location": "html، نهاية فقرة موسى، لوقا 24:16",
+      "severity": "major",
+      "source_quote": "For the same cause that these two fervent disciples’ …eyes were holden that they should not know him",
+      "suggested_fix": "استبدل الجملة بـ«للسبب نفسه الذي من أجله كان هذان التلميذان الغيوران <em>…قد حُجبت أعينهما لكيلا يعرفاه –لوقا 24:16.</em>».",
+      "translation_quote": "لنفس السبب الذي به …تَعَيَّنَتْ عَلَيْهِمَا أَنَّ أَعْيُنَهُمَا مَحْجُوبَةٌ عَنْهُ لِكَيْ لاَ يَعْرِفَاهُ"
+    },
+    {
+      "location": "html، اقتباس 1 كورنثوس 13:12",
+      "severity": "major",
+      "source_quote": "through a glass, darkly",
+      "suggested_fix": "استبدل نص الاقتباس بـ«…في مرآة، على نحو غير واضح…».",
+      "translation_quote": "كَأَنَّهُ نَظَرٌ غَائِبٌ فِي مَرْآةٍ مُعْتِمَةٍ"
+    },
+    {
+      "location": "html، اقتباس تكوين 28:20-21",
+      "severity": "major",
+      "source_quote": "Jacob vowed a vow ... then shall the LORD be my God",
+      "suggested_fix": "استبدل «فَحَلَفَ يَعْقُوبُ قَسَمًا» بـ«ونذر يعقوب نذرًا»، و«فَيَكُونُ الرَّبُّ للهِ لِي» بـ«فيكون الرب إلهًا لي».",
+      "translation_quote": "فَحَلَفَ يَعْقُوبُ قَسَمًا ... فَيَكُونُ الرَّبُّ للهِ لِي"
+    },
+    {
+      "location": "html، اقتباس تكوين 32:24-28",
+      "severity": "major",
+      "source_quote": "Jacob was left alone; and there wrestled a man with him ... touched the hollow of his thigh; and the hollow of Jacob's thigh was out of joint",
+      "suggested_fix": "استبدل الجزء الأول بـ«وبقي يعقوب وحده، وصارعه رجل إلى طلوع الفجر. ولما رأى أنه لا يقوى عليه، لمس تجويف فخذه، فانخلع مفصل فخذ يعقوب وهو يصارعه».",
+      "translation_quote": "فَتَرَكَ يَعْقُوبُ وَحْدَهُ، وَمَاتَازَلَ رَجُلٌ يُلاَكِمُهُ ... لَمَسَ عَصَبَ فَخِذِهِ، فَانْخَلَعَ عَضُدُ فَخِذِ يَعْقُوبَ وَهُوَ يُلاَكِمُهُ"
+    },
+    {
+      "location": "html، اقتباس لوقا 24:20",
+      "severity": "major",
+      "source_quote": "the chief priests and our rulers",
+      "suggested_fix": "استبدل «رُؤَسَاءُ الْكَهَنَةِ وَأَوْلِيَاؤُنَا» بـ«رؤساء الكهنة وحكامنا».",
+      "translation_quote": "رُؤَسَاءُ الْكَهَنَةِ وَأَوْلِيَاؤُنَا"
+    },
+    {
+      "location": "html، فقرة «القدر السيئ» قبل أيوب 24:17",
+      "severity": "major",
+      "source_quote": "Though there may be a volley of good reciprocating them",
+      "suggested_fix": "استبدل العبارة بـ«ومع أن موجات من الخير قد تأتيهم في المقابل».",
+      "translation_quote": "بالرغم من أن هناك قد يكون رَدٌّ صالحٌ منهم"
+    },
+    {
+      "location": "html، اقتباس أيوب 3:1-6",
+      "severity": "major",
+      "source_quote": "the night in which it was said, There is a man child conceived ... let the blackness of the day terrify it",
+      "suggested_fix": "استبدل «إِنَّ وَلَدًا ذُكِرَ» بـ«قد حُبل بذكر»، و«لِيُرْعِبْهُ أَسْمَارُ النَّهَارِ» بـ«لترعبه حلكة النهار».",
+      "translation_quote": "إِنَّ وَلَدًا ذُكِرَ ... لِيُرْعِبْهُ أَسْمَارُ النَّهَارِ"
+    },
+    {
+      "location": "html، اقتباس 2 ملوك 5:11",
+      "severity": "major",
+      "source_quote": "call on the name of the LORD his God ... recover the leper",
+      "suggested_fix": "استبدل «وَيَسْتَدْعِي بِاسْمِ الرَّبِّ إِلَهِهِ» بـ«ويدعو باسم الرب إلهه»، و«وَيُشْفِ التَّجْنُبَ» بـ«ويشفي الأبرص».",
+      "translation_quote": "وَيَسْتَدْعِي بِاسْمِ الرَّبِّ إِلَهِهِ ... وَيُشْفِ التَّجْنُبَ"
+    },
+    {
+      "location": "html، اقتباس تكوين 15:12",
+      "severity": "major",
+      "source_quote": "an horror of great darkness fell upon him",
+      "suggested_fix": "استبدل العبارة بـ«وإذا برعب ظلمة عظيمة يقع عليه».",
+      "translation_quote": "وَإِذَا رُؤْيَةٌ مَرَاعِبِ الظُّلْمَةِ سَقَطَتْ عَلَيْهِ"
+    },
+    {
+      "location": "html، فقرة انتظار إبراهيم",
+      "severity": "major",
+      "source_quote": "to receive his offering ... dark enough for us to see the stars and quiet enough to hear His voice",
+      "suggested_fix": "استبدل «ليتقبل نذوره» بـ«ليتقبل قربانه»، وأكمل العبارة الأخيرة إلى «لتظلم الأمور بما يكفي لنرى النجوم، وتهدأ بما يكفي لنسمع صوته».",
+      "translation_quote": "ليتقبل نذوره ... لتظلم الأمور بما يكفي لنرى النجوم ونصغي لصوته"
+    },
+    {
+      "location": "html، اقتباس لوقا 24:21 تحت «نفاد الصبر»",
+      "severity": "major",
+      "source_quote": "And beside all this, to day is the third day since these things were done",
+      "suggested_fix": "استبدل نص الاقتباس بـ«…وفوق هذا كله، اليوم هو اليوم الثالث منذ حدثت هذه الأمور –لوقا 24:21.» مع إبقاء وسم em.",
+      "translation_quote": "وَإِلَى جَمِيعِ هَذَا الْيَوْمَ ثَالِثُ هَذِهِ الأُمُورِ مُنْذُ صَارَتْ هَذِهِ الأُمُورُ"
+    },
+    {
+      "location": "html، اقتباس لوقا 24:22-23",
+      "severity": "major",
+      "source_quote": "certain women also of our company made us astonished ... which said that he was alive",
+      "suggested_fix": "استبدل بداية الاقتباس بـ«بل إن بعض النساء من جماعتنا أدهشننا، إذ ذهبن مبكرًا إلى القبر»، وخاتمته بـ«وقالوا إنه حي».",
+      "translation_quote": "بَعْضُ النِّسَاءِ مِنْ رِفْقَتِنَا أَخْرَجْنَا مَسْرُورِينَ، الَّذِي تَنَبَّهْنَ مُبَكِّرًا إِلَى الْقَبْرِ ... قَالُوا أَنَّهُ قَائِمٌ"
+    },
+    {
+      "location": "html، فقرة «الشفقة على الذات»",
+      "severity": "major",
+      "source_quote": "a person immersed in self-pity",
+      "suggested_fix": "استبدل «غارقًا في الاستغاثة بالذات» بـ«غارقًا في الشفقة على الذات».",
+      "translation_quote": "شخصًا غارقًا في الاستغاثة بالذات"
+    },
+    {
+      "location": "html، فقرة يوحنا المعمدان",
+      "severity": "major",
+      "source_quote": "witnessed the thundering voice from heaven ... pointed his disciples to …the Lamb of God",
+      "suggested_fix": "استبدل «وشهد بصوتٍ رعدي من السماء» بـ«وسمع الصوت المدوي من السماء»، و«وأشار إلى تلاميذه» بـ«ووجّه تلاميذه إلى».",
+      "translation_quote": "وشهد بصوتٍ رعدي من السماء ... وأشار إلى تلاميذه"
+    },
+    {
+      "location": "html، فقرة يوحنا المعمدان، وصف اعتياده",
+      "severity": "major",
+      "source_quote": "He had been well accustomed to the lack of comfort and a meager diet",
+      "suggested_fix": "استبدل «كان معتادًا على قسوة السجن وطعامٍ زهيد» بـ«كان معتادًا تمامًا على شظف العيش وقلة الطعام».",
+      "translation_quote": "كان معتادًا على قسوة السجن وطعامٍ زهيد"
+    },
+    {
+      "location": "html، الفقرة الأولى من الخاتمة",
+      "severity": "major",
+      "source_quote": "Jesus Himself was tempted in a similar manner to us",
+      "suggested_fix": "استبدل العبارة بـ«ويسوع نفسه تعرّض لتجربة مشابهة لما نتعرض له».",
+      "translation_quote": "وحُوِّضَ يسوع نفسه بمِثل هذه التجربة عنا"
+    },
+    {
+      "location": "html، الفقرة عن رفيق كليوباس",
+      "severity": "major",
+      "source_quote": "their identity was omitted",
+      "suggested_fix": "استبدل «لكن تُركت هويتهما محذوفة» بـ«لكن هوية ذلك الرفيق لم تُذكر»؛ فالمقصود هو الرفيق غير المسمى وحده.",
+      "translation_quote": "لكن تُركت هويتهما محذوفة"
+    },
+    {
+      "location": "html، الفقرة عن رفيق كليوباس، العودة إلى أورشليم",
+      "severity": "major",
+      "source_quote": "our joyous dash back to the city of peace",
+      "suggested_fix": "استبدل «نهرب بفرح إلى مدينة السلام لنبث الأخبار» بـ«نسرع بفرح عائدين إلى مدينة السلام».",
+      "translation_quote": "نهرب بفرح إلى مدينة السلام لنبث الأخبار"
+    },
+    {
+      "location": "html، الفقرة الأخيرة قبل القصيدة",
+      "severity": "major",
+      "source_quote": "a highly personal convocation with God",
+      "suggested_fix": "استبدل «استدعاء شخصي للغاية مع الله» بـ«لقاء شخصي للغاية مع الله».",
+      "translation_quote": "استدعاء شخصي للغاية مع الله"
+    },
+    {
+      "location": "html، السطر الأول من القصيدة",
+      "severity": "major",
+      "source_quote": "Long my imprisoned spirit lay",
+      "suggested_fix": "استبدل السطر بـ«طويلًا لبثت روحي سجينةً،» مع الحفاظ على فاصل السطر.",
+      "translation_quote": "طِوالَ زُجِرَتْ رُوحِي مُقَيَّدَةً،"
+    },
+    {
+      "location": "html، فقرة الطريق إلى عمواس وفقرة انتصار يعقوب",
+      "severity": "minor",
+      "source_quote": "about threescore furlongs ... he limped away",
+      "suggested_fix": "صحح «حوالي ستون فرلنغًا» إلى «نحو ستين فرلنغًا»، و«ابتعد يعرجًا» إلى «مضى يعرج».",
+      "translation_quote": "حوالي ستون فرلنغًا ... ابتعد يعرجًا"
+    },
+    {
+      "location": "html، فقرات إرميا والشفقة على الذات والخاتمة",
+      "severity": "minor",
+      "source_quote": "the weeping prophet ... psychology has uncovered ... good news ... His voice rang out",
+      "suggested_fix": "صحح «النبي الباكٍ» إلى «النبي الباكي»، و«كشفت علم النفس» إلى «كشف علم النفس»، و«بشرًا سارًا» إلى «بشرى سارة»، و«ارتفعت صوته» إلى «ارتفع صوته».",
+      "translation_quote": "النبي الباكٍ ... كشفت علم النفس ... بشرًا سارًا ... ارتفعت صوته"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}
