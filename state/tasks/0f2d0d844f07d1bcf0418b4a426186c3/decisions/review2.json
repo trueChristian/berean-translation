@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo sobre la despedida de los presos enviados a Siberia",
+      "severity": "minor",
+      "source_quote": "“When, however, on the last evening, she crossed the prison court”",
+      "suggested_fix": "«Sin embargo, la última noche, cuando cruzó el patio de la prisión…»",
+      "translation_quote": "«Sin embargo, cuando la última noche cruzó el patio de la prisión…»"
+    },
+    {
+      "location": "Párrafo que describe su entrega a la labor diaria",
+      "severity": "minor",
+      "source_quote": "“She spent herself to the uttermost farthing.”",
+      "suggested_fix": "«Se entregó por completo.»",
+      "translation_quote": "«Se entregó hasta el último aliento.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

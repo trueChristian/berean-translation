@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9216cad92eda4034885af11e7cbccc3f",
   "campaign": "auto-21d59455301e560e23c08f8109f5a7ae630a56e48d6bd18670ddba5d98f9aecf",
   "created_at": "2026-12-07T10:23:59+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 13724
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 877,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 695,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9507,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8404,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10384
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Primer pasaje bíblico citado, párrafo que empieza «Se agitó, muy perturbada…»",
-      "severity": "major",
-      "source_quote": "«Go, get thee to them of the captivity, unto the children of thy people, and speak to them.»",
-      "suggested_fix": "Sustituir «Ve y entra a los cautivos, a los hijos de tu pueblo, y háblales» por «Ve a los cautivos, a los hijos de tu pueblo, y háblales».",
-      "translation_quote": "«Ve y entra a los cautivos, a los hijos de tu pueblo, y háblales»"
+      "location": "Párrafo sobre la despedida de los presos enviados a Siberia",
+      "severity": "minor",
+      "source_quote": "“When, however, on the last evening, she crossed the prison court”",
+      "suggested_fix": "«Sin embargo, la última noche, cuando cruzó el patio de la prisión…»",
+      "translation_quote": "«Sin embargo, cuando la última noche cruzó el patio de la prisión…»"
+    },
+    {
+      "location": "Párrafo que describe su entrega a la labor diaria",
+      "severity": "minor",
+      "source_quote": "“She spent herself to the uttermost farthing.”",
+      "suggested_fix": "«Se entregó por completo.»",
+      "translation_quote": "«Se entregó hasta el último aliento.»"
     }
   ],
+  "finished_at": "2026-12-07T18:43:17+00:00",
   "id": "0f2d0d844f07d1bcf0418b4a426186c3",
   "issue_id": "0d097077-9f48-4ce1-8074-252258d59d01",
   "language": "spa",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.090538,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "385aeb5b4a7bcbf512c0d5b8310c2fd8f5f85b86d43d077caf80670ee93c6738",
   "translation_model_actual": "gpt-6-luna"

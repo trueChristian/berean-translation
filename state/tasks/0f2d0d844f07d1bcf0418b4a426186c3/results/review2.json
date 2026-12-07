@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9d191de5-5b76-4371-83d4-267670f84008",
+    "response_id": "chatcmpl-EsXvLgAcdDFFvKug2Lk7Yq9Q0x2NI",
+    "usage": {
+      "completion_tokens": 877,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 695,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9507,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8404,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10384
+    }
+  },
+  "received_at": "2026-12-07T18:43:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo sobre la despedida de los presos enviados a Siberia",
+        "severity": "minor",
+        "source_quote": "“When, however, on the last evening, she crossed the prison court”",
+        "suggested_fix": "«Sin embargo, la última noche, cuando cruzó el patio de la prisión…»",
+        "translation_quote": "«Sin embargo, cuando la última noche cruzó el patio de la prisión…»"
+      },
+      {
+        "location": "Párrafo que describe su entrega a la labor diaria",
+        "severity": "minor",
+        "source_quote": "“She spent herself to the uttermost farthing.”",
+        "suggested_fix": "«Se entregó por completo.»",
+        "translation_quote": "«Se entregó hasta el último aliento.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

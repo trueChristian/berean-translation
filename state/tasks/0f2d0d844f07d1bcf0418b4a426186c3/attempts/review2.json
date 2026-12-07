@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T18:43:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Párrafo sobre la despedida de los presos enviados a Siberia\",\"severity\":\"minor\",\"source_quote\":\"“When, however, on the last evening, she crossed the prison court”\",\"suggested_fix\":\"«Sin embargo, la última noche, cuando cruzó el patio de la prisión…»\",\"translation_quote\":\"«Sin embargo, cuando la última noche cruzó el patio de la prisión…»\"},{\"location\":\"Párrafo que describe su entrega a la labor diaria\",\"severity\":\"minor\",\"source_quote\":\"“She spent herself to the uttermost farthing.”\",\"suggested_fix\":\"«Se entregó por completo.»\",\"translation_quote\":\"«Se entregó hasta el último aliento.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 703,
+    "content_evidence_truncated": false,
+    "content_sha256": "d7927bf04b575a0d891d3cb7d76448358414239bf3d2a1815f29b320f7f278b7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 877,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 695,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9507,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8404,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10384
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}
