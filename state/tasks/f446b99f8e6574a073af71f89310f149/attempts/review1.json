@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T16:40:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"4문단\",\"severity\":\"minor\",\"source_quote\":\"after having asked in a few words the Lord’s blessing upon his precious Word\",\"suggested_fix\":\"귀한 말씀 위에 주님의 복을 몇 마디로 구한 뒤\",\"translation_quote\":\"귀한 말씀을 주신 주님의 복을 몇 마디로 구한 뒤\"},{\"location\":\"6문단\",\"severity\":\"minor\",\"source_quote\":\"before being conscious to myself of having derived comfort, encouragement, humbling of soul, etc.\",\"suggested_fix\":\"위로와 격려를 얻고 영혼이 겸손해지는 등의 유익을 얻었다고 의식하기까지\",\"translation_quote\":\"위로와 격려를 얻고 영혼이 낮아지는 등의 일을 깨닫기까지\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 750,
+    "content_evidence_truncated": false,
+    "content_sha256": "8c3731c7dcd051de82bda1c63a81eb9649dc0b3d45d6864c38a1e3f49a174518",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 894,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 694,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4872,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4869,
+        "cached_tokens": 0
+      },
+      "total_tokens": 5766
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

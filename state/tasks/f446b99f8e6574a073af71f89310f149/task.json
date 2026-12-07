@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "94f9afa6de94475faa7a0266fa9cd655",
   "campaign": "auto-2551909f05024b855bca6044ae204dbf5b80fb9f3adf34d082f18eef26509c1f",
   "created_at": "2026-12-07T10:02:03+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 4518
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 894,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 694,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4872,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4869,
+          "cached_tokens": 0
+        },
+        "total_tokens": 5766
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "4문단",
+      "severity": "minor",
+      "source_quote": "after having asked in a few words the Lord’s blessing upon his precious Word",
+      "suggested_fix": "귀한 말씀 위에 주님의 복을 몇 마디로 구한 뒤",
+      "translation_quote": "귀한 말씀을 주신 주님의 복을 몇 마디로 구한 뒤"
+    },
+    {
+      "location": "6문단",
+      "severity": "minor",
+      "source_quote": "before being conscious to myself of having derived comfort, encouragement, humbling of soul, etc.",
+      "suggested_fix": "위로와 격려를 얻고 영혼이 겸손해지는 등의 유익을 얻었다고 의식하기까지",
+      "translation_quote": "위로와 격려를 얻고 영혼이 낮아지는 등의 일을 깨닫기까지"
+    }
+  ],
+  "finished_at": "2026-12-07T16:40:44+00:00",
   "id": "f446b99f8e6574a073af71f89310f149",
   "issue_id": "07955de4-6574-4a4b-9c1b-f216374c02ee",
   "language": "kor",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/bfe4511f50a69a5182e6858a6619d9581a84acbcd1c7efdbc1bf257f8ca47dea.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.08791,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "ec1e388910e3aa260fd46b2d82e61335d33e6f09519dfd68d4d6a1a9f0ff5121",
   "translation_model_actual": "gpt-6-luna"
