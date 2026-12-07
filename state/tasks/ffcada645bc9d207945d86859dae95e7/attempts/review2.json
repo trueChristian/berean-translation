@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:03:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf tentang pengumuman dan inning ketujuh\",\"severity\":\"minor\",\"source_quote\":\"“7th-inning stretches”\",\"suggested_fix\":\"Ganti “peregangan inning 7<sup>ke</sup>” dengan “tradisi berdiri dan meregangkan badan pada inning ketujuh”.\",\"translation_quote\":\"“peregangan inning 7<sup>ke</sup>”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 385,
+    "content_evidence_truncated": false,
+    "content_sha256": "ae671c4260b3bfa746960c617c5f63abf61cf05a40a6e4ad4f0bd1f5b6b5aa4d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 990,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 863,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13323,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12220,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14313
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

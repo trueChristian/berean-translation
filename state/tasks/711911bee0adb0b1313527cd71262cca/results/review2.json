@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "11f2e3dc-cbd2-4a1c-b3a5-a2f5d943f7b1",
+    "response_id": "chatcmpl-EsTEef6V3CKDWav0Q7XPOV4FUs9w9",
+    "usage": {
+      "completion_tokens": 855,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 749,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12777,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11674,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13632
+    }
+  },
+  "received_at": "2026-12-07T15:03:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final prose paragraph, sentence 2",
+        "severity": "minor",
+        "source_quote": "There is much written already that is worthy of our meditations.",
+        "suggested_fix": "Daar is reeds baie geskryf wat nadenkenswaardig is.",
+        "translation_quote": "Daar is reeds baie geskryf wat ons waardig is om oor na te dink."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

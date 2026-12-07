@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Nye scener fra dagens misjonærers liv»",
+      "severity": "minor",
+      "source_quote": "“from the upper chamber of the Jewish capital”",
+      "suggested_fix": "Bytt «overetasjen» med «øvre salen» for å gjengi rommet, ikke etasjen.",
+      "translation_quote": "«fra overetasjen i den jødiske hovedstaden»"
+    },
+    {
+      "location": "Paragraph beginning «Men i en større betydning får Apostlenes gjerninger ingen konklusjon»",
+      "severity": "minor",
+      "source_quote": "“in his own flesh”",
+      "suggested_fix": "Bruk «i sin egen kropp» eller «i sitt eget legeme» i stedet for det lite idiomatiske «i sitt eget kjøtt».",
+      "translation_quote": "«i sitt eget kjøtt»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

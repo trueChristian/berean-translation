@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "major",
+      "source_quote": "“when I would ask Papa what he thought about something, or what he thought I should do”",
+      "suggested_fix": "Replace «یا میرے خیال میں مجھے کیا کرنا چاہیے» with «یا وہ کیا سمجھتے تھے کہ مجھے کیا کرنا چاہیے» so the question remains what Papa thought I should do.",
+      "translation_quote": "«جب میں پاپا سے پوچھتا کہ وہ کسی بات کے بارے میں کیا سوچتے ہیں یا میرے خیال میں مجھے کیا کرنا چاہیے»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

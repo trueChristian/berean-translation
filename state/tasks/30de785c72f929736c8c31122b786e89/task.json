@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1a6e8576ed984aaf950e3c633bfccab8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -48,18 +47,40 @@
         },
         "total_tokens": 11570
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 677,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7926,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6823,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8603
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[66]: source /article[1]/p[16]/strong[2] ('start', 'strong', ()); translation /article[1]/p[16]/em[2] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "Article, paragraph beginning “Akhirnya, kembali kepada para saudari…”; Romans 12:16 quotation",
+      "severity": "major",
+      "source_quote": "“Mind not high things, but condescend to men of low estate.”",
+      "suggested_fix": "Translate the second clause as an instruction to associate with or show regard for humble/lowly people, for example: “janganlah memikirkan perkara-perkara yang tinggi, tetapi bergaullah dengan orang-orang yang rendah hati.”",
+      "translation_quote": "“janganlah memikirkan perkara-perkara yang tinggi, tetapi arahkanlah dirimu kepada perkara-perkara yang sederhana.”"
     }
   ],
+  "finished_at": "2026-12-07T15:03:43+00:00",
   "id": "30de785c72f929736c8c31122b786e89",
   "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
   "language": "ind",
@@ -148,9 +169,11 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f95ed20748566b1efee5997eac8a06bc76e5facfa4f4ef3f39e2fbc86af23ceb.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +189,7 @@
     "total_reserved_usd": 0.089796,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "ea0865bebdbd42a30af5e925e660324ec251926204338bd9417ac5da073131e2",
   "translation_model_actual": "gpt-6-luna"

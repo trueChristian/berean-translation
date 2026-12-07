@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:03:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening Scripture quotation (Titus 2:4)\",\"severity\":\"major\",\"source_quote\":\"That they may teach the young women to be sober, to love their husbands, to love their children\",\"suggested_fix\":\"在“好指教年轻妇人”后补上“谨守”，如：“好指教年轻妇人谨守、爱丈夫、爱儿女……”\",\"translation_quote\":\"作善事的教师，好指教年轻妇人爱丈夫、爱儿女\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 480,
+    "content_evidence_truncated": false,
+    "content_sha256": "ce0c202e252995146171a1d85ca9b6d69073d3ad3b222a3fe1c55573308c1886",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 605,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 470,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7512,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6409,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8117
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

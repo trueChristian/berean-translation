@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph 13, Psalm 19:14 quotation",
+      "severity": "minor",
+      "source_quote": "“O Lord, my strength, and my redeemer.”",
+      "suggested_fix": "Replace «rocha minha» with «minha força» to preserve the printed meaning of “my strength.”",
+      "translation_quote": "«Senhor, rocha minha e redentor meu.»"
+    },
+    {
+      "location": "Article paragraph 10",
+      "severity": "minor",
+      "source_quote": "“Be dependable, be punctual, be prompt, and be responsible.”",
+      "suggested_fix": "Replace «diligente» with «pontual» or another term conveying being prompt/on time, preserving the source’s distinction between punctual and prompt.",
+      "translation_quote": "«Seja confiável, pontual, diligente e responsável.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

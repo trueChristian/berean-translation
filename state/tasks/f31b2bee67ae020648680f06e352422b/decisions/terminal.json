@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "जागृति की प्रार्थना का 1953 का उदाहरण",
+      "severity": "major",
+      "source_quote": "“a half night of prayer was called. Duncan Campbell called on a local blacksmith to pray about midnight.”",
+      "suggested_fix": "“आधी रात की प्रार्थना सभा रखी गई। डंकन कैंपबेल ने आधी रात के आसपास एक स्थानीय लोहार से प्रार्थना करने को कहा।”",
+      "translation_quote": "“आधी रात तक चलने वाली प्रार्थना सभा रखी गई। डंकन कैंपबेल ने आधी रात के आसपास एक स्थानीय लोहार से प्रार्थना करने को कहा।”"
+    },
+    {
+      "location": "“REVIVAL IS . . .” के बाद का अनुच्छेद—परमेश्वर और उद्धार",
+      "severity": "major",
+      "source_quote": "“David said in the Psalms, ‘God is become my salvation.’”",
+      "suggested_fix": "“दाऊद ने भजनों में कहा, ‘परमेश्वर मेरा उद्धार बना है।’”",
+      "translation_quote": "“दाऊद ने भजनों में कहा, ‘परमेश्वर मेरा उद्धार हो गया है।’”"
+    },
+    {
+      "location": "अंतिम अनुच्छेद—प्रार्थना में लगे रहने का परिणाम",
+      "severity": "major",
+      "source_quote": "“they will prevail with God, and revival will come.”",
+      "suggested_fix": "“वे परमेश्वर से विनती करके उसे राज़ी करेंगे, और जागृति आएगी।”",
+      "translation_quote": "“वे परमेश्वर से विजय पाएँगे और जागृति आएगी।”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

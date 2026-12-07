@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4d9a4e0e-a029-45d5-bd56-3d3843030905",
+    "response_id": "chatcmpl-EsTEQdJN8N1ZFM5zwZDZYK88X3tfF",
+    "usage": {
+      "completion_tokens": 531,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 411,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3901,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2798,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4432
+    }
+  },
+  "received_at": "2026-12-07T15:03:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphe 2",
+        "severity": "minor",
+        "source_quote": "“this church developed a ministry outreach”",
+        "suggested_fix": "Remplacer « ministère d’évangélisation » par « ministère tourné vers la communauté » (ou une formulation équivalente), qui ne réduit pas l’action à l’évangélisation.",
+        "translation_quote": "« cette Église a créé un ministère d’évangélisation »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

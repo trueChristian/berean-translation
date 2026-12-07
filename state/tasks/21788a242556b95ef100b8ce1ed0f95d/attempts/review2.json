@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:03:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"“क्रूस और धन-संपत्ति” section\",\"severity\":\"major\",\"source_quote\":\"“Go thy way, sell whatsoever thou hast, and give to the poor, and thou shalt have treasure in heaven: and come, take up the cross and follow me.”\",\"suggested_fix\":\"यीशु के उद्धरण में “आकर मेरे पीछे हो ले” से पहले “क्रूस उठाकर” जोड़ें, ताकि वाक्य हो: “...और आकर क्रूस उठाकर मेरे पीछे हो ले।”\",\"translation_quote\":\"“जा, जो कुछ तेरा है उसे बेचकर कंगालों को दे; और तुझे स्वर्ग में धन मिलेगा; और आकर मेरे पीछे हो ले।”\"},{\"location\":\"“भुलाया हुआ क्रूस” section\",\"severity\":\"major\",\"source_quote\":\"“the ultimate guerrilla tactic ... to overthrow domination by sin and self.”\",\"suggested_fix\":\"“पाप और स्वार्थ के प्रभुत्व को उखाड़ फेंकने की सर्वोच्च छापामार रणनीति” लिखें।\",\"translation_quote\":\"“पाप और स्वयं पर प्रभुत्व को उखाड़ फेंकने की सर्वोच्च छापामार रणनीति”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1571,
+    "content_evidence_truncated": false,
+    "content_sha256": "c7409faec076f4e7ed4bb36c4cf0d63a5cc65ef3926d6d02f411f56641cb24db",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 906,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 619,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13945,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12842,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14851
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

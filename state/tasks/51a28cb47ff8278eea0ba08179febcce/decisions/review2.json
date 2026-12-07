@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening Scripture quotation, Isaiah 28:9",
+      "severity": "major",
+      "source_quote": "“and whom shall he make to understand doctrine?”",
+      "suggested_fix": "“en vir wie wil hy die leer verstaanbaar maak?”",
+      "translation_quote": "“en vir wie wil hy die openbaring verstaanbaar maak?”"
+    },
+    {
+      "location": "“Die gebruik van die roede,” final paragraph",
+      "severity": "minor",
+      "source_quote": "“the blessings of getting a spanking”",
+      "suggested_fix": "“die seëninge daarvan om ’n pakslae te kry”",
+      "translation_quote": "“die seëninge van ’n pakslae kry”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

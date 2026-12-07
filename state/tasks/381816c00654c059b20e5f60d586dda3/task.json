@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1a6e8576ed984aaf950e3c633bfccab8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -48,18 +47,39 @@
         },
         "total_tokens": 19669
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 680,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 555,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12854,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11751,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13534
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[187]: source /article[1]/section[1]/p[1] ('end', 'p'); translation /article[1]/section[1]/p[1]/em[1] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "The pattern, paragraph beginning “Let’s look at wisdom”",
+      "severity": "minor",
+      "source_quote": "“thinking God’s thoughts after Him”",
+      "suggested_fix": "Replace «خدا کے بعد اس کے خیالات سوچنا» with «خدا کے خیالات کو اپنا کر سوچنا» to convey following God’s way of thinking.",
+      "translation_quote": "”خدا کے بعد اس کے خیالات سوچنا“"
     }
   ],
+  "finished_at": "2026-12-07T15:03:43+00:00",
   "id": "381816c00654c059b20e5f60d586dda3",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "urd",
@@ -148,9 +168,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ea04ba59d506eb4698a533fb758f54c0688bd5fca647f808ecf75dd43829ea25.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +188,7 @@
     "total_reserved_usd": 0.09193,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1c74030c470d93a57e401d9b28ae80c5e8a78a6595f0be1da71a4e9c1c609434",
   "translation_model_actual": "gpt-6-luna"

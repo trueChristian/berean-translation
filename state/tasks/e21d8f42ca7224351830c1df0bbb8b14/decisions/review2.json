@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe 2",
+      "severity": "minor",
+      "source_quote": "“this church developed a ministry outreach”",
+      "suggested_fix": "Remplacer « ministère d’évangélisation » par « ministère tourné vers la communauté » (ou une formulation équivalente), qui ne réduit pas l’action à l’évangélisation.",
+      "translation_quote": "« cette Église a créé un ministère d’évangélisation »"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

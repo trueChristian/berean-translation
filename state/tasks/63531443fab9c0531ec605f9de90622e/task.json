@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1a6e8576ed984aaf950e3c633bfccab8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 19853
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 880,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 605,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13325,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12222,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14205
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[156]: source /article[1]/p[39]/sup[1] ('start', 'sup', ()); translation /article[1]/p[39]/em[1] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "Apocalisse 4:10-11, apertura",
+      "severity": "major",
+      "source_quote": "“for thy pleasure they are and were created.”",
+      "suggested_fix": "Sostituisci «per tua volontà esistono e sono state create» con una resa che conservi l’idea che tutte le cose furono create per il piacere o la gioia di Dio, per esempio «per il tuo piacere esistono e furono create».",
+      "translation_quote": "«per tua volontà esistono e sono state create»"
+    },
+    {
+      "location": "Esodo 20:3-6, citazione",
+      "severity": "major",
+      "source_quote": "“And shewing mercy unto thousands of them that love me, and keep my commandments.”",
+      "suggested_fix": "Sostituisci «uso misericordia fino a mille generazioni» con «uso misericordia verso migliaia di quelli che mi amano e osservano i miei comandamenti», senza aggiungere «generazioni».",
+      "translation_quote": "«e uso misericordia fino a mille generazioni verso quelli che mi amano e osservano i miei comandamenti»"
     }
   ],
+  "finished_at": "2026-12-07T15:03:44+00:00",
   "id": "63531443fab9c0531ec605f9de90622e",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "ita",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ff301e3a39b42d9b0bf9205a9413ac7962b0dfb803d8b87b364fc28a86c8d606.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.128674,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "79157557c6e2bf3578fed7ba9286fb16f91e26394b83e43db75ff18c6c40e6cb",
   "translation_model_actual": "gpt-6-luna"

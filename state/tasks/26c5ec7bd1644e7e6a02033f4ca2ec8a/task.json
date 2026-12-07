@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1a6e8576ed984aaf950e3c633bfccab8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -48,18 +47,40 @@
         },
         "total_tokens": 20582
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 893,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 718,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13708,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12605,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14601
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[156]: source /article[1]/p[39]/sup[1] ('start', 'sup', ()); translation /article[1]/p[39]/em[1] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "Warumi 1:21-25, nukuu ya Maandiko",
+      "severity": "major",
+      "source_quote": "“Wherefore God also gave them up to uncleanness through the lusts of their own hearts, to dishonour their own bodies between themselves”",
+      "suggested_fix": "Badilisha “wapate kuziheshimu miili yao” ili iseme kwamba waliiaibisha miili yao wenyewe, kwa mfano: “ili wazinajisi miili yao wenyewe.”",
+      "translation_quote": "“Kwa sababu hiyo Mungu aliwaacha wafuate tamaa za mioyo yao, wapate kuziheshimu miili yao.”"
     }
   ],
+  "finished_at": "2026-12-07T15:03:43+00:00",
   "id": "26c5ec7bd1644e7e6a02033f4ca2ec8a",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "swa",
@@ -148,9 +169,11 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ff301e3a39b42d9b0bf9205a9413ac7962b0dfb803d8b87b364fc28a86c8d606.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +189,7 @@
     "total_reserved_usd": 0.128667,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "79157557c6e2bf3578fed7ba9286fb16f91e26394b83e43db75ff18c6c40e6cb",
   "translation_model_actual": "gpt-6-luna"

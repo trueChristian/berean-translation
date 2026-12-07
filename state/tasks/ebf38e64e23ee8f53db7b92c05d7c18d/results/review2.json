@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "78c4adbd-9c95-4e76-bc5a-254a310520ff",
+    "response_id": "chatcmpl-EsTEsDPaAIqSl2TDGMYqd1PEj3rSk",
+    "usage": {
+      "completion_tokens": 1049,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 848,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6552,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5449,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7601
+    }
+  },
+  "received_at": "2026-12-07T15:03:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragrafu inayoanza “Kama ilivyokuwa siku za Mfalme Yosia”",
+        "severity": "minor",
+        "source_quote": "“Dozens of practical areas changed in the land.”",
+        "suggested_fix": "“Mambo mengi ya kivitendo, kadhaa kadhaa, yalibadilika nchini.”",
+        "translation_quote": "“Mambo mengi ya kivitendo yalibadilika nchini.”"
+      },
+      {
+        "location": "Paragrafu inayoanza “Angalia mfano huu wa sala ya uamsho”",
+        "severity": "minor",
+        "source_quote": "“a half night of prayer was called”",
+        "suggested_fix": "“mkutano wa sala wa nusu usiku uliitishwa”",
+        "translation_quote": "“usiku wa nusu uliwekwa kwa ajili ya sala”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

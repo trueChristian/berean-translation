@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2, quotation of Matthew 22:37",
+      "severity": "major",
+      "source_quote": "“Thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind.”",
+      "suggested_fix": "Replace ״בכל מאודך״ with ״בכל שכלך״ in this quotation, so it reads: ״ואהבת את יהוה אלוהיך בכל לבבך ובכל נפשך ובכל שכלך.״",
+      "translation_quote": "״ואהבת את יהוה אלוהיך בכל לבבך ובכל נפשך ובכל מאודך.״"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

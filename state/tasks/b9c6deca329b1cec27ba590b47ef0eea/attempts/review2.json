@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:03:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Needs, third list item\",\"severity\":\"minor\",\"source_quote\":\"“provided remittance envelope”\",\"suggested_fix\":\"Replace “Überweisungsumschlag” with “Spendenumschlag” to describe the enclosed envelope for sending donations.\",\"translation_quote\":\"“dem dieser Zeitschrift beiliegenden Überweisungsumschlag”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 397,
+    "content_evidence_truncated": false,
+    "content_sha256": "d3084b6a9785b9f432998a72d4d5580459e0c2504018035f87db2582ae5597ea",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 532,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 427,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3911,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2808,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4443
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

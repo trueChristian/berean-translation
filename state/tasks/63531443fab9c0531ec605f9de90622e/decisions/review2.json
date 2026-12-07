@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Apocalisse 4:10-11, apertura",
+      "severity": "major",
+      "source_quote": "“for thy pleasure they are and were created.”",
+      "suggested_fix": "Sostituisci «per tua volontà esistono e sono state create» con una resa che conservi l’idea che tutte le cose furono create per il piacere o la gioia di Dio, per esempio «per il tuo piacere esistono e furono create».",
+      "translation_quote": "«per tua volontà esistono e sono state create»"
+    },
+    {
+      "location": "Esodo 20:3-6, citazione",
+      "severity": "major",
+      "source_quote": "“And shewing mercy unto thousands of them that love me, and keep my commandments.”",
+      "suggested_fix": "Sostituisci «uso misericordia fino a mille generazioni» con «uso misericordia verso migliaia di quelli che mi amano e osservano i miei comandamenti», senza aggiungere «generazioni».",
+      "translation_quote": "«e uso misericordia fino a mille generazioni verso quelli che mi amano e osservano i miei comandamenti»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

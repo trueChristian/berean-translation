@@ -3124,7 +3124,7 @@
       "ai_notice_required": true,
       "direction": "ltr",
       "html": "content/afr/articles/61996151-3b49-4498-9285-995520ca542d.html",
-      "html_sha256": "78519c068dcb05f563431aac3cafc9e4ff4e516d472f54132d8dee865ba1bd86",
+      "html_sha256": "d7ff2081fe20257129919a282351cf700092acb9474c6950c52330a50f352506",
       "human_reviewed": false,
       "id": "61996151-3b49-4498-9285-995520ca542d",
       "images": [
@@ -3145,9 +3145,9 @@
       "provider": "OpenAI",
       "review_model": "gpt-6-luna",
       "section": "’N WOORD VAN ’N DOKTER",
-      "source_revision": "58e50fca41cc0b53c8992502bd95166581036945",
-      "source_translation_key": "4287665e0bb0dbf9abc51c5feff816370fd437e282ddae8b58eaace1a92e537a",
-      "status": "stale",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "f6158bf1c87fc66657d71bd0a33204575faa769fd39561a3b491290821b928dd",
+      "status": "ready",
       "subtitle": null,
       "title": "Rus",
       "translation_model": "gpt-6-luna"
@@ -6360,6 +6360,38 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/afr/articles/bbe1e18d-0b15-470f-80ce-c0ddf9c03a0d.html",
+      "html_sha256": "1298ecb3a2162f5f26cc073282b972add228847795ea04f39e6a7bfbf7342024",
+      "human_reviewed": false,
+      "id": "bbe1e18d-0b15-470f-80ce-c0ddf9c03a0d",
+      "images": [
+        {
+          "alt": "William Booth.",
+          "public_path": "/images/articles/bbe1e18d-0b15-470f-80ce-c0ddf9c03a0d-1.jpg"
+        },
+        {
+          "alt": "Catherine Booth.",
+          "public_path": "/images/articles/bbe1e18d-0b15-470f-80ce-c0ddf9c03a0d-2.jpg"
+        }
+      ],
+      "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
+      "language": "afr",
+      "language_tag": "af",
+      "metadata": "content/afr/articles/bbe1e18d-0b15-470f-80ce-c0ddf9c03a0d.json",
+      "metadata_sha256": "71ec1b42078d59fbbd48b4b0ba198fa9016a48007a480f57dc9863e3edd75f84",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "Huisgeskiedenisse",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "eabf128174edb1cde594f0ab3b692d2a2976f5aa9855625a9eb9c377bd11d866",
+      "status": "ready",
+      "subtitle": "’N HUIS AAN DIE BRAND",
+      "title": "William en Catherine Booth se huislewe",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/afr/articles/bd2e73dd-b296-4983-a6ec-54a3527362d8.html",
       "html_sha256": "0f07777501a7c8de43e0af8b161a5d93673429c724d9bb6747058991c40f63cf",
       "human_reviewed": false,
@@ -7823,6 +7855,34 @@
       "subtitle": null,
       "title": "Van die Redakteur",
       "translation_model": "gpt-5-mini-2025-08-07"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/afr/articles/fb9e8f7a-021f-46d1-89c4-4896bbb5b92a.html",
+      "html_sha256": "9df83209afeb7c9c89eb8299ae77fa893c37f624c91bcddb6ce2b61c628a88bb",
+      "human_reviewed": false,
+      "id": "fb9e8f7a-021f-46d1-89c4-4896bbb5b92a",
+      "images": [
+        {
+          "alt": "Ben en Rachel Beiler sit by ’n tafel.",
+          "public_path": "/images/articles/fb9e8f7a-021f-46d1-89c4-4896bbb5b92a-1.jpg"
+        }
+      ],
+      "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
+      "language": "afr",
+      "language_tag": "af",
+      "metadata": "content/afr/articles/fb9e8f7a-021f-46d1-89c4-4896bbb5b92a.json",
+      "metadata_sha256": "bcd06c7d02906d27859dd6a515d529ef603a190c12ca713f0e09ee31dda1696a",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "Die Seëningehoek",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "1659ae7a7e63d2363b2a1f855f9f15ba7913827558d414279f97364bc2ce3b4d",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Vryheid uit slawerny",
+      "translation_model": "gpt-6-luna"
     },
     {
       "ai_notice_required": true,
@@ -11918,6 +11978,34 @@
       "status": "ready",
       "subtitle": null,
       "title": "حياة هادئة ومطمئنة؟",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "rtl",
+      "html": "content/ara/articles/7d047e24-76c4-4fb9-9172-3c9d5fafde78.html",
+      "html_sha256": "d7cd4ed05f6643ea98b1ea73925c93aa458d2396f6d34a8ab7871a4761433edc",
+      "human_reviewed": false,
+      "id": "7d047e24-76c4-4fb9-9172-3c9d5fafde78",
+      "images": [
+        {
+          "alt": "صندوق بريد يحمل اسم المجلة وعنوانها",
+          "public_path": "/images/articles/7d047e24-76c4-4fb9-9172-3c9d5fafde78-1.jpg"
+        }
+      ],
+      "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
+      "language": "ara",
+      "language_tag": "ar",
+      "metadata": "content/ara/articles/7d047e24-76c4-4fb9-9172-3c9d5fafde78.json",
+      "metadata_sha256": "e5ea4751d4ebac3cff2278ae69431aee5e7078469aedd58e69c85e14e31fc7e9",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "7cc096aea0ed8b37933f2ec05333c076afc03b29dd980d56f28786d2be5a4167",
+      "status": "ready",
+      "subtitle": null,
+      "title": "رسائل ثمينة من قرائنا",
       "translation_model": "gpt-6-luna"
     },
     {
@@ -19117,6 +19205,34 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/ben/articles/640035fc-d3c8-4bc6-ad2c-5cbcf19f2dc8.html",
+      "html_sha256": "3f22161ae42794e78472ba39f2447d88853744f88fc3764c8af39d8005bc9296",
+      "human_reviewed": false,
+      "id": "640035fc-d3c8-4bc6-ad2c-5cbcf19f2dc8",
+      "images": [
+        {
+          "alt": "কাঠের পাটাতনের ওপর কাটা একখানা রুটি",
+          "public_path": "/images/articles/640035fc-d3c8-4bc6-ad2c-5cbcf19f2dc8-1.jpg"
+        }
+      ],
+      "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
+      "language": "ben",
+      "language_tag": "bn",
+      "metadata": "content/ben/articles/640035fc-d3c8-4bc6-ad2c-5cbcf19f2dc8.json",
+      "metadata_sha256": "78e45eec09a5eaf294f4b418cd11d34887602c56ea2275cd47ff64c0850d9e57",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "বোনের কাছে বোন",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "9e4a61258447fcce60a821807a75b9fcdb015d33342d7861c1998270183f914c",
+      "status": "ready",
+      "subtitle": null,
+      "title": "ছোট ছোট বিষয়",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/ben/articles/64012528-bcec-4189-96b5-32a226869815.html",
       "html_sha256": "1623a827dac60d0b0a5a159e7ea3c833a4f594e2d22988a9322a8c5dd2d3d548",
       "human_reviewed": false,
@@ -23565,6 +23681,29 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/ben/articles/efffe061-e17b-45b0-81aa-74edf4736b76.html",
+      "html_sha256": "ed09c640d035cbd5b0fc4ad6a5331704d179b780b9fec79cc0533ef5b9de7b9b",
+      "human_reviewed": false,
+      "id": "efffe061-e17b-45b0-81aa-74edf4736b76",
+      "images": [],
+      "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
+      "language": "ben",
+      "language_tag": "bn",
+      "metadata": "content/ben/articles/efffe061-e17b-45b0-81aa-74edf4736b76.json",
+      "metadata_sha256": "94cd55f5d962dbf15aebc6451b08327f2527082c68b027166255908c5bf34617",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "d1c41e4976eb97182ba68b292bbe6d76729d6655510a09c0c08aaf13885bfde3",
+      "status": "ready",
+      "subtitle": null,
+      "title": "সেবাকাজের হালনাগাদ/আর্থিক প্রতিবেদন",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/ben/articles/f0465c03-d737-4201-bfc2-2f452ff5cbca.html",
       "html_sha256": "26abf4d2a9f1dbde30a344289b651f134c3bdadaa225f7904849e2fcc0725086",
       "human_reviewed": false,
@@ -24179,6 +24318,34 @@
       "subtitle": null,
       "title": "তুমি কিসের জন্য বেঁচে আছ?",
       "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/cmn/articles/0100060c-06cf-45aa-a9b2-062abcd353b4.html",
+      "html_sha256": "646bce0346de04fbc42983addfe244a3584255da620c5826801c227cd9396d4c",
+      "human_reviewed": false,
+      "id": "0100060c-06cf-45aa-a9b2-062abcd353b4",
+      "images": [
+        {
+          "alt": "两个女孩坐在户外。",
+          "public_path": "/images/articles/0100060c-06cf-45aa-a9b2-062abcd353b4-1.jpg"
+        }
+      ],
+      "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
+      "language": "cmn",
+      "language_tag": "zh-Hans",
+      "metadata": "content/cmn/articles/0100060c-06cf-45aa-a9b2-062abcd353b4.json",
+      "metadata_sha256": "6e4ce26058058ef87c2ef85be74bf7234d4ffb669dab3275a2acec90425af1cc",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "2075d58813f6f25ae7f76949c48b3a80c3f64f22c8b1477eb54f4927809a8596",
+      "status": "ready",
+      "subtitle": null,
+      "title": "如何为孩子祷告",
+      "translation_model": "gpt-6-luna"
     },
     {
       "ai_notice_required": true,
@@ -27740,6 +27907,38 @@
       "status": "ready",
       "subtitle": null,
       "title": "享受生活",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/cmn/articles/78e73c3f-280a-407c-a958-7e4656334c19.html",
+      "html_sha256": "635507d05eb01d142cef419e60d6c9d2b812bb0d0adf10ac70c464dde0904a9d",
+      "human_reviewed": false,
+      "id": "78e73c3f-280a-407c-a958-7e4656334c19",
+      "images": [
+        {
+          "alt": "户外打开的一本圣经，背景是树木",
+          "public_path": "/images/articles/78e73c3f-280a-407c-a958-7e4656334c19-1.jpg"
+        },
+        {
+          "alt": "一段带有注释的圣经经文，内容关乎认识基督并遵守他的诫命",
+          "public_path": "/images/articles/78e73c3f-280a-407c-a958-7e4656334c19-2.jpg"
+        }
+      ],
+      "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
+      "language": "cmn",
+      "language_tag": "zh-Hans",
+      "metadata": "content/cmn/articles/78e73c3f-280a-407c-a958-7e4656334c19.json",
+      "metadata_sha256": "36edf40f3ecbbcfeb64b7cce0b20b4a1d5e8960bf001b650c94974d455500251",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "adcd5972a0932e2399133889daa2a23d800ac0a46e83937764436c8bfa114f71",
+      "status": "ready",
+      "subtitle": null,
+      "title": "超越圣经",
       "translation_model": "gpt-6-luna"
     },
     {
@@ -31874,6 +32073,46 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/cmn/articles/ff756543-8b73-4182-a901-596bfa199152.html",
+      "html_sha256": "4d5ad5699b505508cb1e852573a483fca2372aabdd490e6fe8c8f4eb6b5d498b",
+      "human_reviewed": false,
+      "id": "ff756543-8b73-4182-a901-596bfa199152",
+      "images": [
+        {
+          "alt": "",
+          "public_path": "/images/articles/ff756543-8b73-4182-a901-596bfa199152-1.png"
+        },
+        {
+          "alt": "",
+          "public_path": "/images/articles/ff756543-8b73-4182-a901-596bfa199152-2.jpg"
+        },
+        {
+          "alt": "",
+          "public_path": "/images/articles/ff756543-8b73-4182-a901-596bfa199152-3.png"
+        },
+        {
+          "alt": "",
+          "public_path": "/images/articles/ff756543-8b73-4182-a901-596bfa199152-4.png"
+        }
+      ],
+      "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
+      "language": "cmn",
+      "language_tag": "zh-Hans",
+      "metadata": "content/cmn/articles/ff756543-8b73-4182-a901-596bfa199152.json",
+      "metadata_sha256": "4c828dd3db12aec934f1c4484a223574fd96d08ef4ccd730a1e3d02ad23cde34",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "7de4cfa2fe6549f65e0ee3370d32bdd3f411f37b40819a2295285f322d5e0a73",
+      "status": "ready",
+      "subtitle": null,
+      "title": "读者来信，弥足珍贵",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/cmn/articles/ffc67053-6abd-4a29-a3c0-e0417cbb0196.html",
       "html_sha256": "7345d69b80dc57d1d611262e22b2a07372439faafd6451efff31d459e77ba65e",
       "human_reviewed": false,
@@ -33800,6 +34039,42 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/deu/articles/44a8fdc0-8f22-43d0-b406-fb9b47df1dc6.html",
+      "html_sha256": "eeb2855aa05d347fbb3398d29d62c5f8b63026ea148e97cffc1c87edbe650c6b",
+      "human_reviewed": false,
+      "id": "44a8fdc0-8f22-43d0-b406-fb9b47df1dc6",
+      "images": [
+        {
+          "alt": "Ein Arzt schreibt auf einem Klemmbrett",
+          "public_path": "/images/articles/44a8fdc0-8f22-43d0-b406-fb9b47df1dc6-1.jpg"
+        },
+        {
+          "alt": "Impfstofffläschchen, eine Spritze, Kapseln und Tabletten",
+          "public_path": "/images/articles/44a8fdc0-8f22-43d0-b406-fb9b47df1dc6-2.png"
+        },
+        {
+          "alt": "Tabelle zu Impfstoffen, fetalen Zelllinien und ethisch vertretbaren Alternativen",
+          "public_path": "/images/articles/44a8fdc0-8f22-43d0-b406-fb9b47df1dc6-3.png"
+        }
+      ],
+      "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
+      "language": "deu",
+      "language_tag": "de",
+      "metadata": "content/deu/articles/44a8fdc0-8f22-43d0-b406-fb9b47df1dc6.json",
+      "metadata_sha256": "24620bc05b97b88ee8d568642e09da898dc6b4a3ef456265243a5ade4cc02460",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "EIN WORT VOM ARZT",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "8270e0450d3bd3ae15e5053cbecc0915d8548ab5471c9b860c702d325c1193f4",
+      "status": "ready",
+      "subtitle": "Ethische Bedenken für Christen",
+      "title": "IMPFSTOFFE—",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/deu/articles/44e21429-6c19-43e1-b109-561b612a00ed.html",
       "html_sha256": "6239a274a3ed981dddd46dfbf6244665e245d1803c21ae8e63c0fc40a7775afc",
       "human_reviewed": false,
@@ -34632,6 +34907,38 @@
       "subtitle": null,
       "title": "Vom Herausgeber",
       "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/deu/articles/61996151-3b49-4498-9285-995520ca542d.html",
+      "html_sha256": "923723da70f31952af84d61bc4fa41caf4c8b10e37cce373e3249cad9613dd47",
+      "human_reviewed": false,
+      "id": "61996151-3b49-4498-9285-995520ca542d",
+      "images": [
+        {
+          "alt": "Sonnenuntergang über ruhigem Wasser und einer dunklen Küstenlinie",
+          "public_path": "/images/articles/61996151-3b49-4498-9285-995520ca542d-1.jpg"
+        },
+        {
+          "alt": "Ein ruhiges blaues Meer unter einem rosa-orangefarbenen Himmel",
+          "public_path": "/images/articles/61996151-3b49-4498-9285-995520ca542d-2.jpg"
+        }
+      ],
+      "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
+      "language": "deu",
+      "language_tag": "de",
+      "metadata": "content/deu/articles/61996151-3b49-4498-9285-995520ca542d.json",
+      "metadata_sha256": "4b6631768743282e75cc07ddc613965bc5e76bca8e1d3d14a50ebcdc724f2f3a",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "EIN WORT VON EINEM ARZT",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "f6158bf1c87fc66657d71bd0a33204575faa769fd39561a3b491290821b928dd",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Ruhe",
+      "translation_model": "gpt-6-luna"
     },
     {
       "ai_notice_required": true,
@@ -37106,6 +37413,29 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/deu/articles/afd572c8-9ba9-426e-863b-ce6c0f5fd4ee.html",
+      "html_sha256": "d733c65185b1282f960fdca21c666cef510c04941e6967ba3b2ca79e8c59d1f8",
+      "human_reviewed": false,
+      "id": "afd572c8-9ba9-426e-863b-ce6c0f5fd4ee",
+      "images": [],
+      "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
+      "language": "deu",
+      "language_tag": "de",
+      "metadata": "content/deu/articles/afd572c8-9ba9-426e-863b-ce6c0f5fd4ee.json",
+      "metadata_sha256": "5141e107f70111e7b7ebe34653b711e95b52a9e70b62ef13f31846f461fb7c7c",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "33619142dc02a371b861a1064e3ced67f4af2f2c9ce8b3131781edbb824ff4e8",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Wer ist dieser?",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/deu/articles/affa9e6e-7d44-4174-ae66-fd44cfaeeaa0.html",
       "html_sha256": "b85ed8c1d61e971e58fff427ec4835c90f024e3bf505ceba3ceba4112476386a",
       "human_reviewed": false,
@@ -38723,6 +39053,29 @@
       "status": "ready",
       "subtitle": null,
       "title": "Erhebt euch, freut euch",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/deu/articles/efffe061-e17b-45b0-81aa-74edf4736b76.html",
+      "html_sha256": "5734c73896fb4d1e251dfaf9ef1ed36cf768d964052c1b0dbe21e7b400c9dee6",
+      "human_reviewed": false,
+      "id": "efffe061-e17b-45b0-81aa-74edf4736b76",
+      "images": [],
+      "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
+      "language": "deu",
+      "language_tag": "de",
+      "metadata": "content/deu/articles/efffe061-e17b-45b0-81aa-74edf4736b76.json",
+      "metadata_sha256": "703a4ba7af3f437cf911f556e5efd9c62d1b552738cb8585f8eb10d53790a131",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "d1c41e4976eb97182ba68b292bbe6d76729d6655510a09c0c08aaf13885bfde3",
+      "status": "ready",
+      "subtitle": null,
+      "title": "DIENSTBERICHTE/FINANZBERICHT",
       "translation_model": "gpt-6-luna"
     },
     {
@@ -49723,6 +50076,29 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/fra/articles/4ea430d5-7681-4c13-95a3-273e821b348a.html",
+      "html_sha256": "a54f4cf73b037873bcfbf187f706359278474f95fab5947330d05c1e9e951707",
+      "human_reviewed": false,
+      "id": "4ea430d5-7681-4c13-95a3-273e821b348a",
+      "images": [],
+      "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
+      "language": "fra",
+      "language_tag": "fr",
+      "metadata": "content/fra/articles/4ea430d5-7681-4c13-95a3-273e821b348a.json",
+      "metadata_sha256": "f2f9b56fb7780c0ff5f0d475a01ee62b16674586d73014452f726795e6458c23",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "« ALLEZ PAR TOUT LE MONDE »",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "1ac3ee8dedbbf6b9a96ab08020eed3e7ea977699aec0644e69142b36108d446c",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Les missions dans le monde d’aujourd’hui",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/fra/articles/50068373-cc3d-4587-a605-3f37fc05b3ad.html",
       "html_sha256": "dff2274480ee3abc49cb38ff092e83d9acfeb29eea07b203b79d1aa496a7ef32",
       "human_reviewed": false,
@@ -51978,6 +52354,34 @@
       "status": "ready",
       "subtitle": null,
       "title": null,
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/fra/articles/91acd25d-fea8-49d4-813c-84c5ec21be0c.html",
+      "html_sha256": "b116cc72639ad2a3eaf869cdd9b1b312f9dd5310078b7d345a897a36f6e820de",
+      "human_reviewed": false,
+      "id": "91acd25d-fea8-49d4-813c-84c5ec21be0c",
+      "images": [
+        {
+          "alt": "Bac à glaçons en plastique vide",
+          "public_path": "/images/articles/91acd25d-fea8-49d4-813c-84c5ec21be0c-1.jpg"
+        }
+      ],
+      "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
+      "language": "fra",
+      "language_tag": "fr",
+      "metadata": "content/fra/articles/91acd25d-fea8-49d4-813c-84c5ec21be0c.json",
+      "metadata_sha256": "3248074f649a6594c07d8c52d804dd5007a2458efe5d15713cf051104ab57a39",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "748050cddde6f5f19522744f71eded6657e24c64567b4545bd48cca372413f5b",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Grondement, grondement, cliquetis… Clong !",
       "translation_model": "gpt-6-luna"
     },
     {
@@ -54859,6 +55263,29 @@
       "subtitle": null,
       "title": "Lève-toi, sois dans la joie",
       "translation_model": "gpt-5-mini-2025-08-07"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/fra/articles/efffe061-e17b-45b0-81aa-74edf4736b76.html",
+      "html_sha256": "294c475d6a0f44d0d389fad4c188b95277e324fef1583a0380ed74362c3b9319",
+      "human_reviewed": false,
+      "id": "efffe061-e17b-45b0-81aa-74edf4736b76",
+      "images": [],
+      "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
+      "language": "fra",
+      "language_tag": "fr",
+      "metadata": "content/fra/articles/efffe061-e17b-45b0-81aa-74edf4736b76.json",
+      "metadata_sha256": "cd6976a338478d4f09f382aa6fdc3b34a1468f084beadc066f4149d1379c817f",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "d1c41e4976eb97182ba68b292bbe6d76729d6655510a09c0c08aaf13885bfde3",
+      "status": "ready",
+      "subtitle": null,
+      "title": "NOUVELLES DU MINISTÈRE / RAPPORT FINANCIER",
+      "translation_model": "gpt-6-luna"
     },
     {
       "ai_notice_required": true,
@@ -65772,12 +66199,12 @@
       "ai_notice_required": true,
       "direction": "ltr",
       "html": "content/hin/articles/640035fc-d3c8-4bc6-ad2c-5cbcf19f2dc8.html",
-      "html_sha256": "ede84daabfe7dd5008a8626ecdffd992f0e3e731033aebdf61cc87cb3311fe4a",
+      "html_sha256": "0310f15be351be95d2a31ea0b70dc766e8d1176c357757eea31849c842916163",
       "human_reviewed": false,
       "id": "640035fc-d3c8-4bc6-ad2c-5cbcf19f2dc8",
       "images": [
         {
-          "alt": "लकड़ी के तख़्ते पर कटी हुई रोटी की लोई",
+          "alt": "लकड़ी के तख़्ते पर कटी हुई रोटी",
           "public_path": "/images/articles/640035fc-d3c8-4bc6-ad2c-5cbcf19f2dc8-1.jpg"
         }
       ],
@@ -65789,9 +66216,9 @@
       "provider": "OpenAI",
       "review_model": "gpt-6-luna",
       "section": "बहन से बहन",
-      "source_revision": "58e50fca41cc0b53c8992502bd95166581036945",
-      "source_translation_key": "4d40f50cafe108062bfb1732abf330fbbbb9f793395646dfdbb7a655811327dc",
-      "status": "stale",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "9e4a61258447fcce60a821807a75b9fcdb015d33342d7861c1998270183f914c",
+      "status": "ready",
       "subtitle": null,
       "title": "छोटी-छोटी बातें",
       "translation_model": "gpt-6-luna"
@@ -68371,6 +68798,34 @@
       "subtitle": null,
       "title": "वीर",
       "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/hin/articles/b4982ff3-af5e-42fa-b8a6-b2e556ccc0ed.html",
+      "html_sha256": "515864c76a157d5363f1b32572091c58873f65cd791ecba41784cfeb5df10dfe",
+      "human_reviewed": false,
+      "id": "b4982ff3-af5e-42fa-b8a6-b2e556ccc0ed",
+      "images": [
+        {
+          "alt": "फ़ेलिक्स मांज़ को लिमाट नदी में ले जाए जाने का ऐतिहासिक चित्रण",
+          "public_path": "/images/articles/b4982ff3-af5e-42fa-b8a6-b2e556ccc0ed-1.jpg"
+        }
+      ],
+      "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
+      "language": "hin",
+      "language_tag": "hi",
+      "metadata": "content/hin/articles/b4982ff3-af5e-42fa-b8a6-b2e556ccc0ed.json",
+      "metadata_sha256": "2c1e809503e3bcfe46f6b28749d93d0268a84e553248a55cc6fa76ad3ffe321a",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "संपादक की ओर से",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "4c2680e0bfe23d1fd62d96ed770e472ec4490ca14972dfc120a77834506c2c1e",
+      "status": "ready",
+      "subtitle": null,
+      "title": "संपादक की ओर से",
+      "translation_model": "gpt-6-luna"
     },
     {
       "ai_notice_required": true,
@@ -71523,6 +71978,29 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/ind/articles/1f204aa0-8376-4082-823a-1478ed284d0e.html",
+      "html_sha256": "b8e05131463c31b3f72466922b096cac6af0f1a0cc25b50251e402f8c8a1f641",
+      "human_reviewed": false,
+      "id": "1f204aa0-8376-4082-823a-1478ed284d0e",
+      "images": [],
+      "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
+      "language": "ind",
+      "language_tag": "id",
+      "metadata": "content/ind/articles/1f204aa0-8376-4082-823a-1478ed284d0e.json",
+      "metadata_sha256": "60f2e05f676e0c26d2e4fd958560f59d709294daf8cbff22a2b1d3da3f055366",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "Latihan Rohani",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "8799ffb3a5f63d78fb3925be49e23b89dc2dd9ca2077e4d37d71d31f0e2bcbeb",
+      "status": "ready",
+      "subtitle": null,
+      "title": "PUASA ALLAH",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/ind/articles/1f294c3b-4295-4493-8a52-a33af40f298b.html",
       "html_sha256": "7dd596be6e01bb7c6c01af9fdf78e1bde8bef607058fbcd86e381b09f58457af",
       "human_reviewed": false,
@@ -71643,6 +72121,50 @@
       "subtitle": null,
       "title": "Sebuah Kronik yang Serupa dengan Kronik Kita",
       "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/ind/articles/212949c0-8e48-4f8c-97b8-09f2de51065d.html",
+      "html_sha256": "117a37ca72ca908e1968ba1641e857539521c1e61da65c831c2faa3e9ee6c75f",
+      "human_reviewed": false,
+      "id": "212949c0-8e48-4f8c-97b8-09f2de51065d",
+      "images": [
+        {
+          "alt": "Abraham bersiap mempersembahkan Ishak sebagai kurban ketika seorang malaikat turun tangan",
+          "public_path": "/images/articles/212949c0-8e48-4f8c-97b8-09f2de51065d-1.jpg"
+        },
+        {
+          "alt": "Ikan berenang di dalam akuarium",
+          "public_path": "/images/articles/212949c0-8e48-4f8c-97b8-09f2de51065d-2.jpg"
+        },
+        {
+          "alt": "Bisbol",
+          "public_path": "/images/articles/212949c0-8e48-4f8c-97b8-09f2de51065d-3.jpg"
+        },
+        {
+          "alt": "Pemain bisbol memukul bola di stadion",
+          "public_path": "/images/articles/212949c0-8e48-4f8c-97b8-09f2de51065d-4.jpg"
+        },
+        {
+          "alt": "Burung puyuh berdiri di rerumputan",
+          "public_path": "/images/articles/212949c0-8e48-4f8c-97b8-09f2de51065d-5.jpg"
+        }
+      ],
+      "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
+      "language": "ind",
+      "language_tag": "id",
+      "metadata": "content/ind/articles/212949c0-8e48-4f8c-97b8-09f2de51065d.json",
+      "metadata_sha256": "d11d7c928f8dfe21cd25bbff9fb76dc23fc90488c1fed2f2c6d37f8ac6fdc6fa",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "79157557c6e2bf3578fed7ba9286fb16f91e26394b83e43db75ff18c6c40e6cb",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Diciptakan untuk Beribadah",
+      "translation_model": "gpt-6-luna"
     },
     {
       "ai_notice_required": true,
@@ -73051,6 +73573,38 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/ind/articles/50e1ed2b-e63c-4459-b2d9-73eb6825a7b8.html",
+      "html_sha256": "104299892a5855af99720f1b7742371089664a3965afa57a2a3afa7ea2bc30e0",
+      "human_reviewed": false,
+      "id": "50e1ed2b-e63c-4459-b2d9-73eb6825a7b8",
+      "images": [
+        {
+          "alt": "Alkitab terbuka yang dikelilingi oleh pemandangan orang-orang dari berbagai daerah.",
+          "public_path": "/images/articles/50e1ed2b-e63c-4459-b2d9-73eb6825a7b8-1.jpg"
+        },
+        {
+          "alt": "Yesus dan beberapa orang di dalam perahu di tengah air yang bergelora.",
+          "public_path": "/images/articles/50e1ed2b-e63c-4459-b2d9-73eb6825a7b8-2.jpg"
+        }
+      ],
+      "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
+      "language": "ind",
+      "language_tag": "id",
+      "metadata": "content/ind/articles/50e1ed2b-e63c-4459-b2d9-73eb6825a7b8.json",
+      "metadata_sha256": "3563c612cd9d6e543b43a6356c971b31d9a035a9ea0f47334218b062e23d0a5c",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "f0ff859e6dfbfe4d9344a7d7235b435137638176f63bb302d23ec8449c43e6e7",
+      "status": "ready",
+      "subtitle": "Cetak Biru untuk Misi Sedunia",
+      "title": "KISAH PARA RASUL",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/ind/articles/51c6b872-b5d3-45c6-a0b1-d1dd48ece711.html",
       "html_sha256": "b1074484806a4e356ffdd67f840f6c7d0bf40c506376bd5586e2974d8ace4122",
       "human_reviewed": false,
@@ -74256,6 +74810,34 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/ind/articles/7297a2ae-d537-4d63-b165-ff60dbf73eac.html",
+      "html_sha256": "b8d8c30cc04c868d09895ace8cf6cf46a2c8ba2593f3359016c3337b6ba52b0d",
+      "human_reviewed": false,
+      "id": "7297a2ae-d537-4d63-b165-ff60dbf73eac",
+      "images": [
+        {
+          "alt": "Tiga anak dalam ilustrasi berbentuk lingkaran.",
+          "public_path": "/images/articles/7297a2ae-d537-4d63-b165-ff60dbf73eac-1.png"
+        }
+      ],
+      "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
+      "language": "ind",
+      "language_tag": "id",
+      "metadata": "content/ind/articles/7297a2ae-d537-4d63-b165-ff60dbf73eac.json",
+      "metadata_sha256": "28ff667429e905ea25bcd6a4911851efd4462a836a110c3cdad9075557172482",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "6523a5d1ce228d42e4cc6fb9cd305a784a27c2c4df0a6dcd931d2d4e4bc97277",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Kata-Kata yang Diasah untuk Anak-Anak Kecil",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/ind/articles/73def952-dd77-4a51-b030-27713e0cedd2.html",
       "html_sha256": "fdfed1884d3bf139c4f7145078787642aba0c1b3405f90d13f0821fc79ce489b",
       "human_reviewed": false,
@@ -74430,6 +75012,38 @@
       "status": "ready",
       "subtitle": null,
       "title": "Menikmati Hidup",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/ind/articles/78e73c3f-280a-407c-a958-7e4656334c19.html",
+      "html_sha256": "22bd9f95a364794c0cb62df641b2b321e71e2d644b5f40f58b441605f7a0e3c2",
+      "human_reviewed": false,
+      "id": "78e73c3f-280a-407c-a958-7e4656334c19",
+      "images": [
+        {
+          "alt": "Alkitab terbuka yang dipegang di luar ruangan dengan pepohonan sebagai latar belakang",
+          "public_path": "/images/articles/78e73c3f-280a-407c-a958-7e4656334c19-1.jpg"
+        },
+        {
+          "alt": "Bagian Alkitab beranotasi tentang mengenal Kristus dan menaati perintah-perintah-Nya",
+          "public_path": "/images/articles/78e73c3f-280a-407c-a958-7e4656334c19-2.jpg"
+        }
+      ],
+      "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
+      "language": "ind",
+      "language_tag": "id",
+      "metadata": "content/ind/articles/78e73c3f-280a-407c-a958-7e4656334c19.json",
+      "metadata_sha256": "827eb8bb0777d84b5f225da63ad52d1dbd1cb592ff26d1fe72362e53a8f03683",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "adcd5972a0932e2399133889daa2a23d800ac0a46e83937764436c8bfa114f71",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Melampaui Alkitab",
       "translation_model": "gpt-6-luna"
     },
     {
@@ -79805,6 +80419,34 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/ita/articles/1d9ba623-0908-45a5-b73e-3e9fc4472486.html",
+      "html_sha256": "26263760a88b149933d031dbb7538c9f5b1a5a9e139db52b6a44de2d13f5716a",
+      "human_reviewed": false,
+      "id": "1d9ba623-0908-45a5-b73e-3e9fc4472486",
+      "images": [
+        {
+          "alt": "Tre uomini chinano il capo insieme in preghiera, sotto fiamme che si levano.",
+          "public_path": "/images/articles/1d9ba623-0908-45a5-b73e-3e9fc4472486-1.png"
+        }
+      ],
+      "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
+      "language": "ita",
+      "language_tag": "it",
+      "metadata": "content/ita/articles/1d9ba623-0908-45a5-b73e-3e9fc4472486.json",
+      "metadata_sha256": "d165bf73c39336c58e9b00e355054c819918dc78d1894f346dd95652642bf1c9",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "5568f90fc205cceed8156e8b1acb073de79051175767d33179d5e1fb5412438a",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Che cos’è il risveglio?",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/ita/articles/1db2adb1-5509-4259-add7-b2b88f6a2922.html",
       "html_sha256": "2c47c0fb986163cc3d69a99194cf38361ca408eb5fdf461d7447f28f70bcca70",
       "human_reviewed": false,
@@ -81541,6 +82183,46 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/ita/articles/5324b182-6429-4ee4-8d85-9a389779bad6.html",
+      "html_sha256": "59c39122cde046793814d331f1ce987bbf41389269797620ad74f7f58a7a47b5",
+      "human_reviewed": false,
+      "id": "5324b182-6429-4ee4-8d85-9a389779bad6",
+      "images": [
+        {
+          "alt": "Una Bibbia aperta",
+          "public_path": "/images/articles/5324b182-6429-4ee4-8d85-9a389779bad6-1.jpg"
+        },
+        {
+          "alt": "Un artista sorridente in piedi dietro un’attrezzatura di scena",
+          "public_path": "/images/articles/5324b182-6429-4ee4-8d85-9a389779bad6-2.jpg"
+        },
+        {
+          "alt": "Disegno a linee di un cervello umano",
+          "public_path": "/images/articles/5324b182-6429-4ee4-8d85-9a389779bad6-3.jpg"
+        },
+        {
+          "alt": "Uno scalpello con la scritta Parola di Dio che incide un’illustrazione di un cervello",
+          "public_path": "/images/articles/5324b182-6429-4ee4-8d85-9a389779bad6-4.jpg"
+        }
+      ],
+      "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
+      "language": "ita",
+      "language_tag": "it",
+      "metadata": "content/ita/articles/5324b182-6429-4ee4-8d85-9a389779bad6.json",
+      "metadata_sha256": "0fb625cbdfe3f3dfe056b7d131e78a101e254501a612cfd08657b643ce01a3fe",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "1c74030c470d93a57e401d9b28ae80c5e8a78a6595f0be1da71a4e9c1c609434",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Il rinnovamento della mente",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/ita/articles/53e8b534-1f5e-4d9d-b191-99707a404256.html",
       "html_sha256": "9d229dea50b63e8babfe1fbd817ac093c5a6380ab921d1d37d7141a986402280",
       "human_reviewed": false,
@@ -82876,6 +83558,38 @@
       "status": "ready",
       "subtitle": null,
       "title": "Godersi la vita",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/ita/articles/78e73c3f-280a-407c-a958-7e4656334c19.html",
+      "html_sha256": "628b04e07829d9bc3209c27b96a6bdd55271cc6b22a7113312f346d0344a7e0e",
+      "human_reviewed": false,
+      "id": "78e73c3f-280a-407c-a958-7e4656334c19",
+      "images": [
+        {
+          "alt": "Una Bibbia aperta tenuta all’aperto, con alberi sullo sfondo",
+          "public_path": "/images/articles/78e73c3f-280a-407c-a958-7e4656334c19-1.jpg"
+        },
+        {
+          "alt": "Un passo biblico annotato sul conoscere Cristo e osservare i suoi comandamenti",
+          "public_path": "/images/articles/78e73c3f-280a-407c-a958-7e4656334c19-2.jpg"
+        }
+      ],
+      "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
+      "language": "ita",
+      "language_tag": "it",
+      "metadata": "content/ita/articles/78e73c3f-280a-407c-a958-7e4656334c19.json",
+      "metadata_sha256": "c8f33b6e3f5fa39e79d160f470204ad6cb7126204c89ba0c95f600df8a4c5c75",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "adcd5972a0932e2399133889daa2a23d800ac0a46e83937764436c8bfa114f71",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Oltre la Bibbia",
       "translation_model": "gpt-6-luna"
     },
     {
@@ -87129,6 +87843,34 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/kor/articles/0100060c-06cf-45aa-a9b2-062abcd353b4.html",
+      "html_sha256": "a3320e1a8ca8865f7e3a3fedb5214089985fbf464ff17d3489af2e789fd6fad4",
+      "human_reviewed": false,
+      "id": "0100060c-06cf-45aa-a9b2-062abcd353b4",
+      "images": [
+        {
+          "alt": "야외에 앉아 있는 두 소녀.",
+          "public_path": "/images/articles/0100060c-06cf-45aa-a9b2-062abcd353b4-1.jpg"
+        }
+      ],
+      "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
+      "language": "kor",
+      "language_tag": "ko",
+      "metadata": "content/kor/articles/0100060c-06cf-45aa-a9b2-062abcd353b4.json",
+      "metadata_sha256": "7bf761ddd77f4a575f80d00d5d522356c12ee343d4b08835d4398d700c9db51e",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "2075d58813f6f25ae7f76949c48b3a80c3f64f22c8b1477eb54f4927809a8596",
+      "status": "ready",
+      "subtitle": null,
+      "title": "자녀를 위해 기도하는 방법",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/kor/articles/01a0a64f-d629-4e05-b1ec-993f86ef4d68.html",
       "html_sha256": "367b90f3366882699fa70aa9abc97a896fa9a97477a773c07a8c8389bb8b3a13",
       "human_reviewed": false,
@@ -89116,6 +89858,34 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/kor/articles/44e21429-6c19-43e1-b109-561b612a00ed.html",
+      "html_sha256": "583d0128378c589323918ea42a9342781cb412510a0d7e4f162ed3000078dcec",
+      "human_reviewed": false,
+      "id": "44e21429-6c19-43e1-b109-561b612a00ed",
+      "images": [
+        {
+          "alt": "한 여성이 창가에서 두 아이에게 책을 읽어 주고 있다.",
+          "public_path": "/images/articles/44e21429-6c19-43e1-b109-561b612a00ed-1.jpg"
+        }
+      ],
+      "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
+      "language": "kor",
+      "language_tag": "ko",
+      "metadata": "content/kor/articles/44e21429-6c19-43e1-b109-561b612a00ed.json",
+      "metadata_sha256": "70d36cae5b6fbd7b50520cb58b85ea0f34fbdf54821517cdfadd2c47bd8fa1cb",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "44a2ce52d6d9b521e76bf75a33e44ef46f441b4126e6244276577714430203bb",
+      "status": "ready",
+      "subtitle": null,
+      "title": "사탄의 비밀 놀이터",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/kor/articles/45af3d42-e93e-4fa7-ba27-4839bceb092a.html",
       "html_sha256": "c7849f82c363cc0b686e368b2edcc388ddd16d041abded4cdeccba9a58a14f3a",
       "human_reviewed": false,
@@ -89865,6 +90635,29 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/kor/articles/5f89758a-572b-48a1-833e-729fd10a5378.html",
+      "html_sha256": "8fe096d689662a781fa71163e194811aa0383f769238d59be0cffb0e36c8eec4",
+      "human_reviewed": false,
+      "id": "5f89758a-572b-48a1-833e-729fd10a5378",
+      "images": [],
+      "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
+      "language": "kor",
+      "language_tag": "ko",
+      "metadata": "content/kor/articles/5f89758a-572b-48a1-833e-729fd10a5378.json",
+      "metadata_sha256": "4543374b703ffa38b222ba781034da680b348205a01ff52d29f4cb03256fc410",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "젊은이를 위한 묵상",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "8afa04ef4a021b10257da4f6f46a7f3f78d9505f116be277a77d85d115248447",
+      "status": "ready",
+      "subtitle": null,
+      "title": "듣기는 속히 하고 말하기는 더디 하라",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/kor/articles/5fc18c0d-013c-40d0-aabb-e8f7c7c404eb.html",
       "html_sha256": "0b59f35936911b674d0fa9385b030de890821a8c886d470f6830db74f811490d",
       "human_reviewed": false,
@@ -90523,6 +91316,29 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/kor/articles/71412f2b-40ff-4667-9457-348a9731f3f3.html",
+      "html_sha256": "a7e8ffa809d174409c21e3bfa678d8660d3f6daf2ff6452dc77a796ca807a484",
+      "human_reviewed": false,
+      "id": "71412f2b-40ff-4667-9457-348a9731f3f3",
+      "images": [],
+      "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
+      "language": "kor",
+      "language_tag": "ko",
+      "metadata": "content/kor/articles/71412f2b-40ff-4667-9457-348a9731f3f3.json",
+      "metadata_sha256": "941a227b28ca8473ef1943e61dda08b3513cf738642f606d7d8247a4b17857b4",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "자매들을 위한 격려",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "ea0865bebdbd42a30af5e925e660324ec251926204338bd9417ac5da073131e2",
+      "status": "ready",
+      "subtitle": null,
+      "title": "사랑하는 나이 든 자매에게",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/kor/articles/719ef93a-7242-445f-8e5b-201567145e20.html",
       "html_sha256": "78315b8003e7530767197c10349289c81d9f68161dbe00f988a65d669c12ccda",
       "human_reviewed": false,
@@ -90919,6 +91735,34 @@
       "status": "ready",
       "subtitle": null,
       "title": "조용하고 평안한 삶?",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/kor/articles/7d047e24-76c4-4fb9-9172-3c9d5fafde78.html",
+      "html_sha256": "2648475067ebd9eb74a21b09349bbbc3d1ea58b4b3de27eaceb6a953f60e1233",
+      "human_reviewed": false,
+      "id": "7d047e24-76c4-4fb9-9172-3c9d5fafde78",
+      "images": [
+        {
+          "alt": "잡지 이름과 주소가 적힌 우편함",
+          "public_path": "/images/articles/7d047e24-76c4-4fb9-9172-3c9d5fafde78-1.jpg"
+        }
+      ],
+      "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
+      "language": "kor",
+      "language_tag": "ko",
+      "metadata": "content/kor/articles/7d047e24-76c4-4fb9-9172-3c9d5fafde78.json",
+      "metadata_sha256": "d72b5a58b04115114450fa23f681da024b9c13de54cae0608e98189ada5a3c5c",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "7cc096aea0ed8b37933f2ec05333c076afc03b29dd980d56f28786d2be5a4167",
+      "status": "ready",
+      "subtitle": null,
+      "title": "독자들이 보내온 소중한 편지",
       "translation_model": "gpt-6-luna"
     },
     {
@@ -94292,6 +95136,29 @@
       "subtitle": null,
       "title": "일어나 기뻐하라",
       "translation_model": "gpt-5-mini-2025-08-07"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/kor/articles/efffe061-e17b-45b0-81aa-74edf4736b76.html",
+      "html_sha256": "36c502cba5a2e2dbe131f3ca3ac69c7c61bc0c92ad21971f22d9ba929f00c463",
+      "human_reviewed": false,
+      "id": "efffe061-e17b-45b0-81aa-74edf4736b76",
+      "images": [],
+      "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
+      "language": "kor",
+      "language_tag": "ko",
+      "metadata": "content/kor/articles/efffe061-e17b-45b0-81aa-74edf4736b76.json",
+      "metadata_sha256": "9be7773b5a9f8a9a9dd3f7f5b1a5d2e2bf1a73242039eb2e9958930e6f81dfd0",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "d1c41e4976eb97182ba68b292bbe6d76729d6655510a09c0c08aaf13885bfde3",
+      "status": "ready",
+      "subtitle": null,
+      "title": "사역 소식/재정보고서",
+      "translation_model": "gpt-6-luna"
     },
     {
       "ai_notice_required": true,
@@ -100828,6 +101695,29 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/nld/articles/afd572c8-9ba9-426e-863b-ce6c0f5fd4ee.html",
+      "html_sha256": "49a7087f76cb4a4ee3d7783d8f0024860ca51c9add41a8eeeb8f296dd69f560a",
+      "human_reviewed": false,
+      "id": "afd572c8-9ba9-426e-863b-ce6c0f5fd4ee",
+      "images": [],
+      "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
+      "language": "nld",
+      "language_tag": "nl",
+      "metadata": "content/nld/articles/afd572c8-9ba9-426e-863b-ce6c0f5fd4ee.json",
+      "metadata_sha256": "169bd4017403b9e227283ad63e5321bde92702fe198049b09c2ad5d10ef87554",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "33619142dc02a371b861a1064e3ced67f4af2f2c9ce8b3131781edbb824ff4e8",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Wie is dit?",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/nld/articles/affa9e6e-7d44-4174-ae66-fd44cfaeeaa0.html",
       "html_sha256": "f56ef8459d5f550deba3a119c46e50b3a3d5a4a35bf1db46f25e6532ed07ae2a",
       "human_reviewed": false,
@@ -104229,6 +105119,50 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/nob/articles/212949c0-8e48-4f8c-97b8-09f2de51065d.html",
+      "html_sha256": "1e06717399a520e3197e6d53790927ba6764c0bc655bf17c09130800ec9e2f31",
+      "human_reviewed": false,
+      "id": "212949c0-8e48-4f8c-97b8-09f2de51065d",
+      "images": [
+        {
+          "alt": "Abraham gjør seg klar til å ofre Isak mens en engel griper inn",
+          "public_path": "/images/articles/212949c0-8e48-4f8c-97b8-09f2de51065d-1.jpg"
+        },
+        {
+          "alt": "Fisk som svømmer i et akvarium",
+          "public_path": "/images/articles/212949c0-8e48-4f8c-97b8-09f2de51065d-2.jpg"
+        },
+        {
+          "alt": "Baseball",
+          "public_path": "/images/articles/212949c0-8e48-4f8c-97b8-09f2de51065d-3.jpg"
+        },
+        {
+          "alt": "Baseballspiller som slår til ballen på en stadion",
+          "public_path": "/images/articles/212949c0-8e48-4f8c-97b8-09f2de51065d-4.jpg"
+        },
+        {
+          "alt": "Vaktler som står i gresset",
+          "public_path": "/images/articles/212949c0-8e48-4f8c-97b8-09f2de51065d-5.jpg"
+        }
+      ],
+      "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
+      "language": "nob",
+      "language_tag": "nb",
+      "metadata": "content/nob/articles/212949c0-8e48-4f8c-97b8-09f2de51065d.json",
+      "metadata_sha256": "166a7d318f4ad5f0c0d68f573dbbccb62529606fd3aa1329bbe05e0544abc351",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "79157557c6e2bf3578fed7ba9286fb16f91e26394b83e43db75ff18c6c40e6cb",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Skapt for tilbedelse",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/nob/articles/21853000-58b7-413f-b119-c9b1a6012369.html",
       "html_sha256": "41f8e199192762fbf14ed9b17944cdf58decea63ba7bab1492090b648182454d",
       "human_reviewed": false,
@@ -105523,6 +106457,38 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/nob/articles/50e1ed2b-e63c-4459-b2d9-73eb6825a7b8.html",
+      "html_sha256": "03c1ad74d464c30771be8b0d44dd217ed11028690f9a0dcf020764cacf22e51c",
+      "human_reviewed": false,
+      "id": "50e1ed2b-e63c-4459-b2d9-73eb6825a7b8",
+      "images": [
+        {
+          "alt": "En åpen bibel omgitt av scener med mennesker fra ulike regioner.",
+          "public_path": "/images/articles/50e1ed2b-e63c-4459-b2d9-73eb6825a7b8-1.jpg"
+        },
+        {
+          "alt": "Jesus og flere menn i en båt på opprørt vann.",
+          "public_path": "/images/articles/50e1ed2b-e63c-4459-b2d9-73eb6825a7b8-2.jpg"
+        }
+      ],
+      "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
+      "language": "nob",
+      "language_tag": "nb",
+      "metadata": "content/nob/articles/50e1ed2b-e63c-4459-b2d9-73eb6825a7b8.json",
+      "metadata_sha256": "f7d51849ae0cf5f991c380614531c96a48ee4862aae5c61eb82db3d570c37226",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "f0ff859e6dfbfe4d9344a7d7235b435137638176f63bb302d23ec8449c43e6e7",
+      "status": "ready",
+      "subtitle": "Plan for verdensmisjonen",
+      "title": "APOSTLENES GJERNINGER",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/nob/articles/51c6b872-b5d3-45c6-a0b1-d1dd48ece711.html",
       "html_sha256": "ffe6bbcf2f14944020e01c85049a19a9d851b433b3dbc16b637d401489db4ead",
       "human_reviewed": false,
@@ -105860,6 +106826,29 @@
       "status": "ready",
       "subtitle": "«Å, jeg elendige menneske!\nHvem skal fri meg fra dette dødens legeme?»",
       "title": "Sjelen i fangehullet",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/nob/articles/5f89758a-572b-48a1-833e-729fd10a5378.html",
+      "html_sha256": "8523b72360404f243bf9bc0f27f053a109e1c81a3e44de22b9a4efa2abda3e84",
+      "human_reviewed": false,
+      "id": "5f89758a-572b-48a1-833e-729fd10a5378",
+      "images": [],
+      "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
+      "language": "nob",
+      "language_tag": "nb",
+      "metadata": "content/nob/articles/5f89758a-572b-48a1-833e-729fd10a5378.json",
+      "metadata_sha256": "750d2e9e60f8040d7574271efc4c918933d949efd338d6db34034b311435520c",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "INSPIRASJONER FOR UNGDOM",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "8afa04ef4a021b10257da4f6f46a7f3f78d9505f116be277a77d85d115248447",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Rask til å høre; sen til å tale",
       "translation_model": "gpt-6-luna"
     },
     {
@@ -113944,6 +114933,29 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/por/articles/5f89758a-572b-48a1-833e-729fd10a5378.html",
+      "html_sha256": "fc5c5b786651052230c35660a95976f513a889a374b47ebc040e721f7dff2cec",
+      "human_reviewed": false,
+      "id": "5f89758a-572b-48a1-833e-729fd10a5378",
+      "images": [],
+      "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
+      "language": "por",
+      "language_tag": "pt",
+      "metadata": "content/por/articles/5f89758a-572b-48a1-833e-729fd10a5378.json",
+      "metadata_sha256": "e110c7408f0f07da743f9d8a91de0ef95b055dace7d1fe53588e4db274773fa2",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "INSPIRAÇÕES PARA OS JOVENS",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "8afa04ef4a021b10257da4f6f46a7f3f78d9505f116be277a77d85d115248447",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Pronto para ouvir; tardio para falar",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/por/articles/5fc18c0d-013c-40d0-aabb-e8f7c7c404eb.html",
       "html_sha256": "36a38f7171af542813f28ff495e215180587d5f7cd47c6d1daf89ace2c8828a8",
       "human_reviewed": false,
@@ -114209,6 +115221,34 @@
       "subtitle": null,
       "title": "Com que devemos nos adornar?",
       "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/por/articles/678b881c-761d-4601-9910-dca46cd9efb7.html",
+      "html_sha256": "f83d335a0c2a6a42dd5e0ade5184b6a154f3a6188d5bca9f474f3a636eb16a82",
+      "human_reviewed": false,
+      "id": "678b881c-761d-4601-9910-dca46cd9efb7",
+      "images": [
+        {
+          "alt": "Retrato de Edward M. Bounds.",
+          "public_path": "/images/articles/678b881c-761d-4601-9910-dca46cd9efb7-1.jpg"
+        }
+      ],
+      "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
+      "language": "por",
+      "language_tag": "pt",
+      "metadata": "content/por/articles/678b881c-761d-4601-9910-dca46cd9efb7.json",
+      "metadata_sha256": "cfa8004c5481e171eff6a106ef7350ea65cdc632b3a119324133c8eb0b52403f",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "Resenha de livro",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "95aad3d14337a7d39dfce61cbeb1cf71458da2a2acc6c129723d33ef6fa70ee3",
+      "status": "ready",
+      "subtitle": null,
+      "title": "O Poder pela Oração",
+      "translation_model": "gpt-6-luna"
     },
     {
       "ai_notice_required": true,
@@ -118411,6 +119451,29 @@
       "subtitle": null,
       "title": "Erguei-vos e alegrai-vos!",
       "translation_model": "gpt-5-mini-2025-08-07"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/por/articles/efffe061-e17b-45b0-81aa-74edf4736b76.html",
+      "html_sha256": "1e16a4d833be29bc2d6406eef38f05daaa987583ff0149b93afff94cfe1bf9bf",
+      "human_reviewed": false,
+      "id": "efffe061-e17b-45b0-81aa-74edf4736b76",
+      "images": [],
+      "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
+      "language": "por",
+      "language_tag": "pt",
+      "metadata": "content/por/articles/efffe061-e17b-45b0-81aa-74edf4736b76.json",
+      "metadata_sha256": "9a3969766ef5cdf19d5ea7f52306cc2429c4ab51aa10ef4331b36cbecaa0208f",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "d1c41e4976eb97182ba68b292bbe6d76729d6655510a09c0c08aaf13885bfde3",
+      "status": "ready",
+      "subtitle": null,
+      "title": "ATUALIZAÇÕES DO MINISTÉRIO/RELATÓRIO FINANCEIRO",
+      "translation_model": "gpt-6-luna"
     },
     {
       "ai_notice_required": true,
@@ -127802,6 +128865,50 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/spa/articles/212949c0-8e48-4f8c-97b8-09f2de51065d.html",
+      "html_sha256": "f9575dee6a74f31dca815f817d3e1a49a6c6b0384e8c75e3742a5ba20aa401f6",
+      "human_reviewed": false,
+      "id": "212949c0-8e48-4f8c-97b8-09f2de51065d",
+      "images": [
+        {
+          "alt": "Abraham se prepara para sacrificar a Isaac mientras interviene un ángel",
+          "public_path": "/images/articles/212949c0-8e48-4f8c-97b8-09f2de51065d-1.jpg"
+        },
+        {
+          "alt": "Peces nadando en un acuario",
+          "public_path": "/images/articles/212949c0-8e48-4f8c-97b8-09f2de51065d-2.jpg"
+        },
+        {
+          "alt": "Béisbol",
+          "public_path": "/images/articles/212949c0-8e48-4f8c-97b8-09f2de51065d-3.jpg"
+        },
+        {
+          "alt": "Jugador de béisbol bateando en un estadio",
+          "public_path": "/images/articles/212949c0-8e48-4f8c-97b8-09f2de51065d-4.jpg"
+        },
+        {
+          "alt": "Codornices de pie en la hierba",
+          "public_path": "/images/articles/212949c0-8e48-4f8c-97b8-09f2de51065d-5.jpg"
+        }
+      ],
+      "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
+      "language": "spa",
+      "language_tag": "es",
+      "metadata": "content/spa/articles/212949c0-8e48-4f8c-97b8-09f2de51065d.json",
+      "metadata_sha256": "550b4c37ef9c68738774b077e9602666de869b2a07d256d317df96d4bc052b0d",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "79157557c6e2bf3578fed7ba9286fb16f91e26394b83e43db75ff18c6c40e6cb",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Creados para adorar",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/spa/articles/21853000-58b7-413f-b119-c9b1a6012369.html",
       "html_sha256": "36a14cb3e8ad018a892538b77c1c751fdc5f26c53d259d2e684c7c274dc662a0",
       "human_reviewed": false,
@@ -129133,6 +130240,38 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/spa/articles/50e1ed2b-e63c-4459-b2d9-73eb6825a7b8.html",
+      "html_sha256": "857912e585648d326316057d04934e1d516a03bbc2eea6b0f3ef5b914691809f",
+      "human_reviewed": false,
+      "id": "50e1ed2b-e63c-4459-b2d9-73eb6825a7b8",
+      "images": [
+        {
+          "alt": "Una Biblia abierta, rodeada de escenas de personas de distintas regiones.",
+          "public_path": "/images/articles/50e1ed2b-e63c-4459-b2d9-73eb6825a7b8-1.jpg"
+        },
+        {
+          "alt": "Jesús y varios hombres en una barca sobre aguas agitadas.",
+          "public_path": "/images/articles/50e1ed2b-e63c-4459-b2d9-73eb6825a7b8-2.jpg"
+        }
+      ],
+      "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
+      "language": "spa",
+      "language_tag": "es",
+      "metadata": "content/spa/articles/50e1ed2b-e63c-4459-b2d9-73eb6825a7b8.json",
+      "metadata_sha256": "5f44207efd4264047625f52b7d5003da37e8e555505f4fbb8cc091134ee3e678",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "f0ff859e6dfbfe4d9344a7d7235b435137638176f63bb302d23ec8449c43e6e7",
+      "status": "ready",
+      "subtitle": "Fundamento para las misiones mundiales",
+      "title": "LOS HECHOS DE LOS APÓSTOLES",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/spa/articles/51c6b872-b5d3-45c6-a0b1-d1dd48ece711.html",
       "html_sha256": "ab074b8c9eb1730b87c972d5f07dd6834bafa9303b4c02a8b528e412d2f460a2",
       "human_reviewed": false,
@@ -129888,12 +131027,12 @@
       "ai_notice_required": true,
       "direction": "ltr",
       "html": "content/spa/articles/640035fc-d3c8-4bc6-ad2c-5cbcf19f2dc8.html",
-      "html_sha256": "6a91799491d61f9c6c0c4c9ec4ca0b9695fab29cdfc25a239b73e85b642d8793",
+      "html_sha256": "a37d2c790f3354000e2390d7ef78886704a55c72994ce04096272e59aa96c959",
       "human_reviewed": false,
       "id": "640035fc-d3c8-4bc6-ad2c-5cbcf19f2dc8",
       "images": [
         {
-          "alt": "Una hogaza de pan cortada en rebanadas sobre una tabla de madera",
+          "alt": "Una hogaza de pan cortada sobre una tabla de madera",
           "public_path": "/images/articles/640035fc-d3c8-4bc6-ad2c-5cbcf19f2dc8-1.jpg"
         }
       ],
@@ -129905,9 +131044,9 @@
       "provider": "OpenAI",
       "review_model": "gpt-6-luna",
       "section": "DE HERMANA A HERMANA",
-      "source_revision": "58e50fca41cc0b53c8992502bd95166581036945",
-      "source_translation_key": "4d40f50cafe108062bfb1732abf330fbbbb9f793395646dfdbb7a655811327dc",
-      "status": "stale",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "9e4a61258447fcce60a821807a75b9fcdb015d33342d7861c1998270183f914c",
+      "status": "ready",
       "subtitle": null,
       "title": "Las cosas pequeñas",
       "translation_model": "gpt-6-luna"
@@ -130706,6 +131845,38 @@
       "status": "ready",
       "subtitle": null,
       "title": "Disfrutar de la vida",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/spa/articles/78e73c3f-280a-407c-a958-7e4656334c19.html",
+      "html_sha256": "61da0f5521263b47cdacb306a51eb082b2e2b86d757a63208a010a8a4b3d80f3",
+      "human_reviewed": false,
+      "id": "78e73c3f-280a-407c-a958-7e4656334c19",
+      "images": [
+        {
+          "alt": "Una Biblia abierta sostenida al aire libre, con árboles de fondo",
+          "public_path": "/images/articles/78e73c3f-280a-407c-a958-7e4656334c19-1.jpg"
+        },
+        {
+          "alt": "Un pasaje bíblico anotado sobre conocer a Cristo y guardar sus mandamientos",
+          "public_path": "/images/articles/78e73c3f-280a-407c-a958-7e4656334c19-2.jpg"
+        }
+      ],
+      "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
+      "language": "spa",
+      "language_tag": "es",
+      "metadata": "content/spa/articles/78e73c3f-280a-407c-a958-7e4656334c19.json",
+      "metadata_sha256": "a354e7b50c6a4e64951f2fb97e44fda093e639a8487656a0710bd11a6b5274a0",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "adcd5972a0932e2399133889daa2a23d800ac0a46e83937764436c8bfa114f71",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Más allá de la Biblia",
       "translation_model": "gpt-6-luna"
     },
     {
@@ -135790,6 +136961,34 @@
       "subtitle": null,
       "title": "Ee Upendo Usioniacha Niende",
       "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/swa/articles/1d9ba623-0908-45a5-b73e-3e9fc4472486.html",
+      "html_sha256": "6172dbb2a55c48bdad9a94fc546fe4aa20a841975c43ff056619480448232a39",
+      "human_reviewed": false,
+      "id": "1d9ba623-0908-45a5-b73e-3e9fc4472486",
+      "images": [
+        {
+          "alt": "Wanaume watatu wameinama pamoja katika sala chini ya miali ya moto inayopaa.",
+          "public_path": "/images/articles/1d9ba623-0908-45a5-b73e-3e9fc4472486-1.png"
+        }
+      ],
+      "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
+      "language": "swa",
+      "language_tag": "sw",
+      "metadata": "content/swa/articles/1d9ba623-0908-45a5-b73e-3e9fc4472486.json",
+      "metadata_sha256": "53cbd99a78228c61c088b77e48bc1f5b0aebefd2ef78828171bfad4326fab633",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "5568f90fc205cceed8156e8b1acb073de79051175767d33179d5e1fb5412438a",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Uamsho ni Nini?",
+      "translation_model": "gpt-6-luna"
     },
     {
       "ai_notice_required": true,
@@ -144782,6 +145981,29 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/swe/articles/4ea430d5-7681-4c13-95a3-273e821b348a.html",
+      "html_sha256": "5a52c2e041cf2f8bbcda9ca9d817a6cbfe54e6c80766a9a10d4267699453c2c8",
+      "human_reviewed": false,
+      "id": "4ea430d5-7681-4c13-95a3-273e821b348a",
+      "images": [],
+      "issue_id": "934674be-3d92-5ead-975d-588238f753ab",
+      "language": "swe",
+      "language_tag": "sv",
+      "metadata": "content/swe/articles/4ea430d5-7681-4c13-95a3-273e821b348a.json",
+      "metadata_sha256": "575de2c0760c124f68f5dd8025c3a3aeb3c2d95b367a8f3107dcf7d649159367",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "”GÅ UT I HELA VÄRLDEN”",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "1ac3ee8dedbbf6b9a96ab08020eed3e7ea977699aec0644e69142b36108d446c",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Mission i dagens värld",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/swe/articles/50068373-cc3d-4587-a605-3f37fc05b3ad.html",
       "html_sha256": "2a530a9176e134ea20022a4371759a1284d2be9479202e0156f17136fa890dbd",
       "human_reviewed": false,
@@ -144806,6 +146028,38 @@
       "subtitle": "DEL 2",
       "title": "Cancer",
       "translation_model": "gpt-5-mini-2025-08-07"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/swe/articles/50e1ed2b-e63c-4459-b2d9-73eb6825a7b8.html",
+      "html_sha256": "825501646ddcba046b91bef23df868221099df4a44ca8bddb8a16e4b66825604",
+      "human_reviewed": false,
+      "id": "50e1ed2b-e63c-4459-b2d9-73eb6825a7b8",
+      "images": [
+        {
+          "alt": "En öppen bibel omgiven av scener med människor från olika delar av världen.",
+          "public_path": "/images/articles/50e1ed2b-e63c-4459-b2d9-73eb6825a7b8-1.jpg"
+        },
+        {
+          "alt": "Jesus och flera män i en båt på oroligt vatten.",
+          "public_path": "/images/articles/50e1ed2b-e63c-4459-b2d9-73eb6825a7b8-2.jpg"
+        }
+      ],
+      "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
+      "language": "swe",
+      "language_tag": "sv",
+      "metadata": "content/swe/articles/50e1ed2b-e63c-4459-b2d9-73eb6825a7b8.json",
+      "metadata_sha256": "14b1e56ad2e69fe8eb12f1a54a4daa7e128d7e6440cae9b2eca5ecbf271829fb",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "f0ff859e6dfbfe4d9344a7d7235b435137638176f63bb302d23ec8449c43e6e7",
+      "status": "ready",
+      "subtitle": "En ritning för världsmissionen",
+      "title": "APOSTLAGÄRNINGARNA",
+      "translation_model": "gpt-6-luna"
     },
     {
       "ai_notice_required": true,
@@ -145184,6 +146438,34 @@
       "subtitle": "Preparationssömnen",
       "title": "En Kristuscentrerad uppvaktning — serie",
       "translation_model": "gpt-5-mini-2025-08-07"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/swe/articles/5fac4f6c-2a8d-4485-a761-b669e57ebd9b.html",
+      "html_sha256": "d8d50c2a63c9d1219d1905d0cfb6a1a8262bc101e6917a1aeb0d966761e633cf",
+      "human_reviewed": false,
+      "id": "5fac4f6c-2a8d-4485-a761-b669e57ebd9b",
+      "images": [
+        {
+          "alt": "Porträtt av John Bunyan",
+          "public_path": "/images/articles/5fac4f6c-2a8d-4485-a761-b669e57ebd9b-1.jpg"
+        }
+      ],
+      "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
+      "language": "swe",
+      "language_tag": "sv",
+      "metadata": "content/swe/articles/5fac4f6c-2a8d-4485-a761-b669e57ebd9b.json",
+      "metadata_sha256": "06126c6132e1af333a0d2e8179406c1333f47656cd2ede61b219d4084ee9bb8a",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "5bcd2d714371e5f30b3c969f46720d7d92eda732dde6bef9bf3505d243867da7",
+      "status": "ready",
+      "subtitle": "Författaren till Pilgrimens resa",
+      "title": "John Bunyans växande tro",
+      "translation_model": "gpt-6-luna"
     },
     {
       "ai_notice_required": true,
@@ -149881,6 +151163,34 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/swe/articles/fb9e8f7a-021f-46d1-89c4-4896bbb5b92a.html",
+      "html_sha256": "bce1115ccf88976a9913fb5399ec5b7f6dfb4b0c04173b4f061d43a1579d809e",
+      "human_reviewed": false,
+      "id": "fb9e8f7a-021f-46d1-89c4-4896bbb5b92a",
+      "images": [
+        {
+          "alt": "Ben och Rachel Beiler sitter vid ett bord.",
+          "public_path": "/images/articles/fb9e8f7a-021f-46d1-89c4-4896bbb5b92a-1.jpg"
+        }
+      ],
+      "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
+      "language": "swe",
+      "language_tag": "sv",
+      "metadata": "content/swe/articles/fb9e8f7a-021f-46d1-89c4-4896bbb5b92a.json",
+      "metadata_sha256": "46b6f4bd3a6a226d2c1300e0374410331158c68f940e3103a5f1b289a76c7331",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": "Välsignelsens hörna",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "1659ae7a7e63d2363b2a1f855f9f15ba7913827558d414279f97364bc2ce3b4d",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Fri från träldom",
+      "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/swe/articles/fbb7faf4-04de-4858-b608-09cb6aedaacf.html",
       "html_sha256": "8dcd1fa2cee1b802c004b322ab734fc7f6eabd8d951af6bcdee15c9de32ae36e",
       "human_reviewed": false,
@@ -151144,6 +152454,50 @@
       "subtitle": null,
       "title": "ہم جیسے ایک تاریخی بیان",
       "translation_model": "gpt-5-mini-2025-08-07"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "rtl",
+      "html": "content/urd/articles/212949c0-8e48-4f8c-97b8-09f2de51065d.html",
+      "html_sha256": "f83ef7d8665ba6968b1149e39678d3825038aae2cd37a15d5aa56f80415a7799",
+      "human_reviewed": false,
+      "id": "212949c0-8e48-4f8c-97b8-09f2de51065d",
+      "images": [
+        {
+          "alt": "ابراہیم اسحاق کو قربان کرنے کی تیاری کر رہے ہیں کہ ایک فرشتہ مداخلت کرتا ہے",
+          "public_path": "/images/articles/212949c0-8e48-4f8c-97b8-09f2de51065d-1.jpg"
+        },
+        {
+          "alt": "ایکویریم میں تیرتی مچھلیاں",
+          "public_path": "/images/articles/212949c0-8e48-4f8c-97b8-09f2de51065d-2.jpg"
+        },
+        {
+          "alt": "بیس بال",
+          "public_path": "/images/articles/212949c0-8e48-4f8c-97b8-09f2de51065d-3.jpg"
+        },
+        {
+          "alt": "اسٹیڈیم میں بیٹنگ کرتا ہوا بیس بال کھلاڑی",
+          "public_path": "/images/articles/212949c0-8e48-4f8c-97b8-09f2de51065d-4.jpg"
+        },
+        {
+          "alt": "گھاس میں کھڑی بٹیر",
+          "public_path": "/images/articles/212949c0-8e48-4f8c-97b8-09f2de51065d-5.jpg"
+        }
+      ],
+      "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
+      "language": "urd",
+      "language_tag": "ur",
+      "metadata": "content/urd/articles/212949c0-8e48-4f8c-97b8-09f2de51065d.json",
+      "metadata_sha256": "2833a526109837fd631658ec3d7b0ac70253694bad30fdccbfbc44ce89ec2315",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "79157557c6e2bf3578fed7ba9286fb16f91e26394b83e43db75ff18c6c40e6cb",
+      "status": "ready",
+      "subtitle": null,
+      "title": "عبادت کے لیے پیدا کیے گئے",
+      "translation_model": "gpt-6-luna"
     },
     {
       "ai_notice_required": true,
@@ -152541,6 +153895,46 @@
       "subtitle": null,
       "title": "وقت کی ریت ڈوب رہی ہے",
       "translation_model": "gpt-5-mini-2025-08-07"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "rtl",
+      "html": "content/urd/articles/5324b182-6429-4ee4-8d85-9a389779bad6.html",
+      "html_sha256": "fe6aa817888eb3ce0a13cc1399747913ab12c146655ad7ca7d136ddb79a5b370",
+      "human_reviewed": false,
+      "id": "5324b182-6429-4ee4-8d85-9a389779bad6",
+      "images": [
+        {
+          "alt": "کھلی ہوئی بائبل",
+          "public_path": "/images/articles/5324b182-6429-4ee4-8d85-9a389779bad6-1.jpg"
+        },
+        {
+          "alt": "مسکراتا ہوا فنکار، اسٹیج کے ایک آلے کے پیچھے کھڑا ہے",
+          "public_path": "/images/articles/5324b182-6429-4ee4-8d85-9a389779bad6-2.jpg"
+        },
+        {
+          "alt": "انسانی دماغ کا خطی خاکہ",
+          "public_path": "/images/articles/5324b182-6429-4ee4-8d85-9a389779bad6-3.jpg"
+        },
+        {
+          "alt": "خدا کا کلام کندہ چھینی دماغ کی تصویر کو کاٹتی ہوئی",
+          "public_path": "/images/articles/5324b182-6429-4ee4-8d85-9a389779bad6-4.jpg"
+        }
+      ],
+      "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
+      "language": "urd",
+      "language_tag": "ur",
+      "metadata": "content/urd/articles/5324b182-6429-4ee4-8d85-9a389779bad6.json",
+      "metadata_sha256": "fa88341ffbf75cdfbaf9dc66447c3d6c5dff2916946e05c53fc9571704348fc0",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-luna",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "1c74030c470d93a57e401d9b28ae80c5e8a78a6595f0be1da71a4e9c1c609434",
+      "status": "ready",
+      "subtitle": null,
+      "title": "ذہن کا نیا ہونا",
+      "translation_model": "gpt-6-luna"
     },
     {
       "ai_notice_required": true,

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:03:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Avslutande källhänvisning\",\"severity\":\"minor\",\"source_quote\":\"“It is out of print”\",\"suggested_fix\":\"Byt ”Den är slutsåld” mot ”Den är inte längre i tryck” för att återge att boken inte längre ges ut.\",\"translation_quote\":\"”Den är slutsåld”\"},{\"location\":\"Stycket som börjar ”Kristi människoblivande”\",\"severity\":\"minor\",\"source_quote\":\"“Christ’s Incarnation was in fact a hiding of His true self behind a veil of flesh.”\",\"suggested_fix\":\"Byt ”en dold förborgning av hans sanna jag” mot exempelvis ”att hans sanna väsen doldes bakom en kroppslig slöja”.\",\"translation_quote\":\"”en dold förborgning av hans sanna jag bakom en kroppslig slöja”\"},{\"location\":\"Stycket som börjar ”Kristi människoblivande”\",\"severity\":\"minor\",\"source_quote\":\"“His star in the East, seen by a few wise watchers”\",\"suggested_fix\":\"Byt ”några få visa spejare” mot ”några få visa män” för en idiomatisk återgivning av uttrycket.\",\"translation_quote\":\"”några få visa spejare”\"},{\"location\":\"Stycket som börjar ”Petrus kunde naturligtvis ha sagt”\",\"severity\":\"minor\",\"source_quote\":\"“These men are full of new wine.”\",\"suggested_fix\":\"Byt ”sött vin” mot ”nytt vin” för att bevara betydelsen i källtexten.\",\"translation_quote\":\"”De där männen är fulla av sött vin.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 1432,
+    "content_evidence_truncated": false,
+    "content_sha256": "7bf3999c6d008e1c38235fcfbf1e9f0d40752b943a5a817f1743e9e0da637c73",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1060,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 673,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11429,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10326,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12489
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

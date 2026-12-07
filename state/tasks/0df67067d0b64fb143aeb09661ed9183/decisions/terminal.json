@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Third paragraph",
+      "severity": "minor",
+      "source_quote": "Our fifth grader needs help with multiplying fractions.",
+      "suggested_fix": "Nuestro estudiante de quinto grado necesita ayuda para multiplicar fracciones.",
+      "translation_quote": "Nuestro hijo de quinto grado necesita ayuda para multiplicar fracciones."
+    },
+    {
+      "location": "Third paragraph",
+      "severity": "minor",
+      "source_quote": "The neighbor calls at the door.",
+      "suggested_fix": "La persona vecina llama a la puerta.",
+      "translation_quote": "La vecina llama a la puerta."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

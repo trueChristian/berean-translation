@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:03:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"«Velsignet fattigdom», avsnitt 1\",\"severity\":\"major\",\"source_quote\":\"“In those days many of God’s people looked on like Pharisees at these bold and noisy soul winners.”\",\"suggested_fix\":\"«På den tiden så mange av Guds folk ned på disse frimodige og høylytte sjelvinnerne, slik fariseerne gjorde.»\",\"translation_quote\":\"«På den tiden så mange av Guds folk på disse frimodige og høylytte sjelvinnerne som fariseere.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 515,
+    "content_evidence_truncated": false,
+    "content_sha256": "fd688a7e14dc92bdb3f9528484d9dcc7691445a645c2fd22ff62f79af16af565",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1001,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 843,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12234,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11131,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13235
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 11",
+      "severity": "major",
+      "source_quote": "“Many are the teachings for sisters that undermine or twist the clear, simple teachings of the Scriptures.” (preceding context: “start teaching feminism or a mixture of Christianity and humanism”)",
+      "suggested_fix": "Replace “نسائیت” with “حقوقِ نسواں کی تحریک” or another standard Urdu term that clearly denotes feminism as an ideology.",
+      "translation_quote": "“نسائیت یا مسیحیت اور انسانیت پرستی کے امتزاج کی تعلیم دینے لگتی ہیں”"
+    },
+    {
+      "location": "Paragraph 12",
+      "severity": "major",
+      "source_quote": "“Very few are the ‘teachers of women’ in Christendom today who still advocate a clear position on Biblical headship order”",
+      "suggested_fix": "Replace “بائبلی سرپرستی کے نظام” with “سربراہی کے بائبلی نظام” to convey headship rather than guardianship.",
+      "translation_quote": "“بائبلی سرپرستی کے نظام کے بارے میں واضح موقف”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

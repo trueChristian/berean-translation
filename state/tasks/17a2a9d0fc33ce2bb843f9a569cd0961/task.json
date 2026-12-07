@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1a6e8576ed984aaf950e3c633bfccab8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 17186
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 775,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 594,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11621,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10518,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12396
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[187]: source /article[1]/section[1]/p[1] ('end', 'p'); translation /article[1]/section[1]/p[1]/em[1] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "Ephesians 4:17–18 quotation",
+      "severity": "major",
+      "source_quote": "“because of the blindness of their heart.”",
+      "suggested_fix": "Replace «debido a la dureza de su corazón» with «debido a la ceguera de su corazón» to preserve the source’s meaning.",
+      "translation_quote": "«debido a la dureza de su corazón»"
+    },
+    {
+      "location": "Zoo anecdote, text on the walls",
+      "severity": "minor",
+      "source_quote": "“How can we not care?”",
+      "suggested_fix": "Replace «¿Cómo podemos no preocuparnos?» with «¿Cómo no nos va a importar?»",
+      "translation_quote": "«¿Cómo podemos no preocuparnos?»"
     }
   ],
+  "finished_at": "2026-12-07T15:03:42+00:00",
   "id": "17a2a9d0fc33ce2bb843f9a569cd0961",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "spa",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ea04ba59d506eb4698a533fb758f54c0688bd5fca647f808ecf75dd43829ea25.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.091938,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "1c74030c470d93a57e401d9b28ae80c5e8a78a6595f0be1da71a4e9c1c609434",
   "translation_model_actual": "gpt-6-luna"

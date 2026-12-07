@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f4e8fd6c-0049-47ee-a7fc-713ed6ab63da",
+    "response_id": "chatcmpl-EsTDp6kZtUBy4YXWQasc4YQKTw4ak",
+    "usage": {
+      "completion_tokens": 845,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 727,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6235,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5132,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7080
+    }
+  },
+  "received_at": "2026-12-07T15:03:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "तीसरा अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "Our fifth grader needs help with multiplying fractions.",
+        "suggested_fix": "हमारे पाँचवीं कक्षा में पढ़ने वाले बच्चे को भिन्नों के गुणा में मदद चाहिए।",
+        "translation_quote": "हमारी पाँचवीं कक्षा में पढ़ने वाली बच्ची को भिन्नों के गुणा में मदद चाहिए।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

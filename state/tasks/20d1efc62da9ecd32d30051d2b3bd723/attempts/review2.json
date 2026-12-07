@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:03:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final blockquote, Psalm 27:1\",\"severity\":\"minor\",\"source_quote\":\"“the LORD is the strength of my life”\",\"suggested_fix\":\"“Die HERE is die vesting van my lewe”\",\"translation_quote\":\"“Die HERE is die toevlug van my lewe”\"},{\"location\":\"Final blockquote, Psalm 27:1&4\",\"severity\":\"minor\",\"source_quote\":\"“to enquire in his temple”\",\"suggested_fix\":\"“om in sy tempel te soek”\",\"translation_quote\":\"“en te ondersoek in sy tempel”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 528,
+    "content_evidence_truncated": false,
+    "content_sha256": "6b3e13c77e846ce48cfa5e5189f2c4336908b2833d36873635c9f7141b3b5ed5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 897,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 739,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9875,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8772,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10772
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

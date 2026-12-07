@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2d80daf4-50e6-42ca-a781-7b75f6b1a819",
+    "response_id": "chatcmpl-EsTDfbIIeNg8cG5BgdiuhGobJADlE",
+    "usage": {
+      "completion_tokens": 472,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11994,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10891,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12466
+    }
+  },
+  "received_at": "2026-12-07T15:03:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Alinea onder ‘Een beslissende toewijding’",
+        "severity": "major",
+        "source_quote": "“I promise to keep from my child strong drink, tobacco, finery, wealth, hurtful reading, dangerous acquaintances, and everything that would hinder the child from being a soldier.”",
+        "suggested_fix": "Wijzig „rijkdom” in „opsmuk” en „opsmuk” in „luxe”/„weelde” (bijvoorbeeld: „sterke drank, tabak, luxe, weelde, schadelijke lectuur…”), zodat de twee afzonderlijke bronbegrippen finery en wealth beide behouden blijven.",
+        "translation_quote": "„sterke drank, tabak, opsmuk, rijkdom, schadelijke lectuur, gevaarlijke omgang…”"
+      },
+      {
+        "location": "Liedtekst, strofe 1",
+        "severity": "major",
+        "source_quote": "“Selfish ends shall claim no right / From the battle’s post to take us”",
+        "suggested_fix": "Vertaal dat zelfzuchtige belangen ons niet van onze strijdpost mogen weghalen, bijvoorbeeld: „Geen zelfzuchtig doel krijgt het recht / ons van onze strijdpost weg te halen.”",
+        "translation_quote": "„Zelfzuchtige doelen zullen ons / Niet van de strijdpost weghalen”"
+      },
+      {
+        "location": "Liedtekst, strofe 2",
+        "severity": "major",
+        "source_quote": "“Broken hearts and blighted hopes / Slaves of sin and degradation / Wait for thee in love to bring / Holy peace and liberation”",
+        "suggested_fix": "Behoud dat de gebroken harten, vervlogen hoop en slaven van zonde en vernedering wachten op de aangesprokene om hun in liefde heilige vrede en bevrijding te brengen; bijvoorbeeld: „Gebroken harten en vervlogen hoop, / slaven van zonde en vernedering, / wachten op jou, opdat je hun in liefde / heilige vrede en bevrijding brengt.”",
+        "translation_quote": "„Gebroken harten en vervlogen hoop / Slaven van zonde en verval / Wachten op jou om in liefde te brengen / Heilige vrede en bevrijding”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

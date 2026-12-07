@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4a6cfa7e-db06-4c2a-8336-66198c22430b",
+    "response_id": "chatcmpl-EsTDfgsofZHB0Th5ey1qQrzHqlJwm",
+    "usage": {
+      "completion_tokens": 817,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 643,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4915,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3812,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5732
+    }
+  },
+  "received_at": "2026-12-07T15:03:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening Scripture quotation, Isaiah 28:9",
+        "severity": "major",
+        "source_quote": "“and whom shall he make to understand doctrine?”",
+        "suggested_fix": "“en vir wie wil hy die leer verstaanbaar maak?”",
+        "translation_quote": "“en vir wie wil hy die openbaring verstaanbaar maak?”"
+      },
+      {
+        "location": "“Die gebruik van die roede,” final paragraph",
+        "severity": "minor",
+        "source_quote": "“the blessings of getting a spanking”",
+        "suggested_fix": "“die seëninge daarvan om ’n pakslae te kry”",
+        "translation_quote": "“die seëninge van ’n pakslae kry”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

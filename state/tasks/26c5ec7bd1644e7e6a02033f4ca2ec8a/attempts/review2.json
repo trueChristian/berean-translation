@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:03:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Warumi 1:21-25, nukuu ya Maandiko\",\"severity\":\"major\",\"source_quote\":\"“Wherefore God also gave them up to uncleanness through the lusts of their own hearts, to dishonour their own bodies between themselves”\",\"suggested_fix\":\"Badilisha “wapate kuziheshimu miili yao” ili iseme kwamba waliiaibisha miili yao wenyewe, kwa mfano: “ili wazinajisi miili yao wenyewe.”\",\"translation_quote\":\"“Kwa sababu hiyo Mungu aliwaacha wafuate tamaa za mioyo yao, wapate kuziheshimu miili yao.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 572,
+    "content_evidence_truncated": false,
+    "content_sha256": "a21d1fdb96c03d95e4043c923093c5a14fac8567e3a0839f83b5614b10aeeffe",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 893,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 718,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13708,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12605,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14601
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:03:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Så vad är det jag säger?”\",\"severity\":\"minor\",\"source_quote\":\"“the ‘health, wealth, and prosperity gospel’”\",\"suggested_fix\":\"Replace “framgångsevangeliet” with “hälsa-, rikedom- och framgångsevangeliet” to retain the three-part description.\",\"translation_quote\":\"“en annan form av ’framgångsevangeliet’”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 440,
+    "content_evidence_truncated": false,
+    "content_sha256": "99f92b34520d555c9df35b8d4c4f1b8e3bce110e998d50028fa5136942a01b79",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 801,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 678,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9115,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8012,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9916
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

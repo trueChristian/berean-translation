@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "479e92ac-3fea-4a13-808b-3780ae1a6b17",
+    "response_id": "chatcmpl-EsTEl5EteSbFYmuM8FTuBIYJlYvph",
+    "usage": {
+      "completion_tokens": 993,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 825,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6137,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5034,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7130
+    }
+  },
+  "received_at": "2026-12-07T15:03:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph under the second “AVIVAMENTO É . . .” heading",
+        "severity": "major",
+        "source_quote": "“Re” in front of a word always means “to do again, as in restore, and renew.”",
+        "suggested_fix": "Make clear that this explanation concerns the English word “revival,” not the Portuguese “avivamento”; for example: “Na palavra inglesa revival, o prefixo ‘re’ significa ‘fazer de novo’, como em restore e renew.”",
+        "translation_quote": "“Re”, diante de uma palavra, sempre significa “fazer de novo, como em restaurar e renovar”."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

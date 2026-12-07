@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "28c10336-1460-4440-bc4d-c41165876c84",
+    "response_id": "chatcmpl-EsTE06naC4ifzX7AHjZ4ZCnDYn9JD",
+    "usage": {
+      "completion_tokens": 880,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 605,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13325,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12222,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14205
+    }
+  },
+  "received_at": "2026-12-07T15:03:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Apocalisse 4:10-11, apertura",
+        "severity": "major",
+        "source_quote": "“for thy pleasure they are and were created.”",
+        "suggested_fix": "Sostituisci «per tua volontà esistono e sono state create» con una resa che conservi l’idea che tutte le cose furono create per il piacere o la gioia di Dio, per esempio «per il tuo piacere esistono e furono create».",
+        "translation_quote": "«per tua volontà esistono e sono state create»"
+      },
+      {
+        "location": "Esodo 20:3-6, citazione",
+        "severity": "major",
+        "source_quote": "“And shewing mercy unto thousands of them that love me, and keep my commandments.”",
+        "suggested_fix": "Sostituisci «uso misericordia fino a mille generazioni» con «uso misericordia verso migliaia di quelli che mi amano e osservano i miei comandamenti», senza aggiungere «generazioni».",
+        "translation_quote": "«e uso misericordia fino a mille generazioni verso quelli che mi amano e osservano i miei comandamenti»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "10a15fd3-92d6-44ab-992d-309fa6322163",
+    "response_id": "chatcmpl-EsTDxBhj0sf69UR7KukQAFx9EE0lT",
+    "usage": {
+      "completion_tokens": 268,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5102,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3999,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5370
+    }
+  },
+  "received_at": "2026-12-07T15:03:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة 2",
+        "severity": "major",
+        "source_quote": "We purchased our refrigerator in 1999, nearly 12 years ago.",
+        "suggested_fix": "استبدل «قبل نحو اثني عشر عامًا» بـ«قبل نحو اثني عشر عامًا»؟ (لا يلزم تصحيح؛ العبارة صحيحة إذا كان النص مؤرخًا بسياق 2011).",
+        "translation_quote": "اشترينا ثلاجتنا عام 1999، قبل نحو اثني عشر عامًا."
+      },
+      {
+        "location": "الفقرة 6، اقتباس رؤيا 3:14-16",
+        "severity": "major",
+        "source_quote": "These things saith the Amen, the faithful and true witness, the beginning of the creation of God",
+        "suggested_fix": "استبدل «هذا يقوله الأمين، الشاهد الأمين والحق، بداءة خليقة الله» بترجمة تنقل «آمين» بوصفها الاسم الوارد في المصدر، مثل: «هذا يقوله الآمين، الشاهد الأمين والحق، بدء خليقة الله».",
+        "translation_quote": "«هذا يقوله الأمين، الشاهد الأمين والحق، بداءة خليقة الله»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

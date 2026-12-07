@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:03:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Rachel, párrafo sobre los hijos desaparecidos\",\"severity\":\"major\",\"source_quote\":\"“a local horse stable needed help cleaning out stalls”\",\"suggested_fix\":\"«un establo local necesitaba ayuda para limpiar los boxes»\",\"translation_quote\":\"«una cuadra local necesitaba ayuda para limpiar los establos»\"},{\"location\":\"Rachel, párrafo sobre la sesión de orientación\",\"severity\":\"major\",\"source_quote\":\"“I had been taken to a pow wow doctor a few times in my childhood.”\",\"suggested_fix\":\"«De niña me llevaron unas cuantas veces a un curandero de powwow»\",\"translation_quote\":\"«De niña me llevaron unas cuantas veces a un curandero de los powwows.»\"},{\"location\":\"Rachel, párrafo sobre la sesión de orientación\",\"severity\":\"major\",\"source_quote\":\"“This is the same as a witch doctor in heathen lands”\",\"suggested_fix\":\"«Es lo mismo que un brujo en tierras paganas»\",\"translation_quote\":\"«Es lo mismo que un médico brujo en tierras paganas»\"},{\"location\":\"Ben, párrafo sobre la oración por Ryan\",\"severity\":\"major\",\"source_quote\":\"“I led him through in prayer and confession.”\",\"suggested_fix\":\"«Lo guié en oración y confesión.»\",\"translation_quote\":\"«Lo guié en una oración de confesión.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1312,
+    "content_evidence_truncated": false,
+    "content_sha256": "deb112cb5d589f932f4ed8713a7cab44fa4056b83268ebee2c9d4f880036d5e3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 308,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9239,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8136,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9547
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

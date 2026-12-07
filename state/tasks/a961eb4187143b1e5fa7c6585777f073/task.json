@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1a6e8576ed984aaf950e3c633bfccab8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -48,18 +47,61 @@
         },
         "total_tokens": 17563
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 526,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11686,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10583,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12212
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[29]: source /article[1]/p[10] ('end', 'p'); translation /article[1]/p[10]/em[1] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "Paragraaf 7",
+      "severity": "major",
+      "source_quote": "“the first clear revelation of His persona, that in the beginning the Spirit of God was with God and was God.”",
+      "suggested_fix": "Vervang die slotgedeelte met: “En dit is die eerste duidelike openbaring van sy persoon, naamlik dat die Gees van God in die begin by God was en God was.”",
+      "translation_quote": "“En dit is die eerste duidelike openbaring van sy persoon, dat die Gees van God van die begin af by God was en God was.”"
+    },
+    {
+      "location": "Paragraaf 21",
+      "severity": "major",
+      "source_quote": "“Peter answered that this was not spirituous intoxication but spiritual exhilaration!”",
+      "suggested_fix": "Vervang “geestelike opwinding” met “geestelike verrukking” of “geestelike verheuging” om die positiewe betekenis van “exhilaration” weer te gee.",
+      "translation_quote": "“Petrus het geantwoord dat dit nie dronkenskap van drank was nie, maar geestelike opwinding!”"
+    },
+    {
+      "location": "Paragraaf 29",
+      "severity": "major",
+      "source_quote": "“In many cases these testimonies boast of Pentecostal signs and wonders scarcely paralleled on a scale of majesty and magnificence.”",
+      "suggested_fix": "Vervang “spog hierdie getuienisse met” met “getuig hierdie verslae van” om die betekenis van “testimonies” weer te gee sonder om te impliseer dat hulle met die tekens spog.",
+      "translation_quote": "“In baie gevalle spog hierdie getuienisse met Pinkstertekens en -wonders wat in majesteit en prag beswaarlik geëwenaar is.”"
+    },
+    {
+      "location": "Paragraaf 30",
+      "severity": "major",
+      "source_quote": "“the history of missions with uplifted finger points to the glowing and glorious records on her shining scroll”",
+      "suggested_fix": "Vervang “wys met ’n opgehewe vinger na” met “wys nadruklik op” of “wys met ’n waarskuwende vinger na” om die nadruklike, vermanende beeld weer te gee.",
+      "translation_quote": "“Die sendinggeskiedenis wys met ’n opgehewe vinger na die gloeiende en glorieryke verslae op haar blink boekrol”"
     }
   ],
+  "finished_at": "2026-12-07T15:03:47+00:00",
   "id": "a961eb4187143b1e5fa7c6585777f073",
   "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
   "language": "afr",
@@ -148,9 +190,11 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/604cac110694c66eff0597cfb7dd7829637bd5b2f7cb62065aae810ccf152ada.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +210,7 @@
     "total_reserved_usd": 0.091964,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "f0ff859e6dfbfe4d9344a7d7235b435137638176f63bb302d23ec8449c43e6e7",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "322b6741-3671-4962-b3fa-4460d1937533",
+    "response_id": "chatcmpl-EsTDgymzoWU3g9bfuV1Lnp8vhJSdy",
+    "usage": {
+      "completion_tokens": 1013,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 647,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5848,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4745,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6861
+    }
+  },
+  "received_at": "2026-12-07T15:03:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph beginning «Но будьте осторожны…»",
+        "severity": "major",
+        "source_quote": "we cannot confuse our resignation to the smallness in our lives, with lethargy.",
+        "suggested_fix": "Replace «нельзя путать смирение с малым в нашей жизни с вялостью» with «нельзя путать примирение с малым в нашей жизни с вялостью»; the source warns against settling into smallness, not against humility.",
+        "translation_quote": "нельзя путать смирение с малым в нашей жизни с вялостью"
+      },
+      {
+        "location": "Article paragraph beginning «Соседка стучит в дверь»",
+        "severity": "major",
+        "source_quote": "I wipe the baby’s nose for the umpteenth time as she sits on top of the table disrupting her brother’s books and papers.",
+        "suggested_fix": "Use feminine forms for the baby: «Я в который раз вытираю нос малышке, которая сидит на столе, мешая брату…»",
+        "translation_quote": "Я в который раз вытираю нос малышу, который сидит на столе, мешая брату заниматься с книгами и бумагами."
+      },
+      {
+        "location": "Article paragraph beginning «Из этих примеров мы видим»",
+        "severity": "minor",
+        "source_quote": "God is not looking for the biggest, the strongest, or the best.",
+        "suggested_fix": "Replace «самых многочисленных» with «самых великих» or another contextually appropriate rendering of «the biggest».",
+        "translation_quote": "Бог ищет не самых многочисленных, сильных или лучших."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

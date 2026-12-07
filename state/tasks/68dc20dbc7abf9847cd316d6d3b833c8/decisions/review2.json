@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Opening Scripture quotation (Titus 2:4)",
+      "severity": "major",
+      "source_quote": "That they may teach the young women to be sober, to love their husbands, to love their children",
+      "suggested_fix": "在“好指教年轻妇人”后补上“谨守”，如：“好指教年轻妇人谨守、爱丈夫、爱儿女……”",
+      "translation_quote": "作善事的教师，好指教年轻妇人爱丈夫、爱儿女"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

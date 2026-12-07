@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "병원 놀이방의 책을 묘사한 문단",
+      "severity": "minor",
+      "source_quote": "“a detailed pornographic description involving perversion and fornication”",
+      "suggested_fix": "“성도착과 음행이 등장하는 상세한 포르노 묘사”처럼 ‘fornication’을 ‘음행’으로 옮겨 주세요.",
+      "translation_quote": "“성도착과 간음이 등장하는 상세한 포르노 묘사”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

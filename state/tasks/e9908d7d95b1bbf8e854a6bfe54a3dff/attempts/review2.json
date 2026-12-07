@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:03:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 5\",\"severity\":\"major\",\"source_quote\":\"“followed directly by anointing them for service”\",\"suggested_fix\":\"Replace ״ומיד לאחר מכן מושחת אותם לשירות״ with ״ומיד לאחר מכן מושח אותם לשירות״.\",\"translation_quote\":\"״ומיד לאחר מכן מושחת אותם לשירות״\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 420,
+    "content_evidence_truncated": false,
+    "content_sha256": "9c95b527e32349ba272bad66d337e9a459e6127615da3144abee2577d9efba6b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 741,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 630,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11623,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10520,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12364
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

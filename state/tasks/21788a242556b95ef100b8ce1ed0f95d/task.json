@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1a6e8576ed984aaf950e3c633bfccab8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:55+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 21526
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 906,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 619,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13945,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12842,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14851
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[162]: source /article[1]/p[42]/em[1] ('start', 'em', ()); translation /article[1]/p[42]/sup[1] ('start', 'sup', ())",
-      "translation_quote": ""
+      "location": "“क्रूस और धन-संपत्ति” section",
+      "severity": "major",
+      "source_quote": "“Go thy way, sell whatsoever thou hast, and give to the poor, and thou shalt have treasure in heaven: and come, take up the cross and follow me.”",
+      "suggested_fix": "यीशु के उद्धरण में “आकर मेरे पीछे हो ले” से पहले “क्रूस उठाकर” जोड़ें, ताकि वाक्य हो: “...और आकर क्रूस उठाकर मेरे पीछे हो ले।”",
+      "translation_quote": "“जा, जो कुछ तेरा है उसे बेचकर कंगालों को दे; और तुझे स्वर्ग में धन मिलेगा; और आकर मेरे पीछे हो ले।”"
+    },
+    {
+      "location": "“भुलाया हुआ क्रूस” section",
+      "severity": "major",
+      "source_quote": "“the ultimate guerrilla tactic ... to overthrow domination by sin and self.”",
+      "suggested_fix": "“पाप और स्वार्थ के प्रभुत्व को उखाड़ फेंकने की सर्वोच्च छापामार रणनीति” लिखें।",
+      "translation_quote": "“पाप और स्वयं पर प्रभुत्व को उखाड़ फेंकने की सर्वोच्च छापामार रणनीति”"
     }
   ],
+  "finished_at": "2026-12-07T15:03:42+00:00",
   "id": "21788a242556b95ef100b8ce1ed0f95d",
   "issue_id": "94907374-d678-5e74-bed3-a8ce2ba93730",
   "language": "hin",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/27a4b7fc3f419c962ed855e6113d98eafc2a5cde76b2ae448d7f472204fcbdc4.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.128563,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "8d13aa0edf3405186b0d51dc9a396bb29db6af28f660fc5ebbfbd41d908d6577",
   "translation_model_actual": "gpt-6-luna"

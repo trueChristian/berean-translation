@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:03:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"दूसरा अनुच्छेद\",\"severity\":\"minor\",\"source_quote\":\"a brother pointed out a good point to me\",\"suggested_fix\":\"एक भाई ने मेरा ध्यान एक अच्छी बात की ओर दिलाया।\",\"translation_quote\":\"एक भाई ने मेरी ओर एक अच्छी बात ध्यान दिलाई।\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 471,
+    "content_evidence_truncated": false,
+    "content_sha256": "27be4f2be127d62115d21f3dc9ed340d606b7b957eadf00533545d3afdfff8a9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 682,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 583,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4187,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3084,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4869
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

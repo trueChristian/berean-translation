@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:03:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, “He is my mighty Messiah” stanza\",\"severity\":\"minor\",\"source_quote\":\"“He is longevity;”\",\"suggested_fix\":\"“Hij is langlevendheid;”\",\"translation_quote\":\"“Hij is het eeuwige leven;”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 282,
+    "content_evidence_truncated": false,
+    "content_sha256": "7d84cde478b309e435061452f23aebdf3cbe7a555447d72197004eb07ab23be6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 797,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 703,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6941,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5838,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7738
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

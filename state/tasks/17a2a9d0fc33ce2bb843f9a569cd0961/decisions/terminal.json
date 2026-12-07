@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Ephesians 4:17–18 quotation",
+      "severity": "major",
+      "source_quote": "“because of the blindness of their heart.”",
+      "suggested_fix": "Replace «debido a la dureza de su corazón» with «debido a la ceguera de su corazón» to preserve the source’s meaning.",
+      "translation_quote": "«debido a la dureza de su corazón»"
+    },
+    {
+      "location": "Zoo anecdote, text on the walls",
+      "severity": "minor",
+      "source_quote": "“How can we not care?”",
+      "suggested_fix": "Replace «¿Cómo podemos no preocuparnos?» with «¿Cómo no nos va a importar?»",
+      "translation_quote": "«¿Cómo podemos no preocuparnos?»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

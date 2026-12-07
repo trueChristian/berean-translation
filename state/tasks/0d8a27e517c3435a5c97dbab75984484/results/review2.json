@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "059f36d2-32bb-4b6e-a652-0834da66f6c8",
+    "response_id": "chatcmpl-EsTERg7Vl0C5tGeRLf7nxk9JYYRZN",
+    "usage": {
+      "completion_tokens": 784,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 669,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6013,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4910,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6797
+    }
+  },
+  "received_at": "2026-12-07T15:03:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, paragraph quoting Psalm 19:14",
+        "severity": "major",
+        "source_quote": "“O Lord, my strength, and my redeemer.”",
+        "suggested_fix": "“हे यहोवा, मेरा बल और मेरे छुड़ानेवाले,”",
+        "translation_quote": "“हे यहोवा, मेरी चट्टान और मेरे छुड़ानेवाले,”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

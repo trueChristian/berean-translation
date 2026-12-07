@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:03:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening Scripture quotation, Isaiah 28:9\",\"severity\":\"major\",\"source_quote\":\"“and whom shall he make to understand doctrine?”\",\"suggested_fix\":\"“en vir wie wil hy die leer verstaanbaar maak?”\",\"translation_quote\":\"“en vir wie wil hy die openbaring verstaanbaar maak?”\"},{\"location\":\"“Die gebruik van die roede,” final paragraph\",\"severity\":\"minor\",\"source_quote\":\"“the blessings of getting a spanking”\",\"suggested_fix\":\"“die seëninge daarvan om ’n pakslae te kry”\",\"translation_quote\":\"“die seëninge van ’n pakslae kry”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 634,
+    "content_evidence_truncated": false,
+    "content_sha256": "f033f9ea3b4453b75193132b8ed201ffab61b788f38e4918a174d3fee48d19b2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 817,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 643,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4915,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3812,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5732
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

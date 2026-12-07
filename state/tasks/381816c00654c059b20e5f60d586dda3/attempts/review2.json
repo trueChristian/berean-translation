@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:03:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"The pattern, paragraph beginning “Let’s look at wisdom”\",\"severity\":\"minor\",\"source_quote\":\"“thinking God’s thoughts after Him”\",\"suggested_fix\":\"Replace «خدا کے بعد اس کے خیالات سوچنا» with «خدا کے خیالات کو اپنا کر سوچنا» to convey following God’s way of thinking.\",\"translation_quote\":\"”خدا کے بعد اس کے خیالات سوچنا“\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 492,
+    "content_evidence_truncated": false,
+    "content_sha256": "f9556ceb53732796fa0c0f9390655e54bc6eedce4847d7f6378e06629a9d6fa2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 680,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 555,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12854,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11751,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13534
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

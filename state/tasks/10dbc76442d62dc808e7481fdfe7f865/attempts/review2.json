@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:03:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Sista bibelcitatet, Ps. 51:17\",\"severity\":\"major\",\"source_quote\":\"“The sacrifices of God are a broken spirit: a broken and a contrite heart, O God, thou wilt not despise.”\",\"suggested_fix\":\"Översätt hela citatet, till exempel: ”Gud vill inte förakta offer som ges av en förkrossad ande, ett förkrossat och bedrövat hjärta.”\",\"translation_quote\":\"”Gud vill inte förakta ett förkrossat hjärta, ett förkrossat och bedrövat hjärta.”\"},{\"location\":\"Avsnittet ”Tillbedjan och tjänst”, citatet från 2 Mos. 20:3–6\",\"severity\":\"minor\",\"source_quote\":\"“Thou shalt not bow down thyself [note: ‘bow down’ equals ‘worship’] to them, nor serve them”\",\"suggested_fix\":\"Lägg till den utelämnade förklaringen i citatet: ”Du ska inte tillbe dem [anm.: ’böja sig ner’ betyder ’tillbe’] eller tjäna dem”.\" ,\"translation_quote\":\"”Du ska inte tillbe dem eller tjäna dem”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 996,
+    "content_evidence_truncated": false,
+    "content_sha256": "93f760643fd72435738e85aefe418e135bb8bcea4a66b9badbc23f4a4c8cf930",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 798,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 501,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13310,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12207,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14108
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

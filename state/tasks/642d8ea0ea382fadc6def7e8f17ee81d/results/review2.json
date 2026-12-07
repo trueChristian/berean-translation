@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f8f65e4f-de3f-4fd8-85f1-1b74dab701e7",
+    "response_id": "chatcmpl-EsTDqhoZcPgdYvrg9veq3dbc5Nk8y",
+    "usage": {
+      "completion_tokens": 1096,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 875,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13060,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11957,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14156
+    }
+  },
+  "received_at": "2026-12-07T15:03:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Exodus 20:3–6 quotation",
+        "severity": "major",
+        "source_quote": "“Thou shalt not bow down thyself [note: “bow down” equals “worship”] to them, nor serve them”",
+        "suggested_fix": "«لا تسجد لها [ملاحظة: «تسجد» تعني «تعبد»] ولا تخدمها»",
+        "translation_quote": "«لا تسجد لهن [ملاحظة: «تسجد» تعني «تعبد»] ولا تعبدهن»"
+      },
+      {
+        "location": "Romans 1:21–25 quotation",
+        "severity": "major",
+        "source_quote": "“worshipped and served the creature more than the Creator”",
+        "suggested_fix": "«عبدوا وخدموا المخلوق أكثر من الخالق»",
+        "translation_quote": "«واتقوا وعبدوا المخلوق دون الخالق»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

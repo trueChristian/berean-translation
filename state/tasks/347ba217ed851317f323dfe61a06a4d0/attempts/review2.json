@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:03:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph beginning « Je suppose que certains diront »\",\"severity\":\"minor\",\"source_quote\":\"« I have yet to see someone come wanting to be discipled. »\",\"suggested_fix\":\"Remplacer par « Pourtant, je n’ai encore jamais vu quelqu’un venir pour être formé comme disciple. »\",\"translation_quote\":\"« Pourtant, je n’ai encore jamais vu quelqu’un venir parce qu’il voulait être accompagné dans son apprentissage de la foi. »\"},{\"location\":\"Article, paragraphe commençant par « Dès mon adolescence »\",\"severity\":\"minor\",\"source_quote\":\"« full custody was granted to her mother »\",\"suggested_fix\":\"Remplacer par « la garde exclusive a été accordée à sa mère »\",\"translation_quote\":\"« la garde exclusive lui a été accordée à sa mère »\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 854,
+    "content_evidence_truncated": false,
+    "content_sha256": "81e61626695aacaaac21138c10a7c43b1ffeebca9011e2d579978216644a8b8b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 843,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 636,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9213,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8110,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10056
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ac123db8-5261-43db-a194-1825731ca0cd",
+    "response_id": "chatcmpl-EsTDzegQ89RwYN3qhR0h11WasHhTL",
+    "usage": {
+      "completion_tokens": 595,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4898,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3795,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5493
+    }
+  },
+  "received_at": "2026-12-07T15:03:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Esta es, una vez más…”",
+        "severity": "minor",
+        "source_quote": "“it is profitable for doctrine.”",
+        "suggested_fix": "«es útil para la doctrina»",
+        "translation_quote": "«es útil para enseñar»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

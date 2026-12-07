@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:03:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf terakhir, kutipan Yesaya 66:2\",\"severity\":\"minor\",\"source_quote\":\"“To this man will I look, even to him that is poor and of a contrite spirit, and trembleth at my word.”\",\"suggested_fix\":\"Pertimbangkan menerjemahkan “poor and of a contrite spirit” sebagai “rendah hati dan remuk hatinya” agar makna kerendahan hati dan penyesalan batin lebih jelas.\",\"translation_quote\":\"“Kepada orang inilah Aku akan memandang: kepada orang yang tertindas dan patah semangatnya, serta gentar terhadap firman-Ku.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 601,
+    "content_evidence_truncated": false,
+    "content_sha256": "c34be76dc2ce7baaef06f00b194afa2b3c72fb19f13f4684bc840d63c07b6f95",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 682,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5099,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3996,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5781
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

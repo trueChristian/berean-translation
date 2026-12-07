@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Paragraaf 7",
+      "severity": "major",
+      "source_quote": "“the first clear revelation of His persona, that in the beginning the Spirit of God was with God and was God.”",
+      "suggested_fix": "Vervang die slotgedeelte met: “En dit is die eerste duidelike openbaring van sy persoon, naamlik dat die Gees van God in die begin by God was en God was.”",
+      "translation_quote": "“En dit is die eerste duidelike openbaring van sy persoon, dat die Gees van God van die begin af by God was en God was.”"
+    },
+    {
+      "location": "Paragraaf 21",
+      "severity": "major",
+      "source_quote": "“Peter answered that this was not spirituous intoxication but spiritual exhilaration!”",
+      "suggested_fix": "Vervang “geestelike opwinding” met “geestelike verrukking” of “geestelike verheuging” om die positiewe betekenis van “exhilaration” weer te gee.",
+      "translation_quote": "“Petrus het geantwoord dat dit nie dronkenskap van drank was nie, maar geestelike opwinding!”"
+    },
+    {
+      "location": "Paragraaf 29",
+      "severity": "major",
+      "source_quote": "“In many cases these testimonies boast of Pentecostal signs and wonders scarcely paralleled on a scale of majesty and magnificence.”",
+      "suggested_fix": "Vervang “spog hierdie getuienisse met” met “getuig hierdie verslae van” om die betekenis van “testimonies” weer te gee sonder om te impliseer dat hulle met die tekens spog.",
+      "translation_quote": "“In baie gevalle spog hierdie getuienisse met Pinkstertekens en -wonders wat in majesteit en prag beswaarlik geëwenaar is.”"
+    },
+    {
+      "location": "Paragraaf 30",
+      "severity": "major",
+      "source_quote": "“the history of missions with uplifted finger points to the glowing and glorious records on her shining scroll”",
+      "suggested_fix": "Vervang “wys met ’n opgehewe vinger na” met “wys nadruklik op” of “wys met ’n waarskuwende vinger na” om die nadruklike, vermanende beeld weer te gee.",
+      "translation_quote": "“Die sendinggeskiedenis wys met ’n opgehewe vinger na die gloeiende en glorieryke verslae op haar blink boekrol”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

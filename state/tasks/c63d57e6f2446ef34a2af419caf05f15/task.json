@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1a6e8576ed984aaf950e3c633bfccab8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -48,18 +47,40 @@
         },
         "total_tokens": 18315
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1001,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 843,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12234,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11131,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13235
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[104]: source /article[1]/h2[13]/br[1] ('start', 'br', ()); translation /article[1]/h2[13] ('end', 'h2')",
-      "translation_quote": ""
+      "location": "«Velsignet fattigdom», avsnitt 1",
+      "severity": "major",
+      "source_quote": "“In those days many of God’s people looked on like Pharisees at these bold and noisy soul winners.”",
+      "suggested_fix": "«På den tiden så mange av Guds folk ned på disse frimodige og høylytte sjelvinnerne, slik fariseerne gjorde.»",
+      "translation_quote": "«På den tiden så mange av Guds folk på disse frimodige og høylytte sjelvinnerne som fariseere.»"
     }
   ],
+  "finished_at": "2026-12-07T15:03:48+00:00",
   "id": "c63d57e6f2446ef34a2af419caf05f15",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "nob",
@@ -148,9 +169,11 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/15227c1cea8c113d2f690fc05b1289b3b292459145a0254666449c2aefdcc260.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +189,7 @@
     "total_reserved_usd": 0.128761,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "eabf128174edb1cde594f0ab3b692d2a2976f5aa9855625a9eb9c377bd11d866",
   "translation_model_actual": "gpt-6-luna"

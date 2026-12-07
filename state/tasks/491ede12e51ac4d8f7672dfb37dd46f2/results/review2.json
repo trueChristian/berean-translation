@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0f532daa-0c6a-477b-a44e-6000df8863cf",
+    "response_id": "chatcmpl-EsTE9RanaQeO2Acpe1HK91sigwt97",
+    "usage": {
+      "completion_tokens": 590,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5906,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4803,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6496
+    }
+  },
+  "received_at": "2026-12-07T15:03:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "major",
+        "source_quote": "The Progressing Faith of John Bunyan",
+        "suggested_fix": "John Bunyans tro som vokste",
+        "translation_quote": "John Bunyans tro på fremgang"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1a6e8576ed984aaf950e3c633bfccab8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -48,18 +47,46 @@
         },
         "total_tokens": 9453
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1049,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 848,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6552,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5449,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7601
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "Duplicate HTML attribute",
-      "translation_quote": ""
+      "location": "Paragrafu inayoanza “Kama ilivyokuwa siku za Mfalme Yosia”",
+      "severity": "minor",
+      "source_quote": "“Dozens of practical areas changed in the land.”",
+      "suggested_fix": "“Mambo mengi ya kivitendo, kadhaa kadhaa, yalibadilika nchini.”",
+      "translation_quote": "“Mambo mengi ya kivitendo yalibadilika nchini.”"
+    },
+    {
+      "location": "Paragrafu inayoanza “Angalia mfano huu wa sala ya uamsho”",
+      "severity": "minor",
+      "source_quote": "“a half night of prayer was called”",
+      "suggested_fix": "“mkutano wa sala wa nusu usiku uliitishwa”",
+      "translation_quote": "“usiku wa nusu uliwekwa kwa ajili ya sala”"
     }
   ],
+  "finished_at": "2026-12-07T15:03:49+00:00",
   "id": "ebf38e64e23ee8f53db7b92c05d7c18d",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "swa",
@@ -148,9 +175,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/af8ec00772ce937fa7120668055b939c0eeec910a4b609781f270d542179e05e.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +195,7 @@
     "total_reserved_usd": 0.088463,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "5568f90fc205cceed8156e8b1acb073de79051175767d33179d5e1fb5412438a",
   "translation_model_actual": "gpt-6-luna"

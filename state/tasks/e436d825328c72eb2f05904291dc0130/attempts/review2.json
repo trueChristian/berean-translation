@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:03:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph beginning «Но будьте осторожны…»\",\"severity\":\"major\",\"source_quote\":\"we cannot confuse our resignation to the smallness in our lives, with lethargy.\",\"suggested_fix\":\"Replace «нельзя путать смирение с малым в нашей жизни с вялостью» with «нельзя путать примирение с малым в нашей жизни с вялостью»; the source warns against settling into smallness, not against humility.\",\"translation_quote\":\"нельзя путать смирение с малым в нашей жизни с вялостью\"},{\"location\":\"Article paragraph beginning «Соседка стучит в дверь»\",\"severity\":\"major\",\"source_quote\":\"I wipe the baby’s nose for the umpteenth time as she sits on top of the table disrupting her brother’s books and papers.\",\"suggested_fix\":\"Use feminine forms for the baby: «Я в который раз вытираю нос малышке, которая сидит на столе, мешая брату…»\",\"translation_quote\":\"Я в который раз вытираю нос малышу, который сидит на столе, мешая брату заниматься с книгами и бумагами.\"},{\"location\":\"Article paragraph beginning «Из этих примеров мы видим»\",\"severity\":\"minor\",\"source_quote\":\"God is not looking for the biggest, the strongest, or the best.\",\"suggested_fix\":\"Replace «самых многочисленных» with «самых великих» or another contextually appropriate rendering of «the biggest».\",\"translation_quote\":\"Бог ищет не самых многочисленных, сильных или лучших.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1847,
+    "content_evidence_truncated": false,
+    "content_sha256": "2c98ccc0d937085da25ef3da68b4b58366414c98028f175682d39214961a2ee5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1013,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 647,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5848,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4745,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6861
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

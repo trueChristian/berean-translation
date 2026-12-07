@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "82620a5f-cf99-4c61-a160-d7bb657b496a",
+    "response_id": "chatcmpl-EsTEeXLss9JOub8p4S2yFwlQfsbjM",
+    "usage": {
+      "completion_tokens": 808,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 611,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5473,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4370,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6281
+    }
+  },
+  "received_at": "2026-12-07T15:03:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph 13, Psalm 19:14 quotation",
+        "severity": "minor",
+        "source_quote": "“O Lord, my strength, and my redeemer.”",
+        "suggested_fix": "Replace «rocha minha» with «minha força» to preserve the printed meaning of “my strength.”",
+        "translation_quote": "«Senhor, rocha minha e redentor meu.»"
+      },
+      {
+        "location": "Article paragraph 10",
+        "severity": "minor",
+        "source_quote": "“Be dependable, be punctual, be prompt, and be responsible.”",
+        "suggested_fix": "Replace «diligente» with «pontual» or another term conveying being prompt/on time, preserving the source’s distinction between punctual and prompt.",
+        "translation_quote": "«Seja confiável, pontual, diligente e responsável.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

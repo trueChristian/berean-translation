@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5e1f4fbb-0164-436b-929d-339331403d1c",
+    "response_id": "chatcmpl-EsTEMNKe5TwUgzvOYzZwis3mPcNdA",
+    "usage": {
+      "completion_tokens": 1125,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1024,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7051,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5948,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8176
+    }
+  },
+  "received_at": "2026-12-07T15:03:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Ordsp 30:4, sitatet",
+        "severity": "major",
+        "source_quote": "“who hath gathered the wind in his fists?”",
+        "suggested_fix": "«Hvem har samlet vinden i sine knyttnever?»",
+        "translation_quote": "«Hvem har samlet vinden i sine hender?»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

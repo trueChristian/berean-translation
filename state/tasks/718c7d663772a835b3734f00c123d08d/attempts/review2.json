@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:03:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"উপাসনা ও সেবা—যাত্রাপুস্তক ২০:৩-৬-এর উদ্ধৃতি\",\"severity\":\"major\",\"source_quote\":\"“visiting the iniquity of the fathers upon the children unto the third and fourth generation of them that hate me; And shewing mercy unto thousands of them that love me”\",\"suggested_fix\":\"উদ্ধৃতির এই অংশটি এভাবে সংশোধন করুন: “যারা আমাকে ঘৃণা করে, তাদের পিতাদের অপরাধের শাস্তি তৃতীয় ও চতুর্থ প্রজন্ম পর্যন্ত তাদের সন্তানদের ওপর দিই; কিন্তু যারা আমাকে ভালোবাসে ও আমার আদেশ পালন করে, তাদের হাজারো লোকের প্রতি দয়া করি।”\",\"translation_quote\":\"“যারা আমাকে ঘৃণা করে, তাদের পিতাদের অপরাধের শাস্তি আমি সন্তানদের ওপর, তৃতীয় ও চতুর্থ প্রজন্ম পর্যন্ত দিই; কিন্তু যারা আমাকে ভালোবাসে ও আমার আদেশ পালন করে, তাদের হাজার হাজার প্রজন্মের প্রতি দয়া করি।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1584,
+    "content_evidence_truncated": false,
+    "content_sha256": "11eaed4f1e919b331cdd8ac92b20187158e746f08f445adc48a2a9c1580a0bd3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 979,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 721,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14585,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13482,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15564
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

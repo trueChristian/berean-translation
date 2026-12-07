@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4cd0f807-d2a6-45f0-9ccd-3cba811c707a",
+    "response_id": "chatcmpl-EsTEZC7yk0TsxPRWpEDvoW8hbnRJG",
+    "usage": {
+      "completion_tokens": 811,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 664,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15130,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14027,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15941
+    }
+  },
+  "received_at": "2026-12-07T15:03:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "समाधान, पहला अनुच्छेद",
+        "severity": "major",
+        "source_quote": "It has easily saved millions of children from death (mainly through miscarriage) and life-long disability.",
+        "suggested_fix": "इसने लाखों बच्चों को मृत्यु (मुख्यतः गर्भ में ही खो जाने से) और जीवन-भर की अक्षमता से बचाया है।",
+        "translation_quote": "इसने लाखों बच्चों को मृत्यु (मुख्यतः गर्भपात के कारण) और जीवन-भर की अक्षमता से बचाया है।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

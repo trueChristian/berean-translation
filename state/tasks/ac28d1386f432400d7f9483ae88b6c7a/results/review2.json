@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bd187362-b348-42ed-888b-910dbff1df9d",
+    "response_id": "chatcmpl-EsTF0dRkLEq8R3BG5jLtg0eNtPMOj",
+    "usage": {
+      "completion_tokens": 675,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12242,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11139,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12917
+    }
+  },
+  "received_at": "2026-12-07T15:03:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2, quotation of Matthew 22:37",
+        "severity": "major",
+        "source_quote": "“Thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind.”",
+        "suggested_fix": "Replace ״בכל מאודך״ with ״בכל שכלך״ in this quotation, so it reads: ״ואהבת את יהוה אלוהיך בכל לבבך ובכל נפשך ובכל שכלך.״",
+        "translation_quote": "״ואהבת את יהוה אלוהיך בכל לבבך ובכל נפשך ובכל מאודך.״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

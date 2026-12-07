@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7850631d-b856-44eb-9863-da4b05291d38",
+    "response_id": "chatcmpl-EsTEdgHafUztEMHka67vsv3GahF81",
+    "usage": {
+      "completion_tokens": 699,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 564,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9415,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8312,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10114
+    }
+  },
+  "received_at": "2026-12-07T15:03:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Erster und zweiter Absatz",
+        "severity": "minor",
+        "source_quote": "“since I had dropped into bed from my last admission” / “I’ve got two admissions for you.”",
+        "suggested_fix": "„seit ich mich nach meiner letzten Aufnahme ins Bett gelegt hatte“ / „Ich habe zwei neue Aufnahmen für dich.“",
+        "translation_quote": "„seit ich mich nach meinem letzten Patientenfall ins Bett gelegt hatte“ / „Ich habe zwei neue Patienten für dich.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

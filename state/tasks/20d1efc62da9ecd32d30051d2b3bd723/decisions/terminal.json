@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Final blockquote, Psalm 27:1",
+      "severity": "minor",
+      "source_quote": "“the LORD is the strength of my life”",
+      "suggested_fix": "“Die HERE is die vesting van my lewe”",
+      "translation_quote": "“Die HERE is die toevlug van my lewe”"
+    },
+    {
+      "location": "Final blockquote, Psalm 27:1&4",
+      "severity": "minor",
+      "source_quote": "“to enquire in his temple”",
+      "suggested_fix": "“om in sy tempel te soek”",
+      "translation_quote": "“en te ondersoek in sy tempel”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

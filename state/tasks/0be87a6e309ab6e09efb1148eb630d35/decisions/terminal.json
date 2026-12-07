@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Ordsp 30:4, sitatet",
+      "severity": "major",
+      "source_quote": "“who hath gathered the wind in his fists?”",
+      "suggested_fix": "«Hvem har samlet vinden i sine knyttnever?»",
+      "translation_quote": "«Hvem har samlet vinden i sine hender?»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1a6e8576ed984aaf950e3c633bfccab8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -48,18 +47,54 @@
         },
         "total_tokens": 10096
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1063,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 701,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6817,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5714,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7880
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[5]: source /article[1]/blockquote[1]/p[1]/em[1]/br[2] ('start', 'br', ()); translation /article[1]/blockquote[1]/p[1]/em[1] ('end', 'em')",
-      "translation_quote": ""
+      "location": "जागृति की प्रार्थना का 1953 का उदाहरण",
+      "severity": "major",
+      "source_quote": "“a half night of prayer was called. Duncan Campbell called on a local blacksmith to pray about midnight.”",
+      "suggested_fix": "“आधी रात की प्रार्थना सभा रखी गई। डंकन कैंपबेल ने आधी रात के आसपास एक स्थानीय लोहार से प्रार्थना करने को कहा।”",
+      "translation_quote": "“आधी रात तक चलने वाली प्रार्थना सभा रखी गई। डंकन कैंपबेल ने आधी रात के आसपास एक स्थानीय लोहार से प्रार्थना करने को कहा।”"
+    },
+    {
+      "location": "“REVIVAL IS . . .” के बाद का अनुच्छेद—परमेश्वर और उद्धार",
+      "severity": "major",
+      "source_quote": "“David said in the Psalms, ‘God is become my salvation.’”",
+      "suggested_fix": "“दाऊद ने भजनों में कहा, ‘परमेश्वर मेरा उद्धार बना है।’”",
+      "translation_quote": "“दाऊद ने भजनों में कहा, ‘परमेश्वर मेरा उद्धार हो गया है।’”"
+    },
+    {
+      "location": "अंतिम अनुच्छेद—प्रार्थना में लगे रहने का परिणाम",
+      "severity": "major",
+      "source_quote": "“they will prevail with God, and revival will come.”",
+      "suggested_fix": "“वे परमेश्वर से विनती करके उसे राज़ी करेंगे, और जागृति आएगी।”",
+      "translation_quote": "“वे परमेश्वर से विजय पाएँगे और जागृति आएगी।”"
     }
   ],
+  "finished_at": "2026-12-07T15:03:50+00:00",
   "id": "f31b2bee67ae020648680f06e352422b",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "hin",
@@ -148,9 +183,11 @@
     }
   },
   "protected": false,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/af8ec00772ce937fa7120668055b939c0eeec910a4b609781f270d542179e05e.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +203,7 @@
     "total_reserved_usd": 0.088469,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "5568f90fc205cceed8156e8b1acb073de79051175767d33179d5e1fb5412438a",
   "translation_model_actual": "gpt-6-luna"

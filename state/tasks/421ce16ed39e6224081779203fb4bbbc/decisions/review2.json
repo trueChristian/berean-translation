@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph beginning “We have been receiving an increasing number of requests…”",
+      "severity": "major",
+      "source_quote": "requests for literature, discipleship, and help in understanding",
+      "suggested_fix": "ہمیں اشاعتی مواد، شاگرد سازی، اور ... کے بارے میں مدد کی درخواستوں کی تعداد بڑھتی ہوئی موصول ہو رہی ہے۔",
+      "translation_quote": "ہمیں ادب، شاگرد سازی، اور شاگرد سازی کے نمونے کو کامیابی سے بروئے کار لانے کے طریقے سمجھنے میں مدد کے لیے درخواستوں کی تعداد بڑھتی ہوئی موصول ہو رہی ہے۔"
+    },
+    {
+      "location": "HTML list under “Available Resources”",
+      "severity": "minor",
+      "source_quote": "Booklets",
+      "suggested_fix": "کتابچے",
+      "translation_quote": "کتچے"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

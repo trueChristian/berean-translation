@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:03:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «Nye scener fra dagens misjonærers liv»\",\"severity\":\"minor\",\"source_quote\":\"“from the upper chamber of the Jewish capital”\",\"suggested_fix\":\"Bytt «overetasjen» med «øvre salen» for å gjengi rommet, ikke etasjen.\",\"translation_quote\":\"«fra overetasjen i den jødiske hovedstaden»\"},{\"location\":\"Paragraph beginning «Men i en større betydning får Apostlenes gjerninger ingen konklusjon»\",\"severity\":\"minor\",\"source_quote\":\"“in his own flesh”\",\"suggested_fix\":\"Bruk «i sin egen kropp» eller «i sitt eget legeme» i stedet for det lite idiomatiske «i sitt eget kjøtt».\",\"translation_quote\":\"«i sitt eget kjøtt»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 738,
+    "content_evidence_truncated": false,
+    "content_sha256": "c11e3bcc986581de7f6214c3ce19a0d8cd693ca0c2787e87ba9e18f95734067b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 882,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 674,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11440,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10337,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12322
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

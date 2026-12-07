@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph beginning “Jika engkau menahan kakimu pada hari Sabat” (Isaiah 58:13)",
+      "severity": "minor",
+      "source_quote": "If thou turn away thy foot from the sabbath",
+      "suggested_fix": "Ganti “menahan kakimu pada hari Sabat” dengan “menjauhkan kakimu dari hari Sabat” agar makna ungkapan sumber tetap tersampaikan.",
+      "translation_quote": "Jika engkau menahan kakimu pada hari Sabat"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

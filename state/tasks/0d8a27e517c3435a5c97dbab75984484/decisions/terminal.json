@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article body, paragraph quoting Psalm 19:14",
+      "severity": "major",
+      "source_quote": "“O Lord, my strength, and my redeemer.”",
+      "suggested_fix": "“हे यहोवा, मेरा बल और मेरे छुड़ानेवाले,”",
+      "translation_quote": "“हे यहोवा, मेरी चट्टान और मेरे छुड़ानेवाले,”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

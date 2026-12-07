@@ -19,13 +19,26 @@
       "event": "automatic_requested",
       "previous_task": "f4bb4108056a1c3b6a6f6835ab7d8a79",
       "task": "d10340bb55d7f346c4478a41e3f5cfb7"
+    },
+    {
+      "archive": "state/publication-history/afr/61996151-3b49-4498-9285-995520ca542d/b0d54cf45fc327baa1c03c43a28a4c448526d946bf656662e81a205675f85ef2.json",
+      "at": "2026-12-07T15:03:48+00:00",
+      "event": "publication_replaced",
+      "previous_task": "f4bb4108056a1c3b6a6f6835ab7d8a79",
+      "task": "d10340bb55d7f346c4478a41e3f5cfb7"
+    },
+    {
+      "at": "2026-12-07T15:03:48+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "d10340bb55d7f346c4478a41e3f5cfb7"
     }
   ],
   "language": "afr",
   "latest_task": "d10340bb55d7f346c4478a41e3f5cfb7",
   "published": {
     "html_path": "content/afr/articles/61996151-3b49-4498-9285-995520ca542d.html",
-    "html_sha256": "78519c068dcb05f563431aac3cafc9e4ff4e516d472f54132d8dee865ba1bd86",
+    "html_sha256": "d7ff2081fe20257129919a282351cf700092acb9474c6950c52330a50f352506",
     "human_review": null,
     "human_reviewed": false,
     "issue_id": "97401181-3324-50eb-b430-0a1ac413541e",
@@ -33,12 +46,12 @@
     "metadata_sha256": "c09ac19a7cb1603e46f38958cb45c56aa07a27c972707387acc41da23b37ba0d",
     "model": "gpt-6-luna",
     "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"af\" dir=\"ltr\" role=\"note\">\n  <p>Hierdie artikel is met kunsmatige intelligensie van OpenAI (model: gpt-6-luna) vertaal en is nog nie deur ’n mens nagegaan nie. Die Engelse oorspronklike is die gesaghebbende weergawe. Raadpleeg die Engelse oorspronklike indien daar onsekerheid oor die betekenis is. <a href=\"/en/articles/61996151-3b49-4498-9285-995520ca542d/\" data-source-article-id=\"61996151-3b49-4498-9285-995520ca542d\" hreflang=\"en\">Engelse oorspronklike</a></p>\n</aside>",
-    "published_at": "2026-10-03T17:00:49+00:00",
-    "quality_score": 97,
+    "published_at": "2026-12-07T15:03:48+00:00",
+    "quality_score": 100,
     "review_model": "gpt-6-luna",
-    "source_revision": "58e50fca41cc0b53c8992502bd95166581036945",
-    "source_snapshot": "state/sources/524d40c54ec6764637a5f253440ead3daccb8d3dce30013c3273f7254041ebde.json",
-    "task": "f4bb4108056a1c3b6a6f6835ab7d8a79",
-    "translation_key": "4287665e0bb0dbf9abc51c5feff816370fd437e282ddae8b58eaace1a92e537a"
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/a1ab9fedbadf78769d32ec49918f408196f9966d9beaa40d5e370daba5d644d0.json",
+    "task": "d10340bb55d7f346c4478a41e3f5cfb7",
+    "translation_key": "f6158bf1c87fc66657d71bd0a33204575faa769fd39561a3b491290821b928dd"
   }
 }

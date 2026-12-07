@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة 2",
+      "severity": "major",
+      "source_quote": "We purchased our refrigerator in 1999, nearly 12 years ago.",
+      "suggested_fix": "استبدل «قبل نحو اثني عشر عامًا» بـ«قبل نحو اثني عشر عامًا»؟ (لا يلزم تصحيح؛ العبارة صحيحة إذا كان النص مؤرخًا بسياق 2011).",
+      "translation_quote": "اشترينا ثلاجتنا عام 1999، قبل نحو اثني عشر عامًا."
+    },
+    {
+      "location": "الفقرة 6، اقتباس رؤيا 3:14-16",
+      "severity": "major",
+      "source_quote": "These things saith the Amen, the faithful and true witness, the beginning of the creation of God",
+      "suggested_fix": "استبدل «هذا يقوله الأمين، الشاهد الأمين والحق، بداءة خليقة الله» بترجمة تنقل «آمين» بوصفها الاسم الوارد في المصدر، مثل: «هذا يقوله الآمين، الشاهد الأمين والحق، بدء خليقة الله».",
+      "translation_quote": "«هذا يقوله الأمين، الشاهد الأمين والحق، بداءة خليقة الله»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

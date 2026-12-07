@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:03:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Parental Intercession, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“a regular method of recommending their particular needs and necessities unto God”\",\"suggested_fix\":\"“자녀 각자의 구체적인 필요와 절실한 요구를 하나님께 아뢰는 규칙적인 방법”\",\"translation_quote\":\"“자녀 각자의 필요와 부족한 점을 하나님께 아뢰는 규칙적인 방법”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 479,
+    "content_evidence_truncated": false,
+    "content_sha256": "e18a9f7fe4bc3b77f4373c9474d2b54276833deb5eae2f195673e3a1db25a8ab",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 534,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 413,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3872,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2769,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4406
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

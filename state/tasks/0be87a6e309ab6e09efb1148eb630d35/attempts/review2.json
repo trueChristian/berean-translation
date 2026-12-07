@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:03:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Ordsp 30:4, sitatet\",\"severity\":\"major\",\"source_quote\":\"“who hath gathered the wind in his fists?”\",\"suggested_fix\":\"«Hvem har samlet vinden i sine knyttnever?»\",\"translation_quote\":\"«Hvem har samlet vinden i sine hender?»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 311,
+    "content_evidence_truncated": false,
+    "content_sha256": "78b979e03b09be19492e135443ac2e7b24bc5911c3617375c0d32f663a5262d7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1125,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1024,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7051,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5948,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8176
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

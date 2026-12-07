@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:03:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"병원 놀이방의 책을 묘사한 문단\",\"severity\":\"minor\",\"source_quote\":\"“a detailed pornographic description involving perversion and fornication”\",\"suggested_fix\":\"“성도착과 음행이 등장하는 상세한 포르노 묘사”처럼 ‘fornication’을 ‘음행’으로 옮겨 주세요.\",\"translation_quote\":\"“성도착과 간음이 등장하는 상세한 포르노 묘사”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 480,
+    "content_evidence_truncated": false,
+    "content_sha256": "d00051ddf65e2fbfc43a1d7eee3201f2c9b7d46a1821f9506e0726c0ebd619d1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1083,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 944,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6518,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5415,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7601
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

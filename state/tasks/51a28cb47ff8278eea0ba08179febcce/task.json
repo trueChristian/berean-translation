@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1a6e8576ed984aaf950e3c633bfccab8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 6814
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 817,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 643,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4915,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3812,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5732
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "Forbidden or valueless HTML attribute: mag",
-      "translation_quote": ""
+      "location": "Opening Scripture quotation, Isaiah 28:9",
+      "severity": "major",
+      "source_quote": "“and whom shall he make to understand doctrine?”",
+      "suggested_fix": "“en vir wie wil hy die leer verstaanbaar maak?”",
+      "translation_quote": "“en vir wie wil hy die openbaring verstaanbaar maak?”"
+    },
+    {
+      "location": "“Die gebruik van die roede,” final paragraph",
+      "severity": "minor",
+      "source_quote": "“the blessings of getting a spanking”",
+      "suggested_fix": "“die seëninge daarvan om ’n pakslae te kry”",
+      "translation_quote": "“die seëninge van ’n pakslae kry”"
     }
   ],
+  "finished_at": "2026-12-07T15:03:44+00:00",
   "id": "51a28cb47ff8278eea0ba08179febcce",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "afr",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/7889c6c03d59a5430f57a9a98ead256be8dbf0b97cf6a012b5165a66c58b50b4.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.087799,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "6523a5d1ce228d42e4cc6fb9cd305a784a27c2c4df0a6dcd931d2d4e4bc97277",
   "translation_model_actual": "gpt-6-luna"

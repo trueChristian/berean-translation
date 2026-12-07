@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2846c1f6-115f-4849-8320-6bb1ad6513fa",
+    "response_id": "chatcmpl-EsTERN0kzkClAdpISHfbf8zawUtLi",
+    "usage": {
+      "completion_tokens": 857,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 778,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10959,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9856,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11816
+    }
+  },
+  "received_at": "2026-12-07T15:03:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "subtitle",
+        "severity": "minor",
+        "source_quote": "Blueprint for World Missions",
+        "suggested_fix": "Plan para las misiones mundiales",
+        "translation_quote": "Fundamento para las misiones mundiales"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

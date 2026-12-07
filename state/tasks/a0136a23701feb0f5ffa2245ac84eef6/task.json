@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1a6e8576ed984aaf950e3c633bfccab8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:53+00:00",
   "events": [
@@ -48,18 +47,40 @@
         },
         "total_tokens": 10064
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1002,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 768,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6743,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5640,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7745
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[5]: source /article[1]/blockquote[1]/p[1]/em[1]/br[2] ('start', 'br', ()); translation /article[1]/blockquote[1]/p[1]/em[1] ('end', 'em')",
-      "translation_quote": ""
+      "location": "Opening blockquote",
+      "severity": "major",
+      "source_quote": "“Wilt thou not revive us again, that<br>thy people may rejoice in Thee?”",
+      "suggested_fix": "Remove the repeated first line and retain the Hebrew verse once, with the line break after ״וְעַמְּךָ יִשְׂמְחוּ בָךְ?״.",
+      "translation_quote": "״הֲלֹא תָּשׁוּב וּתְחַיֵּנוּ, וְעַמְּךָ יִשְׂמְחוּ בָךְ?״<br>״הֲלֹא תָּשׁוּב וּתְחַיֵּנוּ, וְעַמְּךָ יִשְׂמְחוּ בָךְ?״"
     }
   ],
+  "finished_at": "2026-12-07T15:03:46+00:00",
   "id": "a0136a23701feb0f5ffa2245ac84eef6",
   "issue_id": "8c7d190e-02b9-427e-9891-346d83e3007a",
   "language": "heb",
@@ -148,9 +169,11 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/af8ec00772ce937fa7120668055b939c0eeec910a4b609781f270d542179e05e.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +189,7 @@
     "total_reserved_usd": 0.088475,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "5568f90fc205cceed8156e8b1acb073de79051175767d33179d5e1fb5412438a",
   "translation_model_actual": "gpt-6-luna"

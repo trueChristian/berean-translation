@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Exodus 20:3–6 quotation",
+      "severity": "major",
+      "source_quote": "“Thou shalt not bow down thyself [note: “bow down” equals “worship”] to them, nor serve them”",
+      "suggested_fix": "«لا تسجد لها [ملاحظة: «تسجد» تعني «تعبد»] ولا تخدمها»",
+      "translation_quote": "«لا تسجد لهن [ملاحظة: «تسجد» تعني «تعبد»] ولا تعبدهن»"
+    },
+    {
+      "location": "Romans 1:21–25 quotation",
+      "severity": "major",
+      "source_quote": "“worshipped and served the creature more than the Creator”",
+      "suggested_fix": "«عبدوا وخدموا المخلوق أكثر من الخالق»",
+      "translation_quote": "«واتقوا وعبدوا المخلوق دون الخالق»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

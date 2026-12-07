@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1debc836-f47d-449a-9b25-4499e4a241d6",
+    "response_id": "chatcmpl-EsTEHJzLizjHqaewssRpyQmST7aPg",
+    "usage": {
+      "completion_tokens": 609,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 473,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4226,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3123,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4835
+    }
+  },
+  "received_at": "2026-12-07T15:03:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Prayer Requests, first bullet",
+        "severity": "minor",
+        "source_quote": "Pray that God would help us to be good stewards of the resources He provides.",
+        "suggested_fix": "প্রার্থনা করুন, ঈশ্বর যেন তাঁর দেওয়া সম্পদের ভালো তত্ত্বাবধায়ক হতে আমাদের সাহায্য করেন।",
+        "translation_quote": "প্রার্থনা করুন, ঈশ্বর যেন তাঁর দেওয়া সম্পদের আমরা যেন ভালো তত্ত্বাবধায়ক হতে পারি, সেই সাহায্য করেন।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

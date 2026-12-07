@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "समाधान, पहला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "It has easily saved millions of children from death (mainly through miscarriage) and life-long disability.",
+      "suggested_fix": "इसने लाखों बच्चों को मृत्यु (मुख्यतः गर्भ में ही खो जाने से) और जीवन-भर की अक्षमता से बचाया है।",
+      "translation_quote": "इसने लाखों बच्चों को मृत्यु (मुख्यतः गर्भपात के कारण) और जीवन-भर की अक्षमता से बचाया है।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

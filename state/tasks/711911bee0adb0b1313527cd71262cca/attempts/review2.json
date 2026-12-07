@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:03:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final prose paragraph, sentence 2\",\"severity\":\"minor\",\"source_quote\":\"There is much written already that is worthy of our meditations.\",\"suggested_fix\":\"Daar is reeds baie geskryf wat nadenkenswaardig is.\",\"translation_quote\":\"Daar is reeds baie geskryf wat ons waardig is om oor na te dink.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 371,
+    "content_evidence_truncated": false,
+    "content_sha256": "59a6360b08d6ff6d841128a6207b6981a747ab020ceac0d69e04a4b8a1d20acd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 855,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 749,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12777,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11674,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13632
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

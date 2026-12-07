@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bdf70a5d-ebf1-4231-abfa-632d423b7fc4",
+    "response_id": "chatcmpl-EsTE5bdhG1H4FAjhAhFWQftAH58i5",
+    "usage": {
+      "completion_tokens": 758,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 631,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2001,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 898,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2759
+    }
+  },
+  "received_at": "2026-12-07T15:03:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第一节，第1—2行",
+        "severity": "major",
+        "source_quote": "“The Lord is asking for your love; / He wants it for His own.”",
+        "suggested_fix": "“主在向你求取你的爱；<br>祂要这份爱归祂自己。”",
+        "translation_quote": "“主在向你求爱； / 祂要你单单属于祂。”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

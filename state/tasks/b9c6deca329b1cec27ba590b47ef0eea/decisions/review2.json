@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Needs, third list item",
+      "severity": "minor",
+      "source_quote": "“provided remittance envelope”",
+      "suggested_fix": "Replace “Überweisungsumschlag” with “Spendenumschlag” to describe the enclosed envelope for sending donations.",
+      "translation_quote": "“dem dieser Zeitschrift beiliegenden Überweisungsumschlag”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

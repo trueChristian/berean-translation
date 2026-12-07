@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:03:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph 13, Psalm 19:14 quotation\",\"severity\":\"minor\",\"source_quote\":\"“O Lord, my strength, and my redeemer.”\",\"suggested_fix\":\"Replace «rocha minha» with «minha força» to preserve the printed meaning of “my strength.”\",\"translation_quote\":\"«Senhor, rocha minha e redentor meu.»\"},{\"location\":\"Article paragraph 10\",\"severity\":\"minor\",\"source_quote\":\"“Be dependable, be punctual, be prompt, and be responsible.”\",\"suggested_fix\":\"Replace «diligente» with «pontual» or another term conveying being prompt/on time, preserving the source’s distinction between punctual and prompt.\",\"translation_quote\":\"«Seja confiável, pontual, diligente e responsável.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 770,
+    "content_evidence_truncated": false,
+    "content_sha256": "d26aaaa8649658f4aa0365146ab88d037a70f8c5f51f00720936aef777663410",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 808,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 611,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5473,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4370,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6281
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:03:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First bullet in the opening list\",\"severity\":\"major\",\"source_quote\":\"A meaningful lesson in family devotions that you can pass on to other fathers.\",\"suggested_fix\":\"לקח משמעותי ממפגש משפחתי להגות ולתפילה, שתוכלו להעביר לאבות אחרים.\",\"translation_quote\":\"לקח משמעותי משיחה משפחתית על אמונה שתוכלו להעביר לאבות אחרים.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 503,
+    "content_evidence_truncated": false,
+    "content_sha256": "b3bb2ea49c8e6f6f4da827bd2a6a41a94b09e612205277c1ced7eabf3017ecac",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 796,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 670,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3472,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2369,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4268
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

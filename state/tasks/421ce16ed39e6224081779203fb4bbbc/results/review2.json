@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7f4da94c-9e45-4637-84e8-d63a5c1dfb47",
+    "response_id": "chatcmpl-EsTEFX3cJIn9DLa6PDlRwkcslLD41",
+    "usage": {
+      "completion_tokens": 564,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 375,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4184,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3081,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4748
+    }
+  },
+  "received_at": "2026-12-07T15:03:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph beginning “We have been receiving an increasing number of requests…”",
+        "severity": "major",
+        "source_quote": "requests for literature, discipleship, and help in understanding",
+        "suggested_fix": "ہمیں اشاعتی مواد، شاگرد سازی، اور ... کے بارے میں مدد کی درخواستوں کی تعداد بڑھتی ہوئی موصول ہو رہی ہے۔",
+        "translation_quote": "ہمیں ادب، شاگرد سازی، اور شاگرد سازی کے نمونے کو کامیابی سے بروئے کار لانے کے طریقے سمجھنے میں مدد کے لیے درخواستوں کی تعداد بڑھتی ہوئی موصول ہو رہی ہے۔"
+      },
+      {
+        "location": "HTML list under “Available Resources”",
+        "severity": "minor",
+        "source_quote": "Booklets",
+        "suggested_fix": "کتابچے",
+        "translation_quote": "کتچے"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

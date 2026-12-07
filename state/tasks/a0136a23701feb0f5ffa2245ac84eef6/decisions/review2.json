@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Opening blockquote",
+      "severity": "major",
+      "source_quote": "“Wilt thou not revive us again, that<br>thy people may rejoice in Thee?”",
+      "suggested_fix": "Remove the repeated first line and retain the Hebrew verse once, with the line break after ״וְעַמְּךָ יִשְׂמְחוּ בָךְ?״.",
+      "translation_quote": "״הֲלֹא תָּשׁוּב וּתְחַיֵּנוּ, וְעַמְּךָ יִשְׂמְחוּ בָךְ?״<br>״הֲלֹא תָּשׁוּב וּתְחַיֵּנוּ, וְעַמְּךָ יִשְׂמְחוּ בָךְ?״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

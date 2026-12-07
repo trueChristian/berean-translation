@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning « Je suppose que certains diront »",
+      "severity": "minor",
+      "source_quote": "« I have yet to see someone come wanting to be discipled. »",
+      "suggested_fix": "Remplacer par « Pourtant, je n’ai encore jamais vu quelqu’un venir pour être formé comme disciple. »",
+      "translation_quote": "« Pourtant, je n’ai encore jamais vu quelqu’un venir parce qu’il voulait être accompagné dans son apprentissage de la foi. »"
+    },
+    {
+      "location": "Article, paragraphe commençant par « Dès mon adolescence »",
+      "severity": "minor",
+      "source_quote": "« full custody was granted to her mother »",
+      "suggested_fix": "Remplacer par « la garde exclusive a été accordée à sa mère »",
+      "translation_quote": "« la garde exclusive lui a été accordée à sa mère »"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4c23fe8e-71af-4fa7-af72-7bfcd0a9cf30",
+    "response_id": "chatcmpl-EsTEo7MYSV4UlUlF8eO8RJMZYv5S2",
+    "usage": {
+      "completion_tokens": 834,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 694,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9199,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8096,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10033
+    }
+  },
+  "received_at": "2026-12-07T15:03:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Integrity is doing what is right”; sentence about eyeservice",
+        "severity": "major",
+        "source_quote": "“God sees through our eyeservice”",
+        "suggested_fix": "Replace “Mungu huona kupendezwa kwetu na macho ya watu” with “Mungu huona tunapofanya mambo ili tuonekane na watu” to convey service performed merely to be seen by others.",
+        "translation_quote": "“Mungu huona kupendezwa kwetu na macho ya watu”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

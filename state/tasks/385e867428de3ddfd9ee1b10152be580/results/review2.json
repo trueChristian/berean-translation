@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "221ffd9d-901f-4477-ba0b-343a82aea4de",
+    "response_id": "chatcmpl-EsTDek9bHGwE3xk533Nbdj3LhhbIT",
+    "usage": {
+      "completion_tokens": 835,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 728,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5731,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4628,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6566
+    }
+  },
+  "received_at": "2026-12-07T15:03:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Matthew 5:33–37 quotation",
+        "severity": "minor",
+        "source_quote": "“it hath been said by them of old time”",
+        "suggested_fix": "Replace «sagt til dem i gammel tid» with «sagt av dem i gammel tid».",
+        "translation_quote": "«sagt til dem i gammel tid»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

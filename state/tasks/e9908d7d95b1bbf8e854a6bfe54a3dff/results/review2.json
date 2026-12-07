@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9fbb6acc-326b-4518-9591-96116cbc4ddc",
+    "response_id": "chatcmpl-EsTDgKQuF6mPVvpN6rmxgWAJTdNik",
+    "usage": {
+      "completion_tokens": 741,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 630,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11623,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10520,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12364
+    }
+  },
+  "received_at": "2026-12-07T15:03:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 5",
+        "severity": "major",
+        "source_quote": "“followed directly by anointing them for service”",
+        "suggested_fix": "Replace ״ומיד לאחר מכן מושחת אותם לשירות״ with ״ומיד לאחר מכן מושח אותם לשירות״.",
+        "translation_quote": "״ומיד לאחר מכן מושחת אותם לשירות״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

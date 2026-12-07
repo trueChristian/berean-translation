@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:03:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph beginning “We have been receiving an increasing number of requests…”\",\"severity\":\"major\",\"source_quote\":\"requests for literature, discipleship, and help in understanding\",\"suggested_fix\":\"ہمیں اشاعتی مواد، شاگرد سازی، اور ... کے بارے میں مدد کی درخواستوں کی تعداد بڑھتی ہوئی موصول ہو رہی ہے۔\",\"translation_quote\":\"ہمیں ادب، شاگرد سازی، اور شاگرد سازی کے نمونے کو کامیابی سے بروئے کار لانے کے طریقے سمجھنے میں مدد کے لیے درخواستوں کی تعداد بڑھتی ہوئی موصول ہو رہی ہے۔\"},{\"location\":\"HTML list under “Available Resources”\",\"severity\":\"minor\",\"source_quote\":\"Booklets\",\"suggested_fix\":\"کتابچے\",\"translation_quote\":\"کتچے\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 934,
+    "content_evidence_truncated": false,
+    "content_sha256": "0e6b02ebf61b20c3959145058abc03fd52740b6eca799b03fa47b84a81c1c42d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 564,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 375,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4184,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3081,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4748
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

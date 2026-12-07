@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f0ca2d52-f72e-484d-9dc8-f83e6ae28e4b",
+    "response_id": "chatcmpl-EsTF48AcS1e14oUfVdKvyJcjhzG36",
+    "usage": {
+      "completion_tokens": 1002,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 768,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6743,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5640,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7745
+    }
+  },
+  "received_at": "2026-12-07T15:03:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening blockquote",
+        "severity": "major",
+        "source_quote": "“Wilt thou not revive us again, that<br>thy people may rejoice in Thee?”",
+        "suggested_fix": "Remove the repeated first line and retain the Hebrew verse once, with the line break after ״וְעַמְּךָ יִשְׂמְחוּ בָךְ?״.",
+        "translation_quote": "״הֲלֹא תָּשׁוּב וּתְחַיֵּנוּ, וְעַמְּךָ יִשְׂמְחוּ בָךְ?״<br>״הֲלֹא תָּשׁוּב וּתְחַיֵּנוּ, וְעַמְּךָ יִשְׂמְחוּ בָךְ?״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

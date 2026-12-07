@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5d6b19a1-622d-9994-a275-f31ee0793d75",
+    "response_id": "chatcmpl-EsTEuB0c7ruCpe11NSpgn6cgWkToX",
+    "usage": {
+      "completion_tokens": 833,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 676,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3416,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2313,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4249
+    }
+  },
+  "received_at": "2026-12-07T15:03:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة الأولى",
+        "severity": "minor",
+        "source_quote": "“a free flow of edification, inspiration and burden from us to you, and you to us”",
+        "suggested_fix": "استبدل «والعبء منّا إليكم، ومنكم إلينا» بـ«والاهتمامات الروحية منّا إليكم، ومنكم إلينا» لتوضيح المقصود من burden في هذا السياق.",
+        "translation_quote": "«تدفقًا حرًا للبنيان والإلهام والعبء منّا إليكم، ومنكم إلينا»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

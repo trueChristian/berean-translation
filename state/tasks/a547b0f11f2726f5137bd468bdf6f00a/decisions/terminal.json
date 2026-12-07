@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph under the second “AVIVAMENTO É . . .” heading",
+      "severity": "major",
+      "source_quote": "“Re” in front of a word always means “to do again, as in restore, and renew.”",
+      "suggested_fix": "Make clear that this explanation concerns the English word “revival,” not the Portuguese “avivamento”; for example: “Na palavra inglesa revival, o prefixo ‘re’ significa ‘fazer de novo’, como em restore e renew.”",
+      "translation_quote": "“Re”, diante de uma palavra, sempre significa “fazer de novo, como em restaurar e renovar”."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:03:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"समाधान, पहला अनुच्छेद\",\"severity\":\"major\",\"source_quote\":\"It has easily saved millions of children from death (mainly through miscarriage) and life-long disability.\",\"suggested_fix\":\"इसने लाखों बच्चों को मृत्यु (मुख्यतः गर्भ में ही खो जाने से) और जीवन-भर की अक्षमता से बचाया है।\",\"translation_quote\":\"इसने लाखों बच्चों को मृत्यु (मुख्यतः गर्भपात के कारण) और जीवन-भर की अक्षमता से बचाया है।\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 794,
+    "content_evidence_truncated": false,
+    "content_sha256": "e1bc2eb394ea0916d9c63617285858ac70957f329a80cff01e38a19d5c0fbede",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 811,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 664,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15130,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14027,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15941
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

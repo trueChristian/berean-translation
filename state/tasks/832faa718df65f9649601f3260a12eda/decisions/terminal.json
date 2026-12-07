@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "First bullet in the opening list",
+      "severity": "major",
+      "source_quote": "A meaningful lesson in family devotions that you can pass on to other fathers.",
+      "suggested_fix": "לקח משמעותי ממפגש משפחתי להגות ולתפילה, שתוכלו להעביר לאבות אחרים.",
+      "translation_quote": "לקח משמעותי משיחה משפחתית על אמונה שתוכלו להעביר לאבות אחרים."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

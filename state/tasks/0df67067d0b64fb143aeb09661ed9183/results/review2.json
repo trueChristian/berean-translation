@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d69aadab-9f3f-4e6e-bdcf-e86f49b35eb7",
+    "response_id": "chatcmpl-EsTDsc8bLyCrgN9c3qUjhnZG0Yeog",
+    "usage": {
+      "completion_tokens": 800,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 662,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5614,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4511,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6414
+    }
+  },
+  "received_at": "2026-12-07T15:03:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Third paragraph",
+        "severity": "minor",
+        "source_quote": "Our fifth grader needs help with multiplying fractions.",
+        "suggested_fix": "Nuestro estudiante de quinto grado necesita ayuda para multiplicar fracciones.",
+        "translation_quote": "Nuestro hijo de quinto grado necesita ayuda para multiplicar fracciones."
+      },
+      {
+        "location": "Third paragraph",
+        "severity": "minor",
+        "source_quote": "The neighbor calls at the door.",
+        "suggested_fix": "La persona vecina llama a la puerta.",
+        "translation_quote": "La vecina llama a la puerta."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

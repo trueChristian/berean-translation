@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b67e31fd-18ec-4a2c-bf76-e11253e34563",
+    "response_id": "chatcmpl-EsTDtNpfQTqywBXpyqxKuoPI7uLiF",
+    "usage": {
+      "completion_tokens": 906,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 619,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13945,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12842,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14851
+    }
+  },
+  "received_at": "2026-12-07T15:03:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "“क्रूस और धन-संपत्ति” section",
+        "severity": "major",
+        "source_quote": "“Go thy way, sell whatsoever thou hast, and give to the poor, and thou shalt have treasure in heaven: and come, take up the cross and follow me.”",
+        "suggested_fix": "यीशु के उद्धरण में “आकर मेरे पीछे हो ले” से पहले “क्रूस उठाकर” जोड़ें, ताकि वाक्य हो: “...और आकर क्रूस उठाकर मेरे पीछे हो ले।”",
+        "translation_quote": "“जा, जो कुछ तेरा है उसे बेचकर कंगालों को दे; और तुझे स्वर्ग में धन मिलेगा; और आकर मेरे पीछे हो ले।”"
+      },
+      {
+        "location": "“भुलाया हुआ क्रूस” section",
+        "severity": "major",
+        "source_quote": "“the ultimate guerrilla tactic ... to overthrow domination by sin and self.”",
+        "suggested_fix": "“पाप और स्वार्थ के प्रभुत्व को उखाड़ फेंकने की सर्वोच्च छापामार रणनीति” लिखें।",
+        "translation_quote": "“पाप और स्वयं पर प्रभुत्व को उखाड़ फेंकने की सर्वोच्च छापामार रणनीति”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

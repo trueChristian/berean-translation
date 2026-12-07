@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1a6e8576ed984aaf950e3c633bfccab8",
   "campaign": "auto-13f9971bf71181d1551e2ea49fba118ed250db888040042e9b9f49784304f2a3",
   "created_at": "2026-12-04T09:42:56+00:00",
   "events": [
@@ -48,18 +47,46 @@
         },
         "total_tokens": 17071
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 882,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 674,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11440,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10337,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12322
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[29]: source /article[1]/p[10] ('end', 'p'); translation /article[1]/p[10]/em[1] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "Paragraph beginning «Nye scener fra dagens misjonærers liv»",
+      "severity": "minor",
+      "source_quote": "“from the upper chamber of the Jewish capital”",
+      "suggested_fix": "Bytt «overetasjen» med «øvre salen» for å gjengi rommet, ikke etasjen.",
+      "translation_quote": "«fra overetasjen i den jødiske hovedstaden»"
+    },
+    {
+      "location": "Paragraph beginning «Men i en større betydning får Apostlenes gjerninger ingen konklusjon»",
+      "severity": "minor",
+      "source_quote": "“in his own flesh”",
+      "suggested_fix": "Bruk «i sin egen kropp» eller «i sitt eget legeme» i stedet for det lite idiomatiske «i sitt eget kjøtt».",
+      "translation_quote": "«i sitt eget kjøtt»"
     }
   ],
+  "finished_at": "2026-12-07T15:03:49+00:00",
   "id": "e2743c7fe6ecf98cc740acde7c0dab20",
   "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
   "language": "nob",
@@ -148,9 +175,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/604cac110694c66eff0597cfb7dd7829637bd5b2f7cb62065aae810ccf152ada.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +195,7 @@
     "total_reserved_usd": 0.09197,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f0ff859e6dfbfe4d9344a7d7235b435137638176f63bb302d23ec8449c43e6e7",
   "translation_model_actual": "gpt-6-luna"

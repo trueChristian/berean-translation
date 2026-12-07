@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "44dd981d-6b3a-4ce9-a8c1-8ec3a57405ef",
+    "response_id": "chatcmpl-EsTEvTmIKsn3BEpQZNzjQFayyLZy8",
+    "usage": {
+      "completion_tokens": 526,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11686,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10583,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12212
+    }
+  },
+  "received_at": "2026-12-07T15:03:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraaf 7",
+        "severity": "major",
+        "source_quote": "“the first clear revelation of His persona, that in the beginning the Spirit of God was with God and was God.”",
+        "suggested_fix": "Vervang die slotgedeelte met: “En dit is die eerste duidelike openbaring van sy persoon, naamlik dat die Gees van God in die begin by God was en God was.”",
+        "translation_quote": "“En dit is die eerste duidelike openbaring van sy persoon, dat die Gees van God van die begin af by God was en God was.”"
+      },
+      {
+        "location": "Paragraaf 21",
+        "severity": "major",
+        "source_quote": "“Peter answered that this was not spirituous intoxication but spiritual exhilaration!”",
+        "suggested_fix": "Vervang “geestelike opwinding” met “geestelike verrukking” of “geestelike verheuging” om die positiewe betekenis van “exhilaration” weer te gee.",
+        "translation_quote": "“Petrus het geantwoord dat dit nie dronkenskap van drank was nie, maar geestelike opwinding!”"
+      },
+      {
+        "location": "Paragraaf 29",
+        "severity": "major",
+        "source_quote": "“In many cases these testimonies boast of Pentecostal signs and wonders scarcely paralleled on a scale of majesty and magnificence.”",
+        "suggested_fix": "Vervang “spog hierdie getuienisse met” met “getuig hierdie verslae van” om die betekenis van “testimonies” weer te gee sonder om te impliseer dat hulle met die tekens spog.",
+        "translation_quote": "“In baie gevalle spog hierdie getuienisse met Pinkstertekens en -wonders wat in majesteit en prag beswaarlik geëwenaar is.”"
+      },
+      {
+        "location": "Paragraaf 30",
+        "severity": "major",
+        "source_quote": "“the history of missions with uplifted finger points to the glowing and glorious records on her shining scroll”",
+        "suggested_fix": "Vervang “wys met ’n opgehewe vinger na” met “wys nadruklik op” of “wys met ’n waarskuwende vinger na” om die nadruklike, vermanende beeld weer te gee.",
+        "translation_quote": "“Die sendinggeskiedenis wys met ’n opgehewe vinger na die gloeiende en glorieryke verslae op haar blink boekrol”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}
