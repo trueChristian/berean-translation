@@ -201,7 +201,7 @@ class GitStoreTests(unittest.TestCase):
         self.assertEqual(heads[0], heads[1])
         self.assertEqual(self.run_git(self.remote, 'rev-parse', 'main'), heads[0])
         self.assertEqual(self.run_git(self.remote, 'rev-list', '--count', 'main'), '2')
-        self.assertEqual(self.sleep.call_args_list, [call(1)])
+        self.assertEqual(self.sleep.call_args_list, [call(10)])
         self.assertIn('HTTP 503 Service Unavailable', self.diagnostics.getvalue())
         self.assertIn('runtime: retain prepared input before submission', self.diagnostics.getvalue())
         self.assertIn(heads[0], self.diagnostics.getvalue())
@@ -257,7 +257,7 @@ class GitStoreTests(unittest.TestCase):
         self.assertEqual(self.run_git(self.worker, 'rev-parse', 'HEAD'),
                          self.run_git(self.remote, 'rev-parse', 'main'))
         self.assertIn('Could not resolve host', self.diagnostics.getvalue())
-        self.assertEqual(self.sleep.call_args_list, [call(1)])
+        self.assertEqual(self.sleep.call_args_list, [call(10)])
         self.assert_non_force_pushes(commands)
 
     def test_persistent_push_rejection_retains_commit_and_sanitized_actual_reason(self):
@@ -309,7 +309,7 @@ class GitStoreTests(unittest.TestCase):
         self.assertNotEqual(head, remote_before)
         self.assertEqual(self.run_git(self.worker, 'rev-list', '--count', 'HEAD'), '2')
         self.assertEqual(sum(args[0] == 'push' for args in commands), 4)
-        self.assertEqual(self.sleep.call_args_list, [call(1), call(2), call(4)])
+        self.assertEqual(self.sleep.call_args_list, [call(10), call(20), call(40)])
         self.assert_non_force_pushes(commands)
 
     def test_exhausted_fetch_failures_retain_both_transport_diagnostics(self):

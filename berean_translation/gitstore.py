@@ -16,7 +16,9 @@ MANAGED = ('state', 'content', 'index.json', 'STATUS.md', 'RECOVERY.json')
 BOT_IDENTITY = ('-c', 'user.name=github-actions[bot]', '-c',
                 'user.email=41898282+github-actions[bot]@users.noreply.github.com')
 PUSH_ATTEMPTS = 4
-PUSH_RETRY_DELAYS = (1, 2, 4)
+# Leave recovery time after a rejected push instead of adding another burst.
+# The final retry crosses a minute while remaining within the runner headroom.
+PUSH_RETRY_DELAYS = (10, 20, 40)
 
 
 def _diagnostic_text(value: str, limit: int = 1800) -> str:
