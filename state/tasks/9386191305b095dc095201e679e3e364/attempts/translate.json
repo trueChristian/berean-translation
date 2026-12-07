@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T14:23:13+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"4fa4c74d-d2b0-433f-8108-15ed3ef8a9db\\\">\\n  <div class=\\\"poem\\\">\\n    <p><strong>Inquieta-nos, Senhor,</strong> quando<br>\\n    estamos demasiado satisfeitos connosco próprios;<br>\\n    Quando os nossos sonhos se realizam<br>\\n    Porque sonhámos pouco;<br>\\n    Quando chegamos em segurança<br>\\n    Porque navegámos demasiado perto da costa.<br>\\n    Inquieta-nos, Senhor, quando<br>\\n    Com a abundância de coisas que possuímos<br>\\n    Perdemos a sede<br>\\n    Das águas da vida;<br>\\n    Tendo-nos apaixonado pela vida,<br>\\n    Deixámos de sonhar com a eternidade;<br>\\n    E, nos nossos esforços para construir uma nova terra,<br>\\n    Permitimos que a nossa visão<br>\\n    Do novo céu se obscurecesse.<br>\\n    Inquieta-nos, Senhor, para que ousemos com mais coragem,<br>\\n    Para que nos aventuremos em mares mais vastos<br>\\n    Onde as tempestades revelarão o teu domínio;<br>\\n    Onde, perdendo a terra de vista,<br>\\n    Encontraremos as estrelas.</p>\\n\\n    <p>Pedimos-te que alargues<br>\\n    Os horizontes das nossas esperanças;<br>\\n    E que avancemos para o futuro<br>\\n    Com força, coragem, esperança e amor.</p>\\n  </div>\\n\\n  <p class=\\\"byline\\\">~Sir Frances Drake 1577</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Inquieta-nos, Senhor\"}",
+    "content_bytes": 1329,
+    "content_evidence_truncated": false,
+    "content_sha256": "5906b77798a92ff0872723f9c34132b7d7017a56bb6f4655c4c9a18f87e16c67",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 609,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 201,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1192,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1189,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1801
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}
