@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «لقد صيغ المقال...», title of the film",
+      "severity": "minor",
+      "source_quote": "about “The Passion”",
+      "suggested_fix": "استبدل «الآلام» بـ«آلام المسيح» لتوضيح عنوان الفيلم المقصود.",
+      "translation_quote": "عن «الآلام»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}
