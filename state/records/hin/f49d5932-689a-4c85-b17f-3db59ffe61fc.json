@@ -13,9 +13,16 @@
       "event": "not_ready",
       "reason": "Batch request failed: provider_error (HTTP 503). Inspect this batch in the provider dashboard and its persisted input; no automatic replacement will be submitted.",
       "task": "62a00046f7c0389047f04fca2edfdd1a"
+    },
+    {
+      "at": "2026-12-07T08:26:18+00:00",
+      "campaign": "auto-43558cebb610c436820970ad788b99241a9c5b4c1e3ecf1ebf71ea921ba414e3",
+      "event": "automatic_requested",
+      "previous_task": "62a00046f7c0389047f04fca2edfdd1a",
+      "task": "a2c47369f969c2d4fd5ca62cb03737d8"
     }
   ],
   "language": "hin",
-  "latest_task": "62a00046f7c0389047f04fca2edfdd1a",
+  "latest_task": "a2c47369f969c2d4fd5ca62cb03737d8",
   "published": null
 }
