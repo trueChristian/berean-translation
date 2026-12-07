@@ -1,9 +1,11 @@
 """Command-line entry points used identically by local runs and GitHub Actions."""
 from __future__ import annotations
 import argparse
+from contextlib import contextmanager
 import json
 import os
 import sys
+import time
 from pathlib import Path
 from .common import ContractError, now
 from .collector import collect_window
@@ -22,6 +24,16 @@ def env_bool(name, default=False):
     if raw not in ('true','false'):
         raise ContractError(f'{name} must be true or false')
     return raw == 'true'
+
+
+@contextmanager
+def phase(label):
+    """Expose actual runtime phases without changing the JSON result stream."""
+    started = time.monotonic()
+    print(f'Berean runtime: {label} started', file=sys.stderr, flush=True)
+    yield
+    elapsed = time.monotonic() - started
+    print(f'Berean runtime: {label} completed in {elapsed:.1f}s', file=sys.stderr, flush=True)
 
 
 def main(argv=None):
@@ -111,19 +123,22 @@ def main(argv=None):
             if args.command == 'tick':
                 window_started_at = now()
                 if args.discover_only:
-                    engine.tick(discover_only=True)
+                    with phase('source discovery'):
+                        engine.tick(discover_only=True, finalize=False)
                     collection = {'ticks': 1, 'stop_reason': 'discovery_complete',
                         'submitted_batches': sum(b['status'] in ('submitted', 'cancelling') for b in state.batches())}
                 else:
-                    collection = collect_window(engine,wait_seconds=args.wait_seconds,poll_seconds=args.poll_seconds,
-                                                discover_source=not args.no_discover)
+                    with phase('result collection'):
+                        collection = collect_window(engine, wait_seconds=args.wait_seconds,
+                            poll_seconds=args.poll_seconds, discover_source=not args.no_discover, finalize=False)
                     state.write('state/last-collection.json', {
                         'started_at': window_started_at, 'completed_at': now(), 'operation': 'collect',
                         'collection': collection, 'newly_published': collection['translations_published']})
-                state.derive(config)
-                engine.checkpoint('runtime: report source discovery' if args.discover_only else
-                                  'runtime: report completed collection window')
-                result = validate_repository(config)
+                with phase('final reporting and checkpoint'):
+                    engine.finalize(message='runtime: report source discovery' if args.discover_only else
+                                    'runtime: report completed collection window')
+                with phase('repository validation'):
+                    result = validate_repository(config)
                 result['api_key_configured'] = bool(provider)
                 result['collection'] = collection
             elif args.command == 'cancel':

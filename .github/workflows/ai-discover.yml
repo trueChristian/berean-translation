@@ -41,9 +41,8 @@ jobs:
         env:
           BEREAN_SOURCE_CHECKOUT: .build/source
           GH_TOKEN: ${{ github.token }}
+        # The command finalizes and validates once before this job can succeed.
         run: python3 -m berean_translation tick --discover-only --publish
-      - name: Validate the resulting runtime records
-        run: python3 -m berean_translation validate
       - name: Retain recovery evidence after a failed checkpoint
         if: failure()
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1

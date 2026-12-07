@@ -106,6 +106,9 @@ jobs:
             *) echo 'Unsupported operation' >&2; exit 1 ;;
           esac
       - name: Validate the resulting runtime records
+        # Collection validates inside its command after the final checkpoint.
+        # Maintenance commands retain their separate validation step.
+        if: github.event_name == 'workflow_dispatch' && inputs.operation != 'collect'
         run: .venv/bin/python -m berean_translation validate
       - name: Retain recovery evidence after a failed checkpoint
         if: failure()
