@@ -1,5 +1,5 @@
 {
-  "automatic_acceptance_complete": false,
+  "automatic_acceptance_complete": true,
   "automatic_allocation_before_usd": 2481.182541,
   "automatic_allocation_index": 2488,
   "automatic_allocation_usd": 0.086595,
@@ -2591,7 +2591,7 @@
   "reported_usage_usd": 0.0,
   "request_sha256": "3902fb4b44d0b4395c908cf403568aeccee2fd81e15cca498ff3d5d104cf63c9",
   "requested_by": "owner-authorized-autonomous-archive",
-  "reserved_usd": 0.0,
+  "reserved_usd": 0.00485,
   "review_contract_version": 2,
   "review_model": "gpt-6-luna",
   "review_output_tokens": 8192,
@@ -2624,6 +2624,8 @@
     "total_reserved_usd": 0.086595,
     "version": 1
   },
-  "status": "acceptance_incomplete",
-  "tasks": []
+  "status": "active",
+  "tasks": [
+    "46a1fcaf44821836fec1980fb6845772"
+  ]
 }
