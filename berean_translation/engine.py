@@ -105,18 +105,37 @@ class Engine:
         self.source_client.index = inventory
         self.source_client.snapshots = snapshots
 
-    def retire_legacy_unsubmitted(self):
+    def retire_legacy_unsubmitted(self, *, continue_work=None):
         """Retain old payloads/reservations; recover saved work with new policy.
 
         Submitted and uncertain batches must be collected/reconciled normally.
         Only a proven never-created prepared payload may be retired here.
         """
+        if not may_continue(continue_work):
+            return
+        # Grouped campaigns contain the frozen contracts of up to 1,000 tasks.
+        # Retain only the three policy fields needed here, reading each referenced
+        # campaign once. This pass performs no external effect or Git rebase.
+        policies = {}
+
+        def campaign_policy(identity):
+            if identity not in policies:
+                campaign = self.state.read(f'state/campaigns/{identity}.json')
+                policies[identity] = {
+                    'prompt_version': campaign['prompt_version'],
+                    'cancel_requested': campaign.get('cancel_requested'),
+                    'status': campaign.get('status'),
+                }
+            return policies[identity]
+
         for batch in self.state.batches():
+            if not may_continue(continue_work):
+                return
             if (batch['status'] != 'prepared' or batch.get('remote_id')
                     or batch.get('submission_started_at')):
                 continue
             tasks = [self.state.read(f'state/tasks/{identity}/task.json') for identity in batch['tasks']]
-            campaign = self.state.read(f'state/campaigns/{batch["campaign"]}.json')
+            campaign = campaign_policy(batch['campaign'])
             if not tasks or campaign["prompt_version"] == self.config.runtime["prompt_version"]:
                 continue
             batch.update(status='cancelled_before_submission', create_not_called=True,
@@ -126,9 +145,11 @@ class Engine:
                 task['failure_kind'] = 'policy_retired'
                 self.finish(task, 'not_ready', 'Retired unsubmitted contract; resume under plain translation policy')
         for task in self.state.tasks():
+            if not may_continue(continue_work):
+                return
             if task["status"] != "queued" or task.get("plain_policy_resumed"):
                 continue
-            campaign = self.state.read(f'state/campaigns/{task["campaign"]}.json')
+            campaign = campaign_policy(task['campaign'])
             if (campaign['prompt_version'] == self.config.runtime['prompt_version']
                     or campaign.get('cancel_requested') or campaign.get('status') == 'acceptance_incomplete'):
                 continue
@@ -741,8 +762,9 @@ class Engine:
         return True
 
     def collect(self, *, continue_work=None):
-        if not self.provider:
-            return
+        if not self.provider or not may_continue(continue_work):
+            return 0
+        collected = 0
         downstream.validate_history(self.config, self.state, {t['id']:t for t in self.state.tasks()})
         batches = self.state.batches()
         paced = bool(submission_pacing.interval(self.config))
@@ -853,26 +875,26 @@ class Engine:
                         self.finish(task,'not_ready',str(exc))
             self.state.save_batch(batch)
             self.checkpoint('runtime: collect batch results and bounded quality decisions')
+            collected += 1
+        return collected
 
     def prepare(self, *, continue_work=None, max_batches=None, campaign_ids=None):
-        if not self.provider:
+        if not self.provider or not may_continue(continue_work):
             return 0
         if not submission_pacing.ready(self.config, self.state):
             return 0
         limit = self.config.runtime['max_batches_per_tick'] if max_batches is None else max_batches
-        downstream.validate_history(self.config, self.state, {t['id']:t for t in self.state.tasks()})
+        task_list = self.state.tasks()
+        downstream.validate_history(self.config, self.state, {t['id']:t for t in task_list})
         autonomous.validate_history(self.config, self.state)
         manual_admission.validate_history(self.state)
+        if not may_continue(continue_work):
+            return 0
         groups = defaultdict(list)
-        for task in self.state.tasks():
+        for task in task_list:
             if campaign_ids is not None and task['campaign'] not in campaign_ids:
                 continue
             if task['status'] == 'queued':
-                if not manual_admission.admitted(self.state, task):
-                    continue  # A partially materialized admission cannot become billable.
-                if self.human_protected(task['language'], task['article_id']):
-                    self.finish(task, 'cancelled', 'Human editorial authority permanently excludes further AI work')
-                    continue
                 chosen = task['review_model'] if task['stage'].startswith('review') else task['model']
                 groups[(task['campaign'],task['stage'],chosen)].append(task)
         prepared_count = 0
@@ -901,8 +923,19 @@ class Engine:
                 # this payload. Reuse the coherent source inventory and frozen
                 # campaign, then read them afresh for the next batch.
                 source_inventory = self.state.read('state/source.json', {})
-                while tasks and len(selected) < self.config.runtime['max_batch_requests']:
+                while (tasks and len(selected) < self.config.runtime['max_batch_requests']
+                       and may_continue(continue_work)):
                     task = tasks[0]
+                    # Check only work this payload can actually include. Scanning
+                    # every queued publication before preparing the first batch
+                    # can exhaust the runner while all useful work waits.
+                    if not manual_admission.admitted(self.state, task):
+                        tasks.pop(0)
+                        continue  # Incomplete admission cannot become billable.
+                    if self.human_protected(task['language'], task['article_id']):
+                        self.finish(task, 'cancelled', 'Human editorial authority permanently excludes further AI work')
+                        tasks.pop(0)
+                        continue
                     if task.get('autonomous') and not downstream.current(self, task, inventory=source_inventory):
                         self.finish(task, 'source_error', 'English source changed before automatic submission')
                         tasks.pop(0); continue
@@ -990,21 +1023,23 @@ class Engine:
         self.checkpoint('runtime: record campaign cancellation results')
 
     def tick(self, *, discover_source=True, discover_only=False, continue_work=None,
-             record_collection=True):
+             record_collection=True, finalize=True):
         started_at = now()
-        published_before = { (record['language'], record['article_id']):
-                             (record.get('published') or {}).get('task') for record in self.state.records() }
+        published_before = ({(record['language'], record['article_id']):
+                             (record.get('published') or {}).get('task') for record in self.state.records()}
+                            if finalize and record_collection and not discover_only else None)
         self.continue_work = continue_work
         manual_admission.restore_orphans(self.state)
         self.state.sync_human_reviews(self.gitstore)
         spending.record(self)
-        autonomous.settle(self)
         if not discover_only and may_continue(continue_work):
-            self.retire_legacy_unsubmitted()
+            self.retire_legacy_unsubmitted(continue_work=continue_work)
             # Already-funded results progress even if the English scan fails.
-            self.collect(continue_work=continue_work)
-            self.retire_legacy_unsubmitted()
-            autonomous.settle(self)
+            if self.collect(continue_work=continue_work):
+                # Preserve settled-usage evidence in subsequent admissions, but
+                # do not rescan it before and after every unchanged provider poll.
+                autonomous.settle(self)
+            self.retire_legacy_unsubmitted(continue_work=continue_work)
         source_available = True
         if discover_source and may_continue(continue_work):
             try:
@@ -1021,9 +1056,9 @@ class Engine:
                 source_available = False
                 self.state.write('state/discovery-status.json', {
                     'observed_at': now(), 'status': 'held', 'detail': str(exc)})
-        if (discover_source or not discover_only) and source_available and may_continue(continue_work):
-            autonomous.enqueue(self)
         for campaign in self.state.campaigns():
+            if not may_continue(continue_work):
+                break
             if campaign.get('autonomous') and not campaign.get('automatic_acceptance_complete') and not campaign.get('cancel_requested'):
                 autonomous.stage_accepted(self, campaign)
         remaining_batches = self.config.runtime['max_batches_per_tick']
@@ -1043,15 +1078,32 @@ class Engine:
         # consumes this runner's whole window. A configured finite preparation
         # limit is shared across all calls; null leaves throughput to the provider.
         prepare_available()
+        if (discover_source or not discover_only) and source_available and may_continue(continue_work):
+            autonomous.enqueue(self, continue_work=continue_work)
         if not discover_only and source_available and may_continue(continue_work):
             self.accept_queue(continue_work=continue_work, after_accept=prepare_available)
+        if finalize:
+            return self.finalize(started_at=started_at, published_before=published_before,
+                                 record_collection=record_collection and not discover_only)
+        # A polling tick still leaves a coherent publication checkpoint. Detailed
+        # reports and aggregate counters are finalized once for the whole window.
+        if may_continue(continue_work):
+            self.checkpoint('runtime: checkpoint collection progress')
+
+    def finalize(self, *, started_at=None, published_before=None, record_collection=False,
+                 message='runtime: update source discovery and translation publication index'):
+        """Finish one durable window, keeping reporting outside its polling loop."""
         autonomous.settle(self)
-        for campaign in self.state.campaigns():
+        task_list = self.state.tasks()
+        task_by_id = {task['id']: task for task in task_list}
+        campaigns = self.state.campaigns()
+        for campaign in campaigns:
             if campaign.get('downstream_recovery') and not campaign.get('downstream_acceptance_complete'):
                 continue
             if campaign['dry_run']:
                 continue
-            tasks = [self.state.read(f'state/tasks/{identity}/task.json') for identity in campaign['tasks']]
+            tasks = [task_by_id[identity] for identity in campaign['tasks']]
+            previous = {key: campaign.get(key) for key in ('admission_counts', 'status', 'task_counts')}
             admissions = manual_admission.counts(self.state, campaign)
             if manual_admission.needs_resume(self.state, campaign):
                 campaign['admission_counts'] = admissions
@@ -1060,26 +1112,32 @@ class Engine:
                 'admission_pending' if not campaign.get('cancel_requested') and any(admissions.get(s) for s in ('pending', 'ready')) else
                 'finished' if all(t['status'] in TERMINAL for t in tasks) else 'active')
             campaign['task_counts'] = dict(sorted({s:sum(t['status']==s for t in tasks) for s in {t['status'] for t in tasks}}.items()))
-            self.state.save_campaign(campaign)
+            if any(campaign.get(key) != value for key, value in previous.items()):
+                self.state.save_campaign(campaign)
         source = self.state.read('state/source.json', {'revision':None,'articles':{},'issues':[]})
         heartbeat = self.state.read('state/heartbeat.json',{})
         snapshot = {'utc_date':now()[:10],
             'source_revision':source['revision'],'articles_discovered':len(source['articles']),
             'issues_discovered':len(source['issues']),
-            'pending_tasks':sum(t['status'] not in TERMINAL for t in self.state.tasks()),
+            'pending_tasks':sum(t['status'] not in TERMINAL for t in task_list),
             'unfinished_manual_admissions':sum(sum(n for status,n in manual_admission.counts(self.state,c).items()
-                if status in manual_admission.UNFINISHED) for c in self.state.campaigns() if not c.get('cancel_requested'))}
+                if status in manual_admission.UNFINISHED) for c in campaigns if not c.get('cancel_requested'))}
         if heartbeat != snapshot:
             self.state.write('state/heartbeat.json',snapshot)
         completed_at = now()
         self.state.write('state/report-generation.json', {'generated_at': completed_at})
         # Window statistics belong to the finalizer; checkpoint freshness does not.
-        if record_collection and not discover_only:
+        if record_collection:
             self.state.write('state/last-collection.json', {
                 'started_at': started_at, 'completed_at': completed_at, 'operation': 'collect',
                 'newly_published': sum(bool(record.get('published')) and
                     record['published']['task'] != published_before.get((record['language'], record['article_id']))
                     for record in self.state.records())})
+        # Reuse the projection that derive just validated. Capture its inputs
+        # first, so any replacement during derivation invalidates the next key.
+        key = self._publication_inputs.key(self.config)
         result = self.state.derive(self.config)
-        self.checkpoint('runtime: update source discovery and translation publication index')
+        self._publication_index_key = key
+        self._publication_index = result
+        self.checkpoint(message)
         return result
