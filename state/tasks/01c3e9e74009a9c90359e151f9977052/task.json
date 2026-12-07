@@ -5,11 +5,40 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "3fbda3ea6cbe460390738b6f5b937e1b",
   "campaign": "auto-be9276dd28bd0e9a94ef02ceefc958c4acd852b54527d3d2e74ea0575f71e94b",
   "created_at": "2026-12-07T08:46:13+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 318,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 109,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5635,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5632,
+          "cached_tokens": 0
+        },
+        "total_tokens": 5953
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html：倒数第三段，“面具”的字面意义及其长期影响",
+      "severity": "major",
+      "source_quote": "As I have evaluated and considered the long-term effect of a person having a “mask” on (literally), I believe it WILL cause as much and more detriment to interpersonal relationships.",
+      "suggested_fix": "将“我评估并思考一个人长期戴着‘面具’（字面意义）的影响后”改为“我评估并思考一个人长期戴口罩（实际佩戴）的影响后”，保留前一句作为比喻的“面具”。",
+      "translation_quote": "我评估并思考一个人长期戴着“面具”（字面意义）的影响后，相信这对人际关系造成的损害会同样严重，甚至更大。"
+    }
+  ],
   "id": "01c3e9e74009a9c90359e151f9977052",
   "issue_id": "1933c1f0-be1f-561a-b470-79a5ced64c04",
   "language": "cmn",
@@ -98,11 +127,13 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/08023a05d53dc6bd22a9177fbda131edfdc7c55d1f65f9b60a5d0b2ca28e7dfc.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +146,7 @@
     "total_reserved_usd": 0.72553,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "638ffc8e59099baf2aea4d3ff147935b68127324804d36e99f77026b29a9def3",
   "translation_model_actual": "gpt-6-luna"

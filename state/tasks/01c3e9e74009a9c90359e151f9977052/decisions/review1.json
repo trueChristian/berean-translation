@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html：倒数第三段，“面具”的字面意义及其长期影响",
+      "severity": "major",
+      "source_quote": "As I have evaluated and considered the long-term effect of a person having a “mask” on (literally), I believe it WILL cause as much and more detriment to interpersonal relationships.",
+      "suggested_fix": "将“我评估并思考一个人长期戴着‘面具’（字面意义）的影响后”改为“我评估并思考一个人长期戴口罩（实际佩戴）的影响后”，保留前一句作为比喻的“面具”。",
+      "translation_quote": "我评估并思考一个人长期戴着“面具”（字面意义）的影响后，相信这对人际关系造成的损害会同样严重，甚至更大。"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}
