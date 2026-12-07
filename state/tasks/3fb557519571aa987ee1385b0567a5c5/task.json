@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "3ef0ace94ebf4fb2b92d5207aa44a824",
   "campaign": "auto-30d44bc203fc120a771caec2f5e8060bc20f0780d48e2389c45ba6eacc06b411",
   "created_at": "2026-12-07T08:25:59+00:00",
   "events": [
@@ -28,18 +27,40 @@
         },
         "total_tokens": 13689
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 349,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 146,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9069,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7966,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9418
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[21]: source /article[1]/p[5]/sup[1] ('start', 'sup', ()); translation /article[1]/p[5]/em[1] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "html, första stycket under ”Slutsats”",
+      "severity": "major",
+      "source_quote": "Unless, of course, you are not born into the family of God. In that case, fear is in order.",
+      "suggested_fix": "Ersätt ”Såvida du förstås inte har fötts in i Guds familj” med ”Om du däremot inte har fötts in i Guds familj”. Konstruktionen ”såvida … inte” betyder här ”unless” och vänder därmed på villkoret.",
+      "translation_quote": "Såvida du förstås inte har fötts in i Guds familj. I så fall är rädsla befogad."
     }
   ],
+  "finished_at": "2026-12-07T17:16:53+00:00",
   "id": "3fb557519571aa987ee1385b0567a5c5",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "swe",
@@ -128,9 +149,11 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/5bed4c1063ade3a22568b51f6d170b16912fa4602d9978adf087f5cadc3d11bb.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +167,7 @@
     "total_reserved_usd": 0.585887,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 1,
   "translation_key": "f71098861157183c4c90602e2877fe41b0eff651cb8d552128de26c79517c428",
   "translation_model_actual": "gpt-6.1-sol"

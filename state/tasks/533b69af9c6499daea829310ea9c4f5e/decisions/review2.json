@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.title",
+      "severity": "minor",
+      "source_quote": "Satan’s Weapons of MASS DESTRUCTION",
+      "suggested_fix": "Satans MASSAVERNIETIGINGSWAPENS",
+      "translation_quote": "Satans MASSAVERN IETIGINGSWAPENS"
+    },
+    {
+      "location": "translation.html, alinea die begint met ‘WMD’s is de Engelse afkorting’",
+      "severity": "minor",
+      "source_quote": "WMDs are initials for <strong>W</strong>eapons of <strong>M</strong>ass <strong>D</strong>estruction.",
+      "suggested_fix": "Vervang de eerste zin door: ‘WMD’s is de Engelse afkorting voor massavernietigingswapens (weapons of mass destruction).’ Behoud de drie strong-elementen door de Engelse beginletters te markeren: ‘(<strong>w</strong>eapons of <strong>m</strong>ass <strong>d</strong>estruction)’ in plaats van de Nederlandse letters m, v en w.",
+      "translation_quote": "WMD’s is de Engelse afkorting voor <strong>m</strong>assa<strong>v</strong>ernietigings<strong>w</strong>apens."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

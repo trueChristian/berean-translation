@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html, första stycket under ”Slutsats”",
+      "severity": "major",
+      "source_quote": "Unless, of course, you are not born into the family of God. In that case, fear is in order.",
+      "suggested_fix": "Ersätt ”Såvida du förstås inte har fötts in i Guds familj” med ”Om du däremot inte har fötts in i Guds familj”. Konstruktionen ”såvida … inte” betyder här ”unless” och vänder därmed på villkoret.",
+      "translation_quote": "Såvida du förstås inte har fötts in i Guds familj. I så fall är rädsla befogad."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

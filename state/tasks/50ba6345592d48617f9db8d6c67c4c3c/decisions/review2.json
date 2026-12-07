@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — paragraph beginning “इस दौरान स्पैफर्ड परिवार”",
+      "severity": "minor",
+      "source_quote": "They had three daughters and one son during the 1860s",
+      "suggested_fix": "Replace “1860 के दशक में उनके तीन बेटियाँ और एक बेटा हुआ” with “1860 के दशक में उनकी तीन बेटियाँ और एक बेटा हुए”.",
+      "translation_quote": "1860 के दशक में उनके तीन बेटियाँ और एक बेटा हुआ"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

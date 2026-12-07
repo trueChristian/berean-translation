@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "3ef0ace94ebf4fb2b92d5207aa44a824",
   "campaign": "auto-30d44bc203fc120a771caec2f5e8060bc20f0780d48e2389c45ba6eacc06b411",
   "created_at": "2026-12-07T08:25:57+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 15102
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 92,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 60,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9938,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8835,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10030
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[136]: source /article[1]/p[18]/em[4] ('start', 'em', ()); translation /article[1]/p[18] ('end', 'p')",
-      "translation_quote": ""
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-07T17:16:54+00:00",
   "id": "b492ad7ae29c9d7abc95d4abd13ea122",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "urd",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/028c28ca6f2245812ec758aa00931a1427c824d59f5c7ed5ffb52205e0a0ad10.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.600123,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "7b44abea6c766f990a54f96ecf95fd3e8eec472335bd23c7647a651b76f9bc33",
   "translation_model_actual": "gpt-6.1-sol"

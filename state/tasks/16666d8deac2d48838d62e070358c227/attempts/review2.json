@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T17:16:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html: 1 पतरस 3:21 की व्याख्या वाला सूची-बिंदु\",\"severity\":\"major\",\"source_quote\":\"We have to die with Him to our self-centered ways (take up the cross)\",\"suggested_fix\":\"हमें उसके साथ अपने आत्मकेंद्रित तौर-तरीकों के प्रति मरना होगा (क्रूस उठाना होगा)\",\"translation_quote\":\"हमें उसके साथ अपने आत्मकेंद्रित तरीकों के लिए मरना होगा (क्रूस उठाना होगा)\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 744,
+    "content_evidence_truncated": false,
+    "content_sha256": "be4afe7da761667ef70fd0fc8d7a12c0801890f37bd0a43e21349f497ced629a",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 283,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 143,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 22236,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 22233,
+        "cached_tokens": 0
+      },
+      "total_tokens": 22519
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

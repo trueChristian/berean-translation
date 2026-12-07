@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "e0221c87-f588-44bb-b8f1-8d089636f3df",
+    "response_id": "chatcmpl-EsWbDt5pDFuiaeKjjuqpynrfoVvtb",
+    "usage": {
+      "completion_tokens": 183,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 55,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7532,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6429,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7715
+    }
+  },
+  "received_at": "2026-12-07T17:16:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html — paragraph beginning “इस दौरान स्पैफर्ड परिवार”",
+        "severity": "minor",
+        "source_quote": "They had three daughters and one son during the 1860s",
+        "suggested_fix": "Replace “1860 के दशक में उनके तीन बेटियाँ और एक बेटा हुआ” with “1860 के दशक में उनकी तीन बेटियाँ और एक बेटा हुए”.",
+        "translation_quote": "1860 के दशक में उनके तीन बेटियाँ और एक बेटा हुआ"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

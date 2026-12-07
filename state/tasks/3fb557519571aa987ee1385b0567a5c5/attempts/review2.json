@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T17:16:53+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, första stycket under ”Slutsats”\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Unless, of course, you are not born into the family of God. In that case, fear is in order.\",\n      \"suggested_fix\": \"Ersätt ”Såvida du förstås inte har fötts in i Guds familj” med ”Om du däremot inte har fötts in i Guds familj”. Konstruktionen ”såvida … inte” betyder här ”unless” och vänder därmed på villkoret.\",\n      \"translation_quote\": \"Såvida du förstås inte har fötts in i Guds familj. I så fall är rädsla befogad.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 674,
+    "content_evidence_truncated": false,
+    "content_sha256": "b1026ef86351908e2c86680c700ec39223d935cd66474dd9b0bd734b57da3a91",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 349,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 146,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9069,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7966,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9418
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

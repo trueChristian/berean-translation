@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T17:16:53+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.title\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Satan’s Weapons of MASS DESTRUCTION\",\n      \"suggested_fix\": \"Satans MASSAVERNIETIGINGSWAPENS\",\n      \"translation_quote\": \"Satans MASSAVERN IETIGINGSWAPENS\"\n    },\n    {\n      \"location\": \"translation.html, alinea die begint met ‘WMD’s is de Engelse afkorting’\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"WMDs are initials for <strong>W</strong>eapons of <strong>M</strong>ass <strong>D</strong>estruction.\",\n      \"suggested_fix\": \"Vervang de eerste zin door: ‘WMD’s is de Engelse afkorting voor massavernietigingswapens (weapons of mass destruction).’ Behoud de drie strong-elementen door de Engelse beginletters te markeren: ‘(<strong>w</strong>eapons of <strong>m</strong>ass <strong>d</strong>estruction)’ in plaats van de Nederlandse letters m, v en w.\",\n      \"translation_quote\": \"WMD’s is de Engelse afkorting voor <strong>m</strong>assa<strong>v</strong>ernietigings<strong>w</strong>apens.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 97\n}",
+    "content_bytes": 1117,
+    "content_evidence_truncated": false,
+    "content_sha256": "e212a2a9583557aff692257ed52e3744e1c678de92388c7bea621aca897c162b",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 403,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 76,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8766,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7663,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9169
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

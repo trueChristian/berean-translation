@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T17:16:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html — aya yenye nukuu ya Zaburi 6:4\",\"severity\":\"minor\",\"source_quote\":\"Return, O LORD, deliver my soul: oh save me for thy mercies’ sake.\",\"suggested_fix\":\"Badilisha “uniokoe nafsi yangu” kuwa “uiokoe nafsi yangu”, ukihifadhi tagi zilizopo.\",\"translation_quote\":\"Ee BWANA, urudi, uniokoe nafsi yangu; uniokoe kwa ajili ya rehema zako.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 440,
+    "content_evidence_truncated": false,
+    "content_sha256": "5dda775d1b4ec6dd3cabb75689d21a9e2927f1cfa3e64f929f4c13121d042a7c",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 207,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 71,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 21496,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 20393,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21703
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

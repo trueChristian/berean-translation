@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "3ef0ace94ebf4fb2b92d5207aa44a824",
   "campaign": "auto-30d44bc203fc120a771caec2f5e8060bc20f0780d48e2389c45ba6eacc06b411",
   "created_at": "2026-12-07T08:25:57+00:00",
   "events": [
@@ -28,18 +27,39 @@
         },
         "total_tokens": 11332
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 183,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 55,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7532,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6429,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7715
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[92]: source /article[1]/p[29] ('end', 'p'); translation /article[1]/p[29]/em[1] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "translation.html — paragraph beginning “इस दौरान स्पैफर्ड परिवार”",
+      "severity": "minor",
+      "source_quote": "They had three daughters and one son during the 1860s",
+      "suggested_fix": "Replace “1860 के दशक में उनके तीन बेटियाँ और एक बेटा हुआ” with “1860 के दशक में उनकी तीन बेटियाँ और एक बेटा हुए”.",
+      "translation_quote": "1860 के दशक में उनके तीन बेटियाँ और एक बेटा हुआ"
     }
   ],
+  "finished_at": "2026-12-07T17:16:53+00:00",
   "id": "50ba6345592d48617f9db8d6c67c4c3c",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "hin",
@@ -128,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/36ee7ff4e8430e4e9abde2f3cb89180e77cc36e5a8fb287cd6efd8bcc20cf234.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +166,7 @@
     "total_reserved_usd": 0.591701,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "8b1a3427fc872210ad92a7a74ab275fa1687d523ea7b6468ae66a8303bc7900a",
   "translation_model_actual": "gpt-6.1-sol"

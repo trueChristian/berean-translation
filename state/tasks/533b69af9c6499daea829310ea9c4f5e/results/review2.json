@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "30f2121a-7f3d-4d50-92ad-888b5622487b",
+    "response_id": "chatcmpl-EsWazYU6QYsbh0ogOYT8AY80K6H7U",
+    "usage": {
+      "completion_tokens": 403,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 76,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8766,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7663,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9169
+    }
+  },
+  "received_at": "2026-12-07T17:16:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.title",
+        "severity": "minor",
+        "source_quote": "Satan’s Weapons of MASS DESTRUCTION",
+        "suggested_fix": "Satans MASSAVERNIETIGINGSWAPENS",
+        "translation_quote": "Satans MASSAVERN IETIGINGSWAPENS"
+      },
+      {
+        "location": "translation.html, alinea die begint met ‘WMD’s is de Engelse afkorting’",
+        "severity": "minor",
+        "source_quote": "WMDs are initials for <strong>W</strong>eapons of <strong>M</strong>ass <strong>D</strong>estruction.",
+        "suggested_fix": "Vervang de eerste zin door: ‘WMD’s is de Engelse afkorting voor massavernietigingswapens (weapons of mass destruction).’ Behoud de drie strong-elementen door de Engelse beginletters te markeren: ‘(<strong>w</strong>eapons of <strong>m</strong>ass <strong>d</strong>estruction)’ in plaats van de Nederlandse letters m, v en w.",
+        "translation_quote": "WMD’s is de Engelse afkorting voor <strong>m</strong>assa<strong>v</strong>ernietigings<strong>w</strong>apens."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}
