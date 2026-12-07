@@ -5,10 +5,31 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "2c3eaa9bfd9040499a326f010b65b1a1",
   "campaign": "auto-0f0a130aa3cca599150d834b20ca86089b620c0e27e57abbdf88d69bc75b2a59",
   "created_at": "2026-12-07T15:07:09+00:00",
-  "events": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "correct",
+      "usage": {
+        "completion_tokens": 3372,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 71,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7097,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6062,
+          "cached_tokens": 1032
+        },
+        "total_tokens": 10469
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
   "findings": [
     {
       "location": "जागृति की प्रार्थना का 1953 का उदाहरण",
@@ -124,7 +145,7 @@
   "review_attempts": 0,
   "review_model": "gpt-6.1-sol",
   "source_snapshot": "state/sources/af8ec00772ce937fa7120668055b939c0eeec910a4b609781f270d542179e05e.json",
-  "stage": "correct",
+  "stage": "review2",
   "stage_budget": {
     "initial_stage": "correct",
     "max_candidate_bytes": 120000,
@@ -136,8 +157,8 @@
     "total_reserved_usd": 0.585929,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "5568f90fc205cceed8156e8b1acb073de79051175767d33179d5e1fb5412438a",
-  "translation_model_actual": "gpt-6-luna"
+  "translation_model_actual": "gpt-6.1-sol"
 }

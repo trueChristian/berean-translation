@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-07T15:28:44+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"45af3d42-e93e-4fa7-ba27-4839bceb092a\\\">\\n  <p class=\\\"poem\\\">الرب يطلب محبتك؛<br>\\n    يريدها لنفسه.<br>\\n    هو إله غيور، لا يمكن أن يكون<br>\\n    على عرشه أحدٌ سواه.<br>\\n    لكنك إذ تسلّمه محبتك،<br>\\n    يفيض عليك بمحبته؛<br>\\n    يطلب الكثير، لكنه يعطي الكثير،<br>\\n    بقدر ما لا يستطيع أحدٌ سواه أن يعطي.</p>\\n  <p class=\\\"poem\\\">الرب يطلب أن تُفرَز الأحلام<br>\\n    التي تعتز بها في قلبك−<br>\\n    عن أمور غامضة وآتية-<br>\\n    له وحده.<br>\\n    لكنك إذ تسلّمه أحلامك،<br>\\n    تحلّ خططه محلها؛<br>\\n    يطلب الكثير، لكنه يعطي الكثير−<br>\\n    مستقبلًا مغمورًا بالنعمة!</p>\\n  <p class=\\\"poem\\\">الرب يطلب أن تُسلَّم حياتك<br>\\n    له،<br>\\n    ومعها كل ما يجعلها ملكًا لك−<br>\\n    ما هو في الخارج وما هو في الداخل.<br>\\n    لكنك إذ تسلّمه حياتك،<br>\\n    يفيض عليك بحياته.<br>\\n    يطلب الكثير، لكنه يعطي الكثير:<br>\\n    كنوزه الغنية الفائضة−<br>\\n    هو نفسه−إلى الأبد!</p>\\n</article>\\n\",\"section\":\"قصيدة\",\"subtitle\":null,\"title\":\"في المقابل\"}",
+    "content_bytes": 1467,
+    "content_evidence_truncated": false,
+    "content_sha256": "b6350ab53d792a08687de1dc5c44f53af4b2609f36f936d26a1dd89b7458b0a6",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 444,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 32,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1947,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 912,
+        "cached_tokens": 1032
+      },
+      "total_tokens": 2391
+    }
+  },
+  "review_attempts": 0,
+  "stage": "correct",
+  "translation_attempts": 1
+}
