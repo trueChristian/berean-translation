@@ -20,6 +20,12 @@
       "event": "automatic_requested",
       "previous_task": "57caeb62ac6e611928a72779108dcfe2",
       "task": "63f57de1e7ef5478fc0f0e7b7e172a2e"
+    },
+    {
+      "at": "2026-12-07T17:12:39+00:00",
+      "event": "not_ready",
+      "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[26]: source /article[1]/p[2] ('end', 'p'); translation /article[1]/p[2]/strong[3] ('start', 'strong', ())",
+      "task": "63f57de1e7ef5478fc0f0e7b7e172a2e"
     }
   ],
   "language": "nld",
