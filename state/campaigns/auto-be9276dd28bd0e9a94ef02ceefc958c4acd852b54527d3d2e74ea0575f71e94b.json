@@ -1,5 +1,5 @@
 {
-  "automatic_acceptance_complete": false,
+  "automatic_acceptance_complete": true,
   "automatic_allocation_before_usd": 2385.385317,
   "automatic_allocation_index": 2331,
   "automatic_allocation_usd": 0.72553,
@@ -2596,7 +2596,7 @@
   "reported_usage_usd": 0.0,
   "request_sha256": "f31231d8efcbdbc56c3d902ecc769cbfb77891e81d41151150692487416453e8",
   "requested_by": "owner-authorized-autonomous-archive",
-  "reserved_usd": 0.0,
+  "reserved_usd": 0.077059,
   "review_contract_version": 2,
   "review_model": "gpt-6.1-sol",
   "review_output_tokens": 8192,
@@ -2628,6 +2628,8 @@
     "total_reserved_usd": 0.72553,
     "version": 1
   },
-  "status": "acceptance_incomplete",
-  "tasks": []
+  "status": "active",
+  "tasks": [
+    "01c3e9e74009a9c90359e151f9977052"
+  ]
 }
