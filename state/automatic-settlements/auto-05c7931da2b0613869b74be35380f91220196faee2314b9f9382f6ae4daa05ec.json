@@ -1,0 +1,56 @@
+{
+  "allocation_usd": 0.750463,
+  "authority_sha256": "f7a93a27a83b2a7a3e100376763e7eda0b31fd0cd4cced006b91038ff21f26cc",
+  "batches": [
+    {
+      "attempts": [
+        {
+          "evidence_sha256": "7b58f8b4734db5332cbc84bbbb7a533dae319a6477bdec5a5615e9765ab75798",
+          "priced_usage_usd": 0.02812175,
+          "stage": "correct",
+          "task": "8e897829950c4f523fe7ed48d60048a8"
+        }
+      ],
+      "batch": "3325fe01c42d46e6bafe9ed9410b5a10",
+      "payload_sha256": "14bc684c846b15a681edcf87a66f5670905933f3d7979d0d0dd347871fab5310",
+      "remote_id": "batch_6b16837e03d481909f008e5ebe28ba0c",
+      "remote_status": "completed"
+    },
+    {
+      "attempts": [
+        {
+          "evidence_sha256": "81b13c38607ba247e529702d85f69854182a9a29b1ceb752f5c92c68436b96cd",
+          "priced_usage_usd": 0.014513,
+          "stage": "review1",
+          "task": "8e897829950c4f523fe7ed48d60048a8"
+        }
+      ],
+      "batch": "5c5074671a7241a6afca5fe736caccc4",
+      "payload_sha256": "0d921b35f088881a0ae3ef0d26a1019516147e6869d189d94bcff4fcf693eff0",
+      "remote_id": "batch_6b167af00d408190b5c099384ec11c0f",
+      "remote_status": "completed"
+    },
+    {
+      "attempts": [
+        {
+          "evidence_sha256": "c255d65ad7854d59a2fd3e3bd1137948b35a9fb80d694940f8e9ecd5ef04b45f",
+          "priced_usage_usd": 0.0101055,
+          "stage": "review2",
+          "task": "8e897829950c4f523fe7ed48d60048a8"
+        }
+      ],
+      "batch": "6c3842547d6c4e99984df1505b27c529",
+      "payload_sha256": "18ad31cc09856086239f6ad9ec48e3f861dd6eb1b078fa348c2ff5a6adbeb039",
+      "remote_id": "batch_6b16881d086c81909bddd0d878a0f74a",
+      "remote_status": "completed"
+    }
+  ],
+  "campaign": "auto-05c7931da2b0613869b74be35380f91220196faee2314b9f9382f6ae4daa05ec",
+  "provider_reported_usage_priced_usd": 0.052741,
+  "released_usd": 0.697722,
+  "sha256": "39006b0b9a6b7dddbae763495bf052502964fa5e59d9b64b52b16ed5ceee5530",
+  "tasks": {
+    "8e897829950c4f523fe7ed48d60048a8": "ce6e3771a1f0f8c34629c5bd91b4db94d4de7e9ed0bc8428769587911ba56fde"
+  },
+  "version": 1
+}
