@@ -7,6 +7,12 @@
       "event": "automatic_requested",
       "previous_task": null,
       "task": "53006c271306ce330c96ecfcbfc39469"
+    },
+    {
+      "at": "2026-12-07T09:19:56+00:00",
+      "event": "not_ready",
+      "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[196]: source /article[1]/figure[3]/figcaption[1]/em[1] ('start', 'em', ()); translation /article[1]/figure[3]/figcaption[1] ('end', 'figcaption')",
+      "task": "53006c271306ce330c96ecfcbfc39469"
     }
   ],
   "language": "ben",
