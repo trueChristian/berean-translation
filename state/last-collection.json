@@ -4,15 +4,15 @@
     "batches_submitted": 2,
     "discover_source": false,
     "poll_interval_seconds": 60,
-    "stop_reason": "wait_budget_exhausted",
+    "stop_reason": "no_submitted_batches",
     "submitted_batches": 0,
     "tasks_created": 0,
-    "ticks": 4,
+    "ticks": 3,
     "translations_published": 1,
     "wait_budget_seconds": 600
   },
-  "completed_at": "2026-12-07T12:02:59+00:00",
+  "completed_at": "2026-12-07T12:18:26+00:00",
   "newly_published": 1,
   "operation": "collect",
-  "started_at": "2026-12-07T11:52:49+00:00"
+  "started_at": "2026-12-07T12:08:35+00:00"
 }
