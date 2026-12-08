@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T16:13:44+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, Absatz „Jesus fragt dich heute“\",\n      \"severity\": \"major\",\n      \"source_quote\": \"“Defer to your brother”\",\n      \"suggested_fix\": \"Ersetzen Sie „Weiche deinem Bruder nicht aus“ durch „Gib deinem Bruder den Vorrang“.\",\n      \"translation_quote\": \"„Weiche deinem Bruder nicht aus“\"\n    },\n    {\n      \"location\": \"translation.html, Absatz „Dieser Mann, Jesus“ bis Absatz „Generationen“; Absatz über die Hoffnung der Jünger\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Maybe it was a deep longing in the heart of these disciples—a “hope” that following Jesus might fulfill.\",\n      \"suggested_fix\": \"Formulieren Sie den Schluss: „Vielleicht war es eine tiefe Sehnsucht im Herzen dieser Jünger – eine Hoffnung, die sich durch die Nachfolge Jesu erfüllen könnte.“\",\n      \"translation_quote\": \"Vielleicht war es eine tiefe Sehnsucht im Herzen dieser Jünger – eine Hoffnung, dass das Folgen Jesu erfüllen könnte.\"\n    },\n    {\n      \"location\": \"translation.html, Absätze über den örtlichen Rabbi, Zebedäus und die jüdischen Generationen\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"with his knowledge of the scriptures; would soften the temper of their abrasive characters; Generations of Jewish men\",\n      \"suggested_fix\": \"Korrigieren Sie die drei Stellen zu „mit seiner Schriftkenntnis“, „die rauen Charakterzüge seiner Söhne mildern würde“ und „Generationen von jüdischen Männern hatten“.\",\n      \"translation_quote\": \"mit seinem Schriftkenntnis; den rauen Charakterzügen seiner Söhne mildern würde; Generation von jüdischen Männern hatten\"\n    },\n    {\n      \"location\": \"translation.html, Johannes-21-Zitat\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"They cast therefore\",\n      \"suggested_fix\": \"Ersetzen Sie „Sie warfen es daher“ durch „Sie warfen es daraufhin aus“.\",\n      \"translation_quote\": \"Sie warfen es daher\"\n    },\n    {\n      \"location\": \"translation.html, Römer-7,18- und Lukas-9,62-Zitate\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"To become truly like Jesus is to realize with Paul <em>…that in me; Jesus said: <em>…No man\",\n      \"suggested_fix\": \"Beginnen Sie die Hervorhebung im Römer-Absatz erst mit „…dass in mir“, sodass der einleitende Autorentext außerhalb von <em> steht. Setzen Sie das gesamte Lukas-Zitat einschließlich der Stellenangabe wieder in <em>…</em>.\",\n      \"translation_quote\": \"<em>Wirklich wie Jesus zu werden heißt, mit Paulus zu erkennen: …dass in mir; Jesus sagte: …Kein Mensch, der seine Hand an den Pflug gelegt hat und sieht zurück, ist tauglich für das Reich Gottes – Lukas 9,62.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 92\n}",
+    "content_bytes": 2809,
+    "content_evidence_truncated": false,
+    "content_sha256": "ccb48390d33261d3e3d2077b171245a4b79c9b21e8710ecdac885a6a95e44977",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 795,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 95,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7475,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6372,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8270
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

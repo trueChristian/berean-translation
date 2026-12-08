@@ -5,11 +5,68 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0b034d7b9a704989a63b8a76e0adc726",
   "campaign": "auto-3ca0fc89d38c104e6a0b7ce8ad691bd782dababd944ef48e37c0ea43f8ab7a91",
   "created_at": "2026-12-07T08:32:37+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 795,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 95,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7475,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6372,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8270
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, Absatz „Jesus fragt dich heute“",
+      "severity": "major",
+      "source_quote": "“Defer to your brother”",
+      "suggested_fix": "Ersetzen Sie „Weiche deinem Bruder nicht aus“ durch „Gib deinem Bruder den Vorrang“.",
+      "translation_quote": "„Weiche deinem Bruder nicht aus“"
+    },
+    {
+      "location": "translation.html, Absatz „Dieser Mann, Jesus“ bis Absatz „Generationen“; Absatz über die Hoffnung der Jünger",
+      "severity": "minor",
+      "source_quote": "Maybe it was a deep longing in the heart of these disciples—a “hope” that following Jesus might fulfill.",
+      "suggested_fix": "Formulieren Sie den Schluss: „Vielleicht war es eine tiefe Sehnsucht im Herzen dieser Jünger – eine Hoffnung, die sich durch die Nachfolge Jesu erfüllen könnte.“",
+      "translation_quote": "Vielleicht war es eine tiefe Sehnsucht im Herzen dieser Jünger – eine Hoffnung, dass das Folgen Jesu erfüllen könnte."
+    },
+    {
+      "location": "translation.html, Absätze über den örtlichen Rabbi, Zebedäus und die jüdischen Generationen",
+      "severity": "minor",
+      "source_quote": "with his knowledge of the scriptures; would soften the temper of their abrasive characters; Generations of Jewish men",
+      "suggested_fix": "Korrigieren Sie die drei Stellen zu „mit seiner Schriftkenntnis“, „die rauen Charakterzüge seiner Söhne mildern würde“ und „Generationen von jüdischen Männern hatten“.",
+      "translation_quote": "mit seinem Schriftkenntnis; den rauen Charakterzügen seiner Söhne mildern würde; Generation von jüdischen Männern hatten"
+    },
+    {
+      "location": "translation.html, Johannes-21-Zitat",
+      "severity": "minor",
+      "source_quote": "They cast therefore",
+      "suggested_fix": "Ersetzen Sie „Sie warfen es daher“ durch „Sie warfen es daraufhin aus“.",
+      "translation_quote": "Sie warfen es daher"
+    },
+    {
+      "location": "translation.html, Römer-7,18- und Lukas-9,62-Zitate",
+      "severity": "minor",
+      "source_quote": "To become truly like Jesus is to realize with Paul <em>…that in me; Jesus said: <em>…No man",
+      "suggested_fix": "Beginnen Sie die Hervorhebung im Römer-Absatz erst mit „…dass in mir“, sodass der einleitende Autorentext außerhalb von <em> steht. Setzen Sie das gesamte Lukas-Zitat einschließlich der Stellenangabe wieder in <em>…</em>.",
+      "translation_quote": "<em>Wirklich wie Jesus zu werden heißt, mit Paulus zu erkennen: …dass in mir; Jesus sagte: …Kein Mensch, der seine Hand an den Pflug gelegt hat und sieht zurück, ist tauglich für das Reich Gottes – Lukas 9,62."
+    }
+  ],
   "id": "a1c135c0a86feec049883058342d5690",
   "issue_id": "0fc3e612-5622-5b7c-987c-9dca3404fcb5",
   "language": "deu",
@@ -98,11 +155,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/72e9e95087abf4bb6b3406930b96815159af17d474fb3822bb08890105936e6b.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +174,7 @@
     "total_reserved_usd": 0.748423,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "1a9a048cb09f8defedfe227e6b286e8b931f833f4da6a1d1e6b5d1175b0c84c0",
   "translation_model_actual": "gpt-5-mini-2025-08-07"
