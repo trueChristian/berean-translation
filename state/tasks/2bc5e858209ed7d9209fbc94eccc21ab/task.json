@@ -1,0 +1,177 @@
+{
+  "article_id": "c1a59f10-6bd7-43e4-b686-9be8b6cb3145",
+  "automatic_previous_task": "c70706e1eb4672f4619fc59b4ee7dada",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-4511d79c5066927da7aa916a7b304d74322283847c5b0acc294f53e4b5700aea",
+  "created_at": "2026-12-08T18:30:52+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "第3段；《提摩太前书》5:14引文",
+      "severity": "major",
+      "source_quote": "“I will that the younger women marry”",
+      "suggested_fix": "将引文改为“我愿年轻的妇人嫁人”，避免把原文表达的意愿误作婚姻誓词。",
+      "translation_quote": "“我愿意年轻的妇人嫁人”"
+    },
+    {
+      "location": "第4段",
+      "severity": "major",
+      "source_quote": "“I was asked to be his wife!”",
+      "suggested_fix": "改为“我受邀成为他的妻子！”或“他向我求婚了！”，以表达他邀请她嫁给他的意思。",
+      "translation_quote": "“我因此受邀成为他的妻子！”"
+    },
+    {
+      "location": "第4段",
+      "severity": "major",
+      "source_quote": "“God chose to snuff his life out through a vehicle accident, a day after he had given me his engagement gift, and we had gotten our engagement pictures back.”",
+      "suggested_fix": "改为“上帝却选择借一场车祸夺去他的生命；就在前一天，他送给我订婚礼物，我们也刚拿到订婚照。”",
+      "translation_quote": "“上帝却借着一场车祸结束了他的生命——就在他送给我订婚礼物、而我们拿到订婚照的第二天。”"
+    },
+    {
+      "location": "第7段",
+      "severity": "major",
+      "source_quote": "“It The hum-drum of cooking, baking, gardening, canning, washing, mending, ironing, scrubbing, cleaning, sewing, mending, stretching dollars and/or pinching penny’s, plus bearing children is and endless list of plain, simple, boring, demanding, exhausting, and dirty work, BUT it is great, and I love it because of choosing to stay focused, doing the hard work of dying to self and not going on feelings.”",
+      "suggested_fix": "在现有译文中补出原文明确的评价与缘由，例如在“但这工作很有意义”后补“而且我热爱这工作，因为我选择专注于此，努力舍己，不凭感觉行事”。",
+      "translation_quote": "“但这工作很有意义，我也热爱它，因为我选择专注其上，努力舍己，不凭感觉行事。”"
+    },
+    {
+      "location": "第8段",
+      "severity": "major",
+      "source_quote": "“Building costs too much, is way too taxing, demanding, exhausting, and difficult to be without it.”",
+      "suggested_fix": "改为“建造的代价太高，过程太劳累、要求太多、令人精疲力竭又艰难，不能没有蓝图。”",
+      "translation_quote": "“建造的代价太高、负担太重，过程太劳累、艰难，若没有蓝图就无法进行。”"
+    },
+    {
+      "location": "第10段",
+      "severity": "major",
+      "source_quote": "“May we daily keep the ‘Fear of the Lord’ in our hearts, the basis of our beauty”",
+      "suggested_fix": "将“敬畏主”后的说明改为“这是我们美丽的根基”，明确原文指敬畏主是美丽的根基。",
+      "translation_quote": "“愿我们每天都把‘敬畏主’存记在心，作为我们美丽的根基”"
+    },
+    {
+      "location": "第12段；《以弗所书》5:23-23, 33",
+      "severity": "major",
+      "source_quote": "“(Ephesians 5:23-23, 33)”",
+      "suggested_fix": "按原文所印的经文范围保留为《以弗所书》5:23-23, 33；该编号虽有疑似笔误，译文不得将其静默改为其他章节或范围。",
+      "translation_quote": "“（《以弗所书》5:23-23, 33）”"
+    },
+    {
+      "location": "第13段",
+      "severity": "major",
+      "source_quote": "“all supplies needed to build and ALL supplies found in God’s warehouse.”",
+      "suggested_fix": "改为“建造所需的一切供应，以及上帝仓库里的一切供应”，保留两处“供应”的对应表达。",
+      "translation_quote": "“建造所需的一切供应，都能在上帝的仓库里找到。”"
+    }
+  ],
+  "id": "2bc5e858209ed7d9209fbc94eccc21ab",
+  "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
+  "language": "cmn",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/5fd4d37d696491f0bcb228491e0095a2f9dc930b70ae6bc0043821efa603ef8c.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.204848,
+      "review2": 0.366423
+    },
+    "total_reserved_usd": 0.571271,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "007ec7889e4a89c2aba2e946258bcb52014cc5fb10b970a5d89aca14fa03a839",
+  "translation_model_actual": "gpt-6-luna"
+}

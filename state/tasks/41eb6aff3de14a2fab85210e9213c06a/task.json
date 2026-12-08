@@ -1,0 +1,142 @@
+{
+  "article_id": "6e5f1b2d-ac02-4271-bde1-5a8e375801a8",
+  "automatic_previous_task": "ae86577523fe9e839bf0860f9f1f524c",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-4511d79c5066927da7aa916a7b304d74322283847c5b0acc294f53e4b5700aea",
+  "created_at": "2026-12-08T18:30:54+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “By this time Zwingli…”",
+      "severity": "major",
+      "source_quote": "“the unregenerate soul who is compelled to be a part of the church against his will is as damned as the heathen”",
+      "suggested_fix": "Replace “غیر نیاجنما روح، جسے اس کی مرضی کے خلاف کلیسیا کا حصہ بننے پر مجبور کیا جائے، غیر مسیحی کی طرح ہی ملعون ہے” with “غیر نجات یافتہ شخص، جسے اس کی مرضی کے خلاف کلیسیا کا حصہ بننے پر مجبور کیا جائے، غیر مسیحی کی طرح ہی ملعون ہے”؛ “غیر نیاجنما” is not an idiomatic rendering of “unregenerate.”",
+      "translation_quote": "“غیر نیاجنما روح، جسے اس کی مرضی کے خلاف کلیسیا کا حصہ بننے پر مجبور کیا جائے، غیر مسیحی کی طرح ہی ملعون ہے”"
+    },
+    {
+      "location": "Paragraph beginning “It was this loving pastor’s concern…”",
+      "severity": "major",
+      "source_quote": "“his flock”",
+      "suggested_fix": "Replace “اپنے گلے کے لوگوں” with “اپنی جماعت” or “اپنے ریوڑ” to convey the pastor’s congregation; the current wording means people around his neck.",
+      "translation_quote": "“اپنے گلے کے لوگوں کے لیے اس شفیق پادری کی فکر”"
+    },
+    {
+      "location": "Paragraph beginning “As the sentence was read…”",
+      "severity": "major",
+      "source_quote": "“They understood that this was not an end, but a beginning!”",
+      "suggested_fix": "Replace “وہ سمجھ گئے تھے” with “وہ دونوں سمجھتے تھے” or “میاں بیوی سمجھتے تھے” to retain the source’s reference to Sattler and his wife.",
+      "translation_quote": "“وہ سمجھ گئے تھے کہ یہ اختتام نہیں، بلکہ ایک آغاز ہے!”"
+    }
+  ],
+  "id": "41eb6aff3de14a2fab85210e9213c06a",
+  "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
+  "language": "urd",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/ba42e22e6c3940512fc59f394ff028d3f2c5f046cf614d8e229388a3566ee018.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.220454,
+      "review2": 0.369933
+    },
+    "total_reserved_usd": 0.590387,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "bb77b4e255b89e88c6f8eeb8d57d8acc01afaa73c9c0061f39422af4c65de7f5",
+  "translation_model_actual": "gpt-6-luna"
+}
