@@ -13,9 +13,16 @@
       "event": "not_ready",
       "reason": "Translation has no text",
       "task": "2cdf574e0afdc6d2947fc6f47dcdf6ca"
+    },
+    {
+      "at": "2026-12-08T23:44:43+00:00",
+      "campaign": "auto-f802199654a15b5e66e4aa350b8f599ec18db9ecba0fb7140a8213e47f5f9028",
+      "event": "automatic_requested",
+      "previous_task": "2cdf574e0afdc6d2947fc6f47dcdf6ca",
+      "task": "2f729ec992baea889cef535820a32eb7"
     }
   ],
   "language": "fra",
-  "latest_task": "2cdf574e0afdc6d2947fc6f47dcdf6ca",
+  "latest_task": "2f729ec992baea889cef535820a32eb7",
   "published": null
 }
