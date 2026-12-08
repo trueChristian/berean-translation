@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b3a6a2fd-4b61-44a0-9e8c-807a64dcea3b",
+    "response_id": "chatcmpl-EsyrjWv5bZPQr0PEFz69wepPWz3fw",
+    "usage": {
+      "completion_tokens": 812,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 733,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2363,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1260,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3175
+    }
+  },
+  "received_at": "2026-12-08T23:48:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "A Self-Examination Test",
+        "suggested_fix": "자기 성찰 점검",
+        "translation_quote": "자기 성찰을 위한 질문"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

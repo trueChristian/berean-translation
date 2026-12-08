@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 9\",\"severity\":\"major\",\"source_quote\":\"“many unsaved souls”\",\"suggested_fix\":\"“পরিত্রাণ না-পাওয়া বহু মানুষের”\",\"translation_quote\":\"“বহু অরক্ষিত আত্মার”\"},{\"location\":\"Paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“Spirit-filled preaching of the Word of God”\",\"suggested_fix\":\"“ঈশ্বরের বাক্যের আত্মায় পরিপূর্ণ প্রচার” বদলে “পবিত্র আত্মায় পরিপূর্ণ ঈশ্বরের বাক্যের প্রচার” লিখুন, যাতে স্পষ্ট হয় প্রচারটি পবিত্র আত্মায় পরিপূর্ণ।\",\"translation_quote\":\"“ঈশ্বরের বাক্যের আত্মায় পরিপূর্ণ প্রচার”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1024,
+    "content_evidence_truncated": false,
+    "content_sha256": "3b373c06dde4c3305d042a39a0c450d47b93e7a3f7f809feaeeeab7c9666a4f3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 676,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 488,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3555,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2452,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4231
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

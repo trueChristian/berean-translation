@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3c0d19c6-b9c7-460f-8044-8a573e4ad3ef",
+    "response_id": "chatcmpl-EsyrrDXnaIvP3lvGCtzngsdgNzUM7",
+    "usage": {
+      "completion_tokens": 775,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 644,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5423,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4320,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6198
+    }
+  },
+  "received_at": "2026-12-08T23:48:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph, Romans 12:1b quotation",
+        "severity": "major",
+        "source_quote": "“a living sacrifice, wholly acceptable unto the Lord which is [my] reasonable service.”",
+        "suggested_fix": "“um sacrifício vivo, inteiramente agradável ao Senhor; esse é [o meu] culto racional.”",
+        "translation_quote": "“um sacrifício vivo, inteiramente agradável ao Senhor, que é [o meu] culto racional.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

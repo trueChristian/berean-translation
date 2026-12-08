@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "First stanza, line 7",
+      "severity": "minor",
+      "source_quote": "All plaintive I pour out my song,",
+      "suggested_fix": "I klagan gjuter jag ut min sång,",
+      "translation_quote": "Klagande sjunger jag min sång,"
+    },
+    {
+      "location": "Second stanza, line 2",
+      "severity": "minor",
+      "source_quote": "The blood of atonement apply;",
+      "suggested_fix": "Låt försoningens blod komma mig till del;",
+      "translation_quote": "Låt försoningens blod verka;"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

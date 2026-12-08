@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraphs 3, 4, and 6: editor’s name\",\"severity\":\"major\",\"source_quote\":\"“my (Curvin’s) shoulders”; “I (Curvin) never fully recovered”; “Our (Curvin and Eileen's) oldest daughter”\",\"suggested_fix\":\"Render “Curvin” consistently as “کروِن” in these three parenthetical references (for example, “مجھ (کروِن) پر” and “ہماری (کروِن اور ایلین کی) بڑی بیٹی”).\",\"translation_quote\":\"“مجھ (کرون) پر”; “میں (کرون) کبھی پوری طرح صحت یاب نہیں ہو سکا”; “ہماری (کرون اور ایلین کی) بڑی بیٹی”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 717,
+    "content_evidence_truncated": false,
+    "content_sha256": "6a0ed224a2f143173719a81cb5c5e9d5986ea1e0f5883e8b9b6932804b09563c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 925,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 729,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6754,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5651,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7679
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

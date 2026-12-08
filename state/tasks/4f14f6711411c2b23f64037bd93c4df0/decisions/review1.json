@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “David maakte dit mee”",
+      "severity": "major",
+      "source_quote": "“And his father had not displeased him at any time in saying, Why hast thou done so?”",
+      "suggested_fix": "Vervang dit deel door: “Zijn vader had hem nooit ongenoegen getoond door te zeggen: ‘Waarom heb je dat gedaan?’”",
+      "translation_quote": "“Zijn vader had hem nooit tijdens zijn leven berispt door te zeggen: Waarom heb je dat gedaan?”"
+    },
+    {
+      "location": "Paragraph beginning “Maar misschien is de kerk het ermee eens”",
+      "severity": "major",
+      "source_quote": "“There was a national family in Costa Rica with nine children”",
+      "suggested_fix": "Vervang “een inheems gezin in Costa Rica” door “een gezin uit Costa Rica”.",
+      "translation_quote": "“Er was een inheems gezin in Costa Rica met negen kinderen”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8efe61a2-9737-4f85-8074-7f74cbdbb961",
+    "response_id": "chatcmpl-EsyruPBt90mr2z2eUZAqkQD1IR45J",
+    "usage": {
+      "completion_tokens": 241,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7039,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5936,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7280
+    }
+  },
+  "received_at": "2026-12-08T23:48:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 14, “The Old permitted hatred…”",
+        "severity": "major",
+        "source_quote": "The Old permitted hatred for the enemy; the New loves him who hates, blesses him who curses, and prays for those who wish one evil.",
+        "suggested_fix": "أما العهد الجديد فيحب من يكرهه، ويبارك من يلعنه، ويصلي لأجل الذين يريدون به شرًا.",
+        "translation_quote": "أما العهد الجديد فيحب من يكرهه، ويبارك من يلعنه، ويصلي لأجل الذين يريدون به شرًا."
+      },
+      {
+        "location": "HTML paragraph 16, first sentence",
+        "severity": "major",
+        "source_quote": "The New does not cast pearls before swine nor that which is holy before dogs.",
+        "suggested_fix": "لا يلقي العهد الجديد اللآلئ أمام الخنازير، ولا ما هو مقدس أمام الكلاب.",
+        "translation_quote": "لا يلقي العهد الجديد اللآلئ أمام الخنازير، ولا ما هو مقدس أمام الكلاب."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

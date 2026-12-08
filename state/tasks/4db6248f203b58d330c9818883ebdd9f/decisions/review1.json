@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Abschnitt „Der große Paradigmenwechsel“, Absatz 2",
+      "severity": "major",
+      "source_quote": "“And during the last century Anabaptism swallowed it also”",
+      "suggested_fix": "Auch das Täufertum verlor dieses Evangelium im vergangenen Jahrhundert, und wir fragen uns, warum es heute so viel Individualismus gibt.",
+      "translation_quote": "„Auch das Täufertum übernahm es im vergangenen Jahrhundert“"
+    },
+    {
+      "location": "Abschnitt „Die ursprüngliche Evangeliumsbotschaft“, Absatz 2",
+      "severity": "minor",
+      "source_quote": "“Blessed are the poor in spirit; for theirs is the kingdom of God.”",
+      "suggested_fix": "„Selig sind, die arm sind im Geist; denn ihrer ist das Reich Gottes.“",
+      "translation_quote": "„Selig sind, die geistlich arm sind; denn ihrer ist das Reich Gottes.“"
+    },
+    {
+      "location": "Abschnitt „Ein Reich des Friedens“, Absatz 4",
+      "severity": "minor",
+      "source_quote": "“who for 500 years has been able to live together in peace without the sword”",
+      "suggested_fix": "… die seit 500 Jahren in Frieden und ohne das Schwert miteinander leben konnten …",
+      "translation_quote": "… die seit 500 Jahren in Frieden und ohne Schwert miteinander leben kann …"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

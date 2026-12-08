@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraphs 3, 4, and 6: editor’s name",
+      "severity": "major",
+      "source_quote": "“my (Curvin’s) shoulders”; “I (Curvin) never fully recovered”; “Our (Curvin and Eileen's) oldest daughter”",
+      "suggested_fix": "Render “Curvin” consistently as “کروِن” in these three parenthetical references (for example, “مجھ (کروِن) پر” and “ہماری (کروِن اور ایلین کی) بڑی بیٹی”).",
+      "translation_quote": "“مجھ (کرون) پر”; “میں (کرون) کبھی پوری طرح صحت یاب نہیں ہو سکا”; “ہماری (کرون اور ایلین کی) بڑی بیٹی”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

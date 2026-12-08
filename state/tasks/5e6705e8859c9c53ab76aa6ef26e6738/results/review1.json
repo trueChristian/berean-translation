@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "31195fc5-5a23-4ccc-9c85-7fbb595c71dc",
+    "response_id": "chatcmpl-Esyrm1LOTkOCyYaqdqN80BDYzF7AV",
+    "usage": {
+      "completion_tokens": 898,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 756,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11632,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10529,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12530
+    }
+  },
+  "received_at": "2026-12-08T23:48:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “In alcune case il marito maltratta la moglie”",
+        "severity": "minor",
+        "source_quote": "“can give an eloquent devotional”",
+        "suggested_fix": "Sostituire «saper tenere una devozione eloquente» con «saper tenere un’eloquente meditazione» o «pronunciare un’eloquente riflessione spirituale».",
+        "translation_quote": "“saper tenere una devozione eloquente”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

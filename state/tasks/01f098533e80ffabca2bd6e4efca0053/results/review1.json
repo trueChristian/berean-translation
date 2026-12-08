@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "64de5bb1-a315-4cbd-a60e-490b3538a866",
+    "response_id": "chatcmpl-EsyrhrFrpj0Uicuz1TpqgbOajXEuA",
+    "usage": {
+      "completion_tokens": 807,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 582,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11363,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10260,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12170
+    }
+  },
+  "received_at": "2026-12-08T23:47:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "major",
+        "source_quote": "We find this in both testaments of the Bible.",
+        "suggested_fix": "Replace ״בשתי הבריתות של התנ״ך״ with ״בשתי הבריתות של כתבי הקודש״ so the Hebrew does not identify the Bible’s two testaments with the Tanakh, which does not include the New Testament.",
+        "translation_quote": "אנו מוצאים זאת בשתי הבריתות של התנ״ך."
+      },
+      {
+        "location": "Scripture quotation, Malachi 4:6",
+        "severity": "major",
+        "source_quote": "lest I come and smite the earth with a curse",
+        "suggested_fix": "Replace ״בחרם״ with wording that conveys a curse, such as ״בקללה״, while retaining the reference.",
+        "translation_quote": "פן אבוא והכיתי את הארץ בחרם –מלאכי 4:6."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

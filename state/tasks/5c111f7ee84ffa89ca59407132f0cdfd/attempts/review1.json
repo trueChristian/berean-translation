@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац, начинающийся «А анабаптисты в некотором смысле противоположны им»\",\"severity\":\"major\",\"source_quote\":\"Originally, the Anabaptists were real soul winners, bringing in tens of thousands into the movement.\",\"suggested_fix\":\"Изначально анабаптисты действительно успешно приводили в движение десятки тысяч людей.\",\"translation_quote\":\"Изначально анабаптисты действительно хорошо приобретали души, приводя в движение десятки тысяч людей.\"},{\"location\":\"Цитата 2 Петра 1:8\",\"severity\":\"minor\",\"source_quote\":\"they make you that ye shall neither be barren nor unfruitful in the knowledge of our Lord Jesus Christ.\",\"suggested_fix\":\"они сделают вас не праздными и бесплодными в познании Господа нашего Иисуса Христа.\",\"translation_quote\":\"то вы не останетесь без успеха и плода в познании Господа нашего Иисуса Христа.\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1270,
+    "content_evidence_truncated": false,
+    "content_sha256": "a656c6713af4044bd1feee27aa074cbc516e1895e35690dc3dd4ce31ea449745",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 837,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 593,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15969,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14866,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16806
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

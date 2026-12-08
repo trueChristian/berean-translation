@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Parágrafo 2",
+      "severity": "major",
+      "source_quote": "“receives one to relate to him as a father”",
+      "suggested_fix": "“recebe alguém a quem possa considerar como pai”",
+      "translation_quote": "“recebe alguém que o reconhece como pai”"
+    },
+    {
+      "location": "Parágrafo 4",
+      "severity": "major",
+      "source_quote": "“who are reared by God”",
+      "suggested_fix": "“educados por Deus”",
+      "translation_quote": "“criados por Deus”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

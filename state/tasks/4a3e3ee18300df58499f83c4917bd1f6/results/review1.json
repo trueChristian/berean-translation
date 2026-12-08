@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "afc18331-54c7-4f49-8cd7-4246d2cb38dc",
+    "response_id": "chatcmpl-EsyrcKpVKHHgrzQNo5dlMYXIc0j6u",
+    "usage": {
+      "completion_tokens": 668,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 539,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3383,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2280,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4051
+    }
+  },
+  "received_at": "2026-12-08T23:48:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, second paragraph",
+        "severity": "major",
+        "source_quote": "“Spirit-filled preaching of the Word of God”",
+        "suggested_fix": "Un autentico risveglio deve essere preceduto da molta preghiera, dalla predicazione della Parola di Dio, ripiena dello Spirito, e dalla denuncia del peccato.",
+        "translation_quote": "“dalla predicazione della Parola di Dio ripiena dello Spirito”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

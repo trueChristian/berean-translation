@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:47:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraphe 3, citation d’Ecclésiaste 2:11\",\"severity\":\"major\",\"source_quote\":\"“all was vanity and vexation of spirit”\",\"suggested_fix\":\"Remplacer « tout était vanité et poursuite du vent » par « tout était vanité et tourment de l’esprit » pour préserver le sens imprimé de « vexation of spirit ».\",\"translation_quote\":\"« tout était vanité et poursuite du vent »\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 467,
+    "content_evidence_truncated": false,
+    "content_sha256": "4f0384e149104ef1af98c3a6f1927600e0a7178f15c1e58b292d57504a87127b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 861,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 723,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4599,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3496,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5460
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

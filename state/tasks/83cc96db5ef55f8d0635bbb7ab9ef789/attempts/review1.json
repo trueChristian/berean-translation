@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph\",\"severity\":\"major\",\"source_quote\":\"We are constantly being changed and perfected into the image of Jesus Christ.\",\"suggested_fix\":\"ہم مسلسل بدل کر یسوع مسیح کی صورت کے مطابق کامل بنائے جا رہے ہیں۔\",\"translation_quote\":\"ہم مسلسل بدلتے اور یسوع مسیح کی صورت میں کامل ہوتے جا رہے ہیں۔\"},{\"location\":\"Poem, line 1\",\"severity\":\"major\",\"source_quote\":\"While pursuing things, not found on earth\",\"suggested_fix\":\"جب اُن چیزوں کی جستجو ہو جو زمین پر نہیں ملتیں\",\"translation_quote\":\"جب زمین کی چیزوں کا پیچھا چھوڑا جائے\"},{\"location\":\"Poem, line 2\",\"severity\":\"major\",\"source_quote\":\"One could certainly find, a brand new birth.\",\"suggested_fix\":\"تو یقیناً نئی پیدایش مل سکتی ہے۔\",\"translation_quote\":\"تو یقیناً نئی پیدایش پائی جائے۔\"},{\"location\":\"Poem, line 5\",\"severity\":\"major\",\"source_quote\":\"Concern for self, pleasure and toy.\",\"suggested_fix\":\"اپنی ذات، لذت اور کھلونوں کی فکر\",\"translation_quote\":\"اپنی فکر، لذت اور کھلونے\"},{\"location\":\"Poem, line 6\",\"severity\":\"major\",\"source_quote\":\"Is replaced by peace, love and joy.\",\"suggested_fix\":\"امن، محبت اور خوشی سے بدل جاتی ہے۔\",\"translation_quote\":\"امن، محبت اور خوشی سے بدل جاتے ہیں۔\"},{\"location\":\"Poem, line 13\",\"severity\":\"major\",\"source_quote\":\"Forgetting our lives is all that makes sense!\",\"suggested_fix\":\"اپنی زندگی کو بھلا دینا ہی سمجھ داری ہے!\",\"translation_quote\":\"اپنی زندگی بھلا دینا ہی تو سمجھ داری ہے!\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1847,
+    "content_evidence_truncated": false,
+    "content_sha256": "84b503379ae3d5ec639ed6349802c7e3f1c69e12480326bb2f9e69a41f9ada81",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 390,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8560,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7457,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8950
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

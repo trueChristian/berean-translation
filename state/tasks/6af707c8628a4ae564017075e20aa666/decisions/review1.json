@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "পঞ্চম অনুচ্ছেদ, শেষ উদ্ধৃতি",
+      "severity": "major",
+      "source_quote": "‘Even so, come, Lord Jesus; avenge me of mine adversary.’",
+      "suggested_fix": "‘তথাপি, এসো, প্রভু যিশু; আমার প্রতিপক্ষের বিরুদ্ধে আমার পক্ষে ন্যায়বিচার করুন।’",
+      "translation_quote": "‘তথাপি, এসো, প্রভু যিশু; আমার প্রতিপক্ষের কাছ থেকে আমার প্রতিশোধ নাও।’"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

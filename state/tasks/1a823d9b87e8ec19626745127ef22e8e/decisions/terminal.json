@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph 1",
+      "severity": "minor",
+      "source_quote": "“Want to” obedience always does as much as possible",
+      "suggested_fix": "Change “hufanya yote uwezayo” to “hufanya yote iwezayo” to agree with “utii.”",
+      "translation_quote": "“Utii wa ‘nataka’ daima hufanya yote uwezayo”"
+    },
+    {
+      "location": "Article paragraph 8",
+      "severity": "minor",
+      "source_quote": "“Want to” obedience is Christ-like and makes children of God.",
+      "suggested_fix": "Consider “unafanana na Kristo” → “ni kama Kristo” for a more natural rendering.",
+      "translation_quote": "“Utii wa ‘nataka’ unafanana na Kristo”"
+    },
+    {
+      "location": "Section heading and aside paragraphs 1–6",
+      "severity": "minor",
+      "source_quote": "“Do You ‘Have to’ or ‘Want to’?”; “he ‘gets to’!”; “Do you ‘have to’ live holy, or do you ‘get to’?”",
+      "suggested_fix": "Keep the contrast between willingness and opportunity consistent: “ana fursa ya” better conveys “gets to” than “ana bahati ya,” and the title could use “Unataka” consistently with the article’s “nataka.”",
+      "translation_quote": "“Je, ‘Lazima’ au ‘Unataka’?”; “bali ‘ana bahati ya’ kuendesha!”; “Je, ‘lazima’ uishi maisha matakatifu, au ‘una bahati ya’ kufanya hivyo?”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

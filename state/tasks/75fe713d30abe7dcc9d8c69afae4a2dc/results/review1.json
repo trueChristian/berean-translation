@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "adf8b7b1-2249-4167-9e58-fb31cf610f42",
+    "response_id": "chatcmpl-Esyrn1ZLDSi9c8CcBzWe9eIo489A0",
+    "usage": {
+      "completion_tokens": 982,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 858,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8791,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7688,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9773
+    }
+  },
+  "received_at": "2026-12-08T23:48:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Why would our God…”",
+        "severity": "minor",
+        "source_quote": "Why does He often hide His will from our searching and aching hearts?",
+        "suggested_fix": "祂为什么常常向我们那寻求、忧伤的心隐藏祂的旨意？",
+        "translation_quote": "祂为什么常常向我们探寻、痛苦的心隐藏祂的旨意？"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

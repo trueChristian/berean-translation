@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, pergunta 6\",\"severity\":\"minor\",\"source_quote\":\"Am I self-conscious, self-pitying, or self-justifying?\",\"suggested_fix\":\"Sou excessivamente preocupado comigo mesmo, tenho pena de mim ou tento justificar-me?\",\"translation_quote\":\"Sou vaidoso, tenho pena de mim mesmo ou tento justificar-me?\"},{\"location\":\"HTML, pergunta 20\",\"severity\":\"minor\",\"source_quote\":\"Is there anyone whom I fear, dislike, disown, criticize, hold a resentment toward or disregard?\",\"suggested_fix\":\"Há alguém de quem eu tenha medo, de quem não goste, a quem repudie, critique, por quem guarde ressentimento ou a quem despreze?\",\"translation_quote\":\"Há alguém de quem eu tenha medo, de quem não goste, a quem renuncie, critique, guarde ressentimento ou despreze?\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 826,
+    "content_evidence_truncated": false,
+    "content_sha256": "7daac806131a40ec2c0c461431ea69a1d97ae22f9e1a3cbbe03f13bc38a2d56c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 636,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 421,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2257,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1154,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2893
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «ومن أوجه الاختلاف الأخرى المتعلقة بالخلاص»",
+      "severity": "minor",
+      "source_quote": "“until they reach the age of accountability”",
+      "suggested_fix": "للدقة، استخدم «حتى يبلغوا سنّ المسؤولية» بدلًا من «حتى يبلغوا سن التمييز».",
+      "translation_quote": "«حتى يبلغوا سن التمييز»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

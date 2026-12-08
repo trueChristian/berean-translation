@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c8b8c1e6-3677-4392-9d65-b0d4ddf3e651",
+    "response_id": "chatcmpl-EsyrnEXLi4AKSm9jlQmICsMXqPB8z",
+    "usage": {
+      "completion_tokens": 986,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 764,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10378,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9275,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11364
+    }
+  },
+  "received_at": "2026-12-08T23:48:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Eileen section, paragraph beginning “Lembro-me claramente de uma semana”",
+        "severity": "minor",
+        "source_quote": "One morning I awoke at 5am feeling compelled to prayer.",
+        "suggested_fix": "Certa manhã, acordei às 5h da manhã sentindo-me impelida a orar.",
+        "translation_quote": "Certa manhã, acordei às 5am sentindo-me impelida a orar."
+      },
+      {
+        "location": "Eileen section, paragraph beginning “Lembro-me claramente de uma semana”",
+        "severity": "minor",
+        "source_quote": "I remember thinking how delightedly satisfied I was with God Himself as my All in All.",
+        "suggested_fix": "Lembro-me de pensar como estava profundamente satisfeita com o próprio Deus, que era tudo para mim.",
+        "translation_quote": "Lembro-me de pensar como estava maravilhosamente satisfeita com o próprio Deus como meu Tudo em Tudo."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "62d9b336-158c-4a2c-8f87-08a473bdcf3c",
+    "response_id": "chatcmpl-EsyrpC1jDR6AWP9JOXCG02XjfmFJB",
+    "usage": {
+      "completion_tokens": 724,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 566,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4297,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3194,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5021
+    }
+  },
+  "received_at": "2026-12-08T23:48:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 9",
+        "severity": "major",
+        "source_quote": "“I requisitioned a jeep and a speaking driver”",
+        "suggested_fix": "«استعرت سيارة جيب وسائقًا يتكلم»",
+        "translation_quote": "«استأجرت سيارة جيب وسائقًا يتكلم الإنجليزية»"
+      },
+      {
+        "location": "Paragraph 12",
+        "severity": "minor",
+        "source_quote": "“All Hail the Power of Jesus’ Name”",
+        "suggested_fix": "«حيّوا سلطان اسم يسوع»",
+        "translation_quote": "«كل المجد والسلطان لاسم يسوع»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

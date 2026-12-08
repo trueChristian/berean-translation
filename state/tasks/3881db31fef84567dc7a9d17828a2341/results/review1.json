@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "095b8545-2467-435b-bb79-be4578047eb2",
+    "response_id": "chatcmpl-Esyrjbvx9oI3SGsbCNgbyQr0nT0DJ",
+    "usage": {
+      "completion_tokens": 942,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 807,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8055,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6952,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8997
+    }
+  },
+  "received_at": "2026-12-08T23:48:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2",
+        "severity": "major",
+        "source_quote": "Even in many churches of our day, it is only expected to accept everyone exactly how they are.",
+        "suggested_fix": "Anche in molte chiese dei nostri giorni ci si aspetta soltanto di accettare tutti esattamente così come sono.",
+        "translation_quote": "Anche in molte chiese dei nostri giorni ci si aspetta soltanto che tutti siano accettati esattamente così come sono."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

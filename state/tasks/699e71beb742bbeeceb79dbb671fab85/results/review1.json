@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9067ad63-d489-405d-9c6d-48815e0d1b75",
+    "response_id": "chatcmpl-EsyrcMDErKChI9Y5nnUQ7t1735BCj",
+    "usage": {
+      "completion_tokens": 763,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 607,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6663,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5560,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7426
+    }
+  },
+  "received_at": "2026-12-08T23:48:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문, 추수감사절에 형제를 방문한 문단",
+        "severity": "minor",
+        "source_quote": "I kind of watched from the background, trying to read or something so I wouldn’t be so involved.",
+        "suggested_fix": "저는 그 일에 너무 빠져들지 않으려고 한쪽에서 책을 읽는 등하며 어정쩡하게 지켜보았습니다.",
+        "translation_quote": "저는 그 일에 너무 빠져들지 않으려고 배경에서 책을 읽는 등하며 어정쩡하게 지켜보았습니다."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

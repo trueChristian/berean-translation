@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Conclusione, frase finale del paragrafo\",\"severity\":\"major\",\"source_quote\":\"We will overcome our foe as we “love not our lives unto the death.”\",\"suggested_fix\":\"Sostituire «non ameremo la nostra vita fino a temere la morte» con «non abbiamo amato la nostra vita fino al punto di affrontare la morte»\",\"translation_quote\":\"Vinceremo il nemico se «non ameremo la nostra vita fino a temere la morte».\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 489,
+    "content_evidence_truncated": false,
+    "content_sha256": "69e79608e0d983c39fc4b263ba0c39c8ddeea84f7fa83e6f6b563cf4b8d6f1f0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 648,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10490,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9387,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11138
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

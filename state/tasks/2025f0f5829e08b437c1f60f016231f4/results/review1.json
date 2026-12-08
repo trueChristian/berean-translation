@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a96bef08-5535-4d40-9389-bc3986dc0ac6",
+    "response_id": "chatcmpl-Esys6HUQI2bVTi2PTpKnk0uNLhsZk",
+    "usage": {
+      "completion_tokens": 1149,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 848,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11989,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10886,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13138
+    }
+  },
+  "received_at": "2026-12-08T23:47:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Lastly, you must consider…”",
+        "severity": "major",
+        "source_quote": "“the profession of Christianity requires of you”",
+        "suggested_fix": "استبدل «مهنة المسيحية» بـ«اعتناق المسيحية» أو «إقرارك بالمسيحية» في هذا الموضع.",
+        "translation_quote": "«السلوك الذي تتطلبه منك مهنة المسيحية»"
+      },
+      {
+        "location": "Paragraph beginning “Every man therefore is only so far a Christian…”",
+        "severity": "major",
+        "source_quote": "“his Christian profession had called him to the honor of suffering”",
+        "suggested_fix": "استبدل «مهنته المسيحية» بـ«إيمانه المسيحي» أو «اعتناقه المسيحية».",
+        "translation_quote": "«لأن مهنته المسيحية دعته إلى شرف التألم»"
+      },
+      {
+        "location": "Paragraph beginning “There is nothing, therefore, that a good Christian…”",
+        "severity": "major",
+        "source_quote": "“as from a mammon of unrighteousness or a monster of iniquity”",
+        "suggested_fix": "استبدل «كأنه مأمون الظلم أو وحش الإثم» بـ«كمامون الإثم أو وحش الإثم».",
+        "translation_quote": "«كأنه مأمون الظلم أو وحش الإثم»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

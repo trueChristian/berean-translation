@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Nuestra hija mayor»",
+      "severity": "major",
+      "source_quote": "“both of which are pushing the Covid vaccine”",
+      "suggested_fix": "Replace «ambas cosas la impulsan a vacunarse contra la COVID» with «ambas cosas promueven la vacuna contra la COVID» to preserve the source’s claim about the two activities, rather than saying they are prompting her to get vaccinated.",
+      "translation_quote": "«ambas cosas la impulsan a vacunarse contra la COVID»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

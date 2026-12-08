@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Ο Ιωάννης εξηγεί το εξιλαστήριο έργο…»",
+      "severity": "minor",
+      "source_quote": "“A quick look at the Greek word used for ‘unrighteousness’ will reveal that it is a negative form of ‘justice’. One could coin the words ‘ajusticeness’ or ‘injusticeness’. These are not really words in English”",
+      "suggested_fix": "Keep the coined examples in English, as the source does: «Θα μπορούσε κανείς να πλάσει τις λέξεις “ajusticeness” ή “injusticeness”. Αυτές δεν είναι πραγματικές λέξεις στα αγγλικά…»",
+      "translation_quote": "«Θα μπορούσε κανείς να πλάσει τις λέξεις “αδικαιοσύνη” ή “μη δικαιοσύνη”. Αυτές δεν είναι πραγματικά λέξεις στα αγγλικά…»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

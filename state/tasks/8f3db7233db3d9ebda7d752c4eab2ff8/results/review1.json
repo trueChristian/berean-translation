@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c83e30d1-5643-4874-a632-010a91d792e8",
+    "response_id": "chatcmpl-EsyrlLXLJVYWQTaSNZXbKxAHyUx9R",
+    "usage": {
+      "completion_tokens": 119,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6169,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5066,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6288
+    }
+  },
+  "received_at": "2026-12-08T23:48:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 8, uraian fungsi vaksin tradisional",
+        "severity": "major",
+        "source_quote": "“safe” manner of contracting the disease",
+        "suggested_fix": "Ganti “cara yang ‘aman’ untuk tertular penyakit itu” dengan “cara yang ‘aman’ untuk membuat tubuh terpapar penyakit itu” agar tidak menyatakan bahwa seseorang sengaja tertular penyakitnya.",
+        "translation_quote": "cara yang “aman” untuk tertular penyakit itu"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

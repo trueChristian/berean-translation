@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "097fdd29-cf0d-4c47-b739-05900b3b46d0",
+    "response_id": "chatcmpl-Esyriv2GlVIRZdDAK7tNJxCh8WboD",
+    "usage": {
+      "completion_tokens": 990,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 796,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11913,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10810,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12903
+    }
+  },
+  "received_at": "2026-12-08T23:48:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Würdig, paragraph beginning „Luabbert Gerritsz sagt“",
+        "severity": "minor",
+        "source_quote": "“Unworthily we have such a High Priest.”",
+        "suggested_fix": "„Unwürdig sind wir, einen solchen Hohenpriester zu haben.“",
+        "translation_quote": "„Unwürdig haben wir einen solchen Hohenpriester.“"
+      },
+      {
+        "location": "Verheißungen, paragraph beginning „Sogar für die Nachkommen Abrahams“",
+        "severity": "minor",
+        "source_quote": "“In the 18th letter of Lubbert Gerritsz”",
+        "suggested_fix": "„Im 18. Brief von Lubbert Gerritsz“",
+        "translation_quote": "„Im 18.<sup>ten</sup> Brief von Lubbert Gerritsz“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

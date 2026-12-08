@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Section “Og David, igjen,” paragraph beginning “Dette fører oss tilbake til David.”",
+      "severity": "major",
+      "source_quote": "“But David? This is an example of nothing less than pure compassion, doubtlessly a gift from God”",
+      "suggested_fix": "Erstatt «Dette er et eksempel på noe annet enn ren medfølelse» med «Dette er et eksempel på intet mindre enn ren medfølelse».",
+      "translation_quote": "“Men David? Dette er et eksempel på noe annet enn ren medfølelse, uten tvil en gave fra Gud”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

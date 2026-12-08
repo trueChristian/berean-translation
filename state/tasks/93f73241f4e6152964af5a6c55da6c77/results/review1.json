@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a3e859cf-d493-47a9-bb45-c8a4cde51df3",
+    "response_id": "chatcmpl-EsyrzhaOxthrxciSQpS0rs4XjMJR2",
+    "usage": {
+      "completion_tokens": 866,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 614,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14445,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13342,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15311
+    }
+  },
+  "received_at": "2026-12-08T23:48:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Διαστρεβλώσεις του ευαγγελίου, πρώτη παράγραφος",
+        "severity": "major",
+        "source_quote": "“in dispensationalist circles, the kingdom is to happen somewhere off in the future”",
+        "suggested_fix": "Replace «στους κύκλους των διανομέων» with «στους κύκλους των οπαδών του dispensationalism» or «στους διανεμητιστικούς κύκλους», using the established Greek term for this theological movement.",
+        "translation_quote": "«στους κύκλους των διανομέων, η βασιλεία πρόκειται να έρθει κάποια στιγμή στο μέλλον»"
+      },
+      {
+        "location": "Η εκκλησία, πρώτη παράγραφος",
+        "severity": "minor",
+        "source_quote": "“they will say, ‘the called out ones.’”",
+        "suggested_fix": "Use «οι κλημένοι έξω» to convey “the called out ones” more directly in this explanation of the term.",
+        "translation_quote": "«οι καλεσμένοι έξω»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

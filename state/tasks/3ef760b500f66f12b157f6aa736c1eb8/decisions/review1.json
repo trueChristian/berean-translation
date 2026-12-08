@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Абзац о проповеди и ободрении друг друга",
+      "severity": "major",
+      "source_quote": "“discussing the sermon from the past Sunday”",
+      "suggested_fix": "Заменить «проповедь прошлогоднего воскресенья» на «проповедь прошлое воскресенье» или более естественное «проповедь в прошлое воскресенье».",
+      "translation_quote": "«обсуждать проповедь прошлогоднего воскресенья»"
+    },
+    {
+      "location": "Цитата из Иакова 3:5–6",
+      "severity": "major",
+      "source_quote": "“the tongue is a fire, a world of iniquity”",
+      "suggested_fix": "Передать значение «язык — огонь, целый мир неправды/беззакония»; «прикраса неправды» меняет смысл образа.",
+      "translation_quote": "«И язык — огонь, прикраса неправды»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

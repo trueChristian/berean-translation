@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0dae4888-c661-47b4-b5dd-156cbf1e8e6d",
+    "response_id": "chatcmpl-EsyrxRiPwY1y8AeTIGzOFRj4XpyQM",
+    "usage": {
+      "completion_tokens": 716,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 572,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8415,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7312,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9131
+    }
+  },
+  "received_at": "2026-12-08T23:48:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section 2, paragraph beginning “If we do not learn to humble ourselves”",
+        "severity": "major",
+        "source_quote": "“our graceless lives will quickly deteriorate into either dead formalism or else unchecked worldliness”",
+        "suggested_fix": "Replace “nossas vidas sem graça” with “nossas vidas desprovidas da graça de Deus”.",
+        "translation_quote": "“nossas vidas sem graça logo se deteriorarão, tornando-se formalismo morto ou mundanismo sem freios”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Eileen section, paragraph beginning “Lembro-me claramente de uma semana”",
+      "severity": "minor",
+      "source_quote": "One morning I awoke at 5am feeling compelled to prayer.",
+      "suggested_fix": "Certa manhã, acordei às 5h da manhã sentindo-me impelida a orar.",
+      "translation_quote": "Certa manhã, acordei às 5am sentindo-me impelida a orar."
+    },
+    {
+      "location": "Eileen section, paragraph beginning “Lembro-me claramente de uma semana”",
+      "severity": "minor",
+      "source_quote": "I remember thinking how delightedly satisfied I was with God Himself as my All in All.",
+      "suggested_fix": "Lembro-me de pensar como estava profundamente satisfeita com o próprio Deus, que era tudo para mim.",
+      "translation_quote": "Lembro-me de pensar como estava maravilhosamente satisfeita com o próprio Deus como meu Tudo em Tudo."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

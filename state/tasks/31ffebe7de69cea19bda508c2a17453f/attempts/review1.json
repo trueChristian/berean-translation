@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Inleiding, citaat uit Jesaja 1:9\",\"severity\":\"major\",\"source_quote\":\"“Except the Lord of hosts had left unto us a very small remnant, we should have been as Sodom”\",\"suggested_fix\":\"Vertaal dit als een zeer klein overblijfsel dat de HEER heeft nagelaten, bijvoorbeeld: ‘Als de HEER van de hemelse machten ons geen klein overblijfsel had gelaten, dan waren wij als Sodom geworden…’\",\"translation_quote\":\"‘Als de HEER van de hemelse machten ons geen enkele overlevende had gelaten, dan waren wij als Sodom geworden…’\"},{\"location\":\"Citaat uit Jesaja 25:8-9\",\"severity\":\"major\",\"source_quote\":\"“Surely this is our God; we trusted in him, and he saved us. This is the Lord, we trusted in him”\",\"suggested_fix\":\"Herstel het vertrouwen en de redding als voltooide handeling, bijvoorbeeld: ‘Dit is onze God! Wij vertrouwden op Hem en Hij heeft ons gered. Dit is de HEER, op Hem vertrouwden wij.’\",\"translation_quote\":\"‘Hij is onze God! Hij was onze hoop: Hij zou ons redden. Hij is de HEER, Hij was onze hoop.’\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1112,
+    "content_evidence_truncated": false,
+    "content_sha256": "1d2857f8ca1d0c3f5e071736a89f63cdbfcf9134ab769862606f2fc8b9b4c0bb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1026,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 715,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10778,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9675,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11804
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

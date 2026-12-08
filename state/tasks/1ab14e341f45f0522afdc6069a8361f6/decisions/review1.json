@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html, paragraph 1",
+      "severity": "major",
+      "source_quote": "Not to be copyrighted.",
+      "suggested_fix": "不得享有版权。",
+      "translation_quote": "不得用于版权登记。"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

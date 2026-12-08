@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "第二段",
+      "severity": "major",
+      "source_quote": "“receives one to relate to him as a father”",
+      "suggested_fix": "将“并有一位被他称为父亲的人”改为“并有人称他为父亲”，以保留陌生人成为被称为父亲的一方。",
+      "translation_quote": "“并有一位被他称为父亲的人”"
+    },
+    {
+      "location": "第三个列表项",
+      "severity": "major",
+      "source_quote": "“His own dear Son”",
+      "suggested_fix": "将“独生子”改为“亲爱的儿子”或“自己所爱的儿子”，避免增加“独生”的含义。",
+      "translation_quote": "“父亲亲爱的独生子”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Når noen virkelig blir født på ny”\",\"severity\":\"minor\",\"source_quote\":\"… priming the pump.\",\"suggested_fix\":\"… holde dem i gang.\",\"translation_quote\":\"… prime pumpa.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 279,
+    "content_evidence_truncated": false,
+    "content_sha256": "78c351f3a0f0bd171e71478208f44fe4aae6ed1d8833733a10ed24838a764aae",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 882,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 796,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16108,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15005,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16990
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

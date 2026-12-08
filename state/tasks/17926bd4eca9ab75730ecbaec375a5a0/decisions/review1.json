@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, section 1, paragraph 3",
+      "severity": "major",
+      "source_quote": "He is merely one of many Bible doctrines, rather than our life, as the apostle Paul testified.",
+      "suggested_fix": "প্রেরিত পৌল যেমন সাক্ষ্য দিয়েছিলেন, খ্রিষ্ট আমাদের জীবন—তিনি বহু বাইবেলীয় মতবাদের মধ্যে কেবল একটি নন।",
+      "translation_quote": "প্রেরিত পৌল যেমন সাক্ষ্য দিয়েছিলেন, তিনি আমাদের জীবন নন; বরং বহু বাইবেলীয় মতবাদের মধ্যে কেবল একটি।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

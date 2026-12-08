@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "56bda559-7a33-42f4-b2a7-066236e552cf",
+    "response_id": "chatcmpl-EsyreyVt9mly5KSV7CVbL3CkQVTcE",
+    "usage": {
+      "completion_tokens": 1397,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1153,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9109,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8006,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10506
+    }
+  },
+  "received_at": "2026-12-08T23:48:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3, Job 30:15 quotation",
+        "severity": "major",
+        "source_quote": "“my welfare passeth away as a cloud”",
+        "suggested_fix": "Replace “וכתיבתי כעב עברה” with “ותקותי חלפה כענן” (or equivalent wording meaning that his well-being or hope passes away like a cloud).",
+        "translation_quote": "“וכתיבתי כעב עברה”"
+      },
+      {
+        "location": "Paragraph 4, Job 36:32 quotation",
+        "severity": "major",
+        "source_quote": "“With clouds he covereth the light; and commandeth it not to shine by the cloud that cometh betwixt”",
+        "suggested_fix": "Translate the printed meaning, for example: “בעננים הוא מכסה את האור, ומצווה עליו שלא יאיר בגלל הענן החוצץ.”",
+        "translation_quote": "“בידיו כסה אור; ויצו עליו במפגיע, בעדו”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

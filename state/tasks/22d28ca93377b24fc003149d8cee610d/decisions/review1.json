@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “It’s a terrible road to go down.”",
+      "severity": "major",
+      "source_quote": "“I fear lest I become a castaway in turning my heart away from Him”",
+      "suggested_fix": "Replace “una reietta” with “una reprobata” or another Italian term conveying being rejected or disqualified by God, rather than a social outcast.",
+      "translation_quote": "“temo di diventare una reietta”"
+    },
+    {
+      "location": "HTML, paragraph beginning “I clearly saw that I was on the road…”",
+      "severity": "major",
+      "source_quote": "“choosing to enjoy the ‘pleasures’ of sin for a season and thus to lose out in eternity.”",
+      "suggested_fix": "Replace “rischiando così di perdere tutto nell’eternità” with wording that conveys the stated consequence of forfeiting in eternity, such as “e così perdere ciò che conta nell’eternità.”",
+      "translation_quote": "“sceglievo di godere per un tempo dei «piaceri» del peccato, rischiando così di perdere tutto nell’eternità.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

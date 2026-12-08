@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "55f928e6-b3ef-409d-8c13-18597aab3497",
+    "response_id": "chatcmpl-Esyrv04NBgznBOPm9BSHjWhB0hlW1",
+    "usage": {
+      "completion_tokens": 925,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 729,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6754,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5651,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7679
+    }
+  },
+  "received_at": "2026-12-08T23:48:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraphs 3, 4, and 6: editor’s name",
+        "severity": "major",
+        "source_quote": "“my (Curvin’s) shoulders”; “I (Curvin) never fully recovered”; “Our (Curvin and Eileen's) oldest daughter”",
+        "suggested_fix": "Render “Curvin” consistently as “کروِن” in these three parenthetical references (for example, “مجھ (کروِن) پر” and “ہماری (کروِن اور ایلین کی) بڑی بیٹی”).",
+        "translation_quote": "“مجھ (کرون) پر”; “میں (کرون) کبھی پوری طرح صحت یاب نہیں ہو سکا”; “ہماری (کرون اور ایلین کی) بڑی بیٹی”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

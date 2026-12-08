@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "第16个问题",
+      "severity": "minor",
+      "source_quote": "Am I jealous, impure, critical, irritable, touchy or distrustful?",
+      "suggested_fix": "将“敏感多疑或不信任人”改为“容易受冒犯或不信任人”，以区分“touchy”和“distrustful”。",
+      "translation_quote": "我是否嫉妒、不洁、爱批评人、易怒、敏感多疑或不信任人？"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

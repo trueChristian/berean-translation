@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Section 1, descriptions of the fearful and the whoremongers",
+      "severity": "major",
+      "source_quote": "“The fearful” (NKJV, cowardly) … “The whoremongers” (NKJV, sexually immoral)",
+      "suggested_fix": "In both parenthetical labels, replace «NVI» with «NKJV» to preserve the source’s attribution.",
+      "translation_quote": "«Los temerosos» (NVI: cobardes) … «Los fornicarios» (NVI: inmorales sexuales)"
+    },
+    {
+      "location": "Section 1, paragraph beginning «En la Nueva Jerusalén no habrá…»",
+      "severity": "minor",
+      "source_quote": "“In the New Jerusalem, old experiences will be excluded.”",
+      "suggested_fix": "Change «no habrá experiencias dolorosas del pasado» to «quedarán excluidas las experiencias pasadas» (or another rendering that does not limit the source to painful experiences).",
+      "translation_quote": "«En la Nueva Jerusalén no habrá experiencias dolorosas del pasado.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

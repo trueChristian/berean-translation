@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section “3. Trots,” paragraph beginning “Neem de houding aan…”\",\"severity\":\"major\",\"source_quote\":\"“your daughters, his spouse, wishing, above all things, that you would yield your hearts entirely to him”\",\"suggested_fix\":\"Neem de houding aan die u hebt aangenomen, kijk omhoog en zie het oog van uw welwillende Heiland voortdurend op u gericht, met de tederste liefde — op u, zijn dochters, zijn bruid. Hij wenst boven alles dat u uw hart geheel aan Hem overgeeft en heilig wordt zoals Hij heilig is.\",\"translation_quote\":\"“op u, zijn dochters, zijn bruid, die boven alles wenst dat u uw hart geheel aan Hem overgeeft en heilig wordt zoals Hij heilig is”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 756,
+    "content_evidence_truncated": false,
+    "content_sha256": "8a2ff873bc05949046fe82717343a0ef549b3c12e29f99856aa20c16f87ebc3c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 917,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 713,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12758,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11655,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13675
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

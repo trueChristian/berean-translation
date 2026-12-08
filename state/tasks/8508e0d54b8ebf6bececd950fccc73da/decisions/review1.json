@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Alinea 9",
+      "severity": "minor",
+      "source_quote": "“every ‘i’ should be dotted and every ‘t’ crossed”",
+      "suggested_fix": "Vervang de letterlijke formulering door het Nederlandse idioom, bijvoorbeeld: “dat alle puntjes op de i staan en alle t’s zijn doorgestreept.”",
+      "translation_quote": "“elke ‘i’ wordt gepunt en elke ‘t’ wordt gekruist”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

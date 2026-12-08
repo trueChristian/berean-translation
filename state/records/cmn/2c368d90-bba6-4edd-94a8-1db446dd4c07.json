@@ -7,9 +7,32 @@
       "event": "automatic_requested",
       "previous_task": null,
       "task": "7b61e4bc77282497a73553cbcd714ce8"
+    },
+    {
+      "at": "2026-12-08T23:48:36+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "7b61e4bc77282497a73553cbcd714ce8"
     }
   ],
   "language": "cmn",
   "latest_task": "7b61e4bc77282497a73553cbcd714ce8",
-  "published": null
+  "published": {
+    "html_path": "content/cmn/articles/2c368d90-bba6-4edd-94a8-1db446dd4c07.html",
+    "html_sha256": "7ea3937131acb097f1d44120642f75f079b29a874f5b0ca02e1d9b2994f76e72",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "e79821c1-b5b2-4e3c-b7e1-2fbddec2a742",
+    "metadata_path": "content/cmn/articles/2c368d90-bba6-4edd-94a8-1db446dd4c07.json",
+    "metadata_sha256": "7d24542cc9dcceaa43bf210c80395162a836ef49e6f691a7afa5e8ba0183b1fc",
+    "model": "gpt-6-luna",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"zh-Hans\" dir=\"ltr\" role=\"note\">\n  <p>本文由 OpenAI（模型：gpt-6-luna）通过人工智能翻译，尚未经人工审核。英文原文为权威版本。如对含义有疑问，请参阅英文原文。 <a href=\"/en/articles/2c368d90-bba6-4edd-94a8-1db446dd4c07/\" data-source-article-id=\"2c368d90-bba6-4edd-94a8-1db446dd4c07\" hreflang=\"en\">英文原文</a></p>\n</aside>",
+    "published_at": "2026-12-08T23:48:36+00:00",
+    "quality_score": 98,
+    "review_model": "gpt-6-luna",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/5b8fd26ee31a51945a5a74f02c914bd1da88a9a496e5b80b23e7376a89a70c9f.json",
+    "task": "7b61e4bc77282497a73553cbcd714ce8",
+    "translation_key": "3088204b8d71f15b57bf93f29cdb2a8b3f5075e98685515abe70238d9ae9123e"
+  }
 }

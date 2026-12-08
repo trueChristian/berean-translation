@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d9709b3b-b313-4277-9cb7-bc6185caf7ff",
+    "response_id": "chatcmpl-EsyrbW6OZlT4vGihGo4wCvqIWsTVg",
+    "usage": {
+      "completion_tokens": 603,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6277,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5174,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6880
+    }
+  },
+  "received_at": "2026-12-08T23:48:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Primeira imagem, texto alternativo",
+        "severity": "minor",
+        "source_quote": "Ken Miller standing with his family outside a building",
+        "suggested_fix": "Ken Miller de pé com a família diante de um edifício",
+        "translation_quote": "Ken Miller com a família diante de um edifício"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

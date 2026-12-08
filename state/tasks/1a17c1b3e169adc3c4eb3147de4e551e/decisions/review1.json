@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Artikel, Abschnitt 4, erster Absatz",
+      "severity": "major",
+      "source_quote": "Many conservative Anabaptists have battled for generations against the threats of immodesty, war, and divorce, but then have blindly given way to the horrible, hellish sin of witchcraft.",
+      "suggested_fix": "Viele konservative Täufer haben sich über Generationen hinweg gegen die Gefahren der Unzüchtigkeit, des Krieges und der Scheidung gewehrt, sind dann aber blind der schrecklichen, höllischen Sünde der Hexerei nachgegeben.",
+      "translation_quote": "Viele konservative Täufer haben sich über Generationen hinweg gegen die Gefahren der Unzüchtigkeit, des Krieges und der Scheidung gewehrt, sind dann aber blind der schrecklichen, höllischen Sünde der Hexerei nachgegeben."
+    },
+    {
+      "location": "Artikel, Abschnitt 5, zweiter Absatz",
+      "severity": "major",
+      "source_quote": "“Sell that ye have, and give alms.” Lu. 12:33",
+      "suggested_fix": "„Verkauft euren Besitz und gebt Almosen“ (Lk. 12,33).",
+      "translation_quote": "„Verkauft euren Besitz und gebt Almosen.“ Lk. 12,33"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

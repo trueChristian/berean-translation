@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, opening paragraph",
+      "severity": "minor",
+      "source_quote": "Jesus was sacrificed and offered up for all men",
+      "suggested_fix": "Jezus werd voor alle mensen geofferd en als offer aangeboden",
+      "translation_quote": "Jezus werd geofferd en overgeleverd voor alle mensen"
+    },
+    {
+      "location": "Subtitle",
+      "severity": "minor",
+      "source_quote": "An early Anabaptist article on salvation through the blood of Christ",
+      "suggested_fix": "Een vroeg artikel van de wederdopers over redding door het bloed van Christus",
+      "translation_quote": "Een vroeg wederdopers artikel over redding door het bloed van Christus"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:47:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"alt text, images 1–2\",\"severity\":\"minor\",\"source_quote\":\"“Charity Gospel Tape Ministry logo”; “Charity Ministries logo”\",\"suggested_fix\":\"Preserve “Charity” as the organization’s name, for example: “לוגו של שירות קלטות הבשורה של צ'ריטי” and “לוגו של משרדי צ'ריטי”.\",\"translation_quote\":\"“לוגו של שירות קלטות הבשורה של צדקה”; “לוגו של משרדי צדקה”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 545,
+    "content_evidence_truncated": false,
+    "content_sha256": "82bbefe537faec64e31572b978585a6708f584dee749fe8c5abd1fbe40de04a7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 661,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4475,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3372,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5136
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

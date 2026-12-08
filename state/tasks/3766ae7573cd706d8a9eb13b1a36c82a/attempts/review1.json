@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, question 3\",\"severity\":\"minor\",\"source_quote\":\"Do I confidentially pass on to another what was told to me in confidence?\",\"suggested_fix\":\"क्या मैं गोपनीय रूप से बताई गई बात किसी दूसरे को बता देता हूँ?\",\"translation_quote\":\"क्या मैं विश्वास में कही गई बात किसी दूसरे को गोपनीय रूप से बता देता हूँ?\"},{\"location\":\"HTML, question 17\",\"severity\":\"minor\",\"source_quote\":\"Am I jealous, impure, critical, irritable, touchy or distrustful?\",\"suggested_fix\":\"क्या मैं ईर्ष्यालु, अपवित्र, आलोचनात्मक, चिड़चिड़ा, जल्दी बुरा मानने वाला या दूसरों पर भरोसा न करने वाला हूँ?\",\"translation_quote\":\"क्या मैं ईर्ष्यालु, अपवित्र, आलोचनात्मक, चिड़चिड़ा, जल्दी बुरा मानने वाला या अविश्वासी हूँ?\"},{\"location\":\"HTML, question 20\",\"severity\":\"minor\",\"source_quote\":\"Is there anyone whom I fear, dislike, disown, criticize, hold a resentment toward or disregard?\",\"suggested_fix\":\"क्या कोई ऐसा है जिससे मैं डरता हूँ, जिसे नापसंद करता हूँ, जिसे अपना मानने से इनकार करता हूँ, जिसकी आलोचना करता हूँ, जिसके प्रति मन में रोष रखता हूँ या जिसकी उपेक्षा करता हूँ?\",\"translation_quote\":\"क्या कोई ऐसा है जिससे मैं डरता हूँ, जिसे नापसंद करता हूँ, जिससे संबंध तोड़ता हूँ, जिसकी आलोचना करता हूँ, जिसके प्रति मन में रोष रखता हूँ या जिसकी उपेक्षा करता हूँ?\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 2360,
+    "content_evidence_truncated": false,
+    "content_sha256": "110a637689e9afe31ad88e3cd1765623a2b8029eacb3ff20404c58d9b755690c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1032,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 649,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2421,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1318,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3453
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

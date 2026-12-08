@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “In alcune case il marito maltratta la moglie”\",\"severity\":\"minor\",\"source_quote\":\"“can give an eloquent devotional”\",\"suggested_fix\":\"Sostituire «saper tenere una devozione eloquente» con «saper tenere un’eloquente meditazione» o «pronunciare un’eloquente riflessione spirituale».\",\"translation_quote\":\"“saper tenere una devozione eloquente”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 470,
+    "content_evidence_truncated": false,
+    "content_sha256": "c3bf94c055c072b70af3095ff6a8c336cd1a4d27f6cc395b123b83c4ad767bc2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 898,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 756,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11632,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10529,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12530
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

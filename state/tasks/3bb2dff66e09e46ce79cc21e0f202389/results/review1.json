@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5294f335-22a1-4271-9f88-95d9723c06e0",
+    "response_id": "chatcmpl-EsyrfHlw6EumkkjxKH0sFExPd0BlS",
+    "usage": {
+      "completion_tokens": 847,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 724,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10957,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9854,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11804
+    }
+  },
+  "received_at": "2026-12-08T23:48:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Aside, paragraph 4",
+        "severity": "major",
+        "source_quote": "Revival did not surface again on a large scale until after WWII.",
+        "suggested_fix": "Le réveil ne s’est de nouveau manifesté à grande échelle qu’après la Seconde Guerre mondiale.",
+        "translation_quote": "Le réveil ne s’est pas manifesté de nouveau à grande échelle avant la fin de la Seconde Guerre mondiale."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

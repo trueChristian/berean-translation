@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 3\",\"severity\":\"major\",\"source_quote\":\"We need to be “shipwrecked on God.”\",\"suggested_fix\":\"אנחנו צריכים ״להתנפץ על אלוהים״.\",\"translation_quote\":\"אנחנו צריכים ״להיטרף אל אלוהים״.\"},{\"location\":\"Paragraph 4\",\"severity\":\"major\",\"source_quote\":\"members that have been “starched and ironed but not washed.”\",\"suggested_fix\":\"חברים ש״עומלנו וגוהצו, אך לא כובסו״.\",\"translation_quote\":\"אנשים ש״גוהצו וקומטו, אך לא כובסו״.\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 626,
+    "content_evidence_truncated": false,
+    "content_sha256": "ef8baea942216bc0292f17b807db0c6aa178b17dda6afaf45b1135d156656f57",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 880,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 703,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3578,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2475,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4458
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

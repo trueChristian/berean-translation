@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "66adb5f5-c337-4b32-bdd2-79661d23e8fd",
+    "response_id": "chatcmpl-Esyrmqv2doiGgv2FaaEkKuVvA1O3f",
+    "usage": {
+      "completion_tokens": 623,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7762,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6659,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8385
+    }
+  },
+  "received_at": "2026-12-08T23:48:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «ومن أوجه الاختلاف الأخرى المتعلقة بالخلاص»",
+        "severity": "minor",
+        "source_quote": "“until they reach the age of accountability”",
+        "suggested_fix": "للدقة، استخدم «حتى يبلغوا سنّ المسؤولية» بدلًا من «حتى يبلغوا سن التمييز».",
+        "translation_quote": "«حتى يبلغوا سن التمييز»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

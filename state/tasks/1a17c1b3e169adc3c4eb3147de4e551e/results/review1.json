@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "269405a0-895b-4451-b4be-9f78e90c7f03",
+    "response_id": "chatcmpl-EsyroSNsCsWSta2oJLC3bJ91KvpE6",
+    "usage": {
+      "completion_tokens": 285,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8714,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7611,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8999
+    }
+  },
+  "received_at": "2026-12-08T23:47:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Artikel, Abschnitt 4, erster Absatz",
+        "severity": "major",
+        "source_quote": "Many conservative Anabaptists have battled for generations against the threats of immodesty, war, and divorce, but then have blindly given way to the horrible, hellish sin of witchcraft.",
+        "suggested_fix": "Viele konservative Täufer haben sich über Generationen hinweg gegen die Gefahren der Unzüchtigkeit, des Krieges und der Scheidung gewehrt, sind dann aber blind der schrecklichen, höllischen Sünde der Hexerei nachgegeben.",
+        "translation_quote": "Viele konservative Täufer haben sich über Generationen hinweg gegen die Gefahren der Unzüchtigkeit, des Krieges und der Scheidung gewehrt, sind dann aber blind der schrecklichen, höllischen Sünde der Hexerei nachgegeben."
+      },
+      {
+        "location": "Artikel, Abschnitt 5, zweiter Absatz",
+        "severity": "major",
+        "source_quote": "“Sell that ye have, and give alms.” Lu. 12:33",
+        "suggested_fix": "„Verkauft euren Besitz und gebt Almosen“ (Lk. 12,33).",
+        "translation_quote": "„Verkauft euren Besitz und gebt Almosen.“ Lk. 12,33"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

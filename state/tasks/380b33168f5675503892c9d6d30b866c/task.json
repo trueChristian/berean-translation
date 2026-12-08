@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b401c8b442b440d8ab28688a98d5615d",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 8648
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 976,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 667,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9002,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7899,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9978
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Image alt text",
+      "severity": "minor",
+      "source_quote": "Grayscale illustration of a robed figure kneeling in prayer beside a stone building",
+      "suggested_fix": "«Чёрно-белая иллюстрация: фигура в одеянии преклонила колени в молитве рядом с каменным зданием»",
+      "translation_quote": "«Черно-белая иллюстрация: облачённый в одежду фигура преклонила колени в молитве рядом с каменным зданием»"
+    },
+    {
+      "location": "Opening appeal paragraph",
+      "severity": "minor",
+      "source_quote": "“...seven things I believe we must do thoroughly, honestly, and consistently...”",
+      "suggested_fix": "«...обдумать семь вещей, которые, как я считаю, мы должны тщательно, честно и последовательно осуществлять...»",
+      "translation_quote": "«...серьёзно, честно и последовательно обдумать семь вещей, которые, как я считаю, мы должны сделать...»"
+    },
+    {
+      "location": "Paragraph beginning “Yet in spite of the strong points...”",
+      "severity": "minor",
+      "source_quote": "“the ‘city set on a hill’”",
+      "suggested_fix": "«городом, стоящим на холме»",
+      "translation_quote": "«городом, стоящим на вершине горы»"
+    }
+  ],
+  "finished_at": "2026-12-08T23:48:08+00:00",
   "id": "380b33168f5675503892c9d6d30b866c",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "rus",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/c893debe91e68dcd35626c27f0e9ce0c23888e0ace1c525acbc846435de32913.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.090311,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "6a0c190370546776fdc063cf99a06716429b2150ec445247d32589f1a5cf8e01",
   "translation_model_actual": "gpt-6-luna"

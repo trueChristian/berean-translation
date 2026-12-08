@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة التي تبدأ «وقد وبخني الرب أيضًا»\",\"severity\":\"minor\",\"source_quote\":\"learning from the lives of men and women who loved Him and were faithful to the end\",\"suggested_fix\":\"التعلم من حياة رجال ونساء أحبوه وظلوا أمناء له إلى النهاية\",\"translation_quote\":\"التعلم من حياة رجال ونساء أحبوه وأمانوا به إلى النهاية\"},{\"location\":\"الفقرة التي تبدأ «ثم، خلال عطلة عيد الشكر»\",\"severity\":\"minor\",\"source_quote\":\"trying to read or something so I wouldn’t be so involved\",\"suggested_fix\":\"محاوِلةً القراءة أو فعل شيء آخر حتى لا أنخرط كثيرًا\",\"translation_quote\":\"محاولًا القراءة أو فعل شيء آخر حتى لا أنخرط كثيرًا\"},{\"location\":\"الفقرة التي تبدأ «انتهى الفيلم»\",\"severity\":\"minor\",\"source_quote\":\"sick of losing my soul\",\"suggested_fix\":\"وسئمت من خسارة نفسي\",\"translation_quote\":\"وسئمت من أن أهلك روحي\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 1181,
+    "content_evidence_truncated": false,
+    "content_sha256": "9ac0f3ca4c8bab26c6b1d5743f08f757fe6267c98969babd8216fe3066a0e6cf",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1075,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 822,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6222,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5119,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7297
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

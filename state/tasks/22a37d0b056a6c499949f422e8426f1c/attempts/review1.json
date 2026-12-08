@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:47:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First stanza, line 1\",\"severity\":\"minor\",\"source_quote\":\"Encompassed with clouds of distress,\",\"suggested_fix\":\"Omringd door wolken van nood,\",\"translation_quote\":\"Omringd door wolken van verdriet,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 277,
+    "content_evidence_truncated": false,
+    "content_sha256": "0cdda03f98473c8ca908910f5e73a79928cff514dd8d5cf3a644c9527e78d6ac",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 565,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 480,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1743,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 640,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2308
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraf 5",
+      "severity": "minor",
+      "source_quote": "“whose corrupt air we have all breathed”",
+      "suggested_fix": "Ganti “yang udaranya yang tercemar telah kita hirup” dengan “yang udara tercemarnya telah kita hirup”.",
+      "translation_quote": "“yang udaranya yang tercemar telah kita hirup”"
+    },
+    {
+      "location": "HTML, paragraf setelah kutipan Gal. 6:14",
+      "severity": "minor",
+      "source_quote": "“Every man therefore is only so far a Christian as he partakes of this Spirit of Christ.”",
+      "suggested_fix": "Perbaiki menjadi “Karena itu, seseorang adalah orang Kristen sejauh ia mengambil bagian dalam Roh Kristus ini.”",
+      "translation_quote": "“Karena itu, seseorang hanya sejauh itulah seorang Kristen sejauh ia mengambil bagian dalam Roh Kristus ini.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

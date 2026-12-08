@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "第2段引文；第5段祷告引文",
+      "severity": "major",
+      "source_quote": "“Vindicate me against my adversary” / “avenge me of mine adversary.”",
+      "suggested_fix": "两处均删去“惩治我的对头”，保留“求你为我伸冤”以表达求神伸张正义，而不额外加入惩罚对头的意思。",
+      "translation_quote": "“求你为我伸冤，惩治我的对头。”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

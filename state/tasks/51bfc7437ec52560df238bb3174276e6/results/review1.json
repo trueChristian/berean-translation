@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7a0639c7-0211-4f95-9411-1396fbc3bded",
+    "response_id": "chatcmpl-EsyrhImfve3ir3zKu5wJtGocAJn2i",
+    "usage": {
+      "completion_tokens": 666,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 479,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4251,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3148,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4917
+    }
+  },
+  "received_at": "2026-12-08T23:48:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 1",
+        "severity": "minor",
+        "source_quote": "“we also had no income for three months”",
+        "suggested_fix": "Ändra till: ”utan hade inte heller någon inkomst på tre månader.”",
+        "translation_quote": "“utan hade också ingen inkomst på tre månader”"
+      },
+      {
+        "location": "HTML, paragraph 10",
+        "severity": "minor",
+        "source_quote": "“His daughters had heard that I was speaking that morning and had brought him from bed rest”",
+        "suggested_fix": "Ändra ”hade tagit honom från hans sängläge” till exempelvis ”hade hämtat honom trots att han ordinerats sängläge”.",
+        "translation_quote": "“hade tagit honom från hans sängläge”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

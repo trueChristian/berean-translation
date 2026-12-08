@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 3, quotation of Ecclesiastes 2:11\",\"severity\":\"major\",\"source_quote\":\"“all was vanity and vexation of spirit”\",\"suggested_fix\":\"Replace «όλα ήταν ματαιότητα και κυνήγι του ανέμου» with wording that conveys “all was vanity and vexation of spirit,” such as «όλα ήταν ματαιότητα και θλίψη του πνεύματος».\",\"translation_quote\":\"«όλα ήταν ματαιότητα και κυνήγι του ανέμου»\"},{\"location\":\"Paragraph 6, first sentence\",\"severity\":\"minor\",\"source_quote\":\"“Solomon became a prolific student.”\",\"suggested_fix\":\"Replace «πολυγραφότατος μελετητής» with «ακούραστος μελετητής» or another expression meaning that Solomon studied extensively.\",\"translation_quote\":\"«Ο Σολομών έγινε πολυγραφότατος μελετητής.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 994,
+    "content_evidence_truncated": false,
+    "content_sha256": "fd63cf4facbabcf93ff8996a8d2bd333fd6c36bf0bfce8c592c343ea8d5b3987",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 681,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 454,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5450,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4347,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6131
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

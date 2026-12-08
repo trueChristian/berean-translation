@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "49bd2d9b-7155-4b6b-ace2-e2f4e35084fb",
+    "response_id": "chatcmpl-Esyri3TWNB8ME1p0M4d7yVuj3sEeh",
+    "usage": {
+      "completion_tokens": 749,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 610,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4428,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3325,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5177
+    }
+  },
+  "received_at": "2026-12-08T23:48:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph beginning “इस पुस्तक के संस्कारों में पली-बढ़ी…”",
+        "severity": "major",
+        "source_quote": "“no jail, no brothel, no drunkenness, no divorce”",
+        "suggested_fix": "“न कोई जेल थी, न वेश्यालय, न नशे में धुत्त होने की समस्या, न तलाक”",
+        "translation_quote": "“न कोई जेल थी, न वेश्यालय, न मद्यपान, न तलाक”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Second stanza, final two lines\",\"severity\":\"minor\",\"source_quote\":\"I thirst for thy Spirit, with cries / And groanings that cannot be told.\",\"suggested_fix\":\"میں آہوں اور فریادوں کے ساتھ تیری روح کے لیے پیاسا ہوں، جنہیں لفظوں میں بیان نہیں کیا جا سکتا۔\",\"translation_quote\":\"میں آہوں اور فریادوں کے ساتھ تیرے روح کے لیے پیاسا ہوں، جنہیں لفظوں میں بیان نہیں کیا جا سکتا۔\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 599,
+    "content_evidence_truncated": false,
+    "content_sha256": "9b5541ccffc766b0ac213e6ff670a2e3a2462ba3683fe4eafe8eb742e1c6f0cd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 771,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 627,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1822,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 719,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2593
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e8505397-295c-473a-b76d-bd16d23b74d2",
+    "response_id": "chatcmpl-Esyrns1UmV42pYvXUC1OKQ0CW5R8D",
+    "usage": {
+      "completion_tokens": 703,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 603,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5386,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4283,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6089
+    }
+  },
+  "received_at": "2026-12-08T23:48:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "minor",
+        "source_quote": "I expected my mom’s input in my life",
+        "suggested_fix": "Ik rekende op de inbreng van mijn moeder in mijn leven",
+        "translation_quote": "Ik verwachtte dat mijn moeder zich met mijn leven zou bemoeien"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

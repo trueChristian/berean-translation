@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 9",
+      "severity": "major",
+      "source_quote": "“I requisitioned a jeep and a speaking driver”",
+      "suggested_fix": "«استعرت سيارة جيب وسائقًا يتكلم»",
+      "translation_quote": "«استأجرت سيارة جيب وسائقًا يتكلم الإنجليزية»"
+    },
+    {
+      "location": "Paragraph 12",
+      "severity": "minor",
+      "source_quote": "“All Hail the Power of Jesus’ Name”",
+      "suggested_fix": "«حيّوا سلطان اسم يسوع»",
+      "translation_quote": "«كل المجد والسلطان لاسم يسوع»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:47:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 5\",\"severity\":\"major\",\"source_quote\":\"I climbed up and walked over to the side where it was further down to the ground.\",\"suggested_fix\":\"আমি ওপরে উঠে সেই পাশে গেলাম, যেদিকটা মাটি থেকে নিচু ছিল।\",\"translation_quote\":\"আমি ওপরে উঠে সেই পাশে গেলাম, যেদিকটা মাটি থেকে বেশি উঁচুতে।\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 558,
+    "content_evidence_truncated": false,
+    "content_sha256": "981e82a93f02682f3ffac8d813d041b455a72f447c6df39f793465637ec48ab5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 544,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 427,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3402,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2299,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3946
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

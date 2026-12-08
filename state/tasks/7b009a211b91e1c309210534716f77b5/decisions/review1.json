@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4",
+      "severity": "major",
+      "source_quote": "“I looked over the edge and right there was a big, deep snowdrift—just perfect to jump into.”",
+      "suggested_fix": "Replace “Nilitazama nje ya ukingo na hapo chini kulikuwa na mlundikano mkubwa na wa kina wa theluji—mahali pazuri kabisa pa kurukia.” with “Nilitazama ng’ambo ya ukingo, na hapo hapo kulikuwa na mlundikano mkubwa na wa kina wa theluji—mahali pazuri kabisa pa kujitupa.”",
+      "translation_quote": "“Nilitazama nje ya ukingo na hapo chini kulikuwa na mlundikano mkubwa na wa kina wa theluji—mahali pazuri kabisa pa kurukia.”"
+    },
+    {
+      "location": "Paragraph 6",
+      "severity": "major",
+      "source_quote": "“I had learned my lesson—I made sure to not goof off anymore until we were finished.”",
+      "suggested_fix": "Replace “nilihakikisha kwamba sikuendelea tena kupoteza muda hadi tulipomaliza” with “nilihakikisha kwamba sikuendelea tena kufanya mzaha/kuzembea hadi tulipomaliza.”",
+      "translation_quote": "“Nilikuwa nimejifunza somo langu—nilihakikisha kwamba sikuendelea tena kupoteza muda hadi tulipomaliza.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

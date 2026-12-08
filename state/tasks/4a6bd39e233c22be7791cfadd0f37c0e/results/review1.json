@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8718a7f6-cffd-9719-9240-a5ef3382ef86",
+    "response_id": "chatcmpl-EsyrcdZoSuLBeq3MTHkrBtF1B8C30",
+    "usage": {
+      "completion_tokens": 764,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 641,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6855,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5752,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7619
+    }
+  },
+  "received_at": "2026-12-08T23:48:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "각주 1",
+        "severity": "minor",
+        "source_quote": "“sin boldly” and still not affect our standing with God",
+        "suggested_fix": "“대담하게 죄를 지어도” 하나님 앞에서 우리의 지위에 아무런 영향을 주지 않는다고",
+        "translation_quote": "“대담하게 죄를 지어도” 하나님과 우리의 관계에 아무런 영향을 주지 않는다고"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

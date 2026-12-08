@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Absatz beginnend „Zurück zur Kirchengeschichte“",
+      "severity": "major",
+      "source_quote": "“by our time in 2010, the vast majority of churches worldwide have dropped the use of the veil … and long hair as well.”",
+      "suggested_fix": "„… hatte die große Mehrheit der Kirchen weltweit den Gebrauch des Schleiers aufgegeben … und ebenso den Gebrauch langen Haars.“",
+      "translation_quote": "„… hatte die große Mehrheit der Kirchen weltweit den Schleiergebrauch aufgegeben … und auch langes Haar.“"
+    },
+    {
+      "location": "Absatz beginnend „Zu 1. Korinther 11,15 habe ich …“",
+      "severity": "major",
+      "source_quote": "“The older versions like the KJV, the RSV, and the ASV all stayed with simply translating anti to ‘for’”",
+      "suggested_fix": "„Ältere englische Übersetzungen wie die KJV, RSV und ASV blieben alle bei der einfachen Wiedergabe von <em>anti</em> mit dem englischen Wort „for“ …“",
+      "translation_quote": "„Ältere Versionen wie die KJV, RSV und ASV blieben alle bei der einfachen Übersetzung von <em>anti</em> mit „for“ …“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f931eec5-2e97-4b18-8e78-3379a6891673",
+    "response_id": "chatcmpl-EsyrsqUdO0CfsBvPvJyzTa6onShMH",
+    "usage": {
+      "completion_tokens": 987,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 682,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3328,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2225,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4315
+    }
+  },
+  "received_at": "2026-12-08T23:48:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 1",
+        "severity": "minor",
+        "source_quote": "The moving of the Spirit in revival has been preceded by many prayers",
+        "suggested_fix": "Της κίνησης του Πνεύματος στην αναζωπύρωση έχουν προηγηθεί πολλές προσευχές",
+        "translation_quote": "Την κίνηση του Πνεύματος στην αναζωπύρωση έχουν προηγηθεί πολλές προσευχές"
+      },
+      {
+        "location": "HTML paragraph 2",
+        "severity": "major",
+        "source_quote": "they had hoped almost against hope that they might witness mass revival",
+        "suggested_fix": "πόσο πολύ είχαν ελπίσει, σχεδόν χωρίς να έχουν πια ελπίδες, ότι θα μπορούσαν να δουν μια μαζική αναζωπύρωση",
+        "translation_quote": "πόσο ήλπιζαν, σχεδόν παρά τις ελπίδες τους, ότι θα μπορούσαν να δουν μια μαζική αναζωπύρωση"
+      },
+      {
+        "location": "HTML paragraph 2",
+        "severity": "major",
+        "source_quote": "which will sweep the unsaved into the Kingdom",
+        "suggested_fix": "η οποία θα οδηγήσει όσους δεν έχουν σωθεί στη Βασιλεία",
+        "translation_quote": "η οποία θα οδηγήσει τους ασεβείς στη Βασιλεία"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

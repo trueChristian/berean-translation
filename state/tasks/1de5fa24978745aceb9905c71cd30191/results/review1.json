@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4a9158a6-037f-4ec1-b399-ad1e55dbe732",
+    "response_id": "chatcmpl-Esyrank0PIJC2zqQsEAZ42fXKPX4Z",
+    "usage": {
+      "completion_tokens": 618,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2525,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1422,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3143
+    }
+  },
+  "received_at": "2026-12-08T23:47:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 3",
+        "severity": "minor",
+        "source_quote": "“the confusion of delusion—contented self-delusion”",
+        "suggested_fix": "“die verwarring van waan—tevrede selfbedrog”",
+        "translation_quote": "“die verwarring van waanbeelde—selfbedrog waarmee ’n mens tevrede is”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

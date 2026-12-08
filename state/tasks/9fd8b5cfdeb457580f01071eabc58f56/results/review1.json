@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "50acfa7b-0825-4d09-bc81-ab288964ec91",
+    "response_id": "chatcmpl-EsyryWzsDH30Kc7Sbkdg9jr9izZUt",
+    "usage": {
+      "completion_tokens": 847,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 694,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3557,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2454,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4404
+    }
+  },
+  "received_at": "2026-12-08T23:48:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第2段引文；第5段祷告引文",
+        "severity": "major",
+        "source_quote": "“Vindicate me against my adversary” / “avenge me of mine adversary.”",
+        "suggested_fix": "两处均删去“惩治我的对头”，保留“求你为我伸冤”以表达求神伸张正义，而不额外加入惩罚对头的意思。",
+        "translation_quote": "“求你为我伸冤，惩治我的对头。”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

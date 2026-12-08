@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 1",
+      "severity": "major",
+      "source_quote": "“a recent grave robbery of a child”",
+      "suggested_fix": "Replace “grafschennis van een kind” with “grafroof van het graf van een kind” to convey that a child’s grave was robbed.",
+      "translation_quote": "“de recente grafschennis van een kind”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

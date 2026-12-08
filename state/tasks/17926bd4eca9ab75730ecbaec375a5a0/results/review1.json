@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7806188a-1ccb-4f1c-8500-d7c405594caa",
+    "response_id": "chatcmpl-EsyrjpyNemdFDdzoN1K8vNHVcPqa9",
+    "usage": {
+      "completion_tokens": 832,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 679,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9872,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8769,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10704
+    }
+  },
+  "received_at": "2026-12-08T23:47:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, section 1, paragraph 3",
+        "severity": "major",
+        "source_quote": "He is merely one of many Bible doctrines, rather than our life, as the apostle Paul testified.",
+        "suggested_fix": "প্রেরিত পৌল যেমন সাক্ষ্য দিয়েছিলেন, খ্রিষ্ট আমাদের জীবন—তিনি বহু বাইবেলীয় মতবাদের মধ্যে কেবল একটি নন।",
+        "translation_quote": "প্রেরিত পৌল যেমন সাক্ষ্য দিয়েছিলেন, তিনি আমাদের জীবন নন; বরং বহু বাইবেলীয় মতবাদের মধ্যে কেবল একটি।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

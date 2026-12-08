@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, quoted Scripture in the third list item (Matthew 18:12)",
+      "severity": "major",
+      "source_quote": "“leave the ninety and nine, and goeth into the mountains, and seeketh that which is gone astray”",
+      "suggested_fix": "«не оставит ли он девяносто девять и не пойдет ли в горы искать заблудившуюся?» — Матфея 18:12.",
+      "translation_quote": "«не оставит ли он девяносто девять в горах и не пойдет искать заблудившуюся?»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

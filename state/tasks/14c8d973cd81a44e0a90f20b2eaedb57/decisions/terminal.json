@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph beginning “Pergunto-me se percebemos…”",
+      "severity": "minor",
+      "source_quote": "Eve feigned that life would be better if she could only secure more knowledge.",
+      "suggested_fix": "Replace “Eva fingiu acreditar que a vida seria melhor” with “Eva imaginou que a vida seria melhor” to convey that she supposed it would improve.",
+      "translation_quote": "Eva fingiu acreditar que a vida seria melhor se pudesse apenas obter mais conhecimento."
+    },
+    {
+      "location": "Article paragraph beginning “Sabemos que Elias…”",
+      "severity": "minor",
+      "source_quote": "Elias [Elijah] was a man subject to like passions as we are…",
+      "suggested_fix": "Translate the bracketed identification: “Elias [Elias] era homem sujeito às mesmas paixões que nós…”",
+      "translation_quote": "Elias [Elijah] era homem sujeito às mesmas paixões que nós…"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b401c8b442b440d8ab28688a98d5615d",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 5394
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 663,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 490,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5747,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4644,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6410
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "minor",
+      "source_quote": "To his credit, he is a powerful, commanding speaker.",
+      "suggested_fix": "A seu favor, é um orador poderoso e convincente.",
+      "translation_quote": "Em seu mérito, é um orador poderoso e convincente."
+    },
+    {
+      "location": "HTML, paragraph 5",
+      "severity": "minor",
+      "source_quote": "Numerous times, he was nearly drowned by an angry, swollen stream.",
+      "suggested_fix": "Em numerosas ocasiões, esteve prestes a afogar-se numa correnteza violenta e em cheia.",
+      "translation_quote": "Em numerosas ocasiões, esteve prestes a afogar-se numa correnteza violenta e cheia."
+    }
+  ],
+  "finished_at": "2026-12-08T23:48:14+00:00",
   "id": "4538bb3119ddaec082807bdd850e13d1",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "por",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/50ea40ed3dfdeaf840b7337f0c90452ca2f2159f6054e0e11622ac62333032f4.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.088289,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "3fadaf678f932b347cc3eb559b138cf7642087e400721f36d5038b4d5110eb58",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf 5, kutipan doa",
+      "severity": "major",
+      "source_quote": "‘Even so, come, Lord Jesus; avenge me of mine adversary.’",
+      "suggested_fix": "‘Ya, datanglah, Tuhan Yesus; balaskanlah aku terhadap lawanku.’",
+      "translation_quote": "‘Ya, datanglah, Tuhan Yesus; belalah aku terhadap lawanku.’"
+    },
+    {
+      "location": "Paragraf terakhir",
+      "severity": "minor",
+      "source_quote": "When the saints become as desperate as the situation",
+      "suggested_fix": "Ketika orang-orang kudus menjadi sama terdesaknya dengan keadaan yang mereka hadapi",
+      "translation_quote": "Ketika orang-orang kudus menjadi sama putus asanya dengan keadaan yang mereka hadapi"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

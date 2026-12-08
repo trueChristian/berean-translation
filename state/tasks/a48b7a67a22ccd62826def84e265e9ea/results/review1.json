@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7b204129-46a1-4a02-9cd2-f8c746649866",
+    "response_id": "chatcmpl-EsyrpimyYmcdopOwjNE8UyWqAjU3V",
+    "usage": {
+      "completion_tokens": 533,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 380,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3872,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2769,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4405
+    }
+  },
+  "received_at": "2026-12-08T23:48:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 1",
+        "severity": "major",
+        "source_quote": "“a recent grave robbery of a child”",
+        "suggested_fix": "„eines kürzlichen Grabschändungsfalls am Grab eines Kindes“",
+        "translation_quote": "„einem beunruhigenden Fall kürzlicher Grabschändung an einem Kind“"
+      },
+      {
+        "location": "Paragraph 5",
+        "severity": "major",
+        "source_quote": "“They have had a tremendous impact on the community”",
+        "suggested_fix": "„Sie haben die Gemeinschaft vor Ort nachhaltig geprägt“",
+        "translation_quote": "„Sie haben die Gemeinde nachhaltig geprägt“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

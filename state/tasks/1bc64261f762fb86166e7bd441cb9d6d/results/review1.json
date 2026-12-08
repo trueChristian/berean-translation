@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "677e5b26-0f5b-443b-b09b-dc8533773225",
+    "response_id": "chatcmpl-Esyrgm8u6SDxzAGnDbWiPwcxsnMcp",
+    "usage": {
+      "completion_tokens": 669,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6522,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5419,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7191
+    }
+  },
+  "received_at": "2026-12-08T23:47:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 7, reference to the magazine’s past issues",
+        "severity": "major",
+        "source_quote": "“We (The Berean Voice) ran a series of articles in past issues of The Remnant”",
+        "suggested_fix": "Replace „הקול הבראני” with the Hebrew rendering or transliteration of “The Remnant” (for example, „הרמננט”), so the text does not identify the magazine as The Berean Voice.",
+        "translation_quote": "„בגיליונות קודמים של כתב העת „הקול הבראני” פרסמנו סדרת מאמרים”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

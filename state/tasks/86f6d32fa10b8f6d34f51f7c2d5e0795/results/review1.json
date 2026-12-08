@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e36608f1-1024-45f2-a5ba-9421b9dedc6e",
+    "response_id": "chatcmpl-EsyrsolhvrytHyW1ptdq9ZzU6gu7O",
+    "usage": {
+      "completion_tokens": 943,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 691,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7387,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6284,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8330
+    }
+  },
+  "received_at": "2026-12-08T23:48:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “May the Lord find us faithful”; repeated in the Philippians quotation",
+        "severity": "minor",
+        "source_quote": "“that we might be found in Him” / “and be found in him”",
+        "suggested_fix": "Use «να βρεθούμε εν Χριστώ» in the paragraph and «να βρεθώ εν Χριστώ» in the quotation, preserving the source’s phrasing of being found in Christ rather than explicitly describing union with Him.",
+        "translation_quote": "«να βρεθούμε ενωμένοι μαζί Του» / «να βρεθώ ενωμένος μαζί Του»"
+      },
+      {
+        "location": "Paragraph beginning “It’s a terrible road to go down”",
+        "severity": "minor",
+        "source_quote": "“I fear lest I become a castaway”",
+        "suggested_fix": "Replace «απορριμμένη» with «αποδοκιμασμένη» to convey the sense of becoming disqualified or rejected.",
+        "translation_quote": "«φοβάμαι μήπως γίνω απορριμμένη»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

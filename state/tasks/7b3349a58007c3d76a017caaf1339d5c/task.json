@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b401c8b442b440d8ab28688a98d5615d",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 6025
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 451,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6379,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5276,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6830
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, stycke 13 (”Covid-19 och vacciner”)",
+      "severity": "major",
+      "source_quote": "“Any vaccine manufactured using mRNA technology, by definition, is an experimental drug, in that it has not been proven using the standard procedures of safety and efficacy trials.”",
+      "suggested_fix": "Ändra till: ”Varje vaccin som framställs med mRNA-teknik är per definition ett experimentellt läkemedel, eftersom dess säkerhet och effekt inte har bevisats genom de etablerade prövningsförfarandena.”",
+      "translation_quote": "“...eftersom det inte har bevisats säkert och effektivt genom de etablerade prövningsförfarandena.”"
+    },
+    {
+      "location": "HTML, stycke 15 (”Covid-19 och vacciner”)",
+      "severity": "major",
+      "source_quote": "“It is now openly admitted that the vaccines are known to cause some people to develop heart problems after receiving it.”",
+      "suggested_fix": "Ändra till: ”Nu medges öppet att vaccinerna är kända för att orsaka hjärtproblem hos vissa efter vaccination.”",
+      "translation_quote": "“Nu medges öppet att vaccinerna kan orsaka hjärtproblem hos vissa efter vaccination.”"
+    },
+    {
+      "location": "HTML, stycke 16 (”Covid-19 och vacciner”)",
+      "severity": "major",
+      "source_quote": "“We tal[k] about discovering a pathogen then introducing a weakened form of that ‘naturally-occurring’ pathogen to the body...”",
+      "suggested_fix": "Ändra ”en smittämne” till ”ett smittämne” och återge resten exempelvis: ”Vi talar inte längre om att upptäcka ett smittämne och sedan tillföra en försvagad form av detta ’naturligt förekommande’ smittämne till kroppen...”",
+      "translation_quote": "“Vi talar inte längre om att upptäcka en smittämne och sedan tillföra en försvagad form av detta ’naturligt förekommande’ smittämne till kroppen...”"
+    }
+  ],
   "id": "7b3349a58007c3d76a017caaf1339d5c",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "swe",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3d2c6528e69af125943503a37529e5cc7cc59a5011b284e1d77546fd03d08fec.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.088865,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "e0effce062fe75428b812f6d0c5a0071090728cb3e42dc56f3020fd0219249f1",
   "translation_model_actual": "gpt-6-luna"

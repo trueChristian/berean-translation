@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Epigraph / 2 Corinthians 3:17\",\"severity\":\"minor\",\"source_quote\":\"“liberty [freedom]”\",\"suggested_fix\":\"Translate the gloss with a distinct Spanish synonym, for example: «libertad [liberación]».\",\"translation_quote\":\"«libertad [libertad]»\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 327,
+    "content_evidence_truncated": false,
+    "content_sha256": "899ee2cd4e74a65d6b86e6fc811fb842903ba431ffd8b19f02529c775ca3c55d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 498,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 395,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2967,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1864,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3465
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2, description of the last days",
+      "severity": "major",
+      "source_quote": "“the last days will be marked by worldliness, as in the days of Noah and Lot”",
+      "suggested_fix": "Replace «بالعالمية» with «بمحبة العالم» or «بالانغماس في شؤون العالم» to convey worldliness rather than globalism.",
+      "translation_quote": "«الأيام الأخيرة ستتسم بالعالمية، كما في أيام نوح ولوط»"
+    },
+    {
+      "location": "Paragraph 3, description of present conditions",
+      "severity": "major",
+      "source_quote": "“Certainly we have today the worldliness, the corruption and the faithlessness.”",
+      "suggested_fix": "Replace «العالمية» with «محبة العالم» or «الانغماس في شؤون العالم».",
+      "translation_quote": "«لا شك أن العالمية والفساد وانعدام الإيمان حاضرة اليوم»"
+    },
+    {
+      "location": "Paragraph 5, description of the doctrine’s standing among other doctrines",
+      "severity": "minor",
+      "source_quote": "“That precious truth has become a poor relation in the family of doctrines, recognized with embarrassment, if at all.”",
+      "suggested_fix": "Use an idiomatic expression conveying that the truth is treated as a neglected or inferior member of the family of doctrines, such as «أصبحت تلك الحقيقة الثمينة كقريبةٍ فقيرةٍ مهمَلة في أسرة العقائد».",
+      "translation_quote": "«وقد صارت هذه الحقيقة الثمينة قريبةً فقيرةً في أسرة العقائد، لا يُعترف بها إلا على مضض، إن اعتُرف بها أصلًا»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

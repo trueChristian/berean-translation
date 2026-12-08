@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe 3",
+      "severity": "minor",
+      "source_quote": "“their prayer and devotional time”",
+      "suggested_fix": "Remplacer « leur temps de prière et de méditation » par « leur temps de prière et de recueillement » pour rendre l’idée de devotional time.",
+      "translation_quote": "« leur temps de prière et de méditation »"
+    },
+    {
+      "location": "Dernier paragraphe",
+      "severity": "minor",
+      "source_quote": "“we will do damage to that satanic kingdom”",
+      "suggested_fix": "Corriger le subjonctif : « Nous désirons qu’en exaltant Jésus, nous portions atteinte à ce royaume satanique ! »",
+      "translation_quote": "« Nous désirons qu’en exaltant Jésus, nous portons atteinte à ce royaume satanique ! »"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

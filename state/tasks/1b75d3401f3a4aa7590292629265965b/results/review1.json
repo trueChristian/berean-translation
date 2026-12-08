@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ee01d2f7-c048-4cdd-94db-4195b8aa38e4",
+    "response_id": "chatcmpl-Esyre9SMTbWzfOJMgwap6sRs5gDug",
+    "usage": {
+      "completion_tokens": 300,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3534,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2431,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3834
+    }
+  },
+  "received_at": "2026-12-08T23:47:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Avsnitt 3",
+        "severity": "major",
+        "source_quote": "“We have not come experientially to holy desperation, the extremity which is God’s opportunity.”",
+        "suggested_fix": "«Vi har ennå ikke erfart hellig desperasjon, den ytterste nød som er Guds anledning.»",
+        "translation_quote": "«Vi har ikke gjennomlevd hellig desperasjon, den ytterste nød som gir Gud en anledning til å gripe inn.»"
+      },
+      {
+        "location": "Avsnitt 3",
+        "severity": "major",
+        "source_quote": "“We have not learned that we are too far gone, that it is too late in the day for all that.”",
+        "suggested_fix": "«Vi har ikke lært at vi er kommet for langt ut, at det er for sent på dagen for alt dette.»",
+        "translation_quote": "«Vi har ikke forstått at vi har gått for langt, at dagen er for langt fremskreden til alt dette.»"
+      },
+      {
+        "location": "Avsnitt 5",
+        "severity": "major",
+        "source_quote": "“Even so, come, Lord Jesus; avenge me of mine adversary.”",
+        "suggested_fix": "«Ja, kom, Herre Jesus; ta opp min sak mot motstanderen min.»",
+        "translation_quote": "«Ja, kom, Herre Jesus; hevn meg på min motstander.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 87
+  }
+}

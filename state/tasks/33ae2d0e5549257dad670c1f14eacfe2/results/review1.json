@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e785e6e4-4a2d-4961-94d1-6571acff0edf",
+    "response_id": "chatcmpl-EsyradwThKSlxoOdtTvwAPAStQ5k0",
+    "usage": {
+      "completion_tokens": 833,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3774,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2671,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4607
+    }
+  },
+  "received_at": "2026-12-08T23:48:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 5 (quoted prayer)",
+        "severity": "major",
+        "source_quote": "“Even so, come, Lord Jesus; avenge me of mine adversary.”",
+        "suggested_fix": "Replace the quoted prayer with: ’بے شک، اے خداوند یسوع، آ؛ میرے مخالف کے مقابلے میں میرا انصاف کر۔‘",
+        "translation_quote": "’ہاں، اے خداوند یسوع، آ! میرے مخالف سے میرا انتقام لے۔‘"
+      },
+      {
+        "location": "HTML, paragraphs 3 and 7; title",
+        "severity": "minor",
+        "source_quote": "“holy desperation, the extremity which is God’s opportunity”; “When the saints become as desperate as the situation”; title: “Desperation and Revival”",
+        "suggested_fix": "Where “desperation” names the urgent extremity that drives reliance on God, use a phrase such as “انتہائی بے بسی” rather than “مایوسی”; for example: “ہم نے ابھی تک اس مقدس بے بسی کا تجربہ نہیں کیا، جو وہ انتہا ہے جہاں خدا کے لیے موقع پیدا ہوتا ہے۔” Consider “شدید بے بسی اور بیداری” for the title.",
+        "translation_quote": "“اس مقدس مایوسی تک رسائی حاصل نہیں کی”; “مقدسین صورتِ حال جتنے مایوس ہو جائیں گے”; title: “مایوسی اور بیداری”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

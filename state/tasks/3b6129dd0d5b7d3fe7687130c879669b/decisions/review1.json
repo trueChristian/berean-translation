@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “We verliezen gemakkelijk de ware betekenis...”",
+      "severity": "major",
+      "source_quote": "“the world will always love its own, and none but its own”",
+      "suggested_fix": "Vervang “de wereld altijd de haren zal liefhebben, en niemand anders dan de haren” door “de wereld altijd degenen zal liefhebben die bij haar horen, en niemand anders dan hen”.",
+      "translation_quote": "“de wereld altijd de haren zal liefhebben, en niemand anders dan de haren”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

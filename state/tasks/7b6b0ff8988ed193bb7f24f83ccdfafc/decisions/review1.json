@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Closing Scripture quotation",
+      "severity": "major",
+      "source_quote": "To the only wise God our Saviour, be glory and majesty",
+      "suggested_fix": "Add the omitted attribute, for example: «den eneste vise Gud, vår frelser, tilhører ære og majestet»",
+      "translation_quote": "den eneste Gud, vår frelser, tilhører ære og majestet"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

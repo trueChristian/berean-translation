@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a40991cf-16fd-4d98-ad9d-9bc9fe2ea02d",
+    "response_id": "chatcmpl-EsyrdySjOsnpEd1GYiMctlY7b6SWi",
+    "usage": {
+      "completion_tokens": 747,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 646,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3015,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1912,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3762
+    }
+  },
+  "received_at": "2026-12-08T23:48:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, final stanza, second line",
+        "severity": "major",
+        "source_quote": "Restoring the freedom that we so lack.",
+        "suggested_fix": "die de vrijheid herstelt die ons zozeer ontbreekt.",
+        "translation_quote": "en de vrijheid herstellen die ons zozeer ontbreekt."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

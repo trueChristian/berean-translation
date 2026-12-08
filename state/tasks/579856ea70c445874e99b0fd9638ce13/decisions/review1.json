@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «…Tro»",
+      "severity": "major",
+      "source_quote": "If our self-sufficient life were always vibrantly full and God were easily apprehended, we would lose… …Faith Guarantee that our trials will end happily ever after, and our prayers will naturally go numb.",
+      "suggested_fix": "«…troen på at prøvelsene våre vil ende godt, og bønnene våre ville naturlig nok bli følelsesløse.»",
+      "translation_quote": "…ville vi miste… …Tro Garantien for at prøvelsene våre får en lykkelig slutt, og bønnene våre ville naturlig nok bli følelsesløse."
+    },
+    {
+      "location": "Paragraph beginning «Dere vet jo ikke hvordan morgendagen blir»",
+      "severity": "minor",
+      "source_quote": "those who experience the frail sufferings of the clouded mind",
+      "suggested_fix": "«de som opplever sinnets skrøpelige lidelser når sinnet er formørket»",
+      "translation_quote": "de som opplever sinnets skrøpelige lidelser i skyene"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

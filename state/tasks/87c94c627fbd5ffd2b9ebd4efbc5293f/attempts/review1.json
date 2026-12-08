@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"the cleansing blood of Jesus\",\"suggested_fix\":\"Replace «το καθαρτικό αίμα του Ιησού» with «το αίμα του Ιησού που καθαρίζει» to avoid the unintended purgative sense of «καθαρτικό».\",\"translation_quote\":\"στο καθαρτικό αίμα του Ιησού\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 451,
+    "content_evidence_truncated": false,
+    "content_sha256": "d7fe6ece1a90676ceffc39630646c81eeeefbe5226934d9999459cf971403c40",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 852,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 729,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6182,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5079,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7034
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

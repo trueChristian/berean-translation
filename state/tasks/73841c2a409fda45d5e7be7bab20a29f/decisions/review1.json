@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph on the retracted medical-journal article",
+      "severity": "major",
+      "source_quote": "to claim that one of these drugs was not only not effective, but also dangerous.",
+      "suggested_fix": "للقول إن أحد هذه الأدوية لم يكن فعالًا، بل كان خطيرًا أيضًا.",
+      "translation_quote": "للقول إن أحد هذه الأدوية ليس فعالًا فحسب، بل خطير أيضًا."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

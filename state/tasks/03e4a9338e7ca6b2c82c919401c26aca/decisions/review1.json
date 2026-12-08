@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Title; opening paragraph; paragraphs 2, 6, and conclusion",
+      "severity": "minor",
+      "source_quote": "“A shot across the bow”",
+      "suggested_fix": "For a more natural Russian nautical warning metaphor, use «предупредительный выстрел перед носом корабля» where the phrase is literal, and consider «предупреждение» or «сигнал» in the title and metaphorical uses.",
+      "translation_quote": "«Выстрел поперёк носа корабля»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

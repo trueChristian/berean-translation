@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 2",
+      "severity": "minor",
+      "source_quote": "“the south wind would drift the snow all the way up to the roof on the short side”",
+      "suggested_fix": "“کبھی کبھی سردیوں میں جنوبی ہوا برف اڑا کر چھت کی چھوٹی طرف تک جمع کر دیتی تھی۔”",
+      "translation_quote": "“جنوبی ہوا برف کو دھکیل کر چھت کے نچلے حصے تک جمع کر دیتی تھی۔”"
+    },
+    {
+      "location": "Image alt text",
+      "severity": "minor",
+      "source_quote": "“Watercolor painting of a boy hanging upside down from a snowy shed roof”",
+      "suggested_fix": "“برف سے ڈھکے شیڈ کی چھت سے الٹا لٹکتے ہوئے لڑکے کی آبی رنگوں سے بنائی گئی پینٹنگ”",
+      "translation_quote": "“برف سے ڈھکے شیڈ کی چھت سے ایک لڑکا الٹا لٹکا ہوا ہے، اس کی آبی رنگ کی تصویر”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

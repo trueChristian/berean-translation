@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b401c8b442b440d8ab28688a98d5615d",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -28,10 +27,66 @@
         },
         "total_tokens": 11160
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 412,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11485,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10382,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11897
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Stycket om den infödda familjen i Costa Rica",
+      "severity": "major",
+      "source_quote": "There was a national family in Costa Rica with nine children whose children were going astray one by one.",
+      "suggested_fix": "Det fanns en familj från Costa Rica med nio barn, vars barn kom på avvägar ett efter ett.",
+      "translation_quote": "Det fanns en infödd familj i Costa Rica med nio barn, vars barn kom på avvägar ett efter ett."
+    },
+    {
+      "location": "Stycket om Davids avvisande av Absalom",
+      "severity": "major",
+      "source_quote": "That was the last chance David had to reject his son.",
+      "suggested_fix": "Det var sista gången David kunde ta emot sin son.",
+      "translation_quote": "Det var sista gången David kunde förkasta sin son."
+    },
+    {
+      "location": "Stycket om familjeproblem och auktoriteter",
+      "severity": "major",
+      "source_quote": "If there are problems between you and your child, the problem likely began between you and your authorities.",
+      "suggested_fix": "Om det finns problem mellan dig och ditt barn började problemet troligen i din relation till dina auktoriteter.",
+      "translation_quote": "Om det finns problem mellan dig och ditt barn började problemet troligen mellan dig och dina auktoriteter."
+    },
+    {
+      "location": "Stycket om sonens andel av faderns egendom",
+      "severity": "major",
+      "source_quote": "a significant sum in any hacienda (estate or plantation).",
+      "suggested_fix": "en betydande summa på vilken hacienda (gods eller plantage) som helst.",
+      "translation_quote": "en betydande summa på vilken stor egendom eller plantage som helst."
+    },
+    {
+      "location": "Bildtexten under illustrationen",
+      "severity": "minor",
+      "source_quote": "The Prodigal Son",
+      "suggested_fix": "Den förlorade sonen",
+      "translation_quote": "Den förlorade sonen"
+    }
+  ],
   "id": "a47d3d7213c8343e2401a6a6e52cb347",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "swe",
@@ -120,11 +175,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/0c2e9aeb120b636647ef27f4480a65cf3d0fe22266b274fefa9367fbabd0e302.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +195,7 @@
     "total_reserved_usd": 0.091679,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "1defad87cd59a363fb8563bd826aada862f9b39257e9bb8099910b6163d72843",
   "translation_model_actual": "gpt-6-luna"

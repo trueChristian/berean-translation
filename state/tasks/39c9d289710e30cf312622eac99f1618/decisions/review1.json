@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "অনুচ্ছেদ ১, শেষের দিকে",
+      "severity": "minor",
+      "source_quote": "“It might be a cult.”",
+      "suggested_fix": "“এটা হয়তো কোনো গোপন সংঘের কাজ।”",
+      "translation_quote": "“এটা হয়তো কোনো কাল্টের কাজ।”"
+    },
+    {
+      "location": "অনুচ্ছেদ ২",
+      "severity": "minor",
+      "source_quote": "“moose, elk, bighorn sheep”",
+      "suggested_fix": "প্রয়োজনে প্রাণীগুলোর নাম পাঠকের কাছে স্পষ্ট করতে “মুজ, এল্ক, বিগহর্ন ভেড়া” লিখুন।",
+      "translation_quote": "“মুস, এল্ক, বিগহর্ন ভেড়া”"
+    },
+    {
+      "location": "অনুচ্ছেদ ৩",
+      "severity": "minor",
+      "source_quote": "“snapping and canning all those green beans”",
+      "suggested_fix": "“ওই সবুজ শিমের দুই প্রান্ত ছেঁটে কৌটায় সংরক্ষণ করা”",
+      "translation_quote": "“সবুজ শিমের খোসা ছাড়ানো ও কৌটায় সংরক্ষণ করা”"
+    },
+    {
+      "location": "অনুচ্ছেদ ৫",
+      "severity": "major",
+      "source_quote": "“didn’t arrive at the Grice home until around two or three in the morning”",
+      "suggested_fix": "“রাত প্রায় দুইটা বা তিনটার দিকে গ্রাইসদের বাড়িতে পৌঁছেছিলাম!”",
+      "translation_quote": "“রাত প্রায় দুইটা বা তিনটার আগে গ্রাইসদের বাড়িতে পৌঁছাতে পারিনি!”"
+    },
+    {
+      "location": "অনুচ্ছেদ ৫",
+      "severity": "minor",
+      "source_quote": "“Todd Pratt and Dave Grice families”",
+      "suggested_fix": "“টড প্র্যাট ও ডেভ গ্রাইসের পরিবারগুলো”",
+      "translation_quote": "“টড প্র্যাট ও ডেভ গ্রাইসের পরিবার”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

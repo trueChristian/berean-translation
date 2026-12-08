@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Section 2, first paragraph",
+      "severity": "major",
+      "source_quote": "“the monotony that haunted his earthly life”",
+      "suggested_fix": "Badilisha “ukiritimba uliomsumbua katika maisha yake ya duniani” kuwa “uchovu wa maisha yake ya duniani uliomsumbua.”",
+      "translation_quote": "“ukiritimba uliomsumbua katika maisha yake ya duniani”"
+    },
+    {
+      "location": "Section 4, first paragraph",
+      "severity": "major",
+      "source_quote": "“Solomon found no solution to his monotony in luxury and liquor and learning”",
+      "suggested_fix": "Badilisha “Sulemani hakupata suluhisho la ukiritimba wake katika anasa za kifahari, pombe na elimu” kuwa “Sulemani hakupata suluhisho la uchovu wa maisha yake katika anasa za kifahari, pombe na elimu.”",
+      "translation_quote": "“Sulemani hakupata suluhisho la ukiritimba wake katika anasa za kifahari, pombe na elimu”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

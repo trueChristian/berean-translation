@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:47:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 11\",\"severity\":\"major\",\"source_quote\":\"Do I pray about the money I spend?\",\"suggested_fix\":\"Ber jag över hur jag använder mina pengar?\",\"translation_quote\":\"Ber jag om de pengar jag spenderar?\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 285,
+    "content_evidence_truncated": false,
+    "content_sha256": "702ed976c53ef1a69b587dfd262e173c1760b54c566febdead0a6a3ecb854d11",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 527,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 444,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2305,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1202,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2832
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

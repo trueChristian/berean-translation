@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8e09bf85-3c25-405a-9e62-cb60dec3ecc6",
+    "response_id": "chatcmpl-Esyrc28tUN8SD2AxVX0kA49FFgbxi",
+    "usage": {
+      "completion_tokens": 819,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 663,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10759,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9656,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11578
+    }
+  },
+  "received_at": "2026-12-08T23:48:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section “Og David, igjen,” paragraph beginning “Dette fører oss tilbake til David.”",
+        "severity": "major",
+        "source_quote": "“But David? This is an example of nothing less than pure compassion, doubtlessly a gift from God”",
+        "suggested_fix": "Erstatt «Dette er et eksempel på noe annet enn ren medfølelse» med «Dette er et eksempel på intet mindre enn ren medfølelse».",
+        "translation_quote": "“Men David? Dette er et eksempel på noe annet enn ren medfølelse, uten tvil en gave fra Gud”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c1c82650-52ea-4d77-9ca8-ffd4b87378cf",
+    "response_id": "chatcmpl-Esyrm31tdVCt4lmiyln5fj8WXvTmE",
+    "usage": {
+      "completion_tokens": 892,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 615,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8595,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7492,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9487
+    }
+  },
+  "received_at": "2026-12-08T23:48:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "প্রথম অংশের প্রথম উপশিরোনামের পরের অনুচ্ছেদ; শেষের আগের অনুচ্ছেদ",
+        "severity": "major",
+        "source_quote": "“their belief in nonresistance” and “dress and nonresistance”",
+        "suggested_fix": "দুই স্থানেই “অহিংস প্রতিরোধ” বদলে “অপ্রতিরোধ” করুন, যাতে সক্রিয় প্রতিরোধের ধারণা না আসে।",
+        "translation_quote": "“অহিংস প্রতিরোধের বিশ্বাস” এবং “পোশাক ও অহিংস প্রতিরোধের বাইরেও”"
+      },
+      {
+        "location": "২. পরিত্রাণ সম্পর্কে স্বতন্ত্র দৃষ্টিভঙ্গি—প্রথম অনুচ্ছেদ",
+        "severity": "major",
+        "source_quote": "“salvation is by grace through faith that works (notice it’s not faith plus works.)”",
+        "suggested_fix": "বন্ধনীর অংশটি এভাবে সংশোধন করুন: “লক্ষ করুন, এটি কর্মশীল বিশ্বাস—বিশ্বাসের সঙ্গে আলাদা করে কর্ম যোগ করা নয়।”",
+        "translation_quote": "“লক্ষ করুন, এটি বিশ্বাস ও কর্ম নয়, বিশ্বাসের সঙ্গে কর্ম নয়।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, párrafo 2",
+      "severity": "minor",
+      "source_quote": "Flipping through our medical book, I decided she might have appendicitis.",
+      "suggested_fix": "«Hojeando nuestro libro de medicina, decidí que quizá tuviera apendicitis.»",
+      "translation_quote": "hojeé nuestro libro de medicina y decidí que quizá tuviera apendicitis."
+    },
+    {
+      "location": "HTML, párrafo 5",
+      "severity": "minor",
+      "source_quote": "helping with record keeping",
+      "suggested_fix": "«ayudando con el mantenimiento de los registros»",
+      "translation_quote": "colaborando con los registros"
+    },
+    {
+      "location": "HTML, párrafo 9",
+      "severity": "minor",
+      "source_quote": "His daughters had heard that I was speaking that morning and had brought him from bed rest",
+      "suggested_fix": "«Sus hijas se habían enterado de que yo hablaría esa mañana y lo habían llevado desde el reposo en cama»",
+      "translation_quote": "lo habían llevado desde la cama, donde guardaba reposo"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

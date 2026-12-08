@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "264405a0-9014-4ad5-bff8-0177c8fcb568",
+    "response_id": "chatcmpl-Esyrd7V4ULm0BOzVDdAt0LD730eaL",
+    "usage": {
+      "completion_tokens": 567,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 381,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6371,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5268,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6938
+    }
+  },
+  "received_at": "2026-12-08T23:48:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraaf over Bonhoeffers spionage",
+        "severity": "major",
+        "source_quote": "“there was not much he wouldn’t do to give the impression to everyone that he was a good Nazi.”",
+        "suggested_fix": "“Als spion voor de verzetsbeweging deed hij bijna alles om iedereen de indruk te geven dat hij een goede nazi was.”",
+        "translation_quote": "“Als spion voor de verzetsbeweging deed hij weinig om iedereen de indruk te geven dat hij een goede nazi was.”"
+      },
+      {
+        "location": "Tussenkop vóór het citaat van Luther",
+        "severity": "minor",
+        "source_quote": "“Lying for God”",
+        "suggested_fix": "“Liegen voor God”",
+        "translation_quote": "“Lie liegen voor God”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

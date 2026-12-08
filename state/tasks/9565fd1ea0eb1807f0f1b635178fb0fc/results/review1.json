@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7daaf404-b617-4d89-af47-02db29d57c60",
+    "response_id": "chatcmpl-EsyrrujtMnhRMCwoXn6cZ2J88rPfF",
+    "usage": {
+      "completion_tokens": 561,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 475,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2419,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1316,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2980
+    }
+  },
+  "received_at": "2026-12-08T23:48:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "It’s Not Black and White, It’s Black + White",
+        "suggested_fix": "No es blanco y negro, es negro + blanco",
+        "translation_quote": "No es blanco o negro, es negro + blanco"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

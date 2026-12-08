@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3feeb3ed-5018-4ca2-b8a7-7e043bb60754",
+    "response_id": "chatcmpl-EsyrqO6xQJlZG8ksstJp4LeCNlomP",
+    "usage": {
+      "completion_tokens": 661,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2989,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1886,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3650
+    }
+  },
+  "received_at": "2026-12-08T23:47:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 2",
+        "severity": "minor",
+        "source_quote": "Some of these have revealed in tears how they had hoped almost against hope that they might witness mass revival.",
+        "suggested_fix": "इनमें से कुछ ने आँसुओं के साथ बताया है कि लगभग आशा छोड़ देने के बावजूद उन्हें जन-जागृति के साक्षी बनने की उम्मीद थी।",
+        "translation_quote": "इनमें से कुछ ने आँसुओं के साथ बताया है कि उन्हें लगभग निराशा के विरुद्ध आशा थी कि वे जन-जागृति के साक्षी बन सकेंगे।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

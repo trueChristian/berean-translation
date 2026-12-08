@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article body, paragraph beginning “För det andra” (1 John 5:14–15 quotation)",
+      "severity": "minor",
+      "source_quote": "“we know that we have the petitions that we desired of him”",
+      "suggested_fix": "Ändra till exempel till: ”så vet vi också att vi har fått det vi bett honom om” — utan ”redan”, som lägger till en tidsbetoning som inte finns i källtexten.",
+      "translation_quote": "“så vet vi också att vi redan har fått det vi bett honom om”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

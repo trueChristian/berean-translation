@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, list of traits others may see in us\",\"severity\":\"minor\",\"source_quote\":\"“self-centered” appears separately from “selfish” in the source list.\",\"suggested_fix\":\"Translate “self-centered” distinctly, for example “selfgesentreerd,” so the two source traits are not collapsed into the same word.\",\"translation_quote\":\"“selfsugtig” appears for both “self-centered” and “selfish.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 488,
+    "content_evidence_truncated": false,
+    "content_sha256": "f27b1abee4616c939e82f5bb1493186de004c1e27a8bffeb6ad2d86148d64c0e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 635,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5722,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4619,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6357
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

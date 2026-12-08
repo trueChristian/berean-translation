@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:47:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Schlussabsatz\",\"severity\":\"minor\",\"source_quote\":\"Those things will have devastating effects in our lives.\",\"suggested_fix\":\"Diese Dinge werden verheerende Folgen für unser Leben haben.\",\"translation_quote\":\"Diese Dinge können verheerende Folgen für unser Leben haben.\"},{\"location\":\"Bildbeschreibung (alt-Text)\",\"severity\":\"minor\",\"source_quote\":\"Watercolor painting of a boy hanging upside down from a snowy shed roof\",\"suggested_fix\":\"Aquarellbild eines Jungen, der kopfüber an einem verschneiten Schuppendach hängt\",\"translation_quote\":\"Aquarellbild eines Jungen, der kopfüber an einem verschneiten Schuppendach hängt\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 708,
+    "content_evidence_truncated": false,
+    "content_sha256": "1373b10b8f014e1c07fe9fe5dc34d29b37e5ac65cbd1945b3361875fa19f9cd0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 166,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3184,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2081,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3350
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

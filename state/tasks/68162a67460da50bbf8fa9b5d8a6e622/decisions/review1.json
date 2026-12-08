@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “There is nothing, therefore, that a good Christian…”",
+      "severity": "major",
+      "source_quote": "“as from a mammon of unrighteousness or a monster of iniquity”",
+      "suggested_fix": "Replace “گویا وہ ناراستی کا مامون یا بدکاری کا عفریت ہو” with “گویا وہ ناراستی کے مال و دولت کے بت یا بدکاری کا عفریت ہو” so the reference to mammon as wealth/idolatrous wealth is conveyed.",
+      "translation_quote": "“گویا وہ ناراستی کا مامون یا بدکاری کا عفریت ہو”"
+    },
+    {
+      "location": "Paragraph beginning “It is granted, the world now professes Christianity.”; paragraph beginning “Christians had nothing to fear from the heathen world…”",
+      "severity": "major",
+      "source_quote": "“ambition” (in the lists of passions opposed to the spirit of the Gospel)",
+      "suggested_fix": "Replace “بلند ہمتی” with “جاہ طلبی” in both passages; ambition here is a worldly, sinful appetite for status, not the virtue of high-mindedness.",
+      "translation_quote": "“غرور، لالچ، بلند ہمتی اور خودنمائی” and “غرور، شہوت پرستی، لالچ اور بلند ہمتی”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML article, paragraph beginning “Op de een of andere manier…”",
+      "severity": "minor",
+      "source_quote": "“our dismal failures will escort us to the front porch of our Lord”",
+      "suggested_fix": "Vervang “naar de voordeur van onze Heer begeleiden” door “naar de veranda van onze Heer begeleiden” om het beeld van de ‘front porch’ te behouden.",
+      "translation_quote": "“zullen onze sombere mislukkingen ons eerder naar de voordeur van onze Heer begeleiden”"
+    },
+    {
+      "location": "HTML article, paragraph beginning “Op de een of andere manier…”",
+      "severity": "minor",
+      "source_quote": "“an earthshaking experience”",
+      "suggested_fix": "Corrigeer “aardbev ingachtige” naar “aardbevingsachtige”.",
+      "translation_quote": "“een aardbev ingachtige ervaring”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

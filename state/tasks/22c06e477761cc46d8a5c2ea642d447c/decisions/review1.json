@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, daftar ayat, Matius 18:12",
+      "severity": "major",
+      "source_quote": "“doth he not leave the ninety and nine, and goeth into the mountains, and seeketh that which is gone astray?”",
+      "suggested_fix": "Ganti bagian tersebut menjadi: “bukankah ia akan meninggalkan yang sembilan puluh sembilan ekor, lalu pergi ke pegunungan untuk mencari yang tersesat itu?”",
+      "translation_quote": "“bukankah ia akan meninggalkan yang sembilan puluh sembilan ekor di pegunungan, lalu pergi mencari yang tersesat itu?”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4978cab4-0222-4981-817c-e3ae9496e84f",
+    "response_id": "chatcmpl-EsyrcP4CjAsK2CLIa7lLua9woT2oB",
+    "usage": {
+      "completion_tokens": 1044,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 911,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14735,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13632,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15779
+    }
+  },
+  "received_at": "2026-12-08T23:47:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “For all the customs…”",
+        "severity": "minor",
+        "source_quote": "“customs, maxims, politics, and thinking of the world”",
+        "suggested_fix": "Replace «τα αξιώματα» with «τα γνωμικά» or «οι αρχές» to convey “maxims.”",
+        "translation_quote": "«τα έθιμα, τα αξιώματα, η πολιτική και η σκέψη του κόσμου»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

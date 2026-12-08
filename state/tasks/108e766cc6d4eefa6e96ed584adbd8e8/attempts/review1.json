@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:47:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Baadhi ya wazazi huwatetea watoto wao waliopotea.”\",\"severity\":\"major\",\"source_quote\":\"“The problem was the church, so I’ll leave.” “It was the pastor, the schoolteacher, the school board.”\",\"suggested_fix\":\"“Tatizo lilikuwa kanisa, kwa hiyo nitaondoka.” “Tatizo lilikuwa mchungaji, mwalimu wa shule, au bodi ya shule.”\",\"translation_quote\":\"“Alikuwa mchungaji, mwalimu wa shule, au bodi ya shule.”\"},{\"location\":\"Paragraph beginning “Lakini labda kanisa linakubali...”\",\"severity\":\"minor\",\"source_quote\":\"“There was a national family in Costa Rica with nine children”\",\"suggested_fix\":\"Use a natural Kiswahili equivalent for a local family in the country, such as “Kulikuwa na familia ya wenyeji nchini Kosta Rika iliyokuwa na watoto tisa...”\",\"translation_quote\":\"“Kulikuwa na familia ya kitaifa nchini Kosta Rika iliyokuwa na watoto tisa...”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 988,
+    "content_evidence_truncated": false,
+    "content_sha256": "11e502e4d01c87d8da4dd3cf826caa7cb031cfee0a4566b503cdc4532fc1cbd7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1009,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 746,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11762,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10659,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12771
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

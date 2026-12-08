@@ -1,0 +1,73 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fb101645-425e-4705-8098-1700b34ff4cd",
+    "response_id": "chatcmpl-Esyrct0u0XmCogkwSrUJd5Fht4R8Q",
+    "usage": {
+      "completion_tokens": 692,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11488,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10385,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12180
+    }
+  },
+  "received_at": "2026-12-08T23:48:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "शीर्षक; पहले उद्धरण में भी यही पद",
+        "severity": "minor",
+        "source_quote": "But Mine Eye Spared Thee",
+        "suggested_fix": "शीर्षक को उद्धरण के अनुकूल करें, जैसे: “परन्तु मेरी आँख ने तुझ पर तरस खाया”।",
+        "translation_quote": "परन्तु मेरी आँख ने तुझ पर तरस खाया"
+      },
+      {
+        "location": "पहला उद्धरण",
+        "severity": "major",
+        "source_quote": "1 Sa. 24:10",
+        "suggested_fix": "संदर्भ को “1 शमू. 24:10” करें; यह शमूएल की पहली पुस्तक का संदर्भ है, शमूएल की दूसरी पुस्तक का नहीं।",
+        "translation_quote": "1 शमू. 24:10"
+      },
+      {
+        "location": "अनुभाग “करुणा”; अनुच्छेद 1",
+        "severity": "major",
+        "source_quote": "“The ability to communicate truths to others is an ability that some have as a natural gift”",
+        "suggested_fix": "वाक्यांश को “दूसरों तक सत्य पहुँचाने की क्षमता कुछ लोगों को स्वाभाविक वरदान के रूप में मिली होती है” करें।",
+        "translation_quote": "“दूसरों तक सत्य पहुँचाने की क्षमता कुछ लोगों को स्वाभाविक रूप से मिली होती है”"
+      },
+      {
+        "location": "अनुभाग “परमेश्वर की करुणा”; अनुच्छेद 1",
+        "severity": "major",
+        "source_quote": "“passing his son through the fire”",
+        "suggested_fix": "“अपने बेटे को आग में से निकालना” को “अपने बेटे को आग में से पार कराना” या “आग में बलि चढ़ाना” करें; मौजूदा अनुवाद में इस कृत्य का अर्थ बदल गया है।",
+        "translation_quote": "“अपने बेटे को आग में से निकालना”"
+      },
+      {
+        "location": "अनुभाग “बच्चों का पालन-पोषण”; अनुच्छेद 1",
+        "severity": "major",
+        "source_quote": "“Let them see you swallow the lump in your throat when you hear of another Catholic priest caught in fornication”",
+        "suggested_fix": "“जब आप सुनें कि एक और कैथोलिक पादरी व्यभिचार में पकड़ा गया है, तो उन्हें आपका गले में उठी गाँठ निगलना देखने दें” करें; मौजूदा वाक्य में बच्चों को खबर सुनने वाला बना दिया गया है।",
+        "translation_quote": "“जब वे किसी और कैथोलिक पादरी को व्यभिचार में पकड़े जाने की खबर सुनते हैं, तो आप गले में उठी गाँठ को निगलते हैं”"
+      },
+      {
+        "location": "अनुभाग “और फिर से दाऊद के पास”; अंतिम अनुच्छेद",
+        "severity": "major",
+        "source_quote": "“that I may receive fresh baptisms of this compassion”",
+        "suggested_fix": "“कि मुझे इस करुणा के नए बपतिस्मे मिलें” के बजाय “कि मैं इस करुणा के नए बपतिस्मों से भर जाऊँ” करें; स्रोत में ‘मैं’ को बपतिस्मे प्राप्त करने वाला बताया गया है।",
+        "translation_quote": "“कि मुझे इस करुणा के नए बपतिस्मे मिलें”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

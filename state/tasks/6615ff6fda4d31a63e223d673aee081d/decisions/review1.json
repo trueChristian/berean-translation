@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "First paragraph",
+      "severity": "minor",
+      "source_quote": "“nitroglycerine explosives and dynamite”",
+      "suggested_fix": "Replace “baruti ya baruti” with “baruti ya dinamiti” or another standard Kiswahili rendering of “dynamite.”",
+      "translation_quote": "“vilipuzi vya nitroglycerini na baruti ya baruti”"
+    },
+    {
+      "location": "Galatians 5:22–26 quotation and following paragraph",
+      "severity": "major",
+      "source_quote": "“they that are Christ’s have crucified the flesh with the affections and lusts” and “if we have not crucified the flesh”",
+      "suggested_fix": "Translate “the flesh” as the sinful nature or the flesh in its spiritual sense, rather than “miili” (physical bodies), in both places.",
+      "translation_quote": "“wale walio wa Kristo wameisulubisha miili yao pamoja na tamaa na ashiki zake” and “ikiwa hatujaisulubisha miili yetu”"
+    },
+    {
+      "location": "Paragraph beginning “How can we expect others…”",
+      "severity": "major",
+      "source_quote": "“How can we expect others to take an interest in our Master if this is what they see in us…”",
+      "suggested_fix": "Change “wengine wamvutie Bwana wetu” to wording meaning “others to become interested in our Master,” such as “wengine wapendezwe na Bwana wetu.”",
+      "translation_quote": "“Tunawezaje kutarajia wengine wamvutie Bwana wetu ikiwa hivi ndivyo wanavyotuona…”"
+    },
+    {
+      "location": "Final paragraph",
+      "severity": "minor",
+      "source_quote": "“a living sacrifice, wholly acceptable unto the Lord”",
+      "suggested_fix": "Render “wholly acceptable” as “anayekubalika kikamilifu” or equivalent, without adding “holy” unless it is present in the source wording.",
+      "translation_quote": "“dhabihu iliyo hai, takatifu, ya kumpendeza Bwana”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

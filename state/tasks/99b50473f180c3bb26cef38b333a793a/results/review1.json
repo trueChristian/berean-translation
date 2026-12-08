@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c130081b-d0e8-4eae-8c70-25dc3575139d",
+    "response_id": "chatcmpl-EsyrkCd39G0SpHftKQpiU8TVAOcC5",
+    "usage": {
+      "completion_tokens": 825,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 580,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3386,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2283,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4211
+    }
+  },
+  "received_at": "2026-12-08T23:48:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 2",
+        "severity": "minor",
+        "source_quote": "“the south wind would drift the snow all the way up to the roof on the short side”",
+        "suggested_fix": "“کبھی کبھی سردیوں میں جنوبی ہوا برف اڑا کر چھت کی چھوٹی طرف تک جمع کر دیتی تھی۔”",
+        "translation_quote": "“جنوبی ہوا برف کو دھکیل کر چھت کے نچلے حصے تک جمع کر دیتی تھی۔”"
+      },
+      {
+        "location": "Image alt text",
+        "severity": "minor",
+        "source_quote": "“Watercolor painting of a boy hanging upside down from a snowy shed roof”",
+        "suggested_fix": "“برف سے ڈھکے شیڈ کی چھت سے الٹا لٹکتے ہوئے لڑکے کی آبی رنگوں سے بنائی گئی پینٹنگ”",
+        "translation_quote": "“برف سے ڈھکے شیڈ کی چھت سے ایک لڑکا الٹا لٹکا ہوا ہے، اس کی آبی رنگ کی تصویر”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

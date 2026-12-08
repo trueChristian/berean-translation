@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e300f9d6-4fa8-46ee-81e9-493a4d7cf3bb",
+    "response_id": "chatcmpl-Esyrls1hWifM8L3PydI8zBMczsWhj",
+    "usage": {
+      "completion_tokens": 914,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 683,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11493,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10390,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12407
+    }
+  },
+  "received_at": "2026-12-08T23:48:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Eileen section, paragraph beginning “Nilipokuwa na miaka 19”",
+        "severity": "major",
+        "source_quote": "“a dear, godly home schooling family of ten children”",
+        "suggested_fix": "“familia yenye watoto kumi, yenye kumcha Mungu na iliyokuwa ikifundisha watoto wake nyumbani”",
+        "translation_quote": "“familia ya watu kumi iliyokuwa ikifundisha watoto wake nyumbani, familia yenye kumcha Mungu”"
+      },
+      {
+        "location": "Eileen section, paragraph beginning “Nilipokuwa na miaka 19”",
+        "severity": "major",
+        "source_quote": "“the glorious opportunity to witness the love of Jesus to souls everywhere we went”",
+        "suggested_fix": "“fursa tukufu ya kushuhudia upendo wa Yesu kwa watu kila mahali tulipoenda”",
+        "translation_quote": "“fursa tukufu ya kuzishuhudia nafsi kila mahali tulipoenda upendo wa Yesu”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

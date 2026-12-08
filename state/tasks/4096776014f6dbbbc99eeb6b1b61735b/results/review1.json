@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c72b7a3c-6a82-4a5a-bff2-0cd43b527352",
+    "response_id": "chatcmpl-EsyrjcTEIZWBq3A2hz8fJzGlyF966",
+    "usage": {
+      "completion_tokens": 725,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 566,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3294,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2191,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4019
+    }
+  },
+  "received_at": "2026-12-08T23:48:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 1",
+        "severity": "minor",
+        "source_quote": "unless the lukewarm and cold ones are awakened to their dangerous condition and revived",
+        "suggested_fix": "но если теплохладные и холодные не пробудятся, не осознают, насколько опасно их положение, и не переживут духовного обновления, это вряд ли можно назвать пробуждением.",
+        "translation_quote": "но если теплохладные и холодные не пробудятся и не осознают, насколько опасно их положение, это вряд ли можно назвать пробуждением."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe commençant « Le Royaume est-il encore enseigné aujourd’hui ? »",
+      "severity": "major",
+      "source_quote": "“This makes Jesus’ teaching irrelevant for today.”",
+      "suggested_fix": "Remplacer « Cela rend l’enseignement de Jésus sans pertinence pour aujourd’hui » par « Cela rend l’enseignement de Jésus sans pertinence aujourd’hui » ou « Cela rend l’enseignement de Jésus inopérant pour aujourd’hui », en conservant le sens que cet enseignement est jugé non pertinent.",
+      "translation_quote": "« Cela rend l’enseignement de Jésus sans pertinence pour aujourd’hui. »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

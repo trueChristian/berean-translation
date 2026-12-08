@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 1\",\"severity\":\"major\",\"source_quote\":\"“a recent grave robbery of a child”\",\"suggested_fix\":\"Sostituire «profanazione della tomba di un bambino» con «furto dalla tomba di un bambino» per rendere esplicito il furto indicato nel testo originale.\",\"translation_quote\":\"«una recente profanazione della tomba di un bambino»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 424,
+    "content_evidence_truncated": false,
+    "content_sha256": "b77acb0dfac68f5aa88b4a8fa9dd4e660d0c10c2bc79c1ec3b4452b39fefa801",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 680,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 554,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4040,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2937,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4720
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

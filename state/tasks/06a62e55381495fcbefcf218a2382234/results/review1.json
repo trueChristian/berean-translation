@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ee8d9d39-4b6b-4b1c-b33a-7c1c3e47d506",
+    "response_id": "chatcmpl-EsyrglkZlcyY7UhrwTNwLWPVGwuRR",
+    "usage": {
+      "completion_tokens": 861,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 668,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11580,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10477,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12441
+    }
+  },
+  "received_at": "2026-12-08T23:47:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "پہلا پیراگراف، داؤد کے تعاقب کا بیان",
+        "severity": "major",
+        "source_quote": "A man, an Old Testament man under the Law of Moses (and not New Testament grace), is being pursued by his enemy.",
+        "suggested_fix": "ایک آدمی، موسیٰ کی شریعت کے تحت عہدِ عتیق کا ایک آدمی (نہ کہ عہدِ جدید کے فضل کے تحت)، اپنے دشمن کے تعاقب کا نشانہ بن رہا ہے۔",
+        "translation_quote": "ایک آدمی، موسیٰ کی شریعت کے تحت عہدِ عتیق کا ایک آدمی (نہ کہ عہدِ جدید کے فضل کے تحت)، اپنے دشمن کے تعاقب میں ہے۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "03a103cf-94cc-430c-8f83-6ab4df2e69d3",
+    "response_id": "chatcmpl-Esyrq7IaLt5BLsF3734qIX8Lt8b2K",
+    "usage": {
+      "completion_tokens": 729,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 633,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12268,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11165,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12997
+    }
+  },
+  "received_at": "2026-12-08T23:48:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Publication note",
+        "severity": "minor",
+        "source_quote": "It has been set to modern English and slightly abridged.",
+        "suggested_fix": "Il a été reformulé en anglais moderne et légèrement abrégé.",
+        "translation_quote": "Il a été adapté en anglais moderne et légèrement abrégé."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

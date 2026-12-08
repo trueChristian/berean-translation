@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Primeira imagem, texto alternativo\",\"severity\":\"minor\",\"source_quote\":\"Ken Miller standing with his family outside a building\",\"suggested_fix\":\"Ken Miller de pé com a família diante de um edifício\",\"translation_quote\":\"Ken Miller com a família diante de um edifício\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 350,
+    "content_evidence_truncated": false,
+    "content_sha256": "34800dba240dbae185e96d973e6e38b5477aba9d4c8eeeb89455c56ca6baf0f4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 603,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6277,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5174,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6880
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

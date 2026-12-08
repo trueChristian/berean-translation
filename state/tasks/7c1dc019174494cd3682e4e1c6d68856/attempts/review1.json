@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"诗歌，第9节第1行\",\"severity\":\"minor\",\"source_quote\":\"In Christ, we are offered true freedom;\",\"suggested_fix\":\"在基督里，我们得以享有真正的自由；\",\"translation_quote\":\"在基督里，我们得着真正自由的应许；\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 323,
+    "content_evidence_truncated": false,
+    "content_sha256": "4ed48f79cfce019e6400d682da3ddba132f37e5f41db71248e0578358c66835d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 557,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 461,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3088,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1985,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3645
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"The moving of the Spirit in revival has been preceded by many prayers\",\"suggested_fix\":\"Της κίνησης του Πνεύματος στην αναζωπύρωση έχουν προηγηθεί πολλές προσευχές\",\"translation_quote\":\"Την κίνηση του Πνεύματος στην αναζωπύρωση έχουν προηγηθεί πολλές προσευχές\"},{\"location\":\"HTML paragraph 2\",\"severity\":\"major\",\"source_quote\":\"they had hoped almost against hope that they might witness mass revival\",\"suggested_fix\":\"πόσο πολύ είχαν ελπίσει, σχεδόν χωρίς να έχουν πια ελπίδες, ότι θα μπορούσαν να δουν μια μαζική αναζωπύρωση\",\"translation_quote\":\"πόσο ήλπιζαν, σχεδόν παρά τις ελπίδες τους, ότι θα μπορούσαν να δουν μια μαζική αναζωπύρωση\"},{\"location\":\"HTML paragraph 2\",\"severity\":\"major\",\"source_quote\":\"which will sweep the unsaved into the Kingdom\",\"suggested_fix\":\"η οποία θα οδηγήσει όσους δεν έχουν σωθεί στη Βασιλεία\",\"translation_quote\":\"η οποία θα οδηγήσει τους ασεβείς στη Βασιλεία\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 1406,
+    "content_evidence_truncated": false,
+    "content_sha256": "816cc3b472edd16e6069504e76bfb36de634e0e13435c6cc416f7aa3dd8886a5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 987,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 682,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3328,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2225,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4315
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

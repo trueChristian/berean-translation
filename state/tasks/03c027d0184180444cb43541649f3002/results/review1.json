@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c7b8828a-42d9-40d8-8f3c-ce516cb62690",
+    "response_id": "chatcmpl-EsyrasmJ8wniqkUnbkMdjlXWWC0BL",
+    "usage": {
+      "completion_tokens": 761,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 655,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4036,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2933,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4797
+    }
+  },
+  "received_at": "2026-12-08T23:47:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza beginning “As face to face you worship Me”",
+        "severity": "major",
+        "source_quote": "“As face to face you worship Me.”",
+        "suggested_fix": "Replace the line with “כשתשתחווה לי פנים אל פנים.”",
+        "translation_quote": "“כשנעבוד אותי פנים אל פנים,”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “There is nothing, therefore, that a good Christian…”\",\"severity\":\"major\",\"source_quote\":\"“as from a mammon of unrighteousness or a monster of iniquity”\",\"suggested_fix\":\"Replace “گویا وہ ناراستی کا مامون یا بدکاری کا عفریت ہو” with “گویا وہ ناراستی کے مال و دولت کے بت یا بدکاری کا عفریت ہو” so the reference to mammon as wealth/idolatrous wealth is conveyed.\",\"translation_quote\":\"“گویا وہ ناراستی کا مامون یا بدکاری کا عفریت ہو”\"},{\"location\":\"Paragraph beginning “It is granted, the world now professes Christianity.”; paragraph beginning “Christians had nothing to fear from the heathen world…”\",\"severity\":\"major\",\"source_quote\":\"“ambition” (in the lists of passions opposed to the spirit of the Gospel)\",\"suggested_fix\":\"Replace “بلند ہمتی” with “جاہ طلبی” in both passages; ambition here is a worldly, sinful appetite for status, not the virtue of high-mindedness.\",\"translation_quote\":\"“غرور، لالچ، بلند ہمتی اور خودنمائی” and “غرور، شہوت پرستی، لالچ اور بلند ہمتی”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1319,
+    "content_evidence_truncated": false,
+    "content_sha256": "1a3397fd15d4763e3d727afa25c5048677b58050c115caf9bc5784c9539344ee",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1068,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 762,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12982,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11879,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14050
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

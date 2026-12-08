@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b69edde4-978d-476a-95f1-fdbca63c1e75",
+    "response_id": "chatcmpl-Esys4VN5prCwRpH2SJvE9zZCtGKuy",
+    "usage": {
+      "completion_tokens": 1157,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 987,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5682,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4579,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6839
+    }
+  },
+  "received_at": "2026-12-08T23:48:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पैराग्राफ 3",
+        "severity": "minor",
+        "source_quote": "we thank God for His forgiveness through repentance and faith in the cleansing blood of Jesus",
+        "suggested_fix": "पदबंध को “पश्चाताप और यीशु के शुद्ध करने वाले लहू पर विश्वास के द्वारा परमेश्वर की क्षमा के लिए हम उसका धन्यवाद करते हैं” करें, ताकि क्षमा स्पष्ट रूप से परमेश्वर की हो।",
+        "translation_quote": "पश्चाताप और यीशु के शुद्ध करने वाले लहू पर विश्वास के द्वारा उनकी क्षमा के लिए हम परमेश्वर का धन्यवाद करते हैं"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

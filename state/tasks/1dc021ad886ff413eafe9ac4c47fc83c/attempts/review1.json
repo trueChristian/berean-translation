@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:47:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Avsnittet som begynner «Jeg har sett dokumentarer»\",\"severity\":\"major\",\"source_quote\":\"“I’m afraid I may lead others astray. Say, for example, that I show a little video about animals to some friends, and they become interested in watching motion pictures”\",\"suggested_fix\":\"«Jeg er redd for at jeg kan føre andre på avveier. Tenk for eksempel at jeg viser en liten video om dyr til noen venner, og at de blir interessert i å se filmer og begynner å se andre ting også.»\",\"translation_quote\":\"«jeg kan føre andre på avveier. Tenk for eksempel at jeg viser en liten video om dyr til noen venner, og at de blir interessert i å se levende bilder og begynner å se andre ting også.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 780,
+    "content_evidence_truncated": false,
+    "content_sha256": "6fc2f4a81989a20e9e5c29b699b67107cf5e9e89bf7648b13fcf20006c3c8553",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 194,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6333,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5230,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6527
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

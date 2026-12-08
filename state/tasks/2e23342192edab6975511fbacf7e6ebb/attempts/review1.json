@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, heading <h2>\",\"severity\":\"minor\",\"source_quote\":\"About the song on the opposite page ...\",\"suggested_fix\":\"Kuhusu wimbo ulio kwenye ukurasa unaokabiliana nao ...\",\"translation_quote\":\"Kuhusu wimbo ulio kwenye ukurasa wa pili ...\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 314,
+    "content_evidence_truncated": false,
+    "content_sha256": "530b48e9678503985498d1b67c62011d864451da21a9ccc589d8ed5ebceebf14",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 605,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 508,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1933,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 830,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2538
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

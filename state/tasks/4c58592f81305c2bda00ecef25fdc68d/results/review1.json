@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "47457c65-cf9a-4f79-a555-b682c302ee17",
+    "response_id": "chatcmpl-EsyriMuUqTKRDs5rHvm2PG9a3ABmL",
+    "usage": {
+      "completion_tokens": 954,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 801,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7222,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6119,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8176
+    }
+  },
+  "received_at": "2026-12-08T23:48:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Aside, paragraphs 2–4",
+        "severity": "minor",
+        "source_quote": "“he ‘gets to’!”; “gets to” pray, “gets to” share his wealth, “gets to” evangelize",
+        "suggested_fix": "Use wording that conveys the positive opportunity or privilege of doing these things, for example “kry die geleentheid om” or “kan met graagte”, rather than only permission.",
+        "translation_quote": "“hy ‘mag’!”; “’mag’ bid, sy rykdom deel, evangeliseer”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

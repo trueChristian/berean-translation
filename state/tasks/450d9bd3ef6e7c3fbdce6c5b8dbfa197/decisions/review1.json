@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة الرابعة",
+      "severity": "major",
+      "source_quote": "“soon after the fellowship meal”",
+      "suggested_fix": "استبدل «وجبة الشركة» بـ«وجبة المحبة» أو «الوجبة المشتركة» لتجنب الإيحاء بأنها وجبة تناول القربان.",
+      "translation_quote": "«بعد وجبة الشركة بوقت قصير»"
+    },
+    {
+      "location": "الفقرة الثانية",
+      "severity": "minor",
+      "source_quote": "“these last two months”",
+      "suggested_fix": "استبدل «الأشهر الأخيرة» بـ«هذين الشهرين الأخيرين» للحفاظ على المدة المحددة.",
+      "translation_quote": "«لم تكن الأشهر الأخيرة بهذا القدر من الشدة على أسرتي»"
+    },
+    {
+      "location": "الفقرة السادسة",
+      "severity": "minor",
+      "source_quote": "“We have since been on a bit of a sabbatical.”",
+      "suggested_fix": "استبدل «في فترة نقاهة قصيرة» بعبارة مثل «في فترة استراحة قصيرة»؛ فالنص لا يذكر تعافيًا من مرض.",
+      "translation_quote": "«ومنذ ذلك الحين ونحن في فترة نقاهة قصيرة»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

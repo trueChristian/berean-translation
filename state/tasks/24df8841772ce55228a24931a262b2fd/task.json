@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b401c8b442b440d8ab28688a98d5615d",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 11926
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 287,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12280,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11177,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12567
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Absatz beginnend „Zurück zur Kirchengeschichte“",
+      "severity": "major",
+      "source_quote": "“by our time in 2010, the vast majority of churches worldwide have dropped the use of the veil … and long hair as well.”",
+      "suggested_fix": "„… hatte die große Mehrheit der Kirchen weltweit den Gebrauch des Schleiers aufgegeben … und ebenso den Gebrauch langen Haars.“",
+      "translation_quote": "„… hatte die große Mehrheit der Kirchen weltweit den Schleiergebrauch aufgegeben … und auch langes Haar.“"
+    },
+    {
+      "location": "Absatz beginnend „Zu 1. Korinther 11,15 habe ich …“",
+      "severity": "major",
+      "source_quote": "“The older versions like the KJV, the RSV, and the ASV all stayed with simply translating anti to ‘for’”",
+      "suggested_fix": "„Ältere englische Übersetzungen wie die KJV, RSV und ASV blieben alle bei der einfachen Wiedergabe von <em>anti</em> mit dem englischen Wort „for“ …“",
+      "translation_quote": "„Ältere Versionen wie die KJV, RSV und ASV blieben alle bei der einfachen Übersetzung von <em>anti</em> mit „for“ …“"
+    }
+  ],
   "id": "24df8841772ce55228a24931a262b2fd",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "deu",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/0d84e7b37faae17a70f9303d4f9939fdf2ba157e872c5299e04eb28abcb1c610.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.091908,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "dca4d28c7d03f30a96ca90314ff339fd8d74682cc5d07c3f0665b7066be04244",
   "translation_model_actual": "gpt-6-luna"

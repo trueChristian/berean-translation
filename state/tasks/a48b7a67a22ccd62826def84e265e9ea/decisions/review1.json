@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 1",
+      "severity": "major",
+      "source_quote": "“a recent grave robbery of a child”",
+      "suggested_fix": "„eines kürzlichen Grabschändungsfalls am Grab eines Kindes“",
+      "translation_quote": "„einem beunruhigenden Fall kürzlicher Grabschändung an einem Kind“"
+    },
+    {
+      "location": "Paragraph 5",
+      "severity": "major",
+      "source_quote": "“They have had a tremendous impact on the community”",
+      "suggested_fix": "„Sie haben die Gemeinschaft vor Ort nachhaltig geprägt“",
+      "translation_quote": "„Sie haben die Gemeinde nachhaltig geprägt“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

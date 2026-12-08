@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bb83a988-bfdd-4501-88a9-7c1eb3ac5c74",
+    "response_id": "chatcmpl-EsyrznI0upkQoLfTjqsDSvwouxGdb",
+    "usage": {
+      "completion_tokens": 848,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 765,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8638,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7535,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9486
+    }
+  },
+  "received_at": "2026-12-08T23:48:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "A Shot Across the Bow",
+        "suggested_fix": "Un disparo de advertencia por delante de la proa",
+        "translation_quote": "Un disparo de advertencia"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

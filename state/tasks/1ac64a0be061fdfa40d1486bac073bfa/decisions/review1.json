@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Parágrafo iniciado por “Outra decisão deliberada...”",
+      "severity": "major",
+      "source_quote": "“most of the value was in the equipment, and I didn’t insure that”",
+      "suggested_fix": "“embora a maior parte do valor estivesse nos equipamentos, não fiz seguro para eles.”",
+      "translation_quote": "“embora a maior parte do seu valor estivesse nos equipamentos” e “não fazer seguro para o negócio”"
+    },
+    {
+      "location": "Diálogo após “Quando alguém nasce verdadeiramente de novo...”",
+      "severity": "minor",
+      "source_quote": "“priming the pump”",
+      "suggested_fix": "“... não precisam ficar... dando o impulso inicial.”",
+      "translation_quote": "“... não precisam ficar...” / “... alimentando a bomba.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

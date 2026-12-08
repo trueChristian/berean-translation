@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “If we read through our bibles…”; children’s-story example\",\"severity\":\"major\",\"source_quote\":\"“Then the ones that did not get to ‘tell mommy the news’ are disappointed.”\",\"suggested_fix\":\"Replace “Diejenigen, die „Mama die Neuigkeit erzählen“ durften, sind enttäuscht.” with “Diejenigen, die „Mama die Neuigkeit“ nicht erzählen durften, sind enttäuscht.”\",\"translation_quote\":\"“Diejenigen, die „Mama die Neuigkeit erzählen“ durften, sind enttäuscht.”\"},{\"location\":\"Section 3, paragraph beginning “I have marveled at how…”\",\"severity\":\"major\",\"source_quote\":\"“the very sons that told him the original story now have a completely different report—he is yet alive!”\",\"suggested_fix\":\"Revise to make clear that Jacob hears the new report from the sons: “Nun bringen ihm gerade die Söhne, die ihm damals die ursprüngliche Geschichte erzählt hatten, eine ganz andere Nachricht: Joseph lebt noch!”\",\"translation_quote\":\"“hören nun gerade die Söhne, die ihm damals die ursprüngliche Geschichte erzählt hatten, eine ganz andere Nachricht – er lebt noch!”\"},{\"location\":\"Paragraph beginning “If we read through our bibles…”; Proverbs 11:13 quotation\",\"severity\":\"minor\",\"source_quote\":\"“A talebearer revealeth secrets”\",\"suggested_fix\":\"Use a German rendering that conveys a gossip/tale-bearer rather than specifically a slanderer, for example: “Wer Klatsch verbreitet, plaudert Geheimnisse aus …”\",\"translation_quote\":\"“Ein Verleumder plaudert Geheimnisse aus”\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 1649,
+    "content_evidence_truncated": false,
+    "content_sha256": "e2175ff5eb3d08a6d07e7abf180486946e550cfcea0aca8d4cad9fd78d17c6d8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 817,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 440,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7925,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6822,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8742
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

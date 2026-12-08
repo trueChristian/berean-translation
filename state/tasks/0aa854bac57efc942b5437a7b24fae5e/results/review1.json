@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9a732044-9aa8-4cda-aa54-28924c53c034",
+    "response_id": "chatcmpl-Esyrnwjbjs9Qiu93LzQ2x4WU5eqB5",
+    "usage": {
+      "completion_tokens": 922,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 793,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5687,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4584,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6609
+    }
+  },
+  "received_at": "2026-12-08T23:47:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "پانچواں پیراگراف، 1 یوحنا 2:14 کا اقتباس",
+        "severity": "minor",
+        "source_quote": "and ye have overcome the wicked one",
+        "suggested_fix": "اس فقرے کو رواں اردو میں یوں کریں: «اور تم اُس شریر پر غالب آ چکے ہو»۔",
+        "translation_quote": "اور تم نے اس شریر پر غالب آ گئے ہو"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

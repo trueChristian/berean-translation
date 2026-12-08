@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf 3",
+      "severity": "minor",
+      "source_quote": "snapping and canning all those green beans",
+      "suggested_fix": "Ganti “mengalengkannya” dengan “mengalengkannya dalam kaleng” atau “mengalengkan semuanya” agar ungkapan tentang mengawetkan buncis terdengar alami.",
+      "translation_quote": "mematahkan ujung-ujung buncis dan mengalengkannya"
+    },
+    {
+      "location": "Paragraf 4",
+      "severity": "minor",
+      "source_quote": "the sights and sounds of familiar faces and hymns",
+      "suggested_fix": "Ubah menjadi “melihat wajah-wajah yang akrab dan mendengar himne-himne” agar jelas bahwa wajah dilihat dan himne didengar.",
+      "translation_quote": "pemandangan dan suara wajah-wajah yang akrab serta himne-himne"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 1\",\"severity\":\"major\",\"source_quote\":\"“a recent grave robbery of a child”\",\"suggested_fix\":\"Replace “grafschennis van een kind” with “grafroof van het graf van een kind” to convey that a child’s grave was robbed.\",\"translation_quote\":\"“de recente grafschennis van een kind”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 387,
+    "content_evidence_truncated": false,
+    "content_sha256": "fa3470f30c2810f66657a452499abedc8a29b89e3ecc817a85d811157330edcf",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 774,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 663,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3849,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2746,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4623
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

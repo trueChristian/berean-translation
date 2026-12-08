@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "71603442-de4c-4273-a25a-97346521a9ee",
+    "response_id": "chatcmpl-EsyroltmnE9vAfXfmun4Ou0qzd8lB",
+    "usage": {
+      "completion_tokens": 1016,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 853,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11893,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10790,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12909
+    }
+  },
+  "received_at": "2026-12-08T23:48:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, opening paragraph",
+        "severity": "minor",
+        "source_quote": "Jesus was sacrificed and offered up for all men",
+        "suggested_fix": "Jezus werd voor alle mensen geofferd en als offer aangeboden",
+        "translation_quote": "Jezus werd geofferd en overgeleverd voor alle mensen"
+      },
+      {
+        "location": "Subtitle",
+        "severity": "minor",
+        "source_quote": "An early Anabaptist article on salvation through the blood of Christ",
+        "suggested_fix": "Een vroeg artikel van de wederdopers over redding door het bloed van Christus",
+        "translation_quote": "Een vroeg wederdopers artikel over redding door het bloed van Christus"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c6720a8b-a7ab-4083-88d2-72bccf802bfd",
+    "response_id": "chatcmpl-EsyrX4nbSwtn3qE4j8imp1kNKzA2Z",
+    "usage": {
+      "completion_tokens": 827,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 692,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10463,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9360,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11290
+    }
+  },
+  "received_at": "2026-12-08T23:47:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "‘Kinderen opvoeden’ paragraph",
+        "severity": "minor",
+        "source_quote": "“another Catholic priest caught in fornication”",
+        "suggested_fix": "Vervang ‘op overspel is betrapt’ door ‘op seksuele immoraliteit is betrapt’ om de bredere betekenis van ‘fornication’ weer te geven.",
+        "translation_quote": "“wanneer je hoort dat er weer een katholieke priester op overspel is betrapt”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

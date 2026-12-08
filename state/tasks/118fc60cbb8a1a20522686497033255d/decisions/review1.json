@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “De kristna hade inget att frukta”",
+      "severity": "major",
+      "source_quote": "“not only of being ashamed out of the practice, but of losing the very notion of the piety of the Gospel”",
+      "suggested_fix": "Replace “inte bara att skämmas bort från att utöva fromheten” with “inte bara att skämmas bort från att utöva fromheten”",
+      "translation_quote": "“inte bara att skämmas bort från att utöva fromheten, utan också att förlora själva föreställningen om evangeliets fromhet”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

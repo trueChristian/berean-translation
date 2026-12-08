@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, question 3",
+      "severity": "minor",
+      "source_quote": "Do I confidentially pass on to another what was told to me in confidence?",
+      "suggested_fix": "क्या मैं गोपनीय रूप से बताई गई बात किसी दूसरे को बता देता हूँ?",
+      "translation_quote": "क्या मैं विश्वास में कही गई बात किसी दूसरे को गोपनीय रूप से बता देता हूँ?"
+    },
+    {
+      "location": "HTML, question 17",
+      "severity": "minor",
+      "source_quote": "Am I jealous, impure, critical, irritable, touchy or distrustful?",
+      "suggested_fix": "क्या मैं ईर्ष्यालु, अपवित्र, आलोचनात्मक, चिड़चिड़ा, जल्दी बुरा मानने वाला या दूसरों पर भरोसा न करने वाला हूँ?",
+      "translation_quote": "क्या मैं ईर्ष्यालु, अपवित्र, आलोचनात्मक, चिड़चिड़ा, जल्दी बुरा मानने वाला या अविश्वासी हूँ?"
+    },
+    {
+      "location": "HTML, question 20",
+      "severity": "minor",
+      "source_quote": "Is there anyone whom I fear, dislike, disown, criticize, hold a resentment toward or disregard?",
+      "suggested_fix": "क्या कोई ऐसा है जिससे मैं डरता हूँ, जिसे नापसंद करता हूँ, जिसे अपना मानने से इनकार करता हूँ, जिसकी आलोचना करता हूँ, जिसके प्रति मन में रोष रखता हूँ या जिसकी उपेक्षा करता हूँ?",
+      "translation_quote": "क्या कोई ऐसा है जिससे मैं डरता हूँ, जिसे नापसंद करता हूँ, जिससे संबंध तोड़ता हूँ, जिसकी आलोचना करता हूँ, जिसके प्रति मन में रोष रखता हूँ या जिसकी उपेक्षा करता हूँ?"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

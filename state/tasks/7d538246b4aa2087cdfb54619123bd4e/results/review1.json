@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "30a1c278-23e9-4e50-a893-0083f8a4cc78",
+    "response_id": "chatcmpl-Esyrr0zaYCKJ5gCWgA3fM0nvbulsA",
+    "usage": {
+      "completion_tokens": 621,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10767,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9664,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11388
+    }
+  },
+  "received_at": "2026-12-08T23:48:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац «Иисус», о женщине, обвинённой в прелюбодеянии",
+        "severity": "major",
+        "source_quote": "We find Him telling an adulteress, caught in the very act, that he does not condemn her.",
+        "suggested_fix": "Заменить «Мы видим, как Он говорит женщине, пойманной на самом месте прелюбодеяния, что не осуждает её» на «Мы видим, как Он говорит женщине, застигнутой на самом месте прелюбодеяния, что Он не осуждает её» (или ясно обозначить, что речь о женщине, а не о Нём).",
+        "translation_quote": "Мы видим, как Он говорит женщине, пойманной на самом месте прелюбодеяния, что не осуждает её."
+      },
+      {
+        "location": "Абзац «Божественное естество», второе предложение",
+        "severity": "major",
+        "source_quote": "His very Presence then fills your new heart, making all things new.",
+        "suggested_fix": "Исправить субъект: «Его Самого тогда наполнит ваше новое сердце» на «Его присутствие наполнит ваше новое сердце, обновляя всё» (с сохранением смысла оригинала).",
+        "translation_quote": "Его Самого тогда наполнит ваше новое сердце, и всё станет новым."
+      },
+      {
+        "location": "Абзац «Дисциплина и сострадание», о словах пророка Иеремии",
+        "severity": "major",
+        "source_quote": "“… my soul shall weep in secret places for your pride; mine eyes shall weep sore, and run down with tears, because the Lord’s flock is carried away captive.” Je. 13:17",
+        "suggested_fix": "Исправить цитату по смыслу оригинала: «…душа моя будет тайно плакать о гордости вашей; глаза мои будут горько плакать и течь слезами, потому что стадо Господне отведено в плен». Иер. 13:17",
+        "translation_quote": "«…душа моя будет тайно плакать о гордости вашей; глаза мои будут плакать без остановки и источать слёзы, ибо стадо Господне отведено в плен». Иер. 13:17"
+      },
+      {
+        "location": "Абзац «И снова возвращаемся к Давиду», описание Божьего присутствия",
+        "severity": "major",
+        "source_quote": "His very Presence then fills your new heart, making all things new.",
+        "suggested_fix": "Заменить ошибочное «Его Самого тогда наполнит ваше новое сердце» на «Его присутствие наполнит ваше новое сердце»; далее сохранить мысль о том, что всё становится новым.",
+        "translation_quote": "Его Самого тогда наполнит ваше новое сердце, и всё станет новым."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

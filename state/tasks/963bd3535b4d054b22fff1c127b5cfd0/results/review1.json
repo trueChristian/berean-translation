@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "288d09d9-7367-4bb0-891f-4e316a218650",
+    "response_id": "chatcmpl-EsyriwWpqTiIYXLsukWaaMQh45s6M",
+    "usage": {
+      "completion_tokens": 765,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 508,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5853,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4750,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6618
+    }
+  },
+  "received_at": "2026-12-08T23:48:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Hebreeën 11:32-38” — Scripture quotation",
+        "severity": "major",
+        "source_quote": "“tortured, not accepting deliverance, that they might obtain a better resurrection”",
+        "suggested_fix": "Vervang dit gedeelte door: “gemarteld; zij aanvaardden hun bevrijding niet, omdat zij een betere opstanding wilden verkrijgen”",
+        "translation_quote": "‘gemarteld en aan hun bevrijding deden zij niet mee, omdat zij een betere opstanding wilden verkrijgen”"
+      },
+      {
+        "location": "HTML, paragraph beginning “Hebreeën 11:32-38” — Scripture quotation",
+        "severity": "minor",
+        "source_quote": "“They were stoned, they were sawn in two, were tempted, were slain with the sword.”",
+        "suggested_fix": "Vertaal “were tempted” als “werden verzocht” om het te onderscheiden van beproeving of op de proef gesteld worden.",
+        "translation_quote": "“Zij werden gestenigd, in tweeën gezaagd, beproefd, met het zwaard gedood.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

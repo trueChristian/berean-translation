@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Stanza 2, line 1\",\"severity\":\"major\",\"source_quote\":\"Shine, Lord, and my terror shall cease;\",\"suggested_fix\":\"האר, אדון, ופחדי יחדל;\",\"translation_quote\":\"האר, אדון, ואימתי תחדל;\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 293,
+    "content_evidence_truncated": false,
+    "content_sha256": "1955dd9e6cbcd9f4dd67e03b325700341337adbe6af28acdd6fd9b72fd2708a7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 579,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 482,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1744,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 641,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2323
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

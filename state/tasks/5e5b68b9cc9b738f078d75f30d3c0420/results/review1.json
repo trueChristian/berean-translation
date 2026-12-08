@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0dc30f6d-8c40-42f9-9398-f347c4c82e29",
+    "response_id": "chatcmpl-EsyroTpi2cu98ssgnEOSzaih6vI2W",
+    "usage": {
+      "completion_tokens": 618,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 482,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6069,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4966,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6687
+    }
+  },
+  "received_at": "2026-12-08T23:48:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Nuestra hija mayor»",
+        "severity": "major",
+        "source_quote": "“both of which are pushing the Covid vaccine”",
+        "suggested_fix": "Replace «ambas cosas la impulsan a vacunarse contra la COVID» with «ambas cosas promueven la vacuna contra la COVID» to preserve the source’s claim about the two activities, rather than saying they are prompting her to get vaccinated.",
+        "translation_quote": "«ambas cosas la impulsan a vacunarse contra la COVID»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

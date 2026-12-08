@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b401c8b442b440d8ab28688a98d5615d",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 8438
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 982,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 858,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8791,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7688,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9773
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Why would our God…”",
+      "severity": "minor",
+      "source_quote": "Why does He often hide His will from our searching and aching hearts?",
+      "suggested_fix": "祂为什么常常向我们那寻求、忧伤的心隐藏祂的旨意？",
+      "translation_quote": "祂为什么常常向我们探寻、痛苦的心隐藏祂的旨意？"
+    }
+  ],
+  "finished_at": "2026-12-08T23:48:34+00:00",
   "id": "75fe713d30abe7dcc9d8c69afae4a2dc",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "cmn",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/59352af0d1577277ac10a70a4e93f59d27d4cb59c88bf2dfbbd92636552da4dc.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.090299,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "63b5280cd65e56cfac8a3dec95aa46166dd45e3c1923e05495762edc539d0463",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "336b63c3-6736-426d-b1cb-7966becd22fa",
+    "response_id": "chatcmpl-EsyrmISt2zFYiBstw13MJDWTz7c8V",
+    "usage": {
+      "completion_tokens": 705,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 463,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6109,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5006,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6814
+    }
+  },
+  "received_at": "2026-12-08T23:48:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Vi claramente que estava...”",
+        "severity": "major",
+        "source_quote": "“...choosing to enjoy the ‘pleasures’ of sin for a season and thus to lose out in eternity.”",
+        "suggested_fix": "“...escolhendo desfrutar dos ‘prazeres’ do pecado por algum tempo e, assim, ficar de fora na eternidade.”",
+        "translation_quote": "“...escolhendo desfrutar dos ‘prazeres’ do pecado por algum tempo e, assim, perder a eternidade.”"
+      },
+      {
+        "location": "Paragraph beginning “Então fiz um voto...”",
+        "severity": "major",
+        "source_quote": "“Do I want to lose my soul and my God for empty, evil vanity that will soon pass away?”",
+        "suggested_fix": "“Será que quero perder minha alma e meu Deus por uma vaidade vazia e maligna que em breve desaparecerá?”",
+        "translation_quote": "“Quero perder minha alma e meu Deus por uma vaidade vazia e maligna que em breve desaparecerá?”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

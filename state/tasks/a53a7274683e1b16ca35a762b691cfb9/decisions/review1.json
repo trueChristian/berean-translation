@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Las armas de nuestra guerra, párrafo introductorio",
+      "severity": "major",
+      "source_quote": "“through God we shall tread down our enemies.”",
+      "suggested_fix": "Sustituir la cita por «por medio de Dios pisotearemos a nuestros enemigos» para conservar el sentido impreso.",
+      "translation_quote": "«por medio de Dios haremos proezas»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "29249960-4a50-4884-88d1-82e19b7bed88",
+    "response_id": "chatcmpl-Esyri9jEvyOhzLo98lGVh74feEtOv",
+    "usage": {
+      "completion_tokens": 129,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5829,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4726,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5958
+    }
+  },
+  "received_at": "2026-12-08T23:48:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Once your daughter is old enough…”",
+        "severity": "major",
+        "source_quote": "Maybe it is necessary for her to help with financial needs or maybe there’s not enough to do at home",
+        "suggested_fix": "Labda ni lazima asaidiwe kukidhi mahitaji ya kifedha au labda hakuna kazi za kutosha nyumbani",
+        "translation_quote": "Labda ni lazima asaidiwe mahitaji ya kifedha, au labda hakuna kazi za kutosha nyumbani"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

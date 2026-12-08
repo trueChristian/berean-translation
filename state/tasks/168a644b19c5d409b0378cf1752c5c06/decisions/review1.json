@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문, 3·6문단",
+      "severity": "minor",
+      "source_quote": "“Dad was running the chainsaw” / “Dad was running the chainsaw, so he didn’t hear my desperate cries.”",
+      "suggested_fix": "두 곳의 “전기톱”을 “체인톱”으로 바꾸어 동력원이 전기라고 특정하지 않도록 합니다.",
+      "translation_quote": "“아버지는 전기톱을 돌리고 있었고” / “아버지는 전기톱을 돌리고 있어서”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

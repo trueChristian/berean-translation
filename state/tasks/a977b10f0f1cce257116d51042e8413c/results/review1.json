@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "011a5436-032f-4df6-9249-be9b643ab3af",
+    "response_id": "chatcmpl-EsyrskdKaKrrHolFvlLIFS70EnXeP",
+    "usage": {
+      "completion_tokens": 832,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 640,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3947,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2844,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4779
+    }
+  },
+  "received_at": "2026-12-08T23:48:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poème, strophe commençant « My li’l mtungi, son, you are »",
+        "severity": "major",
+        "source_quote": "“Your life, my living water pure / Must bear, prepare; so fresh and cool”",
+        "suggested_fix": "Reformuler pour que la vie du fils porte et prépare l’eau vive pure, fraîche et fraîchement rafraîchissante, plutôt que de dire que l’eau doit elle-même être portée et préparée. Par exemple : « Que ta vie porte et prépare mon eau vive et pure, / Si fraîche et fraîchement rafraîchissante… »",
+        "translation_quote": "« Dans ta vie, mon eau vive et pure / Doit être portée et préparée, si fraîche et pure »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

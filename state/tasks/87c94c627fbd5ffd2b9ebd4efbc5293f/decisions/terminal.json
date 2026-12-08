@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 3",
+      "severity": "minor",
+      "source_quote": "the cleansing blood of Jesus",
+      "suggested_fix": "Replace «το καθαρτικό αίμα του Ιησού» with «το αίμα του Ιησού που καθαρίζει» to avoid the unintended purgative sense of «καθαρτικό».",
+      "translation_quote": "στο καθαρτικό αίμα του Ιησού"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

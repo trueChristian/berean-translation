@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:47:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"प्रेम की सामर्थ\",\"severity\":\"major\",\"source_quote\":\"“He openeth not the house of his prisoners.”\",\"suggested_fix\":\"“वह अपने बंदियों को मुक्त नहीं करता।”\",\"translation_quote\":\"“वह अपने बंदियों का घर नहीं खोलता।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 441,
+    "content_evidence_truncated": false,
+    "content_sha256": "e5cfadd8a76a13da1cecad29e54008b7dad4a3153ce5b7edd92387a5ae887131",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 712,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 614,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11348,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10245,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12060
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Primo paragrafo",
+      "severity": "minor",
+      "source_quote": "“Huddled beneath its groves of banyan and twisted pine trees”",
+      "suggested_fix": "Concordare il participio con «comunità»: «Raccolta sotto i boschetti di alberi di banyan e pini contorti»",
+      "translation_quote": "“Raccolto sotto i boschetti di alberi di banyan e pini contorti”"
+    },
+    {
+      "location": "Paragrafo che inizia «Il giorno dopo»",
+      "severity": "minor",
+      "source_quote": "“I requisitioned a jeep and a speaking driver”",
+      "suggested_fix": "Eliminare la specificazione non presente nel testo fonte, per esempio: «requisii una jeep e un autista e tornai a Shimabuku»",
+      "translation_quote": "“requisii una jeep e un autista che sapesse parlare inglese e tornai a Shimabuku”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

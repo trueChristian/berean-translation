@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "da07c0e3-9ae2-4d24-9768-0c464e7234f2",
+    "response_id": "chatcmpl-EsyrgV4XkHcS3nGgenhOcIG6tOCtK",
+    "usage": {
+      "completion_tokens": 603,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 507,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3242,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2139,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3845
+    }
+  },
+  "received_at": "2026-12-08T23:48:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 7, quotation from James 4:4",
+        "severity": "minor",
+        "source_quote": "“Friendship of the world is enmity with God”",
+        "suggested_fix": "«مصادقة العالم عداوة لله»",
+        "translation_quote": "«محبة العالم عداوة لله»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

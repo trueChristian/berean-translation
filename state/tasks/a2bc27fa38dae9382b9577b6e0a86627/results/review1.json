@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4c95c40e-6e5c-4136-a70e-62b76cf98858",
+    "response_id": "chatcmpl-EsyrqBvdNLjJwF0JB44pbaqvEy8FP",
+    "usage": {
+      "completion_tokens": 962,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 723,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5018,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3915,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5980
+    }
+  },
+  "received_at": "2026-12-08T23:48:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph 9",
+        "severity": "major",
+        "source_quote": "I requisitioned a jeep and a speaking driver",
+        "suggested_fix": "Replace «έναν οδηγό που μιλούσε αγγλικά» with «έναν οδηγό που μπορούσε να συνεννοηθεί», without specifying a language.",
+        "translation_quote": "επίταξα ένα τζιπ και έναν οδηγό που μιλούσε αγγλικά"
+      },
+      {
+        "location": "Article paragraph 11, hymn title, also repeated in paragraph 12",
+        "severity": "minor",
+        "source_quote": "“All Hail the Power of Jesus’ Name”",
+        "suggested_fix": "Translate the title in both occurrences to convey the call to hail the power of Jesus’ name, rather than naming Jesus as Lord; for example, «Χαίρετε τη δύναμη του ονόματος του Ιησού».",
+        "translation_quote": "«Δόξα στον Ιησού, τον Κύριο»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

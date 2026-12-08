@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 3; also paragraph 8 for the related wording",
+      "severity": "major",
+      "source_quote": "“The situation is desperate, but we are not desperate. We have not come experientially to holy desperation” and “When the saints become as desperate as the situation”",
+      "suggested_fix": "In paragraph 3, distinguish urgent resolve from hopelessness: for example, “상황은 절박하지만, 우리는 아직 절박해지지 않았습니다. … 거룩한 절박함에 이르지 못했습니다.” Keep paragraph 8’s existing “절박해지면.”",
+      "translation_quote": "“상황은 절망적이지만, 우리는 절망하지 않습니다. … 거룩한 절망에 우리는 아직 경험적으로 이르지 못했습니다.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

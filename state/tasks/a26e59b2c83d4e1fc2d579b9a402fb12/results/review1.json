@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f0e77bbd-50e2-4d5c-8329-8aa1396afde7",
+    "response_id": "chatcmpl-Esys7YpLJ4ETu6KjeVLLpDJocP56Q",
+    "usage": {
+      "completion_tokens": 383,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 242,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3337,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2234,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3720
+    }
+  },
+  "received_at": "2026-12-08T23:48:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “A Change of Allegiance è arricchito…”",
+        "severity": "minor",
+        "source_quote": "“including one of the belt buckles worn by Nazi soldiers”",
+        "suggested_fix": "Replace “tra cui una di una fibbia da cintura indossata dai soldati nazisti” with “tra cui una fotografia di una fibbia da cintura indossata dai soldati nazisti”.",
+        "translation_quote": "“tra cui una di una fibbia da cintura indossata dai soldati nazisti”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4328e57b-2f09-4d6e-943c-309b05813981",
+    "response_id": "chatcmpl-EsyrkcVZqjtpoLUdCvyup8RfkvbYS",
+    "usage": {
+      "completion_tokens": 840,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 694,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5737,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4634,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6577
+    }
+  },
+  "received_at": "2026-12-08T23:48:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 2",
+        "severity": "major",
+        "source_quote": "Most of this was done by example, not that she always had perfect lectures ready when I needed them.",
+        "suggested_fix": "Die meeste hiervan het sy deur haar voorbeeld gedoen, nie omdat sy altyd volmaakte lesings gereed gehad het wanneer ek dit nodig gehad het nie.",
+        "translation_quote": "Die meeste hiervan het sy deur haar voorbeeld geleer, nie omdat sy altyd volmaakte lesings gereed gehad het wanneer ek dit nodig gehad het nie."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9f0a67e5-6f57-439f-8477-21402c0f8875",
+    "response_id": "chatcmpl-EsyrpVilTfePMIIa7gXOch0qlouex",
+    "usage": {
+      "completion_tokens": 1000,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 637,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3786,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2683,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4786
+    }
+  },
+  "received_at": "2026-12-08T23:48:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पाँचवाँ अनुच्छेद",
+        "severity": "major",
+        "source_quote": "“We have confused evangelism with revival” and “We have imagined that we had a revival every time a church paid out of debt.”",
+        "suggested_fix": "दोनों जगह “पुनरुत्थान” के बदले “आध्यात्मिक जागृति” लिखें; उदाहरण: “हमने सुसमाचार-प्रचार को आध्यात्मिक जागृति समझ लिया है” और “हमने कल्पना की है कि हर बार जब कोई कलीसिया अपना कर्ज़ चुका देती है, तो आध्यात्मिक जागृति आ गई।”",
+        "translation_quote": "“हमने सुसमाचार-प्रचार को पुनरुत्थान समझ लिया है” और “हमने कल्पना की है कि हर बार जब कोई कलीसिया अपना कर्ज़ चुका देती है, तो पुनरुत्थान हो गया।”"
+      },
+      {
+        "location": "सातवाँ अनुच्छेद",
+        "severity": "major",
+        "source_quote": "“But how could such a prayer produce revival?” and “—and that is revival.”",
+        "suggested_fix": "दोनों जगह “पुनरुत्थान” के बदले “आध्यात्मिक जागृति” लिखें; उदाहरण: “लेकिन ऐसी प्रार्थना से आध्यात्मिक जागृति कैसे आ सकती है?” और “—और यही आध्यात्मिक जागृति है।”",
+        "translation_quote": "“लेकिन ऐसी प्रार्थना से पुनरुत्थान कैसे हो सकता है?” और “—और यही पुनरुत्थान है।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

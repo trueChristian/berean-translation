@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"We have not learned that we are too far gone\",\"suggested_fix\":\"Δεν έχουμε καταλάβει ότι η κατάστασή μας είναι πια πολύ προχωρημένη\",\"translation_quote\":\"Δεν έχουμε μάθει ότι έχουμε φτάσει πολύ μακριά\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 432,
+    "content_evidence_truncated": false,
+    "content_sha256": "c73e1e4e2e88f509f0793a588cfd8f304e980f1ed5a730bca056b40ed1423c23",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 810,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 704,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4040,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2937,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4850
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

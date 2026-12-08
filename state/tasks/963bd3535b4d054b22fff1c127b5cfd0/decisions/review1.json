@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Hebreeën 11:32-38” — Scripture quotation",
+      "severity": "major",
+      "source_quote": "“tortured, not accepting deliverance, that they might obtain a better resurrection”",
+      "suggested_fix": "Vervang dit gedeelte door: “gemarteld; zij aanvaardden hun bevrijding niet, omdat zij een betere opstanding wilden verkrijgen”",
+      "translation_quote": "‘gemarteld en aan hun bevrijding deden zij niet mee, omdat zij een betere opstanding wilden verkrijgen”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Hebreeën 11:32-38” — Scripture quotation",
+      "severity": "minor",
+      "source_quote": "“They were stoned, they were sawn in two, were tempted, were slain with the sword.”",
+      "suggested_fix": "Vertaal “were tempted” als “werden verzocht” om het te onderscheiden van beproeving of op de proef gesteld worden.",
+      "translation_quote": "“Zij werden gestenigd, in tweeën gezaagd, beproefd, met het zwaard gedood.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

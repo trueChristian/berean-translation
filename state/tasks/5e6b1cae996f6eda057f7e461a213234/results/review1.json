@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7479d7d0-649d-4a81-bfda-0fe268da241d",
+    "response_id": "chatcmpl-EsyrgOwIgyIXje8Df31WKd950E4Gy",
+    "usage": {
+      "completion_tokens": 879,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 742,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3964,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2861,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4843
+    }
+  },
+  "received_at": "2026-12-08T23:48:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, stanza beginning “My li’l mtungi, son, you are” (third line)",
+        "severity": "major",
+        "source_quote": "Your life, my living water pure / Must bear, prepare;",
+        "suggested_fix": "Hidupmu harus membawa dan menyiapkan air hidup-Ku yang murni;",
+        "translation_quote": "Hidupmu, air hidup-Ku yang murni, / Harus kauemban dan kaupersiapkan;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

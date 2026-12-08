@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, Dean Stump’s response after “What did he say?”",
+      "severity": "major",
+      "source_quote": "“I go a fishing!”",
+      "suggested_fix": "«أنا ذاهب للصيد بالسمك!»",
+      "translation_quote": "«أنا ذاهب للصيد!»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Se oía un canto», hymn titles",
+      "severity": "minor",
+      "source_quote": "“Fairest Lord Jesus”",
+      "suggested_fix": "«Señor Jesús, el más hermoso»",
+      "translation_quote": "«El más hermoso, Jesús»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

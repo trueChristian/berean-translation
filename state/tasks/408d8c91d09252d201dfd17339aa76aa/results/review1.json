@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a5f1a1fc-5ca6-4102-99f3-3b6a71beb2fa",
+    "response_id": "chatcmpl-Esyrf7gGh08KWLQiEiIbVo8RfnMUp",
+    "usage": {
+      "completion_tokens": 856,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 705,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10560,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9457,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11416
+    }
+  },
+  "received_at": "2026-12-08T23:48:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section « La compassion d’Étienne », paragraph beginning « Cela nous ramène à David »",
+        "severity": "major",
+        "source_quote": "“Stephen was pure man, but a New Testament regenerated man”",
+        "suggested_fix": "Remplacer « Étienne était un homme pur » par « Étienne était purement humain » pour préserver le contraste entre Jésus, Dieu et homme, et Étienne, un homme régénéré du Nouveau Testament.",
+        "translation_quote": "« Étienne était un homme pur, mais un homme régénéré du Nouveau Testament »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

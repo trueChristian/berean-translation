@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section 1, descriptions of the fearful and the whoremongers\",\"severity\":\"major\",\"source_quote\":\"“The fearful” (NKJV, cowardly) ... “The whoremongers” (NKJV, sexually immoral)\",\"suggested_fix\":\"Replace “NBV21” with “NKJV” in both parenthetical labels to preserve the source’s Bible-version attribution.\",\"translation_quote\":\"“De angsthazen” (NBV21: lafhartigen) ... “De hoereerders” (NBV21: seksueel immorelen)\"},{\"location\":\"Source note, contact details\",\"severity\":\"minor\",\"source_quote\":\"“Robert Lehigh, Editor”\",\"suggested_fix\":\"Translate the role as “Robert Lehigh, redacteur”.\",\"translation_quote\":\"“Robert Lehigh, Editor”\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 746,
+    "content_evidence_truncated": false,
+    "content_sha256": "071f85a6df27e254045555d9b1f54735d7eb67c7097b6d21c6a343c580aca729",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1022,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 815,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10523,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9420,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11545
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

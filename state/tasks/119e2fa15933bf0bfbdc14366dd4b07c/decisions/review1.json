@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 5",
+      "severity": "major",
+      "source_quote": "I climbed up and walked over to the side where it was further down to the ground.",
+      "suggested_fix": "আমি ওপরে উঠে সেই পাশে গেলাম, যেদিকটা মাটি থেকে নিচু ছিল।",
+      "translation_quote": "আমি ওপরে উঠে সেই পাশে গেলাম, যেদিকটা মাটি থেকে বেশি উঁচুতে।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

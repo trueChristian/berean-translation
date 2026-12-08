@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "54c34556-6421-47ea-9528-f986bd105b88",
+    "response_id": "chatcmpl-EsyrkCYCnRBHBTcp3IWk4lMeqB2A7",
+    "usage": {
+      "completion_tokens": 638,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 536,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4461,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3358,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5099
+    }
+  },
+  "received_at": "2026-12-08T23:48:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац о серии «Благочестивый дом» на DVD",
+        "severity": "major",
+        "source_quote": "We are requiring it be used in a group setting.",
+        "suggested_fix": "Мы требуем, чтобы её использовали в группе.",
+        "translation_quote": "Мы просим использовать её в группе."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

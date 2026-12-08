@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b401c8b442b440d8ab28688a98d5615d",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 10402
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1279,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 921,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10755,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9652,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12034
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Section 4, paragraph beginning “In verse 16”; concluding paragraph",
+      "severity": "major",
+      "source_quote": "“the Bright and Morning Star” … “like a bright star in the early morning which heralds the end of the night, and the dawn of a new day”",
+      "suggested_fix": "Replace ״כוכב הנוגה הבהיר״ with ״כוכב השחר הבוהק״ in both places, so the title means the bright morning star rather than specifically the planet Venus.",
+      "translation_quote": "״כוכב הנוגה הבהיר״; ״דומה לכוכב בוהק המופיע בשעות הבוקר המוקדמות״; ״וכוכב הנוגה הבהיר יופיע״"
+    },
+    {
+      "location": "Section 5, subsection “a. The last invitation” and subsection “c. The last promise”",
+      "severity": "minor",
+      "source_quote": "“believe the message of the gospel”",
+      "suggested_fix": "Replace ״בשורת הבשורה״ with ״מסר הבשורה״ in both places.",
+      "translation_quote": "״להאמין לבשורת הבשורה״"
+    },
+    {
+      "location": "Section 4, paragraph beginning “In verse 16”",
+      "severity": "minor",
+      "source_quote": "“the Root and Offspring of David”",
+      "suggested_fix": "Replace ״שורש וזרע דוד״ with ״שורש וצאצא של דוד״ for clear contemporary Hebrew.",
+      "translation_quote": "״שורש וזרע דוד״"
+    }
+  ],
   "id": "3803c2b6cff11788699e3f67357a88f6",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "heb",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/9c9c3ea23dbad3cb4b0fed783a0f3bbefb6b6c4f6d080868413288696609237e.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.091249,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "a139052e8782656d8916215a6a8293794d2364503fb001ff022ff98efc8291ab",
   "translation_model_actual": "gpt-6-luna"

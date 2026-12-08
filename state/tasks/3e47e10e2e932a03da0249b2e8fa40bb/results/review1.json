@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "61ce3599-a1ed-4aae-80ed-58984b24157a",
+    "response_id": "chatcmpl-EsyrYZDZG7GxvaH8cc4sE0EoHM2VL",
+    "usage": {
+      "completion_tokens": 235,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4164,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3061,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4399
+    }
+  },
+  "received_at": "2026-12-08T23:48:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, párrafo 2",
+        "severity": "minor",
+        "source_quote": "Flipping through our medical book, I decided she might have appendicitis.",
+        "suggested_fix": "«Hojeando nuestro libro de medicina, decidí que quizá tuviera apendicitis.»",
+        "translation_quote": "hojeé nuestro libro de medicina y decidí que quizá tuviera apendicitis."
+      },
+      {
+        "location": "HTML, párrafo 5",
+        "severity": "minor",
+        "source_quote": "helping with record keeping",
+        "suggested_fix": "«ayudando con el mantenimiento de los registros»",
+        "translation_quote": "colaborando con los registros"
+      },
+      {
+        "location": "HTML, párrafo 9",
+        "severity": "minor",
+        "source_quote": "His daughters had heard that I was speaking that morning and had brought him from bed rest",
+        "suggested_fix": "«Sus hijas se habían enterado de que yo hablaría esa mañana y lo habían llevado desde el reposo en cama»",
+        "translation_quote": "lo habían llevado desde la cama, donde guardaba reposo"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

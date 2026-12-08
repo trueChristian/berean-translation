@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "413c6793-73e1-47de-ac1d-99a39e5198c1",
+    "response_id": "chatcmpl-Esyrvk17T2r8XA1W2wnDmNOFTZO4h",
+    "usage": {
+      "completion_tokens": 605,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 492,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11218,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10115,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11823
+    }
+  },
+  "received_at": "2026-12-08T23:48:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz beginnend „Eltern reagieren oft falsch“",
+        "severity": "minor",
+        "source_quote": "“You’ll load up your washer, your dog, and… yourself.”",
+        "suggested_fix": "„Sie werden Ihre Waschmaschine, Ihren Hund und … sich selbst einpacken.“",
+        "translation_quote": "„Sie werden Ihre Waschmaschine, Ihren Hund und … sich selbst einladen.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

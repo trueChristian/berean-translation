@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Title\",\"severity\":\"minor\",\"source_quote\":\"A Self-Examination Test\",\"suggested_fix\":\"«Тест для самоиспытания»\",\"translation_quote\":\"Самопроверка\"},{\"location\":\"HTML, paragraph beginning «Есть ли в какой-либо сфере…»\",\"severity\":\"minor\",\"source_quote\":\"Am I defeated in any part of my life?\",\"suggested_fix\":\"«Потерпел ли я поражение в какой-либо сфере своей жизни?»\",\"translation_quote\":\"Есть ли в какой-либо сфере моей жизни поражение?\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 660,
+    "content_evidence_truncated": false,
+    "content_sha256": "903ca2e16b7c987d00c252969bac12d04951b02147b28cb35d672acbbe0c1676",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 549,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 406,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2347,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1244,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2896
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Covid-19 section, paragraph 1\",\"severity\":\"major\",\"source_quote\":\"Many governments also shut down places of worship and in extreme cases some have even forbidden believers from singing together.\",\"suggested_fix\":\"Baie regerings het ook plekke van aanbidding gesluit, en in uiterste gevalle het sommige regerings gelowiges selfs verbied om saam te sing.\",\"translation_quote\":\"Baie regerings het ook plekke van aanbidding gesluit, en in uiterste gevalle het sommige gelowiges selfs verbied om saam te sing.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 585,
+    "content_evidence_truncated": false,
+    "content_sha256": "912b1dd77ef28dcf232ebb0c9e83a4251fb2e7f3043624da096d8f5cd4c3922e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 721,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 567,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9180,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8077,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9901
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

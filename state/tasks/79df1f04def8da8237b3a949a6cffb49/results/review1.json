@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "81347881-937e-4b4e-a11f-c35ce8bfc344",
+    "response_id": "chatcmpl-Esyrg0zOGaaXQa5vpAGFw2IYO1jF5",
+    "usage": {
+      "completion_tokens": 574,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 457,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4546,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3443,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5120
+    }
+  },
+  "received_at": "2026-12-08T23:48:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة تحت العنوان «5. اتجه سليمان إلى الرب»",
+        "severity": "minor",
+        "source_quote": "he was fed with every dainty thing this earth could produce",
+        "suggested_fix": "وقد أُطعم كل ما لذّ وطاب مما تستطيع هذه الأرض أن تنتجه",
+        "translation_quote": "وقد نال كل صنف من النعم التي تستطيع هذه الأرض أن تنتجها"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

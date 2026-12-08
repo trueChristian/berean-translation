@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b401c8b442b440d8ab28688a98d5615d",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 4423
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 653,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 407,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4777,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3674,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5430
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Section 2, first paragraph",
+      "severity": "major",
+      "source_quote": "“the monotony that haunted his earthly life”",
+      "suggested_fix": "Badilisha “ukiritimba uliomsumbua katika maisha yake ya duniani” kuwa “uchovu wa maisha yake ya duniani uliomsumbua.”",
+      "translation_quote": "“ukiritimba uliomsumbua katika maisha yake ya duniani”"
+    },
+    {
+      "location": "Section 4, first paragraph",
+      "severity": "major",
+      "source_quote": "“Solomon found no solution to his monotony in luxury and liquor and learning”",
+      "suggested_fix": "Badilisha “Sulemani hakupata suluhisho la ukiritimba wake katika anasa za kifahari, pombe na elimu” kuwa “Sulemani hakupata suluhisho la uchovu wa maisha yake katika anasa za kifahari, pombe na elimu.”",
+      "translation_quote": "“Sulemani hakupata suluhisho la ukiritimba wake katika anasa za kifahari, pombe na elimu”"
+    }
+  ],
   "id": "934113715b8c2bde8cc65a82c2111388",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "swa",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/a3aa01b2617252c5d8912bf032ec223e26e6b4931a65744ba299ed53859b0049.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.087589,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "8c1c5a7d4d0b03e02f04972f0dfa06c4aea5d779cd7cd4b1c8160ddb0d9a46ff",
   "translation_model_actual": "gpt-6-luna"

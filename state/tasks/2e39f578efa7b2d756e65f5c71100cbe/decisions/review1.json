@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, Absatz 6",
+      "severity": "major",
+      "source_quote": "Am I self-conscious, self-pitying, or self-justifying?",
+      "suggested_fix": "Bin ich selbstbezogen, selbstmitleidig oder selbstgerecht?",
+      "translation_quote": "Bin ich gehemmt, selbstmitleidig oder selbstgerecht?"
+    },
+    {
+      "location": "HTML, Absatz 11",
+      "severity": "major",
+      "source_quote": "Do I pray about the money I spend?",
+      "suggested_fix": "Bete ich über das Geld, das ich ausgebe?",
+      "translation_quote": "Bete ich für das Geld, das ich ausgebe?"
+    },
+    {
+      "location": "HTML, Absatz 13",
+      "severity": "major",
+      "source_quote": "Do I disobey God in anything?",
+      "suggested_fix": "Ungehorsam ich Gott in irgendeiner Sache?",
+      "translation_quote": "Ungehorsam bin ich Gott in irgendeiner Sache?"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

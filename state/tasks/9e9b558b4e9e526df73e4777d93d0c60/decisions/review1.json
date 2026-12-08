@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, list of traits others may see in us",
+      "severity": "minor",
+      "source_quote": "“self-centered” appears separately from “selfish” in the source list.",
+      "suggested_fix": "Translate “self-centered” distinctly, for example “selfgesentreerd,” so the two source traits are not collapsed into the same word.",
+      "translation_quote": "“selfsugtig” appears for both “self-centered” and “selfish.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

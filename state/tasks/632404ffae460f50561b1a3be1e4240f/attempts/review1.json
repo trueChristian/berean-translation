@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"A Self-Examination Test\",\"suggested_fix\":\"자기 성찰 점검\",\"translation_quote\":\"자기 성찰을 위한 질문\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 237,
+    "content_evidence_truncated": false,
+    "content_sha256": "b7858ef227257beb2fa15f8b347043ad7979229d502f9d7d3925c2e50b22b4e4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 812,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 733,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2363,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1260,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3175
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Aside, paragraph 3",
+      "severity": "minor",
+      "source_quote": "The principles of the kingdom of God seem like so much “legalism” to such an one!",
+      "suggested_fix": "De principes van Gods koninkrijk lijken zulke mensen puur wetticisme!",
+      "translation_quote": "De principes van Gods koninkrijk lijken zulke mensen pure ‘wetticisme’!"
+    },
+    {
+      "location": "Aside, paragraph 4",
+      "severity": "minor",
+      "source_quote": "the man who has thrown his whole heart into glorifying God upon the earth",
+      "suggested_fix": "De man die daarentegen zijn hele hart heeft gericht op het verheerlijken van God op aarde, ...",
+      "translation_quote": "De man die daarentegen zijn hele hart heeft gezet op het verheerlijken van God op aarde, ..."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

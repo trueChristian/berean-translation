@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4d1c2399-7f95-47a6-8780-e08317535747",
+    "response_id": "chatcmpl-EsyrdtNe2sxgg3N88hDdoo7suoFsx",
+    "usage": {
+      "completion_tokens": 862,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 648,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3948,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2845,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4810
+    }
+  },
+  "received_at": "2026-12-08T23:48:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 3",
+        "severity": "minor",
+        "source_quote": "snapping and canning all those green beans",
+        "suggested_fix": "Ganti “mengalengkannya” dengan “mengalengkannya dalam kaleng” atau “mengalengkan semuanya” agar ungkapan tentang mengawetkan buncis terdengar alami.",
+        "translation_quote": "mematahkan ujung-ujung buncis dan mengalengkannya"
+      },
+      {
+        "location": "Paragraf 4",
+        "severity": "minor",
+        "source_quote": "the sights and sounds of familiar faces and hymns",
+        "suggested_fix": "Ubah menjadi “melihat wajah-wajah yang akrab dan mendengar himne-himne” agar jelas bahwa wajah dilihat dan himne didengar.",
+        "translation_quote": "pemandangan dan suara wajah-wajah yang akrab serta himne-himne"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

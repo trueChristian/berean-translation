@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3569ad6a-ff00-4628-b6fd-139c357bf9dd",
+    "response_id": "chatcmpl-EsyrjilMDMChxKKGdyW0UgALGnFBV",
+    "usage": {
+      "completion_tokens": 915,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 796,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12256,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11153,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13171
+    }
+  },
+  "received_at": "2026-12-08T23:48:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Rachetés, paragraphe commençant par « Jacob »",
+        "severity": "minor",
+        "source_quote": "“Jacob, the chandler, writes”",
+        "suggested_fix": "Remplacer « Jacob, le chandelier » par « Jacob, le fabricant de chandelles » (ou une autre désignation française équivalente).",
+        "translation_quote": "« Jacob, le chandelier, écrit »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

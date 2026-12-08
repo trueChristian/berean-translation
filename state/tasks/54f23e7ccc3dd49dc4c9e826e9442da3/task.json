@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b401c8b442b440d8ab28688a98d5615d",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 23135
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 983,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 829,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 23462,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 22359,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 24445
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Opening quotation, paragraph 2",
+      "severity": "minor",
+      "source_quote": "These campaigns have let no human thing touch it, because God shall be praised for every blessing that comes to it.",
+      "suggested_fix": "Hierdie veldtogte is nie deur enigiets mensliks besoedel nie, want God moet geprys word vir elke seën wat daarmee gepaardgaan.",
+      "translation_quote": "Ons het nie toegelaat dat enige menslike ding hierdie veldtogte raak nie, want God moet geprys word vir elke seën wat daarmee gepaardgaan."
+    }
+  ],
+  "finished_at": "2026-12-08T23:48:20+00:00",
   "id": "54f23e7ccc3dd49dc4c9e826e9442da3",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "afr",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/9d2738a0c4782f7a126014eb6490999e17eb4ce6216668a684042ff79e65158e.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.136973,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "d65b0d4e4aceba6ee5b165b65fa3661eb59782afda58ff9d8993e38ff91b6312",
   "translation_model_actual": "gpt-6-luna"

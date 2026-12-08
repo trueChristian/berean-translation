@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “David maakte dit mee”\",\"severity\":\"major\",\"source_quote\":\"“And his father had not displeased him at any time in saying, Why hast thou done so?”\",\"suggested_fix\":\"Vervang dit deel door: “Zijn vader had hem nooit ongenoegen getoond door te zeggen: ‘Waarom heb je dat gedaan?’”\",\"translation_quote\":\"“Zijn vader had hem nooit tijdens zijn leven berispt door te zeggen: Waarom heb je dat gedaan?”\"},{\"location\":\"Paragraph beginning “Maar misschien is de kerk het ermee eens”\",\"severity\":\"major\",\"source_quote\":\"“There was a national family in Costa Rica with nine children”\",\"suggested_fix\":\"Vervang “een inheems gezin in Costa Rica” door “een gezin uit Costa Rica”.\" ,\"translation_quote\":\"“Er was een inheems gezin in Costa Rica met negen kinderen”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 887,
+    "content_evidence_truncated": false,
+    "content_sha256": "568737d66148d092aebcc94f898e6b00ef09ba4a4a190d56cf348bfe95b35256",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 873,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 651,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11091,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9988,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11964
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

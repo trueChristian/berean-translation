@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Image alt text\",\"severity\":\"minor\",\"source_quote\":\"Grayscale illustration of a robed figure kneeling in prayer beside a stone building\",\"suggested_fix\":\"«Чёрно-белая иллюстрация: фигура в одеянии преклонила колени в молитве рядом с каменным зданием»\",\"translation_quote\":\"«Черно-белая иллюстрация: облачённый в одежду фигура преклонила колени в молитве рядом с каменным зданием»\"},{\"location\":\"Opening appeal paragraph\",\"severity\":\"minor\",\"source_quote\":\"“...seven things I believe we must do thoroughly, honestly, and consistently...”\",\"suggested_fix\":\"«...обдумать семь вещей, которые, как я считаю, мы должны тщательно, честно и последовательно осуществлять...»\",\"translation_quote\":\"«...серьёзно, честно и последовательно обдумать семь вещей, которые, как я считаю, мы должны сделать...»\"},{\"location\":\"Paragraph beginning “Yet in spite of the strong points...”\",\"severity\":\"minor\",\"source_quote\":\"“the ‘city set on a hill’”\",\"suggested_fix\":\"«городом, стоящим на холме»\",\"translation_quote\":\"«городом, стоящим на вершине горы»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1520,
+    "content_evidence_truncated": false,
+    "content_sha256": "36047fae7bf06072ddac3a6454eaf58a9376d2a09a2d18322754fb640d14da70",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 976,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 667,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9002,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7899,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9978
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

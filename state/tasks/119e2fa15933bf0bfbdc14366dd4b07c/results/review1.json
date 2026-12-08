@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "aa5b6003-54b7-442f-bfec-1863546b11f6",
+    "response_id": "chatcmpl-EsyrdDxTCHXj107qVbJeLD3kbYYuT",
+    "usage": {
+      "completion_tokens": 544,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 427,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3402,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2299,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3946
+    }
+  },
+  "received_at": "2026-12-08T23:47:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 5",
+        "severity": "major",
+        "source_quote": "I climbed up and walked over to the side where it was further down to the ground.",
+        "suggested_fix": "আমি ওপরে উঠে সেই পাশে গেলাম, যেদিকটা মাটি থেকে নিচু ছিল।",
+        "translation_quote": "আমি ওপরে উঠে সেই পাশে গেলাম, যেদিকটা মাটি থেকে বেশি উঁচুতে।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

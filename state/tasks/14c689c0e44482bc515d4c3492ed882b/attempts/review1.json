@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:47:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"Do I confidentially pass on to another what was told to me in confidence?\",\"suggested_fix\":\"Apakah saya menyampaikan kepada orang lain secara rahasia sesuatu yang dipercayakan kepada saya secara rahasia?\",\"translation_quote\":\"Apakah saya menyampaikan kepada orang lain, dengan menyatakan bahwa hal itu rahasia, sesuatu yang dipercayakan kepada saya secara rahasia?\"},{\"location\":\"Paragraph 20\",\"severity\":\"minor\",\"source_quote\":\"Is there anyone whom I fear, dislike, disown, criticize, hold a resentment toward or disregard?\",\"suggested_fix\":\"Adakah seseorang yang saya takuti, tidak sukai, tolak, kritik, dendami, atau abaikan?\",\"translation_quote\":\"Adakah seseorang yang saya takuti, tidak sukai, sangkal, kritik, dendami, atau abaikan?\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 866,
+    "content_evidence_truncated": false,
+    "content_sha256": "c5565cedfb07f5d77aa32f1efb9d90366546f2bc8886dcc70ff1c6b4c2624d47",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 616,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 401,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2337,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1234,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2953
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "431cdfa9-fff0-456d-a1fc-aad339e1d077",
+    "response_id": "chatcmpl-Esyrtxm6aFJPc4DmzsHXpJTxWhc6g",
+    "usage": {
+      "completion_tokens": 527,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 382,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5695,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4592,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6222
+    }
+  },
+  "received_at": "2026-12-08T23:47:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «يا ليديا، احمي احتشام ابنتكِ وحياءها»",
+        "severity": "minor",
+        "source_quote": "“Don’t buy tight leggings and t-shirts for her to wear to bed.”",
+        "suggested_fix": "استبدلي «وقمصانًا قصيرة» بـ «وقمصان تي شيرت»؛ فالنص لا يصف القمصان بأنها قصيرة.",
+        "translation_quote": "«لا تشتري لها سراويل ضيقة وقمصانًا قصيرة لترتديها في الفراش.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

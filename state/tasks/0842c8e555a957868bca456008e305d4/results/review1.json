@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "28392189-e77d-479f-82db-6ee0c929cc05",
+    "response_id": "chatcmpl-EsyrvZbpMfW47b9a9p89ZrQcWyYDA",
+    "usage": {
+      "completion_tokens": 520,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 394,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4835,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3732,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5355
+    }
+  },
+  "received_at": "2026-12-08T23:47:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "첫 번째 인용문, 전도서 2:11",
+        "severity": "major",
+        "source_quote": "“all was vanity and vexation of spirit”",
+        "suggested_fix": "“모두 헛되고 마음에 괴로움만 남았으며”처럼 ‘심령의 괴로움’이라는 뜻을 살려 수정하십시오.",
+        "translation_quote": "“모두 헛되어 바람을 잡으려는 것이며”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

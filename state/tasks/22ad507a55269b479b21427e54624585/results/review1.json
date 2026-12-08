@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f83f108a-8dc1-48ab-85d5-33164f96f7cc",
+    "response_id": "chatcmpl-EsyrbGzGsok0Z4TaUZXAuPcs5TY2X",
+    "usage": {
+      "completion_tokens": 975,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 805,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15958,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14855,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16933
+    }
+  },
+  "received_at": "2026-12-08T23:47:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «Αυτή η ιεραποστολή…», quoted list of adornments",
+        "severity": "minor",
+        "source_quote": "“the mantles and the wimples and the crisping pins”",
+        "suggested_fix": "Replace «τους μανδύες, τα πέπλα και τις κατσουφισμένες καρφίτσες» with «τους μανδύες, τα πέπλα και τις καρφίτσες για μπούκλες»",
+        "translation_quote": "«τους μανδύες, τα πέπλα και τις κατσουφισμένες καρφίτσες»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

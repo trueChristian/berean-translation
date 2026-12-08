@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first paragraph",
+      "severity": "minor",
+      "source_quote": "He attacks body, mind and spirit.",
+      "suggested_fix": "Han angriper kropp, sinne och ande.",
+      "translation_quote": "Han angriper kropp, själ och ande."
+    },
+    {
+      "location": "HTML, third paragraph",
+      "severity": "minor",
+      "source_quote": "puttering around with pet projects and halfway measures",
+      "suggested_fix": "...och pysslar med egna favoritprojekt och halvhjärtade åtgärder.",
+      "translation_quote": "...och pysslar med käpphästar och halvhjärtade åtgärder."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

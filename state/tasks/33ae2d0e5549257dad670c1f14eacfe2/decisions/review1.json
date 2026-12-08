@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 5 (quoted prayer)",
+      "severity": "major",
+      "source_quote": "“Even so, come, Lord Jesus; avenge me of mine adversary.”",
+      "suggested_fix": "Replace the quoted prayer with: ’بے شک، اے خداوند یسوع، آ؛ میرے مخالف کے مقابلے میں میرا انصاف کر۔‘",
+      "translation_quote": "’ہاں، اے خداوند یسوع، آ! میرے مخالف سے میرا انتقام لے۔‘"
+    },
+    {
+      "location": "HTML, paragraphs 3 and 7; title",
+      "severity": "minor",
+      "source_quote": "“holy desperation, the extremity which is God’s opportunity”; “When the saints become as desperate as the situation”; title: “Desperation and Revival”",
+      "suggested_fix": "Where “desperation” names the urgent extremity that drives reliance on God, use a phrase such as “انتہائی بے بسی” rather than “مایوسی”; for example: “ہم نے ابھی تک اس مقدس بے بسی کا تجربہ نہیں کیا، جو وہ انتہا ہے جہاں خدا کے لیے موقع پیدا ہوتا ہے۔” Consider “شدید بے بسی اور بیداری” for the title.",
+      "translation_quote": "“اس مقدس مایوسی تک رسائی حاصل نہیں کی”; “مقدسین صورتِ حال جتنے مایوس ہو جائیں گے”; title: “مایوسی اور بیداری”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

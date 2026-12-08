@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "812b162d-44d3-4737-baea-283c0cf49d7e",
+    "response_id": "chatcmpl-EsyriojeFC7txFLuUs8Pu4NofRI1V",
+    "usage": {
+      "completion_tokens": 796,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 661,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5366,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4263,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6162
+    }
+  },
+  "received_at": "2026-12-08T23:48:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 8, explanation of prayer",
+        "severity": "minor",
+        "source_quote": "To ask, requires humility by depending upon, and trusting a source other than yourself.",
+        "suggested_fix": "To ask kunahitaji unyenyekevu wa kumtegemea na kukitumaini chanzo kingine badala yako mwenyewe.",
+        "translation_quote": "Kuomba kunahitaji unyenyekevu wa kumtegemea na kumtumaini mtu mwingine badala yako mwenyewe."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

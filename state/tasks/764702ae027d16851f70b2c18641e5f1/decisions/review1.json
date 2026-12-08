@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "पैराग्राफ 3",
+      "severity": "major",
+      "source_quote": "The American frontier was also ablaze with war between the colonist and Native American tribes.",
+      "suggested_fix": "अमेरिकी सीमांत प्रदेश भी उपनिवेशवादियों और मूल अमेरिकी जनजातियों के बीच युद्ध की आग में झुलस रहा था।",
+      "translation_quote": "अमेरिकी सीमांत प्रदेश भी उपनिवेशवादियों और मूल अमेरिकी जनजातियों के बीच युद्ध की आग में झुलस रहा था।"
+    },
+    {
+      "location": "पैराग्राफ 8",
+      "severity": "major",
+      "source_quote": "He loved a nation and made it his own even though he was not her native son.",
+      "suggested_fix": "वे एक राष्ट्र से प्रेम करते थे और उसे अपना बना लिया, हालाँकि वे वहाँ के मूल निवासी नहीं थे।",
+      "translation_quote": "वे एक राष्ट्र से प्रेम करते थे और उसे अपना बना लिया, हालाँकि वे उसके मूल निवासी नहीं थे।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

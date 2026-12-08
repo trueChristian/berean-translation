@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0d47501d-d540-41e2-9946-7f00c2c0ca96",
+    "response_id": "chatcmpl-EsyrmzrOhd5NwLkLX9rjDaLJlUOzJ",
+    "usage": {
+      "completion_tokens": 954,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 658,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4255,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3152,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5209
+    }
+  },
+  "received_at": "2026-12-08T23:48:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पहला अनुच्छेद, पतरस का उद्धरण",
+        "severity": "minor",
+        "source_quote": "“Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour.”",
+        "suggested_fix": "उद्धरण में घूमते-फिरने का भाव जोड़ें, जैसे: “सचेत हो, जागते रहो; क्योंकि तुम्हारा विरोधी शैतान गर्जनेवाले सिंह के समान घूमता फिरता है और इस खोज में रहता है कि किस को फाड़ खाए।”",
+        "translation_quote": "“सचेत हो, जागते रहो; क्योंकि तुम्हारा विरोधी शैतान गर्जनेवाले सिंह के समान इस खोज में रहता है, कि किस को फाड़ खाए।”"
+      },
+      {
+        "location": "तीसरा अनुच्छेद, हरी फलियाँ तोड़ने के काम का वर्णन",
+        "severity": "minor",
+        "source_quote": "“snapping and canning all those green beans”",
+        "suggested_fix": "“हरी फलियों को तोड़कर और डिब्बों में संरक्षित करने”",
+        "translation_quote": "“हरी फलियों के डंठल तोड़ने और उन्हें डिब्बों में संरक्षित करने”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

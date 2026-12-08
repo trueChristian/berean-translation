@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문, 목록 세 번째 항목\",\"severity\":\"major\",\"source_quote\":\"the Father with His own dear Son\",\"suggested_fix\":\"아버지의 사랑하는 아들과 함께 아버지의 나라를 나누어 받게 됩니다\",\"translation_quote\":\"아버지의 사랑하는 독생자와 함께 아버지의 나라를 나누어 받게 됩니다\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 411,
+    "content_evidence_truncated": false,
+    "content_sha256": "598056fce1b164805b40f2c9320156dc102d4310c4ac0842ae35469984570390",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 768,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 651,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1919,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 816,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2687
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

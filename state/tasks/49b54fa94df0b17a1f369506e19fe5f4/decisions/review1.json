@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Stycket som börjar ”Detta är molnets välsignade tjänst”",
+      "severity": "minor",
+      "source_quote": "“the flat and featureless stratus clouds”",
+      "suggested_fix": "Ändra ”de platta och särpräglade stratusmolnen” till ”de platta och jämna stratusmolnen” (eller ”de platta och form- och detaljlösa stratusmolnen”) för att återge att molnen saknar särdrag.",
+      "translation_quote": "”de platta och särpräglade stratusmolnen”"
+    },
+    {
+      "location": "Samma stycke",
+      "severity": "minor",
+      "source_quote": "“with an arsenal of gloom”",
+      "suggested_fix": "Ändra ”ett helt arsenal av dysterhet” till ”en hel arsenal av dysterhet”.",
+      "translation_quote": "”ett helt arsenal av dysterhet”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

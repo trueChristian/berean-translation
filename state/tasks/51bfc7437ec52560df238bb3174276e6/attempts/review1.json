@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"“we also had no income for three months”\",\"suggested_fix\":\"Ändra till: ”utan hade inte heller någon inkomst på tre månader.”\",\"translation_quote\":\"“utan hade också ingen inkomst på tre månader”\"},{\"location\":\"HTML, paragraph 10\",\"severity\":\"minor\",\"source_quote\":\"“His daughters had heard that I was speaking that morning and had brought him from bed rest”\",\"suggested_fix\":\"Ändra ”hade tagit honom från hans sängläge” till exempelvis ”hade hämtat honom trots att han ordinerats sängläge”.\",\"translation_quote\":\"“hade tagit honom från hans sängläge”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 728,
+    "content_evidence_truncated": false,
+    "content_sha256": "4c5706f18200d6655e794cfa19217a7ce4a77eec0ca124234f410fd53f057739",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 666,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 479,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4251,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3148,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4917
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

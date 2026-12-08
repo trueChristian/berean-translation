@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cf41df61-abde-4809-b2f0-ef757e6be81d",
+    "response_id": "chatcmpl-EsyroGCyHruAY0vpqg1YPefqln33l",
+    "usage": {
+      "completion_tokens": 1312,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1118,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10883,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9780,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12195
+    }
+  },
+  "received_at": "2026-12-08T23:48:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة الأولى، سيرة بي دي",
+        "severity": "major",
+        "source_quote": "I had struggled and failed in allowing my heart and mind to be infatuated with thoughts about girls in my younger years",
+        "suggested_fix": "استبدل العبارة بـ«كنت قد جاهدت، لكنني أخفقت في منع قلبي وعقلي من الاستغراق في أفكار الافتتان بالفتيات في سنوات صباي» لتوضيح أنه أخفق في منع ذلك، لا أنه أخفق في السماح به.",
+        "translation_quote": "كنت قد صرعت وفشلت في السماح لقلبي وعقلي بأن يستغرقا في أفكار الافتتان بالفتيات في سنوات صباي"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

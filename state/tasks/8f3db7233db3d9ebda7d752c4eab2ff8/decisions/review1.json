@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf 8, uraian fungsi vaksin tradisional",
+      "severity": "major",
+      "source_quote": "“safe” manner of contracting the disease",
+      "suggested_fix": "Ganti “cara yang ‘aman’ untuk tertular penyakit itu” dengan “cara yang ‘aman’ untuk membuat tubuh terpapar penyakit itu” agar tidak menyatakan bahwa seseorang sengaja tertular penyakitnya.",
+      "translation_quote": "cara yang “aman” untuk tertular penyakit itu"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

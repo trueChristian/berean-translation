@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e1301181-beaa-4697-99ef-146d237cf475",
+    "response_id": "chatcmpl-EsyrlW3wvAXt2FB2t5Pfjm3bs85rf",
+    "usage": {
+      "completion_tokens": 611,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3094,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1991,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3705
+    }
+  },
+  "received_at": "2026-12-08T23:48:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening Scripture quotation",
+        "severity": "minor",
+        "source_quote": "there is liberty [freedom]",
+        "suggested_fix": "Replace “ukombozi” with a gloss meaning freedom, for example: “uhuru [kuwa huru]”.",
+        "translation_quote": "hapo ndipo penye uhuru [ukombozi]"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

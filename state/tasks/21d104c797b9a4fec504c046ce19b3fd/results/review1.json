@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "147d75e3-5c98-4a69-8668-ea66a463ae91",
+    "response_id": "chatcmpl-EsyrwXgZ2IBsIUlrESBoQcKuf2IKC",
+    "usage": {
+      "completion_tokens": 776,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 678,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1766,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 663,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2542
+    }
+  },
+  "received_at": "2026-12-08T23:47:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Первое четверостишие, строка 5",
+        "severity": "minor",
+        "source_quote": "Disheartened with waiting so long,",
+        "suggested_fix": "Унывая от долгого ожидания,",
+        "translation_quote": "Измученный долгим ожиданьем,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

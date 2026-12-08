@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bc2f8d4b-4c37-4ef4-b651-68a6a7358f60",
+    "response_id": "chatcmpl-EsyrhQ00u3lIFirlVFuVWJFaxM0Yi",
+    "usage": {
+      "completion_tokens": 1014,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 780,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7855,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6752,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8869
+    }
+  },
+  "received_at": "2026-12-08T23:48:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац о проповеди и ободрении друг друга",
+        "severity": "major",
+        "source_quote": "“discussing the sermon from the past Sunday”",
+        "suggested_fix": "Заменить «проповедь прошлогоднего воскресенья» на «проповедь прошлое воскресенье» или более естественное «проповедь в прошлое воскресенье».",
+        "translation_quote": "«обсуждать проповедь прошлогоднего воскресенья»"
+      },
+      {
+        "location": "Цитата из Иакова 3:5–6",
+        "severity": "major",
+        "source_quote": "“the tongue is a fire, a world of iniquity”",
+        "suggested_fix": "Передать значение «язык — огонь, целый мир неправды/беззакония»; «прикраса неправды» меняет смысл образа.",
+        "translation_quote": "«И язык — огонь, прикраса неправды»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:47:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraf 5\",\"severity\":\"minor\",\"source_quote\":\"“whose corrupt air we have all breathed”\",\"suggested_fix\":\"Ganti “yang udaranya yang tercemar telah kita hirup” dengan “yang udara tercemarnya telah kita hirup”.\",\"translation_quote\":\"“yang udaranya yang tercemar telah kita hirup”\"},{\"location\":\"HTML, paragraf setelah kutipan Gal. 6:14\",\"severity\":\"minor\",\"source_quote\":\"“Every man therefore is only so far a Christian as he partakes of this Spirit of Christ.”\",\"suggested_fix\":\"Perbaiki menjadi “Karena itu, seseorang adalah orang Kristen sejauh ia mengambil bagian dalam Roh Kristus ini.”\",\"translation_quote\":\"“Karena itu, seseorang hanya sejauh itulah seorang Kristen sejauh ia mengambil bagian dalam Roh Kristus ini.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 835,
+    "content_evidence_truncated": false,
+    "content_sha256": "7b86cf18f39e76aa333378f67f669923b5c50ba53b476ba486ec05a52721d5c9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 983,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 768,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12205,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11102,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13188
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

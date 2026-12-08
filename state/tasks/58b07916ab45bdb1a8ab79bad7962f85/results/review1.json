@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "06c178a0-1517-4707-a9ce-e4041256ff56",
+    "response_id": "chatcmpl-EsyrgWDuRPxu7gSTmuby3NbQP72Lh",
+    "usage": {
+      "completion_tokens": 305,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5962,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4859,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6267
+    }
+  },
+  "received_at": "2026-12-08T23:48:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "paragraph 4",
+        "severity": "major",
+        "source_quote": "His financial reward was $60 a year, much of which he gave away or sent back to England to help his parents.",
+        "suggested_fix": "وكان أجره 60 دولارًا في السنة، أعطى كثيرًا منه أو أرسله إلى إنجلترا لمساعدة والديه.",
+        "translation_quote": "وكان أجره 60 دولارًا في السنة، أعطى كثيرًا منه للفقراء أو أرسله إلى إنجلترا لمساعدة والديه."
+      },
+      {
+        "location": "paragraph 5",
+        "severity": "minor",
+        "source_quote": "Many days he would travel over 60 miles with nothing to eat.",
+        "suggested_fix": "وكثيرًا ما كان يسافر أكثر من 60 ميلًا في اليوم بلا طعام.",
+        "translation_quote": "وكان يسافر أيامًا كثيرة أكثر من 60 ميلًا بلا طعام."
+      },
+      {
+        "location": "paragraph 10",
+        "severity": "major",
+        "source_quote": "How long will we continue to pack their arenas and buy their CDs, DVDs and books?",
+        "suggested_fix": "إلى متى سنواصل ملء ساحاتهم وشراء أقراصهم المدمجة وأقراص الفيديو الرقمية وكتبهم؟",
+        "translation_quote": "إلى متى سنواصل ملء ساحاتهم وشراء أسطواناتهم المدمجة وأقراص الفيديو الرقمية وكتبهم؟"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

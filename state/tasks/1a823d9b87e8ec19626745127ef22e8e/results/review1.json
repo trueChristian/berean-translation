@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "383e6987-8de7-43b6-8d80-13fca249c660",
+    "response_id": "chatcmpl-Esyrm7z7GoUDdfpgtZuNddjEICVtZ",
+    "usage": {
+      "completion_tokens": 346,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7357,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6254,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7703
+    }
+  },
+  "received_at": "2026-12-08T23:47:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph 1",
+        "severity": "minor",
+        "source_quote": "“Want to” obedience always does as much as possible",
+        "suggested_fix": "Change “hufanya yote uwezayo” to “hufanya yote iwezayo” to agree with “utii.”",
+        "translation_quote": "“Utii wa ‘nataka’ daima hufanya yote uwezayo”"
+      },
+      {
+        "location": "Article paragraph 8",
+        "severity": "minor",
+        "source_quote": "“Want to” obedience is Christ-like and makes children of God.",
+        "suggested_fix": "Consider “unafanana na Kristo” → “ni kama Kristo” for a more natural rendering.",
+        "translation_quote": "“Utii wa ‘nataka’ unafanana na Kristo”"
+      },
+      {
+        "location": "Section heading and aside paragraphs 1–6",
+        "severity": "minor",
+        "source_quote": "“Do You ‘Have to’ or ‘Want to’?”; “he ‘gets to’!”; “Do you ‘have to’ live holy, or do you ‘get to’?”",
+        "suggested_fix": "Keep the contrast between willingness and opportunity consistent: “ana fursa ya” better conveys “gets to” than “ana bahati ya,” and the title could use “Unataka” consistently with the article’s “nataka.”",
+        "translation_quote": "“Je, ‘Lazima’ au ‘Unataka’?”; “bali ‘ana bahati ya’ kuendesha!”; “Je, ‘lazima’ uishi maisha matakatifu, au ‘una bahati ya’ kufanya hivyo?”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

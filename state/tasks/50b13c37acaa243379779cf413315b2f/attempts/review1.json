@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"“Ware verlossing,” Hebrews 7:26 quotation\",\"severity\":\"major\",\"source_quote\":\"“For such an high priest became us”\",\"suggested_fix\":\"“Want so ’n Hoëpriester was vir ons gepas: heilig, onskuldig, onbesmet, afgeskeie van die sondaars en hoër as die hemele geword.”\",\"translation_quote\":\"“Want so ’n hoëpriester het ons nodig gehad: heilig, onskuldig, onbesmet, afgeskeie van die sondaars en hoër as die hemele geword.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 520,
+    "content_evidence_truncated": false,
+    "content_sha256": "5e662a0cca1f7f493cb938427e613d63ddfde3eddc3aa29d628adaaa9166c87f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1091,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 924,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12316,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11213,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13407
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

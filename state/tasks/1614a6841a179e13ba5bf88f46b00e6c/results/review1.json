@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ab1d6300-c2c8-456d-a123-ab79aa5c83f3",
+    "response_id": "chatcmpl-EsyreiscN2iTvfdSDnkFbXW9J1V9C",
+    "usage": {
+      "completion_tokens": 563,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 402,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2620,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1517,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3183
+    }
+  },
+  "received_at": "2026-12-08T23:47:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2",
+        "severity": "minor",
+        "source_quote": "the donkey and horse have been put together",
+        "suggested_fix": "گدھے اور گھوڑے کو ملا دیا گیا ہے",
+        "translation_quote": "گدھے اور گھوڑی کو ملا دیا گیا ہے"
+      },
+      {
+        "location": "Image alt text",
+        "severity": "minor",
+        "source_quote": "A hand holding a pair of balance scales beneath dark clouds",
+        "suggested_fix": "گھنے بادلوں تلے دو پلڑوں والا ترازو تھامے ہوئے ہاتھ",
+        "translation_quote": "گھنے بادلوں تلے ترازو کا ایک پلڑا تھامے ہوئے ہاتھ"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

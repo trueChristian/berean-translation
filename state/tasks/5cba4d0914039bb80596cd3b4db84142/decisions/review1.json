@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Vi claramente que estava...”",
+      "severity": "major",
+      "source_quote": "“...choosing to enjoy the ‘pleasures’ of sin for a season and thus to lose out in eternity.”",
+      "suggested_fix": "“...escolhendo desfrutar dos ‘prazeres’ do pecado por algum tempo e, assim, ficar de fora na eternidade.”",
+      "translation_quote": "“...escolhendo desfrutar dos ‘prazeres’ do pecado por algum tempo e, assim, perder a eternidade.”"
+    },
+    {
+      "location": "Paragraph beginning “Então fiz um voto...”",
+      "severity": "major",
+      "source_quote": "“Do I want to lose my soul and my God for empty, evil vanity that will soon pass away?”",
+      "suggested_fix": "“Será que quero perder minha alma e meu Deus por uma vaidade vazia e maligna que em breve desaparecerá?”",
+      "translation_quote": "“Quero perder minha alma e meu Deus por uma vaidade vazia e maligna que em breve desaparecerá?”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

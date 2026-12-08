@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a1dda125-173c-47f3-984e-6dcf6f9f74e6",
+    "response_id": "chatcmpl-EsyrXMguQ5ADk2NeFiFsWmPavaAGM",
+    "usage": {
+      "completion_tokens": 787,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 634,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6983,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5880,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7770
+    }
+  },
+  "received_at": "2026-12-08T23:47:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "Do You “Have to” or “Want to”?",
+        "suggested_fix": "« Obéissez-vous par obligation ou parce que vous le voulez ? »",
+        "translation_quote": "Devez-vous obéir ou le voulez-vous ?"
+      },
+      {
+        "location": "Note 2",
+        "severity": "minor",
+        "source_quote": "to the Catholics (Pharisees) with their ceremonialism",
+        "suggested_fix": "à leur cérémonialisme",
+        "translation_quote": "aux catholiques (les pharisiens) et leur cérémonialisme"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e679b2cf-0be7-40ae-bba0-137a9987bd0a",
+    "response_id": "chatcmpl-Esys20vGk5EW0GlC1OoDADRpRNo8f",
+    "usage": {
+      "completion_tokens": 675,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 496,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2345,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1242,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3020
+    }
+  },
+  "received_at": "2026-12-08T23:48:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, question 6",
+        "severity": "minor",
+        "source_quote": "Am I self-conscious, self-pitying, or self-justifying?",
+        "suggested_fix": "האם אני מודע לעצמי יתר על המידה, מרחם על עצמי או מצדיק את עצמי?",
+        "translation_quote": "האם אני עסוק בעצמי, מרחם על עצמי או מצדיק את עצמי?"
+      },
+      {
+        "location": "Article, question 13",
+        "severity": "minor",
+        "source_quote": "Do I disobey God in anything?",
+        "suggested_fix": "האם אני לא מציית לאלוהים בדבר כלשהו?",
+        "translation_quote": "האם אני מפר את רצון האל בדבר כלשהו?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

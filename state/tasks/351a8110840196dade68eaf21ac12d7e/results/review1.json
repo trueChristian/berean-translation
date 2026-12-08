@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2e374657-a664-43ec-b37c-bc5203cc7cef",
+    "response_id": "chatcmpl-Esyrjq230gLOshdIjPYrW2QR8AnzB",
+    "usage": {
+      "completion_tokens": 577,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 490,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4449,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3346,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5026
+    }
+  },
+  "received_at": "2026-12-08T23:48:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, second paragraph",
+        "severity": "minor",
+        "source_quote": "Your cards and letters of appreciation",
+        "suggested_fix": "Kortene og brevene deres med takknemlige ord",
+        "translation_quote": "Kortene og brevene deres med oppmuntrende ord"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

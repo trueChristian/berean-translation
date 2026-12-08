@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"«Два принципа», первый абзац\",\"severity\":\"minor\",\"source_quote\":\"“the law of general benevolence”\",\"suggested_fix\":\"Заменить «законе всеобщего благоволения» на «законе всеобщего милосердия»\",\"translation_quote\":\"«на законе всеобщего благоволения»\"},{\"location\":\"«Последний день», первый абзац\",\"severity\":\"minor\",\"source_quote\":\"“what course will you wish you had taken?”\",\"suggested_fix\":\"Заменить неестественную конструкцию на «какого пути вы пожелаете, чтобы держались?»\",\"translation_quote\":\"«о каком выборе вы пожелаете, чтобы сделали?»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 885,
+    "content_evidence_truncated": false,
+    "content_sha256": "774f09830214e1d5b0644033b0fc98f89c0313c402e0b4d6ea7a704ca5540fc9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 881,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 692,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13052,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11949,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13933
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

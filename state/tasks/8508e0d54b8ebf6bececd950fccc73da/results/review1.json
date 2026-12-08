@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4a1e589d-d46b-4404-bf5a-d60d5f68a7ab",
+    "response_id": "chatcmpl-EsyrcElSchLLPi0CBCL7hLKv8CRo5",
+    "usage": {
+      "completion_tokens": 640,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2859,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1756,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3499
+    }
+  },
+  "received_at": "2026-12-08T23:48:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Alinea 9",
+        "severity": "minor",
+        "source_quote": "“every ‘i’ should be dotted and every ‘t’ crossed”",
+        "suggested_fix": "Vervang de letterlijke formulering door het Nederlandse idioom, bijvoorbeeld: “dat alle puntjes op de i staan en alle t’s zijn doorgestreept.”",
+        "translation_quote": "“elke ‘i’ wordt gepunt en elke ‘t’ wordt gekruist”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

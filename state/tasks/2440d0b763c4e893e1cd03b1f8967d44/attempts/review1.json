@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"Jesus was sacrificed and offered up for all men\",\"suggested_fix\":\"Jezus werd voor alle mensen geofferd en als offer aangeboden\",\"translation_quote\":\"Jezus werd geofferd en overgeleverd voor alle mensen\"},{\"location\":\"Subtitle\",\"severity\":\"minor\",\"source_quote\":\"An early Anabaptist article on salvation through the blood of Christ\",\"suggested_fix\":\"Een vroeg artikel van de wederdopers over redding door het bloed van Christus\",\"translation_quote\":\"Een vroeg wederdopers artikel over redding door het bloed van Christus\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 662,
+    "content_evidence_truncated": false,
+    "content_sha256": "caa1991290e1792be4f2852247d2d118ad61b0624e5e7aca37a67d86680dcea4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1016,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 853,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11893,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10790,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12909
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

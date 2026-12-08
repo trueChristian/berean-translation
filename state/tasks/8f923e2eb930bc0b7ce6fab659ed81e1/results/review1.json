@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a23563e2-ae83-463a-a3b4-948c3c600acb",
+    "response_id": "chatcmpl-EsyrnfP8zU2ZMPOxqSHx4MGvzk7cg",
+    "usage": {
+      "completion_tokens": 916,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 607,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11454,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10351,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12370
+    }
+  },
+  "received_at": "2026-12-08T23:48:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML list, Matthew 18:12 quotation",
+        "severity": "major",
+        "source_quote": "“...leave the ninety and nine, and goeth into the mountains, and seeketh that which is gone astray?”",
+        "suggested_fix": "« ... ne laisse-t-il pas les quatre-vingt-dix-neuf autres et ne va-t-il pas dans les montagnes chercher celle qui s’est égarée ? »",
+        "translation_quote": "« ... ne laisse-t-il pas les quatre-vingt-dix-neuf autres dans les montagnes pour aller chercher celle qui s’est égarée ? »"
+      },
+      {
+        "location": "HTML paragraph quoting Malachi 4:6",
+        "severity": "major",
+        "source_quote": "“...lest I come and smite the earth with a curse”",
+        "suggested_fix": "« ... de peur que je ne vienne frapper le pays d’une malédiction »",
+        "translation_quote": "« ... de peur que je ne vienne frapper le pays d’interdit »"
+      },
+      {
+        "location": "HTML paragraph beginning “But perhaps the church agrees...”",
+        "severity": "minor",
+        "source_quote": "“There was a national family in Costa Rica with nine children...”",
+        "suggested_fix": "« Au Costa Rica, une famille du pays avait neuf enfants... »",
+        "translation_quote": "« Une famille nationale du Costa Rica avait neuf enfants... »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

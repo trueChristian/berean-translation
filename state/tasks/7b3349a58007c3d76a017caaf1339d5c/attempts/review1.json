@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, stycke 13 (”Covid-19 och vacciner”)\",\"severity\":\"major\",\"source_quote\":\"“Any vaccine manufactured using mRNA technology, by definition, is an experimental drug, in that it has not been proven using the standard procedures of safety and efficacy trials.”\",\"suggested_fix\":\"Ändra till: ”Varje vaccin som framställs med mRNA-teknik är per definition ett experimentellt läkemedel, eftersom dess säkerhet och effekt inte har bevisats genom de etablerade prövningsförfarandena.”\",\"translation_quote\":\"“...eftersom det inte har bevisats säkert och effektivt genom de etablerade prövningsförfarandena.”\"},{\"location\":\"HTML, stycke 15 (”Covid-19 och vacciner”)\",\"severity\":\"major\",\"source_quote\":\"“It is now openly admitted that the vaccines are known to cause some people to develop heart problems after receiving it.”\",\"suggested_fix\":\"Ändra till: ”Nu medges öppet att vaccinerna är kända för att orsaka hjärtproblem hos vissa efter vaccination.”\",\"translation_quote\":\"“Nu medges öppet att vaccinerna kan orsaka hjärtproblem hos vissa efter vaccination.”\"},{\"location\":\"HTML, stycke 16 (”Covid-19 och vacciner”)\",\"severity\":\"major\",\"source_quote\":\"“We tal[k] about discovering a pathogen then introducing a weakened form of that ‘naturally-occurring’ pathogen to the body...”\",\"suggested_fix\":\"Ändra ”en smittämne” till ”ett smittämne” och återge resten exempelvis: ”Vi talar inte längre om att upptäcka ett smittämne och sedan tillföra en försvagad form av detta ’naturligt förekommande’ smittämne till kroppen...”\",\"translation_quote\":\"“Vi talar inte längre om att upptäcka en smittämne och sedan tillföra en försvagad form av detta ’naturligt förekommande’ smittämne till kroppen...”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1870,
+    "content_evidence_truncated": false,
+    "content_sha256": "8b1787190aa0ce6c190deb4a34cfca32b0f9687a01c49e979c5d819eca0061a1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 451,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6379,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5276,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6830
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

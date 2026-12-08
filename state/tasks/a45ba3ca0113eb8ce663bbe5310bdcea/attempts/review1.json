@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 11\",\"severity\":\"major\",\"source_quote\":\"Do I pray about the money I spend?\",\"suggested_fix\":\"Ber jeg over pengene jeg bruker?\",\"translation_quote\":\"Ber jeg om pengene jeg bruker?\"},{\"location\":\"HTML paragraph 19\",\"severity\":\"major\",\"source_quote\":\"Do I thank God that I am not as other people, especially as the Pharisee who despised the publican?\",\"suggested_fix\":\"Takker jeg Gud for at jeg ikke er som andre mennesker, særlig som fariseeren som foraktet tolleren?\",\"translation_quote\":\"Takker jeg Gud for at jeg ikke er som andre mennesker, særlig ikke som fariseeren som foraktet tolleren?\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 689,
+    "content_evidence_truncated": false,
+    "content_sha256": "bb57f932d4d7578671dd48ec930d7043fb7df8f7e8bbd64a52a851e5d6259781",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 649,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 468,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2285,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1182,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2934
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

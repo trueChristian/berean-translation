@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Eileen section, final paragraph\",\"severity\":\"major\",\"source_quote\":\"I am eager to follow on wherever God will lead my dear husband\",\"suggested_fix\":\"Ek sien daarna uit om my dierbare man te volg waarheen God hom ook al lei\",\"translation_quote\":\"Ek sien daarna uit om my dierbare man te volg waarheen God ons ook al lei\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 399,
+    "content_evidence_truncated": false,
+    "content_sha256": "3ac816a9e5ffdd7bf28f9b1b409102bdae58589c1074783648756be19f4e376a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 721,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 607,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11496,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10393,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12217
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

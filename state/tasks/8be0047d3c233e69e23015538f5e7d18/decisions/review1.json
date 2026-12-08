@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Eileen section, paragraph beginning “Nilipokuwa na miaka 19”",
+      "severity": "major",
+      "source_quote": "“a dear, godly home schooling family of ten children”",
+      "suggested_fix": "“familia yenye watoto kumi, yenye kumcha Mungu na iliyokuwa ikifundisha watoto wake nyumbani”",
+      "translation_quote": "“familia ya watu kumi iliyokuwa ikifundisha watoto wake nyumbani, familia yenye kumcha Mungu”"
+    },
+    {
+      "location": "Eileen section, paragraph beginning “Nilipokuwa na miaka 19”",
+      "severity": "major",
+      "source_quote": "“the glorious opportunity to witness the love of Jesus to souls everywhere we went”",
+      "suggested_fix": "“fursa tukufu ya kushuhudia upendo wa Yesu kwa watu kila mahali tulipoenda”",
+      "translation_quote": "“fursa tukufu ya kuzishuhudia nafsi kila mahali tulipoenda upendo wa Yesu”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

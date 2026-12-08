@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:47:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, daftar ayat, Matius 18:12\",\"severity\":\"major\",\"source_quote\":\"“doth he not leave the ninety and nine, and goeth into the mountains, and seeketh that which is gone astray?”\",\"suggested_fix\":\"Ganti bagian tersebut menjadi: “bukankah ia akan meninggalkan yang sembilan puluh sembilan ekor, lalu pergi ke pegunungan untuk mencari yang tersesat itu?”\",\"translation_quote\":\"“bukankah ia akan meninggalkan yang sembilan puluh sembilan ekor di pegunungan, lalu pergi mencari yang tersesat itu?”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 585,
+    "content_evidence_truncated": false,
+    "content_sha256": "bea9bacde8d9471317af9049de12eccb5877b0efe20535bb40e4ba17126fb83c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 745,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 577,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11488,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10385,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12233
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

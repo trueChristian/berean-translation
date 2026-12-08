@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3f4e45e5-3842-4583-9fbf-4bcf32b12e71",
+    "response_id": "chatcmpl-EsyrlG4ZXVjOai1R5JwFiPKkoPyDq",
+    "usage": {
+      "completion_tokens": 840,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11229,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10126,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12069
+    }
+  },
+  "received_at": "2026-12-08T23:48:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “David experienced this”",
+        "severity": "major",
+        "source_quote": "“And his father had not displeased him at any time in saying, Why hast thou done so?”",
+        "suggested_fix": "وأما أبوه فلم يكن قد أحزنه قط بقوله: «لماذا فعلت هكذا؟»",
+        "translation_quote": "«وأما أبوه فلم يعقه قط قائلًا: لماذا فعلت هكذا؟»"
+      },
+      {
+        "location": "Quotation of Malachi 4:6",
+        "severity": "major",
+        "source_quote": "“And he shall turn the heart of the fathers to the children, and the heart of the children to their fathers”",
+        "suggested_fix": "«ويرد قلب الآباء إلى الأبناء، وقلب الأبناء إلى آبائهم»",
+        "translation_quote": "«ويرد قلب الآباء على الأبناء، وقلب الأبناء على آبائهم»"
+      },
+      {
+        "location": "Paragraph beginning “First, what does God want me to learn”",
+        "severity": "minor",
+        "source_quote": "“look at our relationship with our spouse”",
+        "suggested_fix": "«أن ننظر إلى علاقتنا بأزواجنا»",
+        "translation_quote": "«أن ننظر إلى علاقتنا بزوجاتنا»"
+      },
+      {
+        "location": "Final paragraph",
+        "severity": "minor",
+        "source_quote": "“between you and your wife”",
+        "suggested_fix": "«وبينكم وبين أزواجكم»",
+        "translation_quote": "«وبينكم وبين زوجاتكم»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

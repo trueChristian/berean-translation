@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Opening Scripture quotation and later repeated quotation (first paragraph after “The compassion of God”)",
+      "severity": "major",
+      "source_quote": "“but mine eye spared thee” / “Some bade me kill thee: but mine eye spared thee.”",
+      "suggested_fix": "Render the repeated phrase as «όμως δεν σε σκότωσα» or «όμως σε άφησα να ζήσεις», preserving that David refrained from killing Saul rather than merely feeling pity for him.",
+      "translation_quote": "«αλλά σε λυπήθηκα»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

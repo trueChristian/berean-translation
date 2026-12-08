@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第二段\",\"severity\":\"major\",\"source_quote\":\"“receives one to relate to him as a father”\",\"suggested_fix\":\"将“并有一位被他称为父亲的人”改为“并有人称他为父亲”，以保留陌生人成为被称为父亲的一方。\",\"translation_quote\":\"“并有一位被他称为父亲的人”\"},{\"location\":\"第三个列表项\",\"severity\":\"major\",\"source_quote\":\"“His own dear Son”\",\"suggested_fix\":\"将“独生子”改为“亲爱的儿子”或“自己所爱的儿子”，避免增加“独生”的含义。\",\"translation_quote\":\"“父亲亲爱的独生子”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 672,
+    "content_evidence_truncated": false,
+    "content_sha256": "7cece648b7c8cbefdcdf01e056a47b839fb184de6aa974a53059415e886aef05",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 761,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 565,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1886,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 783,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2647
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

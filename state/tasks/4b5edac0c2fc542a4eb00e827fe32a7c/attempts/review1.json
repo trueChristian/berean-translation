@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Andra verser i Gamla testamentet…”\",\"severity\":\"major\",\"source_quote\":\"“the offense needs purged, or taken away.”\",\"suggested_fix\":\"Ändra till exempel till: ”själva förseelsen måste renas bort eller avlägsnas.”\",\"translation_quote\":\"“det som orsakat förseelsen måste renas bort eller avlägsnas.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 423,
+    "content_evidence_truncated": false,
+    "content_sha256": "7d753693465b896aa08cf0343899103dc7a7e4dcc8bd95f455762ac5646620c0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1039,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 914,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11212,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10109,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12251
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

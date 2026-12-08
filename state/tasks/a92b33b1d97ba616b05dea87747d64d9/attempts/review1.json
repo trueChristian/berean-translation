@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Image alt text\",\"severity\":\"minor\",\"source_quote\":\"A child and a man working together at a hand turned wheel\",\"suggested_fix\":\"Ребёнок и мужчина вместе работают за колесом, которое вращают вручную\",\"translation_quote\":\"Ребёнок и мужчина вместе работают за ручным гончарным кругом\"},{\"location\":\"Final paragraph, Revelation 18:2 quotation\",\"severity\":\"minor\",\"source_quote\":\"Babylon the great is fallen, is fallen\",\"suggested_fix\":\"«Пал, пал Вавилон великий»\",\"translation_quote\":\"«Пал, пал Вавилон, великая [город]»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 755,
+    "content_evidence_truncated": false,
+    "content_sha256": "25b71b56c01de9124fa76bc2a011e44f5e0d523a1a91cc83cd8caec02025b71e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 887,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 712,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7085,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5982,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7972
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

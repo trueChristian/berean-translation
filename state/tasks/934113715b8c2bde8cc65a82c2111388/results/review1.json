@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "76c023c6-4880-4def-b5ed-4a41b200a42b",
+    "response_id": "chatcmpl-EsyrusnAjdObzt79Klya3jwXeGZpd",
+    "usage": {
+      "completion_tokens": 653,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 407,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4777,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3674,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5430
+    }
+  },
+  "received_at": "2026-12-08T23:48:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section 2, first paragraph",
+        "severity": "major",
+        "source_quote": "“the monotony that haunted his earthly life”",
+        "suggested_fix": "Badilisha “ukiritimba uliomsumbua katika maisha yake ya duniani” kuwa “uchovu wa maisha yake ya duniani uliomsumbua.”",
+        "translation_quote": "“ukiritimba uliomsumbua katika maisha yake ya duniani”"
+      },
+      {
+        "location": "Section 4, first paragraph",
+        "severity": "major",
+        "source_quote": "“Solomon found no solution to his monotony in luxury and liquor and learning”",
+        "suggested_fix": "Badilisha “Sulemani hakupata suluhisho la ukiritimba wake katika anasa za kifahari, pombe na elimu” kuwa “Sulemani hakupata suluhisho la uchovu wa maisha yake katika anasa za kifahari, pombe na elimu.”",
+        "translation_quote": "“Sulemani hakupata suluhisho la ukiritimba wake katika anasa za kifahari, pombe na elimu”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

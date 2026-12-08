@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "正文第1段",
+      "severity": "major",
+      "source_quote": "The moving of the Spirit in revival has been preceded by many prayers",
+      "suggested_fix": "圣灵在复兴中的运行，之前有许多祷告",
+      "translation_quote": "圣灵在复兴中的工作也由此而来"
+    },
+    {
+      "location": "正文第6段",
+      "severity": "major",
+      "source_quote": "The evangelized individual",
+      "suggested_fix": "听过福音的人",
+      "translation_quote": "经历福音洗礼的个人"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

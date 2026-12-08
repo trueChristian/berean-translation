@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문, 목록 세 번째 항목",
+      "severity": "major",
+      "source_quote": "the Father with His own dear Son",
+      "suggested_fix": "아버지의 사랑하는 아들과 함께 아버지의 나라를 나누어 받게 됩니다",
+      "translation_quote": "아버지의 사랑하는 독생자와 함께 아버지의 나라를 나누어 받게 됩니다"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

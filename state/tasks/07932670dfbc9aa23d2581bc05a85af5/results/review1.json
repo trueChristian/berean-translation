@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9ff140ef-0ab1-46d0-8752-ad5b2b339d9f",
+    "response_id": "chatcmpl-EsyrlWpSM8LBIGYGEzRogJOt2UgtG",
+    "usage": {
+      "completion_tokens": 983,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 768,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12205,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11102,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13188
+    }
+  },
+  "received_at": "2026-12-08T23:47:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraf 5",
+        "severity": "minor",
+        "source_quote": "“whose corrupt air we have all breathed”",
+        "suggested_fix": "Ganti “yang udaranya yang tercemar telah kita hirup” dengan “yang udara tercemarnya telah kita hirup”.",
+        "translation_quote": "“yang udaranya yang tercemar telah kita hirup”"
+      },
+      {
+        "location": "HTML, paragraf setelah kutipan Gal. 6:14",
+        "severity": "minor",
+        "source_quote": "“Every man therefore is only so far a Christian as he partakes of this Spirit of Christ.”",
+        "suggested_fix": "Perbaiki menjadi “Karena itu, seseorang adalah orang Kristen sejauh ia mengambil bagian dalam Roh Kristus ini.”",
+        "translation_quote": "“Karena itu, seseorang hanya sejauh itulah seorang Kristen sejauh ia mengambil bagian dalam Roh Kristus ini.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

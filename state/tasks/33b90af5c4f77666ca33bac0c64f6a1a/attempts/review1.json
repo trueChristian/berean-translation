@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body, paragraph 7\",\"severity\":\"minor\",\"source_quote\":\"“I made sure to not goof off anymore until we were finished.”\",\"suggested_fix\":\"Replace “rondneuk” with a child-appropriate equivalent such as “rondneul”: “Ek het gesorg dat ek nie meer rondneul voordat ons klaar was nie.”\",\"translation_quote\":\"“ek het gesorg dat ek nie meer rondneuk voordat ons klaar was nie.”\"},{\"location\":\"Article body, final paragraph\",\"severity\":\"minor\",\"source_quote\":\"“if we do not put that spark out”\",\"suggested_fix\":\"Use the standard verb for extinguishing a fire: “maar as ons nie daardie vonkie blus nie, kan dit ’n woedende vuur word.”\",\"translation_quote\":\"“maar as ons nie daardie vonkie doodslaan nie, kan dit ’n woedende vuur word.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 846,
+    "content_evidence_truncated": false,
+    "content_sha256": "026903a93a1a051e4615eff9d1a56509583ff5fc6e74bdca6f4b3a03328aa61d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 537,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 314,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3310,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2207,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3847
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

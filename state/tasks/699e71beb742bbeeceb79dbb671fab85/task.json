@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b401c8b442b440d8ab28688a98d5615d",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 6309
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 763,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 607,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6663,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5560,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7426
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "본문, 추수감사절에 형제를 방문한 문단",
+      "severity": "minor",
+      "source_quote": "I kind of watched from the background, trying to read or something so I wouldn’t be so involved.",
+      "suggested_fix": "저는 그 일에 너무 빠져들지 않으려고 한쪽에서 책을 읽는 등하며 어정쩡하게 지켜보았습니다.",
+      "translation_quote": "저는 그 일에 너무 빠져들지 않으려고 배경에서 책을 읽는 등하며 어정쩡하게 지켜보았습니다."
+    }
+  ],
+  "finished_at": "2026-12-08T23:48:30+00:00",
   "id": "699e71beb742bbeeceb79dbb671fab85",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "kor",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/bde7d0e7310cd9825f803b5cad5f026736889080f79a794afc8a48480177c489.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.08859,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1136a65236173376b89db6f27d98cfcea9894ce975c248aeb13bcd0c8b730ca8",
   "translation_model_actual": "gpt-6-luna"

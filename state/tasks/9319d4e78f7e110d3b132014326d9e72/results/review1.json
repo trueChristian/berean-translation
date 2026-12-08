@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c0977e88-88c5-4bd1-af67-75e959f12ec2",
+    "response_id": "chatcmpl-Esyrs24SsbhuSdFTIwnqobbsqs30H",
+    "usage": {
+      "completion_tokens": 798,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 650,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4910,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3807,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5708
+    }
+  },
+  "received_at": "2026-12-08T23:48:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph beginning “کیا اس ساری مادی دولت…”; quotation of Ecclesiastes 2:11",
+        "severity": "major",
+        "source_quote": "“all was vanity and vexation of spirit”",
+        "suggested_fix": "ترجمہ کریں: ”سب کچھ باطل اور روح کی کوفت تھی“ (یا ایسا ہی فطری اردو فقرہ جو روح کی کوفت/پریشانی کا مفہوم دے)۔",
+        "translation_quote": "“سب کچھ باطل اور ہوا کی کوشش تھی”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

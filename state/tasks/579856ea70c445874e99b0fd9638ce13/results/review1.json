@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "85b9f81e-0473-4e9c-a938-085250b479a4",
+    "response_id": "chatcmpl-Esyrop8v3MnohLRl7zv4ojU3PcOZL",
+    "usage": {
+      "completion_tokens": 1017,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 759,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9172,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8069,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10189
+    }
+  },
+  "received_at": "2026-12-08T23:48:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «…Tro»",
+        "severity": "major",
+        "source_quote": "If our self-sufficient life were always vibrantly full and God were easily apprehended, we would lose… …Faith Guarantee that our trials will end happily ever after, and our prayers will naturally go numb.",
+        "suggested_fix": "«…troen på at prøvelsene våre vil ende godt, og bønnene våre ville naturlig nok bli følelsesløse.»",
+        "translation_quote": "…ville vi miste… …Tro Garantien for at prøvelsene våre får en lykkelig slutt, og bønnene våre ville naturlig nok bli følelsesløse."
+      },
+      {
+        "location": "Paragraph beginning «Dere vet jo ikke hvordan morgendagen blir»",
+        "severity": "minor",
+        "source_quote": "those who experience the frail sufferings of the clouded mind",
+        "suggested_fix": "«de som opplever sinnets skrøpelige lidelser når sinnet er formørket»",
+        "translation_quote": "de som opplever sinnets skrøpelige lidelser i skyene"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

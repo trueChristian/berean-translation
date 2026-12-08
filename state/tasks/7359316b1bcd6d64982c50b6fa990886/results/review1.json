@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f0767625-82d2-47fa-ad9c-8d7f297d300e",
+    "response_id": "chatcmpl-EsyrfWcSShl1Nj2b4dfW1X7k4YRhE",
+    "usage": {
+      "completion_tokens": 570,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 462,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5179,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4076,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5749
+    }
+  },
+  "received_at": "2026-12-08T23:48:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2",
+        "severity": "major",
+        "source_quote": "“provided they are godly desires”",
+        "suggested_fix": "استبدلوا «ما دامت رغبات تقوية» بـ«ما دامت رغبات صالحة» أو «ما دامت رغبات ترضي الله».",
+        "translation_quote": "«ما دامت رغبات تقوية»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

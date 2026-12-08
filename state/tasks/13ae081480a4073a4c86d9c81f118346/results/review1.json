@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b8ed715b-b5a8-4166-b38c-3247163f96e4",
+    "response_id": "chatcmpl-EsyreM9KPxVKmQaZsT73DS1X6HB9G",
+    "usage": {
+      "completion_tokens": 600,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 454,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4662,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3559,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5262
+    }
+  },
+  "received_at": "2026-12-08T23:47:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 4, kutipan Pengkhotbah 2:11",
+        "severity": "major",
+        "source_quote": "“all was vanity and vexation of spirit”",
+        "suggested_fix": "Ganti “semuanya adalah kesia-siaan dan usaha menjaring angin” dengan “semuanya adalah kesia-siaan dan kepedihan batin” agar kutipan ini tidak mengganti “vexation of spirit” dengan ungkapan berbeda.",
+        "translation_quote": "“semuanya adalah kesia-siaan dan usaha menjaring angin”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 95
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz beginnend „Zurück zur Kirchengeschichte“\",\"severity\":\"major\",\"source_quote\":\"“by our time in 2010, the vast majority of churches worldwide have dropped the use of the veil … and long hair as well.”\",\"suggested_fix\":\"„… hatte die große Mehrheit der Kirchen weltweit den Gebrauch des Schleiers aufgegeben … und ebenso den Gebrauch langen Haars.“\",\"translation_quote\":\"„… hatte die große Mehrheit der Kirchen weltweit den Schleiergebrauch aufgegeben … und auch langes Haar.“\"},{\"location\":\"Absatz beginnend „Zu 1. Korinther 11,15 habe ich …“\",\"severity\":\"major\",\"source_quote\":\"“The older versions like the KJV, the RSV, and the ASV all stayed with simply translating anti to ‘for’”\",\"suggested_fix\":\"„Ältere englische Übersetzungen wie die KJV, RSV und ASV blieben alle bei der einfachen Wiedergabe von <em>anti</em> mit dem englischen Wort „for“ …“\",\"translation_quote\":\"„Ältere Versionen wie die KJV, RSV und ASV blieben alle bei der einfachen Übersetzung von <em>anti</em> mit „for“ …“\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1141,
+    "content_evidence_truncated": false,
+    "content_sha256": "f65153c377945cc60b0c2a85f4d4e5a9890fca5dfa87e0053a34502186421d53",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 287,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12280,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11177,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12567
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

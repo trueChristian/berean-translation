@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Абзац, начинающийся «А анабаптисты в некотором смысле противоположны им»",
+      "severity": "major",
+      "source_quote": "Originally, the Anabaptists were real soul winners, bringing in tens of thousands into the movement.",
+      "suggested_fix": "Изначально анабаптисты действительно успешно приводили в движение десятки тысяч людей.",
+      "translation_quote": "Изначально анабаптисты действительно хорошо приобретали души, приводя в движение десятки тысяч людей."
+    },
+    {
+      "location": "Цитата 2 Петра 1:8",
+      "severity": "minor",
+      "source_quote": "they make you that ye shall neither be barren nor unfruitful in the knowledge of our Lord Jesus Christ.",
+      "suggested_fix": "они сделают вас не праздными и бесплодными в познании Господа нашего Иисуса Христа.",
+      "translation_quote": "то вы не останетесь без успеха и плода в познании Господа нашего Иисуса Христа."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

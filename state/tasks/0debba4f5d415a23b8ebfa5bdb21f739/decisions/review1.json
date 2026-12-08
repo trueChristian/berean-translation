@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe 3, citation d’Ecclésiaste 2:11",
+      "severity": "major",
+      "source_quote": "“all was vanity and vexation of spirit”",
+      "suggested_fix": "Remplacer « tout était vanité et poursuite du vent » par « tout était vanité et tourment de l’esprit » pour préserver le sens imprimé de « vexation of spirit ».",
+      "translation_quote": "« tout était vanité et poursuite du vent »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

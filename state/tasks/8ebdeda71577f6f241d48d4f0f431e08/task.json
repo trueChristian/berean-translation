@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b401c8b442b440d8ab28688a98d5615d",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 12404
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 917,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 713,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12758,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11655,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13675
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Section “3. Trots,” paragraph beginning “Neem de houding aan…”",
+      "severity": "major",
+      "source_quote": "“your daughters, his spouse, wishing, above all things, that you would yield your hearts entirely to him”",
+      "suggested_fix": "Neem de houding aan die u hebt aangenomen, kijk omhoog en zie het oog van uw welwillende Heiland voortdurend op u gericht, met de tederste liefde — op u, zijn dochters, zijn bruid. Hij wenst boven alles dat u uw hart geheel aan Hem overgeeft en heilig wordt zoals Hij heilig is.",
+      "translation_quote": "“op u, zijn dochters, zijn bruid, die boven alles wenst dat u uw hart geheel aan Hem overgeeft en heilig wordt zoals Hij heilig is”"
+    }
+  ],
   "id": "8ebdeda71577f6f241d48d4f0f431e08",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "nld",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/75ddb7492dd5d5b6e108d7ba6edad75aae24fbea072a9900d0c277944ff0b7cf.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.129171,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "1ced5b65355cae5393ac21624472d5a1c0f0b2a8828587d6aafd00f47134c7bc",
   "translation_model_actual": "gpt-6-luna"

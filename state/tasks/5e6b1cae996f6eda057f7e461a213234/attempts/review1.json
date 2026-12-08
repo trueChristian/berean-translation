@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, stanza beginning “My li’l mtungi, son, you are” (third line)\",\"severity\":\"major\",\"source_quote\":\"Your life, my living water pure / Must bear, prepare;\",\"suggested_fix\":\"Hidupmu harus membawa dan menyiapkan air hidup-Ku yang murni;\",\"translation_quote\":\"Hidupmu, air hidup-Ku yang murni, / Harus kauemban dan kaupersiapkan;\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 415,
+    "content_evidence_truncated": false,
+    "content_sha256": "ff7dd1ed7b2bfba72e9c7746c9f1f077b1b4c7d833c6d363dfa4199c67dde6fe",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 879,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 742,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3964,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2861,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4843
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "897516d7-713b-4221-9d61-d5617b3aeb4f",
+    "response_id": "chatcmpl-EsyrnuLEJeteV4sLZHGIiL5exPL63",
+    "usage": {
+      "completion_tokens": 1019,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 619,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3654,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2551,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4673
+    }
+  },
+  "received_at": "2026-12-08T23:47:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3; repeated in paragraphs 2, 3, 5, and 7; title",
+        "severity": "major",
+        "source_quote": "“The situation is desperate, but we are not desperate. We have not come experientially to holy desperation”",
+        "suggested_fix": "Use wording that conveys urgent extremity rather than giving up, such as “Hali ni ya dharura, lakini sisi hatujakata tamaa” and “hali takatifu ya uhitaji mkuu”; apply the same distinction consistently to the other occurrences and title.",
+        "translation_quote": "“Hali ni ya kukata tamaa, lakini sisi hatujakata tamaa. Bado hatujafikia kwa uzoefu hali takatifu ya kukata tamaa”"
+      },
+      {
+        "location": "HTML, paragraph 5",
+        "severity": "major",
+        "source_quote": "“Even so, come, Lord Jesus; avenge me of mine adversary.”",
+        "suggested_fix": "Translate the appeal as a request for vindication or justice, consistent with the article’s explicit explanation that the prayer is not for vengeance; for example: “Naam, njoo, Bwana Yesu; unitetee dhidi ya mpinzani wangu.”",
+        "translation_quote": "“Naam, njoo, Bwana Yesu; nipizie kisasi dhidi ya mpinzani wangu.”"
+      },
+      {
+        "location": "HTML, paragraph 2",
+        "severity": "major",
+        "source_quote": "“Truth is on the scaffold, wrong on the throne.”",
+        "suggested_fix": "Restore the contrast between truth being condemned and wrongdoing reigning, for example: “Ukweli uko kwenye jukwaa la hukumu, na uovu uko kwenye kiti cha enzi.”",
+        "translation_quote": "“Ukweli uko jukwaani, na uovu umetawala.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

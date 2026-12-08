@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Avsnitt 2, om Det nye testamentet",
+      "severity": "minor",
+      "source_quote": "the New Testament is the final and ultimate revelation of Christ",
+      "suggested_fix": "«Det nye testamentet er Kristi endelige og endegyldige åpenbaring.»",
+      "translation_quote": "Det nye testamentet er Kristi endelige og fullkomne åpenbaring."
+    },
+    {
+      "location": "«Vil anabaptistene overleve?», avsnitt 1",
+      "severity": "minor",
+      "source_quote": "during this time of geniality",
+      "suggested_fix": "Bytt «i denne tiden med hjertelighet» til for eksempel «i denne tiden med vennskapelige forhold».",
+      "translation_quote": "i denne tiden med hjertelighet"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

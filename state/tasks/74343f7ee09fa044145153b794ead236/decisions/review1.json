@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Ujumbe wa awali wa injili, paragraph beginning “Angalieni Matendo 19:8”",
+      "severity": "major",
+      "source_quote": "“The kingdom of God was Paul’s message; it was not a ‘save ME gospel.’”",
+      "suggested_fix": "Replace “haukuwa <em>sio</em>” with “<em>sio</em>” so the sentence reads: “Ufalme wa Mungu ndio ulikuwa ujumbe wa Paulo; <em>sio</em> ‘injili ya niokoe MIMI.’”",
+      "translation_quote": "“Ufalme wa Mungu ndio ulikuwa ujumbe wa Paulo; haukuwa <em>sio</em> ‘injili ya niokoe MIMI.’”"
+    },
+    {
+      "location": "Ufalme katika historia ya kanisa, paragraph beginning “Hilo ndilo jambo kuu la Ukristo”",
+      "severity": "minor",
+      "source_quote": "“when she saw Solomon’s court”",
+      "suggested_fix": "Change “nyumba ya Sulemani” to “ua wa Sulemani” to retain the reference to Solomon’s court.",
+      "translation_quote": "“alipoiona nyumba ya Sulemani”"
+    },
+    {
+      "location": "Kwa nini Yesu aliuelekeza ujumbe Wake kwenye ufalme wa Mungu?, paragraph beginning “Matumizi ya kwanza”",
+      "severity": "minor",
+      "source_quote": "“We are mediating God’s rule on earth.”",
+      "suggested_fix": "Replace “Tunapatanisha utawala wa Mungu duniani” with “Tunawakilisha utawala wa Mungu duniani” for a clearer rendering of mediating God’s rule.",
+      "translation_quote": "“Tunapatanisha utawala wa Mungu duniani.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Section 4, paragraph beginning “In verse 16”; concluding paragraph",
+      "severity": "major",
+      "source_quote": "“the Bright and Morning Star” … “like a bright star in the early morning which heralds the end of the night, and the dawn of a new day”",
+      "suggested_fix": "Replace ״כוכב הנוגה הבהיר״ with ״כוכב השחר הבוהק״ in both places, so the title means the bright morning star rather than specifically the planet Venus.",
+      "translation_quote": "״כוכב הנוגה הבהיר״; ״דומה לכוכב בוהק המופיע בשעות הבוקר המוקדמות״; ״וכוכב הנוגה הבהיר יופיע״"
+    },
+    {
+      "location": "Section 5, subsection “a. The last invitation” and subsection “c. The last promise”",
+      "severity": "minor",
+      "source_quote": "“believe the message of the gospel”",
+      "suggested_fix": "Replace ״בשורת הבשורה״ with ״מסר הבשורה״ in both places.",
+      "translation_quote": "״להאמין לבשורת הבשורה״"
+    },
+    {
+      "location": "Section 4, paragraph beginning “In verse 16”",
+      "severity": "minor",
+      "source_quote": "“the Root and Offspring of David”",
+      "suggested_fix": "Replace ״שורש וזרע דוד״ with ״שורש וצאצא של דוד״ for clear contemporary Hebrew.",
+      "translation_quote": "״שורש וזרע דוד״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

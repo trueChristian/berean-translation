@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fa8bc796-56d0-4ba5-bb79-d45415328606",
+    "response_id": "chatcmpl-EsyrevffjXLe86ZY7VWFeXc5s8iJq",
+    "usage": {
+      "completion_tokens": 656,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3793,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2690,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4449
+    }
+  },
+  "received_at": "2026-12-08T23:48:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "পঞ্চম অনুচ্ছেদ, শেষ উদ্ধৃতি",
+        "severity": "major",
+        "source_quote": "‘Even so, come, Lord Jesus; avenge me of mine adversary.’",
+        "suggested_fix": "‘তথাপি, এসো, প্রভু যিশু; আমার প্রতিপক্ষের বিরুদ্ধে আমার পক্ষে ন্যায়বিচার করুন।’",
+        "translation_quote": "‘তথাপি, এসো, প্রভু যিশু; আমার প্রতিপক্ষের কাছ থেকে আমার প্রতিশোধ নাও।’"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

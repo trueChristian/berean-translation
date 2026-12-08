@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Inleiding, citaat uit Jesaja 1:9",
+      "severity": "major",
+      "source_quote": "“Except the Lord of hosts had left unto us a very small remnant, we should have been as Sodom”",
+      "suggested_fix": "Vertaal dit als een zeer klein overblijfsel dat de HEER heeft nagelaten, bijvoorbeeld: ‘Als de HEER van de hemelse machten ons geen klein overblijfsel had gelaten, dan waren wij als Sodom geworden…’",
+      "translation_quote": "‘Als de HEER van de hemelse machten ons geen enkele overlevende had gelaten, dan waren wij als Sodom geworden…’"
+    },
+    {
+      "location": "Citaat uit Jesaja 25:8-9",
+      "severity": "major",
+      "source_quote": "“Surely this is our God; we trusted in him, and he saved us. This is the Lord, we trusted in him”",
+      "suggested_fix": "Herstel het vertrouwen en de redding als voltooide handeling, bijvoorbeeld: ‘Dit is onze God! Wij vertrouwden op Hem en Hij heeft ons gered. Dit is de HEER, op Hem vertrouwden wij.’",
+      "translation_quote": "‘Hij is onze God! Hij was onze hoop: Hij zou ons redden. Hij is de HEER, Hij was onze hoop.’"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

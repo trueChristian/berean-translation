@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 9",
+      "severity": "major",
+      "source_quote": "“behind them lumbered armoured tanks, heavy artillery.”",
+      "suggested_fix": "Vervang ‘pantserwagens’ door ‘tanks’: ‘daarachter sjokten tanks en zware artillerie.’",
+      "translation_quote": "“daarachter sjokten pantserwagens en zware artillerie.”"
+    },
+    {
+      "location": "HTML, paragraph 4",
+      "severity": "minor",
+      "source_quote": "“their prized sugar mill.”",
+      "suggested_fix": "Vervang ‘suikerfabriek’ door ‘suikermolen’ om het genoemde type installatie nauwkeuriger weer te geven.",
+      "translation_quote": "“hun kostbare suikerfabriek.”"
+    },
+    {
+      "location": "HTML, paragraph 3",
+      "severity": "minor",
+      "source_quote": "“we cautiously toured the compound.”",
+      "suggested_fix": "Vervang ‘over het dorpsplein’ door ‘over het terrein van het dorp’ om ‘compound’ weer te geven.",
+      "translation_quote": "“maakten we voorzichtig een rondgang over het dorpsplein.”"
+    },
+    {
+      "location": "HTML, paragraph 15",
+      "severity": "minor",
+      "source_quote": "“They did remember his parting statement.”",
+      "suggested_fix": "Vervang ‘Zijn afscheid woorden’ door ‘Zijn afscheidswoorden’.",
+      "translation_quote": "“Zijn afscheid woorden wisten ze nog wel.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

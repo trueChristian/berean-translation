@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 3\",\"severity\":\"minor\",\"source_quote\":\"snapping and canning all those green beans\",\"suggested_fix\":\"Ganti “mengalengkannya” dengan “mengalengkannya dalam kaleng” atau “mengalengkan semuanya” agar ungkapan tentang mengawetkan buncis terdengar alami.\",\"translation_quote\":\"mematahkan ujung-ujung buncis dan mengalengkannya\"},{\"location\":\"Paragraf 4\",\"severity\":\"minor\",\"source_quote\":\"the sights and sounds of familiar faces and hymns\",\"suggested_fix\":\"Ubah menjadi “melihat wajah-wajah yang akrab dan mendengar himne-himne” agar jelas bahwa wajah dilihat dan himne didengar.\",\"translation_quote\":\"pemandangan dan suara wajah-wajah yang akrab serta himne-himne\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 762,
+    "content_evidence_truncated": false,
+    "content_sha256": "d72848dab88aff1c1d25e35c5e634c3854b34c3084c56df17b07dfe96315599e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 862,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 648,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3948,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2845,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4810
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

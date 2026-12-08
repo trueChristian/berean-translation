@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 9",
+      "severity": "major",
+      "source_quote": "“many unsaved souls”",
+      "suggested_fix": "“পরিত্রাণ না-পাওয়া বহু মানুষের”",
+      "translation_quote": "“বহু অরক্ষিত আত্মার”"
+    },
+    {
+      "location": "Paragraph 2",
+      "severity": "minor",
+      "source_quote": "“Spirit-filled preaching of the Word of God”",
+      "suggested_fix": "“ঈশ্বরের বাক্যের আত্মায় পরিপূর্ণ প্রচার” বদলে “পবিত্র আত্মায় পরিপূর্ণ ঈশ্বরের বাক্যের প্রচার” লিখুন, যাতে স্পষ্ট হয় প্রচারটি পবিত্র আত্মায় পরিপূর্ণ।",
+      "translation_quote": "“ঈশ্বরের বাক্যের আত্মায় পরিপূর্ণ প্রচার”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

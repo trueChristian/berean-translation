@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"פסקה 5\",\"severity\":\"minor\",\"source_quote\":\"the congregations of the plain people (Amish, Mennonites, etc.)\",\"suggested_fix\":\"החליפו את ״הקהילות של אנשי הקהילות הפשוטות״ ב״קהילותיהם של אנשי הקבוצות המסורתיות (אמיש, מנוניטים וכדומה)״.\",\"translation_quote\":\"הקהילות של אנשי הקהילות הפשוטות (אמיש, מנוניטים וכדומה)\"},{\"location\":\"פסקה 25\",\"severity\":\"minor\",\"source_quote\":\"each member has Spirit-given gifting to persevere in God-ordained responsibilities\",\"suggested_fix\":\"החליפו את ״באחריויות שהועיד לו אלוהים״ ב״בתחומי האחריות שהועיד לו אלוהים״.\",\"translation_quote\":\"באחריויות שהועיד לו אלוהים\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 902,
+    "content_evidence_truncated": false,
+    "content_sha256": "9f6f23dbcc24c0d31c12deccf31cfbf26bd6876978aed52f30f84a89be9bd0e2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1032,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 802,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9200,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8097,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10232
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "897b933d-5cfd-4b75-9942-19b9edbcb11a",
+    "response_id": "chatcmpl-Esyrqg2MV7Jq8Nd0k4gZjAP3nNriS",
+    "usage": {
+      "completion_tokens": 885,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 759,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9735,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8632,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10620
+    }
+  },
+  "received_at": "2026-12-08T23:48:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph beginning “We are an arrogant people”",
+        "severity": "minor",
+        "source_quote": "“The weather forecasters inform us in what climate we will be dwelling.”",
+        "suggested_fix": "موسم کے پیش گو ہمیں بتاتے ہیں کہ ہم کس آب و ہوا میں رہیں گے۔",
+        "translation_quote": "“موسم کے پیش گو ہمیں بتاتے ہیں کہ ہم کس موسم میں رہیں گے۔”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

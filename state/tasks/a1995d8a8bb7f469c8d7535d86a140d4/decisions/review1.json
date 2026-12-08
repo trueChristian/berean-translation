@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Абзац о серии «Благочестивый дом» на DVD",
+      "severity": "major",
+      "source_quote": "We are requiring it be used in a group setting.",
+      "suggested_fix": "Мы требуем, чтобы её использовали в группе.",
+      "translation_quote": "Мы просим использовать её в группе."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

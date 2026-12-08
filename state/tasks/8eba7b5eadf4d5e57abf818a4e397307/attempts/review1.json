@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"अंतिम अनुच्छेद, मुद्रित प्रति के लिए संपर्क जानकारी\",\"severity\":\"minor\",\"source_quote\":\"Print copies of this tract may be obtained from: BIBLE HELPS\",\"suggested_fix\":\"“इस पुस्तिका की मुद्रित प्रतियाँ यहाँ से प्राप्त की जा सकती हैं:” लिखें।\",\"translation_quote\":\"इस पत्रिका की मुद्रित प्रतियाँ यहाँ से प्राप्त की जा सकती हैं:\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 708,
+    "content_evidence_truncated": false,
+    "content_sha256": "d8277e0e92d2cc82aac5e11dea1bda070736527236d76e6497fea16ccfab5e82",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 114,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4905,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3802,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5019
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2, cloud formation",
+      "severity": "major",
+      "source_quote": "“water condenses onto microscopic ‘seeds’”",
+      "suggested_fix": "“maji yanapoganda” → “mvuke wa maji unapoganda na kuwa matone juu ya ‘mbegu’ ndogo sana”",
+      "translation_quote": "“maji yanapoganda juu ya ‘mbegu’ ndogo sana”"
+    },
+    {
+      "location": "Paragraph 8, description of Mount Sinai",
+      "severity": "major",
+      "source_quote": "“rising in frowning majesty from twelve hundred to fifteen hundred feet in perpendicular height.”",
+      "suggested_fix": "“kutoka urefu wa futi mia moja na ishirini hadi mia moja na hamsini wima” → “kutoka urefu wa futi elfu moja na mia mbili hadi elfu moja na mia tano wima”",
+      "translation_quote": "“unaoinuka kwa utukufu wenye vitisho kutoka urefu wa futi mia moja na ishirini hadi mia moja na hamsini wima.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

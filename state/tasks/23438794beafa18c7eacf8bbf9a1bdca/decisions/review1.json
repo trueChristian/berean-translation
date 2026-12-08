@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "major",
+      "source_quote": "“sled down the roof and all the way to the bottom of the drift”",
+      "suggested_fix": "Replace «χιονοστιβάδα» with «σωρό χιονιού» (and in the next paragraph, «μια μεγάλη, βαθιά χιονοστιβάδα» with «ένας μεγάλος, βαθύς σωρός χιονιού»).",
+      "translation_quote": "«κατεβαίναμε με το έλκηθρο από τη στέγη, μέχρι κάτω, στη χιονοστιβάδα»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Alinea 5",
+      "severity": "minor",
+      "source_quote": "every weight that hinders and every sin that besets us",
+      "suggested_fix": "Vervang ‘elke zonde die ons bedreigt’ door ‘elke zonde die ons verstrikt’ om de betekenis van ‘besets’ nauwkeuriger weer te geven.",
+      "translation_quote": "elke last die ons hindert en elke zonde die ons bedreigt"
+    },
+    {
+      "location": "Slot, alinea vóór de laatste alinea",
+      "severity": "minor",
+      "source_quote": "Soldiers whose source of power comes from spending much time on their knees before God.",
+      "suggested_fix": "Herschrijf als: ‘Strijders die hun kracht putten uit veel tijd op hun knieën voor God door te brengen.’",
+      "translation_quote": "Strijders wier kracht voortkomt uit veel tijd op hun knieën voor God doorbrengen."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

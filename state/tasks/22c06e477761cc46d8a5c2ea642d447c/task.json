@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b401c8b442b440d8ab28688a98d5615d",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 11134
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 745,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 577,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11488,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10385,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12233
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, daftar ayat, Matius 18:12",
+      "severity": "major",
+      "source_quote": "“doth he not leave the ninety and nine, and goeth into the mountains, and seeketh that which is gone astray?”",
+      "suggested_fix": "Ganti bagian tersebut menjadi: “bukankah ia akan meninggalkan yang sembilan puluh sembilan ekor, lalu pergi ke pegunungan untuk mencari yang tersesat itu?”",
+      "translation_quote": "“bukankah ia akan meninggalkan yang sembilan puluh sembilan ekor di pegunungan, lalu pergi mencari yang tersesat itu?”"
+    }
+  ],
   "id": "22c06e477761cc46d8a5c2ea642d447c",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "ind",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/0c2e9aeb120b636647ef27f4480a65cf3d0fe22266b274fefa9367fbabd0e302.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.091678,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "1defad87cd59a363fb8563bd826aada862f9b39257e9bb8099910b6163d72843",
   "translation_model_actual": "gpt-6-luna"

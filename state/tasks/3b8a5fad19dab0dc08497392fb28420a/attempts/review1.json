@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Title; opening paragraph; paragraphs 2, 6, and Conclusion\",\"severity\":\"major\",\"source_quote\":\"“A shot across the bow”\",\"suggested_fix\":\"Use جہاز کے اگلے حصے پر تنبیہی گولی (or another clear Urdu rendering referring to the front of a ship), not کمان, throughout the title and article. For example, change the title to جہاز کے اگلے حصے پر تنبیہی گولی.\",\"translation_quote\":\"کمان کے آگے تنبیہی گولی چلانا؛ کمان کے آگے گولی چلانے\"} ,{\"location\":\"Heading 3: …Make disciples of all people.\",\"severity\":\"major\",\"source_quote\":\"…Make disciples of all people.\",\"suggested_fix\":\"Change the heading to …تمام لوگوں کو شاگرد بنائیں۔\",\"translation_quote\":\"…سب قوموں کو شاگرد بنائیں۔\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 902,
+    "content_evidence_truncated": false,
+    "content_sha256": "e0de5c56bbc9fb5d305c07b0193c1776b7e5444a19025fce4198406880b1b98f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 950,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 729,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9637,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8534,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10587
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

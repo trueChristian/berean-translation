@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:47:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph beginning “In raising up a church…”\",\"severity\":\"major\",\"source_quote\":\"“I confined my efforts, therefore, to private exhortation”\",\"suggested_fix\":\"Replace “Kwa hiyo nilijizuia kutoa mawaidha faraghani” with “Kwa hiyo nilielekeza juhudi zangu kwenye mawaidha ya faragha pekee” to preserve that he limited his efforts to private exhortation, rather than refraining from giving it.\",\"translation_quote\":\"“Kwa hiyo nilijizuia kutoa mawaidha faraghani”\"},{\"location\":\"Article, paragraph beginning “Some of these miseries might have been mitigated…”\",\"severity\":\"major\",\"source_quote\":\"“had you not preferred adorning your persons, and cherishing the sweet seductive feelings of vanity and pride.”\",\"suggested_fix\":\"Replace “kama mngalichagua badala yake kujipamba na kukuza hisia tamu lakini zenye kushawishi za ubatili na kiburi” with “kama msingependelea kujipamba na kukuza hisia tamu lakini zenye kushawishi za ubatili na kiburi.” The source says that choosing adornment was something they should not have preferred.\",\"translation_quote\":\"“kama mngalichagua badala yake kujipamba na kukuza hisia tamu lakini zenye kushawishi za ubatili na kiburi.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1292,
+    "content_evidence_truncated": false,
+    "content_sha256": "7787af4bfbce9045b4eaa4dd254446356bdfd454599c8de996f3616496e70a81",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1316,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 982,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13652,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12549,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14968
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

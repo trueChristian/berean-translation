@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2cbfd85d-3dcc-4b0a-afb3-67c4b3297ab5",
+    "response_id": "chatcmpl-EsyrhsamEcVmYJ7TGEAqnSRFB6wmB",
+    "usage": {
+      "completion_tokens": 941,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 752,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3877,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2774,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4818
+    }
+  },
+  "received_at": "2026-12-08T23:48:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza beginning “You see, my son, the taste of you”",
+        "severity": "major",
+        "source_quote": "“You wouldn’t want still coming through, / To turn the hearts of men away / To quench soul thirst some other way.”",
+        "suggested_fix": "Replace the last two lines with wording that says the taste could turn people away and lead them to seek fulfillment elsewhere, for example: „damit er die Herzen der Menschen nicht abwendet, / sodass sie ihren Seelendurst anderswo stillen.“",
+        "translation_quote": "“du möchtest nicht, dass er weiter durchkommt, / damit er die Herzen der Menschen nicht abwendet / und sie ihren Seelendurst auf andre Weise stillen.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

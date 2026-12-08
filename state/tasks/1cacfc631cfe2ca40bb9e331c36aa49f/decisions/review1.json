@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Main article, paragraph beginning “Ursäkta att jag vänder mig till er offentligt”",
+      "severity": "major",
+      "source_quote": "“allied by national consanguinity”",
+      "suggested_fix": "Replace “genom vår gemensamma nationalitet” with “genom vårt gemensamma släktskap till nationen” to retain the source’s kinship idea.",
+      "translation_quote": "“ni som är förenade med mig genom vår gemensamma nationalitet”"
+    },
+    {
+      "location": "Main article, paragraph beginning “Under tiden kallades jag att besöka karenerna”",
+      "severity": "major",
+      "source_quote": "“long instruments of some metal, perforating the lower part of the ear, by an immense aperture”",
+      "suggested_fix": "Replace “långa metallföremål som trängde genom örsnibbens nedre del genom ett väldigt hål” with wording that specifies the metal ornaments were inserted through an enormous opening in the lower ear.",
+      "translation_quote": "“långa metallföremål som trängde genom örsnibbens nedre del genom ett väldigt hål”"
+    },
+    {
+      "location": "Main article, paragraph beginning “Några av dessa eländen hade kunnat lindras”",
+      "severity": "major",
+      "source_quote": "“some widow’s heart been made to sing for joy”",
+      "suggested_fix": "Replace “någon änkas hjärta hade kunnat fyllas av glädje” with “någon änkas hjärta hade kunnat få sjunga av glädje” or equivalent, preserving the source’s image.",
+      "translation_quote": "“någon änkas hjärta hade kunnat fyllas av glädje”"
+    },
+    {
+      "location": "Main article, paragraph beginning “Akta er för ett annat förslag”",
+      "severity": "major",
+      "source_quote": "“there is more danger of being proud of plain dress and other modes of self-denial, than of fashionable attire and self-indulgence”",
+      "suggested_fix": "Replace “det är farligare att bli högmodig över enkel klädsel och andra former av självförsakelse än över moderiktiga kläder och självförhävelse” with “det är större risk att bli högmodig över enkel klädsel och andra former av självförsakelse än över moderiktiga kläder och självförsakelse”.",
+      "translation_quote": "“det är farligare att bli högmodig över enkel klädsel och andra former av självförsakelse än över moderiktiga kläder och självförhävelse”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

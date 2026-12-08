@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b401c8b442b440d8ab28688a98d5615d",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 11635
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1149,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 848,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11989,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10886,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13138
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Lastly, you must consider…”",
+      "severity": "major",
+      "source_quote": "“the profession of Christianity requires of you”",
+      "suggested_fix": "استبدل «مهنة المسيحية» بـ«اعتناق المسيحية» أو «إقرارك بالمسيحية» في هذا الموضع.",
+      "translation_quote": "«السلوك الذي تتطلبه منك مهنة المسيحية»"
+    },
+    {
+      "location": "Paragraph beginning “Every man therefore is only so far a Christian…”",
+      "severity": "major",
+      "source_quote": "“his Christian profession had called him to the honor of suffering”",
+      "suggested_fix": "استبدل «مهنته المسيحية» بـ«إيمانه المسيحي» أو «اعتناقه المسيحية».",
+      "translation_quote": "«لأن مهنته المسيحية دعته إلى شرف التألم»"
+    },
+    {
+      "location": "Paragraph beginning “There is nothing, therefore, that a good Christian…”",
+      "severity": "major",
+      "source_quote": "“as from a mammon of unrighteousness or a monster of iniquity”",
+      "suggested_fix": "استبدل «كأنه مأمون الظلم أو وحش الإثم» بـ«كمامون الإثم أو وحش الإثم».",
+      "translation_quote": "«كأنه مأمون الظلم أو وحش الإثم»"
+    }
+  ],
   "id": "2025f0f5829e08b437c1f60f016231f4",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "ara",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ebd4dc0756843c81d899c0064f9f34b24f332b0553e8e0ede869d17b062a85a2.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.128527,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "00ff92fa655e2f353031ee6fdd201b16cdeeae45104f2aa3faa5aa1faef5b1fb",
   "translation_model_actual": "gpt-6-luna"

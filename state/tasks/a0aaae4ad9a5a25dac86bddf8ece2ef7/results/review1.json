@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4f8b4c08-9a3c-402f-989d-a26bd08acb7d",
+    "response_id": "chatcmpl-EsyrpwGaa2vst4C4ujOjIEEbJoVXC",
+    "usage": {
+      "completion_tokens": 782,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 581,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6929,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5826,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7711
+    }
+  },
+  "received_at": "2026-12-08T23:48:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Aside, paragraph 3",
+        "severity": "minor",
+        "source_quote": "The principles of the kingdom of God seem like so much “legalism” to such an one!",
+        "suggested_fix": "De principes van Gods koninkrijk lijken zulke mensen puur wetticisme!",
+        "translation_quote": "De principes van Gods koninkrijk lijken zulke mensen pure ‘wetticisme’!"
+      },
+      {
+        "location": "Aside, paragraph 4",
+        "severity": "minor",
+        "source_quote": "the man who has thrown his whole heart into glorifying God upon the earth",
+        "suggested_fix": "De man die daarentegen zijn hele hart heeft gericht op het verheerlijken van God op aarde, ...",
+        "translation_quote": "De man die daarentegen zijn hele hart heeft gezet op het verheerlijken van God op aarde, ..."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

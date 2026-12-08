@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 5 (quoted prayer)\",\"severity\":\"major\",\"source_quote\":\"“Even so, come, Lord Jesus; avenge me of mine adversary.”\",\"suggested_fix\":\"Replace the quoted prayer with: ’بے شک، اے خداوند یسوع، آ؛ میرے مخالف کے مقابلے میں میرا انصاف کر۔‘\",\"translation_quote\":\"’ہاں، اے خداوند یسوع، آ! میرے مخالف سے میرا انتقام لے۔‘\"},{\"location\":\"HTML, paragraphs 3 and 7; title\",\"severity\":\"minor\",\"source_quote\":\"“holy desperation, the extremity which is God’s opportunity”; “When the saints become as desperate as the situation”; title: “Desperation and Revival”\",\"suggested_fix\":\"Where “desperation” names the urgent extremity that drives reliance on God, use a phrase such as “انتہائی بے بسی” rather than “مایوسی”; for example: “ہم نے ابھی تک اس مقدس بے بسی کا تجربہ نہیں کیا، جو وہ انتہا ہے جہاں خدا کے لیے موقع پیدا ہوتا ہے۔” Consider “شدید بے بسی اور بیداری” for the title.\",\"translation_quote\":\"“اس مقدس مایوسی تک رسائی حاصل نہیں کی”; “مقدسین صورتِ حال جتنے مایوس ہو جائیں گے”; title: “مایوسی اور بیداری”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1424,
+    "content_evidence_truncated": false,
+    "content_sha256": "b192eddf0709222b7a65d1190b540c00a12cae7fa6df466953074f494da06614",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 833,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3774,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2671,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4607
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

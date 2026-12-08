@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "55aa1655-8f81-41ac-9dc6-f5cfbe7a02fb",
+    "response_id": "chatcmpl-EsyrdDB4B7UsdnPO0lNCoRs7dL1Fw",
+    "usage": {
+      "completion_tokens": 754,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 615,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9266,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8163,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10020
+    }
+  },
+  "received_at": "2026-12-08T23:48:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Primo paragrafo",
+        "severity": "minor",
+        "source_quote": "“the welcome shade to the heads of weary fishermen upon Galilee”",
+        "suggested_fix": "Sostituire «per i capi dei pescatori stanchi» con «sulle teste dei pescatori stanchi», per rendere il riferimento alle loro teste, non a dei capi.",
+        "translation_quote": "“un’ombra gradita per i capi dei pescatori stanchi sul lago di Galilea”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

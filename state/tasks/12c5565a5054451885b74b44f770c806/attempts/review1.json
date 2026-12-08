@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:47:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Alinea 5\",\"severity\":\"minor\",\"source_quote\":\"every weight that hinders and every sin that besets us\",\"suggested_fix\":\"Vervang ‘elke zonde die ons bedreigt’ door ‘elke zonde die ons verstrikt’ om de betekenis van ‘besets’ nauwkeuriger weer te geven.\",\"translation_quote\":\"elke last die ons hindert en elke zonde die ons bedreigt\"},{\"location\":\"Slot, alinea vóór de laatste alinea\",\"severity\":\"minor\",\"source_quote\":\"Soldiers whose source of power comes from spending much time on their knees before God.\",\"suggested_fix\":\"Herschrijf als: ‘Strijders die hun kracht putten uit veel tijd op hun knieën voor God door te brengen.’\",\"translation_quote\":\"Strijders wier kracht voortkomt uit veel tijd op hun knieën voor God doorbrengen.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 828,
+    "content_evidence_truncated": false,
+    "content_sha256": "09ba6b5a17eccb24db2f943ce3ebe3a74d22d21600dd684ebb074f20a752d3d3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1108,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 887,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8670,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7567,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9778
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

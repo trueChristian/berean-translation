@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f0b2989b-2ef2-486c-8951-c81534d0f71d",
+    "response_id": "chatcmpl-EsyrcuSm2sWsNmULbPUSR5BUJfbrb",
+    "usage": {
+      "completion_tokens": 709,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 597,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6621,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5518,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7330
+    }
+  },
+  "received_at": "2026-12-08T23:47:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph under “Ratiba ya Jarida Letu”",
+        "severity": "minor",
+        "source_quote": "This issue of the magazine is running behind schedule by several months",
+        "suggested_fix": "Toleo hili la jarida limechelewa kwa miezi kadhaa",
+        "translation_quote": "Nakala hii ya jarida imechelewa kwa miezi kadhaa"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

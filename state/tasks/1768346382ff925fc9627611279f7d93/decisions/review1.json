@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Primer párrafo",
+      "severity": "major",
+      "source_quote": "“a recent grave robbery of a child”",
+      "suggested_fix": "Sustituir «profanación de la tumba de un niño» por «robo en la tumba de un niño» o «saqueo de la tumba de un niño», para conservar la referencia al robo.",
+      "translation_quote": "«un inquietante caso reciente de profanación de la tumba de un niño»"
+    },
+    {
+      "location": "Tercer párrafo",
+      "severity": "minor",
+      "source_quote": "“snapping and canning all those green beans”",
+      "suggested_fix": "Cambiar «desgranar y envasar» por «quitar las puntas y envasar» o una formulación equivalente, pues aquí «snapping» se refiere a preparar las judías verdes, no a desgranar sus semillas.",
+      "translation_quote": "«desgranar y envasar todas esas judías verdes»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

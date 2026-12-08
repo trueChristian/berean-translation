@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "28f646ba-fb66-4240-852d-e09a2cdd7623",
+    "response_id": "chatcmpl-Esyriv9rAvTw9Mp2bLSc28LB77S8Z",
+    "usage": {
+      "completion_tokens": 469,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 345,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3278,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2175,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3747
+    }
+  },
+  "received_at": "2026-12-08T23:48:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, última pregunta de la lista",
+        "severity": "major",
+        "source_quote": "Doesn’t Romans 13 tell us to obey our governments when we’re drafted?",
+        "suggested_fix": "¿Acaso Romanos 13 no nos dice que obedezcamos a nuestros gobiernos cuando nos llaman a filas?",
+        "translation_quote": "¿Acaso Romanos 13 no nos dice que obedezcamos a nuestros gobiernos cuando nos reclutan?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

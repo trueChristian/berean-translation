@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Title; opening quotation; paragraphs beginning “Saul terbangun…” and “Daud menyayangkan Saul.”",
+      "severity": "major",
+      "source_quote": "“But Mine Eye Spared Thee”; “mine eye spared thee”; “David’s eye did spare Saul.”",
+      "suggested_fix": "Use wording that clearly means David refrained from killing or harming Saul, such as “Tetapi Aku Tidak Mencelakakan Engkau” for the title and “aku tidak mencelakakan engkau” / “Daud tidak mencelakakan Saul” in the text.",
+      "translation_quote": "“Tetapi Aku Menyayangkan Engkau”; “aku menyayangkan engkau”; “Daud menyayangkan Saul.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph under “3. Solomon Tried Liquor”",
+      "severity": "minor",
+      "source_quote": "“is transported out of the land of hard reality into the land of make-believe”",
+      "suggested_fix": "Replace “מועתק” with “מועבר” or “נישא”, for example: “מועבר מארץ המציאות הקשה אל ארץ הדמיון”.",
+      "translation_quote": "“מועתק מארץ המציאות הקשה אל ארץ הדמיון”"
+    },
+    {
+      "location": "Paragraph under “4. Solomon Tried Lust”",
+      "severity": "minor",
+      "source_quote": "“the displeasure such conduct brings to God”",
+      "suggested_fix": "Use wording that conveys God’s disapproval, such as “אי־שביעות הרצון של אלוהים מהתנהגות כזאת”.",
+      "translation_quote": "“העצב שההתנהגות הזאת גורמת לאלוהים”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

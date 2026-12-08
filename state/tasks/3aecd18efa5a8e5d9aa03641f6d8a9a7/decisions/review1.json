@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Section 5, paragraph before subsection a",
+      "severity": "major",
+      "source_quote": "He had part in the original creation.",
+      "suggested_fix": "Dia turut ambil bagian dalam penciptaan mula-mula.",
+      "translation_quote": "Dia turut ambil bagian dalam penciptaan semula."
+    },
+    {
+      "location": "Section 5, subsection a, last sentence of paragraph",
+      "severity": "major",
+      "source_quote": "It is for “whoever desires.”",
+      "suggested_fix": "Undangan itu ditujukan kepada “barangsiapa yang menghendakinya.”",
+      "translation_quote": "Undangan itu ditujukan kepada “barangsiapa yang haus.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

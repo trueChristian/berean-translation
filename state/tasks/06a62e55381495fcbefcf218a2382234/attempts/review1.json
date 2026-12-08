@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:47:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"پہلا پیراگراف، داؤد کے تعاقب کا بیان\",\"severity\":\"major\",\"source_quote\":\"A man, an Old Testament man under the Law of Moses (and not New Testament grace), is being pursued by his enemy.\",\"suggested_fix\":\"ایک آدمی، موسیٰ کی شریعت کے تحت عہدِ عتیق کا ایک آدمی (نہ کہ عہدِ جدید کے فضل کے تحت)، اپنے دشمن کے تعاقب کا نشانہ بن رہا ہے۔\",\"translation_quote\":\"ایک آدمی، موسیٰ کی شریعت کے تحت عہدِ عتیق کا ایک آدمی (نہ کہ عہدِ جدید کے فضل کے تحت)، اپنے دشمن کے تعاقب میں ہے۔\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 757,
+    "content_evidence_truncated": false,
+    "content_sha256": "84348c2f3a7013ada8181b16be4ff6ec741837c0da36616b9fe1df2864828406",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 861,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 668,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11580,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10477,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12441
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

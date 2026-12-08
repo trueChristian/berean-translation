@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b401c8b442b440d8ab28688a98d5615d",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 5328
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1157,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 987,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5682,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4579,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6839
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "पैराग्राफ 3",
+      "severity": "minor",
+      "source_quote": "we thank God for His forgiveness through repentance and faith in the cleansing blood of Jesus",
+      "suggested_fix": "पदबंध को “पश्चाताप और यीशु के शुद्ध करने वाले लहू पर विश्वास के द्वारा परमेश्वर की क्षमा के लिए हम उसका धन्यवाद करते हैं” करें, ताकि क्षमा स्पष्ट रूप से परमेश्वर की हो।",
+      "translation_quote": "पश्चाताप और यीशु के शुद्ध करने वाले लहू पर विश्वास के द्वारा उनकी क्षमा के लिए हम परमेश्वर का धन्यवाद करते हैं"
+    }
+  ],
+  "finished_at": "2026-12-08T23:48:50+00:00",
   "id": "9b25c1197fc7e31f26cbeb3a376dab92",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "hin",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/d7d5b5026c4fc2fcc81756b0dfef5ad29cce458987a07c970090f919bf7e3cac.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.088005,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "8e2c560a82979432d581a03eb0551f1a125aee36d09e3c1dc916526f566d59bc",
   "translation_model_actual": "gpt-6-luna"

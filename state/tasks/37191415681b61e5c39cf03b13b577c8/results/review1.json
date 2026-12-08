@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b75443d8-0524-4fc0-89e3-896eba107c97",
+    "response_id": "chatcmpl-Esyrf9JfL6yNaq5efpWPluDxXxRos",
+    "usage": {
+      "completion_tokens": 830,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 702,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3866,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2763,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4696
+    }
+  },
+  "received_at": "2026-12-08T23:48:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanzas 9 and 14",
+        "severity": "minor",
+        "source_quote": "“I tasted bleach” / “let Me gently add some bleach”",
+        "suggested_fix": "Use “bleekmiddel” or “bleekwater” for the cleaning substance, for example “Ik proefde bleekmiddel” and “wat bleekmiddel toevoegen.”",
+        "translation_quote": "“Ik proefde bleek” / “wat bleek toevoegen”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

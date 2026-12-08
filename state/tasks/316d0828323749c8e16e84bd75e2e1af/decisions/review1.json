@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Tabel, uitbetalingsreël vir Building Improvements",
+      "severity": "minor",
+      "source_quote": "Building Improvements",
+      "suggested_fix": "Verbeterings aan die gebou",
+      "translation_quote": "Geb verbeterings"
+    },
+    {
+      "location": "Paragraaf oor die Godly Home-reeks",
+      "severity": "minor",
+      "source_quote": "“with the advantage of having visual stimulation as well”",
+      "suggested_fix": "“met die bykomende voordeel van visuele stimulasie”",
+      "translation_quote": "“met die bykomende voordeel van visuele aansporing”"
+    },
+    {
+      "location": "Alt-teks van die tweede prent",
+      "severity": "minor",
+      "source_quote": "“fellowship names”",
+      "suggested_fix": "“name van gemeenskappe” kan vervang word met “name van gemeentes”",
+      "translation_quote": "“name van gemeenskappe”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

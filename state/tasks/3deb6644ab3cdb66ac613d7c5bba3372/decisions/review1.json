@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Article, first paragraph",
+      "severity": "major",
+      "source_quote": "This led him to create a fund for the many millions of dollars he finally left when he died.",
+      "suggested_fix": "Αυτό τον οδήγησε να δημιουργήσει ένα ταμείο για τα πολλά εκατομμύρια δολάρια που τελικά άφησε όταν πέθανε.",
+      "translation_quote": "Αυτό τον οδήγησε να δημιουργήσει ένα ταμείο για τα πολλά εκατομμύρια δολάρια που τελικά άφησε όταν πέθανε."
+    },
+    {
+      "location": "Article, first paragraph",
+      "severity": "major",
+      "source_quote": "the many millions of dollars he finally left when he died",
+      "suggested_fix": "τα πολλά εκατομμύρια δολάρια που άφησε τελικά όταν πέθανε",
+      "translation_quote": "τα πολλά εκατομμύρια δολάρια που τελικά άφησε όταν πέθανε"
+    },
+    {
+      "location": "Galatians quotation",
+      "severity": "major",
+      "source_quote": "long-suffering, gentleness, goodness, faith, meekness, temperance",
+      "suggested_fix": "μακροθυμία, χρηστότητα, αγαθωσύνη, πίστη, πραότητα, εγκράτεια",
+      "translation_quote": "μακροθυμία, καλοσύνη, αγαθοσύνη, πίστη, πραότητα, εγκράτεια"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

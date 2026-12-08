@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"There are anxious souls who have prayed long for revival in our time.\",\"suggested_fix\":\"Есть люди, исполненные тревоги, которые долго молились о пробуждении в наше время.\",\"translation_quote\":\"Есть тревожащиеся души, которые долго молились о пробуждении в наше время.\"},{\"location\":\"HTML, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"who are holding on to God for a mighty revival in our time\",\"suggested_fix\":\"которые неотступно держатся Бога, молясь о великом пробуждении в наше время\",\"translation_quote\":\"которые неотступно взывают к Богу о великом пробуждении в наше время\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 966,
+    "content_evidence_truncated": false,
+    "content_sha256": "943a8830b32b6c6e9b7f98145109b6502bac01a6970c1c35be5d3f7afe25c96c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 649,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 459,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2874,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1771,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3523
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

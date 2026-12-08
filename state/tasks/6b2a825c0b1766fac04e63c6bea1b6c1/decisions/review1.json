@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza beginning “First pushed aside”",
+      "severity": "major",
+      "source_quote": "From filter straight that taste was not.",
+      "suggested_fix": "no era la causa de ese sabor: no venía directamente del filtro.",
+      "translation_quote": "no era la causa de ese sabor: venía directamente del filtro."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

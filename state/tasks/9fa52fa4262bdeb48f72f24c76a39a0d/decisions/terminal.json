@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 1",
+      "severity": "minor",
+      "source_quote": "There are anxious souls who have prayed long for revival in our time.",
+      "suggested_fix": "Есть люди, исполненные тревоги, которые долго молились о пробуждении в наше время.",
+      "translation_quote": "Есть тревожащиеся души, которые долго молились о пробуждении в наше время."
+    },
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "minor",
+      "source_quote": "who are holding on to God for a mighty revival in our time",
+      "suggested_fix": "которые неотступно держатся Бога, молясь о великом пробуждении в наше время",
+      "translation_quote": "которые неотступно взывают к Богу о великом пробуждении в наше время"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

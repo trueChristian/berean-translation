@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4f0b6b6c-8efb-407f-a57f-94f36f9129eb",
+    "response_id": "chatcmpl-EsyrbLojRkXUou6keaMuH3JzAjUJY",
+    "usage": {
+      "completion_tokens": 661,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4475,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3372,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5136
+    }
+  },
+  "received_at": "2026-12-08T23:47:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "alt text, images 1–2",
+        "severity": "minor",
+        "source_quote": "“Charity Gospel Tape Ministry logo”; “Charity Ministries logo”",
+        "suggested_fix": "Preserve “Charity” as the organization’s name, for example: “לוגו של שירות קלטות הבשורה של צ'ריטי” and “לוגו של משרדי צ'ריטי”.",
+        "translation_quote": "“לוגו של שירות קלטות הבשורה של צדקה”; “לוגו של משרדי צדקה”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

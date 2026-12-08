@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Dat werd een grote zorg voor me”",
+      "severity": "major",
+      "source_quote": "“I have grown in my appreciation for the more conservative groups”",
+      "suggested_fix": "Replace “Ik ben hun waardering meer gaan krijgen, vooral voor de conservatievere groepen” with “Ik ben de conservatievere groepen meer gaan waarderen, vooral de groepen die een geestelijk leven hebben behouden en veel van hun jongeren weten te behouden.”",
+      "translation_quote": "“Ik ben hun waardering meer gaan krijgen, vooral voor de conservatievere groepen die een geestelijk leven hebben behouden en veel van hun jongeren weten te behouden.”"
+    },
+    {
+      "location": "Paragraph beginning “Het doet me denken aan 2 Petrus 1:5-7”",
+      "severity": "major",
+      "source_quote": "“And beside this, giving all diligence, add to your faith virtue”",
+      "suggested_fix": "Include the omitted idea of diligence, for example: “En span u daarnaast met alle ijver in om bij uw geloof deugd te voegen …”",
+      "translation_quote": "“Voeg daarom bij uw geloof deugd, bij de deugd kennis”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

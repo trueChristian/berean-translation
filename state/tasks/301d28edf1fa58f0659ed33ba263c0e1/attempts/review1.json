@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning «Se oía un canto», hymn titles\",\"severity\":\"minor\",\"source_quote\":\"“Fairest Lord Jesus”\",\"suggested_fix\":\"«Señor Jesús, el más hermoso»\",\"translation_quote\":\"«El más hermoso, Jesús»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 303,
+    "content_evidence_truncated": false,
+    "content_sha256": "81c7390ae168b69f849150406c17671c38728233bfd062dc678b211ac5155247",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 804,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 709,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4098,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2995,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4902
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

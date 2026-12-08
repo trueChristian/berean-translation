@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b0349c88-ce63-45ad-8857-e45cd6948f8e",
+    "response_id": "chatcmpl-Esyrn7Olg1BQqMIoAE9N8tGjg51aw",
+    "usage": {
+      "completion_tokens": 114,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4905,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3802,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5019
+    }
+  },
+  "received_at": "2026-12-08T23:48:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "अंतिम अनुच्छेद, मुद्रित प्रति के लिए संपर्क जानकारी",
+        "severity": "minor",
+        "source_quote": "Print copies of this tract may be obtained from: BIBLE HELPS",
+        "suggested_fix": "“इस पुस्तिका की मुद्रित प्रतियाँ यहाँ से प्राप्त की जा सकती हैं:” लिखें।",
+        "translation_quote": "इस पत्रिका की मुद्रित प्रतियाँ यहाँ से प्राप्त की जा सकती हैं:"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

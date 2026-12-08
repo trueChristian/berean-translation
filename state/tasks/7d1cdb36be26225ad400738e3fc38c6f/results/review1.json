@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3423200a-c42a-4669-8401-e1d5139d10e5",
+    "response_id": "chatcmpl-Esyrpj72u12qzs3UGVrapvnIKW8Po",
+    "usage": {
+      "completion_tokens": 1252,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1096,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9715,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8612,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10967
+    }
+  },
+  "received_at": "2026-12-08T23:48:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph beginning “Why would our God…”; quoted Proverbs 4:18",
+        "severity": "major",
+        "source_quote": "“…the path of the just is as the shining light, that shineth more and more unto the perfect day”",
+        "suggested_fix": "…धर्मियों का मार्ग भोर के प्रकाश के समान है, जो पूर्ण दिन तक अधिकाधिक चमकता रहता है",
+        "translation_quote": "“…धर्मी लोगों का मार्ग भोर के प्रकाश के समान है, जो दोपहर तक अधिकाधिक चमकता रहता है”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

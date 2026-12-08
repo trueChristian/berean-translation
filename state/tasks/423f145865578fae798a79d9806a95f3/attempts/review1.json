@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"PD section, paragraph beginning “Quello che era iniziato come un rapporto spirituale”\",\"severity\":\"major\",\"source_quote\":\"“godly authorities safeguarding our lives who could hold us back when necessary”\",\"suggested_fix\":\"Replace “capaci di frenarsi quando necessario” with “capaci di trattenerci quando necessario” so the authorities—not themselves—are restraining the couple.\",\"translation_quote\":\"“autorità devote a Dio che vegliassero sulle nostre vite, capaci di frenarsi quando necessario”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 600,
+    "content_evidence_truncated": false,
+    "content_sha256": "3c496afdcc2171cc4c0d9515fe7f246ede04215a24d03a89a59155d29f09ac07",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 653,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11221,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10118,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11874
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza beginning “There is One who has purchased our freedom”",
+      "severity": "major",
+      "source_quote": "There is One who has purchased our freedom,",
+      "suggested_fix": "Il en est Un qui a payé le prix de notre liberté,",
+      "translation_quote": "Quelqu’un a payé le prix de notre liberté,"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

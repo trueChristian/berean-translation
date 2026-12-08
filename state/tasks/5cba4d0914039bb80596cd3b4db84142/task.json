@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b401c8b442b440d8ab28688a98d5615d",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 5755
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 705,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 463,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6109,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5006,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6814
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Vi claramente que estava...”",
+      "severity": "major",
+      "source_quote": "“...choosing to enjoy the ‘pleasures’ of sin for a season and thus to lose out in eternity.”",
+      "suggested_fix": "“...escolhendo desfrutar dos ‘prazeres’ do pecado por algum tempo e, assim, ficar de fora na eternidade.”",
+      "translation_quote": "“...escolhendo desfrutar dos ‘prazeres’ do pecado por algum tempo e, assim, perder a eternidade.”"
+    },
+    {
+      "location": "Paragraph beginning “Então fiz um voto...”",
+      "severity": "major",
+      "source_quote": "“Do I want to lose my soul and my God for empty, evil vanity that will soon pass away?”",
+      "suggested_fix": "“Será que quero perder minha alma e meu Deus por uma vaidade vazia e maligna que em breve desaparecerá?”",
+      "translation_quote": "“Quero perder minha alma e meu Deus por uma vaidade vazia e maligna que em breve desaparecerá?”"
+    }
+  ],
   "id": "5cba4d0914039bb80596cd3b4db84142",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "por",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/bde7d0e7310cd9825f803b5cad5f026736889080f79a794afc8a48480177c489.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.0886,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "1136a65236173376b89db6f27d98cfcea9894ce975c248aeb13bcd0c8b730ca8",
   "translation_model_actual": "gpt-6-luna"

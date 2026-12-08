@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "minor",
+      "source_quote": "To his credit, he is a powerful, commanding speaker.",
+      "suggested_fix": "A seu favor, é um orador poderoso e convincente.",
+      "translation_quote": "Em seu mérito, é um orador poderoso e convincente."
+    },
+    {
+      "location": "HTML, paragraph 5",
+      "severity": "minor",
+      "source_quote": "Numerous times, he was nearly drowned by an angry, swollen stream.",
+      "suggested_fix": "Em numerosas ocasiões, esteve prestes a afogar-se numa correnteza violenta e em cheia.",
+      "translation_quote": "Em numerosas ocasiões, esteve prestes a afogar-se numa correnteza violenta e cheia."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

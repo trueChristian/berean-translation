@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3152f3fa-4939-48cc-8e64-df0662582a36",
+    "response_id": "chatcmpl-Esyri0zsiZ8eW246MPoKHwzXovyFY",
+    "usage": {
+      "completion_tokens": 657,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6079,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4976,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6736
+    }
+  },
+  "received_at": "2026-12-08T23:47:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Основной текст, абзац о жизни и служении Асбери",
+        "severity": "major",
+        "source_quote": "“When truly unable to travel, he would mount his horse and ride for 8 hours or more…”",
+        "suggested_fix": "Заменить «Даже когда путешествовать было по-настоящему невыносимо» на «Даже когда он действительно не мог путешествовать»; например: «Даже когда он действительно не мог путешествовать, он садился на лошадь и ехал восемь часов или дольше…»",
+        "translation_quote": "«Даже когда путешествовать было по-настоящему невыносимо, он садился на лошадь и ехал восемь часов или дольше…»"
+      },
+      {
+        "location": "Основной текст, абзац о смерти Асбери",
+        "severity": "major",
+        "source_quote": "“He made it as far as Spotsylvania twenty miles north of Richmond.”",
+        "suggested_fix": "Исправить «в двадцати милях» на «в двадцати милях»? Источник указывает расстояние именно в двадцать миль к северу от Ричмонда; сохранить его, но уточнить синтаксис: «Он добрался до Спотсильвании, расположенной в двадцати милях к северу от Ричмонда».",
+        "translation_quote": "«Он добрался до Спотсильвании, в двадцати милях к северу от Ричмонда.»"
+      },
+      {
+        "location": "Основной текст, абзац о смерти Асбери",
+        "severity": "major",
+        "source_quote": "“Do you feel Jesus precious?”",
+        "suggested_fix": "Передать вопрос о том, дорог ли собеседнику Иисус, например: «Чувствуешь ли ты, как дорог Иисус?»",
+        "translation_quote": "«Дорог ли тебе Иисус?»"
+      },
+      {
+        "location": "Цитата из Послания к Евреям, 11:32–38",
+        "severity": "major",
+        "source_quote": "“They were stoned, they were sawn in two, were tempted, were slain with the sword.”",
+        "suggested_fix": "Исправить «искушали» на «подвергали испытаниям» или «испытывали», сохранив последовательность действий в цитате.",
+        "translation_quote": "«Их побивали камнями, распиливали, искушали, умерщвляли мечом.»"
+      },
+      {
+        "location": "Цитата из Послания к Евреям, 11:32–38",
+        "severity": "major",
+        "source_quote": "“they wandered in deserts, and mountains, in dens and caves of the earth...”",
+        "suggested_fix": "Заменить «ущельям земли» на «пещерам земли» или «земным пещерам»: “dens” здесь означает убежища/логова, а не ущелья.",
+        "translation_quote": "«блуждали по пустыням и горам, по пещерам и ущельям земли…»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

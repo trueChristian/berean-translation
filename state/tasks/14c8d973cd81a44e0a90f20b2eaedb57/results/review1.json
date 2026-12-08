@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "45a35fd7-bd76-4554-a8d9-6fbef6d6e090",
+    "response_id": "chatcmpl-EsyrccN7wlWGAbA2BlBIT8UhZPD14",
+    "usage": {
+      "completion_tokens": 1180,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 962,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8782,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7679,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9962
+    }
+  },
+  "received_at": "2026-12-08T23:47:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph beginning “Pergunto-me se percebemos…”",
+        "severity": "minor",
+        "source_quote": "Eve feigned that life would be better if she could only secure more knowledge.",
+        "suggested_fix": "Replace “Eva fingiu acreditar que a vida seria melhor” with “Eva imaginou que a vida seria melhor” to convey that she supposed it would improve.",
+        "translation_quote": "Eva fingiu acreditar que a vida seria melhor se pudesse apenas obter mais conhecimento."
+      },
+      {
+        "location": "Article paragraph beginning “Sabemos que Elias…”",
+        "severity": "minor",
+        "source_quote": "Elias [Elijah] was a man subject to like passions as we are…",
+        "suggested_fix": "Translate the bracketed identification: “Elias [Elias] era homem sujeito às mesmas paixões que nós…”",
+        "translation_quote": "Elias [Elijah] era homem sujeito às mesmas paixões que nós…"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

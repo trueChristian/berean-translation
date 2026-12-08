@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "54b96111-b581-4207-b720-fe76179b2dfd",
+    "response_id": "chatcmpl-Esyridjju5GCP5YJJkg509B034ff3",
+    "usage": {
+      "completion_tokens": 96,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2218,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1115,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2314
+    }
+  },
+  "received_at": "2026-12-08T23:48:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 2",
+        "severity": "major",
+        "source_quote": "the teachings of Christ have taken a remarkably minor perspective",
+        "suggested_fix": "Kristi undervisning har fått en anmärkningsvärt undanskymd plats",
+        "translation_quote": "har Kristi undervisning fått ett anmärkningsvärt litet perspektiv"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

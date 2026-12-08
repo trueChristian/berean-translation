@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Image alt text",
+      "severity": "minor",
+      "source_quote": "Grayscale illustration of a robed figure kneeling in prayer beside a stone building",
+      "suggested_fix": "Grysskaalillustrasie van ’n figuur in ’n kleed wat in gebed langs ’n klipgebou kniel",
+      "translation_quote": "Grysskaalillustrasie van ’n geklede figuur wat in gebed langs ’n klipgebou kniel"
+    },
+    {
+      "location": "Section 2, Scripture references; Section 5, Scripture references",
+      "severity": "minor",
+      "source_quote": "(Mt. 18:3-4); (1 Pe. 5:5); (Mt. 6:19); Lu. 12:33",
+      "suggested_fix": "Gebruik die konvensionele Afrikaanse afkortings vir die Bybelboeke, byvoorbeeld (Matt. 18:3-4); (1 Pet. 5:5); (Matt. 6:19); Luk. 12:33.",
+      "translation_quote": "(Mt. 18:3-4); (1 Pe. 5:5); (Mt. 6:19); Lu. 12:33"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

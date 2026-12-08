@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "85a84c89-8062-4e68-8368-caf0527e0ec6",
+    "response_id": "chatcmpl-EsyrpK4gSZCjXfc0WFmFSes5D8kfD",
+    "usage": {
+      "completion_tokens": 199,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7414,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6311,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7613
+    }
+  },
+  "received_at": "2026-12-08T23:47:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Artículo, apartado 2, párrafo sobre la salvación; también nota al pie 1",
+        "severity": "major",
+        "source_quote": "God declares the sinner righteous because of Christ’s work on the cross and his present work in the heart of the believer enabling him to live righteously in reality.",
+        "suggested_fix": "Reemplace «por la obra de Cristo en la cruz y por la obra presente de Cristo en el corazón del creyente» por «por la obra de Cristo en la cruz y por su obra presente en el corazón del creyente», para conservar el referente del original: el trabajo presente de Cristo.",
+        "translation_quote": "Dios declara justo al pecador por la obra de Cristo en la cruz y por la obra presente de Cristo en el corazón del creyente, que lo capacita para vivir justamente en la realidad."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

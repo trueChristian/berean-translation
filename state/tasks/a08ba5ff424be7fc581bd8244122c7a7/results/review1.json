@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "72511593-779e-4c0c-a850-4ef2778c24e2",
+    "response_id": "chatcmpl-EsyrmVszu5mfP0tAmU7oqOoceJIdy",
+    "usage": {
+      "completion_tokens": 397,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9013,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7910,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9410
+    }
+  },
+  "received_at": "2026-12-08T23:48:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פסקה 1",
+        "severity": "minor",
+        "source_quote": "Soul winners in America today face a perplexing dilemma.",
+        "suggested_fix": "מבשרי נפשות באמריקה כיום ניצבים בפני דילמה קשה.",
+        "translation_quote": "מבשרי הבשורה באמריקה כיום ניצבים בפני דילמה מבלבלת."
+      },
+      {
+        "location": "סעיף 1, פסקה אחרונה",
+        "severity": "major",
+        "source_quote": "offer our children a real relationship with Him Who is worthy to receive our praise, devotion, obedience, and love.",
+        "suggested_fix": "ונציע לילדינו קשר אמיתי עם מי שראוי לקבל את תהילתנו, מסירותנו, ציותנו ואהבתנו.",
+        "translation_quote": "ונציע לילדינו קשר אמיתי איתו, הראוי לקבל את תהילתנו, מסירותנו, ציותנו ואהבתנו."
+      },
+      {
+        "location": "סעיף 4, תיבת „הידעתם?”",
+        "severity": "major",
+        "source_quote": "“snake oils” of every sort",
+        "suggested_fix": "„תרופות־אליל” מכל הסוגים",
+        "translation_quote": "„תרופות פלא” מכל הסוגים"
+      },
+      {
+        "location": "סעיף 6, פסקה 2",
+        "severity": "major",
+        "source_quote": "We have been called to win those we can, for God is not willing that any should perish, but that all should come to repentance.",
+        "suggested_fix": "נקראנו לזכות באנשים ככל יכולתנו, כי אלוהים אינו רוצה שאיש יאבד, אלא שכולם יבואו לידי תשובה.",
+        "translation_quote": "נקראנו לזכות באנשים ככל יכולתנו, כי אלוהים אינו רוצה שמישהו יאבד, אלא שכולם יבואו לידי תשובה."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "aac137a0-d9fd-4db2-8f70-aff1d86e82f3",
+    "response_id": "chatcmpl-EsyrZWqflpaY9BQoHEFuVt7iYDaQs",
+    "usage": {
+      "completion_tokens": 1063,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7535,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6432,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8598
+    }
+  },
+  "received_at": "2026-12-08T23:48:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML، پہلا پیراگراف",
+        "severity": "major",
+        "source_quote": "“Want to” obedience always does as much as possible, without needing to be told to.",
+        "suggested_fix": "’’دل کی چاہت‘‘ سے کی جانے والی اطاعت ہمیشہ جہاں تک ممکن ہو اتنا کرتی ہے، اسے کہنے کی ضرورت نہیں پڑتی۔",
+        "translation_quote": "’’دل کی چاہت‘‘ سے کی جانے والی اطاعت ہمیشہ اپنی پوری کوشش کرتی ہے، اسے کہنے کی ضرورت نہیں پڑتی۔"
+      },
+      {
+        "location": "HTML، ’’موسوی شریعت کی وجہ‘‘ کے تحت دوسرا پیراگراف",
+        "severity": "major",
+        "source_quote": "Therefore as one (having to do something) administers death, the other (wanting to do something) administers life.",
+        "suggested_fix": "پس ایک (جسے کچھ کرنا پڑتا ہے) موت دیتا ہے، اور دوسرا (جو کچھ کرنا چاہتا ہے) زندگی دیتا ہے۔",
+        "translation_quote": "پس ایک چیز (کچھ کرنے کی مجبوری) موت کا کام کرتی ہے، اور دوسری (کچھ کرنے کی چاہت) زندگی کا۔"
+      },
+      {
+        "location": "HTML، ’’دل کی چاہت‘‘ بمقابلہ ’’مجبوری‘‘ کے تحت پہلا پیراگراف",
+        "severity": "major",
+        "source_quote": "According to the Old Testament, only he who murdered was guilty of judgment; but in the New, he also who is angry with his brother.",
+        "suggested_fix": "عہدِ عتیق کے مطابق صرف وہی شخص سزا کا مستحق تھا جس نے قتل کیا تھا؛ لیکن عہدِ جدید میں وہ بھی سزا کا مستحق ہے جو اپنے بھائی سے ناراض ہو۔",
+        "translation_quote": "عہدِ عتیق کے مطابق صرف وہی شخص سزا کا مستحق تھا جس نے قتل کیا تھا؛ لیکن عہدِ جدید میں وہ بھی جو اپنے بھائی سے ناراض ہے۔"
+      },
+      {
+        "location": "HTML، ’’دل کی چاہت‘‘ بمقابلہ ’’مجبوری‘‘ کے تحت پہلا پیراگراف",
+        "severity": "major",
+        "source_quote": "The Old has its stipulated punishment, but the New does not resist the evil.",
+        "suggested_fix": "عہدِ عتیق میں مقررہ سزا ہے، لیکن عہدِ جدید بدی کی مزاحمت نہیں کرتا۔",
+        "translation_quote": "عہدِ عتیق میں مقررہ سزا ہے، لیکن عہدِ جدید بدی کا مقابلہ نہیں کرتا۔"
+      },
+      {
+        "location": "HTML، ’’دل کی چاہت‘‘ بمقابلہ ’’مجبوری‘‘ کے تحت تیسرا پیراگراف",
+        "severity": "major",
+        "source_quote": "It is like good salt that does not become tasteless, being pleasing not to man, but to God alone.",
+        "suggested_fix": "وہ اچھے نمک جیسا ہے جو بے ذائقہ نہیں ہوتا؛ وہ انسان کو نہیں بلکہ صرف خدا کو خوش کرتا ہے۔",
+        "translation_quote": "وہ اچھے نمک جیسا ہے جو بے ذائقہ نہیں ہوتا؛ وہ انسان کو نہیں بلکہ صرف خدا کو پسند آتا ہے۔"
+      },
+      {
+        "location": "HTML، ’’دل کی چاہت‘‘ بمقابلہ ’’مجبوری‘‘ کے تحت چوتھا پیراگراف",
+        "severity": "major",
+        "source_quote": "It seeks, asks, and knocks; finding, receiving, and having the door opened for him.",
+        "suggested_fix": "وہ ڈھونڈتا، مانگتا اور کھٹکھٹاتا ہے؛ پاتا، وصول کرتا اور اس کے لیے دروازہ کھولا جاتا ہے۔",
+        "translation_quote": "وہ مانگتا، ڈھونڈتا اور کھٹکھٹاتا ہے؛ پاتا، وصول کرتا اور اپنے لیے دروازہ کھلوا لیتا ہے۔"
+      },
+      {
+        "location": "HTML، ’’قانون پرستی سے خود کو کیسے آزاد کریں‘‘، آخری پیراگراف",
+        "severity": "major",
+        "source_quote": "Do you “have to” live holy, or do you “get to”?",
+        "suggested_fix": "کیا آپ کو پاکیزہ زندگی گزارنی ’’ہی پڑتی ہے‘‘، یا آپ کو پاکیزہ زندگی گزارنے کا ’’موقع ملتا ہے‘‘؟",
+        "translation_quote": "کیا آپ کو پاک زندگی گزارنی ’’ہی پڑتی ہے‘‘، یا آپ کو اس کا ’’موقع ملتا ہے‘‘؟"
+      },
+      {
+        "location": "HTML، حاشیہ 2",
+        "severity": "major",
+        "source_quote": "Here the author is probably referring to the Catholics (Pharisees) with their ceremonialism, and to the Protestants (scribes) with their sophisticated theological emphasis.",
+        "suggested_fix": "یہاں غالباً مصنف کیتھولک (فریسیوں) کی رسم پرستی اور پروٹسٹنٹوں (فقیہوں) کے پیچیدہ الٰہیاتی زور کا ذکر کر رہا ہے۔",
+        "translation_quote": "یہاں غالباً مصنف اپنے رسم پرستی کے ساتھ کیتھولک (فریسیوں) اور اپنے پیچیدہ الٰہیاتی زور کے ساتھ پروٹسٹنٹوں (فقیہوں) کا ذکر کر رہا ہے۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

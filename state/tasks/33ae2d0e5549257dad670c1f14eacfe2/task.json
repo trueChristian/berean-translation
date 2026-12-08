@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b401c8b442b440d8ab28688a98d5615d",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 3421
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 833,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3774,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2671,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4607
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph 5 (quoted prayer)",
+      "severity": "major",
+      "source_quote": "“Even so, come, Lord Jesus; avenge me of mine adversary.”",
+      "suggested_fix": "Replace the quoted prayer with: ’بے شک، اے خداوند یسوع، آ؛ میرے مخالف کے مقابلے میں میرا انصاف کر۔‘",
+      "translation_quote": "’ہاں، اے خداوند یسوع، آ! میرے مخالف سے میرا انتقام لے۔‘"
+    },
+    {
+      "location": "HTML, paragraphs 3 and 7; title",
+      "severity": "minor",
+      "source_quote": "“holy desperation, the extremity which is God’s opportunity”; “When the saints become as desperate as the situation”; title: “Desperation and Revival”",
+      "suggested_fix": "Where “desperation” names the urgent extremity that drives reliance on God, use a phrase such as “انتہائی بے بسی” rather than “مایوسی”; for example: “ہم نے ابھی تک اس مقدس بے بسی کا تجربہ نہیں کیا، جو وہ انتہا ہے جہاں خدا کے لیے موقع پیدا ہوتا ہے۔” Consider “شدید بے بسی اور بیداری” for the title.",
+      "translation_quote": "“اس مقدس مایوسی تک رسائی حاصل نہیں کی”; “مقدسین صورتِ حال جتنے مایوس ہو جائیں گے”; title: “مایوسی اور بیداری”"
+    }
+  ],
   "id": "33ae2d0e5549257dad670c1f14eacfe2",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "urd",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/9178c9befad3724a79c888f052f8fdeb55e0a49bf32d36d65c1de5c8c06191d6.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.086955,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "877d8e837b153e930f330ee74d650fe2ce78c79898d4f15236077ca1a17ffb8e",
   "translation_model_actual": "gpt-6-luna"

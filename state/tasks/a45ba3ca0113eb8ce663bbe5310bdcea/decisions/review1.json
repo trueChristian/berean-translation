@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 11",
+      "severity": "major",
+      "source_quote": "Do I pray about the money I spend?",
+      "suggested_fix": "Ber jeg over pengene jeg bruker?",
+      "translation_quote": "Ber jeg om pengene jeg bruker?"
+    },
+    {
+      "location": "HTML paragraph 19",
+      "severity": "major",
+      "source_quote": "Do I thank God that I am not as other people, especially as the Pharisee who despised the publican?",
+      "suggested_fix": "Takker jeg Gud for at jeg ikke er som andre mennesker, særlig som fariseeren som foraktet tolleren?",
+      "translation_quote": "Takker jeg Gud for at jeg ikke er som andre mennesker, særlig ikke som fariseeren som foraktet tolleren?"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

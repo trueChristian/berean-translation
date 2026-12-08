@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "72f18248-eea3-4f88-a99d-c8c9a57ea22f",
+    "response_id": "chatcmpl-Esyrm8vGshOsJLjGnfZhDMxKr1vMY",
+    "usage": {
+      "completion_tokens": 721,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 607,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11496,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10393,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12217
+    }
+  },
+  "received_at": "2026-12-08T23:48:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Eileen section, final paragraph",
+        "severity": "major",
+        "source_quote": "I am eager to follow on wherever God will lead my dear husband",
+        "suggested_fix": "Ek sien daarna uit om my dierbare man te volg waarheen God hom ook al lei",
+        "translation_quote": "Ek sien daarna uit om my dierbare man te volg waarheen God ons ook al lei"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

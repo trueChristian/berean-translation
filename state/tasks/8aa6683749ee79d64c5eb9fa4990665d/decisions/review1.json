@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 1",
+      "severity": "minor",
+      "source_quote": "The moving of the Spirit in revival has been preceded by many prayers",
+      "suggested_fix": "Της κίνησης του Πνεύματος στην αναζωπύρωση έχουν προηγηθεί πολλές προσευχές",
+      "translation_quote": "Την κίνηση του Πνεύματος στην αναζωπύρωση έχουν προηγηθεί πολλές προσευχές"
+    },
+    {
+      "location": "HTML paragraph 2",
+      "severity": "major",
+      "source_quote": "they had hoped almost against hope that they might witness mass revival",
+      "suggested_fix": "πόσο πολύ είχαν ελπίσει, σχεδόν χωρίς να έχουν πια ελπίδες, ότι θα μπορούσαν να δουν μια μαζική αναζωπύρωση",
+      "translation_quote": "πόσο ήλπιζαν, σχεδόν παρά τις ελπίδες τους, ότι θα μπορούσαν να δουν μια μαζική αναζωπύρωση"
+    },
+    {
+      "location": "HTML paragraph 2",
+      "severity": "major",
+      "source_quote": "which will sweep the unsaved into the Kingdom",
+      "suggested_fix": "η οποία θα οδηγήσει όσους δεν έχουν σωθεί στη Βασιλεία",
+      "translation_quote": "η οποία θα οδηγήσει τους ασεβείς στη Βασιλεία"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

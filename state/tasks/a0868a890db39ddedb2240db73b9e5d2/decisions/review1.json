@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "פסקה 5",
+      "severity": "minor",
+      "source_quote": "the congregations of the plain people (Amish, Mennonites, etc.)",
+      "suggested_fix": "החליפו את ״הקהילות של אנשי הקהילות הפשוטות״ ב״קהילותיהם של אנשי הקבוצות המסורתיות (אמיש, מנוניטים וכדומה)״.",
+      "translation_quote": "הקהילות של אנשי הקהילות הפשוטות (אמיש, מנוניטים וכדומה)"
+    },
+    {
+      "location": "פסקה 25",
+      "severity": "minor",
+      "source_quote": "each member has Spirit-given gifting to persevere in God-ordained responsibilities",
+      "suggested_fix": "החליפו את ״באחריויות שהועיד לו אלוהים״ ב״בתחומי האחריות שהועיד לו אלוהים״.",
+      "translation_quote": "באחריויות שהועיד לו אלוהים"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

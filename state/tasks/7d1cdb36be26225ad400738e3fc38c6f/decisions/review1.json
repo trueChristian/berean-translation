@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph beginning “Why would our God…”; quoted Proverbs 4:18",
+      "severity": "major",
+      "source_quote": "“…the path of the just is as the shining light, that shineth more and more unto the perfect day”",
+      "suggested_fix": "…धर्मियों का मार्ग भोर के प्रकाश के समान है, जो पूर्ण दिन तक अधिकाधिक चमकता रहता है",
+      "translation_quote": "“…धर्मी लोगों का मार्ग भोर के प्रकाश के समान है, जो दोपहर तक अधिकाधिक चमकता रहता है”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

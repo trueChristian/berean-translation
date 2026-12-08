@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Section 1, descriptions of the fearful and the whoremongers",
+      "severity": "major",
+      "source_quote": "“The fearful” (NKJV, cowardly) ... “The whoremongers” (NKJV, sexually immoral)",
+      "suggested_fix": "Replace “NBV21” with “NKJV” in both parenthetical labels to preserve the source’s Bible-version attribution.",
+      "translation_quote": "“De angsthazen” (NBV21: lafhartigen) ... “De hoereerders” (NBV21: seksueel immorelen)"
+    },
+    {
+      "location": "Source note, contact details",
+      "severity": "minor",
+      "source_quote": "“Robert Lehigh, Editor”",
+      "suggested_fix": "Translate the role as “Robert Lehigh, redacteur”.",
+      "translation_quote": "“Robert Lehigh, Editor”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

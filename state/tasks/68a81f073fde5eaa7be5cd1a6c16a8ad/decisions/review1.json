@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 8",
+      "severity": "minor",
+      "source_quote": "“Person” on whom to pattern a life",
+      "suggested_fix": "“ব্যক্তি” শব্দটি ব্যবহার করে লিখুন: “যাঁকে আদর্শ করে জীবন গড়া যায়”।",
+      "translation_quote": "“ব্যক্তিত্ব”ই খুঁজে পাননি, যাঁর আদর্শে জীবন গড়া যায়"
+    },
+    {
+      "location": "Paragraph 12",
+      "severity": "minor",
+      "source_quote": "“So this is what comes out of only a Bible and a couple of old guys who wanted to live like Jesus!”, Then, with a glance at a shell-hole, he murmured, “Maybe we’re using the wrong kind of weapons.”",
+      "suggested_fix": "প্রথম উক্তির পর উদ্ধৃতি বন্ধ করে বর্ণনাটি উক্তির বাইরে রাখুন: “তাহলে শুধু একটি বাইবেল আর যিশুর মতো জীবন যাপন করতে চাওয়া দুজন বৃদ্ধের কাছ থেকেই এমন কিছু জন্মায়!” তারপর, একটি গোলার গর্তের দিকে তাকিয়ে সে বিড়বিড় করে বলল, “হয়তো আমরা ভুল ধরনের অস্ত্র ব্যবহার করছি।”",
+      "translation_quote": "“তাহলে শুধু একটি বাইবেল আর যিশুর মতো জীবন যাপন করতে চাওয়া দুজন বৃদ্ধের কাছ থেকেই এমন কিছু জন্মায়! তারপর, একটি গোলার গর্তের দিকে তাকিয়ে সে বিড়বিড় করে বলল, “হয়তো আমরা ভুল ধরনের অস্ত্র ব্যবহার করছি।”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

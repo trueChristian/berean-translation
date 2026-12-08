@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "446b1da3-ec33-4062-942e-b92cff716f18",
+    "response_id": "chatcmpl-EsyrYHrqxToxfUiz3mVc5NPSSmzAY",
+    "usage": {
+      "completion_tokens": 830,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 679,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1763,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 660,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2593
+    }
+  },
+  "received_at": "2026-12-08T23:48:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First stanza, line 7",
+        "severity": "minor",
+        "source_quote": "All plaintive I pour out my song,",
+        "suggested_fix": "I klagan gjuter jag ut min sång,",
+        "translation_quote": "Klagande sjunger jag min sång,"
+      },
+      {
+        "location": "Second stanza, line 2",
+        "severity": "minor",
+        "source_quote": "The blood of atonement apply;",
+        "suggested_fix": "Låt försoningens blod komma mig till del;",
+        "translation_quote": "Låt försoningens blod verka;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

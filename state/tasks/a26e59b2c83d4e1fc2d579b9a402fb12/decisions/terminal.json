@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “A Change of Allegiance è arricchito…”",
+      "severity": "minor",
+      "source_quote": "“including one of the belt buckles worn by Nazi soldiers”",
+      "suggested_fix": "Replace “tra cui una di una fibbia da cintura indossata dai soldati nazisti” with “tra cui una fotografia di una fibbia da cintura indossata dai soldati nazisti”.",
+      "translation_quote": "“tra cui una di una fibbia da cintura indossata dai soldati nazisti”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

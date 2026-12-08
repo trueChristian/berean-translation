@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “If we read through our bibles…”; children’s-story example",
+      "severity": "major",
+      "source_quote": "“Then the ones that did not get to ‘tell mommy the news’ are disappointed.”",
+      "suggested_fix": "Replace “Diejenigen, die „Mama die Neuigkeit erzählen“ durften, sind enttäuscht.” with “Diejenigen, die „Mama die Neuigkeit“ nicht erzählen durften, sind enttäuscht.”",
+      "translation_quote": "“Diejenigen, die „Mama die Neuigkeit erzählen“ durften, sind enttäuscht.”"
+    },
+    {
+      "location": "Section 3, paragraph beginning “I have marveled at how…”",
+      "severity": "major",
+      "source_quote": "“the very sons that told him the original story now have a completely different report—he is yet alive!”",
+      "suggested_fix": "Revise to make clear that Jacob hears the new report from the sons: “Nun bringen ihm gerade die Söhne, die ihm damals die ursprüngliche Geschichte erzählt hatten, eine ganz andere Nachricht: Joseph lebt noch!”",
+      "translation_quote": "“hören nun gerade die Söhne, die ihm damals die ursprüngliche Geschichte erzählt hatten, eine ganz andere Nachricht – er lebt noch!”"
+    },
+    {
+      "location": "Paragraph beginning “If we read through our bibles…”; Proverbs 11:13 quotation",
+      "severity": "minor",
+      "source_quote": "“A talebearer revealeth secrets”",
+      "suggested_fix": "Use a German rendering that conveys a gossip/tale-bearer rather than specifically a slanderer, for example: “Wer Klatsch verbreitet, plaudert Geheimnisse aus …”",
+      "translation_quote": "“Ein Verleumder plaudert Geheimnisse aus”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

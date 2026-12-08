@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fc01e142-4e42-4544-855a-8a21e3fe4e41",
+    "response_id": "chatcmpl-Esyrh3Zu3uZG7YSk1rj1nBQ41DdAt",
+    "usage": {
+      "completion_tokens": 505,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7079,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5976,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7584
+    }
+  },
+  "received_at": "2026-12-08T23:48:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "הפסקה על „החדש” — תיאור המלח",
+        "severity": "major",
+        "source_quote": "“It is like good salt that does not become tasteless, being pleasing not to man, but to God alone.”",
+        "suggested_fix": "תקנו את התיאור כך שיאמר שהמלח טוב ומוצא חן לא בעיני בני אדם אלא בעיני אלוהים לבדו, בלי לייחס את „אינו מאבד את טעמו” ל„ערכו”. למשל: „היא דומה למלח טוב שאינו מאבד את טעמו, שאינו מוצא חן בעיני אדם אלא בעיני אלוהים לבדו.”",
+        "translation_quote": "„היא דומה למלח טוב שאינו מאבד את טעמו, ושערכו אינו מוצא חן בעיני אדם אלא בעיני אלוהים לבדו.”"
+      },
+      {
+        "location": "הפסקה „מרצון” לעומת „מתוך חובה” — ההיתר להישבע",
+        "severity": "major",
+        "source_quote": "“The Old permitted swearing if one swore truly, but the New will know of no swearing.”",
+        "suggested_fix": "החליפו את „אינה מתירה שום שבועה” בניסוח שמשמר את „לא תדע שום שבועה”, למשל: „אך החדשה אינה מכירה בשבועות כלל.”",
+        "translation_quote": "„אך החדשה אינה מתירה שום שבועה.”"
+      },
+      {
+        "location": "כותרת המשנה",
+        "severity": "minor",
+        "source_quote": "“An early Anabaptist tract on obedience, commonly attributed to Michael Sattler”",
+        "suggested_fix": "אפשר לדייק את „חיבור” ל„מסכת” או „חיבור פולמוסי” אם זה מתאים להקשר; התרגום הנוכחי משמר את הייחוס ואת התוכן העיקרי.",
+        "translation_quote": "„חיבור אנאבפטיסטי מוקדם על ציות, המיוחס בדרך כלל למיכאל זאטלר”"
+      },
+      {
+        "location": "כותרת",
+        "severity": "minor",
+        "source_quote": "“Do You ‘Have to’ or ‘Want to’?”",
+        "suggested_fix": "הסירו את הרווח המיותר בסוף הכותרת.",
+        "translation_quote": "„האם אתם „חייבים” או „רוצים”? ”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

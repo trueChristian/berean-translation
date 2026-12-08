@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "69d24346-f6b2-4db7-8719-2ae633def81c",
+    "response_id": "chatcmpl-EsyrwWXd2bdSNwWmqF5u2uSokO4ZS",
+    "usage": {
+      "completion_tokens": 835,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 687,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8814,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7711,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9649
+    }
+  },
+  "received_at": "2026-12-08T23:48:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "فقرة «هل تعلم؟» بعد القسم 4",
+        "severity": "minor",
+        "source_quote": "Homeopathy, iridology, unproven herbal remedies",
+        "suggested_fix": "استبدل «قزحية العين» بـ«علم القزحية» في القائمة، مثل: «المعالجة المثلية، وعلم القزحية، والعلاجات العشبية غير المثبتة»",
+        "translation_quote": "المعالجة المثلية، وقزحية العين، وعلاجات عشبية غير مثبتة"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

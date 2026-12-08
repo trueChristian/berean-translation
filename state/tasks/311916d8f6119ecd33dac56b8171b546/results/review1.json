@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8c3de404-8431-46a8-87af-5e986b0f819f",
+    "response_id": "chatcmpl-Esyrnvsu5Cy5X3YStuiD4t8X61oY1",
+    "usage": {
+      "completion_tokens": 376,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8209,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7106,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8585
+    }
+  },
+  "received_at": "2026-12-08T23:48:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פסקה 2",
+        "severity": "major",
+        "source_quote": "It is considered unkind to expect people to change.",
+        "suggested_fix": "נחשב ללא נחמד לצפות מאנשים להשתנות.",
+        "translation_quote": "נחשב לאדיב לא לצפות מאנשים להשתנות."
+      },
+      {
+        "location": "פסקה 3",
+        "severity": "minor",
+        "source_quote": "…with God all things are possible –Matthew 19:26.",
+        "suggested_fix": "אל לנו לשכוח ש־<em>אצל אלוהים הכול אפשרי — מתי י״ט:26.</em>",
+        "translation_quote": "אל לנו לשכוח ש־<em>אצל אלוהים הכול אפשרי — מתי י״ט:26.</em>"
+      },
+      {
+        "location": "פסקה 8",
+        "severity": "minor",
+        "source_quote": "Because the Bible says it will cause strife among us.",
+        "suggested_fix": "מפני שהמקרא אומר שהדבר יגרום למריבות בינינו.",
+        "translation_quote": "מפני שהמקרא אומר שהדבר יגרום למריבות בינינו."
+      },
+      {
+        "location": "פסקה 21",
+        "severity": "major",
+        "source_quote": "For what is your life, the disciples say?",
+        "suggested_fix": "״כי מה הם חייכם?״, אומר הכתוב.",
+        "translation_quote": "״כי מה הם חייכם?״, אומרים התלמידים."
+      },
+      {
+        "location": "פסקה 21",
+        "severity": "minor",
+        "source_quote": "But only a vapor, that vanishes away!",
+        "suggested_fix": "רק אֵד הוא, ונעלם במהרה!",
+        "translation_quote": "רק אֵד הוא, ונעלם במהרה!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

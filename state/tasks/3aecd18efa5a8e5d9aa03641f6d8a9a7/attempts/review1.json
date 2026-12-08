@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section 5, paragraph before subsection a\",\"severity\":\"major\",\"source_quote\":\"He had part in the original creation.\",\"suggested_fix\":\"Dia turut ambil bagian dalam penciptaan mula-mula.\",\"translation_quote\":\"Dia turut ambil bagian dalam penciptaan semula.\"},{\"location\":\"Section 5, subsection a, last sentence of paragraph\",\"severity\":\"major\",\"source_quote\":\"It is for “whoever desires.”\",\"suggested_fix\":\"Undangan itu ditujukan kepada “barangsiapa yang menghendakinya.”\",\"translation_quote\":\"Undangan itu ditujukan kepada “barangsiapa yang haus.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 638,
+    "content_evidence_truncated": false,
+    "content_sha256": "cfac44aa5c04e8e1f52c7a3137c0d5f03241453415788884567758f75d86e85b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 831,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 663,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10691,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9588,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11522
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

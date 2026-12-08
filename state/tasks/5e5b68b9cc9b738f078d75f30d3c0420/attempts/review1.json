@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning «Nuestra hija mayor»\",\"severity\":\"major\",\"source_quote\":\"“both of which are pushing the Covid vaccine”\",\"suggested_fix\":\"Replace «ambas cosas la impulsan a vacunarse contra la COVID» with «ambas cosas promueven la vacuna contra la COVID» to preserve the source’s claim about the two activities, rather than saying they are prompting her to get vaccinated.\",\"translation_quote\":\"«ambas cosas la impulsan a vacunarse contra la COVID»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 552,
+    "content_evidence_truncated": false,
+    "content_sha256": "282b729e5b9bb2a616cc913aa66aed2b4e55dad018f6205b2d19b6a61e042b25",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 618,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 482,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6069,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4966,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6687
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

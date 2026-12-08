@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"पैराग्राफ 3\",\"severity\":\"major\",\"source_quote\":\"The American frontier was also ablaze with war between the colonist and Native American tribes.\",\"suggested_fix\":\"अमेरिकी सीमांत प्रदेश भी उपनिवेशवादियों और मूल अमेरिकी जनजातियों के बीच युद्ध की आग में झुलस रहा था।\",\"translation_quote\":\"अमेरिकी सीमांत प्रदेश भी उपनिवेशवादियों और मूल अमेरिकी जनजातियों के बीच युद्ध की आग में झुलस रहा था।\"},{\"location\":\"पैराग्राफ 8\",\"severity\":\"major\",\"source_quote\":\"He loved a nation and made it his own even though he was not her native son.\",\"suggested_fix\":\"वे एक राष्ट्र से प्रेम करते थे और उसे अपना बना लिया, हालाँकि वे वहाँ के मूल निवासी नहीं थे।\",\"translation_quote\":\"वे एक राष्ट्र से प्रेम करते थे और उसे अपना बना लिया, हालाँकि वे उसके मूल निवासी नहीं थे।\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1475,
+    "content_evidence_truncated": false,
+    "content_sha256": "0718149a8d603692c5e3b34db64766729a16866e82c2b49f0e4935b99e54f905",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 224,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6376,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5273,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6600
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

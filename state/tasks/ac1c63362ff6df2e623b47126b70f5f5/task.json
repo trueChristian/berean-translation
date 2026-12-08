@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b401c8b442b440d8ab28688a98d5615d",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 9167
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 817,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 564,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9521,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8418,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10338
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 2, cloud formation",
+      "severity": "major",
+      "source_quote": "“water condenses onto microscopic ‘seeds’”",
+      "suggested_fix": "“maji yanapoganda” → “mvuke wa maji unapoganda na kuwa matone juu ya ‘mbegu’ ndogo sana”",
+      "translation_quote": "“maji yanapoganda juu ya ‘mbegu’ ndogo sana”"
+    },
+    {
+      "location": "Paragraph 8, description of Mount Sinai",
+      "severity": "major",
+      "source_quote": "“rising in frowning majesty from twelve hundred to fifteen hundred feet in perpendicular height.”",
+      "suggested_fix": "“kutoka urefu wa futi mia moja na ishirini hadi mia moja na hamsini wima” → “kutoka urefu wa futi elfu moja na mia mbili hadi elfu moja na mia tano wima”",
+      "translation_quote": "“unaoinuka kwa utukufu wenye vitisho kutoka urefu wa futi mia moja na ishirini hadi mia moja na hamsini wima.”"
+    }
+  ],
   "id": "ac1c63362ff6df2e623b47126b70f5f5",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "swa",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/59352af0d1577277ac10a70a4e93f59d27d4cb59c88bf2dfbbd92636552da4dc.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.09028,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "63b5280cd65e56cfac8a3dec95aa46166dd45e3c1923e05495762edc539d0463",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9c85519e-29c3-4a06-a25b-fa1fb1b7950f",
+    "response_id": "chatcmpl-EsyrezdgXZTAid6bxXceIhIE0Uhmi",
+    "usage": {
+      "completion_tokens": 678,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 461,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2287,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2965
+    }
+  },
+  "received_at": "2026-12-08T23:48:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, Absatz 6",
+        "severity": "major",
+        "source_quote": "Am I self-conscious, self-pitying, or self-justifying?",
+        "suggested_fix": "Bin ich selbstbezogen, selbstmitleidig oder selbstgerecht?",
+        "translation_quote": "Bin ich gehemmt, selbstmitleidig oder selbstgerecht?"
+      },
+      {
+        "location": "HTML, Absatz 11",
+        "severity": "major",
+        "source_quote": "Do I pray about the money I spend?",
+        "suggested_fix": "Bete ich über das Geld, das ich ausgebe?",
+        "translation_quote": "Bete ich für das Geld, das ich ausgebe?"
+      },
+      {
+        "location": "HTML, Absatz 13",
+        "severity": "major",
+        "source_quote": "Do I disobey God in anything?",
+        "suggested_fix": "Ungehorsam ich Gott in irgendeiner Sache?",
+        "translation_quote": "Ungehorsam bin ich Gott in irgendeiner Sache?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

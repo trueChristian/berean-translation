@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, section 4, paragraph beginning “Diegene ‘wat sy gebooie doen’”\",\"severity\":\"major\",\"source_quote\":\"“Those ‘who do His commandments’ (verse 14)—not just do them, but do them because they have had their robes washed in the blood of Christ—”\",\"suggested_fix\":\"“Diegene ‘wat sy gebooie doen’ (vers 14)—wat dit nie net doen nie, maar dit doen omdat hulle klere in die bloed van Christus gewas is—”\",\"translation_quote\":\"“Diegene ‘wat sy gebooie doen’ (vers 14)—nie net omdat hulle dit doen nie, maar omdat hulle klere in die bloed van Christus gewas is—”\"},{\"location\":\"HTML, section 1, paragraph beginning “Die hoereerders”\",\"severity\":\"minor\",\"source_quote\":\"“fornication, homosexuality, whoredom”\",\"suggested_fix\":\"Use distinct Afrikaans terms for the source’s separate items, for example: “hoerery, homoseksualiteit, prostitusie”.\",\"translation_quote\":\"“hoerery, homoseksualiteit, hoerery”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1037,
+    "content_evidence_truncated": false,
+    "content_sha256": "317d020318f1ecc5e68fd881cac11600045b4dc9ea26596fa1a4bf3b53028448",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 876,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 597,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11003,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9900,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11879
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "Stycket om den infödda familjen i Costa Rica",
+      "severity": "major",
+      "source_quote": "There was a national family in Costa Rica with nine children whose children were going astray one by one.",
+      "suggested_fix": "Det fanns en familj från Costa Rica med nio barn, vars barn kom på avvägar ett efter ett.",
+      "translation_quote": "Det fanns en infödd familj i Costa Rica med nio barn, vars barn kom på avvägar ett efter ett."
+    },
+    {
+      "location": "Stycket om Davids avvisande av Absalom",
+      "severity": "major",
+      "source_quote": "That was the last chance David had to reject his son.",
+      "suggested_fix": "Det var sista gången David kunde ta emot sin son.",
+      "translation_quote": "Det var sista gången David kunde förkasta sin son."
+    },
+    {
+      "location": "Stycket om familjeproblem och auktoriteter",
+      "severity": "major",
+      "source_quote": "If there are problems between you and your child, the problem likely began between you and your authorities.",
+      "suggested_fix": "Om det finns problem mellan dig och ditt barn började problemet troligen i din relation till dina auktoriteter.",
+      "translation_quote": "Om det finns problem mellan dig och ditt barn började problemet troligen mellan dig och dina auktoriteter."
+    },
+    {
+      "location": "Stycket om sonens andel av faderns egendom",
+      "severity": "major",
+      "source_quote": "a significant sum in any hacienda (estate or plantation).",
+      "suggested_fix": "en betydande summa på vilken hacienda (gods eller plantage) som helst.",
+      "translation_quote": "en betydande summa på vilken stor egendom eller plantage som helst."
+    },
+    {
+      "location": "Bildtexten under illustrationen",
+      "severity": "minor",
+      "source_quote": "The Prodigal Son",
+      "suggested_fix": "Den förlorade sonen",
+      "translation_quote": "Den förlorade sonen"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

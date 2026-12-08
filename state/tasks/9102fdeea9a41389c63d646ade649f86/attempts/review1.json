@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Aside, paragraph 4; quoted prophecy\",\"severity\":\"major\",\"source_quote\":\"“Nation will not take up sword against nation, nor will they train for war anymore.”\",\"suggested_fix\":\"Replace the untranslated Spanish words with Chinese: “这国不举刀攻击那国，他们也不再学习战事。”\",\"translation_quote\":\"“nación不举刀攻击 nación，他们也不再学习战事。”\"},{\"location\":\"Section 2, paragraph beginning “In short”\",\"severity\":\"major\",\"source_quote\":\"“the promised restoration of the Church of God after the Babylonian captivity and the great apostasy occasioning it”\",\"suggested_fix\":\"Revise the sentence to show that the apostasy occasioned the captivity, not that it resulted from the captivity; for example: “上帝应许在巴比伦被掳及其所由来的大背道之后复兴祂的教会；圣经称他们寻求上帝、寻找祂为……”\",\"translation_quote\":\"“上帝应许在巴比伦被掳之后复兴祂的教会；那场大背道也由此而来。”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 1091,
+    "content_evidence_truncated": false,
+    "content_sha256": "d143048fbc4da4f8ce68e238e1b1b147b46e3abce20b8f4d13925dd09891b254",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 836,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 556,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10604,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9501,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11440
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

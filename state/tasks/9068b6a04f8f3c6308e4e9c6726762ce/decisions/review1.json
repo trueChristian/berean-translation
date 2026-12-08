@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo 17",
+      "severity": "major",
+      "source_quote": "“you must withdraw your obedience from that vulgar spirit that guides snazzy-dressers and flirts”",
+      "suggested_fix": "«debes retirar tu obediencia a ese espíritu vulgar que guía a quienes visten con ostentación y a quienes coquetean»",
+      "translation_quote": "«debas retirar tu obediencia a ese espíritu vulgar que guía a quienes visten con ostentación y a los coquetos»"
+    },
+    {
+      "location": "Párrafo 22",
+      "severity": "major",
+      "source_quote": "“you lack the distinguishing mark of Christianity; you do not belong to Christ, but by being out of the world just like He was out of it.”",
+      "suggested_fix": "«te falta la señal distintiva del cristianismo; no perteneces a Cristo, salvo que estés fuera del mundo, tal como Él estuvo fuera de él»",
+      "translation_quote": "«te falta la señal distintiva del cristianismo; no perteneces a Cristo, pues solo se pertenece a Él estando fuera del mundo, tal como Él estuvo fuera de él»"
+    },
+    {
+      "location": "Párrafo 30",
+      "severity": "major",
+      "source_quote": "“if we suffer” with Him",
+      "suggested_fix": "«si sufrimos» con Él",
+      "translation_quote": "«si sufrimos» con Él"
+    },
+    {
+      "location": "Párrafo 44",
+      "severity": "major",
+      "source_quote": "“Who, that reads the Gospel, would want to be persuaded of the necessity of great self-denial, humility, and poverty of spirit, but that the authority of the world has banished this ‘doctrine of the cross’?”",
+      "suggested_fix": "«¿Quién, al leer el Evangelio, querría que lo convencieran de la necesidad de una gran abnegación, humildad y pobreza de espíritu, si no fuera porque la autoridad del mundo ha desterrado esta “doctrina de la cruz”?»",
+      "translation_quote": "«¿Quién, al leer el Evangelio, querría que lo persuadieran de la necesidad de una gran abnegación, humildad y pobreza de espíritu, si no fuera porque la autoridad del mundo ha desterrado esta “doctrina de la cruz”?»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

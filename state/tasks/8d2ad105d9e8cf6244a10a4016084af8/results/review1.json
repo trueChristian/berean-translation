@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "518f6570-2b86-4309-9503-f137839bc798",
+    "response_id": "chatcmpl-Esyrov6NA08XkfFaSucsUgDteKWlR",
+    "usage": {
+      "completion_tokens": 658,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 407,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11541,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10438,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12199
+    }
+  },
+  "received_at": "2026-12-08T23:48:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, section “دعا کے ذریعے ملنے والی بھلائی: خود خدا,” paragraph beginning “مختصراً”",
+        "severity": "major",
+        "source_quote": "“the promised restoration of the Church of God after the Babylonian captivity and the great apostasy occasioning it is called their ‘seeking God, and searching for Him’”",
+        "suggested_fix": "Replace “اس کے بعد ہونے والی عظیم برگشتگی نے اس بحالی کو جنم دیا، جسے وہ ”خدا کو ڈھونڈنا اور اس کی تلاش کرنا“ کہتے ہیں” with “اور بابل کی اسیری کے بعد خدا کی کلیسیا کی بحالی اور اس کا سبب بننے والی عظیم برگشتگی، دونوں کو ان کا ”خدا کو ڈھونڈنا اور اس کی تلاش کرنا“ کہا جاتا ہے”",
+        "translation_quote": "“اس کے بعد ہونے والی عظیم برگشتگی نے اس بحالی کو جنم دیا، جسے وہ ”خدا کو ڈھونڈنا اور اس کی تلاش کرنا“ کہتے ہیں”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

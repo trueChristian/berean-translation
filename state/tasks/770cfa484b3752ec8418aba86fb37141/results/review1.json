@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "25ae34af-e2a9-4256-83fd-56e60ac32f26",
+    "response_id": "chatcmpl-Esyrm9GPtVkilR0CKT3byYCFbb5Uw",
+    "usage": {
+      "completion_tokens": 598,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 497,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3037,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1934,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3635
+    }
+  },
+  "received_at": "2026-12-08T23:48:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza beginning “There is One who has purchased our freedom”",
+        "severity": "major",
+        "source_quote": "There is One who has purchased our freedom,",
+        "suggested_fix": "Il en est Un qui a payé le prix de notre liberté,",
+        "translation_quote": "Quelqu’un a payé le prix de notre liberté,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

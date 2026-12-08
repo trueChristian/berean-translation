@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "21ef3785-8768-40a3-a473-1ae2379f8a4b",
+    "response_id": "chatcmpl-EsyrerUutYLcfLt7e4wAOgbp6j1fe",
+    "usage": {
+      "completion_tokens": 490,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 413,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3144,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2041,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3634
+    }
+  },
+  "received_at": "2026-12-08T23:47:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, párrafo 3",
+        "severity": "minor",
+        "source_quote": "One snowy, winter day",
+        "suggested_fix": "Un día nevado de invierno",
+        "translation_quote": "Un día de invierno, nevado"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

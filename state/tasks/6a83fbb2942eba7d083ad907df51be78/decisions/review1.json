@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph immediately after the opening image",
+      "severity": "major",
+      "source_quote": "Not to be copyrighted.",
+      "suggested_fix": "Να μη κατοχυρωθεί με πνευματικά δικαιώματα.",
+      "translation_quote": "Δεν υπόκειται σε πνευματικά δικαιώματα."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

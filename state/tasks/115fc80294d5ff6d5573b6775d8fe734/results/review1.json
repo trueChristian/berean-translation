@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "669ca30b-2711-48eb-aa88-8bb14b22d870",
+    "response_id": "chatcmpl-EsyrqqLWSnRFp81pHnOMhJOjq8T7y",
+    "usage": {
+      "completion_tokens": 663,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 507,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3546,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2443,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4209
+    }
+  },
+  "received_at": "2026-12-08T23:47:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first paragraph",
+        "severity": "minor",
+        "source_quote": "He attacks body, mind and spirit.",
+        "suggested_fix": "Han angriper kropp, sinne och ande.",
+        "translation_quote": "Han angriper kropp, själ och ande."
+      },
+      {
+        "location": "HTML, third paragraph",
+        "severity": "minor",
+        "source_quote": "puttering around with pet projects and halfway measures",
+        "suggested_fix": "...och pysslar med egna favoritprojekt och halvhjärtade åtgärder.",
+        "translation_quote": "...och pysslar med käpphästar och halvhjärtade åtgärder."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

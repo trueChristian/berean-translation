@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b401c8b442b440d8ab28688a98d5615d",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 10524
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1095,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 849,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10847,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9744,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11942
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "aside, third paragraph; Psalm quotation",
+      "severity": "major",
+      "source_quote": "“Whom have I in heaven but thee? And there is none upon earth that I desire besides thee.”",
+      "suggested_fix": "Replace the final sentence of the quotation with: «Hvem har jeg i himmelen uten deg? Og når jeg har deg, ønsker jeg meg ikke noe på jorden.»",
+      "translation_quote": "«Hvem har jeg i himmelen? Når jeg er hos deg, ønsker jeg ikke noe på jorden.»"
+    },
+    {
+      "location": "blockquote, Isaiah 25:8–9 quotation",
+      "severity": "major",
+      "source_quote": "“We trusted in him, and he saved us. This is the Lord, we trusted in him”",
+      "suggested_fix": "Change both instances of «Vi ventet på ham» in this quotation to «Vi stolte på ham».",
+      "translation_quote": "«Vi ventet på ham, og han frelste oss. Dette er Herren, vi ventet på ham.»"
+    }
+  ],
   "id": "3817748ac1e9cde5638f63c5804a6bbe",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "nob",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/50cc23f31d9dc35c2910fad031c34e021d681b3b56c9fd6943c656b001ff20e2.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.091425,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "ffe75c4324e1c4d89a7c1d2cea8ebcedd62be31f9f016d146da3b101dacb6044",
   "translation_model_actual": "gpt-6-luna"

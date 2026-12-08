@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph, Romans 12:1b quotation",
+      "severity": "major",
+      "source_quote": "“a living sacrifice, wholly acceptable unto the Lord which is [my] reasonable service.”",
+      "suggested_fix": "“um sacrifício vivo, inteiramente agradável ao Senhor; esse é [o meu] culto racional.”",
+      "translation_quote": "“um sacrifício vivo, inteiramente agradável ao Senhor, que é [o meu] culto racional.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

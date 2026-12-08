@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "96df47d5-ff5a-4d43-b6ad-99a097195d74",
+    "response_id": "chatcmpl-Esyrk12fX76UK9jUB59118eogcrRQ",
+    "usage": {
+      "completion_tokens": 680,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 603,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5299,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4196,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5979
+    }
+  },
+  "received_at": "2026-12-08T23:48:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "section",
+        "severity": "minor",
+        "source_quote": "Inspirations for Youth",
+        "suggested_fix": "Вдохновение для молодёжи",
+        "translation_quote": "Наставления молодёжи"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bf00c503-d444-423b-83b8-7473e337fe26",
+    "response_id": "chatcmpl-EsyrfRdBXtdOqgXhCpV9F3XOagGqP",
+    "usage": {
+      "completion_tokens": 498,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 395,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2967,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1864,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3465
+    }
+  },
+  "received_at": "2026-12-08T23:48:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Epigraph / 2 Corinthians 3:17",
+        "severity": "minor",
+        "source_quote": "“liberty [freedom]”",
+        "suggested_fix": "Translate the gloss with a distinct Spanish synonym, for example: «libertad [liberación]».",
+        "translation_quote": "«libertad [libertad]»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

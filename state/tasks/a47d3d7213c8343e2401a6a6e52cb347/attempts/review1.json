@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Stycket om den infödda familjen i Costa Rica\",\"severity\":\"major\",\"source_quote\":\"There was a national family in Costa Rica with nine children whose children were going astray one by one.\",\"suggested_fix\":\"Det fanns en familj från Costa Rica med nio barn, vars barn kom på avvägar ett efter ett.\",\"translation_quote\":\"Det fanns en infödd familj i Costa Rica med nio barn, vars barn kom på avvägar ett efter ett.\"},{\"location\":\"Stycket om Davids avvisande av Absalom\",\"severity\":\"major\",\"source_quote\":\"That was the last chance David had to reject his son.\",\"suggested_fix\":\"Det var sista gången David kunde ta emot sin son.\",\"translation_quote\":\"Det var sista gången David kunde förkasta sin son.\"},{\"location\":\"Stycket om familjeproblem och auktoriteter\",\"severity\":\"major\",\"source_quote\":\"If there are problems between you and your child, the problem likely began between you and your authorities.\",\"suggested_fix\":\"Om det finns problem mellan dig och ditt barn började problemet troligen i din relation till dina auktoriteter.\",\"translation_quote\":\"Om det finns problem mellan dig och ditt barn började problemet troligen mellan dig och dina auktoriteter.\"},{\"location\":\"Stycket om sonens andel av faderns egendom\",\"severity\":\"major\",\"source_quote\":\"a significant sum in any hacienda (estate or plantation).\",\"suggested_fix\":\"en betydande summa på vilken hacienda (gods eller plantage) som helst.\",\"translation_quote\":\"en betydande summa på vilken stor egendom eller plantage som helst.\"},{\"location\":\"Bildtexten under illustrationen\",\"severity\":\"minor\",\"source_quote\":\"The Prodigal Son\",\"suggested_fix\":\"Den förlorade sonen\",\"translation_quote\":\"Den förlorade sonen\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1765,
+    "content_evidence_truncated": false,
+    "content_sha256": "c5653540d677375d63537d8b9316918766d9e435a40091df4c655e75d7eafa30",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 412,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11485,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10382,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11897
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

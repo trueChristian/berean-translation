@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац 2; повторно абзац 6\",\"severity\":\"major\",\"source_quote\":\"“Vindicate me against my adversary,” ... “avenge me of mine adversary.”\",\"suggested_fix\":\"В обоих местах передать просьбу о защите правосудием, а не просто о защите: например, «Вступись за меня против противника моего»; во втором месте: «…воздай мне за противника моего» или «…вступись за меня против противника моего».\",\"translation_quote\":\"«Защити меня от противника моего»; «…защити меня от противника моего»\"},{\"location\":\"Абзац 3\",\"severity\":\"major\",\"source_quote\":\"“We have not learned that we are too far gone”\",\"suggested_fix\":\"Заменить «что зашли слишком далеко» на формулировку о том, что положение стало безнадёжным, например: «Мы не поняли, что мы уже слишком далеко зашли и что для всего этого уже слишком поздно» — либо яснее: «Мы не поняли, что мы уже почти не можем быть спасены и что для всего этого уже слишком поздно».\",\"translation_quote\":\"«Мы не поняли, что зашли слишком далеко и что для всего этого уже слишком поздно»\"},{\"location\":\"Абзац 3\",\"severity\":\"major\",\"source_quote\":\"“We need to be ‘shipwrecked on God.’”\",\"suggested_fix\":\"Сохранить смысл полного крушения собственных усилий и упования на Бога, например: «Нам нужно потерпеть кораблекрушение и оказаться всецело в руках Бога».\",\"translation_quote\":\"«Нам нужно „потерпеть кораблекрушение ради Бога“»\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 2209,
+    "content_evidence_truncated": false,
+    "content_sha256": "ea2453eeb6f5272be6b46062a03e0485ab8f8747ecb5cc1100db04b76701b9c1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1062,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 648,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3568,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2465,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4630
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

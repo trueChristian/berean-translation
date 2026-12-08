@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "848216f5-ffca-4f36-b2b9-f766bbe6f7d4",
+    "response_id": "chatcmpl-EsyrtHokSUSV9lYqfrF0r7D608KnJ",
+    "usage": {
+      "completion_tokens": 810,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 704,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4040,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2937,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4850
+    }
+  },
+  "received_at": "2026-12-08T23:48:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 3",
+        "severity": "minor",
+        "source_quote": "We have not learned that we are too far gone",
+        "suggested_fix": "Δεν έχουμε καταλάβει ότι η κατάστασή μας είναι πια πολύ προχωρημένη",
+        "translation_quote": "Δεν έχουμε μάθει ότι έχουμε φτάσει πολύ μακριά"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

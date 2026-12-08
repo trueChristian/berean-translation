@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "Do I confidentially pass on to another what was told to me in confidence?",
+      "suggested_fix": "Apakah saya menyampaikan kepada orang lain secara rahasia sesuatu yang dipercayakan kepada saya secara rahasia?",
+      "translation_quote": "Apakah saya menyampaikan kepada orang lain, dengan menyatakan bahwa hal itu rahasia, sesuatu yang dipercayakan kepada saya secara rahasia?"
+    },
+    {
+      "location": "Paragraph 20",
+      "severity": "minor",
+      "source_quote": "Is there anyone whom I fear, dislike, disown, criticize, hold a resentment toward or disregard?",
+      "suggested_fix": "Adakah seseorang yang saya takuti, tidak sukai, tolak, kritik, dendami, atau abaikan?",
+      "translation_quote": "Adakah seseorang yang saya takuti, tidak sukai, sangkal, kritik, dendami, atau abaikan?"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

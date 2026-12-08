@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "87633477-3e98-4957-85eb-6a2eb4139ad4",
+    "response_id": "chatcmpl-EsyroOGicgtTCEGuNjhvrI7YexjF5",
+    "usage": {
+      "completion_tokens": 778,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 674,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10502,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9399,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11280
+    }
+  },
+  "received_at": "2026-12-08T23:48:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, section 3, opening paragraph",
+        "severity": "minor",
+        "source_quote": "At the center of the heavenly city is the presence of God and of the Lamb.",
+        "suggested_fix": "في قلب المدينة السماوية يحضر الله والحمل.",
+        "translation_quote": "في قلب المدينة السماوية يحضر الله والحمل."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

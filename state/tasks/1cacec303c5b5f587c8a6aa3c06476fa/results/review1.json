@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "78326928-68dc-4035-9c02-b972c54c902e",
+    "response_id": "chatcmpl-EsyrvuwCpygO4xzMHwz97ZkU9uXlt",
+    "usage": {
+      "completion_tokens": 692,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 592,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2279,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1176,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2971
+    }
+  },
+  "received_at": "2026-12-08T23:47:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4",
+        "severity": "minor",
+        "source_quote": "“legalistic”",
+        "suggested_fix": "Replace ״חוקית מדי״ with ״פורמליסטית מדי״ to convey rule-bound or legalistic rather than merely lawful.",
+        "translation_quote": "״חוקית מדי״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

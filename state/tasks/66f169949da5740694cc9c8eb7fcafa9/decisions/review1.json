@@ -1,0 +1,49 @@
+{
+  "findings": [
+    {
+      "location": "Introduction éditoriale, 2e paragraphe",
+      "severity": "major",
+      "source_quote": "« teach them all things »",
+      "suggested_fix": "Remplacer la citation par une traduction fidèle, par exemple « leur enseigner toutes choses » ; ne pas ajouter « que je vous ai prescrit », absent de la citation source.",
+      "translation_quote": "« leur enseigner tout ce que je vous ai prescrit »"
+    },
+    {
+      "location": "Corps, paragraphe commençant par « At length the evil »",
+      "severity": "major",
+      "source_quote": "« wearing a string of gold beads around her neck »",
+      "suggested_fix": "Remplacer « un collier de perles d’or » par « un collier de perles en or » ou « un rang de perles d’or » : il s’agit de perles, non de perles fines.",
+      "translation_quote": "« porter un collier de perles d’or autour du cou »"
+    },
+    {
+      "location": "Corps, paragraphe commençant par « On arriving at Maulmein »",
+      "severity": "major",
+      "source_quote": "« the patroness of the gold beads »",
+      "suggested_fix": "Remplacer « la protectrice des perles d’or » par « la propriétaire des perles d’or » ou « celle qui portait les perles d’or » ; « patroness » désigne ici la femme qui les portait, et non une protectrice.",
+      "translation_quote": "« la protectrice des perles d’or »"
+    },
+    {
+      "location": "Corps, paragraphe commençant par « On arriving at Maulmein »",
+      "severity": "major",
+      "source_quote": "« She enjoined it on me never to part with them as long as I lived »",
+      "suggested_fix": "Traduire l’obligation adressée à Judson : « Elle m’avait enjoint de ne jamais m’en séparer tant que je vivrais » (ou « Elle m’avait demandé de ne jamais m’en séparer »).",
+      "translation_quote": "« Elle m’avait fait promettre de ne jamais m’en séparer tant que je vivrais »"
+    },
+    {
+      "location": "Corps, section « Decision », paragraphe commençant par « Surely, you can hold out no longer »",
+      "severity": "minor",
+      "source_quote": "« how many poor creatures have been pining in want! »",
+      "suggested_fix": "Corriger la coquille « languí » en « langui » dans cette phrase.",
+      "translation_quote": "« combien de pauvres êtres ont languí dans le besoin ! »"
+    },
+    {
+      "location": "Corps, section « The Final Day », dernier paragraphe",
+      "severity": "major",
+      "source_quote": "« taken up the cross daily and followed him »",
+      "suggested_fix": "Rétablir l’idée de suivre le Christ après avoir pris sa croix chaque jour : « pris chaque jour votre croix et l’avoir suivi » devient « pris chaque jour votre croix et l’avoir suivi, lui » ou « pris chaque jour votre croix et l’avoir suivi, le Christ ».",
+      "translation_quote": "« pris chaque jour votre croix et l’avoir suivi »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

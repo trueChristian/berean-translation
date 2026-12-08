@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "第三部分，箴言 20:1 引文",
+      "severity": "major",
+      "source_quote": "Wine is a mocker, strong drink is raging",
+      "suggested_fix": "将引文开头改为“酒是亵慢人的，浓酒使人喧嚷”；保留后文“凡因酒迷醉的，就无智慧”。",
+      "translation_quote": "酒能使人放荡，浓酒使人喧嚷"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

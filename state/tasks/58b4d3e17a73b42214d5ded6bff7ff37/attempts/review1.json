@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 3, Job 30:15 quotation\",\"severity\":\"major\",\"source_quote\":\"“my welfare passeth away as a cloud”\",\"suggested_fix\":\"Replace “וכתיבתי כעב עברה” with “ותקותי חלפה כענן” (or equivalent wording meaning that his well-being or hope passes away like a cloud).\",\"translation_quote\":\"“וכתיבתי כעב עברה”\"},{\"location\":\"Paragraph 4, Job 36:32 quotation\",\"severity\":\"major\",\"source_quote\":\"“With clouds he covereth the light; and commandeth it not to shine by the cloud that cometh betwixt”\",\"suggested_fix\":\"Translate the printed meaning, for example: “בעננים הוא מכסה את האור, ומצווה עליו שלא יאיר בגלל הענן החוצץ.”\",\"translation_quote\":\"“בידיו כסה אור; ויצו עליו במפגיע, בעדו”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 904,
+    "content_evidence_truncated": false,
+    "content_sha256": "e2d1e01d954eea6830be0e7f55f6807f3136bb96375e8b6735fe0ed0f1fc6882",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1397,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1153,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9109,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8006,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10506
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

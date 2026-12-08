@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 7, reference to the magazine’s past issues",
+      "severity": "major",
+      "source_quote": "“We (The Berean Voice) ran a series of articles in past issues of The Remnant”",
+      "suggested_fix": "Replace „הקול הבראני” with the Hebrew rendering or transliteration of “The Remnant” (for example, „הרמננט”), so the text does not identify the magazine as The Berean Voice.",
+      "translation_quote": "„בגיליונות קודמים של כתב העת „הקול הבראני” פרסמנו סדרת מאמרים”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

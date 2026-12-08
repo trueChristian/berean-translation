@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f0118b0b-e83e-4aba-90b8-a98bb40d8677",
+    "response_id": "chatcmpl-EsyrsNfLH9iJhn2iZTLkPLsyBXYgE",
+    "usage": {
+      "completion_tokens": 1054,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 904,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8865,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7762,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9919
+    }
+  },
+  "received_at": "2026-12-08T23:48:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section 2, paragraph beginning “Hvis vi ikke lærer å ydmyke oss”",
+        "severity": "major",
+        "source_quote": "“our graceless lives will quickly deteriorate into either dead formalism or else unchecked worldliness.”",
+        "suggested_fix": "“vil våre liv uten nåde raskt forfalle til enten død formalisme eller ukontrollert verdslighet.”",
+        "translation_quote": "“vil våre nådeløse liv raskt forfalle til enten død formalisme eller ukontrollert verdslighet.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

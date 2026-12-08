@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"H2 “Silaha za Mkristo,” aya\",\"severity\":\"major\",\"source_quote\":\"“The devil is playing for keeps.”\",\"suggested_fix\":\"Badilisha “Ibilisi anapigania ushindi wa kweli” kuwa “Ibilisi anapigana kwa nia ya kushinda kabisa” au usemi mwingine unaohifadhi maana kwamba Shetani anachukulia vita hivi kwa uzito na hatarudi nyuma.\",\"translation_quote\":\"“Ibilisi anapigania ushindi wa kweli.”\"},{\"location\":\"H2 “Nguvu ya Upendo,” aya\",\"severity\":\"major\",\"source_quote\":\"“I wonder how many executors were converted because they looked into the face of a martyr and saw love shining back at him.”\",\"suggested_fix\":\"Rekebisha “watekelezaji” ili kumaanisha watesaji/wauaji waliotekeleza hukumu, kwa mfano: “Nashangaa ni watesaji wangapi waliobadili imani baada ya kumtazama shahidi wa imani usoni na kuona upendo ukimwangazia.”\",\"translation_quote\":\"“Nashangaa ni watekelezaji wangapi waliokubali imani baada ya kumtazama shahidi wa imani usoni na kuona upendo ukimwangazia.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1078,
+    "content_evidence_truncated": false,
+    "content_sha256": "a7e095dc9ed2f0b959c779767d541c6a5ea0d55e3eb190de93b8abbcb0cee711",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 300,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10722,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9619,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11022
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

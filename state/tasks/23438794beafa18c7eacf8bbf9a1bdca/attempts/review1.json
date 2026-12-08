@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2\",\"severity\":\"major\",\"source_quote\":\"“sled down the roof and all the way to the bottom of the drift”\",\"suggested_fix\":\"Replace «χιονοστιβάδα» with «σωρό χιονιού» (and in the next paragraph, «μια μεγάλη, βαθιά χιονοστιβάδα» with «ένας μεγάλος, βαθύς σωρός χιονιού»).\",\"translation_quote\":\"«κατεβαίναμε με το έλκηθρο από τη στέγη, μέχρι κάτω, στη χιονοστιβάδα»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 597,
+    "content_evidence_truncated": false,
+    "content_sha256": "b9756792edae2d9d9e13ba7f24c2df3551f5191e602efb1afbcacade115cbc57",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 153,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3695,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2592,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3848
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

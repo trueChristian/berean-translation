@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2, cloud formation\",\"severity\":\"major\",\"source_quote\":\"“water condenses onto microscopic ‘seeds’”\",\"suggested_fix\":\"“maji yanapoganda” → “mvuke wa maji unapoganda na kuwa matone juu ya ‘mbegu’ ndogo sana”\",\"translation_quote\":\"“maji yanapoganda juu ya ‘mbegu’ ndogo sana”\"},{\"location\":\"Paragraph 8, description of Mount Sinai\",\"severity\":\"major\",\"source_quote\":\"“rising in frowning majesty from twelve hundred to fifteen hundred feet in perpendicular height.”\",\"suggested_fix\":\"“kutoka urefu wa futi mia moja na ishirini hadi mia moja na hamsini wima” → “kutoka urefu wa futi elfu moja na mia mbili hadi elfu moja na mia tano wima”\",\"translation_quote\":\"“unaoinuka kwa utukufu wenye vitisho kutoka urefu wa futi mia moja na ishirini hadi mia moja na hamsini wima.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 904,
+    "content_evidence_truncated": false,
+    "content_sha256": "1434ad85c740290bf460db8c98eddf27fdf68a556b4e69e5bc40b33fc63ad28f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 817,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 564,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9521,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8418,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10338
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الصورة الثانية، النص البديل\",\"severity\":\"minor\",\"source_quote\":\"“fellowship names”\",\"suggested_fix\":\"استبدل «أسماء جماعات الشركة» بـ«أسماء جماعات الزمالة» لتفادي فهم fellowship بمعنى شركة تجارية.\",\"translation_quote\":\"«وأسماء جماعات الشركة»\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 439,
+    "content_evidence_truncated": false,
+    "content_sha256": "1eab971ec5ff9b5319220d968d49c193568024a5b5862dd240a08a99e0902211",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 554,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 451,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4407,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3304,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4961
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

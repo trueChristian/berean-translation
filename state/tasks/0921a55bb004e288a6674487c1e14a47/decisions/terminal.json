@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Schlussabsatz",
+      "severity": "minor",
+      "source_quote": "Those things will have devastating effects in our lives.",
+      "suggested_fix": "Diese Dinge werden verheerende Folgen für unser Leben haben.",
+      "translation_quote": "Diese Dinge können verheerende Folgen für unser Leben haben."
+    },
+    {
+      "location": "Bildbeschreibung (alt-Text)",
+      "severity": "minor",
+      "source_quote": "Watercolor painting of a boy hanging upside down from a snowy shed roof",
+      "suggested_fix": "Aquarellbild eines Jungen, der kopfüber an einem verschneiten Schuppendach hängt",
+      "translation_quote": "Aquarellbild eines Jungen, der kopfüber an einem verschneiten Schuppendach hängt"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

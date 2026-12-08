@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 3; repeated in paragraphs 2, 3, 5, and 7; title",
+      "severity": "major",
+      "source_quote": "“The situation is desperate, but we are not desperate. We have not come experientially to holy desperation”",
+      "suggested_fix": "Use wording that conveys urgent extremity rather than giving up, such as “Hali ni ya dharura, lakini sisi hatujakata tamaa” and “hali takatifu ya uhitaji mkuu”; apply the same distinction consistently to the other occurrences and title.",
+      "translation_quote": "“Hali ni ya kukata tamaa, lakini sisi hatujakata tamaa. Bado hatujafikia kwa uzoefu hali takatifu ya kukata tamaa”"
+    },
+    {
+      "location": "HTML, paragraph 5",
+      "severity": "major",
+      "source_quote": "“Even so, come, Lord Jesus; avenge me of mine adversary.”",
+      "suggested_fix": "Translate the appeal as a request for vindication or justice, consistent with the article’s explicit explanation that the prayer is not for vengeance; for example: “Naam, njoo, Bwana Yesu; unitetee dhidi ya mpinzani wangu.”",
+      "translation_quote": "“Naam, njoo, Bwana Yesu; nipizie kisasi dhidi ya mpinzani wangu.”"
+    },
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "major",
+      "source_quote": "“Truth is on the scaffold, wrong on the throne.”",
+      "suggested_fix": "Restore the contrast between truth being condemned and wrongdoing reigning, for example: “Ukweli uko kwenye jukwaa la hukumu, na uovu uko kwenye kiti cha enzi.”",
+      "translation_quote": "“Ukweli uko jukwaani, na uovu umetawala.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

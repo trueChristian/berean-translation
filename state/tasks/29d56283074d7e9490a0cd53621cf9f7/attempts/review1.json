@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 5\",\"severity\":\"major\",\"source_quote\":\"“until around two or three in the morning”\",\"suggested_fix\":\"Replace “karibu saa mbili au tatu usiku wa manane” with “karibu saa nane au tisa usiku” to preserve the time of 2–3 a.m. in conventional Kiswahili timekeeping.\",\"translation_quote\":\"“hadi karibu saa mbili au tatu usiku wa manane”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 437,
+    "content_evidence_truncated": false,
+    "content_sha256": "767938784fbb0937d893e28941397755ceb6d12f90c5a2821b9449541068ab83",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 638,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4166,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3063,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4804
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

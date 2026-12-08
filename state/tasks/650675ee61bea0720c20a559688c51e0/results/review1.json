@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c0046130-dca1-4281-86a1-f24d333f97cf",
+    "response_id": "chatcmpl-EsyrgJ4P56tAzxrO904YrOlIz6ZYh",
+    "usage": {
+      "completion_tokens": 1065,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 875,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3848,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2745,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4913
+    }
+  },
+  "received_at": "2026-12-08T23:48:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 8",
+        "severity": "minor",
+        "source_quote": "The pot got scrubbed and bleached again,",
+        "suggested_fix": "O pote foi esfregado e desinfetado de novo,",
+        "translation_quote": "O pote foi esfregado e alvejado de novo,"
+      },
+      {
+        "location": "Poem, stanza 11",
+        "severity": "minor",
+        "source_quote": "Your life, my living water pure / Must bear, prepare; so fresh and cool,",
+        "suggested_fix": "Tua vida, minha água viva e pura, / Deve carregá-la e prepará-la, fresca e fria,",
+        "translation_quote": "Tua vida, minha água viva e pura, / Deve suportar, preparar-se; tão fresca e fria,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

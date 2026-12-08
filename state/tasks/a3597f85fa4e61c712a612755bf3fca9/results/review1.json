@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "caaa23f4-48de-45a1-912a-706742d2f3ba",
+    "response_id": "chatcmpl-EsyrlyBGLxqFlc4ThPmFm7SB5LQuf",
+    "usage": {
+      "completion_tokens": 946,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 741,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11373,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10270,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12319
+    }
+  },
+  "received_at": "2026-12-08T23:48:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph beginning “Johannes verduidelik Jesus se versoeningswerk”",
+        "severity": "minor",
+        "source_quote": "“One could coin the words ‘ajusticeness’ or ‘injusticeness’. These are not really words in English, but they help us to see…”",
+        "suggested_fix": "Preserve the source’s point that these are coined, nonstandard terms; for example: “’n Mens kan die kunsmatige woorde ‘onregverdigheid’ of ‘onregmatigheid’ skep. Dit is nie werklike Afrikaanse woorde nie, maar help ons sien…”",
+        "translation_quote": "“’n Mens kan die woorde ‘onregverdigheid’ of ‘onreg’ daarvoor gebruik. Hierdie woorde help ons om te sien…”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

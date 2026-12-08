@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, section “دعا کے ذریعے ملنے والی بھلائی: خود خدا,” paragraph beginning “مختصراً”",
+      "severity": "major",
+      "source_quote": "“the promised restoration of the Church of God after the Babylonian captivity and the great apostasy occasioning it is called their ‘seeking God, and searching for Him’”",
+      "suggested_fix": "Replace “اس کے بعد ہونے والی عظیم برگشتگی نے اس بحالی کو جنم دیا، جسے وہ ”خدا کو ڈھونڈنا اور اس کی تلاش کرنا“ کہتے ہیں” with “اور بابل کی اسیری کے بعد خدا کی کلیسیا کی بحالی اور اس کا سبب بننے والی عظیم برگشتگی، دونوں کو ان کا ”خدا کو ڈھونڈنا اور اس کی تلاش کرنا“ کہا جاتا ہے”",
+      "translation_quote": "“اس کے بعد ہونے والی عظیم برگشتگی نے اس بحالی کو جنم دیا، جسے وہ ”خدا کو ڈھونڈنا اور اس کی تلاش کرنا“ کہتے ہیں”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

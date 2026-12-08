@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e2f6ed9b-9f29-466c-8b00-0e954fb360ad",
+    "response_id": "chatcmpl-EsyrmY14zThsYVwIvoCazNF836P5v",
+    "usage": {
+      "completion_tokens": 989,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 619,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3508,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2405,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4497
+    }
+  },
+  "received_at": "2026-12-08T23:48:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2, description of the last days",
+        "severity": "major",
+        "source_quote": "“the last days will be marked by worldliness, as in the days of Noah and Lot”",
+        "suggested_fix": "Replace «بالعالمية» with «بمحبة العالم» or «بالانغماس في شؤون العالم» to convey worldliness rather than globalism.",
+        "translation_quote": "«الأيام الأخيرة ستتسم بالعالمية، كما في أيام نوح ولوط»"
+      },
+      {
+        "location": "Paragraph 3, description of present conditions",
+        "severity": "major",
+        "source_quote": "“Certainly we have today the worldliness, the corruption and the faithlessness.”",
+        "suggested_fix": "Replace «العالمية» with «محبة العالم» or «الانغماس في شؤون العالم».",
+        "translation_quote": "«لا شك أن العالمية والفساد وانعدام الإيمان حاضرة اليوم»"
+      },
+      {
+        "location": "Paragraph 5, description of the doctrine’s standing among other doctrines",
+        "severity": "minor",
+        "source_quote": "“That precious truth has become a poor relation in the family of doctrines, recognized with embarrassment, if at all.”",
+        "suggested_fix": "Use an idiomatic expression conveying that the truth is treated as a neglected or inferior member of the family of doctrines, such as «أصبحت تلك الحقيقة الثمينة كقريبةٍ فقيرةٍ مهمَلة في أسرة العقائد».",
+        "translation_quote": "«وقد صارت هذه الحقيقة الثمينة قريبةً فقيرةً في أسرة العقائد، لا يُعترف بها إلا على مضض، إن اعتُرف بها أصلًا»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d7156278-c222-4442-af8c-5857433b8262",
+    "response_id": "chatcmpl-Esyrop5IY3UTbIfmBwjd3NqLImxcT",
+    "usage": {
+      "completion_tokens": 862,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 590,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5984,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4881,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6846
+    }
+  },
+  "received_at": "2026-12-08T23:48:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "最后一段引文",
+        "severity": "major",
+        "source_quote": "“both now and ever”",
+        "suggested_fix": "将“从万古以前直到如今，直到永永远远”改为“从今时直到永远”，以保留原文“如今和永远”的意思。",
+        "translation_quote": "“从万古以前直到如今，直到永永远远”"
+      },
+      {
+        "location": "“新冠肺炎与疫苗”部分，第三段",
+        "severity": "minor",
+        "source_quote": "“the medical arsenal”",
+        "suggested_fix": "将“医学 arsenal”改为“医学手段”或“医疗武器库”。",
+        "translation_quote": "“医学 arsenal”"
+      },
+      {
+        "location": "“新冠肺炎与疫苗”部分，第二段",
+        "severity": "minor",
+        "source_quote": "“We (The Berean Voice)”",
+        "suggested_fix": "将“我们（《比 Berean Voice》）”改为“我们（《比瑞安之声》）”或采用该刊物通行的中文名称。",
+        "translation_quote": "“我们（《比 Berean Voice》）”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

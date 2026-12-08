@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Image alt text",
+      "severity": "minor",
+      "source_quote": "Grayscale illustration of a robed figure kneeling in prayer beside a stone building",
+      "suggested_fix": "«Чёрно-белая иллюстрация: фигура в одеянии преклонила колени в молитве рядом с каменным зданием»",
+      "translation_quote": "«Черно-белая иллюстрация: облачённый в одежду фигура преклонила колени в молитве рядом с каменным зданием»"
+    },
+    {
+      "location": "Opening appeal paragraph",
+      "severity": "minor",
+      "source_quote": "“...seven things I believe we must do thoroughly, honestly, and consistently...”",
+      "suggested_fix": "«...обдумать семь вещей, которые, как я считаю, мы должны тщательно, честно и последовательно осуществлять...»",
+      "translation_quote": "«...серьёзно, честно и последовательно обдумать семь вещей, которые, как я считаю, мы должны сделать...»"
+    },
+    {
+      "location": "Paragraph beginning “Yet in spite of the strong points...”",
+      "severity": "minor",
+      "source_quote": "“the ‘city set on a hill’”",
+      "suggested_fix": "«городом, стоящим на холме»",
+      "translation_quote": "«городом, стоящим на вершине горы»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

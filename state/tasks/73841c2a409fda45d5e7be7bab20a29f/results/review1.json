@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d376a325-ba45-474f-b0c2-f956d82df23f",
+    "response_id": "chatcmpl-Esyrlc0KuXJiBFqgZxnhVsIls4o38",
+    "usage": {
+      "completion_tokens": 912,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 790,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6324,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5221,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7236
+    }
+  },
+  "received_at": "2026-12-08T23:48:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph on the retracted medical-journal article",
+        "severity": "major",
+        "source_quote": "to claim that one of these drugs was not only not effective, but also dangerous.",
+        "suggested_fix": "للقول إن أحد هذه الأدوية لم يكن فعالًا، بل كان خطيرًا أيضًا.",
+        "translation_quote": "للقول إن أحد هذه الأدوية ليس فعالًا فحسب، بل خطير أيضًا."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

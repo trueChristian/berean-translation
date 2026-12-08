@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 4\",\"severity\":\"minor\",\"source_quote\":\"I walked over to the side where it was further down to the ground.\",\"suggested_fix\":\"Saya naik ke atas lalu berjalan ke sisi yang jaraknya lebih jauh dari tanah.\",\"translation_quote\":\"Saya naik ke atas lalu berjalan ke sisi yang lebih tinggi dari tanah.\"},{\"location\":\"Paragraf 7\",\"severity\":\"minor\",\"source_quote\":\"Those things will have devastating effects in our lives.\",\"suggested_fix\":\"Hal-hal itu akan membawa dampak yang menghancurkan dalam hidup kita.\",\"translation_quote\":\"Hal-hal itu akan berdampak buruk dalam hidup kita.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 659,
+    "content_evidence_truncated": false,
+    "content_sha256": "e6a988f81d215a66e27cdc9a2b0fae87e00903d8ad657d25a2f783a7663f508f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 513,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 352,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3219,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2116,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3732
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

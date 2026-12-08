@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraphe 3\",\"severity\":\"minor\",\"source_quote\":\"“their prayer and devotional time”\",\"suggested_fix\":\"Remplacer « leur temps de prière et de méditation » par « leur temps de prière et de recueillement » pour rendre l’idée de devotional time.\",\"translation_quote\":\"« leur temps de prière et de méditation »\"},{\"location\":\"Dernier paragraphe\",\"severity\":\"minor\",\"source_quote\":\"“we will do damage to that satanic kingdom”\",\"suggested_fix\":\"Corriger le subjonctif : « Nous désirons qu’en exaltant Jésus, nous portions atteinte à ce royaume satanique ! »\",\"translation_quote\":\"« Nous désirons qu’en exaltant Jésus, nous portons atteinte à ce royaume satanique ! »\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 775,
+    "content_evidence_truncated": false,
+    "content_sha256": "4fc49486f2254635eaac08d3ef8d4922040068c6bb0fe4a868d51a6af344d967",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 816,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 613,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4039,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2936,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4855
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

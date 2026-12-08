@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b77fed6c-320d-44a4-b4a4-c7fb257eee97",
+    "response_id": "chatcmpl-EsyrarSA4FV8pPZEn4wYQJ9ZxsTuE",
+    "usage": {
+      "completion_tokens": 873,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 691,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3069,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1966,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3942
+    }
+  },
+  "received_at": "2026-12-08T23:48:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "پہلا پیراگراف",
+        "severity": "minor",
+        "source_quote": "The moving of the Spirit in revival",
+        "suggested_fix": "روح القدس کے کام کی",
+        "translation_quote": "روحانی بیداری میں روح کے کام سے"
+      },
+      {
+        "location": "نویں پیراگراف",
+        "severity": "minor",
+        "source_quote": "demands that every “i” should be dotted and every “t” crossed",
+        "suggested_fix": "مطالبہ کرتے ہیں کہ ہر چھوٹی سے چھوٹی بات کی باریک بینی سے تکمیل کی جائے",
+        "translation_quote": "مطالبہ کرتے ہیں کہ ہر “i” پر نقطہ لگایا جائے اور ہر “t” کی لکیر کھینچی جائے"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

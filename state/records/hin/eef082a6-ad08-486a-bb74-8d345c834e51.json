@@ -7,9 +7,32 @@
       "event": "automatic_requested",
       "previous_task": null,
       "task": "9b25c1197fc7e31f26cbeb3a376dab92"
+    },
+    {
+      "at": "2026-12-08T23:48:50+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "9b25c1197fc7e31f26cbeb3a376dab92"
     }
   ],
   "language": "hin",
   "latest_task": "9b25c1197fc7e31f26cbeb3a376dab92",
-  "published": null
+  "published": {
+    "html_path": "content/hin/articles/eef082a6-ad08-486a-bb74-8d345c834e51.html",
+    "html_sha256": "239e89e67ab3a5eef52296d71a822fe6327cd93984df317e2ec91eecb7ead6d1",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
+    "metadata_path": "content/hin/articles/eef082a6-ad08-486a-bb74-8d345c834e51.json",
+    "metadata_sha256": "a3671b97a497149d8ba08afff46fbc547dcaa43980f7cea0ab1775f656347c80",
+    "model": "gpt-6-luna",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"hi\" dir=\"ltr\" role=\"note\">\n  <p>इस लेख का अनुवाद OpenAI (मॉडल: gpt-6-luna) द्वारा कृत्रिम बुद्धिमत्ता से किया गया है और अभी इसकी मानवीय समीक्षा नहीं हुई है। अंग्रेज़ी मूल पाठ ही प्रामाणिक संस्करण है। अर्थ के बारे में संदेह होने पर कृपया अंग्रेज़ी मूल पाठ देखें। <a href=\"/en/articles/eef082a6-ad08-486a-bb74-8d345c834e51/\" data-source-article-id=\"eef082a6-ad08-486a-bb74-8d345c834e51\" hreflang=\"en\">अंग्रेज़ी मूल पाठ</a></p>\n</aside>",
+    "published_at": "2026-12-08T23:48:50+00:00",
+    "quality_score": 98,
+    "review_model": "gpt-6-luna",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/d7d5b5026c4fc2fcc81756b0dfef5ad29cce458987a07c970090f919bf7e3cac.json",
+    "task": "9b25c1197fc7e31f26cbeb3a376dab92",
+    "translation_key": "8e2c560a82979432d581a03eb0551f1a125aee36d09e3c1dc916526f566d59bc"
+  }
 }

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Текст под заголовком «Будущее славное состояние Церкви Христовой», абзац 3\",\"severity\":\"major\",\"source_quote\":\"It’s fulfillment can only be in the calling of the Gentiles during and following apostolic times, or in the future, glorious enlargement of God’s Church in the end times\",\"suggested_fix\":\"Replace «Оно могло исполниться только» with «Его исполнение может относиться только» to preserve the source’s present modal claim, rather than turning it into a past possibility.\" ,\"translation_quote\":\"Оно могло исполниться только в призвании язычников во время апостолов и после него либо в будущем славном расширении Церкви Божьей в последние времена\"},{\"location\":\"Текст под заголовком «Сила молитвы», раздел 2, абзац 2\",\"severity\":\"major\",\"source_quote\":\"The good that they seek for is ‘The Lord of Hosts,’ Himself.\",\"suggested_fix\":\"Replace «То, чего они ищут, — это „Господь Саваоф“, Он Сам» with «То благо, которого они ищут, — Сам Господь Саваоф».\" ,\"translation_quote\":\"То, чего они ищут, — это «Господь Саваоф», Он Сам.\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1537,
+    "content_evidence_truncated": false,
+    "content_sha256": "731a51883b7f88b5ef04c51c768d151da58f9105f66ef48feeaed81e871ba676",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 300,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10947,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9844,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11247
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

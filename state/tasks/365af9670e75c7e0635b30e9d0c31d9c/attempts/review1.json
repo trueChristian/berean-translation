@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 3\",\"severity\":\"major\",\"source_quote\":\"The American frontier was also ablaze with war between the colonist and Native American tribes.\",\"suggested_fix\":\"Στα σύνορα της Αμερικής μαίνονταν επίσης πόλεμοι ανάμεσα στους αποίκους και τις φυλές των Ιθαγενών Αμερικανών.\",\"translation_quote\":\"Στα σύνορα της Αμερικής μαίνονταν επίσης πόλεμοι ανάμεσα στους αποίκους και τις φυλές των Ιθαγενών Αμερικανών.\"},{\"location\":\"Paragraph 5\",\"severity\":\"major\",\"source_quote\":\"When truly unable to travel, he would mount his horse and ride for 8 hours or more through blinding snowstorms, torrential rain or in oppressive heat.\",\"suggested_fix\":\"Όταν πραγματικά δεν μπορούσε να ταξιδέψει, ανέβαινε στο άλογό του και ίππευε για 8 ώρες ή περισσότερο μέσα από χιονοθύελλες που τύφλωναν, καταρρακτώδη βροχή ή αφόρητη ζέστη.\",\"translation_quote\":\"Ακόμη κι όταν ήταν πραγματικά ανήμπορος να ταξιδέψει, ανέβαινε στο άλογό του και ίππευε για 8 ώρες ή περισσότερο, μέσα από χιονοθύελλες που τύφλωναν, καταρρακτώδη βροχή ή αφόρητη ζέστη.\"},{\"location\":\"Paragraph 7\",\"severity\":\"major\",\"source_quote\":\"He loved a nation and made it his own even though he was not her native son.\",\"suggested_fix\":\"Αγάπησε ένα έθνος και το έκανε δικό του, παρόλο που δεν ήταν γέννημα αυτού του έθνους.\",\"translation_quote\":\"Αγάπησε ένα έθνος και το έκανε δικό του, παρόλο που δεν ήταν γέννημά του.\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 2051,
+    "content_evidence_truncated": false,
+    "content_sha256": "e6ec87aa8376e9d5ce65d3cb479b62d348cf07044a454f1d8bb54ebe71fd68b0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 434,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7097,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5994,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7531
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "पहला अनुच्छेद, पतरस का उद्धरण",
+      "severity": "minor",
+      "source_quote": "“Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour.”",
+      "suggested_fix": "उद्धरण में घूमते-फिरने का भाव जोड़ें, जैसे: “सचेत हो, जागते रहो; क्योंकि तुम्हारा विरोधी शैतान गर्जनेवाले सिंह के समान घूमता फिरता है और इस खोज में रहता है कि किस को फाड़ खाए।”",
+      "translation_quote": "“सचेत हो, जागते रहो; क्योंकि तुम्हारा विरोधी शैतान गर्जनेवाले सिंह के समान इस खोज में रहता है, कि किस को फाड़ खाए।”"
+    },
+    {
+      "location": "तीसरा अनुच्छेद, हरी फलियाँ तोड़ने के काम का वर्णन",
+      "severity": "minor",
+      "source_quote": "“snapping and canning all those green beans”",
+      "suggested_fix": "“हरी फलियों को तोड़कर और डिब्बों में संरक्षित करने”",
+      "translation_quote": "“हरी फलियों के डंठल तोड़ने और उन्हें डिब्बों में संरक्षित करने”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

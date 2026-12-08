@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragrafo su Manasse",
+      "severity": "major",
+      "source_quote": "“abominations above all the Amorites did”",
+      "suggested_fix": "«abominazioni peggiori di quelle commesse da tutti gli Amorrei»",
+      "translation_quote": "«abominazioni peggiori di quelle di tutti gli Amorrei»"
+    },
+    {
+      "location": "HTML, paragrafo su Geremia e i profeti",
+      "severity": "major",
+      "source_quote": "“In about every chapter or two, we find the message that God is still waiting for them to return, yea, He is pleading for them to do so!”",
+      "suggested_fix": "«In quasi ogni capitolo, o ogni due capitoli, troviamo il messaggio che Dio aspetta ancora che ritornino; anzi, li supplica di farlo!»",
+      "translation_quote": "«In quasi ogni capitolo, o ogni due capitoli, troviamo il messaggio che Dio aspetta ancora che ritornino; anzi, li supplica di farlo!»"
+    },
+    {
+      "location": "HTML, paragrafo ipotetico su Davide e Saul",
+      "severity": "major",
+      "source_quote": "“After a short run to the other side of the canyon”",
+      "suggested_fix": "«Dopo una breve corsa fino all’altro lato del canyon»",
+      "translation_quote": "«Dopo aver corso fino all’altro lato del canyon»"
+    },
+    {
+      "location": "HTML, paragrafo finale della narrazione di Davide",
+      "severity": "major",
+      "source_quote": "“the kingdom of Israel shall be established in thine hand.”",
+      "suggested_fix": "«il regno d’Israele sarà stabilito nelle tue mani»",
+      "translation_quote": "«il regno d’Israele sarà stabilito nelle tue mani»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

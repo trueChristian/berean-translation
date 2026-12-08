@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "12887606-d138-4d76-8ab8-4eb0b028e57d",
+    "response_id": "chatcmpl-EsyrwYdZ0WaVxNKiEAXLScPTtuB8q",
+    "usage": {
+      "completion_tokens": 504,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 402,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2249,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1146,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2753
+    }
+  },
+  "received_at": "2026-12-08T23:48:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "最后一段",
+        "severity": "minor",
+        "source_quote": "they seem a bit imaginary",
+        "suggested_fix": "将“不切实际”改为“仿佛不真实”或“像是虚构的”，以保留“imaginary”的意思。",
+        "translation_quote": "这些教导似乎有点不切实际"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7eedaa8d-6a70-4a12-a799-60f78bce83cd",
+    "response_id": "chatcmpl-EsyrnUY1h8OdLQKEwh2GkEj0cnnZv",
+    "usage": {
+      "completion_tokens": 176,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6497,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5394,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6673
+    }
+  },
+  "received_at": "2026-12-08T23:48:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraaf oor die bekering ná die fliek",
+        "severity": "major",
+        "source_quote": "“I would have told myself that I had had plenty of opportunities and now I had sealed my choice. I would have strongly told myself of all my great wickedness.”",
+        "suggested_fix": "“Ek sou vir myself gesê het dat ek genoeg geleenthede gehad het en nou my keuse finaal verseël het. Ek sou myself streng op al my groot goddeloosheid gewys het.”",
+        "translation_quote": "“Ek sou vir myself gesê het dat ek genoeg geleenthede gehad het en nou my keuse finaal verseël het. Ek sou myself sterk op al my groot goddeloosheid gewys het.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

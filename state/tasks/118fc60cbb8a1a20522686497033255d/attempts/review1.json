@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:47:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “De kristna hade inget att frukta”\",\"severity\":\"major\",\"source_quote\":\"“not only of being ashamed out of the practice, but of losing the very notion of the piety of the Gospel”\",\"suggested_fix\":\"Replace “inte bara att skämmas bort från att utöva fromheten” with “inte bara att skämmas bort från att utöva fromheten”\",\"translation_quote\":\"“inte bara att skämmas bort från att utöva fromheten, utan också att förlora själva föreställningen om evangeliets fromhet”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 596,
+    "content_evidence_truncated": false,
+    "content_sha256": "643523ebd4c566948acc0692bc739bccd7f4f0662d497371715966a8b4fa2aa4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 861,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 697,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12452,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11349,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13313
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

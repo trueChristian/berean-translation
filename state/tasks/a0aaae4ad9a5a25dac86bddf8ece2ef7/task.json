@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b401c8b442b440d8ab28688a98d5615d",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 6575
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 782,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 581,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6929,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5826,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7711
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Aside, paragraph 3",
+      "severity": "minor",
+      "source_quote": "The principles of the kingdom of God seem like so much “legalism” to such an one!",
+      "suggested_fix": "De principes van Gods koninkrijk lijken zulke mensen puur wetticisme!",
+      "translation_quote": "De principes van Gods koninkrijk lijken zulke mensen pure ‘wetticisme’!"
+    },
+    {
+      "location": "Aside, paragraph 4",
+      "severity": "minor",
+      "source_quote": "the man who has thrown his whole heart into glorifying God upon the earth",
+      "suggested_fix": "De man die daarentegen zijn hele hart heeft gericht op het verheerlijken van God op aarde, ...",
+      "translation_quote": "De man die daarentegen zijn hele hart heeft gezet op het verheerlijken van God op aarde, ..."
+    }
+  ],
+  "finished_at": "2026-12-08T23:48:52+00:00",
   "id": "a0aaae4ad9a5a25dac86bddf8ece2ef7",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "nld",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/bc9a4b68e39468605ac0bf4d77557871f627ee8323ce18409b6b18ec9c5f2218.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.088979,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "3e558ba9c3900a013989d0740099a40d71caa9f26e27b8265f46c400a17a3321",
   "translation_model_actual": "gpt-6-luna"

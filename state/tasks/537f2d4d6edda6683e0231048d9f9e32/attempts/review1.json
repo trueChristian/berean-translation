@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “फिर भी, अपनी दया में”\",\"severity\":\"major\",\"source_quote\":\"“the Lord delivered me from the powers of entertainment for a time”\",\"suggested_fix\":\"“प्रभु ने कुछ समय के लिए मनोरंजन की शक्ति से मुझे छुड़ाया”\",\"translation_quote\":\"“प्रभु ने कुछ समय के लिए मनोरंजन की शक्तियों से मुझे छुड़ाया”\"},{\"location\":\"HTML, paragraph beginning “फिर थैंक्सगिविंग की एक छुट्टी”\",\"severity\":\"major\",\"source_quote\":\"“they watched a few movies, and I kind of watched from the background”\",\"suggested_fix\":\"“उन्होंने कुछ फ़िल्में देखीं, और मैं कुछ दूर से उन्हें देखता रहा”\",\"translation_quote\":\"“उन्होंने कुछ फ़िल्में देखीं, और मैं कुछ दूर से देखता रहा”\"},{\"location\":\"HTML, paragraph beginning “मैं अब भी बहुत बार”\",\"severity\":\"major\",\"source_quote\":\"“So much more time that I yet need to redeem and stop wasting.”\",\"suggested_fix\":\"“अभी बहुत अधिक समय है जिसका मुझे सदुपयोग करना और उसे व्यर्थ करना बंद करना है” को “अभी मुझे और भी बहुत समय का सदुपयोग करना है और उसे व्यर्थ करना बंद करना है” करें।\",\"translation_quote\":\"“अभी बहुत अधिक समय है जिसका मुझे सदुपयोग करना और उसे व्यर्थ करना बंद करना है।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 2091,
+    "content_evidence_truncated": false,
+    "content_sha256": "4b1ff88ef6be259c6ceb04b2fbd6572120093a1f3ff7b8011deb737d867829c6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 321,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6749,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5646,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7070
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

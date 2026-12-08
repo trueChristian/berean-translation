@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 14, “The Old permitted hatred…”\",\"severity\":\"major\",\"source_quote\":\"The Old permitted hatred for the enemy; the New loves him who hates, blesses him who curses, and prays for those who wish one evil.\",\"suggested_fix\":\"أما العهد الجديد فيحب من يكرهه، ويبارك من يلعنه، ويصلي لأجل الذين يريدون به شرًا.\",\"translation_quote\":\"أما العهد الجديد فيحب من يكرهه، ويبارك من يلعنه، ويصلي لأجل الذين يريدون به شرًا.\"},{\"location\":\"HTML paragraph 16, first sentence\",\"severity\":\"major\",\"source_quote\":\"The New does not cast pearls before swine nor that which is holy before dogs.\",\"suggested_fix\":\"لا يلقي العهد الجديد اللآلئ أمام الخنازير، ولا ما هو مقدس أمام الكلاب.\",\"translation_quote\":\"لا يلقي العهد الجديد اللآلئ أمام الخنازير، ولا ما هو مقدس أمام الكلاب.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1095,
+    "content_evidence_truncated": false,
+    "content_sha256": "2ed9e6a8a8be28f6957c7b3edd54c8fa39ce4425cd371b0de25fe0aaafa11a36",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 241,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7039,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5936,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7280
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

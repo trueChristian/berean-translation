@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "09257b38-d774-4e6f-9f42-3540b127f85b",
+    "response_id": "chatcmpl-EsyrfoteF4Zl9qrxRIaovaKlC5dGw",
+    "usage": {
+      "completion_tokens": 721,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 567,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9180,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8077,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9901
+    }
+  },
+  "received_at": "2026-12-08T23:48:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Covid-19 section, paragraph 1",
+        "severity": "major",
+        "source_quote": "Many governments also shut down places of worship and in extreme cases some have even forbidden believers from singing together.",
+        "suggested_fix": "Baie regerings het ook plekke van aanbidding gesluit, en in uiterste gevalle het sommige regerings gelowiges selfs verbied om saam te sing.",
+        "translation_quote": "Baie regerings het ook plekke van aanbidding gesluit, en in uiterste gevalle het sommige gelowiges selfs verbied om saam te sing."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

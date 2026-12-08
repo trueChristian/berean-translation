@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening quotation, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"These campaigns have let no human thing touch it, because God shall be praised for every blessing that comes to it.\",\"suggested_fix\":\"Hierdie veldtogte is nie deur enigiets mensliks besoedel nie, want God moet geprys word vir elke seën wat daarmee gepaardgaan.\",\"translation_quote\":\"Ons het nie toegelaat dat enige menslike ding hierdie veldtogte raak nie, want God moet geprys word vir elke seën wat daarmee gepaardgaan.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 570,
+    "content_evidence_truncated": false,
+    "content_sha256": "90e2b81d5a13e3b16267320fe7c08ee6dd628077a28a632fac20f40248d338de",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 983,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 829,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 23462,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 22359,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 24445
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

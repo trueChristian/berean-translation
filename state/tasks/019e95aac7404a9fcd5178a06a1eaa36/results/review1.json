@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4fd40be3-9068-4fb2-92f7-feec87bf31a5",
+    "response_id": "chatcmpl-EsyrVcSl2ZJevP56BHrTavlBSOQtO",
+    "usage": {
+      "completion_tokens": 606,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2888,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2885,
+        "cached_tokens": 0
+      },
+      "total_tokens": 3494
+    }
+  },
+  "received_at": "2026-12-08T23:47:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة الأخيرة",
+        "severity": "minor",
+        "source_quote": "God alone knows what power would be demonstrated among us even yet.",
+        "suggested_fix": "الله وحده يعلم أي قوة قد تظل تظهر بيننا.",
+        "translation_quote": "الله وحده يعلم أي قوة ستظهر بيننا حتى الآن."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

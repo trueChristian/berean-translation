@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b401c8b442b440d8ab28688a98d5615d",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 10875
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 840,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11229,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10126,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12069
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “David experienced this”",
+      "severity": "major",
+      "source_quote": "“And his father had not displeased him at any time in saying, Why hast thou done so?”",
+      "suggested_fix": "وأما أبوه فلم يكن قد أحزنه قط بقوله: «لماذا فعلت هكذا؟»",
+      "translation_quote": "«وأما أبوه فلم يعقه قط قائلًا: لماذا فعلت هكذا؟»"
+    },
+    {
+      "location": "Quotation of Malachi 4:6",
+      "severity": "major",
+      "source_quote": "“And he shall turn the heart of the fathers to the children, and the heart of the children to their fathers”",
+      "suggested_fix": "«ويرد قلب الآباء إلى الأبناء، وقلب الأبناء إلى آبائهم»",
+      "translation_quote": "«ويرد قلب الآباء على الأبناء، وقلب الأبناء على آبائهم»"
+    },
+    {
+      "location": "Paragraph beginning “First, what does God want me to learn”",
+      "severity": "minor",
+      "source_quote": "“look at our relationship with our spouse”",
+      "suggested_fix": "«أن ننظر إلى علاقتنا بأزواجنا»",
+      "translation_quote": "«أن ننظر إلى علاقتنا بزوجاتنا»"
+    },
+    {
+      "location": "Final paragraph",
+      "severity": "minor",
+      "source_quote": "“between you and your wife”",
+      "suggested_fix": "«وبينكم وبين أزواجكم»",
+      "translation_quote": "«وبينكم وبين زوجاتكم»"
+    }
+  ],
   "id": "494420dc0985595f377e9e91e50f0f62",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "ara",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/0c2e9aeb120b636647ef27f4480a65cf3d0fe22266b274fefa9367fbabd0e302.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.091684,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "1defad87cd59a363fb8563bd826aada862f9b39257e9bb8099910b6163d72843",
   "translation_model_actual": "gpt-6-luna"

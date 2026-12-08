@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ae6df474-9ef9-494f-b33a-614fb4640ab5",
+    "response_id": "chatcmpl-Esys8YrvzpyqUHAnhIf53TNiuywxz",
+    "usage": {
+      "completion_tokens": 1042,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 603,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5724,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4621,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6766
+    }
+  },
+  "received_at": "2026-12-08T23:48:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First paragraph",
+        "severity": "minor",
+        "source_quote": "“nitroglycerine explosives and dynamite”",
+        "suggested_fix": "Replace “baruti ya baruti” with “baruti ya dinamiti” or another standard Kiswahili rendering of “dynamite.”",
+        "translation_quote": "“vilipuzi vya nitroglycerini na baruti ya baruti”"
+      },
+      {
+        "location": "Galatians 5:22–26 quotation and following paragraph",
+        "severity": "major",
+        "source_quote": "“they that are Christ’s have crucified the flesh with the affections and lusts” and “if we have not crucified the flesh”",
+        "suggested_fix": "Translate “the flesh” as the sinful nature or the flesh in its spiritual sense, rather than “miili” (physical bodies), in both places.",
+        "translation_quote": "“wale walio wa Kristo wameisulubisha miili yao pamoja na tamaa na ashiki zake” and “ikiwa hatujaisulubisha miili yetu”"
+      },
+      {
+        "location": "Paragraph beginning “How can we expect others…”",
+        "severity": "major",
+        "source_quote": "“How can we expect others to take an interest in our Master if this is what they see in us…”",
+        "suggested_fix": "Change “wengine wamvutie Bwana wetu” to wording meaning “others to become interested in our Master,” such as “wengine wapendezwe na Bwana wetu.”",
+        "translation_quote": "“Tunawezaje kutarajia wengine wamvutie Bwana wetu ikiwa hivi ndivyo wanavyotuona…”"
+      },
+      {
+        "location": "Final paragraph",
+        "severity": "minor",
+        "source_quote": "“a living sacrifice, wholly acceptable unto the Lord”",
+        "suggested_fix": "Render “wholly acceptable” as “anayekubalika kikamilifu” or equivalent, without adding “holy” unless it is present in the source wording.",
+        "translation_quote": "“dhabihu iliyo hai, takatifu, ya kumpendeza Bwana”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

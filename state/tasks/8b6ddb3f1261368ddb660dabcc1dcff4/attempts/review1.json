@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraaf oor die bekering ná die fliek\",\"severity\":\"major\",\"source_quote\":\"“I would have told myself that I had had plenty of opportunities and now I had sealed my choice. I would have strongly told myself of all my great wickedness.”\",\"suggested_fix\":\"“Ek sou vir myself gesê het dat ek genoeg geleenthede gehad het en nou my keuse finaal verseël het. Ek sou myself streng op al my groot goddeloosheid gewys het.”\",\"translation_quote\":\"“Ek sou vir myself gesê het dat ek genoeg geleenthede gehad het en nou my keuse finaal verseël het. Ek sou myself sterk op al my groot goddeloosheid gewys het.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 695,
+    "content_evidence_truncated": false,
+    "content_sha256": "3d4062de1b8d69e88fef3565183c0a5927f49b78d8f52f97c8a200bdf71dbc05",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 176,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6497,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5394,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6673
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

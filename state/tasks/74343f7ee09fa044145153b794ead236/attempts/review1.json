@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Ujumbe wa awali wa injili, paragraph beginning “Angalieni Matendo 19:8”\",\"severity\":\"major\",\"source_quote\":\"“The kingdom of God was Paul’s message; it was not a ‘save ME gospel.’”\",\"suggested_fix\":\"Replace “haukuwa <em>sio</em>” with “<em>sio</em>” so the sentence reads: “Ufalme wa Mungu ndio ulikuwa ujumbe wa Paulo; <em>sio</em> ‘injili ya niokoe MIMI.’”\",\"translation_quote\":\"“Ufalme wa Mungu ndio ulikuwa ujumbe wa Paulo; haukuwa <em>sio</em> ‘injili ya niokoe MIMI.’”\"},{\"location\":\"Ufalme katika historia ya kanisa, paragraph beginning “Hilo ndilo jambo kuu la Ukristo”\",\"severity\":\"minor\",\"source_quote\":\"“when she saw Solomon’s court”\",\"suggested_fix\":\"Change “nyumba ya Sulemani” to “ua wa Sulemani” to retain the reference to Solomon’s court.\",\"translation_quote\":\"“alipoiona nyumba ya Sulemani”\"},{\"location\":\"Kwa nini Yesu aliuelekeza ujumbe Wake kwenye ufalme wa Mungu?, paragraph beginning “Matumizi ya kwanza”\",\"severity\":\"minor\",\"source_quote\":\"“We are mediating God’s rule on earth.”\",\"suggested_fix\":\"Replace “Tunapatanisha utawala wa Mungu duniani” with “Tunawakilisha utawala wa Mungu duniani” for a clearer rendering of mediating God’s rule.\",\"translation_quote\":\"“Tunapatanisha utawala wa Mungu duniani.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1394,
+    "content_evidence_truncated": false,
+    "content_sha256": "adabe45a84cf18ef444d3072b3efafd6203ccf99af83d53c48c675abfaa49a25",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1051,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 672,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12661,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11558,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13712
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

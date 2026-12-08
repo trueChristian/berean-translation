@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, second paragraph",
+      "severity": "major",
+      "source_quote": "“Spirit-filled preaching of the Word of God”",
+      "suggested_fix": "Un autentico risveglio deve essere preceduto da molta preghiera, dalla predicazione della Parola di Dio, ripiena dello Spirito, e dalla denuncia del peccato.",
+      "translation_quote": "“dalla predicazione della Parola di Dio ripiena dello Spirito”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

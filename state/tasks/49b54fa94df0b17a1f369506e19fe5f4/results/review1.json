@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "12728a41-d9d8-4a2e-a719-b4a8ed4be5b9",
+    "response_id": "chatcmpl-EsyrmMON84EiUsLar9riC9athzqCr",
+    "usage": {
+      "completion_tokens": 728,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9216,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8113,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9944
+    }
+  },
+  "received_at": "2026-12-08T23:48:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Stycket som börjar ”Detta är molnets välsignade tjänst”",
+        "severity": "minor",
+        "source_quote": "“the flat and featureless stratus clouds”",
+        "suggested_fix": "Ändra ”de platta och särpräglade stratusmolnen” till ”de platta och jämna stratusmolnen” (eller ”de platta och form- och detaljlösa stratusmolnen”) för att återge att molnen saknar särdrag.",
+        "translation_quote": "”de platta och särpräglade stratusmolnen”"
+      },
+      {
+        "location": "Samma stycke",
+        "severity": "minor",
+        "source_quote": "“with an arsenal of gloom”",
+        "suggested_fix": "Ändra ”ett helt arsenal av dysterhet” till ”en hel arsenal av dysterhet”.",
+        "translation_quote": "”ett helt arsenal av dysterhet”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

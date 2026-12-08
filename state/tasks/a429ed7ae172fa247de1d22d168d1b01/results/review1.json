@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "795353cd-c6c6-4f2d-857c-1d7a77f55e3c",
+    "response_id": "chatcmpl-EsyrnnElFeB9AIn6AUQxMWNNvy5Qc",
+    "usage": {
+      "completion_tokens": 738,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 546,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10834,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9731,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11572
+    }
+  },
+  "received_at": "2026-12-08T23:48:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section 1, paragraphs defining “The fearful” and “The whoremongers”",
+        "severity": "major",
+        "source_quote": "“The fearful” (NKJV, cowardly) ... “The whoremongers” (NKJV, sexually immoral)",
+        "suggested_fix": "Replace both instances of “B2000” with “NKJV”, preserving the Swedish glosses: “De fega (NKJV, de räddhågade)” and “De otuktiga (NKJV, sexuellt omoraliska)”.",
+        "translation_quote": "“De fega” (B2000, de räddhågade) ... “De otuktiga” (B2000, sexuellt omoraliska)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b401c8b442b440d8ab28688a98d5615d",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:46+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 13230
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 968,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 738,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13584,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12481,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14552
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning «Ο Ιωάννης εξηγεί το εξιλαστήριο έργο…»",
+      "severity": "minor",
+      "source_quote": "“A quick look at the Greek word used for ‘unrighteousness’ will reveal that it is a negative form of ‘justice’. One could coin the words ‘ajusticeness’ or ‘injusticeness’. These are not really words in English”",
+      "suggested_fix": "Keep the coined examples in English, as the source does: «Θα μπορούσε κανείς να πλάσει τις λέξεις “ajusticeness” ή “injusticeness”. Αυτές δεν είναι πραγματικές λέξεις στα αγγλικά…»",
+      "translation_quote": "«Θα μπορούσε κανείς να πλάσει τις λέξεις “αδικαιοσύνη” ή “μη δικαιοσύνη”. Αυτές δεν είναι πραγματικά λέξεις στα αγγλικά…»"
+    }
+  ],
+  "finished_at": "2026-12-08T23:48:32+00:00",
   "id": "6c8e68f3e03454ca93c7d5c9408175b7",
   "issue_id": "e79821c1-b5b2-4e3c-b7e1-2fbddec2a742",
   "language": "ell",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/a27181e14cf2bc42126d25bec5b58f7f24076a4621efe4430660a1c907c08eb4.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.091363,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "5c2dedc1d52b8ef37d1ef6fe4247e695d7600d68ea2beeace0d62167d6e8707d",
   "translation_model_actual": "gpt-6-luna"

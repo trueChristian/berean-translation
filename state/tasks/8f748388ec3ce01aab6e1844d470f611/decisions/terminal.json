@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "It’s Not Black and White, It’s Black + White",
+      "suggested_fix": "Ini Bukan Hitam-Putih, Ini Hitam + Putih",
+      "translation_quote": "Ini Bukan Hitam atau Putih, Ini Hitam + Putih"
+    },
+    {
+      "location": "Paragraph 3",
+      "severity": "minor",
+      "source_quote": "contented self-delusion",
+      "suggested_fix": "puas menipu diri sendiri",
+      "translation_quote": "delusi diri yang memuaskan"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

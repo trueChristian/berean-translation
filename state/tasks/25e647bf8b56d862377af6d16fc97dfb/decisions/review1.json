@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, final stanza, second line",
+      "severity": "major",
+      "source_quote": "Restoring the freedom that we so lack.",
+      "suggested_fix": "die de vrijheid herstelt die ons zozeer ontbreekt.",
+      "translation_quote": "en de vrijheid herstellen die ons zozeer ontbreekt."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

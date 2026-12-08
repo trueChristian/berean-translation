@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:47:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문, 3·6문단\",\"severity\":\"minor\",\"source_quote\":\"“Dad was running the chainsaw” / “Dad was running the chainsaw, so he didn’t hear my desperate cries.”\",\"suggested_fix\":\"두 곳의 “전기톱”을 “체인톱”으로 바꾸어 동력원이 전기라고 특정하지 않도록 합니다.\",\"translation_quote\":\"“아버지는 전기톱을 돌리고 있었고” / “아버지는 전기톱을 돌리고 있어서”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 515,
+    "content_evidence_truncated": false,
+    "content_sha256": "827b55ba35ee2aa10e75f6a65241afe75e0a982078602499a4fe7ba3e206f2fc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 758,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 606,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3302,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2199,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4060
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

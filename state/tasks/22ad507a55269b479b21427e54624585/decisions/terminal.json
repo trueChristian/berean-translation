@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Αυτή η ιεραποστολή…», quoted list of adornments",
+      "severity": "minor",
+      "source_quote": "“the mantles and the wimples and the crisping pins”",
+      "suggested_fix": "Replace «τους μανδύες, τα πέπλα και τις κατσουφισμένες καρφίτσες» with «τους μανδύες, τα πέπλα και τις καρφίτσες για μπούκλες»",
+      "translation_quote": "«τους μανδύες, τα πέπλα και τις κατσουφισμένες καρφίτσες»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

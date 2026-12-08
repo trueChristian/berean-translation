@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body, James 3:5–6 quotation\",\"severity\":\"major\",\"source_quote\":\"“Behold, how great a matter a little fire kindleth!”\",\"suggested_fix\":\"Replace the forest image with wording that conveys the printed source: “Se, hur stor skog en liten eld kan sätta i brand!” This retains the source’s meaning that a small fire can kindle a great matter.\",\"translation_quote\":\"“Se, hur liten eld kan sätta en stor skog i brand!”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 517,
+    "content_evidence_truncated": false,
+    "content_sha256": "a51642c7faa329c0cc2ce9a34a675fe88db82c3be569e2189aee07ed51ca799e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 890,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 747,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8041,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6938,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8931
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

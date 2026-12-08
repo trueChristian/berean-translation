@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section “Og David, igjen,” paragraph beginning “Dette fører oss tilbake til David.”\",\"severity\":\"major\",\"source_quote\":\"“But David? This is an example of nothing less than pure compassion, doubtlessly a gift from God”\",\"suggested_fix\":\"Erstatt «Dette er et eksempel på noe annet enn ren medfølelse» med «Dette er et eksempel på intet mindre enn ren medfølelse».\",\"translation_quote\":\"“Men David? Dette er et eksempel på noe annet enn ren medfølelse, uten tvil en gave fra Gud”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 584,
+    "content_evidence_truncated": false,
+    "content_sha256": "1d7c048feb1122d5af3580d2c9008764e090c7ecb37fc0d1c545f64decab521a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 819,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 663,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10759,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9656,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11578
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

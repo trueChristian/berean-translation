@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “A Change of Allegiance is enhanced…”",
+      "severity": "major",
+      "source_quote": "the belt buckles worn by Nazi soldiers that say “God Is With Us”",
+      "suggested_fix": "Translate the quoted wording as article text: “God is met ons” (for example: “met die woorde ‘God is met ons’ daarop”).",
+      "translation_quote": "die gordelgespes wat Nazi-soldate gedra het, met die woorde “God Is With Us” daarop"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

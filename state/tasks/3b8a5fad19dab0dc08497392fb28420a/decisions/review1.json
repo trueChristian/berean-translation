@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Title; opening paragraph; paragraphs 2, 6, and Conclusion",
+      "severity": "major",
+      "source_quote": "“A shot across the bow”",
+      "suggested_fix": "Use جہاز کے اگلے حصے پر تنبیہی گولی (or another clear Urdu rendering referring to the front of a ship), not کمان, throughout the title and article. For example, change the title to جہاز کے اگلے حصے پر تنبیہی گولی.",
+      "translation_quote": "کمان کے آگے تنبیہی گولی چلانا؛ کمان کے آگے گولی چلانے"
+    },
+    {
+      "location": "Heading 3: …Make disciples of all people.",
+      "severity": "major",
+      "source_quote": "…Make disciples of all people.",
+      "suggested_fix": "Change the heading to …تمام لوگوں کو شاگرد بنائیں۔",
+      "translation_quote": "…سب قوموں کو شاگرد بنائیں۔"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

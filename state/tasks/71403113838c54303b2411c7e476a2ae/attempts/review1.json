@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section 1, descriptions of the fearful and the whoremongers\",\"severity\":\"major\",\"source_quote\":\"“The fearful” (NKJV, cowardly) … “The whoremongers” (NKJV, sexually immoral)\",\"suggested_fix\":\"In both parenthetical labels, replace «NVI» with «NKJV» to preserve the source’s attribution.\",\"translation_quote\":\"«Los temerosos» (NVI: cobardes) … «Los fornicarios» (NVI: inmorales sexuales)\"},{\"location\":\"Section 1, paragraph beginning «En la Nueva Jerusalén no habrá…»\",\"severity\":\"minor\",\"source_quote\":\"“In the New Jerusalem, old experiences will be excluded.”\",\"suggested_fix\":\"Change «no habrá experiencias dolorosas del pasado» to «quedarán excluidas las experiencias pasadas» (or another rendering that does not limit the source to painful experiences).\",\"translation_quote\":\"«En la Nueva Jerusalén no habrá experiencias dolorosas del pasado.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 968,
+    "content_evidence_truncated": false,
+    "content_sha256": "564a41dd664b3e2f820cb63a54c243f1cf60fd3c945d93514da66936ad94effb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 755,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10314,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9211,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11069
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

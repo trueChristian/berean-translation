@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 9",
+      "severity": "major",
+      "source_quote": "Is her job helping her grow in becoming selfless and hardworking? Or is it feeding a selfish and affluent lifestyle?",
+      "suggested_fix": "Replace «Eller legger den til rette for en egoistisk og velstående livsstil?» with «Eller bidrar den til en egoistisk og velstående livsstil?»",
+      "translation_quote": "Eller legger den til rette for en egoistisk og velstående livsstil?"
+    },
+    {
+      "location": "Paragraph 11",
+      "severity": "major",
+      "source_quote": "choose books that your child can wholeheartedly follow.",
+      "suggested_fix": "Replace «så velg bøker barnet ditt helhjertet kan følge» with «så velg bøker som barnet ditt fullt ut kan slutte seg til»",
+      "translation_quote": "så velg bøker barnet ditt helhjertet kan følge"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

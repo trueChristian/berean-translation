@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Footnote 1",
+      "severity": "minor",
+      "source_quote": "The official theological term for this is called ontological justification.",
+      "suggested_fix": "اس کے لیے باقاعدہ الٰہیاتی اصطلاح «وجودی جواز» ہے۔",
+      "translation_quote": "اس کے لیے باقاعدہ الٰہیاتی اصطلاح وجودی راستبازی ہے۔"
+    },
+    {
+      "location": "Paragraph beginning “I do not wish to present…”",
+      "severity": "minor",
+      "source_quote": "there are significant differences which go deeper than dress and nonresistance",
+      "suggested_fix": "لباس اور عدمِ مزاحمت سے بھی گہرے اہم اختلافات موجود ہیں",
+      "translation_quote": "dress اور عدمِ مزاحمت سے بھی گہرے اہم اختلافات موجود ہیں"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

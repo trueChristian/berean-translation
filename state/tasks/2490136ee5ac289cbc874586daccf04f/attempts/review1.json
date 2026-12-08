@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body, paragraph beginning “Elke dag raak ek meer oortuig”\",\"severity\":\"minor\",\"source_quote\":\"I think it is high time the church reevaluate our motivations\",\"suggested_fix\":\"Ek dink dit is hoog tyd dat die kerk ons beweegredes heroorweeg\",\"translation_quote\":\"Ek dink die tyd het hoog tyd geword dat die kerk ons beweegredes heroorweeg\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 427,
+    "content_evidence_truncated": false,
+    "content_sha256": "db2f98d2d9285a0e654e7861f2be8a7b07af47a3f03603aefb39f239d477977b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 795,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 672,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6722,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5619,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7517
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Main text, paragraph beginning „Der Gehorsam aus ‚Müssen‘ ist unvollkommen“",
+      "severity": "minor",
+      "source_quote": "“Want to” obedience strives for and attains perfection, and for that reason the Father cannot reject him.",
+      "suggested_fix": "Der Gehorsam aus „Wollen“ strebt nach Vollkommenheit und erreicht sie, und deshalb kann der Vater den Gehorsamen nicht zurückweisen.",
+      "translation_quote": "„Der Gehorsam aus ‚Wollen‘ strebt nach Vollkommenheit und erreicht sie, und deshalb kann der Vater es nicht zurückweisen.“"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

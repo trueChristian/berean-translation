@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"the teachings of Christ have taken a remarkably minor perspective\",\"suggested_fix\":\"Katika theolojia ya Kiinjili ya kisasa, mafundisho ya Kristo yamepewa nafasi ndogo sana—\",\"translation_quote\":\"mafundisho ya Kristo yamepewa mtazamo mdogo sana—\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 381,
+    "content_evidence_truncated": false,
+    "content_sha256": "3390f2ceb90f79b94d7ef870091781aa5317dfad19925afd3295a773ad854596",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 683,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 570,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2283,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1180,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2966
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 1",
+      "severity": "minor",
+      "source_quote": "“we also had no income for three months”",
+      "suggested_fix": "Ändra till: ”utan hade inte heller någon inkomst på tre månader.”",
+      "translation_quote": "“utan hade också ingen inkomst på tre månader”"
+    },
+    {
+      "location": "HTML, paragraph 10",
+      "severity": "minor",
+      "source_quote": "“His daughters had heard that I was speaking that morning and had brought him from bed rest”",
+      "suggested_fix": "Ändra ”hade tagit honom från hans sängläge” till exempelvis ”hade hämtat honom trots att han ordinerats sängläge”.",
+      "translation_quote": "“hade tagit honom från hans sängläge”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bb7bae43-a773-48de-9f89-edbdf1a1d214",
+    "response_id": "chatcmpl-Esyryww0ly3BTw5cn7hZSQ3WNc14P",
+    "usage": {
+      "completion_tokens": 887,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 692,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15274,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14171,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16161
+    }
+  },
+  "received_at": "2026-12-08T23:47:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Parágrafo iniciado por “Outra decisão deliberada...”",
+        "severity": "major",
+        "source_quote": "“most of the value was in the equipment, and I didn’t insure that”",
+        "suggested_fix": "“embora a maior parte do valor estivesse nos equipamentos, não fiz seguro para eles.”",
+        "translation_quote": "“embora a maior parte do seu valor estivesse nos equipamentos” e “não fazer seguro para o negócio”"
+      },
+      {
+        "location": "Diálogo após “Quando alguém nasce verdadeiramente de novo...”",
+        "severity": "minor",
+        "source_quote": "“priming the pump”",
+        "suggested_fix": "“... não precisam ficar... dando o impulso inicial.”",
+        "translation_quote": "“... não precisam ficar...” / “... alimentando a bomba.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

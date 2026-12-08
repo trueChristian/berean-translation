@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "680c1638-534c-47cb-8f90-630dc791eb4f",
+    "response_id": "chatcmpl-Esys2QHMVNrIZJld9a3zKQupa41NL",
+    "usage": {
+      "completion_tokens": 1091,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 924,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12316,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11213,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13407
+    }
+  },
+  "received_at": "2026-12-08T23:48:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "“Ware verlossing,” Hebrews 7:26 quotation",
+        "severity": "major",
+        "source_quote": "“For such an high priest became us”",
+        "suggested_fix": "“Want so ’n Hoëpriester was vir ons gepas: heilig, onskuldig, onbesmet, afgeskeie van die sondaars en hoër as die hemele geword.”",
+        "translation_quote": "“Want so ’n hoëpriester het ons nodig gehad: heilig, onskuldig, onbesmet, afgeskeie van die sondaars en hoër as die hemele geword.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

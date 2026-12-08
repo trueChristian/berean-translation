@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "98fadec2-c45d-4d00-bda8-c633e05174e0",
+    "response_id": "chatcmpl-EsyrfvvVFTiwt5YS8G2xCe6x61a62",
+    "usage": {
+      "completion_tokens": 1169,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1024,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12704,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11601,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13873
+    }
+  },
+  "received_at": "2026-12-08T23:48:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Want al die gebruike...”",
+        "severity": "minor",
+        "source_quote": "“For all the customs, maxims, politics, and thinking of the world lie in wickedness.”",
+        "suggested_fix": "Change “lê in die mag van die Bose” to “lê in boosheid” to preserve the source’s wording and distinction from the preceding Scripture quotation.",
+        "translation_quote": "“Want al die gebruike, spreuke, politiek en denke van die wêreld lê in die mag van die Bose.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

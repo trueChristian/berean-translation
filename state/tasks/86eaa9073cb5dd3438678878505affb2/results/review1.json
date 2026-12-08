@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "429ea038-7619-485a-97ab-ebb7696d2818",
+    "response_id": "chatcmpl-EsyrqlKSD6MmFZrzwp6EOYMJY206z",
+    "usage": {
+      "completion_tokens": 300,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10722,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9619,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11022
+    }
+  },
+  "received_at": "2026-12-08T23:48:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "H2 “Silaha za Mkristo,” aya",
+        "severity": "major",
+        "source_quote": "“The devil is playing for keeps.”",
+        "suggested_fix": "Badilisha “Ibilisi anapigania ushindi wa kweli” kuwa “Ibilisi anapigana kwa nia ya kushinda kabisa” au usemi mwingine unaohifadhi maana kwamba Shetani anachukulia vita hivi kwa uzito na hatarudi nyuma.",
+        "translation_quote": "“Ibilisi anapigania ushindi wa kweli.”"
+      },
+      {
+        "location": "H2 “Nguvu ya Upendo,” aya",
+        "severity": "major",
+        "source_quote": "“I wonder how many executors were converted because they looked into the face of a martyr and saw love shining back at him.”",
+        "suggested_fix": "Rekebisha “watekelezaji” ili kumaanisha watesaji/wauaji waliotekeleza hukumu, kwa mfano: “Nashangaa ni watesaji wangapi waliobadili imani baada ya kumtazama shahidi wa imani usoni na kuona upendo ukimwangazia.”",
+        "translation_quote": "“Nashangaa ni watekelezaji wangapi waliokubali imani baada ya kumtazama shahidi wa imani usoni na kuona upendo ukimwangazia.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

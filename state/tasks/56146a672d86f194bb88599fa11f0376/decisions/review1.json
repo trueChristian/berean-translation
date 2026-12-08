@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Section 4, paragraph beginning « Ceux qui gardent ses commandements »",
+      "severity": "major",
+      "source_quote": "“because they have had their robes washed in the blood of Christ”",
+      "suggested_fix": "Remplacer « parce qu’ils ont lavé leurs robes dans le sang de Christ » par « parce que leurs robes ont été lavées dans le sang de Christ » afin de préserver la formulation passive de la source.",
+      "translation_quote": "« parce qu’ils ont lavé leurs robes dans le sang de Christ »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

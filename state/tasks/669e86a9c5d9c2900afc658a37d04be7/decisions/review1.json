@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “Tutta questa ricchezza materiale…”; Ecclesiaste 2:11 quotation",
+      "severity": "major",
+      "source_quote": "“all was vanity and vexation of spirit”",
+      "suggested_fix": "Replace “tutto era vanità e un correre dietro al vento” with “tutto era vanità e afflizione dello spirito” to preserve the printed meaning.",
+      "translation_quote": "“tutto era vanità e un correre dietro al vento”"
+    },
+    {
+      "location": "Article, final main paragraph; Ecclesiaste 8:12 quotation",
+      "severity": "minor",
+      "source_quote": "“them that fear God, which fear before him”",
+      "suggested_fix": "For a more idiomatic rendering, replace “che lo temono davanti a lui” with “che lo temono al suo cospetto”.",
+      "translation_quote": "“quelli che temono Dio, che lo temono davanti a lui”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

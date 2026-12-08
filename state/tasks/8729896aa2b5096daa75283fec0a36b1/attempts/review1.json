@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section 1, paragraph beginning “Those ‘who do His commandments’”\",\"severity\":\"major\",\"source_quote\":\"Those “who do His commandments” (verse 14)—not just do them, but do them because they have had their robes washed in the blood of Christ—will have a right to the tree of life\",\"suggested_fix\":\"De «som holder hans bud» (vers 14) – ikke bare gjør det, men gjør det fordi kappene deres er blitt vasket i Kristi blod – skal ha rett til livets tre og tilbringe evigheten i den himmelske byen.\",\"translation_quote\":\"De «som vasker sine kapper» (vers 14) – ikke bare gjør det, men gjør det fordi kappene deres er blitt vasket i Kristi blod – skal ha rett til livets tre\"},{\"location\":\"Section 2, paragraph beginning “John saw an angel measure the city”\",\"severity\":\"major\",\"source_quote\":\"with each person able to have a private 75-acre mansion\",\"suggested_fix\":\"med et privat herskapshus på 303 mål hver\",\"translation_quote\":\"med et privat herskapshus på 75 mål hver\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 1082,
+    "content_evidence_truncated": false,
+    "content_sha256": "f051740fcf5b3c24da29dd984c070b6a657a69fe956a03171112effa38686058",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 690,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 412,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10750,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9647,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11440
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

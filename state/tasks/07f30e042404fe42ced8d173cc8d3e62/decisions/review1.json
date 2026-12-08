@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «يا ليديا، احمي احتشام ابنتكِ وحياءها»",
+      "severity": "minor",
+      "source_quote": "“Don’t buy tight leggings and t-shirts for her to wear to bed.”",
+      "suggested_fix": "استبدلي «وقمصانًا قصيرة» بـ «وقمصان تي شيرت»؛ فالنص لا يصف القمصان بأنها قصيرة.",
+      "translation_quote": "«لا تشتري لها سراويل ضيقة وقمصانًا قصيرة لترتديها في الفراش.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

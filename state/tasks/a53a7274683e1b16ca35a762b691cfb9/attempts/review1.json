@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Las armas de nuestra guerra, párrafo introductorio\",\"severity\":\"major\",\"source_quote\":\"“through God we shall tread down our enemies.”\",\"suggested_fix\":\"Sustituir la cita por «por medio de Dios pisotearemos a nuestros enemigos» para conservar el sentido impreso.\",\"translation_quote\":\"«por medio de Dios haremos proezas»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 409,
+    "content_evidence_truncated": false,
+    "content_sha256": "68980c4e469a5e13ecf092f8c3a370a4157af884c0a71beb6d1f0d6eabc455e5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 770,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 655,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9925,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8822,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10695
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

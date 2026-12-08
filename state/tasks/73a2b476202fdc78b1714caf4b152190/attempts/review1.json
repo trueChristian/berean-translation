@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"DANGERS IN REVIVAL\",\"suggested_fix\":\"BAHAYA DALAM KEBANGUNAN ROHANI\",\"translation_quote\":\"BAHAYA DALAM KEBAHANGUNAN ROHANI\"},{\"location\":\"HTML, final paragraph\",\"severity\":\"minor\",\"source_quote\":\"It would seem that such a revival would result in uniting the church, not only each to the other but altogether to the Word both written and living.\",\"suggested_fix\":\"Tampaknya kebangunan rohani semacam itu akan mempersatukan gereja, bukan hanya satu sama lain, tetapi juga secara keseluruhan dengan Firman, baik yang tertulis maupun yang hidup.\",\"translation_quote\":\"Tampaknya kebangunan rohani semacam itu akan menghasilkan persatuan gereja, bukan hanya satu sama lain, melainkan seluruhnya kepada Firman, baik yang tertulis maupun yang hidup.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 863,
+    "content_evidence_truncated": false,
+    "content_sha256": "61c0db9bb2536751dea35d94952d19f0c66c1ec4e6d8997646d621161faf8c9e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 733,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2947,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1844,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3680
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

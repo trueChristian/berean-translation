@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "فقرة «هل تعلم؟» بعد القسم 4",
+      "severity": "minor",
+      "source_quote": "Homeopathy, iridology, unproven herbal remedies",
+      "suggested_fix": "استبدل «قزحية العين» بـ«علم القزحية» في القائمة، مثل: «المعالجة المثلية، وعلم القزحية، والعلاجات العشبية غير المثبتة»",
+      "translation_quote": "المعالجة المثلية، وقزحية العين، وعلاجات عشبية غير مثبتة"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "33ca860a-18cc-4256-a0e2-13fb4380c08a",
+    "response_id": "chatcmpl-EsyrYrHaTUTmsVbyuOkr859WOAvOP",
+    "usage": {
+      "completion_tokens": 647,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1901,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 798,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2548
+    }
+  },
+  "received_at": "2026-12-08T23:47:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Parágrafo 2",
+        "severity": "major",
+        "source_quote": "“receives one to relate to him as a father”",
+        "suggested_fix": "“recebe alguém a quem possa considerar como pai”",
+        "translation_quote": "“recebe alguém que o reconhece como pai”"
+      },
+      {
+        "location": "Parágrafo 4",
+        "severity": "major",
+        "source_quote": "“who are reared by God”",
+        "suggested_fix": "“educados por Deus”",
+        "translation_quote": "“criados por Deus”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

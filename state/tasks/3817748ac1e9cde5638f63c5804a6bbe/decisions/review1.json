@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "aside, third paragraph; Psalm quotation",
+      "severity": "major",
+      "source_quote": "“Whom have I in heaven but thee? And there is none upon earth that I desire besides thee.”",
+      "suggested_fix": "Replace the final sentence of the quotation with: «Hvem har jeg i himmelen uten deg? Og når jeg har deg, ønsker jeg meg ikke noe på jorden.»",
+      "translation_quote": "«Hvem har jeg i himmelen? Når jeg er hos deg, ønsker jeg ikke noe på jorden.»"
+    },
+    {
+      "location": "blockquote, Isaiah 25:8–9 quotation",
+      "severity": "major",
+      "source_quote": "“We trusted in him, and he saved us. This is the Lord, we trusted in him”",
+      "suggested_fix": "Change both instances of «Vi ventet på ham» in this quotation to «Vi stolte på ham».",
+      "translation_quote": "«Vi ventet på ham, og han frelste oss. Dette er Herren, vi ventet på ham.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

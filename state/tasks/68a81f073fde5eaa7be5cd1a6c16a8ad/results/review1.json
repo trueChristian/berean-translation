@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6f3f467c-48b0-4a17-9dcf-c61464d0ae36",
+    "response_id": "chatcmpl-EsyrpEyOHNCToBnIYXGCVYolo135o",
+    "usage": {
+      "completion_tokens": 822,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 485,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4553,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3450,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5375
+    }
+  },
+  "received_at": "2026-12-08T23:48:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 8",
+        "severity": "minor",
+        "source_quote": "“Person” on whom to pattern a life",
+        "suggested_fix": "“ব্যক্তি” শব্দটি ব্যবহার করে লিখুন: “যাঁকে আদর্শ করে জীবন গড়া যায়”।",
+        "translation_quote": "“ব্যক্তিত্ব”ই খুঁজে পাননি, যাঁর আদর্শে জীবন গড়া যায়"
+      },
+      {
+        "location": "Paragraph 12",
+        "severity": "minor",
+        "source_quote": "“So this is what comes out of only a Bible and a couple of old guys who wanted to live like Jesus!”, Then, with a glance at a shell-hole, he murmured, “Maybe we’re using the wrong kind of weapons.”",
+        "suggested_fix": "প্রথম উক্তির পর উদ্ধৃতি বন্ধ করে বর্ণনাটি উক্তির বাইরে রাখুন: “তাহলে শুধু একটি বাইবেল আর যিশুর মতো জীবন যাপন করতে চাওয়া দুজন বৃদ্ধের কাছ থেকেই এমন কিছু জন্মায়!” তারপর, একটি গোলার গর্তের দিকে তাকিয়ে সে বিড়বিড় করে বলল, “হয়তো আমরা ভুল ধরনের অস্ত্র ব্যবহার করছি।”",
+        "translation_quote": "“তাহলে শুধু একটি বাইবেল আর যিশুর মতো জীবন যাপন করতে চাওয়া দুজন বৃদ্ধের কাছ থেকেই এমন কিছু জন্মায়! তারপর, একটি গোলার গর্তের দিকে তাকিয়ে সে বিড়বিড় করে বলল, “হয়তো আমরা ভুল ধরনের অস্ত্র ব্যবহার করছি।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

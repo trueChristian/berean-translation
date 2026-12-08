@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"末段，关于耶利米书3:15\",\"severity\":\"major\",\"source_quote\":\"“give us shepherds after His own heart”\",\"suggested_fix\":\"将“赐给我们合祂心意的牧者”改为“赐给我们合祂心意的牧者”并确保对应英文“after His own heart”指神的心意，而非牧者自己的心意。\",\"translation_quote\":\"赐给我们合祂心意的牧者\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 448,
+    "content_evidence_truncated": false,
+    "content_sha256": "32fea2224d9fa269e20743dc88d9b281eedf545c81d5c53f1e13468abb1f6d4d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 135,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5888,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4785,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6023
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

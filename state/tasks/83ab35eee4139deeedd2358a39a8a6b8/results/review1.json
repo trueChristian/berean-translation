@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e14df051-b658-4a6e-840d-09f58395f490",
+    "response_id": "chatcmpl-EsyrwD4HLOVuFhyJU9aYHz6KMdzI7",
+    "usage": {
+      "completion_tokens": 114,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8498,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7395,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8612
+    }
+  },
+  "received_at": "2026-12-08T23:48:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Título e ocorrências da metáfora no artigo",
+        "severity": "minor",
+        "source_quote": "“A shot across the bow”",
+        "suggested_fix": "Usar de modo consistente uma formulação que preserve a metáfora náutica de um tiro disparado através da proa, por exemplo, “um tiro através da proa” no título e nas ocorrências correspondentes.",
+        "translation_quote": "“Um tiro de advertência”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

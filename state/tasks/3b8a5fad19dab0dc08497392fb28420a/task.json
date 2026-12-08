@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b401c8b442b440d8ab28688a98d5615d",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 9283
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 950,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 729,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9637,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8534,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10587
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Title; opening paragraph; paragraphs 2, 6, and Conclusion",
+      "severity": "major",
+      "source_quote": "“A shot across the bow”",
+      "suggested_fix": "Use جہاز کے اگلے حصے پر تنبیہی گولی (or another clear Urdu rendering referring to the front of a ship), not کمان, throughout the title and article. For example, change the title to جہاز کے اگلے حصے پر تنبیہی گولی.",
+      "translation_quote": "کمان کے آگے تنبیہی گولی چلانا؛ کمان کے آگے گولی چلانے"
+    },
+    {
+      "location": "Heading 3: …Make disciples of all people.",
+      "severity": "major",
+      "source_quote": "…Make disciples of all people.",
+      "suggested_fix": "Change the heading to …تمام لوگوں کو شاگرد بنائیں۔",
+      "translation_quote": "…سب قوموں کو شاگرد بنائیں۔"
+    }
+  ],
   "id": "3b8a5fad19dab0dc08497392fb28420a",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "urd",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/5bcc132c68c195087bb8e3c9313e61147e46bc67d08d9db5f07826b087656009.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.090344,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "d39e0b58f9112e45828104172951789c43b849befe41045cab490948328bfb2f",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Aside, paragraph 4; quoted prophecy",
+      "severity": "major",
+      "source_quote": "“Nation will not take up sword against nation, nor will they train for war anymore.”",
+      "suggested_fix": "Replace the untranslated Spanish words with Chinese: “这国不举刀攻击那国，他们也不再学习战事。”",
+      "translation_quote": "“nación不举刀攻击 nación，他们也不再学习战事。”"
+    },
+    {
+      "location": "Section 2, paragraph beginning “In short”",
+      "severity": "major",
+      "source_quote": "“the promised restoration of the Church of God after the Babylonian captivity and the great apostasy occasioning it”",
+      "suggested_fix": "Revise the sentence to show that the apostasy occasioned the captivity, not that it resulted from the captivity; for example: “上帝应许在巴比伦被掳及其所由来的大背道之后复兴祂的教会；圣经称他们寻求上帝、寻找祂为……”",
+      "translation_quote": "“上帝应许在巴比伦被掳之后复兴祂的教会；那场大背道也由此而来。”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Eileen section, image 4 alt text",
+      "severity": "minor",
+      "source_quote": "Hands offering two roses to another pair of hands",
+      "suggested_fix": "ידיים מגישות שני ורדים לזוג ידיים אחר",
+      "translation_quote": "ידיים מגישות שתי ורדים לזוג ידיים אחר"
+    },
+    {
+      "location": "Eileen section, paragraph beginning “I distinctly remember one week”",
+      "severity": "minor",
+      "source_quote": "One morning I awoke at 5am feeling compelled to prayer.",
+      "suggested_fix": "בוקר אחד התעוררתי בשעה 5 בבוקר בתחושה שעליי להתפלל.",
+      "translation_quote": "בוקר אחד התעוררתי בשעה 5am בתחושה שעליי להתפלל."
+    },
+    {
+      "location": "Eileen section, paragraph beginning “When I was 19”",
+      "severity": "minor",
+      "source_quote": "Here the standard of godliness was raised even higher for me",
+      "suggested_fix": "שם הועלה עבורי רף יראת השמיים עוד יותר",
+      "translation_quote": "שם הועלה עבורי רף היראת שמיים עוד יותר"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

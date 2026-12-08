@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 2",
+      "severity": "major",
+      "source_quote": "the teachings of Christ have taken a remarkably minor perspective",
+      "suggested_fix": "Kristi undervisning har fått en anmärkningsvärt undanskymd plats",
+      "translation_quote": "har Kristi undervisning fått ett anmärkningsvärt litet perspektiv"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

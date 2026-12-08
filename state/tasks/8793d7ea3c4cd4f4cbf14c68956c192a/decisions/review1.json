@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Article body, paragraph beginning “Ketaatan ‘karena harus’ bersifat Musa”",
+      "severity": "major",
+      "source_quote": "“Have to” obedience is Mosaic and produces Pharisees and scribes.",
+      "suggested_fix": "Change “Ketaatan ‘karena harus’ bersifat Musa” to “Ketaatan ‘karena harus’ bersifat mosaik” or “berdasarkan hukum Musa” to convey that it is Mosaic in character, not Moses himself.",
+      "translation_quote": "Ketaatan “karena harus” bersifat Musa dan menghasilkan orang-orang Farisi serta ahli-ahli Taurat."
+    },
+    {
+      "location": "Article body, paragraph beginning “Perjanjian Lama mengizinkan orang membenci musuh”",
+      "severity": "major",
+      "source_quote": "“The Old permitted hatred for the enemy; the New loves him who hates, blesses him who curses, and prays for those who wish one evil.”",
+      "suggested_fix": "Replace “berdoa bagi mereka yang menginginkan celaka bagi seseorang” with “berdoa bagi mereka yang menginginkan celaka bagi kita” (or “yang menghendaki kejahatan terhadap kita”), preserving the source’s object of the hostility.",
+      "translation_quote": "Perjanjian Baru mengasihi orang yang membenci, memberkati orang yang mengutuk, dan berdoa bagi mereka yang menginginkan celaka bagi seseorang."
+    },
+    {
+      "location": "Article body, final paragraph before the aside",
+      "severity": "major",
+      "source_quote": "“Behold, the tabernacle of God is with men, and He will dwell with them, and they shall be His people, and God Himself shall be with them, and be their God,” etc. Re. 21:3",
+      "suggested_fix": "Correct the quoted pronoun and subject to match the printed quotation: “Allah akan menyertai mereka, dan mereka akan menjadi umat-Nya, dan Allah sendiri akan bersama mereka, dan menjadi Allah mereka,” while retaining the reference Why. 21:3.",
+      "translation_quote": "“Lihatlah, kemah Allah ada di tengah-tengah manusia, dan Ia akan diam bersama mereka, dan mereka akan menjadi umat-Nya, dan Allah sendiri akan menyertai mereka, dan menjadi Allah mereka,” dan seterusnya. Why. 21:3"
+    },
+    {
+      "location": "Aside, paragraph beginning “Di pihak lain”",
+      "severity": "major",
+      "source_quote": "“the man who has thrown his whole heart into glorifying God upon the earth ‘gets to’ pray, ‘gets to’ share his wealth, ‘gets to’ evangelize, and ‘gets to’ strip himself of his selfish pursuits.”",
+      "suggested_fix": "Replace “orang yang segenap hatinya telah dicurahkan untuk memuliakan Allah di bumi” with wording meaning that he has devoted his whole heart to glorifying God on earth, for example “orang yang telah mencurahkan segenap hatinya untuk memuliakan Allah di bumi.”",
+      "translation_quote": "orang yang segenap hatinya telah dicurahkan untuk memuliakan Allah di bumi"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

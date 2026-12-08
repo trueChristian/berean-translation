@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0a7d5cb5-d2c8-462f-9ee0-a19c5e60f294",
+    "response_id": "chatcmpl-EsyrlyPdNAoZ3YyXAcjcmxLwkGnOH",
+    "usage": {
+      "completion_tokens": 287,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12280,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11177,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12567
+    }
+  },
+  "received_at": "2026-12-08T23:48:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz beginnend „Zurück zur Kirchengeschichte“",
+        "severity": "major",
+        "source_quote": "“by our time in 2010, the vast majority of churches worldwide have dropped the use of the veil … and long hair as well.”",
+        "suggested_fix": "„… hatte die große Mehrheit der Kirchen weltweit den Gebrauch des Schleiers aufgegeben … und ebenso den Gebrauch langen Haars.“",
+        "translation_quote": "„… hatte die große Mehrheit der Kirchen weltweit den Schleiergebrauch aufgegeben … und auch langes Haar.“"
+      },
+      {
+        "location": "Absatz beginnend „Zu 1. Korinther 11,15 habe ich …“",
+        "severity": "major",
+        "source_quote": "“The older versions like the KJV, the RSV, and the ASV all stayed with simply translating anti to ‘for’”",
+        "suggested_fix": "„Ältere englische Übersetzungen wie die KJV, RSV und ASV blieben alle bei der einfachen Wiedergabe von <em>anti</em> mit dem englischen Wort „for“ …“",
+        "translation_quote": "„Ältere Versionen wie die KJV, RSV und ASV blieben alle bei der einfachen Übersetzung von <em>anti</em> mit „for“ …“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

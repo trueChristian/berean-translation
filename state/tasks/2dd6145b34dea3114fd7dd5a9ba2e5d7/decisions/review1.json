@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "사랑의 능력 문단",
+      "severity": "major",
+      "source_quote": "He openeth not the house of his prisoners.",
+      "suggested_fix": "그는 포로들을 풀어 주지 않습니다.",
+      "translation_quote": "그는 포로들의 집을 열어 주지 않습니다."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

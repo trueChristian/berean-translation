@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article body, paragraph beginning “There is a wistful tenderness in true love”",
+      "severity": "minor",
+      "source_quote": "“the heavenly sacrament of wedded hearts”",
+      "suggested_fix": "Consider «το ουράνιο μυστήριο του γάμου των καρδιών τους» to retain the sacramental sense of “sacrament.”",
+      "translation_quote": "«το ουράνιο μυστήριο των ενωμένων καρδιών τους»"
+    },
+    {
+      "location": "Article body, paragraph beginning “I question if we realize how deeply our debt is to the unexpected”",
+      "severity": "minor",
+      "source_quote": "“Eve feigned that life would be better if she could only secure more knowledge.”",
+      "suggested_fix": "Use «Η Εύα φαντάστηκε πως η ζωή θα ήταν καλύτερη αν μπορούσε μόνο να αποκτήσει περισσότερη γνώση» to convey the sense of imagining rather than pretending.",
+      "translation_quote": "«Η Εύα προσποιήθηκε πως η ζωή θα ήταν καλύτερη αν μπορούσε μόνο να αποκτήσει περισσότερη γνώση.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

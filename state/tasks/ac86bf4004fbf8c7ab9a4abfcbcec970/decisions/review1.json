@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Essa é a principal razão...”",
+      "severity": "minor",
+      "source_quote": "“a platform to gossip about others and boast about themselves.”",
+      "suggested_fix": "“uma plataforma para fofocar sobre os outros e se vangloriar de si mesmos.”",
+      "translation_quote": "“uma plataforma para fofocar sobre os outros e se vangloriar.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

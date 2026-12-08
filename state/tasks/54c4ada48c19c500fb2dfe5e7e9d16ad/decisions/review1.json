@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph beginning “इस पुस्तक के संस्कारों में पली-बढ़ी…”",
+      "severity": "major",
+      "source_quote": "“no jail, no brothel, no drunkenness, no divorce”",
+      "suggested_fix": "“न कोई जेल थी, न वेश्यालय, न नशे में धुत्त होने की समस्या, न तलाक”",
+      "translation_quote": "“न कोई जेल थी, न वेश्यालय, न मद्यपान, न तलाक”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

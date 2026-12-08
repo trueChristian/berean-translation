@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Διαστρεβλώσεις του ευαγγελίου, πρώτη παράγραφος",
+      "severity": "major",
+      "source_quote": "“in dispensationalist circles, the kingdom is to happen somewhere off in the future”",
+      "suggested_fix": "Replace «στους κύκλους των διανομέων» with «στους κύκλους των οπαδών του dispensationalism» or «στους διανεμητιστικούς κύκλους», using the established Greek term for this theological movement.",
+      "translation_quote": "«στους κύκλους των διανομέων, η βασιλεία πρόκειται να έρθει κάποια στιγμή στο μέλλον»"
+    },
+    {
+      "location": "Η εκκλησία, πρώτη παράγραφος",
+      "severity": "minor",
+      "source_quote": "“they will say, ‘the called out ones.’”",
+      "suggested_fix": "Use «οι κλημένοι έξω» to convey “the called out ones” more directly in this explanation of the term.",
+      "translation_quote": "«οι καλεσμένοι έξω»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

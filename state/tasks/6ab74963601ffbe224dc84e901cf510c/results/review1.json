@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4088e1c3-c846-4d34-925c-b6439e70e422",
+    "response_id": "chatcmpl-Esyrf8GNnJo6yjjUf0J9mI8pPungD",
+    "usage": {
+      "completion_tokens": 838,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 692,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7068,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5965,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7906
+    }
+  },
+  "received_at": "2026-12-08T23:48:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, section “La ragione della Legge mosaica,” first paragraph",
+        "severity": "minor",
+        "source_quote": "For the more and the closer a man clings to the creature, the farther he is from God.",
+        "suggested_fix": "Infatti, quanto più strettamente un uomo si aggrappa alla creatura, tanto più si allontana da Dio.",
+        "translation_quote": "Infatti, più un uomo si aggrappa alla creatura e più da vicino, più si allontana da Dio."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

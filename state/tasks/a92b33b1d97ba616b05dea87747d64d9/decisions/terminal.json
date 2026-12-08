@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Image alt text",
+      "severity": "minor",
+      "source_quote": "A child and a man working together at a hand turned wheel",
+      "suggested_fix": "Ребёнок и мужчина вместе работают за колесом, которое вращают вручную",
+      "translation_quote": "Ребёнок и мужчина вместе работают за ручным гончарным кругом"
+    },
+    {
+      "location": "Final paragraph, Revelation 18:2 quotation",
+      "severity": "minor",
+      "source_quote": "Babylon the great is fallen, is fallen",
+      "suggested_fix": "«Пал, пал Вавилон великий»",
+      "translation_quote": "«Пал, пал Вавилон, великая [город]»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b50daf1d-de8c-420e-8e0e-b9a7def53ed1",
+    "response_id": "chatcmpl-EsyrobKcuyZzlUzbymJ1cltjh1rya",
+    "usage": {
+      "completion_tokens": 797,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 603,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7667,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6564,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8464
+    }
+  },
+  "received_at": "2026-12-08T23:47:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Avsnitt 2, om Det nye testamentet",
+        "severity": "minor",
+        "source_quote": "the New Testament is the final and ultimate revelation of Christ",
+        "suggested_fix": "«Det nye testamentet er Kristi endelige og endegyldige åpenbaring.»",
+        "translation_quote": "Det nye testamentet er Kristi endelige og fullkomne åpenbaring."
+      },
+      {
+        "location": "«Vil anabaptistene overleve?», avsnitt 1",
+        "severity": "minor",
+        "source_quote": "during this time of geniality",
+        "suggested_fix": "Bytt «i denne tiden med hjertelighet» til for eksempel «i denne tiden med vennskapelige forhold».",
+        "translation_quote": "i denne tiden med hjertelighet"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

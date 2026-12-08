@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «Da Asbury kom fram»; also paragraph beginning «Det han fikk» and paragraph beginning «Også han var blitt invitert»\",\"severity\":\"minor\",\"source_quote\":\"“8,000 miles a year”; “over 60 miles”; “twenty miles north of Richmond”\",\"suggested_fix\":\"For clarity in Norwegian, identify these as English miles or give approximate kilometer equivalents while preserving the source distances: «8 000 engelske miles (ca. 12 875 km)», «over 60 engelske miles (ca. 97 km)» and «tjue engelske miles (ca. 32 km)».\",\"translation_quote\":\"«8 000 miles i året»; «over 60 miles»; «tjue miles nord for Richmond»\"},{\"location\":\"Paragraph beginning «Han kom så langt som til Spotsylvania»\",\"severity\":\"minor\",\"source_quote\":\"“Shortly before he left this world he was asked, ‘Do you feel Jesus precious?’”\",\"suggested_fix\":\"Use a more idiomatic Norwegian rendering, such as «Opplever du Jesus som dyrebar?»\",\"translation_quote\":\"«Føles Jesus dyrebar for deg?»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1081,
+    "content_evidence_truncated": false,
+    "content_sha256": "fe37a02da95034b3eaeeb29e0fb6789578ffd1b891d56f8b4652896143e75df6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 760,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 479,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5978,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4875,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6738
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c8a56922-06f4-49a3-97d1-a37c5d65546b",
+    "response_id": "chatcmpl-EsyrlKn7XB0Zt9T8a5rAVBImVBU2u",
+    "usage": {
+      "completion_tokens": 976,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 667,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9002,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7899,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9978
+    }
+  },
+  "received_at": "2026-12-08T23:48:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Image alt text",
+        "severity": "minor",
+        "source_quote": "Grayscale illustration of a robed figure kneeling in prayer beside a stone building",
+        "suggested_fix": "«Чёрно-белая иллюстрация: фигура в одеянии преклонила колени в молитве рядом с каменным зданием»",
+        "translation_quote": "«Черно-белая иллюстрация: облачённый в одежду фигура преклонила колени в молитве рядом с каменным зданием»"
+      },
+      {
+        "location": "Opening appeal paragraph",
+        "severity": "minor",
+        "source_quote": "“...seven things I believe we must do thoroughly, honestly, and consistently...”",
+        "suggested_fix": "«...обдумать семь вещей, которые, как я считаю, мы должны тщательно, честно и последовательно осуществлять...»",
+        "translation_quote": "«...серьёзно, честно и последовательно обдумать семь вещей, которые, как я считаю, мы должны сделать...»"
+      },
+      {
+        "location": "Paragraph beginning “Yet in spite of the strong points...”",
+        "severity": "minor",
+        "source_quote": "“the ‘city set on a hill’”",
+        "suggested_fix": "«городом, стоящим на холме»",
+        "translation_quote": "«городом, стоящим на вершине горы»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

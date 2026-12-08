@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 1",
+      "severity": "major",
+      "source_quote": "“a recent grave robbery of a child”",
+      "suggested_fix": "Sostituire «profanazione della tomba di un bambino» con «furto dalla tomba di un bambino» per rendere esplicito il furto indicato nel testo originale.",
+      "translation_quote": "«una recente profanazione della tomba di un bambino»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

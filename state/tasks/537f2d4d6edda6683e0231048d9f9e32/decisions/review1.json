@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “फिर भी, अपनी दया में”",
+      "severity": "major",
+      "source_quote": "“the Lord delivered me from the powers of entertainment for a time”",
+      "suggested_fix": "“प्रभु ने कुछ समय के लिए मनोरंजन की शक्ति से मुझे छुड़ाया”",
+      "translation_quote": "“प्रभु ने कुछ समय के लिए मनोरंजन की शक्तियों से मुझे छुड़ाया”"
+    },
+    {
+      "location": "HTML, paragraph beginning “फिर थैंक्सगिविंग की एक छुट्टी”",
+      "severity": "major",
+      "source_quote": "“they watched a few movies, and I kind of watched from the background”",
+      "suggested_fix": "“उन्होंने कुछ फ़िल्में देखीं, और मैं कुछ दूर से उन्हें देखता रहा”",
+      "translation_quote": "“उन्होंने कुछ फ़िल्में देखीं, और मैं कुछ दूर से देखता रहा”"
+    },
+    {
+      "location": "HTML, paragraph beginning “मैं अब भी बहुत बार”",
+      "severity": "major",
+      "source_quote": "“So much more time that I yet need to redeem and stop wasting.”",
+      "suggested_fix": "“अभी बहुत अधिक समय है जिसका मुझे सदुपयोग करना और उसे व्यर्थ करना बंद करना है” को “अभी मुझे और भी बहुत समय का सदुपयोग करना है और उसे व्यर्थ करना बंद करना है” करें।",
+      "translation_quote": "“अभी बहुत अधिक समय है जिसका मुझे सदुपयोग करना और उसे व्यर्थ करना बंद करना है।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

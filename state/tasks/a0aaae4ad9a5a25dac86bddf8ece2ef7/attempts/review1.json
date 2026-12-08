@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Aside, paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"The principles of the kingdom of God seem like so much “legalism” to such an one!\",\"suggested_fix\":\"De principes van Gods koninkrijk lijken zulke mensen puur wetticisme!\",\"translation_quote\":\"De principes van Gods koninkrijk lijken zulke mensen pure ‘wetticisme’!\"},{\"location\":\"Aside, paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"the man who has thrown his whole heart into glorifying God upon the earth\",\"suggested_fix\":\"De man die daarentegen zijn hele hart heeft gericht op het verheerlijken van God op aarde, ...\",\"translation_quote\":\"De man die daarentegen zijn hele hart heeft gezet op het verheerlijken van God op aarde, ...\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 778,
+    "content_evidence_truncated": false,
+    "content_sha256": "2f1cbf86dab372e6c954cd1ba2aa41f83dda9099e50ab78e19cf84dd7ca21963",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 782,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 581,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6929,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5826,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7711
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

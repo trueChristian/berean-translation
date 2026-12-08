@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, section 4, paragraph beginning “Diegene ‘wat sy gebooie doen’”",
+      "severity": "major",
+      "source_quote": "“Those ‘who do His commandments’ (verse 14)—not just do them, but do them because they have had their robes washed in the blood of Christ—”",
+      "suggested_fix": "“Diegene ‘wat sy gebooie doen’ (vers 14)—wat dit nie net doen nie, maar dit doen omdat hulle klere in die bloed van Christus gewas is—”",
+      "translation_quote": "“Diegene ‘wat sy gebooie doen’ (vers 14)—nie net omdat hulle dit doen nie, maar omdat hulle klere in die bloed van Christus gewas is—”"
+    },
+    {
+      "location": "HTML, section 1, paragraph beginning “Die hoereerders”",
+      "severity": "minor",
+      "source_quote": "“fornication, homosexuality, whoredom”",
+      "suggested_fix": "Use distinct Afrikaans terms for the source’s separate items, for example: “hoerery, homoseksualiteit, prostitusie”.",
+      "translation_quote": "“hoerery, homoseksualiteit, hoerery”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

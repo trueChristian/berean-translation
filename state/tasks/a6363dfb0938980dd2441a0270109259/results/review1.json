@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7a8eb6a5-162e-4ca5-800c-946044aada1e",
+    "response_id": "chatcmpl-Esyrqj9XgndXtpZ00BhB9W5DUVxjI",
+    "usage": {
+      "completion_tokens": 1174,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 878,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10947,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9844,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12121
+    }
+  },
+  "received_at": "2026-12-08T23:48:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo que comienza «¿Miremos los reinos celestiales…?»",
+        "severity": "minor",
+        "source_quote": "Shall we look into the heavenly realms and see what God “spoke before” unto his people?",
+        "suggested_fix": "¿Miraremos los reinos celestiales y veremos lo que Dios «habló de antemano» a su pueblo?",
+        "translation_quote": "¿Miremos los reinos celestiales y veamos lo que Dios «habló de antemano» a su pueblo?"
+      },
+      {
+        "location": "Párrafo que comienza «Juan explica la obra expiatoria…»",
+        "severity": "minor",
+        "source_quote": "One could coin the words “ajusticeness” or “injusticeness”. These are not really words in English",
+        "suggested_fix": "Se podrían acuñar expresiones como «ajusticia» o «injusticia» en este sentido. No son realmente palabras de uso común en español, pero ayudan a ver que Jesús vino a este mundo para «justificar» nuestra «falta de justicia»",
+        "translation_quote": "Se podrían acuñar las palabras «injustez» o «injusticia» en el sentido de falta de justicia. Estas no son realmente palabras en inglés"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

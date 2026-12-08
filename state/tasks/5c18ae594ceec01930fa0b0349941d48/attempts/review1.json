@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“they had hoped almost against hope”\",\"suggested_fix\":\"“de nesten mot alle odds hadde håpet”\",\"translation_quote\":\"“de nesten mot bedre vitende har håpet”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 296,
+    "content_evidence_truncated": false,
+    "content_sha256": "78cfe80730145296ba65417edb583dd50dac3b4d6ece1c25bcfeab2f09c7d889",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 556,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 471,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2924,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1821,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3480
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

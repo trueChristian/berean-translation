@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph beginning “کیا اس ساری مادی دولت…”; quotation of Ecclesiastes 2:11",
+      "severity": "major",
+      "source_quote": "“all was vanity and vexation of spirit”",
+      "suggested_fix": "ترجمہ کریں: ”سب کچھ باطل اور روح کی کوفت تھی“ (یا ایسا ہی فطری اردو فقرہ جو روح کی کوفت/پریشانی کا مفہوم دے)۔",
+      "translation_quote": "“سب کچھ باطل اور ہوا کی کوشش تھی”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

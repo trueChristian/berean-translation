@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b401c8b442b440d8ab28688a98d5615d",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 3242
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 554,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 391,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3472,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2369,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4026
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, तीसरा अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "as Taylor tells the story of what happened after Tania and he applied to be discharged from the army as conscientious objectors.",
+      "suggested_fix": "टेलर बताते हैं कि तानिया और उन्होंने अंतरात्मा के आधार पर युद्ध का विरोध करने वालों के रूप में सेना से छुट्टी पाने के लिए आवेदन करने के बाद क्या हुआ।",
+      "translation_quote": "टेलर बताते हैं कि तानिया और उनके द्वारा अंतरात्मा के आधार पर युद्ध का विरोध करने वालों के रूप में सेना से छुट्टी पाने के लिए आवेदन करने के बाद क्या हुआ।"
+    }
+  ],
+  "finished_at": "2026-12-08T23:48:32+00:00",
   "id": "700b6b9daba3839e60fac10d1775cb8c",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "hin",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/be307c18e0893475f968474fd0604812192b32860f145a6aa13170d7e4e2b09c.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.086789,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "5e8fd18ca4aa02029a092a45b35bb2d17bc8d379b58b4a6d3e52ef2cce37d584",
   "translation_model_actual": "gpt-6-luna"

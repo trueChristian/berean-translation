@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:47:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Cita de Salmos 27:8\",\"severity\":\"minor\",\"source_quote\":\"When thou saidst, Seek ye my face\",\"suggested_fix\":\"«Cuando dijiste: Buscad mi rostro»\",\"translation_quote\":\"Cuando dijisteis: Buscad mi rostro\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 281,
+    "content_evidence_truncated": false,
+    "content_sha256": "f4493009f3bb64cf256aa609ea2cc5f792c474a6425ce5a989c3c20fcc474daf",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 826,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 730,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6100,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4997,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6926
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

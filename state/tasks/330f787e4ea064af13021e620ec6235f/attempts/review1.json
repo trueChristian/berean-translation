@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 2\",\"severity\":\"major\",\"source_quote\":\"Genuine revival must be preceded by much prayer and by Spirit-filled preaching of the Word of God and denouncing of sin.\",\"suggested_fix\":\"Ekte vekkelse må være forutgått av mye bønn, Åndsfylt forkynnelse av Guds ord og fordømmelse av synd.\",\"translation_quote\":\"Ekte vekkelse må gå forut for av mye bønn, Åndsfylt forkynnelse av Guds ord og fordømmelse av synd.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 508,
+    "content_evidence_truncated": false,
+    "content_sha256": "db84215a4754316223b40f8d8113348c515554aec92adf353949db8af5727733",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 715,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 557,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3330,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2227,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4045
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

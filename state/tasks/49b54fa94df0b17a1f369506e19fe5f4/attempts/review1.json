@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Stycket som börjar ”Detta är molnets välsignade tjänst”\",\"severity\":\"minor\",\"source_quote\":\"“the flat and featureless stratus clouds”\",\"suggested_fix\":\"Ändra ”de platta och särpräglade stratusmolnen” till ”de platta och jämna stratusmolnen” (eller ”de platta och form- och detaljlösa stratusmolnen”) för att återge att molnen saknar särdrag.\",\"translation_quote\":\"”de platta och särpräglade stratusmolnen”\"},{\"location\":\"Samma stycke\",\"severity\":\"minor\",\"source_quote\":\"“with an arsenal of gloom”\",\"suggested_fix\":\"Ändra ”ett helt arsenal av dysterhet” till ”en hel arsenal av dysterhet”.\",\"translation_quote\":\"”ett helt arsenal av dysterhet”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 777,
+    "content_evidence_truncated": false,
+    "content_sha256": "51d992075bef2f926ae8749c988728c6abb85589c0b1b3469a8b50fd9d945900",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 728,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9216,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8113,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9944
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

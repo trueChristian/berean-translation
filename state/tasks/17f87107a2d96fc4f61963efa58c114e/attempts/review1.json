@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:47:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"Do You “Have to” or “Want to”?\",\"suggested_fix\":\"« Obéissez-vous par obligation ou parce que vous le voulez ? »\",\"translation_quote\":\"Devez-vous obéir ou le voulez-vous ?\"},{\"location\":\"Note 2\",\"severity\":\"minor\",\"source_quote\":\"to the Catholics (Pharisees) with their ceremonialism\",\"suggested_fix\":\"à leur cérémonialisme\",\"translation_quote\":\"aux catholiques (les pharisiens) et leur cérémonialisme\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 539,
+    "content_evidence_truncated": false,
+    "content_sha256": "c0a517ab7fff40450e8a393ea3d79c8aae8825e2d9f1015e88381bed75a66065",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 787,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 634,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6983,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5880,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7770
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

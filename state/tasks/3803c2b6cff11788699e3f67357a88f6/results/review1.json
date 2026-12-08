@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e89fe975-5aab-434b-80f8-967ebf9f709e",
+    "response_id": "chatcmpl-Esyrb0gRmIW7MwGE8oMJnpO30EGJg",
+    "usage": {
+      "completion_tokens": 1279,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 921,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10755,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9652,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12034
+    }
+  },
+  "received_at": "2026-12-08T23:48:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section 4, paragraph beginning “In verse 16”; concluding paragraph",
+        "severity": "major",
+        "source_quote": "“the Bright and Morning Star” … “like a bright star in the early morning which heralds the end of the night, and the dawn of a new day”",
+        "suggested_fix": "Replace ״כוכב הנוגה הבהיר״ with ״כוכב השחר הבוהק״ in both places, so the title means the bright morning star rather than specifically the planet Venus.",
+        "translation_quote": "״כוכב הנוגה הבהיר״; ״דומה לכוכב בוהק המופיע בשעות הבוקר המוקדמות״; ״וכוכב הנוגה הבהיר יופיע״"
+      },
+      {
+        "location": "Section 5, subsection “a. The last invitation” and subsection “c. The last promise”",
+        "severity": "minor",
+        "source_quote": "“believe the message of the gospel”",
+        "suggested_fix": "Replace ״בשורת הבשורה״ with ״מסר הבשורה״ in both places.",
+        "translation_quote": "״להאמין לבשורת הבשורה״"
+      },
+      {
+        "location": "Section 4, paragraph beginning “In verse 16”",
+        "severity": "minor",
+        "source_quote": "“the Root and Offspring of David”",
+        "suggested_fix": "Replace ״שורש וזרע דוד״ with ״שורש וצאצא של דוד״ for clear contemporary Hebrew.",
+        "translation_quote": "״שורש וזרע דוד״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

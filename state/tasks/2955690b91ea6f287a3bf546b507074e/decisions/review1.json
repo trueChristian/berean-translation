@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Eileen, paragraphe sur la famille d’instruction à domicile",
+      "severity": "major",
+      "source_quote": "“a dear, godly home schooling family of ten children”",
+      "suggested_fix": "Remplacer « une chère famille chrétienne qui pratiquait l’instruction à domicile et comptait dix enfants » par « une chère famille pieuse qui faisait l’école à la maison et comptait dix enfants ».",
+      "translation_quote": "« une chère famille chrétienne qui pratiquait l’instruction à domicile et comptait dix enfants »"
+    },
+    {
+      "location": "Eileen, paragraphe commençant par « L’hiver suivant »",
+      "severity": "major",
+      "source_quote": "“One morning I awoke at 5am feeling compelled to prayer.”",
+      "suggested_fix": "Remplacer « je me suis réveillée à 5h, poussée à prier » par « je me suis réveillée à 5 h, poussée à prier ».",
+      "translation_quote": "« je me suis réveillée à 5h, poussée à prier »"
+    },
+    {
+      "location": "Eileen, paragraphe commençant par « L’hiver suivant »",
+      "severity": "major",
+      "source_quote": "“the song that rang through my mind, ‘I Stand, I Stand in Awe of You’”",
+      "suggested_fix": "Traduire le titre du chant en français en conservant son sens, par exemple : « Je me tiens, je me tiens dans l’émerveillement devant toi ».",
+      "translation_quote": "« Je me tiens, je me tiens dans l’émerveillement devant toi »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

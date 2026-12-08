@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7326a36f-8fbb-4d1f-906c-42b2b8e55612",
+    "response_id": "chatcmpl-Esyro21aNcwZcOTXPAZgm4VqMgpjU",
+    "usage": {
+      "completion_tokens": 1094,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 861,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12242,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11139,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13336
+    }
+  },
+  "received_at": "2026-12-08T23:48:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Avsnittene som begynner «Nei, slett ikke!» og «Dette var altså grunnen til at han roste seg av Kristi kors»",
+        "severity": "major",
+        "source_quote": "“...the honor of suffering with Christ, and of dying to the world under reproach and contempt...” / “...the exact same state of death and crucifixion to the world.”",
+        "suggested_fix": "Endre «lide med Kristus og dø for verden» til «lide med Kristus og dø bort fra verden». Endre «den samme tilstanden av død og korsfestelse for verden» til «den samme tilstanden av å være død for verden og korsfestet for den».",
+        "translation_quote": "«...den ære å lide med Kristus og dø for verden under hån og forakt...» / «...nøyaktig den samme tilstanden av død og korsfestelse for verden.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

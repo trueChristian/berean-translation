@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "פסקה 2",
+      "severity": "major",
+      "source_quote": "It is considered unkind to expect people to change.",
+      "suggested_fix": "נחשב ללא נחמד לצפות מאנשים להשתנות.",
+      "translation_quote": "נחשב לאדיב לא לצפות מאנשים להשתנות."
+    },
+    {
+      "location": "פסקה 3",
+      "severity": "minor",
+      "source_quote": "…with God all things are possible –Matthew 19:26.",
+      "suggested_fix": "אל לנו לשכוח ש־<em>אצל אלוהים הכול אפשרי — מתי י״ט:26.</em>",
+      "translation_quote": "אל לנו לשכוח ש־<em>אצל אלוהים הכול אפשרי — מתי י״ט:26.</em>"
+    },
+    {
+      "location": "פסקה 8",
+      "severity": "minor",
+      "source_quote": "Because the Bible says it will cause strife among us.",
+      "suggested_fix": "מפני שהמקרא אומר שהדבר יגרום למריבות בינינו.",
+      "translation_quote": "מפני שהמקרא אומר שהדבר יגרום למריבות בינינו."
+    },
+    {
+      "location": "פסקה 21",
+      "severity": "major",
+      "source_quote": "For what is your life, the disciples say?",
+      "suggested_fix": "״כי מה הם חייכם?״, אומר הכתוב.",
+      "translation_quote": "״כי מה הם חייכם?״, אומרים התלמידים."
+    },
+    {
+      "location": "פסקה 21",
+      "severity": "minor",
+      "source_quote": "But only a vapor, that vanishes away!",
+      "suggested_fix": "רק אֵד הוא, ונעלם במהרה!",
+      "translation_quote": "רק אֵד הוא, ונעלם במהרה!"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

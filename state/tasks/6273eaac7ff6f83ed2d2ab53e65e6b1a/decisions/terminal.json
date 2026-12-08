@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Rachetés, paragraphe commençant par « Jacob »",
+      "severity": "minor",
+      "source_quote": "“Jacob, the chandler, writes”",
+      "suggested_fix": "Remplacer « Jacob, le chandelier » par « Jacob, le fabricant de chandelles » (ou une autre désignation française équivalente).",
+      "translation_quote": "« Jacob, le chandelier, écrit »"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

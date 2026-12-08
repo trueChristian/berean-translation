@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5810f7dc-07dd-4e8d-99b6-1f7d07b3eb19",
+    "response_id": "chatcmpl-EsyrvZJhjgCu26Ckocy3ugpv1jzvB",
+    "usage": {
+      "completion_tokens": 577,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 498,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4190,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3087,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4767
+    }
+  },
+  "received_at": "2026-12-08T23:48:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "The Fruit of One Single Act of Kindness",
+        "suggested_fix": "一次善举结出的果实",
+        "translation_quote": "一个小小善举结出的果实"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7cfdf238-9452-4242-bb29-28cf159114fe",
+    "response_id": "chatcmpl-EsyrmN93UdxcW1RuAxA8JOQI5XvKI",
+    "usage": {
+      "completion_tokens": 662,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 558,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3851,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2748,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4513
+    }
+  },
+  "received_at": "2026-12-08T23:48:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Parágrafo 3",
+        "severity": "minor",
+        "source_quote": "“snapping and canning all those green beans”",
+        "suggested_fix": "“preparar e conservar em conserva todo aquele feijão-verde”",
+        "translation_quote": "“debulhar e envasar todo aquele feijão-verde”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

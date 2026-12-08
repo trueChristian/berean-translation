@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:47:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Footnote 1\",\"severity\":\"minor\",\"source_quote\":\"The official theological term for this is called ontological justification.\",\"suggested_fix\":\"اس کے لیے باقاعدہ الٰہیاتی اصطلاح «وجودی جواز» ہے۔\",\"translation_quote\":\"اس کے لیے باقاعدہ الٰہیاتی اصطلاح وجودی راستبازی ہے۔\"},{\"location\":\"Paragraph beginning “I do not wish to present…”\",\"severity\":\"minor\",\"source_quote\":\"there are significant differences which go deeper than dress and nonresistance\",\"suggested_fix\":\"لباس اور عدمِ مزاحمت سے بھی گہرے اہم اختلافات موجود ہیں\",\"translation_quote\":\"dress اور عدمِ مزاحمت سے بھی گہرے اہم اختلافات موجود ہیں\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 855,
+    "content_evidence_truncated": false,
+    "content_sha256": "b6e579e337cc6b84fc6fc5df92527b168af6069ab9f523451530e8ed46889ee6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 811,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 620,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8350,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7247,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9161
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9f0c2fd9-ed93-402b-92af-0d2f2c3c1e8b",
+    "response_id": "chatcmpl-Esyrsu3lRmPfAcpVEnLvOBzliIqSB",
+    "usage": {
+      "completion_tokens": 395,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 318,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1903,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 800,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2298
+    }
+  },
+  "received_at": "2026-12-08T23:48:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First paragraph",
+        "severity": "major",
+        "source_quote": "Not to be copyrighted.",
+        "suggested_fix": "Ne pas revendiquer de droits d’auteur.",
+        "translation_quote": "Ne pas soumettre au droit d’auteur."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

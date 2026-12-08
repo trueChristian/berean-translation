@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "末段，关于耶利米书3:15",
+      "severity": "major",
+      "source_quote": "“give us shepherds after His own heart”",
+      "suggested_fix": "将“赐给我们合祂心意的牧者”改为“赐给我们合祂心意的牧者”并确保对应英文“after His own heart”指神的心意，而非牧者自己的心意。",
+      "translation_quote": "赐给我们合祂心意的牧者"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

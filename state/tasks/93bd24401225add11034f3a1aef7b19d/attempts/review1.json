@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section 1, subsection b\",\"severity\":\"major\",\"source_quote\":\"“Oaths, accumulation of wealth, participation in war, and divorce and remarriage are acceptable for Evangelicals because they were acceptable in the Old Testament.”\",\"suggested_fix\":\"Replace “Eden” with “Eedaflegging”, for example: “Eedaflegging, het vergaren van rijkdom, deelname aan oorlog en echtscheiding en hertrouwen zijn voor evangelischen aanvaardbaar, omdat ze in het Oude Testament aanvaardbaar waren.”\",\"translation_quote\":\"“Eden, het vergaren van rijkdom, deelname aan oorlog en echtscheiding en hertrouwen zijn voor evangelischen aanvaardbaar, omdat ze in het Oude Testament aanvaardbaar waren.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 770,
+    "content_evidence_truncated": false,
+    "content_sha256": "fb43b06f4f3d14c3852690402809989659a5d56cdad3a1be7a31c4e87bc3f45c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 517,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 326,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7402,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6299,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7919
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Editor’s Response, paragraph 3\",\"severity\":\"major\",\"source_quote\":\"His salvation is free but His grace is real and it is guaranteed to change your life.\",\"suggested_fix\":\"Seine Erlösung ist frei, aber seine Gnade ist real und wird dein Leben gewiss verändern.\",\"translation_quote\":\"Seine Erlösung ist unverdient, aber seine Gnade ist real und wird dein Leben gewiss verändern.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 463,
+    "content_evidence_truncated": false,
+    "content_sha256": "dcc321811b116c3171291a4d87b635f5ae39dc88f3faa84f8c17c31714634b94",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 632,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5084,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3981,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5716
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

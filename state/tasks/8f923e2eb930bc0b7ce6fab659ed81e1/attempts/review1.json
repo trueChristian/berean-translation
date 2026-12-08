@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML list, Matthew 18:12 quotation\",\"severity\":\"major\",\"source_quote\":\"“...leave the ninety and nine, and goeth into the mountains, and seeketh that which is gone astray?”\",\"suggested_fix\":\"« ... ne laisse-t-il pas les quatre-vingt-dix-neuf autres et ne va-t-il pas dans les montagnes chercher celle qui s’est égarée ? »\",\"translation_quote\":\"« ... ne laisse-t-il pas les quatre-vingt-dix-neuf autres dans les montagnes pour aller chercher celle qui s’est égarée ? »\"},{\"location\":\"HTML paragraph quoting Malachi 4:6\",\"severity\":\"major\",\"source_quote\":\"“...lest I come and smite the earth with a curse”\",\"suggested_fix\":\"« ... de peur que je ne vienne frapper le pays d’une malédiction »\",\"translation_quote\":\"« ... de peur que je ne vienne frapper le pays d’interdit »\"},{\"location\":\"HTML paragraph beginning “But perhaps the church agrees...”\",\"severity\":\"minor\",\"source_quote\":\"“There was a national family in Costa Rica with nine children...”\",\"suggested_fix\":\"« Au Costa Rica, une famille du pays avait neuf enfants... »\",\"translation_quote\":\"« Une famille nationale du Costa Rica avait neuf enfants... »\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1231,
+    "content_evidence_truncated": false,
+    "content_sha256": "a2b35a9c54919f2c5725300d7801bc24ed86efa18d28a235961fb15dcd576151",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 916,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 607,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11454,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10351,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12370
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第3段：马太福音引文\",\"severity\":\"major\",\"source_quote\":\"…with God all things are possible –Matthew 19:26.\",\"suggested_fix\":\"将引文改为忠实表达原文的“在人这是不能的，在神凡事都能——马太福音19:26。”候选译文加入了原文没有的“在人这是不能的”，应删除该部分。\",\"translation_quote\":\"在人这是不能的，在神凡事都能——马太福音19:26。\"},{\"location\":\"第3节，雅各得知约瑟仍活着的段落\",\"severity\":\"major\",\"source_quote\":\"After many years of thinking that animals mauled his beloved son\",\"suggested_fix\":\"改为“多年来，他一直以为自己心爱的儿子被野兽袭击／伤害”。原文没有说儿子被撕碎。\",\"translation_quote\":\"多年来，他一直以为自己心爱的儿子被野兽撕碎\"},{\"location\":\"第3节，关于社交媒体的段落\",\"severity\":\"major\",\"source_quote\":\"a young man decided to create a social media website on which people from all over the world could gossip, one with another.\",\"suggested_fix\":\"将“让世界各地的人们彼此说闲话”改为“让世界各地的人们彼此闲聊／交谈”。原文此处说的是人们可以彼此聊天，并未明确说该网站是供人说闲话。\",\"translation_quote\":\"让世界各地的人们彼此说闲话\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1390,
+    "content_evidence_truncated": false,
+    "content_sha256": "cac6343f772b4b89337b3e277db45e5088643f68ae6848e7c711c410cd929d1e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 363,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7667,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6564,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8030
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

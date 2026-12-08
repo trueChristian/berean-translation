@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Section « La compassion d’Étienne », paragraph beginning « Cela nous ramène à David »",
+      "severity": "major",
+      "source_quote": "“Stephen was pure man, but a New Testament regenerated man”",
+      "suggested_fix": "Remplacer « Étienne était un homme pur » par « Étienne était purement humain » pour préserver le contraste entre Jésus, Dieu et homme, et Étienne, un homme régénéré du Nouveau Testament.",
+      "translation_quote": "« Étienne était un homme pur, mais un homme régénéré du Nouveau Testament »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

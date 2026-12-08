@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Текст под заголовком «Будущее славное состояние Церкви Христовой», абзац 3",
+      "severity": "major",
+      "source_quote": "It’s fulfillment can only be in the calling of the Gentiles during and following apostolic times, or in the future, glorious enlargement of God’s Church in the end times",
+      "suggested_fix": "Replace «Оно могло исполниться только» with «Его исполнение может относиться только» to preserve the source’s present modal claim, rather than turning it into a past possibility.",
+      "translation_quote": "Оно могло исполниться только в призвании язычников во время апостолов и после него либо в будущем славном расширении Церкви Божьей в последние времена"
+    },
+    {
+      "location": "Текст под заголовком «Сила молитвы», раздел 2, абзац 2",
+      "severity": "major",
+      "source_quote": "The good that they seek for is ‘The Lord of Hosts,’ Himself.",
+      "suggested_fix": "Replace «То, чего они ищут, — это „Господь Саваоф“, Он Сам» with «То благо, которого они ищут, — Сам Господь Саваоф».",
+      "translation_quote": "То, чего они ищут, — это «Господь Саваоф», Он Сам."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

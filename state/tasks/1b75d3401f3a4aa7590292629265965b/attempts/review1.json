@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:47:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Avsnitt 3\",\"severity\":\"major\",\"source_quote\":\"“We have not come experientially to holy desperation, the extremity which is God’s opportunity.”\",\"suggested_fix\":\"«Vi har ennå ikke erfart hellig desperasjon, den ytterste nød som er Guds anledning.»\",\"translation_quote\":\"«Vi har ikke gjennomlevd hellig desperasjon, den ytterste nød som gir Gud en anledning til å gripe inn.»\"},{\"location\":\"Avsnitt 3\",\"severity\":\"major\",\"source_quote\":\"“We have not learned that we are too far gone, that it is too late in the day for all that.”\",\"suggested_fix\":\"«Vi har ikke lært at vi er kommet for langt ut, at det er for sent på dagen for alt dette.»\",\"translation_quote\":\"«Vi har ikke forstått at vi har gått for langt, at dagen er for langt fremskreden til alt dette.»\"},{\"location\":\"Avsnitt 5\",\"severity\":\"major\",\"source_quote\":\"“Even so, come, Lord Jesus; avenge me of mine adversary.”\",\"suggested_fix\":\"«Ja, kom, Herre Jesus; ta opp min sak mot motstanderen min.»\",\"translation_quote\":\"«Ja, kom, Herre Jesus; hevn meg på min motstander.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":87}",
+    "content_bytes": 1145,
+    "content_evidence_truncated": false,
+    "content_sha256": "a6b22a838a024c9192c348d72f6b700189152beabfcbeb8fdb36a45334adf42a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 300,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3534,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2431,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3834
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

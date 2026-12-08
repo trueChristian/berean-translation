@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7571e21f-e712-4350-9aa1-0af5e7c6483e",
+    "response_id": "chatcmpl-EsyrjKmciGFWFXmNbRaHZXePqrqY1",
+    "usage": {
+      "completion_tokens": 1151,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 844,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5783,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4680,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6934
+    }
+  },
+  "received_at": "2026-12-08T23:48:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4, Proverbs 13:15 quotation",
+        "severity": "major",
+        "source_quote": "“Good understanding giveth favour: but the way of transgressors is hard”",
+        "suggested_fix": "Replace “דרך בוגדים איתן” with “דרך פושעים קשה” to convey that the way of transgressors is hard.",
+        "translation_quote": "“שכל טוב יתן חן, ודרך בוגדים איתן”"
+      },
+      {
+        "location": "Paragraph 9, 2 Corinthians 10:5 quotation",
+        "severity": "major",
+        "source_quote": "“Casting down imaginations, and every high thing that exalteth itself against the knowledge of God”",
+        "suggested_fix": "Replace “הֲרָסִים אֲנַחְנוּ עֲצָתוֹת” with a grammatical Hebrew rendering such as “הורסים מחשבות וכל דבר רם המתנשא נגד דעת אלוהים”.",
+        "translation_quote": "“הֲרָסִים אֲנַחְנוּ עֲצָתוֹת וְכָל גַּאֲוָה הַמִּתְרוֹמֶמֶת עַל דַּעַת אֱלֹהִים”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

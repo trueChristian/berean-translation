@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "A Self-Examination Test",
+      "suggested_fix": "«Тест для самоиспытания»",
+      "translation_quote": "Самопроверка"
+    },
+    {
+      "location": "HTML, paragraph beginning «Есть ли в какой-либо сфере…»",
+      "severity": "minor",
+      "source_quote": "Am I defeated in any part of my life?",
+      "suggested_fix": "«Потерпел ли я поражение в какой-либо сфере своей жизни?»",
+      "translation_quote": "Есть ли в какой-либо сфере моей жизни поражение?"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

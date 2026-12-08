@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "HTML, alinea 7",
+      "severity": "major",
+      "source_quote": "Am I self-conscious, self-pitying, or self-justifying?",
+      "suggested_fix": "Ben ik me overdreven bewust van mezelf, heb ik zelfmedelijden of praat ik mijn eigen gedrag goed?",
+      "translation_quote": "Ben ik onzeker, heb ik zelfmedelijden of praat ik mijn eigen gedrag goed?"
+    },
+    {
+      "location": "HTML, alinea 21",
+      "severity": "minor",
+      "source_quote": "Do I grumble or complain constantly?",
+      "suggested_fix": "Mopper of klaag ik voortdurend?",
+      "translation_quote": "Ze mopper of klaag ik voortdurend?"
+    },
+    {
+      "location": "HTML, alinea 22",
+      "severity": "major",
+      "source_quote": "Is Christ real to me?",
+      "suggested_fix": "Is Christus werkelijk voor mij? → Is Christus voor mij een realiteit?",
+      "translation_quote": "Is Christus werkelijk voor mij?"
+    },
+    {
+      "location": "title",
+      "severity": "minor",
+      "source_quote": "A Self-Examination Test",
+      "suggested_fix": "Een test voor zelfonderzoek",
+      "translation_quote": "Een zelfonderzoek"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "751b432f-9b4d-4122-9f9b-15221ba63328",
+    "response_id": "chatcmpl-EsyrhvmFxZQHWPfebsbuQpUtC1izZ",
+    "usage": {
+      "completion_tokens": 554,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 391,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3472,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2369,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4026
+    }
+  },
+  "received_at": "2026-12-08T23:48:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, तीसरा अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "as Taylor tells the story of what happened after Tania and he applied to be discharged from the army as conscientious objectors.",
+        "suggested_fix": "टेलर बताते हैं कि तानिया और उन्होंने अंतरात्मा के आधार पर युद्ध का विरोध करने वालों के रूप में सेना से छुट्टी पाने के लिए आवेदन करने के बाद क्या हुआ।",
+        "translation_quote": "टेलर बताते हैं कि तानिया और उनके द्वारा अंतरात्मा के आधार पर युद्ध का विरोध करने वालों के रूप में सेना से छुट्टी पाने के लिए आवेदन करने के बाद क्या हुआ।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

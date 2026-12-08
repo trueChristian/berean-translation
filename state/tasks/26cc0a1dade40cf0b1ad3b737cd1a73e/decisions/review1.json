@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Want al die gebruike...”",
+      "severity": "minor",
+      "source_quote": "“For all the customs, maxims, politics, and thinking of the world lie in wickedness.”",
+      "suggested_fix": "Change “lê in die mag van die Bose” to “lê in boosheid” to preserve the source’s wording and distinction from the preceding Scripture quotation.",
+      "translation_quote": "“Want al die gebruike, spreuke, politiek en denke van die wêreld lê in die mag van die Bose.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

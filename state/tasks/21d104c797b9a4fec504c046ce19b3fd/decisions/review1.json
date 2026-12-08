@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Первое четверостишие, строка 5",
+      "severity": "minor",
+      "source_quote": "Disheartened with waiting so long,",
+      "suggested_fix": "Унывая от долгого ожидания,",
+      "translation_quote": "Измученный долгим ожиданьем,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

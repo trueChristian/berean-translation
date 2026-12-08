@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8f4a233e-d5c1-4834-9f76-5dff27237c8b",
+    "response_id": "chatcmpl-EsyrZAVUW0ohAXY5soM8ERL835x8t",
+    "usage": {
+      "completion_tokens": 560,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 430,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3252,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2149,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3812
+    }
+  },
+  "received_at": "2026-12-08T23:48:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, parágrafo sobre o treinamento militar",
+        "severity": "minor",
+        "source_quote": "“even the staunchest God-and-country patriots”",
+        "suggested_fix": "A descrição vívida que Taylor faz do treinamento pelo qual passou como soldado americano para matar outras pessoas deveria abrir os olhos até dos patriotas mais fervorosos, que defendem Deus e a pátria.",
+        "translation_quote": "“até dos patriotas mais fervorosos de Deus e da pátria”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

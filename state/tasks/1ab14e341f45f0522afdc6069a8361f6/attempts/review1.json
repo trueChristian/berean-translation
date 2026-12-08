@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:47:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html, paragraph 1\",\"severity\":\"major\",\"source_quote\":\"Not to be copyrighted.\",\"suggested_fix\":\"不得享有版权。\",\"translation_quote\":\"不得用于版权登记。\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 247,
+    "content_evidence_truncated": false,
+    "content_sha256": "9e848268e1b5d742ec288c950e538807645fd94dd4d355a3008cbe221aeb66f7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 320,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 248,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1909,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 806,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2229
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

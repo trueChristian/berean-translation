@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Section 1, paragraph beginning “Those ‘who do His commandments’”",
+      "severity": "major",
+      "source_quote": "Those “who do His commandments” (verse 14)—not just do them, but do them because they have had their robes washed in the blood of Christ—will have a right to the tree of life",
+      "suggested_fix": "De «som holder hans bud» (vers 14) – ikke bare gjør det, men gjør det fordi kappene deres er blitt vasket i Kristi blod – skal ha rett til livets tre og tilbringe evigheten i den himmelske byen.",
+      "translation_quote": "De «som vasker sine kapper» (vers 14) – ikke bare gjør det, men gjør det fordi kappene deres er blitt vasket i Kristi blod – skal ha rett til livets tre"
+    },
+    {
+      "location": "Section 2, paragraph beginning “John saw an angel measure the city”",
+      "severity": "major",
+      "source_quote": "with each person able to have a private 75-acre mansion",
+      "suggested_fix": "med et privat herskapshus på 303 mål hver",
+      "translation_quote": "med et privat herskapshus på 75 mål hver"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Τίτλος άρθρου, μεταδεδομένα title και όλες οι εμφανίσεις του τίτλου στο κείμενο και στο alt της πρώτης εικόνας",
+      "severity": "major",
+      "source_quote": "“A Change of Allegiance”",
+      "suggested_fix": "Αποδώστε τον τίτλο σταθερά ως «Αλλαγή αφοσίωσης» σε όλα τα σημεία, π.χ. «το βιβλίο Αλλαγή αφοσίωσης» και alt «Εξώφυλλο του βιβλίου Αλλαγή αφοσίωσης».",
+      "translation_quote": "«Μια Αλλαγή Πίστης»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

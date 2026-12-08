@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "173551a8-a4e6-4c73-8ff1-ecabcd17ac4a",
+    "response_id": "chatcmpl-EsyrvOwMfBa0cHFm5Q1qOsE2aa4cz",
+    "usage": {
+      "completion_tokens": 963,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 850,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7615,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6512,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8578
+    }
+  },
+  "received_at": "2026-12-08T23:48:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Essa é a principal razão...”",
+        "severity": "minor",
+        "source_quote": "“a platform to gossip about others and boast about themselves.”",
+        "suggested_fix": "“uma plataforma para fofocar sobre os outros e se vangloriar de si mesmos.”",
+        "translation_quote": "“uma plataforma para fofocar sobre os outros e se vangloriar.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

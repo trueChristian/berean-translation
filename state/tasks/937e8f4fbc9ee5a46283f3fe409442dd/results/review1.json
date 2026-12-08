@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "45072a1b-f227-4e65-a754-97c0037190ee",
+    "response_id": "chatcmpl-EsyreC9x53x4T2Zrcw8UGSKTugUk1",
+    "usage": {
+      "completion_tokens": 1065,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 903,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7029,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5926,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8094
+    }
+  },
+  "received_at": "2026-12-08T23:48:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Main text, paragraph beginning „Der Gehorsam aus ‚Müssen‘ ist unvollkommen“",
+        "severity": "minor",
+        "source_quote": "“Want to” obedience strives for and attains perfection, and for that reason the Father cannot reject him.",
+        "suggested_fix": "Der Gehorsam aus „Wollen“ strebt nach Vollkommenheit und erreicht sie, und deshalb kann der Vater den Gehorsamen nicht zurückweisen.",
+        "translation_quote": "„Der Gehorsam aus ‚Wollen‘ strebt nach Vollkommenheit und erreicht sie, und deshalb kann der Vater es nicht zurückweisen.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

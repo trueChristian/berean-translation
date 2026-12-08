@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Avsnittet som begynner «Jeg har sett dokumentarer»",
+      "severity": "major",
+      "source_quote": "“I’m afraid I may lead others astray. Say, for example, that I show a little video about animals to some friends, and they become interested in watching motion pictures”",
+      "suggested_fix": "«Jeg er redd for at jeg kan føre andre på avveier. Tenk for eksempel at jeg viser en liten video om dyr til noen venner, og at de blir interessert i å se filmer og begynner å se andre ting også.»",
+      "translation_quote": "«jeg kan føre andre på avveier. Tenk for eksempel at jeg viser en liten video om dyr til noen venner, og at de blir interessert i å se levende bilder og begynner å se andre ting også.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

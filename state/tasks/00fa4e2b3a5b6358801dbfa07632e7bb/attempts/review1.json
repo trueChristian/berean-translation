@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:47:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 1, opening sentence\",\"severity\":\"major\",\"source_quote\":\"“a recent grave robbery of a child”\",\"suggested_fix\":\"Replace “ontheiliging van ’n kind se graf” with wording that conveys the grave was robbed, such as “rooftog op ’n kind se graf”.\",\"translation_quote\":\"“die onlangse ontheiliging van ’n kind se graf”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 421,
+    "content_evidence_truncated": false,
+    "content_sha256": "cfbd085ab431729015b89e53383a9421a8d0130d3cfaea41760c4ad782dcf266",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 557,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 438,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4101,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2998,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4658
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

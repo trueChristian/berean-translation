@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c1c6c968-b71d-4b45-ab0f-0114ff6dd21d",
+    "response_id": "chatcmpl-Esyrm6OeFP7d2ju4KtDJmwdke9g03",
+    "usage": {
+      "completion_tokens": 570,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 433,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2823,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1720,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3393
+    }
+  },
+  "received_at": "2026-12-08T23:48:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "正文第1段",
+        "severity": "major",
+        "source_quote": "The moving of the Spirit in revival has been preceded by many prayers",
+        "suggested_fix": "圣灵在复兴中的运行，之前有许多祷告",
+        "translation_quote": "圣灵在复兴中的工作也由此而来"
+      },
+      {
+        "location": "正文第6段",
+        "severity": "major",
+        "source_quote": "The evangelized individual",
+        "suggested_fix": "听过福音的人",
+        "translation_quote": "经历福音洗礼的个人"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

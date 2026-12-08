@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7952e39e-7a29-4027-a676-6af05d8915ad",
+    "response_id": "chatcmpl-EsyrYccHDiEMWk94owlk2CRxs8s5D",
+    "usage": {
+      "completion_tokens": 1030,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 888,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8765,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7662,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9795
+    }
+  },
+  "received_at": "2026-12-08T23:47:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph citing Job 36:32",
+        "severity": "minor",
+        "source_quote": "“With clouds he covereth the light; and commandeth it not to shine by the cloud that cometh betwixt”",
+        "suggested_fix": "“Él cubre la luz con nubes y manda que no brille por la nube que se interpone”",
+        "translation_quote": "“Él cubre la luz con nubes y no permite que brille la nube que se interpone”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

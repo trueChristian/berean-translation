@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a52c62ba-1572-4897-a172-30612a20e9ca",
+    "response_id": "chatcmpl-EsyrzjfIKALlMdxeeH9TPq2SHzZlo",
+    "usage": {
+      "completion_tokens": 826,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 707,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6308,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5205,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7134
+    }
+  },
+  "received_at": "2026-12-08T23:48:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Closing Scripture quotation",
+        "severity": "major",
+        "source_quote": "To the only wise God our Saviour, be glory and majesty",
+        "suggested_fix": "Add the omitted attribute, for example: «den eneste vise Gud, vår frelser, tilhører ære og majestet»",
+        "translation_quote": "den eneste Gud, vår frelser, tilhører ære og majestet"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

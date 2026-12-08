@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5169e027-1c44-40dd-b604-b95239596237",
+    "response_id": "chatcmpl-Esyrq8yy01fVN5glp7WBirG10QxmR",
+    "usage": {
+      "completion_tokens": 971,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 697,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4003,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2900,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4974
+    }
+  },
+  "received_at": "2026-12-08T23:48:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة الرابعة",
+        "severity": "major",
+        "source_quote": "“soon after the fellowship meal”",
+        "suggested_fix": "استبدل «وجبة الشركة» بـ«وجبة المحبة» أو «الوجبة المشتركة» لتجنب الإيحاء بأنها وجبة تناول القربان.",
+        "translation_quote": "«بعد وجبة الشركة بوقت قصير»"
+      },
+      {
+        "location": "الفقرة الثانية",
+        "severity": "minor",
+        "source_quote": "“these last two months”",
+        "suggested_fix": "استبدل «الأشهر الأخيرة» بـ«هذين الشهرين الأخيرين» للحفاظ على المدة المحددة.",
+        "translation_quote": "«لم تكن الأشهر الأخيرة بهذا القدر من الشدة على أسرتي»"
+      },
+      {
+        "location": "الفقرة السادسة",
+        "severity": "minor",
+        "source_quote": "“We have since been on a bit of a sabbatical.”",
+        "suggested_fix": "استبدل «في فترة نقاهة قصيرة» بعبارة مثل «في فترة استراحة قصيرة»؛ فالنص لا يذكر تعافيًا من مرض.",
+        "translation_quote": "«ومنذ ذلك الحين ونحن في فترة نقاهة قصيرة»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

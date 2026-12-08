@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Throughout the article: paragraphs 3, 5–7, endnote 1, and the headings and paragraphs under “Become preachers of righteousness,” “Make disciples of all people,” and “Make a clear separation from the world”; also endnote 2\",\"severity\":\"major\",\"source_quote\":\"“The Anabaptist church of America”; “the Anabaptist church”; “the early Anabaptists”; “Anabaptist Mennonite Encyclopedia”\",\"suggested_fix\":\"Replace «المعمدانية الجديدة» and «المعمدانيون الجدد» throughout these locations with a consistent Arabic rendering of Anabaptist, such as «تجديديو العماد» / «تجديديي العماد», adjusting inflections as needed. For example: «الكنيسة التجديدية العمادية في أمريكا» and «المصلحون التجديديون العماديون». Preserve «المينونايت» where the source specifically says Mennonite.\",\"translation_quote\":\"Examples: «الكنيسة المعمدانية الجديدة في أمريكا»; «الكنيسة المعمدانية الجديدة»; «المعمدانيون الجدد الأوائل»; «الموسوعة العالمية للمعمدانيين الجدد والمينونايت»\"},{\"location\":\"Paragraph quoting 2 Chronicles 7:14\",\"severity\":\"major\",\"source_quote\":\"“[this includes the Anabaptist church]”\",\"suggested_fix\":\"Restore the omitted parenthetical explanation in the existing bracketed portion of the quotation, translating it as «[وهذا يشمل الكنيسة التجديدية العمادية]» or an equivalent accurate rendering.\",\"translation_quote\":\"«[كالطمع والعالمية والفجور وعبادة الأصنام والكبرياء وغيرها]»\"}],\"findings_complete\":true,\"passed\":false,\"score\":78}",
+    "content_bytes": 1838,
+    "content_evidence_truncated": false,
+    "content_sha256": "06923d2e05cad5fff6ea2b9e9565fb7676785db2baff5ec1463df8e8f1b58614",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 909,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8818,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7715,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9727
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

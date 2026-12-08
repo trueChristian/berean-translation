@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Würdig, paragraph beginning „Luabbert Gerritsz sagt“",
+      "severity": "minor",
+      "source_quote": "“Unworthily we have such a High Priest.”",
+      "suggested_fix": "„Unwürdig sind wir, einen solchen Hohenpriester zu haben.“",
+      "translation_quote": "„Unwürdig haben wir einen solchen Hohenpriester.“"
+    },
+    {
+      "location": "Verheißungen, paragraph beginning „Sogar für die Nachkommen Abrahams“",
+      "severity": "minor",
+      "source_quote": "“In the 18th letter of Lubbert Gerritsz”",
+      "suggested_fix": "„Im 18. Brief von Lubbert Gerritsz“",
+      "translation_quote": "„Im 18.<sup>ten</sup> Brief von Lubbert Gerritsz“"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

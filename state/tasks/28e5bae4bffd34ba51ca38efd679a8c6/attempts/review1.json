@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section 2, paragraph beginning “Dit staan in teenstelling…”\",\"severity\":\"major\",\"source_quote\":\"God supposedly declares the sinner righteous no matter what is true in reality.\",\"suggested_fix\":\"Na bewering verklaar God die sondaar regverdig, ongeag wat in werklikheid waar is.\",\"translation_quote\":\"God verklaar die sondaar glo regverdig, ongeag wat in werklikheid waar is.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 460,
+    "content_evidence_truncated": false,
+    "content_sha256": "e8a15f042dcd11ca52123231eae5be961c537149f1b04568e193c512af1bcf29",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 577,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 454,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7810,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6707,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8387
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Title; opening quotation; paragraphs beginning “Saul terbangun…” and “Daud menyayangkan Saul.”\",\"severity\":\"major\",\"source_quote\":\"“But Mine Eye Spared Thee”; “mine eye spared thee”; “David’s eye did spare Saul.”\",\"suggested_fix\":\"Use wording that clearly means David refrained from killing or harming Saul, such as “Tetapi Aku Tidak Mencelakakan Engkau” for the title and “aku tidak mencelakakan engkau” / “Daud tidak mencelakakan Saul” in the text.\",\"translation_quote\":\"“Tetapi Aku Menyayangkan Engkau”; “aku menyayangkan engkau”; “Daud menyayangkan Saul.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 688,
+    "content_evidence_truncated": false,
+    "content_sha256": "60b192b39a6d12fc8e678264eb7013dfcd89eb78f3de7105aef06c54185177a7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 840,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 652,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10684,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9581,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11524
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

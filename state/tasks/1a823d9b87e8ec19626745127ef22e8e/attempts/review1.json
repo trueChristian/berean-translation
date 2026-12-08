@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:47:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"“Want to” obedience always does as much as possible\",\"suggested_fix\":\"Change “hufanya yote uwezayo” to “hufanya yote iwezayo” to agree with “utii.”\",\"translation_quote\":\"“Utii wa ‘nataka’ daima hufanya yote uwezayo”\"},{\"location\":\"Article paragraph 8\",\"severity\":\"minor\",\"source_quote\":\"“Want to” obedience is Christ-like and makes children of God.\",\"suggested_fix\":\"Consider “unafanana na Kristo” → “ni kama Kristo” for a more natural rendering.\",\"translation_quote\":\"“Utii wa ‘nataka’ unafanana na Kristo”\"},{\"location\":\"Section heading and aside paragraphs 1–6\",\"severity\":\"minor\",\"source_quote\":\"“Do You ‘Have to’ or ‘Want to’?”; “he ‘gets to’!”; “Do you ‘have to’ live holy, or do you ‘get to’?”\",\"suggested_fix\":\"Keep the contrast between willingness and opportunity consistent: “ana fursa ya” better conveys “gets to” than “ana bahati ya,” and the title could use “Unataka” consistently with the article’s “nataka.”\",\"translation_quote\":\"“Je, ‘Lazima’ au ‘Unataka’?”; “bali ‘ana bahati ya’ kuendesha!”; “Je, ‘lazima’ uishi maisha matakatifu, au ‘una bahati ya’ kufanya hivyo?”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1353,
+    "content_evidence_truncated": false,
+    "content_sha256": "e7f68a1d04ee3d42b1ad696c677e073b4f120ca66fbe0364918229ffc47adfd7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 346,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7357,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6254,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7703
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Würdig, paragraph beginning „Luabbert Gerritsz sagt“\",\"severity\":\"minor\",\"source_quote\":\"“Unworthily we have such a High Priest.”\",\"suggested_fix\":\"„Unwürdig sind wir, einen solchen Hohenpriester zu haben.“\",\"translation_quote\":\"„Unwürdig haben wir einen solchen Hohenpriester.“\"},{\"location\":\"Verheißungen, paragraph beginning „Sogar für die Nachkommen Abrahams“\",\"severity\":\"minor\",\"source_quote\":\"“In the 18th letter of Lubbert Gerritsz”\",\"suggested_fix\":\"„Im 18. Brief von Lubbert Gerritsz“\",\"translation_quote\":\"„Im 18.<sup>ten</sup> Brief von Lubbert Gerritsz“\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 683,
+    "content_evidence_truncated": false,
+    "content_sha256": "dbe58a198c6318c46c2d9e7b32f0dea4f3030ed85e6444c79851a29fc1273b7c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 990,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 796,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11913,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10810,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12903
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

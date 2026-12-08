@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Section 1, paragraphs defining “The fearful” and “The whoremongers”",
+      "severity": "major",
+      "source_quote": "“The fearful” (NKJV, cowardly) ... “The whoremongers” (NKJV, sexually immoral)",
+      "suggested_fix": "Replace both instances of “B2000” with “NKJV”, preserving the Swedish glosses: “De fega (NKJV, de räddhågade)” and “De otuktiga (NKJV, sexuellt omoraliska)”.",
+      "translation_quote": "“De fega” (B2000, de räddhågade) ... “De otuktiga” (B2000, sexuellt omoraliska)"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

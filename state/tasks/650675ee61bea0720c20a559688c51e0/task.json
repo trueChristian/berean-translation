@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b401c8b442b440d8ab28688a98d5615d",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 3494
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1065,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 875,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3848,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2745,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4913
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Poem, stanza 8",
+      "severity": "minor",
+      "source_quote": "The pot got scrubbed and bleached again,",
+      "suggested_fix": "O pote foi esfregado e desinfetado de novo,",
+      "translation_quote": "O pote foi esfregado e alvejado de novo,"
+    },
+    {
+      "location": "Poem, stanza 11",
+      "severity": "minor",
+      "source_quote": "Your life, my living water pure / Must bear, prepare; so fresh and cool,",
+      "suggested_fix": "Tua vida, minha água viva e pura, / Deve carregá-la e prepará-la, fresca e fria,",
+      "translation_quote": "Tua vida, minha água viva e pura, / Deve suportar, preparar-se; tão fresca e fria,"
+    }
+  ],
+  "finished_at": "2026-12-08T23:48:27+00:00",
   "id": "650675ee61bea0720c20a559688c51e0",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "por",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/42a5b2160f7ef75b5e58de67172a7d5b8060fe8e7db27a81d61a80758c73217c.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.086968,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "67a46ea2d67363be40593b004c2e5674091538fc6b5f1020ad5998d9b942399c",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3, quotation of Ecclesiastes 2:11",
+      "severity": "major",
+      "source_quote": "“all was vanity and vexation of spirit”",
+      "suggested_fix": "Replace «όλα ήταν ματαιότητα και κυνήγι του ανέμου» with wording that conveys “all was vanity and vexation of spirit,” such as «όλα ήταν ματαιότητα και θλίψη του πνεύματος».",
+      "translation_quote": "«όλα ήταν ματαιότητα και κυνήγι του ανέμου»"
+    },
+    {
+      "location": "Paragraph 6, first sentence",
+      "severity": "minor",
+      "source_quote": "“Solomon became a prolific student.”",
+      "suggested_fix": "Replace «πολυγραφότατος μελετητής» with «ακούραστος μελετητής» or another expression meaning that Solomon studied extensively.",
+      "translation_quote": "«Ο Σολομών έγινε πολυγραφότατος μελετητής.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

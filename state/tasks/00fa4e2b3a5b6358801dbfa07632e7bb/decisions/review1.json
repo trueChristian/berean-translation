@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 1, opening sentence",
+      "severity": "major",
+      "source_quote": "“a recent grave robbery of a child”",
+      "suggested_fix": "Replace “ontheiliging van ’n kind se graf” with wording that conveys the grave was robbed, such as “rooftog op ’n kind se graf”.",
+      "translation_quote": "“die onlangse ontheiliging van ’n kind se graf”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

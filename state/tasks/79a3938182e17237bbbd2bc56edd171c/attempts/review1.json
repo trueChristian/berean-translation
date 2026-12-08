@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Puisi, bait terakhir, baris kedua\",\"severity\":\"minor\",\"source_quote\":\"Restoring the freedom that we so lack.\",\"suggested_fix\":\"Yang memulihkan kebebasan yang begitu kita kekurangan.\",\"translation_quote\":\"Yang memulihkan kebebasan yang begitu kita dambakan.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 336,
+    "content_evidence_truncated": false,
+    "content_sha256": "994aff2a93486ebed9c25612c401798eb7dcb090fcd748680085de1213e965a8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 417,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 322,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3074,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1971,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3491
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

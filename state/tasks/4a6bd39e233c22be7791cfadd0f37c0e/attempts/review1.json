@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"각주 1\",\"severity\":\"minor\",\"source_quote\":\"“sin boldly” and still not affect our standing with God\",\"suggested_fix\":\"“대담하게 죄를 지어도” 하나님 앞에서 우리의 지위에 아무런 영향을 주지 않는다고\",\"translation_quote\":\"“대담하게 죄를 지어도” 하나님과 우리의 관계에 아무런 영향을 주지 않는다고\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 449,
+    "content_evidence_truncated": false,
+    "content_sha256": "424afb66e726a7f4831a66356d5ef4f86275e0e79103984c6cacc915bd0751c5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 764,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 641,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6855,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5752,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7619
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

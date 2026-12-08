@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6edb1d4a-e9b2-423a-a57e-1eb86fde191c",
+    "response_id": "chatcmpl-EsyrmNN0RCrCZ4sbR05CwOkgwgFjT",
+    "usage": {
+      "completion_tokens": 849,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 744,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4163,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3060,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5012
+    }
+  },
+  "received_at": "2026-12-08T23:48:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "시 3연 3행",
+        "severity": "major",
+        "source_quote": "To lose the cool, refreshing temps;",
+        "suggested_fix": "시원하고 상쾌한 온도를 잃고 마네.",
+        "translation_quote": "시원하고 상쾌한 온기를 잃고 마네."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph beginning “Johannes verduidelik Jesus se versoeningswerk”",
+      "severity": "minor",
+      "source_quote": "“One could coin the words ‘ajusticeness’ or ‘injusticeness’. These are not really words in English, but they help us to see…”",
+      "suggested_fix": "Preserve the source’s point that these are coined, nonstandard terms; for example: “’n Mens kan die kunsmatige woorde ‘onregverdigheid’ of ‘onregmatigheid’ skep. Dit is nie werklike Afrikaanse woorde nie, maar help ons sien…”",
+      "translation_quote": "“’n Mens kan die woorde ‘onregverdigheid’ of ‘onreg’ daarvoor gebruik. Hierdie woorde help ons om te sien…”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

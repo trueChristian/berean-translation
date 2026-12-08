@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "minor",
+      "source_quote": "the donkey and horse have been put together",
+      "suggested_fix": "گدھے اور گھوڑے کو ملا دیا گیا ہے",
+      "translation_quote": "گدھے اور گھوڑی کو ملا دیا گیا ہے"
+    },
+    {
+      "location": "Image alt text",
+      "severity": "minor",
+      "source_quote": "A hand holding a pair of balance scales beneath dark clouds",
+      "suggested_fix": "گھنے بادلوں تلے دو پلڑوں والا ترازو تھامے ہوئے ہاتھ",
+      "translation_quote": "گھنے بادلوں تلے ترازو کا ایک پلڑا تھامے ہوئے ہاتھ"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

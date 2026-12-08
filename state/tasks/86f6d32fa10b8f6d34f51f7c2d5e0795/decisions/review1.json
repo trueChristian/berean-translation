@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “May the Lord find us faithful”; repeated in the Philippians quotation",
+      "severity": "minor",
+      "source_quote": "“that we might be found in Him” / “and be found in him”",
+      "suggested_fix": "Use «να βρεθούμε εν Χριστώ» in the paragraph and «να βρεθώ εν Χριστώ» in the quotation, preserving the source’s phrasing of being found in Christ rather than explicitly describing union with Him.",
+      "translation_quote": "«να βρεθούμε ενωμένοι μαζί Του» / «να βρεθώ ενωμένος μαζί Του»"
+    },
+    {
+      "location": "Paragraph beginning “It’s a terrible road to go down”",
+      "severity": "minor",
+      "source_quote": "“I fear lest I become a castaway”",
+      "suggested_fix": "Replace «απορριμμένη» with «αποδοκιμασμένη» to convey the sense of becoming disqualified or rejected.",
+      "translation_quote": "«φοβάμαι μήπως γίνω απορριμμένη»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

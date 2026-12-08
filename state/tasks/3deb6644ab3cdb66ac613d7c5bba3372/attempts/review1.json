@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, first paragraph\",\"severity\":\"major\",\"source_quote\":\"This led him to create a fund for the many millions of dollars he finally left when he died.\",\"suggested_fix\":\"Αυτό τον οδήγησε να δημιουργήσει ένα ταμείο για τα πολλά εκατομμύρια δολάρια που τελικά άφησε όταν πέθανε.\",\"translation_quote\":\"Αυτό τον οδήγησε να δημιουργήσει ένα ταμείο για τα πολλά εκατομμύρια δολάρια που τελικά άφησε όταν πέθανε.\"},{\"location\":\"Article, first paragraph\",\"severity\":\"major\",\"source_quote\":\"the many millions of dollars he finally left when he died\",\"suggested_fix\":\"τα πολλά εκατομμύρια δολάρια που άφησε τελικά όταν πέθανε\",\"translation_quote\":\"τα πολλά εκατομμύρια δολάρια που τελικά άφησε όταν πέθανε\"},{\"location\":\"Galatians quotation\",\"severity\":\"major\",\"source_quote\":\"long-suffering, gentleness, goodness, faith, meekness, temperance\",\"suggested_fix\":\"μακροθυμία, χρηστότητα, αγαθωσύνη, πίστη, πραότητα, εγκράτεια\",\"translation_quote\":\"μακροθυμία, καλοσύνη, αγαθοσύνη, πίστη, πραότητα, εγκράτεια\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 1453,
+    "content_evidence_truncated": false,
+    "content_sha256": "143daca3d0e8bae07ba3d52fae2a7c27fdf5712f65f1fe469f98fb256a83953c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 312,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6440,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5337,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6752
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

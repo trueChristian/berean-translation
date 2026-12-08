@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Primo paragrafo\",\"severity\":\"minor\",\"source_quote\":\"“Huddled beneath its groves of banyan and twisted pine trees”\",\"suggested_fix\":\"Concordare il participio con «comunità»: «Raccolta sotto i boschetti di alberi di banyan e pini contorti»\",\"translation_quote\":\"“Raccolto sotto i boschetti di alberi di banyan e pini contorti”\"},{\"location\":\"Paragrafo che inizia «Il giorno dopo»\",\"severity\":\"minor\",\"source_quote\":\"“I requisitioned a jeep and a speaking driver”\",\"suggested_fix\":\"Eliminare la specificazione non presente nel testo fonte, per esempio: «requisii una jeep e un autista e tornai a Shimabuku»\",\"translation_quote\":\"“requisii una jeep e un autista che sapesse parlare inglese e tornai a Shimabuku”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 812,
+    "content_evidence_truncated": false,
+    "content_sha256": "a8da07e9835ef8652bef095924cb8b1bc103a451d320951f4613269a4690285b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 816,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 582,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4264,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3161,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5080
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "첫 번째 인용문, 전도서 2:11",
+      "severity": "major",
+      "source_quote": "“all was vanity and vexation of spirit”",
+      "suggested_fix": "“모두 헛되고 마음에 괴로움만 남았으며”처럼 ‘심령의 괴로움’이라는 뜻을 살려 수정하십시오.",
+      "translation_quote": "“모두 헛되어 바람을 잡으려는 것이며”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

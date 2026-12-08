@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:48:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Eileen section, final paragraph\",\"severity\":\"major\",\"source_quote\":\"“The joy we have shared over her young life has been abundant.”\",\"suggested_fix\":\"Replace “under hennes första levnadsår” with “under hennes unga liv” to avoid adding a specific age period not stated in the source.\",\"translation_quote\":\"“Glädjen vi har delat under hennes första levnadsår har varit överflödande.”\"},{\"location\":\"Eileen section, final paragraph\",\"severity\":\"minor\",\"source_quote\":\"“In the days following our wedding”\",\"suggested_fix\":\"Ändra “Dagarnasom följde efter vårt bröllop” till “Dagarna som följde efter vårt bröllop”.\",\"translation_quote\":\"“Dagarnasom följde efter vårt bröllop”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 800,
+    "content_evidence_truncated": false,
+    "content_sha256": "422c0f7e06c6196f1836a5f070e42e625f2bc111eb3d3455496c44647ba31e7b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 651,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 454,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11194,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10091,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11845
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}
