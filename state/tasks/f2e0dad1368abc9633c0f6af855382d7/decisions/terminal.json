@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html, section « La foi sauve-t-elle ? », premier paragraphe",
+      "severity": "minor",
+      "source_quote": "which we will recognize in English words such as diameter ... diagnosis",
+      "suggested_fix": "Remplacer « dans des mots anglais comme » par « dans des mots français comme », puisque les exemples ont été adaptés en français.",
+      "translation_quote": "que l’on retrouve dans des mots anglais comme <em>dia</em>mètre ... <em>dia</em>gnostic"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

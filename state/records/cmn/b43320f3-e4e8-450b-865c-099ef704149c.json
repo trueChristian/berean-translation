@@ -45,13 +45,26 @@
       "event": "automatic_requested",
       "previous_task": "e2d070426233ebc3af189d3cfc4d371a",
       "task": "c7ca6677493cd9f0db9071ff3796368f"
+    },
+    {
+      "archive": "state/publication-history/cmn/b43320f3-e4e8-450b-865c-099ef704149c/3da00de92ffb136474851508ca979d635717663b570ff112cd85ae5099f56ae9.json",
+      "at": "2026-12-08T19:27:27+00:00",
+      "event": "publication_replaced",
+      "previous_task": "d3eb4830797641409f4d6785c3fccd75",
+      "task": "c7ca6677493cd9f0db9071ff3796368f"
+    },
+    {
+      "at": "2026-12-08T19:27:27+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "c7ca6677493cd9f0db9071ff3796368f"
     }
   ],
   "language": "cmn",
   "latest_task": "c7ca6677493cd9f0db9071ff3796368f",
   "published": {
     "html_path": "content/cmn/articles/b43320f3-e4e8-450b-865c-099ef704149c.html",
-    "html_sha256": "b07329b714205f84c88b5fe07debe668177d2177392a24e4a9fda0777b77d0b9",
+    "html_sha256": "7ef81aec618c7bc28faa4c372b2ea456115a40778c3b547d6444f6a4ef08a357",
     "human_review": null,
     "human_reviewed": false,
     "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
@@ -59,12 +72,12 @@
     "metadata_sha256": "a058321720d35c386d98783af41e485b93213b3197ce4667dfa15389037dd001",
     "model": "gpt-6.1-sol",
     "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"zh-Hans\" dir=\"ltr\" role=\"note\">\n  <p>本文由 OpenAI（模型：gpt-6.1-sol）通过人工智能翻译，尚未经人工审核。英文原文为权威版本。如对含义有疑问，请参阅英文原文。 <a href=\"/en/articles/b43320f3-e4e8-450b-865c-099ef704149c/\" data-source-article-id=\"b43320f3-e4e8-450b-865c-099ef704149c\" hreflang=\"en\">英文原文</a></p>\n</aside>",
-    "published_at": "2026-10-05T13:08:54+00:00",
-    "quality_score": 99,
+    "published_at": "2026-12-08T19:27:27+00:00",
+    "quality_score": 98,
     "review_model": "gpt-6.1-sol",
-    "source_revision": "515b02c3856faf0a131247f46824717e2758eadc",
-    "source_snapshot": "state/sources/6e098ac8eb342eaa406de38f5a002ad3b708959025887f49dfe6141d191cd700.json",
-    "task": "d3eb4830797641409f4d6785c3fccd75",
-    "translation_key": "f7304b582e2d69344173a19198f46ca88b1132d0c44e0b4021e5c3668c34cd95"
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/772042d7089acee87a7ef59fb7e9547142b1dd04bf75839a39dbc648e10df8bf.json",
+    "task": "c7ca6677493cd9f0db9071ff3796368f",
+    "translation_key": "05180aad8b6f332174c4db1a9228046444c6580c1849b90249b36d79fe00c330"
   }
 }

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "06a3829d-cbcc-4c47-ba23-c8a3c722ca89",
+    "response_id": "chatcmpl-EsurT0TopIpJRe7lQ7INkmF8odTAl",
+    "usage": {
+      "completion_tokens": 180,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 56,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6411,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5308,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6591
+    }
+  },
+  "received_at": "2026-12-08T19:27:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, avsnittet under «…Bruke tid på å sette pris på naturens skjønnhet»",
+        "severity": "major",
+        "source_quote": "It’s cold (45 degrees or colder in the morning).",
+        "suggested_fix": "Endre til: «Det er kaldt (45 grader Fahrenheit eller kaldere om morgenen).»",
+        "translation_quote": "Det er kaldt (45 grader eller kaldere om morgenen)."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

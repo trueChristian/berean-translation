@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T19:27:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, avsnittet under «…Bruke tid på å sette pris på naturens skjønnhet»\",\"severity\":\"major\",\"source_quote\":\"It’s cold (45 degrees or colder in the morning).\",\"suggested_fix\":\"Endre til: «Det er kaldt (45 grader Fahrenheit eller kaldere om morgenen).»\",\"translation_quote\":\"Det er kaldt (45 grader eller kaldere om morgenen).\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 430,
+    "content_evidence_truncated": false,
+    "content_sha256": "331f93ce26f1241ec1b36bf76d87143a5185ee00b93514e6492f56a29046303a",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 180,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 56,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6411,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5308,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6591
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

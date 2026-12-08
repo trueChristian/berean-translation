@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f31ce42a89e4d1891f3434442ebfec2",
   "campaign": "auto-4511d79c5066927da7aa916a7b304d74322283847c5b0acc294f53e4b5700aea",
   "created_at": "2026-12-08T18:30:54+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 9262
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 63,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 31,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6448,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5345,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6511
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "The Manner Of It, item 2",
-      "severity": "major",
-      "source_quote": "“because his sons made themselves vile, and he restrained them not”!",
-      "suggested_fix": "«porque seus filhos se tornaram desprezíveis, e ele não os conteve»!",
-      "translation_quote": "«porque seus filhos se fizeram desprezíveis, e ele não os repreendeu»!"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T19:27:27+00:00",
   "id": "d2283a58cb13e56c824c69c219961894",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "por",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/296f43808ca2fe0b249c27ca7fa69727fdd23f65a9410c4e63a1f3424099c98a.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.569939,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "5275267221c2d72e03631572812d78d30937568a59c959f201b3c3c77dfaa40f",
   "translation_model_actual": "gpt-6.1-sol"

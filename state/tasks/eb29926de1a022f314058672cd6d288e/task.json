@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f31ce42a89e4d1891f3434442ebfec2",
   "campaign": "auto-4511d79c5066927da7aa916a7b304d74322283847c5b0acc294f53e4b5700aea",
   "created_at": "2026-12-08T18:30:53+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 13093
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 62,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 30,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8818,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7715,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8880
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Artikel, paragraf kutipan Filipi 4:11–13",
-      "severity": "major",
-      "source_quote": "“I can do all things through Christ which strengtheneth me”",
-      "suggested_fix": "Ganti bagian akhir kutipan dengan “Segala perkara dapat kulakukan di dalam Kristus yang memberi kekuatan kepadaku” agar tetap menyebut Kristus, sesuai teks sumber.",
-      "translation_quote": "“Segala perkara dapat kutanggung di dalam Dia yang memberi kekuatan kepadaku”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T19:27:27+00:00",
   "id": "eb29926de1a022f314058672cd6d288e",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "ind",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/23746a991db2a10ee3820a3f071a444ca5852fc3d045471c05ccc9aecb99ae54.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.590744,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "bb013caf5ba48c2ab18bb3d6917edb496ac2f569468d4ac9f5feecee0ab9b968",
   "translation_model_actual": "gpt-6.1-sol"

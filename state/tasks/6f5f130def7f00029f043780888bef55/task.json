@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f31ce42a89e4d1891f3434442ebfec2",
   "campaign": "auto-4511d79c5066927da7aa916a7b304d74322283847c5b0acc294f53e4b5700aea",
   "created_at": "2026-12-08T18:30:55+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 17881
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 65,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 33,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11880,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10777,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11945
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Felles tema, første avsnitt",
-      "severity": "major",
-      "source_quote": "“Any religious practice that you are involved in that is not directly focused on the person of Jesus is nothing more than mutilation.”",
-      "suggested_fix": "«Enhver religiøs praksis du deltar i, som ikke er direkte rettet mot Jesu person, er ikke annet enn lemlestelse.»",
-      "translation_quote": "«Enhver religiøs praksis du deltar i, som ikke er direkte rettet mot Jesu person, er ikke annet enn lemlestelse.»"
-    },
-    {
-      "location": "Jesu ydmykhet, avsnittet etter sitatet fra Filipperne 2",
-      "severity": "major",
-      "source_quote": "He went from the throne of heaven and equality with His Father to a cruel death as a criminal",
-      "suggested_fix": "Erstatt «fra himmelens trone og likestillingen med sin Far» med «fra himmelens trone og sin likestilling med sin Far».",
-      "translation_quote": "Han gikk fra himmelens trone og likestillingen med sin Far til en grusom død som en forbryter"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T19:27:26+00:00",
   "id": "6f5f130def7f00029f043780888bef55",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "nob",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/e8b530373f8abefd4cef660e23cb0c6a225ad41200a27a6606c8425e069b71f5.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 0.607704,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "8f866c2ea8cfd79b5cb510d43ce201f06e473914308a88859653bf9b64f60149",
   "translation_model_actual": "gpt-6.1-sol"

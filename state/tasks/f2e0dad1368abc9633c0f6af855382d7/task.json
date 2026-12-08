@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f31ce42a89e4d1891f3434442ebfec2",
   "campaign": "auto-4511d79c5066927da7aa916a7b304d74322283847c5b0acc294f53e4b5700aea",
   "created_at": "2026-12-08T18:30:50+00:00",
   "events": [
@@ -28,18 +27,39 @@
         },
         "total_tokens": 31464
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 221,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 57,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 20720,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 19617,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 20941
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Section « Œuvres », paragraphe expliquant « not of works »",
-      "severity": "major",
-      "source_quote": "“Not of works” tells us that this whole thing of salvation does not originate from works.",
-      "suggested_fix": "Remplacer « “Non <em>par</em> les œuvres” nous apprend » par « “Non <em>des</em> œuvres” nous apprend » afin de préserver le lien avec l’idée d’origine expliqué dans la phrase.",
-      "translation_quote": "« Non <em>par</em> les œuvres » nous apprend que le salut ne tire pas son origine des œuvres."
+      "location": "html, section « La foi sauve-t-elle ? », premier paragraphe",
+      "severity": "minor",
+      "source_quote": "which we will recognize in English words such as diameter ... diagnosis",
+      "suggested_fix": "Remplacer « dans des mots anglais comme » par « dans des mots français comme », puisque les exemples ont été adaptés en français.",
+      "translation_quote": "que l’on retrouve dans des mots anglais comme <em>dia</em>mètre ... <em>dia</em>gnostic"
     }
   ],
+  "finished_at": "2026-12-08T19:27:27+00:00",
   "id": "f2e0dad1368abc9633c0f6af855382d7",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "fra",
@@ -128,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/196edcb89c27751a00f3bbfece2e7d39fc2739e16f6d3153fd69cbc2becdacf3.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +166,7 @@
     "total_reserved_usd": 1.048599,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "61d187f05981036600ab486982955539f2b8709b6dab002656d529dc8cb61606",
   "translation_model_actual": "gpt-6.1-sol"

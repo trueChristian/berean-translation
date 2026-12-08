@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T19:27:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html: section “2. क्या यह उन्नति में सहायक है?”, paragraph beginning “इसी तरह, कैनाबिस उत्पादों…”\",\"severity\":\"major\",\"source_quote\":\"LSD, Ecstasy and every other fleshly stimulant are sure to follow!\",\"suggested_fix\":\"Replace “हर दूसरे शारीरिक वासना-उत्तेजक पदार्थ” with “शारीरिक अभिलाषाओं को बढ़ावा देने वाले हर दूसरे उत्तेजक पदार्थ”.\",\"translation_quote\":\"LSD, Ecstasy और हर दूसरे शारीरिक वासना-उत्तेजक पदार्थ का आना तय है!\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 865,
+    "content_evidence_truncated": false,
+    "content_sha256": "2da59aa985638dc736227eae38b036f9b19371be0fdde0166386f469bd856304",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 308,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 145,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14277,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13174,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14585
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

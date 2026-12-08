@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "7efc650e-2fc2-44ad-a1f8-485791aa3315",
+    "response_id": "chatcmpl-EsurmZT1eZTsgoRUqUVq8N7R7KYEb",
+    "usage": {
+      "completion_tokens": 192,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 74,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8810,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7707,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9002
+    }
+  },
+  "received_at": "2026-12-08T19:27:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, третий абзац",
+        "severity": "minor",
+        "source_quote": "to continue living independently in her rapidly advancing years",
+        "suggested_fix": "Заменить «несмотря на стремительно приближавшуюся старость» на «несмотря на свой всё более преклонный возраст».",
+        "translation_quote": "чтобы и дальше жить самостоятельно, несмотря на стремительно приближавшуюся старость"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

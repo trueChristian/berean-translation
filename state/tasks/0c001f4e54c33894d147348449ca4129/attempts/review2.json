@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T19:27:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html, avsnittet som begynner «Hele livet satte Jakob seg opp mot Guds grenser», sitatet fra 1. Mosebok 37:35\",\"severity\":\"major\",\"source_quote\":\"For I will go down into the grave unto my son mourning\",\"suggested_fix\":\"Erstatt «Jeg vil gå sørgende ned til graven til min sønn» med «Jeg vil gå sørgende ned i graven til min sønn der nede».\",\"translation_quote\":\"Jeg vil gå sørgende ned til graven til min sønn\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 503,
+    "content_evidence_truncated": false,
+    "content_sha256": "ff8f4cba51717230f9e5074ee782ff88c0fd5e278685764fd2b51f19806082d6",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 360,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 211,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8414,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7311,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8774
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

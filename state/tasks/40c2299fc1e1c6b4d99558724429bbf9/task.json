@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f31ce42a89e4d1891f3434442ebfec2",
   "campaign": "auto-4511d79c5066927da7aa916a7b304d74322283847c5b0acc294f53e4b5700aea",
   "created_at": "2026-12-08T18:30:51+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 14631
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 58,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 26,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9798,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8695,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9856
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Medical Treatments, paragraph on lecanemab",
-      "severity": "major",
-      "source_quote": "This medication is very expensive ($26,500 per year)",
-      "suggested_fix": "이 약은 매우 비싸며(연간 26,500달러), 뇌졸중 증가와 관련이 있다.",
-      "translation_quote": "이 약은 매우 비싸며, 뇌졸중 증가와 관련이 있다."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T19:27:26+00:00",
   "id": "40c2299fc1e1c6b4d99558724429bbf9",
   "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
   "language": "kor",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/b76b2540e8282f3b0d9324dd037bcf665a964391cad3d5d5feb9b4e840c791c5.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.595208,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "7e7b348e9386f6077f978add31035d06ae1a4b2d2fd977ccd4abc8bad69bd443",
   "translation_model_actual": "gpt-6.1-sol"

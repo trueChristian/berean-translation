@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "15d662ac-0c51-4d3b-8e62-fb30c1372f17",
+    "response_id": "chatcmpl-Esurf0ezR1u70jrNBnIdWtL93Bs6F",
+    "usage": {
+      "completion_tokens": 221,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 57,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20720,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19617,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 20941
+    }
+  },
+  "received_at": "2026-12-08T19:27:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, section « La foi sauve-t-elle ? », premier paragraphe",
+        "severity": "minor",
+        "source_quote": "which we will recognize in English words such as diameter ... diagnosis",
+        "suggested_fix": "Remplacer « dans des mots anglais comme » par « dans des mots français comme », puisque les exemples ont été adaptés en français.",
+        "translation_quote": "que l’on retrouve dans des mots anglais comme <em>dia</em>mètre ... <em>dia</em>gnostic"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

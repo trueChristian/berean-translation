@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T19:27:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, третий абзац\",\"severity\":\"minor\",\"source_quote\":\"to continue living independently in her rapidly advancing years\",\"suggested_fix\":\"Заменить «несмотря на стремительно приближавшуюся старость» на «несмотря на свой всё более преклонный возраст».\",\"translation_quote\":\"чтобы и дальше жить самостоятельно, несмотря на стремительно приближавшуюся старость\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 629,
+    "content_evidence_truncated": false,
+    "content_sha256": "a1dd5dfa416caa6b2254d05c325d4e17aaa2f93f36f2a33a8850b93dbae99fc9",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 192,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 74,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8810,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7707,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9002
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

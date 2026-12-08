@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f31ce42a89e4d1891f3434442ebfec2",
   "campaign": "auto-4511d79c5066927da7aa916a7b304d74322283847c5b0acc294f53e4b5700aea",
   "created_at": "2026-12-08T18:30:55+00:00",
   "events": [
@@ -28,18 +27,39 @@
         },
         "total_tokens": 12205
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 243,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 100,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7771,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6668,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8014
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Genesis 18:19 quotation; first numbered point; “Η Πηγή αυτού του Καθήκοντος,” first point",
-      "severity": "major",
-      "source_quote": "“he will command his children and his household after him”",
-      "suggested_fix": "Στα τρία σημεία, αποδώστε το «after him» ως αναφορά σε όσους θα τον διαδεχθούν, όχι ως «να ακολουθήσουν το παράδειγμά του». Για παράδειγμα: «θα δώσει εντολές στα παιδιά του και στο σπιτικό του που θα τον διαδεχθεί» (και αντίστοιχα «Έδινε εντολές στα παιδιά του και στο σπιτικό του που θα τον διαδεχόταν»).",
-      "translation_quote": "«θα διατάξει τα παιδιά του και το σπιτικό του να ακολουθήσουν το παράδειγμά του»; «Έδινε εντολές στα παιδιά του και στο σπιτικό του»; «Δίνει εντολές στα παιδιά του και στο σπιτικό του, ώστε να ακολουθήσουν το παράδειγμά του»"
+      "location": "html — «Παραδείγματα από τις Γραφές», δεύτερο στοιχείο (Ιώβ)",
+      "severity": "minor",
+      "source_quote": "Upon every one of his son’s birthdays Job offered sacrifice",
+      "suggested_fix": "Αντικαταστήστε το «Σε κάθε γενέθλια ενός από τους γιους του» με «Στα γενέθλια καθενός από τους γιους του».",
+      "translation_quote": "Σε κάθε γενέθλια ενός από τους γιους του"
     }
   ],
+  "finished_at": "2026-12-08T19:27:25+00:00",
   "id": "1bf57f46203c4a4a0f348c952405e85e",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "ell",
@@ -128,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/296f43808ca2fe0b249c27ca7fa69727fdd23f65a9410c4e63a1f3424099c98a.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +166,7 @@
     "total_reserved_usd": 0.581327,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "5275267221c2d72e03631572812d78d30937568a59c959f201b3c3c77dfaa40f",
   "translation_model_actual": "gpt-6.1-sol"

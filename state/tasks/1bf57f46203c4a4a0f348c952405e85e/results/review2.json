@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "7a22642e-31de-4639-820a-1aeb1a87bfa5",
+    "response_id": "chatcmpl-Esv1cXpPYfdOqBoPepmNzVZCESKB8",
+    "usage": {
+      "completion_tokens": 243,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 100,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7771,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6668,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8014
+    }
+  },
+  "received_at": "2026-12-08T19:27:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html — «Παραδείγματα από τις Γραφές», δεύτερο στοιχείο (Ιώβ)",
+        "severity": "minor",
+        "source_quote": "Upon every one of his son’s birthdays Job offered sacrifice",
+        "suggested_fix": "Αντικαταστήστε το «Σε κάθε γενέθλια ενός από τους γιους του» με «Στα γενέθλια καθενός από τους γιους του».",
+        "translation_quote": "Σε κάθε γενέθλια ενός από τους γιους του"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

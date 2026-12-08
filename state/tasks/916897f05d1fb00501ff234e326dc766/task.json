@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f31ce42a89e4d1891f3434442ebfec2",
   "campaign": "auto-4511d79c5066927da7aa916a7b304d74322283847c5b0acc294f53e4b5700aea",
   "created_at": "2026-12-08T18:30:52+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 9530
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 104,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 72,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6396,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5293,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6500
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "본문의 잠언 인용 문단",
-      "severity": "major",
-      "source_quote": "“She will do him good . . . ALL the days of her life. . .She looks well to the ways of her household, and eateth not the bread of idleness” (Proverbs13-16, 24, 27).",
-      "suggested_fix": "인용에서 빠진 “그녀는 평생 동안 그에게 선을 행하며”에 해당하는 구절을 복원하고, 출처의 인용 표기와 절 번호를 유지해 인용문을 수정하세요.",
-      "translation_quote": "“그녀는 평생 동안 그에게 선을 행하며… 자기 집안일을 잘 살피고 게으름의 양식을 먹지 아니하나니”(잠언 31:12, 27)."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T19:27:26+00:00",
   "id": "916897f05d1fb00501ff234e326dc766",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "kor",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/5fd4d37d696491f0bcb228491e0095a2f9dc930b70ae6bc0043821efa603ef8c.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.570862,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "007ec7889e4a89c2aba2e946258bcb52014cc5fb10b970a5d89aca14fa03a839",
   "translation_model_actual": "gpt-6.1-sol"

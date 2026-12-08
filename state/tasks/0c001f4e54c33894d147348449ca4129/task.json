@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f31ce42a89e4d1891f3434442ebfec2",
   "campaign": "auto-4511d79c5066927da7aa916a7b304d74322283847c5b0acc294f53e4b5700aea",
   "created_at": "2026-12-08T18:30:52+00:00",
   "events": [
@@ -28,25 +27,40 @@
         },
         "total_tokens": 12668
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph under “Gledens fylde”",
-      "severity": "major",
-      "source_quote": "“In thee shall Israel bless, saying, God make thee as Ephraim and as Manasse: and he set Ephraim before Manasse ... but God shall be with you, and bring you again unto the land of your fathers” (Genesis 48:20-22).",
-      "suggested_fix": "Restore the omitted clause about Ephraim being set before Manasse in the translated quotation, preserving the ellipsis and reference.",
-      "translation_quote": "«Med deg skal Israel velsigne og si: ‘Gud gjøre deg lik Efraim og Manasse!’» ... «Men Gud skal være med dere og føre dere tilbake til deres fedres land» (1. Mosebok 48:20–22)."
     },
     {
-      "location": "Paragraph beginning “Opprørske hjerter”",
-      "severity": "minor",
-      "source_quote": "“Bands and cords, reins and restrictions, lines and limitations.”",
-      "suggested_fix": "Replace «tømmer» with «tømmer» only if intended as “reins”; a clearer rendering here is «tøyler og begrensninger».",
-      "translation_quote": "«Bånd og rep, tømmer og begrensninger, grenser og skranker.»"
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 360,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 211,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8414,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7311,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8774
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "html, avsnittet som begynner «Hele livet satte Jakob seg opp mot Guds grenser», sitatet fra 1. Mosebok 37:35",
+      "severity": "major",
+      "source_quote": "For I will go down into the grave unto my son mourning",
+      "suggested_fix": "Erstatt «Jeg vil gå sørgende ned til graven til min sønn» med «Jeg vil gå sørgende ned i graven til min sønn der nede».",
+      "translation_quote": "Jeg vil gå sørgende ned til graven til min sønn"
+    }
+  ],
+  "finished_at": "2026-12-08T19:27:25+00:00",
   "id": "0c001f4e54c33894d147348449ca4129",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "nob",
@@ -135,9 +149,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/59c1f4157b82d6ed9734eb438cae5b0f263e9c82bf1543bc104ff57c05de9b9c.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +167,7 @@
     "total_reserved_usd": 0.585945,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 1,
   "translation_key": "216d78f2ccb1e131e8efaa1fe823f3f3bc9d12b88cebc2715d1b69caeeb35d0c",
   "translation_model_actual": "gpt-6.1-sol"

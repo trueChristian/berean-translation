@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f31ce42a89e4d1891f3434442ebfec2",
   "campaign": "auto-4511d79c5066927da7aa916a7b304d74322283847c5b0acc294f53e4b5700aea",
   "created_at": "2026-12-08T18:30:51+00:00",
   "events": [
@@ -28,53 +27,31 @@
         },
         "total_tokens": 13847
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 104,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 72,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8883,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7780,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8987
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "الفقرة 7",
-      "severity": "major",
-      "source_quote": "“the devil wants to steal, kill, and destroy. He wants to steal your purity, kill your character, and destroy” all godly relationships.",
-      "suggested_fix": "«يريد الشيطان أن يسرق ويقتل ويهلك. يريد أن يسرق طهارتك، ويقتل شخصيتك، ويدمر كل العلاقات التقية»",
-      "translation_quote": "«يريد الشيطان أن يسرق ويقتل ويهلك. يريد أن يسرق طهارتك، ويقتل شخصيتك، ويدمر» كل العلاقات التقية."
-    },
-    {
-      "location": "الفقرة 8",
-      "severity": "major",
-      "source_quote": "“Hiding results is a double life”",
-      "suggested_fix": "«إخفاء الأمور يؤدي إلى حياة مزدوجة»",
-      "translation_quote": "«إن إخفاء النتائج هو حياة مزدوجة»"
-    },
-    {
-      "location": "الفقرة 11",
-      "severity": "major",
-      "source_quote": "“Promise Keepers said 65% of men in their survey were addicted.”",
-      "suggested_fix": "«وذكرت منظمة «حافظو العهد» أن 65% من الرجال في استطلاعها كانوا مدمنين على الإباحية.»",
-      "translation_quote": "«وذكرت منظمة «حافظو العهد» أن 65% من الرجال في استطلاعها كانوا مدمنين.»"
-    },
-    {
-      "location": "الفقرة 20، عنوان «كونوا منفتحين»",
-      "severity": "major",
-      "source_quote": "“Those hidden things can be sent before to judgment”",
-      "suggested_fix": "«يمكن تقديم تلك الأمور الخفية للدينونة»",
-      "translation_quote": "«يمكن عرض تلك الأمور الخفية مسبقًا أمام الدينونة»"
-    },
-    {
-      "location": "الفقرة 22، عنوان «درّبوا أعينكم على أن ترتدّ»",
-      "severity": "major",
-      "source_quote": "“You can't help what you look at the first time”",
-      "suggested_fix": "«لا تستطيعون منع أعينكم مما تقع عليه أول مرة، لكنكم تستطيعون التحكم فيما تنظرون إليه مرة ثانية.»",
-      "translation_quote": "«لا تستطيعون التحكم فيما تقع عليه أعينكم أول مرة، لكنكم تستطيعون التحكم فيما تنظرون إليه مرة ثانية.»"
-    },
-    {
-      "location": "الفقرة 23، عنوان «علّموا أبناءكم»",
-      "severity": "major",
-      "source_quote": "“If we don’t teach our children that God made us in the image of Himself, which needs to be kept pure, someone else will teach them to be secretive”",
-      "suggested_fix": "«إن لم نعلّم أبناءنا أن الله خلقنا على صورته، وأن هذه الصورة ينبغي أن تُحفظ طاهرة، فسيعلمهم شخص آخر أن يكونوا كتومين ويجعلهم يشعرون بأنهم غير طاهرين.»",
-      "translation_quote": "«إن لم نعلّم أبناءنا أن الله خلقنا على صورته، وأن هذه الصورة ينبغي أن تُحفظ طاهرة، فسيعلمهم شخص آخر أن يكتموا الأمور ويجعلهم يشعرون بأنهم غير طاهرين.»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T19:27:26+00:00",
   "id": "3043bb2f734b1b167c58362bce62be85",
   "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
   "language": "ara",
@@ -163,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/772042d7089acee87a7ef59fb7e9547142b1dd04bf75839a39dbc648e10df8bf.json",
   "stage": "review2",
   "stage_budget": {
@@ -179,7 +158,7 @@
     "total_reserved_usd": 0.598625,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "05180aad8b6f332174c4db1a9228046444c6580c1849b90249b36d79fe00c330",
   "translation_model_actual": "gpt-6.1-sol"

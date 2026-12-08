@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f31ce42a89e4d1891f3434442ebfec2",
   "campaign": "auto-4511d79c5066927da7aa916a7b304d74322283847c5b0acc294f53e4b5700aea",
   "created_at": "2026-12-08T18:30:55+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 5023
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 80,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 48,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3490,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2387,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3570
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "अंतिम पत्र, दूसरा अनुच्छेद",
-      "severity": "major",
-      "source_quote": "Baptism of the Holy Ghost and New Testament reality by you is wonderful to read and to preach here.",
-      "suggested_fix": "“आपके द्वारा लिखी गई ‘पवित्र आत्मा का बपतिस्मा और नए नियम की वास्तविकता’ पढ़ने और यहाँ प्रचार करने के लिए अद्भुत है।”",
-      "translation_quote": "“पवित्र आत्मा का बपतिस्मा और नए नियम की वास्तविकता” पढ़ने और यहाँ प्रचार करने के लिए अद्भुत है।"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T19:27:27+00:00",
   "id": "d7280442dacc0cf756766be1c1dda6e2",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "hin",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/21a21f89d4f254708652e41da3dfc6848db54f928757053e35c6f0caa40a0c4b.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.553952,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "3ce2d1fa2c4b0a4ea6b1cf56ea8c8060cb6c2b2f98cf781e98c368a7513601b1",
   "translation_model_actual": "gpt-6.1-sol"

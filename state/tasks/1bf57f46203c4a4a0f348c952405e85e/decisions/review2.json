@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html — «Παραδείγματα από τις Γραφές», δεύτερο στοιχείο (Ιώβ)",
+      "severity": "minor",
+      "source_quote": "Upon every one of his son’s birthdays Job offered sacrifice",
+      "suggested_fix": "Αντικαταστήστε το «Σε κάθε γενέθλια ενός από τους γιους του» με «Στα γενέθλια καθενός από τους γιους του».",
+      "translation_quote": "Σε κάθε γενέθλια ενός από τους γιους του"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, третий абзац",
+      "severity": "minor",
+      "source_quote": "to continue living independently in her rapidly advancing years",
+      "suggested_fix": "Заменить «несмотря на стремительно приближавшуюся старость» на «несмотря на свой всё более преклонный возраст».",
+      "translation_quote": "чтобы и дальше жить самостоятельно, несмотря на стремительно приближавшуюся старость"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

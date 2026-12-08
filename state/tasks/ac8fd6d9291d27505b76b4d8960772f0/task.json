@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f31ce42a89e4d1891f3434442ebfec2",
   "campaign": "auto-4511d79c5066927da7aa916a7b304d74322283847c5b0acc294f53e4b5700aea",
   "created_at": "2026-12-08T18:30:50+00:00",
   "events": [
@@ -28,32 +27,31 @@
         },
         "total_tokens": 19626
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 59,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 27,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12692,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11589,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12751
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "KSP charts, hypothetical LL summary table (second table after LL chart)",
-      "severity": "major",
-      "source_quote": "“Total Value of Strengths” 28; “Total Value of Weaknesses” -19; “Net Value of SW” 9",
-      "suggested_fix": "সারণিতে লেবেলগুলো সংশোধন করুন: “সুবিধাগুলোর মোট মান” 28; “অসুবিধাগুলোর মোট মান” -19; “LL-এর নিট মান” 9।",
-      "translation_quote": "“শক্তিগুলোর মোট মান” 28; “দুর্বলতাগুলোর মোট মান” -19; “SW-এর নিট মান” 9"
-    },
-    {
-      "location": "PG promises table, row 21, Psalm reference",
-      "severity": "major",
-      "source_quote": "“How precious also are thy thoughts unto me, O God! How great is the sum of them! If I should count them, they are more in number than the sand.” — Ps. 139:17,18",
-      "suggested_fix": "উদ্ধৃতির শেষে নির্দিষ্ট উল্লেখটি রাখুন: “গীত. 139:17,18”।",
-      "translation_quote": "“হে ঈশ্বর, তোমার চিন্তাগুলো আমার কাছে কত মূল্যবান! সেগুলোর মোট সংখ্যা কত বিশাল! আমি যদি সেগুলো গুনতে যাই, তবে সেগুলো বালুকণার চেয়েও বেশি।” — গীত. 139:17,18"
-    },
-    {
-      "location": "Kingdom service case study, David’s SG Chart",
-      "severity": "major",
-      "source_quote": "“2. Chosen to be a shepherd.”",
-      "suggested_fix": "“2. মেষপালক হওয়ার জন্য নির্বাচিত হয়েছিল।” সংশোধন করে এমনভাবে লিখুন যাতে অর্থ হয়: “2. মেষপালক হওয়ার জন্য নির্বাচিত হয়েছিল” নয়; বরং “2. মেষপালক হওয়ার জন্য মনোনীত/নির্বাচিত হয়েছিল” only if source means selection; here retain it only if the source's passive claim is intended. Source states chosen, so no correction needed.",
-      "translation_quote": "“2. মেষপালক হওয়ার জন্য নির্বাচিত হয়েছিল।”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T19:27:27+00:00",
   "id": "ac8fd6d9291d27505b76b4d8960772f0",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "ben",
@@ -142,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/50ef6787f736045c0acc39db6522b9e5885efbdf3a02011a5e44c542e44ec4c1.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +158,7 @@
     "total_reserved_usd": 0.622834,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "350856db21009862fda4a64769d668c4a645ccdd33fa6478aa26050e3f899982",
   "translation_model_actual": "gpt-6.1-sol"

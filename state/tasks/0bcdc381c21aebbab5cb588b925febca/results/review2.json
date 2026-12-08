@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "17778c8c-d13b-4d92-a64a-a49893d7dae2",
+    "response_id": "chatcmpl-EsuvzSdHpCI8CkRI34t7e7pRydchH",
+    "usage": {
+      "completion_tokens": 213,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 88,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10842,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9739,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11055
+    }
+  },
+  "received_at": "2026-12-08T19:27:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html: Mhubiri 2:10-11",
+        "severity": "minor",
+        "source_quote": "And whatsoever mine eyes desired I kept not from them",
+        "suggested_fix": "Badili “Wala sikuunyima macho yangu chochote yalichotamani” kuwa “Wala sikuyanyima macho yangu chochote yalichotamani”.",
+        "translation_quote": "Wala sikuunyima macho yangu chochote yalichotamani"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

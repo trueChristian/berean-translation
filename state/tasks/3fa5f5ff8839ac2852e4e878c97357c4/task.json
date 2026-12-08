@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f31ce42a89e4d1891f3434442ebfec2",
   "campaign": "auto-4511d79c5066927da7aa916a7b304d74322283847c5b0acc294f53e4b5700aea",
   "created_at": "2026-12-08T18:30:54+00:00",
   "events": [
@@ -28,32 +27,40 @@
         },
         "total_tokens": 22238
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 308,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 145,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14277,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13174,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14585
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "अन्य विचारणीय बातें, प्रश्न 1 और अनुभाग “1. क्या यह…”",
+      "location": "html: section “2. क्या यह उन्नति में सहायक है?”, paragraph beginning “इसी तरह, कैनाबिस उत्पादों…”",
       "severity": "major",
-      "source_quote": "Is it expedient? (If so, think twice!)",
-      "suggested_fix": "क्या यह विवेकपूर्ण/उचित है? (यदि हाँ, तो दो बार सोचें!)",
-      "translation_quote": "क्या यह तात्कालिक रूप से सुविधाजनक या स्वार्थसाधक है? (यदि हाँ, तो दो बार सोचें!)"
-    },
-    {
-      "location": "अन्य विचारणीय बातें, उद्धरण (1 कुरिन्थियों 10:23) और आसपास की व्याख्या; समान अनुवादित उद्धरणों सहित",
-      "severity": "major",
-      "source_quote": "“All things are lawful for me, but all things are not expedient: all things are lawful for me, but all things edify not.”",
-      "suggested_fix": "उद्धरण में “expedient” का अनुवाद “उचित/लाभकारी” जैसे अर्थ में करें—जैसे: “सब कुछ मेरे लिए वैध है, पर सब कुछ उचित नहीं; सब कुछ मेरे लिए वैध है, पर सब कुछ उन्नति नहीं करता।” इसी अर्थ को संबंधित प्रश्नों और व्याख्या में भी बनाए रखें।",
-      "translation_quote": "“सब कुछ मेरे लिए वैध है, पर सब कुछ तात्कालिक रूप से सुविधाजनक या स्वार्थसाधक नहीं; सब कुछ मेरे लिए वैध है, पर सब कुछ उन्नति नहीं करता।”"
-    },
-    {
-      "location": "शीर्षक",
-      "severity": "major",
-      "source_quote": "CBD–Illegal No More",
-      "suggested_fix": "CBD—अब और गैरकानूनी नहीं",
-      "translation_quote": "CBD—अब और गैरकानूनी नहीं"
+      "source_quote": "LSD, Ecstasy and every other fleshly stimulant are sure to follow!",
+      "suggested_fix": "Replace “हर दूसरे शारीरिक वासना-उत्तेजक पदार्थ” with “शारीरिक अभिलाषाओं को बढ़ावा देने वाले हर दूसरे उत्तेजक पदार्थ”.",
+      "translation_quote": "LSD, Ecstasy और हर दूसरे शारीरिक वासना-उत्तेजक पदार्थ का आना तय है!"
     }
   ],
+  "finished_at": "2026-12-08T19:27:26+00:00",
   "id": "3fa5f5ff8839ac2852e4e878c97357c4",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "hin",
@@ -142,9 +149,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/29e3a450f2d43b4cb6cbc19ab6e45c49b360930fd7e4af291ae8285ca6cfefda.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +167,7 @@
     "total_reserved_usd": 1.012222,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 1,
   "translation_key": "583b2ed257d63cce34aac637d5c284531487791d2b91b20071fc5fb4863de661",
   "translation_model_actual": "gpt-6.1-sol"

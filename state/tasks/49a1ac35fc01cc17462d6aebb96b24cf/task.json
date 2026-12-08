@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f31ce42a89e4d1891f3434442ebfec2",
   "campaign": "auto-4511d79c5066927da7aa916a7b304d74322283847c5b0acc294f53e4b5700aea",
   "created_at": "2026-12-08T18:30:53+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 12244
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 140,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 108,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8184,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7081,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8324
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph beginning “Kama mwanangu asingewahi…”",
-      "severity": "major",
-      "source_quote": "“Late nights equal late mornings.”",
-      "suggested_fix": "Replace “Kulala usiku sana kunamaanisha kuamka asubuhi sana” with “Kulala usiku sana kunamaanisha kuamka asubuhi kwa kuchelewa.”",
-      "translation_quote": "“Kulala usiku sana kunamaanisha kuamka asubuhi sana.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T19:27:26+00:00",
   "id": "49a1ac35fc01cc17462d6aebb96b24cf",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "swa",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/e2dd029ae1d26a74339b41a570750cb4492c31e3addb7af96cb9cfce170819e3.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.581,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "8cde7d4f3d5592de723355f1da1d2b96699049656aa84aa9248ab4121f72785d",
   "translation_model_actual": "gpt-6.1-sol"

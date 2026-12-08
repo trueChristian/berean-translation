@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": "b07329b714205f84c88b5fe07debe668177d2177392a24e4a9fda0777b77d0b9",
   "base_metadata_sha256": "a058321720d35c386d98783af41e485b93213b3197ce4667dfa15389037dd001",
-  "batch": "8f31ce42a89e4d1891f3434442ebfec2",
   "campaign": "auto-4511d79c5066927da7aa916a7b304d74322283847c5b0acc294f53e4b5700aea",
   "created_at": "2026-12-08T18:30:51+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 12795
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 69,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 37,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8575,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7472,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8644
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "正文，“请留意经文如何论及纯洁”段落；腓立比书 1:10 引文",
-      "severity": "major",
-      "source_quote": "“That ye may approve things that are excellent; that ye may be sincere (pure) and without offense till the day of Christ”",
-      "suggested_fix": "将引文改为：“使你们能察验何为美善，作诚实（纯洁）无过的人，直到基督的日子。”",
-      "translation_quote": "“使你们能分辨是非，作诚实无过的人，直到基督的日子”"
-    },
-    {
-      "location": "“要谦卑”段落；雅各书第5章引文",
-      "severity": "major",
-      "source_quote": "“Confess your faults one to another that ye may be healed.”",
-      "suggested_fix": "将引文改为：“你们要彼此认罪，使你们可以得医治。”",
-      "translation_quote": "“你们要彼此认罪，互相代求，使你们可以得医治。”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T19:27:27+00:00",
   "id": "c7ca6677493cd9f0db9071ff3796368f",
   "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
   "language": "cmn",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/772042d7089acee87a7ef59fb7e9547142b1dd04bf75839a39dbc648e10df8bf.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 0.586154,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "05180aad8b6f332174c4db1a9228046444c6580c1849b90249b36d79fe00c330",
   "translation_model_actual": "gpt-6.1-sol"

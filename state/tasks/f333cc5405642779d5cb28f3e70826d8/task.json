@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f31ce42a89e4d1891f3434442ebfec2",
   "campaign": "auto-4511d79c5066927da7aa916a7b304d74322283847c5b0acc294f53e4b5700aea",
   "created_at": "2026-12-08T18:30:52+00:00",
   "events": [
@@ -28,32 +27,31 @@
         },
         "total_tokens": 13029
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 59,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 27,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8724,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7621,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8783
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Parágrafo 26, citação de Romanos 12:19",
-      "severity": "major",
-      "source_quote": "“give place unto wrath: for it is written, Vengeance is mine, I will repay saith the Lord”",
-      "suggested_fix": "«Amados, não vos vingueis a vós mesmos, mas dai lugar à ira; porque está escrito: Minha é a vingança, eu retribuirei, diz o Senhor»",
-      "translation_quote": "“Amados, não vos vingueis a vós mesmos, mas dai lugar à ira, porque está escrito: Minha é a vingança; eu recompensarei, diz o Senhor”"
-    },
-    {
-      "location": "Parágrafo 26, explicação atribuída a Deus",
-      "severity": "major",
-      "source_quote": "“Your repayment isn’t enough. My vengeance is what they deserve; I will repay.”",
-      "suggested_fix": "«A sua retribuição não basta. Eles merecem a minha vingança; eu retribuirei.»",
-      "translation_quote": "“A sua recompensa não é suficiente. Eles merecem a minha vingança; eu os recompensarei.”"
-    },
-    {
-      "location": "Lista de definições, terceiro item",
-      "severity": "minor",
-      "source_quote": "“To bear in mind with intent to reward or punish 3 John 10. Jer 31”",
-      "suggested_fix": "“Ter em mente com a intenção de recompensar ou punir. 3 João 10. Jr 31.”",
-      "translation_quote": "“Ter em mente com a intenção de recompensar ou punir. 3 João 10. Jr 31”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T19:27:27+00:00",
   "id": "f333cc5405642779d5cb28f3e70826d8",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "por",
@@ -142,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/590abebdb8ef62571fc2e188bd2fa231708cd71f5dfe786ecad326a284e5fd9c.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +158,7 @@
     "total_reserved_usd": 0.591206,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "fc8b06f54059b02794784360a712e2291222e1747a28dc33feaa9c8533204fa1",
   "translation_model_actual": "gpt-6.1-sol"

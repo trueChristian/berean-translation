@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T19:27:27+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, section « La foi sauve-t-elle ? », premier paragraphe\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"which we will recognize in English words such as diameter ... diagnosis\",\n      \"suggested_fix\": \"Remplacer « dans des mots anglais comme » par « dans des mots français comme », puisque les exemples ont été adaptés en français.\",\n      \"translation_quote\": \"que l’on retrouve dans des mots anglais comme <em>dia</em>mètre ... <em>dia</em>gnostic\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 98\n}",
+    "content_bytes": 589,
+    "content_evidence_truncated": false,
+    "content_sha256": "ab28b3d1906990d6eafa1a2c33582136ce8e776868ea1c06877fc0c9ce6c0dbb",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 221,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 57,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20720,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19617,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 20941
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

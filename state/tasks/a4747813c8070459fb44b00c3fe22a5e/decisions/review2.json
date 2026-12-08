@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, første blockquote",
+      "severity": "minor",
+      "source_quote": "I had longed for and finally selected something from my canal of options.",
+      "suggested_fix": "Erstatt «valgt noe fra min kanal av muligheter» med «valgt noe blant mulighetene jeg hadde».",
+      "translation_quote": "Jeg hadde lengtet etter og til slutt valgt noe fra min kanal av muligheter."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

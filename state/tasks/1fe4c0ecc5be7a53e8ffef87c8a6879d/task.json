@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f31ce42a89e4d1891f3434442ebfec2",
   "campaign": "auto-4511d79c5066927da7aa916a7b304d74322283847c5b0acc294f53e4b5700aea",
   "created_at": "2026-12-08T18:30:51+00:00",
   "events": [
@@ -28,39 +27,31 @@
         },
         "total_tokens": 14841
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 61,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 29,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9509,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8406,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9570
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "प्रथम अनुच्छेद",
-      "severity": "major",
-      "source_quote": "Purity is being free from moral fault or guilt, marked by chastity, which is personal integrity.",
-      "suggested_fix": "पवित्रता का अर्थ नैतिक दोष या अपराधबोध से मुक्त होना है; यह शुचिता से चिह्नित होती है, जो व्यक्तिगत अखंडता है।",
-      "translation_quote": "पवित्रता का अर्थ नैतिक दोष या अपराधबोध से मुक्त होना है; यह शील से चिह्नित होती है, जो व्यक्तिगत अखंडता है।"
-    },
-    {
-      "location": "इब्रानियों 4:13 वाला अनुच्छेद",
-      "severity": "major",
-      "source_quote": "all things are naked and opened unto the eyes of him with whom (we will give account to)",
-      "suggested_fix": "“...जिसके सामने हमें लेखा देना है, उसकी आँखों के सामने सब कुछ खुला और बेपरदा है।”",
-      "translation_quote": "“...जिसके साथ हमें लेखा देना है, उसकी आँखों के सामने सब कुछ खुला और बेपरदा है।”"
-    },
-    {
-      "location": "“अपने आप से सच कहें” अनुच्छेद",
-      "severity": "major",
-      "source_quote": "If you saw your brother doing what you are going after, how would it look?",
-      "suggested_fix": "यदि आप अपने भाई को वही करते देखें जिसके पीछे आप जा रहे हैं, तो यह कैसा लगेगा?",
-      "translation_quote": "यदि आप अपने भाई को वही करते देखें जिसके पीछे आप जा रहे हैं, तो यह कैसा लगेगा?"
-    },
-    {
-      "location": "“अपने बच्चों को सिखाएँ” अनुच्छेद",
-      "severity": "major",
-      "source_quote": "God made us in the image of Himself, which needs to be kept pure",
-      "suggested_fix": "परमेश्वर ने हमें अपने स्वरूप में बनाया है, जिसे शुद्ध रखा जाना चाहिए।",
-      "translation_quote": "परमेश्वर ने हमें अपने स्वरूप में बनाया है और उस स्वरूप को पवित्र रखा जाना चाहिए"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T19:27:26+00:00",
   "id": "1fe4c0ecc5be7a53e8ffef87c8a6879d",
   "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
   "language": "hin",
@@ -149,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/772042d7089acee87a7ef59fb7e9547142b1dd04bf75839a39dbc648e10df8bf.json",
   "stage": "review2",
   "stage_budget": {
@@ -165,7 +158,7 @@
     "total_reserved_usd": 0.617738,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "05180aad8b6f332174c4db1a9228046444c6580c1849b90249b36d79fe00c330",
   "translation_model_actual": "gpt-6.1-sol"

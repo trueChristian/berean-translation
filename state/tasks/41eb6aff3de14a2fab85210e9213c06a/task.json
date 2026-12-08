@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f31ce42a89e4d1891f3434442ebfec2",
   "campaign": "auto-4511d79c5066927da7aa916a7b304d74322283847c5b0acc294f53e4b5700aea",
   "created_at": "2026-12-08T18:30:54+00:00",
   "events": [
@@ -28,32 +27,31 @@
         },
         "total_tokens": 12453
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 66,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 34,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8008,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6905,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8074
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph beginning “By this time Zwingli…”",
-      "severity": "major",
-      "source_quote": "“the unregenerate soul who is compelled to be a part of the church against his will is as damned as the heathen”",
-      "suggested_fix": "Replace “غیر نیاجنما روح، جسے اس کی مرضی کے خلاف کلیسیا کا حصہ بننے پر مجبور کیا جائے، غیر مسیحی کی طرح ہی ملعون ہے” with “غیر نجات یافتہ شخص، جسے اس کی مرضی کے خلاف کلیسیا کا حصہ بننے پر مجبور کیا جائے، غیر مسیحی کی طرح ہی ملعون ہے”؛ “غیر نیاجنما” is not an idiomatic rendering of “unregenerate.”",
-      "translation_quote": "“غیر نیاجنما روح، جسے اس کی مرضی کے خلاف کلیسیا کا حصہ بننے پر مجبور کیا جائے، غیر مسیحی کی طرح ہی ملعون ہے”"
-    },
-    {
-      "location": "Paragraph beginning “It was this loving pastor’s concern…”",
-      "severity": "major",
-      "source_quote": "“his flock”",
-      "suggested_fix": "Replace “اپنے گلے کے لوگوں” with “اپنی جماعت” or “اپنے ریوڑ” to convey the pastor’s congregation; the current wording means people around his neck.",
-      "translation_quote": "“اپنے گلے کے لوگوں کے لیے اس شفیق پادری کی فکر”"
-    },
-    {
-      "location": "Paragraph beginning “As the sentence was read…”",
-      "severity": "major",
-      "source_quote": "“They understood that this was not an end, but a beginning!”",
-      "suggested_fix": "Replace “وہ سمجھ گئے تھے” with “وہ دونوں سمجھتے تھے” or “میاں بیوی سمجھتے تھے” to retain the source’s reference to Sattler and his wife.",
-      "translation_quote": "“وہ سمجھ گئے تھے کہ یہ اختتام نہیں، بلکہ ایک آغاز ہے!”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T19:27:26+00:00",
   "id": "41eb6aff3de14a2fab85210e9213c06a",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "urd",
@@ -142,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/ba42e22e6c3940512fc59f394ff028d3f2c5f046cf614d8e229388a3566ee018.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +158,7 @@
     "total_reserved_usd": 0.590387,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "bb77b4e255b89e88c6f8eeb8d57d8acc01afaa73c9c0061f39422af4c65de7f5",
   "translation_model_actual": "gpt-6.1-sol"

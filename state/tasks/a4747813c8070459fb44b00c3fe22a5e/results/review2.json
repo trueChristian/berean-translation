@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "ae05faa2-7c5a-4e39-87b2-7cfc6dc3f9d0",
+    "response_id": "chatcmpl-EsurTic8prrDXsJLO3lbUNsclXnQF",
+    "usage": {
+      "completion_tokens": 214,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 99,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15550,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14447,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15764
+    }
+  },
+  "received_at": "2026-12-08T19:27:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, første blockquote",
+        "severity": "minor",
+        "source_quote": "I had longed for and finally selected something from my canal of options.",
+        "suggested_fix": "Erstatt «valgt noe fra min kanal av muligheter» med «valgt noe blant mulighetene jeg hadde».",
+        "translation_quote": "Jeg hadde lengtet etter og til slutt valgt noe fra min kanal av muligheter."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8f31ce42a89e4d1891f3434442ebfec2",
   "campaign": "auto-4511d79c5066927da7aa916a7b304d74322283847c5b0acc294f53e4b5700aea",
   "created_at": "2026-12-08T18:30:53+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 14000
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 100,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 68,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9309,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8206,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9409
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Heading “...Self-Consciousness” and paragraph below it",
-      "severity": "major",
-      "source_quote": "“…Self-Consciousness” … “Self-conscious people are insecure because they long for the praise of men.”",
-      "suggested_fix": "Replace the heading with “...Rädsla för människors omdömen” and revise “Självmedvetna människor” to “Människor som är rädda för andras omdömen” so the section clearly concerns fear of others’ opinions, not self-awareness.",
-      "translation_quote": "“…Självmedvetenhet” … “Självmedvetna människor är osäkra eftersom de längtar efter människors beröm.”"
-    },
-    {
-      "location": "Paragraph 2",
-      "severity": "minor",
-      "source_quote": "“After tossing the envied Joseph into a pit”",
-      "suggested_fix": "Change “brunn” to “grop” to preserve the source’s description of a pit.",
-      "translation_quote": "“Efter att ha kastat den avundade Josef i en brunn”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T19:27:27+00:00",
   "id": "cb7c473a60d88affc98aeb67c6d0ab7f",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "swe",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/028c28ca6f2245812ec758aa00931a1427c824d59f5c7ed5ffb52205e0a0ad10.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 0.589365,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "7b44abea6c766f990a54f96ecf95fd3e8eec472335bd23c7647a651b76f9bc33",
   "translation_model_actual": "gpt-6.1-sol"
