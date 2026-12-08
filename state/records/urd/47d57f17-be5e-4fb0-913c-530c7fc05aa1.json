@@ -7,6 +7,12 @@
       "event": "automatic_requested",
       "previous_task": null,
       "task": "3645d7c50418973530ede80adc8a9d92"
+    },
+    {
+      "at": "2026-12-08T23:43:03+00:00",
+      "event": "not_ready",
+      "reason": "Article UUID mismatch",
+      "task": "3645d7c50418973530ede80adc8a9d92"
     }
   ],
   "language": "urd",

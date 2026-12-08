@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:43:18+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7-1.png\\\" alt=\\\"תווים מוזיקליים למזמור „הריעו למשוח ה׳”, ובו שמונה בתים\\\">\\n  </figure>\\n</article>\\n\",\"section\":null,\"subtitle\":\"תהילים ע״ב\",\"title\":\"הריעו למשוח ה׳\"}",
+    "content_bytes": 392,
+    "content_evidence_truncated": false,
+    "content_sha256": "4ddddd7de1d564db0c48ce65282d48e25a5010e0d3d27cc18f00c611d2a9efac",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 409,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 256,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1184,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1181,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1593
+    }
+  },
+  "review_attempts": 0,
+  "stage": "correct",
+  "translation_attempts": 2
+}

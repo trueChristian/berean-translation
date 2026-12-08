@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "29677fa8-3a21-4f4a-8c7c-397583e31839",
+    "response_id": "chatcmpl-EsymFLG96vlVzJ6xL1Qygj8uOaSqR",
+    "usage": {
+      "completion_tokens": 345,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 176,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1201,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1198,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1546
+    }
+  },
+  "received_at": "2026-12-08T23:43:16+00:00",
+  "result": {
+    "html": "<article data-article-id=\"e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7\">\n  <figure>\n    <img src=\"/images/articles/e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7-1.png\" alt=\"Μουσική παρτιτούρα για το «Χαίρε, χρισμένε του Κυρίου», με οκτώ στροφές\">\n  </figure>\n</article>\n",
+    "section": null,
+    "subtitle": "ΨΑΛΜΟΣ 72",
+    "title": "Χαίρε, χρισμένε του Κυρίου"
+  }
+}

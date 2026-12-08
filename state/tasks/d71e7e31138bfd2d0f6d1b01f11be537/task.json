@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "63ae5af65d604d06a7781a514ab5f525",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -28,9 +27,30 @@
         },
         "total_tokens": 4797
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "correct",
+      "usage": {
+        "completion_tokens": 2593,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 427,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4932,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4929,
+          "cached_tokens": 0
+        },
+        "total_tokens": 7525
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[46]: source /article[1]/figure[3]/img[1] ('start', 'img', (('alt', '<translated>'), ('src', '/images/articles/47d57f17-be5e-4fb0-913c-530c7fc05aa1-3.jpg'))); translation /article[1]/figure[3]/img[1] ('start', 'img', (('alt', '<translated>'), ('src', '/images/articles/47d57f17-5e4b-4fb0-913c-530c7fc05aa1-3.jpg')))",
+  "failure_kind": "invalid_result",
   "findings": [
     {
       "location": "HTML/metadata contract",
@@ -40,6 +60,7 @@
       "translation_quote": ""
     }
   ],
+  "finished_at": "2026-12-08T23:43:18+00:00",
   "id": "d71e7e31138bfd2d0f6d1b01f11be537",
   "issue_id": "e79821c1-b5b2-4e3c-b7e1-2fbddec2a742",
   "language": "nob",
@@ -146,7 +167,7 @@
     "total_reserved_usd": 0.08786,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "feaf3e099cd5a953ca55906d194982b53d29cae994d6528df8661fbffa8f549c",
   "translation_model_actual": "gpt-6-luna"

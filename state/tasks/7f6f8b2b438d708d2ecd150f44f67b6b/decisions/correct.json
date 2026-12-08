@@ -1,0 +1,6 @@
+{
+  "findings": [],
+  "outcome": "structural_rejection",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[77]: source /article[1]/section[1]/ol[1]/li[10]/em[1] ('start', 'em', ()); translation /article[1]/section[1]/ol[1]/li[10] ('end', 'li')",
+  "stage": "correct"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:42:59+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7-1.png\\\" alt=\\\"Noter til «Hill Herren, den salvede» med åtte vers\\\">\\n  </figure>\\n</article>\\n\",\"section\":null,\"subtitle\":\"SALME 72\",\"title\":\"Hill Herren, den salvede\"}",
+    "content_bytes": 329,
+    "content_evidence_truncated": false,
+    "content_sha256": "02b4cc7ed93925aa611825fb377e82a735310908d62b99c7da3d4d18d89729eb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 283,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 140,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1179,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1176,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1462
+    }
+  },
+  "review_attempts": 0,
+  "stage": "correct",
+  "translation_attempts": 2
+}

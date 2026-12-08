@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:43:07+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7-1.png\\\" alt=\\\"Notenbild zu ‚Heil dem Gesalbten des Herrn‘ mit acht Strophen\\\">\\n  </figure>\\n</article>\\n\",\"section\":null,\"subtitle\":\"PSALM 72\",\"title\":\"Heil dem Gesalbten des Herrn\"}",
+    "content_bytes": 345,
+    "content_evidence_truncated": false,
+    "content_sha256": "f09a07f3ed9f86126766fca1ad86359d9c98cf7ce541e1f09da918c10a11273c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 202,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 52,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1175,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1172,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1377
+    }
+  },
+  "review_attempts": 0,
+  "stage": "correct",
+  "translation_attempts": 2
+}

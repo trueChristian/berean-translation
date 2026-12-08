@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a97075e2-c14a-4615-a336-649aa4f91e1f",
+    "response_id": "chatcmpl-EsyfAEa6iw4Uda1RVvoStBZSsQpuo",
+    "usage": {
+      "completion_tokens": 416,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 259,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1185,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1182,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1601
+    }
+  },
+  "received_at": "2026-12-08T23:43:01+00:00",
+  "result": {
+    "html": "<article data-article-id=\"e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7\">\n  <figure>\n    <img src=\"/images/articles/e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7-1.png\" alt=\"Noti za wimbo Msifuni Mpakwa Mafuta wa Bwana, wenye beti nane\">\n  </figure>\n</article>\n",
+    "section": null,
+    "subtitle": "ZABURI 72",
+    "title": "Msifuni Mpakwa Mafuta wa Bwana"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:43:10+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7-1.png\\\" alt=\\\"Partitura musicale di «Salve all’Unto del Signore» con otto strofe\\\">\\n  </figure>\\n</article>\\n\",\"section\":null,\"subtitle\":\"SALMO 72\",\"title\":\"Salve all’Unto del Signore\"}",
+    "content_bytes": 350,
+    "content_evidence_truncated": false,
+    "content_sha256": "ec5fac29f69ff069d1c403de469cbab0941df9bc45ecb61b7fb664f680424cd7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 347,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 196,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1176,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1173,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1523
+    }
+  },
+  "review_attempts": 0,
+  "stage": "correct",
+  "translation_attempts": 2
+}

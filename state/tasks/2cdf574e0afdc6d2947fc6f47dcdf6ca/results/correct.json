@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c07bfce6-0111-4242-b91f-9ba48409fa64",
+    "response_id": "chatcmpl-Esyk1YWCu4fyGD08Rjs73aTstVqfH",
+    "usage": {
+      "completion_tokens": 221,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 76,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1172,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1169,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1393
+    }
+  },
+  "received_at": "2026-12-08T23:43:03+00:00",
+  "result": {
+    "html": "<article data-article-id=\"e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7\">\n  <figure>\n    <img src=\"/images/articles/e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7-1.png\" alt=\"Partition de « Salut à l’Oint du Seigneur » en huit couplets\">\n  </figure>\n</article>\n",
+    "section": null,
+    "subtitle": "PSAUME 72",
+    "title": "Salut à l’Oint du Seigneur"
+  }
+}

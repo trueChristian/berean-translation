@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T23:43:07+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7-1.png\\\" alt=\\\"خداوند کے ممسوح کی حمد کے نغمے کے آٹھ بندوں کے نوٹ\\\">\\n  </figure>\\n</article>\\n\",\"section\":null,\"subtitle\":\"زبور 72\",\"title\":\"خداوند کے ممسوح کی حمد\"}",
+    "content_bytes": 384,
+    "content_evidence_truncated": false,
+    "content_sha256": "38a3689a6113b1f80872cbbcee5e5e4bf66e0ae5230af3308b0bc535fa191105",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 148,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1186,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1183,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1334
+    }
+  },
+  "review_attempts": 0,
+  "stage": "correct",
+  "translation_attempts": 2
+}

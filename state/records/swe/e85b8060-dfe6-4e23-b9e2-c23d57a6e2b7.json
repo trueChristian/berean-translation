@@ -7,6 +7,12 @@
       "event": "automatic_requested",
       "previous_task": null,
       "task": "6c3208dbe672092d5603a8e2a0addc26"
+    },
+    {
+      "at": "2026-12-08T23:43:08+00:00",
+      "event": "not_ready",
+      "reason": "Translation has no text",
+      "task": "6c3208dbe672092d5603a8e2a0addc26"
     }
   ],
   "language": "swe",

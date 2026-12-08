@@ -7,6 +7,12 @@
       "event": "automatic_requested",
       "previous_task": null,
       "task": "2ca3c9eaec58fa1352bfcf3ba1d1efa5"
+    },
+    {
+      "at": "2026-12-08T23:43:03+00:00",
+      "event": "not_ready",
+      "reason": "Malformed HTML closing tag: strong",
+      "task": "2ca3c9eaec58fa1352bfcf3ba1d1efa5"
     }
   ],
   "language": "cmn",

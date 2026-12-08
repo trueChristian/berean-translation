@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a96480f4-7816-42b9-952e-daaed326769e",
+    "response_id": "chatcmpl-EsyfB7Ld66FKaqj4boQPGAq3iJ8Zj",
+    "usage": {
+      "completion_tokens": 317,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 156,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1179,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1176,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1496
+    }
+  },
+  "received_at": "2026-12-08T23:43:20+00:00",
+  "result": {
+    "html": "<article data-article-id=\"e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7\">\n  <figure>\n    <img src=\"/images/articles/e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7-1.png\" alt=\"Musiekpartituur vir Wees gegroet, o Gesalfde van die Here met agt strofes\">\n  </figure>\n</article>\n",
+    "section": null,
+    "subtitle": "PSALM 72",
+    "title": "Wees gegroet, o Gesalfde van die Here"
+  }
+}
