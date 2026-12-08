@@ -3,9 +3,9 @@
   "automatic_enabled": true,
   "automatic_policy_version": 3,
   "budget_enforcement": "none",
-  "committed_usd": 2573.323331,
+  "committed_usd": 2563.790604,
   "counts": {
-    "active": 17044,
+    "active": 17040,
     "already_translated": 106,
     "human_reviewed_or_edited_protected": 2
   },
@@ -8516,14 +8516,6 @@
       "language": "ara",
       "latest_task": "4b8c9385200bfa419cdaaa778921a37a",
       "processing_status": "queued",
-      "reason": "active"
-    },
-    {
-      "accepted_cycles": 1,
-      "article_id": "45998e60-55d7-45df-b2d8-d42558132407",
-      "language": "ara",
-      "latest_task": "66a830339a15625c24a3f9ed1e37fcea",
-      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -35079,14 +35071,6 @@
       "reason": "active"
     },
     {
-      "accepted_cycles": 1,
-      "article_id": "23058fee-cfdb-4578-9796-68f30a496186",
-      "language": "ell",
-      "latest_task": "a885dc4eb37aba3183cbef5a3cf9fcf2",
-      "processing_status": "in_batch",
-      "reason": "active"
-    },
-    {
       "accepted_cycles": 0,
       "article_id": "232d80d9-4ea1-478f-9c05-13187c2d51d1",
       "language": "ell",
@@ -37372,14 +37356,6 @@
       "language": "ell",
       "latest_task": "20bb83135c266ccb0c3d66ccd1aab6e8",
       "processing_status": "queued",
-      "reason": "active"
-    },
-    {
-      "accepted_cycles": 1,
-      "article_id": "74ee3fe8-f36a-40fc-8729-172a298c86a9",
-      "language": "ell",
-      "latest_task": "a8c032c365a5596d366bfe0bec26a4c0",
-      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -61508,14 +61484,6 @@
       "language": "hin",
       "latest_task": "ff3febe9f5a2f91b5fab96c0d922ccfe",
       "processing_status": "queued",
-      "reason": "active"
-    },
-    {
-      "accepted_cycles": 1,
-      "article_id": "f49d5932-689a-4c85-b17f-3db59ffe61fc",
-      "language": "hin",
-      "latest_task": "a2c47369f969c2d4fd5ca62cb03737d8",
-      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -137231,7 +137199,7 @@
       "reason": "active"
     }
   ],
-  "settled_unused_usd": 1655.767951,
+  "settled_unused_usd": 1665.300678,
   "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
   "spending_policy": "owner-2026-10-29-provider-managed-spending",
   "usage_description": "Provider-reported usage priced at frozen rates; not invoice reconciliation"
